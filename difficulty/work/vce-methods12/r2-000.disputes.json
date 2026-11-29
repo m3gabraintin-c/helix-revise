@@ -1,0 +1,26 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-000.json",
+ "disputes": [
+  {
+   "id": "methods12a1-fdr-21",
+   "a": {
+    "id": "methods12a1-fdr-21",
+    "p": 25,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q18"
+    ],
+    "basis": "Range from a half-open domain where the supremum is not attained, a high-level trap."
+   },
+   "b": {
+    "id": "methods12a1-fdr-21",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q9"
+    ],
+    "basis": "Range of a squared function on a half-open domain; restricted-domain range item at 56% in pack."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1233 @@
+{
+ "batch": "difficulty/batches/general/r3-005.json",
+ "items": [
+  {
+   "id": "general-3-4-15",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15",
+    "general-2024-e1-16"
+   ],
+   "basis": "Trend-line reliability is a concept item in the seasonal/forecasting area; no close statistic.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Same skill as the seasonal index and de-seasonalising item (43%); the multiply/divide distractor is common.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-8",
+    "general-2023-e2-3d"
+   ],
+   "basis": "Reading a predicted value from a fitted line; the t=1 means 2015 offset adds a trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Multi-step solve of a linear model for the first time it reaches a threshold, plus quarter mapping.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3e",
+    "general-2024-e2-4a"
+   ],
+   "basis": "Substitute into a linear model to predict a value; the only trap is the t offset.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-20",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16",
+    "general-2023-e2-4c"
+   ],
+   "basis": "Two steps: trend value then reseasonalise with the index; seasonal-index items scored about 35%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f",
+    "general-2024-e2-3h"
+   ],
+   "basis": "State two limitations of a least-squares forecast; extrapolation items scored about half marks.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-22",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-3e"
+   ],
+   "basis": "Interpret a slope in context with units; a close match to the slope-in-context item.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16",
+    "general-2024-e2-4b"
+   ],
+   "basis": "Explain why reseasonalising is needed; a reasoning item with no close statistic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10",
+    "general-2024-e2-4a"
+   ],
+   "basis": "Solve a linear model for a threshold and map t to a year; a two-step trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-25",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "One-step reverse of the seasonal index; same concept as the de-seasonalising item.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-3-4-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Forecast actual sales with a Q4 index; the 260 distractor catches students who skip the index.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-1",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Four additive recurrence steps; simple arithmetic but the applies-recurrence item scored 43%.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-2",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Three geometric recurrence steps; straightforward multiplication.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-3",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Three steps of a two-operation recurrence with a negative constant.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-17"
+   ],
+   "basis": "Recognise the recurrence for an arithmetic sequence; related recurrence-recognition item scored 36%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Ten-step linear recurrence with decimals and a negative result.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-17"
+   ],
+   "basis": "Closed-form rule for geometric decay. Pack item on recognising the geometric recurrence form scored 36%, but the distractors here are weak (linear, swapped, 0.1^n), so the conversion is more doable than that recognition item.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-1-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-17",
+    "general-2024-e1-19"
+   ],
+   "basis": "Identify the decay multiplier from a verbal description; depreciation-factor item scored 72%.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Requires checking that the sequence is constant; a multi-option reasoning trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-9",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Long-run value needs the fixed point of the recurrence, not a computed term.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-19"
+   ],
+   "basis": "Linear decrement versus reducing balance; distractors overlap with simple interest.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a"
+   ],
+   "basis": "Build a recurrence from a context with decay and restocking; a written-form recurrence item scored 70%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-12",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2023-e2-6b"
+   ],
+   "basis": "Two recurrence steps with rounding to the nearest fish; distractors catch sign and step errors.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Three steps with a negative multiplier; sign tracking is the main error.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-14",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-17"
+   ],
+   "basis": "Identify a common ratio from four terms; recurrence-recognition item scored 36%.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Find the first negative term of a linear sequence; needs solving an inequality on n.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Geometric growth past a threshold; needs logarithms or repeated calculation.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2023-e2-6d"
+   ],
+   "basis": "Conceptual: linear recurrence gives a straight line; a basic recognition item.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2024-e1-17"
+   ],
+   "basis": "Decay behaviour of a geometric recurrence; distractors test linear versus geometric thinking.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5b",
+    "general-2023-e2-6b"
+   ],
+   "basis": "Three written recursive steps; the recursive-steps item scored 50%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5a",
+    "general-2024-e2-5a"
+   ],
+   "basis": "Write a linear rule and evaluate at n=20; the writes-recurrence items scored 80-90%.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-21",
+   "p": 56,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2024-e2-5c"
+   ],
+   "basis": "Model a loss-then-gain recurrence in context and evaluate one step; two parts in one mark.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2024-e2-5a"
+   ],
+   "basis": "Identify the geometric recurrence, a closed rule and u8; three parts for one mark.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-23",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6d"
+   ],
+   "basis": "Explain linear versus geometric growth with examples; a conceptual written item.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5b",
+    "general-2023-e2-6b"
+   ],
+   "basis": "Two recursive steps and the long-run limit; the limit step is the main hurdle.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5a",
+    "general-2023-e2-6c"
+   ],
+   "basis": "Solve a linear rule for n; one algebraic step after the rule is written.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-1-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17"
+   ],
+   "basis": "Long-run value of a linear-plus-decay recurrence; the fixed-point step is needed.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-18",
+    "general-2024-e1-21"
+   ],
+   "basis": "Simple interest over whole years; a basic one-step calculation.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2024-e1-18"
+   ],
+   "basis": "Pick the simple-interest recurrence; the compound-interest distractor is strong.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-24"
+   ],
+   "basis": "Single-step compound growth on a calculator. Simpler than the pack item at 46% (compound growth with regular payments); the simple-interest distractor 13000 is a known trap but affects only a minority.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-2-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-18"
+   ],
+   "basis": "Monthly growth factor from an annual rate is the reverse of the pack item at 74% (monthly factor to annual rate). The 1.06 annual-rate distractor is a common error, so it is set below 60.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-20"
+   ],
+   "basis": "Find a simple-interest rate from two values; the same rate-from-interest skill.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-18",
+    "general-2024-e2-6b"
+   ],
+   "basis": "Effective annual rate from a monthly-compounded nominal rate; a formula-based item.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-18",
+    "general-2024-e2-6b"
+   ],
+   "basis": "Ranking compounding frequencies needs the effective-rate idea, which the written effective-rate item found hard (30%). Simple interest is clearly lowest, so the choice is between weekly, quarterly and annual.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-2-8",
+   "p": 71,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-18"
+   ],
+   "basis": "Convert a monthly growth factor to an annual rate; same skill as the monthly-to-annual item (74%).",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-9",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-21",
+    "general-2024-e2-5b"
+   ],
+   "basis": "Simple interest over 18 months; the month-to-year conversion is the trap.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-10",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-23"
+   ],
+   "basis": "Find the first quarter exceeding a doubled balance; needs logarithms or repeated calculation.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-11",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-18"
+   ],
+   "basis": "One monthly compounding step with a rate per month; single-step calculation.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-12",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6d",
+    "general-2024-e1-18"
+   ],
+   "basis": "Conceptual: simple-interest graph is a straight line; a basic recognition item.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-24"
+   ],
+   "basis": "Present value at compound interest; needs the reverse of the growth formula.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6b"
+   ],
+   "basis": "Two recurrence steps on a calculator. The pack item on rounding across steps scored 40%, but here the intermediate value 6072 is exact, so rounding is not really the trap. Format differs (MCQ, not written), so medium.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-2-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-20",
+    "general-2024-e1-24"
+   ],
+   "basis": "Compound interest over three years; the question asks interest, not the final value.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2024-e1-18"
+   ],
+   "basis": "Simple interest added monthly gives a fixed step; the monthly conversion is the key.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-17",
+   "p": 47,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-20"
+   ],
+   "basis": "Same skill and MCQ format as the pack item on rate from compound and simple interest (48%). The simple-rate distractor 5.33% is strong, so the estimate sits just below the pack figure.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-2-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-6b"
+   ],
+   "basis": "Comparing two banks needs the monthly effective rate (about 4.49%). The pack item on effective versus nominal rate scored 30% in written form. The distractor saying monthly always gives more is a strong misconception.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-2-19",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7c",
+    "general-2024-e2-5b"
+   ],
+   "basis": "Simple interest and final value over five years; two results in one mark.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6c",
+    "general-2024-e2-5c"
+   ],
+   "basis": "Write a monthly compounding recurrence and evaluate three steps; two parts for one mark.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-21",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-6b"
+   ],
+   "basis": "Explain why monthly compounding earns more; the effective-rate reasoning item scored 30%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-23",
+    "general-2024-e2-7c"
+   ],
+   "basis": "Find the first whole year a balance exceeds a target; needs logarithms or repeated calculation.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

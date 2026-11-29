@@ -1,0 +1,68 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-002.json",
+ "disputes": [
+  {
+   "id": "methods12a2-prob-17",
+   "a": {
+    "id": "methods12a2-prob-17",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q11"
+    ],
+    "basis": "Mutually exclusive versus independent misconception; the correct option needs the product test."
+   },
+   "b": {
+    "id": "methods12a2-prob-17",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q11"
+    ],
+    "basis": "Mutually exclusive events with non-zero probabilities are not independent; a conceptual misconception."
+   }
+  },
+  {
+   "id": "methods12a2-prob-20",
+   "a": {
+    "id": "methods12a2-prob-20",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q11"
+    ],
+    "basis": "Recall of the definition of independence; recognition task."
+   },
+   "b": {
+    "id": "methods12a2-prob-20",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q11"
+    ],
+    "basis": "Conceptual choice of the independence condition; P(A|B)=P(B|A) is a symmetric-looking trap."
+   }
+  },
+  {
+   "id": "methods12a3-cp-9",
+   "a": {
+    "id": "methods12a3-cp-9",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q9"
+    ],
+    "basis": "Definition of conditional probability; recall, with A/B reversal distractor."
+   },
+   "b": {
+    "id": "methods12a3-cp-9",
+    "p": 88,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q9"
+    ],
+    "basis": "Recall of the conditional probability definition; a direct identification."
+   }
+  }
+ ]
+}

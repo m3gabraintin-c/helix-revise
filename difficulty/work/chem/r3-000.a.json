@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "chem-1-1-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Renewable vs non-renewable recall; biofuel area, no close match."
+  },
+  {
+   "id": "chem-1-1-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q15"
+   ],
+   "basis": "Balanced equation recall for a biochemical process; same format, different reaction."
+  },
+  {
+   "id": "chem-1-1-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Biofuel production recall; no direct statistic."
+  },
+  {
+   "id": "chem-1-1-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Carbon neutrality trade-offs of biofuel production; written 1 mark."
+  },
+  {
+   "id": "chem-1-1-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Transesterification by-product recall; no close match."
+  },
+  {
+   "id": "chem-1-1-6",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Recall of main gas component; MCQ, similar demand."
+  },
+  {
+   "id": "chem-1-1-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q5d"
+   ],
+   "basis": "Linking molecular polar groups to viscosity; distractor H-bonding is tempting."
+  },
+  {
+   "id": "chem-1-1-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Transesterification products recall, written; no close match."
+  },
+  {
+   "id": "chem-1-1-9",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q25"
+   ],
+   "basis": "Water absorption of biodiesel via ester oxygen; same skill, evidence 33%."
+  },
+  {
+   "id": "chem-1-1-10",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Carbon neutrality reasoning for bioethanol; same skill area."
+  },
+  {
+   "id": "chem-1-1-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Fossil fuel formation recall; no close match."
+  },
+  {
+   "id": "chem-1-1-12",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q25"
+   ],
+   "basis": "Explaining hygroscopy of biodiesel; same skill, 33% evidence."
+  },
+  {
+   "id": "chem-1-1-13",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Fossil fuel identification recall."
+  },
+  {
+   "id": "chem-1-1-14",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Land use and food competition trade-offs of biofuel feedstocks."
+  },
+  {
+   "id": "chem-1-1-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q27"
+   ],
+   "basis": "Fuel property comparison (viscosity/energy); related fuel-property skill."
+  },
+  {
+   "id": "chem-1-1-16",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Ethanol blend advantages and disadvantages; biofuel trade-off skill."
+  },
+  {
+   "id": "chem-1-1-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Non-renewable definition recall; distractor CO2 release is tempting."
+  },
+  {
+   "id": "chem-1-1-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Fermentation conditions recall; no close match."
+  },
+  {
+   "id": "chem-1-1-19",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Ethanol separation method recall; no close match."
+  },
+  {
+   "id": "chem-1-1-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Renewable vs non-renewable with examples, written."
+  },
+  {
+   "id": "chem-1-1-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Biogas composition recall; CO2 option is a plausible trap."
+  },
+  {
+   "id": "chem-1-1-22",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q7ci"
+   ],
+   "basis": "Triglyceride reaction stoichiometry; same reactant family, 45% on evidence."
+  },
+  {
+   "id": "chem-1-1-23",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Petrodiesel composition recall."
+  },
+  {
+   "id": "chem-1-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Biogas renewability explanation, written 1 mark."
+  },
+  {
+   "id": "chem-1-1-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5d"
+   ],
+   "basis": "Intermolecular forces explaining solubility; linked functional-group reasoning."
+  },
+  {
+   "id": "chem34a1-ffb-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Renewability reasoning for bioethanol vs petrol."
+  },
+  {
+   "id": "chem34a1-ffb-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Naming biodiesel reaction; no close match."
+  },
+  {
+   "id": "chem34a1-ffb-3",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Recall of main combustible gas from anaerobic digestion."
+  },
+  {
+   "id": "chem34a1-ffb-4",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q5d"
+   ],
+   "basis": "Viscosity explanation; ester dipole vs H-bond distractor."
+  },
+  {
+   "id": "chem34a1-ffb-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Bioethanol disadvantages; trade-off skill."
+  },
+  {
+   "id": "chem34a1-ffb-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Balanced equation with states, written 2 marks; format similar."
+  },
+  {
+   "id": "chem34a1-ffb-7",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Carbon neutral reasoning and limit, 3 marks; same skill."
+  },
+  {
+   "id": "chem34a1-ffb-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q9"
+   ],
+   "basis": "Fossil fuel formation and non-renewability, written 2 marks."
+  },
+  {
+   "id": "chem-1-1-c1",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Why biodiesel carbon neutrality is not strictly true; same skill."
+  },
+  {
+   "id": "chem-1-2-1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Writing and balancing a combustion equation; methane is simpler."
+  },
+  {
+   "id": "chem-1-2-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Balancing combustion coefficient; distractor 12.5 is tempting."
+  },
+  {
+   "id": "chem-1-2-3",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Products of incomplete hydrocarbon combustion; same skill."
+  },
+  {
+   "id": "chem-1-2-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Balanced thermochemical equation with states and signed ΔH."
+  },
+  {
+   "id": "chem-1-2-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "CO toxicity; no statistic in pack."
+  },
+  {
+   "id": "chem-1-2-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q14"
+   ],
+   "basis": "Rescaling an equation changes the quantity; related scaling skill."
+  },
+  {
+   "id": "chem-1-2-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q14"
+   ],
+   "basis": "Reversing an equation changes the sign; related rescaling skill."
+  },
+  {
+   "id": "chem-1-2-8",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1bi"
+   ],
+   "basis": "Thermochemical equation with states and ΔH; 2 mol scaling."
+  },
+  {
+   "id": "chem-1-2-9",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q2"
+   ],
+   "basis": "Exothermic sign and energy direction; same skill."
+  },
+  {
+   "id": "chem-1-2-10",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q1"
+   ],
+   "basis": "Classifying a reaction as exothermic or endothermic."
+  },
+  {
+   "id": "chem-1-2-11",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1bi"
+   ],
+   "basis": "Molar heat scaled to a balanced equation; distractors on sign and coefficients."
+  },
+  {
+   "id": "chem-1-2-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Explaining sign of ΔH via enthalpy; written 1 mark."
+  },
+  {
+   "id": "chem-1-2-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q18"
+   ],
+   "basis": "Reverse activation energy from energy profile; conceptual trap."
+  },
+  {
+   "id": "chem-1-2-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q18"
+   ],
+   "basis": "Reverse activation energy calculation; 40 is a common error."
+  },
+  {
+   "id": "chem-1-2-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q18"
+   ],
+   "basis": "Reverse activation energy calculation with positive ΔH."
+  },
+  {
+   "id": "chem-1-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q14"
+   ],
+   "basis": "Reversal and scaling of ΔH, written 1 mark."
+  },
+  {
+   "id": "chem-1-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bi"
+   ],
+   "basis": "Phase of water affects ΔH; related thermochemistry."
+  },
+  {
+   "id": "chem-1-2-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Bond energy reasoning for exothermic reaction."
+  },
+  {
+   "id": "chem-1-2-19",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Mole ratio from combustion equation; same stoichiometry skill."
+  },
+  {
+   "id": "chem-1-2-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Incomplete combustion products under limited oxygen, written."
+  },
+  {
+   "id": "chem-1-2-21",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "CO2 amount from combustion stoichiometry plus mass conversion."
+  },
+  {
+   "id": "chem-1-2-22",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Gas volume from combustion stoichiometry at SLC; multi-step."
+  },
+  {
+   "id": "chem-1-2-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Incomplete combustion equation to CO; balancing trap."
+  },
+  {
+   "id": "chem-1-2-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bi"
+   ],
+   "basis": "Hess-style ΔH adjustment for phase change; multi-step."
+  },
+  {
+   "id": "chem-1-2-25",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Balancing a combustion equation and mole ratio."
+  },
+  {
+   "id": "chem34a1-cte-1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Complete combustion thermochemical equation with signed ΔH."
+  }
+ ]
+}

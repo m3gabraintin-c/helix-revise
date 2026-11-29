@@ -1,0 +1,574 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-hc-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b",
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "Single-term definition; the pack's one-mark define and name items averaged about 50 to 80 percent."
+  },
+  {
+   "id": "psych12a2-hc-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Definition plus multi-step application to judgements of others; comparable 4-mark applied items averaged about 43 to 50 percent."
+  },
+  {
+   "id": "psych12a2-hc-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2024-e2-6b"
+   ],
+   "basis": "Short definition plus an example; comparable 2-mark items averaged about 50 to 55 percent."
+  },
+  {
+   "id": "psych12a2-hc-34",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Two heuristics compared with two new examples; the nearest 2- and 4-mark evaluative items averaged about 35 to 43 percent."
+  },
+  {
+   "id": "vce-psych12-hb-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q34",
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Scenario matched to a named concept with a clear cue; comparable scenario-based MCQs ran about 59 to 72 percent."
+  },
+  {
+   "id": "psych12a2-ob-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q13",
+    "psychology-2023-mc-q2"
+   ],
+   "basis": "Definition recall MCQ with distinct distractors; key-knowledge MCQs in the pack ran about 81 to 89 percent."
+  },
+  {
+   "id": "psych12a2-ob-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific Milgram result (share reaching 450 volts) with no pack analogue; estimate from typical recall of a well-known finding."
+  },
+  {
+   "id": "psych12a2-ob-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q28",
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Identifying the variable that changed an experimental outcome; comparable experimental-design MCQs ran about 54 to 59 percent."
+  },
+  {
+   "id": "psych12a2-ob-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Recognition of a core research ethics concern; the nearest ethics items in the pack ran about 75 percent."
+  },
+  {
+   "id": "psych12a2-ob-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q29",
+    "psychology-2023-mc-q20"
+   ],
+   "basis": "Recognition of a well-taught factor against clearly weaker options; comparable key-knowledge MCQs ran about 87 to 89 percent."
+  },
+  {
+   "id": "psych12a2-ob-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-6b",
+    "psychology-2021-e2-3e"
+   ],
+   "basis": "Outline two items from memory; comparable 2-mark recall items averaged about 50 to 55 percent."
+  },
+  {
+   "id": "psych12a2-ob-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-3",
+    "psychology-2022-e2-1a"
+   ],
+   "basis": "Apply research to a new scenario for two reasons; comparable scenario-application items averaged about 53 to 58 percent."
+  },
+  {
+   "id": "psych12a2-ob-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Identify a breached ethical guideline and a modern remedy; the pack's ethics items averaged about 60 to 75 percent."
+  },
+  {
+   "id": "psych12a2-ob-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2022-mc-q15"
+   ],
+   "basis": "Recall of a defined study role with a plausible confusable option; comparable key-knowledge MCQs ran about 79 to 86 percent."
+  },
+  {
+   "id": "psych12a2-ob-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19",
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Procedural detail on how participants were allocated; the nearest allocation and design MCQs ran about 28 to 45 percent."
+  },
+  {
+   "id": "psych12a2-ob-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q27",
+    "psychology-2023-mc-q26"
+   ],
+   "basis": "Simple calculation from a stated scale; comparable numerical MCQs ran about 62 percent."
+  },
+  {
+   "id": "psych12a2-ob-12",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific detail of the original sample with no pack analogue; the Yale-student option is a plausible distractor."
+  },
+  {
+   "id": "psych12a2-ob-13",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific Hofling et al. result with no pack analogue; the plausible-sounding refusal option lowers the estimate."
+  },
+  {
+   "id": "psych12a2-ob-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Conceptual definition matched to the best description; comparable concept MCQs in the pack range from about 45 to 84 percent depending on distractor quality."
+  },
+  {
+   "id": "psych12a2-ob-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q7",
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Applied scenario with four named constructs; comparable applied MCQs ran about 50 to 72 percent."
+  },
+  {
+   "id": "psych12a2-ob-16",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific finding about female participants with no pack analogue; the intuitive but incorrect option lowers the estimate."
+  },
+  {
+   "id": "psych12a2-ob-17",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Knowing the ethics approval body for research; the nearest ethics MCQ in the pack ran about 75 percent, and the other options are clearly wrong."
+  },
+  {
+   "id": "psych12a2-ob-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q34",
+    "psychology-2023-mc-q37"
+   ],
+   "basis": "Applying responsibility shift to a new scenario; comparable scenario-based MCQs ran about 54 to 59 percent."
+  },
+  {
+   "id": "psych12a2-ob-19",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Recognising observable signs of stress among four options; key-knowledge recognition MCQs ran about 87 to 88 percent."
+  },
+  {
+   "id": "psych12a2-ob-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q4",
+    "psychology-2024-mc-q14"
+   ],
+   "basis": "Identifying the measured variable in a study; comparable key-knowledge MCQs ran about 87 to 95 percent."
+  },
+  {
+   "id": "psych12a2-ob-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Named theorist and specific personality term with no pack analogue; the sound-alike distractors lower the estimate."
+  },
+  {
+   "id": "psych12a2-ob-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q30",
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Evaluating a research procedure's strength; comparable validity and method MCQs ran about 40 to 55 percent."
+  },
+  {
+   "id": "psych12a2-ob-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-3",
+    "psychology-2024-e2-1d"
+   ],
+   "basis": "Explain a two-mark conflict-based reason; comparable explanation items averaged about 40 to 58 percent."
+  },
+  {
+   "id": "psych12a2-ob-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Distinguish two concepts with examples; the pack's distinguish-with-example items ran about 57 to 90 percent."
+  },
+  {
+   "id": "psych12a2-ob-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2024-e2-2a",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Four-mark evaluation of a study; the pack's 4-mark evaluative items averaged about 43 percent."
+  },
+  {
+   "id": "psych12a2-ob-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b",
+    "psychology-2024-e2-6e"
+   ],
+   "basis": "Explain a research-design purpose in two parts; comparable two-mark method items averaged about 40 to 45 percent."
+  },
+  {
+   "id": "psych12a2-ob-27",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific Burger (2009) replication detail with no pack analogue; estimate from the three-mark ethics and results structure."
+  },
+  {
+   "id": "psych12a2-ob-28",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b",
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "Short definition of a defined term; the pack's one-mark define and name items averaged about 50 to 80 percent."
+  },
+  {
+   "id": "psych12a2-ob-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-6b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Explain a mechanism in two parts; comparable two- and three-mark explanation items averaged about 55 to 57 percent."
+  },
+  {
+   "id": "psych12a2-ob-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b",
+    "psychology-2023-e2-8c"
+   ],
+   "basis": "One advantage and one limitation of a method; comparable method-evaluation items averaged about 45 percent."
+  },
+  {
+   "id": "psych12a2-ob-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d",
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Explain a situational versus trait argument in three marks; comparable explanation items averaged about 43 to 57 percent."
+  },
+  {
+   "id": "vce-psych12-ob-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q28",
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Identify the variation that changed an outcome; comparable experimental-design MCQs averaged about 54 to 59 percent."
+  },
+  {
+   "id": "psych12a2-cg-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q8",
+    "psychology-2024-mc-q12"
+   ],
+   "basis": "Definition of conformity against clearly distinct options; key-knowledge definition MCQs ran about 71 to 88 percent."
+  },
+  {
+   "id": "psych12a2-cg-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Recall of the condition that produces a conforming error; comparable MCQs ran about 54 to 66 percent."
+  },
+  {
+   "id": "psych12a2-cg-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13",
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Classifying a public-compliance scenario among close constructs; comparable evaluation MCQs ran about 54 to 55 percent."
+  },
+  {
+   "id": "psych12a2-cg-4",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q8",
+    "psychology-2024-mc-q29"
+   ],
+   "basis": "Identifying the condition that lowers conformity against clearly weaker options; key-knowledge MCQs ran about 87 to 88 percent."
+  },
+  {
+   "id": "psych12a2-cg-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q8",
+    "psychology-2024-mc-q20"
+   ],
+   "basis": "Definition of social loafing against distinct options; comparable key-knowledge MCQs ran about 78 to 81 percent."
+  },
+  {
+   "id": "psych12a2-cg-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2024-e2-6b"
+   ],
+   "basis": "Describe two factors; comparable two-mark items ranged from about 55 to 90 percent."
+  },
+  {
+   "id": "psych12a2-cg-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2c",
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Name a concept then give two strategies in a scenario; comparable three-mark scenario items averaged about 50 to 53 percent."
+  },
+  {
+   "id": "psych12a2-cg-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-4c",
+    "psychology-2022-e2-4b"
+   ],
+   "basis": "Distinguish two processes with examples; comparable three- and four-mark items averaged about 50 to 58 percent."
+  },
+  {
+   "id": "psych12a2-cg-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12",
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Identifying which influence type fits an ambiguous-situation scenario; comparable scenario MCQs ran about 59 to 72 percent."
+  },
+  {
+   "id": "psych12a2-cg-10",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific cross-cultural meta-analysis finding with no pack analogue; the individualist option is a plausible distractor."
+  },
+  {
+   "id": "psych12a2-cg-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific Latane et al. finding with no pack analogue; the wording is direct and the distractors are weak."
+  },
+  {
+   "id": "psych12a2-cg-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q7",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Defined group-level effect against a plausible compromise distractor; comparable conceptual MCQs ran about 50 to 84 percent."
+  },
+  {
+   "id": "psych12a2-cg-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q12",
+    "psychology-2024-mc-q14"
+   ],
+   "basis": "Recognising a symptom where the other options describe anti-groupthink practices; comparable definition MCQs ran about 71 to 95 percent."
+  },
+  {
+   "id": "psych12a2-cg-14",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36",
+    "psychology-2023-mc-q39"
+   ],
+   "basis": "Identifying the condition for deindividuation; comparable key-knowledge MCQs ran about 88 to 90 percent."
+  },
+  {
+   "id": "psych12a2-cg-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q10",
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Predicting the effect of changing response privacy; comparable experimental-variation MCQs ran about 45 to 55 percent."
+  },
+  {
+   "id": "psych12a2-cg-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13",
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Choosing the condition under which a minority is influential; comparable evaluation MCQs ran about 45 to 55 percent."
+  },
+  {
+   "id": "psych12a2-cg-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific Asch trial count with no pack analogue; estimate from typical recall, with the 18-trial total as a plausible distractor."
+  },
+  {
+   "id": "psych12a2-cg-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28",
+    "psychology-2022-mc-q34"
+   ],
+   "basis": "Single-step proportion calculation from a stated count; comparable numerical MCQs ran about 46 to 54 percent."
+  },
+  {
+   "id": "psych12a2-cg-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37",
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Explaining a bystander scenario with four constructs; comparable scenario MCQs ran about 54 to 59 percent."
+  },
+  {
+   "id": "psych12a2-cg-20",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific Asch interview finding with no pack analogue; the self-presentation explanation is a standard textbook point."
+  },
+  {
+   "id": "psych12a2-cg-21",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q30"
+   ],
+   "basis": "Identifying the condition that lowers social loafing against clearly weaker options; comparable applied MCQs ran about 66 to 69 percent."
+  },
+  {
+   "id": "psych12a2-cg-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13",
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Classifying public-only rule-following against close constructs; comparable evaluation MCQs ran about 54 to 55 percent."
+  },
+  {
+   "id": "psych12a2-cg-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19",
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Recalling a named two-need theory against close alternatives; comparable recall MCQs ran about 52 to 59 percent."
+  }
+ ]
+}

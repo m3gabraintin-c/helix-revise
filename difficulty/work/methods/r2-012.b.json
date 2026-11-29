@@ -1,0 +1,537 @@
+{
+ "items": [
+  {
+   "id": "methods-8-3-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q16",
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Normal approximation to a sample proportion with a z-to-tail step and a complement trap."
+  },
+  {
+   "id": "methods-8-3-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recognise that P-hat takes values X/n, so 0.33 is not possible for n=20."
+  },
+  {
+   "id": "methods-8-3-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q16"
+   ],
+   "basis": "Exact binomial probability for a sample proportion, same skill as the n=5 item."
+  },
+  {
+   "id": "methods-8-3-7",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of statistic versus parameter terminology."
+  },
+  {
+   "id": "methods-8-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Compare standard deviations across four p and n pairs using sqrt(p(1-p)/n)."
+  },
+  {
+   "id": "methods-8-3-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Conceptual maximum of p(1-p) at 0.5, with 0.25 as a tempting distractor."
+  },
+  {
+   "id": "methods-8-3-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Solve for n from a given standard deviation with p fixed at 0.5."
+  },
+  {
+   "id": "methods-8-3-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Normal approximation tail at z = -2 for a sample proportion, with clean numbers."
+  },
+  {
+   "id": "methods-8-3-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4d",
+    "methods-2017-mc-q16"
+   ],
+   "basis": "Binomial tail on four tosses, needing P(X >= 3) and the proportion-to-count link."
+  },
+  {
+   "id": "methods-8-3-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Variance of P-hat requires p(1-p)/n and students often give the standard deviation instead."
+  },
+  {
+   "id": "methods-8-3-14",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of P-hat as X/n, recall only."
+  },
+  {
+   "id": "methods-8-3-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Sampling-distribution conceptual truths about spread, mean and normality, with plausible distractors."
+  },
+  {
+   "id": "methods-8-3-16",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise a random sampling method, recall only."
+  },
+  {
+   "id": "methods-8-3-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4c",
+    "methods-2024-mc-q19"
+   ],
+   "basis": "Two-sided normal probability with a standard deviation computed first."
+  },
+  {
+   "id": "methods-8-3-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Reverse step: solve p(1-p)=0.09 from a given standard deviation."
+  },
+  {
+   "id": "methods-8-3-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Recall of the mean and standard deviation of P-hat; the standard deviation formula is often misremembered."
+  },
+  {
+   "id": "methods-8-3-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Single standard deviation calculation with four-decimal rounding."
+  },
+  {
+   "id": "methods-8-3-21",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3ai"
+   ],
+   "basis": "Exact binomial probability for a small n written response, requiring X = 2 from P-hat = 0.4."
+  },
+  {
+   "id": "methods-8-3-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3biii"
+   ],
+   "basis": "Written explanation of when the normal approximation fails, which students rarely articulate fully."
+  },
+  {
+   "id": "methods-8-3-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4a",
+    "methods-2024-mc-q19"
+   ],
+   "basis": "Normal tail probability for a sample proportion with a three-decimal answer and tail choice."
+  },
+  {
+   "id": "methods-8-3-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Reason that sd scales with 1/sqrt(n) to find n = 400; common answers are 200 or 50."
+  },
+  {
+   "id": "methods-8-3-25",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3ai"
+   ],
+   "basis": "Exact cumulative binomial probability for ten tosses, a written exact-value item."
+  },
+  {
+   "id": "methods-8-3-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q8",
+    "methods-2022-e2-3aii"
+   ],
+   "basis": "Binomial tail on n = 50 with a calculator step and a standard deviation alongside."
+  },
+  {
+   "id": "methods-8-4-1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q10",
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Direct approximate 95% interval for a proportion with n = 400; same skill as the 2021 and 2022 items."
+  },
+  {
+   "id": "methods-8-4-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recall that the interval width is 2M, with M as a tempting answer."
+  },
+  {
+   "id": "methods-8-4-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Confidence interval interpretation, where the probability-statement misconception is a common distractor."
+  },
+  {
+   "id": "methods-8-4-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Conceptual effect of raising the confidence level on interval width."
+  },
+  {
+   "id": "methods-8-4-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4g"
+   ],
+   "basis": "Recall or compute the 90% z-value (1.645); the wrong-z error is common."
+  },
+  {
+   "id": "methods-8-4-6",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recover p-hat and margin of error from a given interval, same skill as the 2017 item."
+  },
+  {
+   "id": "methods-8-4-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recover sample size from an interval, a two-stage reverse calculation."
+  },
+  {
+   "id": "methods-8-4-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Solve for n from a margin-of-error bound and round up; forgetting to round up is a common trap."
+  },
+  {
+   "id": "methods-8-4-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Relate interval width to sqrt(n) to see that halving the width needs n times 4."
+  },
+  {
+   "id": "methods-8-4-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Judge a claim against an interval that excludes 0.5; a reasoning item with plausible distractors."
+  },
+  {
+   "id": "methods-8-4-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "99% interval needs z = 2.576 and a calculator step; the level is a common slip."
+  },
+  {
+   "id": "methods-8-4-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Conceptual: the population size does not enter the width formula for a large population."
+  },
+  {
+   "id": "methods-8-4-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4g"
+   ],
+   "basis": "Expected number of intervals capturing p is 19, with 20 as a tempting answer."
+  },
+  {
+   "id": "methods-8-4-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Probability that three independent intervals all capture p, using 0.95 cubed."
+  },
+  {
+   "id": "methods-8-4-15",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Reverse calculation from an interval to a sample size, with rounding to the nearest whole number."
+  },
+  {
+   "id": "methods-8-4-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Conceptual: p is fixed while the interval varies; the reverse is a common misconception."
+  },
+  {
+   "id": "methods-8-4-17",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Approximate 95% interval from n = 500 and 160 successes, a multi-step calculator item."
+  },
+  {
+   "id": "methods-8-4-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4g"
+   ],
+   "basis": "Compare 90% and 95% intervals on the same data: narrower with the same centre."
+  },
+  {
+   "id": "methods-8-4-19",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Written approximate 95% interval with technology and three-decimal endpoints."
+  },
+  {
+   "id": "methods-8-4-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4g"
+   ],
+   "basis": "Written interpretation needs the many-samples repeated-sampling idea, which students often omit."
+  },
+  {
+   "id": "methods-8-4-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Margin of error at 90% with z = 1.645 and three-decimal rounding."
+  },
+  {
+   "id": "methods-8-4-22",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3ciii"
+   ],
+   "basis": "Sample size from a margin bound, requiring rounding up to 385; common wrong sizes."
+  },
+  {
+   "id": "methods-8-4-23",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3ciii"
+   ],
+   "basis": "Reverse from interval to p-hat, M and n, a multi-step written item with rounding."
+  },
+  {
+   "id": "methods-8-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Judge a claim against an interval that excludes 0.70; written reasoning."
+  },
+  {
+   "id": "methods-8-4-25",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3biii"
+   ],
+   "basis": "Written explanation of why the interval is approximate, which students rarely state fully."
+  },
+  {
+   "id": "methods-8-4-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Halving interval width needs n multiplied by 4; same reasoning as 8-4-9."
+  },
+  {
+   "id": "methods-challenge-1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q9"
+   ],
+   "basis": "Tangency condition for y = kx with e^x requires solving two equations simultaneously."
+  },
+  {
+   "id": "methods-challenge-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19",
+    "methods-2017-mc-q17"
+   ],
+   "basis": "Area between two curves from their intersection points, a two-step integration."
+  },
+  {
+   "id": "methods-challenge-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Substitution to a quadratic in e^x, requiring both roots and a check."
+  },
+  {
+   "id": "methods-challenge-4",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q5"
+   ],
+   "basis": "Find stationary points of a cubic and decide which is the local minimum; a multi-step reasoning item."
+  },
+  {
+   "id": "methods-challenge-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability over a small sample space of sums of two dice."
+  },
+  {
+   "id": "methods-challenge-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q14",
+    "methods-2022-e2-3bi"
+   ],
+   "basis": "Normalise a density with a logarithmic integral, then compute an expected value."
+  },
+  {
+   "id": "methods-challenge-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Equate instantaneous and average rates of change for a cubic, then solve for c."
+  },
+  {
+   "id": "methods-challenge-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q15"
+   ],
+   "basis": "Derivative of an inverse function at a point via reciprocal of f'; same skill as the 2019 item."
+  },
+  {
+   "id": "methods-challenge-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q7"
+   ],
+   "basis": "Smallest number of trials by solving a power inequality with logarithms, written form."
+  },
+  {
+   "id": "methods-challenge-10",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Count solutions of sin(2x) = 1/2 over two periods; counting only one period is a common error."
+  }
+ ]
+}

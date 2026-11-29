@@ -1,0 +1,799 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-7-2-6",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Which polysaccharide is used by animals to store glucose, mainly in the liver and muscles?",
+   "options": [
+    "Amylose",
+    "Cellulose",
+    "Amylopectin",
+    "Glycogen"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-7",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Humans cannot use cellulose as an energy source because:",
+   "options": [
+    "they lack an enzyme that can hydrolyse the β-glycosidic links between its glucose units",
+    "cellulose is made of fructose rather than glucose",
+    "no organism can break down cellulose",
+    "cellulose contains peptide bonds"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-8",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Compared with amylose, amylopectin:",
+   "options": [
+    "is unbranched and digested more slowly",
+    "is branched, so it is hydrolysed more quickly and tends to give a higher glycaemic index",
+    "contains β-glycosidic links",
+    "is a polymer of galactose"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-9",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "A food with a high glycaemic index (GI):",
+   "options": [
+    "releases glucose slowly over several hours",
+    "contains no carbohydrate",
+    "causes a rapid rise in blood glucose level after it is eaten",
+    "is always high in dietary fibre"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-10",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "A triglyceride is formed by the condensation of:",
+   "options": [
+    "glycerol and three amino acids",
+    "glucose and three fatty acids",
+    "three glycerol molecules",
+    "glycerol and three fatty acids"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-11",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Which functional group links each fatty acid to glycerol in a triglyceride?",
+   "options": [
+    "Ester",
+    "Ether",
+    "Amide",
+    "Hydroxyl"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-12",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "A fatty acid has the molecular formula C₁₈H₃₂O₂. How many C=C double bonds does it contain?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-13",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Tristearin (made from saturated stearic acid) is solid at room temperature, but olive oil (rich in oleic acid) is liquid. The best explanation is that:",
+   "options": [
+    "saturated fats form hydrogen bonds between their hydrocarbon chains",
+    "oleic acid has more carbon atoms than stearic acid",
+    "straight saturated chains pack closely together, giving stronger dispersion forces between molecules",
+    "oils contain ionic bonds that break easily"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-14",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "An omega-3 fatty acid is one in which:",
+   "options": [
+    "there are exactly three C=C double bonds",
+    "the chain contains three carbon atoms",
+    "the carboxyl group is on carbon 3",
+    "the first C=C double bond is on the third carbon from the methyl (–CH₃) end of the chain"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-15",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Oxidative rancidity of an oil occurs mainly because of:",
+   "options": [
+    "reaction of oxygen at C=C double bonds in unsaturated fatty acid chains",
+    "hydrolysis of glycosidic linkages",
+    "reaction of nitrogen with ester groups",
+    "dehydration of glycerol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-16",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "What is the molecular formula of the triglyceride formed from glycerol (C₃H₈O₃) and three molecules of stearic acid (C₁₈H₃₆O₂)?",
+   "options": [
+    "C₅₇H₁₁₆O₉",
+    "C₅₇H₁₁₀O₆",
+    "C₅₇H₁₀₄O₆",
+    "C₅₄H₁₁₀O₆"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-17",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "How many moles of I₂ react by addition with one mole of a triglyceride made from glycerol and three linoleic acid (C₁₈H₃₂O₂) chains?",
+   "options": [
+    "3",
+    "2",
+    "6",
+    "9"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-18",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "How many moles of water are needed to completely hydrolyse one mole of a triglyceride?",
+   "options": [
+    "1",
+    "2",
+    "6",
+    "3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-19",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Explain why glucose is highly soluble in water, whereas a triglyceride is insoluble.",
+   "model_answer": "Glucose is a small molecule with five –OH groups that form many hydrogen bonds with water. A triglyceride is a large molecule dominated by long non-polar hydrocarbon chains that can only form dispersion forces, so it cannot form enough attractions with water to dissolve.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-20",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Name the products of complete hydrolysis of (a) starch and (b) a triglyceride.",
+   "model_answer": "(a) Glucose. (b) Glycerol and three fatty acids.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-21",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Explain why unsaturated vegetable oils generally have lower melting points than saturated animal fats of similar molar mass.",
+   "model_answer": "The cis C=C double bonds in unsaturated chains create kinks, so the molecules cannot pack closely. This weakens the dispersion forces between molecules, so less energy is needed to separate them and the melting point is lower.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-22",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Maltose (C₁₂H₂₂O₁₁) is a disaccharide of two glucose units. Calculate the mass of glucose (M = 180.0 g mol⁻¹) produced when 34.2 g of maltose is completely hydrolysed.",
+   "model_answer": "36.0 g",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-23",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Explain how adding an antioxidant such as vitamin E to packaged nuts slows the development of oxidative rancidity.",
+   "model_answer": "Antioxidants are preferentially oxidised (they react with oxygen or free radicals more readily than the C=C bonds in the unsaturated fats), so the oils in the nuts are protected from oxidation and rancid-smelling breakdown products form more slowly.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-24",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Distinguish between amylose and amylopectin, and state which is likely to give a food a lower glycaemic index.",
+   "model_answer": "Both are polymers of α-glucose. Amylose is unbranched (α-1,4 links only), while amylopectin is branched (α-1,4 and α-1,6 links). Foods high in amylose have a lower GI because the unbranched chains coil tightly and are hydrolysed more slowly.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-2-25",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Linolenic acid has the formula C₁₈H₃₀O₂. Determine the number of C=C double bonds and classify it as saturated, monounsaturated or polyunsaturated.",
+   "model_answer": "3 C=C double bonds; polyunsaturated.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-carb-1",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Sucrose is a disaccharide formed from which two monosaccharides?",
+   "options": [
+    "glucose and glucose",
+    "glucose and galactose",
+    "glucose and fructose",
+    "fructose and galactose"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-carb-2",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Which equation correctly represents the formation of maltose from glucose?",
+   "options": [
+    "2C₆H₁₂O₆ → C₁₂H₂₄O₁₂",
+    "2C₆H₁₂O₆ → C₁₂H₂₂O₁₁ + H₂O",
+    "C₆H₁₂O₆ + H₂O → C₁₂H₂₂O₁₁",
+    "2C₆H₁₂O₆ + H₂O → C₁₂H₂₄O₁₃"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-carb-3",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Humans can digest starch but not cellulose, even though both are polymers of glucose. The main reason is that",
+   "options": [
+    "cellulose contains fructose units that cannot be absorbed",
+    "cellulose is made from β-glucose, and humans lack an enzyme that hydrolyses its glycosidic links",
+    "starch is a monosaccharide and needs no digestion",
+    "cellulose is too soluble to be acted on by enzymes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-carb-4",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Amylose and amylopectin are both components of starch. Compared with amylose, amylopectin",
+   "options": [
+    "is a polymer of fructose",
+    "is unbranched and coils into a helix",
+    "is branched, with α(1→6) links at branch points as well as α(1→4) links",
+    "contains β-glycosidic links"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-carb-5",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "A polysaccharide molecule is made from 500 glucose units joined in a single unbranched chain. How many water molecules are needed to completely hydrolyse it to glucose?",
+   "options": [
+    "250",
+    "499",
+    "500",
+    "501"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-carb-6",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Glycogen and starch are both energy-storage polysaccharides. Describe one structural difference between them and explain why glycogen is well suited to rapid release of glucose in animals. (2 marks)",
+   "model_answer": "Glycogen is more highly branched than starch (amylopectin), with α(1→6) branch points occurring more frequently; the many branch ends provide many sites where enzymes can hydrolyse glucose units at the same time, allowing rapid release of glucose when needed.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-carb-7",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Aspartame is an artificial sweetener about 200 times sweeter than sucrose. Explain why a soft drink sweetened with aspartame has a much lower energy content than one sweetened with sucrose to the same sweetness, even though aspartame is metabolised and releases energy. (2 marks)",
+   "model_answer": "Because aspartame is about 200 times sweeter, only a tiny mass is needed to achieve the same sweetness; although it releases a similar amount of energy per gram to sucrose (it is a dipeptide derivative, around 17 kJ g⁻¹), the very small mass contributes negligible energy to the drink.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-carb-8",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Foods rich in amylose tend to have a lower glycaemic index (GI) than foods rich in amylopectin. Explain this observation and give one health benefit of low-GI foods. (3 marks)",
+   "model_answer": "Amylose is unbranched and coils tightly into a helix, so it has fewer exposed chain ends for amylase enzymes to act on and is hydrolysed more slowly; glucose is therefore released into the bloodstream more slowly, giving a smaller, slower rise in blood glucose (lower GI); a benefit is better blood-glucose control (e.g. for people with diabetes) or feeling full for longer / more sustained energy release.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-fat-1",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "A triglyceride is formed when glycerol reacts with three fatty acid molecules. The products of this reaction are the triglyceride and",
+   "options": [
+    "one water molecule",
+    "three water molecules",
+    "three hydrogen molecules",
+    "one ethanol molecule"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-fat-2",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Linoleic acid has the formula C₁₇H₃₁COOH. How many carbon–carbon double bonds does one molecule contain?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-fat-3",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Olive oil is a liquid at room temperature, while butter is a soft solid. The best explanation is that olive oil contains a higher proportion of",
+   "options": [
+    "saturated fatty acid chains, which have stronger dispersion forces",
+    "cis-unsaturated fatty acid chains, whose kinks prevent close packing and weaken dispersion forces",
+    "glycerol, which forms hydrogen bonds with water",
+    "fatty acids with longer carbon chains"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-fat-4",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Which vitamin is fat-soluble and therefore can be stored in body fat?",
+   "options": [
+    "vitamin C",
+    "vitamin B₁₂",
+    "vitamin D",
+    "vitamin B₃"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-fat-5",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "How many moles of hydrogen gas are needed to completely hydrogenate 1 mol of a triglyceride made from glycerol and three linolenic acid (C₁₇H₂₉COOH) chains?",
+   "options": [
+    "3 mol",
+    "6 mol",
+    "9 mol",
+    "12 mol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a3-fat-6",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Explain what is meant by an omega-3 fatty acid and give one reason why omega-3 fatty acids are described as 'essential' in the diet. (2 marks)",
+   "model_answer": "An omega-3 fatty acid is an unsaturated fatty acid whose first carbon–carbon double bond is located at the third carbon counting from the methyl (omega) end of the chain; it is essential because the human body cannot synthesise it (cannot insert a double bond at that position), so it must be obtained from food (e.g. fish, flaxseed).",
+   "marks": 2
+  },
+  {
+   "id": "chem34a3-fat-7",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Polyunsaturated oils become rancid more quickly than saturated fats when exposed to air. Explain why, and describe one way food manufacturers slow this process. (3 marks)",
+   "model_answer": "Oxidative rancidity occurs when oxygen reacts at carbon–carbon double bonds, breaking the chains into smaller, unpleasant-smelling aldehydes, ketones and acids; polyunsaturated oils have more C=C bonds, so they oxidise more readily than saturated fats; manufacturers add antioxidants (e.g. vitamin E/tocopherols), store in airtight, opaque or nitrogen-flushed containers, or refrigerate to slow oxidation.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a3-fat-8",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "written",
+   "prompt": "Vitamin C contains several –OH groups, whereas vitamin A consists mainly of a long hydrocarbon chain with a single –OH group. Use these structural features to explain the different solubilities of the two vitamins and one dietary consequence. (3 marks)",
+   "model_answer": "Vitamin C's many –OH groups form hydrogen bonds with water, making it water-soluble; vitamin A is largely non-polar, so it interacts by dispersion forces with fats and is fat-soluble rather than water-soluble; consequence: vitamin C is not stored and excess is excreted, so it must be consumed regularly, whereas vitamin A is stored in body fat/liver and excessive intake can accumulate to toxic levels.",
+   "marks": 3
+  },
+  {
+   "id": "chem-7-2-c1",
+   "topic": "Food chemistry",
+   "subtopic": "Carbohydrates, fats and oils",
+   "type": "mcq",
+   "prompt": "Linoleic acid has 18 carbons and two C=C bonds. How many moles of H₂ are needed to fully saturate 1 mol of a triglyceride made from three linoleic acid units?",
+   "options": [
+    "2",
+    "6",
+    "3",
+    "18"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-1",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Enzymes increase the rate of reactions in the body by:",
+   "options": [
+    "providing an alternative reaction pathway with a lower activation energy",
+    "increasing the activation energy of the reaction",
+    "making the reaction more exothermic",
+    "being used up as a reactant"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-2",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "The active site of an enzyme is:",
+   "options": [
+    "the place in the cell where the enzyme is made",
+    "the region where the substrate binds and the reaction is catalysed",
+    "the C-terminal end of the polypeptide",
+    "a region that forms only at high temperatures"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-3",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "The induced-fit model of enzyme action proposes that:",
+   "options": [
+    "the active site is rigid and an exact match to the substrate",
+    "an enzyme can bind any substrate",
+    "the active site changes shape slightly when the substrate binds, improving the fit",
+    "the substrate changes the enzyme's primary structure"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-4",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "A typical human enzyme is heated from 37 °C to 70 °C. The rate of the reaction it catalyses will most likely:",
+   "options": [
+    "keep increasing, because particles move faster",
+    "stay the same, because catalysts are unaffected by temperature",
+    "increase, because the enzyme is converted into more substrate",
+    "decrease, because the enzyme denatures and its active site loses its shape"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-5",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Pepsin works best at about pH 2. If pepsin is placed in a solution at pH 8, its activity will:",
+   "options": [
+    "decrease, because the change in pH alters the charges on side chains and the shape of the active site",
+    "increase, because more OH⁻ ions are present",
+    "remain unchanged, because pH does not affect proteins",
+    "increase, because peptide bonds in pepsin break more easily"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-6",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "The specificity of an enzyme for its substrate mainly arises from:",
+   "options": [
+    "the very large molar mass of the enzyme",
+    "the complementary shape and chemical properties of the active site and the substrate",
+    "carbohydrate groups attached to the enzyme",
+    "the number of peptide bonds in the enzyme"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-7",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "A coenzyme is best described as:",
+   "options": [
+    "an inorganic metal ion bound to an enzyme",
+    "a second enzyme that works alongside the first",
+    "a non-protein organic molecule, often derived from a vitamin, that an enzyme needs to function",
+    "the substrate of the enzyme"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-8",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "The Zn²⁺ ion required by the enzyme carbonic anhydrase is an example of:",
+   "options": [
+    "a coenzyme",
+    "a substrate",
+    "a product",
+    "an inorganic cofactor"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-9",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "A competitive inhibitor reduces the rate of an enzyme-catalysed reaction because it:",
+   "options": [
+    "binds to the active site and prevents the substrate from binding",
+    "binds to the enzyme and hydrolyses its peptide bonds",
+    "raises the activation energy of every reaction in the cell",
+    "is converted into extra substrate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-10",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Food is stored in a refrigerator at 4 °C. The effect of this on the enzymes in the food is that they:",
+   "options": [
+    "are permanently denatured",
+    "work more slowly because there are fewer successful collisions, but are not permanently denatured",
+    "work faster because cold stabilises their shape",
+    "have their peptide bonds hydrolysed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-11",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Which group of vitamins is fat-soluble?",
+   "options": [
+    "B group and C",
+    "C and D",
+    "A, D, E and K",
+    "B, C and K"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-12",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Vitamin C (ascorbic acid) is water-soluble mainly because:",
+   "options": [
+    "it is a large non-polar ring system",
+    "it is an ionic compound",
+    "it has a long hydrocarbon chain",
+    "it has several hydroxyl groups that form hydrogen bonds with water"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-13",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Vitamin D is fat-soluble because:",
+   "options": [
+    "its molecule is mostly non-polar hydrocarbon with only one hydroxyl group",
+    "it has many hydroxyl groups",
+    "it is an ionic compound",
+    "it is a protein"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-14",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Why is it more important to consume vitamin C regularly than vitamin A?",
+   "options": [
+    "Vitamin C is fat-soluble and is stored in the liver",
+    "Vitamin C is water-soluble, is not stored in large amounts and the excess is excreted in urine, whereas vitamin A is stored in fatty tissue",
+    "Vitamin A is water-soluble and is rapidly excreted",
+    "Vitamin C is made in the body from vitamin A"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-15",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Vitamins are described as essential in the human diet because:",
+   "options": [
+    "they provide a large proportion of the body's energy",
+    "they are the main structural material of cells",
+    "the body cannot synthesise them, or cannot synthesise enough, yet they are needed for normal function",
+    "they are themselves enzymes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-16",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Humans can synthesise vitamin D when:",
+   "options": [
+    "vitamin C is eaten in large amounts",
+    "the body is fasting",
+    "the body is exposed to cold temperatures",
+    "the skin is exposed to ultraviolet light from the sun"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-17",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Boiling broccoli in a large volume of water reduces its vitamin C content mainly because vitamin C:",
+   "options": [
+    "is water-soluble, so it leaches into the cooking water, and it is also broken down by heat",
+    "is fat-soluble and is lost in the steam",
+    "is converted into vitamin D on heating",
+    "evaporates as a gas at 100 °C"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-18",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "mcq",
+   "prompt": "Lactose intolerance is caused by:",
+   "options": [
+    "an excess of salivary amylase",
+    "insufficient lactase enzyme to hydrolyse lactose in the small intestine",
+    "an inability to absorb glucose",
+    "an allergy to milk fats"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-19",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "written",
+   "prompt": "Use the idea of enzyme specificity to explain why amylase can hydrolyse starch but not cellulose, even though both are polymers of glucose.",
+   "model_answer": "Amylase's active site has a shape and chemical environment complementary to the α-glycosidic links in starch. Cellulose has β-glycosidic links, giving a different 3D shape that does not fit the active site, so amylase cannot bind and hydrolyse it.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-20",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "written",
+   "prompt": "Explain why the activity of a human enzyme increases from 20 °C to 37 °C but drops sharply above about 45 °C.",
+   "model_answer": "From 20 °C to 37 °C, particles have more kinetic energy, so enzyme–substrate collisions are more frequent and energetic, increasing rate. Above about 45 °C the hydrogen bonds and other interactions holding the tertiary structure break, so the enzyme denatures, the active site changes shape and activity falls.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-21",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "written",
+   "prompt": "Distinguish between a cofactor and a coenzyme, giving an example of each.",
+   "model_answer": "A cofactor is a non-protein component needed for enzyme activity; inorganic cofactors are metal ions such as Mg²⁺ or Zn²⁺. A coenzyme is an organic cofactor, often derived from a vitamin, such as NAD⁺ (from niacin, vitamin B3).",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-22",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "written",
+   "prompt": "Explain why vitamin C toxicity is rare, whereas excessive intake of vitamin A or D can be harmful.",
+   "model_answer": "Vitamin C is water-soluble, so excess dissolves in blood and is excreted in urine. Vitamins A and D are fat-soluble, so excess is stored in the liver and fatty tissue and can accumulate to toxic levels.",
+   "marks": 1
+  },
+  {
+   "id": "chem-7-3-23",
+   "topic": "Food chemistry",
+   "subtopic": "Enzymes and vitamins",
+   "type": "written",
+   "prompt": "A student states: 'An enzyme denatured by high temperature has been broken down into amino acids.' Evaluate this statement.",
+   "model_answer": "The statement is incorrect. Denaturation disrupts the secondary and tertiary (and quaternary) structure by breaking weak interactions, but the covalent peptide bonds of the primary structure are not broken. Breaking the protein into amino acids would require hydrolysis.",
+   "marks": 1
+  }
+ ]
+}

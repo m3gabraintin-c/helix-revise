@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/017.json",
+ "items": [
+  {
+   "id": "g20-dec-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oxygen/aerobic decomposers is standard; some distractor pull.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-dec-5",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very familiar recall, CO2 obvious.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-dec-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common temperature/enzyme explanation; students often omit enzyme or respiration link.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-dec-7",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs both carbon cycle and minerals; vague answers lose marks.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-dec-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-part order plus explanation; denaturing at 60 vs slow at 5 often muddled.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ind-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ind-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall of stonefly.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     86,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ind-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of a standard indicator-species fact, and none of the distractors is plausible; a Higher Triple cohort should mostly get it.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "ind-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must give both an advantage and disadvantage; some give only one or vague.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-ind-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall where the correct option is the only sensible one.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g20-ind-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applies familiar pollution-indicator organisms, and the 'clean, oxygen-rich' distractor is the only real trap.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g20-ind-3",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Eutrophication mechanism; some pick algae/oxygen distractors.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-ind-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward and other options are advantages.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-ind-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Leafy and bushy vs crusty confusion; 'only' wording.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-ind-6",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard explanation chain; students skip oxygen depletion step.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-ind-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs time-integrated idea; common answers vague.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-ind-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Method description with sampling and interpretation; often incomplete.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpm-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core practical basic recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpm-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar purpose of stains.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpm-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fine focus at high power well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpm-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single mark but needs thin layer and coverslip technique; fairly known.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpm-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single multiplication that is heavily drilled; the 10+40=50 distractor catches only a few students.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g20-cpm-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Coverslip purpose; 'flat and protect lens' plausible vs other options.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpm-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Air bubbles is well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpm-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Drawing conventions well taught.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpm-5",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs a mm-to-µm conversion; the ×20 and ×5 distractors catch unit errors, but the MCQ options help Higher students check their answer.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g20-cpm-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark procedure; most get lowest power and fine focus, miss details.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpm-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark rearranged magnification calculation with a unit conversion; method marks give partial credit but conversion errors are common.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g20-cpm-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Light must pass through; second mark for clarity less often given.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpa-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iodine starch test is standard.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpa-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "IV identification; pH vs temperature distractor.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpa-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The control-variable purpose is well known and the distractors are weak.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "cpa-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs time-intervals sampling with iodine detail.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpa-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Buffer purpose is standard core-practical knowledge, and only 'speed up the reaction' is a slightly plausible distractor.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g20-cpa-2",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inference from a persistent blue-black result; some students misread the result as optimum activity, but most reach denaturation.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g20-cpa-3",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "DV identification; some confuse with pH.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpa-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rate = 1/time reasoning; 1000/30 is unusual and trips some.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpa-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Temperature equilibration reasoning is clear.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpa-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark method needs buffer, constant temp, timing, repeats; often partial.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpa-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two variables plus reason; reasons often vague.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g20-cpa-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explanation; most score the active-site and denaturation marks, but the bonds disrupted by pH and the substrate no longer fitting are often left out.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "cpo-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Blotting reason well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpo-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard rationale for using percentage change, and the correct option is clearly signalled.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "cpo-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Graph x-intercept interpretation; some confuse intercepts.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpo-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1-mark osmosis explanation; answers lose the mark by confusing concentration direction or saying sucrose or solution moves instead of water.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g21-pot-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area control clear.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-pot-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direction of water movement; some reverse.",
+   "judges": {
+    "haiku": [
+     78,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-pot-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "DV well taught.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-pot-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step percentage change; the -13.6% (dividing by the final mass) and -0.3% distractors are plausible traps.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g21-pot-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control reasoning less obvious.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-pot-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark method description; most give the x-intercept, but fewer explain that it means no net water movement or equal concentration.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g21-pot-7",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Many valid answers; three needed, usually achieved.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-pot-8",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeats and mean usually given; anomaly handling sometimes missed.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpf-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Benedict's heating well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpf-2",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cloudy emulsion known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpf-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Eye protection easy.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-food-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iodine starch standard.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-food-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reducing sugar nuance; 'no sugar' distractor tempting.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g21-food-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Well-drilled food-test colour, with some confusion with Benedict's blue-to-brick-red result.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g21-food-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The reason for the ethanol step is less familiar than the test colours, but the distractors are clearly wrong.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

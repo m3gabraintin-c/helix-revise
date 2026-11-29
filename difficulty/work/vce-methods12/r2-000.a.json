@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-lin-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Gradient from two points is routine, with sign errors the main risk."
+  },
+  {
+   "id": "methods12a1-lin-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Needs perpendicular gradient then point-slope rearrangement, a multi-step line build."
+  },
+  {
+   "id": "methods12a1-lin-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Midpoint formula applied to two points, a single short calculation."
+  },
+  {
+   "id": "methods12a1-lin-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Distance formula with a square root; the simplified surd distractor catches some students."
+  },
+  {
+   "id": "methods12a1-lin-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Parallel condition gives a parameter equation from gradients, a common sign and reciprocal slip."
+  },
+  {
+   "id": "methods12a1-lin-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Three-mark multi-step perpendicular bisector: midpoint, perpendicular gradient, and line equation."
+  },
+  {
+   "id": "methods12a1-lin-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Standard simultaneous solve with a graphical interpretation mark, close to a routine intersection item."
+  },
+  {
+   "id": "methods12a1-lin-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Contextual interpretation of gradient and intercept plus solving for distance; the context mark is harder."
+  },
+  {
+   "id": "methods12a1-lin-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Gradient from general form needs rearrangement, a common sign error."
+  },
+  {
+   "id": "methods12a1-lin-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Y-intercept from general form by setting x to zero."
+  },
+  {
+   "id": "methods12a1-lin-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Gradient and intercept from two points, a two-step line build."
+  },
+  {
+   "id": "methods12a1-lin-12",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "X-intercept by setting y to zero, a single-step item."
+  },
+  {
+   "id": "methods12a1-lin-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Distance with negative coordinates that yields an integer answer; sign slips are the main risk."
+  },
+  {
+   "id": "methods12a1-lin-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Midpoint used in reverse to find the unknown endpoint."
+  },
+  {
+   "id": "methods12a1-lin-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Intersection of two lines by equating expressions, a routine two-step solve."
+  },
+  {
+   "id": "methods12a1-lin-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Gradient from general form then the negative reciprocal."
+  },
+  {
+   "id": "methods12a1-lin-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Parallel line through a point: same gradient then solve for intercept."
+  },
+  {
+   "id": "methods12a1-lin-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Collinearity via equal gradients gives an unknown coordinate."
+  },
+  {
+   "id": "methods12a1-lin-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Gradient as tan of an angle; needs the exact trig value, with the reciprocal and degree distractors."
+  },
+  {
+   "id": "methods12a1-lin-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Recognising a vertical line and its undefined gradient, mainly conceptual."
+  },
+  {
+   "id": "methods12a1-lin-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Gradient then intercept from one point, several steps with sign risk."
+  },
+  {
+   "id": "methods12a1-lin-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Triangle area from axis intercepts, a short routine calculation."
+  },
+  {
+   "id": "methods12a1-lin-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Substitute each point into the line equation, a quick check."
+  },
+  {
+   "id": "methods12a1-lin-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Identifying coincident lines from rearranged equations, close to the pack's infinite-solutions item."
+  },
+  {
+   "id": "methods12a1-lin-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Perpendicular gradient then solve for k, two linked conditions."
+  },
+  {
+   "id": "methods12a1-lin-26",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Horizontal line identified from two points with equal y-values."
+  },
+  {
+   "id": "methods12a1-lin-27",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Two-mark equation through two points, a routine written line build."
+  },
+  {
+   "id": "methods12a1-lin-28",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Length and midpoint of a segment, two routine parts with a 3-mark allocation."
+  },
+  {
+   "id": "methods12a1-lin-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4c"
+   ],
+   "basis": "Right-angle proof via perpendicular gradients or dot product, then a triangle area; multi-step reasoning."
+  },
+  {
+   "id": "methods12a1-lin-30",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Simultaneous linear solve with substitution, a routine three-mark item."
+  },
+  {
+   "id": "methods12a1-lin-31",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Unknown coordinate from a given gradient, a short two-mark solve."
+  },
+  {
+   "id": "methods12a1-lin-32",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Parallel line from a rearranged equation then point-slope, a multi-step three-mark item."
+  },
+  {
+   "id": "methods12a1-lin-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Break-even context with a comparison part; interpretation of cost crossover is the main hurdle."
+  },
+  {
+   "id": "methods12a1-lin-34",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Intercepts and gradient from general form, routine but three parts."
+  },
+  {
+   "id": "methods12a1-lin-35",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Equidistance on the x-axis gives an equation in x with squares; algebra and setup are error-prone."
+  },
+  {
+   "id": "methods12a1-lin-36",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Collinearity shown by equal gradients, a short two-mark proof."
+  },
+  {
+   "id": "methods12a1-lin-37",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a"
+   ],
+   "basis": "Midpoint reversed for Q, then a distance with surd simplification."
+  },
+  {
+   "id": "methods12a1-lin-38",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Line from gradient and point in general form, then x-intercept; several rearrangements."
+  },
+  {
+   "id": "vce-methods12-lf-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Perpendicular gradient from general form, then point-slope with fraction forms among the distractors."
+  },
+  {
+   "id": "methods12a1-fdr-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q5"
+   ],
+   "basis": "Recognising a one-to-many pair in a set of relations is a conceptual check."
+  },
+  {
+   "id": "methods12a1-fdr-2",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain of a square-root function, with closed versus open endpoint the main trap."
+  },
+  {
+   "id": "methods12a1-fdr-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Range of a quadratic requires completing the square to find the vertex value."
+  },
+  {
+   "id": "methods12a1-fdr-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Range of a translated reciprocal, where the excluded value is the vertical shift, is a common error."
+  },
+  {
+   "id": "methods12a1-fdr-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Converting an inequality to interval notation, mainly notation recognition."
+  },
+  {
+   "id": "methods12a1-fdr-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5a"
+   ],
+   "basis": "Three-part algebraic function evaluation with expansion and simplification of f(a+1)-f(a)."
+  },
+  {
+   "id": "methods12a1-fdr-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Domain and range of a semicircle plus an explanation; the explanation mark is weakly answered."
+  },
+  {
+   "id": "methods12a1-fdr-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Piecewise function evaluation and range from two branches, with boundary inclusion the main hurdle."
+  },
+  {
+   "id": "methods12a1-fdr-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Maximal domain of a reciprocal linear function, excluding the zero of the denominator."
+  },
+  {
+   "id": "methods12a1-fdr-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of a shifted square-root function, a standard recognition item."
+  },
+  {
+   "id": "methods12a1-fdr-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Range of an inverted quadratic from its vertex and direction."
+  },
+  {
+   "id": "methods12a1-fdr-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q9"
+   ],
+   "basis": "Range of a linear function over a closed interval, requires evaluating both endpoints."
+  },
+  {
+   "id": "methods12a1-fdr-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q5"
+   ],
+   "basis": "Identifying a function from the vertical line test among familiar forms."
+  },
+  {
+   "id": "methods12a1-fdr-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Combined maximal domain of a square root over a rational function, with exclusion and endpoint care."
+  },
+  {
+   "id": "methods12a1-fdr-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Choosing the one-to-one function among cubic, quadratic and absolute forms."
+  },
+  {
+   "id": "methods12a1-fdr-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Set-builder to interval notation with a union and mixed open and closed ends."
+  },
+  {
+   "id": "methods12a1-fdr-17",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q1"
+   ],
+   "basis": "Direct substitution into a quadratic, a one-step evaluation."
+  },
+  {
+   "id": "methods12a1-fdr-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q9"
+   ],
+   "basis": "Range of an absolute value shifted function, a standard vertex reading."
+  },
+  {
+   "id": "methods12a1-fdr-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain of a reciprocal square root, combining the root and denominator conditions with a strict inequality."
+  },
+  {
+   "id": "methods12a1-fdr-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q9"
+   ],
+   "basis": "Evaluating a piecewise function at two points on different branches, a short calculation."
+  },
+  {
+   "id": "methods12a1-fdr-21",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Range from a half-open domain where the supremum is not attained, a high-level trap."
+  }
+ ]
+}

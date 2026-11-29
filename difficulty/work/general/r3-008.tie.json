@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "id": "general-5-3-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": ["general-2024-e2-6a", "general-2023-e1-24"],
+   "basis": "Tie-break: a one-step perpetuity payment (principal times rate divided by 26 periods). Judge A's 62 leans on a periodic-payment item (50%) that involves a longer compounding working, and judge B's 45 over-weights the 27% perpetuity-value MCQ, which asks for a different direction. No close verified match, so medium."
+  },
+  {
+   "id": "general-5-3-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["general-2023-e1-24"],
+   "basis": "Tie-break: one-step perpetuity amount (45000 divided by 0.0375, annual compounding, no conversion). The wording 'in perpetuity' cues the form, so this is easier than the 27% MCQ on perpetuity value, but the only verified statistic is that MCQ, which is a different format. Judge A's 65 is slightly high and judge B's 50 underweights the cue."
+  },
+  {
+   "id": "general-5-4-1",
+   "p": 46,
+   "confidence": "high",
+   "evidence": ["general-2024-e1-17"],
+   "basis": "Tie-break: same skill (recognising a recurrence form) in the same MCQ format, and that item scored 36%. Judge B's 65 relies on written recurrence-writing items (70% and 90%), which are a different format where the student is asked to produce the form. The four distractors (annual rate, wrong sign, bracketed structure) are well-targeted, so the item sits near the evidence value."
+  },
+  {
+   "id": "general-5-4-13",
+   "p": 40,
+   "confidence": "high",
+   "evidence": ["general-2024-e1-24"],
+   "basis": "Tie-break: same skill (balance after compound growth with regular deposits), same MCQ format, and that item scored 46%. The 298,393 distractor (growth of the opening amount only) and the 224,000 simple-sum distractor catch partial reasoning, so this item sits below the evidence value. Judge A's 32 is slightly low, judge B's 45 does not reflect the trap strength."
+  },
+  {
+   "id": "general-6-1-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": ["general-2024-e1-25"],
+   "basis": "Tie-break: recall of the definition of a diagonal matrix. Judge B's 'low' confidence with no evidence is incorrect, since verified MCQs on matrices exist in the same area (general-2024-e1-25 at 79%). It is a skill match only in area and format, not in content, so medium. Recall of a basic definition with one plausible distractor (triangular) puts it in the 2★ band, between judge A's 72 and judge B's 85."
+  }
+ ]
+}

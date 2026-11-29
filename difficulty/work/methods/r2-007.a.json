@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "methods-5-3-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Sign analysis of a three-root cubic derivative with four plausible interval options."
+  },
+  {
+   "id": "methods-5-3-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Needs product rule on xe^x then sign of e^x(x+1); exponential context is unfamiliar to many."
+  },
+  {
+   "id": "methods-5-3-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Conceptual even/odd property of derivatives; short MCQ but abstract."
+  },
+  {
+   "id": "methods-5-3-19",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Monotonicity intervals of a cubic: factor the derivative, then apply endpoint convention."
+  },
+  {
+   "id": "methods-5-3-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q16"
+   ],
+   "basis": "Describe the derivative graph of a cubic; intercepts and vertex are often missed."
+  },
+  {
+   "id": "methods-5-3-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bii"
+   ],
+   "basis": "Proof-style justification that f prime is positive except at one point; rigour often lacking."
+  },
+  {
+   "id": "methods-5-3-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Distinguish a local minimum from a stationary point of inflection using the sign pattern of f prime."
+  },
+  {
+   "id": "methods-5-3-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Read the sign of f prime between turning points; open versus closed endpoints is the main risk."
+  },
+  {
+   "id": "methods-5-3-24",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Solve a trig inequality on a restricted domain; one mark but several steps."
+  },
+  {
+   "id": "methods-5-3-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Discriminant condition for f prime to stay non-negative; inequality direction errors are common."
+  },
+  {
+   "id": "methods-5-3-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Factor a cubic derivative and pick the decreasing interval among close options."
+  },
+  {
+   "id": "methods-5-4-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "Recall of the Newton iteration formula, a direct recognition item."
+  },
+  {
+   "id": "methods-5-4-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "One Newton step on x squared minus 5 from 2; simple arithmetic with sign-error risk."
+  },
+  {
+   "id": "methods-5-4-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "One step on a cubic by hand; moderate arithmetic and sign checks."
+  },
+  {
+   "id": "methods-5-4-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "Two iterations with surds to four decimals; error-prone by hand."
+  },
+  {
+   "id": "methods-5-4-5",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Recognise that a stationary point makes f prime zero at the start; the MCQ form of a skill that scored 20% as a written explanation."
+  },
+  {
+   "id": "methods-5-4-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "Exact one-step Newton with an exponential derivative gives 3/e; symbolic simplification needed."
+  },
+  {
+   "id": "methods-5-4-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Geometric meaning of x1 as the tangent x-intercept; conceptual recall."
+  },
+  {
+   "id": "methods-5-4-8",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "Single step on a simple cubic with integer values."
+  },
+  {
+   "id": "methods-5-4-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "Second step requires evaluating f at x1; the 0.5 distractor is tempting."
+  },
+  {
+   "id": "methods-5-4-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "Trig derivative and sign handling at x0 = 0 for cos x minus x."
+  },
+  {
+   "id": "methods-5-4-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "Exact fraction arithmetic for one step on x squared minus 7."
+  },
+  {
+   "id": "methods-5-4-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Conceptual reasoning that the tangent is nearly horizontal near a stationary point."
+  },
+  {
+   "id": "methods-5-4-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "Exact step with a log derivative and log algebra; several manipulations."
+  },
+  {
+   "id": "methods-5-4-14",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Trivial conceptual case: f(x0) = 0 gives x1 = x0."
+  },
+  {
+   "id": "methods-5-4-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "One step to three decimals on a cubic; calculator needed, with close distractors."
+  },
+  {
+   "id": "methods-5-4-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "Choose x cubed minus 10 for a cube root; requires setting up the root equation."
+  },
+  {
+   "id": "methods-5-4-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "One Newton step on a quadratic with an easy derivative; sign errors are the risk."
+  },
+  {
+   "id": "methods-5-4-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q13"
+   ],
+   "basis": "Exact one step at x0 = 0 for a cubic gives 1/3; sign of f prime matters."
+  },
+  {
+   "id": "methods-5-4-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "Two iterations on a cubic with an exact fraction and a four-decimal x2; close to the 60% written iteration item."
+  },
+  {
+   "id": "methods-5-4-20",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Explain why f prime(1) = 0 blocks Newton method; the same skill scored 20% in 2023."
+  },
+  {
+   "id": "methods-5-4-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "Set up f(x) = e^x + x - 3, take one step, and simplify exactly to 3/(e+1)."
+  },
+  {
+   "id": "methods-5-4-22",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "Two iterations toward sqrt(10) with a five-decimal answer; close to the 60% three-iteration item."
+  },
+  {
+   "id": "methods-5-4-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "State a stopping criterion; conceptual with a risk of vague answers."
+  },
+  {
+   "id": "methods-5-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "Tangent x-intercept then link to Newton method; two-part explanation."
+  },
+  {
+   "id": "methods-5-4-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "Two iterations reveal a 2-cycle; interpretation needed beyond computation."
+  },
+  {
+   "id": "methods-5-4-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3f"
+   ],
+   "basis": "Two Newton steps on x cubed minus 2x minus 5 to four decimals, done by hand."
+  },
+  {
+   "id": "methods-6-1-1",
+   "p": 86,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Power-rule antiderivative of a quadratic-type derivative; distractors test common errors."
+  },
+  {
+   "id": "methods-6-1-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Exponential antiderivative with a 1/3 scale factor."
+  },
+  {
+   "id": "methods-6-1-3",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Recall of the log antiderivative of 1/x; distractors are basic misconceptions."
+  },
+  {
+   "id": "methods-6-1-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Reciprocal linear-argument antiderivative; the 1/2 factor is often missed."
+  },
+  {
+   "id": "methods-6-1-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Sine antiderivative with sign and 1/2 scaling."
+  },
+  {
+   "id": "methods-6-1-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Cosine antiderivative with a 1/3 inner scale; reciprocal factor trap."
+  },
+  {
+   "id": "methods-6-1-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Power of a linear function: divide by 2 and by 5 to get 1/10."
+  },
+  {
+   "id": "methods-6-1-8",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Root as fractional power; reciprocal exponent 2/3."
+  },
+  {
+   "id": "methods-6-1-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Negative power integration with sign."
+  },
+  {
+   "id": "methods-6-1-10",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Antiderivative then constant from f(1) = 5; same skill as a 90% item, with a 4-option distractor set."
+  },
+  {
+   "id": "methods-6-1-11",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Integrate log via a supplied derivative identity; the subtraction of x is the trap."
+  },
+  {
+   "id": "methods-6-1-12",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Integrate x e^x via a supplied derivative identity; sign of the extra term."
+  },
+  {
+   "id": "methods-6-1-13",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Sum of exponential antiderivatives with sign on e^(-x)."
+  },
+  {
+   "id": "methods-6-1-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Antiderivative of 4/(1 - 2x) with a negative inner coefficient."
+  },
+  {
+   "id": "methods-6-1-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Recognise sin squared x via the chain rule; sin 2x distractor is tempting."
+  },
+  {
+   "id": "methods-6-1-16",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Split the fraction then integrate; the log term comes from 1/x."
+  },
+  {
+   "id": "methods-6-1-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q9"
+   ],
+   "basis": "Integrate a rate and add the initial volume in a context; forgetting the 50 L is a common error."
+  },
+  {
+   "id": "methods-6-1-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Exponential with linear argument; the 1/2 factor."
+  },
+  {
+   "id": "methods-6-1-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Two-term written antiderivative with a negative power and sign."
+  },
+  {
+   "id": "methods-6-1-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Antiderivative of cos 2x and an exponential, written by hand."
+  },
+  {
+   "id": "methods-6-1-21",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Antiderivative plus initial condition f(0) = 3; same skill as the 2019 item at 90%, in written and exponential form."
+  },
+  {
+   "id": "methods-6-1-22",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Use a differentiation identity to integrate x cos x; two-step reasoning."
+  },
+  {
+   "id": "methods-6-1-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Reciprocal linear antiderivative with a 1/3 factor."
+  }
+ ]
+}

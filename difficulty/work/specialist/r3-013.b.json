@@ -1,0 +1,524 @@
+{
+ "items": [
+  {
+   "id": "specialist-8-3-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6a",
+    "specialist-2018-e2-6g"
+   ],
+   "basis": "Two-step known-sigma interval with SE = 10/10 and z = 1.96; CI calculations score about 50-80% in verified written items."
+  },
+  {
+   "id": "specialist-8-3-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the 99% z-value; 2.326 is a one-tailed near-miss distractor."
+  },
+  {
+   "id": "specialist-8-3-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeated-sample meaning of confidence; the 'probability' misreading is a common trap."
+  },
+  {
+   "id": "specialist-8-3-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Width scales with 1/sqrt(n), so quadrupling n halves it; 'quartered' is a common slip."
+  },
+  {
+   "id": "specialist-8-3-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that higher confidence level gives a wider interval."
+  },
+  {
+   "id": "specialist-8-3-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Sample mean is the midpoint (26); 1.8 and 3.6 are half-width and full-width traps."
+  },
+  {
+   "id": "specialist-8-3-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-4"
+   ],
+   "basis": "Back-solving sigma from the margin with z = 1.96 and sqrt(36); 10.80 is a multiplication trap."
+  },
+  {
+   "id": "specialist-8-3-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6d",
+    "specialist-2023-e2-6c"
+   ],
+   "basis": "Sample-size calculation with rounding up to 139; 138 is the rounding trap and sample-size parts score low."
+  },
+  {
+   "id": "specialist-8-3-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6eii",
+    "specialist-2018-e2-6d"
+   ],
+   "basis": "Interval excludes 50 so reject the claim at 5%; students often read it as supporting the claim."
+  },
+  {
+   "id": "specialist-8-3-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the 90% z-value 1.645; 1.282 is the one-tailed trap."
+  },
+  {
+   "id": "specialist-8-3-11",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6a",
+    "specialist-2017-e1-4"
+   ],
+   "basis": "Sample-based interval with s/sqrt(225) and z = 1.96; distractors come from using s directly or a 99% z."
+  },
+  {
+   "id": "specialist-8-3-12",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that increasing sample size narrows the interval."
+  },
+  {
+   "id": "specialist-8-3-13",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Expect 19 of 20 intervals to contain mu; 20 is the common error."
+  },
+  {
+   "id": "specialist-8-3-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Width 2 x 1.96 x 8/sqrt(64) = 3.92; forgetting the square root gives the 7.84 trap."
+  },
+  {
+   "id": "specialist-8-3-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "Recall of the large-sample interval with s/sqrt(n); s/n and sqrt(s/n) are plausible distractors."
+  },
+  {
+   "id": "specialist-8-3-16",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6g"
+   ],
+   "basis": "Must back out sigma from the 95% interval, then recompute the 99% margin; several multi-step traps."
+  },
+  {
+   "id": "specialist-8-3-17",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Margin of error is half the interval width (0.7); 1.4 is the full-width trap."
+  },
+  {
+   "id": "specialist-8-3-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lower confidence gives a narrower interval with the same centre; 'wider' reverses the idea."
+  },
+  {
+   "id": "specialist-8-3-19",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-6a"
+   ],
+   "basis": "One-mark sample-based 95% interval with s/sqrt(50); the population-sd slip scores 50% in the verified 2017 item."
+  },
+  {
+   "id": "specialist-8-3-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "Interpreting an interval in context needs precise wording; examiners often note loose conclusions."
+  },
+  {
+   "id": "specialist-8-3-21",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-6c",
+    "specialist-2017-e2-6d"
+   ],
+   "basis": "Sample size for 99% margin 0.5 with sigma = 4 requires z = 2.576, rounding up to 425; sample-size parts score 30-37%."
+  },
+  {
+   "id": "specialist-8-3-22",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain that mu is fixed and the interval is random; a conceptual written answer with no close verified match."
+  },
+  {
+   "id": "specialist-8-3-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-4",
+    "specialist-2018-e2-6g"
+   ],
+   "basis": "Mean is the midpoint (14.0) and sigma must be backed out from the margin with z = 1.96 and n = 100."
+  },
+  {
+   "id": "specialist-8-3-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6e"
+   ],
+   "basis": "The 99% interval excludes 500, so comment on the claim at 1%; conclusions not tied to the test often lose marks."
+  },
+  {
+   "id": "specialist-8-3-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three factors (confidence level, sigma, n) and the halving effect of quadrupling n; no close verified match."
+  },
+  {
+   "id": "specialist-8-3-c1",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-6c",
+    "specialist-2017-e2-6d"
+   ],
+   "basis": "Same sample-size calculation as 8-3-8 in written form (n >= 138.3, so 139)."
+  },
+  {
+   "id": "specialist-8-4-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6a",
+    "specialist-2019-e2-6c"
+   ],
+   "basis": "One-tailed lower alternative for underfilling; the verified one-tailed hypothesis items score about 70%."
+  },
+  {
+   "id": "specialist-8-4-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that a Type I error rejects a true H0."
+  },
+  {
+   "id": "specialist-8-4-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that a Type II error fails to reject a false H0; easily confused with Type I."
+  },
+  {
+   "id": "specialist-8-4-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6c"
+   ],
+   "basis": "Definition of the p-value as a conditional probability; 'probability H0 is true' is a common misconception."
+  },
+  {
+   "id": "specialist-8-4-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "p = 0.03 < 0.05 so reject H0; a direct comparison."
+  },
+  {
+   "id": "specialist-8-4-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "Only alpha = 0.05 exceeds p = 0.03; 0.025 is the near-miss trap."
+  },
+  {
+   "id": "specialist-8-4-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6e"
+   ],
+   "basis": "z = (83 - 80)/(12/6) = 1.5; a short calculation, with 9 as the sqrt(n) slip."
+  },
+  {
+   "id": "specialist-8-4-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "Upper-tail p-value for z = 1.5 is 0.0668 from the normal CDF; 0.1336 is the two-tailed trap."
+  },
+  {
+   "id": "specialist-8-4-9",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "Two-tailed p-value 2 x 0.0228 = 0.0455; the one-tailed 0.0228 is the trap."
+  },
+  {
+   "id": "specialist-8-4-10",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Probability of a Type I error equals the significance level, 0.05."
+  },
+  {
+   "id": "specialist-8-4-11",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lower alpha reduces Type I but raises Type II; 'both decrease' is the common error."
+  },
+  {
+   "id": "specialist-8-4-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6f"
+   ],
+   "basis": "Upper critical value for 5% is 1.645; 1.96 is the two-tailed trap."
+  },
+  {
+   "id": "specialist-8-4-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6f",
+    "specialist-2018-e2-6e"
+   ],
+   "basis": "Critical sample mean 40 + 1.645 x 1 = 41.645, a multi-step calculation; 1.96 gives the distractor."
+  },
+  {
+   "id": "specialist-8-4-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6d"
+   ],
+   "basis": "'Differs from' gives a two-tailed alternative; one-tailed hypotheses are a common error."
+  },
+  {
+   "id": "specialist-8-4-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-6e"
+   ],
+   "basis": "Failing to reject means insufficient evidence for H1; 'H0 proven true' is the common error."
+  },
+  {
+   "id": "specialist-8-4-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6g"
+   ],
+   "basis": "Type II error in context means concluding the bottles are correctly filled when they are underfilled."
+  },
+  {
+   "id": "specialist-8-4-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "z = (496 - 500)/(10/5) = -2 with lower-tailed p = 0.0228; the two-tailed 0.0455 is the trap."
+  },
+  {
+   "id": "specialist-8-4-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Larger n reduces Type II error at fixed alpha; the Type I part is a distractor."
+  },
+  {
+   "id": "specialist-8-4-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei",
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "z = -2 gives p = 0.0228 < 0.05, so reject H0; full test needs hypotheses, statistic and conclusion."
+  },
+  {
+   "id": "specialist-8-4-20",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-6ei",
+    "specialist-2023-e2-6eii"
+   ],
+   "basis": "Two-tailed p-value with z = 2 gives 0.0455; conclusions at 5% and 1% need correct wording."
+  },
+  {
+   "id": "specialist-8-4-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-6c"
+   ],
+   "basis": "Definition of the p-value as a probability assuming H0; loose definitions are common."
+  },
+  {
+   "id": "specialist-8-4-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6g"
+   ],
+   "basis": "Context-specific Type I and II descriptions; wording is often generic."
+  },
+  {
+   "id": "specialist-8-4-23",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-6f",
+    "specialist-2018-e2-6e"
+   ],
+   "basis": "Left-tailed critical value 60 - 1.645 x 1 = 58.36; same skill as verified critical-value items at 50-60%."
+  },
+  {
+   "id": "specialist-8-4-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain that rejecting H0 at 5% is equivalent to mu0 lying outside the 95% interval; a conceptual link."
+  },
+  {
+   "id": "specialist-8-4-25",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-6g"
+   ],
+   "basis": "Critical x-bar 53.29 then P(Xbar < 53.29 | mu = 55) = 0.196; a multi-step Type II calculation like the verified item at 40%."
+  },
+  {
+   "id": "specialist-8-4-c1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Type II definition, a near-duplicate of 8-4-3."
+  },
+  {
+   "id": "specialist-challenge-1",
+   "p": 22,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2d",
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Solving conj(z) = z^2 needs z = 0 and the cube roots of unity; the complete solution set is rarely found, similar to verified complex-root items at 30-60%."
+  },
+  {
+   "id": "specialist-challenge-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-5"
+   ],
+   "basis": "Standard reduction of sin^3 via substitution to 2/3; routine integration with a CAS-checkable answer."
+  },
+  {
+   "id": "specialist-challenge-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1d"
+   ],
+   "basis": "Distance needs the integral of |v| with roots at t = 1 and 3, giving 8; the net-displacement trap gives 0."
+  },
+  {
+   "id": "specialist-challenge-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-4",
+    "specialist-2018-e2-4b"
+   ],
+   "basis": "Non-parallel direction vectors, then solve and check the third component to conclude skew; unchecked solutions give a false intersection."
+  },
+  {
+   "id": "specialist-challenge-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2b",
+    "specialist-2023-e2-2c"
+   ],
+   "basis": "Sixth roots of unity with one (60 degrees) in the open first quadrant; plotting them gives the count."
+  },
+  {
+   "id": "specialist-challenge-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1",
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separate variables, apply y(0) = 1 to get y = 1/(1 - x), then state the interval (-inf, 1); the interval step is often missed."
+  },
+  {
+   "id": "specialist-challenge-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-6ei"
+   ],
+   "basis": "Two-tailed p = 2 x (1 - Phi(1.8)) = 0.072; the one-tailed 0.036 is the trap."
+  },
+  {
+   "id": "specialist-challenge-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-7b"
+   ],
+   "basis": "Use tan^2 = sec^2 - 1 to get 1 - pi/4; forgetting the identity leads students astray."
+  }
+ ]
+}

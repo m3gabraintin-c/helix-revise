@@ -1,0 +1,805 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-5-1-5",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A square coil of side 10 cm is placed perpendicular to a 0.40 T magnetic field. What is the flux through one turn of the coil?",
+   "options": [
+    "4.0 × 10⁻² Wb",
+    "4.0 × 10⁻³ Wb",
+    "40 Wb",
+    "4.0 × 10⁻⁴ Wb"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-6",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "The flux through each turn of a 200-turn coil increases uniformly from 0 to 3.0 × 10⁻³ Wb in 0.050 s. What is the magnitude of the average induced emf?",
+   "options": [
+    "12 V",
+    "0.060 V",
+    "0.030 V",
+    "120 V"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-7",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A 50-turn coil of area 0.010 m² is perpendicular to a magnetic field that falls uniformly from 0.80 T to zero in 0.20 s. What is the magnitude of the average induced emf?",
+   "options": [
+    "0.040 V",
+    "2.0 V",
+    "0.80 V",
+    "20 V"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-8",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "written",
+   "prompt": "A circular loop of radius 5.0 cm is perpendicular to a uniform 0.60 T magnetic field. Calculate the flux through the loop.",
+   "model_answer": "A = π(0.050)² = 7.85 × 10⁻³ m², so Φ = 0.60 × 7.85 × 10⁻³ ≈ 4.7 × 10⁻³ Wb.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-9",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "Which of the following will NOT induce an emf in a flat coil?",
+   "options": [
+    "Rotating the coil about an axis perpendicular to the field",
+    "Moving the coil at constant velocity entirely within a region of uniform, constant magnetic field",
+    "Increasing the strength of the field through the stationary coil",
+    "Pulling the coil out of the field region"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-10",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "According to Faraday's law, the magnitude of the induced emf in a coil is proportional to",
+   "options": [
+    "the rate of change of magnetic flux through the coil",
+    "the magnetic flux through the coil",
+    "the magnetic field strength at the coil",
+    "the resistance of the coil"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-11",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A coil experiences a given flux change. If the number of turns is doubled and the time taken for the same flux change is halved, the average induced emf becomes",
+   "options": [
+    "four times as large",
+    "unchanged",
+    "twice as large",
+    "eight times as large"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-12",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "written",
+   "prompt": "A 150-turn coil of area 4.0 × 10⁻³ m² is perpendicular to a 0.50 T field. It is pulled completely out of the field in 0.080 s. Calculate the average emf induced.",
+   "model_answer": "ΔΦ = 0.50 × 4.0 × 10⁻³ = 2.0 × 10⁻³ Wb per turn; ε = NΔΦ/Δt = 150 × 2.0 × 10⁻³ / 0.080 ≈ 3.8 V (3.75 V).",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-13",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A 100-turn coil of area 0.050 m² in a 0.20 T field is rotated from having its plane perpendicular to the field to having its plane parallel to the field in 0.10 s. What is the average induced emf?",
+   "options": [
+    "10 V",
+    "0.10 V",
+    "20 V",
+    "5.0 V"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-14",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A single loop of area 0.040 m² is perpendicular to a 0.25 T field. It is flipped through 180° in 0.020 s. What is the average induced emf?",
+   "options": [
+    "1.0 V",
+    "0.50 V",
+    "0 V",
+    "2.0 V"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-15",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A loop of area 0.30 m² is in a uniform 0.20 T field. The normal to the loop makes an angle of 60° with the field. What is the flux through the loop?",
+   "options": [
+    "0.052 Wb",
+    "0.030 Wb",
+    "0.060 Wb",
+    "0.12 Wb"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-16",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "written",
+   "prompt": "A rectangular loop moves at constant speed through a large region of uniform magnetic field, staying entirely inside the field. Explain why no current is induced in the loop.",
+   "model_answer": "The flux through the loop is BA and both B and A stay constant while the loop is fully inside the field, so the flux does not change. With ΔΦ/Δt = 0, Faraday's law gives zero emf and therefore no current.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-17",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A student pushes a bar magnet into a coil, first slowly and then quickly, starting and finishing in the same positions. Compared with the slow push, the quick push produces",
+   "options": [
+    "the same emf and the same total change in flux",
+    "a larger emf and a larger total change in flux",
+    "a smaller emf, because there is less time for current to build up",
+    "a larger emf, but the same total change in flux"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-18",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "The flux through each turn of a 25-turn coil increases uniformly from 2.0 mWb to 6.0 mWb over 40 ms. What is the average induced emf?",
+   "options": [
+    "0.10 V",
+    "3.75 V",
+    "0.25 V",
+    "2.5 V"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-19",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "While the flux through a coil is held constant at a large non-zero value, the induced emf in the coil is",
+   "options": [
+    "at its maximum value",
+    "equal to NΦ",
+    "constant and non-zero",
+    "zero"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-20",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "written",
+   "prompt": "State three ways to increase the emf induced in a coil by a moving bar magnet.",
+   "model_answer": "Any three of: move the magnet faster (increase the rate of change of flux); use a stronger magnet; increase the number of turns on the coil; increase the cross-sectional area of the coil (or use an iron core to increase the flux).",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-21",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "Which combination of units is equivalent to the volt?",
+   "options": [
+    "Wb s",
+    "Wb s⁻¹",
+    "T m",
+    "T s m⁻²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-22",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A 400-turn coil has a steady emf of 6.0 V induced in it for 0.30 s while the flux changes at a constant rate. What is the change in flux through each turn?",
+   "options": [
+    "5.0 × 10⁻² Wb",
+    "1.8 Wb",
+    "4.5 × 10⁻¹ Wb",
+    "4.5 × 10⁻³ Wb"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-23",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "mcq",
+   "prompt": "A coil of fixed area is placed in a magnetic field at Monash's physics lab. Which change would increase the flux through the coil the most?",
+   "options": [
+    "Doubling the field strength while rotating the coil from 60° to 0° between its normal and the field",
+    "Doubling the field strength only",
+    "Rotating the coil from 0° to 60° between its normal and the field",
+    "Halving the field strength while rotating the coil from 60° to 0°"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-24",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "written",
+   "prompt": "An 80-turn coil of area 0.025 m² is perpendicular to a magnetic field that increases uniformly from 0.10 T to 0.50 T in 0.20 s. The coil has a resistance of 4.0 Ω. Calculate the induced current.",
+   "model_answer": "ΔΦ = (0.50 − 0.10) × 0.025 = 0.010 Wb per turn; ε = 80 × 0.010 / 0.20 = 4.0 V; I = ε/R = 4.0 / 4.0 = 1.0 A.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-25",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "written",
+   "prompt": "Distinguish between magnetic flux density (B) and magnetic flux (Φ).",
+   "model_answer": "Magnetic flux density B is the strength of the magnetic field at a point, measured in tesla. Magnetic flux Φ is the amount of field passing through a given area, Φ = B⊥A, measured in webers.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-1-c1",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Magnetic flux and Faraday's law",
+   "type": "written",
+   "prompt": "A 200-turn coil of area 0.010 m² is perpendicular to a 0.50 T field. The field falls uniformly to zero in 0.20 s. Find the average induced emf.",
+   "model_answer": "5.0 V",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-1",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "Lenz's law is a direct consequence of the law of conservation of",
+   "options": [
+    "charge",
+    "momentum",
+    "energy",
+    "mass"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-2",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "The north pole of a bar magnet is pushed towards one end of a coil connected in a closed circuit. The induced current makes the end of the coil nearest the magnet",
+   "options": [
+    "a north pole, repelling the magnet",
+    "a south pole, attracting the magnet",
+    "a south pole, repelling the magnet",
+    "neither pole, as only an emf is produced"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-3",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "The north pole of a bar magnet is pulled away from one end of a closed coil. The induced current makes the end of the coil nearest the magnet",
+   "options": [
+    "a north pole, repelling the magnet",
+    "a north pole, attracting the magnet",
+    "a south pole, attracting the magnet",
+    "a south pole, repelling the magnet"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-4",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "written",
+   "prompt": "State Lenz's law.",
+   "model_answer": "The direction of an induced current (or emf) is such that the magnetic field it produces opposes the change in magnetic flux that caused it.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-5",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A strong magnet dropped down a vertical copper pipe falls much more slowly than one dropped beside the pipe. The best explanation is that",
+   "options": [
+    "copper is ferromagnetic and attracts the magnet",
+    "air trapped in the pipe creates extra drag",
+    "the pipe shields the magnet from gravity",
+    "eddy currents induced in the pipe produce magnetic fields that oppose the magnet's motion"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-6",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A flat loop lies in the plane of the page in a magnetic field directed into the page. The field strength is increasing. Viewed from the front, the induced current in the loop is",
+   "options": [
+    "clockwise",
+    "zero",
+    "alternating between clockwise and anticlockwise",
+    "anticlockwise"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-7",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A flat loop lies in the plane of the page in a magnetic field directed into the page. The field strength is decreasing. Viewed from the front, the induced current in the loop is",
+   "options": [
+    "anticlockwise",
+    "zero",
+    "alternating between clockwise and anticlockwise",
+    "clockwise"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-8",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "written",
+   "prompt": "Use the principle of conservation of energy to explain why the induced current in a coil must oppose the motion of a magnet pushed into it.",
+   "model_answer": "If the induced current attracted the magnet, the magnet would speed up and more current would be produced with no work input, creating energy from nothing. Because the induced current opposes the motion, work must be done to push the magnet in, and this work is converted into electrical energy.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-9",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A flat loop lies in the plane of the page in a magnetic field directed out of the page. The field strength is increasing. Viewed from the front, the induced current is",
+   "options": [
+    "anticlockwise",
+    "clockwise",
+    "zero",
+    "alternating between clockwise and anticlockwise"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-10",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A square loop is pulled at constant speed out of a region where a uniform field points into the page. While the loop is partly out of the field, the induced current, viewed from the front, is",
+   "options": [
+    "anticlockwise",
+    "clockwise",
+    "zero",
+    "clockwise then anticlockwise"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-11",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A bar magnet is pushed into a coil. Compared with when the coil is open-circuited, when the coil is connected to a resistor the force needed to push the magnet in at the same speed is",
+   "options": [
+    "smaller, because the induced current attracts the magnet",
+    "greater, because the induced current produces a field that opposes the magnet's motion",
+    "the same, because the flux change is the same",
+    "zero, because the coil does work on the magnet"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-12",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "written",
+   "prompt": "A strong magnet is dropped into a long vertical copper pipe. Explain why it reaches a terminal velocity.",
+   "model_answer": "As the magnet falls, the changing flux induces eddy currents in the pipe whose fields oppose its motion (Lenz's law), producing an upward force. This force increases with speed, so the magnet speeds up until the upward magnetic force equals its weight; the net force is then zero and it falls at constant (terminal) velocity.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-13",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "An aluminium ring rests over the top of a vertical solenoid with an iron core. When the switch to the solenoid is closed, the ring jumps upwards because",
+   "options": [
+    "aluminium is strongly attracted to iron",
+    "the increasing flux induces a current in the ring whose field repels the solenoid's field",
+    "the solenoid's field pushes on the ring's own permanent magnetism",
+    "the ring is heated and expands upwards"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-14",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "The aluminium ring in a 'jumping ring' demonstration is replaced with an identical ring that has a narrow cut through it. When the switch is closed, the cut ring",
+   "options": [
+    "jumps higher because its resistance is lower",
+    "jumps to the same height as the complete ring",
+    "has a current induced but no emf, so it does not jump",
+    "has an emf induced but no current, so it does not jump"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-15",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "Some trains use eddy-current brakes, where electromagnets near the steel rails induce currents in the rails. The main energy transformation in this braking is",
+   "options": [
+    "thermal energy to kinetic energy",
+    "kinetic energy to chemical energy",
+    "gravitational potential energy to kinetic energy",
+    "kinetic energy to thermal energy in the rails"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-16",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "written",
+   "prompt": "A wire loop lies flat on a bench in a vertical magnetic field that points upwards. The field is switched off. Viewed from above, what is the direction of the induced current? Explain.",
+   "model_answer": "Anticlockwise viewed from above. The upward flux decreases, so the induced current produces an upward field inside the loop to oppose the decrease; by the right-hand grip rule this needs an anticlockwise current viewed from above.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-17",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "In Faraday's law, ε = −NΔΦ/Δt, the negative sign indicates that",
+   "options": [
+    "the emf is always negative",
+    "flux always decreases when an emf is induced",
+    "the induced emf opposes the change in flux that produces it",
+    "the induced current flows from negative to positive terminal outside the source"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-18",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A coil is connected to a centre-zero galvanometer. Pushing the north pole of a magnet into the coil makes the needle deflect to the right. Which action would also make the needle deflect to the right?",
+   "options": [
+    "Pushing the south pole of the magnet into the same end of the coil",
+    "Pulling the south pole of the magnet out of the same end of the coil",
+    "Pulling the north pole of the magnet out of the same end of the coil",
+    "Holding the north pole of the magnet stationary inside the coil"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-19",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A magnet is dropped through a vertical coil whose ends are not connected to anything. Ignoring air resistance, as it falls through the coil the magnet",
+   "options": [
+    "falls with acceleration less than g, because an emf is induced",
+    "accelerates at g, because no current flows to produce an opposing force",
+    "falls at constant speed",
+    "slows down while inside the coil"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-20",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "written",
+   "prompt": "In a jumping-ring demonstration, explain why the ring jumps when the switch is closed but does not jump while a steady DC current flows.",
+   "model_answer": "When the switch is closed the current, and therefore the flux through the ring, increases rapidly, inducing a current in the ring whose field opposes the solenoid's field, so the ring is repelled. Once the current is steady the flux is constant, so no emf or current is induced and there is no repulsion.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-21",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A long straight wire carries a constant current upwards in the plane of the page. A rectangular loop to the right of the wire, in the same plane, moves directly away from the wire. Viewed from the front, the induced current in the loop is",
+   "options": [
+    "anticlockwise",
+    "clockwise",
+    "zero",
+    "clockwise then anticlockwise"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-22",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A copper plate swinging as a pendulum between the poles of a magnet stops quickly. If many deep slots are cut into the plate, it swings for much longer because",
+   "options": [
+    "the slots reduce the mass of the plate",
+    "the slots reduce the size of eddy currents, so there is less magnetic braking",
+    "the slots make the plate magnetic",
+    "the slots increase air resistance"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-23",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "A conducting loop is held stationary near a stationary bar magnet. Which statement is correct?",
+   "options": [
+    "A steady current is induced because flux passes through the loop",
+    "A current is induced that opposes the magnet's field",
+    "No current is induced because the flux through the loop is not changing",
+    "An alternating current is induced"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-24",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "written",
+   "prompt": "Electric vehicles use regenerative braking, where the drive motor acts as a generator. Explain how this slows the car.",
+   "model_answer": "When braking, the wheels turn the motor's coil in its magnetic field, inducing a current that charges the battery. By Lenz's law, the induced current produces a force (torque) that opposes the rotation, slowing the car while converting kinetic energy into electrical energy.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-25",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "written",
+   "prompt": "The north pole of a magnet is moved towards the end of a coil. Viewed from the magnet's side, in which direction does the induced current flow around the coil? Explain.",
+   "model_answer": "Anticlockwise as viewed from the magnet. The near end of the coil must become a north pole to oppose the approaching north pole, and a current that appears anticlockwise when viewed from an end makes that end a north pole.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-2-c1",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Lenz's law and induced currents",
+   "type": "mcq",
+   "prompt": "The north pole of a bar magnet is pushed towards one end of a coil. The induced current makes that end of the coil:",
+   "options": [
+    "A south pole, so it attracts the magnet",
+    "A north pole, so it repels the approaching magnet",
+    "Neither pole, because no current flows until the magnet stops",
+    "A north pole, so it attracts the magnet"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-1",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "An alternator (AC generator) connects its rotating coil to the external circuit using",
+   "options": [
+    "a split-ring commutator",
+    "a rectifier diode",
+    "a permanent magnet",
+    "slip rings"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-2",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "The function of a split-ring commutator in a DC generator is to",
+   "options": [
+    "keep the coil's connections fixed so the output alternates",
+    "increase the peak emf of the generator",
+    "reverse the coil's connection to the external circuit every half turn, so the output has one polarity",
+    "reduce friction between the brushes and the coil"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-3",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "A coil rotates at constant speed in a uniform magnetic field. The induced emf is at its maximum when",
+   "options": [
+    "the plane of the coil is perpendicular to the field",
+    "the plane of the coil is parallel to the field",
+    "the flux through the coil is at its maximum",
+    "the coil has rotated 45° from the perpendicular position"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-4",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "written",
+   "prompt": "A coil rotates in a uniform magnetic field. Explain why the induced emf is a maximum when the plane of the coil is parallel to the field, even though the flux through it is zero.",
+   "model_answer": "The emf depends on the rate of change of flux, not the flux itself. When the plane is parallel to the field, the flux is passing through zero and changing at its fastest rate (the steepest part of the flux–time graph), so the emf is maximum.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-5",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "A coil rotates at constant speed in a uniform magnetic field. At the instant the flux through the coil is a maximum, the induced emf is",
+   "options": [
+    "zero",
+    "a maximum",
+    "half its maximum",
+    "equal to the RMS value"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-6",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "The rotation rate of a simple AC generator is doubled. What happens to the peak emf and the frequency of the output?",
+   "options": [
+    "Both double",
+    "Peak emf doubles; frequency stays the same",
+    "Peak emf stays the same; frequency doubles",
+    "Peak emf quadruples; frequency doubles"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-7",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "Australian household mains supply is 230 V RMS. What is the approximate peak voltage?",
+   "options": [
+    "230 V",
+    "325 V",
+    "163 V",
+    "460 V"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-8",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "written",
+   "prompt": "Australian mains electricity is 230 V RMS at 50 Hz. Calculate the peak voltage and the period of the supply.",
+   "model_answer": "V_{peak} = √2 × 230 ≈ 325 V. Period T = 1/f = 1/50 = 0.020 s (20 ms).",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-9",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "A generator coil rotates at 50 revolutions per second. What is the period of the AC output?",
+   "options": [
+    "50 ms",
+    "2.0 ms",
+    "20 ms",
+    "10 ms"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-10",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "What is the peak-to-peak voltage of the 230 V RMS mains supply?",
+   "options": [
+    "325 V",
+    "460 V",
+    "650 V",
+    "230 V"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-11",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "A 1000 W heater operates from the 230 V RMS mains. What is the peak current through it?",
+   "options": [
+    "6.1 A",
+    "4.3 A",
+    "3.1 A",
+    "8.7 A"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-12",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "written",
+   "prompt": "The rotation speed of a simple AC generator is halved. Describe the effect on the peak emf and on the frequency of the output.",
+   "model_answer": "Both are halved. The flux changes half as quickly, so the peak emf halves, and the coil completes half as many rotations per second, so the frequency halves.",
+   "marks": 1
+  }
+ ]
+}

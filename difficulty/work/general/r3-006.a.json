@@ -1,0 +1,560 @@
+{
+  "items": [
+    {
+      "id": "general-4-2-23",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-6b"
+      ],
+      "basis": "One-step effective-rate calculation for quarterly compounding, written, weaker than the cited comparison item (0.3)."
+    },
+    {
+      "id": "general-4-2-24",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-20"
+      ],
+      "basis": "Single-step simple-interest time calculation; cited simple/compound item was 48% but is harder."
+    },
+    {
+      "id": "general-4-2-25",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-5a",
+        "general-2023-e2-6a"
+      ],
+      "basis": "Recurrence rule plus a 10-year compound value with technology; recurrence writing scored 0.7-0.9."
+    },
+    {
+      "id": "general-4-2-c1",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-6b",
+        "general-2023-e2-7c"
+      ],
+      "basis": "Two-part comparison of simple and monthly compound interest with several steps; similar written finance items scored 0.3."
+    },
+    {
+      "id": "general-4-3-1",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-19",
+        "general-2023-e1-21"
+      ],
+      "basis": "One-step flat-rate value after 3 years; the reducing-balance distractor is plausible."
+    },
+    {
+      "id": "general-4-3-2",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17",
+        "general-2023-e1-17"
+      ],
+      "basis": "Recognising a linear-decrease recurrence; the recurrence-form MCQ evidence averaged 36-43%."
+    },
+    {
+      "id": "general-4-3-3",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Solve a linear value model for a target value; a non-integer option is easy to rule out."
+    },
+    {
+      "id": "general-4-3-4",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Unit-cost value after 85 000 km; the 10 200 depreciation figure is a tempting distractor."
+    },
+    {
+      "id": "general-4-3-5",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Unit-cost copy count from a rearranged depreciation formula; a two-step division with a factor-of-ten trap."
+    },
+    {
+      "id": "general-4-3-6",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Annual flat-rate depreciation from two values; the total-depreciation distractor is easy to spot."
+    },
+    {
+      "id": "general-4-3-7",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21",
+        "general-2024-e1-19"
+      ],
+      "basis": "Convert a per-hour unit cost to an annual recurrence step, with several competing recurrence forms."
+    },
+    {
+      "id": "general-4-3-8",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17"
+      ],
+      "basis": "Conceptual graph shape for flat-rate depreciation; the curved-decrease distractor is a common confusion."
+    },
+    {
+      "id": "general-4-3-9",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17"
+      ],
+      "basis": "Conceptual statement about unit-cost depreciation; no direct statistic, the recurrence MCQ area is the nearest."
+    },
+    {
+      "id": "general-4-3-10",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21",
+        "general-2023-e1-22"
+      ],
+      "basis": "Flat-rate value after 5 years; the 51 000 total-depreciation and reducing-balance distractors are plausible."
+    },
+    {
+      "id": "general-4-3-11",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21",
+        "general-2024-e1-19"
+      ],
+      "basis": "Years to reach scrap value under flat rate; a short division-and-count step."
+    },
+    {
+      "id": "general-4-3-12",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Unit-cost rate from a value change over distance; the distractors come from dividing the wrong quantity."
+    },
+    {
+      "id": "general-4-3-13",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-22",
+        "general-2023-e1-21"
+      ],
+      "basis": "Three-step unit-cost value (rate by km by years); the 11 250 total-depreciation distractor catches incomplete work."
+    },
+    {
+      "id": "general-4-3-14",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Flat-rate percentage from a recurrence; the 4.5% and 13.3% distractors are common slips."
+    },
+    {
+      "id": "general-4-3-15",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21",
+        "general-2023-e1-22"
+      ],
+      "basis": "Find the first whole year below a threshold; rounding the solution up is a common trap."
+    },
+    {
+      "id": "general-4-3-16",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-17"
+      ],
+      "basis": "Conceptual comparison of flat and reducing-balance first-year depreciation; no direct statistic."
+    },
+    {
+      "id": "general-4-3-17",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Vocabulary definition (scrap value); no relevant statistic in the pack."
+    },
+    {
+      "id": "general-4-3-18",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-22",
+        "general-2023-e1-21"
+      ],
+      "basis": "Per-page depreciation over a year with a monthly volume; multi-step with the 180 total as a distractor."
+    },
+    {
+      "id": "general-4-3-19",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6a",
+        "general-2023-e2-6c"
+      ],
+      "basis": "Write a linear recurrence and substitute to V4; recurrence-writing items scored 0.7 and 0.4."
+    },
+    {
+      "id": "general-4-3-20",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-8"
+      ],
+      "basis": "Inverse unit-cost calculation for distance; a divide-then-check step scored 0.6 of 2 in the cited item."
+    },
+    {
+      "id": "general-4-3-21",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-5a"
+      ],
+      "basis": "Write a linear rule and solve for zero; a two-part written step scored 0.9 for recurrence writing."
+    },
+    {
+      "id": "general-4-3-22",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6d"
+      ],
+      "basis": "Written explanation contrasting two methods; explanation items scored 0.3 to 0.6."
+    },
+    {
+      "id": "general-4-3-23",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-5b"
+      ],
+      "basis": "Unit-cost value over three years with annual scaling; the scaling step scored 0.7 in the cited item."
+    },
+    {
+      "id": "general-4-3-24",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-8"
+      ],
+      "basis": "Annual flat-rate depreciation and percentage in two parts; multi-part calculation scored 0.6 of 2."
+    },
+    {
+      "id": "general-4-3-25",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-7c"
+      ],
+      "basis": "Two methods over two years with a comparison; several steps, the cited multi-step model scored 0.3."
+    },
+    {
+      "id": "general-4-3-c1",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-19"
+      ],
+      "basis": "Unit-cost value after 3 years with a per-year total; the 37 600 distractor catches a missed year."
+    },
+    {
+      "id": "general-4-4-1",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-19",
+        "general-2023-e1-21"
+      ],
+      "basis": "Reducing-balance value after 3 years needs a power of 0.8; the flat-rate 19 200 distractor is plausible."
+    },
+    {
+      "id": "general-4-4-2",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17"
+      ],
+      "basis": "Recognise the multiplier form for 12% reducing balance; the 1.12 sign error is a clear distractor."
+    },
+    {
+      "id": "general-4-4-3",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-19"
+      ],
+      "basis": "Reverse conversion from a multiplier to an annual rate; the 85% distractor is a common slip."
+    },
+    {
+      "id": "general-4-4-4",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Depreciation in year 2 needs the reduced value; the year-1 figure is a tempting distractor."
+    },
+    {
+      "id": "general-4-4-5",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-22"
+      ],
+      "basis": "Repeated reducing-balance steps to a threshold; the trap is taking the first year that drops below rather than the whole year."
+    },
+    {
+      "id": "general-4-4-6",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Solve for a rate from a two-year reducing-balance value; the 64% distractor is a squaring error."
+    },
+    {
+      "id": "general-4-4-7",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17"
+      ],
+      "basis": "Conceptual property of reducing balance; no direct statistic, the recurrence MCQ area is the nearest."
+    },
+    {
+      "id": "general-4-4-8",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17"
+      ],
+      "basis": "Graph shape for reducing balance; the falls-more-quickly distractor is a common error."
+    },
+    {
+      "id": "general-4-4-9",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-22"
+      ],
+      "basis": "Four-year reducing balance at 30% needs a power of 0.7; the 2100.88 distractor flags incorrect powers."
+    },
+    {
+      "id": "general-4-4-10",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-22"
+      ],
+      "basis": "Total depreciation over 3 years needs a value difference; the 16 038 value is a distractor for incomplete work."
+    },
+    {
+      "id": "general-4-4-11",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Reverse calculation of a purchase price from a two-year reducing value; the 12 800 flat-rate distractor is common."
+    },
+    {
+      "id": "general-4-4-12",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-17"
+      ],
+      "basis": "Apply a recurrence three times to a value; the 6480 distractor is a two-step result."
+    },
+    {
+      "id": "general-4-4-13",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-22",
+        "general-2024-e1-24"
+      ],
+      "basis": "Two methods over three years and a difference; several steps with a comparison, and the cited multi-step finance items scored 39-46%."
+    },
+    {
+      "id": "general-4-4-14",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17"
+      ],
+      "basis": "Conceptual statement that the dollar depreciation shrinks each year; no direct statistic."
+    },
+    {
+      "id": "general-4-4-15",
+      "p": 30,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-23"
+      ],
+      "basis": "Annual rate that halves value over 4 years needs an nth root; the nearest effective-rate item scored 37%."
+    },
+    {
+      "id": "general-4-4-16",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21"
+      ],
+      "basis": "Third-year depreciation needs the second-year value; the 7680 value distractor catches a missed step."
+    },
+    {
+      "id": "general-4-4-17",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-22"
+      ],
+      "basis": "Five-year reducing-balance value at 8% per year, technology-assisted; the 66 240 one-year distractor is clear."
+    },
+    {
+      "id": "general-4-4-18",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17"
+      ],
+      "basis": "Conceptual suitability of reducing balance; no direct statistic."
+    },
+    {
+      "id": "general-4-4-19",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6a",
+        "general-2023-e2-6c"
+      ],
+      "basis": "Write a multiplier recurrence and find V2; the two-step substitution scored 0.4 to 0.7 in cited items."
+    },
+    {
+      "id": "general-4-4-20",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6b"
+      ],
+      "basis": "Find the first whole year below a threshold with repeated powers; repeated rounding was a common error (0.4)."
+    },
+    {
+      "id": "general-4-4-21",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6c"
+      ],
+      "basis": "Solve for a rate from a two-period reducing-balance value; the setup scored 0.4 in the cited item."
+    },
+    {
+      "id": "general-4-4-22",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6d"
+      ],
+      "basis": "Written explanation of why reducing-balance depreciation decreases; reasoning items scored 0.3 to 0.6."
+    },
+    {
+      "id": "general-4-4-23",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-7c",
+        "general-2023-e2-6b"
+      ],
+      "basis": "Year-1 and year-4 depreciation over a reducing-balance model with rounding; the cited multi-step items scored 0.3 and 0.4."
+    },
+    {
+      "id": "general-4-4-24",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-8"
+      ],
+      "basis": "Compare flat-rate and reducing-balance values over 3 years and state the difference; several steps, cited multi-part calc scored 0.6 of 2."
+    },
+    {
+      "id": "general-4-4-25",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6d",
+        "general-2023-e2-6b"
+      ],
+      "basis": "Name the model, write the rule and find V6 with rounding; naming scored 0.6 and repeated rounding 0.4."
+    },
+    {
+      "id": "general-4-4-c1",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6b"
+      ],
+      "basis": "Find the first whole year below a threshold with a power of 0.85; the rounding step scored 0.4 in the cited item."
+    },
+    {
+      "id": "general-5-1-1",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-23",
+        "general-2024-e1-24"
+      ],
+      "basis": "Future value with monthly compounding over 3 years, technology-assisted; the cited finance items scored 37-46%."
+    },
+    {
+      "id": "general-5-1-2",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-23",
+        "general-2024-e2-6b"
+      ],
+      "basis": "Effective annual rate from monthly compounding; the 6.136% near-miss distractor and the rounding requirement make it harder than the basic item."
+    },
+    {
+      "id": "general-5-1-3",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-23"
+      ],
+      "basis": "Nominal annual rate from a monthly multiplier; the 3.04% effective-rate distractor is a trap."
+    },
+    {
+      "id": "general-5-1-4",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-23"
+      ],
+      "basis": "Conceptual choice of compounding frequency for the highest effective rate; no direct statistic."
+    }
+  ]
+}

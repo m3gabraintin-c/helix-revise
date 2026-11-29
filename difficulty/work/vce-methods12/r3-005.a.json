@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-fp-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Cubic gradient at a point via a first-principles limit, MCQ with plausible distractors; similar-area MCQ sits at 62%."
+  },
+  {
+   "id": "methods12a3-fp-21",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Single-step first-principles result for a quadratic with a clear answer; basic derivative MCQ."
+  },
+  {
+   "id": "methods12a3-fp-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Velocity as a limit of a difference quotient, one simplification step, MCQ format."
+  },
+  {
+   "id": "methods12a3-fp-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Three-mark first-principles derivative of a quadratic; a short expansion with few steps."
+  },
+  {
+   "id": "methods12a3-fp-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Four-mark first-principles derivative of 1/x needs common-denominator algebra; algebra-heavy derivative item sits near 36%."
+  },
+  {
+   "id": "methods12a3-fp-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Three-mark first-principles evaluation at a point; substitution then limit with several steps."
+  },
+  {
+   "id": "methods12a3-fp-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Three-mark cubic first-principles derivative; binomial expansion of a cube is the main demand."
+  },
+  {
+   "id": "methods12a3-fp-27",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Three-mark one-sided limit argument for non-differentiability at a corner; reasoning-heavy, similar to a 20% explanation item."
+  },
+  {
+   "id": "methods12a3-fp-28",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Four-mark gradient from first principles then tangent equation; same tangent-line skill as the 2-mark item at 75%, with an extra step."
+  },
+  {
+   "id": "methods12a3-fp-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Three-mark reverse step: use the derivative to locate a point; tangent-related demand at about 75% for a simpler item."
+  },
+  {
+   "id": "methods12a3-fp-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Two-mark error explanation plus correct derivative; conceptual wording of the limit."
+  },
+  {
+   "id": "methods12a3-fp-31",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Simplify a difference quotient for a quadratic, MCQ with close distractors."
+  },
+  {
+   "id": "methods12a3-fp-32",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Cubic gradient at x = -1 via a limit, MCQ; sign handling adds some risk."
+  },
+  {
+   "id": "methods12a3-fp-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Difference quotient of 1/x in MCQ form; distractor A is close to the answer."
+  },
+  {
+   "id": "methods12a3-fp-34",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Derivative of a negated quadratic from first principles, simple MCQ with a sign trap."
+  },
+  {
+   "id": "methods12a3-fp-35",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Three-mark first-principles derivative of a quadratic with a linear term; several algebra steps."
+  },
+  {
+   "id": "methods12a3-fp-36",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Four-mark binomial expansion of x^4 from first principles; many terms to manage."
+  },
+  {
+   "id": "methods12a3-fp-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Three-mark gradient at a point then tangent equation; two linked steps at tangent-line difficulty."
+  },
+  {
+   "id": "vce-methods12-dp-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "One-mark first-principles derivative of a quadratic; short working with a single answer."
+  },
+  {
+   "id": "methods12a3-dp-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Power-rule differentiation of a cubic-plus-quadratic, MCQ with a constant-term trap."
+  },
+  {
+   "id": "methods12a3-dp-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Product expansion then differentiation and evaluation; two steps before the answer."
+  },
+  {
+   "id": "methods12a3-dp-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Zero gradient of a cubic in MCQ form; stationary-point skill at 80% on a written item."
+  },
+  {
+   "id": "methods12a3-dp-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Solve a linear derivative equation for x on a quadratic; MCQ with a simple check."
+  },
+  {
+   "id": "methods12a3-dp-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Chain-rule derivative of a squared quadratic; distractors reflect common chain-rule slips."
+  },
+  {
+   "id": "methods12a3-dp-6",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Derivative of a cubic and solving f'(x) = 0 by factorising; same stationary-point skill as the 80% item, with a factorisation step."
+  },
+  {
+   "id": "methods12a3-dp-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Find b and c from a gradient and a point; three marks with a clear route."
+  },
+  {
+   "id": "methods12a3-dp-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Derivative of a height function and the turning point at v = 0; rate-of-change context at 50%."
+  },
+  {
+   "id": "methods12a3-dp-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Two-mark gradient of a cubic at a point; direct differentiation and substitution."
+  },
+  {
+   "id": "methods12a3-dp-10",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent equation at a point from a quadratic; same skill as the 2-mark tangent item at 75%, with a three-mark demand."
+  },
+  {
+   "id": "methods12a3-dp-11",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Horizontal tangent points on a cubic; same stationary-point skill as the 80% written item, with an extra y-value step."
+  },
+  {
+   "id": "methods12a3-dp-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Four-mark first-principles derivative with a linear term; several steps."
+  },
+  {
+   "id": "methods12a3-dp-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Average rate over an interval plus an instantaneous rate; two related rate skills at 45-50%."
+  },
+  {
+   "id": "methods12a3-dp-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Find b and c from a stationary point; stationary-point skill with two unknowns."
+  },
+  {
+   "id": "methods12a3-dp-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7",
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Four-mark search for tangents parallel to a line; several linked steps."
+  },
+  {
+   "id": "methods12a3-dp-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Velocity from position, rest times and positions; three-mark rate context."
+  },
+  {
+   "id": "methods12a3-dp-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Interval where a quadratic decreases; two marks, but the sign-of-derivative step is shared with a 40% item."
+  },
+  {
+   "id": "methods12a3-dp-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Solve a two-unknown system from a point and a gradient; three marks."
+  },
+  {
+   "id": "methods12a3-dp-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Evaluate a derivative at x = 1; MCQ with a single substitution."
+  },
+  {
+   "id": "methods12a3-dp-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Evaluate a derivative at x = -1; sign error is the main trap."
+  },
+  {
+   "id": "methods12a3-dp-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Expand then differentiate; MCQ with distractors from skipping the expansion."
+  },
+  {
+   "id": "methods12a3-dp-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Solve a quadratic from a cubic gradient equation; two solutions must be selected from options."
+  },
+  {
+   "id": "methods12a3-dp-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Simplify a rational function by cancellation before differentiating; MCQ trap for the unsimplified form."
+  },
+  {
+   "id": "methods12a3-dp-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Interval where a cubic is increasing needs a quadratic inequality with surds; interval reasoning at 40%."
+  },
+  {
+   "id": "methods12a3-dp-25",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Simplify a difference quotient for x^2; MCQ with the answer directly visible after expansion."
+  },
+  {
+   "id": "methods12a3-dp-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Find a parameter from a derivative value; MCQ with a single equation to solve."
+  },
+  {
+   "id": "methods12a3-dp-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Velocity from a position function at a given time; rate-of-change MCQ with distractors."
+  },
+  {
+   "id": "methods12a3-dp-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Derivative of a product written as x^2 times a linear term; distractors reflect product-rule errors."
+  },
+  {
+   "id": "methods12a3-dp-29",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Power-rule derivative with a fractional coefficient; MCQ with a sign trap."
+  },
+  {
+   "id": "methods12a3-dp-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Find the point where a gradient equals a given value; two steps then a substitution."
+  },
+  {
+   "id": "methods12a3-dp-31",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Derivative of a quartic and solving for stationary x-values; same stationary-point skill, with three roots."
+  },
+  {
+   "id": "methods12a3-dp-32",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Find a from a gradient at a point; two-mark linear equation after differentiation."
+  },
+  {
+   "id": "methods12a3-dp-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Expand a product, differentiate, then evaluate; three marks with a sign-error risk."
+  },
+  {
+   "id": "methods12a3-dp-34",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Derivative of a volume function and the time it stops increasing; rate context."
+  },
+  {
+   "id": "methods12a3-dp-35",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Factorise a derivative and solve a strict inequality for increasing intervals; interval reasoning at 40%."
+  },
+  {
+   "id": "methods12a3-dp-36",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Find x-intercepts, then gradients at each; several steps with stationary-type differentiation."
+  },
+  {
+   "id": "methods12a3-dp-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Find c where instantaneous rate equals average rate; three marks with two linked calculations at about 45%."
+  },
+  {
+   "id": "vce-methods12-dv-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Product expansion then differentiation of a cubic; MCQ with distractors from partial expansion."
+  },
+  {
+   "id": "methods12a3-ts-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent equation at x = 2 in MCQ form; gradient, point and line form in one item."
+  },
+  {
+   "id": "methods12a3-ts-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Local minimum of a cubic from stationary points; sign test needed for the MCQ."
+  },
+  {
+   "id": "methods12a3-ts-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Recognising a local minimum from a sign change of the gradient; conceptual MCQ with a clear definition."
+  }
+ ]
+}

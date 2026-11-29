@@ -1,0 +1,96 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-ped-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two of the four options fall away at once (XaY is male, XaXa is affected), so the choice is between XAXa and XAXA. Students must reason that an affected son received Xa from his mother, which makes her a carrier. Two-step reasoning, but a core Unit 2 idea. No pack statistic covers pedigree deduction. Judge a (75) is slightly high for a two-step item and judge b (57) is slightly low for a standard carrier deduction."
+  },
+  {
+   "id": "bio12a3-ped-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark recall definition. Full marks need heterozygous, unaffected and able to pass on the allele. biology-2021-e1-q5a (define cell signalling, 2 marks, 40%) is the same define-a-term skill but in a different area, so medium. The one-mark format and a common inheritance term support a 2-star rating, which sits between the two judges."
+  },
+  {
+   "id": "bio12a3-ped-26",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Two-mark explanation that needs two linked steps: an affected female has two Xa copies, and a father supplies one X, so he must also be affected. Students often miss the second step. biology-2023-e1-q7a (explain how genetic drift reduces diversity, 3 marks, 43%) is a multi-step written explanation in a different area, so medium. The estimate sits near judge b (45) and below judge a (62)."
+  },
+  {
+   "id": "bio12a3-asex-5",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three distractors are clearly wrong for anyone who knows asexual reproduction uses one parent, mitosis and identical offspring. The correct option is wordy, which is a mild test-wise cue. Judge a (78) is a little high because of the 'stable environment' nuance. Judge b (55) is too low given the weak distractors."
+  },
+  {
+   "id": "bio12a3-asex-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7b"
+   ],
+   "basis": "Four marks for two advantages and two disadvantages. Advantages are well known (no mate, fast). Disadvantages (low variation, harmful mutations) are harder and often thin in answers, so the expected score is about the middle. biology-2021-e1-q7b (give advantages of mtDNA, 2 marks, 45%) matches the 'give advantages' format more closely than the drift item, so it is the cited evidence. Judge a (55) is supported, and judge b's 68 is too high for the disadvantage half."
+  },
+  {
+   "id": "bio12a3-asex-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The stem says the spores are asexual, which removes the fertilisation and binary fission options. The remaining trap is meiosis, because students link fungal spores to meiosis. Still a single-concept recall. Between judge a (72) and judge b (45), a middle-high estimate fits."
+  },
+  {
+   "id": "bio12a3-asex-14",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires converting 2 hours at 20 minutes per division into 6 doublings, then computing 2^6. Distractors 12, 32 and 6 catch the common mistakes (multiplying, missing one division, adding). By-hand calculation with a trap in each step. No pack statistic on exponential growth. Lands between the two judges."
+  },
+  {
+   "id": "bio12a3-asex-18",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option is the longest, which is a mild cue. The seed-identity distractor is a real misconception trap. The other distractors (hybrid, sexual reproduction) are weak. Students must hold that the scion is a clone of the donor through mitosis. No pack statistic. Judge a (58) and judge b (45) are close, so the midpoint is used."
+  },
+  {
+   "id": "bio12a3-asex-20",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the fragmentation example. E. coli (binary fission) and yeast (budding) are well known as other asexual modes, and the wheat distractor is weak, so elimination does much of the work. Spirogyra is less familiar, which holds the estimate down. Judge a (82) is somewhat high and judge b (60) somewhat low."
+  },
+  {
+   "id": "bio12a3-asex-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition of a clone: genetically identical, from one parent, by mitosis. Shorter and more familiar than carrier. biology-2021-e1-q5a (define, 40%) is the same define format in a different area, so medium. Set slightly above the carrier definition for its shorter, more familiar wording."
+  },
+  {
+   "id": "bio12a3-sex-5",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Each distractor contains an item that is clearly not a sexual-reproduction source of variation (binary fission, mitosis, cytokinesis, DNA replication). A student who knows crossing over, independent assortment and random fertilisation can select the answer. Judge a (78) and judge b (65) bracket the estimate, so a point in between that favours the first is used."
+  },
+  {
+   "id": "bio12a3-sex-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic fact that mitosis preserves chromosome number (2n = 6 gives 6). The main distractor, 3, is the common halving error, which some students make by confusing mitosis with meiosis. Judge a (82) is closer than judge b (65), which underrates a basic concept."
+  }
+ ]
+}

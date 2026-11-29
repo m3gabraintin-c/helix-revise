@@ -1,0 +1,781 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g13-mns-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The menstrual cycle",
+   "type": "written",
+   "prompt": "Explain how oestrogen and progesterone affect FSH and LH. (4 marks)",
+   "model_answer": "Rising oestrogen inhibits FSH (stops more eggs maturing); high oestrogen stimulates LH surge which causes ovulation; progesterone maintains the uterus lining; progesterone inhibits FSH and LH.",
+   "marks": 4
+  },
+  {
+   "id": "con-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "mcq",
+   "prompt": "Which contraceptive also protects against STIs?",
+   "options": [
+    "Pill",
+    "Condom",
+    "Implant",
+    "IUD"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "con-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "mcq",
+   "prompt": "The combined pill contains:",
+   "options": [
+    "Oestrogen and progesterone",
+    "FSH and LH",
+    "Insulin",
+    "Testosterone"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "con-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "written",
+   "prompt": "Give one advantage and one disadvantage of hormonal contraception compared with barrier methods.",
+   "model_answer": "Advantage: more effective; doesn't interrupt sex. Disadvantage: no STI protection; possible side effects; must remember to take pill daily.",
+   "marks": 1
+  },
+  {
+   "id": "g13-con-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "mcq",
+   "prompt": "How does the combined contraceptive pill prevent pregnancy?",
+   "options": [
+    "It stops the uterus forming",
+    "It kills sperm in the vagina",
+    "It stops FSH release so no eggs mature",
+    "It blocks the sperm duct"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g13-con-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "mcq",
+   "prompt": "Which method is a barrier method of contraception?",
+   "options": [
+    "Contraceptive implant",
+    "Diaphragm",
+    "Injection of progesterone",
+    "Spermicide pill"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g13-con-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "mcq",
+   "prompt": "A contraceptive implant releases progesterone for several years. A disadvantage compared with condoms is that it:",
+   "options": [
+    "Does not protect against STIs",
+    "Must be taken daily",
+    "Needs repeated use",
+    "Is less effective"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g13-con-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "mcq",
+   "prompt": "Surgical sterilisation in a man involves:",
+   "options": [
+    "Removing the prostate",
+    "Blocking the urethra with a plug",
+    "Removing the testes",
+    "Cutting and tying the sperm ducts"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g13-con-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "mcq",
+   "prompt": "A copper IUD prevents pregnancy mainly by:",
+   "options": [
+    "Releasing FSH",
+    "Stopping ovulation",
+    "Preventing sperm surviving and egg implanting",
+    "Blocking the oviduct"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g13-con-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "written",
+   "prompt": "Give two advantages of using a condom rather than the contraceptive pill. (2 marks)",
+   "model_answer": "Protects against sexually transmitted infections; no hormonal side effects; only needed when having sex (no daily dose).",
+   "marks": 2
+  },
+  {
+   "id": "g13-con-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "written",
+   "prompt": "Explain why the progesterone-only pill can prevent pregnancy even if it does not stop ovulation. (2 marks)",
+   "model_answer": "Progesterone thickens cervical mucus so sperm cannot reach the egg; it may also stop the uterus lining developing so implantation fails.",
+   "marks": 2
+  },
+  {
+   "id": "g13-con-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "written",
+   "prompt": "Evaluate the use of hormonal contraceptives for family planning. (3 marks)",
+   "model_answer": "Very effective if used correctly; allows planning of family size / career; but may cause side effects (e.g. headaches, mood changes, weight gain); do not protect against STIs; must be taken regularly.",
+   "marks": 3
+  },
+  {
+   "id": "art-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "mcq",
+   "prompt": "In IVF, fertilisation takes place:",
+   "options": [
+    "In the uterus",
+    "In a dish in a laboratory",
+    "In the oviduct",
+    "In the ovary"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "art-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "mcq",
+   "prompt": "Clomifene therapy treats infertility by:",
+   "options": [
+    "Blocking sperm",
+    "Increasing FSH and LH release",
+    "Lowering oestrogen",
+    "Destroying eggs"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "art-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "written",
+   "prompt": "Give two disadvantages of IVF.",
+   "model_answer": "Low success rate; expensive; emotionally and physically stressful; risk of multiple births; ethical issues about unused embryos.",
+   "marks": 1
+  },
+  {
+   "id": "g14-art-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "mcq",
+   "prompt": "In IVF, what is done to the woman before her eggs are collected?",
+   "options": [
+    "She is given testosterone to stop ovulation permanently",
+    "Her uterus lining is removed",
+    "She is given insulin to prepare the ovaries",
+    "She is given FSH and LH to stimulate several eggs to mature"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g14-art-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "mcq",
+   "prompt": "Which statement about clomifene therapy is correct?",
+   "options": [
+    "It stops the embryo being rejected",
+    "It fertilises eggs outside the body",
+    "It is given to men to increase sperm count",
+    "It is a hormone treatment that helps women who do not ovulate"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g14-art-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "mcq",
+   "prompt": "After fertilisation in an IVF dish, embryos are allowed to develop until they are:",
+   "options": [
+    "Mixed with a second woman's eggs",
+    "Tiny balls of cells, then one or two are placed in the uterus",
+    "Fully formed foetuses",
+    "Frozen permanently"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g14-art-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "mcq",
+   "prompt": "Why are only one or two embryos usually transferred to the uterus in IVF?",
+   "options": [
+    "Embryos are too large for more",
+    "To reduce the risk of multiple births",
+    "More embryos make fertilisation less likely",
+    "The uterus cannot hold any more cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g14-art-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "mcq",
+   "prompt": "Which is a reason some people object to IVF?",
+   "options": [
+    "It never works",
+    "Spare embryos are often destroyed or frozen",
+    "It uses no hormones",
+    "It uses antibiotics"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g14-art-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "written",
+   "prompt": "Describe the main stages of IVF. (4 marks)",
+   "model_answer": "Mother given FSH and LH to stimulate eggs to mature; eggs collected from the ovaries; eggs fertilised with sperm in a lab dish; fertilised eggs develop into embryos; one or two embryos inserted into the uterus.",
+   "marks": 4
+  },
+  {
+   "id": "g14-art-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "written",
+   "prompt": "Explain how clomifene therapy can help a woman become pregnant. (3 marks)",
+   "model_answer": "Clomifene causes more FSH and LH to be released; so eggs mature in the ovary; and ovulation occurs, so the egg can be fertilised.",
+   "marks": 3
+  },
+  {
+   "id": "g14-art-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "written",
+   "prompt": "Evaluate the use of IVF for a couple who cannot conceive naturally. (3 marks)",
+   "model_answer": "Advantage: gives infertile couples a chance of having a baby; Disadvantage: low success rate, expensive and stressful, risk of multiple births; ethical concerns about spare embryos.",
+   "marks": 3
+  },
+  {
+   "id": "hom-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "Homeostasis is:",
+   "options": [
+    "Maintaining a constant internal environment",
+    "Growth of cells",
+    "Changing body temperature constantly",
+    "Digestion"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "hom-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "Negative feedback means:",
+   "options": [
+    "A change triggers a response that reverses the change",
+    "A change is amplified",
+    "Nothing happens",
+    "Hormones stop"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "hom-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "Why must body temperature be kept around 37 °C?",
+   "options": [
+    "So enzymes work at their optimum",
+    "To keep water cold",
+    "To grow hair",
+    "To prevent osmosis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "hom-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "written",
+   "prompt": "Name three conditions controlled by homeostasis in humans.",
+   "model_answer": "Body temperature; blood glucose concentration; water content/osmoregulation.",
+   "marks": 1
+  },
+  {
+   "id": "g14-hom-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "A thermometer in a fridge switches the cooling on when the temperature rises. This is similar to a body's:",
+   "options": [
+    "Receptor and effector",
+    "Only an effector",
+    "Only a hormone",
+    "Only an enzyme"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g14-hom-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "In a homeostatic control system, what is the job of the coordination centre?",
+   "options": [
+    "To process information and send instructions to effectors",
+    "To carry out the response",
+    "To store glucose",
+    "To detect stimuli"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g14-hom-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "Which of these is an effector?",
+   "options": [
+    "A sweat gland",
+    "A sensory neurone",
+    "A temperature receptor in the skin",
+    "The hypothalamus"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g14-hom-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "Both nervous and hormonal systems are used in homeostasis. Which is a difference?",
+   "options": [
+    "Hormones travel along neurones",
+    "Hormonal responses are usually faster",
+    "Nervous responses are usually shorter lasting",
+    "Nerves use chemicals carried in blood"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g14-hom-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "If the control of internal conditions fails and blood glucose stays too high, this is most likely to:",
+   "options": [
+    "Make enzymes work better",
+    "Damage cells and cause disease",
+    "Lower body temperature",
+    "Increase urea production"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g14-hom-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "written",
+   "prompt": "Explain why it is important that the water content of the body is kept constant. (3 marks)",
+   "model_answer": "Too much water enters cells by osmosis and they may burst; too little water leaves cells by osmosis and they shrivel; this stops cells working properly.",
+   "marks": 3
+  },
+  {
+   "id": "g14-hom-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "written",
+   "prompt": "Describe the roles of a receptor, a coordination centre and an effector in a control system. (3 marks)",
+   "model_answer": "Receptor detects a change/stimulus; coordination centre processes the information and sends a signal; effector (muscle or gland) carries out a response to restore the condition.",
+   "marks": 3
+  },
+  {
+   "id": "g14-hom-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "written",
+   "prompt": "Explain why a drop in body temperature below the optimum slows down metabolism. (2 marks)",
+   "model_answer": "Enzymes have less kinetic energy; fewer collisions between enzymes and substrates so reactions are slower.",
+   "marks": 2
+  },
+  {
+   "id": "thr-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Which part of the brain monitors body temperature?",
+   "options": [
+    "Cerebellum",
+    "Hypothalamus",
+    "Medulla",
+    "Cerebrum"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "thr-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "When too hot, blood vessels near the skin:",
+   "options": [
+    "Vasoconstrict",
+    "Vasodilate",
+    "Close permanently",
+    "Stop carrying blood"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "thr-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Shivering helps warm the body because:",
+   "options": [
+    "Muscles contract and respiration releases heat",
+    "It increases sweating",
+    "It dilates vessels",
+    "It lowers metabolism"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "thr-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Explain how sweating cools the body.",
+   "model_answer": "Sweat is released onto the skin; water evaporates, transferring heat energy from the skin to the environment.",
+   "marks": 1
+  },
+  {
+   "id": "g14-thr-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "In hot conditions, the thermoregulatory centre sends signals that cause:",
+   "options": [
+    "Hair erector muscles to contract",
+    "Sweat glands to release sweat",
+    "Shivering",
+    "Vasoconstriction"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g14-thr-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "In cold conditions, what happens to skin hairs?",
+   "options": [
+    "They are pulled upright to trap an insulating layer of air",
+    "They fall out",
+    "They release sweat",
+    "They lie flat"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g14-thr-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Vasoconstriction in the cold means that:",
+   "options": [
+    "Blood vessels move deeper into the body",
+    "Capillaries grow in the skin",
+    "Blood vessels near the skin surface narrow, reducing heat loss",
+    "Blood vessels widen to bring more blood to the skin"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g14-thr-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Which receptors detect the temperature of the blood passing through the brain?",
+   "options": [
+    "Pancreas",
+    "Thermoregulatory centre in the hypothalamus",
+    "Cerebellum",
+    "Retina"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g14-thr-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "On a very hot day a person sweats heavily. Why does the person's temperature fall as the sweat evaporates?",
+   "options": [
+    "Sweat contains cold water",
+    "Evaporation transfers heat energy from the skin to the surroundings",
+    "Sweat reduces respiration",
+    "Sweat blocks the pores"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g14-thr-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Describe how the body responds when the core temperature rises above 37 °C. (3 marks)",
+   "model_answer": "Receptors detect the rise; thermoregulatory centre in the hypothalamus signals effectors; sweat glands release more sweat which evaporates; vasodilation increases heat loss from the skin.",
+   "marks": 3
+  },
+  {
+   "id": "g14-thr-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Explain how shivering helps to raise body temperature. (3 marks)",
+   "model_answer": "Muscles contract rapidly; this requires respiration; respiration transfers energy as heat which warms the body.",
+   "marks": 3
+  },
+  {
+   "id": "g14-thr-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Explain why a person who is too cold may feel less coordinated and have slower reactions. (2 marks)",
+   "model_answer": "Enzyme activity is reduced at low temperature; so metabolic reactions in nerve and muscle cells are slower.",
+   "marks": 2
+  },
+  {
+   "id": "glu-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "When blood glucose is too high, the pancreas releases:",
+   "options": [
+    "Glucagon",
+    "Insulin",
+    "Adrenaline",
+    "ADH"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "glu-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "Glucagon causes:",
+   "options": [
+    "Glycogen to be converted into glucose",
+    "Glucose to be stored",
+    "More insulin",
+    "Fat storage"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "glu-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "Glycogen is stored in:",
+   "options": [
+    "The liver and muscles",
+    "The pancreas",
+    "The blood",
+    "The kidneys"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "glu-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "written",
+   "prompt": "Describe what happens when blood glucose falls after exercise.",
+   "model_answer": "The pancreas detects the low level and releases glucagon, which makes the liver convert glycogen into glucose, raising blood glucose.",
+   "marks": 1
+  },
+  {
+   "id": "g14-glu-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "Which organ detects changes in blood glucose and releases insulin and glucagon?",
+   "options": [
+    "Kidney",
+    "Pituitary gland",
+    "Liver",
+    "Pancreas"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g14-glu-2",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "After a meal rich in carbohydrate, what happens to blood glucose concentration and the insulin level?",
+   "options": [
+    "Both fall",
+    "Glucose rises, insulin rises",
+    "Glucose rises, insulin falls",
+    "Glucose falls, insulin rises"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g14-glu-3",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "Insulin lowers blood glucose by:",
+   "options": [
+    "Making cells take in glucose and the liver convert it to glycogen",
+    "Breaking down glycogen",
+    "Making the kidneys excrete glucose",
+    "Stopping respiration"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g14-glu-4",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "Why do glucagon and insulin form a negative feedback system?",
+   "options": [
+    "They both raise glucose",
+    "They are made in the liver",
+    "They work only when glucose is normal",
+    "They have opposite effects that return glucose to the normal level"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g14-glu-5",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "A person's blood glucose falls during a long fast. Which response is correct?",
+   "options": [
+    "The kidneys release glucose",
+    "The pancreas stops working",
+    "Insulin is released and glucose is stored",
+    "Glucagon is released and the liver converts glycogen to glucose"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g14-glu-6",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "written",
+   "prompt": "Explain how blood glucose concentration is lowered after a meal. (4 marks)",
+   "model_answer": "Rise in glucose is detected by the pancreas; pancreas releases insulin into the blood; insulin makes liver and muscle cells take up glucose; glucose is converted to glycogen for storage; blood glucose falls (negative feedback).",
+   "marks": 4
+  },
+  {
+   "id": "g14-glu-7",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "written",
+   "prompt": "Describe the roles of glucagon in controlling blood glucose. (3 marks)",
+   "model_answer": "Released by the pancreas when blood glucose is too low; acts on liver cells; causes glycogen to be converted to glucose released into the blood.",
+   "marks": 3
+  },
+  {
+   "id": "g14-glu-8",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "written",
+   "prompt": "A person's blood glucose is measured at 5 mmol/dm³ before a meal and 9 mmol/dm³ after. Suggest what happens next and why. (2 marks)",
+   "model_answer": "Insulin is released from the pancreas; glucose concentration falls back toward the normal level as cells take up glucose and it is stored as glycogen.",
+   "marks": 2
+  },
+  {
+   "id": "dia-1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "Type 1 diabetes is caused by:",
+   "options": [
+    "Cells not responding to insulin",
+    "The pancreas not producing enough insulin",
+    "Eating too much sugar",
+    "A virus"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

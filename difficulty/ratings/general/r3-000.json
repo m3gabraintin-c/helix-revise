@@ -1,0 +1,1224 @@
+{
+ "batch": "difficulty/batches/general/r3-000.json",
+ "items": [
+  {
+   "id": "general-1-1-1",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Postcode is a label so nominal, but its numeric look tempts discrete; close match to the categorical-in-survey item.",
+   "judges": {
+    "a": [
+     74,
+     "high"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Continuous timing is a routine classification; same area, no exact match.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-3",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Goal count is discrete; the main error is choosing continuous.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Rating scale is ordinal; nominal is a common trap.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-5",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-1",
+    "general-2024-e1-2"
+   ],
+   "basis": "Bar chart for categorical data is a routine display choice.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-6",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4",
+    "general-2024-e2-2a"
+   ],
+   "basis": "Right-tail skew read from a shape; boxplot shape reading is similar.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-7",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-1",
+    "general-2024-e1-4"
+   ],
+   "basis": "Stem-plot place value with leaf unit 0.1 needs care; no stem-plot evidence.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-8",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "Log-scale reading needs a power of 10; the value 3 is a trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "Log-scale reading is the same area (68% on an outlier read from a log display), but inverting log10 at 2.5 needs a calculator step the evidence does not test. 250 and 25 are plausible traps. Judge A (35) under-weights the 68% anchor; judge B (48) overstates how close the options are, since 250 is well apart from 316.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-1-1-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "Purpose of a log scale is conceptual; the correct option is a long statement.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-12",
+    "general-2024-e1-7"
+   ],
+   "basis": "Bimodal shape is recognisable; data analysis MCQ area ran at 76 percent.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Age bands are ordered so ordinal, but nominal is a common error.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-13",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Count of siblings is discrete; routine classification.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-14",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-1",
+    "general-2024-e2-1aii"
+   ],
+   "basis": "Percentage of a total from a supplied value; written version scored 0.8 of a mark.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     82,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-1",
+    "general-2024-e1-2"
+   ],
+   "basis": "Dot plot for a small numerical set; concept-level area evidence only.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-16",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Choosing the median for a skewed set relies on the median concept tested here.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-17",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Mass is clearly numerical; easy variable classification.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4",
+    "general-2024-e2-2a"
+   ],
+   "basis": "Negative skew from a long lower tail; reversal of the positive-skew trap.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1a",
+    "general-2024-e1-2"
+   ],
+   "basis": "Classification plus a brief justification; phone numbers are a known trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1a",
+    "general-2024-e1-2"
+   ],
+   "basis": "Explain discrete versus continuous with examples; a written definition is required.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-21",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1ai",
+    "general-2024-e2-1d"
+   ],
+   "basis": "Log calculation on a calculator with two-decimal rounding.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-22",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-2aii",
+    "general-2024-e2-1aii"
+   ],
+   "basis": "Percentage of a total from a count; one-step calculation.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-23",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Explaining the display choice for continuous data needs reasoning.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "A 2-unit rise on a log10 scale is a factor of 100; conceptual trap for many.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-1-25",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Judge B holds up: describing distribution shape is the same written skill, and the 2024 boxplot shape item scored 0.9 out of 1. The mean-above-median rule is a standard one-mark step with no data setup. Judge A (55) used e1-4, which is an MCQ on a different skill, so it is a weak match.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-1-1-c1",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Same postcode classification as general-1-1-1 in different wording.",
+   "judges": {
+    "a": [
+     74,
+     "high"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-1",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Median of seven ordered values; same skill and MCQ format.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5",
+    "general-2024-e1-6"
+   ],
+   "basis": "IQR needs both quartiles; the mean distractor and a method choice add risk.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-3",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Q1 of an even-sized set; five-number summary MCQ matches the skill.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-4",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Upper fence after finding quartiles and IQR; multi-step IQR fence MCQ.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-5",
+   "p": 54,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Outlier test against the upper fence; the value 3 is a trap above the lower fence.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-6",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Same skill (IQR fence) and same MCQ format as e1-6 at 53%, with similar demand (IQR then fence). Q1 and Q3 are given, so the item is slightly more direct than the upper-fence evidence. The written lower-fence item (e2-2ci, 0.9) supports the step itself but is a different format, so it is not cited for the rating. The -4 answer is a recognisable trap. Judges gave 50 and 68; 62 sits between them.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-1-2-7",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Quartile percentage concept from the five-number summary.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Above Q1 is 75 percent; common confusion with 50 percent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-9",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2b"
+   ],
+   "basis": "Whisker ends at the largest non-outlier; written whisker explanation scored 0.1.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Skew from median position and whisker lengths; shape reading from a boxplot.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-11",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5",
+    "general-2024-e2-2a"
+   ],
+   "basis": "Equal spacing in the five-number summary indicates symmetry.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-12",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-1",
+    "general-2024-e1-5"
+   ],
+   "basis": "Range is one subtraction of two given values.",
+   "judges": {
+    "a": [
+     76,
+     "high"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-13",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "IQR is resistant to outliers; standard comparison concept.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-14",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Q3 of ten values after a median split; five-number summary MCQ matches.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-15",
+   "p": 51,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Upper fence then a comparison; multi-step IQR fence.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-16",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Median position for an odd count; distractor averages the two middle values.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-17",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5",
+    "general-2024-e1-6"
+   ],
+   "basis": "Only the range must change when the maximum changes; each statistic needs checking.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-18",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Median near Q3 signals negative skew; the symmetric distractor tempts.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5",
+    "general-2024-e2-2ci"
+   ],
+   "basis": "Five-number summary of nine values written out; halving steps and upper-half median.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-20",
+   "p": 79,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-2cii"
+   ],
+   "basis": "Checks a value against the upper fence; written outlier check scored 0.8.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-21",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-2ci"
+   ],
+   "basis": "IQR and fences from quartiles; written version scored 0.9.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-22",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e",
+    "general-2024-e2-2b"
+   ],
+   "basis": "Explaining median resistance in words; written boxplot explanation scored low.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-23",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-2cii"
+   ],
+   "basis": "Fences from a five-number summary with outlier check and working.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-24",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Percentage between minimum and Q3 needs the quartile concept.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-25",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-2bii",
+    "general-2024-e2-3e"
+   ],
+   "basis": "Comparing two summaries with reasons; written comparison scored 1.3 of 2.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-2-c1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Same outlier fence skill as general-1-2-5 with a different option set.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-3-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1b"
+   ],
+   "basis": "Mean of five values; statistic calculation scored 0.9.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-3-2",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "Sample SD by calculator; the population SD of 2.00 is a trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-3-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "Effect of a shift on mean and SD; conceptual.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-3-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "Effect of scaling on mean and SD; the SD multiplied by 4 distractor tempts.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-3-5",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "Choosing mean and SD for symmetric data without outliers.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-1-3-6",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-14",
+    "general-2024-e2-1b"
+   ],
+   "basis": "Same sum-based mean method as e1-14 (68%), but that item is a missing-value reverse problem, and this forward update of one added value is simpler. The written update item e2-1b scored 0.9 and supports this. Judge B (80) is closer than judge A (65), but 76 keeps it in the 2-star band with some room for the 14 distractor.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-1-3-7",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-14"
+   ],
+   "basis": "Same sum-based mean method and MCQ format as e1-14 at 68%, with similar demand (nine-value sum, then divide). The 78.5 average-of-two-numbers trap is strong and pulls the estimate down from the forward-update item above. Judge A (62) is slightly low given the evidence; judge B (78) ignores the trap. 68 is the evidence anchor.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-1-3-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "SD comparison read as spread; the larger-mean distractor is a trap.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

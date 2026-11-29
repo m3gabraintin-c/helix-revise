@@ -1,0 +1,207 @@
+{
+ "batch": "difficulty/batches/specialist/r3-010.json",
+ "disputes": [
+  {
+   "id": "specialist-6-4-12",
+   "a": {
+    "id": "specialist-6-4-12",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e1-1b"
+    ],
+    "basis": "Conceptual airbag question; distractor A is a plausible misconception."
+   },
+   "b": {
+    "id": "specialist-6-4-12",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-9a",
+     "specialist-2017-e1-9b",
+     "specialist-2020-e2-5bi"
+    ],
+    "basis": "Conceptual airbag reasoning; the correct option is the standard Ft interpretation, distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "specialist-6-4-15",
+   "a": {
+    "id": "specialist-6-4-15",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e2-4a"
+    ],
+    "basis": "Vector momentum plus impulse then magnitude; adding components instead of vectors is a common error."
+   },
+   "b": {
+    "id": "specialist-6-4-15",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-9a",
+     "specialist-2017-e1-9b",
+     "specialist-2020-e2-5bi"
+    ],
+    "basis": "Vector impulse added to a vector velocity, then a magnitude; the 7.21 distractor shows a missed division by mass."
+   }
+  },
+  {
+   "id": "specialist-6-4-16",
+   "a": {
+    "id": "specialist-6-4-16",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e2-5b"
+    ],
+    "basis": "Signed one-dimensional momentum; sign slips give distractors A and C."
+   },
+   "b": {
+    "id": "specialist-6-4-16",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-9a",
+     "specialist-2017-e1-9b",
+     "specialist-2020-e2-5bi"
+    ],
+    "basis": "One-dimensional momentum with sign reversal; the 3 m/s west distractor catches sign errors."
+   }
+  },
+  {
+   "id": "specialist-7-1-6",
+   "a": {
+    "id": "specialist-7-1-6",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e1-5a"
+    ],
+    "basis": "Scalar resolute needs the sign and division by magnitude; several close distractors."
+   },
+   "b": {
+    "id": "specialist-7-1-6",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e2-4b",
+     "specialist-2017-e1-5"
+    ],
+    "basis": "Scalar resolute needs the dot product and the magnitude of b; sign and denominator errors are common."
+   }
+  },
+  {
+   "id": "specialist-7-1-13",
+   "a": {
+    "id": "specialist-7-1-13",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e1-5b"
+    ],
+    "basis": "Parallel vectors need a scalar multiple solved across components; several steps."
+   },
+   "b": {
+    "id": "specialist-7-1-13",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e2-4a",
+     "specialist-2020-e2-1bii"
+    ],
+    "basis": "Parallel vectors give scalar multiples; the scalar must be found from one component first."
+   }
+  },
+  {
+   "id": "specialist-7-1-19",
+   "a": {
+    "id": "specialist-7-1-19",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e2-4b"
+    ],
+    "basis": "Show a right angle with a zero scalar product; two vectors from points, 1 mark."
+   },
+   "b": {
+    "id": "specialist-7-1-19",
+    "p": 78,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2019-e2-4b"
+    ],
+    "basis": "Right angle shown by a zero scalar product of two vectors from B, same skill and format as the cited written item."
+   }
+  },
+  {
+   "id": "specialist-7-1-21",
+   "a": {
+    "id": "specialist-7-1-21",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e2-1biii"
+    ],
+    "basis": "Solve a modulus equation for a parameter; both signs required."
+   },
+   "b": {
+    "id": "specialist-7-1-21",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-5"
+    ],
+    "basis": "Magnitude condition gives m squared = 10; many students lose the negative root."
+   }
+  },
+  {
+   "id": "specialist-7-2-2",
+   "a": {
+    "id": "specialist-7-2-2",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-5a"
+    ],
+    "basis": "Cross product by distributing; sign errors give the 7k and k distractors."
+   },
+   "b": {
+    "id": "specialist-7-2-2",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-5a",
+     "specialist-2019-e2-4c",
+     "specialist-2023-e1-9e"
+    ],
+    "basis": "Cross product of two in-plane vectors; the components of i and j must be tracked carefully."
+   }
+  },
+  {
+   "id": "specialist-7-2-5",
+   "a": {
+    "id": "specialist-7-2-5",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e2-4c",
+     "specialist-2023-e2-5a"
+    ],
+    "basis": "Two edge vectors, cross product, magnitude, then halve for the triangle."
+   },
+   "b": {
+    "id": "specialist-7-2-5",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-5a",
+     "specialist-2019-e2-4c",
+     "specialist-2023-e1-9e"
+    ],
+    "basis": "Triangle area from two edge vectors via cross product and a halving step; sqrt(26) distractor."
+   }
+  }
+ ]
+}

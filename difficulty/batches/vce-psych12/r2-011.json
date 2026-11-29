@@ -1,0 +1,793 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a2-td-9",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A listener hears a recording in which a speech sound has been replaced by a cough, yet reports hearing the complete word as normal. This best illustrates",
+   "options": [
+    "top-down processing filling in missing sensory information using knowledge of the word",
+    "transduction converting the cough into a neural signal at the cochlea",
+    "sensory adaptation making the cough seem quieter than the speech",
+    "bottom-up processing in which the cough is registered as a speech sound"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-10",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "An experienced chess player glances at a mid-game board and quickly recognises a familiar opening pattern, while a novice sees only scattered pieces. The difference mainly reflects",
+   "options": [
+    "stronger bottom-up processing in the novice, who registers every piece",
+    "more efficient transduction of light in the expert's eyes",
+    "top-down processing based on stored knowledge of chess patterns",
+    "sensory adaptation to the board in the novice"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-11",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "The same shape is read as the letter B in the sequence A, B, C and as the number 13 in the sequence 12, 13, 14. Which statement best explains this?",
+   "options": [
+    "The shape has different physical features in each sequence, so bottom-up processing gives different results",
+    "Surrounding context leads to top-down processing that resolves the ambiguous shape differently in each sequence",
+    "Transduction converts each sequence into a different set of neural signals",
+    "Sensory adaptation to the first sequence makes the shape look different in the second"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-12",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A listener with no knowledge of a language notices its individual sounds and pitch patterns before understanding any words. This is an example of",
+   "options": [
+    "top-down processing, because the listener uses meaning to predict the next word",
+    "perceptual set, because the listener expects the language to be unfamiliar",
+    "bottom-up processing, because perception starts from the sensory features of the sounds",
+    "sensory adaptation, because the listener becomes used to the sounds over time"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-13",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Which statement about top-down processing is accurate?",
+   "options": [
+    "It draws on stored knowledge, expectations and context to interpret sensory input",
+    "It begins in the cortex and sends signals down to the eye's receptors",
+    "It operates only when a stimulus is unclear, and not when it is clear",
+    "It is the process by which light energy is converted into neural signals"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-14",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Two groups drink the same wine. One group is told it is expensive and rates it as tastier than the other group, who is told nothing about its price. The difference is best attributed to",
+   "options": [
+    "bottom-up processing, because the wine's chemical features differed between the groups",
+    "transduction in the taste buds being more sensitive in the first group",
+    "sensory adaptation, because the expensive label was noticed before the taste",
+    "top-down processing, because the price expectation shaped how the taste was interpreted"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-15",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A writer proofreads their own essay and misses a repeated word, as in 'the the'. Which explanation best accounts for this?",
+   "options": [
+    "Bottom-up processing registers each letter so precisely that repeats are always noticed",
+    "Top-down expectation of a grammatical sentence makes the second word seem to belong, so the repeat goes unnoticed",
+    "Transduction fails for common words, so the repeat is not sent to the brain",
+    "Sensory adaptation makes the second instance of the word invisible"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-16",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A radiologist told that a patient has a particular condition looks at an X-ray and reports a shadow that a colleague with no such information did not notice. Which statement best describes this?",
+   "options": [
+    "Top-down processing is shaping how the same sensory input is interpreted, which can make expected features more likely to be seen",
+    "Bottom-up processing has been reduced because the radiologist is looking for a specific condition",
+    "The X-ray has been converted into different neural signals for an informed observer",
+    "Sensory adaptation has made the shadow stand out more to the radiologist"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-17",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A computer program can identify letters from their edges and strokes, but it has trouble with a smudged word that a person reads easily from the surrounding sentence. This contrast best illustrates",
+   "options": [
+    "the superiority of bottom-up feature analysis over top-down processing",
+    "top-down processing being confined to the cortex of the brain",
+    "the value of combining bottom-up feature analysis with top-down use of context",
+    "transduction being the cause of the program's errors"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-18",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Which condition is least likely to increase the influence of top-down processing on a perceptual judgement?",
+   "options": [
+    "The stimulus being presented clearly and for a long time",
+    "A strong expectation about what will be shown",
+    "Context that makes one interpretation more likely",
+    "A high level of anxiety about what might be seen"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-19",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Participants shown the word 'doctor' are faster to recognise the word 'nurse' than participants who saw an unrelated word first. Which type of processing is most directly involved?",
+   "options": [
+    "bottom-up processing, because the word 'nurse' is a physical stimulus",
+    "transduction of the printed word into neural signals",
+    "sensory adaptation to repeated letters in the words",
+    "top-down processing, because prior exposure creates an expectation that speeds recognition"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-20",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A student argues that bottom-up processing is more accurate than top-down processing because it avoids the influence of expectation. Which response best corrects this claim?",
+   "options": [
+    "Bottom-up processing is always more accurate, so the student is correct",
+    "Neither type is more accurate in general; each has strengths, and perception usually combines them",
+    "Top-down processing is always accurate because it uses stored knowledge",
+    "Expectation has no effect on perception, so accuracy depends only on the stimulus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-21",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Which order of events best matches a bottom-up account of recognising an unfamiliar shape?",
+   "options": [
+    "recognition of the object, then detection of its edges, then a guess about its context",
+    "an expected object, then sensory input that confirms the expectation, then recognition",
+    "a memory search, then the sensory input being ignored, then recognition",
+    "detection of edges and features, then combining them into a shape, then recognition as an object"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-22",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Why might people from different cultures perceive the same scene differently?",
+   "options": [
+    "Prior experience and cultural expectations shape how the same sensory input is interpreted",
+    "People from different cultures have different wavelength sensitivities in their eyes",
+    "Culture changes the number of photoreceptors each person has",
+    "Some cultures lack bottom-up processing, so they rely only on expectation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-23",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "A road sign is partly covered by snow, but a driver recognises it as a stop sign because of its octagonal outline and the sight of an intersection. Which part of the recognition is top-down?",
+   "options": [
+    "Detecting the red colour and octagonal outline of the sign",
+    "Using the context of an intersection to expect a stop sign",
+    "Transduction of light into neural signals by photoreceptors",
+    "Registering the edges of the snow-covered sign"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-24",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Which statement about perception is most accurate?",
+   "options": [
+    "Perception is a passive recording of sensory input that is unaffected by expectation",
+    "Perception is the same for everyone who receives identical sensory input",
+    "Perception combines sensory input with prior knowledge, expectation and context",
+    "Perception takes place entirely in the eye's receptors"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-25",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "Which example best illustrates top-down processing in hearing?",
+   "options": [
+    "Converting sound waves into nerve impulses in the cochlea",
+    "Detecting a sudden loud bang as a rapid rise in air pressure",
+    "Locating a sound's direction from timing differences between the ears",
+    "Recognising a familiar song from its first few notes because the listener knows the whole tune"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-td-26",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "A shopper sees a familiar cereal brand's logo partly hidden behind a shelf label, and identifies the product immediately. Explain how top-down processing contributes to this identification. (2 marks)",
+   "model_answer": "Stored knowledge of the brand and its logo fills in the hidden part of the image [1]; the shopper's expectation of finding that product guides how the visible features are interpreted [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-td-27",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "A degraded black-and-white image looks like meaningless blotches until a viewer is told it contains a face, after which the face is clearly seen. Explain this using top-down processing. (3 marks)",
+   "model_answer": "The sensory input is ambiguous, so the bottom-up features alone do not form a recognised face [1]; being told there is a face creates an expectation that is used to organise the blotches [1]; the same input is now interpreted differently, so the perception changes [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-td-28",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "Describe one situation in which bottom-up processing is more useful than top-down processing, and explain why. (3 marks)",
+   "model_answer": "An unfamiliar stimulus with no relevant prior knowledge, such as encountering a new object or species [1]; perception must then be built from the sensory features themselves [1]; relying on expectations could lead to a misperception because the wrong expectations would be applied [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-td-29",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "A child learns to read by first sounding out letters and later reads whole words at a glance. Describe how bottom-up and top-down processing change as the child becomes a skilled reader. (4 marks)",
+   "model_answer": "Early reading relies mainly on bottom-up processing, decoding each letter and sound from its sensory features [1]; as skill develops, stored knowledge of words and spelling patterns allows top-down processing [1]; the skilled reader uses context and expectation to recognise words quickly [1]; bottom-up features are still used for unfamiliar or misspelt words [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-td-30",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "A tourist in a foreign city reads a bus sign as showing their hotel's route, because they expect the bus to go there. Identify the type of processing involved and explain how the error could be reduced. (3 marks)",
+   "model_answer": "Top-down processing, because the tourist's expectation shapes the interpretation of the sign [1]; the expectation overrides the sensory detail, so the misreading occurs [1]; the error could be reduced by attending more closely to the sensory features of the sign, such as reading each word carefully [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-td-31",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "Explain why a perceptual error can occur even when the sensory input is clear and accurate. (2 marks)",
+   "model_answer": "Perception also depends on expectations, prior experience and context, which can influence the interpretation of clear input [1]; so the brain may interpret the input in a way that does not match what is actually present, for example by seeing what is expected [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-td-32",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "Describe how context contributes to top-down processing. Give one everyday example. (3 marks)",
+   "model_answer": "Context provides extra information about the likely meaning of an ambiguous stimulus [1]; it narrows the range of possible interpretations, so the most likely one is perceived [1]; e.g. reading the word 'bank' as a river bank when it appears beside a picture of water [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-td-33",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "A pilot approaching a runway in fog sees faint lights and edges, and expects to see a landing strip. Explain how bottom-up and top-down processing could both contribute to the pilot's perception, and how an error could arise. (4 marks)",
+   "model_answer": "Bottom-up: the faint lights and edges are registered from the sensory input [1]; top-down: the pilot's expectation of a landing strip guides the interpretation of those features [1]; both combine to form the perception [1]; an error could arise if the expectation leads the pilot to perceive a runway where the lights do not show one [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-td-34",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "written",
+   "prompt": "Define bottom-up processing. (1 mark)",
+   "model_answer": "Perception built up from the raw sensory features of a stimulus, without relying on prior knowledge or expectation [1].",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-td-c1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Top-down and bottom-up processing",
+   "type": "mcq",
+   "prompt": "You read a scrawled word in a friend's note because the rest of the sentence makes its meaning clear. This is mainly:",
+   "options": [
+    "Top-down processing, using context and expectations",
+    "Bottom-up processing, using only the features of the letters",
+    "Transduction",
+    "Binocular depth perception"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "A photograph of a long straight road shows the two edges of the road appearing to meet at a point on the horizon. This monocular depth cue is best described as",
+   "options": [
+    "texture gradient",
+    "linear perspective",
+    "interposition",
+    "relative size"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-2",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Which of the following depth cues is binocular?",
+   "options": [
+    "Interposition",
+    "Texture gradient",
+    "Retinal disparity",
+    "Relative size"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-3",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Sarah sees a row of identical trees in a park. The trees in the distance look smaller than the nearby ones, so she judges them to be further away. She is using",
+   "options": [
+    "convergence",
+    "interposition",
+    "relative size",
+    "retinal disparity"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-4",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "A scrapbook page shows a set of dots in the shape of a circle, with small gaps between some dots. Viewers still see a complete circle. This is best explained by the Gestalt principle of",
+   "options": [
+    "similarity",
+    "proximity",
+    "figure-ground",
+    "closure"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-5",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "In a grid, columns of red squares alternate with columns of blue squares. Viewers perceive vertical stripes rather than rows. Which Gestalt principle best explains this?",
+   "options": [
+    "Closure",
+    "Figure-ground",
+    "Proximity",
+    "Similarity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-6",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "Distinguish between monocular and binocular depth cues, and give one example of each. (3 marks)",
+   "model_answer": "Monocular cues require input from only one eye (1); binocular cues require input from both eyes and depend on their different positions (1); example of monocular: relative size, interposition, linear perspective, texture gradient; example of binocular: retinal disparity or convergence (1 for both examples correct).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dcg-7",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "Explain what is meant by the Gestalt principle of figure-ground and describe how it might be used in the design of a company logo. (3 marks)",
+   "model_answer": "Figure-ground is the tendency to organise a visual scene into a distinct object (the figure) that stands out against its background (1); we perceive the figure as having a defined form and the ground as extending behind it (1); a logo could use contrasting colours so that the shape or lettering clearly stands out as the figure, or deliberately use ambiguity so that the negative space forms a second image (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dcg-8",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "A photographer takes a picture in which a mountain partly hides a second, more distant mountain. Identify the depth cue that makes the viewer judge which is closer and explain how it works. (2 marks)",
+   "model_answer": "Interposition (overlap) (1); the object that partially blocks the view of another is perceived as closer, and the partly hidden object as further away (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dcg-9",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "A student holds a pencil close to her nose and focuses on it. Her eyes turn inwards so that their lines of sight meet at the pencil. Which depth cue is this?",
+   "options": [
+    "accommodation",
+    "retinal disparity",
+    "relative size",
+    "convergence"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-10",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "A reader covers one eye and looks at a book held 30 cm away. The muscles around the lens tighten so that the lens becomes thicker, bringing the page into focus. Which depth cue is being used?",
+   "options": [
+    "accommodation",
+    "convergence",
+    "linear perspective",
+    "motion parallax"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-11",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Pebbles on a beach look large and widely spaced close to the viewer, but small and tightly packed near the horizon. Which depth cue is shown?",
+   "options": [
+    "interposition",
+    "texture gradient",
+    "relative size",
+    "aerial perspective"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-12",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "On a train platform, people stand in tight groups of three or four, with wide gaps between groups. Viewers see the groups rather than one evenly spread crowd. Which Gestalt principle explains this?",
+   "options": [
+    "similarity",
+    "common fate",
+    "proximity",
+    "continuity"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-13",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "The classic vase image can be seen either as a white vase on a black background or as two black faces facing each other on a white background, but not both at the same time. Which Gestalt principle explains this?",
+   "options": [
+    "figure-ground",
+    "continuity",
+    "proximity",
+    "closure"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-14",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "A drawing shows a fence partly blocking the view of a house behind it. Which statement describes the depth cue and what it tells the viewer?",
+   "options": [
+    "relative size, because the fence looks smaller than the house",
+    "retinal disparity, because the two eyes see different images",
+    "interposition, because the fence is judged to be in front of the house",
+    "aerial perspective, because the house looks hazy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-15",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Fans in a crowded stadium wear the same team colours and are spread across several rows. Viewers see them as one block of supporters. Which Gestalt principle explains this?",
+   "options": [
+    "proximity",
+    "closure",
+    "figure-ground",
+    "similarity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-16",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Which list contains only monocular depth cues?",
+   "options": [
+    "interposition, linear perspective, relative size",
+    "retinal disparity, convergence, texture gradient",
+    "convergence, accommodation, interposition",
+    "retinal disparity, aerial perspective, motion parallax"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-17",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT a Gestalt principle of perceptual organisation?",
+   "options": [
+    "proximity",
+    "relative size",
+    "similarity",
+    "closure"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-18",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "A 3D film is watched through glasses that send slightly different pictures to each eye, making the screen appear to have objects at different distances. Which depth cue is the film mainly using?",
+   "options": [
+    "light and shadow",
+    "motion parallax",
+    "retinal disparity",
+    "texture gradient"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-19",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "A photograph of a tiled hallway shows the tiles becoming smaller and more tightly packed towards the far end, while the side walls appear to meet at a point. Which two monocular depth cues are shown?",
+   "options": [
+    "retinal disparity and convergence",
+    "interposition and motion parallax",
+    "relative size and aerial perspective",
+    "texture gradient and linear perspective"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-20",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Which statement about retinal disparity is correct?",
+   "options": [
+    "Closer objects produce a larger difference between the two retinal images",
+    "Distant objects produce a larger difference between the two retinal images",
+    "The difference between the two retinal images is the same at all distances",
+    "Disparity is a monocular cue that works when one eye is closed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-21",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Which statement about Gestalt principles is correct?",
+   "options": [
+    "They are monocular cues that judge distance",
+    "They describe how elements are grouped into organised wholes",
+    "They require both eyes to work together",
+    "They measure how far away an object is"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-22",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "Which statement best distinguishes convergence from retinal disparity?",
+   "options": [
+    "Convergence depends on the shape of the lens, while disparity depends on haze in the air",
+    "Convergence is the difference between the two retinal images, while disparity is the inward turning of the eyes",
+    "Convergence is the inward turning of the eyes, while disparity is the difference between the two retinal images",
+    "Both are monocular cues that depend on the thickness of the lens"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-23",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "Define convergence and state whether it is a monocular or binocular depth cue. (2 marks)",
+   "model_answer": "Convergence is the inward turning of the two eyes to focus on a near object, with the muscle effort used as a distance signal [1]; it is a binocular cue because it requires both eyes [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dcg-24",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "Name the process by which the lens of the eye changes shape to bring near and far objects into focus. (1 mark)",
+   "model_answer": "Accommodation [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dcg-25",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "Explain why the two eyes receive slightly different images of the same object. (2 marks)",
+   "model_answer": "The eyes are set apart horizontally, so each eye views the object from a slightly different position [1]; the difference is larger for nearby objects, which the brain uses as a depth cue [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dcg-26",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "Describe texture gradient and explain how it helps a viewer judge the distance across a field of grass. (3 marks)",
+   "model_answer": "Texture gradient is the change in the size and density of surface detail as distance increases [1]; near blades of grass are large and widely spaced, while distant ones are small and tightly packed [1]; the smooth change in detail signals a surface that extends away from the viewer, so the far end is judged to be further away [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dcg-27",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "A student claims that a bird that looks smaller in a photograph must be further away than a bird that looks larger. Evaluate this claim, using at least two depth cues in your answer. (4 marks)",
+   "model_answer": "Partly valid: relative size suggests the smaller bird is further away if both birds are assumed to be the same size [1]; however, the birds may differ in actual size, so relative size alone is unreliable [1]; a second cue, such as interposition if one bird partly blocks the other, or aerial perspective, would support or refute the judgement [1]; the claim is therefore reasonable only when other cues confirm it [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-dcg-28",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "A bus map colours all bus routes red and all train lines blue. Explain how the Gestalt principle of similarity helps a commuter read the map. (3 marks)",
+   "model_answer": "Similarity groups elements that share a visual feature such as colour [1]; all red lines are perceived as one type of service and all blue lines as another [1]; the commuter can therefore identify the train network quickly without reading every label [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dcg-29",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "written",
+   "prompt": "Explain how the figure-ground principle helps a person pick out a friend in a crowd. (2 marks)",
+   "model_answer": "The friend's outline or clothing is organised as the figure that stands out against the crowd as background [1]; because the figure is perceived as a distinct object, the person can locate it quickly [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-psych12-dc-c1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Depth cues and Gestalt principles",
+   "type": "mcq",
+   "prompt": "A person who can see with only one eye could still use which depth cues?",
+   "options": [
+    "Retinal disparity, convergence and linear perspective",
+    "Linear perspective, interposition and accommodation",
+    "Retinal disparity only, because it uses a single retina",
+    "None at all, because every depth cue needs two eyes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Taste receptor cells are located in",
+   "options": [
+    "taste buds, which sit within papillae on the tongue",
+    "the thalamus",
+    "the retina",
+    "the olfactory epithelium"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-2",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Which of the following is a basic taste?",
+   "options": [
+    "Creamy",
+    "Spicy",
+    "Metallic",
+    "Umami"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-3",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Nikos has a cold and finds that his favourite soup tastes bland. This is best explained by",
+   "options": [
+    "the close interaction between gustatory and olfactory sensation in flavour perception",
+    "taste receptors being damaged by the virus",
+    "loss of the somatosensory cortex",
+    "an increased number of papillae"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

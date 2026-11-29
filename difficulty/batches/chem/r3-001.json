@@ -1,0 +1,793 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem34a1-cte-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "For the reaction 2C₈H₁₈(l) + 25O₂(g) → 16CO₂(g) + 18H₂O(l) ΔH = −10 928 kJ mol⁻¹, the enthalpy change when 1.00 mol of octane burns completely is",
+   "options": [
+    "−10 928 kJ",
+    "−21 856 kJ",
+    "−5464 kJ",
+    "+5464 kJ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cte-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "A gas heater in a poorly ventilated room burns methane with a limited supply of oxygen. Compared with complete combustion, incomplete combustion",
+   "options": [
+    "releases more energy per mole of methane and produces only CO₂.",
+    "releases less energy per mole of methane and can produce carbon monoxide and soot.",
+    "releases the same energy but produces hydrogen gas.",
+    "is endothermic because oxygen must be absorbed."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cte-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Given H₂(g) + ½O₂(g) → H₂O(l) ΔH = −286 kJ mol⁻¹, what is ΔH for 2H₂O(l) → 2H₂(g) + O₂(g)?",
+   "options": [
+    "−572 kJ mol⁻¹",
+    "−286 kJ mol⁻¹",
+    "+286 kJ mol⁻¹",
+    "+572 kJ mol⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cte-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Which balanced equation correctly shows the incomplete combustion of ethanol producing carbon monoxide?",
+   "options": [
+    "C₂H₅OH(l) + 2O₂(g) → 2CO(g) + 3H₂O(l)",
+    "C₂H₅OH(l) + 3O₂(g) → 2CO(g) + 3H₂O(l)",
+    "C₂H₅OH(l) + O₂(g) → 2CO(g) + 3H₂O(l)",
+    "C₂H₅OH(l) + 2O₂(g) → 2CO₂(g) + 3H₂O(l)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cte-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "Write a balanced thermochemical equation, including states, for the complete combustion of butane at SLC. ΔcH(butane) = −2874 kJ mol⁻¹. (2 marks)",
+   "model_answer": "2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l) ΔH = −5748 kJ mol⁻¹ (or C₄H₁₀(g) + 13/2 O₂(g) → 4CO₂(g) + 5H₂O(l) ΔH = −2874 kJ mol⁻¹); correct formulas, balancing and states; ΔH sign and value consistent with the coefficients.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-cte-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "Methanol (CH₃OH) burns with ΔcH = −726 kJ mol⁻¹. Calculate the energy released when 80.0 g of methanol burns completely. (2 marks)",
+   "model_answer": "n(CH₃OH) = 80.0 ÷ 32.0 = 2.50 mol; energy = 2.50 × 726 = 1815 kJ ≈ 1.82 × 10³ kJ released.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-cte-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "Explain why the heat of combustion values in the VCAA data book are quoted with water in the liquid state, and predict how the magnitude of ΔH would change if the water product were gaseous. (2 marks)",
+   "model_answer": "At SLC (25 °C, 100 kPa) water is a liquid, so the standard value refers to liquid water; if water were formed as a gas, less energy would be released because energy is absorbed when water vaporises, so |ΔH| would be smaller (less negative).",
+   "marks": 2
+  },
+  {
+   "id": "chem-1-2-c1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Octane burns in a limited supply of oxygen to form carbon monoxide and water only. In the balanced equation with the smallest whole-number coefficients, the coefficient of O₂ is:",
+   "options": [
+    "25",
+    "8.5",
+    "17",
+    "9"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Methane has ΔcH = −890 kJ mol⁻¹ (M = 16.0 g mol⁻¹). How much energy is released by the complete combustion of 32.0 g of methane?",
+   "options": [
+    "1780 kJ",
+    "890 kJ",
+    "445 kJ",
+    "2.85 × 10⁴ kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Ethanol has a molar heat of combustion of 1364 kJ mol⁻¹ and M = 46.0 g mol⁻¹. Its heat of combustion per gram is",
+   "options": [
+    "0.0337 kJ g⁻¹",
+    "29.7 kJ g⁻¹",
+    "6.27 × 10⁴ kJ g⁻¹",
+    "1364 kJ g⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Octane has ΔcH = −5464 kJ mol⁻¹ (M = 114.0 g mol⁻¹). How much energy is released by burning 1.00 kg of octane?",
+   "options": [
+    "5.46 MJ",
+    "623 MJ",
+    "47.9 MJ",
+    "0.0479 MJ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Calculate the heat of combustion of propane in kJ g⁻¹, given ΔcH = −2220 kJ mol⁻¹ and M(C₃H₈) = 44.0 g mol⁻¹.",
+   "model_answer": "2220 / 44.0 = 50.5 kJ g⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "What mass of methane (ΔcH = −890 kJ mol⁻¹, M = 16.0 g mol⁻¹) must be burnt to release 2225 kJ of energy?",
+   "options": [
+    "2.50 g",
+    "6.40 g",
+    "139 g",
+    "40.0 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "What volume of methane at SLC (24.8 L mol⁻¹) must be burnt to release 445 kJ of energy? ΔcH(CH₄) = −890 kJ mol⁻¹.",
+   "options": [
+    "12.4 L",
+    "24.8 L",
+    "11.2 L",
+    "49.6 L"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Propane has ΔcH = −2220 kJ mol⁻¹. How much energy is released when 10.0 L of propane, measured at SLC (24.8 L mol⁻¹), is burnt completely?",
+   "options": [
+    "991 kJ",
+    "895 kJ",
+    "505 kJ",
+    "2.22 × 10⁴ kJ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Calculate the mass of CO₂ released per megajoule of energy produced by burning ethanol (ΔcH = −1364 kJ mol⁻¹).",
+   "model_answer": "n(C₂H₅OH) = 1000 / 1364 = 0.733 mol; n(CO₂) = 2 × 0.733 = 1.47 mol; m = 1.47 × 44.0 = 64.5 g",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-9",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Given molar heats of combustion: H₂ 286, CH₄ 890, C₂H₅OH 1364 and C₈H₁₈ 5464 kJ mol⁻¹, which fuel releases the most energy per gram?",
+   "options": [
+    "Methane",
+    "Ethanol",
+    "Hydrogen",
+    "Octane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-10",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Given molar heats of combustion: CH₄ 890, C₃H₈ 2220, C₂H₅OH 1364 and C₈H₁₈ 5464 kJ mol⁻¹, which fuel releases the most energy per mole of CO₂ produced?",
+   "options": [
+    "Propane",
+    "Ethanol",
+    "Octane",
+    "Methane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-11",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "How much energy is released by the complete combustion of 5.00 g of ethanol (ΔcH = −1364 kJ mol⁻¹, M = 46.0 g mol⁻¹)?",
+   "options": [
+    "148 kJ",
+    "6.82 × 10³ kJ",
+    "29.7 kJ",
+    "1.25 × 10⁴ kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-12",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Calculate the volume of methane, measured at SLC (24.8 L mol⁻¹), that must be burnt to provide 10.0 MJ of energy. ΔcH(CH₄) = −890 kJ mol⁻¹.",
+   "model_answer": "n = 10 000 / 890 = 11.2 mol; V = 11.2 × 24.8 = 279 L",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-13",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Butane (M = 58.0 g mol⁻¹) releases 49.6 kJ of energy per gram on complete combustion. Its molar enthalpy of combustion is",
+   "options": [
+    "−49.6 kJ mol⁻¹",
+    "−2.88 × 10³ kJ mol⁻¹",
+    "−0.855 kJ mol⁻¹",
+    "+2.88 × 10³ kJ mol⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-14",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "A car's 45.0 L petrol tank is filled with fuel modelled as octane (density 0.700 g mL⁻¹, M = 114.0 g mol⁻¹, ΔcH = −5464 kJ mol⁻¹). The energy available from a full tank is closest to",
+   "options": [
+    "2.16 × 10⁶ kJ",
+    "2.46 × 10⁵ kJ",
+    "1.51 × 10⁶ kJ",
+    "1.72 × 10⁸ kJ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-15",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "C(s) + O₂(g) → CO₂(g), ΔH = −394 kJ mol⁻¹. How much energy is released by burning 6.0 g of carbon?",
+   "options": [
+    "394 kJ",
+    "2364 kJ",
+    "65.7 kJ",
+    "197 kJ"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-16",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "A 9.0 kg barbecue gas cylinder contains propane (M = 44.0 g mol⁻¹, ΔcH = −2220 kJ mol⁻¹). Calculate the energy, in MJ, released by complete combustion of all the propane.",
+   "model_answer": "n = 9000 / 44.0 = 205 mol; energy = 205 × 2220 = 4.5 × 10⁵ kJ = 4.5 × 10² MJ (about 454 MJ)",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-17",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Brown coal is modelled as pure carbon (ΔcH = −394 kJ mol⁻¹). How much energy is released by burning 1.00 tonne of this coal?",
+   "options": [
+    "3.28 × 10⁷ kJ",
+    "3.94 × 10⁸ kJ",
+    "3.28 × 10⁴ kJ",
+    "4.73 × 10³ kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-18",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "What mass of CO₂ is released per megajoule of energy obtained from burning methane (ΔcH = −890 kJ mol⁻¹)?",
+   "options": [
+    "44.0 g",
+    "49.4 g",
+    "20.2 g",
+    "3.92 × 10⁴ g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-19",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "How much energy is released when 0.250 mol of octane (ΔcH = −5464 kJ mol⁻¹) burns completely?",
+   "options": [
+    "2.19 × 10⁴ kJ",
+    "683 kJ",
+    "1.37 × 10³ kJ",
+    "2.73 × 10³ kJ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-20",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "What mass of ethanol (ΔcH = −1364 kJ mol⁻¹, M = 46.0) releases the same energy as 1.00 g of octane (ΔcH = −5464 kJ mol⁻¹, M = 114.0)?",
+   "model_answer": "Energy from 1.00 g octane = (1.00 / 114.0) × 5464 = 47.9 kJ; ethanol releases 1364 / 46.0 = 29.7 kJ g⁻¹, so mass = 47.9 / 29.7 = 1.62 g",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-21",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "For 2C₈H₁₈(l) + 25O₂(g) → 16CO₂(g) + 18H₂O(l), ΔH = −10 928 kJ mol⁻¹. The molar enthalpy of combustion of octane is",
+   "options": [
+    "−10 928 kJ mol⁻¹",
+    "−437 kJ mol⁻¹",
+    "−21 856 kJ mol⁻¹",
+    "−5464 kJ mol⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-22",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "A sample of biogas is 60.0% methane by volume, the rest being CO₂. How much energy is released when 100 L of this biogas at SLC (24.8 L mol⁻¹) burns completely? ΔcH(CH₄) = −890 kJ mol⁻¹.",
+   "options": [
+    "2.15 × 10³ kJ",
+    "3.59 × 10³ kJ",
+    "1.44 × 10³ kJ",
+    "2.38 × 10³ kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-23",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "A hydrogen fuel cell bus in Melbourne needs 2.86 × 10⁵ kJ of energy. Assuming ΔcH(H₂) = −286 kJ mol⁻¹ and 100% efficiency, what mass of hydrogen is required?",
+   "options": [
+    "1.00 kg",
+    "2.00 kg",
+    "286 g",
+    "1.00 × 10³ kg"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-24",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Calculate the mass of hydrogen gas that must be burnt to release 1.00 MJ of energy. ΔcH(H₂) = −286 kJ mol⁻¹.",
+   "model_answer": "n = 1000 / 286 = 3.50 mol; m = 3.50 × 2.0 = 6.99 g (about 7.0 g)",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-3-25",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Explain why the energy released per gram (or per kilogram) is often more useful than the energy per mole when comparing fuels for vehicles.",
+   "model_answer": "Vehicles carry fuel by mass (and volume), so the energy per gram tells how much energy is available for a given mass of fuel carried. Molar values ignore that molecules of different fuels have very different masses.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-eep-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "In an energy profile diagram for an exothermic reaction,",
+   "options": [
+    "the products are at a higher enthalpy than the reactants.",
+    "the products are at a lower enthalpy than the reactants and ΔH is negative.",
+    "there is no activation energy.",
+    "the activation energy equals ΔH."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-eep-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "An energy profile shows reactants at 50 kJ mol⁻¹, the transition state at 230 kJ mol⁻¹ and products at 140 kJ mol⁻¹. The activation energy for the forward reaction and ΔH are respectively",
+   "options": [
+    "180 kJ mol⁻¹ and +90 kJ mol⁻¹",
+    "90 kJ mol⁻¹ and +180 kJ mol⁻¹",
+    "230 kJ mol⁻¹ and +140 kJ mol⁻¹",
+    "180 kJ mol⁻¹ and −90 kJ mol⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-eep-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "For the reaction in which reactants are at 50 kJ mol⁻¹, the transition state at 230 kJ mol⁻¹ and products at 140 kJ mol⁻¹, the activation energy of the reverse reaction is",
+   "options": [
+    "180 kJ mol⁻¹",
+    "230 kJ mol⁻¹",
+    "90 kJ mol⁻¹",
+    "140 kJ mol⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-eep-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "A cold pack contains ammonium nitrate that dissolves in water and the pack becomes cold. Which statement is correct?",
+   "options": [
+    "The process is exothermic because heat leaves the pack.",
+    "The process is exothermic because the products have lower enthalpy.",
+    "The process has a negative ΔH because the temperature falls.",
+    "The process is endothermic; the system absorbs energy from the surroundings, so ΔH is positive."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-eep-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Breaking chemical bonds in reactants and forming bonds in products are, respectively,",
+   "options": [
+    "exothermic and endothermic.",
+    "endothermic and exothermic.",
+    "both exothermic.",
+    "both endothermic."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-eep-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Sketch (describe in words) a labelled energy profile for the complete combustion of methane, ΔH = −890 kJ mol⁻¹, assuming an activation energy of 250 kJ mol⁻¹. State the activation energy of the reverse reaction. (3 marks)",
+   "model_answer": "Axes: enthalpy (vertical) against reaction progress (horizontal); reactants CH₄(g) + 2O₂(g) on a higher level, products CO₂(g) + 2H₂O(l) 890 kJ mol⁻¹ lower, with a hump between labelled transition state; Ea arrow from reactants to top of hump (250 kJ mol⁻¹) and ΔH arrow from reactants down to products; Ea(reverse) = 250 + 890 = 1140 kJ mol⁻¹.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-eep-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Methane burns very exothermically, yet a mixture of methane and air can sit unreacted at room temperature indefinitely. Explain this using the concept of activation energy. (2 marks)",
+   "model_answer": "The reaction has a high activation energy, so at room temperature very few collisions between CH₄ and O₂ have enough energy to break the reactant bonds; a spark or flame provides enough energy to overcome Ea, after which the energy released sustains the reaction.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-eep-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Hydrogen and oxygen react: 2H₂(g) + O₂(g) → 2H₂O(g). Bond energies: H–H 436 kJ mol⁻¹, O=O 498 kJ mol⁻¹, O–H 463 kJ mol⁻¹. Estimate ΔH for this reaction. (3 marks)",
+   "model_answer": "Energy absorbed breaking bonds = 2(436) + 498 = 1370 kJ; energy released forming bonds = 4 × 463 = 1852 kJ; ΔH = 1370 − 1852 = −482 kJ mol⁻¹ (exothermic).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-gse-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "What volume of carbon dioxide at SLC is produced when 10.0 g of propane (M = 44.0 g mol⁻¹) burns completely?",
+   "options": [
+    "5.64 L",
+    "16.9 L",
+    "22.7 L",
+    "248 L"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gse-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "How much energy is released when 50.0 L of methane at SLC burns completely? (ΔcH = −890 kJ mol⁻¹)",
+   "options": [
+    "4.45 × 10⁴ kJ",
+    "35.9 kJ",
+    "890 kJ",
+    "1.79 × 10³ kJ"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gse-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "A 2.00 L gas cylinder holds hydrogen at 150 kPa and 35 °C. The amount of hydrogen in the cylinder is",
+   "options": [
+    "0.117 mol",
+    "1.03 mol",
+    "0.0806 mol",
+    "8.57 mol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gse-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "At SLC, what volume of oxygen is needed to completely burn 6.20 L of ethane? 2C₂H₆(g) + 7O₂(g) → 4CO₂(g) + 6H₂O(l)",
+   "options": [
+    "6.20 L",
+    "12.4 L",
+    "21.7 L",
+    "43.4 L"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gse-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "mcq",
+   "prompt": "Ethanol releases 29.6 kJ g⁻¹ and octane releases 47.9 kJ g⁻¹. What mass of ethanol releases the same energy as 1.00 kg of octane?",
+   "options": [
+    "618 g",
+    "1.00 kg",
+    "1.62 kg",
+    "1.42 kg"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-gse-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "A household barbecue uses 450 g of propane per hour (ΔcH = −2220 kJ mol⁻¹). Calculate (a) the energy released per hour and (b) the volume of CO₂ produced per hour at SLC. (3 marks)",
+   "model_answer": "n(C₃H₈) = 450 ÷ 44.0 = 10.2 mol; (a) energy = 10.2 × 2220 = 2.27 × 10⁴ kJ; (b) n(CO₂) = 3 × 10.2 = 30.7 mol, V = 30.7 × 24.8 = 761 L (7.61 × 10² L).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-gse-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "A gas sample of methane occupies 5.00 L at 25 °C and 100 kPa. It is burnt in a water heater that is 65.0% efficient at transferring energy to water. Calculate the energy transferred to the water. (ΔcH(CH₄) = −890 kJ mol⁻¹) (3 marks)",
+   "model_answer": "n(CH₄) = 5.00 ÷ 24.8 = 0.202 mol; energy released = 0.202 × 890 = 179 kJ; energy transferred = 0.650 × 179 = 117 kJ.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-gse-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Hydrogen (ΔcH = −286 kJ mol⁻¹) and methane (ΔcH = −890 kJ mol⁻¹) are compared as fuels. Calculate the energy released per litre of each gas at SLC and comment on one implication for storing hydrogen. (3 marks)",
+   "model_answer": "H₂: (1 ÷ 24.8) × 286 = 11.5 kJ L⁻¹; CH₄: (1 ÷ 24.8) × 890 = 35.9 kJ L⁻¹; hydrogen releases about one-third the energy per litre, so it must be compressed to high pressure or liquefied at very low temperature to store useful amounts, which costs energy and needs strong tanks.",
+   "marks": 3
+  },
+  {
+   "id": "chem-1-3-c1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Enthalpy and fuel energy calculations",
+   "type": "written",
+   "prompt": "Methane has ΔH = −890 kJ/mol. Calculate the energy released when 10.0 L of methane, measured at SLC, burns completely.",
+   "model_answer": "359 kJ",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "How much energy is needed to heat 250 g of water from 20.0 °C to 80.0 °C? (c = 4.18 J g⁻¹ °C⁻¹)",
+   "options": [
+    "62.7 kJ",
+    "83.6 kJ",
+    "20.9 kJ",
+    "15.0 kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "The specific heat capacity of a substance is the energy required to",
+   "options": [
+    "raise the temperature of 1 mol of the substance by 1 °C",
+    "raise the temperature of 1 g of the substance by 1 °C",
+    "melt 1 g of the substance",
+    "raise the temperature of the whole calorimeter by 1 °C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "Water has an unusually high specific heat capacity mainly because",
+   "options": [
+    "water molecules are very large",
+    "water contains ionic bonds",
+    "extensive hydrogen bonding between molecules absorbs energy before the molecules move faster",
+    "water molecules are non-polar"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "A calorimeter is calibrated with a heater operating at 5.00 V and 3.00 A for 120 s. The temperature rises by 0.750 °C. Calculate the calibration factor.",
+   "model_answer": "E = VIt = 5.00 × 3.00 × 120 = 1800 J; CF = 1800 / 0.750 = 2.40 × 10³ J °C⁻¹ (2.40 kJ °C⁻¹)",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A calorimeter is calibrated by passing a current of 2.50 A at 6.00 V for 180 s, and the temperature rises by 1.35 °C. The calibration factor is",
+   "options": [
+    "3.65 × 10³ J °C⁻¹",
+    "5.00 × 10⁻⁴ J °C⁻¹",
+    "15.0 J °C⁻¹",
+    "2.00 × 10³ J °C⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A calorimeter has a calibration factor of 3.50 kJ °C⁻¹. A reaction raises its temperature by 4.20 °C. The energy released by the reaction is",
+   "options": [
+    "14.7 kJ",
+    "0.833 kJ",
+    "1.20 kJ",
+    "7.70 kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "In a spirit-burner experiment, burning 0.460 g of ethanol (M = 46.0 g mol⁻¹) heats 200 g of water by 12.0 °C. Ignoring heat losses, the experimental molar enthalpy of combustion of ethanol is",
+   "options": [
+    "−10.0 kJ mol⁻¹",
+    "−1.00 × 10³ kJ mol⁻¹",
+    "−21.8 kJ mol⁻¹",
+    "−1.36 × 10³ kJ mol⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "written",
+   "prompt": "Burning 1.15 g of ethanol (M = 46.0 g mol⁻¹) in a calorimeter with a calibration factor of 4.25 kJ °C⁻¹ raises the temperature by 6.80 °C. Calculate the experimental molar enthalpy of combustion of ethanol.",
+   "model_answer": "q = 4.25 × 6.80 = 28.9 kJ; n = 1.15 / 46.0 = 0.0250 mol; ΔH = −28.9 / 0.0250 = −1.16 × 10³ kJ mol⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-9",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "A student's experimental value for the heat of combustion of ethanol using a spirit burner and a metal can of water is much lower than the data book value. The most likely reason is",
+   "options": [
+    "the water had too high a specific heat capacity",
+    "too much ethanol was burnt",
+    "significant heat is lost to the surroundings rather than absorbed by the water",
+    "the thermometer read the temperature too high"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-4-10",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Calorimetry and specific heat capacity",
+   "type": "mcq",
+   "prompt": "Which change would most improve the accuracy of a spirit-burner experiment to determine the heat of combustion of a fuel?",
+   "options": [
+    "Using a larger flame placed further from the can",
+    "Using a smaller volume of water",
+    "Measuring the mass of the burner only before burning",
+    "Using a draught shield and insulating lid around the can"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

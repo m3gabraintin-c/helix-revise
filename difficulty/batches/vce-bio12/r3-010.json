@@ -1,0 +1,781 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a2-mei-11",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "Which process is the original source of new alleles in a population?",
+   "options": [
+    "Crossing over, which exchanges segments between non-sister chromatids.",
+    "Independent assortment, which sorts homologous pairs randomly at metaphase I.",
+    "Mutation, which changes the base sequence of DNA.",
+    "Random fertilisation, which combines gametes from two parents."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-12",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "During which stage of meiosis do sister chromatids separate and move to opposite poles?",
+   "options": [
+    "Anaphase I.",
+    "Metaphase II.",
+    "Telophase I.",
+    "Anaphase II."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-13",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "Which statement best describes a pair of homologous chromosomes?",
+   "options": [
+    "One chromosome from each parent, carrying genes for the same characteristics at the same loci.",
+    "Two identical copies of one chromosome, joined at the centromere after DNA replication.",
+    "The X and Y chromosomes, which determine sex in humans.",
+    "Two chromosomes of the same size, always found in the same parent."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-14",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "Sister chromatids are first formed when",
+   "options": [
+    "homologous chromosomes separate at anaphase I.",
+    "DNA replicates during interphase, before meiosis begins.",
+    "crossing over occurs during prophase I.",
+    "two gametes fuse at fertilisation."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-15",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "In humans, in which tissues does meiosis take place?",
+   "options": [
+    "Skin and liver.",
+    "Bone marrow.",
+    "The lining of the intestine.",
+    "The testes and ovaries."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-16",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "An individual has genotype AaBb, with the two genes on different pairs of homologous chromosomes. What percentage of its gametes are expected to be AB?",
+   "options": [
+    "25%",
+    "12.5%",
+    "50%",
+    "75%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-17",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "A cell from an organism with 2n = 6 is at metaphase I of meiosis. How many bivalents are present, and how many chromatids are there in total?",
+   "options": [
+    "6 bivalents, 24 chromatids",
+    "3 bivalents, 12 chromatids",
+    "6 bivalents, 12 chromatids",
+    "3 bivalents, 6 chromatids"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-18",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "A karyotype shows 47 chromosomes, with three copies of chromosome 21 and two copies of every other chromosome. This is an example of",
+   "options": [
+    "monosomy 21, caused by the loss of a chromosome.",
+    "polyploidy, caused by an extra complete set of chromosomes.",
+    "trisomy 21, usually caused by nondisjunction during meiosis.",
+    "a translocation between chromosomes 21 and 22."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-19",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "At the end of meiosis I, each daughter cell is",
+   "options": [
+    "diploid, with each chromosome made of one chromatid.",
+    "haploid, with each chromosome made of one chromatid.",
+    "diploid, with each chromosome made of two chromatids.",
+    "haploid, with each chromosome still made of two chromatids."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-20",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "Why is meiosis necessary for sexual reproduction?",
+   "options": [
+    "It doubles the chromosome number so that the zygote has more DNA.",
+    "It halves the chromosome number, so that fertilisation restores the diploid number.",
+    "It produces identical cells for growth and repair.",
+    "It makes the zygote haploid so that it can divide by mitosis."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mei-21",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Explain why meiosis I is described as a reduction division. (2 marks)",
+   "model_answer": "Homologous chromosomes are separated and move into different daughter cells [1]; each daughter cell therefore has half the chromosome number of the parent cell, so it is haploid [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-mei-22",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Compare crossing over and independent assortment as sources of genetic variation. (3 marks)",
+   "model_answer": "Crossing over occurs in prophase I and exchanges segments between non-sister chromatids, creating chromosomes with mixed alleles [1]; independent assortment occurs at metaphase I when each homologous pair is oriented at random, so each gamete receives a random mix of whole maternal and paternal chromosomes [1]; both occur in the same meiosis, so together they make each gamete genetically different from the others [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mei-23",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Explain why sister chromatids are usually genetically identical, but homologous chromosomes may carry different alleles. (2 marks)",
+   "model_answer": "Sister chromatids are two copies of the same chromosome, made by DNA replication during S phase [1]; homologous chromosomes come from different parents, so they may carry different alleles of the same genes [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-mei-24",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "A human germ cell has 46 chromosomes and has just completed DNA replication. State the number of chromosomes and chromatids in this cell, and the number of chromosomes in each gamete it produces. (3 marks)",
+   "model_answer": "46 chromosomes in the replicated cell [1]; 92 chromatids, since each chromosome has two chromatids [1]; 23 chromosomes in each gamete, because gametes are haploid [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mei-25",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Describe how a mutation differs from crossing over as a source of genetic variation. (3 marks)",
+   "model_answer": "A mutation is a change in the base sequence of DNA, so it creates new alleles [1]; crossing over only rearranges existing alleles into new combinations on chromosomes [1]; mutations are rare and random, whereas crossing over occurs regularly during prophase I of meiosis [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mei-26",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Describe the role of the centromere and spindle fibres in separating sister chromatids in anaphase II. (2 marks)",
+   "model_answer": "The centromere of each chromosome divides, so the two sister chromatids become separate chromosomes [1]; spindle fibres attached to the centromeres pull each chromosome to opposite poles of the cell [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-mei-27",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "Describe the events of meiosis I that separate homologous chromosomes, from prophase I to anaphase I. (3 marks)",
+   "model_answer": "In prophase I, homologous chromosomes pair up (synapsis) to form bivalents, and crossing over may occur [1]; at metaphase I, bivalents line up at the equator with the two homologues of each pair facing opposite poles [1]; at anaphase I, homologous chromosomes are pulled to opposite poles while sister chromatids remain joined at their centromeres [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mei-28",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "A student claims that mitosis also produces genetic variation because crossing over and independent assortment occur in it. Identify the error and explain your answer. (2 marks)",
+   "model_answer": "Crossing over and independent assortment occur only in meiosis, not in mitosis [1]; in mitosis homologous chromosomes do not pair and the daughter cells are genetically identical, so no new variation is produced [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-mei-29",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "written",
+   "prompt": "A species has a diploid number of 12 (2n = 12). Ignoring crossing over, calculate the number of genetically different gametes possible from independent assortment, and the number of genetically different zygotes possible from random fertilisation of two gametes. (3 marks)",
+   "model_answer": "n = 6, so independent assortment gives 2⁶ = 64 different gametes [1]; 64 different sperm types can each combine with 64 different egg types [1]; 64 × 64 = 4096 possible zygotes [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-me-c1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Meiosis and variation",
+   "type": "mcq",
+   "prompt": "Ignoring crossing over, independent assortment alone can produce how many chromosome combinations in human gametes (n = 23)?",
+   "options": [
+    "46",
+    "23²",
+    "About 4 (2²)",
+    "About 8.4 million (2²³)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "An organism's phenotype is best described as",
+   "options": [
+    "the alleles it carries for a particular gene.",
+    "its observable characteristics, resulting from the interaction of its genotype with the environment.",
+    "the complete set of its DNA.",
+    "the characteristics it will pass on to its offspring."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-2",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Two cuttings taken from the same hydrangea plant were planted in different gardens. One produced blue flowers in acidic soil and the other produced pink flowers in alkaline soil. The best explanation is that",
+   "options": [
+    "the cuttings had different genotypes.",
+    "a mutation occurred in one cutting.",
+    "flower colour in hydrangeas is controlled by the environment only.",
+    "the same genotype produced different phenotypes because of differences in the environment."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-3",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Siamese cats have dark fur on their ears, paws and tail but pale fur on the body. The enzyme that makes the dark pigment is inactive above about 33 °C. If a patch of fur on a Siamese cat's back is shaved and the skin is kept cold with an ice pack while the fur grows back, the new fur will most likely be",
+   "options": [
+    "dark, because the enzyme is active at the lower temperature.",
+    "pale, because the cat's genotype for the body is different.",
+    "pale, because shaving removes the pigment genes.",
+    "white, because cold damages the hair follicles."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-4",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Which human characteristic is most likely to be polygenic and show continuous variation?",
+   "options": [
+    "ABO blood group",
+    "The ability to roll the tongue",
+    "Height",
+    "Cystic fibrosis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-5",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "In a study of a trait in twins, concordance (both twins having the trait) was 45% for identical twins and 20% for non-identical twins. The best conclusion is that the trait is",
+   "options": [
+    "determined entirely by genes.",
+    "determined entirely by the environment.",
+    "influenced by both genetic and environmental factors.",
+    "caused by a chromosomal abnormality."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-6",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "Distinguish between continuous and discontinuous variation, using one example of each. (2 marks)",
+   "model_answer": "Continuous variation shows a range of values with no distinct categories, usually because the trait is polygenic and affected by environment, e.g. height or skin colour; discontinuous variation falls into a few distinct categories, usually controlled by one or a few genes, e.g. ABO blood group or attached versus free earlobes.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gpe-7",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "Phenylketonuria (PKU) is caused by inheriting two recessive alleles that result in a non-functional enzyme that normally breaks down the amino acid phenylalanine. Untreated, phenylalanine builds up and damages the brain. Babies diagnosed at birth and fed a low-phenylalanine diet develop normally. Explain what this shows about the relationship between genotype, environment and phenotype. (3 marks)",
+   "model_answer": "The genotype (homozygous recessive) cannot be changed, so the enzyme is still non-functional; the environment (a diet low in phenylalanine) stops phenylalanine building up to harmful levels; so the phenotype depends on the interaction of genotype and environment, and the same genotype can produce a different phenotype under different conditions.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-gpe-8",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "Identical twins have the same DNA sequence, yet differences in gene expression between them often increase as they age. Explain how epigenetic factors such as DNA methylation could cause this. (2 marks)",
+   "model_answer": "Methyl groups can be added to DNA (or histones can be modified), which can switch genes off or reduce their expression without changing the base sequence; the twins experience different environments (diet, smoking, stress), which cause different methylation patterns, so different genes are expressed and their phenotypes diverge.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gpe-9",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Which term describes the range of phenotypes that one genotype can produce across different environments?",
+   "options": [
+    "norm of reaction",
+    "codominance",
+    "linkage",
+    "mutation rate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-10",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Which of the following describes a genotype rather than a phenotype?",
+   "options": [
+    "Curly hair",
+    "Blue eyes",
+    "A height of 172 cm",
+    "Two copies of the allele for free earlobes"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-11",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Which of these is an environmental influence on a human phenotype, rather than a genetic one?",
+   "options": [
+    "Inheriting two alleles for sickle-cell haemoglobin",
+    "Eye colour set by melanin genes inherited from parents",
+    "Weight gain after a long period of high-energy eating",
+    "Blood group inherited from both parents"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-12",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Which characteristic is least affected by environmental conditions?",
+   "options": [
+    "Adult body mass",
+    "ABO blood group",
+    "Tanning after sun exposure",
+    "Muscle size after resistance training"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-13",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "A trait in a population shows continuous variation. Which statement is most likely to be correct?",
+   "options": [
+    "The trait is usually controlled by many genes and influenced by the environment.",
+    "The trait is controlled by a single gene with two alleles.",
+    "Individuals fall into a small number of distinct classes.",
+    "The trait cannot be measured on a numerical scale."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-14",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Snowshoe hares grow brown coats in summer and white coats in winter. In an experiment, hares kept at a winter temperature but exposed to a summer day length kept their brown coats. Which conclusion is best supported?",
+   "options": [
+    "Temperature is the only environmental factor that can change coat colour.",
+    "Coat colour is fixed by genotype and cannot change with the environment.",
+    "The hares must have mutated to grow brown coats in summer.",
+    "Day length is an environmental factor that changes coat colour, so one genotype can produce different phenotypes at different times of year."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-15",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "A dairy cow genotype has a narrow norm of reaction for milk yield, with yields of 6 000 L to 6 500 L across all farms. Which interpretation is best?",
+   "options": [
+    "The trait is controlled by many genes with large effects, so it shows discrete categories.",
+    "The environment has no effect on milk yield at all.",
+    "The genotype gives a similar phenotype across these farms, so the environment has only a small effect on milk yield.",
+    "The genotype has mutated on each farm."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-16",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "A student wants to test whether a fertiliser affects plant height while keeping genotype constant. Which design is best?",
+   "options": [
+    "Seedlings from different parent plants, all given fertiliser",
+    "Genetically identical seedlings, all grown under the same conditions except for the fertiliser",
+    "Seedlings of different species, with and without fertiliser",
+    "One seedling given fertiliser, with its height compared with results from a previous year"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-17",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Why does a trait controlled by several genes usually show a wider range of phenotypes than a trait controlled by one gene?",
+   "options": [
+    "Several genes produce many allele combinations, and each gene adds a small effect to the phenotype.",
+    "Each gene in the group has a large effect on the phenotype.",
+    "The genes are always sex-linked.",
+    "The environment is the only source of variation in such traits."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-18",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Which statement about the link between genes and phenotype is most accurate?",
+   "options": [
+    "A gene always produces the same phenotype, whatever the environment.",
+    "The environment has no effect once an individual's genotype is set, except by mutating its genes.",
+    "A gene's product affects the phenotype, and the size of that effect can depend on environmental conditions.",
+    "The phenotype is set entirely by the alleles present, so the environment has no role."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-19",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Which of these can be passed on to offspring?",
+   "options": [
+    "A tan acquired from a summer at the beach",
+    "A scar from a cut to the skin",
+    "A weight gain from a high-kilojoule diet",
+    "A mutation in a sperm or egg cell"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-20",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "A person with a normal thyroid genotype develops a goitre (enlarged thyroid) because their diet lacks iodine. Which statement is best supported?",
+   "options": [
+    "The goitre shows that the person's genotype has mutated.",
+    "The goitre is a phenotype produced by an environmental factor acting on a normal genotype.",
+    "The goitre must be controlled by a dominant allele.",
+    "Diet has no effect on phenotype when the genotype is normal."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-21",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Which of the following is an environmental factor that can change a plant's phenotype?",
+   "options": [
+    "Soil nitrogen availability",
+    "Its chromosome number",
+    "A dominant allele for flower colour",
+    "A mutation in a stem cell"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-22",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "Two genetically identical plants are grown, one in a bright, sunny position and one in shade. The sunny plant is taller with thicker stems. Explain this difference in terms of genotype and environment. (2 marks)",
+   "model_answer": "The plants have the same genotype, so genes do not explain the difference [1]; sunlight (the environment) acts on this genotype to produce a different phenotype [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gpe-23",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "Some people carry the same disease-causing genotype for a genetic disorder but show different severity of symptoms. Explain why. (2 marks)",
+   "model_answer": "Other genes and environmental factors, such as diet, lifestyle or medical care, interact with the genotype [1]; so the same genotype can produce different phenotypes [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gpe-24",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "Name one environmental factor that can change human skin colour, and state the change it causes. (1 mark)",
+   "model_answer": "Sunlight (UV exposure) increases melanin production, so the skin darkens [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gpe-25",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "Explain why the phenotype of an organism can differ from what its genotype alone would predict. (2 marks)",
+   "model_answer": "Environmental factors such as diet, temperature or light act on the genotype during development [1]; the genotype sets a range of possible phenotypes and the environment determines where in that range the organism falls [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gpe-26",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "A student claims that because identical twins have the same DNA, any difference between them must be genetic. Evaluate this claim. (3 marks)",
+   "model_answer": "The claim is not valid [1]; environmental differences, such as diet, illness or lifestyle, can produce different phenotypes from the same genotype [1]; epigenetic changes or mutations that arise after the twins develop can also change gene expression [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-gpe-27",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "written",
+   "prompt": "A student states that the environment can change an organism's phenotype but never its genotype. Evaluate this statement. (2 marks)",
+   "model_answer": "Partly incorrect: environmental factors change the phenotype without altering the DNA sequence in most cases [1]; but environmental mutagens such as UV radiation or chemicals can cause mutations that do change the genotype [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-ge-c1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genotype, phenotype and environment",
+   "type": "mcq",
+   "prompt": "Identical twins raised apart differ in height by 8 cm. The best explanation is that:",
+   "options": [
+    "Their genotypes are different, because identical twins develop from two separate eggs",
+    "Height is controlled by one gene only, and one twin inherited a different allele",
+    "Their genotypes are the same, but environmental factors such as nutrition affected their phenotypes",
+    "Mutations always occur in twins, so one twin's height genes were changed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "In pea plants, purple flowers (P) are dominant to white flowers (p). Two heterozygous purple-flowered plants are crossed. What is the expected phenotypic ratio of the offspring?",
+   "options": [
+    "1 purple : 1 white",
+    "3 purple : 1 white",
+    "1 purple : 2 white",
+    "All purple"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-2",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "A breeder wants to know whether a black-coated guinea pig (black, B, is dominant to brown, b) is homozygous or heterozygous. Which cross is the most appropriate test cross?",
+   "options": [
+    "Cross the black guinea pig with a homozygous black guinea pig",
+    "Cross the black guinea pig with a heterozygous black guinea pig",
+    "Cross the black guinea pig with a brown guinea pig",
+    "Cross the black guinea pig with another black guinea pig of unknown genotype"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-3",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "In a test cross between a tall plant of unknown genotype and a short (tt) plant, 52 tall and 48 short offspring are produced. What is the most likely genotype of the tall parent?",
+   "options": [
+    "TT",
+    "Tt",
+    "tt",
+    "It cannot be determined from these results"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-4",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "In snapdragons, flower colour shows incomplete dominance: CᴿCᴿ plants are red, CᵂCᵂ are white and CᴿCᵂ are pink. What proportion of offspring from a cross of two pink plants will be pink?",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-5",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "Human ABO blood group is controlled by three alleles: Iᴬ, Iᴮ and i. Iᴬ and Iᴮ are codominant and both are dominant to i. A person with blood group A (IᴬIᴬ or Iᴬi) and a person with blood group B have a child with blood group O. Which statement is correct?",
+   "options": [
+    "Both parents must be heterozygous",
+    "Only the group A parent must be heterozygous",
+    "The child must have inherited a mutation",
+    "The group B parent must be IᴮIᴮ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-6",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "In Labrador retrievers, a dominant allele B produces black coat and the recessive allele b produces brown coat (ignore other genes). A heterozygous black dog is mated with a brown dog. (a) Write the genotypes of the parents and the gametes each can produce. (b) Using a Punnett square or other working, state the expected genotypic and phenotypic ratios of the puppies. (3 marks)",
+   "model_answer": "(a) Parents Bb (black) and bb (brown); Bb produces B and b gametes, bb produces only b gametes; (b) offspring genotypes 1 Bb : 1 bb; phenotypes 1 black : 1 brown (50% each).",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-mono-7",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "A student crosses two heterozygous plants and predicts 75 offspring with round seeds and 25 with wrinkled seeds out of 100. She actually obtains 70 round and 30 wrinkled. Explain why the observed results differ from the expected ratio, and suggest how the reliability of the result could be improved. (2 marks)",
+   "model_answer": "Fertilisation is random, so each offspring has an independent 3/4 probability of being round and real counts deviate by chance from the predicted ratio; a larger sample (more offspring) or repeating the cross would make the results more reliable and closer to 3 : 1.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-mono-8",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "Define the terms genotype, phenotype and homozygous, and use a single-gene example to show how two organisms with the same phenotype can have different genotypes. (3 marks)",
+   "model_answer": "Genotype is the combination of alleles an organism has for a gene (e.g. Tt); phenotype is the observable characteristic produced by the genotype interacting with the environment (e.g. tall); homozygous means having two identical alleles for a gene (TT or tt); for example a TT plant and a Tt plant are both tall because T is dominant, so the same phenotype can come from different genotypes.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-mono-9",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "Which term describes the alternative forms of a single gene, such as T and t, that occupy the same locus on homologous chromosomes?",
+   "options": [
+    "Alleles",
+    "Genotypes",
+    "Phenotypes",
+    "Gametes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-10",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "In sheep, horns (H) are dominant to polled, meaning no horns (h). A heterozygous horned ram is mated with a polled ewe. What proportion of their lambs is expected to be polled?",
+   "options": [
+    "0%",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-11",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "In tomatoes, red fruit (R) is dominant to yellow fruit (r). A cross is made between two heterozygous plants (Rr × Rr). How many different genotypes are possible among the offspring?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-12",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "In radishes, long roots (L) are dominant to round roots (l). A long-rooted radish of unknown genotype is test-crossed with a round-rooted radish (ll). All 20 offspring have long roots. What is the most likely genotype of the unknown plant?",
+   "options": [
+    "Ll",
+    "ll",
+    "It cannot be determined",
+    "LL"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

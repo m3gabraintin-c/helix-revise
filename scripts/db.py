@@ -14,7 +14,7 @@ import helix_data
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DBDIR = os.path.join(ROOT, "db")
 SCHEMA, DATA_SQL, DBFILE = (os.path.join(DBDIR, f) for f in ("schema.sql", "data.sql", "helix.sqlite"))
-MATHS = {"methods", "specialist", "general", "vce-methods12"}
+MATHS = {"methods", "specialist", "general", "vce-methods12", "vce-spec12"}
 
 # Tables in dependency order, with the columns to sort the dump by.
 TABLES = [("subject", "position"), ("study_design", "id"), ("area_of_study", "id"), ("topic", "id"), ("subtopic", "id"),
@@ -30,7 +30,7 @@ QTYPES = [("recall", "Recall", "remember a fact, term or definition"), ("concept
           ("text", "Text analysis", "analyse how a text creates meaning"), ("write", "Extended writing", "write an essay, analysis or other text"),
           ("read", "Reading comprehension", "read a text in Chinese and answer questions on it"),
           ("lang", "Language use", "choose or use the right word, grammar or register"), ("speak", "Speaking", "answer aloud, as in a conversation")]
-DISCIPLINE = {"methods": "methods", "vce-methods12": "methods", "general": "general", "specialist": "specialist", "chem": "chemistry",
+DISCIPLINE = {"methods": "methods", "vce-methods12": "methods", "vce-spec12": "specialist", "general": "general", "specialist": "specialist", "chem": "chemistry",
               "vce-chem12": "chemistry", "physics": "physics", "vce-physics12": "physics", "vce-bio34": "biology", "vce-bio12": "biology",
               "vce-psych34": "psychology", "vce-psych12": "psychology", "vce-english34": "english", "vce-english12": "english", "vce-chinese-sl34": "chinese-sl",
               "gcse-bio": "gcse-biology"}
@@ -115,6 +115,7 @@ def sync(con, d):
     for i, (code, name, desc) in enumerate(QTYPES):
         cur.execute("INSERT INTO question_type VALUES(?,?,?,?) ON CONFLICT(code) DO UPDATE SET name=excluded.name, description=excluded.description, position=excluded.position", (code, name, desc, i))
     slug_ids = {}
+    cur.execute("UPDATE subject SET position = -1 - position")  # free the positions so a subject can be inserted or moved (position is UNIQUE)
     for pos, (sid, name, label, grp, T) in enumerate(d["S"]):
         m = re.search(r"Units (\d) & (\d)", label)
         u = (int(m.group(1)), int(m.group(2))) if m else (None, None)

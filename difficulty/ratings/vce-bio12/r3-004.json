@@ -1,0 +1,1117 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-004.json",
+ "items": [
+  {
+   "id": "bio12a1-ap-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q10",
+    "biology-2021-mc-q11",
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Two-pathway contrast with a trigger and mechanism for each; apoptosis evidence is general, not pathway-specific.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-7",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-step causal chain from proto-oncogene mutation to tumour; no verified cancer-mechanism statistic.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Two-mark reasoning about apoptosis balancing mitosis; apoptosis-in-development item sits near 50%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of tumour suppressor function with plausible distractors about cell division and repair.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q11",
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Recall of the membrane change (phosphatidylserine exposure) signalling phagocytosis; distractors are close to apoptosis terms.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-11",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Recall of cytotoxic T cell killing of infected cells; the 2020 immune-cell item averaged 75% of 2 marks.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-12",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-term recall with common environmental carcinogens as distractors; no matching statistic.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-13",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual recall (accumulated mutations over time) with a fairly obvious correct option.",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-14",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exponential doubling over three periods (500 to 4000); arithmetic is easy but the distractors catch single-doubling errors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-15",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of a mutagen; the wording is direct.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-16",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of angiogenesis; distractors are other tumour processes.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparison of mitosis and apoptosis; students often blur the two processes.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A's estimate holds. Radiotherapy killing by DNA damage is the standard mechanism; the distractors are clearly wrong except angiogenesis and mitosis. No matching statistic, so low. Judge B's distractor claim (drug-type mechanisms) is not in the options.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-ap-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that injury or lack of blood supply causes necrosis; a common, direct item.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-20",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9",
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Tie-break: between the two judges. Applying apoptosis to a damaged cell is an easy application; the only option that fits is obvious. Q9 (96%) is the closer recall proxy. Q11 (50%) is a development-context item with a harder distractor, so it sets a lower bound rather than a match.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-ap-21",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic definition of a tumour as an abnormal mass of cells; very accessible.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation tied to localised growth versus invasion; students often give vague answers.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-23",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation linking rapid division to hair follicle and gut lining cells; many students do not link the two.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     30,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Tie-break: judge A's evidence is the better match. A short written difference calculation from data (0.8 of 1 mark, 80%) has the same skill and format as this two-mark subtraction with a stated conclusion. The MCQ calculation at 77% (judge B) is a different format. Set slightly below the proxy for the extra conclusion mark.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-ap-25",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Mitotic index as a percentage (21/350) needs division and conversion; the calculation skill is similar to the 77% item.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-26",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark causal chain from UV damage to mutation to uncontrolled division.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-27",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of progression through accumulated mutations; needs clonal evolution reasoning.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-28",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of contact inhibition loss; the concept is taught but harder to apply to the scenario.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-29",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark link between a faulty repair enzyme and mutation accumulation.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-30",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark sequence of metastasis steps (detachment, invasion, transport, colonisation) that students often list incompletely.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-ap-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Tie-break: the reasoning step (losing the damage trigger lets damaged cells survive and divide) adds demand beyond the 96% recall proxy, so the estimate sits between the two judges, nearer judge A. The distractors are clearly wrong. Medium confidence because the only evidence is a recall item in the same area.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Potency term for a cell that forms the placenta as well as all body cells; the term 'totipotent' is easily confused with pluripotent.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classifying a bone marrow stem cell as multipotent; the stem cell vocabulary is new for Year 11.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Tie-break: judge A holds. The 2023 MCQ on selective gene expression is the same skill and format (75%). Judge B's regulatory-gene item (2021-e1-q2c) is a written justification task with a different demand, so it is a weaker match. The 'contain different genes' distractor is a known misconception, which keeps this below the proxy.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Source of embryonic stem cells (early embryo); a direct recall item.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A's view holds more closely. Three of four options are plainly wrong, and the correct one states both defining properties (self-renewal and differentiation). Judge B's 'options are close' does not fit the text. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q6b",
+    "biology-2021-e1-q10d",
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Two-mark advantage and ethical concern; ethics items sit around 40 to 55%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Two-mark specialisation of a cell structure (no nucleus, haemoglobin); the 2020 specialised cell item averaged 55%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-8",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark ordered hierarchy with an example; students tend to list the levels without the example.",
+   "judges": {
+    "a": [
+     62,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-9",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising meristem cells as undifferentiated; the scenario is familiar but the term needs recall.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adaptation of root hair cells (large surface area); a standard structure-function item.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-11",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two. The correct option needs three features together (dead, lignified, no end walls). The other options are clear mismatches, but the end-wall and living-cell features are easy to mix up with phloem. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-12",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A's view holds. The stem names long-distance conduction, and the other options are obviously unrelated to it (short axon, chloroplasts, permeable membrane). Judge B's 70 underweights the cue in the stem. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: near the midpoint of the two judges. The correct answer follows from the nucleus controlling protein synthesis, and elimination helps because the other three options are unrelated. The 'advantage because' wording adds some demand. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-14",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Microvilli increase surface area for absorption; a direct recall item.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Turgid guard cells open the stoma; a known mechanism with a distractor of closing.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A holds. Tracheal cilia moving mucus is a standard Unit 1 function. Surfactant is the only option that could confuse students, and it is tied to the alveoli. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-17",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Main advantage of therapeutic cloning is a genetically matched cell line that avoids immune rejection; some students confuse it with ease of collection.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Shared property of iPSCs and embryonic stem cells (pluripotency); the reprogramming context adds a step.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-19",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two, leaning to judge A. Active loading needs ATP, so mitochondria follow from that link, but the photosynthesis distractor is plausible for green-tissue thinking. Judge B's point that the link is not stated has some weight. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-20",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Palisade cell arrangement as an adaptation for photosynthesis; a direct structure-function item.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-21",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-word recall of differentiation.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-22",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two, nearer judge B. Any one correct advantage is accepted (non-invasive collection is the usual one), which makes the item easier than judge A's 30 implies, but it requires the source comparison, which Year 11 may not have covered. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     30,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-sc-23",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark division-of-labour explanation; students often describe specialisation without the efficiency reason.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark comparison of potency by developmental stage; needs both stages and the range of cell types each can give.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark sequence (stem cells divide, daughter cells differentiate) requiring both named terms.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-sc-26",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark plant tissue culture explanation (undifferentiated cells and totipotency); not a common Year 11 idea.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-st-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A's estimate holds more closely. Three potency terms must all be right, and the zygote-as-pluripotent error is a known trap. The matching format keeps it at mid-range. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pl-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Xylem transports water and dissolved minerals; a direct recall item.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pl-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: nearer judge A. The tall-tree cue points to transpiration pull, and the correct option is the most detailed. Root pressure is a real misconception, and judge B's listed distractors include capillary action, which is not an option. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pl-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A holds. This is a vocabulary recall item with four distinct terms, and the stem describes the process directly. Judge B's 60 is too low for this format. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pl-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q40",
+    "biology-2022-mc-q12"
+   ],
+   "basis": "Tie-break: between the two. Explaining a result with the concentration-gradient mechanism is closer to the 2021 experiment-conclusion item (47%) than to the 2022 qualitative-data item (64%), so the estimate sits nearer judge A's 60 and above judge B's 40. The 'lowers temperature' distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pl-5",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two, nearer judge A. The correct option holds the two cues (sieve plates and companion cells), and the other options are clearly wrong. Judge B's 'correct-looking distractors' is overstated. Knowing the cells are living is the main demand. No matching statistic, so low.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pl-6",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark water pathway from soil to xylem via root tissue; students often skip the cortex or endodermis step.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pl-7",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark reasoning that wilting closes stomata and reduces water loss; needs the link between turgor and stomata.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,799 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a1-lin-1",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "What is the gradient of the straight line through the points (−2, 5) and (4, −7)?",
+   "options": [
+    "−2",
+    "1/2",
+    "−1/2",
+    "2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-2",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "Which equation gives the line perpendicular to y = 3x − 4 that passes through (6, 1)?",
+   "options": [
+    "y = −3x + 19",
+    "y = 3x − 17",
+    "y = −x/3 + 1",
+    "y = −x/3 + 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-3",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "What is the midpoint of the line segment joining (−3, 8) and (7, −2)?",
+   "options": [
+    "(5, 5)",
+    "(−5, −5)",
+    "(4, 6)",
+    "(2, 3)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-4",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "What is the distance between the points (1, −2) and (7, 6)?",
+   "options": [
+    "100",
+    "10",
+    "14",
+    "√28"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-5",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "The lines 2x + ky = 5 and 6x − 9y = 4 are parallel. What is the value of k?",
+   "options": [
+    "3",
+    "−3",
+    "6",
+    "3/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-6",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Points A(−1, 2) and B(5, 6) are given. Find the equation of the perpendicular bisector of AB. (3 marks)",
+   "model_answer": "Midpoint of AB = (2, 4) [1]; gradient of AB = 4/6 = 2/3, so perpendicular gradient = −3/2 [1]; y − 4 = −(3/2)(x − 2), giving y = −3x/2 + 7, or 3x + 2y = 14 [1]. Check: (2, 4) satisfies 3(2) + 2(4) = 14.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-7",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Solve the simultaneous equations 3x + 2y = 12 and 5x − y = 7, and state what the solution represents graphically. (3 marks)",
+   "model_answer": "From the second equation y = 5x − 7 [1]; substitute: 3x + 10x − 14 = 12, so 13x = 26, x = 2 and y = 3 [1]; the solution (2, 3) is the point of intersection of the two lines [1]. Check: 3(2) + 2(3) = 12 and 5(2) − 3 = 7.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-8",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "A taxi charges a fixed fee plus a rate per kilometre. The cost, C dollars, for a trip of d km is C = 4.5 + 2.2d. (a) Interpret the gradient and the vertical intercept in context. (b) A trip costs $26.50. How far was it? (3 marks)",
+   "model_answer": "(a) Gradient 2.2: the cost increases by $2.20 for each extra kilometre; vertical intercept 4.5: the fixed charge of $4.50 at the start of the trip (d = 0) [1 for both]. (b) 26.5 = 4.5 + 2.2d [1]; 2.2d = 22, so d = 10 km [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-9",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "What is the gradient of the line 3x − 4y = 12?",
+   "options": [
+    "3/4",
+    "−3/4",
+    "3",
+    "4/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-10",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "What is the y-intercept of the line 5x + 2y = 20?",
+   "options": [
+    "4",
+    "10",
+    "−10",
+    "5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-11",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "A line passes through (0, −3) and (4, 5). What is its equation?",
+   "options": [
+    "y = 2x + 3",
+    "y = x/2 − 3",
+    "y = 4x − 3",
+    "y = 2x − 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-12",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "What is the x-intercept of the line y = −3x + 12?",
+   "options": [
+    "12",
+    "−4",
+    "4",
+    "−12"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-13",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "What is the distance between the points (−3, −1) and (2, 11)?",
+   "options": [
+    "√119",
+    "13",
+    "17",
+    "169"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-14",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "The midpoint of AB is M(1, 4) and A is (−3, 7). What are the coordinates of B?",
+   "options": [
+    "(−7, 10)",
+    "(−1, 5.5)",
+    "(5, 1)",
+    "(2, 5.5)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-15",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "At which point do the lines y = 2x + 1 and y = −x + 7 intersect?",
+   "options": [
+    "(3, 4)",
+    "(6, 1)",
+    "(2, 3)",
+    "(2, 5)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-16",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "What is the gradient of a line perpendicular to 2x + 3y = 6?",
+   "options": [
+    "−3/2",
+    "2/3",
+    "3/2",
+    "−2/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-17",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "Which line is parallel to y = −x/2 + 1 and passes through (4, −3)?",
+   "options": [
+    "y = −x/2 − 1",
+    "y = 2x − 11",
+    "y = −x/2 + 5",
+    "y = x/2 − 5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-18",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "The points (2, 1), (4, k) and (8, 13) are collinear. What is k?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-19",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "A line makes an angle of 60° with the positive x-axis. What is its gradient?",
+   "options": [
+    "1/√3",
+    "1/2",
+    "60",
+    "√3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-20",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "Which statement describes the line x = 4?",
+   "options": [
+    "Horizontal, gradient 0",
+    "Horizontal, gradient 4",
+    "Vertical, gradient 4",
+    "Vertical, undefined gradient"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-21",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "A line passes through (2, 7) and (6, −5). What is its y-intercept?",
+   "options": [
+    "13",
+    "1",
+    "−13",
+    "19"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-22",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "A triangle has vertices (0, 0), (6, 0) and (0, 8). What is its area?",
+   "options": [
+    "48",
+    "24",
+    "14",
+    "10"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-23",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "Which point lies on the line y = −2x + 5?",
+   "options": [
+    "(3, −1)",
+    "(3, 1)",
+    "(−3, −1)",
+    "(1, −3)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-24",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "How many solutions do the simultaneous equations y = 3x + 2 and 6x − 2y = −4 have?",
+   "options": [
+    "No solution",
+    "One solution",
+    "Infinitely many solutions",
+    "Two solutions"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-25",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "The line through (1, 1) and (3, k) is perpendicular to 4x + 2y = 7. What is k?",
+   "options": [
+    "2",
+    "−3",
+    "0",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-26",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "Which is the equation of the line through (−2, 3) and (4, 3)?",
+   "options": [
+    "x = 3",
+    "y = 3x",
+    "y = −2",
+    "y = 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-lin-27",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Find the equation of the straight line passing through (2, −1) and (5, 8). (2 marks)",
+   "model_answer": "Gradient = (8 − (−1))/(5 − 2) = 9/3 = 3 [1]; y + 1 = 3(x − 2), so y = 3x − 7 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-lin-28",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Points A(−4, 3) and B(5, −9) are given. Find (a) the length of AB and (b) the midpoint of AB. (3 marks)",
+   "model_answer": "(a) AB = √((5 − (−4))² + (−9 − 3)²) = √(81 + 144) [1] = √225 = 15 [1]. (b) Midpoint = ((−4 + 5)/2, (3 + (−9))/2) = (1/2, −3) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-29",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "The vertices of a triangle are A(0, 0), B(4, 2) and C(−1, 2). Show that angle BAC is a right angle and find the area of the triangle. (4 marks)",
+   "model_answer": "Gradient of AB = 2/4 = 1/2 [1]; gradient of AC = 2/(−1) = −2 [1]; the product is −1, so AB ⊥ AC and the angle at A is 90° [1]. AB = √20, AC = √5, so area = ½ × √20 × √5 = ½ × 10 = 5 square units [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-lin-30",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Find the coordinates of the point of intersection of y = 2x − 1 and 3x + 2y = 12. (3 marks)",
+   "model_answer": "Substitute y = 2x − 1: 3x + 2(2x − 1) = 12 [1]; 7x − 2 = 12, so x = 2 [1]; y = 2(2) − 1 = 3, so the intersection is (2, 3) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-31",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "The line through (1, k) and (4, 10) has a gradient of 3. Find the value of k. (2 marks)",
+   "model_answer": "(10 − k)/(4 − 1) = 3 [1]; 10 − k = 9, so k = 1 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-lin-32",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Find the equation of the line through (3, −2) that is parallel to 4x − 2y = 5. (3 marks)",
+   "model_answer": "Rearrange: y = 2x − 5/2, so the gradient is 2 [1]; parallel line has gradient 2, so y + 2 = 2(x − 3) [1]; y = 2x − 8 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-33",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Company X hires equipment for C = 40 + 8t dollars and Company Y for C = 15 + 13t dollars, where t is the number of hours. (a) Find the number of hours for which the costs are equal. (b) State the common cost. (c) Which company is cheaper for a 3-hour hire? (4 marks)",
+   "model_answer": "(a) 40 + 8t = 15 + 13t [1], so 25 = 5t and t = 5 hours [1]. (b) C = 40 + 8(5) = $80 [1]. (c) At t = 3: X = $64, Y = $54, so Company Y is cheaper [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-lin-34",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "For the line 3x − 5y = 30, find the x-intercept, the y-intercept and the gradient. (3 marks)",
+   "model_answer": "Put y = 0: 3x = 30, so the x-intercept is (10, 0) [1]; put x = 0: −5y = 30, so the y-intercept is (0, −6) [1]; rearranging gives y = (3/5)x − 6, so the gradient is 3/5 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-35",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Find the coordinates of the point on the x-axis that is equidistant from (1, 3) and (5, 1). (3 marks)",
+   "model_answer": "Let the point be (a, 0): (a − 1)² + 9 = (a − 5)² + 1 [1]; a² − 2a + 10 = a² − 10a + 26, so 8a = 16 [1]; a = 2, so the point is (2, 0). Check: both distances are √10 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-36",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "Show that the points A(−1, −2), B(2, 4) and C(4, 8) are collinear. (2 marks)",
+   "model_answer": "Gradient of AB = (4 − (−2))/(2 − (−1)) = 6/3 = 2 [1]; gradient of BC = (8 − 4)/(4 − 2) = 2; equal gradients with the common point B, so the points are collinear [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-lin-37",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "The midpoint of PQ is M(3, −1) and P is (−2, 4). Find the coordinates of Q and the length of PQ. (3 marks)",
+   "model_answer": "x: (−2 + x)/2 = 3, so x = 8 [1]; y: (4 + y)/2 = −1, so y = −6, giving Q(8, −6) [1]; PQ = √(10² + (−10)²) = √200 = 10√2 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-lin-38",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "written",
+   "prompt": "A line has gradient −3/4 and passes through (8, 1). Find its equation in the form ax + by = c and state its x-intercept. (3 marks)",
+   "model_answer": "y − 1 = −(3/4)(x − 8) [1]; multiply by 4: 4y − 4 = −3x + 24, so 3x + 4y = 28 [1]; put y = 0: x = 28/3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-lf-c1",
+   "topic": "Functions and relations",
+   "subtopic": "Linear functions and coordinate geometry",
+   "type": "mcq",
+   "prompt": "The line through (2, 1) that is perpendicular to 2x + 3y = 6 has equation:",
+   "options": [
+    "y = 1.5x − 2",
+    "y = −(2/3)x + 7/3",
+    "y = 1.5x + 1",
+    "y = −1.5x + 4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-1",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "Which of the following relations is NOT a function?",
+   "options": [
+    "{(1, 2), (2, 3), (3, 4)}",
+    "{(1, 2), (3, 4), (1, 5)}",
+    "{(0, 1), (1, 0), (2, 1)}",
+    "{(1, 2), (2, 2), (3, 2)}"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-2",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = √(2x − 6)?",
+   "options": [
+    "(−∞, 3]",
+    "[3, ∞)",
+    "(3, ∞)",
+    "[6, ∞)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-3",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = x² − 4x + 7, where x ∈ R?",
+   "options": [
+    "[−3, ∞)",
+    "[2, ∞)",
+    "[3, ∞)",
+    "[7, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-4",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = 1/(x − 2) + 3?",
+   "options": [
+    "R \\ {−3}",
+    "(3, ∞)",
+    "R \\ {2}",
+    "R \\ {3}"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-5",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "Which interval notation represents {x : −2 < x ≤ 5}?",
+   "options": [
+    "[−2, 5)",
+    "(−2, 5)",
+    "(−2, 5]",
+    "[−2, 5]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-6",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "Let f(x) = 2x² − 3x. Find (a) f(−2), (b) f(a + 1), (c) f(a + 1) − f(a), in simplest form. (3 marks)",
+   "model_answer": "(a) f(−2) = 2(4) + 6 = 14 [1]. (b) f(a + 1) = 2(a² + 2a + 1) − 3a − 3 = 2a² + a − 1 [1]. (c) f(a + 1) − f(a) = (2a² + a − 1) − (2a² − 3a) = 4a − 1 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-fdr-7",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "(a) State the maximal domain and the range of f(x) = √(9 − x²). (b) Explain why the relation x² + y² = 9 is not a function. (4 marks)",
+   "model_answer": "(a) Need 9 − x² ≥ 0, so domain = [−3, 3] [1]; the output is a square root so is ≥ 0, with maximum √9 = 3 at x = 0, so range = [0, 3] [1]. (b) x² + y² = 9 is a circle; for example x = 0 gives y = 3 and y = −3 [1], so one input has two outputs and it fails the vertical line test [1]. f is only the upper semicircle.",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-fdr-8",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "Let f(x) = x + 3 for x < 1 and f(x) = x² for x ≥ 1. (a) Find f(−2), f(1) and f(3). (b) Find the range of f. (4 marks)",
+   "model_answer": "(a) f(−2) = 1; f(1) = 1; f(3) = 9 [1 for all three]. (b) For x < 1, x + 3 takes values in (−∞, 4) [1]; for x ≥ 1, x² takes values in [1, ∞) [1]; the union covers every real number, so range = R [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-fdr-9",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = 1/(x + 4)?",
+   "options": [
+    "R \\ {4}",
+    "R \\ {−4}",
+    "R \\ {0}",
+    "(−4, ∞)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-10",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = √x − 2?",
+   "options": [
+    "[0, ∞)",
+    "(−2, ∞)",
+    "[−2, ∞)",
+    "[2, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-11",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = 8 − 2x², where x ∈ R?",
+   "options": [
+    "[8, ∞)",
+    "(−∞, −8]",
+    "R",
+    "(−∞, 8]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-12",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "The function f(x) = 3x − 1 has domain [−1, 4]. What is its range?",
+   "options": [
+    "[−4, 11]",
+    "[−3, 11]",
+    "[−4, 12]",
+    "[−1, 4]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-13",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "Which of the following equations defines y as a function of x?",
+   "options": [
+    "y² = x",
+    "x² + y² = 1",
+    "y = |x|",
+    "x = y²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-14",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = √(x − 1)/(x − 5)?",
+   "options": [
+    "[1, ∞)",
+    "[1, ∞) \\ {5}",
+    "(1, ∞) \\ {5}",
+    "R \\ {1, 5}"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-15",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "Which function is one-to-one for all x ∈ R?",
+   "options": [
+    "f(x) = x³",
+    "f(x) = x²",
+    "f(x) = |x|",
+    "f(x) = x⁴"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-16",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "Which of the following is the set {x : x < −1 or x ≥ 3} written in interval notation?",
+   "options": [
+    "(−∞, −1] ∪ (3, ∞)",
+    "(−1, 3]",
+    "(−∞, −1) ∩ [3, ∞)",
+    "(−∞, −1) ∪ [3, ∞)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-17",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "If f(x) = x² − 3, what is f(−2)?",
+   "options": [
+    "−7",
+    "1",
+    "7",
+    "−1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-18",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = |x − 3| + 1?",
+   "options": [
+    "[1, ∞)",
+    "[0, ∞)",
+    "[3, ∞)",
+    "[−3, ∞)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-19",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = 1/√(4 − x)?",
+   "options": [
+    "(−∞, 4]",
+    "R \\ {4}",
+    "(−∞, 4)",
+    "(4, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-20",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "Let f(x) = 2x + 1 for x ≤ 0 and f(x) = x² − 3 for x > 0. What is f(−1) + f(3)?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-21",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "The function f(x) = x² has domain [−2, 3). What is its range?",
+   "options": [
+    "[0, 9]",
+    "[0, 9)",
+    "[4, 9)",
+    "[0, 4]"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

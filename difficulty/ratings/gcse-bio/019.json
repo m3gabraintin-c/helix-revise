@@ -1,0 +1,240 @@
+{
+ "batch": "difficulty/batches/gcse-bio/019.json",
+ "items": [
+  {
+   "id": "g22-sq-7",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires linking gradient sampling to light change vs random giving no pattern; students often give vague answers.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     42,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-sq-8",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common abiotic factors and equipment well known; marks lost for mismatched equipment or giving only one.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpt-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious correct option with silly distractors.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpt-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Denaturing at high temperature is well known; distractors weak.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cpt-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One mark for any valid control variable; some give vague answers like 'amount' without specifying.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-td-1",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires knowing universal indicator colours; purple to yellow implies alkaline to acid, but 'clear to green' and reversal confuse some.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-td-2",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard low-temp enzyme slowing; denatured distractor catches some.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-td-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clearly the only plausible optimum.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-td-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control variable obvious; distractors weak.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-td-5",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Denaturation at 70C is clear; 'too cold' distractor is clearly wrong.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-td-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark method; students often omit controlled variables, indicator, or replication, and the milk/lipase detail is tricky.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-td-7",
+   "p": 34,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Abstract reasoning about rate as 1/time and scaling; many students give vague answers.",
+   "judges": {
+    "haiku": [
+     30,
+     "low"
+    ],
+    "sonnet": [
+     38,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g22-td-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar core-practical idea for Higher Triple students, who usually earn the warm-versus-cold enzyme marks (about 2/3); fewer add the oxygen and moisture point, so the expected mean is about 55%.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

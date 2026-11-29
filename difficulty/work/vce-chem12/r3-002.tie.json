@@ -1,0 +1,27 @@
+{
+ "items": [
+  {
+   "id": "chem12a1-ib-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q4"
+   ],
+   "basis": "Tie-break: judge A's medium confidence holds, but only as a skill-type match. chem-2020-mc-Q4 is an organic naming MCQ (1 mark, 63% correct), not an ionic formula item, so the anchor is weaker than A's 65 implies. The item needs crossing of Al3+ and SO4 2- charges, and distractor Al3(SO4)2 is the classic crossing error, which pulls the rating below 65. Judge B's 50 underweights the one-step MCQ format and the 4-option floor. Final 60."
+  },
+  {
+   "id": "chem12a1-ib-29",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge B's 85 holds, judge A's 65 does not. Three of four options (glucose, ethanol, sucrose) are molecular and do not ionise, so only potassium nitrate fits a soluble ionic compound. Elimination is easy for a Year 11 student. The pack has no ionic-conductivity statistic, so confidence stays low. Final 85 (1 star boundary)."
+  },
+  {
+   "id": "chem12a1-nr-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge B's 60 holds, judge A's 30 does not. The correct option (nanoscale materials show different properties from bulk) is the only one with a plausible mechanism. The isotope, oxidation and water-reaction distractors are clearly unrelated to colour, so elimination helps. Residual difficulty comes from not knowing nanoparticle colour, and the pack has no matching statistic. Final 60."
+  }
+ ]
+}

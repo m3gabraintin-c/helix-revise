@@ -1,0 +1,1250 @@
+{
+ "batch": "difficulty/batches/physics/r2-008.json",
+ "items": [
+  {
+   "id": "physics-5-3-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q6",
+    "physics-2022-mc-Q5"
+   ],
+   "basis": "Recall of RMS as the equivalent DC power value; plausible average-value distractor, no close match.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7c",
+    "physics-2022-mc-Q12",
+    "physics-2022-mc-Q13"
+   ],
+   "basis": "Needs P=Vpk^2/2R (RMS conversion) in two steps; the peak-value trap of 40 W is common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-15",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5b",
+    "physics-2022-e1-Q6b",
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Flux change over a quarter turn with period from 25 rev/s; several steps; matched generator EMF item scored 60%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-16",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q7a",
+    "physics-2021-e1-Q7b",
+    "physics-2023-e1-Q4b"
+   ],
+   "basis": "Two routine P=VI and V^2/R substitutions by hand; a transformer calc on the same area scored 80%.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q6"
+   ],
+   "basis": "Average emf over a full cycle is zero; conceptual, with RMS-equals-peak style distractors.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-18",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Recall of the brush role; commutator-function item scored 51%, so the role is not trivial.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-19",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q6cii",
+    "physics-2021-mc-Q6",
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Recognising half-sine pulses of one polarity from a split-ring commutator; the rectified-output sketch scored 65%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-20",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q6b",
+    "physics-2021-e1-Q6ci"
+   ],
+   "basis": "Written contrast of slip rings and commutator; the matching statement scored 60% with commutator confusion noted.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-21",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6b",
+    "physics-2023-e1-Q6a",
+    "physics-2023-mc-Q5"
+   ],
+   "basis": "Lenz-type reasoning that induced force opposes rotation; conceptual MCQ, closest Lenz item scored 43%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-22",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q6b",
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Conceptual advantage of stationary output coils (no sliding contacts for large current); plausible distractors.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-23",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q7a",
+    "physics-2022-mc-Q12",
+    "physics-2022-mc-Q6"
+   ],
+   "basis": "One-step peak-to-RMS conversion; 170 V (halving) and 481 V (times root 2) distractors catch some students.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-24",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q6b",
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Flux reverses over a half turn (2BA) then Faraday with time; the missing factor of two is a common error.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7a",
+    "physics-2023-e1-Q4c"
+   ],
+   "basis": "Written why-RMS explanation needing the same-average-power idea; a similar explain-why item scored 30%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-3-c1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q5"
+   ],
+   "basis": "Doubling rotation speed doubles peak and frequency; matched item scored 62% with amplitude/period confusion noted.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-1",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q7a",
+    "physics-2020-e1-Q7c",
+    "physics-2022-e1-Q6a"
+   ],
+   "basis": "Single-step ratio calculation for secondary voltage; inverted-ratio distractor 4.4x10^3 V is attractive.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-2",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q7"
+   ],
+   "basis": "Tie-break. Both judges cite the same verified entry, a 2020 MCQ on transformer behaviour with DC (16% correct, examiner note on forgetting the changing-flux requirement). Judge A's 30 leans on that figure but ignores that its key is unconfirmed; Judge B's 50 reads the same figure as a weaker item, which the 16% does not support. The key_unconfirmed flag means the 16% is not certain, but the examiner's misconception note is consistent with A being the key and the 16% belonging to it. Keep high confidence on the same skill and format, and settle at 35 to reflect the flag.",
+   "judges": {
+    "a": [
+     30,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-5-4-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4b"
+   ],
+   "basis": "Secondary current scales inversely with turns ratio; multiply-by-ratio distractor (1000 A) is common; similar current item scored 45%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4c"
+   ],
+   "basis": "Written transformer explanation needing changing flux and induction; closest transformer explain item scored 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q7",
+    "physics-2023-e1-Q4a"
+   ],
+   "basis": "Recall that laminations reduce eddy currents; a short transformer recall item was answered well (80%).",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-6",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q5a"
+   ],
+   "basis": "Recall of P=I^2R for line loss; transmission-loss recall scored 90%, but the V^2/R distractor is tempting.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7a",
+    "physics-2023-e1-Q7c"
+   ],
+   "basis": "Loss scales with 1/V^2 so a tenfold voltage rise gives a hundredfold reduction; the 1/10 trap is common; similar item scored 55%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-8",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q6a"
+   ],
+   "basis": "Single-step ratio for secondary turns (1800x11/66); same transformer-voltage relationship scored 80%.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-9",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7b",
+    "physics-2022-e1-Q5b",
+    "physics-2022-e1-Q5c"
+   ],
+   "basis": "Two steps: I=P/V then I^2R; matched line-loss item scored 45%, and students often misapply the full line voltage.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-10",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7b"
+   ],
+   "basis": "Load-end voltage needs V minus IR; the 200 V distractor (drop alone) is attractive; matched item scored 45%.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7a",
+    "physics-2021-e1-Q7b"
+   ],
+   "basis": "Conceptual reason V^2/R misuses the transmission voltage; explain-type line-loss evidence scored 30%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-12",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q7a"
+   ],
+   "basis": "Written explanation linking higher voltage, lower current and I^2R loss; matched explain item scored 30%.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q6a"
+   ],
+   "basis": "Single-step ratio (4800x12/240 = 240 turns); inverted-ratio distractor 96 000 is common.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-14",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4b"
+   ],
+   "basis": "Primary current from power over primary voltage; secondary-voltage distractor 5.0 A catches students; similar item scored 45%.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q7",
+    "physics-2023-e1-Q4a"
+   ],
+   "basis": "Recall of soft iron concentrating flux; plausible permanent-magnet distractor; short transformer item scored 80%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7c",
+    "physics-2022-e1-Q5c",
+    "physics-2023-e1-Q7c"
+   ],
+   "basis": "Two-part line-loss calculation at 415 V and 11 kV with large currents; matched line-loss item scored 40%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4b"
+   ],
+   "basis": "Tie-break. The cited 2023 item (45%, 2 marks) is a quantitative primary-current calculation, not a qualitative step-down choice, so it is a weak anchor and only puts a ceiling on the estimate. Judge A's 78 underweights the near-duplicate distractors B and D, which differ by one word and are a deliberate trap. Judge B's 55 is slightly low for a 1-mark qualitative MCQ with three clearly wrong options. Anchored on the MCQ base rate of 65.4 and adjusted down for the distractor design, settled at 62 (3-star band).",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-5-4-18",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q5",
+    "physics-2023-e1-Q4a"
+   ],
+   "basis": "Frequency is unchanged through a transformer; recall item with a mild 500 Hz trap.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-19",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q7c"
+   ],
+   "basis": "Losses fall with the square of transmission voltage, so doubling gives one quarter; the halving trap is common.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4c"
+   ],
+   "basis": "Written eddy-current explanation needing both eddy-current heating and insulated breaks; only related evidence.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q5b",
+    "physics-2022-e1-Q5c"
+   ],
+   "basis": "Percentage loss needs I=P/V, I^2R and a percentage conversion; power-line calc scored 60% with maths errors noted.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-22",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4c"
+   ],
+   "basis": "Recall that transformers allow voltage change in AC; distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q7a",
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Turns ratio 22000/415 (about 53:1); inversion and decimal-place distractors catch students.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-24",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q4b"
+   ],
+   "basis": "Primary current from secondary power plus a turns ratio; near-identical skill scored 45% with two parts here.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-25",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q7b"
+   ],
+   "basis": "Voltage drop IR and power I^2R from a 20 kW load; matched line-loss item scored 45%.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-4-c1",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q7b",
+    "physics-2021-e1-Q7c",
+    "physics-2023-e1-Q7c"
+   ],
+   "basis": "Compare line losses at two voltages (factor of 100); two calculations plus comparison; closest line-loss item scored 40%.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-1",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "f=c/lambda with nm-to-m conversion; exponent distractors catch unit slips; same frequency-from-wavelength skill scored 70%.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Frequency is unchanged on refraction; common misconception is that wavelength or frequency changes.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Recall that accelerating charges produce EM waves; the steady-DC distractor is a mild trap.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-4",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q14",
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Recall of E and B orientation in an EM wave; transverse-wave ideas scored 85%, but field orientation is less secure.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "lambda=c/f at 100 MHz; reciprocal distractor 0.33 m; frequency-from-wavelength item scored 70%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-6",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Recall of Maxwell's theoretical contribution; historical name with no computation.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-7",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Recall that violet has the highest visible frequency; colour-order item scored 67%, so not trivial.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q13",
+    "physics-2023-mc-Q19",
+    "physics-2023-mc-Q7"
+   ],
+   "basis": "Period as reciprocal of frequency with exponents; distractors include 6.0x10^-7 s (a wavelength value).",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-9",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "lambda=c/f for 532 nm; inverted and unit-slip distractors catch students; same skill scored 70%.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2023-mc-Q12",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Wavelength in a medium via v/f; vacuum-wavelength distractor (600 nm) traps two-stage reasoning; similar step scored 55%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Recall that light needs no medium while sound does; distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q13"
+   ],
+   "basis": "Amplitude sets intensity; the amplitude/frequency reading item scored 55%, so the link is not fully secure.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-13",
+   "p": 61,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Matching the slower-in-water result to the wave model; history recall with Newton as a close distractor; classification item scored 62%.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-14",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15",
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Photoelectric effect is the observation the wave model cannot explain; matched evidence item scored 81%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     82,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-15",
+   "p": 69,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Classify 1.0x10^-10 m radiation as X-rays; EM-spectrum matching item scored 70%.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-16",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q19",
+    "physics-2022-mc-Q12"
+   ],
+   "basis": "Phase difference from 900 nm over 600 nm (1.5 wavelengths) needs multi-step reasoning; quarter-cycle trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-17",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14",
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Definition of a wavefront as a same-phase surface; recall with plausible particle-path distractor; related wave item scored 72%.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "EM waves share vacuum speed with different frequencies; X-ray-fastest distractor is a common misconception.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q14",
+    "physics-2021-e1-Q13b",
+    "physics-2023-e1-Q4c"
+   ],
+   "basis": "Written explanation of self-sustaining EM fields; explain items in waves scored about 60%, no close match.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-6-1-20",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Tie-break. Both judges cite the same verified entry (2022 written item on wavelength from frequency, mean 1.1 of 2 marks, 55%). Judge A's 65 treats the 1-mark, single-step version as easier than the matched item without a cited reason. Judge B's 52 is a little below the matched figure, and the exponent handling is routine. The question is one-step and worth 1 mark, so it sits slightly above the matched 55%. Settled at 60 (3-star band).",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

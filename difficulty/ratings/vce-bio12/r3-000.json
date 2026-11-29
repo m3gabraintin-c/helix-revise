@@ -1,0 +1,1166 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-000.json",
+ "items": [
+  {
+   "id": "bio12a1-ct-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a basic cell theory principle with an obvious correct option; no close Units 3&4 evidence.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Two-step cube SA and volume calculation as an MCQ, analogous to 2022-mc-q4 calculation, but SA:V is harder.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12",
+    "biology-2023-mc-q24",
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Concept of SA:V change with size in cell structure MCQ; similar area items average about 70%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a",
+    "biology-2021-mc-q12",
+    "biology-2023-mc-q35"
+   ],
+   "basis": "Reasoning about diffusion into agar cubes; area reasoning in membrane transport scored about 35% in written form.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-5",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recognising a structural adaptation to low SA:V; cell structure MCQs average about 70%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a",
+    "biology-2020-e1-q3a",
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark explain-why answer needing SA:V and diffusion link; analogous explain items scored about 35%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-7",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2020-e1-q2c",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Three-mark cube SA and volume calculations plus comparison; multi-step written items scored about 45%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-8",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Historical link between microscope development and cell theory; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-9",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pasteur swan-neck inference with one clearly wrong option; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-10",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Choosing the smallest cube as highest SA:V; a basic size-ratio idea in the cell structure area.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-11",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12",
+    "biology-2021-mc-q40"
+   ],
+   "basis": "Evaluating a size-doubling claim against SA:V; requires reasoning rather than recall.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Reverse calculation from SA to SA:V with distractors such as 6:1; calculation MCQ analogue.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-13",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Requires finding side from volume (cube root) before SA:V; harder calculation MCQ analogue.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-14",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Volume scale factor for a cube with side change 2 to 6; the common error of 3 lowers success.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of typical animal cell diameter; no matching statistic in the pack. Two distractors (1 mm, 10 cm) are clearly wrong, but 100 nm is a plausible bacterial-scale confusion, so 85 (judge a) overstates and 70 (judge b) understates.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-ct-16",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit conversion mm to µm in an MCQ; calculation analogue, single step.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-17",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Box-shaped SA and volume calculation with three dimensions; multi-step calculation analogue.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-18",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recall of which microscope resolves membranes and ribosomes. biology-2021-mc-q12 (71%) is in the same area (cell structure) but is not a close skill match, so medium only. The compound light microscope distractor is plausible for novices, so the rating sits between the two judges.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-ct-19",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that bacteria are the smallest of the listed cells; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the pair of scientists who proposed cell theory; no verified statistic. Hooke and van Leeuwenhoek and Redi and Pasteur are plausible distractors, and the 1838/1839 dates are the only cue. Judge b (40) is closer than judge a (55).",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-ct-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Comparing total SA and SA:V of one large versus eight small cubes; concept in cell structure area.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q29"
+   ],
+   "basis": "Identify the calibration tool for an eyepiece graticule. Three distractors are clearly unrelated (thermometer, pH meter, balance), so students need only recall the stage micrometer. biology-2021-mc-q29 (79%) is the nearest verified analogue on measurement and methods, a loose match. Judge a (82) is the better fit.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-ct-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Requires SA and volume for a cube (SA 24, V 8, ratio 3:1) and a 1x2x4 box (SA 28, V 8, ratio 3.5:1), then a comparison. Near-miss distractor (3:1 vs 2.9:1) and the equal-volume trap. biology-2022-mc-q4 (77%) is a one-step calculation MCQ, a weak analogue for a two-shape comparison, so this sits well below its 77%.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-ct-24",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2020-e1-q2c",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Three-mark calculation of SA, volume and ratio with working; multi-step written analogue.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a",
+    "biology-2021-e1-q11cii"
+   ],
+   "basis": "Two-mark evaluation of a claim using SA:V; explain-type written item scored about 35%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-26",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing magnification from resolution; a common confusion, no verified evidence.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-27",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Two-step calculation with mm to µm conversion; calculation written analogue.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-28",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of Virchow's contribution to cell theory; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ct-29",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Describing an inverse relationship from data and explaining with SA and volume; data reasoning written analogue.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-cs-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Doubling side length and the effect on SA:V; the halving answer is a common misconception.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that ribosomes occur in both cell types; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Classify a single cell from features. The stem clearly gives circular DNA, plasmids and no membrane-bound organelles, so reasoning is short. The cell wall pulls some students to plant or fungal cell. biology-2021-mc-q12 is in the same area (cell structure) but is not a close match. Judge a (60) underweights the explicit prokaryote features; judge b (85) ignores the cell-wall distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pe-3",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Light microscope difference between plant and animal cells; a common cell wall and vacuole feature.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-4",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing typical size ranges of prokaryotes and eukaryotes; several similar-looking options.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-5",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Prokaryote DNA location and form; distractors are plausible eukaryote features.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two structural differences in a two-mark recall answer; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a plant cell from organelles with a justification; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining advantages of compartmentalisation; abstract reasoning, no verified evidence.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-9",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of bacterial cell wall material; cellulose is a plausible distractor.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-10",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising 70S ribosomes in mitochondria; requires linking endosymbiosis to organelles, no verified evidence.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-11",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of plasmid function; no verified statistic. Option A (main chromosome) is a strong distractor because it is a true feature of prokaryotes, while C (glycogen) and D (aerobic respiration) are clearly off. Between judge a (70) and judge b (50).",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pe-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Unit conversion and magnification calculation as MCQ; calculation analogue, two steps.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain why the electron microscope resolves ribosomes, via wavelength. No verified statistic. Options C and D are clearly wrong, but B (stains) is a plausible misconception, and the wavelength reasoning is abstract for Year 11. Judge a (55) is the better fit.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pe-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising bacterial-like features as evidence for endosymbiosis; the correct option is clear.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the bacterial capsule and its role; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-16",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining rapid bacterial growth via binary fission; the correct option is distinct.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a eukaryote; cyanobacteria may confuse students as algae.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Counting cells along a diameter requires dividing sizes; calculation MCQ analogue.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-19",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cytoplasm contents of prokaryotes; distractors are plausible, no verified evidence.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-20",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chloroplast identified by distribution and own DNA; the vacuole distractor is a common confusion.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-21",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining penicillin selectivity from cell wall differences; reasoning item, no verified evidence.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-22",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of pili and their attachment role; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Identifying the side change that gives 3:1 from 6:1; reasoning with cube SA:V calculation analogue.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-24",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark recall of ribosome function; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining turgor from the vacuole in a two-mark answer; no verified evidence on this topic.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Two-step calculation with mm to µm conversion and magnification; calculation written analogue.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii",
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark description of membrane role; membrane-function written analogue scored about 55%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-28",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c",
+    "biology-2021-e1-q11ci",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Three-mark SA:V calculation with explanation; multi-step written analogue.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-pe-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Three-mark multi-step calculation: total magnification 10 x 40 = 400, convert 8 mm to 8000 um, divide to get 20 um. Common errors are mm to um conversion and multiplying where dividing is needed. biology-2020-e1-q10ci (a numeric calculation from data, 0.8/1) is the same skill type; biology-2020-e1-q2c (1.9/4, multi-mark written) is an anchor for multi-part written scores, not a close match. Judge a (30) is slightly low for a single-operation chain, and judge b (45) is slightly high for the conversion step.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-pe-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c",
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Four-mark comparison of bacterial and liver cells across four criteria; comparison written analogue.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

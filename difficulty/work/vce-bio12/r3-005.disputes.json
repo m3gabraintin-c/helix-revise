@@ -1,0 +1,230 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-005.json",
+ "disputes": [
+  {
+   "id": "bio12a1-pl-14",
+   "a": {
+    "id": "bio12a1-pl-14",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Pressure-flow hypothesis is a long four-part option set; no pack entry covers phloem transport."
+   },
+   "b": {
+    "id": "bio12a1-pl-14",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Pressure flow hypothesis needs a multi-step explanation; the correct option is long and the rest are clearly wrong."
+   }
+  },
+  {
+   "id": "bio12a1-pl-17",
+   "a": {
+    "id": "bio12a1-pl-17",
+    "p": 86,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-step rate calculation (4.5 mL over 3 h); the main risk is unit or division error."
+   },
+   "b": {
+    "id": "bio12a1-pl-17",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-step rate calculation (4.5 mL / 3 h) with common-error distractors."
+   }
+  },
+  {
+   "id": "bio12a1-pl-20",
+   "a": {
+    "id": "bio12a1-pl-20",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q1a"
+    ],
+    "basis": "Night-time stomatal closure needs the K+ mechanism reasoned in reverse; distractors are plausible."
+   },
+   "b": {
+    "id": "bio12a1-pl-20",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Stomatal closure at night needs a mechanism link (K+ uptake and turgor)."
+   }
+  },
+  {
+   "id": "bio12a1-pl-22",
+   "a": {
+    "id": "bio12a1-pl-22",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two-mark definition of transpiration plus location; standard recall with no pack entry."
+   },
+   "b": {
+    "id": "bio12a1-pl-22",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two-mark definition plus location; recall."
+   }
+  },
+  {
+   "id": "bio12a1-pl-23",
+   "a": {
+    "id": "bio12a1-pl-23",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Needs the dead-at-maturity fact and a linked consequence for flow; no pack entry."
+   },
+   "b": {
+    "id": "bio12a1-pl-23",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two linked ideas (dead xylem, continuous water column), 2 marks."
+   }
+  },
+  {
+   "id": "bio12a1-pl-24",
+   "a": {
+    "id": "bio12a1-pl-24",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-step causal chain (soil water, stomata, CO2, photosynthesis) is hard to complete fully."
+   },
+   "b": {
+    "id": "bio12a1-pl-24",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q2b"
+    ],
+    "basis": "Three-step causal chain for reduced photosynthesis; analogous to a verified 4-mark photosynthesis explanation (mean 45%)."
+   }
+  },
+  {
+   "id": "bio12a1-pl-25",
+   "a": {
+    "id": "bio12a1-pl-25",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-mark explanation that links cuticle, stomata and the effect of damage; no pack entry."
+   },
+   "b": {
+    "id": "bio12a1-pl-25",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Cuticle function and effect of damage, 3 marks; reasoning chain with straightforward content."
+   }
+  },
+  {
+   "id": "bio12a2-dig-4",
+   "a": {
+    "id": "bio12a2-dig-4",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires linking optimum pH to pepsin; the data are simple but the enzyme-to-site link is needed."
+   },
+   "b": {
+    "id": "bio12a2-dig-4",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "pH profile must be linked to pepsin; requires reasoning from the data."
+   }
+  },
+  {
+   "id": "bio12a2-dig-12",
+   "a": {
+    "id": "bio12a2-dig-12",
+    "p": 62,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Option B is long and combines three functions, which lowers the chance of a full match."
+   },
+   "b": {
+    "id": "bio12a2-dig-12",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Functions of hydrochloric acid; the correct option is the long one."
+   }
+  },
+  {
+   "id": "bio12a2-dig-23",
+   "a": {
+    "id": "bio12a2-dig-23",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-mark definition of peristalsis needs the wave-like and smooth-muscle detail."
+   },
+   "b": {
+    "id": "bio12a2-dig-23",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Define peristalsis, 1 mark; recall with some vague answers."
+   }
+  },
+  {
+   "id": "bio12a2-dig-25",
+   "a": {
+    "id": "bio12a2-dig-25",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two marks need churning plus surface area for enzyme action; students often give only one."
+   },
+   "b": {
+    "id": "bio12a2-dig-25",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Stomach muscle churning and surface area; 2 linked points."
+   }
+  },
+  {
+   "id": "bio12a2-dig-30",
+   "a": {
+    "id": "bio12a2-dig-30",
+    "p": 30,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two marks need self-digestion and enterokinase activation; the enterokinase step is often missing."
+   },
+   "b": {
+    "id": "bio12a2-dig-30",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Explain why trypsinogen is secreted inactive; requires two linked reasons."
+   }
+  },
+  {
+   "id": "bio12a2-endex-4",
+   "a": {
+    "id": "bio12a2-endex-4",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Glucose reabsorption site needs the PCT detail; a long option set lowers the rate."
+   },
+   "b": {
+    "id": "bio12a2-endex-4",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Complete reabsorption of glucose in proximal tubule; recall with plausible distractors."
+   }
+  }
+ ]
+}

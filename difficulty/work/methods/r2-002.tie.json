@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "methods-3-1-6",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Judge A holds: the maximal domain of a reciprocal of a quadratic is recognition in an MCQ, so set notation is not the barrier. The matched statistic is 88 for the square-root-of-quadratic domain, which is one restriction and easier. The reciprocal needs both roots excluded, and the (-3,3) and R\\{3} distractors are real traps, so it sits below 88."
+  },
+  {
+   "id": "methods-3-1-21",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q4"
+   ],
+   "basis": "Judge B holds: the cited evidence is numeric composite evaluation (75 from a table) and 2020 point values (84), but symbolic self-composition adds an algebra step. The 9x-4 distractor is the common slip of not multiplying the constant by 3, so the rating sits below the numeric evidence."
+  },
+  {
+   "id": "methods-3-2-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Neither judge is fully right. Judge A used 2018 q7 (83), which tests finding a constant, not inverting. The closest inverse-with-domain evidence is 2024 q6 (50) and 2022 q6 (47, examiner note on inverse domain and range). The log inverse is more routine than the homographic case, so the rating sits between 50 and Judge A 60."
+  }
+ ]
+}

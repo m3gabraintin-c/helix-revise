@@ -1,0 +1,1153 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-000.json",
+ "items": [
+  {
+   "id": "methods12a1-lin-1",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-step gradient from two points; no linear-graph entry in the Units 3&4 pack.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Perpendicular gradient then point-gradient form, two steps with a common forgotten-point distractor.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Midpoint formula by substitution; routine Unit 1 skill.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-4",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distance formula with a simple square-root result; no pack entry on distance.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Parallel condition gives a parameter; similar linear-system parameter reasoning in the pack at 55%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-step perpendicular bisector (midpoint, gradient, equation) written for 3 marks.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Solving two linear equations and interpreting the solution as an intersection; intersection skill at 90% in pack.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Context interpretation of gradient and intercept plus a linear solve for 3 marks.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-9",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gradient from general form needs rearranging; sign-error distractor.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Y-intercept from general form by substitution; axial-intercept skill at 90% in pack.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-11",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-point line equation with intercept; two steps.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-12",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-e2-1a"
+   ],
+   "basis": "X-intercept by setting y to zero; axial-intercept skill at 90% in pack.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distance with negative coordinates; routine but several arithmetic steps.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-14",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Midpoint used backwards to find an endpoint; two coordinate equations.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci",
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Intersection of two lines by substitution; intersection skill at 90% in pack.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-16",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Perpendicular gradient from general form; sign distractor.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parallel line through a point; gradient and point-substitution.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-18",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Collinearity via equal gradients solved for an unknown coordinate.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-19",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gradient from angle of inclination needs tan of 60 degrees; trig link is not in the pack.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise a vertical line and its undefined gradient; conceptual but short.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gradient then y-intercept by substitution; a few steps with negative values.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Triangle area from intercepts; one step, distractor is omitting the half.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-23",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Substitute each point into the line; routine check.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-24",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Recognising infinitely many solutions for dependent lines; matches the pack's linear-system parameter item at 55%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-25",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Perpendicular gradient from general form then solve for k; two steps.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-26",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horizontal line through two points with equal y-values.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-27",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-point gradient and point-gradient form for 2 marks.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-28",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distance with a square root and midpoint for 3 marks.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-29",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark proof using perpendicular gradients, lengths and triangle area.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-30",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Intersection of a line and a general linear equation solved by substitution; intersection skill at 90% in pack.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-31",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gradient formula solved for an unknown coordinate; 2 marks.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-32",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rearrange to gradient, then parallel line through a point; 3 marks.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-33",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Break-even by equating two linear costs, then compare at a value; 4 marks of context.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-34",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Intercepts and gradient from a general form for 3 marks; axial-intercept skill at 90% in pack.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-35",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equidistant point on the x-axis needs a squared-distance equation; several algebra steps.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-36",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Collinearity by comparing gradients; 2 marks.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-37",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Midpoint used to find an endpoint, then a distance; 3 marks.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-lin-38",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Point-gradient form rearranged to general form, then x-intercept; 3 marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-lf-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Perpendicular gradient then point-gradient form; distractors cover sign and reciprocal errors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q5",
+    "methods-2022-mc-q4"
+   ],
+   "basis": "Recognising a non-function from repeated inputs; same functions area, no close skill match.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain of a square-root function; closely related 1-mark domain item at 88% in pack.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Range of a quadratic by completing the square; range skill at 80% in pack, but the quadratic step adds demand.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3",
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Range of a shifted reciprocal function; similar reciprocal-range item at 48% in pack.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interval notation for a strict and non-strict inequality; recall with one correct form.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Function evaluation and expansion in a, three parts for 3 marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Domain and range of a semicircle plus an explanation for 4 marks; domain and range skills in pack at 80-88%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18",
+    "methods-2021-mc-q9",
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Piecewise evaluation and range over split domains for 4 marks; split-domain range items in pack at 43-56%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-9",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Maximal domain of a reciprocal with a linear denominator; domain-choice item at 88% in pack.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Range of a square-root with a shift; range skill at 80% in pack.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18",
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Range of a downward quadratic requires vertex reasoning; split-domain range item at 43% in pack.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-12",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q9"
+   ],
+   "basis": "Range of a linear function on a closed interval; restricted-domain range item at 56% in pack.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q5",
+    "methods-2022-mc-q4"
+   ],
+   "basis": "Identify a function from equation forms; same functions area, no close skill match.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-14",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q13",
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain combining a square root and a denominator; domain items in pack at 39-88%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-15",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Recognise a one-to-one function from a basic cubic; one-to-one item at 74% in pack.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Converting a compound inequality set to interval union notation.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-17",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct substitution into a quadratic; one step.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q9",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Range of an absolute-value shift; range skill at 80% in pack.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q13",
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain of a reciprocal square root needs strict inequality; domain items in pack at 39-88%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-20",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2diii",
+    "methods-2023-mc-q9"
+   ],
+   "basis": "Evaluate a piecewise function at two points and add; piecewise item at 40% in pack, but this is only evaluation.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-fdr-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3",
+    "methods-2021-mc-q9",
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Tie-break: f(x)=x² on [−2,3) has range [0,9). The minimum 0 sits inside the domain, so students must not take the endpoint value 4 as the minimum (kills [4,9)). The upper bound 9 is excluded because 3 is excluded from the domain (kills [0,9]). Both traps are strong, and the four options are all plausible, so this sits below the Functions MCQ base rate (55.7) and the Functions area mean (58.7). Judge A's p=25 is too low: it ignores that the minimum is attained in the interior and that the answer is a single standard step. Judge B's p=55 is too high: it ignores the half-open endpoint trap, and the closest pack analogue, methods-2018-mc-q3 (range of a reciprocal function on a half-open interval, 48% correct), sits below 55. Analogues: 2018-q3 at 48, 2021-q9 at 56, 2020-q18 at 43. Adjusted to 42 (4 stars). Pack data is Units 3&4 and is used only for analogous skills; confidence capped at medium.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

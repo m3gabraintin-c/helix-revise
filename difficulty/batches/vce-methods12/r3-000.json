@@ -1,0 +1,769 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a2-uc-30",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Evaluate sin(π/6) cos(π/3) + tan(π/4) exactly. (2 marks)",
+   "model_answer": "sin(π/6) = 1/2, cos(π/3) = 1/2, tan(π/4) = 1 [1]. (1/2)(1/2) + 1 = 5/4 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-uc-31",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Solve 2 sin θ − √3 = 0 for θ in [0, 2π]. (2 marks)",
+   "model_answer": "sin θ = √3/2 [1]. θ = π/3 and θ = 2π/3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-uc-32",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "The point P(3/5, y) lies on the unit circle in quadrant 4 and corresponds to angle θ. Find y, and the exact values of sin θ and tan θ. (3 marks)",
+   "model_answer": "x² + y² = 1 so y² = 1 − 9/25 = 16/25 [1]. Quadrant 4 so y = −4/5 and sin θ = −4/5 [1]. tan θ = y/x = (−4/5)/(3/5) = −4/3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-uc-33",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "A sector of a circle of radius 9 cm has arc length 6π cm. Find the angle at the centre in radians and in degrees, and the area of the sector. (3 marks)",
+   "model_answer": "θ = l/r = 6π/9 = 2π/3 radians [1]. In degrees 2π/3 × 180/π = 120° [1]. Area = ½r²θ = ½ × 81 × 2π/3 = 27π cm² [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-uc-34",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Evaluate cos(5π/3) + sin(5π/6) − tan(5π/4) exactly, showing the quadrant and reference angle for each term. (4 marks)",
+   "model_answer": "cos(5π/3): quadrant 4, reference angle π/3, cos positive so 1/2 [1]. sin(5π/6): quadrant 2, reference angle π/6, so 1/2 [1]. tan(5π/4): quadrant 3, reference angle π/4, tan positive so 1 [1]. Total = 1/2 + 1/2 − 1 = 0 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-uc-35",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of sin(5π/4) is",
+   "options": [
+    "√2/2",
+    "−√2/2",
+    "−1/2",
+    "−√3/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-36",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of cos(−2π/3) is",
+   "options": [
+    "√3/2",
+    "−√3/2",
+    "1/2",
+    "−1/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-uc-37",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "Without a calculator, find the exact values of sin(−7π/6) and cos(−7π/6). (2 marks)",
+   "model_answer": "−7π/6 is coterminal with 5π/6 (add 2π), which is in quadrant 2 with reference angle π/6. [1] sin(−7π/6) = 1/2 and cos(−7π/6) = −√3/2. [1]",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-uc-38",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "written",
+   "prompt": "A sector of a circle of radius 12 cm has area 54π cm². Find the angle at the centre in radians and the exact arc length of the sector. (2 marks)",
+   "model_answer": "Area = ½r²θ gives 54π = 72θ, so θ = 3π/4. [1] Arc length = rθ = 12 × 3π/4 = 9π cm. [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-methods12-uc-c1",
+   "topic": "Circular functions",
+   "subtopic": "Unit circle and exact values",
+   "type": "mcq",
+   "prompt": "The exact value of sin(2π/3) + cos(5π/3) is:",
+   "options": [
+    "(√3 − 1)/2",
+    "(1 − √3)/2",
+    "−(√3 + 1)/2",
+    "(√3 + 1)/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-1",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The function f(x) = 3 sin(2x) + 1 has amplitude and period",
+   "options": [
+    "3 and π",
+    "3 and 2π",
+    "3 and 4π",
+    "6 and π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-2",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The range of y = −2cos(x) + 4 is",
+   "options": [
+    "[4, 6]",
+    "[2, 6]",
+    "[−6, −2]",
+    "[−2, 2]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-3",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The period of y = cos(πx/2) is",
+   "options": [
+    "4π",
+    "4",
+    "2",
+    "π"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-4",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "A sine graph has maximum value 5, minimum value −1 and period 8. A possible rule is",
+   "options": [
+    "y = 3 sin(πx/8) + 2",
+    "y = 3 sin(πx/4) + 2",
+    "y = 5 sin(πx/4) − 1",
+    "y = 6 sin(πx/4) + 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-5",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The number of x-intercepts of y = cos(2x) for 0 ≤ x ≤ 2π is",
+   "options": [
+    "8",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-6",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "For y = 2 sin(3x − π) + 1, state the amplitude, period, range and horizontal translation from y = 2 sin(3x) + 1, and find the y-intercept. (4 marks)",
+   "model_answer": "Write as 2 sin(3(x − π/3)) + 1; amplitude 2; period 2π/3; range [−1, 3]; translated π/3 to the right; y-intercept: 2 sin(−π) + 1 = 1.",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sc-7",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "Give the coordinates of the five key points of y = −cos(2x) for 0 ≤ x ≤ π, and describe the shape. (3 marks)",
+   "model_answer": "(0, −1), (π/4, 0), (π/2, 1), (3π/4, 0), (π, −1); one full period (period π), starting at a minimum, rising to a maximum at π/2 then returning; amplitude 1.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sc-8",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "The depth of water in a harbour is h(t) = a cos(bt) + c metres, t hours after high tide at t = 0. High tide is 6 m and the next low tide is 2 m, 6 hours later. Find a, b and c, then find the times in [0, 12] when the depth is at least 5 m. (4 marks)",
+   "model_answer": "Period 12 so b = 2π/12 = π/6; a = (6 − 2)/2 = 2; c = 4; h = 2cos(πt/6) + 4; h ≥ 5 means cos(πt/6) ≥ 1/2, so πt/6 ∈ [0, π/3] or [5π/3, 2π]; t ∈ [0, 2] and [10, 12].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sc-9",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The period of y = sin(x/3) is",
+   "options": [
+    "6π",
+    "3π",
+    "π/3",
+    "2π/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-10",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The amplitude of y = −4 sin(x) is",
+   "options": [
+    "−4",
+    "4",
+    "8",
+    "1/4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-11",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The smallest positive x-intercept of y = sin(2x) is",
+   "options": [
+    "π",
+    "π/4",
+    "2π",
+    "π/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-12",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The range of y = 3 sin(x) − 2 is",
+   "options": [
+    "[−5, 1]",
+    "[−3, 3]",
+    "[−1, 5]",
+    "[−2, 1]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-13",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The maximum value of y = 5 cos(2x) + 3 is",
+   "options": [
+    "5",
+    "8",
+    "10",
+    "13"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-14",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The graph of y = sin(x − π/4) is obtained from y = sin(x) by a translation of",
+   "options": [
+    "π/4 units to the left",
+    "π/4 units up",
+    "π/4 units to the right",
+    "π/4 units down"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-15",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The smallest positive value of x for which y = cos(x + π/3) has a maximum is",
+   "options": [
+    "π/3",
+    "2π/3",
+    "4π/3",
+    "5π/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-16",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The graph of y = sin(x) can be transformed onto y = cos(x) by translating it",
+   "options": [
+    "π/2 units to the left",
+    "π/2 units to the right",
+    "π units to the left",
+    "π/2 units up"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-17",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The period of y = 2 sin(4πx) is",
+   "options": [
+    "2",
+    "1/2",
+    "π/2",
+    "1/4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-18",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The number of complete cycles of y = sin(3x) for 0 ≤ x ≤ 2π is",
+   "options": [
+    "6",
+    "2",
+    "3",
+    "1/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-19",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The graph of y = sin(2x) is obtained from y = sin(x) by a dilation of",
+   "options": [
+    "factor 2 from the y-axis",
+    "factor 2 from the x-axis",
+    "factor 1/2 from the x-axis",
+    "factor 1/2 from the y-axis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-20",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "A cosine graph has amplitude 2, period π and a maximum at (0, 2). A possible rule is",
+   "options": [
+    "y = 2cos(2x)",
+    "y = 2cos(x)",
+    "y = 2sin(2x)",
+    "y = 2cos(πx)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-21",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The number of solutions of sin(x) = 0.3 for 0 ≤ x ≤ 4π is",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-22",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "Which statement about the graphs of sine and cosine is correct?",
+   "options": [
+    "sin(−x) = −sin(x), so y = sin(x) has rotational symmetry about the origin",
+    "y = sin(x) is symmetric about the y-axis",
+    "cos(−x) = −cos(x)",
+    "y = cos(x) has rotational symmetry about the origin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-23",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The first positive value of x at which y = 4 sin(x/2) reaches its maximum is",
+   "options": [
+    "π/2",
+    "π",
+    "2π",
+    "4π"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-24",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "Which of the following functions has period 2?",
+   "options": [
+    "y = sin(2x)",
+    "y = sin(x/2)",
+    "y = sin(πx)",
+    "y = sin(2πx)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-25",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "Give the coordinates of the five key points of y = 3 sin(x/2) for 0 ≤ x ≤ 4π. (3 marks)",
+   "model_answer": "Period = 2π ÷ (1/2) = 4π, so one full cycle is drawn [1]; amplitude 3 gives maximum 3 and minimum −3 [1]; key points (0, 0), (π, 3), (2π, 0), (3π, −3), (4π, 0) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sc-26",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "A cosine graph has a maximum value of 7, a minimum value of 1, period 4π and a maximum at x = 0. Find its rule in the form y = a cos(bx) + c. (3 marks)",
+   "model_answer": "Amplitude a = (7 − 1)/2 = 3 [1]; c = (7 + 1)/2 = 4 [1]; b = 2π/4π = 1/2, so y = 3cos(x/2) + 4 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sc-27",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "The temperature T °C in a cool room is modelled by T = 15 − 6cos(πt/12), where t is the time in hours after midnight, 0 ≤ t ≤ 24. State the period, the maximum and minimum temperatures with the times they occur, and the temperature at 6 am. (4 marks)",
+   "model_answer": "Period = 2π ÷ (π/12) = 24 hours [1]; minimum 15 − 6 = 9 °C at t = 0 and t = 24 (midnight) [1]; maximum 15 + 6 = 21 °C at t = 12 (noon) [1]; at t = 6, cos(π/2) = 0 so T = 15 °C [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sc-28",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "Describe the sequence of transformations that maps y = sin(x) onto y = −2 sin(x/3), and state the period and range of the image. (4 marks)",
+   "model_answer": "Dilation of factor 2 from the x-axis [1] and reflection in the x-axis [1]; dilation of factor 3 from the y-axis [1]; period 6π and range [−2, 2] [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sc-29",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "For y = cos(2x + π/3) − 2, write the rule in the form y = cos(2(x − h)) + k, then state the translation from y = cos(2x), the period and the range. (4 marks)",
+   "model_answer": "y = cos(2(x + π/6)) − 2, so h = −π/6, k = −2 [1]; translated π/6 units to the left and 2 units down [1]; period 2π/2 = π [1]; range [−3, −1] [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sc-30",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "A sine graph y = a sin(bx), with a > 0, has amplitude 3 and period 2π/3. Find a and b, then find the value of y when x = π/12. (3 marks)",
+   "model_answer": "a = 3 [1]; b = 2π ÷ (2π/3) = 3, so y = 3 sin(3x) [1]; y = 3 sin(π/4) = 3√2/2 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sc-31",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "For y = 2cos(x − π/3) with 0 ≤ x ≤ 2π, find the coordinates of the maximum point and minimum point, and the y-intercept. (3 marks)",
+   "model_answer": "Maximum when x − π/3 = 0: (π/3, 2) [1]; minimum when x − π/3 = π: (4π/3, −2) [1]; y-intercept: 2cos(−π/3) = 1, so (0, 1) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sc-32",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "State the range of y = 4 − 3 sin(2x). (1 mark)",
+   "model_answer": "sin(2x) ∈ [−1, 1], so −3 sin(2x) ∈ [−3, 3] and the range is [1, 7] [1].",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-33",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The function y = −3cos(πx/4) has amplitude and period",
+   "options": [
+    "3 and 8",
+    "−3 and 8",
+    "3 and 4",
+    "3 and π/4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-34",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "The range of y = 1 − 4 sin(x) is",
+   "options": [
+    "[−4, 4]",
+    "[−5, 3]",
+    "[−3, 5]",
+    "[1, 5]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-35",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "A sine graph passes through (0, 1) rising, has maximum value 4, minimum value −2 and period π. A possible rule is",
+   "options": [
+    "y = 3 sin(x/2) + 1",
+    "y = 6 sin(2x) + 1",
+    "y = 3 sin(2x) − 1",
+    "y = 3 sin(2x) + 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sc-36",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "The height H metres of a seat on a Ferris wheel is H(t) = 12 − 10cos(πt/20), where t is the time in seconds after the seat is at its lowest point. Find the period, the maximum height, the minimum height and the height at t = 10. (4 marks)",
+   "model_answer": "Period = 2π ÷ (π/20) = 40 seconds. [1] Maximum height = 12 + 10 = 22 m. [1] Minimum height = 12 − 10 = 2 m. [1] H(10) = 12 − 10cos(π/2) = 12 m. [1]",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sc-37",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "written",
+   "prompt": "A function of the form y = a sin(bx), with a > 0 and b > 0, has period π and passes through the point (π/6, 2). Find the exact values of a and b. (3 marks)",
+   "model_answer": "Period π gives b = 2π/π = 2. [1] Substituting, a sin(π/3) = 2, so a(√3/2) = 2. [1] a = 4/√3 = 4√3/3. [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-gs-c1",
+   "topic": "Circular functions",
+   "subtopic": "Graphs of sine and cosine",
+   "type": "mcq",
+   "prompt": "For y = 3sin(2x) + 1, the amplitude, period and range are:",
+   "options": [
+    "3, 2π, [−2, 4]",
+    "2, π, [−1, 3]",
+    "3, π, [−2, 4]",
+    "3, π/2, [−3, 3]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-1",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The period of y = tan(2x) is",
+   "options": [
+    "2π",
+    "π",
+    "π/4",
+    "π/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-2",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The vertical asymptotes of y = tan(x/2) for −2π < x < 2π are",
+   "options": [
+    "x = 0, ±2π",
+    "x = ±π/4",
+    "x = ±π/2",
+    "x = ±π"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-3",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The x-intercepts of y = tan(x − π/4) are at",
+   "options": [
+    "x = kπ",
+    "x = π/4 + kπ",
+    "x = −π/4 + kπ",
+    "x = 3π/4 + 2kπ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-4",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The number of vertical asymptotes of y = tan(3x) in the interval (0, π) is",
+   "options": [
+    "6",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-5",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The solutions of tan x = √3 for 0 ≤ x ≤ 2π are",
+   "options": [
+    "π/3 and 2π/3",
+    "π/3 and 4π/3",
+    "π/3 and 5π/3",
+    "π/6 and 7π/6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-6",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Let f(x) = tan(2x − π/2) for 0 ≤ x ≤ π. State the period, the equations of the asymptotes and the x-intercepts. (4 marks)",
+   "model_answer": "Period π/2; asymptotes where 2x − π/2 = π/2 + kπ, i.e. x = π/2 + kπ/2, so x = 0, π/2, π; x-intercepts where 2x − π/2 = kπ, i.e. x = π/4 + kπ/2, so x = π/4 and 3π/4.",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-tan-7",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Solve tan(2x) = 1 for 0 ≤ x ≤ π. (3 marks)",
+   "model_answer": "2x ∈ [0, 2π]; tan = 1 at π/4 and π/4 + π = 5π/4; so 2x = π/4 or 5π/4; x = π/8 or 5π/8.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-tan-8",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "written",
+   "prompt": "Using the unit circle, explain why y = tan x has a vertical asymptote at x = π/2. (3 marks)",
+   "model_answer": "tan x = sin x / cos x, where the point on the unit circle is (cos x, sin x); at x = π/2 the point is (0, 1) so cos x = 0 and the quotient is undefined; as x approaches π/2 from below cos x → 0⁺ and tan x → +∞, from above cos x → 0⁻ and tan x → −∞, so the graph has a vertical asymptote.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-tan-9",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The period of y = tan(x/3) is",
+   "options": [
+    "3π",
+    "π/3",
+    "6π",
+    "π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-10",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The range of y = tan x is",
+   "options": [
+    "−1 ≤ y ≤ 1",
+    "y ≥ 0",
+    "all real numbers",
+    "y ≠ 0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-11",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The exact value of tan(5π/6) is",
+   "options": [
+    "1/√3",
+    "−1/√3",
+    "−√3",
+    "√3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-tan-12",
+   "topic": "Circular functions",
+   "subtopic": "The tangent function",
+   "type": "mcq",
+   "prompt": "The exact value of tan(−π/3) is",
+   "options": [
+    "√3",
+    "−1/√3",
+    "1/√3",
+    "−√3"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

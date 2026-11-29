@@ -1,0 +1,69 @@
+{
+ "batch": "difficulty/batches/specialist/r3-002.json",
+ "disputes": [
+  {
+   "id": "specialist-2-2-21",
+   "a": {
+    "id": "specialist-2-2-21",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-2b"
+    ],
+    "basis": "Identify a non-solution of z^4=81; roots evidence on same skill, MCQ."
+   },
+   "b": {
+    "id": "specialist-2-2-21",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-2b"
+    ],
+    "basis": "Identify the non-solution of z^4 = 81 from ±3 and ±3i; MCQ with a quick check of each option."
+   }
+  },
+  {
+   "id": "specialist-2-2-c1",
+   "a": {
+    "id": "specialist-2-2-c1",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-2b",
+     "specialist-2017-e1-3"
+    ],
+    "basis": "All four solutions of z^4=-16 at 1 mark; roots evidence on same skill, needs all four."
+   },
+   "b": {
+    "id": "specialist-2-2-c1",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2023-e2-2b"
+    ],
+    "basis": "Solve z^4 = −16 in Cartesian form, four roots with all sign combinations; same written root-finding skill as 2023 seventh roots (60%)."
+   }
+  },
+  {
+   "id": "specialist-2-3-5",
+   "a": {
+    "id": "specialist-2-3-5",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e2-4b"
+    ],
+    "basis": "Factorise z²+9 over C; quadratic over C evidence on same area."
+   },
+   "b": {
+    "id": "specialist-2-3-5",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-3"
+    ],
+    "basis": "Factorise z² + 9 over C as a difference of squares with i; MCQ."
+   }
+  }
+ ]
+}

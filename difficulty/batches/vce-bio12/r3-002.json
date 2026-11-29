@@ -1,0 +1,787 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a1-pm-28",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "Beetroot cells were placed in water at 20 °C and in water at 60 °C for 10 minutes. The water at 60 °C turned red, but the water at 20 °C stayed colourless. Explain this result. (3 marks)",
+   "model_answer": "The high temperature damages the membranes, disrupting their structure and denaturing their proteins [1]; the membranes lose their selective permeability [1]; the red betalain pigment stored in the cells diffuses out into the water [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-pm-c1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Glucose cannot diffuse directly through the phospholipid bilayer mainly because it is:",
+   "options": [
+    "Too small to be detected by the membrane, so it needs a channel protein to guide it",
+    "Non-polar, so it is attracted to the hydrophobic tails and becomes trapped in the membrane",
+    "Large and polar, so it cannot pass between the hydrophobic tails; it needs a carrier protein",
+    "Always moving against its gradient, so it can only cross the membrane by active transport"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Facilitated diffusion differs from simple diffusion because facilitated diffusion",
+   "options": [
+    "requires ATP.",
+    "moves substances against their concentration gradient.",
+    "only moves water.",
+    "requires membrane channel or carrier proteins."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-2",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "A red blood cell is placed in a solution that is hypertonic to its cytoplasm. What will happen?",
+   "options": [
+    "Water leaves the cell and it shrinks (crenates).",
+    "Water enters the cell and it bursts (lyses).",
+    "There is no net movement of water.",
+    "Solute moves into the cell by osmosis."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-3",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Plant cells placed in pure water do not burst because",
+   "options": [
+    "they have no aquaporins.",
+    "the cell wall resists expansion, so the cell becomes turgid.",
+    "water cannot cross the plasma membrane of plant cells.",
+    "the vacuole pumps water out by active transport."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-4",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "A student measured the mass of potato cylinders after 24 hours in sucrose solutions. The cylinders gained mass at 0.0 and 0.2 mol L⁻¹, showed no change at 0.3 mol L⁻¹ and lost mass at 0.4 and 0.6 mol L⁻¹. What can be concluded?",
+   "options": [
+    "The potato cells are isotonic to about 0.3 mol L⁻¹ sucrose.",
+    "Sucrose entered the cells at low concentrations.",
+    "The potato cells are hypertonic to 0.6 mol L⁻¹ sucrose.",
+    "Water moved into the cylinders at 0.4 mol L⁻¹."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-5",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Increasing the temperature of a solution generally increases the rate of diffusion because",
+   "options": [
+    "molecules gain kinetic energy and move faster.",
+    "the concentration gradient is reversed.",
+    "more ATP is available.",
+    "the membrane becomes less permeable."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-6",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "Define osmosis. (2 marks)",
+   "model_answer": "The net movement of water molecules across a selectively (partially) permeable membrane; from a region of lower solute concentration (higher free water concentration) to a region of higher solute concentration.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pt-7",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "People with cystic fibrosis have faulty CFTR channel proteins, so chloride ions do not move out of lung epithelial cells. Explain why this results in thick, sticky mucus. (3 marks)",
+   "model_answer": "Cl⁻ ions normally diffuse out through CFTR channels into the mucus (facilitated diffusion); without this, solute concentration outside the cell stays low; so less water follows by osmosis into the mucus, leaving it dehydrated, thick and sticky.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pt-8",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "Explain why glucose enters most body cells by facilitated diffusion rather than simple diffusion. (2 marks)",
+   "model_answer": "Glucose is a relatively large, polar molecule that cannot pass through the hydrophobic core of the phospholipid bilayer; it needs specific carrier (GLUT) proteins to move down its concentration gradient.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pt-9",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Which molecule is most likely to cross a phospholipid bilayer by simple diffusion?",
+   "options": [
+    "oxygen (O₂)",
+    "glucose",
+    "sodium ions (Na⁺)",
+    "amino acids"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-10",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "A cell is placed in an isotonic solution. Which statement is correct?",
+   "options": [
+    "Water moves rapidly out of the cell, so the cell shrinks.",
+    "Water moves in and out at equal rates, so there is no net change in cell volume.",
+    "Solute moves out of the cell until the solute concentrations are equal.",
+    "The solution has a lower solute concentration than the cytoplasm, so the cell shrinks."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-11",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Which factor does NOT directly affect the rate of simple diffusion across a membrane?",
+   "options": [
+    "the concentration gradient",
+    "the surface area of the membrane",
+    "the amount of ATP in the cell",
+    "the temperature"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-12",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of active transport rather than passive transport?",
+   "options": [
+    "oxygen moving into a respiring cell down its concentration gradient",
+    "water entering a root hair cell through aquaporins, down its gradient",
+    "carbon dioxide leaving a respiring cell by simple diffusion",
+    "sodium ions pumped out of a cell against their gradient by the sodium–potassium pump"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-13",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "A plant cell is placed in a concentrated sucrose solution and its cell membrane pulls away from the cell wall. What is this process called?",
+   "options": [
+    "plasmolysis",
+    "lysis",
+    "crenation",
+    "turgidity"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-14",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Which feature of a small cell most helps simple diffusion supply all of its needs?",
+   "options": [
+    "a low surface area to volume ratio",
+    "a high surface area to volume ratio",
+    "a thick plasma membrane",
+    "a rigid cell wall around the cell"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-15",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "A dialysis bag made of partially permeable tubing contains glucose solution and starch solution and is placed in distilled water. After 30 minutes, which substance or substances would be found in the water outside the bag?",
+   "options": [
+    "starch only",
+    "neither glucose nor starch",
+    "glucose only",
+    "both glucose and starch"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-16",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "The rate of glucose uptake by facilitated diffusion levels off as the external glucose concentration keeps increasing. Why does this happen?",
+   "options": [
+    "glucose molecules begin to repel one another",
+    "the concentration gradient reverses",
+    "the cell starts to pump glucose out using ATP",
+    "all the carrier proteins are occupied, so transport is at its maximum rate"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-17",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Which statement describes a hypotonic solution relative to the cytoplasm of a cell?",
+   "options": [
+    "It has a lower solute concentration than the cytoplasm, so water tends to move into the cell by osmosis.",
+    "It has a higher solute concentration than the cytoplasm, so water tends to move out of the cell.",
+    "It has the same solute concentration as the cytoplasm, so there is no tendency for water to move.",
+    "It has a lower solute concentration than the cytoplasm, so solute tends to move into the cell by osmosis."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-18",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "The concentration of oxygen inside a cell is 0.02 mmol L⁻¹ and outside the cell it is 0.10 mmol L⁻¹. In which direction does oxygen move, and why?",
+   "options": [
+    "Out of the cell, because the cell has a higher concentration of oxygen.",
+    "No net movement, because oxygen is non-polar.",
+    "Into the cell, down its concentration gradient from the higher outside concentration.",
+    "Into the cell, because active transport moves oxygen against its gradient."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-19",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "A potato cylinder with an initial mass of 5.00 g gains mass and reaches 5.60 g after 24 hours in pure water. What is the percentage change in mass?",
+   "options": [
+    "0.12%",
+    "10.7%",
+    "0.60%",
+    "12.0%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-20",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "In an experiment investigating osmosis using potato cylinders in sucrose solutions, which variable is the independent variable?",
+   "options": [
+    "the sucrose concentration of the solutions",
+    "the change in mass of the cylinders",
+    "the length of the potato cylinders",
+    "the time the cylinders are left in the solution"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-21",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "Carrier proteins used in facilitated diffusion are specific to particular molecules. What explains this specificity?",
+   "options": [
+    "they are made of phospholipid, so they only interact with fat-soluble molecules",
+    "each binding site has a shape that fits only particular molecules",
+    "they use ATP to change shape for each molecule they carry",
+    "they transport only water, which then carries other molecules along with it"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-22",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "If the thickness of a membrane is doubled, with all other factors kept the same, the rate of simple diffusion of a gas across it will most likely",
+   "options": [
+    "double",
+    "stay the same",
+    "approximately halve",
+    "increase about four times"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pt-23",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "Define diffusion. (2 marks)",
+   "model_answer": "The net movement of particles from a region of higher concentration to a region of lower concentration [1]; down a concentration gradient, without the input of energy (ATP) [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pt-24",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "Explain why heating beetroot tissue in water causes red pigment to leak out into the surrounding water. (2 marks)",
+   "model_answer": "Heat denatures the membrane proteins and disrupts the phospholipid bilayer, making the membrane more permeable [1]; so the pigment molecules can diffuse out of the cell down their concentration gradient [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pt-25",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "Compare simple diffusion and facilitated diffusion, giving two similarities and two differences. (4 marks)",
+   "model_answer": "Similarity: both are passive and require no ATP [1]; both move substances down a concentration gradient [1]. Difference: simple diffusion needs no membrane protein, whereas facilitated diffusion requires channel or carrier proteins [1]; facilitated diffusion can become saturated when all carriers are occupied, whereas the rate of simple diffusion rises in proportion to the gradient [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a1-pt-26",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "A dialysis bag containing starch solution is placed in a beaker of iodine solution. After 20 minutes the contents of the bag turn blue-black, but no starch is found in the beaker. Explain both observations. (3 marks)",
+   "model_answer": "Iodine molecules are small enough to pass through the pores of the dialysis tubing, moving down their concentration gradient into the bag [1]; the iodine reacts with starch to form a blue-black colour [1]; starch molecules are too large to pass through the pores and remain in the bag [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pt-27",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "Describe the role of aquaporins in the movement of water into a cell. (2 marks)",
+   "model_answer": "Aquaporins are channel proteins embedded in the membrane [1]; they allow water molecules to cross the membrane rapidly by facilitated diffusion, down the water concentration gradient [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pt-28",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "A patient is given an intravenous drip of 0.9% saline, and their red blood cells keep their normal shape. Explain why. A second patient is given an intravenous drip of distilled water, and their red blood cells burst. Explain why. (4 marks)",
+   "model_answer": "Saline is isotonic to the cytoplasm of the red blood cells [1]; so water moves in and out at equal rates, with no net water movement [1]. Distilled water is hypotonic to the cytoplasm (lower solute concentration) [1]; so water moves into the cells by osmosis, causing them to swell and lyse (burst) [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a1-pt-29",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "written",
+   "prompt": "Explain why the net rate of diffusion decreases as a solution moves towards equilibrium. (3 marks)",
+   "model_answer": "The concentration gradient becomes smaller as particles spread out [1]; so there is a smaller difference between the rates of particles moving in each direction, reducing the net movement [1]; at equilibrium particles move in both directions at equal rates, so the net rate is zero [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-pt-c1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Passive transport across membranes",
+   "type": "mcq",
+   "prompt": "A plant cell is placed in a concentrated salt solution. After some time:",
+   "options": [
+    "Water enters by osmosis and the cell swells until the cell wall bursts",
+    "Salt enters by osmosis and the cell swells until it becomes turgid",
+    "Nothing happens, because the cellulose cell wall stops water moving",
+    "Water leaves by osmosis and the cytoplasm pulls away from the cell wall (plasmolysis)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "The sodium–potassium pump moves",
+   "options": [
+    "3 Na⁺ into the cell and 2 K⁺ out, without ATP.",
+    "water into the cell against its gradient.",
+    "Na⁺ and K⁺ down their concentration gradients.",
+    "3 Na⁺ out of the cell and 2 K⁺ in, using ATP."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-2",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "A neutrophil engulfing a bacterium is an example of",
+   "options": [
+    "exocytosis.",
+    "pinocytosis.",
+    "phagocytosis.",
+    "facilitated diffusion."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-3",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Root hair cells were placed in a solution containing a respiratory inhibitor. Uptake of nitrate ions from soil, where nitrate concentration is lower than inside the cells, stopped. This shows that nitrate uptake",
+   "options": [
+    "occurs by osmosis.",
+    "occurs by simple diffusion.",
+    "occurs by facilitated diffusion.",
+    "requires ATP from respiration and so is active transport."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-4",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Which process releases insulin from beta cells of the pancreas?",
+   "options": [
+    "Endocytosis",
+    "Exocytosis",
+    "Osmosis",
+    "Phagocytosis"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-5",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "A graph shows the rate of uptake of a substance into cells increasing with external concentration and then levelling off, and the rate is zero in the absence of oxygen. The plateau is best explained by",
+   "options": [
+    "the concentration gradient disappearing.",
+    "all carrier proteins being in use (saturated).",
+    "the membrane becoming impermeable.",
+    "osmosis stopping."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-6",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Compare active transport with facilitated diffusion. (3 marks)",
+   "model_answer": "Similarity: both use specific membrane proteins; difference: active transport moves substances against their concentration gradient whereas facilitated diffusion moves them down the gradient; active transport requires energy from ATP whereas facilitated diffusion is passive.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-at-7",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Describe the process of endocytosis. (2 marks)",
+   "model_answer": "The plasma membrane folds inward (invaginates) around the material outside the cell; the membrane pinches off to form a vesicle that carries the material into the cytoplasm; it requires energy (ATP) and is a form of bulk transport.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-at-8",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Explain why cells that carry out large amounts of active transport, such as kidney tubule cells, contain many mitochondria. (2 marks)",
+   "model_answer": "Active transport requires ATP to power protein pumps; mitochondria produce most ATP through aerobic respiration, so many mitochondria supply the energy needed for continuous active transport.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-at-9",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Which molecule is hydrolysed directly to release the energy used by the sodium–potassium pump?",
+   "options": [
+    "Glucose",
+    "Oxygen",
+    "Carbon dioxide",
+    "ATP"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-10",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Which is the best example of exocytosis?",
+   "options": [
+    "Release of a neurotransmitter from a vesicle into the synapse",
+    "Entry of Na⁺ into a neurone through an open channel protein",
+    "Entry of water into a root hair cell by osmosis",
+    "Entry of glucose into a red blood cell by a carrier protein"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-11",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "A cell takes in droplets of extracellular fluid containing dissolved proteins by forming tiny vesicles at its membrane. This process is called",
+   "options": [
+    "phagocytosis.",
+    "exocytosis.",
+    "pinocytosis.",
+    "osmosis."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-12",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "In one cycle, a sodium–potassium pump moves 3 Na⁺ out and 2 K⁺ in. If 1200 Na⁺ are moved out of a cell, how many K⁺ are moved in?",
+   "options": [
+    "400",
+    "800",
+    "600",
+    "1200"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-13",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "A cell's sodium–potassium pumps move 300 Na⁺ out of the cell. Assuming one ATP is hydrolysed per cycle and each cycle moves 3 Na⁺ out, how many ATP molecules are used?",
+   "options": [
+    "50",
+    "150",
+    "300",
+    "100"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-14",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Which organelle fuses with a phagosome (the vesicle containing an engulfed bacterium) to digest its contents?",
+   "options": [
+    "Lysosome",
+    "Ribosome",
+    "Centriole",
+    "Nucleolus"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-15",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Which feature of the plasma membrane allows vesicles to fuse with it during exocytosis?",
+   "options": [
+    "Its rigid cellulose layer",
+    "Its fluid phospholipid bilayer",
+    "Its impermeable protein layer",
+    "Its fixed, immobile proteins"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-16",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Which description matches receptor-mediated endocytosis?",
+   "options": [
+    "Random uptake of any fluid as the membrane folds",
+    "Engulfment of a bacterium by a white blood cell",
+    "Uptake of specific molecules bound to receptors in coated pits",
+    "Release of a hormone from a vesicle by fusion with the membrane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-17",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Which statement about active transport is NOT correct?",
+   "options": [
+    "It requires a membrane protein.",
+    "It requires energy from ATP.",
+    "It moves substances down their concentration gradients.",
+    "It can move substances against their concentration gradients."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-18",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "What happens to the membrane of a secretory vesicle during exocytosis?",
+   "options": [
+    "It fuses with the plasma membrane, adding to the cell surface membrane.",
+    "It is digested by lysosomes before release.",
+    "It pinches off inside the cytoplasm to form a new vesicle.",
+    "It is broken down into amino acids."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-19",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Which statement best distinguishes endocytosis from active transport?",
+   "options": [
+    "Endocytosis moves individual ions, while active transport moves large droplets.",
+    "Endocytosis moves material in bulk inside vesicles, while active transport moves individual molecules or ions through membrane proteins.",
+    "Both processes move material only down concentration gradients.",
+    "Only endocytosis requires energy from ATP."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-20",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Name the organelle that packages proteins into vesicles before they are exported by exocytosis. (1 mark)",
+   "model_answer": "Golgi apparatus [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-at-21",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Describe two features of endocytosis that distinguish it from simple diffusion. (2 marks)",
+   "model_answer": "Endocytosis requires energy from ATP, whereas simple diffusion is passive [1]; endocytosis moves material in bulk inside a membrane-bound vesicle, whereas diffusion moves individual small molecules directly across the membrane [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-at-22",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Explain why a neutrophil must be able to change the shape of its plasma membrane when engulfing a bacterium. (2 marks)",
+   "model_answer": "The membrane must extend outwards to surround the bacterium [1]; the flexible phospholipid bilayer and cytoskeleton allow the membrane to deform and enclose the bacterium in a vesicle [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-at-23",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Describe how the sodium–potassium pump moves three Na⁺ out of the cell and two K⁺ into the cell during one cycle. (3 marks)",
+   "model_answer": "Three Na⁺ bind to the pump protein on the inside of the cell [1]; ATP is hydrolysed, the phosphate attaches to the pump and it changes shape, releasing the Na⁺ outside [1]; two K⁺ bind from outside, the phosphate is released and the pump returns to its original shape, releasing the K⁺ inside [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-at-24",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Describe the sequence by which a digestive enzyme made by a pancreatic cell is released from the cell. (3 marks)",
+   "model_answer": "The enzyme is synthesised on ribosomes attached to the rough endoplasmic reticulum [1]; it is transported to the Golgi apparatus, where it is packaged into vesicles [1]; the vesicles move to the plasma membrane, fuse with it and release the enzyme outside the cell by exocytosis [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-at-25",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "written",
+   "prompt": "Explain how endocytosis and exocytosis allow a cell to move large molecules across its plasma membrane, and identify one property of the membrane that makes both processes possible. (4 marks)",
+   "model_answer": "In endocytosis the membrane folds inwards around material outside the cell and pinches off a vesicle that carries it into the cytoplasm [1]; in exocytosis a vesicle fuses with the plasma membrane and releases its contents outside [1]; both processes require energy from ATP [1]; the fluid phospholipid bilayer allows the membrane to deform and fuse with vesicle membranes [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-bio12-at-c1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Active transport, endocytosis and exocytosis",
+   "type": "mcq",
+   "prompt": "Cells lining the gut absorb glucose against a concentration gradient. If a poison stops ATP production, this uptake will:",
+   "options": [
+    "Stop, because active transport needs energy from ATP",
+    "Speed up, because diffusion takes over",
+    "Continue unchanged",
+    "Reverse by osmosis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Binary fission is the method of cell reproduction used by",
+   "options": [
+    "plant cells.",
+    "animal cells.",
+    "prokaryotes such as bacteria.",
+    "fungal hyphae only."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-bf-2",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Binary fission",
+   "type": "mcq",
+   "prompt": "Which is the correct sequence of events in binary fission?",
+   "options": [
+    "DNA replicates → copies move to opposite ends as the cell elongates → septum/cell wall forms → two cells separate",
+    "Cell elongates → DNA replicates → chromosomes condense → nuclear envelope breaks down",
+    "Spindle forms → chromosomes align → cytokinesis → DNA replicates",
+    "Cell divides → DNA replicates → plasmids form"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

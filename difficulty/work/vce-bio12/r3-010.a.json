@@ -1,0 +1,568 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-mei-11",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii",
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "Recall that mutation is the ultimate source of new alleles; same area as mutation items (point mutation 70%, absent-mutation reasoning 45%) with a plausible crossing-over distractor."
+  },
+  {
+   "id": "bio12a2-mei-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29",
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Stage recall (anaphase II) with a common anaphase I confusion; MCQ on genetic-diversity processes averages 64-90%."
+  },
+  {
+   "id": "bio12a2-mei-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Definition of homologous pair; simple term-matching MCQ (86%) with mostly clear distractors."
+  },
+  {
+   "id": "bio12a2-mei-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Timing of sister chromatid formation (S phase) against a plausible anaphase I distractor; MCQ on nucleotide and chromosome structure averages 71%."
+  },
+  {
+   "id": "bio12a2-mei-15",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Recall of where meiosis occurs; simple factual MCQ, similar to recall items at 96%."
+  },
+  {
+   "id": "bio12a2-mei-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Single-gene independent assortment probability (AB = 25%) requires a Punnett or product rule; distractor 12.5% likely; calculation MCQs range 33-77%."
+  },
+  {
+   "id": "bio12a2-mei-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Counting bivalents and chromatids at metaphase I of 2n=6 needs two linked ideas; the 6-bivalent distractor is common; quantitative MCQs 33-77%."
+  },
+  {
+   "id": "bio12a2-mei-18",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Identifying a chromosome change (trisomy by nondisjunction) from karyotype; the same skill as the polyploidy identification item at 77%."
+  },
+  {
+   "id": "bio12a2-mei-19",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q3"
+   ],
+   "basis": "Ploidy and chromatid status at end of meiosis I is a common misconception; diagram interpretation MCQ at 39%."
+  },
+  {
+   "id": "bio12a2-mei-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Explain why meiosis is necessary (halving to restore diploid); function recall MCQ at 79%."
+  },
+  {
+   "id": "bio12a2-mei-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q6b",
+    "biology-2023-e1-q9bii"
+   ],
+   "basis": "2-mark explanation of reduction division; analogous 2-mark explanations score 45-50%, but this is core content."
+  },
+  {
+   "id": "bio12a2-mei-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c",
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "3-mark comparison of two variation sources; compare-type item scores 63%, explain-type genetic-diversity item 43%."
+  },
+  {
+   "id": "bio12a2-mei-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q8b"
+   ],
+   "basis": "2-mark explanation contrasting sister chromatid and homologue identity; a common misconception; analogous 2-mark explanation 50%."
+  },
+  {
+   "id": "bio12a2-mei-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q9bi",
+    "biology-2020-e1-q11a"
+   ],
+   "basis": "3-mark chain of chromosome, chromatid and gamete counts; short multi-step calculation (table-completion item 90%, multi-step graph item 50%)."
+  },
+  {
+   "id": "bio12a2-mei-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c",
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "3-mark comparison of mutation and crossing over; plausibly lower than the compare item (63%) because of the rarity-of-mutation reasoning."
+  },
+  {
+   "id": "bio12a2-mei-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4a",
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "2-mark mechanism description (centromere division and spindle pulling); mechanism-description items score 35-43%."
+  },
+  {
+   "id": "bio12a2-mei-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "3-mark ordered description of meiosis I events; sequence description scores 53% on a comparable 3-mark describe item."
+  },
+  {
+   "id": "bio12a2-mei-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q8a"
+   ],
+   "basis": "Identify and correct a misconception about mitosis and variation in 2 marks; analogous 2-mark explain item 50%."
+  },
+  {
+   "id": "bio12a2-mei-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "3-mark combinatorial calculation (2^6, then squared); multi-step calculation, with the 1-mark calculation item at 80% but this needs more steps."
+  },
+  {
+   "id": "vce-bio12-me-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Independent assortment count 2^23 requires exponent reasoning; 23^2 distractor is plausible; quantitative MCQs 33-77%."
+  },
+  {
+   "id": "bio12a2-gpe-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Definition of phenotype; term-matching MCQ at 86%."
+  },
+  {
+   "id": "bio12a2-gpe-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6",
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Same genotype giving different phenotypes by environment (soil pH); environment-gene interaction MCQ at 75%, written analogue 33%."
+  },
+  {
+   "id": "bio12a2-gpe-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7",
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Temperature-sensitive enzyme predicts pigment expression on shaved skin; reasoning across two steps, prediction items 47-91%."
+  },
+  {
+   "id": "bio12a2-gpe-4",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Recognise height as polygenic continuous trait; recall-level MCQ with clear distractors."
+  },
+  {
+   "id": "bio12a2-gpe-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q8",
+    "biology-2023-mc-q25"
+   ],
+   "basis": "Interpret concordance data to conclude gene-environment interaction; data-reading MCQs score 77-89%."
+  },
+  {
+   "id": "bio12a2-gpe-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "2-mark distinguish-with-example item; analogous 2-mark describe item 65%."
+  },
+  {
+   "id": "bio12a2-gpe-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7b",
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "3-mark explanation of why a genotype-fixed disorder is managed by environment; analogous explain items 33-50%."
+  },
+  {
+   "id": "bio12a2-gpe-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Epigenetic mechanism (methylation) explanation in 2 marks; hard concept, written analogue 33%."
+  },
+  {
+   "id": "bio12a2-gpe-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Term recall for norm of reaction; simple recall MCQ at 96%, with a codominance distractor."
+  },
+  {
+   "id": "bio12a2-gpe-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Genotype versus phenotype classification; term MCQ at 86%, with allele-based distractor."
+  },
+  {
+   "id": "bio12a2-gpe-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Identify environmental influence (diet) against genetic ones; gene-environment MCQ at 75%, distractors are clear."
+  },
+  {
+   "id": "bio12a2-gpe-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Identify trait least affected by environment; gene-environment MCQ at 75%."
+  },
+  {
+   "id": "bio12a2-gpe-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Continuous variation implies many genes plus environment; gene-environment MCQ at 75%."
+  },
+  {
+   "id": "bio12a2-gpe-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q25",
+    "biology-2023-mc-q24"
+   ],
+   "basis": "Control-logic reading of an experiment (day length vs temperature); experimental-logic MCQs 49-77%."
+  },
+  {
+   "id": "bio12a2-gpe-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q24"
+   ],
+   "basis": "Interpret a narrow norm of reaction as limited environmental effect; graph-interpretation MCQ at 49%."
+  },
+  {
+   "id": "bio12a2-gpe-16",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q36",
+    "biology-2023-mc-q25"
+   ],
+   "basis": "Choose a controlled design (identical genotypes, same conditions); control identification at 93% and compare-groups at 77%."
+  },
+  {
+   "id": "bio12a2-gpe-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Several genes give a wider phenotype range; gene-environment MCQ at 75%, with a plausible distractor about single large-effect genes."
+  },
+  {
+   "id": "bio12a2-gpe-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Accurate statement linking gene product, environment and phenotype; concept item with distractors, analogous written item 33%."
+  },
+  {
+   "id": "bio12a2-gpe-19",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Identify heritable change (germline mutation); clear distractors, gene-environment MCQ at 75%."
+  },
+  {
+   "id": "bio12a2-gpe-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a",
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Goitre as environmental phenotype with normal genotype; reasoning about environment acting on genotype."
+  },
+  {
+   "id": "bio12a2-gpe-21",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Identify environmental factor affecting a plant phenotype; clear distractors, gene-environment MCQ at 75%."
+  },
+  {
+   "id": "bio12a2-gpe-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a",
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "2-mark explanation with identical genotypes and sunlight; core idea but written explain items score 33-65%."
+  },
+  {
+   "id": "bio12a2-gpe-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "2-mark explanation of variable severity from same genotype; written explain analogue 33%, the idea is familiar."
+  },
+  {
+   "id": "bio12a2-gpe-24",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9a"
+   ],
+   "basis": "1-mark recall of an environmental factor (sunlight and melanin); simple recall item at 80%."
+  },
+  {
+   "id": "bio12a2-gpe-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "2-mark explanation of phenotype versus genotype prediction; analogous explain item 33%, core idea familiar."
+  },
+  {
+   "id": "bio12a2-gpe-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q8c",
+    "biology-2023-e1-q7c"
+   ],
+   "basis": "3-mark evaluation of a claim about identical twins; evaluate-type items score 50-70%."
+  },
+  {
+   "id": "bio12a2-gpe-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q8c"
+   ],
+   "basis": "2-mark evaluation of a partly correct statement (mutagens); evaluation item at 70%, but the nuance of mutagens lowers it."
+  },
+  {
+   "id": "vce-bio12-ge-c1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Identical twin height difference attributed to environment; gene-environment MCQ at 75%, twin-development distractor is plausible."
+  },
+  {
+   "id": "bio12a3-mono-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Expected 3:1 phenotype ratio from Pp x Pp; standard monohybrid result, calculation MCQ at 77%."
+  },
+  {
+   "id": "bio12a3-mono-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q36",
+    "biology-2021-mc-q39"
+   ],
+   "basis": "Choose a test cross (with brown bb); control and design MCQs at 93% and 15%, the test-cross idea is less common."
+  },
+  {
+   "id": "bio12a3-mono-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Infer Tt from a roughly 1:1 test-cross result; plausible distractor is the undetermined option; calculation MCQ 77%."
+  },
+  {
+   "id": "bio12a3-mono-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Incomplete dominance pink x pink gives 50% pink; 25% and 75% distractors are common; quantitative MCQs 33-77%."
+  },
+  {
+   "id": "bio12a3-mono-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4",
+    "biology-2022-mc-q4"
+   ],
+   "basis": "ABO codominance reasoning from a child's phenotype needs two-step inference; quantitative MCQs 33-77%."
+  },
+  {
+   "id": "bio12a3-mono-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2023-e1-q9bi"
+   ],
+   "basis": "3-mark monohybrid cross with genotypes and phenotype ratio; short calculation items score 80-90%, but the question has several parts."
+  },
+  {
+   "id": "bio12a3-mono-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11c",
+    "biology-2021-e1-q11b"
+   ],
+   "basis": "2-mark explanation of chance deviation and sample size; written design and prediction items 40-47%."
+  },
+  {
+   "id": "bio12a3-mono-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "3-mark definitions with a worked example; definition item 40%, but the terms are core Year 11 vocabulary."
+  },
+  {
+   "id": "bio12a3-mono-9",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Define allele; term-matching MCQ at 86%, with clear distractors."
+  },
+  {
+   "id": "bio12a3-mono-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4"
+   ],
+   "basis": "Heterozygous x recessive gives 50% polled; 25% distractor common; quantitative MCQ at 33%, but the cross is standard."
+  },
+  {
+   "id": "bio12a3-mono-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Count genotypes from Rr x Rr (3); distractors 4 and 9 common; calculation MCQ at 77%."
+  },
+  {
+   "id": "bio12a3-mono-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4"
+   ],
+   "basis": "Test-cross result (all dominant) implies homozygous dominant LL; requires inferring from an all-long outcome, quantitative MCQ at 33%."
+  }
+ ]
+}

@@ -1,0 +1,1192 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-014.json",
+ "items": [
+  {
+   "id": "chem12a3-gl-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Tie-break: Avogadro concept (equal volume, same T and P gives equal molecule count) is a single conceptual step, but the mass, density and number-of-atoms distractors are tempting. Judge A wrongly rated confidence low because verified chem-2021-mc-Q17 covers the same gas-law skill type, so medium applies. Judge B 75 is slightly high given the atoms distractor; settled at 70.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a3-gl-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2022-wr-Q2a",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Two-step volume to moles to mass calculation at SLC, needing the molar volume; mass-to-moles steps average about 75 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii",
+    "chem-2018-wr-Q8ci",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Four-mark ideal gas plus stoichiometry plus molar mass problem with unit conversion; errors compound across steps.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-8",
+   "p": 41,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark kinetic molecular explanation linking temperature, collision frequency and force; no close verified statistic.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-9",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Single-step volume to moles at SLC; the 22.4 L distractor catches students using the wrong molar volume.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-10",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Direct volume from amount with the given STP molar volume; a one-step calculation.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-11",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Charles's law needs conversion to kelvin, which the examiner notes flag as a common slip.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Tie-break: combined gas law with two changes that cancel. Distractors 2.0 L (ignores temperature), 16 L and 1.0 L (inverted ratios) are built on the common errors, and the verified written entry chem-2018-wr-Q8bii scored 0.6 on a single-mark ideal gas law pressure item. Sits between Judge A 45 and Judge B 60, nearer B for the short cancellation.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a3-gl-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-step volume to moles to mass at STP with a clear single-step distractor set.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-14",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Density needs molar mass divided by molar volume, a two-idea step that many students skip.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-15",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2c",
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Gas volume ratio equals coefficient ratio; a single stoichiometry step with a clear ratio.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Ideal gas law rearrangement where the mL to L conversion is the main trap.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the inverse-proportion graph for Boyle's law is conceptual graph reading with plausible distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual explanation of why molar volume is larger at SLC; distractor A about larger molecules is attractive.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2c"
+   ],
+   "basis": "Mass to moles to molar volume at SLC over several steps; the factor-of-two distractor catches errors.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-20",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "At equal T and P, volume is proportional to molecule count; a comparison needing one reasoning step.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-21",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pressure-temperature proportionality needing kelvin conversion; the 600 degree C distractor catches the unconverted error.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-22",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Two-step mass to moles to volume at SLC, similar to the mass-to-moles items.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii"
+   ],
+   "basis": "Boyle's law with a single rearrangement in a familiar two-mark calculation.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-24",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Charles's law calculation where converting to kelvin is the main error source.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii"
+   ],
+   "basis": "Combined gas law with two temperature conversions and two pressure changes over three marks.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-26",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2c",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Three-step gas volume to moles, mole ratio, then mass calculation.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-27",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Molar mass from the ideal gas law then mass over moles; multi-step with unit handling.",
+   "judges": {
+    "a": [
+     28,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-28",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining pressure rise at constant temperature and smaller volume needs linked collision-frequency reasoning.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-29",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining Avogadro's hypothesis from particle separation is a conceptual explanation few Year 11 students give fully.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Gas volume ratios from coefficients applied to two products over three marks.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-gl-31",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii"
+   ],
+   "basis": "Direct ideal gas law for pressure with a kelvin conversion over two marks.",
+   "judges": {
+    "a": [
+     57,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-chem12-gl-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bii"
+   ],
+   "basis": "One-mark ideal gas law calculation with kelvin conversion and no working marks.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the pipette's role in delivering a fixed aliquot; very familiar apparatus.",
+   "judges": {
+    "a": [
+     92,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-2",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24",
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Systematic error reasoning on a diluted titrant; the direction of the error is easy to misjudge.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "One-to-one titration calculation from the mean titre; direct but needs careful volume units.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-4",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Two-to-one stoichiometry with mL to L conversion; the ratio factor is a common slip.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-5",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Checking concordance by range within 0.10 mL; an easy comparison with a clear answer.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-6",
+   "p": 24,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24",
+    "chem-2021-wr-Q5c",
+    "chem-2022-wr-Q8d"
+   ],
+   "basis": "Four-mark dilution-factor titration with a mass-percent conversion; many steps compound error.",
+   "judges": {
+    "a": [
+     22,
+     "medium"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5d"
+   ],
+   "basis": "Indicator choice needs equivalence pH reasoning for a weak acid; the explanation needs two linked points.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-8",
+   "p": 41,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three primary standard properties plus NaOH's shortcomings; recall plus moderate explanation.",
+   "judges": {
+    "a": [
+     42,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of a standard solution; the exact 1.00 L distractor is the main trap.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-10",
+   "p": 77,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the meniscus reading rule; eye-level and bottom-of-meniscus is standard knowledge.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-11",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing end point from equivalence point; the swapped option B is a near-miss distractor.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-12",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "One-to-one titration calculation, the same skill as vt-3 with a larger titre.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Tie-break: water in the flask does not change moles of analyte, so the answer is no effect. Students often expect dilution to matter, and two of the four options are too-low distractors, so the item is not trivial. Verified chem-2021-mc-Q4 (62 percent correct, titration error reasoning) is a same-area match. Judge A 48 underweights the clear conceptual answer, Judge B 65 slightly overweights the misconception risk; settled at 60.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a3-vt-14",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Pipette rinsed with water dilutes the aliquot so the result is too low; the unchanged distractor tempts.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-15",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Air bubble effect on the measured titre is counter-intuitive systematic-error reasoning.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-16",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Carbonate titration with a 1:2 mole ratio; the ratio step is where most students go wrong.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-17",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of primary standard suitability; sodium carbonate is the standard choice with fairly clear distractors.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-18",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Two-step mass to moles to concentration calculation with a 250.0 mL volume.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-19",
+   "p": 34,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Indicator choice needs the acidic equivalence point of an ammonium salt, and the plausible distractors make it non-obvious.",
+   "judges": {
+    "a": [
+     32,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-20",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mean titre from concordant readings after excluding the rough titre; the 22.74 mL distractor catches inclusion.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-21",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Two-to-one base to acid ratio in a titration calculation; the ratio step is the common failure point.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reason for limiting indicator; option C needs knowing indicators are weak acids or bases.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8c"
+   ],
+   "basis": "Three-mark rinsing procedure and justification; the flask rule is known but three parts add demand.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8a",
+    "chem-2022-wr-Q8c"
+   ],
+   "basis": "Two-mark explanation of rough titre and concordance; both reasons are standard textbook content.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4",
+    "chem-2022-wr-Q8a"
+   ],
+   "basis": "Accuracy versus precision with a systematic-error example; students often confuse the two terms.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-26",
+   "p": 20,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2022-wr-Q8d"
+   ],
+   "basis": "Four-mark dilution titration with a mass conversion; several steps compound error.",
+   "judges": {
+    "a": [
+     20,
+     "medium"
+    ],
+    "b": [
+     20,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-27",
+   "p": 25,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining indicator suitability for a strong acid and base needs steep-region reasoning over three marks.",
+   "judges": {
+    "a": [
+     25,
+     "low"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-28",
+   "p": 20,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9e",
+    "chem-2021-wr-Q5c",
+    "chem-2022-wr-Q8d"
+   ],
+   "basis": "Four-step standardisation with mole ratio and dilution; the cumulative error risk is high.",
+   "judges": {
+    "a": [
+     20,
+     "medium"
+    ],
+    "b": [
+     20,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-vt-29",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark volumetric flask procedure outline; mostly recall but four distinct steps are needed.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-chem12-va-c1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "One-mark titration calculation with a 1:2 ratio, where the ratio step is often missed.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-ga-1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of constant mass in gravimetric analysis; the remove-impurities distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a3-ga-2",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Excess reagent to ensure complete precipitation; a recall-style concept with a clear answer.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,775 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a3-ped-11",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "A woman who is homozygous recessive (aa) for an autosomal recessive condition has a child with a man who is heterozygous (Aa). What is the probability that the child is affected?",
+   "options": [
+    "0",
+    "1/4",
+    "1/2",
+    "3/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-12",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "A woman who is heterozygous for an X-linked dominant condition (XᴰXᵈ) has children with an unaffected man (XᵈY). What proportion of their sons will be affected?",
+   "options": [
+    "0",
+    "1/4",
+    "1",
+    "1/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-13",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "Which pattern in a pedigree is characteristic of Y-linked inheritance?",
+   "options": [
+    "Affected fathers pass the trait to all their sons and none of their daughters",
+    "Affected fathers pass the trait to half of their sons",
+    "Affected mothers pass the trait to all of their children",
+    "Affected individuals appear equally in both sexes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-14",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "Two affected parents have an unaffected child for an autosomal dominant trait. What must be true of both parents?",
+   "options": [
+    "Both parents must be DD",
+    "Both parents must be Dd",
+    "One parent must be DD and the other dd",
+    "Both parents must be dd"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-15",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "In a pedigree, what does a horizontal double line joining two partners indicate?",
+   "options": [
+    "Identical twins",
+    "Adoption",
+    "Consanguineous mating, where the parents are related",
+    "A pregnancy that ended in miscarriage"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-16",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "A woman who is a carrier of an X-linked recessive condition (XᴬXᵃ) has children with a man with normal vision (XᴬY). What is the probability that a daughter is affected?",
+   "options": [
+    "0",
+    "1/4",
+    "1/2",
+    "1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-17",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "A boy has an X-linked recessive condition. His mother does not have the condition. What is her genotype?",
+   "options": [
+    "XᵃXᵃ",
+    "XᴬXᴬ",
+    "XᴬXᵃ",
+    "XᵃY"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-18",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "A trait is far more common in males than in females. An affected father never has an affected son, and his daughters are unaffected but carry the allele. Which mode of inheritance fits?",
+   "options": [
+    "X-linked dominant",
+    "Autosomal dominant",
+    "Y-linked",
+    "X-linked recessive"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-19",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "Phenylketonuria is autosomal recessive. Both parents are carriers. What is the probability that their first two children are both affected?",
+   "options": [
+    "1/8",
+    "1/4",
+    "1/16",
+    "1/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-20",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "A man with haemophilia (XʰY) and a woman with no alleles for haemophilia (XᴴXᴴ) have a daughter. What is the probability that she is a carrier?",
+   "options": [
+    "0",
+    "1/2",
+    "1/4",
+    "1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-21",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "In a pedigree for an autosomal recessive trait, individual II-3 is unaffected but has an affected child. What can be concluded about II-3's genotype?",
+   "options": [
+    "Homozygous dominant",
+    "Heterozygous",
+    "Homozygous recessive",
+    "It cannot be determined from the pedigree"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-22",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "Define the term carrier as used for a recessive condition. (1 mark)",
+   "model_answer": "A carrier is a person who is heterozygous for the recessive allele, so is unaffected but can pass the allele to their offspring [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-23",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "Explain how an X-linked recessive trait can skip a generation, using a grandfather, his daughter and his grandson in your answer. (3 marks)",
+   "model_answer": "The affected grandfather (XᵃY) passes Xᵃ to his daughter, who is an unaffected carrier (XᴬXᵃ) [1]; the dominant Xᴬ masks the recessive allele, so she does not show the trait and the generation is skipped [1]; her son receives Xᵃ with probability 1/2 and is affected, so the trait reappears in the next generation [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-ped-24",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "A man with an X-linked dominant condition (XᴰY) marries an unaffected woman (XᵈXᵈ). Calculate the probability that a son and a daughter of this couple are affected, and explain your reasoning. (3 marks)",
+   "model_answer": "Sons: probability 0, because sons receive Y from their father and Xᵈ from their unaffected mother [1]; daughters: probability 1, because every daughter receives Xᴰ from her affected father [1]; daughters are affected even though they are heterozygous (XᴰXᵈ), because the allele is dominant [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-ped-25",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "In a family pedigree for an autosomal recessive trait, an affected man (I-1) and an unaffected woman (I-2) have an unaffected son (II-1) and an affected daughter (II-2). II-1 has children with an unaffected woman who is a known carrier. (a) State the genotypes of I-2 and II-1, using A and a. (b) State the probability that their first child is affected, and explain your answer. (4 marks)",
+   "model_answer": "(a) I-2 is Aa, because she must have given the recessive allele to the affected daughter II-2 [1]; II-1 is Aa, because he received a from his affected father and is unaffected [1]; (b) the probability is 1/4 (25%) [1], because Aa × Aa gives 1 AA : 2 Aa : 1 aa and only aa children are affected [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-ped-26",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "Explain why an affected female with an X-linked recessive condition must have an affected father. (2 marks)",
+   "model_answer": "She needs two copies of the recessive allele, so she must receive Xᵃ from her father as well as from her mother [1]; a father has only one X chromosome, so he must carry Xᵃ and be affected (XᵃY) [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-ped-27",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "Explain why a child of first cousins is at greater risk of an autosomal recessive condition than a child of unrelated parents. (2 marks)",
+   "model_answer": "Related parents are more likely to carry the same recessive allele, inherited from a common ancestor [1]; so the child is more likely to inherit two copies of that allele and show the condition [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-ped-28",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "An affected man has an unaffected daughter. Explain whether this pedigree rules out X-linked dominant inheritance. (2 marks)",
+   "model_answer": "Yes, it rules out X-linked dominant inheritance [1]; an affected father with X-linked dominant inheritance passes the dominant allele to all his daughters, who would all be affected [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-pd-c1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "Which pedigree observation rules out X-linked recessive inheritance?",
+   "options": [
+    "More males than females are affected",
+    "An affected man has an unaffected son",
+    "An affected mother has an unaffected son",
+    "Two unaffected parents have an affected son"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of vegetative propagation in plants?",
+   "options": [
+    "A wattle producing seeds after pollination by birds",
+    "Strawberry plants producing new plants from runners",
+    "A fern releasing spores formed by meiosis",
+    "Pollen tubes growing down the style of a flower"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-2",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Yeast cells commonly reproduce by forming a small outgrowth that pinches off from the parent cell. This form of asexual reproduction is called",
+   "options": [
+    "binary fission",
+    "budding",
+    "fragmentation",
+    "sporogenesis"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-3",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Some female Komodo dragons in zoos have produced offspring without mating, by parthenogenesis. Which statement about parthenogenesis is correct?",
+   "options": [
+    "It involves fertilisation of an egg by sperm stored from a previous mating",
+    "An unfertilised egg develops into a new individual",
+    "It only occurs in bacteria and archaea",
+    "It always produces offspring identical to the father"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-4",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "A farmer grows a field of genetically identical banana plants propagated from suckers. Which is the greatest risk of this practice?",
+   "options": [
+    "The plants will take longer to reach maturity than seedlings",
+    "A single new disease could infect and kill the whole crop because there is little genetic variation",
+    "The plants will produce offspring with many new mutations",
+    "The plants will be unable to photosynthesise efficiently"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-5",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares asexual reproduction with sexual reproduction?",
+   "options": [
+    "Asexual reproduction needs two parents and produces variable offspring",
+    "Asexual reproduction allows rapid population growth in a stable environment because every individual can produce offspring",
+    "Asexual reproduction involves meiosis and fertilisation",
+    "Asexual reproduction produces greater genetic diversity than sexual reproduction"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-6",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Describe binary fission in a bacterium and explain why the daughter cells are usually genetically identical. (3 marks)",
+   "model_answer": "The circular chromosome is replicated and the two copies attach to the plasma membrane; the cell elongates, separating the copies, and the membrane and cell wall pinch in across the middle to form two daughter cells; each daughter receives an identical copy of the replicated DNA, so they are genetically identical unless a mutation occurred during replication.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-asex-7",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Give two advantages and two disadvantages of asexual reproduction for a population of organisms. (4 marks)",
+   "model_answer": "Advantages: no mate is needed so isolated individuals can reproduce; reproduction is fast and energy-efficient, allowing rapid population growth; (also accept: successful genotypes are passed on unchanged). Disadvantages: offspring have little genetic variation, so the population may not survive a change in the environment or a new disease; harmful mutations can build up in the lineage; offspring may compete closely with the parent for resources.",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-asex-8",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Aphids can reproduce asexually in spring and summer and then switch to sexual reproduction in autumn. Suggest an explanation for why this strategy is advantageous. (2 marks)",
+   "model_answer": "In spring and summer food is plentiful and conditions are stable, so asexual reproduction allows rapid population growth to exploit resources; in autumn conditions change and become harsher, so sexual reproduction produces genetically diverse offspring (and overwintering eggs), increasing the chance some will survive the changed conditions.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-asex-9",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "A planarian flatworm is cut into several pieces, and each piece regenerates into a complete worm. Most of the new cells needed for regeneration are produced by which process?",
+   "options": [
+    "Meiosis of gametes released from the wound",
+    "Binary fission of the differentiated cells at the cut surface",
+    "Mitosis of stem cells (neoblasts) that replace the missing tissues",
+    "Fertilisation between cells from different pieces"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-10",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Ginger plants are propagated by planting pieces of an underground structure that grows horizontally, has nodes, and produces new shoots and roots. What is this structure?",
+   "options": [
+    "A taproot",
+    "A rhizome",
+    "A seed",
+    "A fruit"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-11",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Bread mould (Rhizopus) produces spores inside sporangia at the tips of its aerial hyphae. These spores are produced asexually. Which statement about them is correct?",
+   "options": [
+    "They are formed by meiosis, so each spore is genetically different from the parent",
+    "They are formed by binary fission, so each spore has half the parent's genetic material",
+    "They are formed by fertilisation of two hyphae, so they are genetically varied",
+    "They are formed by mitosis, so they are genetically identical to the parent"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-12",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT an example of asexual reproduction?",
+   "options": [
+    "Sunflower seed formation after cross-pollination by bees",
+    "Tuber formation in a potato plant",
+    "Binary fission in a bacterium",
+    "Root suckers forming from the roots of a poplar tree"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-13",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which crop is most commonly propagated by planting sections of stem, rather than from seed?",
+   "options": [
+    "Wheat",
+    "Maize",
+    "Sugarcane",
+    "Rice"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-14",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "A bacterium divides by binary fission every 20 minutes. Starting with one cell, how many cells are present after 2 hours, assuming no cells die?",
+   "options": [
+    "12",
+    "64",
+    "32",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-15",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "A somatic (body cell) mutation occurs in one bud of a tree. The branch grown from that bud carries the mutation, but the rest of the tree does not. Which best explains this?",
+   "options": [
+    "The mutation was in a cell whose mitotic descendants form only that branch, so the other parts of the tree did not inherit it",
+    "Meiosis in the bud produced gametes carrying the mutation, which then spread to other branches",
+    "The mutation was caused by pollen from another tree fertilising the bud",
+    "The branch has a different number of chromosomes from the rest of the tree"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-16",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "In honeybees, drones (males) develop from unfertilised eggs, while workers (females) develop from fertilised eggs. Which statement about drones is correct?",
+   "options": [
+    "They are diploid, with the same chromosome number as the queen",
+    "They have a father, because they develop from a fertilised egg as workers do",
+    "They have two fathers, because they inherit genes from two separate eggs",
+    "They are haploid, with half the chromosome number of the females"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-17",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "In somatic cell nuclear transfer, a cell from an adult animal's body is used to create a clone. Before the donor nucleus is inserted into an egg cell, what is removed from the egg?",
+   "options": [
+    "Its mitochondria",
+    "Its cytoplasm",
+    "Its own nucleus",
+    "Its cell membrane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-18",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "A grafted apple tree is made by joining a shoot (scion) of one apple cultivar onto the root system (rootstock) of another. Which statement is correct?",
+   "options": [
+    "The scion grows from cells produced by mitosis, so it is genetically identical to the donor cultivar, while the rootstock keeps its own genotype",
+    "The grafted tree is a hybrid, because the scion and rootstock fuse their genetic material through fertilisation",
+    "Seeds from the grafted tree's apples will be genetically identical to the scion cultivar",
+    "Grafting is a form of sexual reproduction, because the two plants combine their gametes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-19",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "A hydra reproduces asexually by budding. A bud forms as a small outgrowth on the body wall. What is the genetic makeup of the bud compared with the parent hydra?",
+   "options": [
+    "It is genetically different, because the bud is formed by meiosis",
+    "It is genetically identical, because its cells are produced by mitosis from the parent's cells",
+    "It has half the genes of the parent and half of a second hydra",
+    "It is identical only in its tentacles, because the rest is formed by fertilisation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-20",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Which organism reproduces asexually by fragmentation, where a piece of its body breaks off and grows into a new individual?",
+   "options": [
+    "Escherichia coli",
+    "Saccharomyces cerevisiae (yeast)",
+    "A wheat plant",
+    "Spirogyra, a filamentous green alga"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-21",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "A diploid plant has 14 chromosomes in each body cell. It reproduces asexually, and its offspring cells are formed by mitosis from body cells. How many chromosomes does each offspring cell have?",
+   "options": [
+    "7",
+    "14",
+    "28",
+    "21"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-22",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Describe the steps of micropropagation (tissue culture) of an orchid from a small piece of tissue, and explain why the plantlets produced are genetically identical. (3 marks)",
+   "model_answer": "A small piece of plant tissue (explant) is removed and placed on sterile nutrient medium containing plant hormones [1]; its cells divide by mitosis to form a mass of undifferentiated cells, which is then induced to form shoots and roots, producing plantlets [1]; the cells are produced by mitosis with no meiosis or fertilisation, so each plantlet has the same genotype as the parent plant [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-asex-23",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Define the term clone as it is used in asexual reproduction. (1 mark)",
+   "model_answer": "A group of genetically identical individuals produced asexually from one parent, by mitosis [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-24",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Potatoes are often propagated by planting pieces of tuber, each with at least one eye (bud). Explain why the resulting plants are genetically identical to the parent plant. (3 marks)",
+   "model_answer": "Each eye contains a bud from which shoots grow, and the cells of the shoots are produced by mitosis from the parent's own cells [1]; no meiosis or fertilisation is involved, so no new combination of alleles is formed [1]; the new plants have the same genotype as the parent tuber, so they keep its desirable traits [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-asex-25",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Explain why mutation is the only source of new genetic variation in a population of asexually reproducing organisms, and describe how a beneficial mutation can become common in such a population. (4 marks)",
+   "model_answer": "Asexual reproduction involves no meiosis or fertilisation, so no new combinations of existing alleles are produced [1]; new alleles can arise only from mutations, which occur during DNA replication [1]; a beneficial mutation in one cell is passed to all of its clone offspring by mitosis [1]; if it improves survival or reproduction, natural selection causes the clone lineage carrying it to increase in frequency in the population [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-asex-26",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Kalanchoe daigremontiana produces small plantlets along the margins of its leaves. Each plantlet falls to the ground and roots. Describe how these plantlets form, and explain why they are genetically identical to the parent plant. (3 marks)",
+   "model_answer": "Buds form at the leaf margin, and their cells divide by mitosis to produce a small plant with roots and shoots [1]; the plantlet develops from the parent's own body cells, with no meiosis or fertilisation [1]; so it has the same genotype as the parent and is a clone [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-asex-27",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Liverworts produce small clusters of cells called gemmae in cup-shaped structures on the plant body. Explain why the production of gemmae is an example of asexual reproduction. (2 marks)",
+   "model_answer": "Gemmae are formed by mitosis in the parent plant, so no meiosis or fertilisation is involved [1]; each gemma grows into a new plant that is genetically identical to the single parent [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-asex-28",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "State one advantage and one disadvantage of using tissue culture, rather than seed, to propagate a rare plant variety with desirable traits. (2 marks)",
+   "model_answer": "Advantage: many genetically identical plants can be produced quickly from a small amount of tissue, keeping the desirable traits of the variety [1]; disadvantage: the plants have little genetic variation, so the whole group is at risk from a new disease or environmental change [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-asex-29",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Define the term vegetative propagation. (1 mark)",
+   "model_answer": "Asexual reproduction in plants in which a new plant grows from a non-reproductive part of the parent, such as a stem, root or leaf [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-asex-30",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "written",
+   "prompt": "Sponges can reproduce asexually when a fragment breaks away from the parent. Describe how the fragment develops into a new sponge, and state its genetic relationship to the parent. (2 marks)",
+   "model_answer": "Cells in the fragment divide by mitosis and reorganise to form the body structures of a complete sponge [1]; the new sponge is genetically identical to the parent because no meiosis or fertilisation occurred [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-as-c1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Asexual reproduction",
+   "type": "mcq",
+   "prompt": "Strawberry plants reproduce both by runners (asexually) and by seeds (sexually). The main advantage of having both is that:",
+   "options": [
+    "Runners create variation in a good area, while seeds produce clones that spread further",
+    "Runners quickly colonise a good area with clones, while seeds produce variation and spread further",
+    "Both methods produce identical offspring, so the plant has two ways to make clones",
+    "Seeds need no pollination, so both methods avoid the need for another plant"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "During which stage of meiosis does crossing over between non-sister chromatids of homologous chromosomes occur?",
+   "options": [
+    "Prophase I",
+    "Metaphase I",
+    "Anaphase II",
+    "Telophase II"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-2",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "A species has a diploid number of 2n = 8. Ignoring crossing over, how many genetically different gametes can be produced by independent assortment alone?",
+   "options": [
+    "4",
+    "8",
+    "16",
+    "64"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-3",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Which event results in homologous chromosomes separating?",
+   "options": [
+    "Anaphase of mitosis",
+    "Anaphase I of meiosis",
+    "Anaphase II of meiosis",
+    "Cytokinesis after telophase II"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-4",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Non-disjunction during meiosis I in a human produces gametes with abnormal chromosome numbers. If one of these gametes with 24 chromosomes is fertilised by a normal gamete, the zygote will have",
+   "options": [
+    "46 chromosomes",
+    "47 chromosomes (a trisomy)",
+    "45 chromosomes (a monosomy)",
+    "69 chromosomes (triploidy)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-5",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Which list contains only sources of genetic variation produced by sexual reproduction?",
+   "options": [
+    "Crossing over, independent assortment, random fertilisation",
+    "Binary fission, crossing over, budding",
+    "Mitosis, random fertilisation, independent assortment",
+    "Cytokinesis, crossing over, DNA replication"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-6",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Explain how crossing over and independent assortment each increase genetic variation in gametes. (4 marks)",
+   "model_answer": "Crossing over: during prophase I homologous chromosomes pair and non-sister chromatids exchange segments at chiasmata; this produces recombinant chromatids with new combinations of alleles on the same chromosome. Independent assortment: during metaphase I each homologous pair lines up at the equator in a random orientation independent of other pairs; so maternal and paternal chromosomes are distributed to gametes in many different combinations (2ⁿ).",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-sex-7",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Explain why genetic diversity within a population is important for its long-term survival. Use an Australian example in your answer. (3 marks)",
+   "model_answer": "Genetic diversity means individuals carry different alleles, so some are more likely to have traits that let them survive a new selection pressure such as disease or climate change; these individuals survive and reproduce so the population persists; for example the Tasmanian devil has very low genetic diversity, which has made it highly vulnerable to devil facial tumour disease, which spreads between devils because their immune systems do not recognise the tumour cells as foreign.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-sex-8",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Compare meiosis I and meiosis II in terms of what separates and the ploidy of the cells produced. (3 marks)",
+   "model_answer": "In meiosis I homologous chromosomes separate, so the two cells produced are haploid (n) although each chromosome still has two chromatids; in meiosis II sister chromatids separate, like mitosis; this produces four haploid cells, each chromosome with a single chromatid, and the ploidy does not change in meiosis II.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-sex-9",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "What are the chromosome numbers of a human sperm cell and a human body (somatic) cell?",
+   "options": [
+    "23 and 46",
+    "46 and 23",
+    "23 and 23",
+    "46 and 92"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-10",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "A body cell of an organism with 2n = 6 divides by mitosis. How many chromosomes does each daughter cell contain?",
+   "options": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

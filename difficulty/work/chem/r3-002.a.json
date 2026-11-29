@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "chem-1-4-11",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Two-step q = mcΔT then per-mole scaling with a sign trap; calculation-heavy mcq."
+  },
+  {
+   "id": "chem-1-4-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9b"
+   ],
+   "basis": "One-mark conceptual explanation of why calibration beats mcΔT."
+  },
+  {
+   "id": "chem-1-4-13",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "One-step inverse of q = mcΔT with unit-scaling distractors."
+  },
+  {
+   "id": "chem-1-4-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Conceptual comparison of specific heat capacities; lower c gives larger ΔT."
+  },
+  {
+   "id": "chem-1-4-15",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of bomb calorimeter construction; no close evidence."
+  },
+  {
+   "id": "chem-1-4-16",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q8eii"
+   ],
+   "basis": "Naming spirit-burner errors and their effect on the calculated value."
+  },
+  {
+   "id": "chem-1-4-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9b"
+   ],
+   "basis": "Recall of the purpose of electrical calibration; distractors are weak."
+  },
+  {
+   "id": "chem-1-4-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Single rearrangement c = q/(mΔT) with a 50 g mass."
+  },
+  {
+   "id": "chem-1-4-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Calibration factor times ΔT, then mole conversion and sign; unit-slip distractors."
+  },
+  {
+   "id": "chem-1-4-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1ci"
+   ],
+   "basis": "Limiting-reagent moles, q, per-mole scaling and sign in one mark."
+  },
+  {
+   "id": "chem-1-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q19",
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Energy from ΔT then per-gram scaling; total-versus-per-gram distractor."
+  },
+  {
+   "id": "chem-1-4-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q2"
+   ],
+   "basis": "Sign convention for a temperature rise in solution; recall level."
+  },
+  {
+   "id": "chem-1-4-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q22"
+   ],
+   "basis": "Percentage efficiency ratio with an inverted-ratio distractor."
+  },
+  {
+   "id": "chem-1-4-24",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai",
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Mole conversion, 70% efficiency and ΔT in one multi-step item."
+  },
+  {
+   "id": "chem-1-4-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8f"
+   ],
+   "basis": "Purpose of lid and stirrer; expected answers are fairly direct."
+  },
+  {
+   "id": "chem34a1-cal-1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "E = VIt then divide by ΔT; undivided 1800 J is a distractor."
+  },
+  {
+   "id": "chem34a1-cal-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9b"
+   ],
+   "basis": "Conceptual reason electrical calibration beats mcΔT."
+  },
+  {
+   "id": "chem34a1-cal-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Moles, q and per-mole sign in a spirit-burner context."
+  },
+  {
+   "id": "chem34a1-cal-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8eii"
+   ],
+   "basis": "Explaining a low experimental value via heat loss and incomplete combustion."
+  },
+  {
+   "id": "chem34a1-cal-5",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Two-step bomb calibration calculation; 50.0 is the missed-division trap."
+  },
+  {
+   "id": "chem34a1-cal-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1ci",
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Three marks: q from calibration factor, mol of H2O and sign."
+  },
+  {
+   "id": "chem34a1-cal-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9d"
+   ],
+   "basis": "Two-mark explanation that calibration depends on total heat capacity of contents."
+  },
+  {
+   "id": "chem34a1-cal-8",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q9"
+   ],
+   "basis": "Reading ΔT from a peak-then-fall temperature graph by extrapolation."
+  },
+  {
+   "id": "chem-1-4-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8ei",
+    "chem-2023-wr-Q8eii"
+   ],
+   "basis": "Molar enthalpy from measured data plus explanation of the low value."
+  },
+  {
+   "id": "chem34a1-ecs-1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q26"
+   ],
+   "basis": "Identifying the strongest oxidising agent from the series."
+  },
+  {
+   "id": "chem34a1-ecs-2",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q26"
+   ],
+   "basis": "Which ion nickel can reduce, requiring E° comparison; only Pb2+ qualifies."
+  },
+  {
+   "id": "chem34a1-ecs-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Recall that copper lies below hydrogen in the series."
+  },
+  {
+   "id": "chem34a1-ecs-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q20"
+   ],
+   "basis": "Conceptual limits of E° predictions: kinetics and non-standard conditions."
+  },
+  {
+   "id": "chem34a1-ecs-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q20"
+   ],
+   "basis": "Must recognise Fe2+ acting as both oxidant and reductant from paired half-equations."
+  },
+  {
+   "id": "chem34a1-ecs-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii",
+    "chem-2023-wr-Q6b"
+   ],
+   "basis": "Displacement observation plus three equations in 3 marks."
+  },
+  {
+   "id": "chem34a1-ecs-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6b"
+   ],
+   "basis": "Ordering reducing strength from displacement data with justification."
+  },
+  {
+   "id": "chem34a1-ecs-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6b"
+   ],
+   "basis": "Explaining halogen oxidation ability using given E° values."
+  },
+  {
+   "id": "chem-2-1-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q20"
+   ],
+   "basis": "Metal must sit between two reduction thresholds; Cu is the only fit."
+  },
+  {
+   "id": "chem34a1-gc-1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Cathode is the more positive half-cell; voltage is the difference."
+  },
+  {
+   "id": "chem34a1-gc-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q25"
+   ],
+   "basis": "Direction of electron flow in a galvanic cell."
+  },
+  {
+   "id": "chem34a1-gc-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q25"
+   ],
+   "basis": "Salt bridge ion migration; distractors swap ion directions."
+  },
+  {
+   "id": "chem34a1-gc-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q18"
+   ],
+   "basis": "Overall cell equation needs correct oxidation/reduction assignment and balancing."
+  },
+  {
+   "id": "chem34a1-gc-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q18"
+   ],
+   "basis": "Non-standard conditions explain lower measured voltage; other options clearly wrong."
+  },
+  {
+   "id": "chem34a1-gc-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q6bii",
+    "chem-2023-wr-Q6cii"
+   ],
+   "basis": "Four marks: anode and polarity, half-equations and E° calculation."
+  },
+  {
+   "id": "chem34a1-gc-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q6c"
+   ],
+   "basis": "Explaining why half-cells must be separated; same concept."
+  },
+  {
+   "id": "chem34a1-gc-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q6biv"
+   ],
+   "basis": "Mass and colour change with explanation; mass change is not accepted as visible change."
+  },
+  {
+   "id": "chem-2-2-c1",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Overall Zn/Ag equation and E° sum; 2.36 V is the addition trap."
+  },
+  {
+   "id": "chem34a1-fc-1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q24"
+   ],
+   "basis": "Acidic fuel cell cathode half-equation recognition."
+  },
+  {
+   "id": "chem34a1-fc-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q6"
+   ],
+   "basis": "Distinguishing a fuel cell from a primary cell; several options are near-true."
+  },
+  {
+   "id": "chem34a1-fc-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q24",
+    "chem-2018-wr-Q8aii"
+   ],
+   "basis": "Alkaline anode half-equation with OH- and H2O."
+  },
+  {
+   "id": "chem34a1-fc-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1fii"
+   ],
+   "basis": "Porous catalysed electrodes raise surface area and reaction rate."
+  },
+  {
+   "id": "chem34a1-fc-5",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q24"
+   ],
+   "basis": "Methanol anode equation needs water balanced; distractors are close."
+  },
+  {
+   "id": "chem34a1-fc-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1g"
+   ],
+   "basis": "Two advantages and one disadvantage of a fuel cell versus coal power."
+  },
+  {
+   "id": "chem34a1-fc-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7d"
+   ],
+   "basis": "Methane fuel cell anode, cathode and overall equations in 3 marks."
+  },
+  {
+   "id": "chem34a1-fc-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q8"
+   ],
+   "basis": "Explaining H+ movement and the need for charge balance."
+  },
+  {
+   "id": "chem-2-3-c1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q24"
+   ],
+   "basis": "Methanol anode half-equation in acidic electrolyte."
+  },
+  {
+   "id": "chem34a1-ghs-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the term for electrolysis using renewable electricity."
+  },
+  {
+   "id": "chem34a1-ghs-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the steam methane reforming equation."
+  },
+  {
+   "id": "chem34a1-ghs-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Matching a green chemistry principle to renewable energy use."
+  },
+  {
+   "id": "chem34a1-ghs-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recall of the cost and scale disadvantage of green hydrogen."
+  },
+  {
+   "id": "chem34a1-ghs-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ammonia as a hydrogen carrier; no close evidence."
+  },
+  {
+   "id": "chem34a1-ghs-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci",
+    "chem-2023-wr-Q9a"
+   ],
+   "basis": "Describe electrolysis route, overall equation and sustainability in 3 marks."
+  },
+  {
+   "id": "chem34a1-ghs-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Distinguishing energy source from energy carrier with examples."
+  },
+  {
+   "id": "chem34a1-ghs-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Evaluating blue against green hydrogen in 3 marks."
+  },
+  {
+   "id": "chem-2-4-c1",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q22"
+   ],
+   "basis": "Overall efficiency as product of two efficiencies; 130% sum is the trap."
+  }
+ ]
+}

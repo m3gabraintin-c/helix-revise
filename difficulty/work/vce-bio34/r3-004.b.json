@@ -1,0 +1,563 @@
+{
+ "items": [
+  {
+   "id": "bio34a3-nss-7",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q7c",
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Describing selective breeding pressure matches the pack's dairy-cow selective breeding item (80% of marks) and allele-frequency item; 2 marks."
+  },
+  {
+   "id": "bio34a3-nss-8",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q30",
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Low-diversity population vulnerability items score 90% and 64%; two-mark describe-and-explain demand."
+  },
+  {
+   "id": "vce-bio34-ns-c1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q30",
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Single-concept MCQ linking reduced diversity to disease vulnerability; close match to pack item at 90%."
+  },
+  {
+   "id": "bio34a3-aar-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q38",
+    "biology-2023-mc-q30"
+   ],
+   "basis": "No antibiotic-resistance statistic; related selection and antiviral-resistance MCQs score 72-90%; common misconception distractors (A, B) lower it."
+  },
+  {
+   "id": "bio34a3-aar-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "No plasmid/conjugation item; genetic technology MCQ on transgenic traits scores 82%; recall item."
+  },
+  {
+   "id": "bio34a3-aar-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q32",
+    "biology-2021-e1-q4b"
+   ],
+   "basis": "Related incomplete-treatment or immunity-loss items score 65-83%; option A is the only sensible answer."
+  },
+  {
+   "id": "bio34a3-aar-4",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q38"
+   ],
+   "basis": "Same skill (antiviral drug selecting for mutant virus) in pack scores 72%; four-option MCQ."
+  },
+  {
+   "id": "bio34a3-aar-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q34"
+   ],
+   "basis": "Control-measure MCQ scores 71%; antibiotic stewardship option is recognisable but needs application."
+  },
+  {
+   "id": "bio34a3-aar-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q6a"
+   ],
+   "basis": "Four-mark explain-a-process item (speciation) averages 48% of marks; MRSA answer needs five linked steps."
+  },
+  {
+   "id": "bio34a3-aar-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4b",
+    "biology-2021-mc-q19"
+   ],
+   "basis": "Two-mark explain-why item on multi-drug/multi-target reasoning; related items 63-65%."
+  },
+  {
+   "id": "bio34a3-aar-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q6b"
+   ],
+   "basis": "Two-mark comparison of generation time and population size; related explain item averages 45%, but the concept is standard."
+  },
+  {
+   "id": "vce-bio34-ar-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q6a",
+    "biology-2023-mc-q32"
+   ],
+   "basis": "Marked 1 mark but asks for two explanations; no close statistic; antibiotic selection concept is standard."
+  },
+  {
+   "id": "bio34a3-spe-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q27"
+   ],
+   "basis": "Recall of the biological species concept; related evidence MCQ scores 77%."
+  },
+  {
+   "id": "bio34a3-spe-2",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q6a",
+    "biology-2022-mc-q34"
+   ],
+   "basis": "Allopatric speciation sequence; pack's geographic speciation item averages 48% of marks, MCQ on speciation barriers 68%."
+  },
+  {
+   "id": "bio34a3-spe-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q27"
+   ],
+   "basis": "Hybrid sterility as species evidence; related species-concept MCQ scores 77%."
+  },
+  {
+   "id": "bio34a3-spe-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q34"
+   ],
+   "basis": "Temporal isolation named in a frog context; related speciation-barrier MCQ scores 68%."
+  },
+  {
+   "id": "bio34a3-spe-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Polyploidy and plant speciation MCQ scores 77%; option D phrasing is a plausible trap."
+  },
+  {
+   "id": "bio34a3-spe-6",
+   "p": 46,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q6a"
+   ],
+   "basis": "Four-mark allopatric speciation explanation for an island population; pack's matching item averages 48% of marks."
+  },
+  {
+   "id": "bio34a3-spe-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q6a",
+    "biology-2022-mc-q34"
+   ],
+   "basis": "Two-mark distinction of two speciation types; related items at 48% (4-mark) and 68% (MCQ)."
+  },
+  {
+   "id": "bio34a3-spe-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q11c",
+    "biology-2021-e1-q11b"
+   ],
+   "basis": "Two-mark experiment design to test reproductive isolation; pack's experiment-design item averages 47% of marks."
+  },
+  {
+   "id": "vce-bio34-sp-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q34",
+    "biology-2021-mc-q27"
+   ],
+   "basis": "Needs to distinguish prezygotic from postzygotic isolation with a lab-versus-wild contrast; related items 68-77%."
+  },
+  {
+   "id": "bio34a3-frd-1",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q32"
+   ],
+   "basis": "Conditions favouring fossilisation MCQ; same skill scores 85%."
+  },
+  {
+   "id": "bio34a3-frd-2",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q33"
+   ],
+   "basis": "Superposition in undisturbed strata is a standard relative-dating concept; related dating MCQ scores 52%, but the principle is basic."
+  },
+  {
+   "id": "bio34a3-frd-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q8c",
+    "biology-2022-mc-q33"
+   ],
+   "basis": "Half-life calculation (three half-lives) MCQ; radiocarbon item averages 55% of marks; four options with close distractors."
+  },
+  {
+   "id": "bio34a3-frd-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q33"
+   ],
+   "basis": "Recognising that carbon-14 half-life is too short for old fossils; related dating MCQ scores 52%, but reasoning is direct."
+  },
+  {
+   "id": "bio34a3-frd-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q21"
+   ],
+   "basis": "Stromatolites as oldest evidence of life is a recall fact; related fossil-record MCQ scores 44%."
+  },
+  {
+   "id": "bio34a3-frd-6",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q24",
+    "biology-2020-e1-q8b"
+   ],
+   "basis": "Two reasons for an incomplete fossil record; related fossilisation items score 72% (MCQ) and 60% (2-mark)."
+  },
+  {
+   "id": "bio34a3-frd-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q8c"
+   ],
+   "basis": "Three-mark radiometric dating explanation with superposition; pack's radiocarbon-dating item averages 55% of marks."
+  },
+  {
+   "id": "bio34a3-frd-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q21",
+    "biology-2020-e1-q8c"
+   ],
+   "basis": "Index-fossil definition and correlation; related fossil-record MCQ 44%, dating item 55%."
+  },
+  {
+   "id": "vce-bio34-fd-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q8c",
+    "biology-2022-mc-q33"
+   ],
+   "basis": "Same half-life calculation as frd-3 with 12.5% (three half-lives); radiocarbon item averages 55% of marks."
+  },
+  {
+   "id": "bio34a3-erp-1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q36",
+    "biology-2022-mc-q37"
+   ],
+   "basis": "Homologous versus analogous structures; same skill scores 74% and 63%."
+  },
+  {
+   "id": "bio34a3-erp-2",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q36",
+    "biology-2022-mc-q37"
+   ],
+   "basis": "Analogous wings classification; same skill scores 74%, with a common distractor (homologous)."
+  },
+  {
+   "id": "bio34a3-erp-3",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q37",
+    "biology-2022-mc-q39"
+   ],
+   "basis": "Reading a comparison table to infer relatedness; related phylogeny-reading MCQs score 89% and 65%."
+  },
+  {
+   "id": "bio34a3-erp-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q37",
+    "biology-2023-mc-q36"
+   ],
+   "basis": "Recall of what a node represents on a phylogenetic tree; related tree-reading MCQ 89%."
+  },
+  {
+   "id": "bio34a3-erp-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q36"
+   ],
+   "basis": "Reasoning about DNA versus protein sequence reliability; related evidence-choice MCQ scores 73%."
+  },
+  {
+   "id": "bio34a3-erp-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36",
+    "biology-2021-e1-q7a"
+   ],
+   "basis": "Three-mark explanation of vestigial structures with an example; related primate-structure item averages 45% of marks."
+  },
+  {
+   "id": "bio34a3-erp-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7c",
+    "biology-2021-e1-q7d"
+   ],
+   "basis": "Three-mark tree construction from a distance table; related tree-reading item 65% and DNA-comparison item 55% of marks."
+  },
+  {
+   "id": "bio34a3-erp-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7c",
+    "biology-2021-e1-q7b"
+   ],
+   "basis": "Three-mark molecular clock explanation with calculation; related mtDNA item averages 45% of marks."
+  },
+  {
+   "id": "vce-bio34-er-c1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q36",
+    "biology-2022-mc-q37"
+   ],
+   "basis": "Divergent evolution from homologous structures MCQ; same skill scores 74%."
+  },
+  {
+   "id": "bio34a3-hev-1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q9a",
+    "biology-2023-mc-q40"
+   ],
+   "basis": "Foramen magnum position as bipedal evidence; related hominin skull item averages 55% of marks, bipedal-feature MCQ 72%."
+  },
+  {
+   "id": "bio34a3-hev-2",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q40",
+    "biology-2023-mc-q39"
+   ],
+   "basis": "Human versus chimpanzee pelvis MCQ; related bipedalism items score 72% and 77%."
+  },
+  {
+   "id": "bio34a3-hev-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q8a",
+    "biology-2023-e1-q8b"
+   ],
+   "basis": "Neanderthal DNA distribution MCQ; the matching explain items average 50% of marks, and the MCQ stem is a direct recall."
+  },
+  {
+   "id": "bio34a3-hev-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q26",
+    "biology-2021-e1-q8b"
+   ],
+   "basis": "Madjedbebe occupation date is a specific fact; related human-origin MCQ 88% and minimum-age item 45%."
+  },
+  {
+   "id": "bio34a3-hev-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q38"
+   ],
+   "basis": "Definition of hominin within nested-group classification; related classification MCQ scores 73%."
+  },
+  {
+   "id": "bio34a3-hev-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q9a",
+    "biology-2023-mc-q40"
+   ],
+   "basis": "Four-mark two-feature bipedal explanation; pack's hominin skull item averages 55% of marks."
+  },
+  {
+   "id": "bio34a3-hev-7",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q7b",
+    "biology-2021-e1-q7c"
+   ],
+   "basis": "Three-mark mtDNA evidence for Out of Africa; the pack's mtDNA item averages 45% of marks."
+  },
+  {
+   "id": "bio34a3-hev-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q26",
+    "biology-2021-e1-q8c"
+   ],
+   "basis": "Two-mark explanation of how a new fossil changes interpretation; related Denisovan MCQ 88% and art-evidence item 70%."
+  },
+  {
+   "id": "vce-bio34-he-c1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q9a",
+    "biology-2023-mc-q40"
+   ],
+   "basis": "Central foramen magnum as bipedal evidence, same skill as hev-1; related items 55% (written) and 72% (MCQ)."
+  },
+  {
+   "id": "vce-bio34-challenge-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "Frameshift from single-base deletion; no direct statistic, related point-mutation naming item averages 70%."
+  },
+  {
+   "id": "vce-bio34-challenge-2",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q11a",
+    "biology-2021-mc-q28"
+   ],
+   "basis": "Two-technique paternity explanation; pack's gel-electrophoresis interpretation averages 50% of marks, forensic DNA MCQ 72%."
+  },
+  {
+   "id": "vce-bio34-challenge-3",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Allosteric inhibitor with substrate increase is a common misconception; related inhibitor MCQ scores 66%."
+  },
+  {
+   "id": "vce-bio34-challenge-4",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q11"
+   ],
+   "basis": "Low light limits photosynthesis so CO2 has little effect; related factor-limiting MCQ scores 74%."
+  },
+  {
+   "id": "vce-bio34-challenge-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q13",
+    "biology-2023-mc-q19"
+   ],
+   "basis": "Glycolysis is cytoplasmic so isolated mitochondria produce little ATP; related respiration-location and ATP-yield MCQs 79% and 61%."
+  },
+  {
+   "id": "vce-bio34-challenge-6",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4c",
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Passive immunity from antibodies classification; related active/passive items 63% (written) and 78% (MCQ)."
+  },
+  {
+   "id": "vce-bio34-challenge-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q3",
+    "biology-2022-mc-q2"
+   ],
+   "basis": "mRNA cannot alter DNA since it does not enter the nucleus; related pre-mRNA location items 81% and 86%."
+  },
+  {
+   "id": "vce-bio34-challenge-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q38"
+   ],
+   "basis": "Short generation time and large population for influenza evolution; related antiviral MCQ scores 72%, multi-reason stem."
+  },
+  {
+   "id": "vce-bio34-challenge-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a",
+    "biology-2023-mc-q4"
+   ],
+   "basis": "One-mark written but three outcomes must be explained; related point-mutation item 70%, codon item 33%."
+  },
+  {
+   "id": "vce-bio34-challenge-10",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q11c",
+    "biology-2021-e1-q11a"
+   ],
+   "basis": "One-mark controlled experiment design; pack's design item averages 47% of marks, controlled-variables item 70%."
+  }
+ ]
+}

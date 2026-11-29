@@ -1,0 +1,512 @@
+{
+ "items": [
+  {
+   "id": "chem12a3-ga-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24",
+    "chem-2023-mc-Q17"
+   ],
+   "basis": "Three-step mole-ratio and percentage calculation with several plausible distractors from common slips."
+  },
+  {
+   "id": "chem12a3-ga-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q5"
+   ],
+   "basis": "Conceptual error-direction reasoning; students often confuse effect direction on a dried precipitate."
+  },
+  {
+   "id": "chem12a3-ga-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Two-step conversion from precipitate mass to sulfate mass via mole ratio; ratio slips are common."
+  },
+  {
+   "id": "chem12a3-ga-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Hydrate formula requires mass, mole and ratio steps with rounding to whole number."
+  },
+  {
+   "id": "chem12a3-ga-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Four-step calculation including mass-to-mg and volume conversion to mg per L."
+  },
+  {
+   "id": "chem12a3-ga-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9c"
+   ],
+   "basis": "Students must name two errors and state each effect; partial answers are common."
+  },
+  {
+   "id": "chem12a3-ga-9",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q1"
+   ],
+   "basis": "Recall of the basic definition of gravimetric analysis with clearly different distractors."
+  },
+  {
+   "id": "chem12a3-ga-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q1"
+   ],
+   "basis": "Recall of barium chloride as the sulfate precipitant with obviously non-precipitating distractors."
+  },
+  {
+   "id": "chem12a3-ga-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q1"
+   ],
+   "basis": "Vocabulary recall of filtrate versus residue and precipitate, with a near-miss supernatant distractor."
+  },
+  {
+   "id": "chem12a3-ga-12",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Mole conversion then mole-ratio to element mass; the unconverted-mass distractor is tempting."
+  },
+  {
+   "id": "chem12a3-ga-13",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Mole-ratio conversion from AgCl to NaCl mass with a Cl-mass distractor."
+  },
+  {
+   "id": "chem12a3-ga-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negated recall question about precipitate requirements; the soluble option is easy to spot once read carefully."
+  },
+  {
+   "id": "chem12a3-ga-15",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of why the crucible is brought to constant mass, with a plausible but wrong 'does not change' framing."
+  },
+  {
+   "id": "chem12a3-ga-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q5"
+   ],
+   "basis": "Error-direction reasoning; many students wrongly predict a too-high result."
+  },
+  {
+   "id": "chem12a3-ga-17",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Two-step mass-of-element calculation with a factor-of-two distractor."
+  },
+  {
+   "id": "chem12a3-ga-18",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q5"
+   ],
+   "basis": "Recognising completeness-of-precipitation test; other options are clearly unsuitable."
+  },
+  {
+   "id": "chem12a3-ga-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24",
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Three steps (moles, 1:1 ratio, concentration with mL to L) and several near-miss distractors."
+  },
+  {
+   "id": "chem12a3-ga-20",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Constant-mass recognition from repeated readings; the 'not all the same' distractor is a common trap."
+  },
+  {
+   "id": "chem12a3-ga-21",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Water mass then percentage of the original sample; the 22% distractor divides by the wrong mass."
+  },
+  {
+   "id": "chem12a3-ga-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9c"
+   ],
+   "basis": "Two-mark explanation needing both the impurity and its effect on mass."
+  },
+  {
+   "id": "chem12a3-ga-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q9bii"
+   ],
+   "basis": "Four-step procedure outline plus mole-ratio reasoning; analytical step-ordering items score low."
+  },
+  {
+   "id": "chem12a3-ga-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Four-step mass-percentage calculation with mole ratio and rounding."
+  },
+  {
+   "id": "chem12a3-ga-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Mole calculation then concentration in litres from a 25.0 mL aliquot; unit handling trips students."
+  },
+  {
+   "id": "chem12a3-ga-26",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Hydrate formula with mole ratio and whole-number rounding, same demand as ga-6."
+  },
+  {
+   "id": "chem12a3-ga-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9c"
+   ],
+   "basis": "Explaining limiting-reagent effect on the calculated mass; two short linked points."
+  },
+  {
+   "id": "chem12a3-ga-28",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q9bii"
+   ],
+   "basis": "Interpreting unequal masses and stating a three-point procedure; partial answers are common."
+  },
+  {
+   "id": "chem12a3-ga-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9c"
+   ],
+   "basis": "Two properties each with a reason; students often state properties without explaining them."
+  },
+  {
+   "id": "chem12a3-ga-30",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Four-step calculation converting moles to mg and dividing by a 250 mL volume."
+  },
+  {
+   "id": "chem12a3-ga-31",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "One-step 1:1 mole conversion to mass, with factor-of-two and half-value distractors."
+  },
+  {
+   "id": "vce-chem12-ga-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Three-step chloride calculation in g per L from a single-mark item, so the answer is harder than the mark value suggests."
+  },
+  {
+   "id": "chem12a3-cu-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q11"
+   ],
+   "basis": "Requires knowing that a blue solution absorbs orange light; blue is a strong intuitive distractor."
+  },
+  {
+   "id": "chem12a3-cu-2",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Proportional reading from a through-origin calibration; simpler than the cited dilution item."
+  },
+  {
+   "id": "chem12a3-cu-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Recall of blank purpose; the similar-sounding distractors are plausible."
+  },
+  {
+   "id": "chem12a3-cu-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Requires recognising that out-of-range samples must be diluted; extending the line is a tempting error."
+  },
+  {
+   "id": "chem12a3-cu-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Recall of the energy transition behind UV-visible absorption, with distinct technique distractors."
+  },
+  {
+   "id": "chem12a3-cu-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9e"
+   ],
+   "basis": "Calibration slope, absorbance-to-concentration, then a 10-fold dilution factor across several steps."
+  },
+  {
+   "id": "chem12a3-cu-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9c"
+   ],
+   "basis": "Two reasons for choosing lambda max, usually known only as sensitivity, so partial answers are common."
+  },
+  {
+   "id": "chem12a3-cu-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9d"
+   ],
+   "basis": "Two linked justifications (condition changes, linear range) that students often state without reasons."
+  },
+  {
+   "id": "chem12a3-cu-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of the visible range, with clearly wrong distractors."
+  },
+  {
+   "id": "chem12a3-cu-10",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Dilution factor applied to absorbance within linear range; the 1.6 and 0.80 distractors catch misconceptions."
+  },
+  {
+   "id": "chem12a3-cu-11",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that absorbance is dimensionless; the mol per L distractor is a common confusion."
+  },
+  {
+   "id": "chem12a3-cu-12",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that glass and most plastics absorb UV; the correct option is explicit."
+  },
+  {
+   "id": "chem12a3-cu-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing instrument types needs recall of filters versus wavelength selection; two options are clearly wrong."
+  },
+  {
+   "id": "chem12a3-cu-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard calibration axes convention, often reversed by students."
+  },
+  {
+   "id": "chem12a3-cu-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires recognising that colourless ions need a coloured derivative; negated wording adds difficulty."
+  },
+  {
+   "id": "chem12a3-cu-16",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interpreting zero absorbance relative to a blank is a direct idea with an obvious instrument-failure distractor."
+  },
+  {
+   "id": "chem12a3-cu-17",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of spectrum axes, where students sometimes reverse absorbance and wavelength."
+  },
+  {
+   "id": "chem12a3-cu-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q5"
+   ],
+   "basis": "Interference effect on measured absorbance; the 'too low' reasoning is a common error."
+  },
+  {
+   "id": "chem12a3-cu-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Requires Beer-Lambert reasoning that path length scales absorbance; a common error is to say concentration is unchanged."
+  },
+  {
+   "id": "chem12a3-cu-20",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Practical handling knowledge; the fingerprint explanation is the clearest correct choice."
+  },
+  {
+   "id": "chem12a3-cu-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of UV relative to visible light wavelength and energy; the comparison requires two relationships."
+  },
+  {
+   "id": "chem12a3-cu-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9e"
+   ],
+   "basis": "Dilution with V1 equals 20 mL and a described procedure; students often omit the flask or volume steps."
+  },
+  {
+   "id": "chem12a3-cu-23",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9e"
+   ],
+   "basis": "Calibration reading in mmol per L, then conversion to moles with volume, with unit traps."
+  },
+  {
+   "id": "chem12a3-cu-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation of excess reagent for colour development; two linked reasons needed."
+  },
+  {
+   "id": "chem12a3-cu-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining non-linearity at high absorbance and dilution as remedy; a two-part explanation."
+  },
+  {
+   "id": "chem12a3-cu-26",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Multi-step calculation with a 100-fold dilution and two volumes before a mass percentage."
+  },
+  {
+   "id": "chem12a3-cu-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8c"
+   ],
+   "basis": "Two practical precautions for cuvette handling; common practical knowledge but needs two valid points."
+  },
+  {
+   "id": "chem12a3-cu-28",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining purple colour requires linking absorbed and transmitted wavelengths, with a three-mark demand."
+  },
+  {
+   "id": "chem12a3-cu-29",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stating Beer-Lambert proportionality with two dependencies; students often state only one."
+  },
+  {
+   "id": "chem12a3-cu-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9e"
+   ],
+   "basis": "Multi-step procedure from standards to sample reading, including dilution; the three marks need specific points."
+  }
+ ]
+}

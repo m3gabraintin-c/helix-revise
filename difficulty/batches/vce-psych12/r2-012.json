@@ -1,0 +1,775 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a3-gp-4",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "A person with a very high density of fungiform papillae finds black coffee and broccoli extremely bitter. This person is most likely a",
+   "options": [
+    "anosmic",
+    "medium taster",
+    "non-taster",
+    "supertaster"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-5",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "The pathway of gustatory information in perception is best described as",
+   "options": [
+    "receptor cells in taste buds, then sensory neurons, then the gustatory cortex",
+    "papillae, then the occipital lobe, then taste buds",
+    "olfactory bulb only, then the frontal lobe",
+    "tongue, then the auditory cortex"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-6",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Describe how a sweet food is detected and perceived, starting at the tongue and finishing in the brain. (3 marks)",
+   "model_answer": "Chemicals from the food dissolve in saliva and contact taste receptor cells in taste buds within papillae on the tongue (1); the receptors transduce the chemical stimulus into neural impulses that travel along sensory neurons (1); the information reaches the gustatory cortex where it is interpreted as sweet taste (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-gp-7",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Explain why the sense of smell contributes to the perception of flavour. (2 marks)",
+   "model_answer": "Flavour is the combined perception of taste and smell (1); odour molecules from food travel to the olfactory receptors at the back of the nasal cavity while chewing/swallowing, and the brain integrates this with gustatory input (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-gp-8",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "A researcher compares two groups of participants who differ in taste-bud density. Explain one way in which supertasters and non-tasters would be expected to differ in their perception of a bitter drink. (2 marks)",
+   "model_answer": "Supertasters have more taste buds/papillae (1); so they would rate the drink as much more intensely bitter (or find it unpleasant) than non-tasters, who would rate it as mild (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-gp-9",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Sour taste is detected when",
+   "options": [
+    "sodium ions from table salt bind to receptors on the sides of the tongue",
+    "hydrogen ions (H⁺) from acidic substances enter taste receptor cells",
+    "sugar molecules bind to receptors at the back of the tongue",
+    "odour molecules travel up the nasal cavity to the olfactory bulb"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-10",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Circumvallate papillae, which each contain many taste buds, are located",
+   "options": [
+    "on the tip of the tongue, where they are the only papillae with taste buds",
+    "in the middle of the tongue, between the fungiform papillae",
+    "in a V-shaped row towards the back of the tongue",
+    "in the throat, beyond the soft palate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-11",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Filiform papillae are the most numerous papillae on the tongue, but they",
+   "options": [
+    "contain no taste buds and are mainly involved in texture and grip",
+    "contain the most taste buds of any papilla type",
+    "are the main location of salt receptors",
+    "are the only papillae that detect bitter tastes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-12",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Taste receptor cells are short-lived and are replaced regularly. Each taste receptor cell lives for about",
+   "options": [
+    "a few hours",
+    "one year",
+    "a lifetime, because receptor cells are never replaced",
+    "about 10 days"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-13",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "After eating a very salty snack, a person finds the next salty food much less salty. This decline in sensitivity to a constant taste is called",
+   "options": [
+    "sensory interaction",
+    "adaptation",
+    "conditioned taste aversion",
+    "supertasting"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-14",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Keri ate an unfamiliar seafood dish and became ill with food poisoning several hours later. Now the thought of eating the same dish makes her feel nauseous. This is best explained by",
+   "options": [
+    "supertasting, which makes the seafood taste intensely bitter",
+    "damage to the gustatory cortex caused by the food poisoning",
+    "conditioned taste aversion, a learned link between a food and illness",
+    "the vagus nerve being unable to carry taste signals"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-15",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Newborn infants show an innate preference for which taste?",
+   "options": [
+    "sweet",
+    "bitter",
+    "sour",
+    "salty"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-16",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Individual differences in how bitter a compound tastes are partly explained by",
+   "options": [
+    "the density of olfactory receptors in the nasal cavity",
+    "exposure to salt in childhood",
+    "the number of papillae on the back of the tongue only",
+    "variation in a gene that codes for bitter taste receptors"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-17",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "The 'tongue map', which divided the tongue into separate zones for sweet, sour, salty and bitter, is now regarded as",
+   "options": [
+    "accurate, since the tip contains the only sweet receptors",
+    "a myth, since receptors for all basic tastes occur across the tongue, with only small differences in sensitivity",
+    "accurate, since each papilla type responds to one taste only",
+    "accurate for sweet and salty, but sour and bitter receptors are absent from the tongue"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-18",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "As people age, their sense of taste typically",
+   "options": [
+    "becomes more sensitive to all tastes",
+    "shifts so that bitter is detected before sweet",
+    "is unaffected, because taste receptors never regenerate",
+    "declines, partly because of fewer taste buds and slower replacement of receptor cells"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-19",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Umami taste is most closely associated with which substance?",
+   "options": [
+    "glutamate, as found in monosodium glutamate (MSG)",
+    "sucrose from table sugar",
+    "citric acid from lemons",
+    "caffeine from coffee"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-20",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Many plant toxins taste bitter. Biologists suggest that sensitivity to bitterness evolved mainly as a",
+   "options": [
+    "way to signal that fruit is ripe",
+    "protective response that helps detect potentially toxic substances",
+    "means of attracting animals to salt sources",
+    "method of storing energy in carbohydrates"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-21",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Which sensation is detected by the somatosensory system rather than by taste receptors?",
+   "options": [
+    "sweetness of sugar",
+    "saltiness of crisps",
+    "sourness of lemon juice",
+    "temperature of a hot soup"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-22",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "People often judge a drink coloured red as sweeter than the same drink coloured pale, even though both contain the same amount of sugar. This best illustrates",
+   "options": [
+    "adaptation, where receptors become less sensitive over time",
+    "conditioned taste aversion, where a food is linked to illness",
+    "sensory interaction, where vision influences taste perception",
+    "supertasting, where taste buds are more densely packed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-23",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes sensation from perception in taste?",
+   "options": [
+    "Sensation is the detection of chemicals by receptors, while perception is the brain's interpretation of that information",
+    "Sensation occurs in the brain, while perception occurs on the tongue",
+    "Sensation and perception are two names for the same process",
+    "Perception occurs only after food is swallowed, while sensation occurs before"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-24",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Approximately how many taste buds does an average adult have?",
+   "options": [
+    "about 50",
+    "about 100 000",
+    "about 2000 to 8000",
+    "about 500 000"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-25",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Taste receptor cells are best described as",
+   "options": [
+    "specialised epithelial cells that transduce chemical stimuli and synapse with sensory nerve fibres",
+    "neurons that carry signals directly to the thalamus",
+    "muscle cells that move the tongue to position food",
+    "glial cells that clear saliva from the taste buds"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-26",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Name one area of the mouth or throat, other than the tongue, that contains taste buds. (1 mark)",
+   "model_answer": "Soft palate, pharynx or epiglottis (1).",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-27",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Describe the location and appearance of fungiform papillae. (1 mark)",
+   "model_answer": "Mushroom-shaped papillae found mainly on the front and sides of the tongue (1).",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-gp-28",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Describe the role of the thalamus in the gustatory pathway. (2 marks)",
+   "model_answer": "The thalamus receives taste information from the brainstem (1), and relays it onward to the primary gustatory cortex in the cerebral cortex (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-gp-29",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Explain why taste and smell are both described as chemical senses. (2 marks)",
+   "model_answer": "Both senses respond to chemical molecules from food or the environment (1); their receptors are activated when molecules bind to them, producing neural signals (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-gp-30",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Explain one possible survival advantage of being able to detect sourness. (2 marks)",
+   "model_answer": "Sourness signals acidity, which can indicate unripe or spoiled food (1); avoiding such food reduces the risk of ingesting harmful bacteria or toxins (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-gp-31",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Describe one difference between the location of taste receptors and the location of olfactory receptors. (2 marks)",
+   "model_answer": "Taste receptors are in taste buds on the tongue, soft palate, pharynx and epiglottis (1); olfactory receptors are in the olfactory epithelium at the roof of the nasal cavity (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-gp-32",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "A food manufacturer reduces the salt in a snack food by half, and consumers say it tastes bland. Explain, with reference to taste receptor processes, why this occurs, and identify one other factor that could contribute. (3 marks)",
+   "model_answer": "Less sodium is available to stimulate the salt-sensitive receptor cells (1); fewer neural impulses are generated, so the signal reaching the gustatory cortex is weaker (1); flavour also depends on smell, texture or aroma, and reduced aroma or crunch can increase the perceived blandness (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-gp-33",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "written",
+   "prompt": "Outline the process of transduction in a taste receptor cell in three steps, from the binding of a chemical to the signal sent to a sensory neuron. (3 marks)",
+   "model_answer": "A chemical from food binds to or enters a receptor on the taste receptor cell (1); this changes the cell's electrical activity, producing a receptor potential (1); the cell releases a neurotransmitter onto a sensory neuron, which generates neural impulses sent to the brain (1).",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych12-gu-c1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Gustatory perception",
+   "type": "mcq",
+   "prompt": "Food tastes bland when you have a blocked nose because:",
+   "options": [
+    "Flavour depends heavily on smell (olfaction) as well as taste",
+    "Taste buds are located in the nose, so they are blocked",
+    "A cold destroys all of the taste receptors on the tongue",
+    "Saliva production stops, so taste molecules cannot dissolve"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "In the Müller-Lyer illusion, two lines of equal length appear unequal because of",
+   "options": [
+    "movement of the lines",
+    "arrowheads or fins at their ends pointing inwards or outwards",
+    "differences in colour",
+    "different background brightness"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-2",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "In the Ames room, a person standing in one corner looks much larger than a person standing in the other corner. This occurs because",
+   "options": [
+    "the room is much larger than it appears",
+    "the two people differ greatly in height",
+    "the eyes have different focal lengths",
+    "the viewer assumes the room is rectangular when it is actually distorted"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-3",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "Two identical tigers are drawn on a photo of a railway track, one near the bottom of the image and one near the top where the rails appear to converge. The upper tiger looks larger. This is the",
+   "options": [
+    "Ames room",
+    "Ponzo illusion",
+    "Müller-Lyer illusion",
+    "Rubin’s vase"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-4",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "A perceptual illusion differs from a hallucination because an illusion",
+   "options": [
+    "occurs without any stimulus",
+    "is a misperception of a real stimulus",
+    "only occurs in people with a mental disorder",
+    "involves the sense of smell"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-5",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "Which is the most appropriate description of what a distortion of perception, such as the moon illusion, tells psychologists?",
+   "options": [
+    "Sensory receptors are faulty in most people",
+    "Illusions only occur in vision",
+    "Perception is always an exact copy of the stimulus",
+    "Perception is a constructive process in which the brain applies assumptions and cues to interpret sensory input"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-6",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Explain, with reference to depth cues, why the moon looks larger when it is near the horizon than when it is high in the sky. (3 marks)",
+   "model_answer": "The moon’s retinal image is the same size in both positions (1); near the horizon, objects such as trees and buildings provide depth cues (e.g. relative size/texture gradient) making the moon seem further away (1); the brain therefore perceives it as larger, whereas in the empty sky there are no cues, so it appears smaller (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dpi-7",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Describe the Müller-Lyer illusion and explain one reason it occurs. (3 marks)",
+   "model_answer": "Two lines of equal length appear different in length (1); the line with outward-pointing fins (like an arrowhead pointing inwards) looks shorter than the line with inward-pointing fins (1); explanation: the fins are interpreted as depth cues, like the corners of a room, making one line appear further away and hence longer (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dpi-8",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Outline what is meant by a visual perceptual distortion and give one example other than the Müller-Lyer illusion. (2 marks)",
+   "model_answer": "A perception in which the observer’s experience differs from the physical properties of the stimulus (1); example: Ponzo illusion, Ames room, moon illusion, Rubin’s vase (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dpi-9",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "Two parallel vertical lines drawn over a pattern of radiating lines appear to bow outwards. This is the Hering illusion, which shows that",
+   "options": [
+    "a background pattern can distort the perceived straightness and orientation of nearby lines",
+    "the two lines are physically bent by the radiating lines, which pull on them",
+    "the eyes cannot focus on two lines that are placed close together",
+    "lines that are physically straight can only look straight when they are horizontal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-10",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "The Penrose triangle is a drawing that looks like a solid three-dimensional object but cannot exist as one. This is because",
+   "options": [
+    "the drawing has been printed with an error in its angles",
+    "each corner looks plausible on its own, but the depth cues across the whole figure cannot be combined into one consistent object",
+    "the viewer’s eyes cannot converge on a flat drawing",
+    "the lines are too thin to be perceived as three-dimensional"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-11",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "A wire-frame cube drawn without shading can be seen in two different three-dimensional orientations, and the two views alternate. This is an example of",
+   "options": [
+    "a size-constancy illusion",
+    "a linear perspective depth cue",
+    "an ambiguous figure, which has more than one stable interpretation",
+    "a hallucination caused by fatigue"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-12",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "The same mid-grey square looks lighter when placed on a black background than when it is placed on a white background. This is best explained by",
+   "options": [
+    "the grey square reflects more light when placed on black",
+    "a motion aftereffect caused by staring at the background",
+    "the Müller-Lyer effect, in which fins at the ends of lines change apparent length",
+    "simultaneous brightness contrast, in which the surrounding area changes the perceived lightness of a region"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-13",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "In the Zöllner illusion, long lines that are actually parallel look slanted or non-parallel because",
+   "options": [
+    "short diagonal lines crossing the long lines distort the perceived angle of the long lines",
+    "the long lines are slightly curved on the printed page",
+    "parallel lines only look parallel when they are seen in peripheral vision",
+    "the long lines are printed with different thicknesses"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-14",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "A row of identical circles is shaded darker at the bottom, so they look like bulges. When the same circles are shaded darker at the top, they look like hollows. This effect is due to",
+   "options": [
+    "linear perspective, in which parallel lines converge with distance",
+    "light and shadow, which the brain reads as showing the direction of light and the shape of a surface",
+    "interposition, in which one object partly hides another",
+    "aerial perspective, in which distant objects look hazy"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-15",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "A horizontal line and a vertical line are drawn with exactly the same length, yet the vertical line looks longer. This is the horizontal-vertical illusion, which is best explained by",
+   "options": [
+    "the vertical line being physically thicker than the horizontal line",
+    "the horizontal line being partly hidden by a background pattern",
+    "a tendency to overestimate vertical length relative to horizontal length",
+    "the eyes scanning vertical lines more slowly, which makes them look stretched"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-16",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "A listener watches a video of a speaker’s lips making the sound ‘ga’ while hearing the sound ‘ba’, and often reports hearing ‘da’. This is the McGurk effect, which shows that",
+   "options": [
+    "hearing is unaffected by what a person can see of the speaker",
+    "visual information from the lips can change the sound that is perceived, so speech perception combines the senses",
+    "the ears and eyes process speech in entirely separate, unconnected areas of the brain",
+    "people who lip-read are always more accurate than people who only listen"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-17",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "Two boxes have exactly the same mass, but one is much larger than the other. When lifted, the smaller box feels heavier. This is the size-weight illusion, which is best explained by",
+   "options": [
+    "the smaller box being denser, so it has more mass",
+    "the larger box being lifted more slowly, which reduces its perceived weight",
+    "the brain expecting a larger object to be heavier, so the larger box feels lighter than expected",
+    "the muscles in the hand tiring more quickly when lifting the larger box"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-18",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "In a completely dark room, a single small light that is actually stationary is viewed and appears to drift. The best explanation is",
+   "options": [
+    "the light physically moves because of air currents in the room",
+    "the observer’s photoreceptors are fatigued by the bright light",
+    "the observer is hallucinating because of the darkness",
+    "the lack of reference points and small involuntary eye movements make a stationary light appear to move"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-19",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "Two lights placed a short distance apart are switched on one after the other in quick succession. The observer sees a single light moving from one position to the other. This is the phi phenomenon, which is an example of",
+   "options": [
+    "apparent motion, in which a sequence of stationary stimuli is perceived as movement",
+    "a motion aftereffect, caused by prolonged watching of movement",
+    "real movement of light across the gap, caused by the lights’ brightness",
+    "a depth cue, in which nearer lights appear to move faster"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-20",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "A sequence of tones is heard that seems to rise in pitch forever, yet the pattern repeats after a set interval. This auditory illusion is called",
+   "options": [
+    "the McGurk effect",
+    "the Shepard tone, a paradox created by overlapping octaves with changing loudness",
+    "the phi phenomenon",
+    "the cocktail party effect, in which attention filters out background speech"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-21",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "A diagonal line passes behind a rectangle and emerges on the other side looking offset, even though the two visible parts lie on one straight line. This is the Poggendorff illusion, which is best explained by",
+   "options": [
+    "the line being physically broken into two pieces with a gap behind the rectangle",
+    "the eyes converging unequally on the two parts of the line",
+    "the rectangle’s vertical edges distorting the perceived angle of the diagonal, so the two parts look misaligned",
+    "the background being darker on one side of the rectangle than the other"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-22",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Describe the waterfall illusion and explain the neural process that causes it. (2 marks)",
+   "model_answer": "After prolonged viewing of downward motion, a stationary scene such as the rocks beside a waterfall appears to move upward [1]; motion-detecting neurons tuned to downward movement become fatigued, so neurons responding to upward movement dominate when the still scene is viewed [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dpi-23",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Outline how the hollow-face illusion shows the role of top-down processing in perception. (4 marks)",
+   "model_answer": "A hollow mask viewed from the inside is perceived as a normal convex face [1]; the viewer’s stored knowledge that faces are convex is applied to the sensory input [1]; this prior expectation (top-down processing) overrides depth cues such as shading and perspective that indicate a concave surface [1]; the percept is therefore constructed from sensory data and experience, not a direct copy of the stimulus [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-dpi-24",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Describe the Kanizsa triangle and explain how the brain produces the triangle it perceives. (2 marks)",
+   "model_answer": "Three black circles with wedges removed are arranged so that a triangle with clear edges appears to lie over them, although no triangle outline is drawn [1]; the brain completes the missing contours from the arrangement of the shapes, which is a form of perceptual organisation (closure) [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dpi-25",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Describe the Shepard table illusion and explain why the two tabletops look different in shape and size. (3 marks)",
+   "model_answer": "Two tabletops that are identical in shape and size are drawn in perspective and appear to differ [1]; the brain interprets the drawing as a three-dimensional scene and applies perspective and size-distance scaling to the tabletops [1]; the apparent depth makes one tabletop look longer and narrower than the other [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dpi-26",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Describe the cross-cultural finding about the Müller-Lyer illusion and state what it suggests about perception. (2 marks)",
+   "model_answer": "People from environments without many right-angled, rectangular buildings (non-carpentered environments) were less susceptible to the Müller-Lyer illusion than people from carpentered urban environments [1]; this suggests that experience with the surroundings shapes the depth cues and assumptions used to perceive illusions [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dpi-27",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "State what is meant by figure-ground organisation, using Rubin’s vase as an example. (1 mark)",
+   "model_answer": "Figure-ground organisation is the perceptual separation of a scene into an object (the figure) and its background, which can reverse in images such as Rubin’s vase, where either the vase or two faces can be seen as the figure [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dpi-28",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Describe the Ebbinghaus illusion and explain how the surrounding circles change the perceived size of the central circle. (3 marks)",
+   "model_answer": "Two identical central circles look different in size when one is surrounded by larger circles and the other by smaller circles [1]; the central circle surrounded by larger circles looks smaller, and the one surrounded by smaller circles looks larger [1]; this is size contrast, in which perceived size is judged relative to the size of nearby objects [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dpi-29",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "written",
+   "prompt": "Explain how perceptual set can change what a person perceives in an ambiguous image. Use a situation in which two people expect different things from the same image. (4 marks)",
+   "model_answer": "Perceptual set is a readiness to perceive a stimulus in a particular way, based on expectations, experience or context [1]; the same ambiguous image is interpreted according to what each viewer expects, so each may see a different object [1]; for example, a viewer told the image shows an animal may see an animal, while a viewer told it shows a plant may see a plant [1]; the resulting perception is shaped by top-down processing rather than determined by the stimulus alone [1].",
+   "marks": 4
+  }
+ ]
+}

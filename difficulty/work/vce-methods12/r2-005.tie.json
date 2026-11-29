@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-trf-37",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": ["methods-2018-mc-q4", "methods-2020-mc-q13"],
+   "basis": "Tie-break between 35 and 50. Closest pack item (2018 Q4, image of a point under dilation and translation) scored 48%, and the inside-argument horizontal scale and shift reverses the intuitive direction, so the 2018 result is the anchor. The 2020 matrix item (26%) adds matrix demand, so it pulls the estimate down only slightly. Distractors (14,-1), (2,-1) and (-1,-1) each catch a specific sign or shift error. Judge A's 35 is slightly too low; Judge B's 50 ignores the reversal."
+  },
+  {
+   "id": "methods12a1-inv-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": ["methods-2022-mc-q6", "methods-2017-mc-q6"],
+   "basis": "Tie-break between 60 and 75. The self-inverse linear check is a single swap-and-solve with no domain issue, so it sits above the 2022 Q6 inverse-identification item (47%), which failed mainly on domain and range. 2017 Q6 (88%, graph of an inverse) supports that basic inverse recognition is well learned. The sign and reciprocal distractors keep it below 85."
+  },
+  {
+   "id": "methods12a1-inv-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": ["methods-2022-mc-q6", "methods-2022-mc-q5"],
+   "basis": "Tie-break between 45 and 60. The correct option requires the restricted domain x >= 0 on the inverse. The 2022 Q6 examiner note says domain and range, not the rule, was the failure point, and the x-squared-for-all-R distractor targets exactly that error. The 2022 Q5 domain item (74%) shows students handle domain restriction for quadratics better, so the estimate sits in the middle, not at Judge B's 45."
+  },
+  {
+   "id": "methods12a1-inv-31",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": ["methods-2022-e2-4bii", "methods-2022-mc-q5"],
+   "basis": "Tie-break between 50 and 65. The 3-mark item needs a horizontal line test justification with a counterexample plus a valid restricted domain. The 2022 restricted-domain item scored 60% of 1 mark, and examiner notes say reasoning is often thin. Judge A's 65 leans on the 2017 graph MCQ, which does not test written justification. Written base rate for the pack is 51.4%, so the estimate sits near it."
+  },
+  {
+   "id": "methods12a1-inv-37",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["methods-2022-e2-4d", "methods-2017-mc-q8"],
+   "basis": "Tie-break between 45 and 60. Judge B's 45 is taken from a rearrangement item that is not a linear fraction. The 2022 Section B inverse rule-and-domain item averaged 2.2 of 3 (about 73%), which supports competence with inverse rules. The reciprocal and sign distractors, plus the order-of-operations trap, keep it below 70."
+  },
+  {
+   "id": "methods12a2-idx-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["methods-2017-mc-q8"],
+   "basis": "Tie-break between 50 and 70. Both judges cite the same pack entry, which is an algebraic rearrangement (64%) rather than an index-law item, so the evidence is same-area only and supports medium. The task has three steps (cube root, square, reciprocal), and the sign and reciprocal distractors target those steps, so it lands between the two estimates."
+  },
+  {
+   "id": "methods12a2-idx-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": ["methods-2017-mc-q8"],
+   "basis": "Tie-break on confidence and value. Judge B's low confidence is not right: the Algebra area has a verified entry (2017 Q8, 64%), so the rating is medium. The rationalisation takes several arithmetic steps (difference of squares, then simplify with the denominator 4), and the distractors catch sign and arithmetic slips. Judge A's 50 is slightly high for that multi-step demand."
+  }
+ ]
+}

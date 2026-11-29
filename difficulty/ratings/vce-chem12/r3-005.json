@@ -1,0 +1,1159 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-005.json",
+ "items": [
+  {
+   "id": "chem12a1-im-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Naming IMFs for three molecules; dipole-dipole in HCl and H-bonding in NH3 are often missed.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Size-driven dispersion trend across group 14 hydrides; a single clear pattern.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "H-bond description MCQ; the lone-pair and temporary-dipole distractors are plausible.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "CO2 is non-polar despite polar C=O bonds, so the dipole-dipole distractor is a trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Ordering attraction strengths; the hydrogen bond versus dispersion order is the test.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Classic ethanol versus ether H-bond contrast with one credible distractor.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-14",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q2"
+   ],
+   "basis": "Needs polarity of CHCl3 against non-polar CCl4, CO2 and BF3; polarity items scored well but IMF MCQs are harder.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-15",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Iodine sublimation overcomes dispersion forces only; the bond distractors are easy to reject.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-16",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Octane versus butane dispersion by size; the dipole-moment distractor is the main trap.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Counting H-bonds per molecule needs careful reasoning about H atoms and lone pairs.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-18",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Boiling water breaks H-bonds, not covalent bonds; the covalent-bond misconception is common.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Viscosity linked to H-bonding from three OH groups; the covalent-bond distractor is weak.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-20",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Origin of dispersion forces via temporary dipoles is standard recall.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Polar HCl versus non-polar F2 with equal electron counts; the H-bond distractor is tempting.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Ordering Ne, HCl and H2O; the HCl versus Ne placement is where students slip.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Two-mark definition plus conditions; the conditions (H on N/O/F, lone pair on partner) are often incomplete.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-24",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b",
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Alkane boiling-point trend is standard, but a three-mark explanation is often under-developed.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-25",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b",
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Three-mark contrast of ethanol and propane with equal electrons; H-bonding must be linked to boiling point.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Intra- versus intermolecular distinction; the belief that O-H bonds break on boiling is common.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b",
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Counting H-bonds per molecule in water, HF and NH3 for a three-mark explanation.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-28",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Dispersion strength versus size for F2 and I2; the size argument is standard.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-29",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Vapour pressure ordering; students must reason that the smallest alcohol has the weakest attractions.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-30",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Requires recognising that acetone has no O-H group; ethanol and ethanoic acid distractors are attractive.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-31",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Three marks across CO2 sublimation and ethanol evaporation; the no-covalent-bond-broken point is often missed.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-im-32",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5b",
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Two-mark comparison of propanone and propan-1-ol; the H-bond point must be explicit.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-chem12-im-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Hydrogen halide boiling-point order needs both HF's H-bonding and HI's larger dispersion.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tetrahedral bonding in diamond is basic recall.",
+   "judges": {
+    "a": [
+     87,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Delocalised electron in graphite is standard recall; free-ion distractor is weak.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "SiO2 identified as a covalent network from four options.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lubricant explanation; the weak-covalent-bond distractor is tempting.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Graphene definition; distractors are easily excluded.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6d"
+   ],
+   "basis": "Three marks requiring structure-property links for both diamond and graphite.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6d",
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Two-mark network versus molecular melting contrast.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open-ended use plus property and structure; no matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-9",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Melting via covalent bonds; the dispersion-force distractor is the main trap.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hexagonal layer geometry with three bonds per carbon.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Allotrope definition; isotope-like distractors are the trap.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-12",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "C60 sublimation via dispersion between molecules; the weak-covalent distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-13",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Diamond non-conduction from localised electrons.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-14",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Coordination numbers in SiO2; reversing the Si and O counts is a common error.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-15",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying silicon carbide as a non-allotrope.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "C60 bonding number; the four-bond distractor is attractive.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-17",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hardness of SiC follows from its covalent network.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-18",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordering melting points needs knowledge that diamond exceeds SiO2.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-19",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Graphite's high sublimation point explained by in-layer bonding; two options are close.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-step mole then Avogadro calculation; the mass-to-moles step scored 70% in the pack.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Anisotropic conduction in graphite; distractors are weak.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-22",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nanotube as a rolled graphene sheet; the other options are clearly wrong.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6d"
+   ],
+   "basis": "Three-mark comparison plus two shared properties of two network solids.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-24",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "C60 structure and softness explanation over three marks.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-25",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Delocalised electron explanation for graphene conduction.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-26",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6d"
+   ],
+   "basis": "Four marks linking two properties to structure for two allotropes.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-27",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a misconception about diamond and correcting it.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-28",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Graphene bonding and delocalised electron count; option A is a tempting distractor.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-29",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Density explained by layer spacing; several options carry reasoning errors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-30",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Covalent network identified from hardness, melting point and non-conduction when molten.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-31",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark graphene properties; open response.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-cl-32",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark delocalised versus localised electron explanation.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-chem12-cl-c1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Graphite conduction via one delocalised electron per carbon; the carbon-ion distractor is attractive.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Weighted-average isotope abundance; the reversed-fraction and 50% distractors are attractive.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

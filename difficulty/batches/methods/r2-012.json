@@ -1,0 +1,772 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-8-3-4",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "Forty per cent of Victorian households own a cat. Using the normal approximation, the probability that a random sample of 100 households has a sample proportion greater than 0.5 is closest to",
+   "options": [
+    "0.0228",
+    "0.4794",
+    "0.9794",
+    "0.0206"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-5",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "A random sample of 20 people is taken. Which of the following is NOT a possible value of the sample proportion P̂?",
+   "options": [
+    "0.33",
+    "0.35",
+    "0.05",
+    "0.6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-6",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "In a population p = 0.3. For random samples of size 10, the exact probability that P̂ = 0.2 is closest to",
+   "options": [
+    "0.2668",
+    "0.2335",
+    "0.3000",
+    "0.0900"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-7",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "A poll of 500 Victorian voters found that 42% supported a proposal. The value 0.42 is best described as",
+   "options": [
+    "a population parameter",
+    "a standard error",
+    "a sample statistic",
+    "a margin of error"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-8",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "Which combination gives the smallest standard deviation of the sample proportion?",
+   "options": [
+    "p = 0.5, n = 100",
+    "p = 0.1, n = 100",
+    "p = 0.9, n = 50",
+    "p = 0.5, n = 400"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-9",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "For a fixed sample size n, the standard deviation of P̂ is greatest when p equals",
+   "options": [
+    "0.5",
+    "0",
+    "1",
+    "0.25"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-10",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "If p = 0.5, the sample size needed so that the standard deviation of P̂ is 0.02 is",
+   "options": [
+    "25",
+    "625",
+    "1250",
+    "2500"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-11",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "Twenty per cent of commuters on a Melbourne train line use a myki pass. For samples of 64 commuters, the normal approximation gives P(P̂ < 0.1) closest to",
+   "options": [
+    "0.0455",
+    "0.1587",
+    "0.0228",
+    "0.9772"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-12",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "A fair coin is tossed 4 times. The probability that the sample proportion of heads is at least 0.75 is",
+   "options": [
+    "0.25",
+    "0.0625",
+    "0.6875",
+    "0.3125"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-13",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "In a population p = 0.3. For samples of size 50, Var(P̂) is",
+   "options": [
+    "0.0042",
+    "0.0648",
+    "0.21",
+    "0.042"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-14",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "X is the number of successes in a random sample of size n, where X ~ Bi(n, p). The sample proportion P̂ is defined as",
+   "options": [
+    "np",
+    "X/n",
+    "X/p",
+    "nX"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-15",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "A teacher simulates 1000 random samples, each of size 50, from a population with p = 0.3 and records each p̂. Which statement is true?",
+   "options": [
+    "The spread of the p̂ values would decrease if 5000 samples were simulated instead",
+    "The mean of the p̂ values would increase if each sample had size 200",
+    "The spread of the p̂ values would decrease if each sample had size 200",
+    "The p̂ values are exactly normally distributed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-16",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "A researcher wants a random sample of students at a Geelong secondary school. Which method gives a random sample?",
+   "options": [
+    "Surveying the first 50 students at the canteen",
+    "Posting a voluntary online poll on the school website",
+    "Surveying the researcher's own Year 12 class",
+    "Using a random number generator to select students from the complete enrolment list"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-17",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "In a population p = 0.6. For samples of size 150, the normal approximation gives P(0.55 < P̂ < 0.65) closest to",
+   "options": [
+    "0.7887",
+    "0.6827",
+    "0.8944",
+    "0.3944"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-18",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "For samples of size 100, the standard deviation of P̂ is 0.03. A possible value of p is",
+   "options": [
+    "0.3",
+    "0.1",
+    "0.03",
+    "0.09"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-19",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "written",
+   "prompt": "Define the sample proportion P̂ and state its mean and standard deviation for random samples of size n from a large population with proportion p.",
+   "model_answer": "P̂ = X/n, where X is the number in the sample with the attribute. E(P̂) = p and sd(P̂) = √(p(1 − p)/n).",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-20",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "written",
+   "prompt": "In a large population p = 0.15. Find the standard deviation of P̂ for samples of size 200, correct to four decimal places.",
+   "model_answer": "sd = √(0.15 × 0.85/200) = √0.0006375 ≈ 0.0252.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-21",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "written",
+   "prompt": "In a population p = 0.4. For samples of size 5, find the exact probability that P̂ = 0.4.",
+   "model_answer": "P̂ = 0.4 means X = 2 with X ~ Bi(5, 0.4): C(5,2)(0.4)²(0.6)³ = 10 × 0.16 × 0.216 = 0.3456.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-22",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "written",
+   "prompt": "Explain why a normal approximation to the distribution of P̂ would be poor for samples of size 20 when p = 0.05.",
+   "model_answer": "np = 1, so the expected number of successes is very small. The distribution of P̂ is strongly right-skewed and discrete, not approximately normal.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-23",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "written",
+   "prompt": "Thirty-five per cent of Melbourne households have rooftop solar panels. For random samples of 400 households, use the normal approximation to find P(P̂ > 0.38), correct to three decimal places.",
+   "model_answer": "sd = √(0.35 × 0.65/400) ≈ 0.02385, so z = 0.03/0.02385 ≈ 1.258 and P ≈ 0.104.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-24",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "written",
+   "prompt": "A pollster wants to halve the standard deviation of the sample proportion from her current sample of 100 people. What sample size is needed? Explain.",
+   "model_answer": "n = 400. The sd is proportional to 1/√n, so halving it requires n to be multiplied by 2² = 4.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-25",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "written",
+   "prompt": "A fair coin is tossed 10 times. Find the exact probability that the sample proportion of heads is at most 0.2, correct to four decimal places.",
+   "model_answer": "P(X ≤ 2) for X ~ Bi(10, 0.5) = (1 + 10 + 45)/1024 = 56/1024 ≈ 0.0547.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-c1",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "written",
+   "prompt": "In a population, \\(p = 0.3\\). For random samples of size 50, find the standard deviation of \\(\\hat{P}\\) and \\(\\Pr(\\hat{P} \\ge 0.4)\\), both correct to four decimal places (use the binomial distribution for the probability).",
+   "model_answer": "\\(\\text{sd}(\\hat{P}) \\approx 0.0648\\); \\(\\Pr(\\hat{P} \\ge 0.4) \\approx 0.0848\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-1",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "In a random sample of 400 Victorian adults, 30% said they cycle to work at least once a week. An approximate 95% confidence interval for the population proportion is closest to",
+   "options": [
+    "(0.277, 0.323)",
+    "(0.262, 0.338)",
+    "(0.255, 0.345)",
+    "(0.210, 0.390)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-2",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "The width of an approximate confidence interval p̂ ± M is",
+   "options": [
+    "M",
+    "M/2",
+    "p̂ + M",
+    "2M"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-3",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "A 95% confidence interval for p is (0.31, 0.39). The best interpretation is",
+   "options": [
+    "If many such intervals were constructed from random samples, about 95% of them would contain p",
+    "There is a 95% probability that p̂ lies between 0.31 and 0.39",
+    "95% of the population has a value between 0.31 and 0.39",
+    "p equals 0.35 with 95% certainty"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-4",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "For a fixed sample, increasing the confidence level from 90% to 99% will",
+   "options": [
+    "narrow the interval",
+    "widen the interval",
+    "move the centre of the interval",
+    "have no effect on the interval"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-5",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "The z-value used for an approximate 90% confidence interval is closest to",
+   "options": [
+    "1.282",
+    "1.960",
+    "1.645",
+    "2.576"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-6",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "An approximate confidence interval for p is (0.42, 0.58). The sample proportion and margin of error are",
+   "options": [
+    "p̂ = 0.50, M = 0.16",
+    "p̂ = 0.42, M = 0.08",
+    "p̂ = 0.58, M = 0.16",
+    "p̂ = 0.50, M = 0.08"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-7",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "An approximate 95% confidence interval for p is (0.42, 0.58). The sample size used was closest to",
+   "options": [
+    "150",
+    "600",
+    "38",
+    "300"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-8",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "Using p̂ = 0.5, the smallest sample size giving a margin of error of at most 0.03 for an approximate 95% confidence interval is",
+   "options": [
+    "1067",
+    "1068",
+    "33",
+    "534"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-9",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "To halve the width of an approximate confidence interval for p (with p̂ and confidence level unchanged), the sample size must be",
+   "options": [
+    "multiplied by 2",
+    "multiplied by √2",
+    "multiplied by 4",
+    "halved"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-10",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "A council claims that 50% of residents support a new bike lane. A survey gives a 95% confidence interval of (0.38, 0.46). The most appropriate conclusion is",
+   "options": [
+    "The claim is supported because 0.5 is close to the interval",
+    "The claim is proven false with certainty",
+    "The survey proves that exactly 42% of residents support the lane",
+    "The survey suggests the claim is not correct because 0.5 lies outside the interval"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-11",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "In a random sample of 200 Year 12 students, 15% study a language other than English. An approximate 99% confidence interval for p is closest to",
+   "options": [
+    "(0.085, 0.215)",
+    "(0.101, 0.199)",
+    "(0.108, 0.192)",
+    "(0.125, 0.175)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-12",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "For a large population, which of the following does NOT affect the width of an approximate confidence interval for p?",
+   "options": [
+    "The sample size",
+    "The size of the population",
+    "The confidence level",
+    "The sample proportion"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-13",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "Twenty independent random samples are each used to construct an approximate 95% confidence interval for the same p. The expected number of intervals that contain p is",
+   "options": [
+    "20",
+    "1",
+    "19",
+    "18"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-14",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "Three independent approximate 95% confidence intervals are constructed for p. The probability that all three contain p is closest to",
+   "options": [
+    "0.950",
+    "0.850",
+    "0.143",
+    "0.857"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-15",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "An approximate 95% confidence interval for p is (0.210, 0.390). The sample size used was closest to",
+   "options": [
+    "100",
+    "50",
+    "200",
+    "400"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-16",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "Which statement about an approximate confidence interval for p is correct?",
+   "options": [
+    "p varies from sample to sample, while the interval is fixed",
+    "p is fixed, while the endpoints of the interval vary from sample to sample",
+    "Both p and the interval are fixed",
+    "p̂ is the unknown parameter being estimated"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-17",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "In a random sample of 500 Victorian adults, 160 had received a flu vaccination this year. An approximate 95% confidence interval for p is closest to",
+   "options": [
+    "(0.299, 0.341)",
+    "(0.286, 0.354)",
+    "(0.279, 0.361)",
+    "(0.300, 0.340)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-18",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "Using the same sample data, an approximate 90% confidence interval for p compared with an approximate 95% interval is",
+   "options": [
+    "wider, with the same centre",
+    "narrower, with a different centre",
+    "the same width, with a different centre",
+    "narrower, with the same centre"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-19",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "written",
+   "prompt": "In a random sample of 600 VCE students, 390 had a part-time job. Find an approximate 95% confidence interval for the proportion of all VCE students with a part-time job, with endpoints correct to three decimal places.",
+   "model_answer": "p̂ = 0.65 and M = 1.96√(0.65 × 0.35/600) ≈ 0.038, so the interval is (0.612, 0.688).",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-20",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "written",
+   "prompt": "A 95% confidence interval for the proportion of Victorians who walk daily is (0.47, 0.55). Interpret this interval.",
+   "model_answer": "If many random samples of the same size were taken and an interval constructed from each, about 95% of these intervals would contain the true proportion p. This interval gives plausible values of p from 0.47 to 0.55.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-21",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "written",
+   "prompt": "In a random sample of 250 people, p̂ = 0.4. Find the margin of error for an approximate 90% confidence interval, correct to three decimal places.",
+   "model_answer": "M = 1.645√(0.4 × 0.6/250) ≈ 1.645 × 0.03098 ≈ 0.051.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-22",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "written",
+   "prompt": "A preliminary estimate gives p̂ = 0.2. Find the smallest sample size needed so that the margin of error of an approximate 95% confidence interval is at most 0.04.",
+   "model_answer": "n ≥ 0.2 × 0.8 × (1.96/0.04)² = 0.16 × 2401 ≈ 384.2, so n = 385.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-23",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "written",
+   "prompt": "An approximate 95% confidence interval for p is (0.52, 0.60). Find p̂, the margin of error, and the approximate sample size used.",
+   "model_answer": "p̂ = 0.56 and M = 0.04. Then 0.04 = 1.96√(0.56 × 0.44/n), so n ≈ 0.2464 × (1.96/0.04)² ≈ 592.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-24",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "written",
+   "prompt": "A water authority claims that 70% of residents support water restrictions. A survey gives an approximate 95% confidence interval of (0.61, 0.67). Comment on the claim.",
+   "model_answer": "0.70 is outside the interval, so the survey gives evidence that the true proportion is less than 70% and does not support the claim.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-25",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "written",
+   "prompt": "Explain why the confidence interval p̂ ± z√(p̂(1 − p̂)/n) is described as approximate.",
+   "model_answer": "It uses the normal approximation to the distribution of P̂. It also uses p̂ in place of the unknown p when calculating the standard deviation.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-4-c1",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Approximate confidence intervals for p",
+   "type": "mcq",
+   "prompt": "To halve the width of an approximate 95% confidence interval for \\(p\\) (with the same \\(\\hat{p}\\)), the sample size must be:",
+   "options": [
+    "multiplied by 2",
+    "multiplied by 4",
+    "divided by 2",
+    "multiplied by \\(\\sqrt{2}\\)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Find the value of \\(k\\) for which the line \\(y = kx\\) is a tangent to the curve \\(y = e^x\\), and the point of contact.",
+   "model_answer": "\\(k = e\\); point \\((1, e)\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "The area enclosed by \\(y = x^2\\) and \\(y = 2x - x^2\\) is:",
+   "options": [
+    "\\(\\frac{2}{3}\\)",
+    "\\(1\\)",
+    "\\(\\frac{1}{3}\\)",
+    "\\(\\frac{1}{6}\\)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Solve \\(e^{2x} - 3e^x + 2 = 0\\).",
+   "model_answer": "\\(x = 0\\) or \\(x = \\log_e 2\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Let \\(f(x) = (x - a)^2(x - b)\\) where \\(a < b\\). The \\(x\\)-coordinate of the local minimum is:",
+   "options": [
+    "\\(\\dfrac{2a + b}{3}\\)",
+    "\\(a\\)",
+    "\\(\\dfrac{a + b}{2}\\)",
+    "\\(\\dfrac{a + 2b}{3}\\)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Two fair dice are rolled. Given that the sum is 8, the probability that at least one die shows a 6 is:",
+   "options": [
+    "\\(\\frac{2}{5}\\)",
+    "\\(\\frac{1}{3}\\)",
+    "\\(\\frac{11}{36}\\)",
+    "\\(\\frac{1}{18}\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A random variable has density \\(f(x) = \\dfrac{k}{x}\\) for \\(1 \\le x \\le e\\). Find \\(k\\) and \\(\\text{E}(X)\\).",
+   "model_answer": "\\(k = 1\\); \\(\\text{E}(X) = e - 1\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "For \\(f(x) = x^3\\) and \\(a > 0\\), find \\(c \\in (0, a)\\) where the instantaneous rate of change equals the average rate of change over \\([0, a]\\).",
+   "model_answer": "\\(c = \\dfrac{a}{\\sqrt{3}}\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Let \\(f(x) = 2x^3 + 1\\). The gradient of the graph of \\(y = f^{-1}(x)\\) at \\(x = 3\\) is:",
+   "options": [
+    "\\(6\\)",
+    "\\(\\frac{1}{6}\\)",
+    "\\(\\frac{1}{54}\\)",
+    "\\(\\frac{1}{3}\\)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Each trial succeeds with probability 0.1, independently. Find the least number of trials so that the probability of at least one success exceeds 0.95.",
+   "model_answer": "29",
+   "marks": 1
+  },
+  {
+   "id": "methods-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "How many solutions does \\(\\sin(2x) = \\frac{1}{2}\\) have for \\(x \\in [0, 2\\pi]\\)?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

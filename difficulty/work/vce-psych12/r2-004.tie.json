@@ -1,0 +1,87 @@
+{
+  "items": [
+    {
+      "id": "psych12a1-cogn-9",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q12"
+      ],
+      "basis": "Scenario-to-named-process MCQ; secondary circular reaction (object-directed, repeated for effect) is recognisable from the mobile example, but primary is a close distractor. Judge B's citation holds up; judge A's three-entry bundle is not topic-relevant."
+    },
+    {
+      "id": "psych12a1-cogn-11",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q12"
+      ],
+      "basis": "Clay-rolling scenario names reversibility directly; distractors (egocentrism, animism, centration) are clearly different Piagetian terms, so recall is moderate-easy. Judge B's 75 is closer to the evidence than judge A's 62."
+    },
+    {
+      "id": "psych12a1-cogn-26",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-e2-2b"
+      ],
+      "basis": "Two marks needing two definitions and two examples; the 2-mark explain-with-example analogue (2022 Q2b) averaged 1.3/2 (65%). Primary and secondary are often confused, so a little below that. Judge B's citation is the right format match."
+    },
+    {
+      "id": "psych12a1-cogn-31",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-e2-2d",
+        "psychology-2022-e2-4b"
+      ],
+      "basis": "Identifying deductive reasoning is easy (about 1 mark), but justifying validity of a denial-style conditional is demanding. The 3-mark explain-by-reasoning analogue (2022 Q4b) averaged 50%. Midpoint of the two judges, anchored on that evidence."
+    },
+    {
+      "id": "vce-psych12-pg-c1",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q12"
+      ],
+      "basis": "Conservation failure is the textbook preoperational signal, but the juice scenario is a familiar one and concrete operational is a plausible distractor. The scenario-to-stage MCQ type matches 2023 Q12 (72%). Judge B's 75 is supported."
+    },
+    {
+      "id": "psych12a1-psyc-3",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q12"
+      ],
+      "basis": "The shame-and-doubt wording points to autonomy versus shame and doubt, but the 4-year-old age points toward initiative versus guilt, which is a real competing answer. Scenario-to-crisis MCQ type matches 2023 Q12 only loosely. Neither judge's evidence was on topic; set between them."
+    },
+    {
+      "id": "psych12a1-psyc-4",
+      "p": 82,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Strength of Erikson's theory is standard recall, and the distractors are clearly wrong (lab experiments, precise ages, order proved). No verified Units 3&4 entry tests this skill, so confidence is low. Judge B's 85 is slightly high because the lifespan point is a known evaluation item."
+    },
+    {
+      "id": "psych12a1-psyc-14",
+      "p": 78,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Virtue for trust is recall of the Erikson table; will and competence are plausible distractors. No verified pack entry tests this recall, so confidence is low. Judge B's citation (2021 Q6, nervous system) is not on topic."
+    },
+    {
+      "id": "psych12a1-psyc-17",
+      "p": 72,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Initiative versus guilt ages (3-5) are a specific recall figure; the 1-3 option is the adjacent-stage trap. No verified pack entry tests this recall, so confidence is low. Judge A's 60 is lower than the trap warrants; judge B's 75 is slightly high."
+    },
+    {
+      "id": "psych12a1-psyc-19",
+      "p": 88,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Trust versus mistrust as the first crisis is the most basic Erikson recall, with the other three crises clearly later. No verified pack entry tests this recall, so confidence is low. Judge B's 90 is near this; judge A's 75 underrates it."
+    }
+  ]
+}

@@ -1,0 +1,440 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-pl-8",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Three-mark compare-two-structures answer; students often give two points, and the pack's compare item averages 63%."
+  },
+  {
+   "id": "bio12a1-pl-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Osmosis mechanism from K+ uptake; the reversed-direction distractor B is plausible for Year 11."
+  },
+  {
+   "id": "bio12a1-pl-10",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Guttation and root pressure is not in the pack; distractor B needs recall of the mechanism."
+  },
+  {
+   "id": "bio12a1-pl-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Apoplast versus symplast terminology; direct recall with four clearly labelled options."
+  },
+  {
+   "id": "bio12a1-pl-12",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-condition recall of transpiration factors; no pack entry covers this topic."
+  },
+  {
+   "id": "bio12a1-pl-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Active loading of sucrose by companion cells; distractors B to D are plausible for students who mix up loading and xylem."
+  },
+  {
+   "id": "bio12a1-pl-14",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pressure-flow hypothesis is a long four-part option set; no pack entry covers phloem transport."
+  },
+  {
+   "id": "bio12a1-pl-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pits enabling lateral water movement require recall of xylem wall structure; no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-16",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Plasmolysis in a hypertonic solution; the direction of water movement is a common confusion point."
+  },
+  {
+   "id": "bio12a1-pl-17",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-step rate calculation (4.5 mL over 3 h); the main risk is unit or division error."
+  },
+  {
+   "id": "bio12a1-pl-18",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Root hair surface area is a standard recall item; no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-19",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stomata as the main route of water vapour loss is standard recall; no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Night-time stomatal closure needs the K+ mechanism reasoned in reverse; distractors are plausible."
+  },
+  {
+   "id": "bio12a1-pl-21",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pathway sequence is a recall item with obvious distractors that skip tissues; no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-22",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark definition of transpiration plus location; standard recall with no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-23",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs the dead-at-maturity fact and a linked consequence for flow; no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-24",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-step causal chain (soil water, stomata, CO2, photosynthesis) is hard to complete fully."
+  },
+  {
+   "id": "bio12a1-pl-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation that links cuticle, stomata and the effect of damage; no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-26",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-word recall of guard cells; no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Three-mark explanation of energy use in active uptake; the pack's passive-transport item averages 35%."
+  },
+  {
+   "id": "bio12a1-pl-28",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four marks need two advantages and two disadvantages; students often give only three correct points."
+  },
+  {
+   "id": "bio12a1-pl-29",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two xerophyte adaptations are a common recall item; no pack entry."
+  },
+  {
+   "id": "bio12a1-pl-30",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Potometer method plus a named assumption; no pack entry on potometry."
+  },
+  {
+   "id": "vce-bio12-ps-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ring-barking outcome needs phloem-only sugar transport reasoning; distractor A is a common misconception."
+  },
+  {
+   "id": "bio12a2-dig-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of where most digestion occurs; no pack entry."
+  },
+  {
+   "id": "bio12a2-dig-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of villi and microvilli function; no pack entry."
+  },
+  {
+   "id": "bio12a2-dig-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bile source, storage and emulsification; the statement is long and the gallbladder context may mislead."
+  },
+  {
+   "id": "bio12a2-dig-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires linking optimum pH to pepsin; the data are simple but the enzyme-to-site link is needed."
+  },
+  {
+   "id": "bio12a2-dig-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Large intestine role is standard recall with a clear correct option."
+  },
+  {
+   "id": "bio12a2-dig-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark definitional distinction with examples; common errors are giving the wrong example."
+  },
+  {
+   "id": "bio12a2-dig-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three structural features must be named and linked to absorption; students often give only two."
+  },
+  {
+   "id": "bio12a2-dig-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Predict and explain malabsorption from flattened villi; three marks of reasoning, no pack entry."
+  },
+  {
+   "id": "bio12a2-dig-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Salivary amylase function is standard recall; distractor B is a clear misconception."
+  },
+  {
+   "id": "bio12a2-dig-10",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bicarbonate neutralising acid for enzyme pH is standard, but distractor D is plausible."
+  },
+  {
+   "id": "bio12a2-dig-11",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mucus protective role is standard recall with a clear correct option."
+  },
+  {
+   "id": "bio12a2-dig-12",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Option B is long and combines three functions, which lowers the chance of a full match."
+  },
+  {
+   "id": "bio12a2-dig-13",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lacteal route for fatty acids is often confused with the hepatic portal vein."
+  },
+  {
+   "id": "bio12a2-dig-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hepatic portal vein function is commonly confused with the pulmonary vessels in the distractors."
+  },
+  {
+   "id": "bio12a2-dig-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzyme specificity explanation is standard, but the wording needs active-site reasoning."
+  },
+  {
+   "id": "bio12a2-dig-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzyme-substrate-product matching; the lipase row must be picked out among similar rows."
+  },
+  {
+   "id": "bio12a2-dig-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires reasoning from diet to gut length; no pack entry on herbivore physiology."
+  },
+  {
+   "id": "bio12a2-dig-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tooth function matching; cut versus grind confusion is common but the options are clear."
+  },
+  {
+   "id": "bio12a2-dig-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pyloric sphincter role; distractor A (oesophageal sphincter) is plausible."
+  },
+  {
+   "id": "bio12a2-dig-20",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heat denaturation is permanent; distractor C (recovery) is a common misconception."
+  },
+  {
+   "id": "bio12a2-dig-21",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glycogen storage is standard recall with starch and cellulose as obvious distractors."
+  },
+  {
+   "id": "bio12a2-dig-22",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Protein end products are standard recall."
+  },
+  {
+   "id": "bio12a2-dig-23",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition of peristalsis needs the wave-like and smooth-muscle detail."
+  },
+  {
+   "id": "bio12a2-dig-24",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two marks need pancreatic enzyme loss for lipids and proteins, plus the consequence; no pack entry."
+  },
+  {
+   "id": "bio12a2-dig-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two marks need churning plus surface area for enzyme action; students often give only one."
+  },
+  {
+   "id": "bio12a2-dig-26",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iodine colour change needs the starch-to-maltose reasoning; no pack entry on iodine tests."
+  },
+  {
+   "id": "bio12a2-dig-27",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-step swallowing sequence with named structures; ordering errors are common."
+  },
+  {
+   "id": "bio12a2-dig-28",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four marks tracing two enzymes across two organs; multi-step recall with product names."
+  },
+  {
+   "id": "bio12a2-dig-29",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rate calculation (1.5 g per min) plus a valid concentration change; mixed numeric and reasoning marks."
+  },
+  {
+   "id": "bio12a2-dig-30",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two marks need self-digestion and enterokinase activation; the enterokinase step is often missing."
+  },
+  {
+   "id": "vce-bio12-dg-c1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Emulsification role of bile is standard; distractor A is a plausible wrong mechanism."
+  },
+  {
+   "id": "bio12a2-endex-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Hormone transport and receptor binding; the pack's receptor item averages 69%."
+  },
+  {
+   "id": "bio12a2-endex-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nephron as the functional unit is standard recall."
+  },
+  {
+   "id": "bio12a2-endex-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plasma proteins are too large to filter; the other three options are commonly thought to be filtered."
+  },
+  {
+   "id": "bio12a2-endex-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucose reabsorption site needs the PCT detail; a long option set lowers the rate."
+  },
+  {
+   "id": "bio12a2-endex-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Endocrine and exocrine definition is standard recall with a clear correct option."
+  }
+ ]
+}

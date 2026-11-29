@@ -1,0 +1,757 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics12a2-abg-26",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "An electric field is applied between a positive plate and a negative plate while alpha particles pass between them. The alpha particles are deflected",
+   "options": [
+    "toward the positive plate",
+    "in a straight line",
+    "toward the negative plate",
+    "in a circle around the nucleus"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-27",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "written",
+   "prompt": "Describe how a sheet of paper, a sheet of aluminium and a block of lead, together with a radiation detector, could be used to identify whether a source emits alpha, beta or gamma radiation. (3 marks)",
+   "model_answer": "Measure the count rate with no absorber and subtract background radiation [1] place each absorber in turn between source and detector; a drop with paper indicates alpha, a drop with aluminium indicates beta [1] a count that remains until thick lead is added indicates gamma [1]",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-abg-28",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "written",
+   "prompt": "Explain why alpha radiation is highly ionising but has low penetrating power, whereas gamma radiation is weakly ionising but highly penetrating. (3 marks)",
+   "model_answer": "Alpha particles are massive, slow and carry a +2 charge, so they interact strongly with atoms and strip electrons from them [1] this means they lose their energy in a very short distance and are stopped by paper or a few cm of air [1] gamma photons are uncharged and interact rarely with matter, so they ionise little per unit distance but travel far through dense materials [1]",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-abg-29",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "written",
+   "prompt": "Radon-222 (Z = 86) decays to polonium (Z = 84) by emitting an alpha particle. Write the nuclear equation. (1 mark)",
+   "model_answer": "²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He with mass numbers and atomic numbers balanced [1]",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-abg-30",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "written",
+   "prompt": "A narrow beam containing alpha, beta-minus and gamma radiation passes through a uniform magnetic field. Describe how each type of radiation behaves. (3 marks)",
+   "model_answer": "Alpha particles are positively charged and are deflected in one direction along a curved path [1] beta-minus particles are negatively charged and are deflected in the opposite direction, with a tighter curve because of their much smaller mass [1] gamma rays have no charge so they are not deflected [1]",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-abg-31",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "written",
+   "prompt": "Bismuth-214 (Z = 83) undergoes beta-minus decay to polonium, and the polonium nucleus then undergoes alpha decay to lead. Write the nuclear equation for each decay, identifying the daughter nuclei. (4 marks)",
+   "model_answer": "²¹⁴₈₃Bi → ²¹⁴₈₄Po + ⁰₋₁e + antineutrino (ν̄) [1] polonium-214 with Z = 84 identified as the daughter [1] ²¹⁴₈₄Po → ²¹⁰₈₂Pb + ⁴₂He [1] lead-210 with Z = 82 identified, with A and Z balanced in both equations [1]",
+   "marks": 4
+  },
+  {
+   "id": "vce-physics12-ab-c1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Alpha, beta and gamma radiation",
+   "type": "mcq",
+   "prompt": "Thorium-234 (Z = 90) undergoes beta-minus decay. The product nucleus is:",
+   "options": [
+    "Protactinium-234 (Z = 91)",
+    "Radium-230 (Z = 88)",
+    "Actinium-234 (Z = 89)",
+    "Thorium-233 (Z = 90)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-hla-1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "mcq",
+   "prompt": "A sample of a radioisotope contains 80 g of the isotope. The half-life is 6.0 hours. How much of the isotope remains after 24 hours?",
+   "options": [
+    "5.0 g",
+    "2.5 g",
+    "20 g",
+    "10 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-hla-2",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "mcq",
+   "prompt": "The half-life of a radioisotope is best defined as the time taken for",
+   "options": [
+    "all the nuclei in a sample to decay",
+    "half of the nuclei in a sample to decay",
+    "a single nucleus to have a 50% chance of decaying twice",
+    "the mass of the sample to halve because it loses half its protons"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-hla-3",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "mcq",
+   "prompt": "The activity of a sample falls from 1200 Bq to 150 Bq in 15 days. The half-life is",
+   "options": [
+    "7.5 days",
+    "15 days",
+    "2.5 days",
+    "5.0 days"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-hla-4",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "mcq",
+   "prompt": "An activity of 1 becquerel (Bq) means",
+   "options": [
+    "1 nucleus decays per second",
+    "1 joule of radiation energy is absorbed per kilogram",
+    "1 nucleus decays per day",
+    "1 gram of the material decays per second"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-hla-5",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "mcq",
+   "prompt": "Which statement about radioactive decay of a large sample of identical nuclei is correct?",
+   "options": [
+    "Heating the sample shortens the half-life",
+    "Each nucleus decays exactly once each half-life",
+    "It is impossible to predict when any one nucleus will decay, but the fraction decaying in a given time is predictable",
+    "Nuclei that have survived longest are most likely to decay next"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-hla-6",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "written",
+   "prompt": "A hospital sample of iodine-131 (half-life 8.0 days) has an initial activity of 64 MBq. Calculate (a) the activity after 24 days and (b) the time for the activity to fall to 2.0 MBq. (3 marks)",
+   "model_answer": "(a) 24 days is 3 half-lives: 64 → 32 → 16 → 8.0 MBq; (b) 64 to 2.0 MBq is a factor of 32 = 2⁵, so 5 half-lives; 5 × 8.0 = 40 days.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-hla-7",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "written",
+   "prompt": "A wooden artefact has a carbon-14 activity of 25% of that of living wood. The half-life of carbon-14 is 5730 years. Estimate the age of the artefact and state one assumption made. (3 marks)",
+   "model_answer": "25% is two halvings (100 → 50 → 25), so 2 half-lives; age ≈ 2 × 5730 = 11 460 years (about 1.1 × 10⁴ years); assumption: the ratio of carbon-14 in living organisms (atmosphere) was constant over time, so the original activity equals that of living wood.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-hla-8",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "written",
+   "prompt": "Technetium-99m (half-life 6.0 hours) is used as a medical tracer. (a) What fraction of the initial activity remains after 24 hours? (b) Explain why a half-life of this length is suitable for a diagnostic tracer. (3 marks)",
+   "model_answer": "(a) 24 h is 4 half-lives, (1/2)⁴ = 1/16 ≈ 6.25%; (b) long enough for the imaging to be carried out after preparation and delivery; short enough that the activity (and the patient's dose) falls quickly so it does not stay in the body for long.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-hl-c1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Half-life and activity",
+   "type": "mcq",
+   "prompt": "The activity of a sample falls from 800 Bq to 50 Bq in 24 hours. Its half-life is:",
+   "options": [
+    "3 hours",
+    "6 hours",
+    "8 hours",
+    "12 hours"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nff-1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "mcq",
+   "prompt": "Which statement best describes nuclear fission?",
+   "options": [
+    "A neutron changes into a proton inside a nucleus",
+    "Two light nuclei join to form a heavier nucleus",
+    "A heavy nucleus splits into two smaller nuclei, usually after absorbing a neutron",
+    "A nucleus emits an alpha particle spontaneously"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nff-2",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "mcq",
+   "prompt": "Nuclear fusion of hydrogen isotopes in a reactor needs extremely high temperatures because",
+   "options": [
+    "the neutrons must be slowed to thermal speeds",
+    "the fuel must be melted before it can react",
+    "gamma rays are needed to split the nuclei first",
+    "the nuclei must have enough kinetic energy to overcome their electrostatic repulsion and get close enough for the strong force to act"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nff-3",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "mcq",
+   "prompt": "Energy is released in both fission of uranium-235 and fusion of hydrogen-2 and hydrogen-3 because",
+   "options": [
+    "the products have a greater total mass than the reactants",
+    "the products have a smaller binding energy per nucleon than the reactants",
+    "the products have a greater binding energy per nucleon than the reactants",
+    "the number of nucleons decreases"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nff-4",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "mcq",
+   "prompt": "The role of control rods in a fission reactor is to",
+   "options": [
+    "slow neutrons so they can cause fission",
+    "absorb neutrons to regulate the rate of the chain reaction",
+    "transfer thermal energy to the turbines",
+    "supply neutrons to start the reaction"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nff-5",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "mcq",
+   "prompt": "A fission reactor is operating at a steady power output. On average, how many neutrons released by each fission go on to cause another fission?",
+   "options": [
+    "None",
+    "More than three",
+    "Exactly one",
+    "Two to three"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-nff-6",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "written",
+   "prompt": "In one fission of a uranium-235 nucleus the total mass decreases by 0.20 u. (1 u = 931.5 MeV; 1 eV = 1.60 × 10⁻¹⁹ J.) Calculate the energy released (a) in MeV and (b) in joules. (3 marks)",
+   "model_answer": "(a) E = 0.20 × 931.5 = 186 MeV (186.3); (b) 186.3 × 10⁶ eV × 1.60 × 10⁻¹⁹ J eV⁻¹ ≈ 2.98 × 10⁻¹¹ J (about 3.0 × 10⁻¹¹ J).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-nff-7",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "written",
+   "prompt": "Compare nuclear fission and nuclear fusion in terms of the nuclei involved, the conditions required and the waste produced. (3 marks)",
+   "model_answer": "Fission: heavy nuclei (e.g. U-235) split, started by neutron absorption, at moderate temperatures, producing radioactive fission products that need long-term storage; fusion: light nuclei (e.g. H-2 and H-3) join, requiring extremely high temperature and pressure, producing helium and neutrons with much less long-lived waste; both release energy because binding energy per nucleon increases.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-nff-8",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "written",
+   "prompt": "Explain how a chain reaction is sustained in a fission reactor, and how it is kept under control. (3 marks)",
+   "model_answer": "A neutron is absorbed by a U-235 nucleus, which splits and releases two or three more neutrons; these can cause further fissions (a chain reaction); a moderator slows the neutrons so they are more likely to be absorbed; control rods absorb excess neutrons so that, on average, one neutron per fission causes another fission and the power stays steady.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-nf-c1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Nuclear fission and fusion",
+   "type": "written",
+   "prompt": "In one fission reaction, the mass of the products is 3.1 × 10⁻²⁸ kg less than the mass of the reactants. How much energy is released?",
+   "model_answer": "About 2.8 × 10⁻¹¹ J",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rdb-1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "mcq",
+   "prompt": "The gray (Gy), the unit of absorbed dose, is equivalent to",
+   "options": [
+    "one sievert per second",
+    "one decay per second",
+    "one joule per kilogram",
+    "one joule per coulomb"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rdb-2",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "mcq",
+   "prompt": "A patient's tissue of mass 5.0 kg absorbs 0.40 J of radiation energy. The absorbed dose is",
+   "options": [
+    "0.40 Gy",
+    "2.0 Gy",
+    "12.5 Gy",
+    "0.080 Gy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rdb-3",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "mcq",
+   "prompt": "For the same absorbed dose, alpha radiation causes more biological damage than gamma radiation when absorbed inside the body mainly because alpha particles",
+   "options": [
+    "have a longer half-life",
+    "are more penetrating",
+    "have no charge",
+    "deposit their energy over a very short path, producing dense ionisation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rdb-4",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "mcq",
+   "prompt": "A technician stands 1.0 m from a small gamma source and measures a dose rate of 40 µSv h⁻¹. Treating the source as a point source, the dose rate at 2.0 m would be",
+   "options": [
+    "20 µSv h⁻¹",
+    "10 µSv h⁻¹",
+    "80 µSv h⁻¹",
+    "5.0 µSv h⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rdb-5",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "mcq",
+   "prompt": "Which of the following is a long-term (chronic) effect of exposure to ionising radiation?",
+   "options": [
+    "An increased risk of cancer years later",
+    "Immediate loss of consciousness",
+    "Skin burns appearing within hours",
+    "Nausea and vomiting within a day"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rdb-6",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "written",
+   "prompt": "A worker's tissue of mass 50 kg absorbs 2.5 mJ of energy from alpha particles. (a) Calculate the absorbed dose. (b) The radiation weighting factor for alpha radiation is 20. Calculate the equivalent dose. (3 marks)",
+   "model_answer": "(a) D = E/m = 2.5 × 10⁻³ / 50 = 5.0 × 10⁻⁵ Gy; (b) H = wR × D = 20 × 5.0 × 10⁻⁵ = 1.0 × 10⁻³ Sv (1.0 mSv).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-rdb-7",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "written",
+   "prompt": "A gamma source gives a dose rate of 80 µSv h⁻¹ at a distance of 1.0 m. (a) State the three main ways of reducing exposure to a radiation source. (b) Calculate the dose received by a person who works 3.0 hours at a distance of 2.0 m (assume a point source and no shielding). (3 marks)",
+   "model_answer": "(a) reduce the time of exposure, increase the distance, use shielding (e.g. lead); (b) at 2.0 m the dose rate is 80 / 2² = 20 µSv h⁻¹; dose = 20 × 3.0 = 60 µSv.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-rdb-8",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "written",
+   "prompt": "Explain how ionising radiation can damage living cells, and why radiotherapy is able to destroy tumours. (3 marks)",
+   "model_answer": "Ionising radiation removes electrons from atoms and molecules in cells, producing ions and free radicals that can break DNA strands or alter bases; damaged cells may die, mutate or become cancerous if the damage is not repaired; rapidly dividing cells (such as tumour cells) are more sensitive; radiotherapy aims a high dose at the tumour from several directions to kill cancer cells while limiting the dose to surrounding healthy tissue.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-rd-c1",
+   "topic": "Unit 1: Nuclear energy",
+   "subtopic": "Radiation dose and biological effects",
+   "type": "mcq",
+   "prompt": "Tissue absorbs a dose of 2.0 mGy of alpha radiation (radiation weighting factor 20). The equivalent dose is:",
+   "options": [
+    "2.0 mSv",
+    "0.10 mSv",
+    "22 mSv",
+    "40 mSv"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-cpd-1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "mcq",
+   "prompt": "A current of 3.0 A flows through a heater for 20 s. How much charge passes through the heater?",
+   "options": [
+    "60 C",
+    "0.15 C",
+    "6.7 C",
+    "23 C"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-cpd-2",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "mcq",
+   "prompt": "A 12 V battery moves 5.0 C of charge around a circuit. The total energy transferred to the circuit is",
+   "options": [
+    "17 J",
+    "60 J",
+    "0.42 J",
+    "2.4 J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-cpd-3",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "mcq",
+   "prompt": "In a simple circuit with a cell and a lamp, conventional current flows",
+   "options": [
+    "in both directions alternately",
+    "from the negative terminal to the positive terminal outside the cell",
+    "from the positive terminal to the negative terminal outside the cell",
+    "in the same direction as the electron flow"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-cpd-4",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "mcq",
+   "prompt": "A charge of 4.8 C passes a point in a wire. The charge on one electron is 1.60 × 10⁻¹⁹ C. How many electrons passed the point?",
+   "options": [
+    "7.7 × 10⁻²⁰",
+    "7.7 × 10¹⁸",
+    "3.0 × 10¹⁹",
+    "3.0 × 10²⁰"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-cpd-5",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "mcq",
+   "prompt": "To measure the current through a lamp and the potential difference across it, the meters should be connected so that",
+   "options": [
+    "the ammeter is in parallel with the lamp and the voltmeter is in series with it",
+    "both meters are in parallel with the lamp",
+    "the ammeter is in series with the lamp and the voltmeter is in parallel with it",
+    "both meters are in series with the lamp"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-cpd-6",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "written",
+   "prompt": "A current of 0.25 A flows in a circuit for 2.0 minutes. (a) Calculate the charge that passes. (b) Calculate the number of electrons that this charge represents (e = 1.60 × 10⁻¹⁹ C). (c) If the supply is 6.0 V, calculate the energy transferred. (3 marks)",
+   "model_answer": "(a) Q = I t = 0.25 × 120 = 30 C; (b) n = 30 / 1.60 × 10⁻¹⁹ ≈ 1.9 × 10²⁰ electrons; (c) W = qV = 30 × 6.0 = 180 J.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-cpd-7",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "written",
+   "prompt": "Distinguish between electric current and potential difference in a circuit. (3 marks)",
+   "model_answer": "Current is the rate of flow of charge past a point (I = Q/t), measured in amperes and measured in series with a component; potential difference is the energy transferred per unit charge between two points (V = W/q), measured in volts and measured in parallel across a component; current is a flow through the component while potential difference is across it (the supply provides the energy, charge carriers do not get used up).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-cpd-8",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "written",
+   "prompt": "A lamp passes 90 C of charge in 5.0 minutes while transferring 540 J of electrical energy. Calculate (a) the current in the lamp, (b) the potential difference across it and (c) its power. (3 marks)",
+   "model_answer": "(a) I = Q/t = 90 / 300 = 0.30 A; (b) V = W/q = 540 / 90 = 6.0 V; (c) P = VI = 6.0 × 0.30 = 1.8 W (also 540 / 300 = 1.8 W).",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-cp-c1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Charge, current and potential difference",
+   "type": "written",
+   "prompt": "A current of 2.0 A flows for 3.0 minutes. How much charge passes, and how many electrons is that?",
+   "model_answer": "360 C; about 2.3 × 10²¹ electrons",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rol-1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "mcq",
+   "prompt": "A resistor has a potential difference of 9.0 V across it and a current of 0.30 A through it. Its resistance is",
+   "options": [
+    "30 Ω",
+    "2.7 Ω",
+    "0.033 Ω",
+    "27 Ω"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rol-2",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "mcq",
+   "prompt": "A metal wire has resistance R. A second wire of the same material has twice the length and twice the diameter. Its resistance is",
+   "options": [
+    "2R",
+    "4R",
+    "R/2",
+    "R"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rol-3",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "mcq",
+   "prompt": "An ohmic conductor at constant temperature has a current-potential difference graph that is",
+   "options": [
+    "a curve that gets steeper as the potential difference increases",
+    "a curve that flattens as the potential difference increases",
+    "a straight line through the origin",
+    "a horizontal straight line"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rol-4",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "mcq",
+   "prompt": "As the current through the filament of a lamp increases, its resistance increases. This is mainly because",
+   "options": [
+    "the potential difference across the filament decreases",
+    "the filament gets shorter",
+    "the number of charge carriers decreases",
+    "the higher temperature causes more frequent collisions between charge carriers and the vibrating lattice"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rol-5",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "mcq",
+   "prompt": "A 4.0 Ω heating element is connected to a 12 V supply. The power dissipated is",
+   "options": [
+    "48 W",
+    "144 W",
+    "36 W",
+    "3.0 W"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-rol-6",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "written",
+   "prompt": "A length of uniform wire of length 1.5 m has a resistance of 6.0 Ω. A second wire of the same material has a length of 4.5 m and half the diameter. (a) Calculate the resistance of the second wire. (b) State the relationships you used. (3 marks)",
+   "model_answer": "(a) length ×3 gives ×3; half the diameter gives one quarter the area, so resistance ×4; R = 6.0 × 3 × 4 = 72 Ω; (b) R is directly proportional to length and inversely proportional to cross-sectional area (area proportional to diameter squared) for the same material.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-rol-7",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "written",
+   "prompt": "A student measures the following for a component: 1.0 V, 0.10 A; 2.0 V, 0.18 A; 3.0 V, 0.24 A. (a) Calculate the resistance at each point. (b) State whether the component is ohmic and justify your answer. (3 marks)",
+   "model_answer": "(a) R = V/I gives 10 Ω, 11 Ω (11.1), 12.5 Ω; (b) the component is non-ohmic because its resistance is not constant (I is not proportional to V; the I–V graph curves rather than being a straight line through the origin); resistance increases as current increases, consistent with heating.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-rol-8",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "written",
+   "prompt": "An electric heater is rated at 230 V and draws a current of 8.0 A. Calculate (a) its resistance, (b) its power, and (c) the energy it transfers in 30 minutes, in joules. (3 marks)",
+   "model_answer": "(a) R = V/I = 230 / 8.0 ≈ 29 Ω (28.75); (b) P = VI = 230 × 8.0 = 1840 W; (c) E = Pt = 1840 × 1800 ≈ 3.3 × 10⁶ J.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-ro-c1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Resistance and Ohm's law",
+   "type": "mcq",
+   "prompt": "The I–V graph of a filament lamp curves so that current increases less and less as voltage rises. This shows that:",
+   "options": [
+    "The lamp is non-ohmic: its resistance decreases as the filament heats up",
+    "The lamp obeys Ohm's law, because current always rises with voltage",
+    "The current is independent of voltage once the filament is glowing",
+    "The lamp is non-ohmic: its resistance increases as the filament heats up"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-spc-1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "mcq",
+   "prompt": "A 10 Ω resistor and a 20 Ω resistor are connected in series to a 12 V supply. The current in the circuit is",
+   "options": [
+    "0.40 A",
+    "0.60 A",
+    "1.2 A",
+    "2.5 A"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-spc-2",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "mcq",
+   "prompt": "A 6.0 Ω resistor and a 12 Ω resistor are connected in parallel. The equivalent resistance is",
+   "options": [
+    "4.0 Ω",
+    "2.0 Ω",
+    "18 Ω",
+    "9.0 Ω"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-spc-3",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "mcq",
+   "prompt": "Two identical lamps are connected in parallel across a 12 V supply. The potential difference across each lamp is",
+   "options": [
+    "6.0 V",
+    "12 V",
+    "24 V",
+    "0 V"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-spc-4",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "mcq",
+   "prompt": "One lamp burns out (becomes an open circuit) in a circuit with three lamps. All three lamps go out. The lamps must have been connected",
+   "options": [
+    "to different power supplies",
+    "in parallel with each other",
+    "in series with each other",
+    "in a mix of series and parallel with the burnt lamp in a branch"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-spc-5",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "mcq",
+   "prompt": "A third resistor is added in parallel to a two-resistor parallel network connected across a fixed supply. Compared with before, the total resistance and the supply current are",
+   "options": [
+    "total resistance increases and supply current decreases",
+    "total resistance decreases and supply current decreases",
+    "total resistance increases and supply current increases",
+    "total resistance decreases and supply current increases"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a2-spc-6",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "written",
+   "prompt": "A 12 V supply is connected to a 4.0 Ω resistor in series with a parallel combination of a 6.0 Ω resistor and a 3.0 Ω resistor. Calculate (a) the total resistance, (b) the supply current, (c) the potential difference across the 4.0 Ω resistor and (d) the current in the 6.0 Ω resistor. (4 marks)",
+   "model_answer": "(a) parallel part: 1/R = 1/6 + 1/3 = 1/2, so 2.0 Ω; total = 4.0 + 2.0 = 6.0 Ω; (b) I = 12 / 6.0 = 2.0 A; (c) V = 2.0 × 4.0 = 8.0 V; (d) pd across the parallel part = 12 − 8.0 = 4.0 V, so I = 4.0 / 6.0 ≈ 0.67 A.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a2-spc-7",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "written",
+   "prompt": "A 100 Ω resistor and a 200 Ω resistor are connected in series across a 9.0 V supply. Calculate the current and the potential difference across each resistor. (3 marks)",
+   "model_answer": "Total R = 300 Ω; I = 9.0 / 300 = 0.030 A (30 mA); V₁ = 0.030 × 100 = 3.0 V; V₂ = 0.030 × 200 = 6.0 V; the voltages add to 9.0 V.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a2-spc-8",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "written",
+   "prompt": "Explain why household appliances are connected in parallel rather than in series. (3 marks)",
+   "model_answer": "In parallel each appliance is connected across the full supply voltage so it operates at its rated voltage; each appliance can be switched on or off independently without affecting the others; if one appliance fails (open circuit) the others continue to work, whereas in series the voltage would be shared and one failure would stop all of them.",
+   "marks": 3
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "id": "methods-7-2-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv",
+    "methods-2017-mc-q14"
+   ],
+   "basis": "One-step linear transform, but the SD-vs-variance slip is common: the 2022 examiner note records a student giving variance instead of SD. Judge A's 55 is too low for a one-step item; judge B's 70 underweights that documented trap. No same-skill MCQ in the pack, so medium."
+  },
+  {
+   "id": "methods-7-3-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q18"
+   ],
+   "basis": "Two linked binomial equations (np = 6 and np(1-p) = 4.2) with a clean solution (p = 0.3, n = 20). Judge A's 42 leans on 2017 Q18, which is a harder inequality-based smallest-n item at 38%. Judge B's 55 is a little high for an MCQ where distractors 10 and 14 catch wrong-equation slips. Same area and format, but not the same skill, so medium."
+  },
+  {
+   "id": "methods-7-3-24",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3aiii"
+   ],
+   "basis": "Conditional binomial with X >= 3 in the denominator. Small numbers and one mark favour correct answers, but the 2022 examiner note (numerator taken for the wrong event) shows the trap. Judge A's 45 is too pessimistic for small numbers; judge B's 60 is close, so 58."
+  },
+  {
+   "id": "methods-7-4-9",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Single branch (red, then red, without replacement) with a 25/64 with-replacement distractor. The 2017 Q3 item needed two branches (different colours) and reached 83%, so this simpler version should sit higher. Judge A's 78 is well supported; judge B's 65 is too low. The 2019 Q17 match-in-colour item (43%) is a harder variant, so it does not pull this down."
+  }
+ ]
+}

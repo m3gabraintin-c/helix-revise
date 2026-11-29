@@ -1,0 +1,596 @@
+{
+ "items": [
+  {
+   "id": "vce-english34-jane-eyre-q1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-qc1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Linked two-quote comparison in 1 mark; demands more than the short explain items in the pack, which average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Red-room cause is central and the answer is clearly the only fight."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Miss Temple is a plausible distractor."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Correct option is the most specific and the others are clearly wrong."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Requires knowing the inheritance and Rochester's blindness."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark analytical written answer; comparable explain-type items in the pack sit around 40 to 60 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark analytical written answer; comparable explain-type items in the pack sit around 40 to 60 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark answer that contrasts two characters' threats; the comparison adds demand over the pack's short explain items."
+  },
+  {
+   "id": "vce-english34-jane-eyre-ic1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Requires both a reading and a limitation within 1 mark, so demand is above the pack's short explain items."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Adult-narrator perspective is a standard concept."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Compound option (foreshadowing through pathetic fallacy) is harder to separate from distractors."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Genre term is familiar, distractors are clearly off-form."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark analytical written answer; comparable explain-type items in the pack sit around 40 to 60 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark analytical written answer; comparable explain-type items in the pack sit around 40 to 60 per cent."
+  },
+  {
+   "id": "vce-english34-jane-eyre-cc1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Explains narrator effect on reader response in 1 mark; abstract, above the pack's short explain items."
+  },
+  {
+   "id": "vce-english34-jane-eyre-e1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Extended analytical essay on a prescribed text; pack essay entries average 56 per cent. Multipart includes a 3-mark plan, so the mean is set near the essay average."
+  },
+  {
+   "id": "vce-english34-jane-eyre-e2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "3-mark contention and topic-sentence plan; no close match, so judged against the essay average."
+  },
+  {
+   "id": "vce-english34-jane-eyre-ec1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "1-mark harder contention plus three topic sentences on a contestable topic; demanding for the mark value."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Famous opening line helps recall."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Irony requires linking the speech to Olivia's response."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Needs both speaker and link to later plot."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Situation must be explained in full, not just identified."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Speaker and conflict are fairly accessible."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Requires knowing the letter scene and the source of the line."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+  },
+  {
+   "id": "vce-english34-twelfth-night-qc1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Linked two-quote comparison in 1 mark, requiring a synthesised reading of Viola's shifting control."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Shipwreck option is correct but 'arranged marriage' is a plausible distractor."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Sir Toby is a plausible distractor given the subplot."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Twin reunion is a well-known plot point."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Correct option is clear once the quote is read."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Dramatic irony is a standard term, distractors are clearly off."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Verse and prose pattern needs generalisation; the correct option is long and specific."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Festive meaning of the title is widely taught."
+  },
+  {
+   "id": "vce-english34-twelfth-night-cc1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Dramatic irony is the only option matching the hidden-audience scene."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark analytical written answer; comparable explain-type items in the pack sit around 40 to 60 per cent."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark analytical written answer; comparable explain-type items in the pack sit around 40 to 60 per cent. Requires tracking change across the play."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark analytical written answer; comparable explain-type items in the pack sit around 40 to 60 per cent."
+  },
+  {
+   "id": "vce-english34-twelfth-night-ic1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "1-mark evaluative answer that asks how audience response shifts; above the pack's short explain items."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Requires double-meaning analysis of a famous line within 1 mark, harder than the pack's short explain items."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c5",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Interpreting the closing lines for effect within 1 mark is abstract and demanding."
+  },
+  {
+   "id": "vce-english34-twelfth-night-e1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Extended analytical essay on a prescribed text; pack essay entries average 56 per cent. Multipart includes a 3-mark plan, so the mean is set near the essay average."
+  },
+  {
+   "id": "vce-english34-twelfth-night-e2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "3-mark contention and topic-sentence plan; no close match, so judged against the essay average."
+  },
+  {
+   "id": "vce-english34-twelfth-night-ec1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "1-mark harder contention plus three topic sentences on a contestable topic; demanding for the mark value."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Introduction location and the claim about genre need specific recall."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Irony of 'brilliant career' is taught but needs context."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Requires chapter-level recall of the grandmother's purpose."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Tone and target need explaining beyond recall."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q5",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Must link the line to the ending, which is abstract."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Chapter recall and interpretation of loyalty required."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Final-chapter placement is recognisable from the nationalist tone."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2022-eal-C1d",
+    "english-2019-eal-C1d"
+   ],
+   "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Effect of repetition and dash requires close reading."
+  }
+ ]
+}

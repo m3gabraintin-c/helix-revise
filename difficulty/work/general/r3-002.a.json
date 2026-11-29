@@ -1,0 +1,510 @@
+{
+ "items": [
+  {
+   "id": "general-2-1-17",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Choosing two numerical variables for a scatterplot is basic recognition; evidence is a related variable-type MCQ at 79%."
+  },
+  {
+   "id": "general-2-1-18",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of r = -1 meaning; a plausible slope-equals-minus-one distractor, no matching evidence."
+  },
+  {
+   "id": "general-2-1-19",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-3c"
+   ],
+   "basis": "Describing direction, form and strength from a given r; matches the 2023 written describe-association item at 60%."
+  },
+  {
+   "id": "general-2-1-20",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written explanation of non-causation with an example; needs reasoning and a valid example, no matching evidence."
+  },
+  {
+   "id": "general-2-1-21",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-1ci"
+   ],
+   "basis": "Identifying explanatory and response variables in a short context; close to the 2023 explanatory-variable item at 90%."
+  },
+  {
+   "id": "general-2-1-22",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three named non-causal explanations from recall; demanding recall with no matching evidence."
+  },
+  {
+   "id": "general-2-1-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why r is unsuitable for a U-shape requires conceptual reasoning; no matching evidence."
+  },
+  {
+   "id": "general-2-1-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising r = 1 for collinear points needs a conceptual link to positive slope; no matching evidence."
+  },
+  {
+   "id": "general-2-1-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judging a claim that r near 0 means no relationship; a common misconception, no matching evidence."
+  },
+  {
+   "id": "general-2-1-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ interpretation of r with a tempting causal distractor and r-squared trap; no matching evidence."
+  },
+  {
+   "id": "general-2-2-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Slope from r, sx and sy is a multi-step formula with sign and ratio traps; related MCQ slope item at 73%."
+  },
+  {
+   "id": "general-2-2-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Intercept from ybar minus slope times xbar is two steps; related regression MCQ at 73%."
+  },
+  {
+   "id": "general-2-2-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that least squares minimises the sum of squared residuals; no matching evidence."
+  },
+  {
+   "id": "general-2-2-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that the line passes through the mean point; the median distractor is a common confusion."
+  },
+  {
+   "id": "general-2-2-5",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Interpreting a slope in context from a given equation; same skill as the 2024 slope-interpretation MCQ at 73%, with less demand."
+  },
+  {
+   "id": "general-2-2-6",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Single substitution into a given regression equation; same skill as the 2024 predicted-value MCQ at 73%."
+  },
+  {
+   "id": "general-2-2-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3d"
+   ],
+   "basis": "Intercept meaning in a simple MCQ; related intercept interpretation item was written and only 40%."
+  },
+  {
+   "id": "general-2-2-8",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Terminology recall of interpolation; related regression-prediction item at 40% suggests some confusion."
+  },
+  {
+   "id": "general-2-2-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Classifying a prediction as extrapolation and judging reliability; related extrapolation item at 40%."
+  },
+  {
+   "id": "general-2-2-10",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitution into y = 3.4 + 1.2x with decimals; same skill as the 2024 predicted-value MCQ at 73%."
+  },
+  {
+   "id": "general-2-2-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Matching a regression equation to a negative r needs the sign of the slope; related slope MCQ at 73%."
+  },
+  {
+   "id": "general-2-2-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Negative slope from r, sx and sy with ratio and sign traps; related slope item at 73%."
+  },
+  {
+   "id": "general-2-2-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1d"
+   ],
+   "basis": "Slope and intercept from summary statistics across several steps; related regression-equation item at 50% of marks."
+  },
+  {
+   "id": "general-2-2-14",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1ci"
+   ],
+   "basis": "Identifying the response variable from an equation is a simple context reading; related variable-role item at 90%."
+  },
+  {
+   "id": "general-2-2-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3e"
+   ],
+   "basis": "Units of a slope need y-units per x-unit; related slope-in-context item at 60%."
+  },
+  {
+   "id": "general-2-2-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that residuals always sum to zero; no matching evidence."
+  },
+  {
+   "id": "general-2-2-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitution into a linear model with decimals and a context; related regression-prediction MCQ at 73%."
+  },
+  {
+   "id": "general-2-2-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Recognising unrealistic extrapolated values; related extrapolation item at 40% but this is MCQ."
+  },
+  {
+   "id": "general-2-2-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1d"
+   ],
+   "basis": "Finding the regression equation from summary statistics in two steps; related regression-equation item at 50% of marks."
+  },
+  {
+   "id": "general-2-2-20",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-3e"
+   ],
+   "basis": "Interpreting a slope in context; same skill as the 2024 written slope item at 60%."
+  },
+  {
+   "id": "general-2-2-21",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-3d"
+   ],
+   "basis": "Interpreting an intercept and judging meaning; same skill as the 2023 intercept item at 40%."
+  },
+  {
+   "id": "general-2-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Explaining why extrapolation is less reliable; related extrapolation item at 40%."
+  },
+  {
+   "id": "general-2-2-23",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why the regression cannot be rearranged needs conceptual reasoning about residuals; no matching evidence."
+  },
+  {
+   "id": "general-2-2-24",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-3e"
+   ],
+   "basis": "Substitution into a regression equation plus an interpolation statement; same skill as the 2023 prediction item at 80%, with extra step."
+  },
+  {
+   "id": "general-2-2-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the least squares definition in words; no matching evidence."
+  },
+  {
+   "id": "general-2-2-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1d"
+   ],
+   "basis": "Two-step slope and intercept from means, sds and r; related regression-equation item at 50% of marks."
+  },
+  {
+   "id": "general-2-3-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gi"
+   ],
+   "basis": "Residual definition recall; related residual-to-point item at 50% suggests sign confusion."
+  },
+  {
+   "id": "general-2-3-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Residual sign from predicted and actual values; related residual calculation at 50% of marks."
+  },
+  {
+   "id": "general-2-3-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Predicted value from y = 10 + 2x then residual sign; related residual calculation at 50% of marks."
+  },
+  {
+   "id": "general-2-3-4",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gi"
+   ],
+   "basis": "Positive residual means point above line; related residual-to-scatterplot item at 50%."
+  },
+  {
+   "id": "general-2-3-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Converting r = 0.9 to 81% is a short calculation and recall; related coefficient-of-determination item at 50%."
+  },
+  {
+   "id": "general-2-3-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Direction of explanation in r-squared is a conceptual trap; related r-squared interpretation item at 50%."
+  },
+  {
+   "id": "general-2-3-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Recovering signed r from r-squared and slope sign; related r-squared item at 50%."
+  },
+  {
+   "id": "general-2-3-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Random residual pattern means linear model fits; related residual-plot judgement at 40%."
+  },
+  {
+   "id": "general-2-3-9",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "U-shaped residual pattern signals non-linearity; related residual-plot judgement at 40%."
+  },
+  {
+   "id": "general-2-3-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that residual plots graph residuals against the explanatory variable; no matching evidence."
+  },
+  {
+   "id": "general-2-3-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Percentage unexplained is 1 minus r-squared; related r-squared item at 50%."
+  },
+  {
+   "id": "general-2-3-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Squaring r = -0.85 to 72.3% with one-decimal rounding; related r-squared item at 50%."
+  },
+  {
+   "id": "general-2-3-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Four residual calculations to compare magnitudes; related residual calculation at 50% of marks."
+  },
+  {
+   "id": "general-2-3-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising that r-squared cannot be negative; no matching evidence."
+  },
+  {
+   "id": "general-2-3-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "r-squared is unchanged when axes are swapped, a counter-intuitive property; no matching evidence."
+  },
+  {
+   "id": "general-2-3-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Residual of zero means the point is on the line; simple recall, no matching evidence."
+  },
+  {
+   "id": "general-2-3-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Residual sign from actual minus predicted in a wage context; related residual calculation at 50% of marks."
+  },
+  {
+   "id": "general-2-3-18",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires taking a square root and applying VCE strength guidelines; no matching evidence."
+  },
+  {
+   "id": "general-2-3-19",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Computing a residual from a model and interpreting its sign; same skill as the 2024 predict-and-residual item at 50% of marks."
+  },
+  {
+   "id": "general-2-3-20",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Interpreting r-squared in context with both variables named; same skill as the 2024 item at 50%."
+  },
+  {
+   "id": "general-2-3-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3c"
+   ],
+   "basis": "Finding r from r-squared with sign and describing strength; related association-description item at 60%."
+  },
+  {
+   "id": "general-2-3-22",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Describing random versus curved residual patterns; same skill as the 2024 residual-plot item at 40%."
+  },
+  {
+   "id": "general-2-3-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gi"
+   ],
+   "basis": "Interpreting a residual sign in a house-price context; related residual-to-point item at 50%."
+  },
+  {
+   "id": "general-2-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Calculating r-squared and the unexplained share; related r-squared item at 50%."
+  }
+ ]
+}

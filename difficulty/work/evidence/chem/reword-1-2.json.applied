@@ -1,0 +1,133 @@
+{
+ "patches": {
+  "chem-2022-mc-Q16": {
+   "skill": "Naming a branched chloro-alcohol by locating the principal chain, functional group and substituent positions."
+  },
+  "chem-2022-mc-Q18": {
+   "skill": "Applying standard electrode potentials to decide which half-reactions occur in a galvanic or electrolytic cell."
+  },
+  "chem-2022-mc-Q19": {
+   "skill": "Recognising a stereogenic carbon from the arrangement of its substituents."
+  },
+  "chem-2022-mc-Q21": {
+   "skill": "Recognising which statements about enzyme and coenzyme behaviour in catalysis are accurate."
+  },
+  "chem-2022-mc-Q23": {
+   "skill": "Writing the reversal half-equation for a lithium ion battery during recharging."
+  },
+  "chem-2022-mc-Q24": {
+   "skill": "Relating analyte polarity to retention in chromatography using polar and non-polar phases."
+  },
+  "chem-2022-mc-Q25": {
+   "skill": "Evaluating statements about the water-absorbing properties of biodiesel relative to other fuels."
+  },
+  "chem-2022-mc-Q26": {
+   "skill": "Interpreting calorimeter calibration data to work out relative calibration factors."
+  },
+  "chem-2022-mc-Q28": {
+   "skill": "Interpreting carbon-13 NMR spectra to deduce molecular symmetry or structural information."
+  },
+  "chem-2022-mc-Q29": {
+   "skill": "Using bond enthalpy reasoning for an exothermic halogenation of methane."
+  },
+  "chem-2022-mc-Q30": {
+   "skill": "Using standard electrode potentials to judge the relative strengths of oxidising and reducing agents."
+  },
+  "chem-2022-wr-Q1b": {
+   "skill": "Drawing the organic product of a stated reaction, using the regiochemistry the reagents imply.",
+   "examiner_note": "Many candidates drew a product that the specified reaction cannot produce, such as a straight-chain isomer."
+  },
+  "chem-2022-wr-Q1dii": {
+   "skill": "Writing the ester formed from a named alcohol and formic acid, using the alcohol from an earlier part.",
+   "examiner_note": "A frequent error was carrying over the wrong alcohol from the previous part of the question."
+  },
+  "chem-2022-wr-Q2a": {
+   "skill": "Calculating the amount of a gas in moles from its mass, as the first step of a gas-production problem.",
+   "examiner_note": "Candidates often tried to find the mass of the gas rather than working with its amount in moles."
+  },
+  "chem-2022-wr-Q2bii": {
+   "skill": "Explaining what a selective membrane in an electrochemical set-up allows to pass through it.",
+   "examiner_note": "Some candidates described the membrane as a barrier that keeps reactants apart, which missed its ion-transport role."
+  },
+  "chem-2022-wr-Q2cii": {
+   "skill": "Calculating the reaction quotient from the equilibrium concentrations supplied."
+  },
+  "chem-2022-wr-Q3bi": {
+   "skill": "Predicting how the equilibrium constant changes after a stated change to the system.",
+   "examiner_note": "Several candidates did not state clearly that concentrations of both reactants and products had altered."
+  },
+  "chem-2022-wr-Q3bii": {
+   "skill": "Reasoning about how a change in conditions alters the forward reaction rate relative to the reverse rate."
+  },
+  "chem-2022-wr-Q4aii": {
+   "skill": "Explaining the nutritional role of essential amino acids that the body cannot synthesise itself.",
+   "examiner_note": "A typical error was proposing that gelatin could simply undergo condensation to rebuild collagen."
+  },
+  "chem-2022-wr-Q4bi": {
+   "skill": "Identifying how a dietary antioxidant such as vitamin C is obtained by the body."
+  },
+  "chem-2022-wr-Q4bii": {
+   "skill": "Explaining the chemical mechanism by which vitamin C protects other substances from oxidation.",
+   "examiner_note": "Simply stating that vitamin C is an antioxidant was insufficient; the mechanism had to be explained."
+  },
+  "chem-2022-wr-Q4ci": {
+   "skill": "Comparing energy content per gram of two fuels using their stated energy values.",
+   "examiner_note": "Many candidates wrongly argued that a longer carbon chain stores more energy per gram."
+  },
+  "chem-2022-wr-Q4cii": {
+   "skill": "Calculating the energy released when a stated mass of fuel is burned."
+  },
+  "chem-2022-wr-Q5ci": {
+   "skill": "Explaining a peak at a given mass-to-charge value in a mass spectrum from an isotope."
+  },
+  "chem-2022-wr-Q5cii": {
+   "skill": "Using the pair of peaks in a mass spectrum to determine the relative abundance of isotopes.",
+   "examiner_note": "Many candidates discussed base peaks or fragmentation rather than how the peak pattern gives isotope ratios."
+  },
+  "chem-2022-wr-Q5d": {
+   "skill": "Counting the distinct proton environments in a molecule from its structural information."
+  },
+  "chem-2022-wr-Q5e": {
+   "skill": "Drawing a structural formula consistent with a given molecular formula and its data."
+  },
+  "chem-2022-wr-Q6a": {
+   "skill": "Calculating energy released per 100 g of a food sample from its energy values."
+  },
+  "chem-2022-wr-Q6c": {
+   "skill": "Selecting valid reasons from a set of options that the data clearly supports."
+  },
+  "chem-2022-wr-Q6d": {
+   "skill": "Ranking several compounds in order according to a property linked to their structure."
+  },
+  "chem-2022-wr-Q6e": {
+   "skill": "Explaining why heating an enzyme-catalysed reaction stops it, in terms of protein structure."
+  },
+  "chem-2022-wr-Q6f": {
+   "skill": "Linking the level of unsaturation in fatty acids to a property described in the question."
+  },
+  "chem-2022-wr-Q7a": {
+   "skill": "Writing a balanced thermochemical equation for complete combustion of a hydrocarbon, including its enthalpy change."
+  },
+  "chem-2022-wr-Q7b": {
+   "skill": "Calculating a mass of fuel from a stated energy value and a molar enthalpy of combustion."
+  },
+  "chem-2022-wr-Q7e": {
+   "skill": "Choosing valid responses from a list of options relevant to the energy context."
+  },
+  "chem-2022-wr-Q8a": {
+   "skill": "Explaining why repeated, consistent titre readings indicate that a procedure yields precise data."
+  },
+  "chem-2022-wr-Q8b": {
+   "skill": "Calculating the mass of a component in a given mass of a solution from its percentage composition."
+  },
+  "chem-2022-wr-Q8d": {
+   "skill": "Explaining why an aliquot needs less base for neutralisation after a sample's acid content changes."
+  },
+  "chem-2022-wr-Q8e": {
+   "skill": "Identifying the organic product formed when a primary alcohol is oxidised."
+  },
+  "chem-2022-wr-Q8fi": {
+   "skill": "Explaining how a changing reactant concentration affects the rate of an oxidation reaction."
+  }
+ }
+}

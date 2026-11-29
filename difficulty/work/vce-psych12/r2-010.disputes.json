@@ -1,0 +1,231 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-010.json",
+ "disputes": [
+  {
+   "id": "psych12a2-cg-26",
+   "a": {
+    "id": "psych12a2-cg-26",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2020-e2-4b"
+    ],
+    "basis": "Outlining a multi-step research procedure is analogous to the Units 3&4 process-outline items."
+   },
+   "b": {
+    "id": "psych12a2-cg-26",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-4a"
+    ],
+    "basis": "Three-mark recall of Asch's procedure; outline items average 60% in the pack, but the detail is harder."
+   }
+  },
+  {
+   "id": "psych12a2-cg-28",
+   "a": {
+    "id": "psych12a2-cg-28",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two-mark bystander explanation with one main idea; no pack analogue."
+   },
+   "b": {
+    "id": "psych12a2-cg-28",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-6d"
+    ],
+    "basis": "Two-mark explanation of two mechanisms; explain items average 57%."
+   }
+  },
+  {
+   "id": "psych12a2-cg-30",
+   "a": {
+    "id": "psych12a2-cg-30",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying three symptoms from a scenario is a guided application; no pack analogue."
+   },
+   "b": {
+    "id": "psych12a2-cg-30",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-e2-2b",
+     "psychology-2023-e2-1a"
+    ],
+    "basis": "Name three symptoms in a scenario; identify-in-scenario items average 60-80%, but three distinct symptoms are required."
+   }
+  },
+  {
+   "id": "psych12a2-cg-33",
+   "a": {
+    "id": "psych12a2-cg-33",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Single-mark definition of a research term; no pack analogue."
+   },
+   "b": {
+    "id": "psych12a2-cg-33",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2020-e2-3a"
+    ],
+    "basis": "One-mark definition; define-term items average 47%."
+   }
+  },
+  {
+   "id": "psych12a2-sv-1",
+   "a": {
+    "id": "psych12a2-sv-1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q2",
+     "psychology-2024-mc-q3"
+    ],
+    "basis": "Defining sensation is a recall item, with interpretation as a plausible distractor, analogous to nervous-system key-knowledge MCQs."
+   },
+   "b": {
+    "id": "psych12a2-sv-1",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q1",
+     "psychology-2021-e2-2a"
+    ],
+    "basis": "Sensation definition; confusion with perception lowers the rate. Nervous-system MCQs average 77%."
+   }
+  },
+  {
+   "id": "psych12a2-sv-5",
+   "a": {
+    "id": "psych12a2-sv-5",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q19"
+    ],
+    "basis": "Scenario-to-process mapping of dark adaptation is analogous to mapping visual input to a memory stage."
+   },
+   "b": {
+    "id": "psych12a2-sv-5",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q2",
+     "psychology-2021-mc-q7"
+    ],
+    "basis": "Dark adaptation scenario; accommodation is a plausible distractor."
+   }
+  },
+  {
+   "id": "psych12a2-sv-9",
+   "a": {
+    "id": "psych12a2-sv-9",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q3"
+    ],
+    "basis": "Structure recall of the cornea, with the lens as a close distractor."
+   },
+   "b": {
+    "id": "psych12a2-sv-9",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q1"
+    ],
+    "basis": "Cornea versus lens for focusing power is a common confusion; nervous-system MCQs average 77%."
+   }
+  },
+  {
+   "id": "psych12a2-sv-12",
+   "a": {
+    "id": "psych12a2-sv-12",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q3"
+    ],
+    "basis": "Eye layer recall with mostly distinct distractors."
+   },
+   "b": {
+    "id": "psych12a2-sv-12",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q4"
+    ],
+    "basis": "Sclera recall; choroid and retina are close distractors."
+   }
+  },
+  {
+   "id": "psych12a2-sv-19",
+   "a": {
+    "id": "psych12a2-sv-19",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q19"
+    ],
+    "basis": "Correct statement about light adaptation, with a speed-based distractor."
+   },
+   "b": {
+    "id": "psych12a2-sv-19",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q2",
+     "psychology-2021-mc-q7"
+    ],
+    "basis": "Light adaptation speed; the 30-minute distractor mixes it up with dark adaptation."
+   }
+  },
+  {
+   "id": "psych12a2-sv-30",
+   "a": {
+    "id": "psych12a2-sv-30",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two-mark explanation of blind-spot perception; no pack analogue."
+   },
+   "b": {
+    "id": "psych12a2-sv-30",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-6d"
+    ],
+    "basis": "Two-mark reasoning on blind spot compensation; explain items average 57%, but two mechanisms are needed."
+   }
+  },
+  {
+   "id": "psych12a2-sv-34",
+   "a": {
+    "id": "psych12a2-sv-34",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-mark definition of a visual term; no pack analogue."
+   },
+   "b": {
+    "id": "psych12a2-sv-34",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2020-e2-3a"
+    ],
+    "basis": "One-mark definition of visual field; define items average 47%."
+   }
+  }
+ ]
+}

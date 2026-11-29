@@ -1,0 +1,548 @@
+{
+ "items": [
+  {
+   "id": "physics-7-2-11",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q14"
+   ],
+   "basis": "Same concept as the 2022 MCQ on crystal diffraction evidence for electron waves (68%); conceptual, low demand."
+  },
+  {
+   "id": "physics-7-2-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Chained steps (photon momentum, then electron KE in eV); the related de Broglie calculation scored 70% but was single-step."
+  },
+  {
+   "id": "physics-7-2-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q17"
+   ],
+   "basis": "Single substitution into h/(mv), but the 4.1e-33 m distractor catches dropped velocity; related MCQ on electron wave and velocity scored 78%."
+  },
+  {
+   "id": "physics-7-2-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q17a"
+   ],
+   "basis": "Single rearrangement p=h/lambda; power-of-ten distractors are the main trap, and the related photon momentum item was answered well."
+  },
+  {
+   "id": "physics-7-2-15",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Rearrange to v=h/(m*lambda) and substitute electron mass; the same calculation as a written item scored 70%, and factor-of-two errors are common."
+  },
+  {
+   "id": "physics-7-2-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17b"
+   ],
+   "basis": "Written explanation linking shorter wavelength to less diffraction; the related de Broglie explanation averaged 63%."
+  },
+  {
+   "id": "physics-7-2-17",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Multi-step chain (momentum, then KE, then J to eV); the four-mark multi-step wavelength item averaged 42%."
+  },
+  {
+   "id": "physics-7-2-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14b"
+   ],
+   "basis": "Recall that diffraction needs wavelength near atomic spacing; the related written ratio judgement scored 40%, but this is MCQ recall."
+  },
+  {
+   "id": "physics-7-2-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q17",
+    "physics-2022-e1-Q17b"
+   ],
+   "basis": "Needs the inverse wavelength-speed link for ring spacing; the 2022 item shows the common wavelength-rises-with-speed error."
+  },
+  {
+   "id": "physics-7-2-20",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Same single-step de Broglie speed calculation as the 2023 written item (70%), with the neutron mass given."
+  },
+  {
+   "id": "physics-7-2-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14c"
+   ],
+   "basis": "Equal-wavelength comparison that needs both photon energy (pc) and electron KE; the 2023 equal-wavelength item scored 65%."
+  },
+  {
+   "id": "physics-7-2-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2020-e1-Q17b"
+   ],
+   "basis": "Single E=hc/lambda rearrangement with a keV-to-eV step; the 2020 wavelength-to-energy item scored 60%."
+  },
+  {
+   "id": "physics-7-2-23",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Reverse de Broglie calculation for voltage, with a squared formula and several chained steps; the multi-step item averaged 42%."
+  },
+  {
+   "id": "physics-7-2-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14b"
+   ],
+   "basis": "Short written explanation that a tiny wavelength makes diffraction negligible; the related judgement item scored 40%."
+  },
+  {
+   "id": "physics-7-2-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17b"
+   ],
+   "basis": "Two-part written answer (wavelength halves, rings move closer); the 2022 wavelength-speed item averaged 63%."
+  },
+  {
+   "id": "physics-7-2-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14c"
+   ],
+   "basis": "Proportional reasoning (lambda proportional to 1/sqrt(m) at equal KE); the 1840 distractor is the common error."
+  },
+  {
+   "id": "physics-7-3-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16a"
+   ],
+   "basis": "Single subtraction of two energy levels; the related photon-energy item scored 70%, and the MCQ options are well separated."
+  },
+  {
+   "id": "physics-7-3-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16a",
+    "physics-2020-e1-Q17b"
+   ],
+   "basis": "Two steps (energy difference, then lambda=hc/E); the 2020 energy-from-wavelength item scored 60%."
+  },
+  {
+   "id": "physics-7-3-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q15b"
+   ],
+   "basis": "Ionisation energy is the magnitude of the ground state; the 10.2 eV transition distractor is the trap. Related energy-level item scored 70%."
+  },
+  {
+   "id": "physics-7-3-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16a"
+   ],
+   "basis": "Subtract levels, then f=E/h with h in eV s; the related photon-energy item scored 70%, and multi-step items averaged 42%."
+  },
+  {
+   "id": "physics-7-3-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "Count the distinct transitions from n=4 (six); 3 and 4 are likely slips. The related list-all-emissions item scored 60%."
+  },
+  {
+   "id": "physics-7-3-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "Needs the rule that a photon is absorbed only at an exact transition energy; the 0.8 eV continuation distractor is a trap."
+  },
+  {
+   "id": "physics-7-3-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q15b"
+   ],
+   "basis": "Recall of absorption spectrum appearance; no direct spectra entry, and the related atomic-level item scored 70%."
+  },
+  {
+   "id": "physics-7-3-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Same written explanation of discrete spectral lines (2020 scored 35% on 2 marks); this is 1 mark with a simpler stem."
+  },
+  {
+   "id": "physics-7-3-9",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Recall that quantised levels give discrete lines; the options are clearly distinguishable."
+  },
+  {
+   "id": "physics-7-3-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Must place the 10.2 eV gap in the UV region; no direct series-region entry, and the related wavelength MCQ scored 70%."
+  },
+  {
+   "id": "physics-7-3-11",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q17"
+   ],
+   "basis": "Same MCQ skill of finding the largest emission transition on an energy diagram (73%)."
+  },
+  {
+   "id": "physics-7-3-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Absorption explanation needs re-emission in all directions; the related discrete-line explanation scored 35%."
+  },
+  {
+   "id": "physics-7-3-13",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "Must compute all six differences and spot the missing 7 eV; the related listing item scored 60%, and 3, 5 and 9 eV are real gaps."
+  },
+  {
+   "id": "physics-7-3-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q15b"
+   ],
+   "basis": "Ionisation from the ground state with a free-electron zero; the 9.0 eV distractor is the trap."
+  },
+  {
+   "id": "physics-7-3-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17b"
+   ],
+   "basis": "Recall of the de Broglie standing-wave condition; the related de Broglie item scored 63%."
+  },
+  {
+   "id": "physics-7-3-16",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "Same skill of listing all possible emission energies (60% on 3 marks); here written, 3 transitions, 1 mark."
+  },
+  {
+   "id": "physics-7-3-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q15b"
+   ],
+   "basis": "Fluorescence via intermediate levels is a recall concept; distractors are weak. Related energy-level item scored 70%."
+  },
+  {
+   "id": "physics-7-3-18",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Single E-to-lambda conversion (620 nm); distractors are power-of-two errors. Related wavelength MCQ scored 70%."
+  },
+  {
+   "id": "physics-7-3-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17b"
+   ],
+   "basis": "Single wavelength-to-energy conversion with a nm unit step; the related 2020 item scored 60%."
+  },
+  {
+   "id": "physics-7-3-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c"
+   ],
+   "basis": "Must explain why only an exact-energy photon is absorbed; the related 2020 explanation item scored 35%."
+  },
+  {
+   "id": "physics-7-3-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q17"
+   ],
+   "basis": "Conceptual: negative energy means bound; the 'electron moving toward nucleus' and 'negative KE' distractors are the traps. Same area, no close match."
+  },
+  {
+   "id": "physics-7-3-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q17"
+   ],
+   "basis": "Recall that absorption lines identify elements via unique energy differences; plausible but well-known idea."
+  },
+  {
+   "id": "physics-7-3-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "Compare 12.5 eV with the 10.2, 12.09 and 12.75 eV transitions; needs careful checking. The related listing item scored 60%."
+  },
+  {
+   "id": "physics-7-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16a"
+   ],
+   "basis": "Two steps (energy gap, then lambda) plus the region; leaving the answer in metres or omitting the region is common."
+  },
+  {
+   "id": "physics-7-3-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17b"
+   ],
+   "basis": "Written standing-wave explanation of quantised orbits; the related de Broglie explanation averaged 63%."
+  },
+  {
+   "id": "physics-7-3-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q16c"
+   ],
+   "basis": "Two parts: six emission energies from n=4 and the 3-to-2 wavelength (about 656 nm); both are needed to score."
+  },
+  {
+   "id": "physics-7-4-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Direct recall that the double-slit result supports waves; the related wave/particle MCQ scored 62%."
+  },
+  {
+   "id": "physics-7-4-2",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Same MCQ skill: photoelectric effect as particle evidence (81%)."
+  },
+  {
+   "id": "physics-7-4-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Wave/particle classification at 62%; this is a statement-matching recall with a tempting 'wave in vacuum' distractor."
+  },
+  {
+   "id": "physics-7-4-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14f",
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Written answer needs wave and particle evidence in 1 mark; photoelectric particle evidence scored 70% and double-slit explanation 60%."
+  },
+  {
+   "id": "physics-7-4-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Conceptual MCQ on single-photon build-up of interference; the related double-slit wave evidence item scored 60%."
+  },
+  {
+   "id": "physics-7-4-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Recall of the Newton/Huygens prediction test; the related wave/particle MCQ scored 62%."
+  },
+  {
+   "id": "physics-7-4-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Fringe spacing lambda*L/d with a mm conversion; the 40 mm distractor catches decimal slips. Related calculation MCQ scored 70%."
+  },
+  {
+   "id": "physics-7-4-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Written explanation of probability building the pattern; the related double-slit explanation scored 60%."
+  },
+  {
+   "id": "physics-7-4-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Second dark band is at 1.5 lambda (half-integer), so 2 lambda is the common error; related double-slit item scored 60%."
+  },
+  {
+   "id": "physics-7-4-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14b"
+   ],
+   "basis": "Recall that diffraction is greatest when wavelength is close to the gap; the related written ratio judgement scored 40%, but this is recall."
+  },
+  {
+   "id": "physics-7-4-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q17b"
+   ],
+   "basis": "Conceptual MCQ on photon momentum transfer; the related solar sail force calculation scored 13% because of numerical errors."
+  },
+  {
+   "id": "physics-7-4-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Single fringe spacing calculation with a mm conversion; the related 2-mark calculation scored 70%, and the trap is leaving d in the wrong units."
+  },
+  {
+   "id": "physics-7-4-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "A narrower slit gives a wider central band; 'narrower' is the intuitive trap. Related diffraction item scored 60%."
+  },
+  {
+   "id": "physics-7-4-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Recall of E=hf as particle (E) and wave (f) quantities; the related photoelectric MCQ scored 81%."
+  },
+  {
+   "id": "physics-7-4-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Fringe spacing proportional to L from the formula; the related calculation MCQ scored 70%."
+  },
+  {
+   "id": "physics-7-4-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q16"
+   ],
+   "basis": "Explain why the particle model fails for the double slit; the related particle-model explanation scored 45% of 2 marks."
+  },
+  {
+   "id": "physics-7-4-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17b"
+   ],
+   "basis": "Blue light has a shorter wavelength, so fringes move closer; the related 2022 item shows the wavelength direction misconception."
+  },
+  {
+   "id": "physics-7-4-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Identify the observation (dark bands) that particles cannot explain; the related double-slit item scored 60%."
+  }
+ ]
+}

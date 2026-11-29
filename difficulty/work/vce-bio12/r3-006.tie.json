@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-endex-13",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": ["biology-2021-mc-q13"],
+   "basis": "Tie-break between 55 (judge a) and 72 (judge b). The 4 options are all urinary structures, so distractors are plausible for a Year 11 student, but the target of ADH is a standard recall fact. Anchored on the verified 2021 MCQ locating a peptide hormone's receptor (69% correct, same hormone target-location skill), so 69 sits in the 3-star band."
+  },
+  {
+   "id": "bio12a2-srm-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["biology-2020-e1-q4ai"],
+   "basis": "Tie-break between 65 (judge a) and 50 (judge b). The stem describes the pathway clearly (receive, process, signal the heart), so the modulator role is identifiable. The receptor distractor is a real trap because the medulla receives impulses, which pulls the score below the MCQ base of 70. Verified 2020 Q4ai (receptor identification in a signalling pathway, mean 1.3/2 = 65%) is the closest same-skill-type evidence, so 62 is between the two judges and above the 50 floor of judge b."
+  },
+  {
+   "id": "bio12a2-srm-22",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break between 65 (judge a) and 85 (judge b). One-line definition with no calculation, so it should sit above the written base of 55. The model answer needs both 'change in environment' and 'detected by a receptor', and students often give a looser 'something that causes a response', which may lose the mark. No Units 3&4 statistic covers stimulus definitions. The midpoint of 75 reflects this, in the 2-star band."
+  },
+  {
+   "id": "bio12a2-srm-23",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break between 60 (judge a) and 75 (judge b). The model answer needs two elements, receiving information from the receptor and signalling the effector, so a one-word 'control centre' answer may not be enough. Students who mix up the modulator with the receptor or effector lose the mark. No pack statistic covers this, so 66 is weighted toward judge a for the two-part requirement, in the 3-star band."
+  },
+  {
+   "id": "bio12a2-thermo-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break between 85 (judge a) and 72 (judge b). Vasoconstriction to reduce heat loss is a core Unit 1 fact with one clearly correct option. The distractors are plausible for novices: vasodilation (a 'vaso' confusion) and decreased thyroxine (a heat-production confusion), so the score is pulled below 85. No Units 3&4 homeostasis statistic exists in the pack, so the rating is an estimate with low confidence, in the 2-star band."
+  }
+ ]
+}

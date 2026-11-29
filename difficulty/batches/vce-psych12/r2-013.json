@@ -1,0 +1,787 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "vce-psych12-di-c1",
+   "topic": "Unit 2 AOS 2: Perception",
+   "subtopic": "Distortions of perception and illusions",
+   "type": "mcq",
+   "prompt": "The Müller-Lyer lines still look different even after you measure them and know they are equal. This suggests that:",
+   "options": [
+    "The lines really are different lengths, and the ruler used to measure them was inaccurate",
+    "Illusions affect only people with poor eyesight, whose retinas send blurred signals",
+    "The illusion comes from automatic processes, such as reading the arrowheads as depth cues, that knowledge cannot override",
+    "The illusion is caused by the retina alone, before any information reaches the brain"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-1",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A researcher investigates whether different amounts of sleep affect reaction time. The amount of sleep is the",
+   "options": [
+    "confounding variable",
+    "extraneous variable",
+    "dependent variable",
+    "independent variable"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-2",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "Which of the following is a correctly worded experimental hypothesis?",
+   "options": [
+    "Sleep affects people",
+    "Participants who sleep for 8 hours will have faster reaction times than participants who sleep for 4 hours",
+    "Does sleep improve reaction time?",
+    "To investigate sleep and reaction time"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-3",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A study measures the relationship between students’ hours of social media use and their self-reported sleep quality, without manipulating either variable. The method is a",
+   "options": [
+    "case study",
+    "classification study",
+    "controlled experiment",
+    "correlational study"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-4",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A variable that was not intended to be studied, but which systematically varies with the independent variable and affects the dependent variable, is a",
+   "options": [
+    "random error",
+    "confounding variable",
+    "operational definition",
+    "control variable"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-5",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A researcher groups participants into left-handed and right-handed people and compares their performance on a spatial task. Participants cannot be randomly allocated to groups. This is a",
+   "options": [
+    "literature review",
+    "case study",
+    "controlled experiment with random allocation",
+    "classification study"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-6",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "A researcher tests whether listening to classical music while studying improves recall of word lists. Identify the independent variable, the dependent variable and one extraneous variable that should be controlled. (3 marks)",
+   "model_answer": "IV: whether participants listen to classical music (or the type of music/no music) while studying (1); DV: number of words recalled correctly (1); extraneous variable e.g. length of word list, time of day, prior knowledge/age, noise in room, study time (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-smv-7",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "Distinguish between a case study and a controlled experiment as scientific methodologies. (3 marks)",
+   "model_answer": "A case study is an in-depth investigation of a single individual, group or event (1); it typically collects detailed qualitative data without manipulating variables (1); a controlled experiment manipulates an IV and measures its effect on a DV while controlling other variables, so it can establish cause and effect (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-smv-8",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "Explain the difference between an aim and a hypothesis, using an example. (2 marks)",
+   "model_answer": "An aim states the purpose of the investigation (what is being investigated), e.g. to investigate the effect of caffeine on reaction time (1); a hypothesis is a testable prediction of the outcome, stating the relationship between the IV and DV, e.g. participants given caffeine will have faster reaction times than those given none (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-smv-9",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "In a placebo-controlled trial of a new headache tablet, the control group is given",
+   "options": [
+    "the new tablet at a higher dose",
+    "a placebo that looks identical to the tablet",
+    "the tablet at a different time of day",
+    "a higher dose of the tablet given to younger participants"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-10",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "Random allocation of participants to experimental and control groups is used mainly to",
+   "options": [
+    "make the sample representative of the wider population",
+    "let the researcher choose which participants receive the treatment",
+    "make the groups roughly equivalent at the start so differences can be attributed to the IV",
+    "increase the number of dependent variables measured"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-11",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes random sampling?",
+   "options": [
+    "It assigns participants to experimental and control conditions",
+    "It removes all extraneous variables from a study",
+    "It ensures that a study demonstrates cause and effect",
+    "It selects participants so each member of the population has an equal chance of being chosen"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-12",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A researcher watches and records children's play in a school playground without intervening or changing the setting. This method is",
+   "options": [
+    "naturalistic observation",
+    "a laboratory experiment",
+    "a case study",
+    "a survey"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-13",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A researcher finds that a memory test gives almost identical scores when the same participants take it on two occasions one week apart. The test is said to be",
+   "options": [
+    "valid",
+    "reliable",
+    "generalisable",
+    "biased"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-14",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A researcher designs a 'memory test' that in fact measures attention span rather than memory. The test therefore lacks",
+   "options": [
+    "reliability",
+    "random sampling",
+    "validity",
+    "random allocation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-15",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A survey finds that people who drink more coffee report lower fitness levels, and a researcher concludes that coffee causes low fitness. Which statement best explains why this conclusion is not justified?",
+   "options": [
+    "A third variable, such as a busy lifestyle, may be responsible for both",
+    "Correlational studies cannot include more than one variable",
+    "The survey should have been replaced by a case study of one participant",
+    "Fitness should have been defined as the independent variable"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-16",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "Participants in a study guess its purpose and change their behaviour to match what they think the researcher wants. This is an example of",
+   "options": [
+    "random error",
+    "demand characteristics",
+    "reliability",
+    "operational definition"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-17",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "Which research method is most appropriate for establishing whether a new teaching program causes an improvement in exam results?",
+   "options": [
+    "a case study",
+    "a correlational study",
+    "a controlled experiment",
+    "a classification study"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-18",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A laboratory study uses artificial tasks that bear little resemblance to everyday activities. The study is therefore low in",
+   "options": [
+    "reliability",
+    "internal validity",
+    "random error",
+    "ecological validity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-19",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "In an experiment, the group that receives the level of the independent variable being tested is called the",
+   "options": [
+    "experimental group",
+    "control group",
+    "random group",
+    "dependent group"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-20",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A researcher keeps room temperature, lighting and task instructions the same for all participants. These are called",
+   "options": [
+    "independent variables",
+    "controlled variables",
+    "dependent variables",
+    "confounding variables"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-21",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "Participants in a drug trial improve after taking an inert tablet because they believe it is an active drug. This improvement is known as the",
+   "options": [
+    "random error",
+    "reliability",
+    "placebo effect",
+    "operational definition"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-22",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A study in which participants do not know whether they are receiving the treatment or a placebo is described as",
+   "options": [
+    "double-blind",
+    "longitudinal",
+    "correlational",
+    "single-blind"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-23",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "Which sequence correctly orders the steps of the scientific method?",
+   "options": [
+    "observation, hypothesis, testing, conclusion",
+    "hypothesis, observation, conclusion, testing",
+    "testing, observation, hypothesis, conclusion",
+    "conclusion, hypothesis, observation, testing"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-24",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "Why is replication of a study important?",
+   "options": [
+    "it guarantees the original results were correct",
+    "it helps establish whether findings are reliable",
+    "it removes the need for a hypothesis",
+    "it replaces the need for operational definitions"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-25",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "In a study where every participant completes both the low-noise and high-noise conditions, the design is a",
+   "options": [
+    "independent groups design",
+    "naturalistic observation",
+    "repeated measures design",
+    "single-blind design"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-26",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "Define the term reliability as it applies to psychological measures. (1 mark)",
+   "model_answer": "The consistency of a measure, so that it produces similar results when the same test is repeated under the same conditions [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-smv-27",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "A researcher measures anxiety in students using a self-report questionnaire. Identify one threat to the validity of this measure and explain how it could be reduced. (3 marks)",
+   "model_answer": "Social desirability bias: students may answer in ways that make them look favourable rather than honestly [1]; this means the questionnaire measures self-presentation rather than true anxiety, reducing validity [1]; it could be reduced by ensuring anonymity, reassuring students that responses are confidential, or supporting results with another measure such as a physiological indicator [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-smv-28",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "A researcher wants to know whether a new maths app improves Year 9 test scores. Outline how the steps of the scientific method would be applied to this investigation, from observation to conclusion. (4 marks)",
+   "model_answer": "Observation of a problem, such as students' low maths scores, leading to a question about whether the app helps [1]; a testable hypothesis, e.g. students who use the app will score higher than students who do not [1]; a controlled experiment with app use as the IV and test score as the DV, using a control group and collecting data [1]; analysis of the results to decide whether the hypothesis is supported, followed by a conclusion that can be reported and replicated [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-smv-29",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "A researcher surveys only first-year university students about their sleep habits and wants to generalise the findings to all adolescents. Explain one reason this limits the generalisability of the findings. (2 marks)",
+   "model_answer": "The sample is not representative of the target population, because university students differ from adolescents in general in age, independence and lifestyle [1]; so the findings may not apply to adolescents more broadly [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-smv-30",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "In a study of word recall, noise from a nearby building is louder during some testing sessions than others. Explain how the researcher could control this situational extraneous variable. (2 marks)",
+   "model_answer": "Keep the noise level constant across all participants and sessions, e.g. by testing everyone in a sound-proofed room [1]; this stops noise varying systematically with the IV, so differences in recall can be attributed to the IV [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-smv-31",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "Describe one advantage and one disadvantage of using a repeated measures design rather than an independent groups design, and suggest how the disadvantage could be reduced. (3 marks)",
+   "model_answer": "Advantage: fewer participants are needed, and individual differences are controlled because each person serves as their own control [1]; disadvantage: order effects, such as practice or fatigue, may influence performance in the second condition [1]; reduce by counterbalancing the order in which participants complete the conditions [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-smv-32",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "A researcher tests a new reading program. Students in the program group are taught by their own teachers, who volunteered for the study. Control group students come from a different school and do not receive the program. Identify two confounding variables and explain how each could affect the results, then suggest one way to reduce them. (4 marks)",
+   "model_answer": "Teacher differences: volunteer teachers may be more motivated or skilled, so gains could reflect the teacher rather than the program [1]; school differences: the schools may differ in resources or student background, so outcome differences could reflect the school [1]; because these variables are not controlled, the effect of the program cannot be isolated [1]; reduce by randomly allocating students or classes from the same school to the program and control groups, which balances these variables across groups [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-smv-33",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "Explain the purpose of conducting a pilot study before a main experiment. (2 marks)",
+   "model_answer": "To test the procedures, materials and measures so that problems can be identified and fixed before the main study [1]; to check whether the manipulation of the IV works and the study is feasible, saving time and resources [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-smv-34",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "A researcher spends two years studying one adult who has recovered from a stroke, using interviews and brain scans. Identify the research method used and state one strength and one limitation of this method. (3 marks)",
+   "model_answer": "Method: case study [1]; strength: provides rich, detailed in-depth data about an individual, including rare cases [1]; limitation: findings cannot be generalised to other people, and cause and effect cannot be established because no variables are manipulated [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-smv-35",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "written",
+   "prompt": "Explain what is meant by the term validity in psychological research. (1 mark)",
+   "model_answer": "The extent to which a measure or study measures what it is intended to measure [1].",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-sm-c1",
+   "topic": "Research methods",
+   "subtopic": "Scientific methodologies and variables",
+   "type": "mcq",
+   "prompt": "A study finds that adolescents who use social media more report lower mood. Researchers cannot conclude that social media causes low mood because:",
+   "options": [
+    "The sample was too large, so small differences in mood appear to be significant",
+    "Mood cannot be measured, so the results cannot support any conclusion at all",
+    "Correlations are always close to zero, so the link found must be due to chance",
+    "It is correlational: nothing was manipulated, and other variables or reverse causation could explain the link"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-1",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "A researcher obtains a list of every student in a school and uses a random number generator to choose 100 students. This is",
+   "options": [
+    "random allocation",
+    "convenience sampling",
+    "random sampling",
+    "stratified sampling"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-2",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "A researcher divides the school population into year levels and then selects students from each year level in proportion to the number of students in that year level. This is",
+   "options": [
+    "convenience sampling",
+    "random allocation",
+    "a within-subjects design",
+    "stratified sampling"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-3",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "In an experiment, participants in a sample are assigned to the experimental or control condition by drawing numbers from a hat. This procedure is called",
+   "options": [
+    "convenience sampling",
+    "random sampling",
+    "random allocation",
+    "stratified sampling"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-4",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "Which experimental design uses the same participants in every condition of the independent variable?",
+   "options": [
+    "Between-subjects (independent groups)",
+    "Within-subjects (repeated measures)",
+    "Mixed design",
+    "Classification"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-5",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "A disadvantage of a within-subjects design compared with a between-subjects design is",
+   "options": [
+    "needing a larger sample",
+    "inability to compare conditions",
+    "participant variables differ between groups",
+    "order effects such as practice or fatigue"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-6",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "written",
+   "prompt": "A researcher recruits participants by asking students passing the library to complete a study. Name this sampling method and describe one limitation. (2 marks)",
+   "model_answer": "Convenience sampling (1); the sample may not be representative of the population, limiting generalisability, or may be biased (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-sed-7",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "written",
+   "prompt": "Explain the difference between random sampling and random allocation. (3 marks)",
+   "model_answer": "Random sampling is the selection of participants from the population so that each member has an equal chance of being chosen (1); random allocation is the assignment of the sample’s participants to experimental or control groups by chance (1); sampling aims to produce a representative sample, whereas allocation aims to distribute participant characteristics evenly across groups to control participant variables (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-sed-8",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "written",
+   "prompt": "An experiment examines whether a new teaching method improves test scores. Describe how this could be conducted as a between-subjects design, and outline one strength of this design over a within-subjects design. (3 marks)",
+   "model_answer": "Two separate groups are formed, one taught with the new method and one with the usual method, and their test scores are compared (1, with random allocation as an acceptable addition); each participant experiences only one condition (1); strength: no order effects/practice effects, since participants do not repeat the task (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-sed-9",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "Why do researchers aim for a representative sample?",
+   "options": [
+    "so that participants can be randomly allocated to conditions",
+    "so that findings can be generalised to the wider population",
+    "so that the dependent variable is measured without error",
+    "so that every participant experiences all conditions"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-10",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "Half of the participants complete Task A before Task B, and the other half complete Task B before Task A, to reduce order effects. This technique is called",
+   "options": [
+    "random sampling",
+    "random allocation",
+    "counterbalancing",
+    "operationalisation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-11",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "Two classes are randomly allocated to either a new or a standard teaching method. Within each class, every student sits a test before and after the lesson. Which design does this study use?",
+   "options": [
+    "within-subjects design",
+    "mixed design",
+    "matched-pairs design",
+    "correlational design"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-12",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "What is the main purpose of including a placebo group in an experiment?",
+   "options": [
+    "to control for participants' expectations of receiving a treatment",
+    "to make the sample representative of the population",
+    "to ensure the dependent variable is measured precisely",
+    "to allow participants to be randomly sampled"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-13",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "In a double-blind design, which people are kept unaware of which participants are in the experimental or control group?",
+   "options": [
+    "only the participants",
+    "only the researcher who analyses the data",
+    "only the person who designed the study",
+    "both the participants and the people who interact with them during testing"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-14",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "Which statement best explains why a larger sample is generally preferred to a smaller sample drawn from the same population?",
+   "options": [
+    "a larger sample removes the need for random allocation",
+    "a larger sample always increases the validity of the independent variable",
+    "a larger sample reduces sampling error, so it is more likely to reflect the population",
+    "a larger sample ensures each participant experiences every condition"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-15",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "A researcher surveys 400 Year 12 students selected from schools across Victoria. In this study, the population is",
+   "options": [
+    "all Year 12 students in Victoria",
+    "the 400 students who completed the survey",
+    "the schools that agreed to take part",
+    "the researchers who designed the survey"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-16",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "An advantage of a within-subjects design over a between-subjects design is that it",
+   "options": [
+    "eliminates order effects altogether",
+    "requires fewer participants",
+    "requires a larger number of participants",
+    "removes the need to measure the dependent variable"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-17",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "A survey about exercise habits is distributed only through a fitness app. The main concern about the sample is that",
+   "options": [
+    "it is too large to analyse",
+    "it lacks a control group",
+    "it may over-represent people who already exercise regularly",
+    "the dependent variable is confounded"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-18",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "A population of 1 200 people has 800 females and 400 males. A stratified sample of 60 people is selected in proportion to sex. How many males are in the sample?",
+   "options": [
+    "20",
+    "30",
+    "40",
+    "12"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-19",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "Which of the following is a participant variable that random allocation is designed to spread evenly across conditions?",
+   "options": [
+    "the temperature of the testing room",
+    "the prior knowledge or motivation of each participant",
+    "the wording of the instructions read aloud",
+    "the time of day the test is conducted"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-20",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "written",
+   "prompt": "Define the term sampling bias. (1 mark)",
+   "model_answer": "Systematic error in the way participants are selected, so that the sample is not representative of the population [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-sed-21",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "written",
+   "prompt": "Describe the difference between a within-subjects design and a between-subjects design. (2 marks)",
+   "model_answer": "In a within-subjects design the same participants experience every condition of the independent variable [1]; in a between-subjects design different participants are allocated to each condition [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-sed-22",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "written",
+   "prompt": "Explain why a researcher using a within-subjects design would use counterbalancing. (2 marks)",
+   "model_answer": "To control order effects such as practice or fatigue [1], by varying the order of conditions across participants so that order effects are spread evenly between conditions [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-sed-23",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "written",
+   "prompt": "A researcher investigates whether a 10-minute walk improves concentration. Outline how this could be run as a between-subjects design and as a within-subjects design, then identify one advantage of the within-subjects design and one disadvantage of the between-subjects design. (4 marks)",
+   "model_answer": "Between-subjects: participants are randomly allocated to a walking group or a sitting group, and each person completes the concentration task in one condition only [1]; within-subjects: the same participants complete the task after walking and after sitting [1]; advantage of within-subjects: fewer participants are needed because each person contributes data to both conditions [1]; disadvantage of between-subjects: individual differences may affect the groups unevenly, since each person completes only one condition [1].",
+   "marks": 4
+  }
+ ]
+}

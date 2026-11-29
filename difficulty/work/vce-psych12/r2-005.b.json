@@ -1,0 +1,505 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-psyc-21",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Timing concept not covered by the Units 3&4 pack; distractor about exact age ranges is tempting."
+  },
+  {
+   "id": "psych12a1-psyc-22",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognition of identity as explorable over time; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-23",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Epigenetic principle is an abstract term with an embryo analogy; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the order of the first three crises; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of intimacy versus isolation; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-26",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming the virtue and explaining its use; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-27",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of stage count and first and last crises; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-28",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark distinction of two crises with ages and activities; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-29",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark cultural critique; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-30",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark description linked to past choices; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-31",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark description of autonomy versus shame and doubt; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-32",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark application to a 35-year-old; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-33",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark link between industry and identity; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-34",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark comparison of two crises; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-35",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of generativity virtue among four plausible virtues; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-36",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of industry virtue; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-37",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of initiative virtue; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-38",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation linking trust to later exploration; no pack evidence."
+  },
+  {
+   "id": "psych12a1-psyc-39",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark scenario applied to industry versus inferiority; no pack evidence."
+  },
+  {
+   "id": "vce-psych12-er-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scenario matched to identity versus role confusion; no pack evidence."
+  },
+  {
+   "id": "psych12a1-typi-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Definition item with one plausible distractor; close to the continuum item."
+  },
+  {
+   "id": "psych12a1-typi-2",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Vocabulary of adaptive behaviour; easy, cited for adaptive versus maladaptive."
+  },
+  {
+   "id": "psych12a1-typi-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Context-dependent judgement; cited for context-specific judgement."
+  },
+  {
+   "id": "psych12a1-typi-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Continuum placement; the pack item on all-or-nothing thinking shows 45 percent."
+  },
+  {
+   "id": "psych12a1-typi-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Distress and impairment criterion; cited for adaptive versus maladaptive."
+  },
+  {
+   "id": "psych12a1-typi-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Three-mark explanation with example; pack context-specific item scored 67 percent."
+  },
+  {
+   "id": "psych12a1-typi-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8a"
+   ],
+   "basis": "Three-mark cultural explanation; cited for culture-linked explanation, though pack item is weaker."
+  },
+  {
+   "id": "psych12a1-typi-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Two criteria recalled and described; pack item on applying characteristics scored 73 percent."
+  },
+  {
+   "id": "psych12a1-typi-9",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Definition of statistical infrequency; clear correct option."
+  },
+  {
+   "id": "psych12a1-typi-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Statistical rarity versus harm; cited for the rarity-harm distinction."
+  },
+  {
+   "id": "psych12a1-typi-11",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Age-based context judgement; clear correct option."
+  },
+  {
+   "id": "psych12a1-typi-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Temporary distress without impairment; cited for distress-versus-maladaptive reasoning."
+  },
+  {
+   "id": "psych12a1-typi-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Severity, duration and impairment criteria are explicit in the correct option."
+  },
+  {
+   "id": "psych12a1-typi-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Cultural norms judgement; cited for context-specific judgement."
+  },
+  {
+   "id": "psych12a1-typi-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Mental health problem versus disorder; pack continuum item scored 45 percent."
+  },
+  {
+   "id": "psych12a1-typi-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43",
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Typical and adaptive are separate; the correct option needs two-way reasoning."
+  },
+  {
+   "id": "psych12a1-typi-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Single-behaviour caution; cited for all-or-nothing thinking."
+  },
+  {
+   "id": "psych12a1-typi-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Atypical but adaptive example; cited for adaptive versus maladaptive."
+  },
+  {
+   "id": "psych12a1-typi-19",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Social norm violation; the swimsuit example is clear."
+  },
+  {
+   "id": "psych12a1-typi-20",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Definition of social norms; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a1-typi-21",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Combination of criteria; cited for choosing between social and psychological factors."
+  },
+  {
+   "id": "psych12a1-typi-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Unusual but not maladaptive; the tempting distractor is the statistical trap."
+  },
+  {
+   "id": "psych12a1-typi-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Shy but coping child; cited for adaptive judgement."
+  },
+  {
+   "id": "psych12a1-typi-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark vocabulary item (ethnocentrism); no pack evidence."
+  },
+  {
+   "id": "psych12a1-typi-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8b"
+   ],
+   "basis": "Percentage calculation and interpretation; pack table item scored 63 percent."
+  },
+  {
+   "id": "psych12a1-typi-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark explanation of why duration matters; pack explanation item scored 45 percent."
+  },
+  {
+   "id": "psych12a1-typi-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Two-mark developmental explanation; cited for explaining a process."
+  },
+  {
+   "id": "psych12a1-typi-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8b"
+   ],
+   "basis": "Three-mark explanation of harms of labelling; cited for interpreting evidence."
+  },
+  {
+   "id": "psych12a1-typi-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Three-mark continuum explanation; cited for continuum reasoning."
+  },
+  {
+   "id": "psych12a1-typi-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Three-mark same-behaviour example; pack items scored 45 and 67 percent."
+  },
+  {
+   "id": "psych12a1-typi-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Three-mark argument that distress alone is insufficient; cited for distress reasoning."
+  },
+  {
+   "id": "psych12a1-typi-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-7",
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Four-mark multi-criterion assessment; pack extended response scored 46 percent."
+  },
+  {
+   "id": "psych12a1-typi-33",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Culture-bound syndrome vocabulary; tempting distractor is statistical outlier."
+  },
+  {
+   "id": "psych12a1-typi-34",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Harm to others is explicit in the correct option."
+  },
+  {
+   "id": "psych12a1-typi-35",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Limitation of statistical approach; cited for statistical reasoning."
+  },
+  {
+   "id": "psych12a1-typi-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Two-mark criterion plus justification; pack item scored 67 percent."
+  },
+  {
+   "id": "psych12a1-typi-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8a"
+   ],
+   "basis": "Three-mark cultural-context application; pack kinship item scored 25 percent."
+  },
+  {
+   "id": "psych12a1-typi-38",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Two criteria applied to a school-refusal scenario."
+  },
+  {
+   "id": "vce-psych12-ta-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Statistical rarity is not maladaptive; cited for the rarity-harm distinction."
+  },
+  {
+   "id": "psych12a2-mw-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Definition of mental wellbeing; distractors are clearly wrong."
+  }
+ ]
+}

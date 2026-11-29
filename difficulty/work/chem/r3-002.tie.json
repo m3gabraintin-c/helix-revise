@@ -1,0 +1,51 @@
+{
+ "items": [
+  {
+   "id": "chem-1-4-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9b",
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Conceptual explanation that calibration covers container, stirrer and thermometer absorption. Judge b's reasoning holds: the 2018 item on calibration-specific systematic error was at 0.5 of 1 mark and the 2021 heat-loss explanation at 0.7, so 55 sits between them. Judge a's 40 is too hard for a 1-mark item that is mostly recall of the calibration rationale."
+  },
+  {
+   "id": "chem-1-4-24",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai",
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Three chained steps (moles to energy, 70% efficiency, ΔT with units). Single steps sit at 0.7 and 0.63 of marks, and chaining compounds the drop. Both judges' reasoning points to a 4-star band; 38 reflects the chain and unit traps. Judge a's 30 is slightly low and judge b's 45 ignores the compounding."
+  },
+  {
+   "id": "chem34a1-ecs-3",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Copper not reacting with dilute HCl is a familiar fact, so judge b's reasoning holds. The 2020 electrochemical-series item at 55% is the same skill and format but a harder prediction task, so confidence stays medium. Negative wording ('NOT') keeps p below 90."
+  },
+  {
+   "id": "chem34a1-fc-4",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "The 2023 MCQ on the role of a catalyst in energy terms (88% correct) matches the skill and format directly, so confidence is high. Judge b's citation is the stronger match than judge a's written 2023 Q1fii (0.5 of 1 mark). Weak distractors and a clear correct option support a value near the top of the 2-star band."
+  },
+  {
+   "id": "chem34a1-ghs-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Two-mark conceptual distinction between energy source and carrier, with examples given. The 2021 comparison item at 0.7 of 1 mark is the same area but a simpler task, and its examiner note shows that partial coverage loses the mark. Both judges agree on the evidence; 55 is the midpoint of their ratings and the demand is conceptual."
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "batch": "difficulty/batches/methods/r2-000.json",
+ "disputes": [
+  {
+   "id": "methods-1-4-16",
+   "a": {
+    "id": "methods-1-4-16",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q13"
+    ],
+    "basis": "Combining dilation, reflection and translation into one mapping and a matrix form with a non-zero column; several steps for one mark."
+   },
+   "b": {
+    "id": "methods-1-4-16",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q13"
+    ],
+    "basis": "Compose three transformations into mapping and matrix form; several sign and order checks."
+   }
+  },
+  {
+   "id": "methods-2-1-2",
+   "a": {
+    "id": "methods-2-1-2",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q5"
+    ],
+    "basis": "Horizontal asymptote of a reflected exponential with a constant offset, a routine recognition item."
+   },
+   "b": {
+    "id": "methods-2-1-2",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q5"
+    ],
+    "basis": "Horizontal asymptote of a reflected and shifted exponential; a direct read of the shift."
+   }
+  }
+ ]
+}

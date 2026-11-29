@@ -1,0 +1,565 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-ccr-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Conceptual MCQ on reflection of IR; the 'absorbs' distractor is attractive, analogous conceptual MCQ 62%."
+  },
+  {
+   "id": "physics12a1-ccr-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2",
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Two proportional changes (half length, double area) must be combined to give 4x; scaling items run 55-58%."
+  },
+  {
+   "id": "physics12a1-ccr-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Land-sea breeze convection reasoning with plausible distractors; conceptual MCQ analog 62%."
+  },
+  {
+   "id": "physics12a1-ccr-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4c",
+    "physics-2022-e1-Q8c"
+   ],
+   "basis": "Two-mark explanation needs the full convection cycle, not just 'hot air rises'; short explain items run 45%."
+  },
+  {
+   "id": "physics12a1-ccr-29",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q6b",
+    "physics-2023-e1-Q5a"
+   ],
+   "basis": "Formula is given, substitution of 0.10 m and 12 m2 is direct; flux-change calc analogs 63-75%."
+  },
+  {
+   "id": "physics12a1-ccr-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8c"
+   ],
+   "basis": "Familiar black-versus-white idea, but two-mark answer needs both absorption and reflection reasons; short explain analog 45%."
+  },
+  {
+   "id": "physics12a1-ccr-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three-mark explanation of trapped air as an insulator needs several linked points; multi-point explain analog 63%."
+  },
+  {
+   "id": "physics12a1-ccr-32",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-e1-Q4c"
+   ],
+   "basis": "Distinguishing conduction (particle collisions, no bulk flow) from convection (bulk fluid motion) is commonly confused."
+  },
+  {
+   "id": "physics12a1-ccr-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b",
+    "physics-2022-e1-Q6b"
+   ],
+   "basis": "Calculation with P = kAdT/L is straightforward, but the mm-to-m conversion is a common trap; unit-conversion calc analog 45%."
+  },
+  {
+   "id": "physics12a1-ccr-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4c"
+   ],
+   "basis": "Two-mark argument that radiation crosses non-contact gap, with conduction and convection ruled out; short explain analog 45%."
+  },
+  {
+   "id": "physics12a1-ccr-35",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three marks for linking matt black (emission) and surface area to heat loss; multi-point explain analog 63%."
+  },
+  {
+   "id": "physics12a1-ccr-36",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Metal conducts well through free electrons versus wood's poor conduction; familiar context, two marks."
+  },
+  {
+   "id": "vce-physics12-cc-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Vacuum flask conduction, convection and radiation control; the 'glass conducts' distractor is plausible; conceptual MCQ analog 62%."
+  },
+  {
+   "id": "physics12a1-wien-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2023-e1-Q15b"
+   ],
+   "basis": "Wien's law calc with nm conversion gives 500 nm; powers-of-ten distractors (50 nm, 2.00 um) catch unit slips; wavelength-to-quantity analogs 50-70%."
+  },
+  {
+   "id": "physics12a1-wien-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Two-part trend (peak shifts down, power rises) with a plausible single-trend distractor; scaling MCQ analog 58%."
+  },
+  {
+   "id": "physics12a1-wien-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Requires choosing infrared for ~310 K body peak; EM region classification analog 70%."
+  },
+  {
+   "id": "physics12a1-wien-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Inverse proportionality T ~ 1/lambda gives twice; ratio reasoning in MCQ analogs 55-58%, with 'half' as a likely inversion error."
+  },
+  {
+   "id": "physics12a1-wien-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Emissivity of matte versus shiny surfaces; 'same energy because same temperature' is an attractive distractor; conceptual MCQ analog 62%."
+  },
+  {
+   "id": "physics12a1-wien-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Three marks: calc with um conversion (about 2000 K), region identification, and efficiency reasoning; multi-step analogs 42-55%."
+  },
+  {
+   "id": "physics12a1-wien-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Single Wien calc (about 10 um, infrared) plus region naming in three marks; wavelength calc analog 55%."
+  },
+  {
+   "id": "physics12a1-wien-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q13",
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Describing a graph shift (peak moves left, height and area rise) needs three linked points; graph and describe analogs 33-55%."
+  },
+  {
+   "id": "physics12a1-wien-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Recognition of the inverse-proportion form of Wien's law among four options; relation-recognition analog 70%."
+  },
+  {
+   "id": "physics12a1-wien-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Calc gives about 966 nm; the nm vs um vs 97 um distractors punish conversion slips."
+  },
+  {
+   "id": "physics12a1-wien-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2023-e1-Q15b"
+   ],
+   "basis": "Rearranging Wien's law to T = b/lambda with um conversion gives 290 K; rearrangement analogs 50-70%."
+  },
+  {
+   "id": "physics12a1-wien-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Requires converting C to K (300 K to 600 K) and seeing lambda halves; doubling and factor-12 distractors are attractive."
+  },
+  {
+   "id": "physics12a1-wien-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Blue-to-hotter reasoning from peak wavelength is a conceptual link; wavelength-related MCQ analog 70%."
+  },
+  {
+   "id": "physics12a1-wien-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Common misconception that only hot objects emit; the correct option is clear once the idea is known; conceptual MCQ analog 62%."
+  },
+  {
+   "id": "physics12a1-wien-15",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sun-to-Earth energy transfer by EM radiation through vacuum; very familiar, no close pack statistic."
+  },
+  {
+   "id": "physics12a1-wien-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Definition of an ideal blackbody with a long correct option; definitional MCQ analog 62%."
+  },
+  {
+   "id": "physics12a1-wien-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Reflection versus absorption of radiation by colour is a familiar contextual idea; conceptual MCQ analog 85%."
+  },
+  {
+   "id": "physics12a1-wien-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Silvered surface as poor emitter and good reflector; the 'prevents conduction through glass' distractor is plausible."
+  },
+  {
+   "id": "physics12a1-wien-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Dynamic equilibrium at room temperature; 'stopped emitting' is a strong misconception distractor."
+  },
+  {
+   "id": "physics12a1-wien-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2023-e1-Q15b"
+   ],
+   "basis": "Calc T = 2.898e-3/290e-9 is about 1.0e4 K; nm conversion and close powers-of-ten options make it harder."
+  },
+  {
+   "id": "physics12a1-wien-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Ratio lambda_X/lambda_Y = Ty/Tx = 3 is simple, but inverting the ratio (1/3) is a common error."
+  },
+  {
+   "id": "physics12a1-wien-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Identifying infrared for a 1000 K element; 'visible, red' is a tempting distractor from the glow."
+  },
+  {
+   "id": "physics12a1-wien-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q15b",
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Calc gives about 1.1 mm, needing a mm conversion; close powers-of-ten options and unfamiliar scale."
+  },
+  {
+   "id": "physics12a1-wien-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Matt black as a good absorber for solar collectors is a familiar application; conceptual MCQ analog 85%."
+  },
+  {
+   "id": "physics12a1-wien-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q15b",
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Requires C to K (400 K), then Wien's calc giving 7.2 um; powers-of-ten distractors are close."
+  },
+  {
+   "id": "physics12a1-wien-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q12",
+    "physics-2021-e1-Q8c"
+   ],
+   "basis": "Interpreting area under a blackbody curve as total power; the area-under-graph analog gives 68% for MCQ but 23% for written."
+  },
+  {
+   "id": "physics12a1-wien-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2023-e1-Q15b"
+   ],
+   "basis": "Two-mark calc T = 2.898e-3/450e-9 (about 6400 K); nm conversion is the main trap; wavelength calc analog 55%."
+  },
+  {
+   "id": "physics12a1-wien-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q2c"
+   ],
+   "basis": "Two-part answer: peak halves and visible share increases; reasoning about a proportional change scores 65% in an analog."
+  },
+  {
+   "id": "physics12a1-wien-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Two Wien calcs (about 1.9 um and 9.7 um) plus a comparison in three marks; multi-step analogs 42-55%."
+  },
+  {
+   "id": "physics12a1-wien-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-e1-Q4c"
+   ],
+   "basis": "Two-mark explanation that radiation needs no medium, so the vacuum of space blocks conduction and convection; short explain analog 45%."
+  },
+  {
+   "id": "physics12a1-wien-31",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c",
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three marks linking absorption by dark paint to daytime heating and emission at night; several linked ideas; describe analog 33%."
+  },
+  {
+   "id": "physics12a1-wien-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three marks: evacuation stops conduction and convection, silvering reduces radiation; all three points are needed."
+  },
+  {
+   "id": "physics12a1-wien-33",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2021-e1-Q5c"
+   ],
+   "basis": "Four marks: two Wien calcs (about 830 nm and 240 nm) plus a colour explanation; multi-step explain analogs 17-42%."
+  },
+  {
+   "id": "physics12a1-wien-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Part (a) gives about 2400 K; part (b) requires T+1000 and a new wavelength (about 0.85 um); multi-step analogs 42-55%."
+  },
+  {
+   "id": "physics12a1-wien-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2023-e1-Q15b"
+   ],
+   "basis": "Calc with 373 K gives about 7.8 um (infrared) in three marks; C to K conversion and region naming."
+  },
+  {
+   "id": "physics12a1-wien-36",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5a",
+    "physics-2022-e1-Q16a"
+   ],
+   "basis": "Three marks defining a blackbody and explaining multiple internal reflections in a cavity; abstract written explain analogs 35-70%."
+  },
+  {
+   "id": "physics12a1-wien-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "Four marks: calc with 353 K (about 8.2 um) plus a brightness explanation linking emitted power to temperature; multi-step analogs 42-50%."
+  },
+  {
+   "id": "vce-physics12-tw-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Peak wavelength to temperature via Wien's law (500 nm gives 5800 K); the 580 K and 58000 K powers-of-ten distractors are tempting."
+  },
+  {
+   "id": "physics12a1-gh-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of CH4 as a greenhouse gas among noble and diatomic gases; no close pack statistic."
+  },
+  {
+   "id": "physics12a1-gh-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Natural greenhouse effect as absorb-and-re-emit IR; option A (absorb visible, reflect) is a plausible distractor; conceptual MCQ analog 62%."
+  },
+  {
+   "id": "physics12a1-gh-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of the enhanced greenhouse effect; a vocabulary recall item with no close pack statistic."
+  },
+  {
+   "id": "physics12a1-gh-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Albedo decrease causing positive feedback needs the feedback term; plausible cloud distractor; conceptual MCQ analog 62%."
+  },
+  {
+   "id": "physics12a1-gh-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Energy balance: temperature rises until absorbed equals emitted; 'fall to absolute zero' and 'remain unchanged' distractors are weak."
+  },
+  {
+   "id": "physics12a1-gh-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three marks: distinguish natural from enhanced effect and state why the natural effect matters; multi-point explain analog 63%."
+  },
+  {
+   "id": "physics12a1-gh-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Two mechanisms (thermal expansion, melting ice) in three marks; students often name one well and stop."
+  },
+  {
+   "id": "physics12a1-gh-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Three marks linking Sun's visible peak passing the atmosphere to Earth's infrared peak being absorbed; abstract explanation, multi-step analog 42%."
+  },
+  {
+   "id": "physics12a1-gh-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Water vapour is the largest natural contributor, but many students pick CO2 as the 'main' greenhouse gas; identification analog 70%."
+  }
+ ]
+}

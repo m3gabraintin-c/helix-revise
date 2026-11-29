@@ -1,0 +1,90 @@
+{
+ "batch": "difficulty/batches/chem/r3-012.json",
+ "disputes": [
+  {
+   "id": "chem-7-1-9",
+   "a": {
+    "id": "chem-7-1-9",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q7a"
+    ],
+    "basis": "Recall that peptide bonds survive denaturation; a verified egg-denaturation written item is related but harder."
+   },
+   "b": {
+    "id": "chem-7-1-9",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q7a",
+     "chem-2021-mc-Q6"
+    ],
+    "basis": "Which bonds survive denaturation; heat-denaturation egg analogue scored 20 percent for 3 marks, so this MCQ is easier."
+   }
+  },
+  {
+   "id": "chem-7-1-10",
+   "a": {
+    "id": "chem-7-1-10",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q2civ"
+    ],
+    "basis": "Glycine is the achiral amino acid; a verified chiral-centre item is in the same area and shows candidates find chirality demanding."
+   },
+   "b": {
+    "id": "chem-7-1-10",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q4ci"
+    ],
+    "basis": "Chirality recognition; defining optical isomers scored 50 percent."
+   }
+  },
+  {
+   "id": "chem-7-1-12",
+   "a": {
+    "id": "chem-7-1-12",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q29"
+    ],
+    "basis": "An ionic interaction between charged side chains at pH 7.4; a verified protein-bonding item is in the same area."
+   },
+   "b": {
+    "id": "chem-7-1-12",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q12"
+    ],
+    "basis": "Same acidic and basic side-group interaction concept; analogue scored 42 percent."
+   }
+  },
+  {
+   "id": "chem-7-1-22",
+   "a": {
+    "id": "chem-7-1-22",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q7ai"
+    ],
+    "basis": "Formula reasoning that must include the water lost on hydrolysis; a verified formula-derivation item is in the same area."
+   },
+   "b": {
+    "id": "chem-7-1-22",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q7ai"
+    ],
+    "basis": "Deriving a molecular formula with water-loss accounting; analogue scored 65 percent."
+   }
+  }
+ ]
+}

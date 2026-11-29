@@ -1,0 +1,793 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics12a1-wave-32",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "A radio station broadcasts at a frequency of 100 MHz. Calculate the wavelength of the radio waves, and explain why radio waves of this frequency diffract around buildings while visible light does not. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+   "model_answer": "λ = c/f = 3.00 × 10⁸ / 1.00 × 10⁸ = 3.0 m [1]; diffraction is significant when the obstacle or opening is comparable in size to the wavelength [1]; radio wavelengths (metres) are comparable to buildings, whereas visible light (about 5 × 10⁻⁷ m) is far smaller, so it shows negligible diffraction [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wave-33",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "A double-slit experiment is set up in air and then the whole apparatus is immersed in water without changing anything else. Describe and explain the change in the fringe spacing. (3 marks)",
+   "model_answer": "The fringe spacing decreases [1]; the frequency stays the same but the speed of light is lower in water, so the wavelength decreases [1]; since Δx = λL/d, a smaller λ gives a smaller fringe spacing [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wave-34",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "written",
+   "prompt": "In a double-slit experiment the slit separation is 0.30 mm and the screen is 1.8 m from the slits. The spacing between adjacent bright fringes is measured to be 3.6 mm. Calculate the wavelength of the light. (3 marks)",
+   "model_answer": "Rearrange Δx = λL/d to λ = Δx d / L [1]; λ = (3.6 × 10⁻³ × 3.0 × 10⁻⁴) / 1.8 [1]; λ = 6.0 × 10⁻⁷ m (600 nm) [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-wm-c1",
+   "topic": "Unit 1: Light",
+   "subtopic": "Wave model of light",
+   "type": "mcq",
+   "prompt": "A radio station broadcasts at 100 MHz. The wavelength of its waves is:",
+   "options": [
+    "0.33 m",
+    "3.0 × 10¹⁶ m",
+    "3.0 m",
+    "30 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-1",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Which part of the electromagnetic spectrum has the highest frequency?",
+   "options": [
+    "X-rays",
+    "gamma rays",
+    "radio waves",
+    "ultraviolet light"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-2",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "All electromagnetic waves travelling in a vacuum have the same",
+   "options": [
+    "frequency",
+    "wavelength",
+    "speed",
+    "energy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-3",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "A radio station broadcasts at a frequency of 100 MHz. The wavelength of its waves in air is closest to",
+   "options": [
+    "30 m",
+    "3.00 × 10⁻⁶ m",
+    "0.33 m",
+    "3.00 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-4",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Which pairing of radiation and application is correct?",
+   "options": [
+    "radio waves: imaging fractured bones",
+    "X-rays: imaging bones",
+    "ultraviolet: television remote controls",
+    "infrared: sterilising surgical instruments"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-5",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Light of wavelength 450 nm is in which region of the electromagnetic spectrum?",
+   "options": [
+    "microwave",
+    "ultraviolet",
+    "visible",
+    "infrared"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-6",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "(a) List the seven main regions of the electromagnetic spectrum in order of increasing frequency. (b) State how the frequency and wavelength of an electromagnetic wave are related. (3 marks)",
+   "model_answer": "(a) radio, microwave, infrared, visible, ultraviolet, X-ray, gamma (all in correct order for 2 marks); (b) c = fλ, so frequency is inversely proportional to wavelength (constant speed in a vacuum).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-em-7",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "An X-ray has a wavelength of 0.100 nm. (a) Calculate its frequency. (b) Calculate the time taken for light from the Sun to reach Earth, a distance of 1.50 × 10¹¹ m. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+   "model_answer": "(a) f = c/λ = 3.00 × 10⁸ / 1.00 × 10⁻¹⁰ = 3.00 × 10¹⁸ Hz; (b) t = d/c = 1.50 × 10¹¹ / 3.00 × 10⁸ = 500 s (about 8.3 minutes).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-em-8",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "Explain why ultraviolet radiation is more harmful to living tissue than visible light, and describe one way humans are protected from it. (3 marks)",
+   "model_answer": "Ultraviolet has a higher frequency (shorter wavelength) so each photon carries more energy; this energy can damage DNA and cells (e.g. sunburn, skin cancer) whereas visible light photons do not; protection: the ozone layer absorbs UV, or sunscreen, clothing and sunglasses absorb or block it.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-em-9",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Which region of the electromagnetic spectrum has the longest wavelengths?",
+   "options": [
+    "gamma rays",
+    "radio waves",
+    "microwaves",
+    "infrared radiation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-10",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Green light has a wavelength of 530 nm in a vacuum. Its frequency is closest to",
+   "options": [
+    "5.66 × 10¹⁴ Hz",
+    "1.59 × 10² Hz",
+    "1.77 × 10⁻¹⁵ Hz",
+    "5.66 × 10⁶ Hz"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-11",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Microwave ovens heat food mainly because the microwaves are",
+   "options": [
+    "reflected by the water molecules in the food",
+    "converted to infrared by the oven walls",
+    "absorbed by water molecules in the food, increasing their thermal energy",
+    "ionising the molecules in the food"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-12",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "A thermal imaging camera forms an image of a person in complete darkness by detecting",
+   "options": [
+    "visible light reflected from the person",
+    "ultraviolet radiation emitted by the person",
+    "radio waves emitted by the person",
+    "infrared radiation emitted by the person"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-13",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "A microwave oven operates at a frequency of 2.45 GHz. The wavelength of its microwaves is closest to",
+   "options": [
+    "8.17 m",
+    "0.122 m",
+    "1.22 m",
+    "7.35 × 10¹⁷ m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-14",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "The frequency of an electromagnetic wave travelling in a vacuum is doubled. Its wavelength",
+   "options": [
+    "halves",
+    "doubles",
+    "is unchanged",
+    "quadruples"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-15",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT an electromagnetic wave?",
+   "options": [
+    "infrared radiation",
+    "ultraviolet radiation",
+    "ultrasound",
+    "radio waves"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-16",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Electromagnetic waves are best described as",
+   "options": [
+    "longitudinal vibrations of air particles",
+    "streams of charged particles",
+    "longitudinal waves of electric charge",
+    "transverse waves of oscillating electric and magnetic fields"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-17",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Light has a frequency of 6.00 × 10¹⁴ Hz. Its wavelength in a vacuum is",
+   "options": [
+    "5.00 × 10⁻⁷ m",
+    "2.00 × 10⁶ m",
+    "1.80 × 10²³ m",
+    "5.00 × 10⁻⁶ m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-18",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "A radio signal is sent from the ground to a geostationary satellite 3.60 × 10⁷ m away. The time taken for the signal to reach the satellite is",
+   "options": [
+    "8.33 s",
+    "1.08 × 10¹⁶ s",
+    "0.120 s",
+    "1.20 × 10⁻⁷ s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-19",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Gamma rays are used in medicine mainly for",
+   "options": [
+    "detecting forged banknotes",
+    "night-vision imaging",
+    "communicating with satellites",
+    "sterilising equipment and treating cancer"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-20",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Some banknotes carry ink that glows visibly under an ultraviolet lamp. This occurs because the ink",
+   "options": [
+    "reflects the ultraviolet as infrared",
+    "absorbs ultraviolet and re-emits it as visible light",
+    "transmits ultraviolet without interacting with it",
+    "converts ultraviolet into X-rays"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-21",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Radiation with a wavelength of 10 μm lies in which region of the electromagnetic spectrum?",
+   "options": [
+    "infrared",
+    "microwave",
+    "ultraviolet",
+    "visible"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-22",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Mobile phone networks transmit signals using mainly",
+   "options": [
+    "ultraviolet light",
+    "infrared radiation",
+    "microwaves",
+    "gamma rays"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-23",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Which list is in order of increasing wavelength?",
+   "options": [
+    "gamma rays, ultraviolet, infrared, radio waves",
+    "radio waves, infrared, ultraviolet, gamma rays",
+    "ultraviolet, gamma rays, radio waves, infrared",
+    "infrared, ultraviolet, radio waves, gamma rays"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-24",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Electromagnetic radiation with a frequency of 1.0 × 10¹⁰ Hz belongs to which region?",
+   "options": [
+    "radio waves",
+    "microwaves",
+    "infrared radiation",
+    "visible light"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-em-25",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "State two properties that all electromagnetic waves share in a vacuum, and state one property that differs between different regions of the spectrum. (3 marks)",
+   "model_answer": "They all travel at the same speed, c = 3.00 × 10⁸ m s⁻¹ [1]; they are all transverse waves of oscillating electric and magnetic fields (and can travel through a vacuum) [1]; frequency (or wavelength, or photon energy) differs between regions [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-em-26",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "Describe how infrared radiation is produced by everyday objects and give one application that uses it. (2 marks)",
+   "model_answer": "All objects above absolute zero emit infrared radiation, with warmer objects emitting more, due to the thermal motion of their particles [1]; application, e.g. thermal imaging cameras, remote controls or infrared heaters [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-em-27",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "Distinguish between ionising and non-ionising electromagnetic radiation, naming one region of each type. (3 marks)",
+   "model_answer": "Ionising radiation has photons with enough energy to remove electrons from atoms or molecules [1]; non-ionising radiation does not have enough energy to do so [1]; examples: ionising: ultraviolet (high end), X-rays or gamma rays; non-ionising: radio, microwave, infrared or visible [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-em-28",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "Explain how an X-ray image of a broken arm is formed. (3 marks)",
+   "model_answer": "X-rays are directed through the arm onto a detector or film [1]; bone absorbs more X-rays than soft tissue, so fewer X-rays reach the detector behind the bone [1]; this produces contrast, with the bone appearing as a different brightness from the surrounding tissue, so the fracture is visible [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-em-29",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "A radar pulse is sent from an airport and its echo returns after 4.0 × 10⁻⁴ s. Calculate the distance to the aircraft. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+   "model_answer": "Total distance travelled = ct = 3.00 × 10⁸ × 4.0 × 10⁻⁴ = 1.2 × 10⁵ m [1]; this is a round trip, so divide by 2 [1]; distance = 6.0 × 10⁴ m (60 km) [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-em-30",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "Compare gamma rays and radio waves in terms of frequency, wavelength and photon energy. (3 marks)",
+   "model_answer": "Gamma rays have a much higher frequency than radio waves [1]; gamma rays have a much shorter wavelength than radio waves [1]; gamma-ray photons carry much more energy than radio-wave photons [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-em-31",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "Give two uses of ultraviolet radiation and identify the property of ultraviolet that makes each use possible. (2 marks)",
+   "model_answer": "Sterilising water or equipment, because ultraviolet photons have enough energy to damage the DNA of microbes [1]; detecting forged banknotes (or fluorescence), because certain materials absorb ultraviolet and re-emit visible light [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-em-32",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "The visible spectrum extends from about 400 nm (violet) to 700 nm (red). Calculate the frequency at each end and state which end has the higher frequency. (c = 3.00 × 10⁸ m s⁻¹) (4 marks)",
+   "model_answer": "f = c/λ [1]; violet: 3.00 × 10⁸ / 4.00 × 10⁻⁷ = 7.50 × 10¹⁴ Hz [1]; red: 3.00 × 10⁸ / 7.00 × 10⁻⁷ = 4.29 × 10¹⁴ Hz [1]; violet has the higher frequency (shorter wavelength) [1].",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-em-33",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "A student claims that radio waves travel faster than visible light because they are used to send signals over long distances. Evaluate this claim. (2 marks)",
+   "model_answer": "The claim is incorrect: all electromagnetic waves, including radio and visible light, travel at the same speed c = 3.00 × 10⁸ m s⁻¹ in a vacuum [1]; radio waves are used for communication because of their long wavelengths and how they interact with the atmosphere, not because they are faster [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-em-34",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "written",
+   "prompt": "A 5G signal uses a frequency of 28.0 GHz, while an older mobile signal uses 700 MHz. Calculate the wavelength of each. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+   "model_answer": "λ = c/f [1]; 5G: 3.00 × 10⁸ / 2.80 × 10¹⁰ = 1.07 × 10⁻² m [1]; older: 3.00 × 10⁸ / 7.00 × 10⁸ = 0.429 m [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-em-c1",
+   "topic": "Unit 1: Light",
+   "subtopic": "The electromagnetic spectrum",
+   "type": "mcq",
+   "prompt": "Which radiation has a longer wavelength than visible light but a shorter wavelength than microwaves?",
+   "options": [
+    "Ultraviolet",
+    "X-rays",
+    "Infrared",
+    "Radio waves"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-1",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray of light in air strikes a glass surface (n = 1.50) at 40° to the normal. The angle of refraction is closest to (n of air = 1.00)",
+   "options": [
+    "74.6°",
+    "40.0°",
+    "59.0°",
+    "25.4°"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-2",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "The speed of light in a transparent liquid is 2.25 × 10⁸ m s⁻¹. The refractive index of the liquid is (c = 3.00 × 10⁸ m s⁻¹)",
+   "options": [
+    "1.33",
+    "1.50",
+    "2.25",
+    "0.75"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-3",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray of light travels from water into air at an oblique angle. The ray",
+   "options": [
+    "is always totally internally reflected",
+    "bends towards the normal",
+    "bends away from the normal",
+    "continues undeviated"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-4",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "Total internal reflection can occur only when light",
+   "options": [
+    "travels from a medium of lower refractive index to one of higher refractive index at any angle",
+    "travels from a medium of higher refractive index to one of lower refractive index at an angle of incidence greater than the critical angle",
+    "strikes a surface along the normal",
+    "travels from air into glass above the critical angle"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-5",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "The critical angle for light travelling from glass (n = 1.50) to air is closest to",
+   "options": [
+    "48.2°",
+    "56.3°",
+    "33.7°",
+    "41.8°"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-6",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "A ray of light in air strikes the surface of water (n = 1.33) with an angle of incidence of 30.0°. (a) Calculate the angle of refraction. (b) Calculate the speed of light in the water. (c) State whether the ray bends towards or away from the normal. (c = 3.00 × 10⁸ m s⁻¹) (4 marks)",
+   "model_answer": "(a) sin θ₂ = sin 30.0° / 1.33 = 0.3759, θ₂ = 22.1°; (b) v = c/n = 3.00 × 10⁸ / 1.33 = 2.26 × 10⁸ m s⁻¹; (c) towards the normal, as light slows in the higher-index medium.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-ref-7",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "Diamond has a refractive index of 2.42. (a) Calculate the critical angle for a diamond–air boundary. (b) Explain why a cut diamond sparkles. (3 marks)",
+   "model_answer": "(a) sin θc = 1/2.42 = 0.413, so θc = 24.4°; (b) the critical angle is small so light entering the diamond strikes internal surfaces at angles larger than θc and is totally internally reflected many times before exiting through certain faces, producing intense sparkle.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ref-8",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "written",
+   "prompt": "A swimming pool appears shallower than its true depth when viewed from above. Explain this using refraction. (3 marks)",
+   "model_answer": "Rays from a point on the bottom bend away from the normal as they pass from water into air (lower n); the eye traces the rays back in straight lines to an apparent source position; this apparent position is higher than the real position, so the pool looks shallower.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ref-9",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray of light in air strikes the surface of water (n = 1.33) at an angle of incidence of 45°. The angle of refraction is closest to",
+   "options": [
+    "70.1°",
+    "32.1°",
+    "45.0°",
+    "57.9°"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-10",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "Light passes from air into glass. Which quantity does NOT change?",
+   "options": [
+    "Speed",
+    "Wavelength",
+    "Frequency",
+    "Direction of travel at an oblique angle of incidence"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-11",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "Light of wavelength 600 nm in air enters glass of refractive index 1.50. Its wavelength in the glass is",
+   "options": [
+    "900 nm",
+    "600 nm",
+    "500 nm",
+    "400 nm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-12",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "Snell's law for light crossing a boundary from medium 1 to medium 2 is written as",
+   "options": [
+    "n₁ sin θ₁ = n₂ sin θ₂",
+    "n₁ sin θ₂ = n₂ sin θ₁",
+    "n₁ cos θ₁ = n₂ cos θ₂",
+    "θ₁/θ₂ = n₂/n₁"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-13",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray travels from water (n = 1.33) into glass (n = 1.50) with an angle of incidence of 30.0°. The angle of refraction is closest to",
+   "options": [
+    "19.5°",
+    "26.3°",
+    "30.0°",
+    "34.3°"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-14",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "The critical angle for light travelling from water (n = 1.33) to air is closest to",
+   "options": [
+    "41.2°",
+    "53.1°",
+    "48.8°",
+    "36.9°"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-15",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "Optical fibres can carry light over long distances with little loss because",
+   "options": [
+    "the core has a lower refractive index than the cladding",
+    "the cladding is coated with a reflective metal",
+    "light strikes the core–cladding boundary at angles smaller than the critical angle",
+    "the core has a higher refractive index than the cladding, so light is totally internally reflected"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-16",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "When light inside a medium strikes a boundary at exactly the critical angle, the refracted ray travels",
+   "options": [
+    "along the boundary, at 90° to the normal",
+    "along the normal, at 0° to the normal",
+    "at the same angle as the incident ray",
+    "back into the original medium"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-17",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray in air strikes a transparent material at 60° to the normal and refracts at 35° to the normal. The refractive index of the material is closest to",
+   "options": [
+    "1.05",
+    "1.51",
+    "1.71",
+    "0.66"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-18",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "When light travels from air into glass, which statement is correct?",
+   "options": [
+    "Speed increases and wavelength decreases",
+    "Speed decreases and frequency decreases",
+    "Speed and wavelength both decrease",
+    "Speed and wavelength both increase"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-19",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray bends towards the normal as it passes from medium X into medium Y. Which statement is correct?",
+   "options": [
+    "Light travels faster in Y than in X",
+    "Y has a lower refractive index than X",
+    "The frequency of the light is lower in Y than in X",
+    "Light travels slower in Y than in X"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-20",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "A ray of light in air strikes a glass surface along the normal. The ray",
+   "options": [
+    "passes into the glass without changing direction but slows down",
+    "passes into the glass without changing direction or speed",
+    "bends towards the normal and slows down",
+    "is totally internally reflected"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ref-21",
+   "topic": "Unit 1: Light",
+   "subtopic": "Refraction and Snell's law",
+   "type": "mcq",
+   "prompt": "The critical angle for light travelling from glass (n = 1.50) to water (n = 1.33) is closest to",
+   "options": [
+    "48.8°",
+    "62.5°",
+    "41.8°",
+    "27.5°"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

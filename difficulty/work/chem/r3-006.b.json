@@ -1,0 +1,571 @@
+{
+ "items": [
+  {
+   "id": "chem-4-2-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "One mole-ratio step from electrons to copper; the 12.7 g distractor catches the missing halving."
+  },
+  {
+   "id": "chem-4-2-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Charge, then electron amount, then mass in one written mark; several steps."
+  },
+  {
+   "id": "chem-4-2-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Three steps (time to seconds, charge, moles to mass); half and double distractors are plausible."
+  },
+  {
+   "id": "chem-4-2-6",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q4"
+   ],
+   "basis": "Recall of the first law's proportionality; distractors are clearly wrong."
+  },
+  {
+   "id": "chem-4-2-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Series logic (same charge) plus a 2:1 charge ratio for copper; the 0.20 mol distractor is tempting."
+  },
+  {
+   "id": "chem-4-2-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Four-step written calculation with unit conversion, one mark."
+  },
+  {
+   "id": "chem-4-2-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Charge then time with a 2:1 ratio; the 1.97 min unit-slip distractor is common."
+  },
+  {
+   "id": "chem-4-2-10",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Large-number multi-step charge calculation with a 3:1 ratio and kg to mol conversion."
+  },
+  {
+   "id": "chem-4-2-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Charge, electrons, then chlorine gas volume; the 0.496 L distractor catches the missing ratio."
+  },
+  {
+   "id": "chem-4-2-12",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Written water electrolysis with 4 electrons per O2 and a volume conversion; multi-step."
+  },
+  {
+   "id": "chem-4-2-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Three steps to find the ion charge from mass and charge; the ratio step is error-prone."
+  },
+  {
+   "id": "chem-4-2-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q4",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Definition recall of the Faraday constant; the 'one mole of electrons' idea is needed."
+  },
+  {
+   "id": "chem-4-2-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q4"
+   ],
+   "basis": "Conceptual: charge is unchanged when current is doubled and time halved; doubling is a common trap."
+  },
+  {
+   "id": "chem-4-2-16",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Large-scale charge, mol, and tonne conversion in one mark; many steps."
+  },
+  {
+   "id": "chem-4-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Conceptual: series cells share the same charge; mass and moles differ by cell."
+  },
+  {
+   "id": "chem-4-2-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Four electrons per O2 ratio applied to a given electron amount; 0.200 and 0.800 distractors trap ratio errors."
+  },
+  {
+   "id": "chem-4-2-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Moles of Cu, electrons, then current over 1800 s; the 0.536 A distractor is a ratio slip."
+  },
+  {
+   "id": "chem-4-2-20",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written statement of the second law with an example; no verified statistic matches it."
+  },
+  {
+   "id": "chem-4-2-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "One division of charge by electron charge; the 1.04e-5 distractor is a mol-versus-particles confusion."
+  },
+  {
+   "id": "chem-4-2-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q22"
+   ],
+   "basis": "Theoretical mass then efficiency ratio; efficiency calculations are scored low on the pack."
+  },
+  {
+   "id": "chem-4-2-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2021-mc-Q20"
+   ],
+   "basis": "Two electrons per H2, so 0.100 mol electrons; the 4.83e3 C half-value is a ratio trap."
+  },
+  {
+   "id": "chem-4-2-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Written: find moles of tin, electron ratio, then the ion charge in one mark."
+  },
+  {
+   "id": "chem-4-2-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Series-cell charge then a 2:1 copper ratio in a one-mark written answer."
+  },
+  {
+   "id": "chem34a2-far-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q9b"
+   ],
+   "basis": "One conversion (minutes to seconds) and one multiplication; the 20.0 C distractor is a missed conversion."
+  },
+  {
+   "id": "chem34a2-far-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Same mole-ratio step as the copper question; the 12.7 g distractor catches the missing halving."
+  },
+  {
+   "id": "chem34a2-far-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Series charge and a copper ratio; the 0.635 g distractor catches a ratio slip."
+  },
+  {
+   "id": "chem34a2-far-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Recall of the second law's statement; distractors are plausible restatements."
+  },
+  {
+   "id": "chem34a2-far-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Three-electron ratio, charge, then time; the 4.83e3 s distractor is a ratio error."
+  },
+  {
+   "id": "chem34a2-far-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2018-wr-Q8bi",
+    "chem-2023-wr-Q9b"
+   ],
+   "basis": "Three-mark charge and mole-to-mass calculation with a 3:1 ratio."
+  },
+  {
+   "id": "chem34a2-far-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Three marks: charge, moles of electrons, then ion charge from rounded mole ratio."
+  },
+  {
+   "id": "chem34a2-far-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Three marks: charge, electron moles, then chlorine volume at SLC."
+  },
+  {
+   "id": "chem-4-2-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Written calculation: charge, electrons and a time conversion to minutes."
+  },
+  {
+   "id": "chem-4-3-1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Same MCQ skill: a recharging cell acts as an electrolytic cell; the galvanic option is the trap."
+  },
+  {
+   "id": "chem-4-3-2",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q8"
+   ],
+   "basis": "Recognises that discharge products must stay on the electrodes for reversibility; reasoning-based."
+  },
+  {
+   "id": "chem-4-3-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ciii",
+    "chem-2022-mc-Q14"
+   ],
+   "basis": "Polarity reverses at the electrodes during recharge; many learners think it swaps the wrong way."
+  },
+  {
+   "id": "chem-4-3-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q4a"
+   ],
+   "basis": "Writing a full lead-acid discharge equation with states; written, one mark."
+  },
+  {
+   "id": "chem-4-3-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q14",
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Anode half-equation for lead-acid discharge; reversed-direction options are the trap."
+  },
+  {
+   "id": "chem-4-3-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q14"
+   ],
+   "basis": "Cathode half-equation for lead dioxide reduction; distractors include the reverse reaction."
+  },
+  {
+   "id": "chem-4-3-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Electrolyte density falls as acid is used up; many students expect it to rise."
+  },
+  {
+   "id": "chem-4-3-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ciii"
+   ],
+   "basis": "Written explanation that PbSO4 stays on the electrodes so the reaction is reversible."
+  },
+  {
+   "id": "chem-4-3-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q4",
+    "chem-2022-mc-Q23"
+   ],
+   "basis": "Direction of lithium-ion movement during discharge; the internal versus external distinction is the trap."
+  },
+  {
+   "id": "chem-4-3-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q23",
+    "chem-2020-wr-Q4a"
+   ],
+   "basis": "Negative electrode oxidation during discharge; the reversed-direction options trap students."
+  },
+  {
+   "id": "chem-4-3-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q28"
+   ],
+   "basis": "Conceptual link between lithium's properties and battery voltage and energy density."
+  },
+  {
+   "id": "chem-4-3-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ci"
+   ],
+   "basis": "Written reduction half-equation for the graphite electrode during recharge; direction is the trap."
+  },
+  {
+   "id": "chem-4-3-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q8"
+   ],
+   "basis": "Recall: lithium reacts with water, so the electrolyte must be non-aqueous."
+  },
+  {
+   "id": "chem-4-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ciii"
+   ],
+   "basis": "Charger polarity during recharge requires tracking which electrode becomes anode; two options are close."
+  },
+  {
+   "id": "chem-4-3-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q4b"
+   ],
+   "basis": "Conceptual: side reactions and electrode changes reduce capacity; other options are clearly wrong."
+  },
+  {
+   "id": "chem-4-3-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2b"
+   ],
+   "basis": "Written: charger voltage must exceed the battery voltage to drive the reaction; the pack shows this is missed."
+  },
+  {
+   "id": "chem-4-3-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Recall that overcharging water-based cells electrolyses water to H2 and O2."
+  },
+  {
+   "id": "chem-4-3-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q20",
+    "chem-2020-wr-Q4a"
+   ],
+   "basis": "NiMH anode half-equation in discharge; the reversed direction trap is common."
+  },
+  {
+   "id": "chem-4-3-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q4a"
+   ],
+   "basis": "Overall recharge equation for lead-acid; reversed half-equations are the trap."
+  },
+  {
+   "id": "chem-4-3-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ciii"
+   ],
+   "basis": "Written explanation of how anode, cathode and polarity labels change; the pack shows polarity confusion."
+  },
+  {
+   "id": "chem-4-3-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6b"
+   ],
+   "basis": "Identifying the reduced species from oxidation-state change; the cobalt +4 to +3 step is the answer."
+  },
+  {
+   "id": "chem-4-3-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Recall of which common cell is non-rechargeable; the other three are rechargeable."
+  },
+  {
+   "id": "chem-4-3-23",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Same MCQ skill: lead oxidation-state change at the positive electrode; the +2 to +4 option is a reversal trap."
+  },
+  {
+   "id": "chem-4-3-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Written: series cells add voltage; one-mark conceptual answer."
+  },
+  {
+   "id": "chem-4-3-25",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written advantage and disadvantage of lithium-ion for EVs; a lenient, open answer with no verified statistic."
+  },
+  {
+   "id": "chem34a2-bat-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Same skill as the galvanic versus electrolytic question, with an electrode-role trap."
+  },
+  {
+   "id": "chem34a2-bat-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q8"
+   ],
+   "basis": "Reasoning about why discharge products must remain in contact with the electrodes."
+  },
+  {
+   "id": "chem34a2-bat-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q14",
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Electrolyte composition change during lead-acid discharge; density and acid concentration both fall."
+  }
+ ]
+}

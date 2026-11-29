@@ -1,0 +1,554 @@
+{
+ "items": [
+  {
+   "id": "chem34a1-cte-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q2",
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Needs the per-mole value from a two-mole equation; the factor-of-two slip is the main trap."
+  },
+  {
+   "id": "chem34a1-cte-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6a"
+   ],
+   "basis": "Qualitative recall of incomplete combustion products; the distractors are easy to rule out."
+  },
+  {
+   "id": "chem34a1-cte-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Reversing the equation flips the sign and doubles ΔH; two traps sit in the options."
+  },
+  {
+   "id": "chem34a1-cte-5",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Balancing an incomplete ethanol combustion equation with CO; the closest balancing item was 22%, this one is simpler."
+  },
+  {
+   "id": "chem34a1-cte-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7a"
+   ],
+   "basis": "Balanced thermochemical equation with states, with ΔH scaled to two moles; matches the 2022 hydrocarbon item at 55%."
+  },
+  {
+   "id": "chem34a1-cte-7",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q3ai",
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Two-step mass-to-mole then energy calculation; matches the 2023 fuel-energy item at about 70%."
+  },
+  {
+   "id": "chem34a1-cte-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Two-part explanation of why ΔH changes with the phase of water; explanatory energy items in the pack run 25 to 50%."
+  },
+  {
+   "id": "chem-1-2-c1",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Balancing octane burning to CO and H2O needs 17 O2; the 25 option is a tempting complete-combustion trap."
+  },
+  {
+   "id": "chem-1-3-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "One mole-ratio step from 32 g to 2 mol, then times 890; matches the fuel-mass energy item at about 70%."
+  },
+  {
+   "id": "chem-1-3-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Divides molar enthalpy by molar mass; the inverted distractor is common, and mole-from-mass evidence is at 70%."
+  },
+  {
+   "id": "chem-1-3-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4cii"
+   ],
+   "basis": "Energy from a stated fuel mass with kg to g to mol conversions; the 2022 item at 57% has one fewer unit step."
+  },
+  {
+   "id": "chem-1-3-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "Single division by molar mass for a per-gram value; the main risk is the units."
+  },
+  {
+   "id": "chem-1-3-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Inverse of energy-from-mass: energy to moles to grams; the 2022 mass-from-energy item is at 55%."
+  },
+  {
+   "id": "chem-1-3-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bii"
+   ],
+   "basis": "Energy to moles to volume at SLC; the 2021 biogas item from energy is at about 53%."
+  },
+  {
+   "id": "chem-1-3-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bii"
+   ],
+   "basis": "Volume to moles to energy; the 2.22e4 distractor skips the mole step."
+  },
+  {
+   "id": "chem-1-3-8",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Three chained steps (MJ to mol of ethanol, 2:1 CO2 ratio, then mass); the 2018 item shows the stoichiometry slip at 55%."
+  },
+  {
+   "id": "chem-1-3-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Per-gram comparison across four fuels; the octane molar-value trap points away from hydrogen, and the 2022 per-gram comparison averaged 50%."
+  },
+  {
+   "id": "chem-1-3-10",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Per-mole-of-CO2 comparison across four fuels; the CO2 yield per mole of fuel is the main hurdle."
+  },
+  {
+   "id": "chem-1-3-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "Two-step mass to moles to energy for a small fuel mass; the 2023 item is about 70%."
+  },
+  {
+   "id": "chem-1-3-12",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1bii"
+   ],
+   "basis": "Energy to moles to volume with an MJ to kJ conversion; same chain as the 2021 biogas item at about 53%."
+  },
+  {
+   "id": "chem-1-3-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q2",
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Converts a per-gram value to a molar enthalpy with the correct sign; the sign and scaling traps are common."
+  },
+  {
+   "id": "chem-1-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Four chained steps including a density conversion from volume to mass, then moles and energy; the most steps in this group."
+  },
+  {
+   "id": "chem-1-3-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "Mass to moles with M = 12, then the per-mole ΔH; the distractors reward dividing or multiplying by 6."
+  },
+  {
+   "id": "chem-1-3-16",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Mass to moles to energy with kg and MJ conversions; the 2020 methane energy item is at 63%, lower here for the extra unit step."
+  },
+  {
+   "id": "chem-1-3-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Tonne to gram to mole to energy; scaling across several orders of magnitude is the main difficulty."
+  },
+  {
+   "id": "chem-1-3-18",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Energy per MJ to moles of methane to CO2 mass with a 1:1 ratio; the 2018 CO2 item had a stoichiometry slip at 55%."
+  },
+  {
+   "id": "chem-1-3-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "One mole-ratio step with a given molar value; the distractors are the factor-of-two slips."
+  },
+  {
+   "id": "chem-1-3-20",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Compares per-gram energy of two fuels then solves for a mass; the 2022 per-gram comparison averaged 50% and this adds a step."
+  },
+  {
+   "id": "chem-1-3-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Divides a two-mole enthalpy by 2 to get the molar value; -10928 is the unhalved trap."
+  },
+  {
+   "id": "chem-1-3-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bii"
+   ],
+   "basis": "Percentage composition, molar volume and ΔcH chained; the biogas item from energy averaged about 53%."
+  },
+  {
+   "id": "chem-1-3-23",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Energy to hydrogen mass with the 2:1 molar mass; the 2022 mass-from-energy item averaged 55%."
+  },
+  {
+   "id": "chem-1-3-24",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Energy to hydrogen mass with an MJ to kJ conversion; matches the 2022 mass-from-energy item at 55%."
+  },
+  {
+   "id": "chem-1-3-25",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Short conceptual explanation for vehicles; the 2022 item shows students confuse per-gram energy with chain length."
+  },
+  {
+   "id": "chem34a1-eep-1",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q11"
+   ],
+   "basis": "Exothermic profile with products lower and ΔH negative; the same skill averaged 63% on a harder equilibrium diagram, so set higher here."
+  },
+  {
+   "id": "chem34a1-eep-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q18"
+   ],
+   "basis": "Reads activation energy and ΔH from a diagram with two subtractions and a sign; profile MCQs averaged 73%."
+  },
+  {
+   "id": "chem34a1-eep-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Reverse activation energy is transition state minus products; the catalyst profile item was only 38%."
+  },
+  {
+   "id": "chem34a1-eep-4",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q1"
+   ],
+   "basis": "Classifies an endothermic process from a temperature drop; the distractors use the common misconception about falling temperature."
+  },
+  {
+   "id": "chem34a1-eep-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Recall that bond breaking absorbs and bond forming releases energy; bond-enthalpy reasoning in the pack averaged 54%."
+  },
+  {
+   "id": "chem34a1-eep-6",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q4bi",
+    "chem-2023-wr-Q3aiii"
+   ],
+   "basis": "Labelled energy profile plus a reverse activation energy calculation over 3 marks; the 2021 diagram item averaged 40%."
+  },
+  {
+   "id": "chem34a1-eep-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24",
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Two-mark explanation of activation energy and why methane does not react unaided; activation-energy items average about 40%."
+  },
+  {
+   "id": "chem34a1-eep-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q29"
+   ],
+   "basis": "Bond-energy estimate of ΔH over three marks: bonds broken minus bonds formed with a sign; the 2022 bond-enthalpy item was 54%."
+  },
+  {
+   "id": "chem34a1-gse-1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Mass to moles of propane, 3:1 CO2 ratio, then molar volume; three chained steps, against the 2018 CO2 item at 55%."
+  },
+  {
+   "id": "chem34a1-gse-2",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bii"
+   ],
+   "basis": "Volume to moles to energy at SLC with 890 kJ per mole; the 2021 biogas item averaged about 53%."
+  },
+  {
+   "id": "chem34a1-gse-3",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Ideal gas law with a temperature conversion to kelvin; the 2021 ideal gas item was 67%, and the no-kelvin trap is common."
+  },
+  {
+   "id": "chem34a1-gse-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Gas volume ratio from a 7:2 stoichiometry; the ratio step is the core, and the 2018 item shows ratio slips."
+  },
+  {
+   "id": "chem34a1-gse-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Per-gram values are given; the answer is a ratio of energies scaled to 1 kg, and the 2022 per-gram comparison averaged 50%."
+  },
+  {
+   "id": "chem34a1-gse-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6c",
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Two parts: energy from a mass and CO2 volume from stoichiometry; the 2020 energy item averaged 63% and the 2018 CO2 item 55%."
+  },
+  {
+   "id": "chem34a1-gse-7",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1bii",
+    "chem-2021-wr-Q1ci"
+   ],
+   "basis": "Moles from a gas volume, combustion energy, then a 65% efficiency step; the extra step lowers it below the biogas item."
+  },
+  {
+   "id": "chem34a1-gse-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci",
+    "chem-2023-wr-Q8g"
+   ],
+   "basis": "Energy per litre for two gases plus a storage comment; the per-gram comparison averaged 50% and the open comment adds demand."
+  },
+  {
+   "id": "chem-1-3-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1bii"
+   ],
+   "basis": "Volume to moles to energy at SLC in one mark; same chain as the 2021 biogas item at about 53%."
+  },
+  {
+   "id": "chem-1-4-1",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Specific heat energy from mass and temperature change; the 2020 MCQ on energy transferred to water was 67%."
+  },
+  {
+   "id": "chem-1-4-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Recall of the definition of specific heat capacity per gram per degree; the per-mole distractor is the common trap."
+  },
+  {
+   "id": "chem-1-4-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Recall that hydrogen bonding explains water's high specific heat; the intermolecular recall item was 78%."
+  },
+  {
+   "id": "chem-1-4-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Calibration factor from E = VIt divided by ΔT; the 2021 calorimeter calibration item was 66%."
+  },
+  {
+   "id": "chem-1-4-5",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19",
+    "chem-2022-mc-Q26"
+   ],
+   "basis": "Two-step calibration: energy from VIt then divide by ΔT; calibration items sit at 57 to 66%."
+  },
+  {
+   "id": "chem-1-4-6",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "One multiplication of calibration factor by temperature rise; lower demand than the 2021 calorimeter item at 66%."
+  },
+  {
+   "id": "chem-1-4-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1ci"
+   ],
+   "basis": "Energy from heat of water, then moles, then ΔH with a sign; the water-energy item is at 60% and this adds a second step."
+  },
+  {
+   "id": "chem-1-4-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Experimental ΔH from calibration factor, temperature rise and mass; the 2023 energy-per-gram item averaged 75%, lower here for the mole step and sign."
+  },
+  {
+   "id": "chem-1-4-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Identifies heat loss as the reason for a low experimental value; the 2021 energy-loss item averaged 70%."
+  },
+  {
+   "id": "chem-1-4-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a"
+   ],
+   "basis": "Chooses a draught shield and lid to cut heat loss; the 2023 surface-area heat-transfer item averaged 75%."
+  }
+ ]
+}

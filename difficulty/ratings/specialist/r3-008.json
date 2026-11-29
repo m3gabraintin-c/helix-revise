@@ -1,0 +1,1217 @@
+{
+ "batch": "difficulty/batches/specialist/r3-008.json",
+ "items": [
+  {
+   "id": "specialist-5-3-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Nullcline x-2y=0 gives y=x/2. Judge b is right that the y=2x inversion is a live distractor, and the slope-field evidence is weak (35% on a sketch item). Judge a at 60 is too high; 50 sits at the 3-star boundary.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-5-3-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Recognising y=1 as the equilibrium with horizontal segments is conceptual and common in the MCQ pool. Judge a at 75 is slightly high given weak slope-field reading (35%); judge b at 60 is too low. 70 is the midpoint.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-5-3-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a",
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Needs separation to see circles; slope-field interpretation was weak in the report.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-3biii"
+   ],
+   "basis": "Qualitative behaviour of a logistic-type solution from the DE; moderate conceptual demand.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Single substitution y-x=1 into the DE; distractors 0 and -1 are plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Two Euler steps with h=1; same skill as one-step Euler at 30%, MCQ format.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-19",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Three Euler steps with h=0.1; same skill as 30% one-step item, 1 mark.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-20",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Over/underestimate with concavity justification; no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Describing slope-field features and stability; sketch-with-symmetry item was 35%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-22",
+   "p": 39,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Two Euler steps with h=0.5 plus comparison with arctan value; multi-step Euler.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     38,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Direct substitution for gradients; the symmetry description adds some demand.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-24",
+   "p": 36,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Four Euler steps with h=0.25 and a percentage error; long arithmetic chain.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     38,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-25",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Two Euler steps with h=0.5 needing ln evaluation; same skill as 30% item.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-3-c1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Same Euler-step skill and written format as the verified item (30% of marks, with working often missing). This item needs two steps at h=0.1 but is only 1 mark with a final answer, so it sits above the one-step result. Judge b at 50 holds; judge a at 65 ignores the second step.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-5-4-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a"
+   ],
+   "basis": "Rate-in minus rate-out set-up; distractors 2-Q/100 and 0.5-Q/100 are common errors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3f",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Long-term value from a rate equation; the limiting-value item in the report was 35%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Recognising the solution of a first-order tank DE; the separable tank item was 53%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a"
+   ],
+   "basis": "Net rate of 5 in minus 3 out gives V = 200 + 2t, a one-step result. Verified evidence on the in-minus-out skill is 50% but written and unprompted. The MCQ options and plausible distractors (+5, +8, -2) help, so judge b at 80 is too high and judge a at 60 too low. Confidence stays medium, not low, since the same skill is verified.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-5-4-5",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a",
+    "specialist-2018-e2-3ci"
+   ],
+   "basis": "Variable-volume rate-in minus rate-out set-up; the changing denominator adds demand.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Exponential decay with rate 20/500 from a 500 L tank; needs the DE solved.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Half-life needs 25 ln 2 with a log step; distractors 12.5 and 25 are tempting.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b",
+    "specialist-2018-e2-3f"
+   ],
+   "basis": "Equilibrium 50 kg then divide by 100 L; the unit conversion is a common slip.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reading Q/20 as the outflow term; conceptual with distinct distractors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-10",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Net outflow of 2 L/min empties 100 L; ignoring the net rate gives 25 minutes.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-11",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Newton cooling limit equals ambient 25 C; a direct reading of the long-term value.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3f"
+   ],
+   "basis": "Equilibrium 5/0.2 = 25 mg; the infusion-rate distractor 5 mg is common.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-13",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Solve a linear DE then find the time to 20 mg with logs; several steps.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b",
+    "specialist-2018-e2-3d"
+   ],
+   "basis": "Time to drain via a separable sqrt DE; same skill as the time-to-drain item at 60%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-15",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b",
+    "specialist-2023-e2-4d"
+   ],
+   "basis": "Substitute t=25 into an exponential model; calculator evaluation, distractor 18.4.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3d"
+   ],
+   "basis": "Net fill rate of 1 L/min over a 40 L gap, with distractors 20 (outflow slip), 33.3 (initial volume ignored) and 100. Related time-to-fill/drain setup evidence is 60%. Judge a was right to cite the verified evidence; judge b labelled low despite that related entry. 60 is a fair midpoint.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-5-4-17",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Linear DE for a 1000 L tank with the constant term sign to get right; multi-step.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the perfect-mixing assumption behind the outflow term; conceptual.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-19",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Set up and solve the tank DE with an initial condition, then evaluate at 50 min.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-20",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a",
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Variable-volume separable DE with a 5/2 power and initial condition; long derivation.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-21",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3d",
+    "specialist-2018-e2-5eii"
+   ],
+   "basis": "Solve an exponential model for the time to 75 kg with logs; evaluate-time item was 40%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Solve a linear drip DE to A(t) and state the steady state; similar tank set-up.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-23",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two assumptions (perfect mixing, constant flows) recalled, with partial credit risk.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b",
+    "specialist-2023-e2-4a"
+   ],
+   "basis": "Newton cooling: find k exactly then the time to 30 C; constant-finding item was 50%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-25",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b",
+    "specialist-2018-e2-3f"
+   ],
+   "basis": "Equilibrium, then solve, then time to zero in a financial model; multi-stage.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-5-4-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Linear tank DE with initial condition; one mark but moderate algebra.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "a = v dv/dx from v(x) at a point; the 2023 item showed the v dv/dx form is missed.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Recognising dv/dx is not an acceleration; conceptual with plausible distractors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2a",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Integrate a(t) with an initial velocity; standard calculus, distractors 4 and 8.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Solve v dv/dx = -4x for speed at the origin; the v dv/dx form is the hurdle.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Separate dv/dt = 2v with an initial condition; exponential form, no sign issues.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2018-e2-5d"
+   ],
+   "basis": "Solve v dv/dx = -v^2 for v(x); the dv/dt confusion gives distractor 4/(1+4x).",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Implicit differentiation of v^2 = 9 - x^2 for a; dropping the 1/2 gives -2x.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-8",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-1d"
+   ],
+   "basis": "Distance with a velocity sign change at t=4; the displacement distractor 32 m is common.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Double differentiation of a sine displacement for amplitude; no matching statistic.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2a",
+    "specialist-2020-e1-1c"
+   ],
+   "basis": "Constant-deceleration stopping distance after km/h to m/s conversion; units trap.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-11",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2a"
+   ],
+   "basis": "Maximum height from v^2 = 2gh with g given; standard, distractors are factor slips.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2020-e2-5e",
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Speed from a(x) by integrating v dv/dx from rest, then a root; multi-step.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-13",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5ei",
+    "specialist-2018-e2-5eii"
+   ],
+   "basis": "Time as the integral of 1/v; the reciprocal-integrand slip gives a wrong answer.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5eii",
+    "specialist-2020-e2-5e"
+   ],
+   "basis": "Time to halve speed under a = -0.1v; log result with close distractors.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-15",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5d",
+    "specialist-2020-e2-5e"
+   ],
+   "basis": "Distance under velocity-proportional deceleration; same model type scored 35%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-16",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-1d"
+   ],
+   "basis": "Average speed needs total distance and a turning point, not displacement.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2e",
+    "specialist-2019-e2-5d",
+    "specialist-2020-e1-1c"
+   ],
+   "basis": "Two-stage constant-acceleration distance; the forces context in 2019 was harder.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5d",
+    "specialist-2019-e2-3bii"
+   ],
+   "basis": "Double integration with initial conditions to get x at t=pi; several steps.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-6-1-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Same skill (acceleration from v as a function of x via v dv/dx) and same written format as the verified 2023 item, which scored 45% of its 2 marks, with the v dv/dx form missed. This item is one chain-rule step with exp(-x), so it is a little easier. Judge b at 55 is slightly high; judge a at 40 underweights the direct match. 50 is the midpoint.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-6-1-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2020-e2-5e",
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Integrate a = 3x^2 with an initial condition, then solve for v at x=2.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

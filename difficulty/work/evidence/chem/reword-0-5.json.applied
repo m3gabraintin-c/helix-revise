@@ -1,0 +1,93 @@
+{
+  "patches": {
+    "chem-2020-wr-Q3ei": {
+      "skill": "Predicting the single product of oxidising a secondary alcohol, and which structures are valid.",
+      "examiner_note": "Many drew aldehydes and carboxylic acids as products, whereas candidates who laid out every option made fewer mistakes."
+    },
+    "chem-2020-wr-Q4a": {
+      "skill": "Writing the overall equation for a battery's recharge step, reversing the discharge direction.",
+      "examiner_note": "A common error was writing the overall reaction for the recharge step backwards."
+    },
+    "chem-2020-wr-Q4b": {
+      "skill": "Explaining how repeated recharging degrades a battery's performance."
+    },
+    "chem-2020-wr-Q4c": {
+      "skill": "Discussing the safety hazard of water reacting with lithium, backed by equations."
+    },
+    "chem-2020-wr-Q4d": {
+      "skill": "Judging whether carbon dioxide taken up on discharge is a concern on recharge, and justifying."
+    },
+    "chem-2020-wr-Q5a": {
+      "skill": "Writing a balanced equation for aerobic respiration of glucose."
+    },
+    "chem-2020-wr-Q5biii": {
+      "skill": "Explaining why humans cannot digest cellulose.",
+      "examiner_note": "Stating the enzyme's name was not needed; noting that the enzyme is absent or the substrate's shape does not fit also scored."
+    },
+    "chem-2020-wr-Q5c": {
+      "skill": "Calculating the energy content of a food sample from its nutrient masses and per-gram values.",
+      "examiner_note": "Most handled this well; a few did not round the final answer to two decimal places as the question asked."
+    },
+    "chem-2020-wr-Q5dii": {
+      "skill": "Showing which groups of an amino acid are protonated and where the charge sits."
+    },
+    "chem-2020-wr-Q6a": {
+      "skill": "Writing a balanced equation for incomplete combustion of methane to carbon monoxide."
+    },
+    "chem-2020-wr-Q6b": {
+      "skill": "Converting a gas amount from mass, then calculating pressure with the ideal gas relation.",
+      "examiner_note": "A frequent slip was failing to convert the temperature to kelvin."
+    },
+    "chem-2020-wr-Q6c": {
+      "skill": "Working out the energy lost to surroundings from fuel combustion and heating of water.",
+      "examiner_note": "Generally well handled; some candidates used the wrong density when converting the mass of water."
+    },
+    "chem-2020-wr-Q6d": {
+      "skill": "Comparing the environmental impact of methane from landfill and natural gas, with a similarity and a difference.",
+      "examiner_note": "Students often gave two good statements, but these rarely compared the environmental impacts of the two sources."
+    },
+    "chem-2020-wr-Q7a": {
+      "skill": "Explaining how heat and acid change egg protein structure, including why the yolk stays runny.",
+      "examiner_note": "Many did not link denaturation to placing the egg in hot water, and few named the bonds being disrupted."
+    },
+    "chem-2020-wr-Q7bi": {
+      "skill": "Explaining how chromatography separates a mixture of methyl esters through differing phase attractions.",
+      "examiner_note": "Clear dot points and highlighted key ideas helped; many lost marks by not organising the answer clearly."
+    },
+    "chem-2020-wr-Q7bii": {
+      "skill": "Ranking unsaturated fatty acids by melting point using trends in the data.",
+      "examiner_note": "Many ignored chain length, and some restricted answers to acids with recorded melting points."
+    },
+    "chem-2020-wr-Q7ci": {
+      "skill": "Deriving the formula and molar mass of a triglyceride built from fatty acids and glycerol.",
+      "examiner_note": "Mathematical slips were common but fell when candidates built the formula step by step from the reactants."
+    },
+    "chem-2020-wr-Q7cii": {
+      "skill": "Using a triglyceride's molar mass and double-bond count to find the mass of iodine needed.",
+      "examiner_note": "Many found the moles of double bonds hard, and forgot that iodine is diatomic."
+    },
+    "chem-2020-wr-Q8a": {
+      "skill": "Deciding whether a compound is an alcohol from the absence of an O–H signal in IR data.",
+      "examiner_note": "Many wrongly read the C–H absorption as an O–H peak; checking the Data Book range would have prevented this."
+    },
+    "chem-2020-wr-Q8c": {
+      "skill": "Choosing structural features consistent with 1H NMR chemical shifts and peak data.",
+      "examiner_note": "Some candidates forced their chosen structure to fit the data rather than reading the data directly."
+    },
+    "chem-2020-wr-Q9a": {
+      "skill": "Naming a safety step for working with chemicals, plus a hazard and precaution for the experiment."
+    },
+    "chem-2020-wr-Q9di": {
+      "skill": "Explaining, with particle collision ideas, how raising temperature speeds a reaction.",
+      "examiner_note": "Most earned the first mark, but many lacked precise wording, needing reference to time or frequency rather than just more collisions."
+    },
+    "chem-2020-wr-Q9e": {
+      "skill": "Naming two sources of error or improvements for a temperature-rate experiment.",
+      "examiner_note": "Many answers ignored the aim of the experiment, which was to find how temperature changed the reaction rate."
+    },
+    "chem-2020-wr-Q10a": {
+      "skill": "Describing a chemical test that distinguishes alcohol types through an observable change.",
+      "examiner_note": "Many treated the question as instrumental analysis and overlooked that a qualitative test needs an observation."
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+ "items": [
+  {
+   "id": "specialist-1-1-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "One-mark recall of converse and contrapositive with truth values. Judge a's 45 is too low for this demand. Judge b's reasoning holds: the only verified logic/proof entry is a 4-mark induction proof (52.5%), which is harder, so this item sits above it."
+  },
+  {
+   "id": "specialist-1-1-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counterexample must satisfy the hypothesis x^2 = 9; x = 0 and x = 9 fail it, leaving x = -3. The conceptual trap pulls it below the easy-recall level. No verified evidence matches this MCQ, so estimated from the MCQ base rate (56.8%) and the distractors."
+  },
+  {
+   "id": "specialist-1-1-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counterexample must lie in (0,1), where cubing shrinks the value. Students often test 2 and 3 first, and -0.5 fails the hypothesis. Midpoint of the two judges, anchored on the MCQ base rate. No verified evidence matches this MCQ."
+  },
+  {
+   "id": "specialist-1-2-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Divisibility of a linear combination. Substituting a = b = 3 eliminates three of the four options, which keeps it above the MCQ base rate. Judge a's test-based reasoning holds better than judge b's base-rate-only estimate. No verified evidence matches this MCQ."
+  },
+  {
+   "id": "specialist-1-2-23",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parity of n^2 + n + 1. Testing n = 0 or n = 1 and 2 removes some distractors, but eliminating 'prime' needs a larger value such as n = 4 (21), so students may guess. Between the two judges. No verified evidence matches this MCQ."
+  },
+  {
+   "id": "specialist-1-2-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "One-mark written proof by completing the square, a standard technique that needs a short justification. Verified evidence is only a 4-mark induction proof (52.5%), a weaker match, so the estimate sits above it and below the written mean (58.7%) on the justification step. Midpoint of the two judges."
+  }
+ ]
+}

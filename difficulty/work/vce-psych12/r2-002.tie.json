@@ -1,0 +1,24 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-acqu-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Tie-break: both judges used distinguish-type Units 3&4 items. The 2022 2-mark distinguish-with-examples item averaged 90 percent, and the 2020 4-mark differences item averaged 57.5 percent. A 3-mark item needing a definition and example for each type falls between them. Year 11 typical, so 65."
+  },
+  {
+   "id": "psych12a1-acqu-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q5",
+    "psychology-2021-mc-q4"
+   ],
+   "basis": "Tie-break: the Alzheimer and acetylcholine link is well taught, so judge a is right that it is familiar. Judge b is right that dopamine is a strong distractor. Pack neurotransmitter MCQs (2022 q5 at 39, 2024 q2 at 27) test synapse mechanics, not this recall, so they do not justify a low rating. Nervous system MCQ mean is 62.1. Settled at 65."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "id": "physics-2-4-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Five-part outline worth 1 mark; a full answer needs all five roles (gun, linac, booster, storage ring, beamlines) correct. Judge A's 35 and B's 50 bracket it; 40 reflects that a multi-part outline for one mark is usually scored below half. No verified statistic on synchrotron structure."
+  },
+  {
+   "id": "physics-2-4-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark conceptual explanation: gas molecules scatter electrons and sap energy. The core idea is widely understood, but answers that do not name collisions lose the mark. Judges gave 65 and 50; 60 is the midpoint leaning to A. No verified statistic on vacuum or beam loss."
+  },
+  {
+   "id": "physics-3-1-9",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q7",
+    "physics-2022-mc-Q9"
+   ],
+   "basis": "No verified statistic on inertia lurch. Same area (Newton's laws MCQs with misconception distractors): the 2022 Newton's third-law MCQs ran 47% and 52%. The forward-force distractor is the common misconception, so the item sits near the lower of the two judges' estimates (A 65, B 50)."
+  },
+  {
+   "id": "physics-3-1-17",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Same area (weight and g on a moon surface), but the verified item tests calculating g from mass and radius (86%), not mass versus weight. Mass is unchanged and weight is 128 N. The 13 kg distractor catches the mass-weight confusion, so it is below the 86% evidence. Judge A's 75 is slightly high; judge B's 55 wrongly treats the pack as having no same-area evidence."
+  },
+  {
+   "id": "physics-3-2-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Tie-break for judge B's evidence. The 2023 written item tests the same skill, time of flight, at 70% (1.4/2). Judge A's 2021-mc-Q10 tests choosing a vertical-motion graph, a different skill. This item is an MCQ with classic distractors (1.0 s for a missing factor of 2, 4.1 s for a missing sin 30), so it is set a little below 70. Confidence is medium because the format differs."
+  }
+ ]
+}

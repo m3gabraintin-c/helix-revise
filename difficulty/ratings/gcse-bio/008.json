@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/008.json",
+ "items": [
+  {
+   "id": "spr-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Condoms is the obvious STI prevention; other options are implausible.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "spr-4",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1-mark recall: removes pathogens; easy.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-spread-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Malaria/mosquito is very well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-spread-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Salmonella and food is a familiar link, and the other three pairs are clearly wrong for a triple cohort.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-spread-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Covering mouth for airborne virus is obvious.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-spread-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "HIV via body fluids is well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-spread-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cholera spread by contaminated water is core recall, and the scenario points to the answer; the mosquito option catches a few.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-spread-6",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three marks from many accepted measures, but each point needs a link to transmission, which some students leave out.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-spread-7",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The example mark is easy; the definition (carries a pathogen between hosts) is often stated loosely.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-spread-8",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall with many accepted answers (nets, insecticide, draining water), though some give only two distinct points.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "pdd-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Waxy cuticle is the classic physical defence.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pdd-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious symptoms.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pdd-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Magnesium deficiency causing chlorosis is a specification item; 'stunted growth' (the nitrate symptom) is a modest trap.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "pdd-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Only one mark, and it is easy to get by naming observation or a lab or testing kit.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-plant-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "TMV mosaic recall; distractors include rose black spot.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-plant-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rose black spot fungus is specified but some confuse with bacteria.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     76,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-plant-3",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nitrate for amino acids/protein; respiration or starch distractors tempting.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-plant-4",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antibacterial compounds clearly chemical; thorns and bark physical.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-plant-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The answer option itself says mimicry and fits the stem, so it is easy by elimination.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-plant-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open three-mark diagnosis-design question; students usually say 'send to a lab' but rarely give the fertiliser test or the distinct symptoms.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-plant-7",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two marks requires barrier idea for each; often vague.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-plant-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires phloem feeding and virus transmission; students often only say eat leaves.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     48,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bar-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mucus traps pathogens, standard.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bar-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lysozyme in tears is named recall; protease is a mild distractor.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "bar-3",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stomach acid kills pathogens.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bar-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1 mark, physical barrier or scab accepted.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-barr-1",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cilia waft mucus; distractors modest.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     83,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-barr-2",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nose hairs physical; others chemical/immune.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-barr-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Platelets forming a clot and scab is standard; the phagocytosis option catches a few.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-barr-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Smoking destroying cilia is well taught, and the correct option is the only full explanation.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-barr-5",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Acid kills pathogens, trivial.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-barr-6",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hairs and mucus easy, explain wording needed.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-barr-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Need breaks down bacterial cell wall; many say kills bacteria only.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-barr-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The clot, scab and barrier points are standard, but students often miss the platelet step or the explanation.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "imm-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core recall; the phagocyte option is the only real distractor.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "imm-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard definition and the other options are obviously unrelated.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "imm-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Memory lymphocytes is standard recall with weak distractors.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "imm-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One mark for an open describe question; most students mention antibody production, but some answer with phagocytosis.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-imm-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Phagocytosis well known.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-imm-2",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antitoxins neutralise toxins; some confuse.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-imm-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Complementary shape is a core idea, the correct option is clearly worded, and the distractors are weak.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-imm-4",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Memory lymphocyte option clear.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-imm-5",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Primary vs secondary response is known, but the 'first time' framing can make some students pick the reversed option D.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-imm-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark explanation; students usually get phagocytosis and antibodies but miss antitoxins or memory cells.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-imm-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Memory cells key; students often omit rapid antibody production.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     66,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-imm-8",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The 'different antigens' mark is common; the second mark (memory cells or antibodies not complementary) is often missing.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "vac-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dead/inactive pathogens standard.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vac-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The definition option is clearly correct and the distractors are absurd.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "vac-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Memory lymphocytes is standard; 'killing pathogens directly' traps some students.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "vac-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The single mark needs both an advantage and a disadvantage, but both are easy.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-vacc-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reachable by elimination, but 'kill remaining pathogens' is plausible to weaker students.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-vacc-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Flu mutation well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-vacc-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option is clearly distinct from implausible distractors.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-vacc-4",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The antigen idea is well taught; 'make antibodies directly' is a minor trap.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-vacc-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A simple percentage (89%) and comparison; a few students mis-calculate or misread the options.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-vacc-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark sequence; students usually cover antigens and memory cells but lose marks on the faster, larger secondary response.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g09-vacc-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Herd immunity explanation; vague answers common.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g09-vacc-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Suggest plus consequence; fairly accessible.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "abx-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antibiotics against bacteria, basic.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "abx-2",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Viruses inside cells; option wording clear.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

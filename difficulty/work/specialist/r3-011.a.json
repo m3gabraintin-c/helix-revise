@@ -1,0 +1,566 @@
+{
+ "items": [
+  {
+   "id": "specialist-7-2-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c",
+    "specialist-2019-e2-4d"
+   ],
+   "basis": "Cross product of two in-plane vectors then match an option; sign and coefficient slips are the main risk."
+  },
+  {
+   "id": "specialist-7-2-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-5b"
+   ],
+   "basis": "Unit-vector cross product recall; the sign of k x j is the trap, and same-area evidence is confounded."
+  },
+  {
+   "id": "specialist-7-2-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-5b"
+   ],
+   "basis": "Parallel vectors give the zero vector; the distractors 6 and 6i tempt students who forget the cross product."
+  },
+  {
+   "id": "specialist-7-2-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-5b",
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "Full 3D cross product with four sign-variant options; arithmetic slips are common."
+  },
+  {
+   "id": "specialist-7-2-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b"
+   ],
+   "basis": "Needs |a x b| = |a||b| sin and a.b = |a||b| cos to give tan = 1; two-step conceptual link."
+  },
+  {
+   "id": "specialist-7-2-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-5b"
+   ],
+   "basis": "Algebra with cross products (anticommutativity); the zero option is a strong distractor."
+  },
+  {
+   "id": "specialist-7-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9e",
+    "specialist-2019-e2-4c"
+   ],
+   "basis": "Triangle area from cross product magnitude; forgetting the half gives 6 as a distractor."
+  },
+  {
+   "id": "specialist-7-2-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b"
+   ],
+   "basis": "Needs sin from the given dot product, then the magnitude of the cross product; multi-step."
+  },
+  {
+   "id": "specialist-7-2-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c",
+    "specialist-2020-e1-5b"
+   ],
+   "basis": "Cross product plus a perpendicularity check by dot product; two short computations."
+  },
+  {
+   "id": "specialist-7-2-20",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-9e",
+    "specialist-2019-e2-4c"
+   ],
+   "basis": "Same skill as the parallelogram-area entries (cross product magnitude); the triangle adds the halving step."
+  },
+  {
+   "id": "specialist-7-2-21",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e2-4d"
+   ],
+   "basis": "Unit normal from a cross product: compute, take magnitude 9, normalise; same skill, similar demand."
+  },
+  {
+   "id": "specialist-7-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-5a",
+    "specialist-2020-e1-5b"
+   ],
+   "basis": "Uses a.(a x b) = 0 to find c; the perpendicularity trick is not obvious."
+  },
+  {
+   "id": "specialist-7-2-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b"
+   ],
+   "basis": "Angle from the cross product needs sine and an acute-angle check; the dot-product route is more familiar."
+  },
+  {
+   "id": "specialist-7-2-24",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-9e",
+    "specialist-2019-e2-4c"
+   ],
+   "basis": "Parallelogram area from two side vectors via the cross product; same skill and format as the matched entries."
+  },
+  {
+   "id": "specialist-7-2-25",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Conceptual justification with a counterexample, not a calculation; few students write a clear reason."
+  },
+  {
+   "id": "specialist-7-2-c1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-9e",
+    "specialist-2019-e2-4c"
+   ],
+   "basis": "Triangle area with vertices on the axes, so the cross product is simple; a one-mark routine item."
+  },
+  {
+   "id": "specialist-7-3-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4a"
+   ],
+   "basis": "Read a point and direction off a vector equation; the risk is a sign slip in the point."
+  },
+  {
+   "id": "specialist-7-3-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4a"
+   ],
+   "basis": "Direction from two points, then parametric components; coefficient errors on z are the trap."
+  },
+  {
+   "id": "specialist-7-3-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-4"
+   ],
+   "basis": "Check each option by solving one parameter consistently across three components."
+  },
+  {
+   "id": "specialist-7-3-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "Plane from a point and normal; the constant term is the usual slip (d = 12, not 0 or -12)."
+  },
+  {
+   "id": "specialist-7-3-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "Normal read directly from the coefficients of a Cartesian plane."
+  },
+  {
+   "id": "specialist-7-3-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-6",
+    "specialist-2019-e1-4"
+   ],
+   "basis": "Substitute line parameter into the plane, solve, then locate the point; three steps."
+  },
+  {
+   "id": "specialist-7-3-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "Parallel planes share a normal; the origin fixes the constant, and keeping 5 is the trap."
+  },
+  {
+   "id": "specialist-7-3-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4a"
+   ],
+   "basis": "Parallel test via direction ratios; option D is a scalar multiple of the given direction."
+  },
+  {
+   "id": "specialist-7-3-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b"
+   ],
+   "basis": "Dot product of direction vectors set to zero, then solve a linear equation in p."
+  },
+  {
+   "id": "specialist-7-3-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "Intercept form of a plane through three points, then clearing fractions; scaling slips are common."
+  },
+  {
+   "id": "specialist-7-3-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "Distance formula |d|/|n| needs the normal's magnitude; distractors 9 and 9/sqrt5 catch missed normalisation."
+  },
+  {
+   "id": "specialist-7-3-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4a"
+   ],
+   "basis": "Direction read from the coefficients of parametric equations; sign of the y component is the trap."
+  },
+  {
+   "id": "specialist-7-3-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4a"
+   ],
+   "basis": "Symmetric Cartesian form from point and direction; sign flips in the point coordinates."
+  },
+  {
+   "id": "specialist-7-3-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-6"
+   ],
+   "basis": "Needs parallelism (direction dot normal = 0) plus a point-not-in-plane check; two ideas combined."
+  },
+  {
+   "id": "specialist-7-3-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-4",
+    "specialist-2019-e1-6"
+   ],
+   "basis": "Three simultaneous equations from two line parameters, then a consistency check."
+  },
+  {
+   "id": "specialist-7-3-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4b"
+   ],
+   "basis": "Definition recall of skew lines; the 'neither parallel nor intersecting' option is clear once the idea is known."
+  },
+  {
+   "id": "specialist-7-3-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "d = r.n evaluated at the given point; a short dot product with a possible sign slip."
+  },
+  {
+   "id": "specialist-7-3-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9d"
+   ],
+   "basis": "Substitute the point into the plane and solve a linear equation for k."
+  },
+  {
+   "id": "specialist-7-3-19",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-4a"
+   ],
+   "basis": "Direction from two points then a vector equation; same skill as writing line equations, one mark."
+  },
+  {
+   "id": "specialist-7-3-20",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "Plane from three points via cross product and substitution; same skill, one mark but three points."
+  },
+  {
+   "id": "specialist-7-3-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-6"
+   ],
+   "basis": "Substitute the line into the plane and solve one linear equation for t."
+  },
+  {
+   "id": "specialist-7-3-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-4b"
+   ],
+   "basis": "Skew needs non-parallel directions plus an inconsistent system; more than the non-collision proof."
+  },
+  {
+   "id": "specialist-7-3-23",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e2-4b"
+   ],
+   "basis": "Angle from the scalar product with rounding to one decimal place; same skill, one mark."
+  },
+  {
+   "id": "specialist-7-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c",
+    "specialist-2023-e1-9d"
+   ],
+   "basis": "Point-to-plane distance formula; forgetting the normalising root is the common error."
+  },
+  {
+   "id": "specialist-7-3-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9d"
+   ],
+   "basis": "Perpendicular planes have perpendicular normals; a dot product set to zero, one linear step."
+  },
+  {
+   "id": "specialist-7-3-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-9c"
+   ],
+   "basis": "Plane equation plus a distance needing normalisation and rationalising; two linked steps."
+  },
+  {
+   "id": "specialist-7-4-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1bii",
+    "specialist-2020-e2-1c"
+   ],
+   "basis": "Differentiate the position vector and substitute t = 2; the scalar-speed distractor is a trap."
+  },
+  {
+   "id": "specialist-7-4-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Velocity then magnitude at t = 2; two steps, with sqrt(41) and 7 as distractors."
+  },
+  {
+   "id": "specialist-7-4-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii"
+   ],
+   "basis": "Second derivative with chain rule on trig functions; the factor of 4 is easily lost."
+  },
+  {
+   "id": "specialist-7-4-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-1d",
+    "specialist-2020-e2-1a"
+   ],
+   "basis": "Eliminate t using sin^2 + cos^2 = 1 and match the ellipse coefficients; swapped denominators are the trap."
+  },
+  {
+   "id": "specialist-7-4-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-1d",
+    "specialist-2020-e2-1a"
+   ],
+   "basis": "Substitute t = x + 1 directly into y = t^2; quick once the parameter is isolated."
+  },
+  {
+   "id": "specialist-7-4-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1bii",
+    "specialist-2020-e2-1c"
+   ],
+   "basis": "Integrate velocity twice with two constants fixed by r(0); sign of the constants is the trap."
+  },
+  {
+   "id": "specialist-7-4-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2a",
+    "specialist-2020-e1-1c"
+   ],
+   "basis": "Set the vertical velocity to zero (15 - 10t = 0); a standard projectile step."
+  },
+  {
+   "id": "specialist-7-4-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1c"
+   ],
+   "basis": "Total flight time (3 s) times horizontal velocity; distractor 30 m comes from using the half-time."
+  },
+  {
+   "id": "specialist-7-4-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1c"
+   ],
+   "basis": "Both components of velocity must vanish together; students who check only one get t = 0 or 2."
+  },
+  {
+   "id": "specialist-7-4-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii"
+   ],
+   "basis": "Speed of uniform circular motion needs the magnitude of the velocity; 2 and 25 are common slips."
+  },
+  {
+   "id": "specialist-7-4-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1c"
+   ],
+   "basis": "Dot product of r and its derivative, which equals half the derivative of |r|^2; conceptual step."
+  },
+  {
+   "id": "specialist-7-4-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii"
+   ],
+   "basis": "Substitute t = 1 and take the magnitude; 17 is the common forgot-the-root distractor."
+  },
+  {
+   "id": "specialist-7-4-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-4",
+    "specialist-2019-e1-6"
+   ],
+   "basis": "Equate components to find the collision time, then check positions; options are checkable."
+  },
+  {
+   "id": "specialist-7-4-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3d",
+    "specialist-2019-e1-5ai"
+   ],
+   "basis": "Component-wise derivative with a chain-rule factor of 2 on e^(2t); the factor is the common slip."
+  },
+  {
+   "id": "specialist-7-4-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1c",
+    "specialist-2020-e1-1c"
+   ],
+   "basis": "Integrate acceleration once from rest; a single constant fixed at zero."
+  },
+  {
+   "id": "specialist-7-4-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Velocity at t = 1 then arctan of the component ratio; 30 degrees is the swapped-ratio distractor."
+  },
+  {
+   "id": "specialist-7-4-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1d"
+   ],
+   "basis": "Motion is straight-line, so distance equals |r(2) - r(0)|; 14 and 5 are common errors."
+  },
+  {
+   "id": "specialist-7-4-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-1d",
+    "specialist-2020-e2-1a"
+   ],
+   "basis": "Use sec^2 - tan^2 = 1 and check the sign; y^2 - x^2 = 1 is the sign-flipped distractor."
+  }
+ ]
+}

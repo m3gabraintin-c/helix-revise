@@ -1,0 +1,174 @@
+{
+ "batch": "difficulty/batches/general/r3-010.json",
+ "disputes": [
+  {
+   "id": "general-6-4-8",
+   "a": {
+    "id": "general-6-4-8",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-28"
+    ],
+    "basis": "Counting the 1s in a 4x4 communication matrix; direct count, no algebra."
+   },
+   "b": {
+    "id": "general-6-4-8",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-28"
+    ],
+    "basis": "Counting the 1s in a 4x4 matrix is quick but error-prone across four close options."
+   }
+  },
+  {
+   "id": "general-6-4-10",
+   "a": {
+    "id": "general-6-4-10",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-28"
+    ],
+    "basis": "Reading one column of a communication matrix; a short lookup."
+   },
+   "b": {
+    "id": "general-6-4-10",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-27",
+     "general-2024-e1-28"
+    ],
+    "basis": "Reading a column for senders; the row-reading distractor catches students who mix up rows and columns."
+   }
+  },
+  {
+   "id": "general-6-4-20",
+   "a": {
+    "id": "general-6-4-20",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-9b"
+    ],
+    "basis": "Computing PM for a 2x2 matrix then describing the effect; calculation plus description."
+   },
+   "b": {
+    "id": "general-6-4-20",
+    "p": 78,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-9b"
+    ],
+    "basis": "Two-matrix product plus a short description; same skill as the 80% matrix-product item."
+   }
+  },
+  {
+   "id": "general-6-4-22",
+   "a": {
+    "id": "general-6-4-22",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-9c"
+    ],
+    "basis": "Dominance scores for all four players and a ranking; long multi-step written working."
+   },
+   "b": {
+    "id": "general-6-4-22",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-9c"
+    ],
+    "basis": "Row sums of D plus D squared and a ranking; the ranking item scored 70% but this needs more computation."
+   }
+  },
+  {
+   "id": "general-7-1-22",
+   "a": {
+    "id": "general-7-1-22",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-12bi"
+    ],
+    "basis": "Switching from car to train is one entry times the car count; the question wording is easy to misread."
+   },
+   "b": {
+    "id": "general-7-1-22",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "general-2023-e2-12bi"
+    ],
+    "basis": "One-step state calculation (90% item); the trap is which direction the switch goes."
+   }
+  },
+  {
+   "id": "general-7-1-23",
+   "a": {
+    "id": "general-7-1-23",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-12bi"
+    ],
+    "basis": "Writing the matrix and computing both branch totals after one week; two linked parts."
+   },
+   "b": {
+    "id": "general-7-1-23",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "general-2023-e2-12bi"
+    ],
+    "basis": "Write T then one-step state calculation for two branches; same skill as the 90% item plus matrix writing."
+   }
+  },
+  {
+   "id": "general-7-1-25",
+   "a": {
+    "id": "general-7-1-25",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-9c"
+    ],
+    "basis": "Two-step update with decimals; the answer needs one decimal place."
+   },
+   "b": {
+    "id": "general-7-1-25",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-9c"
+    ],
+    "basis": "One-step state product with three terms and rounding; same skill as the 70% state-finding item."
+   }
+  },
+  {
+   "id": "general-7-2-3",
+   "a": {
+    "id": "general-7-2-3",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-27"
+    ],
+    "basis": "Definition of a steady-state matrix as TS = S; the other options are close in form."
+   },
+   "b": {
+    "id": "general-7-2-3",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-27"
+    ],
+    "basis": "Recall of the steady-state condition TS = S."
+   }
+  }
+ ]
+}

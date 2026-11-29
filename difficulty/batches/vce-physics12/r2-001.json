@@ -1,0 +1,805 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics12a1-shc-27",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "written",
+   "prompt": "An electric heater of power 2400 W, which transfers all its energy to the water, is used to heat 5.0 kg of water at 15 °C for 4.0 minutes. Calculate the final temperature of the water. (c of water = 4180 J kg⁻¹ K⁻¹) (3 marks)",
+   "model_answer": "Q = Pt = 2400 × 240 = 5.76 × 10⁵ J [1]; ΔT = Q/(mc) = 576 000/(5.0 × 4180) = 27.6 K [1]; final temperature = 15 + 27.6 = 42.6 °C [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-shc-28",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "written",
+   "prompt": "Describe an experiment to determine the specific heat capacity of a metal block using an electric heater. Include the measurements made and how the result is calculated. (4 marks)",
+   "model_answer": "Measure the mass of the block with a balance [1]; heat it with an electric heater of known power (or measured voltage and current) for a measured time, recording the initial and final temperatures with a thermometer, with the block insulated to reduce losses [1]; calculate the energy supplied using Q = Pt (or VIt) and the temperature rise ΔT [1]; calculate c = Q/(mΔT) [1].",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-shc-29",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "written",
+   "prompt": "A 0.300 kg metal sample at 100.0 °C is placed in 0.200 kg of water at 20.0 °C in an insulated container. The final temperature is 26.0 °C. Calculate the specific heat capacity of the metal. (c of water = 4180 J kg⁻¹ K⁻¹) (4 marks)",
+   "model_answer": "Energy gained by water = 0.200 × 4180 × 6.0 = 5016 J [1]; energy lost by metal = 0.300 × c × 74.0 [1]; equate: 0.300 × c × 74.0 = 5016 [1]; c = 5016/22.2 = 226 J kg⁻¹ K⁻¹ [1].",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-shc-30",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "written",
+   "prompt": "A 500 W heater, with no energy losses, is used to raise the temperature of a 0.80 kg aluminium block by 45 K. Calculate the time the heater must be on. (c of aluminium = 900 J kg⁻¹ K⁻¹) (3 marks)",
+   "model_answer": "Q = mcΔT = 0.80 × 900 × 45 = 3.24 × 10⁴ J [1]; t = Q/P [1] = 32 400/500 = 64.8 s ≈ 65 s [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-sh-c1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Specific heat capacity",
+   "type": "mcq",
+   "prompt": "200 g of water at 80 °C is mixed with 300 g of water at 20 °C. Ignoring losses, the final temperature is:",
+   "options": [
+    "50 °C",
+    "44 °C",
+    "56 °C",
+    "40 °C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "How much energy is needed to melt 0.200 kg of ice at 0 °C? (latent heat of fusion of water = 3.34 × 10⁵ J kg⁻¹)",
+   "options": [
+    "6.68 × 10⁴ J",
+    "3.34 × 10⁵ J",
+    "1.67 × 10⁶ J",
+    "4.52 × 10⁵ J"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-2",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "Water is boiling at a steady 100 °C on a stove. According to the kinetic particle model, the energy supplied is being used to",
+   "options": [
+    "reduce the mass of the water",
+    "increase the average kinetic energy of the particles",
+    "increase the potential energy of the particles as the bonds between them are overcome",
+    "decrease the number of particles"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-3",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "Steam at 100 °C causes a more severe burn than the same mass of water at 100 °C because",
+   "options": [
+    "steam releases a large amount of latent heat as it condenses on the skin",
+    "steam has a lower specific heat capacity than water",
+    "steam conducts heat better than water",
+    "steam has a higher temperature"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-4",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "1 kg of ice at −10 °C is heated at a constant rate until it is steam at 110 °C. Which stage of the process takes the longest time? (c ice = 2100, c water = 4180 J kg⁻¹ K⁻¹; L fusion = 3.34 × 10⁵, L vaporisation = 2.26 × 10⁶ J kg⁻¹)",
+   "options": [
+    "warming the water from 0 °C to 100 °C",
+    "boiling the water to steam",
+    "warming the ice to 0 °C",
+    "melting the ice"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-5",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "How much energy is required to change 0.100 kg of ice at 0 °C to water at 20 °C? (L fusion = 3.34 × 10⁵ J kg⁻¹; c water = 4180 J kg⁻¹ K⁻¹)",
+   "options": [
+    "8.36 × 10³ J",
+    "3.34 × 10⁴ J",
+    "4.18 × 10⁴ J",
+    "4.18 × 10⁵ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-6",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "Calculate the energy required to change 0.300 kg of ice at −10.0 °C into steam at 100 °C. Data: c ice = 2100 J kg⁻¹ K⁻¹; c water = 4180 J kg⁻¹ K⁻¹; L fusion = 3.34 × 10⁵ J kg⁻¹; L vaporisation = 2.26 × 10⁶ J kg⁻¹. (4 marks)",
+   "model_answer": "Warm ice: 0.300 × 2100 × 10.0 = 6300 J; melt: 0.300 × 3.34 × 10⁵ = 100 200 J; warm water: 0.300 × 4180 × 100 = 125 400 J; vaporise: 0.300 × 2.26 × 10⁶ = 678 000 J; total = 909 900 J ≈ 9.10 × 10⁵ J.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-lat-7",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "A 0.0500 kg piece of ice at 0 °C is placed in 0.300 kg of water at 25.0 °C in an insulated container. Calculate the final temperature, assuming all the ice melts and no energy is lost. (L fusion = 3.34 × 10⁵ J kg⁻¹; c water = 4180 J kg⁻¹ K⁻¹) (4 marks)",
+   "model_answer": "Energy to melt ice = 0.0500 × 3.34 × 10⁵ = 16 700 J; melted ice then warms: 0.0500 × 4180 × T = 209T; warm water cools: 0.300 × 4180 × (25.0 − T) = 1254(25.0 − T); 16 700 + 209T = 31 350 − 1254T; 1463T = 14 650; T = 10.0 °C.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-lat-8",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "A block of ice at 0 °C is heated steadily. Using the kinetic particle model, explain why its temperature stays constant while it melts even though energy is being supplied. (3 marks)",
+   "model_answer": "Temperature depends on average kinetic energy of the particles; during melting the supplied energy is used to break the bonds holding particles in a fixed lattice, increasing their potential energy; the kinetic energy (and so temperature) does not change until all the ice has melted.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-lat-9",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "What is meant by the specific latent heat of fusion of a substance?",
+   "options": [
+    "The energy needed to melt 1 kg of the solid at its melting point without a change in temperature",
+    "The energy needed to raise 1 kg of the solid by 1 K",
+    "The energy needed to turn 1 kg of liquid into gas at its boiling point",
+    "The energy released when 1 kg of liquid cools by 1 K"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-10",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "Which is the correct SI unit for specific latent heat?",
+   "options": [
+    "J kg⁻¹ K⁻¹",
+    "J kg⁻¹",
+    "J K⁻¹",
+    "J kg"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-11",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "Calculate the energy needed to vaporise 0.500 kg of water at 100 °C. (L vaporisation = 2.26 × 10⁶ J kg⁻¹)",
+   "options": [
+    "1.13 × 10⁵ J",
+    "1.67 × 10⁵ J",
+    "1.13 × 10⁶ J",
+    "2.26 × 10⁶ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-12",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "What mass of ice at 0 °C can be melted by 1.67 × 10⁵ J of energy? (L fusion = 3.34 × 10⁵ J kg⁻¹)",
+   "options": [
+    "2.00 kg",
+    "0.0739 kg",
+    "0.250 kg",
+    "0.500 kg"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-13",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "On a graph of temperature against energy supplied for a substance heated at a constant rate, the horizontal sections represent",
+   "options": [
+    "changes of state, where energy goes into potential energy and temperature is constant",
+    "the substance not absorbing any energy",
+    "the specific heat capacity becoming zero because the substance is insulated",
+    "the particles stopping moving"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-14",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "The specific latent heat of vaporisation of water is much greater than its specific latent heat of fusion. The best explanation is that",
+   "options": [
+    "water particles are heavier in the gas phase",
+    "vaporisation completely separates the particles and also does work pushing back the atmosphere",
+    "water boils at a higher temperature than it melts, so the particles move faster",
+    "ice has already lost most of its bonds before it melts"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-15",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "How much energy is released when 0.250 kg of water at 0 °C freezes to ice at 0 °C? (L fusion = 3.34 × 10⁵ J kg⁻¹)",
+   "options": [
+    "1.05 × 10⁵ J",
+    "5.65 × 10⁵ J",
+    "8.35 × 10⁴ J",
+    "3.34 × 10⁵ J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-16",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "Evaporation of sweat cools the skin. According to the particle model, this is because",
+   "options": [
+    "the sweat particles gain energy from the air and become colder",
+    "evaporation increases the mass of the sweat",
+    "evaporating particles stop moving",
+    "the most energetic particles escape the liquid, lowering the average kinetic energy of those left"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-17",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "A 500 W heater supplies all its energy to 0.100 kg of ice at 0 °C. How long does it take to melt all the ice? (L fusion = 3.34 × 10⁵ J kg⁻¹)",
+   "options": [
+    "66.8 s",
+    "452 s",
+    "668 s",
+    "0.0150 s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-18",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "How much energy is released when 0.0200 kg of steam at 100 °C condenses to water at 100 °C? (L vaporisation = 2.26 × 10⁶ J kg⁻¹)",
+   "options": [
+    "6.68 × 10³ J",
+    "4.52 × 10⁴ J",
+    "8.36 × 10³ J",
+    "5.36 × 10⁴ J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-19",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "As liquid water at 0 °C freezes to ice at 0 °C, the internal energy of the water",
+   "options": [
+    "stays the same because the temperature is constant",
+    "decreases because the kinetic energy of the particles decreases",
+    "decreases because the potential energy of the particles decreases",
+    "increases because the particles become more ordered"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-20",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "A substance is heated by a constant power supply, and its temperature is plotted against time. The solid section of the graph is steeper than the liquid section. This is because the solid has",
+   "options": [
+    "a higher specific heat capacity than the liquid",
+    "a lower latent heat than the liquid",
+    "a higher mass than the liquid",
+    "a lower specific heat capacity than the liquid"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-21",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "Sublimation is the process in which a substance",
+   "options": [
+    "changes from gas to liquid",
+    "changes directly from solid to gas without becoming liquid",
+    "melts and then immediately boils",
+    "changes from liquid to solid"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-22",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "Ice cubes at 0 °C cool a drink more effectively than the same mass of water at 0 °C because the ice",
+   "options": [
+    "has a higher specific heat capacity",
+    "is a lower temperature",
+    "absorbs a large amount of latent heat as it melts",
+    "has more particles"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-23",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "What mass of steam at 100 °C must condense to water at 100 °C to release 1.13 × 10⁵ J? (L vaporisation = 2.26 × 10⁶ J kg⁻¹)",
+   "options": [
+    "0.0500 kg",
+    "0.338 kg",
+    "0.500 kg",
+    "0.0250 kg"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-24",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "mcq",
+   "prompt": "Calculate the energy released when 0.100 kg of steam at 100 °C is converted to water at 50.0 °C. (L vaporisation = 2.26 × 10⁶ J kg⁻¹; c water = 4180 J kg⁻¹ K⁻¹)",
+   "options": [
+    "2.26 × 10⁵ J",
+    "2.47 × 10⁵ J",
+    "2.09 × 10⁴ J",
+    "4.93 × 10⁵ J"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-lat-25",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "Define the specific latent heat of vaporisation of a substance and state its SI unit. (2 marks)",
+   "model_answer": "Specific latent heat of vaporisation is the energy required to change 1 kg of a liquid to a gas at its boiling point without a change in temperature [1]; unit J kg⁻¹ [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-lat-26",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "Steam of mass 0.0400 kg at 100 °C is bubbled into 0.500 kg of water at 20.0 °C in an insulated container. Assuming all the steam condenses and no energy is lost, calculate the final temperature of the water. (L vaporisation = 2.26 × 10⁶ J kg⁻¹; c water = 4180 J kg⁻¹ K⁻¹) (4 marks)",
+   "model_answer": "Energy released by condensing = 0.0400 × 2.26 × 10⁶ = 90 400 J [1]; energy released by condensed water cooling = 0.0400 × 4180 × (100 − T) [1]; energy gained by cool water = 0.500 × 4180 × (T − 20.0) [1]; equate: 90 400 + 167.2(100 − T) = 2090(T − 20.0), giving T = 66.0 °C [1].",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-lat-27",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "A sample of ice at −20 °C is heated at a constant rate until it becomes steam above 100 °C. Describe the shape of the graph of temperature against time. (4 marks)",
+   "model_answer": "Temperature rises steadily as ice warms to 0 °C [1]; a horizontal section at 0 °C while the ice melts [1]; a rise to 100 °C that is less steep than the ice section, as water has a higher specific heat capacity [1]; a longer horizontal section at 100 °C during boiling because L vaporisation is much greater than L fusion, then a steady rise as steam is heated [1].",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-lat-28",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "Ice at 0 °C is added to 0.250 kg of water at 30.0 °C to cool it to 0 °C. Calculate the mass of ice that must melt. Assume no energy is lost to the surroundings. (L fusion = 3.34 × 10⁵ J kg⁻¹; c water = 4180 J kg⁻¹ K⁻¹) (3 marks)",
+   "model_answer": "Energy released by water cooling = 0.250 × 4180 × 30.0 = 31 350 J [1]; energy absorbed by melting ice = mL, so 31 350 = m × 3.34 × 10⁵ [1]; m = 0.0939 kg [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-lat-29",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "A freezer removes energy at a constant rate of 150 W from 0.400 kg of water at 20.0 °C. Calculate the time taken for the water to cool and freeze completely to ice at 0 °C. (L fusion = 3.34 × 10⁵ J kg⁻¹; c water = 4180 J kg⁻¹ K⁻¹) (3 marks)",
+   "model_answer": "Energy to cool water = 0.400 × 4180 × 20.0 = 33 440 J; energy to freeze = 0.400 × 3.34 × 10⁵ = 133 600 J; total = 167 040 J [1]; t = E/P [1]; t = 167 040 ÷ 150 = 1.11 × 10³ s (about 18.6 minutes) [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-lat-30",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "A 0.100 kg block of ice at −20.0 °C is placed in 0.400 kg of water at 40.0 °C in an insulated container. Calculate the final temperature, assuming no energy is lost. (c ice = 2100 J kg⁻¹ K⁻¹; c water = 4180 J kg⁻¹ K⁻¹; L fusion = 3.34 × 10⁵ J kg⁻¹) (4 marks)",
+   "model_answer": "Energy to warm ice to 0 °C = 0.100 × 2100 × 20.0 = 4200 J; energy to melt = 0.100 × 3.34 × 10⁵ = 33 400 J; total 37 600 J, less than the 66 880 J available from cooling the water to 0 °C so all the ice melts [1]; energy to warm melted ice: 0.100 × 4180 × T = 418T [1]; energy released by warm water: 0.400 × 4180 × (40.0 − T) = 1672(40.0 − T) [1]; 37 600 + 418T = 66 880 − 1672T, giving T = 14.0 °C [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-physics12-lh-c1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Latent heat and phase change",
+   "type": "written",
+   "prompt": "How much energy is needed to turn 0.50 kg of ice at −10 °C into water at 20 °C?",
+   "model_answer": "About 2.2 × 10⁵ J",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "Which method of thermal energy transfer can occur across a vacuum?",
+   "options": [
+    "convection",
+    "radiation",
+    "conduction and convection",
+    "conduction"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-2",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "Metals are good thermal conductors mainly because",
+   "options": [
+    "they have a high specific heat capacity",
+    "their particles are closely packed and large",
+    "they contain delocalised electrons that transfer energy quickly",
+    "they are always at a higher temperature than non-metals"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-3",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "On a sunny afternoon at the beach, a breeze blows from the sea towards the land. This is best explained by",
+   "options": [
+    "warm air over the land rising and cooler, denser air from the sea moving in to replace it",
+    "radiation from the sea heating the land",
+    "the sea having a lower specific heat capacity than land",
+    "conduction of heat from the sand to the sea"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-4",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A wall of thickness 0.10 m conducts energy at a rate of 40 W for a given temperature difference. The wall is replaced by the same material of thickness 0.20 m with the same area and the same temperature difference. The rate of conduction becomes",
+   "options": [
+    "40 W",
+    "80 W",
+    "10 W",
+    "20 W"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-5",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "Double-glazed windows reduce heat loss mainly because",
+   "options": [
+    "glass reflects all infrared radiation",
+    "the trapped layer of air or vacuum between the panes is a poor conductor and limits convection",
+    "glass is a perfect insulator",
+    "the second pane increases the temperature of the room"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-6",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "A ceramic tile and a woollen carpet are both at room temperature (20 °C), yet the tile feels much colder to bare feet. Explain why. (3 marks)",
+   "model_answer": "The tile is a better thermal conductor than the carpet; energy is conducted from the warmer foot to the tile at a faster rate; skin temperature drops more quickly (and the carpet, a poor conductor, stays warm at the surface), so the tile feels colder even though both are at the same temperature.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ccr-7",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "A pot of water is heated on an electric stove element. Describe how energy is transferred from the element to the water at the top of the pot. (3 marks)",
+   "model_answer": "Energy is conducted from the element through the base of the pot to the water at the bottom; the heated water expands, becomes less dense and rises while cooler, denser water sinks, forming convection currents; this circulation transports energy throughout the water to the top.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ccr-8",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "A vacuum flask has a double-walled glass container with the space between the walls evacuated and the inner surfaces silvered, plus an insulating stopper. Identify the main mode of energy transfer that each feature reduces. (3 marks)",
+   "model_answer": "Evacuated space between the walls reduces conduction and convection (no particles to transfer energy); silvered surfaces reduce radiation (low emissivity, reflecting infrared); insulating stopper reduces conduction and convection at the opening (poor conductor and traps air).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ccr-9",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "Convection can occur only in",
+   "options": [
+    "solids and liquids",
+    "solids only",
+    "fluids (liquids and gases)",
+    "a vacuum"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-10",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "In a non-metal solid such as wood or glass, energy is conducted mainly by",
+   "options": [
+    "vibrations passed between neighbouring particles",
+    "delocalised electrons moving through the solid",
+    "bulk movement of heated material",
+    "electromagnetic waves travelling through the solid"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-11",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "Which surface is the best absorber of thermal radiation?",
+   "options": [
+    "white and glossy",
+    "polished silver",
+    "shiny aluminium foil",
+    "matt black"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-12",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A slab conducts energy at 30 W. The area is doubled while the thickness and the temperature difference stay the same. The rate of conduction becomes",
+   "options": [
+    "15 W",
+    "60 W",
+    "30 W",
+    "120 W"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-13",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A slab conducts energy at 25 W when the temperature difference across it is 10 K. If the temperature difference is increased to 20 K, with everything else unchanged, the rate becomes",
+   "options": [
+    "12.5 W",
+    "25 W",
+    "50 W",
+    "100 W"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-14",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "The rate of conduction is given by P = kAΔT/L. A glass pane has k = 0.80 W m⁻¹ K⁻¹, area 2.0 m², thickness 0.010 m and a temperature difference of 5.0 K across it. The rate of energy transfer is",
+   "options": [
+    "800 W",
+    "0.080 W",
+    "80 W",
+    "160 W"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-15",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A hot air balloon rises when its burner heats the air inside the envelope. This is because the heated air",
+   "options": [
+    "has more mass than the surrounding air",
+    "radiates energy upwards",
+    "has a greater specific heat capacity",
+    "expands and becomes less dense than the surrounding air"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-16",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "The heating element of an electric kettle is placed at the base because",
+   "options": [
+    "hot water sinks and carries energy to the cooler water above",
+    "heated water at the base rises while cooler water sinks, setting up convection currents",
+    "water is a good conductor so energy passes quickly upwards",
+    "the base radiates energy mainly upwards through the lid"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-17",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A split-system air conditioner used for cooling is mounted high on a wall. This is effective because",
+   "options": [
+    "cool air is less dense and rises to fill the room",
+    "warm air at floor level is conducted to the unit",
+    "cool air from the unit is denser and sinks, so warmer air rises and is drawn in to be cooled",
+    "radiation from the unit travels horizontally across the room"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-18",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "The SI unit of thermal conductivity, k, is",
+   "options": [
+    "W m⁻¹ K⁻¹",
+    "J kg⁻¹ K⁻¹",
+    "W m⁻² K",
+    "J m⁻¹ K⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-19",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of energy transfer mainly by convection?",
+   "options": [
+    "warmth felt on the face from the Sun",
+    "a metal spoon warming in hot tea",
+    "heat felt at the hand held beside a lamp",
+    "hot air rising from a bitumen road on a summer day"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-20",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "Fibreglass batts in a ceiling are effective insulators mainly because",
+   "options": [
+    "fibreglass is a perfect insulator",
+    "they trap many small pockets of air, which conducts poorly and cannot circulate easily",
+    "they reflect all convection currents back into the room",
+    "glass fibres absorb all the energy that reaches them"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-21",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "Which statement about thermal radiation from the Sun is correct?",
+   "options": [
+    "It is carried by particles in the upper atmosphere",
+    "It travels more slowly than visible light",
+    "It travels through space as electromagnetic waves at the speed of light",
+    "It reaches Earth only by convection currents in space"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-22",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "An object stays at a constant temperature in surroundings at the same temperature. For this object, thermal radiation is",
+   "options": [
+    "absorbed at the same rate as it is emitted",
+    "emitted but not absorbed",
+    "absorbed but not emitted",
+    "neither emitted nor absorbed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-23",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "As the temperature of a hot object increases, the rate at which it emits thermal radiation",
+   "options": [
+    "decreases",
+    "stays the same",
+    "increases only if its surface is shiny",
+    "increases"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-24",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A metal rod and a wooden rod of the same size are each heated at one end. The far end of the metal rod becomes warm much sooner because",
+   "options": [
+    "wood has a higher thermal conductivity",
+    "metal has a higher thermal conductivity",
+    "the metal rod is always at a higher temperature than the wooden rod",
+    "wood transfers energy mainly by radiation"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

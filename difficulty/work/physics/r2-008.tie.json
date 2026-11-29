@@ -1,0 +1,31 @@
+{
+ "items": [
+  {
+   "id": "physics-5-4-2",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q7"
+   ],
+   "basis": "Tie-break. Both judges cite the same verified entry, a 2020 MCQ on transformer behaviour with DC (16% correct, examiner note on forgetting the changing-flux requirement). Judge A's 30 leans on that figure but ignores that its key is unconfirmed; Judge B's 50 reads the same figure as a weaker item, which the 16% does not support. The key_unconfirmed flag means the 16% is not certain, but the examiner's misconception note is consistent with A being the key and the 16% belonging to it. Keep high confidence on the same skill and format, and settle at 35 to reflect the flag."
+  },
+  {
+   "id": "physics-5-4-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4b"
+   ],
+   "basis": "Tie-break. The cited 2023 item (45%, 2 marks) is a quantitative primary-current calculation, not a qualitative step-down choice, so it is a weak anchor and only puts a ceiling on the estimate. Judge A's 78 underweights the near-duplicate distractors B and D, which differ by one word and are a deliberate trap. Judge B's 55 is slightly low for a 1-mark qualitative MCQ with three clearly wrong options. Anchored on the MCQ base rate of 65.4 and adjusted down for the distractor design, settled at 62 (3-star band)."
+  },
+  {
+   "id": "physics-6-1-20",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Tie-break. Both judges cite the same verified entry (2022 written item on wavelength from frequency, mean 1.1 of 2 marks, 55%). Judge A's 65 treats the 1-mark, single-step version as easier than the matched item without a cited reason. Judge B's 52 is a little below the matched figure, and the exponent handling is routine. The question is one-step and worth 1 mark, so it sits slightly above the matched 55%. Settled at 60 (3-star band)."
+  }
+ ]
+}

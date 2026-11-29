@@ -1,0 +1,23 @@
+{
+ "items": [
+  {
+   "id": "specialist-challenge-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Short one-mark contrapositive proof; the closest verified proof item is a 4-mark induction proof (52.5% of marks) where students assumed index laws, so proof-writing is a common weakness but this item is much shorter."
+  },
+  {
+   "id": "specialist-challenge-10",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-6b",
+    "specialist-2023-e1-6a"
+   ],
+   "basis": "Same skill of mean and variance of sums of independent normals; 2023 students added standard deviations instead of variances (85%), and 2017 students miscalculated variance of a scaled sum (70%); the MCQ distractors target exactly these errors, so it is harder than the written versions."
+  }
+ ]
+}

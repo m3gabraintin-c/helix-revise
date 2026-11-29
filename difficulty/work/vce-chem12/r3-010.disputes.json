@@ -1,0 +1,126 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-010.json",
+ "disputes": [
+  {
+   "id": "chem12a2-wat-17",
+   "a": {
+    "id": "chem12a2-wat-17",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q7b",
+     "chem-2020-wr-Q6b"
+    ],
+    "basis": "Two-step energy-to-mass calculation using molar enthalpy and molar mass, with distractors from skipping steps or misplacing the mass."
+   },
+   "b": {
+    "id": "chem12a2-wat-17",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q12"
+    ],
+    "basis": "Two-step mole then mass calculation from kJ; the 2.46 g and 4070 g distractors catch inversion and unit errors."
+   }
+  },
+  {
+   "id": "chem12a2-wat-30",
+   "a": {
+    "id": "chem12a2-wat-30",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q8d",
+     "chem-2022-wr-Q6b"
+    ],
+    "basis": "Three-mark heat-exchange calculation needs equating heat lost and gained and solving a linear equation, which many Year 11 students find hard."
+   },
+   "b": {
+    "id": "chem12a2-wat-30",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q1ci"
+    ],
+    "basis": "Equal heat exchange solved algebraically for final temperature; specific-heat relation analog scored 60%."
+   }
+  },
+  {
+   "id": "chem12a2-sol-11",
+   "a": {
+    "id": "chem12a2-sol-11",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying the non-precipitating pair needs solubility knowledge with no matching verified skill in the pack."
+   },
+   "b": {
+    "id": "chem12a2-sol-11",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Must check four pairs for no precipitate, requiring solubility rules for several salts; no verified analog."
+   }
+  },
+  {
+   "id": "chem12a2-sol-18",
+   "a": {
+    "id": "chem12a2-sol-18",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q1e"
+    ],
+    "basis": "Explaining insolubility of calcium carbonate by lattice energy versus ion-dipole attraction needs a comparison of attractions that many students describe loosely."
+   },
+   "b": {
+    "id": "chem12a2-sol-18",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual comparison of lattice energy with ion-dipole attraction; distractors are clearly wrong."
+   }
+  },
+  {
+   "id": "chem12a2-sol-29",
+   "a": {
+    "id": "chem12a2-sol-29",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q2ci",
+     "chem-2023-mc-Q24"
+    ],
+    "basis": "Three-mark item asks for the balanced molecular equation with states, then the ionic equation and spectator cancellation, which is multi-stage equation writing."
+   },
+   "b": {
+    "id": "chem12a2-sol-29",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q2ci"
+    ],
+    "basis": "Balanced molecular equation with states, then ionic form and cancelling; balancing 3K+ and 3NO3- is error-prone."
+   }
+  },
+  {
+   "id": "chem12a2-bl-5",
+   "a": {
+    "id": "chem12a2-bl-5",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying the diprotic acid from formulas is recall of common acids with no matching verified skill."
+   },
+   "b": {
+    "id": "chem12a2-bl-5",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q23"
+    ],
+    "basis": "Diprotic identification from formula; the triprotic H3PO4 distractor is tempting; acidic-group analog scored 30%."
+   }
+  }
+ ]
+}

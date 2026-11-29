@@ -1,0 +1,799 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-5-3-13",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "In the slope field of dy/dx = x − 2y, the segments are horizontal along the line:",
+   "options": [
+    "y = 2x",
+    "x = 0",
+    "y = x/2",
+    "y = −x/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-14",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "In the slope field of dy/dx = y − 1, the line y = 1:",
+   "options": [
+    "is a vertical asymptote of all solutions",
+    "has segments of gradient 1",
+    "is never reached or touched by any segment",
+    "is an equilibrium solution with horizontal segments"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-15",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "The solution curves of the slope field for dy/dx = −x/y are:",
+   "options": [
+    "circles centred at the origin",
+    "straight lines through the origin",
+    "rectangular hyperbolas",
+    "parabolas"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-16",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "For dy/dx = 0.5y(4 − y), the solution with y(0) = 1:",
+   "options": [
+    "decreases and approaches 0",
+    "increases and approaches 4",
+    "increases without bound",
+    "remains constant at 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-17",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "In the slope field of dy/dx = y − x, every segment along the line y = x + 1 has gradient:",
+   "options": [
+    "0",
+    "−1",
+    "1",
+    "x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-18",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "Euler's method with h = 1 is applied to dy/dt = 0.2(30 − y), y(0) = 10. The estimate of y(2) is:",
+   "options": [
+    "18",
+    "14",
+    "16.8",
+    "17.2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-19",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "written",
+   "prompt": "Use Euler's method with h = 0.1 to estimate y(0.3) for dy/dx = x² + y, y(0) = 1.",
+   "model_answer": "y₁ = 1 + 0.1(0 + 1) = 1.1; y₂ = 1.1 + 0.1(0.01 + 1.1) = 1.211; y₃ = 1.211 + 0.1(0.04 + 1.211) = 1.3361. So y(0.3) ≈ 1.3361.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-20",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "written",
+   "prompt": "Euler's method is applied to dy/dx = e^x with y(0) = 1. Will the approximation over- or underestimate y(1)? Justify.",
+   "model_answer": "Underestimate. The exact solution y = e^x has d²y/dx² = e^x > 0, so it is concave up and the tangent-line steps lie below the curve.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-21",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "written",
+   "prompt": "Describe the main features of the slope field for dy/dx = y(3 − y).",
+   "model_answer": "Segments are horizontal along y = 0 and y = 3 (equilibrium solutions). Gradients are positive for 0 < y < 3 and negative for y > 3 and y < 0. Slopes depend only on y, so they are identical along any horizontal line; y = 3 is stable and y = 0 unstable.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-22",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "written",
+   "prompt": "Use Euler's method with h = 0.5 for dy/dx = 1/(1 + x²), y(0) = 0 to estimate y(1). Compare with the exact value.",
+   "model_answer": "y₁ = 0 + 0.5(1) = 0.5; y₂ = 0.5 + 0.5(1/1.25) = 0.9. Exact y(1) = tan⁻¹(1) = π/4 ≈ 0.785, so Euler overestimates by about 0.115.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-23",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "written",
+   "prompt": "For dy/dx = x/y, find the gradients of the slope field at (3, 2) and (−3, 2), and describe the symmetry of the slope field.",
+   "model_answer": "At (3, 2): 3/2 = 1.5. At (−3, 2): −3/2 = −1.5. Gradients at (x, y) and (−x, y) are negatives, so the slope field is symmetric (a reflection) about the y-axis.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-24",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "written",
+   "prompt": "Use Euler's method with h = 0.25 to estimate y(1) for dy/dx = 2y, y(0) = 1. Find the percentage error compared with the exact value.",
+   "model_answer": "Each step multiplies by 1 + 0.25 × 2 = 1.5, so y(1) ≈ 1.5⁴ = 5.0625. Exact value e² ≈ 7.389, so the error ≈ 2.33, about 31.5% of the exact value.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-25",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "written",
+   "prompt": "Use Euler's method with step size 0.5 to estimate y(2) for dy/dx = log_{e}(x), y(1) = 2. Give your answer to two decimal places.",
+   "model_answer": "y₁ = 2 + 0.5 log_{e}(1) = 2; y₂ = 2 + 0.5 log_{e}(1.5) ≈ 2 + 0.2027 = 2.20.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-c1",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "written",
+   "prompt": "Use Euler's method with step size 0.1 to estimate \\(y(0.2)\\) for \\(\\dfrac{dy}{dx} = x + y\\), \\(y(0) = 1\\).",
+   "model_answer": "\\(y(0.2) \\approx 1.22\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-1",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A tank holds 100 L of pure water. Brine with 0.5 kg/L of salt enters at 4 L/min and the well-mixed solution leaves at 4 L/min. If Q kg is the salt at time t minutes, then:",
+   "options": [
+    "dQ/dt = 2 − 4Q",
+    "dQ/dt = 0.5 − Q/100",
+    "dQ/dt = 2 − Q/100",
+    "dQ/dt = 2 − Q/25"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-2",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "For the tank modelled by dQ/dt = 2 − Q/25 with Q(0) = 0, the long-term amount of salt is:",
+   "options": [
+    "50 kg",
+    "100 kg",
+    "2 kg",
+    "25 kg"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-3",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "The solution of dQ/dt = 2 − Q/25 with Q(0) = 0 is:",
+   "options": [
+    "Q = 50e^(−t/25)",
+    "Q = 50(1 − e^(−t/25))",
+    "Q = 50(1 − e^(−25t))",
+    "Q = 2(1 − e^(−t/25))"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-4",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A tank initially contains 200 L of solution. Liquid flows in at 5 L/min and out at 3 L/min. The volume after t minutes is:",
+   "options": [
+    "V = 200 + 5t",
+    "V = 200 − 2t",
+    "V = 200 + 2t",
+    "V = 200 + 8t"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-5",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A tank initially contains 200 L. Brine of 0.2 kg/L enters at 5 L/min and the mixture leaves at 3 L/min. The differential equation for the salt Q kg is:",
+   "options": [
+    "dQ/dt = 1 − 3Q/200",
+    "dQ/dt = 1 − 5Q/(200 + 2t)",
+    "dQ/dt = 0.2 − 3Q/(200 + 2t)",
+    "dQ/dt = 1 − 3Q/(200 + 2t)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-6",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A 500 L tank contains 50 kg of dissolved salt. Pure water enters at 20 L/min and the mixture leaves at 20 L/min. The amount of salt after t minutes is:",
+   "options": [
+    "Q = 50e^(−t/25)",
+    "Q = 50e^(−20t)",
+    "Q = 50 − 0.04t",
+    "Q = 50e^(−t/500)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-7",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "For Q = 50e^(−t/25), the time for the amount of salt to halve is closest to:",
+   "options": [
+    "12.5 minutes",
+    "17.3 minutes",
+    "34.7 minutes",
+    "25 minutes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-8",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "For the tank modelled by dQ/dt = 2 − Q/25 in a 100 L tank, the concentration of salt approaches:",
+   "options": [
+    "2 kg/L",
+    "0.25 kg/L",
+    "0.5 kg/L",
+    "50 kg/L"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-9",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "In the model dQ/dt = 3 − Q/20, with Q in grams and t in minutes, the term Q/20 represents:",
+   "options": [
+    "the concentration of salt in the tank, in g/L",
+    "the rate at which salt enters, in g/min",
+    "the volume of the tank, in litres",
+    "the rate at which salt leaves the tank, in g/min"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-10",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A tank holds 100 L. Liquid enters at 2 L/min and leaves at 4 L/min. The tank is empty after:",
+   "options": [
+    "50 minutes",
+    "25 minutes",
+    "100 minutes",
+    "33.3 minutes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-11",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A pie cools according to dT/dt = −0.1(T − 25), where T is in °C. In the long term, T approaches:",
+   "options": [
+    "0°C",
+    "25°C",
+    "0.1°C",
+    "−25°C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-12",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A drug is infused at 5 mg/h and eliminated at a rate of 0.2A mg/h, where A mg is the amount in the body. The long-term amount is:",
+   "options": [
+    "5 mg",
+    "1 mg",
+    "25 mg",
+    "0.04 mg"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-13",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "For dA/dt = 5 − 0.2A with A(0) = 0, the time for A to reach 20 mg is:",
+   "options": [
+    "0.2 log_{e}(5) hours",
+    "5 log_{e}(4) hours",
+    "5 log_{e}(5/4) hours",
+    "5 log_{e}(5) hours"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-14",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "Water drains from a tank so that dh/dt = −0.5√h, where h is in metres and t in minutes. If h(0) = 16, the tank empties at t equal to:",
+   "options": [
+    "16 minutes",
+    "8 minutes",
+    "32 minutes",
+    "4 minutes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-15",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "For Q = 50(1 − e^(−t/25)), correct to one decimal place, the amount of salt after 25 minutes is:",
+   "options": [
+    "18.4 kg",
+    "31.6 kg",
+    "50.0 kg",
+    "25.0 kg"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-16",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A 100 L tank initially contains 60 L of water. Water enters at 3 L/min and leaves at 2 L/min. The tank starts to overflow after:",
+   "options": [
+    "20 minutes",
+    "33.3 minutes",
+    "40 minutes",
+    "100 minutes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-17",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "A 1000 L tank contains 20 kg of salt. Brine of 0.1 kg/L enters at 10 L/min and the mixture leaves at 10 L/min. The amount of salt at time t is:",
+   "options": [
+    "Q = 100 − 20e^(−t/100)",
+    "Q = 20 + 80e^(−t/100)",
+    "Q = 100 + 80e^(−t/100)",
+    "Q = 100 − 80e^(−t/100)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-18",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "mcq",
+   "prompt": "In a mixing model, writing the outflow rate of salt as (Q/V) × (outflow rate) assumes that:",
+   "options": [
+    "the solution is perfectly mixed at all times",
+    "the volume of the tank is constant",
+    "no salt enters the tank",
+    "the inflow and outflow rates are equal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-19",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "written",
+   "prompt": "A 400 L tank initially contains pure water. Brine of 0.25 kg/L enters at 8 L/min and the mixture leaves at 8 L/min. Find Q(t), the salt in kg, and the amount after 50 minutes.",
+   "model_answer": "dQ/dt = 2 − 8Q/400 = 2 − Q/50. Solving with Q(0) = 0 gives Q = 100(1 − e^(−t/50)). Q(50) = 100(1 − e^(−1)) ≈ 63.2 kg.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-20",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "written",
+   "prompt": "A 100 L tank contains 10 kg of salt. Pure water enters at 3 L/min and the mixture leaves at 5 L/min. Write and solve the differential equation for Q kg of salt for 0 ≤ t < 50.",
+   "model_answer": "V = 100 − 2t, so dQ/dt = −5Q/(100 − 2t). Separating: log_{e} Q = (5/2)log_{e}(100 − 2t) + c. With Q(0) = 10, Q = 10((100 − 2t)/100)^(5/2).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-21",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "written",
+   "prompt": "For the tank with Q = 100(1 − e^(−t/50)), find the exact time at which there is 75 kg of salt in the tank.",
+   "model_answer": "1 − e^(−t/50) = 0.75 gives e^(−t/50) = 0.25, so t = 50 log_{e}(4) = 100 log_{e}(2) ≈ 69.3 minutes.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-22",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "written",
+   "prompt": "A drug is given by drip at 10 mg/h and is removed from the body at a rate of 0.25A mg/h. If A(0) = 0, find A(t) and the steady-state amount.",
+   "model_answer": "dA/dt = 10 − 0.25A. Solving gives A = 40(1 − e^(−0.25t)). As t → ∞, A → 40 mg.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-23",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "written",
+   "prompt": "State two assumptions commonly made when modelling salt in a tank with dQ/dt = (rate in) − (rate out).",
+   "model_answer": "The solution is perfectly (instantaneously) mixed, so the concentration is uniform at Q/V. The flow rates and inflow concentration are constant, and salt is neither created nor destroyed in the tank.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-24",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "written",
+   "prompt": "A cake at 180°C is placed in a 20°C room and cools according to dT/dt = −k(T − 20). After 10 minutes it is 100°C. Find k exactly and the time when the cake reaches 30°C.",
+   "model_answer": "T = 20 + 160e^(−kt). 80 = 160e^(−10k) gives k = log_{e}(2)/10 ≈ 0.0693. For 30°C: e^(−kt) = 1/16, so t = 4 × 10 = 40 minutes.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-25",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "written",
+   "prompt": "A retiree's superannuation balance $A changes according to dA/dt = 0.04A − 20 000 (t in years), with A(0) = 400 000. Find A(t) and when the balance runs out.",
+   "model_answer": "Equilibrium is A = 500 000, so A = 500 000 + (400 000 − 500 000)e^(0.04t) = 500 000 − 100 000e^(0.04t). A = 0 when e^(0.04t) = 5, so t = 25 log_{e}(5) ≈ 40.2 years.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-4-c1",
+   "topic": "Differential equations",
+   "subtopic": "Mixing problems and rate models",
+   "type": "written",
+   "prompt": "A tank holds 100 L of water containing 10 kg of salt. Brine with 0.2 kg/L flows in at 5 L/min and the mixture flows out at 5 L/min. Find \\(Q\\), the salt in kg after \\(t\\) minutes.",
+   "model_answer": "\\(Q = 20 - 10e^{-t/20}\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-1",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle moves in a straight line with velocity v = 2x + 1 m/s, where x is its displacement in metres. Find its acceleration when x = 1.",
+   "options": [
+    "6 m/s²",
+    "2 m/s²",
+    "3 m/s²",
+    "12 m/s²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-2",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT a correct expression for the acceleration of a particle moving in a straight line?",
+   "options": [
+    "d/dx(½v²)",
+    "dv/dx",
+    "dv/dt",
+    "d²x/dt²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-3",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle has acceleration a = 6t − 4 m/s² and velocity 2 m/s at t = 0. Find its velocity at t = 2.",
+   "options": [
+    "4 m/s",
+    "8 m/s",
+    "6 m/s",
+    "10 m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-4",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle has acceleration a = −4x m/s² and is momentarily at rest when x = 3 m. Find its speed when it passes through x = 0.",
+   "options": [
+    "3 m/s",
+    "12 m/s",
+    "36 m/s",
+    "6 m/s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-5",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle moves so that a = 2v, with v = 1 m/s when t = 0. Which expression gives v in terms of t?",
+   "options": [
+    "v = e^(2t)",
+    "v = 1 + 2t",
+    "v = e^(t/2)",
+    "v = 2e^(2t)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-6",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle moves with acceleration a = −v² m/s², and v = 4 m/s when x = 0. Which expression gives v in terms of x?",
+   "options": [
+    "v = 4e^(x)",
+    "v = 4e^(−x)",
+    "v = 4/(1 + 4x)",
+    "v = 4 − x"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-7",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "The velocity of a particle satisfies v² = 9 − x². Find its acceleration in terms of x.",
+   "options": [
+    "a = −2x",
+    "a = −x/√(9 − x²)",
+    "a = −x",
+    "a = 9 − x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-8",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle starts at the origin and has velocity v = 3t² − 12t m/s for t ≥ 0. Find the distance it travels in the first 5 seconds.",
+   "options": [
+    "25 m",
+    "32 m",
+    "57 m",
+    "39 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-9",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "The displacement of a particle is x = 4 sin(2t) metres. What is the maximum magnitude of its acceleration?",
+   "options": [
+    "16 m/s²",
+    "4 m/s²",
+    "8 m/s²",
+    "32 m/s²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-10",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A car travelling at 72 km/h on the Monash Freeway brakes with constant deceleration 5 m/s². How far does it travel before stopping?",
+   "options": [
+    "4 m",
+    "40 m",
+    "80 m",
+    "518.4 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-11",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A ball is thrown vertically upwards from ground level at 14.7 m/s. Find its maximum height, ignoring air resistance.",
+   "options": [
+    "1.5 m",
+    "7.35 m",
+    "11.025 m",
+    "22.05 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-12",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle has acceleration a = x + 1 m/s² and starts from rest at x = 0. Find its speed when x = 2.",
+   "options": [
+    "2 m/s",
+    "4 m/s",
+    "8 m/s",
+    "2√2 m/s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-13",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle moves with velocity v = 1/(x + 2) m/s, starting at x = 0 when t = 0. How long does it take to reach x = 2?",
+   "options": [
+    "6 s",
+    "2 s",
+    "4 s",
+    "8 s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-14",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How long does it take for the speed to halve?",
+   "options": [
+    "5 s",
+    "10 log_{e}(2) ≈ 6.93 s",
+    "10 s",
+    "log_{e}(2)/10 ≈ 0.069 s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-15",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How far does it travel while slowing to 10 m/s?",
+   "options": [
+    "50 m",
+    "69.3 m",
+    "100 m",
+    "200 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-16",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle has displacement x = t² − 4t metres. Find its average speed over 0 ≤ t ≤ 4.",
+   "options": [
+    "0 m/s",
+    "1 m/s",
+    "4 m/s",
+    "2 m/s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-17",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A tram accelerates uniformly from rest at 3 m/s² for 4 s, then decelerates uniformly to rest over the next 6 s. Find the total distance travelled.",
+   "options": [
+    "60 m",
+    "24 m",
+    "36 m",
+    "120 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-18",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "mcq",
+   "prompt": "A particle has acceleration a = cos(t), with v = 0 and x = 0 at t = 0. Find its position at t = π.",
+   "options": [
+    "0 m",
+    "2 m",
+    "1 m",
+    "π m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-19",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "written",
+   "prompt": "A particle moves with velocity v = e^(−x) m/s. Find its acceleration in terms of x.",
+   "model_answer": "a = v dv/dx = e^(−x) × (−e^(−x)) = −e^(−2x) m/s².",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-20",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "written",
+   "prompt": "A particle has acceleration a = 3x² m/s² and velocity 2 m/s at x = 0, moving in the positive direction. Find its velocity at x = 2.",
+   "model_answer": "½v² = x³ + c, and v = 2 at x = 0 gives c = 2, so v² = 2x³ + 4. At x = 2, v² = 20 and v = 2√5 ≈ 4.47 m/s.",
+   "marks": 1
+  }
+ ]
+}

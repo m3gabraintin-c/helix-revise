@@ -1,0 +1,548 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-stru-21",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Basic lobe recall, close to the 81% key-knowledge MCQ result."
+  },
+  {
+   "id": "psych12a1-stru-22",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2"
+   ],
+   "basis": "Structure-naming recall; 72% on a similar nervous system MCQ."
+  },
+  {
+   "id": "psych12a1-stru-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4"
+   ],
+   "basis": "Tissue-type recall for corpus callosum; similar MCQ at 72%."
+  },
+  {
+   "id": "psych12a1-stru-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Region-to-memory attribution; 47% on a memory-region MCQ, lobe location is harder to recall."
+  },
+  {
+   "id": "psych12a1-stru-25",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Single-step cortical function MCQ; similar nervous system MCQ at 64%."
+  },
+  {
+   "id": "psych12a1-stru-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q1"
+   ],
+   "basis": "Sulcus name recall with a plausible adjacent-groove distractor."
+  },
+  {
+   "id": "psych12a1-stru-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "One-mark interpretation of motor cortex map; related somatic pathway item at 58%."
+  },
+  {
+   "id": "psych12a1-stru-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Wernicke's area lobe recall; region-attribution item at 47%."
+  },
+  {
+   "id": "psych12a1-stru-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Two-mark contralateral explanation; related written nervous-system item at 58%."
+  },
+  {
+   "id": "psych12a1-stru-30",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1a",
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Cerebellum role in skill learning; procedural-memory item 50%, cerebellum MCQ 64%."
+  },
+  {
+   "id": "psych12a1-stru-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a"
+   ],
+   "basis": "Two-mark circadian/hypothalamus link; circadian item scored 70%."
+  },
+  {
+   "id": "psych12a1-stru-32",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Requires bilateral auditory pathway reasoning, few close matches; memory-area written item at 47%."
+  },
+  {
+   "id": "psych12a1-stru-33",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Three-mark split-brain pathway explanation; multi-step pathway item at 58%."
+  },
+  {
+   "id": "psych12a1-stru-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21",
+    "psychology-2021-e2-6a"
+   ],
+   "basis": "Interpreting hippocampus evidence; region MCQ 47%, hippocampal damage item 33%."
+  },
+  {
+   "id": "psych12a1-stru-35",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Three-mark myelin speed explanation; related neurotransmission item at 58%."
+  },
+  {
+   "id": "psych12a1-stru-36",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2024-mc-q4"
+   ],
+   "basis": "Four marks across two structures; written item 58%, brain-function MCQ 71%."
+  },
+  {
+   "id": "psych12a1-stru-37",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q40"
+   ],
+   "basis": "Amygdala and prefrontal interaction; amygdala MCQ at 72% but four-mark explanation is harder."
+  },
+  {
+   "id": "psych12a1-stru-38",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2024-mc-q1"
+   ],
+   "basis": "Four lobe names and functions; lobe MCQ 81%, nervous system MCQ 61%."
+  },
+  {
+   "id": "psych12a1-stru-39",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2"
+   ],
+   "basis": "Pons bridge recall with mostly distinct distractors; similar structure MCQ 72%."
+  },
+  {
+   "id": "vce-psych12-sf-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Wernicke's aphasia symptom with a Broca-type distractor; region MCQ 64%."
+  },
+  {
+   "id": "psych12a1-neur-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Pruning definition; plasticity-term written item 47%."
+  },
+  {
+   "id": "psych12a1-neur-2",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q36"
+   ],
+   "basis": "LTP definition; LTP-related MCQ at 56%."
+  },
+  {
+   "id": "psych12a1-neur-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q7"
+   ],
+   "basis": "Adolescent prefrontal development recall; related brain-development MCQ at 62%."
+  },
+  {
+   "id": "psych12a1-neur-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q36"
+   ],
+   "basis": "Adaptive rerouting concept after stroke; plasticity MCQ at 56%."
+  },
+  {
+   "id": "psych12a1-neur-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Sprouting definition; distractors plausible, neural-structure MCQ at 39%."
+  },
+  {
+   "id": "psych12a1-neur-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "Three-mark application of plasticity to learning; procedural written item at 60%."
+  },
+  {
+   "id": "psych12a1-neur-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-8"
+   ],
+   "basis": "Two adolescent changes plus risk link; adolescent extended response at 43%."
+  },
+  {
+   "id": "psych12a1-neur-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Two-mark LTP versus LTD contrast; LTD definition at 47%."
+  },
+  {
+   "id": "psych12a1-neur-9",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Plasticity definition with clearly wrong distractors; similar nervous MCQ 88%."
+  },
+  {
+   "id": "psych12a1-neur-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Myelination effect on transmission speed; nervous-system MCQ at 84%."
+  },
+  {
+   "id": "psych12a1-neur-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Interpreting a correlational neuroimaging conclusion; region MCQ at 47%."
+  },
+  {
+   "id": "psych12a1-neur-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q36"
+   ],
+   "basis": "Cross-modal reorganisation is advanced; plasticity MCQ at 56%."
+  },
+  {
+   "id": "psych12a1-neur-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Use-it-or-lose-it concept; nervous-system MCQ at 84%."
+  },
+  {
+   "id": "psych12a1-neur-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Enriched environment shows structural change; nervous-system MCQ 88%."
+  },
+  {
+   "id": "psych12a1-neur-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Pruning and myelination pattern; plausible distractors, related MCQ at 64%."
+  },
+  {
+   "id": "psych12a1-neur-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Critical-period definition; plausible distractor on synapse formation."
+  },
+  {
+   "id": "psych12a1-neur-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Child plasticity advantage; similar nervous MCQ at 64%."
+  },
+  {
+   "id": "psych12a1-neur-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q36"
+   ],
+   "basis": "Maladaptive plasticity in phantom limb; plasticity MCQ at 56%, two close options."
+  },
+  {
+   "id": "psych12a1-neur-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Hebb's principle recall; related learning MCQ at 64%."
+  },
+  {
+   "id": "psych12a1-neur-20",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Synaptic pruning pattern in adolescence; nervous MCQ at 64%."
+  },
+  {
+   "id": "psych12a1-neur-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q2"
+   ],
+   "basis": "Oligodendrocyte versus Schwann cell distinction; cellular-components MCQ at 27%."
+  },
+  {
+   "id": "psych12a1-neur-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q1"
+   ],
+   "basis": "Timing of cortical neurogenesis; neural functioning MCQ at 61%, distractors plausible."
+  },
+  {
+   "id": "psych12a1-neur-23",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Neurogenesis term recall; nervous MCQ at 88%."
+  },
+  {
+   "id": "psych12a1-neur-24",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Least-likely-option reasoning on plasticity; nervous MCQ at 84%."
+  },
+  {
+   "id": "psych12a1-neur-25",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Lifespan plasticity statement; distractors are clearly absolute, related MCQ 64%."
+  },
+  {
+   "id": "psych12a1-neur-26",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "One-mark example of adult brain change; procedural-memory item at 60%."
+  },
+  {
+   "id": "psych12a1-neur-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "Two-mark use-it-or-lose-it explanation; procedural item at 60%."
+  },
+  {
+   "id": "psych12a1-neur-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3b"
+   ],
+   "basis": "Two-mark myelination-to-skill link; related written item at 58%."
+  },
+  {
+   "id": "psych12a1-neur-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Causation limitation of a correlational study; evaluation item at 35%."
+  },
+  {
+   "id": "psych12a1-neur-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Four-mark compare-and-example response; extended plasticity-based response at 44%."
+  },
+  {
+   "id": "psych12a1-neur-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Critical period and second-language fluency; critical-period MCQ at 64%."
+  },
+  {
+   "id": "psych12a1-neur-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Three-mark pruning link to childhood stimulation; written sleep-effects item at 42%."
+  },
+  {
+   "id": "psych12a1-neur-33",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Four-mark evaluation using two neuro sources; extended response at 44%."
+  },
+  {
+   "id": "psych12a1-neur-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Four-mark neuron replacement limits; written brain-function item at 40%."
+  },
+  {
+   "id": "psych12a1-neur-35",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "Two-mark adult plasticity explanation; procedural item at 60%."
+  },
+  {
+   "id": "psych12a1-neur-36",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Monocular-deprivation critical period; one option is clearly distinct from the others."
+  },
+  {
+   "id": "psych12a1-neur-37",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Sensory substitution as plasticity; distractors clearly wrong, nervous MCQ 64%."
+  },
+  {
+   "id": "psych12a1-neur-38",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "Two-mark spaced-practice explanation; procedural item at 60%, mechanism less familiar."
+  },
+  {
+   "id": "psych12a1-neur-39",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Three-mark correlation limitation; evaluation item at 35%."
+  },
+  {
+   "id": "vce-psych12-np-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q40"
+   ],
+   "basis": "Adolescent risk-taking via reward-system development; amygdala MCQ at 72%, PFC timing less familiar."
+  }
+ ]
+}

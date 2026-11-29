@@ -1,0 +1,154 @@
+{
+ "batch": "difficulty/batches/general/r3-013.json",
+ "disputes": [
+  {
+   "id": "general-8-3-13",
+   "a": {
+    "id": "general-8-3-13",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-33"
+    ],
+    "basis": "Edge count of K3,4 is 3x4; a counting step, close to the 75% degree-sum item."
+   },
+   "b": {
+    "id": "general-8-3-13",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-33"
+    ],
+    "basis": "Edge count of K3,4 needs the complete bipartite definition; formula is short but notation is unfamiliar."
+   }
+  },
+  {
+   "id": "general-8-3-25",
+   "a": {
+    "id": "general-8-3-25",
+    "p": 75,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-14a"
+    ],
+    "basis": "Cut capacity sums forward edges only (12+9+4=25); same cut-value skill, one step."
+   },
+   "b": {
+    "id": "general-8-3-25",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-14a"
+    ],
+    "basis": "Cut value must exclude the back edge (answer 25, not 18)."
+   }
+  },
+  {
+   "id": "general-8-4-1",
+   "a": {
+    "id": "general-8-4-1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-14a"
+    ],
+    "basis": "Minimum completion (12 weeks) by critical-path analysis; the written completion-time item ran 0.7."
+   },
+   "b": {
+    "id": "general-8-4-1",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-14e",
+     "general-2024-e2-15d"
+    ],
+    "basis": "Forward pass to minimum completion 12; distractor 21 is the total of durations."
+   }
+  },
+  {
+   "id": "general-8-4-9",
+   "a": {
+    "id": "general-8-4-9",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-15e"
+    ],
+    "basis": "Critical path needs comparing path lengths (11 vs 12); the critical/float item ran 0.1."
+   },
+   "b": {
+    "id": "general-8-4-9",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-40",
+     "general-2023-e2-14a"
+    ],
+    "basis": "Critical path B-D-E (12 days) against A-C-E (11); two options are invalid precedence."
+   }
+  },
+  {
+   "id": "general-8-4-10",
+   "a": {
+    "id": "general-8-4-10",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-14a"
+    ],
+    "basis": "Minimum completion 12 days; the sum-of-durations distractor (21) is easy to pick."
+   },
+   "b": {
+    "id": "general-8-4-10",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-14e"
+    ],
+    "basis": "Minimum completion 12 via B-D-E; 11 from A-C-E is the trap."
+   }
+  },
+  {
+   "id": "general-8-4-17",
+   "a": {
+    "id": "general-8-4-17",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-14c"
+    ],
+    "basis": "Activities are directed edges; a recall fact."
+   },
+   "b": {
+    "id": "general-8-4-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-15c"
+    ],
+    "basis": "Activity-on-arc convention; the vertex distractor is a plausible confusion."
+   }
+  },
+  {
+   "id": "general-8-4-24",
+   "a": {
+    "id": "general-8-4-24",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-15c"
+    ],
+    "basis": "Definition and purpose of a dummy activity; the construction version ran 0.1, the definition is easier."
+   },
+   "b": {
+    "id": "general-8-4-24",
+    "p": 30,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-15c"
+    ],
+    "basis": "Definition plus purpose of dummy activity; the written dummy item scored 0.1."
+   }
+  }
+ ]
+}

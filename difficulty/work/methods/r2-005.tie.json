@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "id": "methods-4-2-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Product and chain rule plus full factorisation for one mark. Judge A's evidence fits better: 2022 Section B Q5e (multi-step written calculus with factorising, 30%) and 2024 MCQ Q16 (nested chain rule, 36%). Judge B's 2020 MCQ Q7 (single chain rule, 70%) is a simpler skill and does not cover the product rule or factorising."
+  },
+  {
+   "id": "methods-4-3-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3b"
+   ],
+   "basis": "Derivatives of e^(kx) are easy (2023 Q3b, 90%), but the step that drives difficulty is substituting into the ODE and solving the quadratic in k for both roots. Judge A's 55 ignores the two-root requirement and the unfamiliar ODE setup. Judge B's 2023 MCQ Q16 is a weak match (function from a product identity), so it is not cited."
+  },
+  {
+   "id": "methods-4-3-25",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2023-e2-3b"
+   ],
+   "basis": "Single chain rule on e^(sin x), then evaluate at x = 0 where e^0 = 1. Closest evidence is 2020 MCQ Q7 (chain rule, 70%) and the derivative of an exponential (90%). Judge A's 75 is better supported than Judge B's 62, which cites only one entry. Written format and the extra evaluation step put it near the 2-star boundary."
+  },
+  {
+   "id": "methods-4-4-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Chain rule on 20 + 70e^(-0.1t), then evaluate at t = 10, with sign and -0.1 traps among the distractors. Judge B's 58 is supported by 2020 MCQ Q7 (chain rule, 70%). Judge A's 45 is supported by 2024 MCQ Q16 (nested chain rule, 36%). This is a one-level chain rule with a constant factor, so 55 sits between the two. Stays 3 stars."
+  },
+  {
+   "id": "methods-4-4-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2022-e2-5c"
+   ],
+   "basis": "Perpendicular gradient is 5, solve 2x+3=5, then find y. Closest evidence is 2022 Section B Q1di (equation of a perpendicular line to a curve, 70%) and Q5c (tangent equation, 45%). Judge B's 50 is closer to the evidence than Judge A's 35, which relies on 2023 Q3cii (tangent through origin, 30%) with a different demand. The question asks only for a point, which is a little easier than Q1di."
+  }
+ ]
+}

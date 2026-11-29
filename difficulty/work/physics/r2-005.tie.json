@@ -1,0 +1,50 @@
+{
+ "items": [
+  {
+   "id": "physics-3-4-16",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Conservation of momentum holds when net external force is zero; a core, recognisable condition. Judge A's 78 is too high because the 'elastic' and 'stick together' distractors are common misconceptions. Judge B's 60 is too low: the 47% entry is a third-law item with a different skill (unequal force magnitudes), so it is only a same-area anchor. Set between the two, in the 3-star band."
+  },
+  {
+   "id": "physics-4-2-3",
+   "p": 53,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Three-figure Lorentz factor at 0.99c needs squaring, subtraction, a root and a reciprocal on a calculator. Two distractors (50.3 and 0.141) are the exact reciprocal and squaring errors, so the MCQ does not reduce difficulty much. The closest verified item (2023 Q10a, written speed-from-gamma, 60% of marks with transposition errors) is a same-skill anchor. Judge A's 60 ignores the calculation steps; Judge B's 45 is a little low for a 4-option MCQ. Placed at 53."
+  },
+  {
+   "id": "physics-4-2-10",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b",
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Identifying the proper-time observer is an MCQ recognition task. Judge A's 72 cites the 45% item as an MCQ version, but that item is a 2-mark written explanation, so the format gap should push the MCQ higher than 45%. Judge B's 55 is slightly low for an option (the astronaut with the clock) that most students can pick once they know the term. Placed at 66, in the 3-star band, because the examiner note shows weak reasoning about the rest frame."
+  },
+  {
+   "id": "physics-4-2-11",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Recall that gamma is always at least 1, a one-step conceptual property. Judge A's 78 is close, and Judge B's 65 is too low for a recall item. The distractors ('0 to 1', 'γ=1 only at c') are real confusions, so the answer is not fully automatic. The nearest gamma item (60%) is a multi-step calculation, a weaker anchor for pure recall. Placed at 76 (2-star)."
+  },
+  {
+   "id": "physics-4-2-18",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Twin-paradox asymmetry from acceleration is a standard explanation with two absurd distractors (cold heart, light speed), so it is recognisable. Judge A's 78 is slightly high because 'gains mass' and the frame-change idea still draw some students. Judge B's 65 relies on the 45% written explanation item, which is a harder format than choosing from four options. Placed at 74 (2-star)."
+  }
+ ]
+}

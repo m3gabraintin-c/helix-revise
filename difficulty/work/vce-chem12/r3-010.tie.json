@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "id": "chem12a2-wat-17",
+      "p": 58,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q7b",
+        "chem-2021-mc-Q12"
+      ],
+      "basis": "Tie-break: Judge A's analog is closer (chem-2022-wr-Q7b tests energy plus molar enthalpy to mass, scored 55% on 2 marks), so B's 62 is high. Two-step MCQ with mass-not-converted (2.46 g) and inversion (4070 g) traps; 4-option MCQ at about 58."
+    },
+    {
+      "id": "chem12a2-wat-30",
+      "p": 48,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q6b",
+        "chem-2023-wr-Q8d",
+        "chem-2021-wr-Q1ci"
+      ],
+      "basis": "Tie-break: A's 40 is too low given analogs at 52-60%; B's 55 ignores the extra algebra (solving 8000 - 100T = 200T - 4000) beyond a direct formula use. Mixing with unknown final T across 3 marks, about 48."
+    },
+    {
+      "id": "chem12a2-sol-11",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: no verified analog. Correct answer (KOH + NaNO3) needs checking all four pairs against precipitation rules (Ag halide, sulfide, phosphate insoluble). Midpoint of 45 and 60 adjusted for 4-option MCQ, about 50."
+    },
+    {
+      "id": "chem12a2-sol-18",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-wr-Q1e"
+      ],
+      "basis": "Tie-break: B's 60 is better supported. Distractors B (water non-polar) and D (covalent network) are clearly wrong, so elimination helps. A is still a comparison of lattice energy vs ion-dipole attraction, so A's 45 is too low. Medium because the only analog is a 2-mark IMF explanation (35%), same skill type."
+    },
+    {
+      "id": "chem12a2-sol-29",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q2ci"
+      ],
+      "basis": "Tie-break: A's reasoning is more accurate. Three marks each need a separate skill (balancing with 3 KOH, state symbols, ionic equation with spectator cancellation). Closest analog is writing an equation at 50% on 1 mark, so about 45."
+    },
+    {
+      "id": "chem12a2-bl-5",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-mc-Q23"
+      ],
+      "basis": "Tie-break: A's 75 relies on recall with no analog, and B's 55 leans on a 30% entry that also includes a stoichiometric ratio step. The analog matches the core skill (counting acidic groups from a formula), so medium. H3PO4 and CH3COOH counting traps, about 65."
+    }
+  ]
+}

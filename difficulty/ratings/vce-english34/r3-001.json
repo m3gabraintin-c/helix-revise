@@ -1,0 +1,1223 @@
+{
+ "batch": "difficulty/batches/vce-english34/r3-001.json",
+ "items": [
+  {
+   "id": "vce-english34-my-brilliant-career-qc1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Linking two quoted passages to trace a shifting meaning is a demanding one-mark synthesis; most answers would describe only one end.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the family's financial ruin as the reason for the move; plausible distractors but the cause is central.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of where Sybylla is happiest; Barney's Gap is a plausible distractor.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the M'Swat placement; the housekeeping distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ending recall; the Harold and Frank distractors are plausible but the refusal is well known.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "One-mark explanation of a character's motive with a broadly accepted answer about fear of losing independence.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Abstract one-mark argument about an ambivalent bush needs a balanced claim, and many answers give only one side.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-i7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "One-mark analysis of plainness and self-view; accessible but needs a link to the marriage market.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-ic1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Evaluative one-mark answer must address both victory and loss, and students often commit to only one.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Narrator identity is basic recall; first person is obvious.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ statistics exist in the pack (mcq_mean_pct is null). The literal and Harold distractors are clearly wrong, but the landscape metaphor is a real trap. Judge b's 80 is a bit high and judge a's 55 undervalues the weak distractors, so the rating sits between them, nearer b.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. Only one option is a plausible answer to 'what does this do', and the other three are clearly off. Judge b's reasoning holds; judge a's 60 underrates how easy elimination is.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Effect of humour needs quotation and analysis, which is moderately hard for one mark.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Effect of punctuation on voice is a technique question; many answers describe only the emotion.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-cc1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The concept (anti-romance, frank address) needs abstraction, and the correct option is wordy. The unreliable-narrator and objective-narrator distractors are plausible, so the rating sits between judge a's 45 and judge b's 65.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-e1",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-B",
+    "english-2019-eal-B",
+    "english-2022-english-A"
+   ],
+   "basis": "Multipart 13 marks: a plan at about half marks plus a 10-mark analytical essay, matched to the 56 percent mean for that format.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-e2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-B",
+    "english-2022-english-A"
+   ],
+   "basis": "A 3-mark contention and three topic sentences on the limits for women is accessible but needs a defensible contention.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-ec1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Harder 'greatest enemy' contention requires nuance, and the one-mark plan demands three distinct topic sentences.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-q1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2018-eal-C1c"
+   ],
+   "basis": "Both judges' evidence is weak. Judge a cites a listening item (2021 A1d) and judge b cites a 10-mark essay (2022 English A), neither of which matches a locate-and-explain short answer. The closest verified items are 2020 EAL C1c (explain a speaker's reservation using the text's wording, 1 mark, mean 0.3) and 2018 EAL C1c (explain a word's meaning, 2 marks, mean 0.9 of 2). Both point below judge a's 60, so the rating is 50.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-memory-police-q2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Inferring childhood experience from the perfume story needs context and inference; many give a surface reading.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-q3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "The idea of memory's resilience is directly stated in the quote.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-q4",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Connecting objects with identity needs an inferred link between things and inner life.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-q5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Resignation reading of a short quote is relatively direct.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-q6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Relating the embedded typist story to the main story requires linking two narratives.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-qc1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Synthesising two contrasting quotes into one tension is a demanding one-mark response.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-i1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "What happens when something disappears is central to the premise; the remember-but-invisible distractor is plausible.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-i2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The reason for hiding R is a central plot point, and the distractors are clearly distinct. Judge b's 85 is close; judge a's 55 underrates a well-known plot point. Settled at 82.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-memory-police-i3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. This is a single-fact recall with four distinct professions, so it is close to the easy end. Judge b's 90 is slightly high for a recall item that students can miss if they skim the opening; judge a's 70 is too low.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-memory-police-i4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Genre recall; dystopian fiction is clearly the best of the four.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-i5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Explaining how power works through fear and compliance needs an interpretive claim rather than recall.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-i6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Significance of the old man is accessible; the answer should cite kindness and warmth.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-i7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "The ending needs balancing of the narrator's fading against R's survival.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-ic1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Interpretive question on resistance and authorial suggestion packs two linked ideas into one mark.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-c1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Narrator type is basic recall.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-c2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Embedded narrative is a standard term; the flashback distractor is the main competitor.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-c3",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The normalisation answer is the key concept for understatement, and the 'not important' option is a real trap for students who read the calm tone as indifference. Judge b's 65 is close; judge a's 45 underrates the distractors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-memory-police-c4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Setting effect is a technique question; students need to link isolation to control and universality.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-c5",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Authorial-choice question asks for justification beyond recall.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-cc1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The allegory answer is abstract, but the other options (translation, twist ending, narrator lying) are fairly weak, so it is near the middle. Judge b's 60 is a little high and judge a's 35 is too low.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-memory-police-e1",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-B",
+    "english-2019-eal-B",
+    "english-2022-english-A"
+   ],
+   "basis": "Multipart 13 marks: a plan at about half marks plus a 10-mark analytical essay, matched to the 56 percent mean for that format.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-e2",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-B",
+    "english-2022-english-A"
+   ],
+   "basis": "Planning on the embedded story requires integrating a secondary narrative, which is harder than the main plan.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-memory-police-ec1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Harder resistance topic needs a nuanced contention and three topic sentences in one mark.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-q1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Identifying the Y2K context and the deflating effect needs both context and analysis.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-q2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2018-eal-C1c",
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d"
+   ],
+   "basis": "Speaker and context are recoverable, but the chapter reference and implication lower the rate.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-q3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Self-education insight requires interpreting a reflective sentence about persistence.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-q4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "The poverty-limits-learning reading is relatively direct.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-q5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Change in Tara's focus after financial support is directly inferable from the quote.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-q6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "The realisation about voice requires interpreting identity and agency.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-q7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "The paradox of separation and inescapable connection in one line is subtle.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-q8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Locating the quote in the final lines is easy; summing up the memoir as a new self needs analysis.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-qc1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Linking an early quote with the ending requires tracing change across the whole memoir.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-i1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The father's distrust is clearly stated in the memoir, but 'no school near Buck's Peak' is a plausible distractor given the family's remote location. Judge b's 80 is a bit high and judge a's 60 is a bit low.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-educated-i2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. Recall of which brother encouraged college turns on sibling detail, and the two brothers are both plausible. Father and grandmother are clearly wrong. Judge a's 40 is slightly low and judge b's 60 is slightly high.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-educated-i3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "University recall; Brigham Young is prominent in the memoir and the other options are weaker.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-i4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No MCQ evidence in the pack. The correct option is the central conflict of the later memoir, and the other three (doctor, marriage, scrapyard) are clearly unrelated to the memoir arc. Judge b's 75 holds; judge a's 50 underrates the elimination.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-english34-educated-i5",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Education versus family loyalty needs an explained conflict with evidence, though the core answer is accessible.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-i6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Memory's importance needs analysis of footnotes and sibling accounts, not just identification.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-i7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "english-2020-eal-C1c",
+    "english-2021-eal-A1d",
+    "english-2022-english-A"
+   ],
+   "basis": "Characterisation with complexity; the answer needs both criticism and affection.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-ic1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A"
+   ],
+   "basis": "Justifying the memoir's refusal of a villain reading requires a nuanced argument across the text.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-english34-educated-c1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Genre recall; memoir is clearly correct and the novel distractor is the only close competitor.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

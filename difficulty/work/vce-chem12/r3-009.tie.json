@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-tt-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["chem-2020-mc-Q1"],
+   "basis": "Tie-break: neither judge cites a close match. Judge A's chem-2023-mc-Q7 (biofuel trade-offs) is an energy-options item, so it is a weak analogue. Judge B's 65 rests on mechanical recycling being more familiar, but the distractors here (melt, burn, bury) are clearly wrong, which pushes p up. chem-2020-mc-Q1 (identifying polymerisation type, 73% correct) is the closest organic-polymer analogue, so p sits between the two judges at 75."
+  },
+  {
+   "id": "chem12a2-tt-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": ["chem-2023-mc-Q7"],
+   "basis": "Tie-break: both judges cite the same entry (chem-2023-mc-Q7, 73% correct on an environmental trade-off item). Judge A's 85 overstates it, because the analogous item sits at 73%, and the correct option is a longer multi-clause statement. Judge B's 70 understates it, because the three distractors (cannot release energy, only for thermosets, produces only water) are plainly false. 80 reflects the easy distractors against the analogue's 73%."
+  },
+  {
+   "id": "vce-chem12-tt-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["chem-2023-mc-Q3"],
+   "basis": "Tie-break: Judge A holds. chem-2023-mc-Q3 (70% correct, relating molecular structure and packing to melting behaviour) is a good analogue for explaining melt-remould behaviour from bonding. Judge B's 60 says two options are close, but option A (stronger covalent bonds in thermoplastics) is a recognisable misconception rather than a true rival, and the correct option states the cross-link concept directly. 75 is kept."
+  },
+  {
+   "id": "chem12a2-wat-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": ["chem-2020-mc-Q16"],
+   "basis": "Tie-break: neither judge is fully right. Judge A's 75 relies on chem-2020-mc-Q16, but that item is an intermolecular-force ranking task that only 20% answered correctly, a clear warning that hydrogen-bonding reasoning is hard for this cohort. Judge B's 55 cites chem-2020-mc-Q18, which tests a specific-heat calculation (67%), a different skill from conceptual explanation, and treats clearly false distractors (O-H bonds breaking, non-polar water, low molar mass) as weak, which inverts their effect. The recall item is easier than Q16 but the O-H bond-breaking misconception is tempting, so 65."
+  }
+ ]
+}

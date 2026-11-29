@@ -1,0 +1,530 @@
+{
+ "items": [
+  {
+   "id": "chem-8-1-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bii"
+   ],
+   "basis": "One-mark applied safety suggestion; generic answers are common, and hazard-linked reasoning scored mid-range."
+  },
+  {
+   "id": "chem-8-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Explanation contrasting fossil and renewable feedstock; comparable energy-source item scored 70%."
+  },
+  {
+   "id": "chem-8-1-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Single-concept MCQ on catalysts and energy; distractors are clearly weaker."
+  },
+  {
+   "id": "chem-8-2-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the atom economy formula; no verified statistic on this recall item."
+  },
+  {
+   "id": "chem-8-2-2",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Needs coefficient 2 on ethanol; distractor 25.6% catches students who omit it."
+  },
+  {
+   "id": "chem-8-2-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Single-step calculation giving 100%; addition-reaction concept is simple, distractor is reversed."
+  },
+  {
+   "id": "chem-8-2-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bii",
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "One-step written AE calculation with molar masses given; percentage AE items scored 67-75%."
+  },
+  {
+   "id": "chem-8-2-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Recognising addition as the 100% atom economy type; conceptual extension of the AE skill."
+  },
+  {
+   "id": "chem-8-2-6",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Coefficient 3 on H2 and CO by-product; distractors 5.9% (no coefficient) and 82.4% trap students."
+  },
+  {
+   "id": "chem-8-2-7",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Two-species AE; distractor 44.0% (CO2 share) catches confusion with the by-product."
+  },
+  {
+   "id": "chem-8-2-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "Two routes each needing a reactant mass sum, then a comparison; 1 mark."
+  },
+  {
+   "id": "chem-8-2-9",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Multi-species reactant sum with 3 CO; coefficients must be applied correctly."
+  },
+  {
+   "id": "chem-8-2-10",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Esterification reactant mass sum; simple calculation with a plausible distractor (91.7%)."
+  },
+  {
+   "id": "chem-8-2-11",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Two routes, one with a by-product mass; four combined answer options."
+  },
+  {
+   "id": "chem-8-2-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8b"
+   ],
+   "basis": "Conceptual theoretical vs experimental explanation needing two linked points."
+  },
+  {
+   "id": "chem-8-2-13",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Multi-species calculation with a two-product numerator; distractor 52.3% is NaOH alone."
+  },
+  {
+   "id": "chem-8-2-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "H2 molar mass not supplied; distractors 5.6% (missing coefficient) and 88.9% (O2 share)."
+  },
+  {
+   "id": "chem-8-2-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Conceptual: selling by-products raises effective AE; trade-off reasoning scored 73%."
+  },
+  {
+   "id": "chem-8-2-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Written link to effective AE; the answer must state both the 51.1% and the 100% figures."
+  },
+  {
+   "id": "chem-8-2-17",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Three-species AE with a by-product; distractor 130.4% reflects mis-summed masses."
+  },
+  {
+   "id": "chem-8-2-18",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Simple two-reactant AE; distractor 63.5% reads the product mass alone."
+  },
+  {
+   "id": "chem-8-2-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Single-product calculation; distractor 39.1% is the water share. Ethene must be identified as the desired product."
+  },
+  {
+   "id": "chem-8-2-20",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "One-step written AE with a hydrogen by-product; shares the percentage-AE skill."
+  },
+  {
+   "id": "chem-8-2-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual statement about AE vs yield; no close verified statistic."
+  },
+  {
+   "id": "chem-8-2-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Judging a green claim using AE and feedstock reasoning; trade-off evaluation scored 73%."
+  },
+  {
+   "id": "chem-8-2-23",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Four-species thermite reaction with 2 Al; reactant sum needs correct coefficients."
+  },
+  {
+   "id": "chem-8-2-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Conceptual comparison of addition and condensation AE; needs by-product reasoning, no direct statistic."
+  },
+  {
+   "id": "chem-8-2-25",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q4d",
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Two-product numerator with coefficients; written calculation."
+  },
+  {
+   "id": "chem-8-2-c1",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q27",
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "Two calculations plus a comparison; the fermentation AE needs the factor 2."
+  },
+  {
+   "id": "chem-8-3-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the percentage yield formula; no verified statistic."
+  },
+  {
+   "id": "chem-8-3-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Multi-step: moles, 2:1 ratio, mass, then yield; distractor 164% reflects a missing ratio."
+  },
+  {
+   "id": "chem-8-3-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Four steps with kg units and a 2:1 ratio; distractor 7.5% reflects a missed ratio."
+  },
+  {
+   "id": "chem-8-3-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Overall yield by multiplying step yields plus a green-chemistry explanation; no close verified statistic."
+  },
+  {
+   "id": "chem-8-3-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mass-to-mole conversion then yield; distractor 83.0% is a plausible slip."
+  },
+  {
+   "id": "chem-8-3-6",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Limiting reagent must be identified before the yield; multi-step."
+  },
+  {
+   "id": "chem-8-3-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multiplying three step yields; summing them (240%) is a common error; no verified statistic."
+  },
+  {
+   "id": "chem-8-3-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8b"
+   ],
+   "basis": "Recall of two standard reasons for yield losses; common school knowledge."
+  },
+  {
+   "id": "chem-8-3-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reason for a yield over 100%; no close verified statistic."
+  },
+  {
+   "id": "chem-8-3-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negatively phrased NOT stem over four conceptual options; no close verified statistic."
+  },
+  {
+   "id": "chem-8-3-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mass-to-mole, stoichiometry and yield; distractor 98.4% reflects a skipped step."
+  },
+  {
+   "id": "chem-8-3-12",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation of why both AE and yield matter; no close verified statistic."
+  },
+  {
+   "id": "chem-8-3-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Moles of limiting acid then yield; the 1:1 ratio is stated, reducing steps."
+  },
+  {
+   "id": "chem-8-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "kg-scale stoichiometry with a 1:2 ratio; distractor 150% reflects a skipped ratio."
+  },
+  {
+   "id": "chem-8-3-15",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Reverse calculation: from actual product back through the yield to the reactant mass."
+  },
+  {
+   "id": "chem-8-3-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Moles are given, so only molar mass and yield steps are needed; written demand."
+  },
+  {
+   "id": "chem-8-3-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Two-step with a 1:1 ratio on moles; distractor 121% reflects a reversed yield."
+  },
+  {
+   "id": "chem-8-3-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Moles, then mass, then yield; distractor 112 g omits the yield factor."
+  },
+  {
+   "id": "chem-8-3-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24",
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Catalyst does not change equilibrium yield; related verified equilibrium items scored 22-38%."
+  },
+  {
+   "id": "chem-8-3-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8a"
+   ],
+   "basis": "Written equilibrium-based explanation of recycling to raise overall yield."
+  },
+  {
+   "id": "chem-8-3-21",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q1bi"
+   ],
+   "basis": "Le Chatelier temperature effect on yield for an exothermic reaction; distractor pressure is plausible."
+  },
+  {
+   "id": "chem-8-3-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Moles of Fe2O3, 1:2 stoichiometry, mass, then yield; distractor 170% reflects a skipped step."
+  },
+  {
+   "id": "chem-8-3-23",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reconciling 100% AE with 40% yield; no close verified statistic."
+  },
+  {
+   "id": "chem-8-3-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Reverse yield calculation: target mass to moles, divide by yield, convert back to mass."
+  },
+  {
+   "id": "chem-8-3-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain a yield over 100% and give one cause; no close verified statistic."
+  },
+  {
+   "id": "chem-8-3-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Limiting reagent identification with a 2:1 ratio before the yield; multi-step."
+  },
+  {
+   "id": "chem-8-4-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Recall of the circular economy definition; distractors clearly weaker."
+  },
+  {
+   "id": "chem-8-4-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the linear economy sequence; distractors clearly weaker."
+  },
+  {
+   "id": "chem-8-4-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applying circular economy to PET bottles; distractors clearly weaker."
+  },
+  {
+   "id": "chem-8-4-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Written comparison of two systems; a response covering only one loses the mark."
+  },
+  {
+   "id": "chem-8-4-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7"
+   ],
+   "basis": "Reasoning why burning loses material; environmental trade-off reasoning."
+  }
+ ]
+}

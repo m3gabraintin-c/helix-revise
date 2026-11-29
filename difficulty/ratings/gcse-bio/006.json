@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/006.json",
+ "items": [
+  {
+   "id": "hgp-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single mark, many acceptable answers (insurance, privacy, stress).",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hgp-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct definition recall with clear correct option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hgp-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Option B clearly most plausible; distractors weak.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hgp-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious benefit; other options absurd.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hgp-4",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Personalised medicine is standard; distractors implausible.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hgp-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of what the HGP produced; the 'one individual only' distractor will catch some, but most Higher candidates pick the 3 billion base pairs option.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-hgp-6",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explanation; students often give vague answers missing targeted treatment.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hgp-7",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar ethics points; two needed, some vagueness.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hgp-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unfamiliar reasoning, two distinct points needed; often vague.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "nat-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very basic natural selection recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     95,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "nat-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mutation as source of variation is well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "nat-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard link; distractors weak.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "nat-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard antibiotic resistance explanation scored as one mark. Answers often leave out the mutation origin or the passing on of the allele, so many fall short of the model answer.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-nat-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core idea of Darwin; clear correct option.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-nat-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar history point but two-part option needs recall.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-nat-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lamarck vs Darwin is well taught and the other three distractors are absurd. The only demand is spotting the acquired-characteristics option.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-nat-4",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Wallace is less familiar, but the microscope and DNA distractors are easy to reject. The Lamarck distractor is the only real trap.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-nat-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classic peppered moth case with one clearly correct option. The Lamarckian 'changed colour' option catches only a few.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-nat-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar 4-mark natural selection chain. Typical answers gain 2-3 marks and lose the variation or the allele-passed-on/frequency mark.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-nat-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Speciation requires isolation, selection pressure, inability to interbreed; often incomplete.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-nat-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Abstract nature-of-science reasoning; vague answers common.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hev-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lucy/Australopithecus afarensis is named in the Edexcel spec, but students often mix up the fossil names. Ardipithecus is a plausible distractor.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "hev-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brain size increased is common knowledge.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hev-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dating stone tools by stratum is a spec point and the other options are clearly non-scientific.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "hev-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark description; need increasing complexity or sophistication.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hev-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Incomplete fossil record reason is clear.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hev-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ardi's features are spec content, and the other three options are implausible for a 4.4-million-year-old hominid, so the item can be answered by elimination.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-hev-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Radioactive dating obvious.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hev-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Foramen magnum position is specific; distractors somewhat tempting, e.g. pelvis.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hev-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Other pairings absurd.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hev-6",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Several acceptable answers, and brain size plus upright walking are widely known. Some answers are vague (e.g. 'got taller') and lose a mark.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-hev-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3 marks for explaining disagreement; students give one idea repeatedly.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-hev-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs both strata and radioactive dating; often only one.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cla-1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Prokaryotes as kingdom is Edexcel specific; Plants/Fungi distractors easy to eliminate.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cla-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Only one option is scientifically sensible, though some students may be drawn to fossil shapes.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "cla-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Species most specific is well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cla-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs new evidence or technology; some give vague answers.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-cla-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Binomial = genus + species, well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-cla-2",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Capitalisation convention familiar to most.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-cla-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Taxonomic order commonly memorised; plausible swaps in B.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-cla-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students who know the three domains find this straightforward recall of Archaea. Fungi and Protoctista attract students who confuse kingdoms with domains.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-cla-5",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct inference from similar DNA to a common ancestor. The distractors do not relate to DNA.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-cla-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most give 'common names vary', but the second mark needs 'universal/same worldwide' and is often missed.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-cla-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describing evolutionary tree needs common ancestor and closeness points; vague answers.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-cla-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The three domain names are often confused with kingdoms or misspelled. The difference mark (nucleus in Eukaryota) is fairly accessible.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "sbr-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     95,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sbr-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reduced gene pool well known.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sbr-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Disease-resistant wheat is classic.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sbr-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common selective breeding steps question. Answers often leave out selecting offspring again or repeating over many generations.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-sbr-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Others clearly not breeding.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-sbr-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The only conceptual option is correct and the other distractors are weak, though the allele-frequency wording is abstract.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-sbr-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The link between inbreeding and harmful recessive alleles is explicitly taught. 'Natural selection' and 'too much variation' attract a minority.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-sbr-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option is obvious and the other choices are clearly poor practice.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-sbr-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Benefits well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-sbr-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3 marks; students often skip link between similarity and no resistance alleles.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g07-sbr-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A 2-mark comparison that needs both sides. Many describe only the human-selection side or word the environment side imprecisely.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g07-sbr-8",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Easy examples, but each needs a reason.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gee-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gee-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Restriction enzymes are a core genetic engineering term. Ligase confusion affects a minority.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "gee-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ligase's role is core content, but it is often confused with restriction enzymes.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

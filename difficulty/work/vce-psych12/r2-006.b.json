@@ -1,0 +1,466 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-mw-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Recognising flourishing as the positive end of the continuum; wellbeing key-knowledge item was 88%."
+  },
+  {
+   "id": "psych12a2-mw-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the categorical approach; no pack entry on diagnostic classification."
+  },
+  {
+   "id": "psych12a2-mw-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Criticism of thresholds needs understanding of symptom-severity variation; no matching pack entry."
+  },
+  {
+   "id": "psych12a2-mw-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Feature of dimensional approach needs contrast with categories; no matching pack entry."
+  },
+  {
+   "id": "psych12a2-mw-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Comparing two classification approaches; continuum item scored 45%, similar conceptual demand."
+  },
+  {
+   "id": "psych12a2-mw-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Applying healthy-person characteristics to a scenario; comparable 3-mark item scored 73%."
+  },
+  {
+   "id": "psych12a2-mw-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Wellbeing and diagnosis as separate continua; all-or-nothing thinking item scored 45%."
+  },
+  {
+   "id": "psych12a2-mw-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Locating a middle category on the continuum; same area as the 45% continuum item."
+  },
+  {
+   "id": "psych12a2-mw-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comorbidity term recall with a two-disorder scenario; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Subthreshold or provisional judgement; no matching pack entry."
+  },
+  {
+   "id": "psych12a2-mw-12",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clinical significance requirement in DSM criteria; no matching pack entry."
+  },
+  {
+   "id": "psych12a2-mw-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18",
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Consistency between raters; repeatability item scored 29%, reproducibility/validity item 55%."
+  },
+  {
+   "id": "psych12a2-mw-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q30"
+   ],
+   "basis": "Validity definition; validity item on measurement vs investigation scored 40%."
+  },
+  {
+   "id": "psych12a2-mw-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "DSM cultural-consideration feature is specific and not in the pack."
+  },
+  {
+   "id": "psych12a2-mw-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36",
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Distinguishing psychological from emotional and social wellbeing; wellbeing items scored 88% and 74%."
+  },
+  {
+   "id": "psych12a2-mw-17",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific DSM-5-TR symptom threshold recall; no relevant pack statistic."
+  },
+  {
+   "id": "psych12a2-mw-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of the DSM-5-TR; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Labelling consequences are familiar; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Classifying biological, psychological and social factors; similar factor-classification item scored 66%."
+  },
+  {
+   "id": "psych12a2-mw-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Two separate continua versus one continuum; all-or-nothing item scored 45%."
+  },
+  {
+   "id": "psych12a2-mw-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specifier function in DSM coding; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-23",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Main purpose of classification is basic recall; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a dimensional measure; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Social wellbeing components; wellbeing key-knowledge item scored 74%."
+  },
+  {
+   "id": "psych12a2-mw-26",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming the WHO system; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasons criteria change across editions require inference; no relevant pack statistic."
+  },
+  {
+   "id": "psych12a2-mw-28",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of comorbidity; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-29",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Provisional diagnosis definition plus an example; no pack entry."
+  },
+  {
+   "id": "psych12a2-mw-30",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a",
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Two examples of Keyes' components; healthy-person characteristics item scored 73%."
+  },
+  {
+   "id": "psych12a2-mw-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18",
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Explaining reliability and validity together; related reliability items scored 29% and 55%."
+  },
+  {
+   "id": "psych12a2-mw-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b"
+   ],
+   "basis": "Advantages and limitations of a classification approach; a rating-scale advantage/limitation item scored 45%."
+  },
+  {
+   "id": "psych12a2-mw-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Explaining what dimensional ratings capture; continuum item scored 45%."
+  },
+  {
+   "id": "psych12a2-mw-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Applying categorical and dimensional ideas to a scenario; applied scenario item scored 73%, but this needs both approaches."
+  },
+  {
+   "id": "psych12a2-mw-35",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cultural considerations in diagnosis; no relevant pack statistic."
+  },
+  {
+   "id": "psych12a2-mw-36",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Naming emotional wellbeing; wellbeing key-knowledge item scored 88%."
+  },
+  {
+   "id": "psych12a2-mw-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Identifying social wellbeing and two examples from a scenario; comparable 3-mark item scored 73%."
+  },
+  {
+   "id": "psych12a2-mw-38",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-7"
+   ],
+   "basis": "Extended comparison of two approaches with a benefit; comparable extended response scored 46%."
+  },
+  {
+   "id": "psych12a2-mw-39",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Prevalence definition; no pack entry."
+  },
+  {
+   "id": "vce-psych12-mc-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common criticism of DSM and ICD; no pack entry."
+  },
+  {
+   "id": "psych12a2-pp-1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Person perception definition; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Halo effect scenario; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fundamental attribution error scenario; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-4",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Self-serving bias scenario; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying an external attribution; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dispositional versus situational attribution contrast; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying attribution bias from a two-part scenario; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Halo effect disadvantage in interviews; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-9",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Primacy effect definition; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Schema definition; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-11",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kelley covariation combination; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Self-fulfilling prophecy definition; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-13",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cross-cultural fundamental attribution error finding; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horns effect definition; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Just world hypothesis example; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stereotype threat definition; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Confirmation bias scenario; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-18",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ultimate attribution error definition; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Non-verbal cue example; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Availability heuristic scenario; no person-perception entry in the pack."
+  },
+  {
+   "id": "psych12a2-pp-21",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Accuracy of first-impression statements; no person-perception entry in the pack."
+  }
+ ]
+}

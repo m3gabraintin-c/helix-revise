@@ -1,0 +1,127 @@
+{
+ "batch": "difficulty/batches/specialist/r3-008.json",
+ "disputes": [
+  {
+   "id": "specialist-5-3-13",
+   "a": {
+    "id": "specialist-5-3-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8a"
+    ],
+    "basis": "Slope-field nullcline reading; only a related written slope-field item is verified, and the MCQ base rate is adjusted for one-step reasoning."
+   },
+   "b": {
+    "id": "specialist-5-3-13",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8a"
+    ],
+    "basis": "Horizontal segments lie on x-2y=0; the y=2x inversion is a plausible distractor."
+   }
+  },
+  {
+   "id": "specialist-5-3-14",
+   "a": {
+    "id": "specialist-5-3-14",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8a"
+    ],
+    "basis": "Equilibrium line with horizontal segments; related slope-field evidence only, conceptual and easy to recognise."
+   },
+   "b": {
+    "id": "specialist-5-3-14",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8a"
+    ],
+    "basis": "Recognising equilibrium y=1 from a slope field; slope-field reading was weak in the report."
+   }
+  },
+  {
+   "id": "specialist-5-3-c1",
+   "a": {
+    "id": "specialist-5-3-c1",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2018-e2-3e"
+    ],
+    "basis": "Same Euler skill and written format; two simple steps of x + y, so p is above the one-step evidence at 30%."
+   },
+   "b": {
+    "id": "specialist-5-3-c1",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2018-e2-3e"
+    ],
+    "basis": "Two Euler steps with h=0.1 for dy/dx=x+y; arithmetic-heavy but short."
+   }
+  },
+  {
+   "id": "specialist-5-4-4",
+   "a": {
+    "id": "specialist-5-4-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e1-8a"
+    ],
+    "basis": "Volume change as net of inflow and outflow; related rate-difference evidence at 50%."
+   },
+   "b": {
+    "id": "specialist-5-4-4",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Net volume rate of 2 L/min; simple, with sign errors as the main risk."
+   }
+  },
+  {
+   "id": "specialist-5-4-16",
+   "a": {
+    "id": "specialist-5-4-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e2-3d"
+    ],
+    "basis": "Net inflow of 1 L/min gives the overflow time; related time-to-fill evidence at 60%, lowered for the volume set-up."
+   },
+   "b": {
+    "id": "specialist-5-4-16",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Net filling rate of 1 L/min over a 40 L gap; distractors 20 and 33.3 for slips."
+   }
+  },
+  {
+   "id": "specialist-6-1-19",
+   "a": {
+    "id": "specialist-6-1-19",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-3a"
+    ],
+    "basis": "Acceleration from v = e^(-x) via v dv/dx with chain rule; related acceleration-from-velocity evidence at 45%."
+   },
+   "b": {
+    "id": "specialist-6-1-19",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2023-e1-3a"
+    ],
+    "basis": "a = v dv/dx for exponential v; a single chain-rule step, but the 2023 form was missed."
+   }
+  }
+ ]
+}

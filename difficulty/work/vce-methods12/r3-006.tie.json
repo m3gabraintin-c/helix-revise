@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-ts-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Two steps: stationary point x=2 from the derivative, then the normal is vertical (x=2), a conceptual step. Students often give the horizontal line through the point; the y-value distractors are strong. Between the two judges, weighted toward the lower estimate."
+  },
+  {
+   "id": "methods12a3-ad-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "One power-rule derivative (2πr) and one substitution. The rate-of-change framing and the 25π distractor (the area itself) pull it below routine level."
+  },
+  {
+   "id": "methods12a3-ad-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2",
+    "methods-2017-mc-q11"
+   ],
+   "basis": "Horizontal tangent: set the derivative to zero and solve one linear equation. Routine single-step skill, with small-integer distractors."
+  }
+ ]
+}

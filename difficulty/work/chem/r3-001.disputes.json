@@ -1,0 +1,113 @@
+{
+ "batch": "difficulty/batches/chem/r3-001.json",
+ "disputes": [
+  {
+   "id": "chem34a1-cte-5",
+   "a": {
+    "id": "chem34a1-cte-5",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-wr-Q6a",
+     "chem-2020-mc-Q28"
+    ],
+    "basis": "Balancing an incomplete combustion equation: written item 80%, combustion balancing MCQ 22%."
+   },
+   "b": {
+    "id": "chem34a1-cte-5",
+    "p": 40,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-mc-Q28"
+    ],
+    "basis": "Balancing an incomplete ethanol combustion equation with CO; the closest balancing item was 22%, this one is simpler."
+   }
+  },
+  {
+   "id": "chem-1-2-c1",
+   "a": {
+    "id": "chem-1-2-c1",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-wr-Q6a",
+     "chem-2020-mc-Q28"
+    ],
+    "basis": "Balancing octane incomplete combustion; non-integer 8.5 trap."
+   },
+   "b": {
+    "id": "chem-1-2-c1",
+    "p": 32,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-mc-Q28"
+    ],
+    "basis": "Balancing octane burning to CO and H2O needs 17 O2; the 25 option is a tempting complete-combustion trap."
+   }
+  },
+  {
+   "id": "chem34a1-eep-7",
+   "a": {
+    "id": "chem34a1-eep-7",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q12"
+    ],
+    "basis": "Activation energy explanation for a stable methane-air mixture; catalyst energy item 88%."
+   },
+   "b": {
+    "id": "chem34a1-eep-7",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q24",
+     "chem-2023-wr-Q3aiv"
+    ],
+    "basis": "Two-mark explanation of activation energy and why methane does not react unaided; activation-energy items average about 40%."
+   }
+  },
+  {
+   "id": "chem34a1-gse-2",
+   "a": {
+    "id": "chem34a1-gse-2",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-wr-Q6c"
+    ],
+    "basis": "Methane gas volume at SLC to energy released."
+   },
+   "b": {
+    "id": "chem34a1-gse-2",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q1bii"
+    ],
+    "basis": "Volume to moles to energy at SLC with 890 kJ per mole; the 2021 biogas item averaged about 53%."
+   }
+  },
+  {
+   "id": "chem-1-4-3",
+   "a": {
+    "id": "chem-1-4-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16"
+    ],
+    "basis": "Hydrogen bonding explanation of high specific heat; related IMF ranking item only 20%."
+   },
+   "b": {
+    "id": "chem-1-4-3",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q7"
+    ],
+    "basis": "Recall that hydrogen bonding explains water's high specific heat; the intermolecular recall item was 78%."
+   }
+  }
+ ]
+}

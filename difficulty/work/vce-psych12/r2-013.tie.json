@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "psych12a3-smv-5",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q37"
+      ],
+      "basis": "Tie-break: judge a p is kept, judge b is right that verified evidence exists on the same skill (recognising a non-experimental design), so confidence is medium, not low. The stem explicitly rules out random allocation, which helps, but classification versus case study and literature review remain easily confused."
+    },
+    {
+      "id": "psych12a3-sed-1",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q19"
+      ],
+      "basis": "Tie-break: judge a p is kept. The analogous sampling-versus-allocation item scored 28 percent, so the random allocation distractor is a strong trap for this term pair. The scenario cues (full list, random number generator) help, but not enough to push above 55."
+    },
+    {
+      "id": "psych12a3-sed-12",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q28"
+      ],
+      "basis": "Tie-break: between the two judges, a plain recall of the placebo purpose is easier than the analogous control-group choice (59 percent) in a longer scenario. The distractors are clearly off-topic, so p is set at 75, not 65 or 80."
+    },
+    {
+      "id": "psych12a3-sed-21",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q25"
+      ],
+      "basis": "Tie-break: the cited counterbalancing item (45 percent) tests a different skill, so it only sets a rough floor. Two standard definitions in two marks are familiar, but vague answers often lose a mark, so p is set at 60, between the two judges."
+    }
+  ]
+}

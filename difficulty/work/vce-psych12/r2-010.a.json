@@ -1,0 +1,479 @@
+{
+  "items": [
+    {
+      "id": "psych12a2-cg-24",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Asch conformity proportion is a memorised fact with a close distractor (about 100%)."
+    },
+    {
+      "id": "psych12a2-cg-25",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Groupthink conditions are a recall item with one clearly best option."
+    },
+    {
+      "id": "psych12a2-cg-26",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2020-e2-4b"
+      ],
+      "basis": "Outlining a multi-step research procedure is analogous to the Units 3&4 process-outline items."
+    },
+    {
+      "id": "psych12a2-cg-27",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-e2-4a"
+      ],
+      "basis": "Contrasting three concepts across 4 marks is similar to multi-part process outlines in the pack."
+    },
+    {
+      "id": "psych12a2-cg-28",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two-mark bystander explanation with one main idea; no pack analogue."
+    },
+    {
+      "id": "psych12a2-cg-29",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Three-mark mechanism explanation for deindividuation; no pack analogue."
+    },
+    {
+      "id": "psych12a2-cg-30",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Identifying three symptoms from a scenario is a guided application; no pack analogue."
+    },
+    {
+      "id": "psych12a2-cg-31",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Four-mark contrast of two concepts with examples; no pack analogue."
+    },
+    {
+      "id": "psych12a2-cg-32",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Describing persistence of norms in autokinetic studies is less familiar; no pack analogue."
+    },
+    {
+      "id": "psych12a2-cg-33",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Single-mark definition of a research term; no pack analogue."
+    },
+    {
+      "id": "psych12a2-cg-34",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Calculation plus interpretation of social loafing; no pack analogue."
+    },
+    {
+      "id": "psych12a2-cg-35",
+      "p": 30,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-e2-2d"
+      ],
+      "basis": "Evaluating a study is analogous to the pack item on identifying research-tool limitations, but demand is higher at 4 marks."
+    },
+    {
+      "id": "psych12a2-cg-36",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two strategies each explained across 4 marks; no pack analogue."
+    },
+    {
+      "id": "vce-psych12-cg-c1",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Confederate effect on conformity is a well-taught finding with a plausible group-size distractor."
+    },
+    {
+      "id": "psych12a2-sv-1",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2",
+        "psychology-2024-mc-q3"
+      ],
+      "basis": "Defining sensation is a recall item, with interpretation as a plausible distractor, analogous to nervous-system key-knowledge MCQs."
+    },
+    {
+      "id": "psych12a2-sv-2",
+      "p": 85,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q3"
+      ],
+      "basis": "Locating photoreceptors is a basic structure recall, similar to nervous-system key-knowledge MCQs."
+    },
+    {
+      "id": "psych12a2-sv-3",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Rod versus cone comparison is a common confusion, analogous to cellular-component MCQs."
+    },
+    {
+      "id": "psych12a2-sv-4",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Accommodation term recall with a confusable convergence distractor; analogous to receptor-function MCQs."
+    },
+    {
+      "id": "psych12a2-sv-5",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19"
+      ],
+      "basis": "Scenario-to-process mapping of dark adaptation is analogous to mapping visual input to a memory stage."
+    },
+    {
+      "id": "psych12a2-sv-6",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-e2-2a"
+      ],
+      "basis": "Tracing a multi-structure pathway is analogous to the sensory-to-brain pathway item."
+    },
+    {
+      "id": "psych12a2-sv-7",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Reasoning from fovea damage to peripheral detection; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-8",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two-mark distinction between sensation and perception; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-9",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q3"
+      ],
+      "basis": "Structure recall of the cornea, with the lens as a close distractor."
+    },
+    {
+      "id": "psych12a2-sv-10",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q3"
+      ],
+      "basis": "Pupil definition is a basic structure recall, similar to nervous-system key-knowledge MCQs."
+    },
+    {
+      "id": "psych12a2-sv-11",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Blind spot reasoning is a receptor-based concept, analogous to receptor-site MCQs."
+    },
+    {
+      "id": "psych12a2-sv-12",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q3"
+      ],
+      "basis": "Eye layer recall with mostly distinct distractors."
+    },
+    {
+      "id": "psych12a2-sv-13",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Accommodation mechanics require applying the direction of change; confusable distractors."
+    },
+    {
+      "id": "psych12a2-sv-14",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Fovea recall with a rod-based distractor, analogous to cellular-component MCQs."
+    },
+    {
+      "id": "psych12a2-sv-15",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19"
+      ],
+      "basis": "Identifying sensory adaptation in an everyday scenario is analogous to stage-mapping MCQs."
+    },
+    {
+      "id": "psych12a2-sv-16",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Cone-type distinction by wavelength, analogous to cellular-component MCQs."
+    },
+    {
+      "id": "psych12a2-sv-17",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Optic chiasm crossing is a multi-step pathway fact with a plausible distractor."
+    },
+    {
+      "id": "psych12a2-sv-18",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Applying cone type to colour deficiency requires a reasoning step, analogous to receptor-function MCQs."
+    },
+    {
+      "id": "psych12a2-sv-19",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19"
+      ],
+      "basis": "Correct statement about light adaptation, with a speed-based distractor."
+    },
+    {
+      "id": "psych12a2-sv-20",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Convergence reasoning about rod and cone wiring; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-21",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Retinal cell-type function, analogous to cellular-component MCQs."
+    },
+    {
+      "id": "psych12a2-sv-22",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q3"
+      ],
+      "basis": "Brain-lobe location recall, analogous to nervous-system key-knowledge MCQs."
+    },
+    {
+      "id": "psych12a2-sv-23",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Relay structure recall with a plausible thalamus-linked distractor."
+    },
+    {
+      "id": "psych12a2-sv-24",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Eye-movement term recall, with accommodation as a confusable distractor."
+    },
+    {
+      "id": "psych12a2-sv-25",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Retinal layer order requires reasoning about cell arrangement, analogous to cellular-component MCQs."
+    },
+    {
+      "id": "psych12a2-sv-26",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q3"
+      ],
+      "basis": "Vitreous humour recall, with aqueous humour as a close distractor."
+    },
+    {
+      "id": "psych12a2-sv-27",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q3"
+      ],
+      "basis": "Optic nerve function recall with clearly distinct distractors."
+    },
+    {
+      "id": "psych12a2-sv-28",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two-mark description of iris and pupil regulation; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-29",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Three-mark explanation of two-stage focusing; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-30",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two-mark explanation of blind-spot perception; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-31",
+      "p": 30,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Three-mark explanation of averted vision; requires applying receptor distribution, no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-32",
+      "p": 30,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Three-mark reasoning from cortical damage to visual field via the chiasm; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-33",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two-mark distinction between two eye processes; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-34",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "One-mark definition of a visual term; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-35",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two-mark description of effects of no cones; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-36",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Three-mark evaluation of a colour-vision claim; no pack analogue."
+    },
+    {
+      "id": "psych12a2-sv-37",
+      "p": 30,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Four-mark explanation of dark adaptation mechanisms; no pack analogue."
+    },
+    {
+      "id": "vce-psych12-sv-c1",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Ordering the stages of visual processing with several close orderings; no pack analogue."
+    },
+    {
+      "id": "psych12a2-td-1",
+      "p": 75,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Bottom-up processing definition with an obvious correct option."
+    },
+    {
+      "id": "psych12a2-td-2",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Context effect on reading is a familiar example of top-down processing."
+    },
+    {
+      "id": "psych12a2-td-3",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Describing an unfamiliar pattern requires separating bottom-up from top-down reasoning."
+    },
+    {
+      "id": "psych12a2-td-4",
+      "p": 75,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Expectations and past experience as drivers of top-down processing; easy recall."
+    },
+    {
+      "id": "psych12a2-td-5",
+      "p": 65,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Anxiety-driven interpretation of an ambiguous shape is a familiar scenario."
+    },
+    {
+      "id": "psych12a2-td-6",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Four-mark distinction with one example each; no pack analogue."
+    },
+    {
+      "id": "psych12a2-td-7",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two-mark explanation of ambiguous-figure perception; no pack analogue."
+    },
+    {
+      "id": "psych12a2-td-8",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Three-mark integrated explanation of both processes; no pack analogue."
+    }
+  ]
+}

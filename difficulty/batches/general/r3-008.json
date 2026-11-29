@@ -1,0 +1,805 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-5-3-13",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "$450 000 is invested in an annuity at 3.6% per annum compounding monthly. How much interest is earned in the first month?",
+   "options": [
+    "$1,350.00",
+    "$16,200.00",
+    "$135.00",
+    "$1,620.00"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-14",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "An investment of $750 000 provides a perpetuity of $2625 per month. What is the annual interest rate, compounding monthly?",
+   "options": [
+    "0.35%",
+    "4.2%",
+    "3.5%",
+    "4.5%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-15",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "$640 000 is invested in a perpetuity. What is the balance of the investment after 10 years?",
+   "options": [
+    "$0.00",
+    "$320,000.00",
+    "$640,000.00",
+    "$1,280,000.00"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-16",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "What is the key difference between an annuity and a perpetuity?",
+   "options": [
+    "An annuity earns interest; a perpetuity does not.",
+    "A perpetuity's payment is larger than the interest earned.",
+    "An annuity's balance stays the same; a perpetuity's balance reduces to zero.",
+    "An annuity's balance reduces to zero; a perpetuity's balance stays the same."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-17",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "An annuity of $400 000 at 4.5% p.a. compounding monthly pays $2,530.60 per month for 20 years. How much interest is earned over the life of the annuity (nearest dollar)?",
+   "options": [
+    "$207,344",
+    "$607,344",
+    "$360,000",
+    "$582,187"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-18",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "When using a finance solver for an annuity where money is invested and then received as regular payments until the balance is zero, which signs are correct?",
+   "options": [
+    "PV positive, PMT negative, FV = 0",
+    "PV negative, PMT positive, FV = 0",
+    "PV negative, PMT negative, FV positive",
+    "PV positive, PMT positive, FV = 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-19",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "written",
+   "prompt": "$520 000 is invested in a perpetuity at 3.9% p.a. compounding fortnightly (26 fortnights per year). Find the fortnightly payment.",
+   "model_answer": "520 000 × 0.039 ÷ 26 = $780 per fortnight.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-20",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "written",
+   "prompt": "An annuity is modelled by V₀ = 100 000, V_{n+1} = 1.005 V_{n} − 1200 (n in months). Find V₂.",
+   "model_answer": "V₁ = 100 500 − 1200 = 99 300; V₂ = 99 300 × 1.005 − 1200 = $98 596.50.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-21",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "written",
+   "prompt": "Explain why a perpetuity can make payments indefinitely.",
+   "model_answer": "Each payment equals the interest earned in that period, so the principal is never used. The balance stays constant and can produce the same interest, and so the same payment, forever.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-22",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "written",
+   "prompt": "$250 000 is invested in an annuity at 4.8% p.a. compounding quarterly. Find the quarterly payment that will exhaust the annuity in exactly 10 years.",
+   "model_answer": "N = 40, I% = 4.8, PV = −250 000, FV = 0, P/Y = C/Y = 4 gives PMT ≈ $7,906.26 per quarter.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-23",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "written",
+   "prompt": "An annuity of $150 000 earns 4.8% p.a. compounding monthly and pays $2000 per month. Find the number of full payments and the value of the final, smaller payment (nearest cent).",
+   "model_answer": "There are 89 full payments, leaving $692.05. The final payment = $692.05 × 1.004 = $694.81.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-24",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "written",
+   "prompt": "Find the amount needed to provide $45 000 per year in perpetuity at 3.75% p.a. compounding annually.",
+   "model_answer": "45 000 ÷ 0.0375 = $1 200 000.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-25",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "written",
+   "prompt": "Gina invests $600 000 in an annuity at 4.8% p.a. compounding monthly and withdraws $4000 per month. How many months will it take for the annuity to run out (including a final partial payment)?",
+   "model_answer": "Finance solver: N ≈ 229.53, so it runs out after 230 months, the last payment being smaller.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-3-c1",
+   "topic": "Financial modelling",
+   "subtopic": "Annuities and perpetuities",
+   "type": "mcq",
+   "prompt": "An investment pays a perpetuity of $1000 per month at 4.8% p.a. compounding monthly. The amount invested is:",
+   "options": [
+    "$208 333",
+    "$250 000",
+    "$20 833",
+    "$48 000"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-1",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "Ella invests $5000 at 4.8% per annum compounding monthly and adds $200 at the end of each month. Which recurrence relation models her balance?",
+   "options": [
+    "V₀ = 5000, V_{n+1} = 1.048 V_{n} + 200",
+    "V₀ = 5000, V_{n+1} = 1.004 V_{n} − 200",
+    "V₀ = 5000, V_{n+1} = 1.004 V_{n} + 200",
+    "V₀ = 5000, V_{n+1} = 1.004(V_{n} + 200) + 200"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-2",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "$10 000 is invested at 4.2% per annum compounding monthly, with $300 added at the end of each month. What is the value after 5 years (nearest cent)?",
+   "options": [
+    "$28,000.00",
+    "$30,332.26",
+    "$31,860.81",
+    "$32,323.04"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-3",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "A savings account is modelled by V₀ = 5000, V_{n+1} = 1.004 V_{n} + 200. What is V₁?",
+   "options": [
+    "$5,220.00",
+    "$5,200.00",
+    "$5,020.80",
+    "$5,180.00"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-4",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "Starting with nothing, what monthly deposit is needed to save $50 000 in 5 years at 4.5% per annum compounding monthly?",
+   "options": [
+    "$833.33",
+    "$744.65",
+    "$932.15",
+    "$8,935.81"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-5",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "$10 000 is invested at 4.2% per annum compounding monthly, with $300 added monthly for 5 years. How much interest is earned in total (nearest dollar)?",
+   "options": [
+    "$22,323",
+    "$2,332",
+    "$4,323",
+    "$5,880"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-6",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "Leo has $2000 in an account paying 3.6% per annum compounding monthly and adds $250 per month. How many months until his balance first reaches $20 000?",
+   "options": [
+    "72",
+    "70",
+    "80",
+    "64"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-7",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "Starting from zero, $1000 is deposited at the end of each quarter into an account paying 5.2% per annum compounding quarterly. What is the balance after 10 years (nearest cent)?",
+   "options": [
+    "$52,030.82",
+    "$40,000.00",
+    "$50,783.73",
+    "$36,405.65"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-8",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "Using a finance solver for an investment with an initial deposit of $5000 and regular additions of $200, which entries are correct?",
+   "options": [
+    "PV = 5000, PMT = 200, FV negative",
+    "PV = −5000, PMT = −200, FV positive",
+    "PV = −5000, PMT = 200, FV positive",
+    "PV = 5000, PMT = −200, FV = 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-9",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "A savings account is modelled by V₀ = 5000, V_{n+1} = 1.004 V_{n} + 200. How much interest is earned in the second month?",
+   "options": [
+    "$20.00",
+    "$20.80",
+    "$20.88",
+    "$220.88"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-10",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "How much must be invested initially so that, with $500 added each month at 4.8% per annum compounding monthly, the balance is $100 000 after 10 years?",
+   "options": [
+    "$40,000.00",
+    "$61,937.61",
+    "$25,029.21",
+    "$14,359.63"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-11",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "Starting with nothing, $400 is deposited each month for 8 years and the account balance reaches $50 000. Correct to one decimal place, what is the annual interest rate, compounding monthly?",
+   "options": [
+    "6.4%",
+    "4.9%",
+    "8.4%",
+    "1.9%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-12",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "Starting with nothing, Zoe deposits $50 each week into an account paying 3.12% per annum compounding weekly. What is the balance after 3 years (nearest cent)?",
+   "options": [
+    "$7,800.00",
+    "$8,174.13",
+    "$1,884.37",
+    "$2,640.18"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-13",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "A superannuation balance of $80 000 earns 6.6% per annum compounding monthly, and $600 is contributed each month. What is the balance after 20 years, to the nearest dollar?",
+   "options": [
+    "$224,000",
+    "$298,393",
+    "$596,201",
+    "$256,100"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-14",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "An investment is modelled by V₀ = 8000, V_{n+1} = 1.0055 V_{n} + 150, where n is in months. Which description matches this model?",
+   "options": [
+    "$8000 invested at 0.55% p.a. compounding monthly, with $150 added each month",
+    "$8000 invested at 5.5% p.a. compounding monthly, with $150 added each month",
+    "$8000 invested at 6.6% p.a. compounding monthly, with $150 withdrawn each month",
+    "$8000 invested at 6.6% p.a. compounding monthly, with $150 added each month"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-15",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "$15 000 is invested at 4.8% per annum compounding quarterly, with $1200 added at the end of each quarter. What is the value after 6 years (nearest cent)?",
+   "options": [
+    "$53,119.37",
+    "$43,800.00",
+    "$23,532.41",
+    "$119,892.27"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-16",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "$10 000 is invested at 4.2% per annum compounding monthly with $200 added monthly. After 2 years, the monthly addition is increased to $400. What is the balance after a further 3 years (nearest cent)?",
+   "options": [
+    "$38,986.64",
+    "$33,318.46",
+    "$25,659.45",
+    "$32,323.04"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-17",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "For an investment with constant regular additions, why does the interest earned each month increase over time?",
+   "options": [
+    "The bank increases the interest rate each month.",
+    "The regular deposit itself earns a higher rate than the principal.",
+    "The balance grows from both deposits and interest, so interest is calculated on a larger amount.",
+    "Interest is calculated only on the original principal."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-18",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "mcq",
+   "prompt": "Starting from zero, $500 is saved each month at 4.8% per annum compounding monthly. Approximately how many years will it take to reach $60 000?",
+   "options": [
+    "10.0 years",
+    "7.0 years",
+    "9.1 years",
+    "8.2 years"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-19",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "written",
+   "prompt": "An investment is modelled by V₀ = 1000, V_{n+1} = 1.003 V_{n} + 100. Find V₂, correct to the nearest cent.",
+   "model_answer": "V₁ = 1003 + 100 = 1103; V₂ = 1103 × 1.003 + 100 = $1206.31.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-20",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "written",
+   "prompt": "$20 000 is invested at 4.8% p.a. compounding monthly, with $250 added monthly. Find the total interest earned after 10 years (nearest cent).",
+   "model_answer": "Final value ≈ $70,698.55. Total contributed = 20 000 + 120 × 250 = $50 000. Interest ≈ $20,698.55.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-21",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "written",
+   "prompt": "Priya has $5000 and wants $30 000 in 3 years for a house deposit. Her account pays 3.6% p.a. compounding monthly. Find the monthly deposit she needs (nearest cent).",
+   "model_answer": "N = 36, I% = 3.6, PV = −5000, FV = 30 000 gives PMT ≈ −$643.66, so she deposits $643.66 per month.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-22",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "written",
+   "prompt": "Tom has $3000 at 3% p.a. compounding monthly and adds $400 per month. How many months until his balance first exceeds $25 000?",
+   "model_answer": "Finance solver: N ≈ 50.71, so 51 months.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-23",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "written",
+   "prompt": "At 4.8% p.a. compounding monthly, which gives a larger balance after 5 years: (A) $500 deposited monthly from zero, or (B) a single $30 000 deposit now? Show values.",
+   "model_answer": "A ≈ $33,830.09; B = 30 000 × 1.004^60 ≈ $38,119.22. B is larger.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-24",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "written",
+   "prompt": "Starting from zero, $100 is deposited at the end of each month for 1 year at 6% p.a. compounding monthly. Find the balance after 12 months and the interest earned.",
+   "model_answer": "V = 100(1.005^12 − 1) ÷ 0.005 ≈ $1,233.56; interest ≈ $33.56.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-25",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "written",
+   "prompt": "Describe how the graph of the balance of an investment with regular additions differs from one with no additions, using the same principal and rate.",
+   "model_answer": "Both graphs increase, curving upwards. The graph with regular additions sits above the other and rises more steeply, because each period it gains a deposit as well as interest on a larger balance.",
+   "marks": 1
+  },
+  {
+   "id": "general-5-4-c1",
+   "topic": "Financial modelling",
+   "subtopic": "Investments with regular additions",
+   "type": "written",
+   "prompt": "$10 000 is invested at 3.6% p.a. compounding monthly, with $500 added at the end of each month. After how many months does it first exceed $50 000?",
+   "model_answer": "69 months",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-1",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Matrix A has order 3 × 2 and matrix B has order 2 × 4. What is the order of the product AB?",
+   "options": [
+    "3 × 4",
+    "2 × 2",
+    "4 × 3",
+    "AB is not defined"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-2",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Matrices A and B both have order 2 × 3. Which one of the following is defined?",
+   "options": [
+    "AB",
+    "A + B",
+    "BA",
+    "A²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-3",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Given A = [[2, -1], [0, 3]] and B = [[4, 5], [-2, 1]], find A + B. (Matrices are written row by row, e.g. [[1, 2], [3, 4]] has first row 1, 2.)",
+   "options": [
+    "[[6, 4], [2, 4]]",
+    "[[2, 6], [-2, -2]]",
+    "[[6, 4], [-2, 4]]",
+    "[[8, -5], [0, 3]]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-4",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "If A = [[1, -2], [4, 0]], then 3A equals",
+   "options": [
+    "[[3, -2], [4, 0]]",
+    "[[4, 1], [7, 3]]",
+    "[[3, -6], [12, 3]]",
+    "[[3, -6], [12, 0]]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-5",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Given A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]], find AB.",
+   "options": [
+    "[[2, 1], [4, 3]]",
+    "[[3, 4], [1, 2]]",
+    "[[0, 2], [3, 0]]",
+    "[[1, 3], [2, 4]]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-6",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "For A = [[5, 7, 1], [2, 9, 6]], what is the element a₂₃?",
+   "options": [
+    "9",
+    "6",
+    "1",
+    "7"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-7",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "A 2 × 2 matrix A has elements defined by aᵢⱼ = i + 2j. Which matrix is A?",
+   "options": [
+    "[[3, 4], [5, 6]]",
+    "[[2, 3], [3, 4]]",
+    "[[3, 5], [4, 6]]",
+    "[[3, 5], [5, 7]]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-8",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Which one of the following orders describes a column matrix?",
+   "options": [
+    "1 × 4",
+    "4 × 4",
+    "2 × 2",
+    "4 × 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-9",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "How many elements are in a matrix of order 3 × 5?",
+   "options": [
+    "15",
+    "8",
+    "10",
+    "30"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-10",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "The row matrix [[2, 1, 3]] is multiplied by the column matrix [[4], [0], [−1]]. The result is",
+   "options": [
+    "[[8, 0, −3]]",
+    "[[5]]",
+    "[[11]]",
+    "not defined"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-11",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "For any 2 × 2 matrix A and the 2 × 2 identity matrix I, which statement is always true?",
+   "options": [
+    "AB = BA for any 2 × 2 matrix B",
+    "A + I = A",
+    "AI = IA = A",
+    "A² = 2A"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-12",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Two Bendigo bakeries hold stock given by S = [[10, 4], [6, 8]], where rows are Shop 1 and Shop 2 and columns are pies and sausage rolls. The price matrix is P = [[4.50], [3.00]] (dollars per pie, per sausage roll). Using SP, what is the total value of the stock at Shop 2?",
+   "options": [
+    "$54",
+    "$57",
+    "$108",
+    "$51"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-13",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "If A = [[1, 4, 7], [2, 5, 8]], which matrix is the transpose Aᵀ?",
+   "options": [
+    "[[1, 2], [4, 5], [7, 8]]",
+    "[[7, 4, 1], [8, 5, 2]]",
+    "[[1, 4], [7, 2], [5, 8]]",
+    "[[2, 5, 8], [1, 4, 7]]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-14",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "If A = [[1, 2], [0, 3]], then A² equals",
+   "options": [
+    "[[1, 4], [0, 9]]",
+    "[[1, 8], [0, 9]]",
+    "[[2, 4], [0, 6]]",
+    "[[1, 6], [0, 9]]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-15",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "A square matrix in which every element not on the leading diagonal is zero is called",
+   "options": [
+    "a triangular matrix",
+    "a symmetric matrix",
+    "a diagonal matrix",
+    "a zero matrix"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-16",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Which one of the following is a symmetric matrix?",
+   "options": [
+    "[[2, 5], [-5, 1]]",
+    "[[1, 2], [3, 1]]",
+    "[[0, 1], [0, 0]]",
+    "[[2, 5], [5, 1]]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-17",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Which one of the following is an upper triangular matrix?",
+   "options": [
+    "[[3, 1, 4], [0, 2, 5], [0, 0, 6]]",
+    "[[3, 0, 0], [1, 2, 0], [4, 5, 6]]",
+    "[[0, 1, 4], [0, 0, 5], [1, 0, 0]]",
+    "[[1, 1, 1], [1, 1, 0], [1, 0, 0]]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-18",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "Matrix A has order m × n. If the product AB has order m × p, what is the order of B?",
+   "options": [
+    "p × n",
+    "n × p",
+    "m × p",
+    "n × m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-19",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "written",
+   "prompt": "Given A = [[3, -1], [2, 4]] and B = [[1, 0], [5, -2]], find 2A − B.",
+   "model_answer": "[[5, -2], [-1, 10]]",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-20",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "written",
+   "prompt": "Given A = [[2, 1, 0], [1, 3, 2]] and B = [[1, 2], [0, 1], [4, -1]], state the order of AB and calculate it.",
+   "model_answer": "AB is 2 × 2: AB = [[2, 5], [9, 3]].",
+   "marks": 1
+  }
+ ]
+}

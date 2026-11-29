@@ -1,0 +1,745 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a1-psyc-21",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which statement about the timing of Erikson's stages is accurate?",
+   "options": [
+    "Each stage has an exact age range that cannot vary between individuals",
+    "Stages occur only once in a person's life and cannot be revisited",
+    "Stages apply only to people in Western societies",
+    "Stages occur roughly in sequence, though the timing varies between individuals"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-22",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which of the following is a feature of identity development in Erikson's theory?",
+   "options": [
+    "It is completed in childhood and does not change",
+    "It develops only through biological maturation",
+    "It involves choosing values, beliefs and occupations, which may be explored over time",
+    "It is fully determined by the parents' choices"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-23",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "According to Erikson's epigenetic principle, how do the stages of development relate to each other?",
+   "options": [
+    "Each stage builds on the outcome of earlier stages, like parts of an embryo developing in sequence",
+    "Each crisis is determined entirely by genetic inheritance",
+    "Development stops after adolescence",
+    "Stages can be resolved only through biological maturation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-24",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which of the following correctly lists the first three psychosocial crises in Erikson's theory, in order?",
+   "options": [
+    "Autonomy versus shame and doubt, trust versus mistrust, initiative versus guilt",
+    "Trust versus mistrust, initiative versus guilt, autonomy versus shame and doubt",
+    "Initiative versus guilt, trust versus mistrust, autonomy versus shame and doubt",
+    "Trust versus mistrust, autonomy versus shame and doubt, initiative versus guilt"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-25",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Explain what Erikson meant by the crisis of intimacy versus isolation, and describe the outcome of an unsuccessful resolution. (2 marks)",
+   "model_answer": "Intimacy versus isolation is the young adult crisis of forming close, committed relationships with others [1]; an unsuccessful resolution leads to loneliness, social withdrawal and difficulty trusting others in close relationships [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-psyc-26",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Name the core strength (virtue) that results from successful resolution of identity versus role confusion, and explain why it is useful in adult life. (2 marks)",
+   "model_answer": "Fidelity, the ability to commit to shared values, beliefs and relationships [1]; this helps adults stay loyal to partners, friends and roles such as work and family [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-psyc-27",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "State how many psychosocial stages Erikson proposed, and name the first and last crises. (2 marks)",
+   "model_answer": "Eight stages [1]; the first crisis is trust versus mistrust and the last is integrity versus despair [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-psyc-28",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Distinguish between the crises of initiative versus guilt and industry versus inferiority, referring to the age of the child and the main activity involved in each. (3 marks)",
+   "model_answer": "Initiative versus guilt occurs in the preschool years, about 3 to 5 years, and concerns planning and starting activities such as games [1]; industry versus inferiority occurs in middle childhood, about 6 to 12 years, and concerns mastering skills, especially at school [1]; successful initiative gives a sense of purpose, while successful industry gives a sense of competence [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-psyc-29",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Explain why Erikson's theory has been criticised as culturally limited. (2 marks)",
+   "model_answer": "The theory was developed mainly from observations of individuals in Western societies [1]; its emphasis on independence and an identity separate from family may not fit collectivist cultures, where identity is closely tied to family and community [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-psyc-30",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Describe the crisis of integrity versus despair and explain how a person's view of their past choices affects the outcome. (3 marks)",
+   "model_answer": "Integrity versus despair is the final crisis, in late adulthood, when people review their lives [1]; a sense of integrity results when people accept their life as meaningful and worthwhile [1]; despair results when people regret missed opportunities and feel that life cannot be lived again [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-psyc-31",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Outline the crisis of autonomy versus shame and doubt, and the strength that results from successful resolution. (2 marks)",
+   "model_answer": "Autonomy versus shame and doubt occurs in toddlerhood, when children learn to do things for themselves and make choices [1]; successful resolution produces will, the determination to exercise free choice [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-psyc-32",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Explain how a 35-year-old who had an unclear sense of identity as a teenager could continue to develop their identity in adulthood. (3 marks)",
+   "model_answer": "Identity development continues across the lifespan, so the adult can re-examine their values, beliefs and roles [1]; changes such as a new job, a relationship or parenthood can prompt exploration and commitment to a clearer sense of self [1]; a secure identity formed in adulthood can then strengthen commitments in relationships and career [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-psyc-33",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Explain how a sense of industry developed in middle childhood can support identity formation in adolescence. (2 marks)",
+   "model_answer": "Competence and skills gained through successful industry build confidence and self-esteem [1]; this confidence allows adolescents to explore different roles and commit to a sense of who they are [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-psyc-34",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Compare identity versus role confusion with intimacy versus isolation, referring to when each occurs, the question each asks, and the strength each produces. (4 marks)",
+   "model_answer": "Identity versus role confusion occurs in adolescence and intimacy versus isolation in young adulthood [1]; identity asks 'Who am I?' while intimacy asks 'Can I form close, committed relationships?' [1]; successful identity produces fidelity, while successful intimacy produces love [1]; a secure identity provides the foundation for successful intimacy [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-psyc-35",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which core strength (virtue) does Erikson associate with successful resolution of the crisis of generativity versus stagnation in middle adulthood?",
+   "options": [
+    "Care",
+    "Love",
+    "Wisdom",
+    "Hope"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-36",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which core strength (virtue) does Erikson associate with successful resolution of the crisis of industry versus inferiority?",
+   "options": [
+    "Competence",
+    "Fidelity",
+    "Wisdom",
+    "Love"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-37",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which core strength (virtue) does Erikson associate with successful resolution of the crisis of initiative versus guilt in early childhood?",
+   "options": [
+    "Will",
+    "Hope",
+    "Care",
+    "Purpose"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-38",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Explain how the outcome of trust versus mistrust may affect a child's later willingness to explore new situations. (2 marks)",
+   "model_answer": "A child who develops trust has learned that caregivers are reliable, so feels secure enough to explore and take risks [1]; a child who has developed mistrust may be wary of new situations and less willing to try new experiences [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-psyc-39",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "A seven-year-old is given tasks she can only complete with help, and is never allowed to attempt any on her own. Using Erikson's theory, identify the crisis she is facing and predict one likely outcome. (3 marks)",
+   "model_answer": "The crisis is industry versus inferiority [1]; because her successes depend on help, she may not develop a sense of competence and may feel inferior to her peers [1]; a likely outcome is reduced confidence and reluctance to attempt tasks independently [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych12-er-c1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "A 16-year-old tries out different friendship groups, styles and career ideas. In Erikson's theory, this reflects the crisis of:",
+   "options": [
+    "Industry versus inferiority",
+    "Intimacy versus isolation",
+    "Initiative versus guilt",
+    "Identity versus role confusion"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Which of the following is the best definition of atypical behaviour?",
+   "options": [
+    "Behaviour that is always a sign of mental illness",
+    "Behaviour that is statistically uncommon or differs from what is expected for a person's age, culture and context",
+    "Behaviour that is illegal",
+    "Behaviour that other people dislike"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-2",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Behaviour that helps a person cope with demands and function effectively in their environment is described as",
+   "options": [
+    "atypical",
+    "dysfunctional",
+    "maladaptive",
+    "adaptive"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-3",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Speaking loudly to a group in a lecture hall is typical, but speaking at the same volume in a library is not. This demonstrates the importance of",
+   "options": [
+    "context in judging behaviour",
+    "genetics in determining behaviour",
+    "age in determining behaviour",
+    "intelligence in determining behaviour"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-4",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "On the mental wellbeing continuum, a person who is functioning well with only occasional mild stress would be placed",
+   "options": [
+    "outside the continuum",
+    "at the mental health disorder end",
+    "in the middle of the continuum as a mental health problem",
+    "towards the mental wellbeing (flourishing) end"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-5",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "A behaviour is most likely to be considered maladaptive if it",
+   "options": [
+    "is unusual in a person's culture",
+    "causes the person distress or interferes with daily functioning",
+    "is chosen by the person",
+    "differs from what most people do"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-6",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Explain why atypical behaviour is not always maladaptive, using an example. (3 marks)",
+   "model_answer": "Atypical behaviour is behaviour that is uncommon or differs from the norm, but it may not harm the person or interfere with functioning (1); it can be adaptive or beneficial (1); Example: a person with exceptional musical talent or someone who lives a very different lifestyle but functions well and is content (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-typi-7",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "In some cultures, speaking to deceased relatives is a normal part of grieving, while in others it might be seen as unusual. Explain what this shows about judging whether behaviour is typical. (3 marks)",
+   "model_answer": "Typical and atypical behaviour is judged relative to cultural norms (1); the same behaviour may be considered typical in one culture and atypical in another (1); so behaviour should be assessed in the cultural and social context, and not by one culture's standards (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-typi-8",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Describe two criteria that psychologists use to decide whether a person's behaviour is a cause for concern. (2 marks)",
+   "model_answer": "Any two: the behaviour is atypical for the person's age, culture and context (1); it causes distress to the person or others (1); it is maladaptive or interferes with daily functioning (1); it persists over time or is severe in intensity (1). Maximum 2 marks.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-typi-9",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Which of the following best describes the criterion of statistical infrequency?",
+   "options": [
+    "A behaviour is judged atypical when only a small proportion of people in a comparable group show it",
+    "A behaviour is judged atypical when most people in a comparable group show it",
+    "A behaviour is judged atypical when it causes the person distress",
+    "A behaviour is judged atypical when a law prohibits it"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-10",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "About 10 per cent of people are left-handed, so left-handedness is statistically uncommon. Which statement is best supported by this example?",
+   "options": [
+    "Left-handedness is a symptom of an underlying mental disorder",
+    "Statistical rarity does not, on its own, mean a behaviour is harmful or maladaptive",
+    "Left-handedness is typical in every culture because it is biologically determined",
+    "Only behaviours shown by fewer than 1 per cent of people can be considered atypical"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-11",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "A four-year-old has a tantrum when asked to share toys. Why is this behaviour best judged against age-based expectations?",
+   "options": [
+    "Because tantrums are always a sign of a disorder in any child",
+    "Because the behaviour is atypical at any age, whatever the child's developmental stage",
+    "Because the behaviour is common for young children at this stage, so age helps determine what is typical",
+    "Because the child's intelligence determines whether the behaviour is typical"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-12",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "A person feels distressed after a poor night's sleep but still works, studies and keeps up with friends as usual. Which conclusion is best supported?",
+   "options": [
+    "The person has a mental disorder, because any distress is a symptom of disorder",
+    "The person is displaying maladaptive behaviour, because distress always means functioning is impaired",
+    "The person is displaying behaviour that is atypical for an adult, so it is a clear cause for concern",
+    "The person is showing a temporary, typical response that does not stop them functioning"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-13",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Which feature would most strongly suggest that a person's sadness after the death of a family member has moved beyond a typical grief response?",
+   "options": [
+    "The sadness is severe, has lasted for many months and interferes with daily functioning",
+    "The person cries at the funeral",
+    "The person prefers to spend a few weeks alone",
+    "The person feels sad on the anniversary of the death"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-14",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Direct eye contact is usual in many Australian conversations, but in some other cultures prolonged direct eye contact with an elder is considered disrespectful. What does this example best illustrate?",
+   "options": [
+    "Eye contact is a universal sign of confidence and honesty",
+    "Whether behaviour is typical depends on the cultural norms of the group in which it occurs",
+    "Cultural differences have little effect on how behaviour is judged",
+    "The same behaviour always has the same meaning across societies"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-15",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "What is the key difference between a mental health problem and a mental disorder on the mental wellbeing continuum?",
+   "options": [
+    "A mental health problem is always more serious than a mental disorder",
+    "There is no meaningful difference, and the two terms are used interchangeably",
+    "A mental disorder is a diagnosable condition, usually with persistent and significant effects on functioning, while a mental health problem may be less severe, shorter-lived or less disabling",
+    "A mental disorder occurs only in people who have experienced a traumatic event"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-16",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Which statement about typical and adaptive behaviour is correct?",
+   "options": [
+    "Behaviour that is atypical is always maladaptive",
+    "Behaviour that is typical is always adaptive, because most people do it",
+    "Behaviour can only be adaptive if it is typical for the person's culture",
+    "Typical behaviour can be maladaptive, and atypical behaviour can be adaptive"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-17",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Why do psychologists caution against labelling a person as disordered on the basis of a single atypical behaviour?",
+   "options": [
+    "A single atypical behaviour does not show whether the distress, impaired functioning or persistence criteria are met",
+    "Disorders can only be diagnosed in people over 65",
+    "Atypical behaviour is never harmful, so it never needs attention",
+    "Only a family member is permitted to judge a person's behaviour"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-18",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Which example best illustrates atypical behaviour that is adaptive rather than harmful?",
+   "options": [
+    "A person who avoids all social contact and feels distressed whenever others are near",
+    "A person who shouts at colleagues and has lost several jobs",
+    "A person who can memorise long strings of numbers accurately and uses this ability successfully in their work",
+    "A person who checks the door lock repeatedly until their hands are sore"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-19",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a behaviour judged atypical because it violates a social norm, rather than because it is statistically uncommon?",
+   "options": [
+    "Having a rare blood type",
+    "Having naturally red hair",
+    "Having an exceptionally high IQ",
+    "Wearing a swimsuit to a formal wedding ceremony"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-20",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Which statement about social norms is correct?",
+   "options": [
+    "Social norms are shared expectations about how people should behave in a group, and they can differ between groups and change over time",
+    "Social norms are fixed and identical in every society",
+    "Social norms apply only to children and adolescents",
+    "Social norms are the same as laws, so breaking one is always illegal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-21",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "When judging whether a behaviour is a cause for concern, which combination of information is most useful?",
+   "options": [
+    "Only the person's own opinion of the behaviour",
+    "How the behaviour compares with the person's age, culture and context, and whether it causes distress or impairs functioning",
+    "How rare the behaviour is in the general population, regardless of its effects",
+    "Whether the behaviour matches the observer's personal preferences"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-22",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "A teenager spends most evenings reading alone and has only a few close friends. However, the teenager is happy, does well at school and reports no distress. Which conclusion is best supported?",
+   "options": [
+    "The behaviour is unusual, but it is not maladaptive or a cause for concern on the criteria given",
+    "The behaviour is a mental disorder, because it is uncommon among teenagers",
+    "The behaviour must be treated, because the teenager has few friends",
+    "The behaviour is maladaptive, because it differs from what most teenagers do"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-23",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "A child is shy with new people but makes friends over time, enjoys school and copes with new routines. Which conclusion is best supported?",
+   "options": [
+    "The child is showing maladaptive behaviour because they avoid new people",
+    "The child has a mental disorder, because shyness is atypical for children",
+    "The child's behaviour falls within the typical range of temperament, with no clear sign of concern",
+    "The child's behaviour is atypical and harmful to their development, so it needs treatment"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-24",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Identify the term for judging the behaviour of people from other cultures only by the standards of one's own culture. (1 mark)",
+   "model_answer": "Ethnocentrism [1]",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-25",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "A survey of 500 people finds that 15 of them show a particular behaviour. Calculate the percentage of people who show the behaviour and state what this indicates about its statistical status in this group. (2 marks)",
+   "model_answer": "15 ÷ 500 × 100 = 3% [1]; the behaviour is statistically uncommon (infrequent) in this group [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-typi-26",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Explain why the duration of a behaviour is considered when deciding whether it is a cause for concern. (2 marks)",
+   "model_answer": "A brief response to a stressful event is usually expected, whereas a behaviour that continues for a long time is more likely to indicate an ongoing problem [1]; persistence suggests the behaviour may be affecting functioning beyond the situation that triggered it [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-typi-27",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "A six-year-old who cannot yet read fluently is typical for their age, but the same difficulty in a sixteen-year-old may be atypical. Explain why. (2 marks)",
+   "model_answer": "Typical behaviour is judged against age-based developmental expectations, so the same ability is expected at different ages [1]; a sixteen-year-old is expected to read fluently, so the difficulty is unusual for their age [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-typi-28",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Explain why labelling a person as having a mental disorder on the basis of a single atypical behaviour can be harmful. (3 marks)",
+   "model_answer": "A single atypical behaviour does not show distress, impaired functioning or persistence, so the label may not be accurate [1]; labels can lead to stigma and discrimination from others [1]; a label may change how the person sees themselves and affect their relationships, self-esteem or opportunities [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-typi-29",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Explain how the mental wellbeing continuum can describe a person whose functioning changes over time. (3 marks)",
+   "model_answer": "The continuum shows a range of states rather than a simple healthy or unhealthy split [1]; a person can move along it over time, for example from flourishing to a mental health problem after a stressful event [1]; with support they can move back towards wellbeing [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-typi-30",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Explain how the same behaviour can be adaptive for one person and maladaptive for another. Use an example in your answer. (3 marks)",
+   "model_answer": "Whether a behaviour is adaptive depends on the person's circumstances, goals and context [1]; e.g., working long hours may be adaptive for a person whose job requires it and who has time for rest, but maladaptive for a person who is exhausted and neglecting their health [1]; judgements should focus on the effect on the person's functioning and wellbeing [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-typi-31",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Explain why distress alone does not establish that a behaviour is atypical or a cause for concern. (3 marks)",
+   "model_answer": "Distress can be a typical response to events such as loss, illness or exam stress [1]; a behaviour is a concern when distress is combined with other criteria such as impaired functioning, persistence or severity [1]; whether it is atypical also depends on the person's age, culture and context [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-typi-32",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Mia, aged 16, has become withdrawn over the past three months. She has stopped playing netball, her grades have dropped, and she reports feeling sad and tired most days. Using at least three criteria, assess whether her behaviour is a cause for concern. (4 marks)",
+   "model_answer": "Her behaviour is a marked change from her usual pattern and atypical for her age [1]; she reports distress, feeling sad and tired most days [1]; it interferes with her functioning at school and in sport [1]; it has persisted for three months, so it is a cause for concern and warrants support from a professional [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-typi-33",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "A pattern of distress or behaviour that is recognised as a condition within one cultural group, but is not recognised as a disorder in other cultures, is described as a",
+   "options": [
+    "culture-bound syndrome",
+    "statistical outlier",
+    "ethnocentric judgement",
+    "criterion of dysfunction"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-34",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Which example best illustrates the criterion of harm to self or others when judging whether a behaviour is atypical?",
+   "options": [
+    "A left-handed child who writes with her left hand",
+    "A teenager who reads for hours each evening",
+    "A woman who sleeps for ten hours after a long week",
+    "A man who shouts at a referee, leading to a physical fight in which someone is injured"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-35",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "A school uses a standardised test and labels any student scoring in the bottom 5 per cent as atypical. What is the main limitation of this statistical approach?",
+   "options": [
+    "It assumes that every student in the bottom 5 per cent is in distress",
+    "It does not show whether a low score causes distress or impairment in the student's daily life",
+    "It assumes that all students are equally capable",
+    "It requires a sample of at least 1000 students"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-typi-36",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "Identify one criterion used to judge whether a behaviour is atypical, and explain why it is more useful than statistical infrequency alone. (2 marks)",
+   "model_answer": "A criterion such as harm, dysfunction or distress [1]; it considers the impact on the person and others, rather than only how rare the behaviour is, so harmless rare behaviours are not labelled as problems [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-typi-37",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "A client reports that she does not discuss her feelings with family members present, because privacy norms in her culture discourage this. Explain how a clinician should consider cultural context before judging this behaviour as atypical. (3 marks)",
+   "model_answer": "The clinician should consider whether the behaviour is typical within the client's cultural group rather than judging it by the clinician's own norms [1]; the behaviour may be adaptive and expected within her family norms, so it should not be labelled atypical without further context [1]; the clinician should still assess whether it causes distress or impairment in her daily life [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-typi-38",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "written",
+   "prompt": "A child has refused to attend school for five weeks and can no longer join family outings. Using two criteria, explain why this behaviour may be a cause for concern. (2 marks)",
+   "model_answer": "Duration: the behaviour has lasted five weeks, which is longer than a temporary reaction [1]; dysfunction: it prevents the child from attending school and taking part in family life [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-psych12-ta-c1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Typical and atypical behaviour",
+   "type": "mcq",
+   "prompt": "Using only a statistical approach, a person with an IQ of 140 would be described as atypical. This highlights a limitation of the approach because:",
+   "options": [
+    "Statistics cannot measure intelligence, so IQ scores are not valid data",
+    "Being statistically rare is not the same as being maladaptive or a problem",
+    "Most people have an IQ of 140, so the statistical approach is unreliable",
+    "The statistical approach considers only cultural norms, not frequency"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which statement best describes mental wellbeing?",
+   "options": [
+    "The absence of any diagnosable mental disorder",
+    "A state of emotional, social and cognitive functioning in which a person can cope with normal stressors and contribute to their community",
+    "A permanent personality trait that does not change across the lifespan",
+    "The ability to avoid all negative emotions"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

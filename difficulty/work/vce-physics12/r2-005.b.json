@@ -1,0 +1,500 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-ref-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a",
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "One-step Snell's law MCQ; the 41.8 degree critical-angle distractor catches students."
+  },
+  {
+   "id": "physics12a1-ref-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12",
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Conceptual refraction MCQ on a parallel-sided block; the displacement idea is learnable."
+  },
+  {
+   "id": "physics12a1-ref-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Needs 45 degrees compared with the critical angle, then reflection at equal angle."
+  },
+  {
+   "id": "physics12a1-ref-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Abstract justification that n cannot be below 1, with plausible-sounding distractors."
+  },
+  {
+   "id": "physics12a1-ref-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a",
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "Two-mark one-step Snell's law calculation, like the verified Snell's law items."
+  },
+  {
+   "id": "physics12a1-ref-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Speed via c/n is easy; wavelength in glass needs the unchanged-frequency idea, a common trap."
+  },
+  {
+   "id": "physics12a1-ref-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d",
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Explanation must link reduced speed to the wavefront swinging, which students often give only partly."
+  },
+  {
+   "id": "physics12a1-ref-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b",
+    "physics-2021-e1-Q12b"
+   ],
+   "basis": "Critical angle calculation is routine; the two conditions must be stated precisely."
+  },
+  {
+   "id": "physics12a1-ref-30",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a",
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "Two-step Snell's law between two non-air media, calculator based."
+  },
+  {
+   "id": "physics12a1-ref-31",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14e",
+    "physics-2020-e1-Q18f"
+   ],
+   "basis": "Four-mark experimental design with graph analysis, where graph errors are common."
+  },
+  {
+   "id": "physics12a1-ref-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Three-part optical fibre explanation; the verified fibre critical-angle item scored 40 percent."
+  },
+  {
+   "id": "physics12a1-ref-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Two-mark explanation of apparent bending needing refraction direction and tracing back of rays."
+  },
+  {
+   "id": "physics12a1-ref-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Snell calculation plus a critical-angle check in a three-mark item."
+  },
+  {
+   "id": "physics12a1-ref-35",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q13a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Two-trial refractive index calculation with averaging; routine sine work."
+  },
+  {
+   "id": "physics12a1-ref-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2023-mc-Q19",
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Four linked parts; the unchanged-frequency and wavelength-in-medium steps are error-prone."
+  },
+  {
+   "id": "physics12a1-ref-37",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q13b",
+    "physics-2021-mc-Q15",
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Three-mark dispersion explanation; the verified prism sketch item scored 57 percent."
+  },
+  {
+   "id": "vce-physics12-rs-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a",
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "One-step Snell's law calculation; the model answer is approximate."
+  },
+  {
+   "id": "physics12a2-tir-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "One-step critical angle calculation from n = 1.50 with plausible distractors."
+  },
+  {
+   "id": "physics12a2-tir-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Requires both TIR conditions; reversed-condition distractors are common."
+  },
+  {
+   "id": "physics12a2-tir-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12",
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Conceptual dispersion MCQ on higher index for violet light."
+  },
+  {
+   "id": "physics12a2-tir-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a",
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "One-step Snell's law from air into water; the 25.4 degree distractor is the glass answer."
+  },
+  {
+   "id": "physics12a2-tir-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b"
+   ],
+   "basis": "Conceptual fibre MCQ on TIR at the core-cladding boundary."
+  },
+  {
+   "id": "physics12a2-tir-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Diamond critical angle is routine, but the sparkle explanation needs multiple-reflection reasoning."
+  },
+  {
+   "id": "physics12a2-tir-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b",
+    "physics-2021-e1-Q12b"
+   ],
+   "basis": "Critical angle for glass-water plus a two-angle comparison; verified TIR items scored 40 to 45 percent."
+  },
+  {
+   "id": "physics12a2-tir-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15",
+    "physics-2022-e1-Q13b"
+   ],
+   "basis": "Dispersion and rainbow ordering in one item; the rainbow reasoning is less familiar at Year 11."
+  },
+  {
+   "id": "vce-physics12-ti-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Critical angle MCQ, same calculation as tir-1; the 24 and 90 degree distractors are weak."
+  },
+  {
+   "id": "physics12a2-nsi-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of isotope definition; no nuclear evidence in the physics pack."
+  },
+  {
+   "id": "physics12a2-nsi-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neutron count by subtraction; the 327 distractor is A plus Z."
+  },
+  {
+   "id": "physics12a2-nsi-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Strong-force recall with close distractors such as the weak force."
+  },
+  {
+   "id": "physics12a2-nsi-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neutron-to-proton ratio for heavy nuclei; the less-than-one trap is common."
+  },
+  {
+   "id": "physics12a2-nsi-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that iron is near the binding energy peak; helium-4 is a plausible distractor."
+  },
+  {
+   "id": "physics12a2-nsi-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step mass defect calculation with the conversion factor given."
+  },
+  {
+   "id": "physics12a2-nsi-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Part (a) is counting; part (b) needs N/Z stability reasoning."
+  },
+  {
+   "id": "physics12a2-nsi-8",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Long explanation contrasting strong and electrostatic force ranges."
+  },
+  {
+   "id": "vce-physics12-ns-c1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual MCQ; the correct option is clear but needs strong-force reasoning."
+  },
+  {
+   "id": "physics12a2-abg-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that paper stops alpha radiation."
+  },
+  {
+   "id": "physics12a2-abg-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha daughter needs A minus 4 and Z minus 2; mass-only errors are common."
+  },
+  {
+   "id": "physics12a2-abg-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus daughter needs Z plus 1 with A unchanged."
+  },
+  {
+   "id": "physics12a2-abg-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamma emission recall; distractors are clearly wrong."
+  },
+  {
+   "id": "physics12a2-abg-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reading absorber data to identify beta only; alpha is a plausible distractor."
+  },
+  {
+   "id": "physics12a2-abg-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two nuclear equations; common errors in charge balance or the antineutrino."
+  },
+  {
+   "id": "physics12a2-abg-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparison of ionising and penetrating power from recall."
+  },
+  {
+   "id": "physics12a2-abg-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application explanation of alpha ionisation and safety, with several ideas needed."
+  },
+  {
+   "id": "physics12a2-abg-9",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall that an alpha particle is a helium-4 nucleus."
+  },
+  {
+   "id": "physics12a2-abg-10",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall that beta-minus is a fast electron from the nucleus."
+  },
+  {
+   "id": "physics12a2-abg-11",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall that gamma is high-energy electromagnetic radiation."
+  },
+  {
+   "id": "physics12a2-abg-12",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "U-238 alpha daughter needs Z minus 2; thorium-234 must be identified among close options."
+  },
+  {
+   "id": "physics12a2-abg-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus daughter needs Z plus 1; several options have mismatched Z."
+  },
+  {
+   "id": "physics12a2-abg-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparison of alpha and beta-minus charge sign and mass."
+  },
+  {
+   "id": "physics12a2-abg-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Gamma is uncharged so is undeflected; analogous to magnetic deflection of charged particles, verified at 63 percent."
+  },
+  {
+   "id": "physics12a2-abg-16",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-plus daughter needs Z minus 1 with A unchanged; several distractors."
+  },
+  {
+   "id": "physics12a2-abg-17",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic safety recall: alpha sources are hazardous mainly when inhaled or swallowed."
+  },
+  {
+   "id": "physics12a2-abg-18",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall that lead is the best shield for gamma."
+  },
+  {
+   "id": "physics12a2-abg-19",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha changes neutron number by minus 2; minus 4 is a common mass-based error."
+  },
+  {
+   "id": "physics12a2-abg-20",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus as neutron to proton; the reversed beta-plus distractor is common."
+  },
+  {
+   "id": "physics12a2-abg-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamma after decay from an excited daughter; plausible distractors."
+  },
+  {
+   "id": "physics12a2-abg-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining alpha ionising ability through charge and speed."
+  },
+  {
+   "id": "physics12a2-abg-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Source choice for thickness monitoring needs beta reasoning."
+  },
+  {
+   "id": "physics12a2-abg-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-step decay chain: one alpha then two beta-minus decays."
+  },
+  {
+   "id": "physics12a2-abg-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Antineutrino role in conservation laws; reasoning-based MCQ."
+  }
+ ]
+}

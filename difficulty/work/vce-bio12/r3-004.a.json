@@ -1,0 +1,466 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-ap-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q10",
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Two-mark contrast of two apoptosis pathways; closest pack items are apoptosis MCQs at 50-70%, and written contrast demands more."
+  },
+  {
+   "id": "bio12a1-ap-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9",
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Three-mark mutation-to-tumour chain; no proto-oncogene statistic, cell-death items used as area proxy."
+  },
+  {
+   "id": "bio12a1-ap-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Two-mark balance argument; apoptosis-role item at 50% is the closest proxy."
+  },
+  {
+   "id": "bio12a1-ap-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q10"
+   ],
+   "basis": "Four-option MCQ on tumour suppressor function; close to the protein-role item at 70%."
+  },
+  {
+   "id": "bio12a1-ap-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Specific membrane change that signals phagocytosis; plausible distractors, apoptosis proxy at 50%."
+  },
+  {
+   "id": "bio12a1-ap-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Immune killing of infected cells; written item on this action averages 75%, MCQ mechanism slightly harder."
+  },
+  {
+   "id": "bio12a1-ap-12",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of chemical versus physical carcinogens; no matching statistic, two distractors are clearly physical agents."
+  },
+  {
+   "id": "bio12a1-ap-13",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall-style reasoning that mutations accumulate with age; no matching statistic."
+  },
+  {
+   "id": "bio12a1-ap-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Exponential doubling over three doublings with near-miss distractors; calculation item at 80% is an easier proxy."
+  },
+  {
+   "id": "bio12a1-ap-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of a mutagen; no matching statistic."
+  },
+  {
+   "id": "bio12a1-ap-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of angiogenesis; distractors clearly wrong."
+  },
+  {
+   "id": "bio12a1-ap-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Statement comparison of mitosis and apoptosis with near-miss distractors; apoptosis proxy at 50%."
+  },
+  {
+   "id": "bio12a1-ap-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of radiotherapy mechanism; no matching statistic."
+  },
+  {
+   "id": "bio12a1-ap-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Necrosis versus programmed death; programmed-death item at 96% shows the area is well taught, necrosis contrast adds some demand."
+  },
+  {
+   "id": "bio12a1-ap-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Apply the idea that DNA-damaged cells are removed by apoptosis; easy application, proxy at 96%."
+  },
+  {
+   "id": "bio12a1-ap-21",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of a tumour; easy recall with clearly wrong distractors."
+  },
+  {
+   "id": "bio12a1-ap-22",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark benign versus malignant explanation; no matching statistic."
+  },
+  {
+   "id": "bio12a1-ap-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Three-mark link between drug target and side effects; multi-step written justification, similar item averages 45%."
+  },
+  {
+   "id": "bio12a1-ap-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Net change from two rates plus a growing or shrinking judgement; calculation proxy at 80%."
+  },
+  {
+   "id": "bio12a1-ap-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Mitotic index needs a division then conversion to percentage; calculation proxy at 80% but the extra step adds demand."
+  },
+  {
+   "id": "bio12a1-ap-26",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark UV to skin cancer mechanism; no matching statistic."
+  },
+  {
+   "id": "bio12a1-ap-27",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of cumulative mutations driving aggression; no matching statistic."
+  },
+  {
+   "id": "bio12a1-ap-28",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark loss of contact inhibition; no matching statistic."
+  },
+  {
+   "id": "bio12a1-ap-29",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark link from repair enzyme mutation to cancer risk; no matching statistic."
+  },
+  {
+   "id": "bio12a1-ap-30",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark metastasis sequence; multi-step, no matching statistic."
+  },
+  {
+   "id": "vce-bio12-ap-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Scenario MCQ: a disabled apoptosis trigger lets damaged cells survive and divide; proxy item at 96%, the reasoning chain adds demand."
+  },
+  {
+   "id": "bio12a1-sc-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Potency term recall; pluripotent is a close distractor. No matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multipotent in context; pluripotent distractor is close. No matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Specialisation from differential gene expression; selective-expression item at 75%, the different-genes distractor is a common misconception."
+  },
+  {
+   "id": "bio12a1-sc-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Source of embryonic stem cells; recall with no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two defining properties of stem cells; one option clearly wrong, no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Two-mark advantage and ethical concern; open-ended social and ethical item averages 50%."
+  },
+  {
+   "id": "bio12a1-sc-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Two-mark specialisation of a red blood cell; organelle-function item averages 55%."
+  },
+  {
+   "id": "bio12a1-sc-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark hierarchy with an example; recall-based, no close statistic."
+  },
+  {
+   "id": "bio12a1-sc-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meristem cells as stem cells; recall with distinct distractors, no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-10",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Root hair surface-area adaptation; common adaptation item with obvious distractors."
+  },
+  {
+   "id": "bio12a1-sc-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Xylem vessel features combined into one option; plausible distractors, no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-12",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Myelinated long axon adaptation; common adaptation item."
+  },
+  {
+   "id": "bio12a1-sc-13",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multinucleate muscle fibre function; near-miss distractors, no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-14",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Microvilli increase surface area for absorption; very common adaptation item."
+  },
+  {
+   "id": "bio12a1-sc-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Guard cell turgor and stoma opening; direction-of-change reasoning, no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cilia function recall in trachea; no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Therapeutic cloning advantage; totipotent and placenta distractors are plausible."
+  },
+  {
+   "id": "bio12a1-sc-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "iPSC property shared with embryonic stem cells; totipotency distractor is plausible."
+  },
+  {
+   "id": "bio12a1-sc-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Companion cell mitochondria for active loading; no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-20",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Palisade chloroplasts for light absorption; common adaptation item."
+  },
+  {
+   "id": "bio12a1-sc-21",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-term recall of differentiation."
+  },
+  {
+   "id": "bio12a1-sc-22",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Umbilical cord blood advantage needs specific knowledge; no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-23",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark rationale for specialised cells; no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-24",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark potency comparison referring to developmental stage; no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark intestinal lining renewal using set terms; no matching statistic."
+  },
+  {
+   "id": "bio12a1-sc-26",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark plant tissue culture using undifferentiated cells; no matching statistic."
+  },
+  {
+   "id": "vce-bio12-st-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Matching three cells to potency; zygote as totipotent is a common error, no matching statistic."
+  },
+  {
+   "id": "bio12a1-pl-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Xylem transport recall; no matching statistic."
+  },
+  {
+   "id": "bio12a1-pl-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Transpiration pull versus root pressure; plausible distractors, no matching statistic."
+  },
+  {
+   "id": "bio12a1-pl-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Translocation term recall; no matching statistic."
+  },
+  {
+   "id": "bio12a1-pl-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q12"
+   ],
+   "basis": "Interpret a fan-and-water-uptake result; qualitative investigation item at 64% on similar reasoning."
+  },
+  {
+   "id": "bio12a1-pl-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sieve element structure and companion cells; no matching statistic."
+  },
+  {
+   "id": "bio12a1-pl-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Three-mark stepwise soil-to-xylem route; membrane-route item averages 35%."
+  },
+  {
+   "id": "bio12a1-pl-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2b"
+   ],
+   "basis": "Two-mark link between wilting, stomatal closure and transpiration; plant physiology reasoning item averages 45%."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "batch": "difficulty/batches/chem/r3-016.json",
+ "disputes": [
+  {
+   "id": "chem-8-4-19",
+   "a": {
+    "id": "chem-8-4-19",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Downcycling is recognised, but distractor B (always more energy) sounds plausible; no matching evidence."
+   },
+   "b": {
+    "id": "chem-8-4-19",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Downcycling as the standard disadvantage of mechanical recycling; other options are clearly wrong."
+   }
+  },
+  {
+   "id": "chem-challenge-1",
+   "a": {
+    "id": "chem-challenge-1",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q9e",
+     "chem-2022-mc-Q26"
+    ],
+    "basis": "Two-step calibration calculation (electrical energy, then scaled temperature rise); calibration interpretation evidence 50-57%, multi-step demand lowers it."
+   },
+   "b": {
+    "id": "chem-challenge-1",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "chem-2021-mc-Q19",
+     "chem-2022-wr-Q6b"
+    ],
+    "basis": "Calorimeter calibration energy (verified 66% MCQ) and temperature-change calorimetry (60% written); two calculation steps for 1 mark."
+   }
+  },
+  {
+   "id": "chem-challenge-10",
+   "a": {
+    "id": "chem-challenge-10",
+    "p": 30,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-wr-Q6e",
+     "chem-2020-wr-Q7a"
+    ],
+    "basis": "Same skill: heat-induced loss of protein shape and function; comparable explanations scored 35% and 20%."
+   },
+   "b": {
+    "id": "chem-challenge-10",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-wr-Q6e"
+    ],
+    "basis": "Enzyme denaturation through tertiary structure (verified 35% on 2 marks); this 1-mark version is slightly easier."
+   }
+  }
+ ]
+}

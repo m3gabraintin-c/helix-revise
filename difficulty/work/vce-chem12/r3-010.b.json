@@ -1,0 +1,504 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-wat-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Recall of hydrogen bonding explaining the boiling point gap; molar-mass distractor is a common trap, and an IMF ranking analog scored 20%."
+  },
+  {
+   "id": "chem12a2-wat-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-step mole then mass calculation from kJ; the 2.46 g and 4070 g distractors catch inversion and unit errors."
+  },
+  {
+   "id": "chem12a2-wat-18",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Recall of the hydrogen bond definition; distractors are mostly clearly wrong, though the correct option is wordy."
+  },
+  {
+   "id": "chem12a2-wat-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Links ethanol's hydrogen bonding to boiling point against similar-mass rivals; the propane 'most hydrogen atoms' trap is common."
+  },
+  {
+   "id": "chem12a2-wat-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Lower specific heat gives a larger rise for equal energy input; conceptual, with a tempting hydrogen-bond distractor."
+  },
+  {
+   "id": "chem12a2-wat-21",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass then volume via density in two steps; the 92.0 mL inversion error is a common trap."
+  },
+  {
+   "id": "chem12a2-wat-22",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Must compare bond and force strengths across three statements; the IMF strength-ranking analog scored 20%."
+  },
+  {
+   "id": "chem12a2-wat-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Two marks require linking hydrogen bonds to surface tension and to support of the insect; IMF explanation analog scored 35%."
+  },
+  {
+   "id": "chem12a2-wat-24",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Three-mark comparison needing electronegativity, hydrogen bonding and dispersion reasoning; analogs scored 35% and 30%."
+  },
+  {
+   "id": "chem12a2-wat-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2022-wr-Q4cii"
+   ],
+   "basis": "Heating and vaporisation energies summed over four marks with a mole conversion; a multi-step energy calculation."
+  },
+  {
+   "id": "chem12a2-wat-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1ci",
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "q = mcΔT then time from power; kg-to-g conversion and J/s units are the main traps."
+  },
+  {
+   "id": "chem12a2-wat-27",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Needs open lattice, lower density and insulation; students often omit the hydrogen bonding link."
+  },
+  {
+   "id": "chem12a2-wat-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q2"
+   ],
+   "basis": "Three linked points (electronegativity, bent shape, net dipole); polarity recognition analog scored 92% but this is a full explanation."
+  },
+  {
+   "id": "chem12a2-wat-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Students often think evaporation breaks O-H covalent bonds; the two-part distinction is error-prone."
+  },
+  {
+   "id": "chem12a2-wat-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1ci"
+   ],
+   "basis": "Equal heat exchange solved algebraically for final temperature; specific-heat relation analog scored 60%."
+  },
+  {
+   "id": "chem12a2-wat-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Miscibility needs hydrogen bonds replacing those in water and methanol, plus dispersion-only pentane reasoning; often incomplete."
+  },
+  {
+   "id": "vce-chem12-pw-c1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q7"
+   ],
+   "basis": "Open hydrogen-bonded lattice recognised; the trapped-air distractor is a plausible misconception."
+  },
+  {
+   "id": "chem12a2-sol-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the solubility rule for silver halides; no verified analog in the pack."
+  },
+  {
+   "id": "chem12a2-sol-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22",
+    "chem-2023-mc-Q24"
+   ],
+   "basis": "Ionic equation for a precipitate; the full molecular equation distractor is attractive; equation-writing analogs scored 41% and 61%."
+  },
+  {
+   "id": "chem12a2-sol-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Spectator ion identification for AgNO3 with NaCl; recall-level, no verified analog."
+  },
+  {
+   "id": "chem12a2-sol-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Crystallised mass needs reading two solubilities and subtracting (78 g); no verified analog."
+  },
+  {
+   "id": "chem12a2-sol-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applying solubility rules across four pairs to identify the one giving PbI2; no verified analog."
+  },
+  {
+   "id": "chem12a2-sol-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Three-mark ion-dipole explanation of dissolving; intermolecular-force explanation analog scored 35%."
+  },
+  {
+   "id": "chem12a2-sol-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Ionic equation with states, an observation and spectator ions in one answer; equation-writing analog scored 50%."
+  },
+  {
+   "id": "chem12a2-sol-8",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-step reasoning eliminating Ag+ with a chloride test, plus an ionic equation; no verified analog."
+  },
+  {
+   "id": "chem12a2-sol-9",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Charge balance gives PbCl2; the PbCl distractor is an obvious charge error."
+  },
+  {
+   "id": "chem12a2-sol-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "Ionic equation for Fe(OH)3; the molecular equation distractor is common; equation-writing analog scored 41%."
+  },
+  {
+   "id": "chem12a2-sol-11",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must check four pairs for no precipitate, requiring solubility rules for several salts; no verified analog."
+  },
+  {
+   "id": "chem12a2-sol-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Moles from concentration and mL-to-L volume, then mass; factor-of-two and unit distractors catch errors."
+  },
+  {
+   "id": "chem12a2-sol-13",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dissolving equation needs correct ion charges and stoichiometry; the 2Na+ with 2SO4 2- distractor is tempting."
+  },
+  {
+   "id": "chem12a2-sol-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of saturated solution recalled; the large-amount distractor is common."
+  },
+  {
+   "id": "chem12a2-sol-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires realising 88 g dissolves, leaving about 12 g undissolved; students may pick 88 g remaining."
+  },
+  {
+   "id": "chem12a2-sol-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that carbonate precipitates Mg2+, Ca2+ and Ba2+; the sulfate distractor is tempting for Ca and Ba."
+  },
+  {
+   "id": "chem12a2-sol-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22",
+    "chem-2023-mc-Q24"
+   ],
+   "basis": "Ionic equation needs 2Ag+ for charge balance; equation-writing analogs scored 41% and 61%."
+  },
+  {
+   "id": "chem12a2-sol-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual comparison of lattice energy with ion-dipole attraction; distractors are clearly wrong."
+  },
+  {
+   "id": "chem12a2-sol-19",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires deriving Mg3(PO4)2 from charges and writing the ionic equation; magnesium phosphate is less familiar."
+  },
+  {
+   "id": "chem12a2-sol-20",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must identify two precipitates (BaSO4 and Cu(OH)2) from one pair; multi-check reasoning."
+  },
+  {
+   "id": "chem12a2-sol-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Orientation of water around a cation; the delta-plus hydrogen distractor is a common error."
+  },
+  {
+   "id": "chem12a2-sol-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Three parts (equation with states, white colour, spectators); equation-writing analog scored 50%."
+  },
+  {
+   "id": "chem12a2-sol-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Moles from 25.0 mL and concentration, then mass by molar mass; the mL-to-L error is common."
+  },
+  {
+   "id": "chem12a2-sol-24",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark planning answer with sequential reagents to identify three unlabelled solutions; no verified analog."
+  },
+  {
+   "id": "chem12a2-sol-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Two-mark contrast of lattice attractions with ion-dipole attractions; IMF explanation analog scored 35%."
+  },
+  {
+   "id": "chem12a2-sol-26",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Scaling solubility to 250 g and subtracting crystallised mass; scaling steps are error-prone (analog 27%)."
+  },
+  {
+   "id": "chem12a2-sol-27",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Ionic equation with states plus a named separation method; mostly familiar steps."
+  },
+  {
+   "id": "chem12a2-sol-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c"
+   ],
+   "basis": "Precipitate stoichiometry then ion concentrations in the combined volume; doubling spectator ions is a common error."
+  },
+  {
+   "id": "chem12a2-sol-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Balanced molecular equation with states, then ionic form and cancelling; balancing 3K+ and 3NO3- is error-prone."
+  },
+  {
+   "id": "chem12a2-sol-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q5c",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Moles from 50.0 mL and concentration, then PbCl2 mass; factor-of-two distractors catch errors."
+  },
+  {
+   "id": "vce-chem12-sp-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "Ionic equation for PbI2; the molecular equation distractor is attractive; equation-writing analog scored 41%."
+  },
+  {
+   "id": "chem12a2-bl-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brønsted-Lowry acid recalled as proton donor; the Arrhenius distractor is the main trap."
+  },
+  {
+   "id": "chem12a2-bl-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conjugate base requires removing one proton from H2PO4-; the PO4 3- over-removal error is common."
+  },
+  {
+   "id": "chem12a2-bl-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying amphiprotic HCO3- requires recognising it can both gain and lose H+."
+  },
+  {
+   "id": "chem12a2-bl-4",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water donates a proton here; students often label it a base."
+  },
+  {
+   "id": "chem12a2-bl-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Diprotic identification from formula; the triprotic H3PO4 distractor is tempting; acidic-group analog scored 30%."
+  },
+  {
+   "id": "chem12a2-bl-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Two equations with states plus an explanation of amphiprotic; products such as H2CO3 or CO2 cause errors."
+  },
+  {
+   "id": "chem12a2-bl-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pairing two conjugate acid-base pairs; reversed pairing is a common error."
+  },
+  {
+   "id": "chem12a2-bl-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Two balanced equations with states and a shared observation; familiar reactions, equation-writing analog scored 50%."
+  },
+  {
+   "id": "chem12a2-bl-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conjugate acid of NH3 is NH4+ from adding one H+; NH2- is a distractor."
+  },
+  {
+   "id": "chem12a2-bl-10",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conjugate base of water is OH-; a common recall item."
+  },
+  {
+   "id": "chem12a2-bl-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conjugate acid of CO3 2- is HCO3-; the H2CO3 distractor overshoots by two protons."
+  },
+  {
+   "id": "chem12a2-bl-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Monoprotic identification from formula; the diprotic and triprotic distractors are tempting; acidic-group analog scored 30%."
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-tkp-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Net heat transfer runs hot to cold (cup to bath), a 1-mark conceptual MCQ. Judge a's 75 ignores the large-bath and more-internal-energy traps; judge b's 55 is set too low because students who know heat flows down a temperature gradient usually avoid them. Settle at 60. Judge b cited physics-2020-mc-Q3 (63%, charged particle in a magnetic field), which is a different area and skill, so it is dropped and confidence is low."
+  },
+  {
+   "id": "physics12a1-tkp-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pressure rise at constant temperature when volume halves: the answer is collision frequency rising, with force per collision unchanged. The greater-force distractor D is strong, and the constant-temperature cue catches students who reason from heating. Judge a's 45 is slightly low and judge b's 65 slightly high; settle at 55. Both judges cited physics-2020-mc-Q3, which is a different skill (magnetic-field motion), so it is dropped and confidence is low."
+  },
+  {
+   "id": "physics12a1-shc-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "One-step Q = mcDeltaT with a 40 K temperature change and 0.500 kg mass. The three distractors match common slips (final temperature used as DeltaT, mass omitted, DeltaT of 20). The closest verified analog is physics-2020-mc-Q2 (86%, one-step formula substitution MCQ). The extra subtraction and mass step pull below it. Judge a's 65 is too low given the analog; judge b's 82 is slightly high. physics-2022-mc-Q8 (72%) is a weaker analog and is not cited."
+  },
+  {
+   "id": "physics12a1-shc-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the SI unit of specific heat capacity, J kg-1 K-1. Distractor C (kg instead of kg-1) is a near miss, and A and D test heat-capacity and notation confusions. Judge a's 85 (low) and judge b's 70 (medium) both lack a close analog. physics-2020-mc-Q13 (power as energy per second) is a different skill and is dropped. Settle at 75 with low confidence and no evidence."
+  },
+  {
+   "id": "physics12a1-shc-19",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q19"
+   ],
+   "basis": "Stirring to make temperature uniform so the thermometer reflects the whole liquid. Options B, C and D are clearly wrong, so this is a standard experimental-technique recall. Judge a's 55 underweights the easy distractors. Judge b's 80 cites physics-2020-mc-Q19 (84%, investigation-area MCQ), which is the same area and the closest analog. Settle at 82."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "patches": {
+    "physics-2022-e1-Q14f": {"verified": true, "verified_by": "haiku"},
+    "physics-2022-e1-Q15a": {"verified": true, "verified_by": "haiku"},
+    "physics-2022-e1-Q15b": {"verified": true, "verified_by": "haiku"},
+    "physics-2022-e1-Q16a": {"verified": true, "verified_by": "haiku"},
+    "physics-2022-e1-Q16b": {"verified": true, "verified_by": "haiku"},
+    "physics-2022-e1-Q17a": {"verified": true, "verified_by": "haiku"},
+    "physics-2022-e1-Q17b": {"verified": true, "verified_by": "haiku"}
+  }
+}

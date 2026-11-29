@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "hgp-3",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "written",
+   "prompt": "Give one concern about using genome information.",
+   "model_answer": "Discrimination by insurers or employers; stress from knowing about disease risk; privacy of genetic data.",
+   "marks": 1
+  },
+  {
+   "id": "g07-hgp-1",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "mcq",
+   "prompt": "What is meant by the human genome?",
+   "options": [
+    "The number of chromosomes in a gamete",
+    "All the proteins made in a human body",
+    "The entire set of genetic material (DNA) in a human cell",
+    "Only the genes that cause disease"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-hgp-2",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "mcq",
+   "prompt": "How has the Human Genome Project helped scientists trace human migration?",
+   "options": [
+    "By showing all humans have identical DNA",
+    "By comparing genomes of populations to track how groups moved around the world",
+    "By finding the gene for travelling",
+    "By dating fossils"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g07-hgp-3",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "mcq",
+   "prompt": "A person has their genome tested and is found to carry an allele that increases risk of a heart condition. How could this help them?",
+   "options": [
+    "They can change lifestyle and be monitored to reduce the risk",
+    "It cures the condition",
+    "It changes their alleles",
+    "It guarantees they will get the disease"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g07-hgp-4",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "mcq",
+   "prompt": "Which is an advantage of knowing a patient's genome when choosing a drug?",
+   "options": [
+    "Side effects are impossible",
+    "The patient does not need a doctor",
+    "The drug can be chosen to suit their genes, giving personalised medicine",
+    "All drugs become free"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-hgp-5",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "mcq",
+   "prompt": "The Human Genome Project was completed in 2003. Which statement about the sequence it produced is correct?",
+   "options": [
+    "It sequenced only the Y chromosome",
+    "It identified the position of every gene in one individual only",
+    "It determined the order of the roughly 3 billion base pairs and located many genes",
+    "It created a new human chromosome"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-hgp-6",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "written",
+   "prompt": "Explain how the Human Genome Project has helped in the diagnosis and treatment of inherited disorders. (3 marks)",
+   "model_answer": "Genes linked to inherited disorders can be identified/located; people can be tested to see if they carry the faulty allele (diagnosis, screening, risk); this allows earlier treatment or prevention and the development of targeted drugs/gene therapies.",
+   "marks": 3
+  },
+  {
+   "id": "g07-hgp-7",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "written",
+   "prompt": "Give two possible disadvantages of a person's genome being sequenced and stored. (2 marks)",
+   "model_answer": "Insurers or employers could discriminate against people with risky alleles; stress or anxiety from learning about future disease risk; loss of privacy if the data is leaked/misused.",
+   "marks": 2
+  },
+  {
+   "id": "g07-hgp-8",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "written",
+   "prompt": "Explain why the Human Genome Project involved many scientists in different countries sharing data. (2 marks)",
+   "model_answer": "The genome is very large (about 3 billion base pairs) so the work was shared out to finish faster; results were shared so work was not repeated and findings could be checked/validated by others.",
+   "marks": 2
+  },
+  {
+   "id": "nat-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "In natural selection, which individuals are most likely to survive and reproduce?",
+   "options": [
+    "The largest",
+    "Those best adapted to the environment",
+    "The oldest",
+    "Those with the most mutations"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "nat-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "What is the original source of new variation in a population?",
+   "options": [
+    "Mutation",
+    "Selective breeding",
+    "Competition",
+    "Extinction"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "nat-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "Antibiotic resistance in bacteria is evidence for:",
+   "options": [
+    "Selective breeding",
+    "Evolution by natural selection",
+    "Genetic engineering",
+    "Asexual reproduction only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "nat-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "written",
+   "prompt": "Explain how a population of bacteria becomes resistant to an antibiotic.",
+   "model_answer": "A random mutation gives some bacteria resistance. When the antibiotic is used, non-resistant bacteria die but resistant ones survive and reproduce, passing on the resistance allele. Over generations most of the population becomes resistant.",
+   "marks": 1
+  },
+  {
+   "id": "g07-nat-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "Which of these is a key idea in Darwin's theory of natural selection?",
+   "options": [
+    "Only large organisms survive",
+    "Organisms change during their lifetime and pass on the changes",
+    "Individuals in a population show variation, and those best suited survive and reproduce",
+    "All offspring are identical to the parent"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-nat-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "Why was Darwin's theory not immediately accepted by all scientists?",
+   "options": [
+    "He had no evidence at all",
+    "It conflicted with religious beliefs and the mechanism of inheritance was not yet known",
+    "Fossils had not been discovered",
+    "He published it as a joke"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g07-nat-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "Lamarck suggested that giraffes grew longer necks because they stretched to reach leaves and passed this on. What is wrong with this idea?",
+   "options": [
+    "Characteristics acquired during life are not inherited; only alleles are passed on",
+    "Necks cannot get longer",
+    "Giraffes do not reproduce",
+    "Giraffes do not eat leaves"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g07-nat-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "Alfred Russel Wallace is important in the history of evolution because he:",
+   "options": [
+    "Invented the microscope",
+    "Proposed that acquired characteristics are inherited",
+    "Discovered DNA",
+    "Independently proposed natural selection and gathered evidence on species distribution"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g07-nat-5",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "mcq",
+   "prompt": "A species of moth has pale and dark forms. After industrial pollution darkens tree bark, dark moths become more common. What is the best explanation?",
+   "options": [
+    "Dark moths ate more",
+    "Pale moths changed colour to dark",
+    "Dark moths were better camouflaged, survived predation and reproduced more",
+    "Pollution caused the dark allele to form in every moth"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-nat-6",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "written",
+   "prompt": "Explain how natural selection could lead to a population of rabbits having thicker fur after a series of very cold winters. (4 marks)",
+   "model_answer": "There is variation in fur thickness in the population (due to alleles/mutation); rabbits with thicker fur are better able to survive the cold; they survive and reproduce more; they pass on the alleles for thick fur, so over many generations the frequency of the allele increases.",
+   "marks": 4
+  },
+  {
+   "id": "g07-nat-7",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "written",
+   "prompt": "Describe how a new species may form according to the theory of evolution. (3 marks)",
+   "model_answer": "Populations become isolated (e.g. by geography); different environments give different selection pressures; over many generations the populations change so much that they can no longer interbreed to produce fertile offspring, forming new species.",
+   "marks": 3
+  },
+  {
+   "id": "g07-nat-8",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Darwin and natural selection",
+   "type": "written",
+   "prompt": "Give two reasons why scientists need evidence before a new theory such as natural selection is accepted. (2 marks)",
+   "model_answer": "Theories must be supported by many observations/experiments; results should be repeated and checked by other scientists (peer review); evidence allows alternative ideas to be tested and rejected.",
+   "marks": 2
+  },
+  {
+   "id": "hev-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Which hominid fossil, about 3.2 million years old, is known as 'Lucy'?",
+   "options": [
+    "Homo habilis",
+    "Ardipithecus ramidus",
+    "Australopithecus afarensis",
+    "Homo sapiens"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "hev-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Over time, hominid brain size has generally:",
+   "options": [
+    "Decreased",
+    "Increased",
+    "Stayed the same",
+    "Disappeared"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hev-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Stone tools can be dated by:",
+   "options": [
+    "Their colour",
+    "The rock layer (stratum) they are found in",
+    "Their weight",
+    "Carbon dioxide levels"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hev-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "written",
+   "prompt": "Describe how stone tools changed over time.",
+   "model_answer": "They became more complex and refined: from simple pebble tools to shaped hand axes to smaller, sharper tools like blades and arrowheads, suggesting increasing intelligence.",
+   "marks": 1
+  },
+  {
+   "id": "g07-hev-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Why is the fossil record for early hominids incomplete?",
+   "options": [
+    "Scientists only look in one country",
+    "Hominids never died",
+    "Soft body parts decay and fossils are rarely formed and found",
+    "Fossils are always destroyed by volcanoes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-hev-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Ardipithecus ramidus ('Ardi') lived about 4.4 million years ago. What does the evidence suggest about it?",
+   "options": [
+    "It had a brain larger than modern humans",
+    "It could walk upright and also climb trees",
+    "It made metal tools",
+    "It was identical to Homo sapiens"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g07-hev-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Which method is used to estimate the age of very old rocks and fossils?",
+   "options": [
+    "Radioactive dating using decay of isotopes",
+    "Counting the bones",
+    "Weighing the sample",
+    "Measuring the fossil's length"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g07-hev-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Which feature is a sign that a hominid fossil walked upright (bipedalism)?",
+   "options": [
+    "Large canine teeth",
+    "A very small pelvis only",
+    "Long fingers only",
+    "The foramen magnum positioned beneath the skull"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g07-hev-5",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "mcq",
+   "prompt": "Which pairing correctly links the evidence with its use?",
+   "options": [
+    "Teeth: show skin colour",
+    "Stone tools: show hominid intelligence and behaviour",
+    "Brain size: shows height",
+    "Pelvis shape: shows eye colour"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g07-hev-6",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "written",
+   "prompt": "Describe two ways in which hominid fossils show evolutionary change towards modern humans. (2 marks)",
+   "model_answer": "Brain size increased (larger cranial volume); skeleton adapted for walking upright; jaws and teeth became smaller; limbs/proportions changed (any two).",
+   "marks": 2
+  },
+  {
+   "id": "g07-hev-7",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "written",
+   "prompt": "Explain why scientists sometimes disagree about how fossil hominids are related to each other. (3 marks)",
+   "model_answer": "The fossil record is incomplete and fossils are fragmentary; few specimens exist for some species; scientists interpret the same evidence differently; new discoveries can change existing ideas.",
+   "marks": 3
+  },
+  {
+   "id": "g07-hev-8",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Evidence for human evolution",
+   "type": "written",
+   "prompt": "A fossil is found in a rock layer. Explain how the age of the fossil can be estimated. (2 marks)",
+   "model_answer": "Deeper rock layers are older, so position in strata indicates relative age; radioactive dating of isotopes in the rock gives an actual age.",
+   "marks": 2
+  },
+  {
+   "id": "cla-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "In the five kingdom system, which kingdom contains bacteria?",
+   "options": [
+    "Protoctista",
+    "Fungi",
+    "Prokaryotes",
+    "Plants"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "cla-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "The three-domain system was proposed after studying:",
+   "options": [
+    "Fossil shapes",
+    "Chemical analysis such as RNA sequences",
+    "Bird songs",
+    "Skin colour"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cla-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "Which group is the most specific level of classification?",
+   "options": [
+    "Kingdom",
+    "Family",
+    "Genus",
+    "Species"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "cla-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "written",
+   "prompt": "Why has classification changed over time?",
+   "model_answer": "New technology (better microscopes, genetic analysis) revealed new evidence about how organisms are related, e.g. DNA/RNA sequences showing archaea differ from bacteria.",
+   "marks": 1
+  },
+  {
+   "id": "g07-cla-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "What is the binomial name of an organism made up of?",
+   "options": [
+    "Its kingdom and phylum",
+    "Its common name in two languages",
+    "Its family and class",
+    "Its genus followed by its species"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g07-cla-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "Which is the correct way to write the binomial name of the domestic dog?",
+   "options": [
+    "Canis, Familiaris",
+    "canis Familiaris",
+    "Canis familiaris",
+    "CANIS FAMILIARIS"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-cla-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "Which is the correct order of taxonomic groups from largest to smallest?",
+   "options": [
+    "Kingdom, phylum, class, order, family, genus, species",
+    "Kingdom, class, phylum, order, genus, family, species",
+    "Species, genus, family, order, class, phylum, kingdom",
+    "Phylum, kingdom, class, family, order, species, genus"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g07-cla-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "Which domain contains extremophile organisms that were once classed as bacteria?",
+   "options": [
+    "Archaea",
+    "Fungi",
+    "Protoctista",
+    "Eukaryota"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g07-cla-5",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "mcq",
+   "prompt": "Two organisms have very similar DNA sequences. What does this suggest?",
+   "options": [
+    "They live in the same habitat",
+    "They have the same diet",
+    "They are unrelated",
+    "They share a recent common ancestor"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g07-cla-6",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "written",
+   "prompt": "Explain why scientists use a binomial system to name organisms rather than common names. (2 marks)",
+   "model_answer": "Common names vary between languages and places and can refer to different species; binomial names are universal, so scientists worldwide know exactly which organism is meant.",
+   "marks": 2
+  },
+  {
+   "id": "g07-cla-7",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "written",
+   "prompt": "Describe how an evolutionary tree is used to show how species are related. (3 marks)",
+   "model_answer": "Branches show how species split from a common ancestor; species on nearby branches are more closely related; the branching points show where the common ancestor lived; trees are made using DNA/fossil/anatomical evidence.",
+   "marks": 3
+  },
+  {
+   "id": "g07-cla-8",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Classification",
+   "type": "written",
+   "prompt": "Name the three domains in the three-domain system and give one way in which one of them differs from the other two. (3 marks)",
+   "model_answer": "Archaea, Bacteria and Eukaryota (Eukarya); Eukaryota have cells with a nucleus (the others do not); Archaea and Bacteria are prokaryotes; Archaea have different RNA/membrane chemistry from bacteria (any one difference).",
+   "marks": 3
+  },
+  {
+   "id": "sbr-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "Selective breeding is:",
+   "options": [
+    "Humans choosing parents with desired characteristics to breed",
+    "Natural selection in the wild",
+    "Inserting genes from another species",
+    "Cloning only"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "sbr-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "A disadvantage of selective breeding is:",
+   "options": [
+    "It increases variation",
+    "It reduces the gene pool, increasing inherited disease risk",
+    "It is very fast",
+    "It always creates new species"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "sbr-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "Which is an example of selective breeding?",
+   "options": [
+    "Disease-resistant wheat varieties",
+    "Bacteria producing insulin",
+    "Antibiotic resistance",
+    "Plant tissue culture"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "sbr-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "written",
+   "prompt": "Describe the steps a farmer would take to breed cows with high milk yield.",
+   "model_answer": "Select cows with high milk yield and a bull from high-yield parents; breed them; select the highest-yielding offspring and breed them; repeat over many generations.",
+   "marks": 1
+  },
+  {
+   "id": "g07-sbr-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "Which is an example of selective breeding in animals?",
+   "options": [
+    "Injecting growth hormone into a calf",
+    "Cloning a cell",
+    "Adding a jellyfish gene to a pig",
+    "Breeding sheep that produce more wool"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g07-sbr-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "Why does selective breeding take many generations to produce a desired result?",
+   "options": [
+    "Each animal must be cloned",
+    "Mutations must be switched off",
+    "Alleles must be gradually increased in frequency by repeated selection",
+    "It requires special equipment"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-sbr-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "A dog breed has a high rate of a genetic disease. What is the most likely cause?",
+   "options": [
+    "The dogs are too well fed",
+    "Too much variation in the gene pool",
+    "Inbreeding has increased the frequency of harmful recessive alleles",
+    "Natural selection"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g07-sbr-4",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "Wheat farmers want a crop that is both high-yielding and resistant to a fungal disease. What should they do?",
+   "options": [
+    "Cross plants with each trait and select offspring showing both",
+    "Use only the tallest plants",
+    "Spray fungicide every day",
+    "Plant seeds of one plant only"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g07-sbr-5",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "mcq",
+   "prompt": "Which of these is a likely benefit of selective breeding in crops?",
+   "options": [
+    "Higher yield or improved disease resistance",
+    "Immediate results",
+    "It creates entirely new genes",
+    "Greater genetic variation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g07-sbr-6",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "written",
+   "prompt": "Explain why a population produced by selective breeding may be at risk from a new disease. (3 marks)",
+   "model_answer": "Selective breeding reduces the gene pool/variation; individuals are genetically similar; if a new disease appears, few or no individuals may carry resistance alleles, so many could die.",
+   "marks": 3
+  },
+  {
+   "id": "g07-sbr-7",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "written",
+   "prompt": "Describe how selective breeding differs from natural selection. (2 marks)",
+   "model_answer": "In selective breeding humans choose which individuals breed for characteristics useful to humans; in natural selection the environment determines which individuals survive and reproduce, favouring survival.",
+   "marks": 2
+  },
+  {
+   "id": "g07-sbr-8",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Selective breeding",
+   "type": "written",
+   "prompt": "Give two characteristics that might be selected for in a domestic animal or crop, and one reason each is useful. (3 marks)",
+   "model_answer": "Any two with reasons, e.g. high milk yield (more milk to sell); disease resistance (less loss/medication); large fruit (more food per plant); docile nature (safer to handle).",
+   "marks": 3
+  },
+  {
+   "id": "gee-1",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "Genetic engineering involves:",
+   "options": [
+    "Changing an organism's genome, often by adding a gene from another organism",
+    "Choosing parents to breed",
+    "Cloning by cuttings",
+    "Natural selection"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gee-2",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "Which enzymes cut DNA at specific sequences?",
+   "options": [
+    "Ligase",
+    "Restriction enzymes",
+    "Amylase",
+    "Polymerase"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gee-3",
+   "topic": "Natural Selection and Genetic Modification",
+   "subtopic": "Genetic engineering",
+   "type": "mcq",
+   "prompt": "Which enzyme joins a gene into a plasmid?",
+   "options": [
+    "Ligase",
+    "Restriction enzyme",
+    "Lipase",
+    "Protease"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

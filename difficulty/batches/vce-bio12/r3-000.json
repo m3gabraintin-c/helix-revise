@@ -1,0 +1,793 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a1-ct-1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Which statement is a principle of cell theory?",
+   "options": [
+    "All cells contain a nucleus.",
+    "All cells arise from pre-existing cells.",
+    "All living things are made of many cells.",
+    "Cells can arise spontaneously from non-living matter."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-2",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A cube-shaped cell has a side length of 2 µm. What is its surface area to volume ratio?",
+   "options": [
+    "1:1",
+    "2:1",
+    "3:1",
+    "6:1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-3",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "As a cell grows larger while keeping the same shape, which change occurs?",
+   "options": [
+    "Its volume increases more slowly than its surface area.",
+    "Its SA:V ratio increases.",
+    "Its rate of diffusion across each square micrometre of membrane decreases.",
+    "Its SA:V ratio decreases, so exchange per unit volume becomes less efficient."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-4",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Agar cubes of three sizes (1 cm, 2 cm and 3 cm sides) containing a pH indicator were placed in acid for 5 minutes. Which result would be expected?",
+   "options": [
+    "The 3 cm cube would show the greatest percentage of its volume changed colour.",
+    "All cubes would show the same percentage of volume changed colour.",
+    "The 1 cm cube would show the greatest percentage of its volume changed colour.",
+    "The acid would penetrate a greater distance into the 3 cm cube."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-5",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Which feature helps a large cell overcome the limits of a low SA:V ratio?",
+   "options": [
+    "A spherical shape",
+    "Microvilli or a flattened, elongated shape",
+    "A thicker cell wall",
+    "Fewer membrane transport proteins"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-6",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "Explain why most cells are microscopic in size. (2 marks)",
+   "model_answer": "Cells exchange materials (nutrients, O₂, wastes) across their plasma membrane; small cells have a high SA:V ratio so the membrane area can supply the volume quickly enough / diffusion distances to the centre stay short; large cells would have too little membrane relative to volume and could not meet metabolic demands.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ct-7",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "Cell X is a cube of side 4 µm and cell Y is a cube of side 8 µm. Calculate the SA:V ratio of each and state which cell would exchange materials more efficiently. (3 marks)",
+   "model_answer": "X: SA = 6 × 16 = 96 µm², V = 64 µm³, SA:V = 1.5:1; Y: SA = 6 × 64 = 384 µm², V = 512 µm³, SA:V = 0.75:1; cell X is more efficient because it has the higher SA:V ratio (twice that of Y).",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-ct-8",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "Describe how the development of the light microscope contributed to cell theory. (2 marks)",
+   "model_answer": "Microscopes allowed cells to be observed for the first time (e.g. Hooke's cork cells, van Leeuwenhoek's microorganisms); repeated observation of cells in all plant and animal tissues, and of cells dividing, provided the evidence that all organisms are made of cells and that cells come from pre-existing cells.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ct-9",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "In Louis Pasteur's swan-neck flask experiment, broth in a flask with a long curved neck stayed free of microbial growth while the neck remained intact. What did this result support?",
+   "options": [
+    "Microorganisms arise spontaneously from the nutrient broth itself.",
+    "Microorganisms need light to grow in nutrient broth.",
+    "Microorganisms in the broth came from pre-existing microorganisms carried into it from the air.",
+    "Heating the broth creates new microorganisms within it."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-10",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Which cube-shaped cell has the highest surface area to volume ratio?",
+   "options": [
+    "A cube with a side length of 1 µm",
+    "A cube with a side length of 5 µm",
+    "A cube with a side length of 10 µm",
+    "A cube with a side length of 20 µm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-11",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A student claims that doubling the side length of a cube-shaped cell doubles its surface area to volume ratio. Which statement correctly evaluates this claim?",
+   "options": [
+    "The claim is correct, because the surface area and the volume both double.",
+    "The claim is incorrect, because the SA:V ratio halves when the side length doubles.",
+    "The claim is incorrect, but only because the shape of the cell has changed.",
+    "The claim is incorrect, because the SA:V ratio is multiplied by four when the side length doubles."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-12",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A cube-shaped cell has a surface area of 54 µm². What is its surface area to volume ratio?",
+   "options": [
+    "6:1",
+    "1:2",
+    "3:1",
+    "2:1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-13",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A cube-shaped cell has a volume of 0.125 µm³. What is its surface area to volume ratio?",
+   "options": [
+    "12:1",
+    "24:1",
+    "1:12",
+    "6:1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-14",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A cube-shaped cell grows in side length from 2 µm to 6 µm while keeping its shape. By what factor does its volume increase?",
+   "options": [
+    "3",
+    "27",
+    "9",
+    "81"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-15",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Which value is the best estimate of the diameter of a typical animal cell?",
+   "options": [
+    "100 nm",
+    "1 mm",
+    "10–30 µm",
+    "10 cm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-16",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A cell measures 0.02 mm across. What is its diameter in micrometres?",
+   "options": [
+    "2 µm",
+    "200 µm",
+    "0.02 µm",
+    "20 µm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-17",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A rectangular box-shaped cell measures 1 µm × 1 µm × 10 µm. What is its surface area to volume ratio?",
+   "options": [
+    "4.2:1",
+    "6:1",
+    "2.1:1",
+    "0.24:1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-18",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Which development allowed scientists to see fine internal structures of cells, such as membranes and ribosomes, in detail?",
+   "options": [
+    "The compound light microscope",
+    "The electron microscope",
+    "The simple magnifying lens used by van Leeuwenhoek",
+    "The X-ray diffraction camera"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-19",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Which of these cells is typically the smallest in diameter?",
+   "options": [
+    "A human egg cell",
+    "A human red blood cell",
+    "A typical bacterium",
+    "A typical plant palisade cell"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-20",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Which two scientists, working in 1838 and 1839, proposed that plants and animals are both made of cells?",
+   "options": [
+    "Hooke and van Leeuwenhoek",
+    "Redi and Pasteur",
+    "Watson and Crick",
+    "Schleiden and Schwann"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-21",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A single cube of side 2 µm and eight separate cubes of side 1 µm have the same total volume. Which statement is correct?",
+   "options": [
+    "The eight 1 µm cubes have a total surface area of 48 µm² and a combined SA:V of 6:1, twice the 3:1 of the single cube.",
+    "The single 2 µm cube has a total surface area of 48 µm² and an SA:V of 6:1, because it is one larger object.",
+    "Both arrangements have an SA:V of 3:1, because their total volumes are the same.",
+    "The eight 1 µm cubes have a total surface area of 24 µm², the same as the single cube."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-22",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Which tool is used to calibrate the scale of an eyepiece graticule so that cell dimensions can be measured?",
+   "options": [
+    "A thermometer",
+    "A stage micrometer",
+    "A pH meter",
+    "A digital balance"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-23",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "Cell P is a cube of side 2 µm. Cell Q is a box measuring 1 µm × 2 µm × 4 µm. Which statement about their surface area to volume ratios is correct?",
+   "options": [
+    "Cell P has the greater SA:V, because cubes have the highest SA:V of any shape.",
+    "The two cells have equal SA:V, because both have a volume of 8 µm³.",
+    "Cell Q has the greater SA:V, at 3.5:1 compared with 3:1 for cell P.",
+    "Cell P has the greater SA:V, at 3:1 compared with about 2.9:1 for cell Q."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-ct-24",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "A rectangular prism-shaped cell measures 2 µm × 3 µm × 5 µm. Calculate its surface area, its volume and its surface area to volume ratio, showing your working. (3 marks)",
+   "model_answer": "Surface area = 2(2 × 3 + 3 × 5 + 2 × 5) = 2(6 + 15 + 10) = 62 µm² [1]; volume = 2 × 3 × 5 = 30 µm³ [1]; SA:V = 62 ÷ 30 ≈ 2.1:1 [1]",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-ct-25",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "A student claims that a large cell is more efficient at exchanging materials with its surroundings than a small cell because it has more membrane. Evaluate this claim. (2 marks)",
+   "model_answer": "The claim is incorrect [1]; the large cell has more total membrane but a lower SA:V, so less membrane is available per unit of cytoplasm to exchange materials [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ct-26",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "Distinguish between the magnification and the resolution of a light microscope. (2 marks)",
+   "model_answer": "Magnification is how many times larger the image appears than the specimen [1]; resolution is the smallest distance between two points that can still be seen as separate points [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ct-27",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "A cell measures 60 mm long in a photomicrograph taken at a magnification of ×1500. Calculate the actual length of the cell in µm. (2 marks)",
+   "model_answer": "Actual length = 60 mm ÷ 1500 = 0.04 mm [1]; 0.04 mm × 1000 = 40 µm [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ct-28",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "Describe the contribution of Rudolf Virchow to cell theory. (2 marks)",
+   "model_answer": "Stated that all cells arise only from pre-existing cells, by cell division [1]; this completed cell theory by explaining how new cells, and therefore growth and repair, are produced [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-ct-29",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "written",
+   "prompt": "Cube-shaped cells with side lengths of 1.5 µm, 6 µm, 9 µm and 12 µm have surface area to volume ratios of 4:1, 1:1, 0.67:1 and 0.5:1 respectively. Describe the relationship between side length and SA:V ratio, and explain it using surface area and volume. (3 marks)",
+   "model_answer": "As side length increases, the SA:V ratio decreases, so the two are inversely proportional [1]; for a cube, SA:V = 6 ÷ side length [1]; surface area increases with the square of the side length while volume increases with the cube, so volume increases faster [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-cs-c1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Cell theory and cell size",
+   "type": "mcq",
+   "prompt": "A cube-shaped cell doubles its side length. Its surface area to volume ratio:",
+   "options": [
+    "Doubles",
+    "Stays the same",
+    "Increases eightfold",
+    "Halves"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which structure is found in both prokaryotic and eukaryotic cells?",
+   "options": [
+    "Ribosomes",
+    "Mitochondria",
+    "Nuclear envelope",
+    "Golgi apparatus"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-2",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "A newly discovered single-celled organism has a cell wall, circular DNA in the cytosol, plasmids and no membrane-bound organelles. It is best classified as",
+   "options": [
+    "a plant cell.",
+    "a fungal cell.",
+    "a protist.",
+    "a prokaryote."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-3",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which feature would distinguish a plant cell from an animal cell under a light microscope?",
+   "options": [
+    "Presence of a nucleus",
+    "Presence of a cell wall and large central vacuole",
+    "Presence of a plasma membrane",
+    "Presence of cytoplasm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-4",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "The typical size range of prokaryotic cells compared with eukaryotic cells is",
+   "options": [
+    "prokaryotes 10–100 µm; eukaryotes 1–10 µm.",
+    "prokaryotes 0.1–5 µm; eukaryotes 10–100 µm.",
+    "both 10–100 µm.",
+    "prokaryotes 0.1–5 nm; eukaryotes 10–100 nm."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-5",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which statement about the DNA of prokaryotes is correct?",
+   "options": [
+    "It is linear and wrapped around histones inside a nucleus.",
+    "It is enclosed in a double membrane.",
+    "It is found only in plasmids.",
+    "It is a single circular chromosome located in the nucleoid region, often with plasmids."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-6",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "State two structural differences between prokaryotic and eukaryotic cells. (2 marks)",
+   "model_answer": "Any two: eukaryotes have a membrane-bound nucleus while prokaryotes have a nucleoid region; eukaryotes have membrane-bound organelles (e.g. mitochondria, ER) while prokaryotes do not; prokaryotic DNA is circular while eukaryotic DNA is linear; prokaryotes have smaller (70S) ribosomes; prokaryotes are generally much smaller.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pe-7",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "A student examines a cell with an electron microscope and sees a nucleus, mitochondria, chloroplasts and a cell wall. Identify the type of cell and justify your answer. (2 marks)",
+   "model_answer": "A plant (eukaryotic, photosynthetic) cell; the nucleus and mitochondria show it is eukaryotic, and the chloroplasts and cell wall together indicate a plant cell (animal cells lack both; fungi lack chloroplasts).",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pe-8",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "Explain why compartmentalisation by membrane-bound organelles is an advantage to eukaryotic cells. (2 marks)",
+   "model_answer": "Organelles separate incompatible reactions and keep enzymes and substrates concentrated in specific compartments (e.g. hydrolytic enzymes in lysosomes); this increases the efficiency of metabolism and allows eukaryotic cells to be larger and more complex than prokaryotes.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pe-9",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "The cell wall of most bacteria is made mainly of which substance?",
+   "options": [
+    "cellulose.",
+    "chitin.",
+    "peptidoglycan.",
+    "lignin."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-10",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which of the following structures in a eukaryotic cell contains 70S ribosomes, similar to those of prokaryotes?",
+   "options": [
+    "Lysosome.",
+    "Golgi apparatus.",
+    "Plasma membrane.",
+    "Mitochondrion."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-11",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which statement best describes the function of plasmids in prokaryotic cells?",
+   "options": [
+    "They carry the main chromosome that controls cell division.",
+    "They carry small extra genes, such as antibiotic resistance, that can be passed between bacteria.",
+    "They store glycogen as an energy reserve.",
+    "They are the site of aerobic respiration."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-12",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "A cell appears 2.5 mm long in a light microscope image taken at ×500 magnification. What is its actual length?",
+   "options": [
+    "2500 µm.",
+    "50 µm.",
+    "0.005 µm.",
+    "5 µm."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-13",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Why can a transmission electron microscope reveal structures such as ribosomes that a light microscope cannot resolve?",
+   "options": [
+    "Electrons have a much shorter wavelength than visible light, giving much higher resolution.",
+    "Electron microscopes use coloured stains that light cannot pass through.",
+    "Electron microscopes can view living cells in their natural state.",
+    "Electron microscopes magnify only about ×2 but keep the specimen in full colour."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-14",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which observation provides the strongest evidence for the endosymbiotic theory of the origin of mitochondria?",
+   "options": [
+    "Mitochondria have their own circular DNA and 70S ribosomes, similar to bacteria.",
+    "Mitochondria are found only in animal cells.",
+    "Mitochondria contain chlorophyll for photosynthesis.",
+    "Mitochondria are surrounded by a single membrane, like lysosomes."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-15",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which bacterial structure is a sticky outer layer that can help the bacterium resist attack by the host's immune cells?",
+   "options": [
+    "Flagellum.",
+    "Ribosome.",
+    "Nucleoid.",
+    "Capsule."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-16",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Most prokaryotes reproduce by binary fission. Which statement best explains why bacterial populations can grow rapidly?",
+   "options": [
+    "Meiosis produces four genetically different cells, increasing variation.",
+    "Mitosis divides chromosomes within a membrane-bound nucleus to make two identical cells.",
+    "Binary fission produces two genetically identical cells, and under favourable conditions this can happen quickly.",
+    "Cells fuse together to form one larger cell, so the number of cells shrinks."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-17",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which of the following organisms is a eukaryote?",
+   "options": [
+    "Escherichia coli.",
+    "Saccharomyces cerevisiae (baker's yeast).",
+    "Streptococcus.",
+    "Cyanobacteria (blue-green algae)."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-18",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "A eukaryotic cell is 40 µm across and a bacterium is 2 µm across. How many bacteria, placed end to end, would span the diameter of the eukaryotic cell?",
+   "options": [
+    "38.",
+    "80.",
+    "20.",
+    "2."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-19",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which statement about the cytoplasm of a prokaryotic cell is correct?",
+   "options": [
+    "It contains membrane-bound organelles such as mitochondria.",
+    "It contains free 70S ribosomes and the nucleoid region.",
+    "It is enclosed by a nuclear envelope.",
+    "It contains no ribosomes."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-20",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which organelle is found in plant cells and some protists, but not in animal or fungal cells, and contains its own circular DNA?",
+   "options": [
+    "Chloroplast.",
+    "Lysosome.",
+    "Centriole.",
+    "Vacuole."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-21",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Penicillin kills bacteria by interfering with the synthesis of their cell walls, but it does not harm human cells. Which statement best explains this?",
+   "options": [
+    "Human cells have peptidoglycan cell walls that penicillin cannot penetrate.",
+    "Human cells do not make peptidoglycan, so penicillin has no target in them.",
+    "Penicillin acts only on viruses, which are not cells.",
+    "Human cells have 70S ribosomes, which penicillin cannot bind."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-22",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "Which structure is found in many prokaryotes, is absent from eukaryotic animal cells, and is used by bacteria to attach to surfaces?",
+   "options": [
+    "Pili.",
+    "Mitochondria.",
+    "Nucleus.",
+    "Centrioles."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-23",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "A cube-shaped cell with sides of 1 µm has a surface area to volume ratio of 6:1. Which change would give a ratio of 3:1?",
+   "options": [
+    "Halving the side length to 0.5 µm, which doubles the ratio to 12:1.",
+    "Halving the side length to 0.5 µm, which halves the ratio to 3:1.",
+    "Doubling the side length to 2 µm, which halves the ratio to 3:1.",
+    "Doubling the side length to 2 µm, which doubles the ratio to 12:1."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-24",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "State the function of ribosomes in a cell. (1 mark)",
+   "model_answer": "Site of protein synthesis (translation) [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pe-25",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "Explain how the large central vacuole of a plant cell helps the cell stay firm. (2 marks)",
+   "model_answer": "The vacuole takes up water, creating turgor (internal) pressure [1]; this pushes the plasma membrane against the cellulose cell wall, which resists expansion and keeps the cell firm [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pe-26",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "A bacterium with an actual length of 2 µm appears 10 mm long in a light microscope image. Calculate the magnification. Show your working. (2 marks)",
+   "model_answer": "Image size = 10 mm = 10 000 µm [1]; magnification = image size ÷ actual size = 10 000 ÷ 2 = ×5000 [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pe-27",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "Describe the role of the plasma membrane in both prokaryotic and eukaryotic cells. (2 marks)",
+   "model_answer": "Controls the movement of substances into and out of the cell (selectively permeable) [1]; separates the cell's contents from its external environment [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pe-28",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "A cube-shaped cell has sides of 3 µm. Calculate its surface area to volume ratio, and explain how a larger ratio affects the efficiency of exchange of substances with the environment. (3 marks)",
+   "model_answer": "Surface area = 6 × 3² = 54 µm² and volume = 3³ = 27 µm³ [1]; ratio = 54 ÷ 27 = 2:1 [1]; a larger ratio gives more membrane per unit volume, so exchange of substances with the environment is more efficient [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pe-29",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "A student uses an eyepiece lens of ×10 and an objective lens of ×40 to view a cell. The image of the cell measures 8 mm across. Calculate the actual diameter of the cell in micrometres. Show your working. (3 marks)",
+   "model_answer": "Total magnification = 10 × 40 = ×400 [1]; image size = 8 mm = 8000 µm [1]; actual size = 8000 ÷ 400 = 20 µm [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pe-30",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "Compare a bacterial cell with a human liver cell with respect to: the location of DNA, the size of ribosomes, the presence of membrane-bound organelles, and typical cell size. (4 marks)",
+   "model_answer": "DNA: bacterium in a nucleoid (not membrane-bound), liver cell in a membrane-bound nucleus [1]; ribosomes: bacterium 70S, liver cell 80S [1]; membrane-bound organelles: absent in the bacterium, present in the liver cell (e.g. mitochondria, endoplasmic reticulum, Golgi apparatus) [1]; size: bacterium typically 0.1–5 µm, liver cell typically 10–100 µm [1].",
+   "marks": 4
+  }
+ ]
+}

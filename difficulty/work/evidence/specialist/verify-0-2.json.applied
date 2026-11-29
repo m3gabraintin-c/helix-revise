@@ -1,0 +1,40 @@
+{
+ "patches": {
+  "specialist-2020-mc-12": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2020-mc-13": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2020-mc-14": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2020-mc-15": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2020-mc-16": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2020-mc-17": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2020-mc-18": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2020-mc-19": {
+   "verified": true,
+   "verified_by": "haiku"
+  },
+  "specialist-2020-mc-20": {
+   "verified": true,
+   "verified_by": "haiku"
+  }
+ }
+}

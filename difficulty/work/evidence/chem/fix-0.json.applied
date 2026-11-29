@@ -1,0 +1,212 @@
+{
+ "patches": {
+  "chem-2023-mc-Q25": {
+   "skill": "Writing discharge and recharge half-equations for a lead-acid cell"
+  },
+  "chem-2021-mc-Q14": {
+   "skill": "Identifying the oxidising agent in the lead-acid discharge reaction"
+  },
+  "chem-2021-mc-Q16": {
+   "skill": "Judging which statements about IR and NMR spectroscopy are correct"
+  },
+  "chem-2020-mc-Q2": {
+   "skill": "Explaining why larger sample sizes improve the reliability of a mean"
+  },
+  "chem-2020-mc-Q8": {
+   "skill": "Comparing fuel cells with secondary cells and combustion"
+  },
+  "chem-2020-mc-Q10": {
+   "skill": "Evaluating solution and bomb calorimeters and their calibration"
+  },
+  "chem-2020-mc-Q11": {
+   "skill": "Recognising biofuel origins and their environmental effects"
+  },
+  "chem-2020-mc-Q13": {
+   "skill": "Evaluating statements on greenhouse gases and fuel cell efficiency"
+  },
+  "chem-2020-mc-Q15": {
+   "skill": "Explaining how temperature and catalysts change reaction rates"
+  },
+  "chem-2020-mc-Q22": {
+   "skill": "Calculating energy released per 100 g of several fuels"
+  },
+  "chem-2020-mc-Q25": {
+   "skill": "Comparing intermolecular forces and energy content of sucrose and dodecane"
+  },
+  "chem-2020-mc-Q29": {
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2023-wr-Q1c": {
+   "skill": "Naming a hydrolysis product of a triglyceride"
+  },
+  "chem-2023-wr-Q1d": {
+   "skill": "Determining the formula of a triglyceride from its components",
+   "examiner_note": "Rebuilding the ester structure from its parts was the weak point."
+  },
+  "chem-2023-wr-Q2a": {
+   "skill": "Naming the bond that joins monosaccharide units"
+  },
+  "chem-2023-wr-Q2cii": {
+   "skill": "Showing charge on the correct atoms of an amino acid",
+   "examiner_note": "Charge placed on hydrogen atoms earned no credit."
+  },
+  "chem-2023-wr-Q5bii": {
+   "skill": "Calculating an equilibrium constant from an ICE table"
+  },
+  "chem-2023-wr-Q6cii": {
+   "skill": "Identifying electrode polarity during discharge"
+  },
+  "chem-2022-wr-Q1a": {
+   "skill": "Classifying the reaction type of an alkene conversion"
+  },
+  "chem-2022-wr-Q1b": {
+   "skill": "Drawing a product from a stated reaction",
+   "examiner_note": "Frequent error: drawing 1-chlorobutane, which this reaction cannot produce."
+  },
+  "chem-2022-wr-Q1diii": {
+   "skill": "Naming an ester product"
+  },
+  "chem-2022-wr-Q4ai": {
+   "skill": "Classifying a hydrolysis reaction"
+  },
+  "chem-2022-wr-Q5b": {
+   "skill": "Identifying the compound class formed"
+  },
+  "chem-2022-wr-Q7c": {
+   "skill": "Identifying electrode polarity in a fuel cell"
+  },
+  "chem-2021-wr-Q3bii": {
+   "skill": "Identifying an essential amino acid from its structure"
+  },
+  "chem-2021-wr-Q3dii": {
+   "skill": "Naming a polyunsaturated fatty acid",
+   "examiner_note": "Conceptual grasp was adequate; answers lacked depth of detail."
+  },
+  "chem-2021-wr-Q4bi": {
+   "skill": "Representing a reaction on an energy diagram"
+  },
+  "chem-2021-wr-Q4e": {
+   "skill": "Recognising an accepted response about an energy process"
+  },
+  "chem-2021-wr-Q6c": {
+   "skill": "Naming a carboxylic acid"
+  },
+  "chem-2021-wr-Q7a": {
+   "skill": "Identifying a compound from its data"
+  },
+  "chem-2020-wr-Q1a": {
+   "skill": "Drawing a line on a graph with correct start and end points"
+  },
+  "chem-2020-wr-Q1bi": {
+   "skill": "Applying Le Chatelier's principle to temperature and yield"
+  },
+  "chem-2020-wr-Q1bii": {
+   "skill": "Applying Le Chatelier's principle to pressure and yield",
+   "examiner_note": "Justifications leaned on rate or yield changes, not Le Chatelier."
+  },
+  "chem-2020-wr-Q1d": {
+   "skill": "Calculating an equilibrium constant from initial amounts"
+  },
+  "chem-2020-wr-Q2a": {
+   "skill": "Identifying the electrode where reduction occurs"
+  },
+  "chem-2020-wr-Q2d": {
+   "skill": "Identifying the oxidising agent in an electrolysis reaction",
+   "examiner_note": "Naming elemental carbon as the oxidant, instead of CO2, was a frequent slip."
+  },
+  "chem-2020-wr-Q3a": {
+   "skill": "Naming an alkyl halide",
+   "examiner_note": "Hyphens belong between numerals and letters only; 3-bromo-hexane style spelling lost marks."
+  },
+  "chem-2020-wr-Q3b": {
+   "skill": "Identifying reagents for an alkene hydration"
+  },
+  "chem-2020-wr-Q3d": {
+   "skill": "Identifying reagents for a two-step organic synthesis",
+   "examiner_note": "Candidates misread which reagents produced compound L."
+  },
+  "chem-2020-wr-Q3ei": {
+   "skill": "Drawing oxidation products of alcohols",
+   "examiner_note": "Only secondary alcohols oxidise to ketones, so products should be limited to that."
+  },
+  "chem-2020-wr-Q3eii": {
+   "skill": "Naming a ketone product"
+  },
+  "chem-2020-wr-Q3f": {
+   "skill": "Classifying an oxidation reaction"
+  },
+  "chem-2020-wr-Q5di": {
+   "skill": "Classifying a reaction that breaks peptide bonds"
+  },
+  "chem-2020-wr-Q7bii": {
+   "skill": "Identifying a polyunsaturated fatty acid from melting point data",
+   "examiner_note": "Some answers restricted themselves to acids with recorded melting points."
+  },
+  "chem-2020-wr-Q7ci": {
+   "skill": "Calculating the formula of a triglyceride",
+   "examiner_note": "Arithmetic slips were frequent and fell once candidates started from the correct formula."
+  },
+  "chem-2020-wr-Q9c": {
+   "skill": "Naming the dependent variable in a rate experiment"
+  },
+  "chem-2020-wr-Q9dii": {
+   "skill": "Judging whether experimental results show a consistent trend"
+  },
+  "chem-2020-wr-Q10a": {
+   "skill": "Classifying the type of chemical analysis",
+   "examiner_note": "Several did not realise a qualitative analysis needs an observed result."
+  },
+  "chem-2018-wr-Q1bi": {
+   "skill": "Identifying an alkene product of a reaction"
+  },
+  "chem-2018-wr-Q1biii": {
+   "skill": "Drawing an amide structure from a reaction",
+   "examiner_note": "Misdrawn amide groups and surplus O or H atoms were typical mistakes."
+  },
+  "chem-2018-wr-Q6bii": {
+   "skill": "Calculating cell potential from standard potentials"
+  },
+  "chem-2018-wr-Q6biii": {
+   "skill": "Identifying direction of electron flow in a cell diagram"
+  },
+  "chem-2018-wr-Q9a": {
+   "skill": "Identifying a calibration method"
+  },
+  "chem-2023-mc-Q3": {
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2023-mc-Q8": {
+   "area": "Yield and rate: equilibrium, rates, green chemistry"
+  },
+  "chem-2023-mc-Q16": {
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2022-mc-Q16": {
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2022-mc-Q19": {
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2021-mc-Q9": {
+   "area": "Energy options: fuels, galvanic and fuel cells, electrolysis"
+  },
+  "chem-2021-mc-Q17": {
+   "area": "Energy options: fuels, galvanic and fuel cells, electrolysis"
+  },
+  "chem-2020-mc-Q5": {
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2020-mc-Q6": {
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2020-mc-Q7": {
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2020-mc-Q12": {
+   "area": "Energy options: fuels, galvanic and fuel cells, electrolysis"
+  },
+  "chem-2020-mc-Q16": {
+   "area": "Organic compounds: structure and synthesis"
+  }
+ }
+}

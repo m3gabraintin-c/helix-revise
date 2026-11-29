@@ -1,0 +1,341 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-001.json",
+ "disputes": [
+  {
+   "id": "physics12a1-lat-4",
+   "a": {
+    "id": "physics12a1-lat-4",
+    "p": 58,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires comparing four stage energies; boiling dominates but students must compare magnitudes."
+   },
+   "b": {
+    "id": "physics12a1-lat-4",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q18"
+    ],
+    "basis": "Compares five energy stages and needs the largest energy at constant power."
+   }
+  },
+  {
+   "id": "physics12a1-lat-6",
+   "a": {
+    "id": "physics12a1-lat-6",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q7aii"
+    ],
+    "basis": "Five-stage energy sum for four marks; students commonly omit a phase stage."
+   },
+   "b": {
+    "id": "physics12a1-lat-6",
+    "p": 22,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q9a"
+    ],
+    "basis": "Five-stage ice-to-steam energy total over 4 marks is a long multi-step calculation."
+   }
+  },
+  {
+   "id": "physics12a1-lat-13",
+   "a": {
+    "id": "physics12a1-lat-13",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q10"
+    ],
+    "basis": "Reading a graph feature; the correct option is wordy but the concept is standard."
+   },
+   "b": {
+    "id": "physics12a1-lat-13",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reading a temperature-energy graph for horizontal sections."
+   }
+  },
+  {
+   "id": "physics12a1-lat-16",
+   "a": {
+    "id": "physics12a1-lat-16",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q11"
+    ],
+    "basis": "Evaporative cooling explanation; the correct option needs the most-energetic-particles-escape idea."
+   },
+   "b": {
+    "id": "physics12a1-lat-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Conceptual reasoning about internal energy when water freezes at constant temperature."
+   }
+  },
+  {
+   "id": "physics12a1-lat-19",
+   "a": {
+    "id": "physics12a1-lat-19",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q11"
+    ],
+    "basis": "Internal energy change at constant temperature; the 'stays the same' distractor is a strong misconception."
+   },
+   "b": {
+    "id": "physics12a1-lat-19",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Freezing-stage energy released with temperature constant; common confusion about internal energy."
+   }
+  },
+  {
+   "id": "physics12a1-lat-22",
+   "a": {
+    "id": "physics12a1-lat-22",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual; the latent heat reason is standard but the specific-heat distractor is plausible."
+   },
+   "b": {
+    "id": "physics12a1-lat-22",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual reasoning: ice absorbs latent heat as it melts."
+   }
+  },
+  {
+   "id": "physics12a1-lat-28",
+   "a": {
+    "id": "physics12a1-lat-28",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q9a"
+    ],
+    "basis": "Two-step energy balance (cooling water equals mL); standard but sign-sensitive."
+   },
+   "b": {
+    "id": "physics12a1-lat-28",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q9a"
+    ],
+    "basis": "Energy balance to find mass melted, with a 3-mark working requirement."
+   }
+  },
+  {
+   "id": "physics12a1-lat-29",
+   "a": {
+    "id": "physics12a1-lat-29",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q13"
+    ],
+    "basis": "Two energy stages then t=E/P; the freezing energy term is easily omitted."
+   },
+   "b": {
+    "id": "physics12a1-lat-29",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q9a"
+    ],
+    "basis": "Two-phase energy total (cooling plus freezing) divided by constant power."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-2",
+   "a": {
+    "id": "physics12a1-ccr-2",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of delocalised-electron conduction; the other distractors are weak."
+   },
+   "b": {
+    "id": "physics12a1-ccr-2",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual reasoning on free electrons in metals."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-5",
+   "a": {
+    "id": "physics12a1-ccr-5",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual double-glazing explanation; the 'perfect insulator' option is an obvious trap."
+   },
+   "b": {
+    "id": "physics12a1-ccr-5",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual reasoning on trapped air and conduction in glazing."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-7",
+   "a": {
+    "id": "physics12a1-ccr-7",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-mark description of conduction then convection; students tend to omit one mechanism."
+   },
+   "b": {
+    "id": "physics12a1-ccr-7",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q8d"
+    ],
+    "basis": "Describe two-stage energy transfer (conduction then convection), 3 marks."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-11",
+   "a": {
+    "id": "physics12a1-ccr-11",
+    "p": 88,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that matt black is the best absorber; other options are reflective surfaces."
+   },
+   "b": {
+    "id": "physics12a1-ccr-11",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that dark matte surfaces absorb best."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-14",
+   "a": {
+    "id": "physics12a1-ccr-14",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q2"
+    ],
+    "basis": "Direct substitution in P=kAΔT/L with SI units already given; main risk is arithmetic."
+   },
+   "b": {
+    "id": "physics12a1-ccr-14",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q18"
+    ],
+    "basis": "Single substitution into P=kAΔT/L with powers-of-ten handling."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-20",
+   "a": {
+    "id": "physics12a1-ccr-20",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Insulation by trapped air; the 'perfect insulator' distractor is obvious."
+   },
+   "b": {
+    "id": "physics12a1-ccr-20",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual reasoning on trapped air in insulation."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-21",
+   "a": {
+    "id": "physics12a1-ccr-21",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that radiation travels as electromagnetic waves at light speed."
+   },
+   "b": {
+    "id": "physics12a1-ccr-21",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that radiation travels through vacuum."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-22",
+   "a": {
+    "id": "physics12a1-ccr-22",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Equilibrium radiation exchange; the 'neither emitted nor absorbed' option is a common misconception."
+   },
+   "b": {
+    "id": "physics12a1-ccr-22",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Equilibrium reasoning: emission equals absorption, which is non-obvious."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-23",
+   "a": {
+    "id": "physics12a1-ccr-23",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that emitted radiation increases with temperature."
+   },
+   "b": {
+    "id": "physics12a1-ccr-23",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that emission rate rises with temperature."
+   }
+  },
+  {
+   "id": "physics12a1-ccr-24",
+   "a": {
+    "id": "physics12a1-ccr-24",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Metal conducts faster due to higher thermal conductivity; the reversed wood option is a weak trap."
+   },
+   "b": {
+    "id": "physics12a1-ccr-24",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual reasoning on free electrons in metal conduction."
+   }
+  }
+ ]
+}

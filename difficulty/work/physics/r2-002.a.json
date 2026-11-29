@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "physics-2-1-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Unit equivalence where two distractors are also volt-equivalents, a trap for students unsure that N/C equals V/m."
+  },
+  {
+   "id": "physics-2-1-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q14a"
+   ],
+   "basis": "Two-step energy-to-speed calculation with a square root; forgetting the factor of 2 gives a plausible distractor."
+  },
+  {
+   "id": "physics-2-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1c"
+   ],
+   "basis": "One-step Coulomb force substitution with squared small values plus a direction statement; exponent errors are common."
+  },
+  {
+   "id": "physics-2-1-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q1"
+   ],
+   "basis": "Conceptual field-pattern description needing the neutral point and non-crossing lines; written 1 mark."
+  },
+  {
+   "id": "physics-2-1-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5b"
+   ],
+   "basis": "Explanation of parabolic motion from independent constant-force and constant-velocity components."
+  },
+  {
+   "id": "physics-2-1-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "Single-step V = Ed; the mm-to-m conversion is the main slip."
+  },
+  {
+   "id": "physics-2-1-23",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Direct rearrangement q = F/E with powers of ten and very few steps."
+  },
+  {
+   "id": "physics-2-1-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Long ratio calculation with squared small values, plus a required comment on the result."
+  },
+  {
+   "id": "physics-2-1-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q1b"
+   ],
+   "basis": "Superposition at a midpoint where both fields point the same way; cancellation is a common error."
+  },
+  {
+   "id": "physics-2-1-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q3"
+   ],
+   "basis": "Null-field location needs inverse-square ratio reasoning, and distractors are plausible."
+  },
+  {
+   "id": "physics-2-2-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q1"
+   ],
+   "basis": "Right-hand grip direction for a horizontal wire viewed from above, with a vertical distractor."
+  },
+  {
+   "id": "physics-2-2-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q1"
+   ],
+   "basis": "Recall of concentric circular field around a straight wire; clear distractors."
+  },
+  {
+   "id": "physics-2-2-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "One-step inverse-proportional scaling with distance."
+  },
+  {
+   "id": "physics-2-2-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3"
+   ],
+   "basis": "Recall that a long solenoid field is uniform and axial; distractors are clearly wrong."
+  },
+  {
+   "id": "physics-2-2-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3"
+   ],
+   "basis": "Right-hand rule applied to a solenoid end; mapping anticlockwise current to north pole is error-prone."
+  },
+  {
+   "id": "physics-2-2-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3"
+   ],
+   "basis": "NOT-question: stretching at fixed turns and current lowers the field, which needs turns-per-metre reasoning."
+  },
+  {
+   "id": "physics-2-2-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q1"
+   ],
+   "basis": "Field direction inside a bar magnet is a known misconception (it runs south to north internally)."
+  },
+  {
+   "id": "physics-2-2-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Conceptual distinction of magnetic versus electric field lines; closed-loop property must be recalled."
+  },
+  {
+   "id": "physics-2-2-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "Attraction of parallel currents in the same direction; the repel distractor is plausible."
+  },
+  {
+   "id": "physics-2-2-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "Midpoint field cancellation needs opposing field vectors; zero is non-obvious."
+  },
+  {
+   "id": "physics-2-2-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Unit equivalence derived from F = qvB with several plausible option combinations."
+  },
+  {
+   "id": "physics-2-2-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q1"
+   ],
+   "basis": "Known misconception that geographic north hosts a magnetic south pole; distractors are close."
+  },
+  {
+   "id": "physics-2-2-13",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q2"
+   ],
+   "basis": "Reading field strength from line spacing is a basic recognition skill."
+  },
+  {
+   "id": "physics-2-2-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Opposing changes (current doubled, turns halved) cancel; the unchanged answer is a trap."
+  },
+  {
+   "id": "physics-2-2-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q1"
+   ],
+   "basis": "Circulation sense seen from above a vertical wire needs a careful right-hand rule."
+  },
+  {
+   "id": "physics-2-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3"
+   ],
+   "basis": "Field direction at a point east of an upward current combines current direction and position."
+  },
+  {
+   "id": "physics-2-2-17",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Recall that moving charges are the source of magnetic fields; basic concept."
+  },
+  {
+   "id": "physics-2-2-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q1"
+   ],
+   "basis": "Solenoid exterior field resembles a bar magnet; the nothing distractor is plausible."
+  },
+  {
+   "id": "physics-2-2-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3a"
+   ],
+   "basis": "Describing concentric circular field and stating the right-hand rule for direction; 1-mark recall."
+  },
+  {
+   "id": "physics-2-2-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3a"
+   ],
+   "basis": "Explaining additive axial fields inside a solenoid versus weak outside requires loop-level reasoning."
+  },
+  {
+   "id": "physics-2-2-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q2a"
+   ],
+   "basis": "Two comparative differences; students often give only one, such as closed loops."
+  },
+  {
+   "id": "physics-2-2-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1a"
+   ],
+   "basis": "Right-hand rule with current into the page, viewed from the front; orientation adds difficulty."
+  },
+  {
+   "id": "physics-2-2-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "Opposite-current midpoint field doubles rather than cancels; a common predicted-zero error."
+  },
+  {
+   "id": "physics-2-2-24",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Direct proportionality B proportional to I, one-step scaling."
+  },
+  {
+   "id": "physics-2-2-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Two-part explanation: current reversal swaps poles and soft iron strengthens the field."
+  },
+  {
+   "id": "physics-2-2-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "Midpoint zero field combined with an attraction judgement; two concepts to hold together."
+  },
+  {
+   "id": "physics-2-3-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "One-step F = BIl with perpendicular geometry; standard substitution."
+  },
+  {
+   "id": "physics-2-3-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "Recognising zero force for a wire parallel to the field; simple concept."
+  },
+  {
+   "id": "physics-2-3-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "F = NBIl needs the turns factor; omitting it gives a plausible 0.080 N distractor."
+  },
+  {
+   "id": "physics-2-3-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1a"
+   ],
+   "basis": "Slap-rule force direction in three dimensions; moderate spatial demand."
+  },
+  {
+   "id": "physics-2-3-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Electron's negative charge reverses the right-hand-rule force; a common sign error."
+  },
+  {
+   "id": "physics-2-3-6",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "One-step F = qvB for a proton with simple substitution."
+  },
+  {
+   "id": "physics-2-3-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "r = mv/qB with powers of ten; distractors reflect factor-of-two slips."
+  },
+  {
+   "id": "physics-2-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Zero work because the force is always perpendicular to velocity; work-based distractors are plausible."
+  },
+  {
+   "id": "physics-2-3-9",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Same radius-versus-speed scaling skill and MCQ format as the cited item (58% correct)."
+  },
+  {
+   "id": "physics-2-3-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Comparing proton and electron radii and curvature sense needs mass ratio and charge sign."
+  },
+  {
+   "id": "physics-2-3-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3a"
+   ],
+   "basis": "Velocity selector: balancing qE and qvB in crossed fields to find v = E/B."
+  },
+  {
+   "id": "physics-2-3-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Motion parallel to the field feels no force; the circular-motion distractor is a common error."
+  },
+  {
+   "id": "physics-2-3-13",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Same skill and MCQ format as the cited split-ring purpose item (51% correct)."
+  },
+  {
+   "id": "physics-2-3-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q5"
+   ],
+   "basis": "Zero force on coil sides parallel to the field; motor recall with a plausible maximum distractor."
+  },
+  {
+   "id": "physics-2-3-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Radius ratio combining charge and mass ratios; two-factor reasoning."
+  },
+  {
+   "id": "physics-2-3-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q5"
+   ],
+   "basis": "Double reversal leaves the force unchanged; the reverses answer is tempting."
+  },
+  {
+   "id": "physics-2-3-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Period independent of speed; the common belief that period changes is a trap."
+  },
+  {
+   "id": "physics-2-3-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Rearranging r = mv/qB for mass with powers of ten; multi-step."
+  },
+  {
+   "id": "physics-2-3-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q3"
+   ],
+   "basis": "Show-that derivation equating magnetic force with centripetal force."
+  },
+  {
+   "id": "physics-2-3-20",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "Rearranging r = mv/qB for B with electron constants; multi-step numerical."
+  },
+  {
+   "id": "physics-2-3-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Explaining zero work from perpendicular force; same concept as the cited MCQ (63% correct) in written form."
+  },
+  {
+   "id": "physics-2-3-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "One-step F = nIlB with turns and side length."
+  },
+  {
+   "id": "physics-2-3-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q8"
+   ],
+   "basis": "Explaining commutator and brush roles; same concept as the cited split-ring item (51%) but written."
+  },
+  {
+   "id": "physics-2-3-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "Balance of magnetic force against weight with mass in grams; unit conversion and multi-step."
+  }
+ ]
+}

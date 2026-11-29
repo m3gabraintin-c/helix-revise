@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/001.json",
+ "items": [
+  {
+   "id": "g01-fea-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark explain; students often say 'enzyme is limiting' or miss substrate-limiting idea.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "esb-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall amylase; very common.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "esb-2",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "esb-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall, clear correct option.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "esb-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open recall of synthesis enzyme; students often unfamiliar with examples.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-esb-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-esb-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard recall, but the gall bladder (stores bile) and 'enzyme' distractors are plausible traps, so this lands between the two judges.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g02-esb-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The three wrong rows clearly mismatch products, and carbohydrase to simple sugars is core recall for Higher Triple students.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g02-esb-4",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard idea: too big to absorb.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-esb-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Synthesis less familiar but others are digestion.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-esb-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most get the acid/alkaline optimum-pH points, but fewer mention bile neutralising acid or denaturation, giving about 1.5 of 3.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g02-esb-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describe roles; need both organs and amino acids.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-esb-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Emulsification and surface area linkage often incomplete.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tbm-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iodine starch recall.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tbm-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biuret purple; some confusion with lilac vs other.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tbm-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Need Benedict's, heat, colour change; one-mark requires full method.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-tbm-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stays blue means none.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-tbm-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ethanol emulsion is the Edexcel lipid test and the other options are clearly other food tests, but it is less securely memorised than Benedict's or iodine.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g02-tbm-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Safety reasoning, plausible distractors.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-tbm-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple interpretation.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-tbm-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Colour sequence familiar.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-tbm-6",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biuret method; often miss sample prep.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-tbm-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reliability improvements often confused with accuracy.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-tbm-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The result (cloudy white emulsion) is usually given, but the method steps (grind, ethanol, add to water) are often vague, so about 1.6 of 3.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "cal-1",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple 20x4.2x10 calculation.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cal-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heat lost to surroundings is the stock answer, credited for most students, with some vague answers losing the mark.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g02-cal-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs temperature change 28 then multiply.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-cal-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Temperature change standard.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-cal-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple division; slight trap.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-cal-4",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Draught shield well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-cal-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control variable concept.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-cal-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The Q = mcΔT step is given with all values and gets most students 2 marks; dividing by mass is commonly done but sometimes missed.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g02-cal-7",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heat loss and incomplete combustion; 2 marks.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-cal-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark method; control variables and calculation often missed.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dif-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dif-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Steeper gradient obvious.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "dif-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "SA:V calculation; confusion over 24/8.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-dif-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-dif-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard adaptation.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-dif-3",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "96/64=1.5; more arithmetic, distractors tempting.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-dif-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard idea.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-dif-5",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear diffusion description.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-dif-6",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Villi adaptations well known; need linked explanation.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-dif-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "SA:V explanation, often partial.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-dif-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cube SA:V is a familiar Higher Triple calculation; errors in cube B's area (54) and an incomplete conclusion cost some marks.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "osm-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dilute to concentrated phrasing trips some.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "osm-2",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple percentage change.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "osm-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Turgid explanation; needs mechanism.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-osm-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plasmolysed/flaccid familiar.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-osm-2",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cell wall obvious.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-osm-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage change, distractor 17.6 common error.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-osm-4",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No change means equal concentration.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-osm-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "NOT question; independent variable identification.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-osm-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark method with graph and intercept.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-osm-7",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Osmosis explanation; water concentration terms.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g02-osm-8",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Turgor wilting; need cell-level detail.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "act-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard contrast.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "act-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs active transport and respiration link.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-act-1",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gradient reasoning, plausible distractors.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-act-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitochondrion recall.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

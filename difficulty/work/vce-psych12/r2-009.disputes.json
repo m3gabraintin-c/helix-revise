@@ -1,0 +1,322 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-009.json",
+ "disputes": [
+  {
+   "id": "psych12a2-ob-5",
+   "a": {
+    "id": "psych12a2-ob-5",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q29",
+     "psychology-2023-mc-q20"
+    ],
+    "basis": "Recognition of a well-taught factor against clearly weaker options; comparable key-knowledge MCQs ran about 87 to 89 percent."
+   },
+   "b": {
+    "id": "psych12a2-ob-5",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of a situational factor that raises obedience; legitimacy-style answers are standard but two options are plausible."
+   }
+  },
+  {
+   "id": "psych12a2-ob-8",
+   "a": {
+    "id": "psych12a2-ob-8",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-1b",
+     "psychology-2024-e2-5d"
+    ],
+    "basis": "Identify a breached ethical guideline and a modern remedy; the pack's ethics items averaged about 60 to 75 percent."
+   },
+   "b": {
+    "id": "psych12a2-ob-8",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-4e"
+    ],
+    "basis": "Three-mark ethics item needing a breach and a modern fix; a related two-mark explain-how-it-helps item is about 25%, so this sits somewhat higher."
+   }
+  },
+  {
+   "id": "psych12a2-ob-9",
+   "a": {
+    "id": "psych12a2-ob-9",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q13",
+     "psychology-2022-mc-q15"
+    ],
+    "basis": "Recall of a defined study role with a plausible confusable option; comparable key-knowledge MCQs ran about 79 to 86 percent."
+   },
+   "b": {
+    "id": "psych12a2-ob-9",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the learner's role as a confederate; widely taught."
+   }
+  },
+  {
+   "id": "psych12a2-ob-10",
+   "a": {
+    "id": "psych12a2-ob-10",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q19",
+     "psychology-2022-mc-q25"
+    ],
+    "basis": "Procedural detail on how participants were allocated; the nearest allocation and design MCQs ran about 28 to 45 percent."
+   },
+   "b": {
+    "id": "psych12a2-ob-10",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of how teacher roles were allocated; the rigged draw is a specific detail that is often confused with volunteer assignment."
+   }
+  },
+  {
+   "id": "psych12a2-ob-11",
+   "a": {
+    "id": "psych12a2-ob-11",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q27",
+     "psychology-2023-mc-q26"
+    ],
+    "basis": "Simple calculation from a stated scale; comparable numerical MCQs ran about 62 percent."
+   },
+   "b": {
+    "id": "psych12a2-ob-11",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Numeric count of the switches (15 to 450 in 15-volt steps); students must work it out and may miscount."
+   }
+  },
+  {
+   "id": "psych12a2-ob-12",
+   "a": {
+    "id": "psych12a2-ob-12",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Specific detail of the original sample with no pack analogue; the Yale-student option is a plausible distractor."
+   },
+   "b": {
+    "id": "psych12a2-ob-12",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the baseline sample; the answer is a specific description among similar options."
+   }
+  },
+  {
+   "id": "psych12a2-ob-13",
+   "a": {
+    "id": "psych12a2-ob-13",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Specific Hofling et al. result with no pack analogue; the plausible-sounding refusal option lowers the estimate."
+   },
+   "b": {
+    "id": "psych12a2-ob-13",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the Hofling hospital finding; a specific result with a plausible contrasting distractor."
+   }
+  },
+  {
+   "id": "psych12a2-ob-14",
+   "a": {
+    "id": "psych12a2-ob-14",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q10",
+     "psychology-2024-mc-q11"
+    ],
+    "basis": "Conceptual definition matched to the best description; comparable concept MCQs in the pack range from about 45 to 84 percent depending on distractor quality."
+   },
+   "b": {
+    "id": "psych12a2-ob-14",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the agentic state description; the term is abstract, so the correct description is not guaranteed."
+   }
+  },
+  {
+   "id": "psych12a2-ob-17",
+   "a": {
+    "id": "psych12a2-ob-17",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q9"
+    ],
+    "basis": "Knowing the ethics approval body for research; the nearest ethics MCQ in the pack ran about 75 percent, and the other options are clearly wrong."
+   },
+   "b": {
+    "id": "psych12a2-ob-17",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the Australian ethics approval body; a specific institutional name with similar options."
+   }
+  },
+  {
+   "id": "psych12a2-ob-19",
+   "a": {
+    "id": "psych12a2-ob-19",
+    "p": 88,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q6",
+     "psychology-2024-mc-q3"
+    ],
+    "basis": "Recognising observable signs of stress among four options; key-knowledge recognition MCQs ran about 87 to 88 percent."
+   },
+   "b": {
+    "id": "psych12a2-ob-19",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the stress signs reported by teachers; the observable signs are described in standard texts."
+   }
+  },
+  {
+   "id": "psych12a2-ob-24",
+   "a": {
+    "id": "psych12a2-ob-24",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-3a",
+     "psychology-2023-e2-6d"
+    ],
+    "basis": "Distinguish two concepts with examples; the pack's distinguish-with-example items ran about 57 to 90 percent."
+   },
+   "b": {
+    "id": "psych12a2-ob-24",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-3a",
+     "psychology-2023-e2-4c"
+    ],
+    "basis": "Three-mark difference with one example each; distinguish items are easy but multi-part examples lower the expected mark."
+   }
+  },
+  {
+   "id": "psych12a2-ob-29",
+   "a": {
+    "id": "psych12a2-ob-29",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-6b",
+     "psychology-2023-e2-6d"
+    ],
+    "basis": "Explain a mechanism in two parts; comparable two- and three-mark explanation items averaged about 55 to 57 percent."
+   },
+   "b": {
+    "id": "psych12a2-ob-29",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-6d"
+    ],
+    "basis": "Two-mark explanation of how a gradual change affects a response; a comparable three-mark explanation item is about 57%, reduced for the shorter answer."
+   }
+  },
+  {
+   "id": "psych12a2-cg-4",
+   "a": {
+    "id": "psych12a2-cg-4",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q8",
+     "psychology-2024-mc-q29"
+    ],
+    "basis": "Identifying the condition that lowers conformity against clearly weaker options; key-knowledge MCQs ran about 87 to 88 percent."
+   },
+   "b": {
+    "id": "psych12a2-cg-4",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Application of which condition reduces conformity; needs transfer from the Asch procedure."
+   }
+  },
+  {
+   "id": "psych12a2-cg-13",
+   "a": {
+    "id": "psych12a2-cg-13",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q12",
+     "psychology-2024-mc-q14"
+    ],
+    "basis": "Recognising a symptom where the other options describe anti-groupthink practices; comparable definition MCQs ran about 71 to 95 percent."
+   },
+   "b": {
+    "id": "psych12a2-cg-13",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of a groupthink symptom as described by Janis; the illusion of unanimity is one option among similar terms."
+   }
+  },
+  {
+   "id": "psych12a2-cg-14",
+   "a": {
+    "id": "psych12a2-cg-14",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q36",
+     "psychology-2023-mc-q39"
+    ],
+    "basis": "Identifying the condition for deindividuation; comparable key-knowledge MCQs ran about 88 to 90 percent."
+   },
+   "b": {
+    "id": "psych12a2-cg-14",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of conditions that favour deindividuation; anonymity and reduced self-awareness are the key features."
+   }
+  },
+  {
+   "id": "psych12a2-cg-20",
+   "a": {
+    "id": "psych12a2-cg-20",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Specific Asch interview finding with no pack analogue; the self-presentation explanation is a standard textbook point."
+   },
+   "b": {
+    "id": "psych12a2-cg-20",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of why some Asch participants conformed in interviews; the self-doubt explanation is a specific finding."
+   }
+  }
+ ]
+}

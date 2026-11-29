@@ -1,0 +1,96 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-015.json",
+ "disputes": [
+  {
+   "id": "chem12a3-ga-14",
+   "a": {
+    "id": "chem12a3-ga-14",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of precipitate requirements; the soluble option is clearly the odd one out."
+   },
+   "b": {
+    "id": "chem12a3-ga-14",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Negated recall question about precipitate requirements; the soluble option is easy to spot once read carefully."
+   }
+  },
+  {
+   "id": "chem12a3-ga-29",
+   "a": {
+    "id": "chem12a3-ga-29",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of two precipitate properties with reasons; insolubility and known formula are standard."
+   },
+   "b": {
+    "id": "chem12a3-ga-29",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q9c"
+    ],
+    "basis": "Two properties each with a reason; students often state properties without explaining them."
+   }
+  },
+  {
+   "id": "chem12a3-cu-4",
+   "a": {
+    "id": "chem12a3-cu-4",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Choosing dilution for an out-of-range sample; extrapolation is a common misconception."
+   },
+   "b": {
+    "id": "chem12a3-cu-4",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q18"
+    ],
+    "basis": "Requires recognising that out-of-range samples must be diluted; extending the line is a tempting error."
+   }
+  },
+  {
+   "id": "chem12a3-cu-5",
+   "a": {
+    "id": "chem12a3-cu-5",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that UV-visible absorption promotes electrons."
+   },
+   "b": {
+    "id": "chem12a3-cu-5",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q30"
+    ],
+    "basis": "Recall of the energy transition behind UV-visible absorption, with distinct technique distractors."
+   }
+  },
+  {
+   "id": "chem12a3-cu-25",
+   "a": {
+    "id": "chem12a3-cu-25",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Explaining the linear range limit and dilution response; standard idea with partial credit."
+   },
+   "b": {
+    "id": "chem12a3-cu-25",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Explaining non-linearity at high absorbance and dilution as remedy; a two-part explanation."
+   }
+  }
+ ]
+}

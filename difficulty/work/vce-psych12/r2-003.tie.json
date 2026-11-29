@@ -1,0 +1,103 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-natu-25",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interaction principle must be picked over nature-alone, nurture-alone and maturation distractors; no verified item tests this concept, so the estimate is low confidence. The cited 2023 protective-factor item is a different skill."
+  },
+  {
+   "id": "psych12a1-natu-27",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a"
+   ],
+   "basis": "Two-mark define-and-exemplify item. The cited 2-mark item on distinguishing daily pressures from life events with examples averaged 90 per cent, but a definition of socialisation is harder to word precisely, so the estimate sits below that."
+  },
+  {
+   "id": "psych12a1-natu-35",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Four-mark multi-part item (a contrast plus one factor in each category). The cited 4-mark item averaged 42.5 per cent on similar multi-part demand, so the estimate is close to that."
+  },
+  {
+   "id": "psych12a1-natu-38",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3c"
+   ],
+   "basis": "Three-part written item with a nature/nurture classification, a correlation-causation explanation and a third variable. The cited confounding-variable item averaged 45 per cent; the extra classification step pulls it slightly lower."
+  },
+  {
+   "id": "psych12a1-emot-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Three-mark item: attachment type with supporting behaviours plus one limitation. The limitation part matches the cited 2-mark questionnaire-limitation item (75 per cent); the attachment classification is familiar, so the total sits mid-band."
+  },
+  {
+   "id": "psych12a1-emot-11",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the term for the indiscriminate phase; the stem describes the phase, so the keyed term is recognisable among clearly different distractors. The cited sampling-versus-allocation item is a different skill."
+  },
+  {
+   "id": "psych12a1-emot-12",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stranger anxiety recognised from an 8-month scenario; imprinting and social releaser are easy to rule out. Disorganised attachment is a plausible trap. No verified item tests this concept."
+  },
+  {
+   "id": "psych12a1-emot-14",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Learning-theory explanation of attachment through food association; the keyed option is the only learning-based one. No verified item tests this concept."
+  },
+  {
+   "id": "psych12a1-emot-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific recall of the age self-conscious emotions emerge; birth, 3 months and 6 months can be ruled out, but 18-24 months must be recalled. No verified item tests this fact."
+  },
+  {
+   "id": "psych12a1-emot-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Co-regulation is described directly in the scenario (rocking, soft speech, waiting). The self-regulation distractor is a real trap. The cited coping-strategy item is a different area and skill."
+  },
+  {
+   "id": "psych12a1-emot-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the Schaffer and Emerson finding that responsiveness predicts attachment strength. The feeding-time distractor is a well-known trap from learning theory. No verified item tests this study."
+  },
+  {
+   "id": "psych12a1-emot-23",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall for display rules; the culturally learned option matches the stem directly. The innate-expressions distractor is a real trap for students who learned about universal emotions. The cited stress key-knowledge item is a different topic."
+  },
+  {
+   "id": "vce-psych12-ea-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insecure-resistant pattern from seek-contact-and-push-away behaviour. Disorganised attachment is the close distractor and avoidant is easy to rule out. No verified item tests this classification."
+  }
+ ]
+}

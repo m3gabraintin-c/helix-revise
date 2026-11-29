@@ -1,0 +1,110 @@
+{
+ "batch": "difficulty/batches/general/r3-008.json",
+ "disputes": [
+  {
+   "id": "general-5-3-19",
+   "a": {
+    "id": "general-5-3-19",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-6a"
+    ],
+    "basis": "Single-step fortnightly perpetuity payment that requires matching 26 periods per year; periodic payment in compounding context averaged 50%."
+   },
+   "b": {
+    "id": "general-5-3-19",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-24",
+     "general-2024-e2-6a"
+    ],
+    "basis": "A single calculation (principal times rate per period) that needs perpetuity knowledge; the perpetuity item scored 27 percent and the periodic payment item 50 percent."
+   }
+  },
+  {
+   "id": "general-5-3-24",
+   "a": {
+    "id": "general-5-3-24",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-24"
+    ],
+    "basis": "One-step written perpetuity amount (45000 divided by the rate); recognising the perpetuity form is the main demand."
+   },
+   "b": {
+    "id": "general-5-3-24",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e1-24"
+    ],
+    "basis": "Single-step perpetuity value (amount divided by annual rate), but the closest perpetuity item scored only 27 percent."
+   }
+  },
+  {
+   "id": "general-5-4-1",
+   "a": {
+    "id": "general-5-4-1",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-17"
+    ],
+    "basis": "Recognising the recurrence form for regular end-of-month additions, with distractors using the annual rate or the wrong sign; recurrence-form MCQ averaged 36%."
+   },
+   "b": {
+    "id": "general-5-4-1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "general-2023-e2-6a",
+     "general-2024-e2-5a"
+    ],
+    "basis": "Choosing the recurrence needs the monthly rate and the sign of the addition; written recurrence-writing items scored 70 and 90 percent, and the annual-rate slip is a distractor."
+   }
+  },
+  {
+   "id": "general-5-4-13",
+   "a": {
+    "id": "general-5-4-13",
+    "p": 32,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-24"
+    ],
+    "basis": "Opening balance plus monthly contributions over 240 months; the 298,393 option omits contributions and is a strong trap."
+   },
+   "b": {
+    "id": "general-5-4-13",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-24"
+    ],
+    "basis": "Long-horizon balance with an opening amount and monthly contributions needs the solver; the distractor 298393 (growth of the opening amount only) catches partial reasoning."
+   }
+  },
+  {
+   "id": "general-6-1-15",
+   "a": {
+    "id": "general-6-1-15",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-25"
+    ],
+    "basis": "Recall of the definition of a diagonal matrix; the triangular option is a plausible distractor."
+   },
+   "b": {
+    "id": "general-6-1-15",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the term for a diagonal matrix with no verified statistic on matrix terminology."
+   }
+  }
+ ]
+}

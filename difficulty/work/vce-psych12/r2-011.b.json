@@ -1,0 +1,557 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-td-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Word recognised despite a missing phoneme, so word knowledge fills the gap; the bottom-up distractor is plausible."
+  },
+  {
+   "id": "psych12a2-td-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Expert recognises a familiar pattern from stored knowledge; the novice-focused distractors are easy to reject."
+  },
+  {
+   "id": "psych12a2-td-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Same shape read two ways from surrounding sequence context; the physical-features distractor tempts students."
+  },
+  {
+   "id": "psych12a2-td-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Early sound and pitch processing is bottom-up; the top-down option is a close term-level distractor."
+  },
+  {
+   "id": "psych12a2-td-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Recognise the correct definition of top-down processing; the other three statements are clearly inaccurate."
+  },
+  {
+   "id": "psych12a2-td-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Price expectation changes taste rating; the chemistry-based bottom-up distractor is tempting."
+  },
+  {
+   "id": "psych12a2-td-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q3"
+   ],
+   "basis": "Proofreading error explained by top-down expectation; the scenario requires applying the concept, not recalling it."
+  },
+  {
+   "id": "psych12a2-td-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Prior knowledge of a condition changes what is seen in the X-ray; the answer names the process, not an outcome."
+  },
+  {
+   "id": "psych12a2-td-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Contrast between feature analysis and context use; the combined answer is the only one covering both."
+  },
+  {
+   "id": "psych12a2-td-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Least-likely stem; a clear, long stimulus is the answer, and students may read expectation effects as always stronger."
+  },
+  {
+   "id": "psych12a2-td-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Priming from a related word speeds recognition; bottom-up and transduction options are mechanism-level distractors."
+  },
+  {
+   "id": "psych12a2-td-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Correcting the claim that bottom-up is always more accurate; the 'neither is more accurate' answer needs nuance."
+  },
+  {
+   "id": "psych12a2-td-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q3"
+   ],
+   "basis": "Order of stages in bottom-up recognition; each distractor reverses or inserts a top-down step."
+  },
+  {
+   "id": "psych12a2-td-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Cultural expectation shapes interpretation of the same input; the other options are clearly wrong physiology."
+  },
+  {
+   "id": "psych12a2-td-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q3"
+   ],
+   "basis": "Identify the top-down element in a snow-covered sign scenario; the feature-detection distractor is attractive."
+  },
+  {
+   "id": "psych12a2-td-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Most accurate general statement about perception; the other options are absolute claims that are easy to reject."
+  },
+  {
+   "id": "psych12a2-td-25",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Recognising a song from a few notes is top-down; the distractors are bottom-up hearing mechanisms."
+  },
+  {
+   "id": "psych12a2-td-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-5a"
+   ],
+   "basis": "Two-mark explanation linking a partly hidden logo to stored knowledge."
+  },
+  {
+   "id": "psych12a2-td-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Three-mark explanation of how being told the content makes an ambiguous image interpretable."
+  },
+  {
+   "id": "psych12a2-td-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Describe and explain one situation with reasons; students often give only one reason."
+  },
+  {
+   "id": "psych12a2-td-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-4b",
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Four-mark description of the shift from bottom-up to top-down reading, with two processes to link."
+  },
+  {
+   "id": "psych12a2-td-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-2d"
+   ],
+   "basis": "Identify the processing type and give a reduction strategy; the error-reduction part is often thin."
+  },
+  {
+   "id": "psych12a2-td-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-6c"
+   ],
+   "basis": "Two-mark reason an accurate input still produces an error; students tend to name expectation without linking it."
+  },
+  {
+   "id": "psych12a2-td-32",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4d",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark description of context and an everyday example."
+  },
+  {
+   "id": "psych12a2-td-33",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-2c",
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Four-mark two-process explanation with an error; linking bottom-up and top-down inputs lowers the mean."
+  },
+  {
+   "id": "psych12a2-td-34",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "One-mark definition of bottom-up processing; the wording must start from sensory features."
+  },
+  {
+   "id": "vce-psych12-td-c1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10"
+   ],
+   "basis": "Context-based reading of a scrawled word; the other options are distinct mechanisms that are easy to exclude."
+  },
+  {
+   "id": "psych12a3-dcg-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19",
+    "psychology-2021-mc-q3"
+   ],
+   "basis": "Linear perspective identified from converging road edges; texture gradient is the nearby distractor."
+  },
+  {
+   "id": "psych12a3-dcg-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Name the single binocular cue from four options that are mostly monocular."
+  },
+  {
+   "id": "psych12a3-dcg-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q3"
+   ],
+   "basis": "Relative size applied to distant trees; convergence and retinal disparity are binocular distractors."
+  },
+  {
+   "id": "psych12a3-dcg-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q6"
+   ],
+   "basis": "Gestalt closure of a dotted circle; proximity is the close distractor."
+  },
+  {
+   "id": "psych12a3-dcg-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Similarity from alternating colour columns; proximity is a close distractor."
+  },
+  {
+   "id": "psych12a3-dcg-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Three-mark distinction with an example for each cue type; students often supply only two of the three parts."
+  },
+  {
+   "id": "psych12a3-dcg-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Three-mark explanation of figure-ground plus a logo application."
+  },
+  {
+   "id": "psych12a3-dcg-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a"
+   ],
+   "basis": "Identify interposition and explain how overlap signals depth; a two-mark explanation."
+  },
+  {
+   "id": "psych12a3-dcg-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Convergence named from inward turning of the eyes for a near object; accommodation is the close distractor."
+  },
+  {
+   "id": "psych12a3-dcg-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Accommodation named from lens thickening; the one-eye stem and convergence distractor add difficulty."
+  },
+  {
+   "id": "psych12a3-dcg-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q3"
+   ],
+   "basis": "Texture gradient from pebble size and spacing; aerial perspective is a haze-based distractor."
+  },
+  {
+   "id": "psych12a3-dcg-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q6"
+   ],
+   "basis": "Grouping by spacing identifies proximity; similarity and continuity are other Gestalt names."
+  },
+  {
+   "id": "psych12a3-dcg-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Figure-ground reversal in the vase image; the other principles do not concern foreground and background."
+  },
+  {
+   "id": "psych12a3-dcg-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Interposition named from one object blocking another; each distractor attaches a wrong reason."
+  },
+  {
+   "id": "psych12a3-dcg-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Similarity from shared colour across rows; proximity is the distractor, but spread-out fans reduce its pull."
+  },
+  {
+   "id": "psych12a3-dcg-16",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Identify the list containing only monocular cues; each distractor mixes in one binocular cue."
+  },
+  {
+   "id": "psych12a3-dcg-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "NOT stem; relative size is a depth cue, not a Gestalt principle."
+  },
+  {
+   "id": "psych12a3-dcg-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q6"
+   ],
+   "basis": "Retinal disparity identified from 3D glasses; motion parallax is the nearest distractor."
+  },
+  {
+   "id": "psych12a3-dcg-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q3",
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Two monocular cues named together; each distractor pairs one correct cue with a wrong one."
+  },
+  {
+   "id": "psych12a3-dcg-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Direction of disparity with distance; the reversed statement is a common error."
+  },
+  {
+   "id": "psych12a3-dcg-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Identify the definition of Gestalt principles; the distractors describe depth-cue features."
+  },
+  {
+   "id": "psych12a3-dcg-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Distinguish convergence from retinal disparity; the two terms are easily swapped in the options."
+  },
+  {
+   "id": "psych12a3-dcg-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Two-mark definition of convergence plus its monocular or binocular classification."
+  },
+  {
+   "id": "psych12a3-dcg-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "One-mark naming of accommodation."
+  },
+  {
+   "id": "psych12a3-dcg-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-5a"
+   ],
+   "basis": "Two-mark explanation of why eye separation produces two images; the reason needs eye distance."
+  },
+  {
+   "id": "psych12a3-dcg-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4a",
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Three-mark description of texture gradient plus its application to grass."
+  },
+  {
+   "id": "psych12a3-dcg-27",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-6c",
+    "psychology-2020-e2-2c"
+   ],
+   "basis": "Four-mark evaluation of a size-distance claim using two cues; size alone is ambiguous."
+  },
+  {
+   "id": "psych12a3-dcg-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1",
+    "psychology-2020-e2-2d"
+   ],
+   "basis": "Three-mark explanation of similarity on a bus map."
+  },
+  {
+   "id": "psych12a3-dcg-29",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a"
+   ],
+   "basis": "Two-mark explanation of figure-ground when finding a friend in a crowd."
+  },
+  {
+   "id": "vce-psych12-dc-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Monocular cues remain available with one eye; the other options wrongly mix in binocular cues or deny any cues."
+  },
+  {
+   "id": "psych12a3-gp-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Taste receptor location; the other options name unrelated structures."
+  },
+  {
+   "id": "psych12a3-gp-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Identify a basic taste; creamy, spicy and metallic are not basic tastes."
+  },
+  {
+   "id": "psych12a3-gp-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q3"
+   ],
+   "basis": "Flavour loss from a cold is an olfactory-gustatory interaction; the distractors describe receptor or cortex damage."
+  }
+ ]
+}

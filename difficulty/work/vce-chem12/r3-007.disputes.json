@@ -1,0 +1,87 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-007.json",
+ "disputes": [
+  {
+   "id": "chem12a2-emp-4",
+   "a": {
+    "id": "chem12a2-emp-4",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recognising equal empirical formulas by comparing ratios; no close statistic in the pack."
+   },
+   "b": {
+    "id": "chem12a2-emp-4",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Recognise which pair shares a CH ratio by comparing formulas; conceptual but requires reduction to simplest ratio."
+   }
+  },
+  {
+   "id": "chem12a2-hc-2",
+   "a": {
+    "id": "chem12a2-hc-2",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q13"
+    ],
+    "basis": "Alkene general formula recognition; distractors include the alkane and alkyne formulas."
+   },
+   "b": {
+    "id": "chem12a2-hc-2",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q23"
+    ],
+    "basis": "Recognise the CnH2n alkene formula from four options; mainly recall."
+   }
+  },
+  {
+   "id": "chem12a2-hc-12",
+   "a": {
+    "id": "chem12a2-hc-12",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q23"
+    ],
+    "basis": "Naming an alkyne from its structure with locant rules; the pent-2-ene and pent-3-yne distractors test this."
+   },
+   "b": {
+    "id": "chem12a2-hc-12",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q23"
+    ],
+    "basis": "Name an alkyne with the triple bond numbered from the correct end; pent-3-yne is a numbering trap."
+   }
+  },
+  {
+   "id": "chem12a2-hc-13",
+   "a": {
+    "id": "chem12a2-hc-13",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Recognising the condensed structure of 2,2-dimethylpropane; the 2-methylbutane distractor is a real isomer."
+   },
+   "b": {
+    "id": "chem12a2-hc-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q23"
+    ],
+    "basis": "Choose the formula matching 2,2-dimethylpropane; requires reading the prefix into a structure."
+   }
+  }
+ ]
+}

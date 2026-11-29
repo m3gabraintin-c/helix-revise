@@ -1,0 +1,18 @@
+{
+ "https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx": {
+  "file": "difficulty/reports/physics/2021Physics-report.txt",
+  "fetched_from": "https://web.archive.org/web/20240731223345id_/https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx"
+ },
+ "https://vcaa.vic.edu.au/Documents/exams/physics/2023/2023physics%20report.docx": {
+  "file": "difficulty/reports/physics/2023physics%20report.txt",
+  "fetched_from": "https://web.archive.org/web/20240818031538id_/https://www.vcaa.vic.edu.au/Documents/exams/physics/2023/2023physics%20report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/Documents/exams/physics/2020/2020physics-exam-report.docx": {
+  "file": "difficulty/reports/physics/2020physics-exam-report.txt",
+  "fetched_from": "https://web.archive.org/web/20240731220218id_/https://vcaa.vic.edu.au/Documents/exams/physics/2020/2020physics-exam-report.docx"
+ },
+ "https://www.vcaa.vic.edu.au/Documents/exams/physics/2022/2022physics-report.docx": {
+  "file": "difficulty/reports/physics/2022physics-report.txt",
+  "fetched_from": "https://web.archive.org/web/20240731221525id_/https://vcaa.vic.edu.au/Documents/exams/physics/2022/2022physics-report.docx"
+ }
+}

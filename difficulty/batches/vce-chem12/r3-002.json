@@ -1,0 +1,805 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a1-mb-22",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Bronze, used in statues and bearings, is an alloy of",
+   "options": [
+    "copper and zinc.",
+    "copper and tin.",
+    "iron and carbon.",
+    "aluminium and magnesium."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-23",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "A block of solid sodium has no overall electric charge. This is because",
+   "options": [
+    "sodium atoms do not lose any electrons in the metal.",
+    "the delocalised electrons are neutral particles.",
+    "the total positive charge of the Na⁺ ions equals the total negative charge of the delocalised electrons.",
+    "the Na⁺ ions are balanced by Cl⁻ ions in the lattice."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-24",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Copper is used in electrical wiring because it is a good conductor and can be drawn into thin wires. These two properties are explained by",
+   "options": [
+    "fixed cations, and strong directional covalent bonds, respectively.",
+    "free negative ions, and weak intermolecular forces, respectively.",
+    "mobile cations, and delocalised electrons that are fixed in place, respectively.",
+    "mobile delocalised electrons, and non-directional bonding that lets layers of cations slide, respectively."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-25",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "written",
+   "prompt": "Calculate the number of delocalised electrons in 2.70 g of aluminium. (M(Al) = 27.0 g mol⁻¹; N_{A} = 6.02 × 10²³ mol⁻¹) (3 marks)",
+   "model_answer": "n(Al) = 2.70 / 27.0 = 0.100 mol [1]; each Al atom contributes 3 delocalised electrons, so n(e⁻) = 0.300 mol [1]; number = 0.300 × 6.02 × 10²³ = 1.81 × 10²³ electrons [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-mb-26",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Calcium has a higher melting point than potassium mainly because calcium atoms",
+   "options": [
+    "are heavier, so more energy is needed to vibrate them",
+    "form covalent bonds with each other",
+    "have more neutrons in the nucleus",
+    "each release two delocalised electrons and the ions are smaller, giving stronger metallic bonding"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-27",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Stainless steel contains iron, chromium and nickel. Compared with pure iron, stainless steel is",
+   "options": [
+    "more resistant to corrosion",
+    "a better conductor of electricity",
+    "softer and more malleable",
+    "less dense than any of its component metals"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-28",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Which of the following is an interstitial alloy?",
+   "options": [
+    "brass",
+    "sterling silver (silver and copper)",
+    "steel",
+    "pewter (tin and copper)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-29",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Mercury is a liquid at room temperature, whereas most metals are solid. This suggests that, compared with most metals, the metallic bonding in mercury is",
+   "options": [
+    "stronger",
+    "absent",
+    "covalent in nature",
+    "weaker"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-mb-30",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "written",
+   "prompt": "Describe the metallic bonding model. (2 marks)",
+   "model_answer": "A metal is a lattice of positive ions (cations) surrounded by a sea of delocalised valence electrons [1]; the bonding is the electrostatic attraction between the cations and the delocalised electrons [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-mb-31",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "written",
+   "prompt": "Pure gold is soft, so jewellery is often made from 18-carat gold, an alloy of gold with copper and silver. Explain why the alloy is harder than pure gold. (2 marks)",
+   "model_answer": "The copper and silver atoms differ in size from gold atoms and disrupt the regular arrangement of the lattice [1]; this makes it harder for layers of atoms to slide over each other, so the alloy is harder [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-mb-c1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Metallic bonding and properties of metals",
+   "type": "mcq",
+   "prompt": "Magnesium melts at a much higher temperature than sodium. The best explanation is that magnesium:",
+   "options": [
+    "Has covalent bonds between its atoms as well as metallic bonding",
+    "Has a larger atomic radius, so its atoms pack together more tightly",
+    "Has fewer protons than sodium, so its electrons are held less strongly",
+    "Has 2+ cations and two delocalised electrons per atom, giving stronger attraction"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "The correct formula for aluminium sulfate is",
+   "options": [
+    "AlSO₄",
+    "Al₃(SO₄)₂",
+    "Al₂(SO₄)₃",
+    "Al₂SO₄"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-2",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Ionic crystals shatter when struck with a hammer because",
+   "options": [
+    "the delocalised electrons are knocked out of the lattice.",
+    "the blow shifts layers so that ions of like charge align and repel.",
+    "the covalent bonds within the ions break.",
+    "the intermolecular forces between ions are weak."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-3",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Which of the following compounds would be expected to have the highest melting point?",
+   "options": [
+    "Sodium chloride, NaCl",
+    "Potassium bromide, KBr",
+    "Caesium iodide, CsI",
+    "Magnesium oxide, MgO"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-4",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "When magnesium reacts with oxygen to form magnesium oxide, each magnesium atom",
+   "options": [
+    "shares two electrons with an oxygen atom.",
+    "transfers two electrons to an oxygen atom.",
+    "gains two electrons from an oxygen atom.",
+    "transfers one electron to each of two oxygen atoms."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-5",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Solid potassium chloride does not conduct electricity, but molten potassium chloride does. This is because, in the molten state,",
+   "options": [
+    "electrons become delocalised.",
+    "the ions are free to move and carry charge.",
+    "covalent bonds break to form atoms.",
+    "K⁺ ions gain electrons to become atoms."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-6",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Calcium reacts with nitrogen to form calcium nitride. Write the formula of calcium nitride and explain its formation in terms of electron transfer. (3 marks)",
+   "model_answer": "Formula Ca₃N₂; each Ca atom loses 2 electrons to form Ca²⁺ and each N atom gains 3 electrons to form N³⁻; three Ca atoms transfer a total of 6 electrons to two N atoms, so the charges balance (3 × +2 = 2 × 3).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ib-7",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Name each of the following ionic compounds: (a) Fe₂O₃ (b) NH₄NO₃ (c) K₂Cr₂O₇. (3 marks)",
+   "model_answer": "(a) iron(III) oxide; (b) ammonium nitrate; (c) potassium dichromate.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ib-8",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "A student finds that an unknown white solid has a high melting point, does not conduct electricity as a solid but conducts when dissolved in water, and shatters when struck. Identify the type of bonding present and explain how any two of these observations support your answer. (3 marks)",
+   "model_answer": "Ionic bonding; high melting point: strong electrostatic attraction between oppositely charged ions throughout the lattice needs a lot of energy to overcome; conductivity: ions are fixed in the solid but free to move in solution, so only the solution conducts; brittleness: displacing layers aligns like charges, which repel (any two explanations).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ib-9",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "The correct formula for calcium phosphate is",
+   "options": [
+    "CaPO₄",
+    "Ca₃(PO₄)₂",
+    "Ca₂(PO₄)₃",
+    "Ca₃PO₄₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-10",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Which of the following ions has the same electron configuration as a neon atom?",
+   "options": [
+    "Cl⁻",
+    "K⁺",
+    "Mg²⁺",
+    "S²⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-11",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "The correct name for Cu(NO₃)₂ is",
+   "options": [
+    "copper(II) nitrate",
+    "copper(I) nitrate",
+    "copper nitride",
+    "copper(II) nitrite"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-12",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Sodium chloride dissolves readily in water mainly because",
+   "options": [
+    "water molecules form covalent bonds with the ions.",
+    "water molecules are attracted to the Na⁺ and Cl⁻ ions, and these attractions can overcome the forces holding the ions in the lattice.",
+    "the ions react with water to form hydrogen and chlorine gases.",
+    "sodium chloride molecules separate from one another."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-13",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "In a crystal of sodium chloride, each sodium ion is surrounded by how many nearest chloride ions?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-14",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "How many ions are there in one formula unit of iron(III) sulfate, Fe₂(SO₄)₃?",
+   "options": [
+    "3",
+    "6",
+    "17",
+    "5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-15",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "The formula of an ionic compound is an empirical formula because it",
+   "options": [
+    "shows the simplest whole-number ratio of ions in the lattice.",
+    "gives the number of ions in each molecule.",
+    "shows the number of atoms in a single ion pair.",
+    "is determined by the melting point of the compound."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-16",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Which equation correctly represents the formation of an oxide ion from an oxygen atom?",
+   "options": [
+    "O → O²⁻ + 2e⁻",
+    "O + 2e⁻ → O²⁻",
+    "O₂ + 2e⁻ → O²⁻",
+    "O + 2e⁻ → O₂²⁻"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-17",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Sodium chloride has a higher melting point than potassium chloride because",
+   "options": [
+    "Na⁺ has a larger charge than K⁺.",
+    "sodium chloride has covalent bonds as well.",
+    "Na⁺ is smaller than K⁺, so the electrostatic attraction to Cl⁻ is stronger.",
+    "Na⁺ is larger than K⁺, so it packs more tightly."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-18",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "The correct formula for ammonium phosphate is",
+   "options": [
+    "NH₄PO₄",
+    "(NH₄)₃PO₄",
+    "(NH₄)₂PO₄",
+    "NH₄(PO₄)₃"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-19",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Element X is in group 13 and element Y is in group 16. The formula of the ionic compound they form is most likely",
+   "options": [
+    "XY",
+    "X₃Y₂",
+    "X₂Y₃",
+    "X₂Y"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-20",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "How many electrons are in a sulfide ion, S²⁻? (S has atomic number 16)",
+   "options": [
+    "18",
+    "14",
+    "16",
+    "8"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-21",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Write the formula of each of the following ionic compounds: (a) sodium sulfide (b) magnesium nitrate (c) iron(III) hydroxide (d) ammonium carbonate. (4 marks)",
+   "model_answer": "(a) Na₂S [1]; (b) Mg(NO₃)₂ [1]; (c) Fe(OH)₃ [1]; (d) (NH₄)₂CO₃ [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a1-ib-22",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Explain why sodium chloride dissolves in water. (3 marks)",
+   "model_answer": "Water is a polar molecule with partial positive and partial negative ends [1]; the partial negative oxygen ends are attracted to Na⁺ and the partial positive hydrogen ends are attracted to Cl⁻ [1]; the energy released by these ion–water attractions is enough to overcome the ionic bonds in the lattice, so the ions separate and become surrounded by water molecules [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ib-23",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Write the electron configurations of an aluminium atom and an aluminium ion, and explain why aluminium forms a 3+ ion. (3 marks)",
+   "model_answer": "Al atom: 2,8,3 [1]; Al³⁺ ion: 2,8 [1]; Al loses its three valence electrons to achieve a stable noble gas configuration (same as neon), leaving 13 protons and 10 electrons, so the charge is 3+ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ib-24",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Describe the structure of an ionic lattice such as sodium chloride. (2 marks)",
+   "model_answer": "A continuous three-dimensional array of alternating positive and negative ions [1]; held in fixed positions by strong electrostatic attraction between oppositely charged ions (no discrete molecules) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-ib-25",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Describe, in terms of electron arrangements, how magnesium and chlorine atoms form magnesium chloride. (3 marks)",
+   "model_answer": "Mg (2,8,2) loses two electrons to form Mg²⁺ (2,8) [1]; each Cl atom (2,8,7) gains one electron to form Cl⁻ (2,8,8), so two Cl atoms are needed [1]; the oppositely charged ions attract by electrostatic forces to form a lattice with formula MgCl₂ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ib-26",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "The correct formula for chromium(III) hydroxide is",
+   "options": [
+    "Cr(OH)₃",
+    "CrOH₃",
+    "Cr₃(OH)",
+    "Cr₃OH"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-27",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "In a crystal of aluminium oxide, Al₂O₃, the ratio of aluminium ions to oxide ions is",
+   "options": [
+    "3 : 2",
+    "2 : 3",
+    "1 : 1",
+    "1 : 3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-28",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "The correct name for Fe(OH)₂ is",
+   "options": [
+    "iron(III) hydroxide",
+    "iron dihydroxide",
+    "iron(II) hydroxide",
+    "iron(II) hydroxy oxide"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-29",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Which of the following substances will conduct electricity when dissolved in water?",
+   "options": [
+    "glucose",
+    "ethanol",
+    "sucrose",
+    "potassium nitrate"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-30",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "Element Z has the electron configuration 2,8,2 and element T has the configuration 2,8,7. The compound they form is most likely to have the formula",
+   "options": [
+    "ZT₂",
+    "Z₂T",
+    "ZT",
+    "Z₂T₇"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ib-31",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Explain why magnesium oxide has a higher melting point than sodium chloride. (3 marks)",
+   "model_answer": "MgO contains Mg²⁺ and O²⁻ ions, whereas NaCl contains Na⁺ and Cl⁻ ions [1]; the ions in MgO have greater charges and are smaller, so the electrostatic attraction in the lattice is stronger [1]; more energy is therefore needed to break the lattice [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ib-32",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Calculate the total number of ions in 5.30 g of sodium carbonate, Na₂CO₃. (M = 106.0 g mol⁻¹; N_{A} = 6.02 × 10²³ mol⁻¹) (3 marks)",
+   "model_answer": "n(Na₂CO₃) = 5.30 ÷ 106.0 = 0.0500 mol [1]; each formula unit has three ions (2Na⁺ + CO₃²⁻), so n(ions) = 0.150 mol [1]; number of ions = 0.150 × 6.02 × 10²³ = 9.03 × 10²² [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ib-33",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "written",
+   "prompt": "Calcium and sulfur react to form an ionic compound. Write its formula, give the electron configuration of each ion and state what the two ions have in common. (3 marks)",
+   "model_answer": "CaS [1]; Ca²⁺ and S²⁻ both have the configuration 1s² 2s² 2p⁶ 3s² 3p⁶ [1]; they are isoelectronic with each other and with the noble gas argon [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-ib-c1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Ionic bonding and ionic compounds",
+   "type": "mcq",
+   "prompt": "The formula of chromium(III) sulfate is:",
+   "options": [
+    "Cr₃(SO₄)₂",
+    "CrSO₄",
+    "Cr(SO₄)₃",
+    "Cr₂(SO₄)₃"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Nanoparticles are generally defined as particles with at least one dimension in the range",
+   "options": [
+    "1–100 nm",
+    "100–1000 nm",
+    "1–100 µm",
+    "0.01–0.1 nm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-2",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "A 1.0 cm cube of a metal is cut into 1000 identical cubes, each 1.0 mm along each side. Compared with the original cube, the total surface area of the small cubes is",
+   "options": [
+    "the same.",
+    "10 times larger.",
+    "100 times larger.",
+    "1000 times larger."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-3",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Which metal reacts vigorously with cold water, producing hydrogen gas?",
+   "options": [
+    "Copper",
+    "Iron",
+    "Potassium",
+    "Silver"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-4",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Zinc granules are added to dilute hydrochloric acid. The products of the reaction are",
+   "options": [
+    "zinc oxide and water.",
+    "zinc chloride and hydrogen gas.",
+    "zinc chloride and chlorine gas.",
+    "zinc hydroxide and hydrogen gas."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-5",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "A colloidal solution of gold nanoparticles appears deep red, while bulk gold appears yellow. The best explanation is that",
+   "options": [
+    "the gold has been oxidised to Au³⁺ ions.",
+    "nanoparticles contain a different isotope of gold.",
+    "materials at the nanoscale can show different properties from the same material in bulk.",
+    "water reacts with gold to form a red compound."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-6",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "written",
+   "prompt": "Write balanced equations, including states, for (a) the reaction of calcium with water and (b) the reaction of magnesium with oxygen. (2 marks)",
+   "model_answer": "(a) Ca(s) + 2H₂O(l) → Ca(OH)₂(aq) + H₂(g); (b) 2Mg(s) + O₂(g) → 2MgO(s).",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-nr-7",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "written",
+   "prompt": "Pieces of three metals, A, B and C, of equal size were placed in separate test tubes of 1.0 M hydrochloric acid. A produced bubbles rapidly, B produced bubbles slowly, and C showed no reaction. Rank the metals in order of reactivity and suggest a possible identity for each from magnesium, iron and copper. (3 marks)",
+   "model_answer": "Order of reactivity: A > B > C; A could be magnesium (reacts rapidly with dilute acid); B could be iron (reacts slowly), and C could be copper (does not react with dilute HCl).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-nr-8",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "written",
+   "prompt": "Silver nanoparticles are added to some wound dressings because of their antibacterial action. Explain why nanoparticles are more effective than the same mass of bulk silver, and state one possible concern about their use. (3 marks)",
+   "model_answer": "Nanoparticles have a much larger surface area to volume ratio, so a larger proportion of silver atoms are exposed at the surface; this allows more contact with and greater release of silver ions to bacteria, so a small mass is very effective; concern: nanoparticles may penetrate cells or tissue, accumulate in the body or the environment, or harm beneficial organisms, and their long-term health effects are not fully known.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-nr-9",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "One nanometre is equal to",
+   "options": [
+    "10⁻⁹ m",
+    "10⁻⁶ m",
+    "10⁻³ m",
+    "10⁹ m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-10",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "A cube of side length 2.0 cm has a surface area to volume ratio of",
+   "options": [
+    "6.0 cm⁻¹",
+    "3.0 cm⁻¹",
+    "1.5 cm⁻¹",
+    "12 cm⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-11",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Sodium is added to water containing a few drops of universal indicator. The final solution is most likely",
+   "options": [
+    "acidic, because hydrogen ions form.",
+    "neutral, because only hydrogen gas forms.",
+    "alkaline, because sodium hydroxide forms.",
+    "acidic, because sodium oxide forms."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-12",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Which of the following metals will NOT produce hydrogen gas when added to dilute sulfuric acid?",
+   "options": [
+    "Zinc",
+    "Magnesium",
+    "Iron",
+    "Silver"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-13",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "A student places a piece of zinc in blue copper(II) sulfate solution. Which observation is expected?",
+   "options": [
+    "A reddish-brown deposit forms on the zinc and the blue colour fades.",
+    "A grey deposit forms on the zinc and the blue colour deepens.",
+    "Bubbles of hydrogen form and the solution stays blue.",
+    "No change occurs because zinc is less reactive than copper."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-14",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Which list shows the metals in order of decreasing reactivity?",
+   "options": [
+    "Zinc, magnesium, copper, iron",
+    "Magnesium, zinc, iron, copper",
+    "Iron, zinc, magnesium, copper",
+    "Copper, iron, zinc, magnesium"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-15",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "A gas is collected from the reaction of magnesium with dilute hydrochloric acid. A lit splint is held at the mouth of the test tube. The gas is confirmed as hydrogen if",
+   "options": [
+    "the splint is extinguished.",
+    "the splint glows brighter.",
+    "a 'pop' sound is heard.",
+    "the limewater turns cloudy."
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

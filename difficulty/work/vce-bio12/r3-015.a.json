@@ -1,0 +1,444 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-inter-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Amensalism is a less common term; no pack entry covers species interactions."
+  },
+  {
+   "id": "bio12a3-inter-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard mutualism definition with both partners gaining; no pack entry on ecology."
+  },
+  {
+   "id": "bio12a3-inter-12",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brood parasitism is a classic case; the distractors are easy to exclude."
+  },
+  {
+   "id": "bio12a3-inter-13",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Predation is the direct, familiar case; no pack entry on interactions."
+  },
+  {
+   "id": "bio12a3-inter-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part conceptual distinction with a long keyed option; no pack entry."
+  },
+  {
+   "id": "bio12a3-inter-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ecosystem engineer is a less familiar term, but the wording gives a clue."
+  },
+  {
+   "id": "bio12a3-inter-16",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Decomposer identification is a basic recall item."
+  },
+  {
+   "id": "bio12a3-inter-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Competitive exclusion needs recall of the principle; keyed option is worded as a conclusion."
+  },
+  {
+   "id": "bio12a3-inter-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resource partitioning must be inferred from observed feeding; a competition distractor is tempting."
+  },
+  {
+   "id": "bio12a3-inter-19",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two 10% transfers are needed and the one-step distractor (2000 kJ) is tempting; no pack calculation entry."
+  },
+  {
+   "id": "bio12a3-inter-20",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Consumer classification from a food chain; producer and decomposer are excluded quickly."
+  },
+  {
+   "id": "bio12a3-inter-21",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interaction sign notation is unfamiliar and easily guessed."
+  },
+  {
+   "id": "bio12a3-inter-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition; the pack's two-mark definition item averages 40%."
+  },
+  {
+   "id": "bio12a3-inter-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Two-mark explain-why item; the pack's explain-why item averages 45%."
+  },
+  {
+   "id": "bio12a3-inter-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describing a mutualistic fungus-plant link; no pack entry on this area."
+  },
+  {
+   "id": "bio12a3-inter-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires reasoning that abundance alone does not define a keystone species; no pack entry."
+  },
+  {
+   "id": "bio12a3-inter-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Two-mark compare item; pack compare item averages 63% over 3 marks, adjusted down for the finer distinction."
+  },
+  {
+   "id": "bio12a3-inter-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Predict-and-justify over a food-web chain; pack predict-and-justify item averages 45%."
+  },
+  {
+   "id": "bio12a3-inter-28",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining ecosystem engineering effects in open form; no pack entry."
+  },
+  {
+   "id": "bio12a3-inter-29",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three 10% transfers with working shown; no pack calculation entry."
+  },
+  {
+   "id": "bio12a3-inter-30",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Open 4-mark explanation across several populations; pack 4-mark predict item averages 45%."
+  },
+  {
+   "id": "bio12a3-inter-31",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mutualism with explicit mutual dependence in the keyed option."
+  },
+  {
+   "id": "vce-bio12-ks-c1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trophic cascade reasoning; the kelp-growth distractor is plausible."
+  },
+  {
+   "id": "bio12a3-ik-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cultural burning recall; distractors are clearly wrong."
+  },
+  {
+   "id": "bio12a3-ik-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mosaic burning benefit; the uncontrollable-fire distractor is plausible but wrong."
+  },
+  {
+   "id": "bio12a3-ik-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Seasonal calendar recall."
+  },
+  {
+   "id": "bio12a3-ik-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fish traps as evidence of eel life-cycle knowledge; requires inference."
+  },
+  {
+   "id": "bio12a3-ik-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Role of Indigenous knowledge in modern management; the keyed option is clearly most complete."
+  },
+  {
+   "id": "bio12a3-ik-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of two effects; no pack entry on Indigenous knowledge."
+  },
+  {
+   "id": "bio12a3-ik-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs an example plus a reliability explanation; no pack entry."
+  },
+  {
+   "id": "bio12a3-ik-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two open suggestions; common answers are accessible."
+  },
+  {
+   "id": "bio12a3-ik-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of Traditional Ecological Knowledge; distractors clearly wrong."
+  },
+  {
+   "id": "bio12a3-ik-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Early burns reduce late-season fuel; the hot-fire distractor is tempting."
+  },
+  {
+   "id": "bio12a3-ik-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Toxin removal by leaching; the softening distractor is plausible."
+  },
+  {
+   "id": "bio12a3-ik-12",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Indigenous Protected Area definition; the lease distractor is plausible."
+  },
+  {
+   "id": "bio12a3-ik-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Partial seed harvest for regeneration; a harvest-all distractor is tempting."
+  },
+  {
+   "id": "bio12a3-ik-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kinship obligations; options are fairly distinct."
+  },
+  {
+   "id": "bio12a3-ik-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Replanting tubers; other options are plainly off."
+  },
+  {
+   "id": "bio12a3-ik-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heat and smoke triggering germination plus reduced competition needs two-step reasoning."
+  },
+  {
+   "id": "bio12a3-ik-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hot fire harms fire-sensitive rainforest; common-sense reasoning."
+  },
+  {
+   "id": "bio12a3-ik-18",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Daily-drinking birds as water indicators requires reasoning about flight behaviour."
+  },
+  {
+   "id": "bio12a3-ik-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Following bee flight lines is the clear keyed method."
+  },
+  {
+   "id": "bio12a3-ik-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Track freshness needs indicator knowledge; the total-count distractor is tempting."
+  },
+  {
+   "id": "bio12a3-ik-21",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q31"
+   ],
+   "basis": "Consent and bioethics; pack bioethics MCQ averages 71%."
+  },
+  {
+   "id": "bio12a3-ik-22",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Low tides expose intertidal shellfish; other options are plausible."
+  },
+  {
+   "id": "bio12a3-ik-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition of Caring for Country; no pack entry."
+  },
+  {
+   "id": "bio12a3-ik-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of the value of place-based knowledge; no pack entry."
+  },
+  {
+   "id": "bio12a3-ik-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three planning steps; open-ended, no pack entry."
+  },
+  {
+   "id": "bio12a3-ik-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain why Sea Country involves local people; open reasoning."
+  },
+  {
+   "id": "bio12a3-ik-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Four-mark discuss item; pack discuss item averages 50%, adjusted down for the emissions mechanism."
+  },
+  {
+   "id": "bio12a3-ik-28",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Groundwater reasoning; other options are clearly wrong."
+  },
+  {
+   "id": "bio12a3-ik-29",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Backing-fire rationale is specialised; open two-mark explanation."
+  },
+  {
+   "id": "bio12a3-ik-30",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining trap design that lets some fish pass; no pack entry."
+  },
+  {
+   "id": "vce-bio12-ak-c1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition-style MCQ; distractors are obviously wrong."
+  },
+  {
+   "id": "vce-bio12-challenge-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Surface area to volume calculation plus explanation; pack membrane-transport explanation averages 35%."
+  },
+  {
+   "id": "vce-bio12-challenge-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Osmotic equilibrium reasoning; the keyed answer is standard but the no-movement distractor is tempting."
+  },
+  {
+   "id": "vce-bio12-challenge-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three differences between mitosis and meiosis in one mark; no pack entry."
+  },
+  {
+   "id": "vce-bio12-challenge-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dihybrid cross with two recessive traits; 1/16 is standard but 9/16 and 3/16 are common distractors."
+  },
+  {
+   "id": "vce-bio12-challenge-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dominant pattern from two affected parents and an unaffected child; common pattern recognition."
+  },
+  {
+   "id": "vce-bio12-challenge-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Compare nervous and endocrine signalling; pack compare item averages 63%, adjusted for one mark."
+  }
+ ]
+}

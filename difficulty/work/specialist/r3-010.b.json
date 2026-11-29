@@ -1,0 +1,628 @@
+{
+ "items": [
+  {
+   "id": "specialist-6-4-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Single-step impulse-momentum (Ft = mv) with clean numbers; distractors mainly from mass errors."
+  },
+  {
+   "id": "specialist-6-4-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "One-step perfectly inelastic collision; the 3 m/s distractor is a common no-conservation slip."
+  },
+  {
+   "id": "specialist-6-4-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Explosion with mass ratio and direction sign; the 12 m/s and 24 m/s distractors catch sign and ratio errors."
+  },
+  {
+   "id": "specialist-6-4-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Recoil by momentum conservation; one step, but the mass ratio is easy to invert."
+  },
+  {
+   "id": "specialist-6-4-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2",
+    "specialist-2017-e1-2"
+   ],
+   "basis": "Impulse as the integral of a quadratic force over 0 to 2, then a single integration; integration evidence is the closest match."
+  },
+  {
+   "id": "specialist-6-4-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Recall of the SI unit of momentum equal to N s; distractors N m and J s need some care."
+  },
+  {
+   "id": "specialist-6-4-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Magnitude of mp from a 2D velocity; a two-step routine calculation."
+  },
+  {
+   "id": "specialist-6-4-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Perfectly inelastic collision with opposite directions; sign handling drives the distractors."
+  },
+  {
+   "id": "specialist-6-4-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Impulse-momentum with a time-based average force; two steps and an easy factor-of-time slip."
+  },
+  {
+   "id": "specialist-6-4-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Conceptual airbag reasoning; the correct option is the standard Ft interpretation, distractors are clearly wrong."
+  },
+  {
+   "id": "specialist-6-4-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Free-fall speed then momentum, two steps with g given; the mass-omitted distractor is 19.6."
+  },
+  {
+   "id": "specialist-6-4-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Conceptual conservation condition; the no internal forces distractor is a close trap."
+  },
+  {
+   "id": "specialist-6-4-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Vector impulse added to a vector velocity, then a magnitude; the 7.21 distractor shows a missed division by mass."
+  },
+  {
+   "id": "specialist-6-4-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "One-dimensional momentum with sign reversal; the 3 m/s west distractor catches sign errors."
+  },
+  {
+   "id": "specialist-6-4-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-5ai",
+    "specialist-2018-e2-1c"
+   ],
+   "basis": "Differentiate displacement to get velocity, then multiply by mass; two steps with a substitution."
+  },
+  {
+   "id": "specialist-6-4-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Momentum conservation with a rebound; the sign of the 2 kg velocity is the main hurdle."
+  },
+  {
+   "id": "specialist-6-4-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Written one-step perfectly inelastic collision with clean numbers."
+  },
+  {
+   "id": "specialist-6-4-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Written impulse with a reversed direction (change of 70 not 10) and a force from a short contact time."
+  },
+  {
+   "id": "specialist-6-4-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-2",
+    "specialist-2017-e1-2"
+   ],
+   "basis": "Impulse from integrating a linear force then a speed; two steps, integration evidence is closest."
+  },
+  {
+   "id": "specialist-6-4-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Recoil of an astronaut with momentum conservation from rest; sign and mass ratio."
+  },
+  {
+   "id": "specialist-6-4-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Vector impulse from a change in velocity, then a magnitude; two vector steps."
+  },
+  {
+   "id": "specialist-6-4-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Multi-step bounce: two free-fall speeds then impulse with signs; a common slip is omitting one speed."
+  },
+  {
+   "id": "specialist-6-4-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Written definition of impulse as an integral plus the momentum-change link; standard recall."
+  },
+  {
+   "id": "specialist-6-4-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a",
+    "specialist-2017-e1-9b",
+    "specialist-2020-e2-5bi"
+   ],
+   "basis": "Reversal of direction on a wall, so the impulse is 0.5 times 14; the 1 N s distractor traps subtraction of speeds."
+  },
+  {
+   "id": "specialist-7-1-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Magnitude of a 3D vector with clean numbers; one routine step."
+  },
+  {
+   "id": "specialist-7-1-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Unit vector from magnitude 5; distractor sqrt(7) catches a sqrt slip."
+  },
+  {
+   "id": "specialist-7-1-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Scalar product of two 3D vectors; a short routine calculation with sign care."
+  },
+  {
+   "id": "specialist-7-1-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Angle between two vectors from cos = 1/2; standard but MCQ-only."
+  },
+  {
+   "id": "specialist-7-1-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Perpendicular condition gives a linear equation in m; the sign and fraction are the traps."
+  },
+  {
+   "id": "specialist-7-1-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Scalar resolute needs the dot product and the magnitude of b; sign and denominator errors are common."
+  },
+  {
+   "id": "specialist-7-1-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Vector resolute via dot product over |b| squared; the scalar-versus-vector distractor catches confusion."
+  },
+  {
+   "id": "specialist-7-1-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Perpendicular resolute as a minus parallel resolute; two steps with a subtraction."
+  },
+  {
+   "id": "specialist-7-1-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Linear dependence needs a determinant or three equations; several algebra steps for p."
+  },
+  {
+   "id": "specialist-7-1-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Direction cosine from components and magnitude; less familiar form for many students."
+  },
+  {
+   "id": "specialist-7-1-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Collinearity needs proportional difference vectors; a common error is comparing only two coordinates."
+  },
+  {
+   "id": "specialist-7-1-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Section formula with 2:1 ratio; the (2a+b)/3 distractor is a common reversal."
+  },
+  {
+   "id": "specialist-7-1-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Parallel vectors give scalar multiples; the scalar must be found from one component first."
+  },
+  {
+   "id": "specialist-7-1-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Magnitude of a sum using |a|^2 + 2a.b + |b|^2; expansion is the main step."
+  },
+  {
+   "id": "specialist-7-1-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Equal magnitudes give perpendicular sum and difference; a standard conceptual proof step."
+  },
+  {
+   "id": "specialist-7-1-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Angle with the x-axis from a direction cosine of 1/sqrt(3); needs a calculator value."
+  },
+  {
+   "id": "specialist-7-1-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Distance from position vectors: subtract then take magnitude; a routine two-step."
+  },
+  {
+   "id": "specialist-7-1-18",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Angle from scalar product over two magnitudes of 3; the cos form must be simplified."
+  },
+  {
+   "id": "specialist-7-1-19",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e2-4b"
+   ],
+   "basis": "Right angle shown by a zero scalar product of two vectors from B, same skill and format as the cited written item."
+  },
+  {
+   "id": "specialist-7-1-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-5a"
+   ],
+   "basis": "Vector resolute formula with two dot products and a magnitude squared; multi-step written."
+  },
+  {
+   "id": "specialist-7-1-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Magnitude condition gives m squared = 10; many students lose the negative root."
+  },
+  {
+   "id": "specialist-7-1-22",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e2-4b"
+   ],
+   "basis": "Angle from scalar product with equal magnitudes; same skill and format as the cited 2019 item with similar demand."
+  },
+  {
+   "id": "specialist-7-1-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Vector proof of rhombus diagonals; proof-style reasoning, cited from the proof evidence."
+  },
+  {
+   "id": "specialist-7-1-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-6",
+    "specialist-2020-e1-5a"
+   ],
+   "basis": "Linear dependence by solving for coefficients and checking a third component; several steps."
+  },
+  {
+   "id": "specialist-7-1-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4a",
+    "specialist-2020-e2-1bii"
+   ],
+   "basis": "Internal section point with 3:2 ratio; the ratio direction is a known trap."
+  },
+  {
+   "id": "specialist-7-1-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4b",
+    "specialist-2017-e1-5"
+   ],
+   "basis": "Perpendicular condition with a fraction answer; sign of the m term is the trap."
+  },
+  {
+   "id": "specialist-7-2-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Basic unit-vector cross product i x j = k; recall level."
+  },
+  {
+   "id": "specialist-7-2-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Cross product of two in-plane vectors; the components of i and j must be tracked carefully."
+  },
+  {
+   "id": "specialist-7-2-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Full 3D cross product by determinant; sign slips in the j component are the usual error."
+  },
+  {
+   "id": "specialist-7-2-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Parallelogram area as the magnitude of a cross product; the half-area distractor catches a common error."
+  },
+  {
+   "id": "specialist-7-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Triangle area from two edge vectors via cross product and a halving step; sqrt(26) distractor."
+  },
+  {
+   "id": "specialist-7-2-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Recall of the anticommutative property; the other options are standard misconceptions."
+  },
+  {
+   "id": "specialist-7-2-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Magnitude of cross product with sin 30 degrees; the 10 sqrt(3) distractor uses cos instead of sin."
+  },
+  {
+   "id": "specialist-7-2-8",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Zero cross product means parallel vectors; a recall-level conceptual result."
+  },
+  {
+   "id": "specialist-7-2-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-5a",
+    "specialist-2019-e2-4c",
+    "specialist-2023-e1-9e"
+   ],
+   "basis": "Triple product with a repeated vector gives zero; a conceptual identity."
+  },
+  {
+   "id": "specialist-7-2-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-4d",
+    "specialist-2020-e1-5b"
+   ],
+   "basis": "Normal by cross product then normalise; distractors include a non-unit vector."
+  }
+ ]
+}

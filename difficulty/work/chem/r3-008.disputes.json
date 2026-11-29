@@ -1,0 +1,173 @@
+{
+ "batch": "difficulty/batches/chem/r3-008.json",
+ "disputes": [
+  {
+   "id": "chem34a2-nom-5",
+   "a": {
+    "id": "chem34a2-nom-5",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-mc-Q23"
+    ],
+    "basis": "Alkene naming from a structure (verified 89% on a simpler item); branch-numbering trap lowers it."
+   },
+   "b": {
+    "id": "chem34a2-nom-5",
+    "p": 80,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-mc-Q23"
+    ],
+    "basis": "Alkene naming MCQ in the same format; the matching item scored 89 percent."
+   }
+  },
+  {
+   "id": "chem-5-2-6",
+   "a": {
+    "id": "chem-5-2-6",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Functional-group isomer of an aldehyde by formula; ketone identification."
+   },
+   "b": {
+    "id": "chem-5-2-6",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Functional-group isomer of an aldehyde; propene is a tempting formula-related distractor."
+   }
+  },
+  {
+   "id": "chem-5-2-12",
+   "a": {
+    "id": "chem-5-2-12",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Functional-group isomer classification of aldehyde and ketone; positional distractor."
+   },
+   "b": {
+    "id": "chem-5-2-12",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Aldehyde and ketone pair is a functional-group isomer case, often confused with positional isomers."
+   }
+  },
+  {
+   "id": "chem-5-2-17",
+   "a": {
+    "id": "chem-5-2-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Identify the non-isomer of hexane by carbon count; 2-methylhexane is C7."
+   },
+   "b": {
+    "id": "chem-5-2-17",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Negative phrasing requires checking the carbon count of each name against hexane."
+   }
+  },
+  {
+   "id": "chem-5-2-19",
+   "a": {
+    "id": "chem-5-2-19",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q1aiii"
+    ],
+    "basis": "Three named C5H12 isomers in 1 mark; verified naming item scored 30%, recall is easier."
+   },
+   "b": {
+    "id": "chem-5-2-19",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q17"
+    ],
+    "basis": "Three pentane isomer names are needed for one mark, so a partial answer scores zero."
+   }
+  },
+  {
+   "id": "chem-5-2-25",
+   "a": {
+    "id": "chem-5-2-25",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q3eii"
+    ],
+    "basis": "Name the ketone isomer of C4H8O; needs identification and naming; verified ketone naming scored 60%."
+   },
+   "b": {
+    "id": "chem-5-2-25",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-wr-Q3eii"
+    ],
+    "basis": "Naming a ketone isomer of a C4H8O carbonyl; the ketone naming item scored 60 percent."
+   }
+  },
+  {
+   "id": "chem-5-3-3",
+   "a": {
+    "id": "chem-5-3-3",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q1b"
+    ],
+    "basis": "Possible product of propene with HCl; verified product-drawing item scored 50%, MCQ with one plausible option."
+   },
+   "b": {
+    "id": "chem-5-3-3",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-wr-Q1b"
+    ],
+    "basis": "Regiochemistry of HCl addition to propene; the matching product item scored 50 percent."
+   }
+  },
+  {
+   "id": "chem-5-3-13",
+   "a": {
+    "id": "chem-5-3-13",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q5b"
+    ],
+    "basis": "Concentrated sulfuric acid as catalyst in esterification; oxidising-agent distractor is common."
+   },
+   "b": {
+    "id": "chem-5-3-13",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-mc-Q21"
+    ],
+    "basis": "Catalyst role of sulfuric acid; the catalysis-statements MCQ scored 66 percent."
+   }
+  }
+ ]
+}

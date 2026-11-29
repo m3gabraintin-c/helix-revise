@@ -1,0 +1,560 @@
+{
+  "items": [
+    {
+      "id": "physics-5-3-13",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-mc-Q6",
+        "physics-2022-mc-Q5"
+      ],
+      "basis": "Definition recall of RMS; cited evidence is on generator waveform MCQs, not the definition itself."
+    },
+    {
+      "id": "physics-5-3-14",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-mc-Q12",
+        "physics-2022-mc-Q13"
+      ],
+      "basis": "Average power from peak voltage needs the half-factor; numerical wave MCQs scored 51 and 63 percent."
+    },
+    {
+      "id": "physics-5-3-15",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-e1-Q6b",
+        "physics-2023-e1-Q5a"
+      ],
+      "basis": "Multi-step EMF over a quarter turn with a timing trap; comparable flux-change EMF items are written and score 63 and 75 percent."
+    },
+    {
+      "id": "physics-5-3-16",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q4b",
+        "physics-2021-e1-Q7b"
+      ],
+      "basis": "One-mark P=VI and V^2/R substitution, but two quantities are required."
+    },
+    {
+      "id": "physics-5-3-17",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-mc-Q6"
+      ],
+      "basis": "Average over a full revolution of a sinusoid is zero; familiar but peak and RMS distractors tempt."
+    },
+    {
+      "id": "physics-5-3-18",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-mc-Q8"
+      ],
+      "basis": "Recall of brush function; the related commutator-purpose MCQ scored 51 percent, so component confusion is common."
+    },
+    {
+      "id": "physics-5-3-19",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-mc-Q8",
+        "physics-2021-mc-Q6"
+      ],
+      "basis": "DC generator output shape; students often pick the alternating sine, and the related commutator item scored 51 percent."
+    },
+    {
+      "id": "physics-5-3-20",
+      "p": 58,
+      "confidence": "high",
+      "evidence": [
+        "physics-2021-e1-Q6b",
+        "physics-2021-e1-Q6ci"
+      ],
+      "basis": "Written slip-ring versus split-ring function; comparable written items score 60 percent with the common error of describing the wrong component."
+    },
+    {
+      "id": "physics-5-3-21",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-mc-Q5",
+        "physics-2023-e1-Q6a"
+      ],
+      "basis": "Lenz-style opposing force on a loaded generator; related induction items score 59 and 45 percent."
+    },
+    {
+      "id": "physics-5-3-22",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-mc-Q8"
+      ],
+      "basis": "Conceptual advantage of stationary output coils; the related sliding-contact item scored 51 percent, and the context is less familiar."
+    },
+    {
+      "id": "physics-5-3-23",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-mc-Q12",
+        "physics-2022-mc-Q6"
+      ],
+      "basis": "One-step peak-to-RMS division by root 2; the 170 V and 481 V distractors catch halving and multiplying errors."
+    },
+    {
+      "id": "physics-5-3-24",
+      "p": 55,
+      "confidence": "high",
+      "evidence": [
+        "physics-2023-e1-Q5a"
+      ],
+      "basis": "Same skill (EMF from flux change) in written form, mean 75 percent; the half-turn flux reversal (2BA) trap pulls it down."
+    },
+    {
+      "id": "physics-5-3-25",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q4c"
+      ],
+      "basis": "Written explanation of why RMS is used for ratings; comparable explanation items score 45 percent with vague answers common."
+    },
+    {
+      "id": "physics-5-3-c1",
+      "p": 60,
+      "confidence": "high",
+      "evidence": [
+        "physics-2022-mc-Q5"
+      ],
+      "basis": "Same skill and MCQ format: effect of doubled rotation speed on generator output; observed 62 percent."
+    },
+    {
+      "id": "physics-5-4-1",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-e1-Q6a"
+      ],
+      "basis": "Single-step ideal transformer voltage ratio; comparable written item scores 80 percent, with inverted-ratio distractors (2.4 V, 4.4 kV)."
+    },
+    {
+      "id": "physics-5-4-2",
+      "p": 30,
+      "confidence": "high",
+      "evidence": [
+        "physics-2020-mc-Q7"
+      ],
+      "basis": "Same skill and MCQ format (transformer with DC); evidence reports 16 percent but its key is unconfirmed, so p sits low rather than at the floor."
+    },
+    {
+      "id": "physics-5-4-3",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q4b"
+      ],
+      "basis": "Secondary current from inverse turns ratio; the 1000 A multiply trap is common and the related secondary-current item scores 45 percent."
+    },
+    {
+      "id": "physics-5-4-4",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q4c"
+      ],
+      "basis": "Written explanation of mutual induction in a transformer; comparable explanation item scores 45 percent with vague answers common."
+    },
+    {
+      "id": "physics-5-4-5",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2020-mc-Q7"
+      ],
+      "basis": "Recall of laminations reducing eddy currents; same area as the transformer MCQ, and distractors are easy to rule out."
+    },
+    {
+      "id": "physics-5-4-6",
+      "p": 82,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-e1-Q5a"
+      ],
+      "basis": "Recall of P_loss = I^2 R; the comparable transmission-loss recall item scores 90 percent."
+    },
+    {
+      "id": "physics-5-4-7",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q7c",
+        "physics-2021-e1-Q7a"
+      ],
+      "basis": "Effect of raising transmission voltage on loss needs the inverse-square reasoning; related items score 55 and 30 percent."
+    },
+    {
+      "id": "physics-5-4-8",
+      "p": 82,
+      "confidence": "high",
+      "evidence": [
+        "physics-2022-e1-Q6a"
+      ],
+      "basis": "Same skill (turns from voltage ratio) in written form; one-step calculation with the comparable item at 80 percent."
+    },
+    {
+      "id": "physics-5-4-9",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-e1-Q5c",
+        "physics-2022-e1-Q5b"
+      ],
+      "basis": "Two steps: line current from P/V, then I^2 R; power-line calculations score 60 and 73 percent with powers-of-ten errors noted."
+    },
+    {
+      "id": "physics-5-4-10",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-e1-Q7b"
+      ],
+      "basis": "Load voltage needs line current, voltage drop and subtraction; the comparable line-current and drop item scores 45 percent, with a full-drop misconception noted."
+    },
+    {
+      "id": "physics-5-4-11",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-e1-Q7b"
+      ],
+      "basis": "Recognising a misapplied formula; the related examiner note names the same error of putting the full transmission voltage across the line."
+    },
+    {
+      "id": "physics-5-4-12",
+      "p": 50,
+      "confidence": "high",
+      "evidence": [
+        "physics-2021-e1-Q7a"
+      ],
+      "basis": "Same skill (why high-voltage transmission) in written form; the comparable item scores 30 percent, though this one is one mark and more direct."
+    },
+    {
+      "id": "physics-5-4-13",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-e1-Q6a"
+      ],
+      "basis": "One-step ideal transformer turns calculation; comparable voltage-relation item scores 80 percent."
+    },
+    {
+      "id": "physics-5-4-14",
+      "p": 52,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q4b"
+      ],
+      "basis": "Primary current from load power across a 240 to 12 V step; dividing by 12 (5 A) is a trap, and the related item scores 45 percent."
+    },
+    {
+      "id": "physics-5-4-15",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2020-mc-Q7"
+      ],
+      "basis": "Recall of the soft-iron property; same transformer area, with clear distractors."
+    },
+    {
+      "id": "physics-5-4-16",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q7c",
+        "physics-2022-e1-Q5c"
+      ],
+      "basis": "Two I^2 R calculations at two voltages for one mark; comparable transmission items score 55 and 60 percent."
+    },
+    {
+      "id": "physics-5-4-17",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q4b"
+      ],
+      "basis": "Qualitative step-down rules with clearly separated options; the related transformer item is written and scores 45 percent."
+    },
+    {
+      "id": "physics-5-4-18",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-mc-Q5"
+      ],
+      "basis": "Transformer output frequency equals input frequency; the 500 Hz multiply trap is common, and the related frequency MCQ scores 62 percent."
+    },
+    {
+      "id": "physics-5-4-19",
+      "p": 58,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q7c"
+      ],
+      "basis": "Inverse-square effect of voltage on line loss; the related item linking lower voltage to losses scores 55 percent."
+    },
+    {
+      "id": "physics-5-4-20",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q4c"
+      ],
+      "basis": "Written explanation of laminations and eddy currents; comparable explanation item scores 45 percent."
+    },
+    {
+      "id": "physics-5-4-21",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-e1-Q5c",
+        "physics-2022-e1-Q5b"
+      ],
+      "basis": "Three steps of current, loss and percentage with powers of ten; power-line items score 60 and 73 percent with powers-of-ten errors."
+    },
+    {
+      "id": "physics-5-4-22",
+      "p": 82,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q4c"
+      ],
+      "basis": "Recall that AC allows transformer voltage change; the related written explanation scores 45 percent, but this MCQ is simpler."
+    },
+    {
+      "id": "physics-5-4-23",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q5a"
+      ],
+      "basis": "Turns ratio needs kV-to-V conversion and an order check; prefix conversion errors are noted in the related item."
+    },
+    {
+      "id": "physics-5-4-24",
+      "p": 52,
+      "confidence": "high",
+      "evidence": [
+        "physics-2023-e1-Q4b"
+      ],
+      "basis": "Same skill (primary current from secondary load) in written form, mean 45 percent; this item adds a turns ratio."
+    },
+    {
+      "id": "physics-5-4-25",
+      "p": 45,
+      "confidence": "high",
+      "evidence": [
+        "physics-2021-e1-Q7b"
+      ],
+      "basis": "Same skill (line current and voltage drop) in written form, mean 45 percent; this item adds the power loss."
+    },
+    {
+      "id": "physics-5-4-c1",
+      "p": 48,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q7c",
+        "physics-2021-e1-Q7b"
+      ],
+      "basis": "Power loss at two voltages needs multi-step calculation and comparison; related transmission items score 55 and 45 percent."
+    },
+    {
+      "id": "physics-6-1-1",
+      "p": 72,
+      "confidence": "high",
+      "evidence": [
+        "physics-2023-mc-Q19"
+      ],
+      "basis": "Same skill (frequency from wavelength) in MCQ form; observed 70 percent, with powers-of-ten distractors."
+    },
+    {
+      "id": "physics-6-1-2",
+      "p": 68,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-mc-Q12"
+      ],
+      "basis": "Frequency unchanged on refraction; the related refraction MCQ scores 71 percent, and speed or wavelength misconceptions are common."
+    },
+    {
+      "id": "physics-6-1-3",
+      "p": 85,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-mc-Q11"
+      ],
+      "basis": "Recall that accelerating charges produce EM waves; the related wave-concept MCQ scores 85 percent."
+    },
+    {
+      "id": "physics-6-1-4",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2020-e1-Q14"
+      ],
+      "basis": "Orientation of E and B fields; the related EM-wave diagram item scores 70 percent in written form."
+    },
+    {
+      "id": "physics-6-1-5",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-mc-Q19"
+      ],
+      "basis": "Wavelength from frequency via c = f lambda; the related frequency-from-wavelength MCQ scores 70 percent."
+    },
+    {
+      "id": "physics-6-1-6",
+      "p": 90,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-mc-Q11"
+      ],
+      "basis": "Name recall of Maxwell's prediction; low demand, though a related wave MCQ is 85 percent."
+    },
+    {
+      "id": "physics-6-1-7",
+      "p": 88,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-mc-Q15"
+      ],
+      "basis": "Colour ordering by frequency is direct recall; the related dispersion-order MCQ scores 67 percent."
+    },
+    {
+      "id": "physics-6-1-8",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-mc-Q7",
+        "physics-2022-mc-Q13"
+      ],
+      "basis": "Period as reciprocal of frequency at 10^14 Hz; powers-of-ten reciprocal errors are likely, and related frequency items score 55 and 63 percent."
+    },
+    {
+      "id": "physics-6-1-9",
+      "p": 70,
+      "confidence": "high",
+      "evidence": [
+        "physics-2023-mc-Q19"
+      ],
+      "basis": "Same skill (frequency from wavelength) in MCQ form; observed 70 percent."
+    },
+    {
+      "id": "physics-6-1-10",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-mc-Q19",
+        "physics-2023-mc-Q12"
+      ],
+      "basis": "Two steps: speed in the medium, then wavelength; the 600 nm vacuum-wavelength distractor is a trap, and related items score 70 and 71 percent."
+    },
+    {
+      "id": "physics-6-1-11",
+      "p": 82,
+      "confidence": "high",
+      "evidence": [
+        "physics-2023-mc-Q13"
+      ],
+      "basis": "Same skill (sound versus light differences) in MCQ form; observed 77 percent, and the false options are easy to rule out."
+    },
+    {
+      "id": "physics-6-1-12",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-mc-Q13"
+      ],
+      "basis": "Amplitude versus frequency and intensity in the wave model; the related wave-graph item scores 55 percent."
+    },
+    {
+      "id": "physics-6-1-13",
+      "p": 62,
+      "confidence": "high",
+      "evidence": [
+        "physics-2020-mc-Q15"
+      ],
+      "basis": "Same skill (attributing a light result to the wave or particle model) in MCQ form; observed 62 percent."
+    },
+    {
+      "id": "physics-6-1-14",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2020-mc-Q15"
+      ],
+      "basis": "Recognising the photoelectric effect as unexplained by the wave model; the related wave/particle MCQ scores 62 percent."
+    },
+    {
+      "id": "physics-6-1-15",
+      "p": 70,
+      "confidence": "high",
+      "evidence": [
+        "physics-2021-mc-Q14"
+      ],
+      "basis": "Same skill (classifying EM radiation by wavelength) in MCQ form; observed 70 percent."
+    },
+    {
+      "id": "physics-6-1-16",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-mc-Q12"
+      ],
+      "basis": "Phase from a path difference of 1.5 wavelengths; the related wave numerical MCQ scores 51 percent, and the quarter-cycle distractor is tempting."
+    },
+    {
+      "id": "physics-6-1-17",
+      "p": 68,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-mc-Q11"
+      ],
+      "basis": "Huygens definition of a wavefront as a surface of equal phase; the related wave MCQ scores 85 percent, but this definition is less familiar."
+    },
+    {
+      "id": "physics-6-1-18",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-mc-Q13"
+      ],
+      "basis": "Equal speed of EM waves in a vacuum; the X-ray-fastest distractor is common, and the related wave MCQ scores 77 percent."
+    },
+    {
+      "id": "physics-6-1-19",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2020-e1-Q14",
+        "physics-2023-e1-Q4c"
+      ],
+      "basis": "Written explanation of self-sustaining EM fields; related explanation and diagram items score 45 to 70 percent."
+    },
+    {
+      "id": "physics-6-1-20",
+      "p": 65,
+      "confidence": "high",
+      "evidence": [
+        "physics-2022-e1-Q12c"
+      ],
+      "basis": "Same skill (wavelength from frequency and speed) in written form; the comparable item scores 55 percent, and this one is a clean one-step calculation."
+    }
+  ]
+}

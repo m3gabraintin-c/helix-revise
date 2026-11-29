@@ -1,0 +1,110 @@
+{
+ "batch": "difficulty/batches/physics/r2-013.json",
+ "disputes": [
+  {
+   "id": "physics-8-3-2",
+   "a": {
+    "id": "physics-8-3-2",
+    "p": 88,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q1"
+    ],
+    "basis": "Definition recall with one clearly matching option; the term is basic."
+   },
+   "b": {
+    "id": "physics-8-3-2",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-mc-Q20"
+    ],
+    "basis": "Systematic-error definition is standard recall, but distractors are close to the key."
+   }
+  },
+  {
+   "id": "physics-8-3-22",
+   "a": {
+    "id": "physics-8-3-22",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q18d"
+    ],
+    "basis": "Single zero-offset correction, but adding instead of subtracting is a likely sign slip."
+   },
+   "b": {
+    "id": "physics-8-3-22",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q17e"
+    ],
+    "basis": "Single zero-offset subtraction; a derived-value item averaged 85%, but sign handling lowers it."
+   }
+  },
+  {
+   "id": "physics-8-4-16",
+   "a": {
+    "id": "physics-8-4-16",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q2c"
+    ],
+    "basis": "Must recognise T squared against r cubed as linear for orbits; the orbital-period item scored 63%."
+   },
+   "b": {
+    "id": "physics-8-4-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q2"
+    ],
+    "basis": "Identifying the linearisation for T squared against r cubed needs recognising a power relation; a comparable power-law item averaged 55%."
+   }
+  },
+  {
+   "id": "physics-8-4-18",
+   "a": {
+    "id": "physics-8-4-18",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q8c"
+    ],
+    "basis": "Area under an acceleration-time graph gives change in velocity; the area-under-graph written item scored 23%."
+   },
+   "b": {
+    "id": "physics-8-4-18",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q10"
+    ],
+    "basis": "Area under an acceleration-time graph as change in velocity is basic graph reading; a related kinematic graph item averaged 69%."
+   }
+  },
+  {
+   "id": "physics-challenge-4",
+   "a": {
+    "id": "physics-challenge-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q9a"
+    ],
+    "basis": "Spring energy converted to kinetic energy gives v = x√(k/m); the energy-conservation speed item scored 65%."
+   },
+   "b": {
+    "id": "physics-challenge-4",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q11"
+    ],
+    "basis": "Launch speed from spring energy converted to kinetic energy; a related spring-energy item averaged 31%."
+   }
+  }
+ ]
+}

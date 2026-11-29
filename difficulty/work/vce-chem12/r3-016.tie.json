@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "chem12a3-go-20",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break between 55 and 72. One-step conceptual MCQ with two clearly false distractors (infrared as the only radiation reaching Earth; atmosphere absorbing all visible light), but 'greenhouse gases convert visible light to infrared' is a real misconception and the answer needs temperature-wavelength reasoning. Judge A under-weights the easy elimination; judge B over-weights it. No verified pack entry tests this skill, so low confidence with no evidence. Lands at 3 stars."
+  },
+  {
+   "id": "chem12a3-go-27",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": ["chem-2020-wr-Q1bii"],
+   "basis": "Tie-break between 55 and 38. Judge B is right that the item is medium confidence: chem-2020-wr-Q1bii (identifying conditions that shift an equilibrium and explaining the shift, mean 1.3/2) is verified evidence on the same skill type, though not a close match because the pack item is written and about T/pressure rather than ion removal. Judge A's 55 ignores that evidence. Distractor A (H3O+ reacting with Ca2+) is a strong misconception trap, and the correct option is the only one with a mechanism, so the answer lands below the MCQ base rate. Final 46, 4 stars."
+  },
+  {
+   "id": "vce-chem12-challenge-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": ["chem-2022-wr-Q5cii"],
+   "basis": "Tie-break between 40 and 55. A weighted average of isotope masses is a short calculation, but it has a strong trap (64.0, the simple mean) and an arithmetic-slip distractor (64.4). Judge B's 55 is too generous. Judge A is closer, but its 'no evidence' basis is wrong: chem-2022-wr-Q5cii (using mass-spectrum peak pairs to find isotope abundances, mean 0.03/2) is verified evidence on the same skill type. That entry is harder and in a different format, so it pulls the estimate less than its 1.5% would suggest. Final 45, 4 stars, medium confidence."
+  }
+ ]
+}

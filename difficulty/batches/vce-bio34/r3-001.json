@@ -1,0 +1,787 @@
+{
+ "course": "vce-bio34",
+ "course_name": "Biology (VCE · Units 3 & 4)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio34a1-edm-7",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "written",
+   "prompt": "Explain why restriction enzymes evolved in bacteria and why the bacteria's own DNA is not cut by them. (2 marks)",
+   "model_answer": "Restriction enzymes evolved as a defence against bacteriophages, cutting invading viral DNA at specific recognition sites; the bacteria's own DNA is protected because its recognition sites are chemically modified (methylated), so the enzyme cannot cut them.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-edm-8",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "written",
+   "prompt": "A restriction enzyme recognises a specific six-base-pair sequence. Assuming bases occur randomly and equally, calculate how often, on average, this sequence would be expected to occur in DNA, and explain why an enzyme with a four-base-pair recognition site cuts DNA into smaller fragments. (3 marks)",
+   "model_answer": "Probability = (1/4)⁶ = 1/4096, so on average once every 4096 bp; a four-base-pair site has a probability of (1/4)⁴ = 1/256, occurring once every 256 bp on average; it therefore occurs more often, cutting the DNA at more sites and producing more, smaller fragments.",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio34-edm-c1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Enzymes for DNA manipulation",
+   "type": "mcq",
+   "prompt": "A gene and a plasmid are both cut with two different restriction enzymes (EcoRI at one end, BamHI at the other). The main advantage is that:",
+   "options": [
+    "Only one of the two enzymes leaves sticky ends, so the gene can join the plasmid",
+    "The gene can only insert in one orientation and the plasmid cannot rejoin itself",
+    "Using two enzymes makes the gene shorter, so it fits inside the plasmid",
+    "Two different sticky ends mean DNA ligase is not needed to join the fragments"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-cas-1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "mcq",
+   "prompt": "In bacteria, the natural role of the CRISPR-Cas system is to",
+   "options": [
+    "repair DNA damaged by ultraviolet radiation.",
+    "regulate the expression of operons.",
+    "provide an adaptive defence against bacteriophages by recognising and cutting viral DNA.",
+    "transfer plasmids between bacterial cells."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-cas-2",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "mcq",
+   "prompt": "In CRISPR-Cas9 gene editing, the function of the synthetic guide RNA (sgRNA) is to",
+   "options": [
+    "cut both strands of the target DNA.",
+    "join the cut ends of DNA back together.",
+    "act as a template for homology-directed repair.",
+    "base pair with a complementary target DNA sequence and direct Cas9 to that site."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-cas-3",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "mcq",
+   "prompt": "Cas9 from Streptococcus pyogenes will only cut a target sequence if it is located immediately next to a short sequence such as 5′-NGG-3′. This short sequence is called the",
+   "options": [
+    "protospacer adjacent motif (PAM).",
+    "promoter.",
+    "operator.",
+    "recognition site of EcoRI."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-cas-4",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "mcq",
+   "prompt": "After Cas9 creates a double-stranded break in a gene, the cell repairs it by non-homologous end joining (NHEJ). This most often results in",
+   "options": [
+    "the precise insertion of a new gene supplied by the scientist.",
+    "small insertions or deletions that can shift the reading frame and knock out the gene.",
+    "removal of all introns from the gene.",
+    "duplication of the entire chromosome."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-cas-5",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "mcq",
+   "prompt": "Researchers want to use CRISPR-Cas9 to disable a gene in a pest species of invasive cane toad. They design an sgRNA, but sequencing shows the target region has no 5′-NGG-3′ sequence nearby. What is the most likely result if they proceed with S. pyogenes Cas9?",
+   "options": [
+    "Cas9 will cut the DNA at a random location instead.",
+    "Cas9 will cut the target but the cell cannot repair it.",
+    "The sgRNA will be converted into DNA and inserted into the genome.",
+    "Cas9 will not cut the target, even though the sgRNA is complementary, because no PAM is present."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-cas-6",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "written",
+   "prompt": "Describe how a bacterium acquires a 'memory' of a bacteriophage infection using the CRISPR system. (3 marks)",
+   "model_answer": "When a bacteriophage injects its DNA, Cas proteins (Cas1 and Cas2) cut out a short segment of the viral DNA; this segment is inserted as a new spacer into the bacterium's CRISPR array between repeat sequences; on a later infection the array is transcribed into crRNA, which guides Cas9 to the matching viral DNA so it is cut and destroyed.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a1-cas-7",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "written",
+   "prompt": "Explain how CRISPR-Cas9 can be used to insert a corrected sequence into a gene rather than simply knocking it out. (2 marks)",
+   "model_answer": "After Cas9 makes a double-stranded break at the target site, scientists supply a DNA template containing the desired sequence flanked by regions homologous to either side of the break; the cell uses homology-directed repair to copy the template into the break, inserting the corrected sequence.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-cas-8",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "written",
+   "prompt": "Give one advantage of CRISPR-Cas9 over earlier gene editing methods and one ethical or practical concern about using it to edit human embryos. (2 marks)",
+   "model_answer": "Advantage: it is cheaper, faster and more precise/easily targeted, since only the sgRNA sequence needs to be changed to target a new gene; concern: off-target cuts could cause harmful mutations, and edits to embryos are heritable (germline) and passed on to future generations without their consent.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-cr-c1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "CRISPR-Cas9",
+   "type": "mcq",
+   "prompt": "A gRNA is designed to be perfectly complementary to a 20-nucleotide target, but Cas9 does not cut. The most likely reason is that:",
+   "options": [
+    "The gRNA is too similar to the target",
+    "Cas9 only cuts RNA",
+    "There is no PAM sequence next to the target",
+    "The target is in an exon"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-pcr-1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "mcq",
+   "prompt": "Which option correctly matches each step of PCR with its approximate temperature?",
+   "options": [
+    "Denaturation 72 °C; annealing 95 °C; extension 55 °C",
+    "Denaturation 55 °C; annealing 72 °C; extension 95 °C",
+    "Denaturation 95 °C; annealing 55 °C; extension 72 °C",
+    "Denaturation 37 °C; annealing 55 °C; extension 95 °C"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-pcr-2",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "mcq",
+   "prompt": "Taq polymerase is used in PCR rather than human DNA polymerase because Taq polymerase",
+   "options": [
+    "is stable at the high temperatures used to denature DNA.",
+    "does not require primers.",
+    "can copy RNA as well as DNA.",
+    "joins Okazaki fragments together."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-pcr-3",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "mcq",
+   "prompt": "A forensic scientist starts PCR with 5 copies of a target DNA sequence. Assuming the amount doubles every cycle, how many copies are present after 10 cycles?",
+   "options": [
+    "50",
+    "1024",
+    "2560",
+    "5120"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-pcr-4",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "mcq",
+   "prompt": "In gel electrophoresis, DNA fragments move towards the positive electrode because",
+   "options": [
+    "the agarose gel is positively charged.",
+    "the phosphate groups in the DNA backbone are negatively charged.",
+    "the nitrogenous bases are positively charged.",
+    "smaller fragments are attracted more strongly by the anode."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-pcr-5",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "mcq",
+   "prompt": "A DNA ladder with bands of 100, 300, 500 and 1000 bp is run beside a sample. The sample band travels further than the 300 bp band but not as far as the 100 bp band. The size of the sample fragment is approximately",
+   "options": [
+    "50 bp",
+    "400 bp",
+    "200 bp",
+    "700 bp"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-pcr-6",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "written",
+   "prompt": "Explain the role of primers in PCR and why two different primers are needed. (2 marks)",
+   "model_answer": "Primers are short single-stranded DNA sequences complementary to the ends of the target region, providing a 3′ end from which DNA polymerase can begin adding nucleotides; two primers are needed because each binds to a different strand (forward and reverse) at opposite ends of the target, so both strands are copied and the region between them is amplified.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-pcr-7",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "written",
+   "prompt": "DNA profiling can be used to identify a suspect from a blood sample at a crime scene. Explain how PCR and gel electrophoresis are used together to compare short tandem repeats (STRs) from the crime scene and a suspect. (3 marks)",
+   "model_answer": "PCR with primers flanking specific STR loci is used to amplify these regions from the small amounts of DNA in each sample; because individuals have different numbers of repeats, the amplified fragments differ in length; the fragments are separated by size using gel electrophoresis and the banding patterns of the crime scene sample and suspect are compared (matching bands at all loci indicate a match).",
+   "marks": 3
+  },
+  {
+   "id": "bio34a1-pcr-8",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "written",
+   "prompt": "A student runs a gel but forgets to add a DNA ladder. State why this is a problem and identify one other control that should be included when running PCR products on a gel. (2 marks)",
+   "model_answer": "Without a ladder of known fragment sizes, the sizes of the sample fragments cannot be determined (only their relative positions); a negative control (PCR reaction with no template DNA) should also be run to check that reagents are not contaminated with DNA.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-pcr-c1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "PCR and gel electrophoresis",
+   "type": "mcq",
+   "prompt": "PCR starts with 3 copies of a target sequence. Assuming perfect doubling, how many copies are there after 10 cycles?",
+   "options": [
+    "3072",
+    "30",
+    "1024",
+    "59 049"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-rpt-1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "mcq",
+   "prompt": "Bacterial plasmids are useful as vectors in gene cloning because they",
+   "options": [
+    "are linear molecules that integrate into the bacterial chromosome.",
+    "contain introns that allow eukaryotic genes to be spliced.",
+    "are found only in eukaryotic cells.",
+    "are small circular DNA molecules that replicate independently and can carry inserted genes."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-rpt-2",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "mcq",
+   "prompt": "Which method is commonly used to make bacterial cells take up recombinant plasmids?",
+   "options": [
+    "Treating cells with calcium chloride and applying a heat shock",
+    "Cutting cells with restriction enzymes",
+    "Exposing cells to ultraviolet light",
+    "Adding reverse transcriptase to the culture"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-rpt-3",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "mcq",
+   "prompt": "After transformation, bacteria are spread onto agar containing ampicillin. The plasmid used carries an ampicillin-resistance gene. Bacterial colonies that grow are those that",
+   "options": [
+    "contain the human gene of interest, regardless of whether they took up a plasmid.",
+    "have taken up a plasmid, which may or may not contain the gene of interest.",
+    "have not taken up any plasmid.",
+    "have produced the human protein."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-rpt-4",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "mcq",
+   "prompt": "A plasmid contains the lacZ gene, which contains the restriction site where the gene of interest is inserted. On agar containing X-gal and ampicillin, white colonies indicate bacteria that",
+   "options": [
+    "did not take up any plasmid.",
+    "took up a plasmid without the insert, producing functional β-galactosidase.",
+    "took up a recombinant plasmid in which the insert disrupted lacZ.",
+    "are resistant to X-gal."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-rpt-5",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "mcq",
+   "prompt": "Human insulin was first produced in E. coli by inserting the genes for the A and B chains separately, using cDNA or synthetic DNA rather than the human genomic gene. Why was the genomic gene unsuitable?",
+   "options": [
+    "Bacteria cannot read the human genetic code.",
+    "The genomic gene is too small to fit in a plasmid.",
+    "Bacteria do not have ribosomes.",
+    "The human gene contains introns, and bacteria cannot remove introns from mRNA."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-rpt-6",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "written",
+   "prompt": "Outline the steps used to make a recombinant plasmid containing a human gene. (3 marks)",
+   "model_answer": "The gene of interest and the plasmid are cut with the same restriction enzyme to produce complementary sticky ends; the gene and plasmid are mixed so their sticky ends base pair by hydrogen bonding; DNA ligase is added to form phosphodiester bonds, sealing the gene into the plasmid to form a recombinant plasmid.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a1-rpt-7",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "written",
+   "prompt": "Explain why only a small proportion of bacteria take up a plasmid during transformation, and how scientists identify those that have. (2 marks)",
+   "model_answer": "Transformation is inefficient because plasmids must cross the cell membrane and wall, which only happens in a small fraction of cells even after heat shock or electroporation; a selectable marker such as an antibiotic-resistance gene on the plasmid allows only transformed bacteria to grow on agar containing that antibiotic.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-rpt-8",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "written",
+   "prompt": "A recombinant plasmid has a gene inserted in the correct position, but no protein is produced by the transformed bacteria. Suggest two possible reasons. (2 marks)",
+   "model_answer": "Any two: the gene was inserted in the reverse orientation relative to the promoter, so it is not transcribed correctly; the plasmid lacks a bacterial promoter or ribosome binding site upstream of the gene; the gene contains introns that bacteria cannot remove; the protein is degraded by bacterial proteases or requires post-translational modification the bacteria cannot perform.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-rp-c1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "Recombinant plasmids and transformation",
+   "type": "mcq",
+   "prompt": "A plasmid carries an ampicillin-resistance gene, and its insertion site lies within the lacZ gene. Bacteria are grown on agar with ampicillin and X-gal. Colonies with the recombinant plasmid are:",
+   "options": [
+    "Blue, because lacZ is working",
+    "Absent, because ampicillin kills them",
+    "White, because the inserted gene disrupts lacZ",
+    "Blue, because the plasmid has ampicillin resistance"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gmo-1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "mcq",
+   "prompt": "Which statement best distinguishes a transgenic organism from other genetically modified organisms?",
+   "options": [
+    "A transgenic organism contains a gene that has been transferred from a different species.",
+    "A transgenic organism has had one of its own genes switched off.",
+    "A transgenic organism has been produced by selective breeding.",
+    "A transgenic organism is any organism grown in a laboratory."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gmo-2",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "mcq",
+   "prompt": "Bt cotton, widely grown in Australia, has been modified to contain a gene from the bacterium Bacillus thuringiensis. The benefit of this gene is that the plant",
+   "options": [
+    "is tolerant to the herbicide glyphosate.",
+    "produces a protein that is toxic to certain caterpillar pests, reducing the need for insecticide sprays.",
+    "fixes its own atmospheric nitrogen.",
+    "produces β-carotene in its fibres."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gmo-3",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "mcq",
+   "prompt": "Golden Rice was engineered to address vitamin A deficiency. The rice contains genes that allow the endosperm to",
+   "options": [
+    "produce insulin.",
+    "resist the herbicide glyphosate.",
+    "synthesise β-carotene, a precursor of vitamin A.",
+    "grow in saline soil."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gmo-4",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "mcq",
+   "prompt": "Agrobacterium tumefaciens is used to produce transgenic plants because it",
+   "options": [
+    "naturally destroys plant viruses.",
+    "is resistant to all antibiotics.",
+    "reproduces only inside plant seeds.",
+    "naturally transfers a section of DNA from its Ti plasmid into the plant cell's genome."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gmo-5",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "mcq",
+   "prompt": "A farmer has grown glyphosate-tolerant canola and sprayed glyphosate on the same paddock every year for ten years. Glyphosate is now much less effective at controlling ryegrass weeds in that paddock. The best explanation is that",
+   "options": [
+    "repeated spraying selected for ryegrass plants that carried variations giving glyphosate resistance, which survived and reproduced.",
+    "the transgene moved from the canola to every ryegrass plant.",
+    "the ryegrass deliberately changed its genes in response to the herbicide.",
+    "glyphosate breaks down faster in older soil."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a1-gmo-6",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "written",
+   "prompt": "Describe how a transgenic plant could be produced using Agrobacterium tumefaciens. (3 marks)",
+   "model_answer": "The gene of interest (with a marker gene) is inserted into the T-DNA region of a Ti plasmid, replacing the tumour-causing genes, using restriction enzymes and ligase; the recombinant plasmid is put into Agrobacterium, which is used to infect plant cells or tissue, transferring the T-DNA into the plant genome; transformed cells are selected (e.g. on antibiotic or herbicide media) and grown by tissue culture into whole plants that carry the gene.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a1-gmo-7",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "written",
+   "prompt": "Discuss one biological benefit and one biological risk of growing Bt crops in Australia. (2 marks)",
+   "model_answer": "Benefit: reduced use of broad-spectrum insecticide sprays, protecting non-target insects and reducing costs while increasing yield; risk: target pests may evolve resistance to the Bt toxin through natural selection (managed using refuge crops), or the transgene may spread to related wild plants by cross-pollination.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a1-gmo-8",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "written",
+   "prompt": "Some people argue that genetically modified crops are essential for food security, while others oppose them. Give one social or economic argument for and one against the use of GM crops. (2 marks)",
+   "model_answer": "For: GM crops can increase yields, resist pests or drought, or improve nutrition (e.g. Golden Rice), helping feed growing populations; against: patented GM seed may need to be bought each season, increasing costs and dependence of farmers on a few large companies, and some consumers and export markets reject GM products.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-gmo-c1",
+   "topic": "Unit 3 AOS 1: DNA manipulation",
+   "subtopic": "GMOs and transgenic organisms in agriculture",
+   "type": "mcq",
+   "prompt": "Which statement about genetically modified and transgenic organisms is correct?",
+   "options": [
+    "Every transgenic organism is a GMO, but not every GMO is transgenic",
+    "Every GMO contains DNA from another species",
+    "Transgenic organisms have had a gene deleted using CRISPR",
+    "GMOs and transgenic organisms are identical terms"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-enz-1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "mcq",
+   "prompt": "Which statement best describes the induced fit model of enzyme action?",
+   "options": [
+    "The active site is a rigid shape that exactly matches the substrate before binding",
+    "The enzyme is permanently altered once it has catalysed a reaction",
+    "The substrate changes the primary structure of the enzyme so that it can bind",
+    "The active site changes shape slightly as the substrate binds, forming a tighter enzyme–substrate complex"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-enz-2",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "mcq",
+   "prompt": "Enzymes increase the rate of a biochemical reaction by",
+   "options": [
+    "lowering the activation energy of the reaction",
+    "supplying energy to the reactants",
+    "increasing the activation energy of the reaction",
+    "shifting the equilibrium so that more product forms"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-enz-3",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "mcq",
+   "prompt": "Which coenzyme is correctly matched to its loaded form and the pathway in which the loaded form is produced?",
+   "options": [
+    "ADP → ATP, produced only in the Calvin cycle",
+    "NAD⁺ → NADH, produced in the light-independent stage of photosynthesis",
+    "NADP⁺ → NADPH, produced in the light-dependent stage of photosynthesis",
+    "NADPH → NADP⁺, produced in glycolysis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-enz-4",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "mcq",
+   "prompt": "A student describes a coenzyme as 'a protein that binds permanently to an enzyme's active site'. The best correction is that a coenzyme is",
+   "options": [
+    "an inorganic ion that changes the shape of the substrate",
+    "a non-protein organic molecule that assists an enzyme, often by carrying electrons, protons or chemical groups between reactions",
+    "the product of an enzyme-catalysed reaction that inhibits further activity",
+    "a second enzyme that works on the same substrate"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-enz-5",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "mcq",
+   "prompt": "In a metabolic pathway A → B → C → D, each step is catalysed by a different enzyme (E1, E2, E3). A mutation results in a non-functional E2. Which molecule would be expected to accumulate in the cell?",
+   "options": [
+    "A",
+    "C",
+    "D",
+    "B"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-enz-6",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "written",
+   "prompt": "Explain why each enzyme usually catalyses only one specific reaction. Refer to protein structure in your answer. (3 marks)",
+   "model_answer": "Enzymes are proteins whose tertiary structure is determined by the sequence of amino acids (primary structure); folding produces an active site with a specific three-dimensional shape and chemical properties (charge, hydrophobicity); only a substrate with a complementary shape and chemistry can bind to the active site to form an enzyme–substrate complex, so each enzyme is specific to one substrate/reaction.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-enz-7",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "written",
+   "prompt": "ATP is often described as the 'energy currency' of the cell. Describe how the ATP/ADP cycle couples energy-releasing and energy-requiring reactions in a cell. (3 marks)",
+   "model_answer": "Energy released from catabolic reactions such as cellular respiration is used to add an inorganic phosphate (Pi) to ADP, forming ATP; ATP diffuses to sites where energy is needed; hydrolysis of ATP to ADP + Pi releases energy that drives anabolic or energy-requiring processes such as active transport, muscle contraction or protein synthesis; ADP + Pi are then recycled back to respiration to be reloaded.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-enz-8",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "written",
+   "prompt": "Distinguish between the roles of loaded and unloaded coenzymes, using NADH and NAD⁺ in cellular respiration as an example. (2 marks)",
+   "model_answer": "Unloaded coenzymes (NAD⁺) accept electrons and hydrogen ions released during glycolysis and the Krebs cycle, becoming loaded (NADH); loaded NADH carries these electrons and protons to the electron transport chain on the inner mitochondrial membrane, where it is unloaded (returning to NAD⁺) and the energy is used to produce ATP.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-ec-c1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Enzymes and coenzymes",
+   "type": "mcq",
+   "prompt": "Which statement about NADP in photosynthesis is correct?",
+   "options": [
+    "NADPH is loaded in the stroma during the Calvin cycle and unloaded in the thylakoid membranes",
+    "NADP⁺ accepts electrons and H⁺ in the light-dependent stage; NADPH donates them in the Calvin cycle",
+    "NADP⁺ is an enzyme that fixes carbon dioxide to RuBP in the Calvin cycle in the stroma",
+    "NADPH is unloaded in the light-dependent stage to provide the electrons for splitting water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inh-1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "mcq",
+   "prompt": "A drug binds to a site on an enzyme other than the active site, changing the shape of the active site so the substrate can no longer bind. This drug is acting as a",
+   "options": [
+    "competitive inhibitor",
+    "coenzyme",
+    "non-competitive inhibitor",
+    "substrate analogue"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inh-2",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "mcq",
+   "prompt": "An enzyme from a hot-spring bacterium has an optimum temperature of 75 °C. When the enzyme is incubated at 95 °C for 30 minutes and then cooled to 75 °C, it shows almost no activity. The most likely explanation is that at 95 °C",
+   "options": [
+    "the enzyme was denatured, permanently changing the shape of its active site",
+    "the substrate molecules moved too quickly to bind",
+    "the enzyme's primary structure was broken into individual amino acids",
+    "the enzyme became inactive temporarily and needs more time to recover"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inh-3",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "mcq",
+   "prompt": "In an experiment, the rate of an enzyme-catalysed reaction increases as substrate concentration increases, then plateaus. Adding more enzyme raises the plateau. What limited the reaction rate at the plateau before extra enzyme was added?",
+   "options": [
+    "Substrate concentration",
+    "Temperature",
+    "pH of the solution",
+    "Enzyme concentration (all active sites were occupied)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inh-4",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "mcq",
+   "prompt": "The effect of a competitive inhibitor on an enzyme can be reduced by",
+   "options": [
+    "decreasing the concentration of substrate",
+    "increasing the concentration of substrate",
+    "lowering the temperature to 4 °C",
+    "adding a non-competitive inhibitor"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inh-5",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "mcq",
+   "prompt": "Pepsin works in the stomach at about pH 2, while trypsin works in the small intestine at about pH 8. If pepsin is moved into a solution at pH 8, its activity drops sharply because",
+   "options": [
+    "pepsin is digested by the alkaline solution",
+    "pepsin requires trypsin as a coenzyme at pH 8",
+    "the change in pH alters the charges on amino acid R groups, disrupting the bonds that maintain the active site shape",
+    "the substrate denatures at pH 8 but the enzyme is unaffected"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-inh-6",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "written",
+   "prompt": "Some pesticides act as irreversible inhibitors of acetylcholinesterase, an enzyme needed for normal nerve function in insects. Explain how an irreversible inhibitor differs from a reversible inhibitor and why irreversible inhibition is effective as a pesticide. (3 marks)",
+   "model_answer": "An irreversible inhibitor forms strong (often covalent) bonds with the enzyme, permanently inactivating it; a reversible inhibitor binds with weak bonds and can detach, so enzyme activity can be restored; because the insect's acetylcholinesterase is permanently inactivated, enzyme activity cannot recover (new enzyme must be synthesised), so nerve function fails and the insect dies.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-inh-7",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "written",
+   "prompt": "A student measured the activity of catalase (which breaks down hydrogen peroxide into water and oxygen) from potato at 10 °C, 25 °C, 37 °C and 60 °C by measuring the volume of oxygen produced in 2 minutes. Activity was highest at 37 °C and almost zero at 60 °C. Explain the results at 10 °C and at 60 °C. (3 marks)",
+   "model_answer": "At 10 °C the enzyme and substrate molecules have low kinetic energy, so there are fewer successful collisions between substrate and active site and fewer enzyme–substrate complexes form per unit time, giving low activity; the enzyme is not denatured at 10 °C, so activity would increase if warmed; at 60 °C heat disrupts the hydrogen bonds maintaining tertiary structure, so the enzyme denatures, the active site loses its shape and substrate can no longer bind, so activity is near zero.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a2-inh-8",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "written",
+   "prompt": "Many metabolic pathways are regulated by end-product inhibition. Describe how this works and explain one benefit to the cell. (2 marks)",
+   "model_answer": "The final product of a pathway binds to (often allosterically inhibits) an enzyme early in the pathway, reducing its activity when product levels are high; this prevents over-production of the product and avoids wasting substrate and energy, with the pathway resuming when product levels fall.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-fe-c1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Factors affecting enzymes and inhibition",
+   "type": "mcq",
+   "prompt": "Adding much more substrate restores the maximum reaction rate when an inhibitor is present. The inhibitor is most likely:",
+   "options": [
+    "Non-competitive, binding to an allosteric site",
+    "Irreversible, binding permanently to the active site",
+    "A coenzyme",
+    "Competitive, binding to the active site"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ps-1",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "The light-dependent stage of photosynthesis occurs in the",
+   "options": [
+    "thylakoid membranes of the chloroplast",
+    "stroma of the chloroplast",
+    "inner membrane of the mitochondrion",
+    "cytosol of the mesophyll cell"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ps-2",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Which row correctly shows the inputs and outputs of the light-independent stage (Calvin cycle)?",
+   "options": [
+    "Inputs: H₂O, NADP⁺, ADP + Pi. Outputs: O₂, NADPH, ATP",
+    "Inputs: CO₂, H₂O, light. Outputs: O₂, NADPH",
+    "Inputs: glucose, O₂. Outputs: CO₂, H₂O, ATP",
+    "Inputs: CO₂, NADPH, ATP. Outputs: glucose, NADP⁺, ADP + Pi"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a2-ps-3",
+   "topic": "Unit 3 AOS 2: Biochemical pathways",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "A scientist supplies a plant with water containing the oxygen isotope ¹⁸O. In which product of photosynthesis would the ¹⁸O first be detected?",
+   "options": [
+    "Glucose",
+    "NADPH",
+    "Carbon dioxide",
+    "Oxygen gas released from the leaf"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

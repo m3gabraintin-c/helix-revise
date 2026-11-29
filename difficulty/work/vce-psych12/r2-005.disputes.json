@@ -1,0 +1,45 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-005.json",
+ "disputes": [
+  {
+   "id": "psych12a1-typi-2",
+   "a": {
+    "id": "psych12a1-typi-2",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q10"
+    ],
+    "basis": "Adaptive definition; maladaptive and dysfunctional are close distractors, as in the pack's adaptive-coping item."
+   },
+   "b": {
+    "id": "psych12a1-typi-2",
+    "p": 86,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q43"
+    ],
+    "basis": "Vocabulary of adaptive behaviour; easy, cited for adaptive versus maladaptive."
+   }
+  },
+  {
+   "id": "psych12a1-typi-19",
+   "a": {
+    "id": "psych12a1-typi-19",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Social norm violation versus statistical rarity is a fine distinction; no close verified item."
+   },
+   "b": {
+    "id": "psych12a1-typi-19",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q10"
+    ],
+    "basis": "Social norm violation; the swimsuit example is clear."
+   }
+  }
+ ]
+}

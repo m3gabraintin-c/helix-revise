@@ -1,0 +1,775 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-7-4-19",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector calculus and particle motion",
+   "type": "written",
+   "prompt": "A particle has position r(t) = (2t − 1) i + (t² + 1) j. Find its velocity and speed at t = 3.",
+   "model_answer": "v(t) = 2i + 2t j, so v(3) = 2i + 6j and the speed is √(4 + 36) = 2√10.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-4-20",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector calculus and particle motion",
+   "type": "written",
+   "prompt": "A particle moves on a helix with r(t) = 3 cos(t) i + 3 sin(t) j + 4t k. Find its speed and the distance it travels from t = 0 to t = 2π.",
+   "model_answer": "ṙ = −3 sin t i + 3 cos t j + 4k, so the speed is √(9 + 16) = 5, which is constant. Distance = 5 × 2π = 10π units.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-4-21",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector calculus and particle motion",
+   "type": "written",
+   "prompt": "A projectile is launched from ground level with v(0) = 15i + 19.6j m/s and a = −9.8j m/s². Find its maximum height.",
+   "model_answer": "v_{y} = 19.6 − 9.8t = 0 at t = 2 s. y = 19.6t − 4.9t², so y(2) = 39.2 − 19.6 = 19.6 m.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-4-22",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector calculus and particle motion",
+   "type": "written",
+   "prompt": "A particle has a(t) = −4 cos(2t) i − 4 sin(2t) j, v(0) = 2j and r(0) = i. Find r(t) and describe the path.",
+   "model_answer": "v(t) = −2 sin(2t) i + 2 cos(2t) j (the constant is 0). r(t) = cos(2t) i + sin(2t) j (the constant is 0). The path is the unit circle x² + y² = 1.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-4-23",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector calculus and particle motion",
+   "type": "written",
+   "prompt": "A particle has position r(t) = (t − 2) i + (t² − 4t) j, t ≥ 0. Find the Cartesian equation of its path and state the domain.",
+   "model_answer": "t = x + 2, so y = (x + 2)² − 4(x + 2) = x² − 4, for x ≥ −2.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-4-24",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector calculus and particle motion",
+   "type": "written",
+   "prompt": "A particle has position r(t) = (t² − 6t) i + 4t j. Find when its velocity is perpendicular to its acceleration.",
+   "model_answer": "v = (2t − 6) i + 4j and a = 2i. v·a = 4t − 12 = 0, so t = 3.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-4-25",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector calculus and particle motion",
+   "type": "written",
+   "prompt": "Ship A has position r_{A} = t i + 2t j and ship B has r_{B} = (6 − t) i + (t + 1) j (in km, t in hours). Show that the ships do not collide, and find the distance between them at t = 2.",
+   "model_answer": "The i-components are equal when t = 3, but the j-components are equal when t = 1. There is no common time, so the ships do not collide. At t = 2, A is at (2, 4) and B is at (4, 3), so the distance is √(4 + 1) = √5 km.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-4-c1",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector calculus and particle motion",
+   "type": "mcq",
+   "prompt": "A particle has position \\(\\mathbf{r}(t) = \\cos(2t)\\,\\mathbf{i} + \\sin(2t)\\,\\mathbf{j}\\). The magnitude of its acceleration is:",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-1",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "A random variable X has E(X) = 5 and Var(X) = 4. Find E(3X − 2).",
+   "options": [
+    "13",
+    "15",
+    "11",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-2",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "A random variable X has E(X) = 5 and Var(X) = 4. Find Var(3X − 2).",
+   "options": [
+    "34",
+    "36",
+    "12",
+    "10"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-3",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "A random variable X has standard deviation 3. What is the standard deviation of −2X + 7?",
+   "options": [
+    "−6",
+    "36",
+    "6",
+    "13"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-4",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "X and Y are independent with Var(X) = 9 and Var(Y) = 16. What is the standard deviation of X − Y?",
+   "options": [
+    "√7",
+    "7",
+    "25",
+    "5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-5",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "E(X) = 10 and E(Y) = 4. Find E(2X − 3Y).",
+   "options": [
+    "8",
+    "32",
+    "16",
+    "2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-6",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "X and Y are independent with Var(X) = 2 and Var(Y) = 5. Find Var(4X − Y).",
+   "options": [
+    "27",
+    "37",
+    "13",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-7",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "X₁, X₂, …, X₅ are independent, each with standard deviation 2. What is the standard deviation of X₁ + X₂ + … + X₅?",
+   "options": [
+    "10",
+    "20",
+    "2√5",
+    "√10"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-8",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "X₁ and X₂ are independent, each with the same distribution as X, where Var(X) = σ². Which statement is true?",
+   "options": [
+    "Var(X₁ + X₂) = Var(2X₁) = 2σ²",
+    "Var(X₁ + X₂) = Var(2X₁) = 4σ²",
+    "Var(X₁ + X₂) = 4σ² and Var(2X₁) = 2σ²",
+    "Var(X₁ + X₂) = 2σ² and Var(2X₁) = 4σ²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-9",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "The mass of a Pink Lady apple grown in the Goulburn Valley is normally distributed with mean 150 g and standard deviation 10 g. A bag contains 6 randomly selected apples. What is the standard deviation of the total mass of the bag?",
+   "options": [
+    "10√6 g (≈ 24.5 g)",
+    "60 g",
+    "600 g",
+    "10 g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-10",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "The mass of coffee in a jar is N(500, 4²) grams and the mass of an empty jar is N(200, 3²) grams, independently. What is the distribution of the total mass of a filled jar?",
+   "options": [
+    "N(700, 7²)",
+    "N(700, 5²)",
+    "N(700, 1²)",
+    "N(300, 5²)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-11",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "X ~ N(20, 9) and Y ~ N(15, 16) are independent. Find Pr(X > Y), correct to four decimal places.",
+   "options": [
+    "0.1587",
+    "0.6915",
+    "0.8413",
+    "0.9772"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-12",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "X and Y are independent normal random variables. Which describes the distribution of 2X − 3Y?",
+   "options": [
+    "Normal, mean 2μ_X − 3μ_Y, variance 4σ_X² − 9σ_Y²",
+    "Normal, mean 2μ_X − 3μ_Y, variance 2σ_X² + 3σ_Y²",
+    "Not necessarily normal, mean 2μ_X − 3μ_Y",
+    "Normal, mean 2μ_X − 3μ_Y, variance 4σ_X² + 9σ_Y²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-13",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "Var(X) = 5 and Var(aX + 3) = 45, where a < 0. Find a.",
+   "options": [
+    "−3",
+    "3",
+    "−9",
+    "9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-14",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "Cars boarding the Queenscliff–Sorrento ferry have masses with mean 1500 kg and standard deviation 200 kg, independently. For 40 cars, the standard deviation of the total mass is closest to",
+   "options": [
+    "8000 kg",
+    "1265 kg",
+    "200 kg",
+    "31.6 kg"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-15",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "A fair six-sided die has E(X) = 3.5 and Var(X) = 35/12. Two such dice are rolled independently. What is the variance of the sum of the two numbers?",
+   "options": [
+    "35/3",
+    "35/12",
+    "35/6",
+    "7"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-16",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "A student's bus trip takes B ~ N(25, 4²) minutes and the walk to school takes W ~ N(10, 3²) minutes, independently. Find the probability the total trip takes more than 40 minutes.",
+   "options": [
+    "0.8413",
+    "0.0228",
+    "0.3085",
+    "0.1587"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-17",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "A lid's diameter is L ~ N(8.0, 0.03²) cm and a jar opening's diameter is J ~ N(7.9, 0.04²) cm, independently. A lid fits if L > J. Find the probability that a randomly chosen lid fits a randomly chosen jar.",
+   "options": [
+    "0.9772",
+    "0.0228",
+    "0.8413",
+    "0.9938"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-18",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "mcq",
+   "prompt": "Which of the following results requires X and Y to be independent?",
+   "options": [
+    "E(X + Y) = E(X) + E(Y)",
+    "Var(X + Y) = Var(X) + Var(Y)",
+    "E(3X) = 3E(X)",
+    "Var(X + 5) = Var(X)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-19",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "written",
+   "prompt": "X has mean 12 and standard deviation 3. Find the mean and standard deviation of Y = 5 − 2X.",
+   "model_answer": "E(Y) = 5 − 2(12) = −19 and sd(Y) = |−2| × 3 = 6.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-20",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "written",
+   "prompt": "X ~ N(40, 9) and Y ~ N(30, 16) are independent. Find Pr(X + Y < 75), correct to four decimal places.",
+   "model_answer": "X + Y ~ N(70, 25), so Pr(X + Y < 75) = Pr(Z < 1) ≈ 0.8413.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-21",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "written",
+   "prompt": "Explain why Var(X − Y) = Var(X) + Var(Y), rather than Var(X) − Var(Y), when X and Y are independent.",
+   "model_answer": "Var(X − Y) = Var(X) + (−1)²Var(Y) = Var(X) + Var(Y). Subtracting a random quantity still adds its variability, so the spread increases.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-22",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "written",
+   "prompt": "Muesli bar masses are N(45, 1.5²) g and an empty box has mass N(30, 2²) g, all independent. A box holds 8 bars. Find the mean and standard deviation of the total mass of a packed box.",
+   "model_answer": "Mean = 8 × 45 + 30 = 390 g. Variance = 8 × 1.5² + 2² = 18 + 4 = 22, so sd = √22 ≈ 4.69 g.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-23",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "written",
+   "prompt": "A ~ N(60, 8²) and B ~ N(25, 3²) are independent. Find Pr(A > 2B), correct to four decimal places.",
+   "model_answer": "Let D = A − 2B. E(D) = 60 − 50 = 10 and Var(D) = 64 + 4 × 9 = 100, so D ~ N(10, 10²). Pr(D > 0) = Pr(Z > −1) ≈ 0.8413.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-24",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "written",
+   "prompt": "A random variable X has E(X) = 4 and E(X²) = 20. Find Var(3X + 1).",
+   "model_answer": "Var(X) = E(X²) − [E(X)]² = 20 − 16 = 4, so Var(3X + 1) = 9 × 4 = 36.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-25",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "written",
+   "prompt": "In a 4 × 100 m freestyle relay, each swimmer's time is independent with mean 60 s and standard deviation 1.5 s. Find the probability that the total time is less than 237 s, assuming normality.",
+   "model_answer": "Total T ~ N(240, 4 × 1.5²) = N(240, 3²). Pr(T < 237) = Pr(Z < −1) ≈ 0.1587.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-1-c1",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Linear combinations of random variables",
+   "type": "written",
+   "prompt": "\\(X \\sim \\text{N}(10, 4)\\) and \\(Y \\sim \\text{N}(6, 9)\\) are independent (variances given). Find \\(\\Pr(2X - Y > 20)\\), correct to four decimal places.",
+   "model_answer": "\\(0.1151\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-1",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "A population has mean 50 and standard deviation 12. Random samples of size 36 are taken. What is the standard deviation of the sample mean X̄?",
+   "options": [
+    "2",
+    "12",
+    "0.33",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-2",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "A population has mean 50 and standard deviation 12. For random samples of size 36, what is E(X̄)?",
+   "options": [
+    "50/36",
+    "50",
+    "50/6",
+    "1800"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-3",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Which statement best describes the central limit theorem?",
+   "options": [
+    "For large n, the population itself becomes approximately normal",
+    "X̄ is exactly normal for every population and every sample size",
+    "For large n, the distribution of X̄ is approximately normal, whatever the shape of the population",
+    "As n increases, the sample standard deviation approaches zero"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-4",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "By what factor must the sample size be multiplied to halve the standard deviation of X̄?",
+   "options": [
+    "2",
+    "√2",
+    "8",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-5",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Heights in a population are normally distributed. A random sample of size 4 is taken. Which statement about X̄ is correct?",
+   "options": [
+    "X̄ is exactly normally distributed",
+    "X̄ is only approximately normal because n < 30",
+    "X̄ cannot be treated as normal because n < 30",
+    "X̄ is uniformly distributed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-6",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ > 20.5), correct to four decimal places.",
+   "options": [
+    "0.4503",
+    "0.1587",
+    "0.8413",
+    "0.0228"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-7",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ < 19), correct to four decimal places.",
+   "options": [
+    "0.4013",
+    "0.9772",
+    "0.0228",
+    "0.1587"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-8",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "A population has σ = 6. What is the smallest sample size for which sd(X̄) ≤ 0.5?",
+   "options": [
+    "12",
+    "72",
+    "24",
+    "144"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-9",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Which of the following is a population parameter rather than a sample statistic?",
+   "options": [
+    "The mean height μ of all Year 12 students in Victoria",
+    "The mean height of a random sample of 50 Year 12 students",
+    "The standard deviation of a sample of heights",
+    "The median height of a sample of 30 students"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-10",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "A population has mean μ and variance σ². What is Var(X̄) for random samples of size n?",
+   "options": [
+    "σ²/√n",
+    "σ²/n",
+    "σ/n",
+    "nσ²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-11",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Adult heights in a population are N(170, 8²) cm. What is the distribution of the mean height of a random sample of 16 adults?",
+   "options": [
+    "N(170, 8²)",
+    "N(170, 0.5²)",
+    "N(170, 2²)",
+    "N(170, 4²)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-12",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Adult heights in a population are N(170, 8²) cm. For a random sample of 16 adults, find Pr(X̄ > 173), correct to four decimal places.",
+   "options": [
+    "0.3538",
+    "0.9332",
+    "0.0013",
+    "0.0668"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-13",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Household electricity bills in Melbourne are strongly right skewed. For which sample size is it most reasonable to model X̄ as approximately normal?",
+   "options": [
+    "n = 100",
+    "n = 3",
+    "n = 5",
+    "n = 10"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-14",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "As the sample size n increases, what happens to the sampling distribution of X̄?",
+   "options": [
+    "Its mean increases and its standard deviation decreases",
+    "Its mean stays at μ and its standard deviation decreases",
+    "Its mean stays at μ and its standard deviation increases",
+    "Both its mean and standard deviation decrease"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-15",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "A random sample of 50 values is taken from a population with mean 8 and standard deviation 2. Which best describes the sampling distribution of the sample sum?",
+   "options": [
+    "Approximately normal, mean 400, standard deviation 100",
+    "Approximately normal, mean 8, standard deviation ≈ 0.28",
+    "Approximately normal, mean 400, standard deviation ≈ 14.1",
+    "Approximately normal, mean 400, standard deviation 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-16",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "Waiting times at a Myki top-up machine have mean 5 minutes and standard deviation 5 minutes (not normal). For a random sample of 100 waiting times, find approximately Pr(X̄ > 6).",
+   "options": [
+    "0.4207",
+    "0.9772",
+    "0.1587",
+    "0.0228"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-17",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "A fair die has mean 3.5 and variance 35/12. It is rolled 105 times. What is the standard deviation of the mean score?",
+   "options": [
+    "1/6",
+    "1/36",
+    "35/12",
+    "√(35/12)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-18",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "IQ scores have mean 100 and standard deviation 15. For random samples of 25 people, the interval containing the middle 95% of sample means is closest to",
+   "options": [
+    "(70.60, 129.40)",
+    "(94.12, 105.88)",
+    "(97.00, 103.00)",
+    "(98.82, 101.18)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-19",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "written",
+   "prompt": "What is meant by the sampling distribution of the sample mean?",
+   "model_answer": "It is the distribution of the values of X̄ obtained from all possible random samples of the same size n taken from the population.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-20",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "written",
+   "prompt": "A population has mean 72 and standard deviation 9. For a random sample of 81, find Pr(70 < X̄ < 73), correct to four decimal places.",
+   "model_answer": "sd(X̄) = 9/9 = 1. Pr(70 < X̄ < 73) = Pr(−2 < Z < 1) = 0.8413 − 0.0228 ≈ 0.8186.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-21",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "written",
+   "prompt": "Explain why the central limit theorem lets us use a normal model for X̄ even when the population is not normal.",
+   "model_answer": "The CLT says that for a sufficiently large sample size, the distribution of X̄ is approximately normal with mean μ and standard deviation σ/√n, whatever the population's shape.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-22",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "written",
+   "prompt": "A population has σ = 1.8. Find the smallest sample size for which the standard deviation of X̄ is less than 0.2.",
+   "model_answer": "1.8/√n < 0.2 gives √n > 9, so n > 81. The smallest sample size is n = 82.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-23",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "written",
+   "prompt": "Packets of chips have mean mass 175 g and standard deviation 6 g. A carton holds 36 randomly selected packets. Find the probability the mean packet mass in the carton is less than 174 g.",
+   "model_answer": "sd(X̄) = 6/6 = 1, so Pr(X̄ < 174) = Pr(Z < −1) ≈ 0.1587.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-24",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "written",
+   "prompt": "Distinguish between σ, σ/√n and s.",
+   "model_answer": "σ is the population standard deviation; σ/√n is the standard deviation of the sample mean X̄; s is the standard deviation calculated from one sample, used to estimate σ.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-25",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "written",
+   "prompt": "Sample means for samples of size 25 have standard deviation 3. Find the population standard deviation.",
+   "model_answer": "σ/√25 = 3, so σ = 3 × 5 = 15.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-8-2-c1",
+   "topic": "Probability & statistical inference",
+   "subtopic": "Sample means and the CLT",
+   "type": "mcq",
+   "prompt": "A population has mean 50 and standard deviation 10. For random samples of 25, \\(\\Pr(\\bar{X} > 53)\\) is closest to:",
+   "options": [
+    "0.3821",
+    "0.1587",
+    "0.0668",
+    "0.0228"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

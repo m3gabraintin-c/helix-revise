@@ -1,0 +1,73 @@
+{
+ "items": [
+  {
+   "id": "physics-2-1-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17b",
+    "physics-2021-e1-Q5a"
+   ],
+   "basis": "Closest format and concept match is 2023 Q17b (explain why path is curved from a perpendicular constant force, 35%) and 2021 Q5a (explain with a force-based reason, 35%). The 2021 Q5b cited by A is a 3-mark algebra item (53%), so it says little about a 1-mark explanation. The item is easier than the 2-mark items, so 45 sits at the top of the explain band."
+  },
+  {
+   "id": "physics-2-2-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q1",
+    "physics-2021-e1-Q2a"
+   ],
+   "basis": "Closest verified stat is 2023 MC Q1 (magnet poles via right-hand rule, 65%). The 2022 MC Q3 cited by B is a polarity item, not the internal field direction. The N-to-S option is the common trap (external field direction), so it pulls down from the MCQ base of 65."
+  },
+  {
+   "id": "physics-2-2-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q4c",
+    "physics-2020-e1-Q15c"
+   ],
+   "basis": "Both cited items are causal explain items at 45% (2023 Q4c, 2 marks) and 30% (2020 Q15c, 1 mark). The 2023 Q3a cited by A is a field sketch, not an explanation. This item is a 1-mark explain of a loop-level idea, so it lands in the 4-star band."
+  },
+  {
+   "id": "physics-2-3-6",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "Closest skill match is 2022 Q1c (magnetic force on a current-carrying wire, one substitution, 85% of marks), but that is written with arithmetic slips noted, so the MCQ answer-only rate is lower. The 2022 MC Q17 cited by B is a photon/matter-wave item and is not a close match. Distractors include factor-of-2 traps (3.2e-13 from dropping 0.5, 6.4e-13 from doubling v), so it sits below the 85 A proposed."
+  },
+  {
+   "id": "physics-2-3-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3a",
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "The item needs two steps: state the force balance (2020 Q3a, 50%) then compute v = E/B (2020 Q3b, 75%, unit note only). Both cited items are the same velocity-selector context. The distractors E x B and B/E are common errors, and the MCQ format gives some guess lift. Result is near the 3-star boundary, between A's 40 and B's 55 with B's evidence weighted more."
+  },
+  {
+   "id": "physics-2-3-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q5",
+    "physics-2021-e1-Q5a"
+   ],
+   "basis": "Closest context match is 2021 MC Q5 (motor coil, 51%), a harder multi-step item, so this single-concept zero-force recall should be higher. The 2021 Q5a (zero force reasoning, 35%) is a 2-mark explain item and is a weak but relevant signal. The maximum distractor is plausible, which keeps it below the 70 A proposed."
+  },
+  {
+   "id": "physics-2-3-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q17b",
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Same concept as 2020 MC Q3 (speed unchanged, 63%), but that stat has key_unconfirmed set, and it is MCQ, not a written explanation. 2023 Q17b (35%) is the closest written explanation and its examiner note names the same missing point (force constant and perpendicular). A 1-mark version is easier than 2 marks, so the result is 50."
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-gen-11",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic genotype/phenotype definitions; no comparable verified statistic; distractors near-miss."
+  },
+  {
+   "id": "bio12a2-gen-12",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-gene recessive phenotype from a 4-option MCQ; routine Mendelian recall."
+  },
+  {
+   "id": "bio12a2-gen-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "Mutation recall; the verified point-mutation naming item (70%) is the same area, a simpler recall."
+  },
+  {
+   "id": "bio12a2-gen-14",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires separating individual diploid limit from population allele pool; no matching evidence."
+  },
+  {
+   "id": "bio12a2-gen-15",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs knowledge of genetic-code degeneracy to eliminate the plausible distractors; no matching evidence."
+  },
+  {
+   "id": "bio12a2-gen-16",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of 22 autosome pairs; 23 is a common distractor for Year 11."
+  },
+  {
+   "id": "bio12a2-gen-17",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Environment-influenced phenotype is a familiar concept; obvious distractors."
+  },
+  {
+   "id": "bio12a2-gen-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scientific-notation ratio (about 650 times); calculation error likely among options."
+  },
+  {
+   "id": "bio12a2-gen-19",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordering of biological levels from memory; no matching evidence."
+  },
+  {
+   "id": "bio12a2-gen-20",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Nucleic acid structure recall; the verified nucleotide/DNA-versus-RNA item (71%) is in the same area."
+  },
+  {
+   "id": "bio12a2-gen-21",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Identifying DNA as the information carrier; verified nucleic-acid role item (86%) in the same area."
+  },
+  {
+   "id": "bio12a2-gen-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "2-mark definition needing population frequency detail; verified point-mutation naming (70%) is the same area but far simpler."
+  },
+  {
+   "id": "bio12a2-gen-23",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step doubling and scientific notation; no matching evidence."
+  },
+  {
+   "id": "bio12a2-gen-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open outline with one valid use needed; no matching evidence."
+  },
+  {
+   "id": "bio12a2-gen-25",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual explanation that dominance does not set frequency; a common misconception; no matching evidence."
+  },
+  {
+   "id": "bio12a2-gen-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark allele frequency calculation (11 of 20 A alleles) with working; no matching evidence."
+  },
+  {
+   "id": "bio12a2-gen-27",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of homozygous; basic recall."
+  },
+  {
+   "id": "bio12a2-gen-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Explaining same genome with different cell types via gene expression; verified selective gene expression item (75% MCQ) is the same concept, but written."
+  },
+  {
+   "id": "bio12a2-gen-29",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of haploid; basic recall."
+  },
+  {
+   "id": "vce-bio12-gg-c1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alleles at the same locus on homologous chromosomes; the correct option is the clearest of four."
+  },
+  {
+   "id": "bio12a2-chr-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromosome count of a somatic cell; 23 and 92 distractors are common errors."
+  },
+  {
+   "id": "bio12a2-chr-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Karyotype ordering criteria; recall."
+  },
+  {
+   "id": "bio12a2-chr-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Karyotype recognition of trisomy 21 in a male; Klinefelter-type distractor."
+  },
+  {
+   "id": "bio12a2-chr-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of homologous pairs; the identical-copies distractor is plausible."
+  },
+  {
+   "id": "bio12a2-chr-5",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires reasoning about karyotype resolution (a point mutation is below it); no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-6",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining metaphase arrest needs chromosome condensation and visibility; no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-7",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-part calculation and explanation of sperm chromosome numbers; no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-8",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining 45,X through gamete nondisjunction across 3 marks; no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-9",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Anaphase chromatid movement recall; homologue distractor."
+  },
+  {
+   "id": "bio12a2-chr-10",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Centromere definition; the telomere distractor is plausible."
+  },
+  {
+   "id": "bio12a2-chr-11",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromosome definition as DNA with histones; recall."
+  },
+  {
+   "id": "bio12a2-chr-12",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Deletion versus other structural changes; recall."
+  },
+  {
+   "id": "bio12a2-chr-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inversion versus deletion/duplication; needs the end-to-end rejoining description."
+  },
+  {
+   "id": "bio12a2-chr-14",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Diploid 8 gives 4 pairs; a straightforward halving step."
+  },
+  {
+   "id": "bio12a2-chr-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Location of SRY on the Y chromosome; recall."
+  },
+  {
+   "id": "bio12a2-chr-16",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Crossing over effect on chromosome number versus allele combinations; no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Karyotype definition; recall."
+  },
+  {
+   "id": "bio12a2-chr-18",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cell type used for karyotypes; red cells lack nuclei and sperm are haploid, so the cultured-WBC answer needs recall."
+  },
+  {
+   "id": "bio12a2-chr-19",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trisomy 18 naming; recall of Edwards syndrome."
+  },
+  {
+   "id": "bio12a2-chr-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a haploid gamete; recall."
+  },
+  {
+   "id": "bio12a2-chr-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Karyotype notation for 47,XXX; a notation-recall item with no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark comparison of karyotype and pedigree; no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-23",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining the partial X-Y non-homology; conceptual, no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "4-mark two-process explanation; verified two-processes-with-importance item (47%) has the same format, though the content differs."
+  },
+  {
+   "id": "bio12a2-chr-25",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ploidy calculation and explaining why triploidy is not trisomy; no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-26",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark comparison of two karyotypes with chromosome counts; no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-27",
+   "p": 25,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explanation of why trisomy 21 survives but monosomies are lethal; no matching evidence."
+  },
+  {
+   "id": "bio12a2-chr-28",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of Giemsa stain for G-banding; few students will know it."
+  },
+  {
+   "id": "bio12a2-chr-29",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interpreting a translocation karyotype string across 3 marks; no matching evidence."
+  },
+  {
+   "id": "vce-bio12-ck-c1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cause of trisomy 21 via non-disjunction; the most-common-error distractors are clear."
+  },
+  {
+   "id": "bio12a2-mei-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Timing and location of crossing over; recall."
+  },
+  {
+   "id": "bio12a2-mei-2",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Independent assortment source; the crossing-over distractor is plausible."
+  },
+  {
+   "id": "bio12a2-mei-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2^4 = 16 combinations; a calculation step with a common halving error."
+  },
+  {
+   "id": "bio12a2-mei-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meiotic end products (four haploid, different cells); recall."
+  },
+  {
+   "id": "bio12a2-mei-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Consequences of nondisjunction in meiosis I; requires tracing both meiotic divisions."
+  },
+  {
+   "id": "bio12a2-mei-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark comparison of mitosis and meiosis; students often give two distinct differences."
+  },
+  {
+   "id": "bio12a2-mei-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining how crossing over adds variation; no matching evidence."
+  },
+  {
+   "id": "bio12a2-mei-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three processes behind sibling differences, needing all three; no matching evidence."
+  },
+  {
+   "id": "bio12a2-mei-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bivalent/tetrad terminology; the dyad distractor is plausible."
+  },
+  {
+   "id": "bio12a2-mei-10",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Haploid egg count from 64 (32); a simple halving step."
+  }
+ ]
+}

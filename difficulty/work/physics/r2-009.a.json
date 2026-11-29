@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "physics-6-1-21",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Single-step wavelength from frequency with c = f*lambda; standard but powers of ten."
+  },
+  {
+   "id": "physics-6-1-22",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Same concept as an MCQ item; written form demands both a definition and an example."
+  },
+  {
+   "id": "physics-6-1-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Historical recall of Maxwell's predicted speed matching light; few students state it precisely."
+  },
+  {
+   "id": "physics-6-1-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "Requires all three quantities correct; frequency-unchanged point is a common misconception."
+  },
+  {
+   "id": "physics-6-1-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Two-step unit conversion from mm and nm with powers of ten, prone to slips."
+  },
+  {
+   "id": "physics-6-1-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Frequency from wavelength plus recognising frequency is unchanged in refraction; 4 options."
+  },
+  {
+   "id": "physics-6-2-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12b"
+   ],
+   "basis": "Recall of constructive path difference for a 4-option MCQ; distractors are close."
+  },
+  {
+   "id": "physics-6-2-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Recall of dark-fringe path difference; (n - 1/2) lambda distractors are plausible."
+  },
+  {
+   "id": "physics-6-2-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "One-step fringe spacing calculation with nm and mm conversion; options allow guessing."
+  },
+  {
+   "id": "physics-6-2-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Qualitative dependence of fringe spacing on slit separation; direction is easy to flip."
+  },
+  {
+   "id": "physics-6-2-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Qualitative effect of shorter wavelength on fringe spacing."
+  },
+  {
+   "id": "physics-6-2-6",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Qualitative effect of screen distance on fringe spacing; direct relationship."
+  },
+  {
+   "id": "physics-6-2-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Counting the third bright fringe as 3 lambda; 2.5 lambda distractor tests dark/bright confusion."
+  },
+  {
+   "id": "physics-6-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Second dark fringe needs 1.5 lambda; 0.5 lambda (first dark) is a plausible slip."
+  },
+  {
+   "id": "physics-6-2-9",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Must count dark fringes at (n - 1/2) lambda to identify the 2.5 lambda position."
+  },
+  {
+   "id": "physics-6-2-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12b"
+   ],
+   "basis": "Purpose of Young's single slit (coherence) is specific; coherent option is recognisable."
+  },
+  {
+   "id": "physics-6-2-11",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12b"
+   ],
+   "basis": "Requires recalling why ordinary sources are incoherent; 'not monochromatic' distractor is tempting."
+  },
+  {
+   "id": "physics-6-2-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "Rearranging fringe spacing formula for wavelength with mm/nm conversion; 600 nm is a common result."
+  },
+  {
+   "id": "physics-6-2-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "Recall that double-slit interference is evidence for waves; the other options are clearly wrong."
+  },
+  {
+   "id": "physics-6-2-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Water reduces wave speed and wavelength, so fringe spacing falls; 'double' distractor catches errors."
+  },
+  {
+   "id": "physics-6-2-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Third dark fringe sits at 2.5 spacings; counting 3 spacings gives 6.0 mm distractor."
+  },
+  {
+   "id": "physics-6-2-16",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "Recall that destructive interference needs a half-cycle phase difference."
+  },
+  {
+   "id": "physics-6-2-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Conservation of energy in interference; 'destroyed' distractor is a common misconception."
+  },
+  {
+   "id": "physics-6-2-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Multi-step: fourth-order position with unit conversion; 19.5 mm distractor from a fifth-order slip."
+  },
+  {
+   "id": "physics-6-2-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q12a",
+    "physics-2022-e1-Q12a"
+   ],
+   "basis": "Explanation needing both constructive and destructive path differences; past answers often name the interference without the path difference."
+  },
+  {
+   "id": "physics-6-2-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b"
+   ],
+   "basis": "Rearranging d = lambda L / delta x with mm and nm conversions; multi-step."
+  },
+  {
+   "id": "physics-6-2-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13a"
+   ],
+   "basis": "Path difference for first dark fringe is half a wavelength; a one-step idea with a conversion."
+  },
+  {
+   "id": "physics-6-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Students often say the whole pattern disappears; the single-slit pattern is the correct idea."
+  },
+  {
+   "id": "physics-6-2-23",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-e1-Q12b"
+   ],
+   "basis": "Same skill (wavelength from fringe geometry); dividing 25 mm by 10 and unit handling are the usual failure points."
+  },
+  {
+   "id": "physics-6-2-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Describing white-light fringe colour order and the explanation; more demanding than colour-order MCQ."
+  },
+  {
+   "id": "physics-6-2-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q16"
+   ],
+   "basis": "Contrasting the particle prediction with the observed interference; a 1-mark model comparison."
+  },
+  {
+   "id": "physics-6-2-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a",
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Two parts (4.0 mm and direction of change); both must be correct for full marks."
+  },
+  {
+   "id": "physics-6-3-1",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Same skill (diffraction depends on lambda/w) in MCQ format; recall-level."
+  },
+  {
+   "id": "physics-6-3-2",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Choose the slit with lambda/w closest to 1; a direct application of the same ratio."
+  },
+  {
+   "id": "physics-6-3-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Narrower slit increases lambda/w and widens the central band; one conceptual step."
+  },
+  {
+   "id": "physics-6-3-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Sound and light diffraction contrast; the correct wavelength reasoning is recognisable."
+  },
+  {
+   "id": "physics-6-3-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Longer red wavelength spreads more; a direct lambda/w comparison."
+  },
+  {
+   "id": "physics-6-3-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Diffraction does not change wavelength, frequency or speed in air; 'wavelength increases' is a trap."
+  },
+  {
+   "id": "physics-6-3-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Applies the lambda/w idea to a real radio context; the 'AM faster' distractor is tempting."
+  },
+  {
+   "id": "physics-6-3-8",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Simple ratio, but inverting to 2.0 is a common error."
+  },
+  {
+   "id": "physics-6-3-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Unit conversion from mm and nm to a tiny ratio; 'light cannot diffract' distractor."
+  },
+  {
+   "id": "physics-6-3-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Telescope aperture argument needs the diffraction-limit idea, a step beyond the ratio."
+  },
+  {
+   "id": "physics-6-3-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Wavelength equal to gap width gives significant spreading; direct application."
+  },
+  {
+   "id": "physics-6-3-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Doubling both quantities leaves lambda/w unchanged; 'doubled' distractor catches the error."
+  },
+  {
+   "id": "physics-6-3-13",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Longer wavelength increases diffraction; a direct use of the ratio."
+  },
+  {
+   "id": "physics-6-3-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Intensity changes brightness but not the width; a common misconception."
+  },
+  {
+   "id": "physics-6-3-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Recall of the single-slit pattern shape; equally spaced fringes is a double-slit distractor."
+  },
+  {
+   "id": "physics-6-3-16",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q16"
+   ],
+   "basis": "Same skill (identify diffraction) in MCQ format with a familiar everyday demonstration."
+  },
+  {
+   "id": "physics-6-3-17",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Compare lambda/w for four waves against a 1 m doorway; requires a quick calculation."
+  },
+  {
+   "id": "physics-6-3-18",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q16"
+   ],
+   "basis": "Spreading into the geometric shadow is the key evidence; the other options are clearly off."
+  },
+  {
+   "id": "physics-6-3-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Recall of lambda/w dependence; written form needs the threshold of about 1."
+  },
+  {
+   "id": "physics-6-3-20",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Two-step frequency-to-wavelength calculation then lambda/w ratio and a comment; same skill as the cited item."
+  },
+  {
+   "id": "physics-6-3-21",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Same concept (diffraction through a doorway or window) in written form; sound versus light reasoning."
+  },
+  {
+   "id": "physics-6-3-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Describing the single-slit pattern and the narrowing effect; both parts needed."
+  },
+  {
+   "id": "physics-6-3-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Keeping lambda/w constant needs the inverse proportionality; direction errors are common."
+  },
+  {
+   "id": "physics-6-3-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Shorter wavelength reduces diffraction for fine features; explanation must link lambda/w to resolution."
+  },
+  {
+   "id": "physics-6-3-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Explain diffraction as wave evidence against straight-line predictions; 1 mark."
+  },
+  {
+   "id": "physics-6-3-c1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Compare lambda/w across four combinations with unit conversions; the answer is the largest ratio."
+  },
+  {
+   "id": "physics-6-4-1",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q14"
+   ],
+   "basis": "Same skill (which waves can be polarised) in MCQ format; recall of transverse waves."
+  },
+  {
+   "id": "physics-6-4-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Ideal polariser halves unpolarised intensity; a quarter (Malus-type) distractor catches errors."
+  }
+ ]
+}

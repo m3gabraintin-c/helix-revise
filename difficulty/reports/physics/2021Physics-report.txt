@@ -1,0 +1,363 @@
+2021 VCE Physics external assessment report
+General comments
+Students are missing out on marks because they are not showing sufficient working. The examination is not about calculating correct answers as much as it is about demonstrating understanding. Students should imagine what they would write if they were explaining their thinking to a teacher or peer.
+Students are reminded that numerical answers are expected in decimal form rather than fractions or surds. These can often look like intermediate working steps rather than final answers. Unless otherwise stated, the number of decimal places in the student’s final answer is not considered. However, students should not be using more decimal places in their answer than there are in the values provided in the question stem.
+Students are rounding excessively during calculations. Students should carry as many decimal places as is reasonable during their calculations and only round at the end.
+There were many examples of students copying text directly from their A3 sheet of pre-written notes. This was particularly obvious when the student’s response bore no relation to the question. Students are reminded that copying text from their A3 sheets is unlikely to score highly as the questions require application of knowledge, not recall.
+For calculation questions worth more than three marks (i.e. questions involving multiple steps), students should take care to plan the layout of their work. Even if the question stem says ‘calculate’, students can identify their working steps with short written statements. See Questions 7c., 9b., 12c., 17b. and 18b. for examples of the type of signposting that helps make the student’s understanding clearer.
+Specific information
+This report provides sample answers or an indication of what answers may have included. Unless otherwise stated, these are not intended to be exemplary or complete responses. 
+The statistics in this report may be subject to rounding resulting in a total more or less than 100 per cent.
+
+Section A – Multiple-choice questions
+Question | Correct answer | % A | % B | % C | % D | Comments
+1 | D | 7 | 2 | 3 | 87 | ‘Precise but inaccurate’ suggests the results will be clustered tightly but away from the true value (bullseye).
+2 | B | 7 | 92 | 1 | 0 | The outward field lines from P and R show them to be positive while the inward field lines for Q and S show them to be negative.
+3 | A | 56 | 12 | 20 | 11 | The electric field is uniform between the plates.
+4 | B | 4 | 44 | 39 | 12 | Therefore, RPhobetor as a multiple of Earth’s radius is:Therefore, the radius of Phobetor will be ~1.5 times that of Earth.
+5 | C | 15 | 21 | 51 | 14 | Current from J to K, field to right. Force on JK will be down. Rotation will be anticlockwise (direction B).
+6 | C | 20 | 4 | 73 | 2 | 
+7 | D | 8 | 16 | 7 | 69 | 
+8 | A | 51 | 10 | 34 | 5 | The ultimate purpose of a split-ring commutator in a generator is to deliver a DC output to any external load.
+9 | B | 5 | 77 | 7 | 12 | Horizontal displacement is given by:Since v = 6 m s-1, the distance is 6t.
+10 | C | 14 | 8 | 69 | 9 | The time to hit the water is found using:
+11 | D | 3 | 27 | 6 | 63 | Spring constant is found from the gradient.
+12 | C | 11 | 15 | 68 | 6 | Stored potential energy is found using the area under the graph.
+13 | C | 35 | 5 | 55 | 5 | Amplitude is found from the displacement axis (8 cm).Frequency is found using:
+14 | D | 19 | 8 | 2 | 70 | Infra-red is best suited to thermal imaging. Visible is best used for optical microscopy. Ultraviolet is best used for water sterilisation. X-rays are best used for medical imaging.
+15 | A | 67 | 15 | 6 | 12 | Shorter wavelengths are dispersed more than longer wavelengths. Dispersion occurs at both interfaces.
+16 | C | 9 | 38 | 35 | 17 | To find the maximum kinetic energy, one must have the stopping voltage. This will be the reading on the voltmeter as the current reaches zero.
+17 | A | 68 | 18 | 9 | 5 | 
+18 | A | 36 | 19 | 31 | 11 | The energy of a single photon is:There are  photons per second so the total power is:
+19 | B | 8 | 64 | 5 | 22 | There are three wavelengths in each pattern so n = 3.
+20 | D | 37 | 5 | 9 | 49 | Inertial frames of reference are non-accelerating. Therefore, no observer within the frame of reference will be able to detect any acceleration of the frame of reference.
+Section B
+Question 1a.
+Mark | 0 | 1 | Average
+% | 61 | 39 | 0.4
+The correct answer was a single arrow as shown.
+
+The most common error was to draw a field line from N to S.
+Question 1b.
+Mark | 0 | 1 | 2 | Average
+% | 67 | 2 | 32 | 0.7
+The correct answer is found by using Pythagoras’ theorem.
+
+The most common error was to simply add the field strengths.
+Question 2a.
+Mark | 0 | 1 | Average
+% | 27 | 73 | 0.8
+The correct response was to draw four field lines radially from the north ring to the south ring as shown.
+
+Incorrect responses showed that students struggled with understanding the arrangement of the magnets. Students who correctly identified the field associated with the current carrying wire were also awarded full marks.
+Question 2b.
+Mark | 0 | 1 | Average
+% | 39 | 61 | 0.6
+The correct response was E.
+
+Question 2c.
+Mark | 0 | 1 | 2 | Average
+% | 77 | 1 | 23 | 0.5
+
+The most common error was to fail to convert the radius to a true length.
+Question 3
+Mark | 0 | 1 | 2 | 3 | Average
+% | 28 | 6 | 12 | 55 | 2.0
+The correct approach involved equating Newton’s law of gravitation with one of the equations for circular motion.
+
+There was no common error, suggesting that students who did not immediately know what was required struggled to begin solving the problem.
+There were a number of students for whom full marks were not awarded because they did not demonstrate enough working. Students are reminded that the instructions for Section B indicate the need to show working as did the question stem. The required working is a demonstration of equating Newton’s law of gravitation with circular motion (e.g. either of the first two lines or some similar demonstration), the substitution shown in the second last line and the answer.
+Question 4
+Mark | 0 | 1 | 2 | Average
+% | 90 | 2 | 8 | 0.2
+The correct response was to demonstrate Newton’s third law and state that if the action force is the gravitational force on Liesel due to the Earth, then: ‘The reaction force is the gravitational force of Liesel on the Earth’. This is the force of Liesel pulling up on Earth, not Earth pushing up on Liesel.
+This question was not well done. The most common error was to confuse Newton’s third law with situations involving balanced forces. The upwards force of the floor on Liesel is a normal force and balances the gravitational force, which is why Liesel is not accelerating. This is not a reaction force. Also of concern were the high number of students who stated that the reaction force was the normal force. Newton’s laws, particularly the first and third and the difference between them, were poorly understood.
+Question 5a.
+Mark | 0 | 1 | 2 | Average
+% | 63 | 4 | 33 | 0.7
+Students were required to identify that the force due to the magnetic field is related to the velocity of the electron. The most appropriate way to do this was to refer to the formula: . Then, as the velocity is zero, the force will be zero.
+The most common errors were to refer to the absence of a force due to the electric field due to the switch being open or to refer to  and state that v was the voltage between the plates.
+Question 5b.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 30 | 10 | 29 | 30 | 1.6
+The correct approach was to combine  and .
+
+The lower plate will be positive so the force will be downwards.
+There were a number of algebraic errors, suggesting the students did not know which formulae to use or how to rearrange them. Some students correctly demonstrated the substitution into  only to then calculate the wrong value. This was usually 3.3 × 10 to the wrong power.
+Question 5c.
+Mark | 0 | 1 | 2 | 3 | 4 | Average
+% | 67 | 15 | 10 | 2 | 7 | 0.7
+Students were required to state that both statements contained both a correct assertion and an incorrect assertion. Students were required to demonstrate that:
+the magnitude of the force due to the magnetic field would be increasing as the electron accelerates from rest
+the direction of the force due to the magnetic field would be continually changing as it always acts perpendicularly to the velocity of the electron.
+Therefore, the correct evaluations of the two statements were:
+Ravi is incorrect to state that the force will have a constant magnitude.
+Ravi is correct to state that the force will be continually changing direction.
+Mia is correct to state that the force will have a constantly increasing magnitude.
+Mia is incorrect to state that the force will always act in the same direction.
+An example of a response that could receive full marks is: ‘Ravi is incorrect to state that there will be a magnetic force of constant magnitude. The magnetic force will increase as the electron accelerates from rest. Mia is incorrect to state that the force will always be acting in the same direction. The force will always act perpendicularly to the velocity of the electron’.
+Students could also base their answer around the correct assertions of Ravi and Mia by indicating the correct parts of the statements and supporting those with the arguments above.
+Many students did not seem to understand the physics involved, which led them to assert that the incorrect parts of Ravi’s and Mia’s statements were correct. Many students contradicted themselves in their answers. A four-mark question requires students to take time and plan their response.
+Question 6a.
+Mark | 0 | 1 | 2 | 3 | 4 | Average
+% | 15 | 10 | 16 | 27 | 32 | 2.5
+The correct response was a sine wave of two complete cycles with a peak amplitude of 6.0 volts and a period of 0.02 seconds.
+
+The most common errors were to draw a cosine graph or to get the period wrong. Some students drew square waves or other periodic waveforms; however, these did not include any axis labels, suggesting the students did not know how to derive the properties of the graph from the question.
+Questions of this nature have been included on examinations for many years. It is important that students understand the function of alternators and generators.
+
+Question 6b.
+Mark | 0 | 1 | Average
+% | 46 | 54 | 0.6
+Valid functions of slip rings are to maintain a constant connection between the spinning loop and the stationary external circuit or to produce an AC output.
+The most common errors were to describe the function of a split-ring commutator or to refer to the AC current induced in the spinning loop. The induced current will always be AC in the loop regardless of the type of connection to any external circuit.
+Question 6ci.
+Mark | 0 | 1 | Average
+% | 45 | 55 | 0.6
+The AC generator could be changed to a DC generator by replacing the slip rings with a split-ring commutator. Students were required to use the correct term: split-ring commutator. This terminology is stated in the study design and students are expected to use correct terminology in their responses.
+Question 6cii.
+Mark | 0 | 1 | 2 | Average
+% | 27 | 18 | 55 | 1.3
+Students were required to demonstrate a rectified sine wave with a period of 0.02 seconds, as shown. There was no specific amplitude required, as indicated in the question.
+
+Students who did not have enough understanding to draw a sine/cosine graph for Question 6a. did not know how to draw a correct waveform here. Students who did draw a sine/cosine wave for Question 6a. were generally able to draw a rectified version of their waveform here but commonly doubled the period, suggesting they did not fully understand the relationship between the waveforms.
+Question 7a.
+Mark | 0 | 1 | 2 | Average
+% | 51 | 38 | 12 | 0.6
+Students were required to identify that stepping up the voltage allowed the current to be reduced while maintaining constant power. The reason for reducing the current is that the power lost is related to the transmission current by: .
+The most common error was to identify the need to reduce the current but not identify that the power delivered must be maintained. A number of responses referred to the maintenance of power between the primary and secondary coils, rather than the need to maintain power delivery to the end consumer.
+Question 7b.
+Mark | 0 | 1 | 2 | Average
+% | 56 | 2 | 42 | 0.9
+
+The most common error was to use  and assume that the 500 kV was dropped over the 30 Ω resistance of the lines.
+Some students used  to calculate the current from the generator. They then used  to calculate the line current. While still correct, this method is longer and more susceptible to error.
+Question 7c.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 54 | 11 | 3 | 32 | 1.2
+This solution has two steps. The first is to calculate the power lost:
+
+This was then subtracted from the power delivered by the generator:
+
+Students were not awarded full marks if they tried to calculate the available power using 240 V, incorrectly calculated the power lost or only calculated the power lost. 
+Question 8a.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 32 | 24 | 9 | 35 | 1.5
+
+The direction of the thrust force on the rocket is up.
+Question 8b.
+Mark | 0 | 1 | 2 | Average
+% | 53 | 3 | 43 | 0.9
+
+The most common errors were to fail to convert the velocity or to fail to square the velocity.
+Question 8c.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 69 | 14 | 0 | 17 | 0.7
+The area under the graph up to 300 km is:
+
+Some students attempted to count the small squares under the graph (there were 258.75). This generally resulted in an incorrect area calculation. Generally, students who were unable to correctly calculate the area were still aware of the need to multiply the area by the mass of the capsule to find the energy.
+
+Question 8d.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 40 | 33 | 21 | 6 | 1.0
+Students were required to state that the gravitational potential energy is converted to kinetic energy as the capsule descends. The kinetic energy is then converted to heat/light/sound due to friction between the capsule and the Martian atmosphere.
+While most students correctly identified conversion of kinetic energy to other forms of energy, many did not identify what happened to the gravitational potential energy. Some students were aware that they needed to refer to the gravitational potential energy but could not adequately explain how it was reduced.
+Question 9a.
+Mark | 0 | 1 | 2 | Average
+% | 27 | 20 | 53 | 1.3
+The correct approach to this problem is to use conservation of energy.
+The ms can be cancelled.
+
+The most common error was to use . While this gives the same result as the conservation of energy approach it shows that students are not aware that the kinematics equations can only be used in situations where the acceleration is constant and that the shape of the track shows that the gradient, and hence the acceleration, will vary as the car travels down the slope. This is a similar misconception to that seen in Question 9c., where the acceleration also varied.
+Question 9b.
+Mark | 0 | 1 | 2 | Average
+% | 50 | 1 | 49 | 1.0
+The simplest way to start a consideration of forces is to state that at the top of the loop the centripetal force is provided by the gravitational force and the normal force from the track:
+
+For the car to just remain in contact, FN = 0. This means that the centripetal force should be provided by gravity alone. That is:
+
+Cancelling the ms yields:
+, as required.
+The most common error was to start with a rearranged form of the required formula (e.g. ) and simply rearrange it. The question required an initial consideration of forces.
+Question 9c.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 80 | 7 | 2 | 11 | 0.5
+
+Since 
+
+Cancelling the ms and gs gives:
+
+Since 
+
+Therefore, the height at C will be 12 m.
+This question was not well done. Some students substituted the velocity value from part a. into the equation given in part b.
+Question 9d.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 28 | 18 | 27 | 27 | 1.5
+The radius of the loop will have to decrease. Friction will cause the velocity to decrease and since the radius is related to the velocity by , if the velocity decreases the radius will have to decrease as well.
+Of the students who were awarded marks, all could articulate that the radius needed to decrease. Most could state that this was due to a reduction in velocity, but just over 25% were able to identify the mathematical relationship between velocity and radius.
+Question 10a.
+Mark | 0 | 1 | 2 | Average
+% | 28 | 30 | 42 | 1.2
+The technician is observing length contraction, which only occurs in the axis / direction of motion.
+The most common error was to refer to length dilation, suggesting that this area of study is confusing to a number of students.
+Question 10b.
+Mark | 0 | 1 | 2 | Average
+% | 31 | 12 | 57 | 1.3
+The first step was to calculate gamma from the relative velocity provided.
+
+If the spaceship is moving in the technician’s frame of reference, then they will observe contracted length. The proper length, L0, is found:
+
+The most common errors were to incorrectly calculate gamma or confuse proper and contracted length. While not a common error, students should know that gamma can never be less than one.
+Question 11
+Mark | 0 | 1 | 2 | Average
+% | 22 | 28 | 50 | 1.3
+Little or no light will be observed at point P. Any light that first passes through F1 will be polarised in the vertical plane. Since F2 only allows horizontally polarised light to pass through, the remaining light will be blocked.
+Responses that did not receive full marks included: 
+a generic description of polarisation with no reference to the question
+not being clear that the polarisation axes of F1 and F2 are perpendicular to each other and suggesting that F1 blocks half the light while F2 blocks the rest
+getting confused between the axes of polarisation. 
+Question 12a.
+Mark | 0 | 1 | 2 | Average
+% | 31 | 4 | 65 | 1.4
+Students were expected to apply Snell’s law:
+
+Errors in this question tended to be mathematical.
+Question 12b.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 36 | 31 | 18 | 16 | 1.2
+The expected approach was to first find the critical angle for the core/cladding interface.
+
+The angle of incidence is .
+Since the angle of incidence is below the critical angle, some light will be transmitted to the cladding.
+Some students applied Snell’s law again using the refractive indices and the 58˚ incident angle to get a refracted angle of 61˚. As this calculation works, the students used it as evidence that the incident angle was below the critical angle and that light would be transmitted. This approach was accepted.
+The most common error was to use the initial approach shown but compare the critical angle to 32˚ and use this as evidence that light would be transmitted. 
+Question 13a.
+Mark | 0 | 1 | 2 | Average
+% | 44 | 11 | 45 | 1.0
+The distance between two adjacent bright or dark bands is given by:
+
+The most common error was to simply divide 620 by 2.
+Question 13b.
+Mark | 0 | 1 | 2 | Average
+% | 31 | 25 | 44 | 1.2
+The experiment demonstrates interference. As interference is a property of waves, the experimental results support the wave model of light.
+There were two common errors. The first was to refer to diffraction rather than interference. While diffraction may be occurring at the slits, the effect on the screen is interference. Young’s experiment is a cornerstone experiment in Physics and students are expected to be familiar with it.
+The second common error was to simply copy a generic statement regarding interference from the A3 sheet. Students are unlikely to be awarded marks for generic statements copied from their A3 sheets.
+Question 14a.
+Mark | 0 | 1 | 2 | Average
+% | 87 | 1 | 12 | 0.3
+Students were required to demonstrate that while the truck is moving towards Chris the pitch will be constant and higher than 500 Hz, and while the truck is moving away from Chris the pitch is also constant but lower than 500 Hz. Students were not required to demonstrate the transition as the truck passed in front of Chris and most students drew a smooth transition that passed through 500 Hz in front of Chris.
+
+This question was poorly done, with a range of waveforms drawn suggesting students did not know how to represent the Doppler effect.
+Question 14b.
+Mark | 0 | 1 | Average
+% | 19 | 81 | 0.8
+The correct answer was the Doppler effect.
+Question 15
+Mark | 0 | 1 | 2 | 3 | Average
+% | 31 | 2 | 4 | 62 | 2.0
+The most appropriate method was to use:
+
+This question was generally well done, with the most common error being to divide  by .
+There were a number of students who knew that Planck’s constant is found from the gradient of a frequency vs energy graph and so sketched a graph with a y-intercept at  and an x-intercept at . The gradient calculation was the same as that shown above.
+Question 16
+Mark | 0 | 1 | 2 | Average
+% | 30 | 56 | 14 | 0.9
+The model supported is the particle model. The reasons that the student could give included, but were not limited to:
+one photon per electron interaction
+the first photon causes the release of the first photoelectron
+the wave model predicts an accumulation of energy over time.
+A lot of students correctly identified the particle model but then copied generic information regarding the photoelectric effect experiment. Of concern were the number of these responses that did not make any reference to the time delay finding. It was not clear whether this was because students did not understand the question or the results of the photoelectric effect experiment.
+Question 17a.
+Mark | 0 | 1 | Average
+% | 45 | 55 | 1.0
+
+The most common mathematical error was to divide  by . 
+Of interest was the number of students who demonstrated incorrect working and concluded with . It was not clear whether students had not checked that their working was correct or if they knew they were wrong. Even when the question instructions are to ‘show that’, students should still complete their calculations to ensure they are correct.
+Question 17b.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 76 | 19 | 0 | 5 | 0.4
+The correct approach was to combine  and .
+
+There are  photons striking the sail every second, so:
+
+The most common error was to omit the ‘×2’ in the first step due to the elastic collisions.
+Question 18a.
+Mark | 0 | 1 | Average
+% | 45 | 55 | 0.6
+
+There was no common error. 
+Question 18b.
+Mark | 0 | 1 | 2 | 3 | 4 | Average
+% | 74 | 6 | 3 | 2 | 16 | 0.8
+The width of the diffraction pattern can be found from the  ratio. The wavelength of the X-rays is found by:
+
+This gives a ratio of:
+
+The electrons, with a de Broglie wavelength of , will also have to have the same ratio of .
+
+More than half of the students did not attempt the question and 22 per cent attempted the problem but made no significant headway.
+These multi-step problems continue to pose a significant challenge for students. Only a small percentage of responses demonstrated a clear progression of thinking from beginning to end. The solution above uses signposting to guide the reader. Students are reminded that:
+the number of marks indicates the number of steps they will have to demonstrate
+the purpose of the question is to allow students to demonstrate the depth of their understanding.
+Question 19a.
+Mark | 0 | 1 | 2 | Average
+% | 47 | 7 | 46 | 1.0
+
+This corresponds to a transition from 8.9 eV to 6.7 eV. Students could either state the transition as shown or draw an arrow on Figure 16.
+The most common error was to correctly calculate 2.2 eV but then show it on the diagram as an upwards transition.
+Question 19b.
+Mark | 0 | 1 | 2 | Average
+% | 65 | 8 | 27 | 0.6
+There were 10 transitions. The transition from 9.8 eV to 4.9 eV has the same energy as the transition from 4.9 eV to 0 eV and therefore there will be nine spectral lines. Students could either state that there would be four transitions from the 9.8 eV level, three from the 8.9 eV level, two from the 6.7 eV level and one from the 4.9 eV level or they could draw arrows on the diagram.
+The most common error was to miscalculate the number of transitions.
+Question 20a.
+Mark | 0 | 1 | Average
+% | 14 | 86 | 0.9
+Students were required to state a reason why the data would be improved by repeated measurement. Acceptable responses included reducing uncertainty, improving reliability and reducing the effect of random error.
+Question 20b.
+Mark | 0 | 1 | Average
+% | 83 | 17 | 0.2
+The tension was due to the gravitational force on the washers.
+There were a number of incorrect responses. These included reference to the gravitational force on the stopper or the role of the string itself. The range of responses and poor results for this question suggested that few students had performed this experiment.
+Question 20c.
+Mark | 0 | 1 | 2 | 3 | Average
+% | 62 | 6 | 2 | 31 | 1.0
+ provides the centripetal force on the stopper.
+The centripetal force can be expressed as .
+Therefore, the relationship between them is expressed as .
+The most common error was to be unclear as to which mass was which and use lower-case m for both mass values. 
+Question 20d.
+Mark | 0 | 1 | 2 | 3 | 4 | Average
+% | 30 | 1 | 18 | 1 | 51 | 2.5
+The correct values for the table are shown below.
+Table 2
+Line number | Total mass of washers, M (kg) | Gravitational force acting on washers, Mg (N) | Average time for 20 rotations (s) | Period, T (s) | 1/T2 (s-2)
+1 | 0.30 | 3.0 | 14.0 | 0.70 | 2.04 
+2 | 0.36 | 3.6 | 12.8 | 0.64 | 2.44
+3 | 0.42 | 4.2 | 11.8 | 0.59 | 2.87
+4 | 0.48 | 4.8 | 11.0 | 0.55 | 3.30
+5 | 0.54 | 5.4 | 10.4 | 0.52 | 3.70
+The most common errors were to multiply the mass of the washers by 100 instead of 10 or to calculate the period as .
+Question 20e.
+Mark | 0 | 1 | 2 | 3 | 4 | Average
+% | 32 | 6 | 11 | 19 | 32 | 2.5
+An example of a correctly drawn graph is shown below.
+
+A significant number of students did not attempt to plot the graph. The most common errors were to mislabel the axes (e.g. 0, 2, 3, …) or to draw the uncertainty bars the wrong size, usually too small. The lines of best fit were generally drawn well even when the data was plotted incorrectly.
+Question 20f.
+Mark | 0 | 1 | 2 | Average
+% | 52 | 9 | 39 | 0.9
+Students were required to clearly demonstrate the correct method for calculating a gradient. For example:
+
+The most common errors were to use data points from the table when these did not lie on the line drawn by the student or to use a single point on the line and assume the line passed through the origin even when the line drawn by the student clearly did not pass through the origin.
+A significant number of students did not attempt this question and less than half scored full marks, suggesting that students lacked practical experience and the working with data that accompanies it.
+
+Question 20g.
+Mark | 0 | 1 | 2 | Average
+% | 85 | 2 | 13 | 0.3
+Students had already derived the relationship,  in part c. If this equation is expressed as  and compared to the graph, the gradient of the line is .
+
+Small variations in the gradient calculation led to small variations in the estimated mass, which was taken into account.
+Of concern was the very high number of ‘not attempted’ responses, which suggested that very few students understood how to use the data to estimate the mass of the stopper.

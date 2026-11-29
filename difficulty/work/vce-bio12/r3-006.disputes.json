@@ -1,0 +1,90 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-006.json",
+ "disputes": [
+  {
+   "id": "bio12a2-endex-13",
+   "a": {
+    "id": "bio12a2-endex-13",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Target site of ADH needs nephron detail; no pack statistic, common confusion of nephron regions."
+   },
+   "b": {
+    "id": "bio12a2-endex-13",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Direct recall of the ADH target site; distractors are other urinary structures."
+   }
+  },
+  {
+   "id": "bio12a2-srm-3",
+   "a": {
+    "id": "bio12a2-srm-3",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Role of medulla in the pathway; receptor vs modulator confusion is common, no pack statistic."
+   },
+   "b": {
+    "id": "bio12a2-srm-3",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Classifying the medulla as the modulator; receptor and effector confusion is likely."
+   }
+  },
+  {
+   "id": "bio12a2-srm-22",
+   "a": {
+    "id": "bio12a2-srm-22",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-mark definition of stimulus; no pack statistic."
+   },
+   "b": {
+    "id": "bio12a2-srm-22",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-line definition of stimulus."
+   }
+  },
+  {
+   "id": "bio12a2-srm-23",
+   "a": {
+    "id": "bio12a2-srm-23",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-mark modulator role; receptor/effector confusion possible, no pack statistic."
+   },
+   "b": {
+    "id": "bio12a2-srm-23",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-line role of the modulator; needs receiving information and signalling the effector."
+   }
+  },
+  {
+   "id": "bio12a2-thermo-2",
+   "a": {
+    "id": "bio12a2-thermo-2",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Vasoconstriction reduces heat loss; one clearly distinct correct answer."
+   },
+   "b": {
+    "id": "bio12a2-thermo-2",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Vasoconstriction reduces heat loss; the other options reverse the effect or name unrelated responses."
+   }
+  }
+ ]
+}

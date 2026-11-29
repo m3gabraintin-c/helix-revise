@@ -1,0 +1,49 @@
+{
+  "patches": {
+    "physics-2021-e1-Q19a": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 19a shows average mark 1.0 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    },
+    "physics-2021-e1-Q19b": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 19b shows average mark 0.6 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    },
+    "physics-2021-e1-Q20a": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 20a shows average mark 0.9 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    },
+    "physics-2021-e1-Q20b": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 20b shows average mark 0.2 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    },
+    "physics-2021-e1-Q20c": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 20c shows average mark 1.0 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    },
+    "physics-2021-e1-Q20d": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 20d shows average mark 2.5 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    },
+    "physics-2021-e1-Q20e": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 20e shows average mark 2.5 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    },
+    "physics-2021-e1-Q20f": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 20f shows average mark 0.9 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    },
+    "physics-2021-e1-Q20g": {
+      "verified": false,
+      "verified_by": "haiku",
+      "verify_note": "Local report Question 20g shows average mark 0.3 (matches mean_mark), but the source URL is not on vcaa.vic.edu.au: https://vcaa.vic.edu.au/Documents/exams/physics/2021/2021Physics-report.docx returns HTTP 404."
+    }
+  }
+}

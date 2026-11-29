@@ -1,0 +1,458 @@
+{
+ "items": [
+  {
+   "id": "specialist-1-1-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Converse identification; distractors are the inverse and contrapositive."
+  },
+  {
+   "id": "specialist-1-1-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive with inequalities; inverse-type distractor C and sign distractor D."
+  },
+  {
+   "id": "specialist-1-1-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negation of an implication; common error is option B (swapped implication)."
+  },
+  {
+   "id": "specialist-1-1-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Written converse and contrapositive with truth values and a counterexample."
+  },
+  {
+   "id": "specialist-1-1-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negating a universal quantifier; option B (≤) is a common near-miss."
+  },
+  {
+   "id": "specialist-1-1-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negating an existential quantifier with an equation; option B is a common error."
+  },
+  {
+   "id": "specialist-1-1-7",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Prime counterexample; only 2 is prime and even."
+  },
+  {
+   "id": "specialist-1-1-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Numerical counterexample to a square-root claim; students must compute."
+  },
+  {
+   "id": "specialist-1-1-9",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Euler polynomial needs computing each value; n=40 is the only composite option."
+  },
+  {
+   "id": "specialist-1-1-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Quantifier-order truth test; three of four options are false."
+  },
+  {
+   "id": "specialist-1-1-11",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vacuous truth of an implication; known but a classic trap."
+  },
+  {
+   "id": "specialist-1-1-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Disproof by one specific value; students must spot that n=3 works."
+  },
+  {
+   "id": "specialist-1-1-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Logical equivalence; contrapositive identified among four distractors."
+  },
+  {
+   "id": "specialist-1-1-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counterexample to a square-root claim; option B fails the hypothesis."
+  },
+  {
+   "id": "specialist-1-1-15",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-part truth of square/rectangle statement; converse and contrapositive needed."
+  },
+  {
+   "id": "specialist-1-1-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Negate an existential statement and judge truth via x²+1≥1."
+  },
+  {
+   "id": "specialist-1-1-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Translating a necessary condition; the converse (option B) is the common confusion."
+  },
+  {
+   "id": "specialist-1-1-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biconditional truth testing; counterexamples needed to reject the others."
+  },
+  {
+   "id": "specialist-1-1-19",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negation of a universal statement in context; option A is the common error."
+  },
+  {
+   "id": "specialist-1-1-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Disprove an inequality claim; needs negative a, often missed."
+  },
+  {
+   "id": "specialist-1-1-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negating two nested quantifiers; option C (wrong quantifier order) is a trap."
+  },
+  {
+   "id": "specialist-1-1-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counterexample must lie in (0,1); students test larger x and reject them."
+  },
+  {
+   "id": "specialist-1-1-23",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify the false implication; option B is the inverse of A."
+  },
+  {
+   "id": "specialist-1-1-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Written explanation of quantifier order with truth values."
+  },
+  {
+   "id": "specialist-1-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Standard irrational counterexample √2 and -√2; must be justified."
+  },
+  {
+   "id": "specialist-1-1-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negating nested quantifiers; restated form of the same negation skill."
+  },
+  {
+   "id": "specialist-1-2-1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Expanding (2k+1)² to the odd form; plausible algebra distractors."
+  },
+  {
+   "id": "specialist-1-2-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Product of consecutive integers is always even; recalled fact."
+  },
+  {
+   "id": "specialist-1-2-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Largest divisor of n(n+1)(n+2); the n=1 check excludes 12."
+  },
+  {
+   "id": "specialist-1-2-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Direct proof that the sum of two evens is even; routine written proof."
+  },
+  {
+   "id": "specialist-1-2-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Transitivity of divisibility; standard fact."
+  },
+  {
+   "id": "specialist-1-2-6",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sum of three consecutive integers is 3(n+1); option 6 fails at n=2."
+  },
+  {
+   "id": "specialist-1-2-7",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Algebra for the sum of two odd integers in 2(...) form."
+  },
+  {
+   "id": "specialist-1-2-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Parity of n²+n via n(n+1) or cases; routine proof."
+  },
+  {
+   "id": "specialist-1-2-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Factorising n³−n; correct factorisation must be recognised among wrong ones."
+  },
+  {
+   "id": "specialist-1-2-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parity claims for all n; distractors fail for specific n."
+  },
+  {
+   "id": "specialist-1-2-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Remainder of n² mod 3 for n=3k+2; algebra or testing needed."
+  },
+  {
+   "id": "specialist-1-2-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Divisibility proof from the definition; short written argument."
+  },
+  {
+   "id": "specialist-1-2-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Possible remainders of squares mod 4; needs even/odd case analysis."
+  },
+  {
+   "id": "specialist-1-2-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Divisibility of 5ⁿ−1 for all n; check n=1 and argue generally."
+  },
+  {
+   "id": "specialist-1-2-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Divisibility of 2k(2k+2) by 8; option 16 fails at k=1."
+  },
+  {
+   "id": "specialist-1-2-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Proof that 8 divides n²−1; k(k+1) even step often unjustified."
+  },
+  {
+   "id": "specialist-1-2-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Divisibility of a linear combination; only option B is a multiple of 3."
+  },
+  {
+   "id": "specialist-1-2-18",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conditions for a product of rationals; recognising b, d ≠ 0 as essential."
+  },
+  {
+   "id": "specialist-1-2-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Why the digit-sum test works; needs 10ᵏ−1 divisible by 9."
+  },
+  {
+   "id": "specialist-1-2-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Direct proof that odd times odd is odd by expanding (2a+1)(2b+1)."
+  },
+  {
+   "id": "specialist-1-2-21",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Opening line of a direct proof; option B is a contradiction opener."
+  },
+  {
+   "id": "specialist-1-2-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify the square that gives AM-GM; needs insight to choose (√a−√b)²."
+  },
+  {
+   "id": "specialist-1-2-23",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "N²+n+1 is odd for every n; distractors fail by testing or parity."
+  },
+  {
+   "id": "specialist-1-2-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Completing the square to prove positivity; standard multi-step writing."
+  },
+  {
+   "id": "specialist-1-2-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Factorisation and coprime argument for divisibility by 2 and 3."
+  },
+  {
+   "id": "specialist-1-2-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same proof as 1-2-25 in different notation."
+  },
+  {
+   "id": "specialist-1-3-1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Initial assumption in proof by contradiction; option B is a wrong assumption."
+  },
+  {
+   "id": "specialist-1-3-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Immediate deduction from p²=2q²; p² even implies p even."
+  },
+  {
+   "id": "specialist-1-3-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify the contradiction with lowest terms; conceptual recall."
+  },
+  {
+   "id": "specialist-1-3-4",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Full proof that √3 is irrational; multi-step with prime divisibility."
+  },
+  {
+   "id": "specialist-1-3-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive of 'n² even implies n even'; converse is a distractor."
+  },
+  {
+   "id": "specialist-1-3-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall Euclid's construction N = p1…pk + 1."
+  },
+  {
+   "id": "specialist-1-3-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conclusion from remainder 1; option A (N prime) is the common overreach."
+  },
+  {
+   "id": "specialist-1-3-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Contrapositive proof for squares; short written argument with n=2k."
+  }
+ ]
+}

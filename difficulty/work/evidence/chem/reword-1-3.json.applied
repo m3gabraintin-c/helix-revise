@@ -1,0 +1,137 @@
+{
+ "patches": {
+  "chem-2022-wr-Q8fii": {
+   "skill": "Naming two correct items from a list of possible answers for a fuel or energy question."
+  },
+  "chem-2022-wr-Q9a": {
+   "skill": "Stating the accurate meaning of flashpoint for a flammable substance."
+  },
+  "chem-2021-mc-Q1": {
+   "skill": "Distinguishing how a rechargeable battery behaves as a galvanic cell versus an electrolytic cell."
+  },
+  "chem-2021-mc-Q2": {
+   "skill": "Comparing the molecular polarity and size of biofuel and petroleum components."
+  },
+  "chem-2021-mc-Q3": {
+   "skill": "Understanding what lactose intolerance means in terms of digesting lactose."
+  },
+  "chem-2021-mc-Q4": {
+   "skill": "Telling systematic errors apart from random errors in repeated titrations."
+  },
+  "chem-2021-mc-Q6": {
+   "skill": "Identifying which protein structural levels are disrupted during denaturation."
+  },
+  "chem-2021-mc-Q8": {
+   "skill": "Predicting the products formed when a triglyceride undergoes hydrolysis."
+  },
+  "chem-2021-mc-Q10": {
+   "skill": "Using the electrochemical series to predict the reactions at each electrode of a metal cell."
+  },
+  "chem-2021-mc-Q11": {
+   "skill": "Matching a molecular structure to combined evidence from several spectroscopy techniques."
+  },
+  "chem-2021-mc-Q12": {
+   "skill": "Converting a given mass of butane into an amount in moles using molar mass."
+  },
+  "chem-2021-mc-Q13": {
+   "skill": "Tracking lead oxidation number changes at each electrode during lead-acid discharge."
+  },
+  "chem-2021-mc-Q15": {
+   "skill": "Relating the flashpoint of organic substances to the strength of forces between molecules."
+  },
+  "chem-2021-mc-Q21": {
+   "skill": "Writing electrode reactions for an electroplating cell and identifying anode and cathode."
+  },
+  "chem-2021-mc-Q23": {
+   "skill": "Reasoning about titre volumes when the titrant concentration is the same across samples."
+  },
+  "chem-2021-mc-Q24": {
+   "skill": "Identifying the energy profile diagram that shows the effect of a catalyst on activation energy."
+  },
+  "chem-2021-mc-Q27": {
+   "skill": "Reading concentration-time graphs to identify a change in conditions at a given time."
+  },
+  "chem-2021-mc-Q28": {
+   "skill": "Recalling which factors do and do not alter the value of an equilibrium constant."
+  },
+  "chem-2021-mc-Q29": {
+   "skill": "Applying the rules for connecting galvanic cells in series to get the intended voltage."
+  },
+  "chem-2021-wr-Q1a": {
+   "skill": "Comparing two energy sources on the timescale over which each one forms.",
+   "examiner_note": "A response covering only one of the two fuels could not earn this mark."
+  },
+  "chem-2021-wr-Q1bi": {
+   "skill": "Writing a balanced thermochemical equation with state symbols and enthalpy for methane combustion."
+  },
+  "chem-2021-wr-Q1bii": {
+   "skill": "Calculating an amount of biogas from a supplied energy value and a per-mole energy figure.",
+   "examiner_note": "Several candidates misread the stem and applied a given mass figure in the wrong place."
+  },
+  "chem-2021-wr-Q1ci": {
+   "skill": "Applying the specific heat relationship to find energy absorbed by water from a temperature change.",
+   "examiner_note": "Some candidates wrongly used the density of water in the energy calculation."
+  },
+  "chem-2021-wr-Q1cii": {
+   "skill": "Suggesting a plausible explanation for energy being lost to the surroundings in a calorimetry set-up."
+  },
+  "chem-2021-wr-Q2b": {
+   "skill": "Explaining two safety hazards linked to using a magnesium-sodium hybrid cell."
+  },
+  "chem-2021-wr-Q2c": {
+   "skill": "Justifying why an electrolyte must be molten for magnesium production by electrolysis.",
+   "examiner_note": "Several candidates missed the need for a molten electrolyte and justified their answer with unsuitable reasoning."
+  },
+  "chem-2021-wr-Q3a": {
+   "skill": "Defining an essential amino acid and explaining why it must come from the diet."
+  },
+  "chem-2021-wr-Q3bi": {
+   "skill": "Identifying the bond or atom group that marks a peptide linkage in a structure."
+  },
+  "chem-2021-wr-Q3c": {
+   "skill": "Explaining how conditions such as pH or temperature affect protein shape.",
+   "examiner_note": "A frequent error was assuming that acid alone automatically denatures a protein."
+  },
+  "chem-2021-wr-Q3dii": {
+   "skill": "Naming an unsaturated fatty acid from its structural description and justifying the choice.",
+   "examiner_note": "Candidates generally grasped the underlying concept but gave too little detail in their answers."
+  },
+  "chem-2021-wr-Q3e": {
+   "skill": "Describing two shared structural features of two carbohydrates built from glucose units.",
+   "examiner_note": "Many candidates did not clearly describe how the glucose units are joined in the two compounds."
+  },
+  "chem-2021-wr-Q4bii": {
+   "skill": "Drawing a reaction arrow correctly within a labelled box as instructed."
+  },
+  "chem-2021-wr-Q4d": {
+   "skill": "Calculating energy released from a measured quantity, giving the answer with correct units.",
+   "examiner_note": "Many candidates had the right number but wrong units."
+  },
+  "chem-2021-wr-Q5a": {
+   "skill": "Summing energy contributions from several components to find a total energy value.",
+   "examiner_note": "Performance was strong; the main slip was writing incorrect units in the answer."
+  },
+  "chem-2021-wr-Q5b": {
+   "skill": "Linking vitamin properties from the study design to their chemical behaviour, a weaker area for candidates.",
+   "examiner_note": "A frequent mistake was describing the denaturation of a vitamin."
+  },
+  "chem-2021-wr-Q5c": {
+   "skill": "Calculating moles of iodine from a known concentration and titre volume."
+  },
+  "chem-2021-wr-Q5d": {
+   "skill": "Giving one of two acceptable explanations for a result in a titration-based analysis."
+  },
+  "chem-2021-wr-Q6a": {
+   "skill": "Proposing reasonable synthesis routes for a target organic compound from given starting materials.",
+   "examiner_note": "Numerous candidates drew an incorrect halogenoalkane structure in place of the intended one."
+  },
+  "chem-2021-wr-Q6bi": {
+   "skill": "Writing one of several valid equations for producing an alcohol from a given reactant.",
+   "examiner_note": "The broad wording of 'sodium salt' caused some candidates to misidentify the reactant."
+  },
+  "chem-2021-wr-Q6bii": {
+   "skill": "Calculating percentage atom economy from the masses of desired product and reactants or products.",
+   "examiner_note": "Candidates could still earn marks here if their earlier equation was wrong but used consistently."
+  }
+ }
+}

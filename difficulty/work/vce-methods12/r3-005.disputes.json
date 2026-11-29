@@ -1,0 +1,215 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-005.json",
+ "disputes": [
+  {
+   "id": "methods12a3-fp-23",
+   "a": {
+    "id": "methods12a3-fp-23",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bi"
+    ],
+    "basis": "Three-mark first-principles derivative of a quadratic; a short expansion with few steps."
+   },
+   "b": {
+    "id": "methods12a3-fp-23",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bi"
+    ],
+    "basis": "Three-step expansion of 4(x+h)^2 with constant cancelling; algebra-prone."
+   }
+  },
+  {
+   "id": "methods12a3-fp-25",
+   "a": {
+    "id": "methods12a3-fp-25",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bi"
+    ],
+    "basis": "Three-mark first-principles evaluation at a point; substitution then limit with several steps."
+   },
+   "b": {
+    "id": "methods12a3-fp-25",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-1c"
+    ],
+    "basis": "Derive 2x-5 then evaluate at -2; sign errors with negative x are common."
+   }
+  },
+  {
+   "id": "methods12a3-fp-26",
+   "a": {
+    "id": "methods12a3-fp-26",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bi"
+    ],
+    "basis": "Three-mark cubic first-principles derivative; binomial expansion of a cube is the main demand."
+   },
+   "b": {
+    "id": "methods12a3-fp-26",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-5e"
+    ],
+    "basis": "Cubic binomial expansion with factor 2; more steps than the quadratic cases."
+   }
+  },
+  {
+   "id": "methods12a3-fp-32",
+   "a": {
+    "id": "methods12a3-fp-32",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q5"
+    ],
+    "basis": "Cubic gradient at x = -1 via a limit, MCQ; sign handling adds some risk."
+   },
+   "b": {
+    "id": "methods12a3-fp-32",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q11"
+    ],
+    "basis": "Cubic expansion at x=-1 with negative signs; gradient computation is error-prone."
+   }
+  },
+  {
+   "id": "methods12a3-fp-36",
+   "a": {
+    "id": "methods12a3-fp-36",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bi"
+    ],
+    "basis": "Four-mark binomial expansion of x^4 from first principles; many terms to manage."
+   },
+   "b": {
+    "id": "methods12a3-fp-36",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-5e"
+    ],
+    "basis": "Binomial expansion of (x+h)^4 is heavy for Year 11; 4 marks."
+   }
+  },
+  {
+   "id": "methods12a3-dp-12",
+   "a": {
+    "id": "methods12a3-dp-12",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bi"
+    ],
+    "basis": "Four-mark first-principles derivative with a linear term; several steps."
+   },
+   "b": {
+    "id": "methods12a3-dp-12",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-5e"
+    ],
+    "basis": "First principles for 3x^2-x with expansion and cancellation; 4 marks."
+   }
+  },
+  {
+   "id": "methods12a3-dp-25",
+   "a": {
+    "id": "methods12a3-dp-25",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q2"
+    ],
+    "basis": "Simplify a difference quotient for x^2; MCQ with the answer directly visible after expansion."
+   },
+   "b": {
+    "id": "methods12a3-dp-25",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q3"
+    ],
+    "basis": "Difference quotient for x^2 gives 2x+h; MCQ distractors help."
+   }
+  },
+  {
+   "id": "methods12a3-dp-31",
+   "a": {
+    "id": "methods12a3-dp-31",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "methods-2023-e2-1b"
+    ],
+    "basis": "Derivative of a quartic and solving for stationary x-values; same stationary-point skill, with three roots."
+   },
+   "b": {
+    "id": "methods12a3-dp-31",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-5e"
+    ],
+    "basis": "Factor 4x^3-8x and solve, including surd roots; 3 marks."
+   }
+  },
+  {
+   "id": "methods12a3-dp-36",
+   "a": {
+    "id": "methods12a3-dp-36",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-1b"
+    ],
+    "basis": "Find x-intercepts, then gradients at each; several steps with stationary-type differentiation."
+   },
+   "b": {
+    "id": "methods12a3-dp-36",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4bi"
+    ],
+    "basis": "Expand or product rule, intercepts 0 and 3, then gradients."
+   }
+  },
+  {
+   "id": "methods12a3-ts-3",
+   "a": {
+    "id": "methods12a3-ts-3",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q2"
+    ],
+    "basis": "Recognising a local minimum from a sign change of the gradient; conceptual MCQ with a clear definition."
+   },
+   "b": {
+    "id": "methods12a3-ts-3",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q6"
+    ],
+    "basis": "Gradient sign change from negative to positive defines a local minimum; conceptual."
+   }
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "batch": "difficulty/batches/specialist/r3-005.json",
+ "disputes": [
+  {
+   "id": "specialist-3-4-16",
+   "a": {
+    "id": "specialist-3-4-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e1-7",
+     "specialist-2018-e1-9a"
+    ],
+    "basis": "Three steps: find the missing cosine and sine from Pythagoras, then apply the sum formula."
+   },
+   "b": {
+    "id": "specialist-3-4-16",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e1-7",
+     "specialist-2023-e1-10a"
+    ],
+    "basis": "Written sin(A+B) needs cos A and sin B from acute-angle triangles before applying the formula, a few steps but routine."
+   }
+  },
+  {
+   "id": "specialist-3-4-17",
+   "a": {
+    "id": "specialist-3-4-17",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e1-7"
+    ],
+    "basis": "Needs the double-angle formula in reverse plus a special angle value."
+   },
+   "b": {
+    "id": "specialist-3-4-17",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-10a"
+    ],
+    "basis": "Recognising 2sin cos as sin 2x and evaluating sin(pi/4) is a one-step reverse double-angle with plausible distractors."
+   }
+  },
+  {
+   "id": "specialist-4-2-15",
+   "a": {
+    "id": "specialist-4-2-15",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2020-e1-8",
+     "specialist-2017-e1-2"
+    ],
+    "basis": "Conceptual check that the first step is division; a method choice rather than a calculation."
+   },
+   "b": {
+    "id": "specialist-4-2-15",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-1a"
+    ],
+    "basis": "Recognising that the degree of the numerator is not less than the denominator and that division comes first is a conceptual check."
+   }
+  }
+ ]
+}

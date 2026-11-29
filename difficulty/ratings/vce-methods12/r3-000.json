@@ -1,0 +1,1236 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-000.json",
+ "items": [
+  {
+   "id": "methods12a2-uc-30",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact values of three standard angles and a sum; the 2021 quadrant item at 31% is a harder skill, so the estimate sits above it.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-uc-31",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Sine equation on a closed interval with two solutions; the first mark is routine and the expected mean loses about a third of the second mark to missed solutions.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-uc-32",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Unit circle point with sign and quadrant reasoning across three quantities.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-uc-33",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sector arc and area with radian-degree conversion; no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-uc-34",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Three exact trig terms each needing quadrant and reference angle.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-uc-35",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Single exact value in quadrant 3 with a common sign error distractor.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-uc-36",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Negative-angle exact cosine; distractors reward sign confusion.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-uc-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Two exact values from a negative angle needing coterminal reduction.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-uc-38",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sector area inverted to find the angle, then arc length; no matching statistic.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-uc-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Sum of two exact values with surds; distractors are close in form.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude and period of a sine with vertical shift; same skill as verified MCQs.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Range of a reflected cosine with vertical shift; same skill, slightly harder reflection.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q1",
+    "methods-2022-mc-q1"
+   ],
+   "basis": "Period of a cosine with fractional coefficient; close match to verified period item.",
+   "judges": {
+    "a": [
+     86,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-4",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Three features (amplitude, midline, period) must all be read correctly, while the verified single-feature items sit at 77% and 92%; each distractor captures one error.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Count x-intercepts of a cosine over two periods; common off-by-one errors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Multi-part phase-shift and range analysis; translation sign is a frequent error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Five key points of a reflected cosine with period change; written shape description.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-8",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2d",
+    "methods-2023-e2-2a"
+   ],
+   "basis": "Tide model fitted from two extremes then an inequality over a domain; multi-step.",
+   "judges": {
+    "a": [
+     36,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-9",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Period of sine with x over a constant; the verified 2019 item of the same skill is 89% correct and this one asks only for the period.",
+   "judges": {
+    "a": [
+     84,
+     "medium"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-10",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude of a negative-coefficient sine; a single recall step.",
+   "judges": {
+    "a": [
+     84,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Smallest positive x-intercept of sin(2x) requires solving a sine zero.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Range of a scaled sine with downward shift; same skill as verified range item.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Maximum of a scaled cosine with shift; same skill, one extra step.",
+   "judges": {
+    "a": [
+     83,
+     "medium"
+    ],
+    "b": [
+     76,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Horizontal translation direction for a sine; direction is a common error.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-15",
+   "p": 47,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Find the smallest positive x for a maximum after a phase shift; multi-step.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-16",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Sine-to-cosine translation direction; conceptual and easily reversed.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Period of sine with a 4pi coefficient; same skill as the 89% item but with a pi coefficient that adds an error source.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-18",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Count cycles over a domain; requires period then division.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-19",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Dilation factor of a sine from its argument; same skill as verified dilation item.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Build a cosine rule from amplitude, period and maximum point.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Two periods of sine give four solutions; a verified counting-on-interval item sits at 29%, and counting one period is a common error.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-22",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q5"
+   ],
+   "basis": "Conceptual odd and even symmetry statement; distractors are plausible.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-23",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "First positive maximum requires solving x/2 = pi/2, one step beyond the 77% amplitude-and-period item; the pi/2 distractor catches unscaled answers.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Reverse problem across four options, each needing a period check; the coefficient inversion for sin(2 pi x) is the main trap.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-25",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Five key points of a scaled sine over two periods; written, three marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-26",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2a",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Rebuild a cosine rule from max, min and period; three linked steps.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-27",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q12",
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2h"
+   ],
+   "basis": "Cosine temperature model: period, extremes with times and a value at 6am.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-28",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2023-e2-5a",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Sequence of dilations and reflection, then period and range of the image.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-29",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Complete the square inside the cosine, then translation, period and range.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-30",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2a",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Find a and b from amplitude and period, then evaluate at pi/12.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Max, min and y-intercept of a phase-shifted cosine; maximum location is a common error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-32",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Range of a reflected sine with vertical shift, one mark.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-33",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude and period of a reflected cosine; the sign of the amplitude is the trap and the period needs division by pi/4, a step beyond the 77% item.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-34",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Range of a reflected, shifted sine; the verified 2017 range-with-vertical-shift item is 92%, and the sign flip adds one step.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-35",
+   "p": 43,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Reconstruct a sine rule from a point, max, min and period; several steps.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-sc-36",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2ai",
+    "methods-2022-e2-2aii",
+    "methods-2020-mc-q12"
+   ],
+   "basis": "Four-mark trig model: period, maximum, minimum and a substituted value; verified rabbit-model parts average about 90% and the clock-model MCQ is 45%, so the mean lands in the middle.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-sc-37",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2b",
+    "methods-2023-e2-2a"
+   ],
+   "basis": "Find a and b from a period and a point, with surd rationalisation.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-gs-c1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude, period and range of a scaled sine with shift; same skill as verified items.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of a tangent with a coefficient; close match to verified tangent period item.",
+   "judges": {
+    "a": [
+     67,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11",
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Asymptotes of a scaled tangent over a domain; needs period and shift.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Tangent x-intercepts after a phase shift; general-solution form is error prone.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11",
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Count tangent asymptotes in an open interval; off-by-one errors are common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Solve tan x = root 3 on a domain; two solutions in the correct quadrants.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-6",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Tangent period, asymptotes and intercepts after a shift, four marks.",
+   "judges": {
+    "a": [
+     32,
+     "medium"
+    ],
+    "b": [
+     28,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-7",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q19",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Solve tan(2x) = 1 over a domain, with a doubled argument to unwind.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-8",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit-circle explanation of a tangent asymptote; no matching statistic in the pack.",
+   "judges": {
+    "a": [
+     30,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-9",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of a tangent with a fractional coefficient.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-10",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1",
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Recall of the range of tan x; a single concept.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-11",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact tangent in quadrant 2 with sign and reciprocal-root forms.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-tan-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact tangent of a negative angle; sign and root form distractors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

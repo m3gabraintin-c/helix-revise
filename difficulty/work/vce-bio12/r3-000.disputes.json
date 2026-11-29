@@ -1,0 +1,173 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-000.json",
+ "disputes": [
+  {
+   "id": "bio12a1-ct-15",
+   "a": {
+    "id": "bio12a1-ct-15",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of typical animal cell diameter; no matching statistic in the pack."
+   },
+   "b": {
+    "id": "bio12a1-ct-15",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of typical animal cell size range; no verified evidence on this topic."
+   }
+  },
+  {
+   "id": "bio12a1-ct-18",
+   "a": {
+    "id": "bio12a1-ct-18",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q12"
+    ],
+    "basis": "Recall of which instrument resolves fine internal structures."
+   },
+   "b": {
+    "id": "bio12a1-ct-18",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall that electron microscopes resolve membranes and ribosomes; no verified evidence on this topic."
+   }
+  },
+  {
+   "id": "bio12a1-ct-20",
+   "a": {
+    "id": "bio12a1-ct-20",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of two named scientists and dates; no analogous statistic in the pack."
+   },
+   "b": {
+    "id": "bio12a1-ct-20",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of historical scientists and dates; distractors are other famous names; no verified evidence."
+   }
+  },
+  {
+   "id": "bio12a1-ct-22",
+   "a": {
+    "id": "bio12a1-ct-22",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q29"
+    ],
+    "basis": "Recall of the calibration tool for a microscope; distractors clearly unrelated."
+   },
+   "b": {
+    "id": "bio12a1-ct-22",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the stage micrometer for calibration; no verified evidence on this topic."
+   }
+  },
+  {
+   "id": "bio12a1-ct-23",
+   "a": {
+    "id": "bio12a1-ct-23",
+    "p": 25,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q4"
+    ],
+    "basis": "Two shapes, two SA and volume calculations and a comparison; several near-miss distractors."
+   },
+   "b": {
+    "id": "bio12a1-ct-23",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q4"
+    ],
+    "basis": "Comparing SA:V of a cube and a box needs two calculations; calculation MCQ analogue."
+   }
+  },
+  {
+   "id": "bio12a1-pe-2",
+   "a": {
+    "id": "bio12a1-pe-2",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q12"
+    ],
+    "basis": "Classifying a cell from a list of features; requires reasoning from no nucleus and plasmids."
+   },
+   "b": {
+    "id": "bio12a1-pe-2",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Classifying a cell with no membrane-bound organelles as a prokaryote; clear features."
+   }
+  },
+  {
+   "id": "bio12a1-pe-11",
+   "a": {
+    "id": "bio12a1-pe-11",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of plasmid function; distractors are clearly unrelated."
+   },
+   "b": {
+    "id": "bio12a1-pe-11",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Function of plasmids; several options sound plausible, no verified evidence."
+   }
+  },
+  {
+   "id": "bio12a1-pe-13",
+   "a": {
+    "id": "bio12a1-pe-13",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Explaining resolution differences between microscopes; wavelength reasoning is abstract."
+   },
+   "b": {
+    "id": "bio12a1-pe-13",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Explaining electron microscope resolution via wavelength; abstract physics link, no verified evidence."
+   }
+  },
+  {
+   "id": "bio12a1-pe-29",
+   "a": {
+    "id": "bio12a1-pe-29",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q10ci"
+    ],
+    "basis": "Three-mark multi-step magnification calculation with conversion; several steps where errors compound."
+   },
+   "b": {
+    "id": "bio12a1-pe-29",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q2c",
+     "biology-2020-e1-q10ci"
+    ],
+    "basis": "Three-mark total magnification and unit conversion calculation; multi-step analogue."
+   }
+  }
+ ]
+}

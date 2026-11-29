@@ -1,0 +1,130 @@
+{
+ "batch": "difficulty/batches/chem/r3-004.json",
+ "disputes": [
+  {
+   "id": "chem34a1-mbc-4",
+   "a": {
+    "id": "chem34a1-mbc-4",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q12",
+     "chem-2018-wr-Q2b"
+    ],
+    "basis": "Catalyst role is well covered, but the reversible-reaction twist (both directions, no change to ΔH) adds demand."
+   },
+   "b": {
+    "id": "chem34a1-mbc-4",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q24"
+    ],
+    "basis": "Catalyst energy profile item; the reversible-reaction twist adds demand."
+   }
+  },
+  {
+   "id": "chem34a1-mbc-5",
+   "a": {
+    "id": "chem34a1-mbc-5",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q2b"
+    ],
+    "basis": "Catalyst type vocabulary (heterogeneous) is extra demand beyond the pack's catalyst-role statistic."
+   },
+   "b": {
+    "id": "chem34a1-mbc-5",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No matching statistic; relies on terminology recall of catalyst types."
+   }
+  },
+  {
+   "id": "chem-3-3-13",
+   "a": {
+    "id": "chem-3-3-13",
+    "p": 72,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-wr-Q3bi"
+    ],
+    "basis": "Effect of temperature on K for an exothermic reaction matches the pack's K-change item (52)."
+   },
+   "b": {
+    "id": "chem-3-3-13",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-wr-Q3bi"
+    ],
+    "basis": "Predict change in K after a temperature change; related item scores 52%."
+   }
+  },
+  {
+   "id": "chem-3-4-2",
+   "a": {
+    "id": "chem-3-4-2",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-mc-Q14"
+    ],
+    "basis": "Temperature effect on rate and yield for an exothermic reaction matches the pack's temperature rate item (44)."
+   },
+   "b": {
+    "id": "chem-3-4-2",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "chem-2020-wr-Q1bi"
+    ],
+    "basis": "Temperature effect on an exothermic equilibrium; related item scores 65%."
+   }
+  },
+  {
+   "id": "chem-3-4-17",
+   "a": {
+    "id": "chem-3-4-17",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q1bii"
+    ],
+    "basis": "Economic reason for low pressure in the contact process goes beyond the pack's shift items."
+   },
+   "b": {
+    "id": "chem-3-4-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q1bi"
+    ],
+    "basis": "Practical reason for low pressure in the contact process; conceptual, related yield reasoning."
+   }
+  },
+  {
+   "id": "chem-3-4-18",
+   "a": {
+    "id": "chem-3-4-18",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q1bii"
+    ],
+    "basis": "Dilution shifts toward more dissolved particles; same shift area, but the dilution rule is less direct than the pack's items."
+   },
+   "b": {
+    "id": "chem-3-4-18",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "chem-2018-wr-Q7bii"
+    ],
+    "basis": "Predict equilibrium shift after dilution; concentration-change prediction scores 47%."
+   }
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-thermo-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-concept MCQ on evaporation; no close verified statistic."
+  },
+  {
+   "id": "bio12a2-thermo-5",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classification of behaviour and ectotherm type; distractors name similar categories."
+  },
+  {
+   "id": "bio12a2-thermo-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Recall-heavy 2-step hormone cascade (TRH, TSH, thyroxine) written as a description; similar hormone-pathway MCQ is 57%."
+  },
+  {
+   "id": "bio12a2-thermo-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark explanation chaining temperature detection to vasodilation; no close statistic."
+  },
+  {
+   "id": "bio12a2-thermo-8",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark stimulus-response model with two effectors; multi-part reasoning with no close statistic."
+  },
+  {
+   "id": "bio12a2-thermo-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of receptor location; the hypothalamus distractor is tempting."
+  },
+  {
+   "id": "bio12a2-thermo-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Sequencing a feedback response; the closest verified item is a hormone signal-pathway MCQ at 57%."
+  },
+  {
+   "id": "bio12a2-thermo-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Application of surface area and heat loss to an animal; plausible distractors on heat transfer."
+  },
+  {
+   "id": "bio12a2-thermo-12",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classifying huddling as a behavioural response; moderate abstraction."
+  },
+  {
+   "id": "bio12a2-thermo-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising a correct ectotherm statement among clearly false distractors."
+  },
+  {
+   "id": "bio12a2-thermo-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area to volume reasoning; common error of blaming metabolic rate."
+  },
+  {
+   "id": "bio12a2-thermo-15",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conduction in water versus air; a common everyday misconception is the main trap."
+  },
+  {
+   "id": "bio12a2-thermo-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fever set-point response with four linked effects; the correct option is the most complete."
+  },
+  {
+   "id": "bio12a2-thermo-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Link between water loss and reduced evaporative cooling; one distractor is close."
+  },
+  {
+   "id": "bio12a2-thermo-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negative feedback definition; the positive-feedback distractor is the main trap."
+  },
+  {
+   "id": "bio12a2-thermo-19",
+   "p": 95,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of normal core temperature."
+  },
+  {
+   "id": "bio12a2-thermo-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulation by trapped air is a familiar concept; distractors are clearly off-topic."
+  },
+  {
+   "id": "bio12a2-thermo-21",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "2-mark link from temperature to enzyme-controlled respiration; verified enzyme-temperature MCQ at 91% is an easier format."
+  },
+  {
+   "id": "bio12a2-thermo-22",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "2-mark denaturation explanation; a closely related enzyme-temperature MCQ at 91% and another at 78%."
+  },
+  {
+   "id": "bio12a2-thermo-23",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark explanation of insulation by fat in an unfamiliar marine context."
+  },
+  {
+   "id": "bio12a2-thermo-24",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step calculation of surface area and volume with a ratio; common slip in the ratio step."
+  },
+  {
+   "id": "bio12a2-thermo-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark explanation linking panting, evaporation and heat removal in an unfamiliar animal."
+  },
+  {
+   "id": "bio12a2-thermo-26",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark list of three adaptations; accessible recall but needs three distinct ideas."
+  },
+  {
+   "id": "vce-bio12-th-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negative-wording MCQ (which would NOT occur); requires full response recall."
+  },
+  {
+   "id": "bio12a2-bgr-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Source of a peptide hormone; similar peptide-hormone MCQ at 69%, with a simpler recall."
+  },
+  {
+   "id": "bio12a2-bgr-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Glucagon action on liver; same hormone-effect MCQ type at 57%, with a more familiar concept."
+  },
+  {
+   "id": "bio12a2-bgr-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Reading an after-meal glucose change and predicting hormone response; similar hormone-pathway MCQ at 57%."
+  },
+  {
+   "id": "bio12a2-bgr-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Negative-wording MCQ on insulin effects; similar hormone-pathway MCQ at 57%."
+  },
+  {
+   "id": "bio12a2-bgr-5",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Protein digestion explains why insulin is not effective as a tablet; no close statistic."
+  },
+  {
+   "id": "bio12a2-bgr-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "3-mark negative feedback sequence for glucose; similar hormone-pathway MCQ at 57%, but written multi-step recall."
+  },
+  {
+   "id": "bio12a2-bgr-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark role of liver in both directions; no close statistic."
+  },
+  {
+   "id": "bio12a2-bgr-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "2-mark explanation of glucose supply for fight-or-flight; closest written glucose-need item scores 45%."
+  },
+  {
+   "id": "bio12a2-bgr-9",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Set-point concept with a clear correct option; distractors are obviously wrong."
+  },
+  {
+   "id": "bio12a2-bgr-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Hormone receptor specificity explains opposite effects; receptor-related MCQ at 69%, with close distractors."
+  },
+  {
+   "id": "bio12a2-bgr-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Predict glucose effect of losing beta cells; similar hormone-pathway MCQ at 57%."
+  },
+  {
+   "id": "bio12a2-bgr-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Definition of insulin resistance; hormone-pathway MCQ at 57%, with a clear correct option."
+  },
+  {
+   "id": "bio12a2-bgr-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brain dependence on blood glucose; the concept is common in Year 11 materials."
+  },
+  {
+   "id": "bio12a2-bgr-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Facilitated diffusion and transporter number; written membrane-transport item scores 35%."
+  },
+  {
+   "id": "bio12a2-bgr-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Hormonal change during exercise requires applying two hormones together; similar hormone-pathway MCQ at 57%."
+  },
+  {
+   "id": "bio12a2-bgr-16",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a standard term (hyperglycaemia)."
+  },
+  {
+   "id": "bio12a2-bgr-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Term recall with a close distractor (lipolysis)."
+  },
+  {
+   "id": "bio12a2-bgr-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual comparison of hormones and nerve signals; distractors are clearly wrong."
+  },
+  {
+   "id": "bio12a2-bgr-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage decrease calculation; the 100% and 200% distractors are common slips."
+  },
+  {
+   "id": "bio12a2-bgr-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Location of a peptide hormone receptor; matching MCQ at 69%."
+  },
+  {
+   "id": "bio12a2-bgr-21",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the hepatic portal vein with a near-miss distractor (hepatic vein)."
+  },
+  {
+   "id": "bio12a2-bgr-22",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark definitions of two common terms."
+  },
+  {
+   "id": "bio12a2-bgr-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "2-mark link between exercise and glucose uptake in type 2 diabetes."
+  },
+  {
+   "id": "bio12a2-bgr-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step percentage increase calculation with working shown."
+  },
+  {
+   "id": "bio12a2-bgr-25",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark multi-step explanation of diabetic symptoms; no close statistic."
+  },
+  {
+   "id": "bio12a2-bgr-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "4-mark comparison of two hormones with triggers; closest multi-mark glucose item scores about 45%."
+  },
+  {
+   "id": "bio12a2-bgr-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "2-mark dual role of pancreas; closest written secretory-cell item scores about 55%."
+  },
+  {
+   "id": "bio12a2-bgr-28",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "1-mark reason for narrow glucose range; closest glucose-need written item scores 45% on 2 marks, so 1 mark is easier."
+  },
+  {
+   "id": "bio12a2-bgr-29",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explanation of hypoglycaemia risk from insulin overdose; no close statistic."
+  },
+  {
+   "id": "bio12a2-bgr-30",
+   "p": 32,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Osmotic reasoning for glycogen storage; uncommon for Year 11 and needs two linked ideas."
+  },
+  {
+   "id": "vce-bio12-bg-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Compares type 1 and type 2 diabetes; hormone-pathway MCQ at 57%, with a close distractor."
+  },
+  {
+   "id": "bio12a2-wb-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Location of ADH release; anterior versus posterior pituitary confusion is common."
+  },
+  {
+   "id": "bio12a2-wb-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Mechanism of ADH action; two options differ subtly in permeability wording."
+  },
+  {
+   "id": "bio12a2-wb-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Osmoreceptor location recall; baroreceptor distractor is the main trap."
+  },
+  {
+   "id": "bio12a2-wb-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Two-part prediction of ADH and urine after water intake; hormone-pathway MCQ at 57%."
+  },
+  {
+   "id": "bio12a2-wb-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Alcohol inhibits ADH, so a reversed-direction prediction; hormone-pathway MCQ at 57%."
+  }
+ ]
+}

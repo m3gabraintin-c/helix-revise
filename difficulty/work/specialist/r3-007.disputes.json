@@ -1,0 +1,239 @@
+{
+ "batch": "difficulty/batches/specialist/r3-007.json",
+ "disputes": [
+  {
+   "id": "specialist-5-1-5",
+   "a": {
+    "id": "specialist-5-1-5",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e1-1"
+    ],
+    "basis": "One-step exponential growth with initial value; MCQ, low demand, 4 options."
+   },
+   "b": {
+    "id": "specialist-5-1-5",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8b",
+     "specialist-2018-e1-8b",
+     "specialist-2019-e1-1"
+    ],
+    "basis": "Separable growth with initial condition and a two-step evaluation; no matched MCQ evidence."
+   }
+  },
+  {
+   "id": "specialist-5-1-7",
+   "a": {
+    "id": "specialist-5-1-7",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e1-1",
+     "specialist-2018-e1-8b"
+    ],
+    "basis": "Separate, integrate, apply IC, take positive square root; two steps."
+   },
+   "b": {
+    "id": "specialist-5-1-7",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8b"
+    ],
+    "basis": "Separable solve then evaluate a square root at a point; several algebra steps."
+   }
+  },
+  {
+   "id": "specialist-5-1-18",
+   "a": {
+    "id": "specialist-5-1-18",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2019-e1-1"
+    ],
+    "basis": "Separable exponential ODE with IC; answer reduces to y=x."
+   },
+   "b": {
+    "id": "specialist-5-1-18",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8b"
+    ],
+    "basis": "Separable with exponential split of e^(x-y); recognising y=x needs care."
+   }
+  },
+  {
+   "id": "specialist-5-2-6",
+   "a": {
+    "id": "specialist-5-2-6",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4c"
+    ],
+    "basis": "Carrying capacity from dN/dt=rN(K-N) form; direct read."
+   },
+   "b": {
+    "id": "specialist-5-2-6",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4c"
+    ],
+    "basis": "Carrying capacity read from the rN(1-N/K) form after a simple scaling."
+   }
+  },
+  {
+   "id": "specialist-5-2-8",
+   "a": {
+    "id": "specialist-5-2-8",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4f"
+    ],
+    "basis": "Conceptual: starting above K, population decreases toward K."
+   },
+   "b": {
+    "id": "specialist-5-2-8",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4f"
+    ],
+    "basis": "Qualitative behaviour from P0 greater than K; reasoning rather than a calculation."
+   }
+  },
+  {
+   "id": "specialist-5-2-12",
+   "a": {
+    "id": "specialist-5-2-12",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4a"
+    ],
+    "basis": "Match logistic solution to r and K; recognition with distractors."
+   },
+   "b": {
+    "id": "specialist-5-2-12",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4a"
+    ],
+    "basis": "Reverse-engineering the differential equation from a solution; needs rate structure."
+   }
+  },
+  {
+   "id": "specialist-5-2-15",
+   "a": {
+    "id": "specialist-5-2-15",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4d"
+    ],
+    "basis": "Evaluate logistic at t=5 with a calculator; one substitution, nearest whole number."
+   },
+   "b": {
+    "id": "specialist-5-2-15",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4d"
+    ],
+    "basis": "Numerical evaluation of a logistic model at t=5 with a calculator; distractors are plausible."
+   }
+  },
+  {
+   "id": "specialist-5-2-21",
+   "a": {
+    "id": "specialist-5-2-21",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e2-4ei"
+    ],
+    "basis": "Show maximum rate at K/2 via derivative; calculus proof, 1 mark."
+   },
+   "b": {
+    "id": "specialist-5-2-21",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "specialist-2019-e2-3biii"
+    ],
+    "basis": "Show a property of the rate by derivatives; matched to the exam skill of deriving a property."
+   }
+  },
+  {
+   "id": "specialist-5-3-1",
+   "a": {
+    "id": "specialist-5-3-1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e2-3e"
+    ],
+    "basis": "One Euler step: y1 = 1 + 0.1(0+1); single substitution."
+   },
+   "b": {
+    "id": "specialist-5-3-1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2018-e2-3e"
+    ],
+    "basis": "One Euler step with f=x+y at (0,1); a simple substitution, but Euler evidence is weak."
+   }
+  },
+  {
+   "id": "specialist-5-3-10",
+   "a": {
+    "id": "specialist-5-3-10",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8a"
+    ],
+    "basis": "Slope depends on x only means vertical-line segments are parallel; interpretive."
+   },
+   "b": {
+    "id": "specialist-5-3-10",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8a"
+    ],
+    "basis": "Vertical-line parallelism needs f depending only on x; a slope-field concept."
+   }
+  },
+  {
+   "id": "specialist-5-3-11",
+   "a": {
+    "id": "specialist-5-3-11",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8a"
+    ],
+    "basis": "Slope depends on y only means horizontal-line segments match; interpretive."
+   },
+   "b": {
+    "id": "specialist-5-3-11",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2017-e1-8a"
+    ],
+    "basis": "Horizontal-line constancy needs f depending only on y; a slope-field concept."
+   }
+  }
+ ]
+}

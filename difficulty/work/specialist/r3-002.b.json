@@ -1,0 +1,552 @@
+{
+ "items": [
+  {
+   "id": "specialist-2-1-17",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-2a"
+   ],
+   "basis": "z + z̄ = 2Re(z) is a one-line identity; the only same-area cite is a 90% verified complex relation check."
+  },
+  {
+   "id": "specialist-2-1-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-2a"
+   ],
+   "basis": "Solving z + 2z̄ = 6 − i needs real and imaginary parts equated; 2020 equating parts scored 83% but this MCQ needs conjugate handling."
+  },
+  {
+   "id": "specialist-2-1-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Polar form of −2i is a standard conversion; 2017 Cartesian-to-polar scored 80%, but the sign distractor 2cis(π/2) is a trap."
+  },
+  {
+   "id": "specialist-2-1-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a",
+    "specialist-2020-e1-3"
+   ],
+   "basis": "Polar to Cartesian at a non-standard angle is the reverse of 2017 Q4a (80%); 2020 polar work scored 53%."
+  },
+  {
+   "id": "specialist-2-1-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-2b"
+   ],
+   "basis": "Real part of a reciprocal needs rationalising; 2018 Cartesian conversion scored 70%, and the modulus distractor 1/√2 is common."
+  },
+  {
+   "id": "specialist-2-1-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Arg(−z) needs a shift by π into the principal range; argument-quadrant errors are the known trap (2017 Q4a 80%)."
+  },
+  {
+   "id": "specialist-2-1-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Modulus of a product of two complex numbers, each modulus computed separately; 2017 polar work scored 80%."
+  },
+  {
+   "id": "specialist-2-1-24",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e1-7b"
+   ],
+   "basis": "Product and power in polar form with de Moivre; same skill as 2019 Q7b (85%) at a close 1-mark demand."
+  },
+  {
+   "id": "specialist-2-1-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-3"
+   ],
+   "basis": "Quotient and power in Cartesian form; the 2020 quotient and power item scored 53% at 3 marks, this is a shorter version."
+  },
+  {
+   "id": "specialist-2-1-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Argument of a quotient needs separate arguments, subtraction and a quadrant check; MCQ distractors are close."
+  },
+  {
+   "id": "specialist-2-2-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-7b",
+    "specialist-2018-e1-2b"
+   ],
+   "basis": "(1+i)^8 by de Moivre is quick, though the 2019 report notes hand expansion cost time; MCQ."
+  },
+  {
+   "id": "specialist-2-2-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-7b"
+   ],
+   "basis": "(√3+i)^6 needs argument 6 times π/6 = π; MCQ with the 64i distractor."
+  },
+  {
+   "id": "specialist-2-2-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-7b"
+   ],
+   "basis": "De Moivre power of cis(π/12) to the 4th is a direct application; MCQ."
+  },
+  {
+   "id": "specialist-2-2-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Solving z^3 = −8 gives three roots in polar then Cartesian form; same skill as listing seventh roots of unity (2023, 60%)."
+  },
+  {
+   "id": "specialist-2-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-7c"
+   ],
+   "basis": "Smallest n making (1+i)^n real is an argument-multiples check; 2019 real-power question scored 40% written, MCQ is easier."
+  },
+  {
+   "id": "specialist-2-2-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-7c",
+    "specialist-2019-e1-7d"
+   ],
+   "basis": "Smallest n making (√3+i)^n purely imaginary is the same argument-multiples skill as 2019 Q7c (40%), MCQ format."
+  },
+  {
+   "id": "specialist-2-2-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Count of distinct fifth roots of a non-real number follows the n-roots result; 2023 roots-of-unity work scored 60%."
+  },
+  {
+   "id": "specialist-2-2-8",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Four fourth roots of a non-unit polar number need argument division and Cartesian conversion; harder than the 2023 seventh-roots list (60%)."
+  },
+  {
+   "id": "specialist-2-2-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Cube root of 8i checked from options; distractor 2i is not a root; MCQ with a cube-root check."
+  },
+  {
+   "id": "specialist-2-2-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2e"
+   ],
+   "basis": "Sum of n-th roots of unity is 0 is recall; 2023 z^7 − 1 factorisation scored 50% because division was left unfinished."
+  },
+  {
+   "id": "specialist-2-2-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2c"
+   ],
+   "basis": "Angle between adjacent 8th roots is 2π/8; 2023 plotting roots of unity scored 60% with sector-angle errors."
+  },
+  {
+   "id": "specialist-2-2-12",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e1-7b",
+    "specialist-2018-e1-2b"
+   ],
+   "basis": "De Moivre power of 1 − √3i to the 10th with argument reduction; same skill as 2019 Q7b (85%) and 2018 Q2b (70%), but one mark with long reduction."
+  },
+  {
+   "id": "specialist-2-2-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Fourth root of −16 chosen from options needs modulus and argument checks; the MCQ distractor 2+2i fails the check."
+  },
+  {
+   "id": "specialist-2-2-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2fi"
+   ],
+   "basis": "z^n + z^−n = 2cos(nθ) is a standard identity; 2023 root-sum trig form scored 50%."
+  },
+  {
+   "id": "specialist-2-2-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-2"
+   ],
+   "basis": "cos 3θ identity is recalled from de Moivre; 2023 cubed-argument question scored 50% at 3 marks."
+  },
+  {
+   "id": "specialist-2-2-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-2",
+    "specialist-2023-e2-2fii"
+   ],
+   "basis": "Expressing cos 4θ in cos θ needs a multi-step binomial expansion; 2023 cosine-sum work scored 10% when steps were not set out."
+  },
+  {
+   "id": "specialist-2-2-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-7b"
+   ],
+   "basis": "(2cis(π/8))^4 = 16i needs modulus and argument powers; MCQ."
+  },
+  {
+   "id": "specialist-2-2-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-2b"
+   ],
+   "basis": "z^−4 for z = 1 − i needs (1−i)^4 = −4 then reciprocal; 2018 power question scored 70% at 3 marks."
+  },
+  {
+   "id": "specialist-2-2-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-2b"
+   ],
+   "basis": "(−1 + √3i)^3 = 8 by de Moivre; MCQ with sign distractors."
+  },
+  {
+   "id": "specialist-2-2-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Square roots of −2 + 2√3i need polar form; 2017 quadratic over C scored 50% with quadratic-formula slips."
+  },
+  {
+   "id": "specialist-2-2-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Identify the non-solution of z^4 = 81 from ±3 and ±3i; MCQ with a quick check of each option."
+  },
+  {
+   "id": "specialist-2-2-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2a"
+   ],
+   "basis": "1 + ω + ω² = 0 is standard for cube roots of unity; 2023 root-of-unity check scored 60%."
+  },
+  {
+   "id": "specialist-2-2-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2dii"
+   ],
+   "basis": "Arguments of fifth roots of 32cis(π/2) need reduction by 2π; 2023 principal argument of a root scored 20%."
+  },
+  {
+   "id": "specialist-2-2-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2fi"
+   ],
+   "basis": "z^5 + z^−5 with z = cis(π/5) reduces to 2cos π = −2; 2023 root-sum trig form scored 50%."
+  },
+  {
+   "id": "specialist-2-2-25",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e1-7c"
+   ],
+   "basis": "Smallest n making (1−i)^n positive real, plus its value; same skill as 2019 Q7c (40%) at 1 mark, with the extra value step."
+  },
+  {
+   "id": "specialist-2-2-c1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Solve z^4 = −16 in Cartesian form, four roots with all sign combinations; same written root-finding skill as 2023 seventh roots (60%)."
+  },
+  {
+   "id": "specialist-2-3-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Conjugate root theorem for a real-coefficient polynomial is standard recall; 2017 cubic with complex root scored 70%."
+  },
+  {
+   "id": "specialist-2-3-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2ai"
+   ],
+   "basis": "Monic quadratic with roots 1 ± 2i by expansion; MCQ; 2019 roots-check scored 70%."
+  },
+  {
+   "id": "specialist-2-3-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Solve z² + 4z + 13 = 0 by formula; same skill as 2017 Q4b (50%) but MCQ format."
+  },
+  {
+   "id": "specialist-2-3-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Solve z² + 2z + 5 = 0 over C; same skill, written format and 1-mark demand as 2017 Q4b (50%) where formula slips were common."
+  },
+  {
+   "id": "specialist-2-3-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Factorise z² + 9 over C as a difference of squares with i; MCQ."
+  },
+  {
+   "id": "specialist-2-3-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Remainder when dividing by z − i needs P(i) evaluated with complex arithmetic; MCQ; 2017 cubic work scored 70%."
+  },
+  {
+   "id": "specialist-2-3-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "A real cubic must have a real root is conceptual; MCQ; 2017 cubic question scored 70%."
+  },
+  {
+   "id": "specialist-2-3-8",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Other roots of a real cubic given 1 − 2i; same skill and format as 2017 Q3 (70%), with the wrong-sign second root as the noted error."
+  },
+  {
+   "id": "specialist-2-3-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Factor z³ − z² + 4z − 4 with z = 1 then z² + 4; MCQ with close distractors."
+  },
+  {
+   "id": "specialist-2-3-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Substituting 2i gives a = 2 once imaginary parts cancel; MCQ."
+  },
+  {
+   "id": "specialist-2-3-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Divide out z = 1 then solve the quadratic; MCQ; 2017 cubic work scored 70%."
+  },
+  {
+   "id": "specialist-2-3-12",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Quadratic with complex coefficients solved by formula; same skill as 2017 Q4b (50%), harder because of the complex coefficient."
+  },
+  {
+   "id": "specialist-2-3-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2d"
+   ],
+   "basis": "Repeated root from zero discriminant with complex coefficient; 2019 quadratic with complex coefficients scored 15%; MCQ."
+  },
+  {
+   "id": "specialist-2-3-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Real coefficients force the conjugate root, giving b and c by sum and product; MCQ."
+  },
+  {
+   "id": "specialist-2-3-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Degree 4 over C has 4 roots with multiplicity is conceptual recall; cubic root-finding scored 70%."
+  },
+  {
+   "id": "specialist-2-3-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2e",
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Linear factors of z⁴ − 16 over C; 2023 factorisation check scored 50% from unfinished division."
+  },
+  {
+   "id": "specialist-2-3-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "z² = −16 gives ±4i; MCQ with ±4 and 16i distractors."
+  },
+  {
+   "id": "specialist-2-3-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b",
+    "specialist-2019-e2-2d"
+   ],
+   "basis": "Quadratic with complex coefficients, roots 1 and 2 + i; multi-step; 2019 complex-coefficient quadratic scored 15%."
+  },
+  {
+   "id": "specialist-2-3-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Factorise z³ + 8 into a real linear and real quadratic factor; MCQ with sign distractors."
+  },
+  {
+   "id": "specialist-2-3-20",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Find a, b and the third root of a real cubic from a complex root; same skill as 2017 Q3 (70%), but three linked parts raise demand."
+  },
+  {
+   "id": "specialist-2-3-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Conjugate factor of z − (1 − i) gives z² − 2z + 2; MCQ."
+  },
+  {
+   "id": "specialist-2-3-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3",
+    "specialist-2023-e2-2e"
+   ],
+   "basis": "Quartic from roots i and 1 + i needs conjugates and expansion; MCQ with close distractors."
+  },
+  {
+   "id": "specialist-2-3-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Degree 5 real polynomial with 2i and 3 − i has four non-real roots, so at least one real root; conceptual MCQ."
+  },
+  {
+   "id": "specialist-2-3-24",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Solve z² + 2iz + 3 = 0 with a complex coefficient; same skill as 2017 Q4b (50%)."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "patches": {
+    "chinese-sl-2023-written-2a": {
+      "examiner_note": "Only a small share of candidates captured the substitute activity that was announced near the end of the recording; fewer than one in six.",
+      "verified": true,
+      "verify_note": "Checked against 2023chineseSL-written-report.txt (Q2a commentary): the late-mentioned replacement activity was included by fewer than 15% of students, matching the entry. Marks = 4 is taken from the 2023 written exam paper (2023lang-chineseSL-w.txt, Section 1 Q2a line '4 marks'). That paper is not yet listed in index.json, so its VCAA URL is not recorded there; the report is indexed. The report gives no mean mark for Q2a, so mean_mark and pct_correct stay null."
+    }
+  }
+}

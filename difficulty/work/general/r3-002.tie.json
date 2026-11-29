@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "general-2-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3c",
+    "general-2024-e2-3d"
+   ],
+   "basis": "Judge B's medium confidence is right, but its cited item (MCQ slope reading, 73%) is a weak match. Judge A's low is wrong because verified written association-description items exist (2023 e2-3c at 60%, 2024 e2-3d at 80%). r=1 recognition is easy; the written link to positive slope is what costs marks, so 65 sits between the two judges."
+  },
+  {
+   "id": "general-2-2-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f",
+    "general-2023-e2-3d",
+    "general-2024-e2-3e"
+   ],
+   "basis": "Both judges called this low, but verified written regression-interpretation items exist (extrapolation 40%, intercept 40%, slope 60%). Those are same area and skill type, so medium applies. The item needs an abstract residual-minimisation argument, which is harder than those items, so 35 (Judge A) is the better estimate over Judge B's 20."
+  }
+ ]
+}

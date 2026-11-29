@@ -1,0 +1,100 @@
+{
+ "course": "vce-psych34",
+ "course_name": "Psychology (VCE · Units 3 & 4)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "vce-psych34-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A patient with amygdala damage (but intact hippocampi) hears a tone paired with a loud horn. Afterwards the patient can say the tone predicts the horn, but shows no fear response to the tone. This suggests:",
+   "options": [
+    "The hippocampus is needed for conditioned fear, while the amygdala supports explicit memory of the pairing",
+    "The cerebellum stores the conditioned fear response, so the amygdala is not involved at all",
+    "The amygdala is needed for conditioned fear, while the hippocampus supports explicit memory of the pairing",
+    "Fear conditioning is a form of explicit memory, so it depends on the hippocampus alone"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Compare the effects of one night of partial sleep deprivation on affective functioning and on cognitive functioning.",
+   "model_answer": "Affective: more irritability, mood swings and stronger negative emotional reactions; poorer emotional regulation. Cognitive: slower reaction time, poorer attention, concentration and decision-making.",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Dopamine is described as a neuromodulator rather than only a neurotransmitter because it:",
+   "options": [
+    "Can affect many neurons at once and alter their responsiveness over a longer period",
+    "Is always inhibitory, so it reduces the firing of every neuron that it reaches",
+    "Only acts on one post-synaptic neuron, so its effects are very precise",
+    "Is produced only in the gut, so it reaches the brain through the blood"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Researchers recruit 40 volunteers from their own university's gym to study exercise and stress. The main limitation of this sample is that:",
+   "options": [
+    "It is a convenience sample that may not represent the population of interest",
+    "It is too large, so differences between participants are hidden by the average",
+    "It removes all extraneous variables, so the results cannot be generalised",
+    "It is a stratified sample, so every subgroup of the population is over-represented"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain the difference between stress (a response) and a stressor, and how the transactional model explains why two people respond differently to the same stressor.",
+   "model_answer": "A stressor is the event or situation; stress is the psychological and physiological response. In the transactional model, people appraise the stressor differently (primary appraisal) and judge their resources differently (secondary appraisal), so their stress responses differ.",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Which ethical concept is best shown when a researcher designs a study so that the benefits outweigh the risks and harm is minimised?",
+   "options": [
+    "Beneficence",
+    "Justice",
+    "Integrity",
+    "Respect"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Shift workers often have poorer sleep. Which recommendation best uses zeitgebers to help?",
+   "options": [
+    "Bright light just before sleeping during the day, to signal to the SCN that sleep should begin",
+    "Eating large meals just before sleep, so that digestion helps the body relax and fall asleep",
+    "Changing sleep times every day, so the body does not settle into any one fixed rhythm",
+    "Bright light during the night shift and dark, blackout conditions when sleeping during the day"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

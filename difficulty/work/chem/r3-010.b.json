@@ -1,0 +1,555 @@
+{
+ "items": [
+  {
+   "id": "chem-6-1-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Standard bromine doublet recognition, but the 3:1 chlorine distractor and isotope-abundance reasoning are where students slip; no close MCQ match."
+  },
+  {
+   "id": "chem-6-1-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7ci"
+   ],
+   "basis": "Simple fragment identification of CH3+ at m/z 15; common fragment, distractors are less familiar ions."
+  },
+  {
+   "id": "chem-6-1-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bii"
+   ],
+   "basis": "Requires subtracting 15 from M and recognising loss of a methyl radical; one reasoning step."
+  },
+  {
+   "id": "chem-6-1-7",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bi"
+   ],
+   "basis": "Molecular ion m/z is the molar mass; one arithmetic step, very accessible."
+  },
+  {
+   "id": "chem-6-1-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7ci"
+   ],
+   "basis": "CH2OH+ at m/z 31 must be recognised over the CH3CH2+ distractor; a commonly missed fragment."
+  },
+  {
+   "id": "chem-6-1-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7ci"
+   ],
+   "basis": "Needs the mass-loss logic for C3H7+ at 43; the CH4-loss distractor looks plausible."
+  },
+  {
+   "id": "chem-6-1-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q29"
+   ],
+   "basis": "Conceptual point about detection of ions only; verified ionisation item is close in area but not in skill."
+  },
+  {
+   "id": "chem-6-1-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bii"
+   ],
+   "basis": "Base peak identification at 43 as CH3CO+; the CH3+ distractor is tempting."
+  },
+  {
+   "id": "chem-6-1-12",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q7aii"
+   ],
+   "basis": "Same skill as the verified M+1 item (13C isotope peak one unit above M+); MCQ format keeps it accessible."
+  },
+  {
+   "id": "chem-6-1-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bi"
+   ],
+   "basis": "Requires matching M=60 to propan-1-ol with the other options ruled out by molar mass; two-step reasoning."
+  },
+  {
+   "id": "chem-6-1-14",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7c"
+   ],
+   "basis": "Multi-step: pentan-3-one base peak at 57 requires working out fragment structures for several ketones."
+  },
+  {
+   "id": "chem-6-1-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7ciii"
+   ],
+   "basis": "Distractors differ only in radical and charge notation, which catches careless candidates."
+  },
+  {
+   "id": "chem-6-1-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7ci"
+   ],
+   "basis": "COOH+ at m/z 45 must be picked over closer-looking fragment ions; requires knowing acid fragmentation."
+  },
+  {
+   "id": "chem-6-1-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7b"
+   ],
+   "basis": "Requires combining M=74 with fragments 45 and 29 to rule out other acids and alcohols; several steps."
+  },
+  {
+   "id": "chem-6-1-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bi"
+   ],
+   "basis": "Conceptual: isomers share molecular formula and molecular ion m/z; the distractors are easily dismissed."
+  },
+  {
+   "id": "chem-6-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bi"
+   ],
+   "basis": "Short written explanation of an unstable molecular ion; one mark, standard idea."
+  },
+  {
+   "id": "chem-6-1-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Simple m/z calculation plus naming an example compound; the naming part is open-ended."
+  },
+  {
+   "id": "chem-6-1-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7ciii"
+   ],
+   "basis": "Needs the ion and a fragmentation equation; the equation is less familiar."
+  },
+  {
+   "id": "chem-6-1-22",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q5ci",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Same skill as the verified isotope-peak items, which had very low mean marks; the 3:1 chlorine ratio plus explanation is still demanding."
+  },
+  {
+   "id": "chem-6-1-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7d"
+   ],
+   "basis": "Requires identifying CHO+ and the lost CH3 radical; neutral species must be named as well as the ion."
+  },
+  {
+   "id": "chem-6-1-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bii"
+   ],
+   "basis": "Two fragments to identify from M=72; the 57 ion needs a loss-of-CH3 step."
+  },
+  {
+   "id": "chem-6-1-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q29",
+    "chem-2021-wr-Q9bii"
+   ],
+   "basis": "Outline of the instrument sequence; standard content but must be stated in order, and the verified ordering item was weak."
+  },
+  {
+   "id": "chem34a3-ms-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bi"
+   ],
+   "basis": "Definition of the molecular ion; MCQ with one clearly wrong distractor per option."
+  },
+  {
+   "id": "chem34a3-ms-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Chlorine 3:1 pattern at 64/66 recognised, then picking chloroethane from the four options; isotope-abundance evidence is weak."
+  },
+  {
+   "id": "chem34a3-ms-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bii"
+   ],
+   "basis": "Base peak at 43 is CH3CO+ but CH3CO and C2H5+ are attractive distractors."
+  },
+  {
+   "id": "chem34a3-ms-4",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q7aii"
+   ],
+   "basis": "Same skill as the verified M+1 peak item (13C one unit above M); recognised pattern, MCQ format."
+  },
+  {
+   "id": "chem34a3-ms-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7c",
+    "chem-2021-wr-Q7b"
+   ],
+   "basis": "Needs M=60 and fragments 45 and 15 to pick ethanoic acid over methyl methanoate and propanal; multi-step."
+  },
+  {
+   "id": "chem34a3-ms-6",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q3bi"
+   ],
+   "basis": "Same skill as verified molecular ion interpretation (2 marks); two points needed, the second on fragmentation."
+  },
+  {
+   "id": "chem34a3-ms-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q5ci",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Bromine 1:1 doublet plus identifying C2H5+ for 3 marks; same isotope skill as verified items with very low mean marks."
+  },
+  {
+   "id": "chem34a3-ms-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7c",
+    "chem-2018-wr-Q3biii"
+   ],
+   "basis": "Three-mark justification across several fragments, with propanal ruled out by the absent 29 peak; multi-step reasoning."
+  },
+  {
+   "id": "chem-6-1-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "3:1 M and M+2 pattern indicates one chlorine; recognition from four options, weak isotope evidence."
+  },
+  {
+   "id": "chem-6-2-1",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q3a"
+   ],
+   "basis": "Same skill as verified IR bond identification (90% mean); broad O-H band is a standard recall item."
+  },
+  {
+   "id": "chem-6-2-2",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Same skill as the verified principle-of-IR item (low mean); the dipole-change condition is conceptual and the distractors are plausible."
+  },
+  {
+   "id": "chem-6-2-3",
+   "p": 88,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q3a",
+    "chem-2020-mc-Q21"
+   ],
+   "basis": "Matching 1715 cm-1 to C=O is the most standard IR recall; verified peak-to-bond MCQ is a close match."
+  },
+  {
+   "id": "chem-6-2-4",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q8a"
+   ],
+   "basis": "Same skill as verified IR-based alcohol/acid identification; needs both C=O and broad O-H features."
+  },
+  {
+   "id": "chem-6-2-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Fingerprint region for matching a reference spectrum is conceptual; the principle of IR evidence was weak."
+  },
+  {
+   "id": "chem-6-2-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Higher wavenumber means higher frequency and energy; wavelength versus wavenumber confusion is common."
+  },
+  {
+   "id": "chem-6-2-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Energy absorbed goes into vibrational energy; one of four options is clearly wrong."
+  },
+  {
+   "id": "chem-6-2-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8e",
+    "chem-2020-wr-Q8b"
+   ],
+   "basis": "Requires knowing excess dichromate gives the acid and reading the new C=O and broad O-H bands; the N-H distractor is easy to exclude."
+  },
+  {
+   "id": "chem-6-2-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Recognising N2 as IR-inactive (no dipole change) is a standard fact; CO2 and H2O are the common wrong picks."
+  },
+  {
+   "id": "chem-6-2-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8c"
+   ],
+   "basis": "Several absorptions must be combined to rule out the carbonyl compounds and identify an alkene."
+  },
+  {
+   "id": "chem-6-2-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7b"
+   ],
+   "basis": "Requires seeing that both have C=O and only the acid has a broad O-H band; the comparison has to be made explicitly."
+  },
+  {
+   "id": "chem-6-2-12",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q3a",
+    "chem-2020-mc-Q21"
+   ],
+   "basis": "Same skill as verified IR-band-to-bond matching; N-H band at 3350-3500 is a standard recall item."
+  },
+  {
+   "id": "chem-6-2-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Reading transmittance convention is a conceptual detail; students confuse upward and downward peaks."
+  },
+  {
+   "id": "chem-6-2-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Explanation of the wavenumber difference via bond strength; the correct option is clear but the reasoning is abstract."
+  },
+  {
+   "id": "chem-6-2-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8b"
+   ],
+   "basis": "Comparing a ketone to an alcohol needs the C=O band and absence of broad O-H; two features to contrast."
+  },
+  {
+   "id": "chem-6-2-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8c"
+   ],
+   "basis": "Requires recognising that fingerprint comparison is needed to separate isomers; the other options are plausible but wrong."
+  },
+  {
+   "id": "chem-6-2-17",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q3a"
+   ],
+   "basis": "Same skill as verified IR bond identification; C-H stretching is a standard recall item."
+  },
+  {
+   "id": "chem-6-2-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ai",
+    "chem-2021-mc-Q8"
+   ],
+   "basis": "Hydrolysis products of an ester; students may think the C=O band disappears, but ethanoic acid still has one."
+  },
+  {
+   "id": "chem-6-2-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8b"
+   ],
+   "basis": "Explanation of broad O-H via hydrogen bonding; the mechanism is required, not only the observation."
+  },
+  {
+   "id": "chem-6-2-20",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q8a"
+   ],
+   "basis": "Same skill as verified IR-based alcohol identification; must contrast O-H and C=O bands in a described method."
+  },
+  {
+   "id": "chem-6-2-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Explaining IR activity of a non-polar molecule through dipole change during vibration is conceptually hard; principle evidence was weak."
+  },
+  {
+   "id": "chem-6-2-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Fingerprint use in analysis: unique absorption pattern matched to reference spectra; standard but needs a clear explanation."
+  },
+  {
+   "id": "chem-6-2-23",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Same skill as verified secondary-alcohol oxidation product item (low mean); must name propanone and two IR changes."
+  },
+  {
+   "id": "chem-6-2-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3ci",
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "One limitation (no molecular mass or skeleton information); accessible but the answer must be specific."
+  },
+  {
+   "id": "chem-6-2-25",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Same skill as verified principle-of-IR item (25%); quantised vibrational levels must be explained, which is demanding."
+  },
+  {
+   "id": "chem34a3-ir-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Absorption causes bond vibration; the correct option is clear from the principle of IR."
+  },
+  {
+   "id": "chem34a3-ir-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8b",
+    "chem-2020-mc-Q21"
+   ],
+   "basis": "Broad O-H plus sharp C=O near 1710 identifies a carboxylic acid; butanal and the alcohol are the distractors."
+  },
+  {
+   "id": "chem34a3-ir-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8e"
+   ],
+   "basis": "Partial oxidation: must recognise both the aldehyde C=O and the leftover broad O-H band; verified oxidation-product evidence was low."
+  },
+  {
+   "id": "chem34a3-ir-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10b"
+   ],
+   "basis": "Fingerprint region definition: the unique pattern option is clear, though the principle evidence was weak."
+  }
+ ]
+}

@@ -1,0 +1,823 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-5-3-13",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "The RMS value of an alternating voltage is best described as",
+   "options": [
+    "the average value of the voltage over one cycle",
+    "the maximum value of the voltage",
+    "half the peak-to-peak voltage",
+    "the steady DC voltage that would deliver the same average power to a resistor"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-14",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "A sinusoidal AC voltage with a peak of 20 V is applied across a 10 Ω resistor. What is the average power dissipated?",
+   "options": [
+    "40 W",
+    "28 W",
+    "20 W",
+    "14 W"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-15",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "A generator has a 100-turn coil of area 0.020 m² in a 0.50 T field, rotating at 25 revolutions per second. What is the average emf during a quarter turn starting from the position where the plane is perpendicular to the field?",
+   "options": [
+    "100 V",
+    "25 V",
+    "50 V",
+    "1.0 V"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-16",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "written",
+   "prompt": "A 2400 W electric kettle is connected to the 230 V RMS mains. Calculate the RMS current and the resistance of the heating element.",
+   "model_answer": "I_{RMS} = P/V_{RMS} = 2400/230 ≈ 10.4 A. R = V_{RMS}²/P = 230²/2400 ≈ 22.0 Ω.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-17",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "A coil rotates at constant speed in a uniform magnetic field. The average emf over one complete revolution is",
+   "options": [
+    "zero",
+    "equal to the peak emf",
+    "equal to the RMS emf",
+    "equal to half the peak emf"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-18",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "In a generator, the brushes",
+   "options": [
+    "reverse the current direction every half turn",
+    "produce the magnetic field",
+    "increase the speed of rotation",
+    "provide a sliding electrical contact between the rotating coil and the external circuit"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-19",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "The output of a simple single-coil DC generator with a split-ring commutator is best described as",
+   "options": [
+    "a constant, steady voltage",
+    "a series of half-sine pulses, all of the same polarity",
+    "a sinusoidal voltage that alternates in polarity",
+    "a square wave alternating in polarity"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-20",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "written",
+   "prompt": "Explain the difference between the output of a generator fitted with slip rings and one fitted with a split-ring commutator.",
+   "model_answer": "Slip rings keep each end of the coil connected to the same external terminal, so the output current reverses every half turn (AC). A split-ring commutator swaps the connections every half turn, so the output always has the same polarity (varying DC).",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-21",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "A wind turbine's generator becomes harder to turn when a load is connected to it. This is because",
+   "options": [
+    "the current in the coil experiences a magnetic force that opposes its rotation",
+    "the coil's resistance increases when current flows",
+    "the magnetic field disappears when current flows",
+    "friction in the brushes increases with current"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-22",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "Large alternators in Victorian power stations rotate an electromagnet inside stationary output coils. A key advantage of this design is that",
+   "options": [
+    "it produces DC without a commutator",
+    "it does not need a magnetic field",
+    "the large output current does not need to pass through sliding contacts",
+    "it eliminates the need for a turbine"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-23",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "An AC supply has a peak voltage of 340 V. What is its RMS voltage?",
+   "options": [
+    "240 V",
+    "481 V",
+    "170 V",
+    "340 V"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-24",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "written",
+   "prompt": "A 50-turn coil of area 0.030 m² is in a uniform 0.20 T field, with its plane perpendicular to the field. It rotates through half a turn in 0.010 s. Calculate the average emf.",
+   "model_answer": "After half a turn the flux reverses, so ΔΦ = 2BA = 2 × 0.20 × 0.030 = 0.012 Wb per turn. ε = NΔΦ/Δt = 50 × 0.012 / 0.010 = 60 V.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-25",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "written",
+   "prompt": "Explain why RMS values, rather than peak values, are used to rate AC appliances and supplies.",
+   "model_answer": "The RMS value gives the equivalent DC value that delivers the same average power to a resistor, so power can be calculated directly with P = V_{RMS} I_{RMS}. Peak values would overstate the average power, since the voltage is only at its peak for an instant.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-3-c1",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Generators, alternators and AC/RMS",
+   "type": "mcq",
+   "prompt": "An alternator produces a peak voltage of 340 V. Its rotation speed is then doubled. Which statement is correct?",
+   "options": [
+    "The RMS voltage stays 240 V and the frequency doubles",
+    "The peak voltage stays 340 V and the frequency doubles",
+    "The peak voltage becomes 680 V and the frequency doubles",
+    "The peak voltage becomes 680 V and the frequency is unchanged"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-1",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "An ideal transformer has 1150 turns on its primary and 60 turns on its secondary. It is connected to the 230 V RMS mains. What is the secondary voltage?",
+   "options": [
+    "12 V",
+    "4.4 × 10³ V",
+    "2.4 V",
+    "24 V"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-2",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "A transformer will not work if its primary is connected to a steady DC supply because",
+   "options": [
+    "a steady current produces a constant flux, so no emf is induced in the secondary",
+    "DC cannot flow through copper coils",
+    "the iron core is demagnetised by DC",
+    "DC flows only in the secondary coil"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-3",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "An ideal step-up transformer has a turns ratio of 1 : 20 (primary : secondary). The primary current is 50 A. What is the secondary current?",
+   "options": [
+    "1000 A",
+    "50 A",
+    "2.5 A",
+    "0.40 A"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-4",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "written",
+   "prompt": "Explain how a transformer produces an alternating voltage in its secondary coil.",
+   "model_answer": "An alternating current in the primary coil produces a changing magnetic flux in the iron core. The core carries this changing flux through the secondary coil, and by Faraday's law the changing flux induces an alternating emf in the secondary.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-5",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "Transformer cores are made from thin laminated sheets of soft iron, insulated from each other, in order to",
+   "options": [
+    "increase the turns ratio",
+    "prevent the core from becoming magnetised",
+    "reduce energy losses due to eddy currents",
+    "allow the transformer to work with DC"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-6",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "The power lost as heat in a transmission line carrying current I with total resistance R is",
+   "options": [
+    "V²/R using the transmission voltage",
+    "VI using the transmission voltage",
+    "I²R",
+    "IR"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-7",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "A power station transmits 10 MW. If the transmission voltage is increased from 20 kV to 200 kV, the power lost in the lines is",
+   "options": [
+    "reduced to 1/10 of its original value",
+    "unchanged",
+    "increased 100 times",
+    "reduced to 1/100 of its original value"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-8",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "written",
+   "prompt": "A substation transformer steps 66 kV down to 11 kV. The primary has 1800 turns. Calculate the number of secondary turns, assuming an ideal transformer.",
+   "model_answer": "N_{s} = N_{p} × V_{s}/V_{p} = 1800 × 11/66 = 300 turns.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-9",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "500 kW of power is transmitted at 10 kV along lines with a total resistance of 4.0 Ω. What is the power lost in the lines?",
+   "options": [
+    "200 W",
+    "2.5 kW",
+    "25 MW",
+    "10 kW"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-10",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "500 kW of power is sent at 10 kV along lines with a total resistance of 4.0 Ω. What is the voltage at the load end of the lines?",
+   "options": [
+    "10 kV",
+    "9.6 kV",
+    "9.8 kV",
+    "200 V"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-11",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "A student calculates the power loss in a transmission line using P = V²/R with V equal to the 10 kV transmission voltage. This is incorrect because",
+   "options": [
+    "V²/R only applies to DC circuits",
+    "the formula should be V/R²",
+    "the 10 kV is not the voltage across the line resistance; only the much smaller voltage drop across the lines should be used",
+    "the power loss does not depend on resistance"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-12",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "written",
+   "prompt": "Explain why electricity is transmitted at very high voltages over long distances.",
+   "model_answer": "For a given power, P = VI, so a higher voltage means a smaller current. The power lost as heat in the lines is P_{loss} = I²R, so reducing the current greatly reduces losses (halving the current reduces losses by a factor of 4).",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-13",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "An ideal transformer has 4800 turns on its primary. It converts 240 V RMS to 12 V RMS. How many turns are on the secondary?",
+   "options": [
+    "96 000",
+    "240",
+    "400",
+    "120"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-14",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "An ideal transformer supplies 60 W to a 12 V lamp. The primary is connected to 240 V RMS. What is the primary current?",
+   "options": [
+    "5.0 A",
+    "20 A",
+    "0.050 A",
+    "0.25 A"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-15",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "Transformer cores are made of soft iron mainly because soft iron",
+   "options": [
+    "is easily magnetised and concentrates the changing flux so it links both coils",
+    "is a good electrical conductor that carries current between the coils",
+    "stays permanently magnetised",
+    "has a high resistance that reduces heat in the coils"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-16",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "written",
+   "prompt": "100 kW is to be transmitted through lines with a total resistance of 0.50 Ω. Calculate the power loss if it is transmitted at (a) 415 V and (b) 11 kV.",
+   "model_answer": "(a) I = 100 000/415 ≈ 241 A, P_{loss} = 241² × 0.50 ≈ 2.9 × 10⁴ W (29 kW). (b) I = 100 000/11 000 ≈ 9.09 A, P_{loss} = 9.09² × 0.50 ≈ 41 W.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-17",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "Which statement about an ideal step-down transformer is correct?",
+   "options": [
+    "The secondary has more turns and carries a larger current than the primary",
+    "The secondary has fewer turns and carries a smaller current than the primary",
+    "The secondary delivers more power than the primary receives",
+    "The secondary has fewer turns and carries a larger current than the primary"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-18",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "A 1 : 10 step-up transformer is connected to a 50 Hz supply. What is the frequency of the secondary output?",
+   "options": [
+    "500 Hz",
+    "5 Hz",
+    "50 Hz",
+    "0 Hz"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-19",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "For the same power delivered, the transmission voltage is doubled. The power lost in the lines becomes",
+   "options": [
+    "half its original value",
+    "double its original value",
+    "one quarter of its original value",
+    "unchanged"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-20",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "written",
+   "prompt": "Explain why transformer cores are laminated.",
+   "model_answer": "The changing flux induces eddy currents in the iron core, which waste energy as heat. Laminations (thin sheets insulated from each other) break up the paths for these currents, reducing eddy currents and so reducing energy loss.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-21",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "2.0 MW is transmitted at 40 kV through lines with a total resistance of 5.0 Ω. Approximately what percentage of the transmitted power is lost in the lines?",
+   "options": [
+    "6.3%",
+    "2.5%",
+    "0.063%",
+    "0.63%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-22",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "The main reason AC rather than DC has traditionally been used for electricity distribution in Australia is that",
+   "options": [
+    "AC loses no energy in transmission lines",
+    "AC voltages can be easily stepped up and down using transformers",
+    "AC travels faster along wires than DC",
+    "AC is easier to store in batteries"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-23",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "mcq",
+   "prompt": "A zone substation transformer steps 22 kV down to 415 V. What is the approximate primary : secondary turns ratio?",
+   "options": [
+    "1 : 53",
+    "5.3 : 1",
+    "530 : 1",
+    "53 : 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-24",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "written",
+   "prompt": "An ideal transformer's secondary supplies 4.0 A at 24 V to a load. The primary is connected to 240 V RMS. Calculate the primary current and the turns ratio.",
+   "model_answer": "Power = 24 × 4.0 = 96 W, so I_{p} = 96/240 = 0.40 A. The turns ratio N_{p} : N_{s} = 240 : 24 = 10 : 1.",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-25",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "written",
+   "prompt": "A farm shed needs 20 kW at 240 V and is supplied by a line of total resistance 0.20 Ω. Calculate the voltage drop along the line and the power lost in it.",
+   "model_answer": "I = 20 000/240 ≈ 83.3 A. Voltage drop = IR = 83.3 × 0.20 ≈ 16.7 V. Power loss = I²R = 83.3² × 0.20 ≈ 1.4 × 10³ W (1.4 kW).",
+   "marks": 1
+  },
+  {
+   "id": "physics-5-4-c1",
+   "topic": "Electricity generation & transmission",
+   "subtopic": "Transformers and transmission losses",
+   "type": "written",
+   "prompt": "10 MW is transmitted through lines of total resistance 5.0 Ω. Compare the power lost at 22 kV with the power lost at 220 kV.",
+   "model_answer": "About 1.0 MW at 22 kV and 10 kW at 220 kV: 100 times less",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-1",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "A red laser emits light of wavelength 600 nm in a vacuum. What is the frequency of this light? (c = 3.0 × 10^8 m s⁻¹)",
+   "options": [
+    "5.0 × 10^14 Hz",
+    "2.0 × 10^-15 Hz",
+    "1.8 × 10^2 Hz",
+    "5.0 × 10^11 Hz"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-2",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Light passes from air into a glass block. Which property of the light remains unchanged?",
+   "options": [
+    "Wavelength",
+    "Frequency",
+    "Speed",
+    "Both speed and wavelength"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-3",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "According to Maxwell's theory, electromagnetic waves are produced by:",
+   "options": [
+    "stationary electric charges",
+    "charges moving at constant velocity",
+    "accelerating (e.g. oscillating) electric charges",
+    "a steady direct current in a straight wire"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-4",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "In an electromagnetic wave travelling through space, the electric and magnetic fields are:",
+   "options": [
+    "parallel to each other and perpendicular to the direction of travel",
+    "perpendicular to each other, with the electric field along the direction of travel",
+    "parallel to each other and to the direction of travel",
+    "perpendicular to each other and to the direction of travel"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-5",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Triple J broadcasts on an FM frequency of about 100 MHz. What is the wavelength of these radio waves?",
+   "options": [
+    "3.0 m",
+    "0.33 m",
+    "30 m",
+    "3.0 × 10^16 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-6",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Which scientist showed theoretically that electromagnetic waves should travel at about 3 × 10^8 m s⁻¹, suggesting that light is an electromagnetic wave?",
+   "options": [
+    "Isaac Newton",
+    "James Clerk Maxwell",
+    "Thomas Young",
+    "Christiaan Huygens"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-7",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Which colour of visible light has the highest frequency?",
+   "options": [
+    "Red",
+    "Yellow",
+    "Violet",
+    "Green"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-8",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "What is the period of a light wave with frequency 5.0 × 10^14 Hz?",
+   "options": [
+    "5.0 × 10^-14 s",
+    "2.0 × 10^-14 s",
+    "6.0 × 10^-7 s",
+    "2.0 × 10^-15 s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-9",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "A green laser pointer emits light of wavelength 532 nm. What is its frequency?",
+   "options": [
+    "5.64 × 10^14 Hz",
+    "1.77 × 10^-15 Hz",
+    "1.60 × 10^2 Hz",
+    "5.64 × 10^5 Hz"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-10",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Light of frequency 5.0 × 10^14 Hz travels through a plastic in which its speed is 2.0 × 10^8 m s⁻¹. What is its wavelength in the plastic?",
+   "options": [
+    "600 nm",
+    "400 nm",
+    "250 nm",
+    "1.0 × 10^23 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-11",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes a key difference between light and sound?",
+   "options": [
+    "Sound travels faster than light in air.",
+    "Light is a longitudinal wave, but sound is transverse.",
+    "Light can travel through a vacuum, but sound requires a medium.",
+    "Sound can be polarised, but light cannot."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-12",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "In the wave model of light, increasing the amplitude of a light wave of fixed frequency increases its:",
+   "options": [
+    "frequency",
+    "speed",
+    "wavelength",
+    "intensity (brightness)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-13",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "In the 1850s, Foucault showed that light travels more slowly in water than in air. This result supported:",
+   "options": [
+    "Huygens' wave model of light",
+    "Newton's particle (corpuscular) model of light",
+    "the idea that light needs no medium",
+    "the idea that light is a longitudinal wave"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-14",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Which observation could NOT be explained by the classical wave model of light?",
+   "options": [
+    "Two-slit interference",
+    "The photoelectric effect",
+    "Diffraction through a narrow slit",
+    "Refraction at a boundary"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-15",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Electromagnetic radiation with a wavelength of 1.0 × 10^-10 m is best classified as:",
+   "options": [
+    "ultraviolet",
+    "infrared",
+    "X-rays",
+    "microwaves"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-16",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Two points along the direction of travel of a 600 nm light wave are 900 nm apart. The oscillations at these two points are:",
+   "options": [
+    "exactly in phase",
+    "a quarter of a cycle apart",
+    "in phase, because all points on a light wave move together",
+    "exactly out of phase (half a cycle apart)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-17",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "In Huygens' description of light, a wavefront is:",
+   "options": [
+    "a surface joining points of the wave that are in the same phase",
+    "the path followed by a single light particle",
+    "the leading edge of a light pulse only",
+    "the direction in which the wave's energy travels"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-18",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "A radio wave, a visible light wave and an X-ray all travel through a vacuum. Which statement is correct?",
+   "options": [
+    "The X-ray travels fastest because it has the highest frequency.",
+    "They all travel at the same speed but have different frequencies.",
+    "The radio wave travels fastest because it has the longest wavelength.",
+    "They have the same frequency but different speeds."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-19",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "written",
+   "prompt": "Explain why electromagnetic waves, unlike sound, do not need a medium in which to travel.",
+   "model_answer": "An EM wave consists of oscillating electric and magnetic fields. A changing electric field produces a changing magnetic field, and a changing magnetic field produces a changing electric field, so the wave regenerates itself and propagates through empty space without any particles needing to vibrate.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-20",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "written",
+   "prompt": "Red light with frequency 4.6 × 10^14 Hz travels through water at 2.25 × 10^8 m s⁻¹. Calculate its wavelength in water.",
+   "model_answer": "λ = v/f = (2.25 × 10^8)/(4.6 × 10^14) ≈ 4.9 × 10^-7 m (about 490 nm).",
+   "marks": 1
+  }
+ ]
+}

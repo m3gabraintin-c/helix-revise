@@ -1,0 +1,166 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-sex-13",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gametogenesis comparison; distractors B, C and D are clearly wrong, but the correct long option needs both halves. No pack analogue. Judge A 70 too high, judge B 45 too low."
+  },
+  {
+   "id": "bio12a3-sex-14",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a",
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "1-mark MCQ recall that mutation is the ultimate source of new alleles; crossing over is the tempting distractor. Closest verified items are mutation-type recall (70%) and a mutation-effect explanation (70%). Judge A 78 slightly high, judge B 65 uses a reasoning item that is less close."
+  },
+  {
+   "id": "bio12a3-sex-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Klinefelter cause by meiotic non-disjunction; the other options are mostly off-topic and only the mitochondrial distractor is mildly plausible. No pack analogue. Judge A 70 holds; judge B 45 overweights the distractors."
+  },
+  {
+   "id": "bio12a3-sex-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Polar body must be haploid (20). The 40 and 10 options are real traps. Same skill type as the chromosome-change MCQ (77%), which is a close but not exact analogue. Midpoint of the two judges, which both agree on the reasoning."
+  },
+  {
+   "id": "bio12a3-sex-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "2-mark explanation that a gamete mutation reaches offspring. The 2023 item on a mutation's effect on later generations (70%) is the closest analogue; this step needs the fertilisation link. Judge A 65 slightly high; judge B 50 uses a less close item."
+  },
+  {
+   "id": "bio12a3-clone-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Dolly's nuclear DNA is from the udder-cell donor; the egg donor, surrogate and combination options are real traps. Same area (cloning under genetic technologies) gives medium. Judge A 72 treated it as low with no evidence; judge B's medium is correct."
+  },
+  {
+   "id": "bio12a3-clone-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c",
+    "biology-2021-e1-q7d"
+   ],
+   "basis": "4-mark outline of SCNT (enucleate, insert donor nucleus, fuse/activate, implant). The closest skill is the 3-mark outline of cloning steps at 40%; the 4-mark describe item at 55% is a weaker analogue. Judge B's skill match is better; judge A's mark-count match is weaker."
+  },
+  {
+   "id": "bio12a3-clone-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Reprogramming meaning: the keyed option is the only detailed, correct statement; the mutation and sperm-replacement options are clearly wrong. Same area only. Judge A 70 and judge B 35 disagree most on the trap quality; the distractors are weak, so the higher value holds."
+  },
+  {
+   "id": "bio12a3-clone-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Compares embryo splitting with SCNT; option A (identical to donor parent) is a plausible trap, the others are clearly wrong. Same area only. Judge A 62 and B 40 bracket this; 55 reflects the two-mechanism comparison."
+  },
+  {
+   "id": "bio12a3-clone-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Sex of an SCNT clone matches the nucleus donor; the egg-determines-sex trap is a known misconception. Same area only. Judge A 62 is slightly high given the trap; judge B 45 slightly low."
+  },
+  {
+   "id": "bio12a3-clone-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9",
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Disadvantage of tissue culture: only the repeated-subculture mutation option is plausible. Same area (biotechnology) is the stronger link; the diversity-vulnerability item (90%) is a looser analogue. Judge A 70 holds; judge B 55 under-weights the elimination of the other options."
+  },
+  {
+   "id": "bio12a3-clone-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20",
+    "biology-2023-mc-q9"
+   ],
+   "basis": "SCNT embryo keeps 60 chromosomes; traps are 30 (halving) and 90 (adding egg chromosomes). The chromosome-change MCQ (77%) is the closest skill type. Judge A 65 treated this as low; judge B's medium is correct, and 60 sits between them."
+  },
+  {
+   "id": "bio12a3-clone-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "2-mark explanation of totipotency in early embryo cells. Students must name undifferentiated, all-cell-types or full-genome reasoning; the closest verified item is a 3-mark cloning outline at 40%. Judge A 50 too high; judge B 30 slightly low."
+  },
+  {
+   "id": "bio12a3-clone-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "2-mark explain why explants need sterile conditions: contamination is the first mark, the harm to the explant or competition for medium is the second. Same area only. Judge A 75 is high for a 2-mark explanation; judge B 55 slightly low."
+  },
+  {
+   "id": "bio12a3-clone-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "2-mark explanation that a donor mutation spreads to all clones because they are genetically identical. The 2023 mutation-effect item (70%) is the closest analogue; the extra step lowers it. Judge A 60 holds; judge B 40 uses a reverse-reasoning item."
+  },
+  {
+   "id": "vce-bio12-rc-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Same concept as clone-2 (Dolly's nuclear DNA from the udder-cell donor). The letter-mapped stem adds a tracing step, so it is set equal to clone-2. Same area only. Judge A 72 is low for an item with no pack analogue; judge B's medium is correct."
+  },
+  {
+   "id": "bio12a3-adapt-5",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q40"
+   ],
+   "basis": "Classify three features as physiological or not; the spines and shallow roots are structural, CAM is physiological. Students often misclassify roots and spines. Same area (adaptation) only. Judge A 55 and judge B 40 bracket this; 48 leans to the classification-error risk."
+  },
+  {
+   "id": "bio12a3-adapt-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q40"
+   ],
+   "basis": "Feathers trapping warm air is structural; physiological is a plausible trap because the function is heat retention. Same area (adaptation) only. Judge A 75 is high given the physiological trap; judge B 60 is slightly low."
+  }
+ ]
+}

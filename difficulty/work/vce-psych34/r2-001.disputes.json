@@ -1,0 +1,219 @@
+{
+ "batch": "difficulty/batches/vce-psych34/r2-001.json",
+ "disputes": [
+  {
+   "id": "psych34a1-cop-2",
+   "a": {
+    "id": "psych34a1-cop-2",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q11",
+     "psychology-2024-mc-q14"
+    ],
+    "basis": "Simple identification of an avoidance example among clearly different options."
+   },
+   "b": {
+    "id": "psych34a1-cop-2",
+    "p": 70,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2022-mc-q10"
+    ],
+    "basis": "Example identification of avoidance coping; a sibling item on avoidance being adaptive scored only 45%."
+   }
+  },
+  {
+   "id": "psych34a1-cop-3",
+   "a": {
+    "id": "psych34a1-cop-3",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q12",
+     "psychology-2024-mc-q14"
+    ],
+    "basis": "Definition of coping flexibility with obviously wrong distractors."
+   },
+   "b": {
+    "id": "psych34a1-cop-3",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2024-e2-5c"
+    ],
+    "basis": "Defining coping flexibility is less familiar than the basic strategy types and written evidence is weak."
+   }
+  },
+  {
+   "id": "psych34a1-cop-5",
+   "a": {
+    "id": "psych34a1-cop-5",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q13",
+     "psychology-2021-mc-q3"
+    ],
+    "basis": "Scenario requires recognising a change from avoidance to approach; four options with a clear best fit."
+   },
+   "b": {
+    "id": "psych34a1-cop-5",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q10"
+    ],
+    "basis": "Scenario needing recognition that a shift from distraction to planning is flexibility, with plausible distractors."
+   }
+  },
+  {
+   "id": "vce-psych34-cf-c1",
+   "a": {
+    "id": "vce-psych34-cf-c1",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q13"
+    ],
+    "basis": "Scenario with one clearly adaptive option; the three distractors are plainly inflexible."
+   },
+   "b": {
+    "id": "vce-psych34-cf-c1",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-5c"
+    ],
+    "basis": "Choosing the best coping flexibility example in an MCQ; the written form of this skill is weak."
+   }
+  },
+  {
+   "id": "psych34a1-oc-4",
+   "a": {
+    "id": "psych34a1-oc-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-e2-5c"
+    ],
+    "basis": "Classifying removal of a stimulus as negative punishment; a common confusion point but a single-step classification."
+   },
+   "b": {
+    "id": "psych34a1-oc-4",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-e2-5c"
+    ],
+    "basis": "Taking away pocket money as a punishment type, where positive and negative punishment are confused."
+   }
+  },
+  {
+   "id": "psych34a1-oc-5",
+   "a": {
+    "id": "psych34a1-oc-5",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-4c"
+    ],
+    "basis": "Identifying the antecedent among options that are consequences or outcomes; the concept is commonly confused."
+   },
+   "b": {
+    "id": "psych34a1-oc-5",
+    "p": 42,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2022-mc-q13"
+    ],
+    "basis": "Identifying the antecedent rather than the consequence, a distinction the matched MCQ found hard at 47%."
+   }
+  },
+  {
+   "id": "psych34a1-obs-5",
+   "a": {
+    "id": "psych34a1-obs-5",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2022-mc-q14",
+     "psychology-2023-mc-q12"
+    ],
+    "basis": "Identifying the retention stage; the verified retention MCQ scored about 31 percent, adjusted up for a clearer scenario."
+   },
+   "b": {
+    "id": "psych34a1-obs-5",
+    "p": 35,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2022-mc-q14"
+    ],
+    "basis": "Identifying the retention stage in a scenario, where the matched item scored only 31%."
+   }
+  },
+  {
+   "id": "vce-psych34-ol-c1",
+   "a": {
+    "id": "vce-psych34-ol-c1",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2022-mc-q14"
+    ],
+    "basis": "Identifying the stage from a cooking scenario; the verified retention-stage MCQ averaged about 31 percent, adjusted up because the scenario is clearer."
+   },
+   "b": {
+    "id": "vce-psych34-ol-c1",
+    "p": 40,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2022-mc-q14"
+    ],
+    "basis": "Stage confusion between retention and reproduction, matching an MCQ that scored 31%."
+   }
+  },
+  {
+   "id": "psych34a2-asm-6",
+   "a": {
+    "id": "psych34a2-asm-6",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q19"
+    ],
+    "basis": "Distinguishing iconic and echoic memory with durations; standard content, two mark-worthy points each."
+   },
+   "b": {
+    "id": "psych34a2-asm-6",
+    "p": 42,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2024-e2-1b"
+    ],
+    "basis": "Distinguishing iconic and echoic memory with durations in three marks, matching a 2-mark memory-store item at 40%."
+   }
+  },
+  {
+   "id": "psych34a2-eim-1",
+   "a": {
+    "id": "psych34a2-eim-1",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q14"
+    ],
+    "basis": "Example of implicit procedural memory among clearly explicit distractors."
+   },
+   "b": {
+    "id": "psych34a2-eim-1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q14"
+    ],
+    "basis": "Identifying an implicit memory example; the matched item on implicit memory and habit scored 64%."
+   }
+  }
+ ]
+}

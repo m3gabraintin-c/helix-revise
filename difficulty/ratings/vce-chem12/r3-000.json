@@ -1,0 +1,1104 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-000.json",
+ "items": [
+  {
+   "id": "chem12a1-ast-1",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single subtraction (mass number minus protons); no matching verified evidence.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-2",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: isotopes share electron arrangement; the neutron-based distractor is a common misconception.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-3",
+   "p": 49,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step ion count (electrons from charge, neutrons from mass minus protons) with a charge-sign trap.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     48,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Weighted-average relative atomic mass by hand; nearest verified evidence is isotope abundance from mass spectra, which scored very low.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-5",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of Rutherford's conclusion; distractors are the earlier models.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part written answer: a definition plus a chemical-behaviour explanation; partial marks likely.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-7",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Two-mark weighted average from percentages; setup and rounding to three figures catch students out.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-8",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three parts: identify S from protons, write mass number 34 and charge 2-, justify the charge; several traps.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-9",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of atomic number; direct recall.",
+   "judges": {
+    "a": [
+     92,
+     "low"
+    ],
+    "b": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-10",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of mass number; distractors confuse it with protons or atomic mass.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-11",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Weighted-average MCQ; the simple-average 36.0 trap and the 35.2 near-miss make it harder than recall.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-12",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ion electron count requires knowing Mg loses two electrons.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-13",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calcium configuration from atomic number; distractors are ion or partial configurations.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-14",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii"
+   ],
+   "basis": "Mass spectrometer separates ions by mass-to-charge; nearest verified evidence is a mass spectrum axis item that scored low.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-15",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of neutron mass and charge; very direct.",
+   "judges": {
+    "a": [
+     95,
+     "low"
+    ],
+    "b": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-16",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isotope pair recognition, a one-step MCQ. Distractors A and C share a mass number (isobars) and D is an identical pair, so the student must check the proton number, not the mass number. No verified evidence tests this skill. Judge a's 75 underweights the isobar trap, and judge b's 62 underweights a one-step recognition item. Settled at 68.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-ast-17",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three steps: identify element from protons, mass number, and charge sign from electron excess.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Group and period from electron configuration; distractors swap group and period numbers.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-19",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reason for non-integer relative atomic mass; one misconception distractor.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Three-term weighted average from abundances, with a calculator. Both judges cite the same entry, which is only a same-area match (isotope abundance from a mass spectrum, mean 0.03 of 2 marks), so it does not test this skill and medium is the ceiling. The 24.2 near-miss and 25.0 trap are real. Judge a's 55 holds; judge b's 42 is too low for a standard calculation. Kept at 55.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-ast-21",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Valence electron count from group; a common error is counting total electrons.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-22",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mass number from protons plus neutrons and element from proton count.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-23",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Infer relative abundance from a weighted average; needs reasoning rather than a direct calculation.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-24",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark comparison of two atomic models; partial credit likely.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Three-isotope weighted average to three significant figures; multi-term arithmetic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-26",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two configurations plus an explanation of ion formation; partial credit common.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     52,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-27",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three numbers for an ion; the charge-adjusted electron count is the usual slip.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-28",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Two-unknown percentage calculation from a given average; the pack's percentage-composition calculation scored low.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-29",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Describe a mass spectrum and link peak abundances to relative atomic mass; both isotope and spectrum items in the pack scored low.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-30",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two Bohr improvements stated as description; partial credit likely.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-31",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify isotopes from proton and neutron counts, then write two symbols.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-32",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-part ion question: electron count, configuration, and matching noble gas.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ast-33",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark ion count; the negative charge adds electrons and is the usual trap.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-chem12-as-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neutron count across four isotope pairs; two-step subtraction with plausible distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Potassium configuration with 4s filled before 3d; distractors test the filling order.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of d subshell capacity.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Copper configuration exception. The stem says it is an exception to the usual filling order, which cues away from option B (the usual-order answer), so a student still has to recall 3d10 4s1. Judge a's 60 is closer than judge b's 40, which ignores the stem cue. No verified evidence tests this skill. Settled at 62.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-ec-4",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fe3+ configuration: electrons removed from 4s before 3d.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Period and group from outer subshell; the d-block distractor is a common confusion.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Full subshell notation for S and S2-; two parts including the ion charge.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-7",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain why 4s fills before 3d for calcium and state orbital capacity; hard conceptual explanation.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-8",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain emission lines from electron transitions; three marks needing both mechanism and quantised energy.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Orbital count in a p subshell; the 6 distractor confuses orbitals with electrons.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-10",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Subshells in n=3; the trap is 3f, which does not exist at n=3.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-11",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Shell capacity of 2n squared; many students default to the octet value 8.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-12",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromium exception; the 3d4 4s2 and 3d5 4s2 distractors catch the standard pattern.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     38,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-13",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mg2+ configuration from removing outer electrons; the distractor is neutral Mg.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Zn2+ loses its 4s electrons; the distractor 3d10 4s2 is the neutral atom.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-15",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step recall of the filling order. 4p is the common error from listing 4s then 4p. No verified evidence tests this skill. Neither judge's position is clearly stronger, so the value sits between 75 and 55 at 65.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-ec-16",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hund's rule count of unpaired electrons in nitrogen.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ion with argon configuration; requires knowing Ca2+ has 18 electrons.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-18",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Outer configuration for group 16 from the group number.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two steps: sum the configuration to 13 electrons, then identify aluminium (the periodic table is provided). Silicon (14) is a near-miss. Judge a's 80 is slightly high given the near-miss; judge b's 60 underweights a short chain. No verified evidence tests this skill. Settled at 75.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-ec-20",
+   "p": 36,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Order subshells by energy; 3d sits above 4s, a common trap.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     38,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cu+ configuration; the 4s1 distractors reflect the copper exception.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-22",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oxygen is 1s2 2s2 2p4, so the 2p subshell holds 4 electrons. Distractor 6 traps students who read the second-shell total as the 2p count, and 2 and 5 are also plausible. Judge a's 55 captures this trap better than judge b's 68, which treats 6 only as subshell capacity. No verified evidence tests this skill. Settled at 58.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-ec-23",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct recall of the Pauli exclusion principle, standard Unit 1 content. Option C is the only correct spin statement and the other distractors are clearly off. Judge a's 80 is somewhat high and judge b's 65 is low for one-step recall. No verified evidence tests this skill. Settled at 72.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a1-ec-24",
+   "p": 36,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ni2+ configuration; 4s electrons are lost first, leaving 3d8.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     38,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-25",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark configuration pair with the matching noble gas.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a1-ec-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Define subshell and orbital and count d orbitals; full definitions are hard to state.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

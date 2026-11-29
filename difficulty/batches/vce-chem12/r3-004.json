@@ -1,0 +1,811 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a1-vs-13",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Beryllium chloride, BeCl₂, has two bonding pairs and no lone pairs around Be. The Cl–Be–Cl bond angle is",
+   "options": [
+    "180°",
+    "120°",
+    "109.5°",
+    "104.5°"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-14",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "The ammonium ion, NH₄⁺, has a shape that is",
+   "options": [
+    "trigonal pyramidal.",
+    "tetrahedral.",
+    "V-shaped.",
+    "trigonal planar."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-15",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "The shape of the hydronium ion, H₃O⁺, is",
+   "options": [
+    "tetrahedral.",
+    "V-shaped.",
+    "trigonal pyramidal.",
+    "trigonal planar."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-16",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "In ethene, C₂H₄, each carbon atom has three regions of electron density. The shape around each carbon atom and the H–C–H angle are",
+   "options": [
+    "tetrahedral, 109.5°",
+    "linear, 180°",
+    "trigonal pyramidal, 107°",
+    "trigonal planar, about 120°"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-17",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Ethyne, C₂H₂, has the structure H–C≡C–H. The shape around each carbon atom is",
+   "options": [
+    "linear.",
+    "trigonal planar.",
+    "V-shaped.",
+    "tetrahedral."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-18",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "The shape of a dichloromethane molecule, CH₂Cl₂, is",
+   "options": [
+    "square planar.",
+    "tetrahedral.",
+    "trigonal pyramidal.",
+    "V-shaped."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-19",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Which of the following has the smallest bond angle?",
+   "options": [
+    "CH₄",
+    "NH₃",
+    "H₂O",
+    "CO₂"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-20",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "The correct order of repulsion between electron pairs, from strongest to weakest, is",
+   "options": [
+    "bonding pair–bonding pair > lone pair–bonding pair > lone pair–lone pair.",
+    "lone pair–bonding pair > lone pair–lone pair > bonding pair–bonding pair.",
+    "bonding pair–bonding pair > lone pair–lone pair > lone pair–bonding pair.",
+    "lone pair–lone pair > lone pair–bonding pair > bonding pair–bonding pair."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-21",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "In a hydrogen sulfide molecule, H₂S, the arrangement of electron pairs around S and the shape of the molecule are respectively",
+   "options": [
+    "tetrahedral and V-shaped.",
+    "trigonal planar and V-shaped.",
+    "tetrahedral and linear.",
+    "V-shaped and tetrahedral."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-22",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Which pair of molecules has the same shape?",
+   "options": [
+    "CH₄ and NH₃",
+    "NH₃ and PCl₃",
+    "H₂O and CO₂",
+    "BF₃ and NH₃"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-23",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Lone pairs repel bonding pairs more strongly than bonding pairs repel each other because a lone pair",
+   "options": [
+    "is attracted to two nuclei.",
+    "has fewer electrons than a bonding pair.",
+    "is found further from the central atom.",
+    "is attracted to only one nucleus and so occupies more space."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-24",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "written",
+   "prompt": "Carbon dioxide is linear but sulfur dioxide is V-shaped. Explain this difference using VSEPR theory. (3 marks)",
+   "model_answer": "In CO₂ the carbon atom has two regions of electron density and no lone pairs [1]; these are furthest apart at 180°, so the molecule is linear [1]; in SO₂ the sulfur atom has three regions including one lone pair, so the two bonded atoms are not opposite each other and the shape is V-shaped [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-vs-25",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "written",
+   "prompt": "The H–O–H angle in water is 104.5°, while the H–N–H angle in ammonia is about 107°. Explain why the angle in water is smaller. (3 marks)",
+   "model_answer": "Both central atoms have four electron pairs arranged tetrahedrally [1]; water has two lone pairs but ammonia has only one [1]; the extra lone pair repels the bonding pairs more strongly, squeezing the angle further below 109.5° in water [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-vs-26",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "written",
+   "prompt": "Distinguish between the arrangement of electron pairs and the shape of a molecule, using ammonia as an example. (2 marks)",
+   "model_answer": "The arrangement of electron pairs includes both bonding and lone pairs; in NH₃ the four pairs are arranged tetrahedrally [1]; the shape describes only the positions of the atoms, so with one lone pair the NH₃ molecule is trigonal pyramidal [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-vs-27",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Which of the following species is NOT tetrahedral in shape?",
+   "options": [
+    "NH₃",
+    "SiF₄",
+    "CF₄",
+    "NH₄⁺"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-28",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Sulfur trioxide, SO₃, has the central S atom bonded to three O atoms, one of them through a double bond. Its shape is",
+   "options": [
+    "trigonal pyramidal.",
+    "trigonal planar.",
+    "tetrahedral.",
+    "V-shaped."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-29",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Which statement about VSEPR theory is correct?",
+   "options": [
+    "A double bond is treated as two regions of electron density.",
+    "Lone pairs repel other electron pairs less strongly than bonding pairs do.",
+    "A double bond is treated as one region of electron density.",
+    "The shape of a molecule includes the positions of its lone pairs."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-30",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "The oxygen atom in ethanol, CH₃CH₂OH, is bonded to one carbon atom and one hydrogen atom. The C–O–H grouping is V-shaped because the oxygen atom has",
+   "options": [
+    "two bonding pairs and no lone pairs.",
+    "three bonding pairs and one lone pair.",
+    "four bonding pairs and no lone pairs.",
+    "two bonding pairs and two lone pairs."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-31",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "written",
+   "prompt": "Boron trifluoride, BF₃, and nitrogen trifluoride, NF₃, both have three fluorine atoms bonded to a central atom, yet their shapes differ. Name the shape of each molecule and explain the difference. (3 marks)",
+   "model_answer": "BF₃ is trigonal planar, with three bonding pairs and no lone pairs around B [1]; NF₃ is trigonal pyramidal, as N has three bonding pairs and one lone pair, so four electron pairs are arranged tetrahedrally [1]; the lone pair repels the bonding pairs more strongly, pushing the F atoms closer together so the F–N–F angle is less than 109.5° [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-vs-c1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Which pair of particles has the same shape?",
+   "options": [
+    "NH₃ and CH₄",
+    "NH₄⁺ and CH₄",
+    "H₂O and CO₂",
+    "NH₃ and H₂O"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which bond is the most polar?",
+   "options": [
+    "H–Cl",
+    "H–Br",
+    "C–H",
+    "H–F"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-2",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which molecule contains polar bonds but is non-polar overall?",
+   "options": [
+    "NH₃",
+    "H₂O",
+    "CO₂",
+    "HCl"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-3",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "A charged plastic rod is held next to thin streams of four liquids. Which stream would be deflected most noticeably?",
+   "options": [
+    "Hexane, C₆H₁₄",
+    "Water, H₂O",
+    "Tetrachloromethane, CCl₄",
+    "Cyclohexane, C₆H₁₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-4",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "The bond between which pair of elements would have the greatest ionic character?",
+   "options": [
+    "Caesium and fluorine",
+    "Carbon and oxygen",
+    "Hydrogen and chlorine",
+    "Sodium and iodine"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-5",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Electronegativity is best defined as",
+   "options": [
+    "the energy needed to remove an electron from a gaseous atom.",
+    "the ability of an atom to attract the shared electrons in a covalent bond.",
+    "the charge on an ion formed by an atom.",
+    "the number of valence electrons in an atom."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-6",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Tetrachloromethane, CCl₄, contains four polar C–Cl bonds yet is a non-polar molecule. Explain. (2 marks)",
+   "model_answer": "Cl is more electronegative than C, so each C–Cl bond is polar (Cδ+–Clδ−); the molecule is tetrahedral and symmetrical, so the four equal bond dipoles cancel and there is no overall dipole.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-ep-7",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Explain why a water molecule is polar. In your answer, identify which atoms carry partial positive and partial negative charges. (3 marks)",
+   "model_answer": "O is more electronegative than H, so the shared electrons in each O–H bond are pulled towards O, making each bond polar; O carries a partial negative charge (δ−) and each H a partial positive charge (δ+); the molecule is V-shaped (asymmetrical), so the bond dipoles do not cancel and there is a net dipole.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ep-8",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Rank the bonds H–F, H–Cl and H–Br in order of increasing polarity and explain the trend using atomic structure. (2 marks)",
+   "model_answer": "H–Br < H–Cl < H–F; electronegativity decreases down group 17 because the valence shell is further from the nucleus (more shells, same core charge), so the halogen's attraction for the shared electrons, and therefore the electronegativity difference with H, decreases from F to Br.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-ep-9",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which of these elements has the highest electronegativity?",
+   "options": [
+    "Nitrogen",
+    "Sulfur",
+    "Oxygen",
+    "Chlorine"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-10",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which list shows the elements in order of increasing electronegativity?",
+   "options": [
+    "Si, P, S, Cl",
+    "Cl, S, P, Si",
+    "P, Si, Cl, S",
+    "S, Cl, Si, P"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-11",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which bond is non-polar?",
+   "options": [
+    "H–Cl",
+    "Cl–Cl",
+    "C–O",
+    "N–H"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-12",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "In an N–H bond, which description of the partial charges is correct?",
+   "options": [
+    "Nδ+ and Hδ−",
+    "Nδ− and Hδ−",
+    "Both atoms are neutral because the electrons are shared",
+    "Nδ− and Hδ+"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-13",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which molecule is polar?",
+   "options": [
+    "CH₃Cl",
+    "CH₄",
+    "CCl₄",
+    "CO₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-14",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which molecule is non-polar?",
+   "options": [
+    "NH₃",
+    "PCl₃",
+    "BF₃",
+    "H₂S"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-15",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which bond is the least polar?",
+   "options": [
+    "O–H",
+    "C–H",
+    "N–H",
+    "F–H"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-16",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Whether a molecule is polar depends on",
+   "options": [
+    "both the polarity of its bonds and its shape.",
+    "only the polarity of its bonds.",
+    "only the number of atoms in the molecule.",
+    "only the mass of the molecule."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-17",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Electronegativity generally increases from left to right across a period because",
+   "options": [
+    "the number of electron shells increases.",
+    "the atoms become larger.",
+    "nuclear charge increases while the valence electrons stay in the same shell.",
+    "the number of neutrons increases."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-18",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "In a diagram of a polar bond, the arrow used to show a bond dipole points",
+   "options": [
+    "towards the less electronegative atom.",
+    "towards the more electronegative atom.",
+    "towards the atom with more electrons in total.",
+    "away from both atoms."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-19",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "HCN is a linear molecule, yet it is polar. This is because",
+   "options": [
+    "linear molecules are always polar.",
+    "the two bond dipoles are equal and cancel.",
+    "hydrogen is the most electronegative atom in the molecule.",
+    "the C–H and C≡N bond dipoles are different and do not cancel."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-20",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "CO₂ and SO₂ both contain two polar double bonds, but only SO₂ is polar. This is because SO₂",
+   "options": [
+    "is bent, so its bond dipoles do not cancel.",
+    "is linear, so its bond dipoles do not cancel.",
+    "has less polar bonds than CO₂.",
+    "has a greater number of valence electrons around the central atom."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-21",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "As the electronegativity difference between two bonded atoms increases, the bond changes from",
+   "options": [
+    "ionic to polar covalent to non-polar covalent.",
+    "polar covalent to ionic to non-polar covalent.",
+    "non-polar covalent to polar covalent to ionic.",
+    "metallic to polar covalent to ionic."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-22",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "In an S–Cl bond, which atom carries the partial positive charge?",
+   "options": [
+    "Chlorine, because it is larger than sulfur",
+    "Sulfur, because it is less electronegative than chlorine",
+    "Sulfur, because it has more valence electrons than chlorine",
+    "Neither; the bond is non-polar"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-23",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Explain why ammonia, NH₃, is a polar molecule. (3 marks)",
+   "model_answer": "N is more electronegative than H, so each N–H bond is polar with Nδ− and Hδ+ [1]; the molecule is trigonal pyramidal because of the lone pair on N, so it is asymmetrical [1]; the bond dipoles therefore do not cancel and the molecule has a net dipole [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ep-24",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Trichloromethane, CHCl₃, has a tetrahedral shape like CCl₄, but CHCl₃ is polar. Explain. (3 marks)",
+   "model_answer": "The three C–Cl bonds are strongly polar, whereas the C–H bond is almost non-polar [1]; the four bonds are not identical, so the molecule is not symmetrical in its charge distribution [1]; the bond dipoles do not cancel, so there is a net dipole [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ep-25",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Electronegativity values are Na 0.9, H 2.2 and Cl 3.2. Calculate the electronegativity difference for Na–Cl, H–Cl and Cl–Cl and classify each bond. (3 marks)",
+   "model_answer": "Na–Cl: 3.2 − 0.9 = 2.3, ionic [1]; H–Cl: 3.2 − 2.2 = 1.0, polar covalent [1]; Cl–Cl: 0, non-polar covalent [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ep-26",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Electronegativity values are H 2.2 and S 2.6. Predict whether hydrogen sulfide, H₂S, is polar, giving reasons. (3 marks)",
+   "model_answer": "S is slightly more electronegative than H, so each S–H bond is slightly polar with Sδ− and Hδ+ [1]; H₂S is bent because of the two lone pairs on S, so it is asymmetrical [1]; the bond dipoles do not cancel, so H₂S is weakly polar [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ep-27",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "A student claims that any molecule with polar bonds must be polar. Explain why this is wrong, and why a diatomic molecule with a polar bond is always polar. (3 marks)",
+   "model_answer": "Polarity depends on the shape as well as the bonds, and in a symmetrical molecule such as CO₂ the equal bond dipoles cancel [1]; a diatomic molecule has only one bond, so there is nothing to cancel its dipole [1]; hence a diatomic molecule such as HCl with a polar bond has a net dipole and is polar [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-ep-28",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Electronegativity decreases down group 17 from fluorine to iodine mainly because",
+   "options": [
+    "the shared electrons are further from the nucleus and more shielded from it.",
+    "the nuclear charge decreases down the group.",
+    "the atoms have fewer valence electrons down the group.",
+    "the atoms become smaller down the group."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-29",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which molecule is non-polar overall even though it contains polar bonds?",
+   "options": [
+    "NF₃",
+    "SiF₄",
+    "OF₂",
+    "CH₂F₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-30",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Electronegativity values: H 2.2, C 2.6, N 3.0, O 3.4, F 4.0. Which bond has the greatest electronegativity difference?",
+   "options": [
+    "O–H",
+    "N–H",
+    "C–F",
+    "C–O"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-ep-31",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Electronegativity values are H 2.2, C 2.6 and O 3.4. (a) Arrange the bonds C–H, C–O and O–H in order of increasing polarity. (b) Show the partial charges on the C–O bond. (2 marks)",
+   "model_answer": "(a) The differences are C–H 0.4, C–O 0.8 and O–H 1.2, so the order of increasing polarity is C–H < C–O < O–H [1]; (b) oxygen is more electronegative, so it carries the partial negative charge and carbon the partial positive charge, Cδ+–Oδ− [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-ep-32",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "written",
+   "prompt": "Sulfur dioxide, SO₂, is a polar molecule but sulfur trioxide, SO₃, is non-polar. Explain why. (3 marks)",
+   "model_answer": "Both molecules contain polar S–O bonds, with S the less electronegative atom [1]; SO₃ is trigonal planar and symmetrical, so the bond dipoles cancel and there is no net dipole [1]; SO₂ is V-shaped because S has a lone pair, so the bond dipoles do not cancel and the molecule has a net dipole [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-ep-c1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Electronegativity and polarity",
+   "type": "mcq",
+   "prompt": "Which molecule is polar?",
+   "options": [
+    "CCl₄",
+    "CHCl₃",
+    "CO₂",
+    "CH₄"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "The strongest type of intermolecular force between methanol molecules, CH₃OH, is",
+   "options": [
+    "dispersion forces.",
+    "hydrogen bonding.",
+    "dipole–dipole attraction without hydrogen bonding.",
+    "covalent bonding."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-2",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "The boiling points of the noble gases increase from helium to xenon. The best explanation is that",
+   "options": [
+    "the atoms become more polar down the group.",
+    "hydrogen bonding increases down the group.",
+    "the larger number of electrons gives stronger dispersion forces.",
+    "covalent bonds form between larger atoms."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-3",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which substance CANNOT form hydrogen bonds between its own molecules?",
+   "options": [
+    "Hydrogen fluoride, HF",
+    "Ammonia, NH₃",
+    "Methanol, CH₃OH",
+    "Chloromethane, CH₃Cl"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-4",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Pentane and 2,2-dimethylpropane both have the formula C₅H₁₂. Pentane boils at 36 °C, while 2,2-dimethylpropane boils at about 10 °C. This difference is best explained by",
+   "options": [
+    "pentane forming hydrogen bonds.",
+    "the compact shape of 2,2-dimethylpropane reducing contact between molecules, so it has weaker dispersion forces.",
+    "2,2-dimethylpropane having fewer electrons.",
+    "pentane being a polar molecule."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-5",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Water (H₂O) boils at 100 °C, whereas hydrogen sulfide (H₂S), a heavier molecule, boils at −60 °C. The main reason is that",
+   "options": [
+    "water molecules form hydrogen bonds with each other.",
+    "the O–H covalent bond is stronger than the S–H bond.",
+    "H₂S has fewer electrons than H₂O.",
+    "H₂S is a linear molecule."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-6",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "Explain why ice is less dense than liquid water. (3 marks)",
+   "model_answer": "In ice, each water molecule forms hydrogen bonds to four neighbours in a fixed, open hexagonal lattice; this arrangement holds molecules further apart than in the liquid; when ice melts some hydrogen bonds break and molecules pack more closely, so the same mass occupies a smaller volume in the liquid (ice has a lower density and floats).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-im-7",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "The boiling points of the hydrogen halides are: HF 20 °C, HCl −85 °C, HBr −67 °C, HI −35 °C. Explain (a) why HF has the highest boiling point and (b) why the boiling point rises from HCl to HI. (3 marks)",
+   "model_answer": "(a) HF molecules form hydrogen bonds (H bonded to highly electronegative F), which are much stronger than the intermolecular forces in the other hydrogen halides; (b) HCl, HBr and HI cannot hydrogen bond; from HCl to HI the number of electrons increases, so dispersion forces become stronger, outweighing the decrease in dipole–dipole attraction as bond polarity falls.",
+   "marks": 3
+  }
+ ]
+}

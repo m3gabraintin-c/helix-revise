@@ -1,0 +1,1152 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-003.json",
+ "items": [
+  {
+   "id": "bio12a1-bf-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci",
+    "biology-2022-mc-q26"
+   ],
+   "basis": "Two-step doubling calculation (6 doublings to 64) with 4 options; analogous applied-calculation MCQ scored 65%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that daughters are identical because each gets a copy of the replicated chromosome; crossing over and meiosis distractors are easy to reject, though a Year 11 student may hesitate between meiosis and mitosis-style reasoning. Midpoint of the two judges leaning slightly toward the higher view. No comparable verified item.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-bf-5",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of what mitosis has that binary fission lacks; cytoplasm and identity distractors are tempting.",
+   "judges": {
+    "a": [
+     68,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4a",
+    "biology-2020-e1-q5bii"
+   ],
+   "basis": "Three marks for ordered steps (replication, segregation to opposite ends, septum and splitting). Analogous describe-a-sequence items scored 58% (5-mark immune response) and 50% (4-mark events). Binary fission is simpler content than either, so a little above 50%. The cloning-steps item (40%) is a weaker match: it is a technology outline, not a process description.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-bf-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Eight-doubling calculation plus a limiting-factor reason; bacterial growth table item scored 57%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10b",
+    "biology-2023-e1-q3d"
+   ],
+   "basis": "Two-mark explain-why on rapid population growth; analogous explain item scored 65%, reasoning is a step harder.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-9",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recognition of plasmids with clearly wrong distractors.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci",
+    "biology-2022-mc-q26"
+   ],
+   "basis": "Work backwards from 4096 to 12 generations; common error of picking a near power of two.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-11",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that cells roughly double in size before fission; distractors are plausible.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-12",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of E. coli single circular chromosome; human-style distractors are easy to reject.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-13",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b"
+   ],
+   "basis": "Sources of bacterial variation; mutation is familiar, plasmid transfer less so. Bacterial mutation item scored 70%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-14",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mitochondrial reproduction by binary fission is less familiar; mitosis distractor is tempting.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-15",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci",
+    "biology-2022-mc-q26"
+   ],
+   "basis": "Eight doublings of 15 minutes (120 min) from a single cell; calculation MCQ with easy-to-trap options.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-16",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall definition of generation time with clearly different distractors.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-17",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci",
+    "biology-2021-mc-q6"
+   ],
+   "basis": "Interpreting an unlimited-growth curve shape; J versus S curve confusion. Bacterial growth item scored 57%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-18",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5bii",
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Link low temperature to slower enzymes; enzyme-temperature reasoning item scored 50%, this MCQ is more direct.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of septum position between chromosome copies; distractors are clearly positional errors.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-20",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b",
+    "biology-2022-mc-q23"
+   ],
+   "basis": "Two-population doubling comparison (64 vs 4, ratio 1/16) needs two calculations and a ratio; calculation MCQ scored 28%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-21",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting one chromosome plus two plasmids; students often miscount plasmids or give 2.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-22",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q7b",
+    "biology-2021-e1-q8b"
+   ],
+   "basis": "Correct a misconception about DNA halving in two marks; pack item on misreading a 2-mark explanation scored 45%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Calculate generation time from 250 to 8000 cells (32-fold, 5 doublings, 36 min) in three marks; multi-step calculation.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-24",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11b",
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Three-mark mechanistic explanation linking plasmids, transfer and selection; plasmid recombinant item scored 48%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-25",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Four-mark compare answer requiring two similarities and two differences; analogous compare item scored 63%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-bf-26",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark justification of why replication must finish first; analogous justify item scored 50%.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-bf-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci",
+    "biology-2022-mc-q26"
+   ],
+   "basis": "Nine doublings over 3 hours (512 cells); distractor 9 traps students who count doublings, not cells.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that DNA is replicated in S phase.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of anaphase separation of sister chromatids.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromosome number after mitosis is unchanged; the 23 distractor is a common error.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-4",
+   "p": 41,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Data-based calculation: 10 of 200 cells in prophase, times 20 h gives 1 h; multi-step data item scored 47%.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-5",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plant cell plate versus animal cleavage furrow, a standard contrast.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bii"
+   ],
+   "basis": "Three marks across two stages (chromosome condensation, nuclear envelope breakdown and spindle formation in prophase; alignment at the equator in metaphase). Closest verified describe-events item scored 50%. Mitosis is familiar from earlier years, so placed slightly above that. The cloning-steps item is a less analogous match and is not used.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-cc-7",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining checkpoint roles needs DNA-damage and progression reasoning; no close pack entry.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-8",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explain-why on growth, repair and replacement; analogous explain-why items scored 45-65%.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-9",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Order of cell cycle stages, distractors are clearly misordered.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-10",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromatid counting for replicated chromosomes; 16 is the answer, 8 is a common error.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-11",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Centromere function among similar-sounding options.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-12",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Telophase events, nuclear envelope reforming is a standard feature.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-13",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Centrosome role in spindle organisation; ATP and cell-plate distractors are obviously off.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of tubulin as the spindle protein. Actin is a tempting cytoskeletal distractor, and Year 11 students may not have studied the protein in detail. Keratin and collagen are easy to reject. No comparable verified item.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-cc-15",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cyclin function with CDK binding is a finer Year 11 detail.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the mitotic index definition (cells in mitosis over total cells). The inverted ratio in option B and the interphase-over-mitosis ratio in option C are formula-like and plausible for students who have not learnt the term well. No comparable verified item.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio12a1-cc-17",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguish mitosis from cytokinesis; distractors mix in haploid and G1 details.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-18",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interphase versus mitosis duration; the mitosis-dominant distractor is a common misconception.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-19",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sister chromatids identical by replication; homologous-pair distractor is tempting.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Spindle checkpoint behaviour is an advanced detail for Year 11.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-21",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three rounds give eight cells; the 6 distractor is a common slip.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-22",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark naming of a structure; analogous one-mark naming item scored 70%.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-23",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition; analogous define item scored 40%, interphase is more familiar.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-24",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark distinction between chromosome and chromatid; concept commonly confused. Analogous define item scored 40%.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-25",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bii",
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Three-mark describe of telophase and cytokinesis; analogous describe item scored 50%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Three-mark describe of G1, S and G2 in sequence; analogous describe-a-sequence item scored 58%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-27",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Find and correct two errors in a student statement; analogous two-mark item scored 45%.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-28",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four-mark explain-why comparing tissues; analogous four-mark justify item scored 45%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-cc-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Calculate mitosis time (1 h) and percent interphase (94%) from cycle phases; multi-step calculation, analogous item scored 45%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-mi-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromatid count at metaphase (92) with the 46 chromosome-count trap.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Recall of apoptosis as programmed death; same skill in pack scored 96%.",
+   "judges": {
+    "a": [
+     92,
+     "high"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q10",
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Recognising apoptotic bodies versus necrosis; same area as pack apoptosis item (96%), slightly more detail.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-3",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q10"
+   ],
+   "basis": "Caspase role in breaking down cell components; same skill as pack caspase item scored 70%.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q11"
+   ],
+   "basis": "p53 loss and apoptosis checkpoints; apoptosis-role item scored 50%, cancer reasoning adds demand.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio12a1-ap-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q11"
+   ],
+   "basis": "Finger-web removal as apoptosis; apoptosis in development item scored 50%, but this is a textbook example.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

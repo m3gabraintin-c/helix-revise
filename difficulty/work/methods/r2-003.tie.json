@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "id": "methods-3-2-18",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["methods-2022-e2-4d", "methods-2018-mc-q7"],
+   "basis": "Inverse of e^(2x-1) needs a log, a shift and a divide by 2. The closest verified item is the 2022 written inverse-rule-and-domain question (2.2 of 3 marks, about 73%), with the examiner noting error-prone inverse forms. The 2018 log-constant item (83%) is a looser match. Four plausible distractors (sign and order slips) keep it below the 2018 figure. Judge a's 58 is slightly low and judge b's 45 is below its own evidence, so 62."
+  },
+  {
+   "id": "methods-3-2-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["methods-2022-mc-q5"],
+   "basis": "Same skill as the 2022 MCQ on the bound that makes a quadratic one-to-one (74%), but this item is written with two parts: smallest a, then the inverse rule with its domain. The inverse needs the positive square root branch, a known error point. Written two-part demand without guessing support sits below the MCQ figure, so 50. Judge a's 55 is slightly high; judge b's 40 underweights the 74% evidence."
+  },
+  {
+   "id": "methods-3-3-1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": ["methods-2023-mc-q3"],
+   "basis": "Same skill, same format: domain of a sum of two functions with different domains, where the answer is the intersection. The 2023 item scored 47% and its examiner note names the same trap (forgetting the intersection). This item's distractor R is the same trap. Judge b's 75 leans on the 2021 maximal-domain item (70%), which is a looser match (no explicit different domains). Judge a's 62 is slightly high for the closest evidence, so 55."
+  },
+  {
+   "id": "methods-3-3-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["methods-2023-mc-q3", "methods-2021-mc-q10"],
+   "basis": "Same skill as the 2023 sum-domain MCQ (47%). Format differs (written, rule and domain), so confidence is medium, not high. The written answer needs a closed-interval domain [-1, 3] with no guessing support, so it sits at about the MCQ figure. Judge b's 65 is supported only by the 2021 maximal-domain item (70%), which is a looser match."
+  },
+  {
+   "id": "methods-3-3-8",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": ["methods-2021-mc-q2"],
+   "basis": "Show-that for the quotient law of logarithms: a one-line argument. The closest verified evidence is the 2021 MCQ on combining log terms (81%), which uses the same log laws, in the reverse direction. Written format and the need to state the law keep it below 81. Judge b's 78 is close. Judge a's 60 underweights the evidence, and its basis (show it algebraically) does not make the step harder."
+  },
+  {
+   "id": "methods-3-3-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": ["methods-2021-mc-q2", "methods-2018-mc-q10"],
+   "basis": "Exponential quotient law gives e^(a-b) directly, a one-step index law. No exact match in the pack. The nearest is the 2021 log-combination MCQ (81%), a similar law-recognition task. The 2018 functional-equation item (74%) is a weaker match. Distractors f(b-a) and f(a/b) are plausible, so not above about 75. Judge a's 75 is slightly high; judge b's 50 underweights the law-recognition evidence."
+  },
+  {
+   "id": "methods-3-3-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": ["methods-2018-mc-q10", "methods-2017-mc-q13"],
+   "basis": "Written show-that: substitute x = y = 0 to get f(0) = 2f(0). The argument is one line, but students must see the substitution. The pack has no close match. The functional-identity evidence ranges from 46% (2017 identify-the-false-identity MCQ) to 74% (2018 identify-a-function-satisfying-an-equation MCQ). Midpoint, weighted towards the short argument, gives 65. Judge a's 55 and judge b's 70 both sit inside that range."
+  },
+  {
+   "id": "methods-3-4-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": ["methods-2023-mc-q4", "methods-2022-e2-1di"],
+   "basis": "Three-by-three linear system solved by elimination, written. The closest verified evidence is the 2023 MCQ on parameter values for a linear system (55%), same area and skill type. The 2022 item (calculus area, mean 0.7 of 1) notes that skipping technology led to algebra slips, which supports a by-hand penalty. Judge a's 68 leans on a calculus-area item, a weaker match. Judge b's 55 is closest to the evidence; 58 allows for a sign-error-prone elimination."
+  }
+ ]
+}

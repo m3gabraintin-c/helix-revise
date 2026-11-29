@@ -1,0 +1,793 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a1-acqu-1",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of an acquired brain injury caused by a non-traumatic event?",
+   "options": [
+    "A car accident causing concussion",
+    "A gunshot wound to the head",
+    "A fall that fractures the skull",
+    "A stroke caused by a blocked artery"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-2",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "A man who had a stroke in his left hemisphere now has weakness on the right side of his body. This is best explained by",
+   "options": [
+    "contralateral control of the body by each hemisphere",
+    "the left hemisphere controlling the left side of the body",
+    "damage to the corpus callosum",
+    "damage to the cerebellum"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-3",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Parkinson's disease involves the degeneration of neurons that produce which neurotransmitter?",
+   "options": [
+    "GABA",
+    "Glutamate",
+    "Serotonin",
+    "Dopamine"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-4",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Which of the following is an impact of damage to the hippocampus resulting from an acquired brain injury?",
+   "options": [
+    "Loss of vision",
+    "Difficulty forming new long-term memories",
+    "Loss of balance",
+    "Inability to produce speech"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-5",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Which statement about the effects of brain injury is most accurate?",
+   "options": [
+    "Recovery is not possible because the brain cannot change",
+    "The effects depend on the location and severity of the injury",
+    "Effects are identical regardless of which area is damaged",
+    "Brain injury only affects physical functioning"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-6",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "A 45-year-old builder suffers a traumatic brain injury to the frontal lobes. Describe two possible changes to his behaviour or cognition. (2 marks)",
+   "model_answer": "Any two with justification: difficulty planning and making decisions; impulsivity or poor judgement; changes in personality or emotional regulation (e.g. irritability, aggression); reduced attention or problem solving; difficulty with voluntary movement (1 mark each).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-acqu-7",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Explain how neuroplasticity may assist recovery after a stroke. Include one example of a rehabilitation approach. (3 marks)",
+   "model_answer": "Neuroplasticity allows the brain to reorganise after damage (1); undamaged areas can take over function through rerouting and sprouting new synaptic connections (1); rehabilitation such as physiotherapy, speech therapy or repeated practice of lost skills strengthens the new pathways (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-acqu-8",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Distinguish between a traumatic and a non-traumatic acquired brain injury, giving one example of each. (3 marks)",
+   "model_answer": "Traumatic: caused by external physical force to the head, e.g. a fall or car accident (1+1 for definition and example); Non-traumatic: caused by internal factors such as a blockage, bleed, infection or lack of oxygen, e.g. stroke or tumour (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-acqu-9",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Damage to Broca's area in the left frontal lobe is most likely to cause which difficulty?",
+   "options": [
+    "Slow, effortful speech with impaired grammar",
+    "Fluent speech that lacks meaning",
+    "Inability to understand the meaning of spoken words",
+    "Loss of colour vision"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-10",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Damage to Wernicke's area is most likely to produce which pattern of language?",
+   "options": [
+    "Halting, effortful speech with good understanding",
+    "Fluent, rapid speech that is often meaningless, with poor comprehension",
+    "Total deafness in both ears",
+    "Inability to write with the dominant hand"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-11",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Huntington's disease is an inherited disorder that causes degeneration of neurons in the basal ganglia. Which neurotransmitter is lost from these neurons?",
+   "options": [
+    "Dopamine",
+    "Acetylcholine",
+    "GABA",
+    "Noradrenaline"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-12",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "The memory loss of Alzheimer's disease is most closely linked to a deficiency of which neurotransmitter?",
+   "options": [
+    "Dopamine",
+    "GABA",
+    "Endorphin",
+    "Acetylcholine"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-13",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Korsakoff syndrome, often associated with long-term alcohol misuse, is caused mainly by a deficiency of which vitamin?",
+   "options": [
+    "Thiamine (vitamin B₁)",
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-14",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Which statement about concussion is most accurate?",
+   "options": [
+    "It always shows a visible bleed on a CT scan",
+    "It is a mild traumatic brain injury that can occur without loss of consciousness",
+    "It can only be caused by a fall from a height",
+    "Its symptoms always last for several years"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-15",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "In a coup-contrecoup injury, which description is correct?",
+   "options": [
+    "Damage occurs only at the site where the head was struck",
+    "Damage occurs only on the side of the brain opposite the impact",
+    "Damage occurs at the site of impact and on the opposite side, as the brain strikes the inside of the skull",
+    "The skull is fractured but the brain is unaffected"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-16",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Diffuse axonal injury most typically results from which mechanism?",
+   "options": [
+    "A localised blood clot pressing on one small area of the brain",
+    "A blocked artery that cuts off blood supply to part of the brain",
+    "Several minutes without oxygen to the brain",
+    "Rapid acceleration and rotation of the head that stretches and tears axons"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-17",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "A man is resuscitated after a cardiac arrest, but his brain went without a normal oxygen supply for several minutes. He is at risk of which type of acquired brain injury?",
+   "options": [
+    "Anoxic (hypoxic) brain injury",
+    "Traumatic brain injury",
+    "Subdural haematoma",
+    "Multiple sclerosis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-18",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Multiple sclerosis is an autoimmune condition in which the immune system attacks which part of nerve cells?",
+   "options": [
+    "The cell body",
+    "The myelin sheath",
+    "The dendrites",
+    "The synaptic vesicles"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-19",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Severing the corpus callosum would most directly disrupt which ability?",
+   "options": [
+    "Regulating body temperature",
+    "Seeing the colour of objects in the visual field",
+    "Forming memories in the hippocampus",
+    "Transferring information between the two cerebral hemispheres"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-20",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Which of the following best describes retrograde amnesia?",
+   "options": [
+    "Inability to form new memories after the injury",
+    "Loss of memories for events that happened before the injury",
+    "Loss of the ability to recognise familiar objects",
+    "Loss of the ability to understand written words"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-21",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Constraint-induced movement therapy is a rehabilitation approach used after stroke. What does it involve?",
+   "options": [
+    "Surgically removing damaged brain tissue",
+    "Giving high doses of dopamine to the whole brain",
+    "Restraining the unaffected limb so the affected limb is used more intensively",
+    "Eating a diet high in vitamin C to repair neurons"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-22",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "What is the key difference between an ischaemic stroke and a haemorrhagic stroke?",
+   "options": [
+    "Ischaemic stroke involves a bleed, and haemorrhagic stroke involves a blocked artery",
+    "Ischaemic stroke affects only the cerebellum",
+    "Haemorrhagic stroke is always caused by a blow to the head",
+    "Ischaemic stroke results from a blocked blood supply, and haemorrhagic stroke from a burst blood vessel"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-23",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Damage to the occipital lobe is most likely to cause which problem?",
+   "options": [
+    "Loss or impairment of vision",
+    "Difficulty with voluntary movement of the arm",
+    "Impaired ability to form new memories",
+    "Loss of balance when walking"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-24",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Epilepsy is best described as",
+   "options": [
+    "a progressive loss of dopamine neurons in the midbrain",
+    "a tendency to have recurrent seizures caused by sudden, abnormal electrical discharges in the brain",
+    "a genetic disorder that causes involuntary jerky movements of the limbs",
+    "a permanent loss of myelin in the spinal cord"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-25",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "Which of the following is a common early symptom of Alzheimer's disease?",
+   "options": [
+    "Sudden loss of the ability to see colour",
+    "Loss of balance when walking on uneven ground",
+    "Progressive difficulty remembering recent events and new information",
+    "Involuntary jerky movements of the limbs"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-26",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Describe two features of Huntington's disease. (2 marks)",
+   "model_answer": "Any two, [1] each: inherited, autosomal dominant genetic disorder; involuntary, jerky movements (chorea) caused by degeneration of neurons in the basal ganglia; progressive cognitive decline and changes in mood or personality.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-acqu-27",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Explain how amyloid-β plaques and tau tangles may disrupt communication between neurons in Alzheimer's disease. (3 marks)",
+   "model_answer": "Amyloid-β plaques build up between neurons, interfering with synaptic signalling and triggering inflammation [1]; tau tangles form inside neurons and disrupt the internal transport of nutrients along axons [1]; the resulting neuronal death causes brain atrophy and memory loss [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-acqu-28",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Name the condition in which a person cannot recognise familiar objects by sight even though their vision is intact. (1 mark)",
+   "model_answer": "Visual agnosia [1]",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-29",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Explain why a stroke in the left middle cerebral artery territory may produce different effects from a stroke on the right side of the brain. (4 marks)",
+   "model_answer": "The left hemisphere is usually dominant for language, so a left-sided stroke may cause aphasia, such as difficulty speaking or understanding [1]; the right hemisphere is more involved in spatial awareness and attention, so right-sided damage may cause neglect of the left side of space [1]; each hemisphere controls the opposite side of the body, so a left stroke causes right-sided weakness and a right stroke causes left-sided weakness [1]; the size and location of the damage determine the severity and the specific deficits [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-acqu-30",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Explain why people with Korsakoff syndrome often confabulate, that is, produce invented memories to fill gaps. (2 marks)",
+   "model_answer": "Their damaged memory system cannot accurately store or retrieve past events [1]; the brain fills the gaps with plausible but false information, which the person may believe is true [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-acqu-31",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Explain why repeated concussions may have a more serious effect than a single concussion. (2 marks)",
+   "model_answer": "Each concussion can disrupt neuronal function and cause further damage before the brain has recovered from the previous one [1]; repeated injury can lead to longer-lasting cognitive, emotional or behavioural problems [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-acqu-32",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Levodopa (L-dopa) is a common treatment for Parkinson's disease, but it does not cure the condition. Explain why. (3 marks)",
+   "model_answer": "Levodopa crosses the blood-brain barrier and is converted into dopamine in the brain, which relieves movement symptoms [1]; it replaces some of the lost dopamine rather than stopping the degeneration of dopamine neurons [1]; the neurons continue to die, so the disease progresses and treatment does not cure it [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-acqu-33",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Describe what happens in the brain during an epileptic seizure. (2 marks)",
+   "model_answer": "A group of neurons produces sudden, excessive and abnormal electrical discharges [1]; the abnormal activity spreads or synchronises across brain regions, disrupting normal function and causing altered consciousness, movement or sensation [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-acqu-34",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Explain why a person who nearly drowned may have widespread problems with memory and attention rather than deficits in one localised area. (3 marks)",
+   "model_answer": "Neurons need a continuous oxygen supply and begin to die within minutes without it [1]; reduced oxygen affects the whole brain rather than a single localised area, so damage is diffuse [1]; the hippocampus and cortex are particularly vulnerable, which can cause memory and attention deficits [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-acqu-35",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Identify two causes of non-traumatic acquired brain injury other than stroke. (2 marks)",
+   "model_answer": "Any two, [1] each: brain tumour; infection such as encephalitis or meningitis; toxic exposure, such as long-term alcohol or drug misuse.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-acqu-36",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Explain how damage to myelin in multiple sclerosis affects the transmission of nerve signals. (3 marks)",
+   "model_answer": "Myelin is the fatty insulating sheath around axons that allows impulses to travel quickly by jumping between nodes [1]; in MS the immune system attacks and destroys myelin, a process called demyelination [1]; without myelin, signals are slowed or blocked, causing symptoms such as weakness, numbness, fatigue or vision problems [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-acqu-37",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "A woman who lost language ability after a left hemisphere stroke is referred to a speech pathologist. Describe two rehabilitation strategies the pathologist could use and explain how neuroplasticity supports them. (4 marks)",
+   "model_answer": "Repeated structured practice of word-finding or naming tasks [1]; melodic intonation therapy, which uses singing and rhythm to engage intact right-hemisphere areas [1]; neuroplasticity allows repeated practice to strengthen existing or newly formed connections [1]; reorganisation can shift some language function to undamaged regions, including the right hemisphere [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-acqu-38",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "A slow-growing tumour presses on the frontal lobe of a man over several years. Which change is most likely to be seen first?",
+   "options": [
+    "Loss of colour vision",
+    "Difficulty recognising faces, with speech preserved",
+    "Changes in personality, planning and self-control",
+    "Uncontrolled breathing and heart rate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-acqu-39",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "written",
+   "prompt": "Explain why the effects of a stroke can appear suddenly, whereas the effects of Alzheimer's disease develop gradually over many years. (2 marks)",
+   "model_answer": "A stroke is caused by a sudden blockage or bleed that deprives brain cells of oxygen, so neurons die within minutes or hours [1]; Alzheimer's disease involves progressive degeneration of neurons and connections over years, so symptoms emerge slowly [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-psych12-ab2-c1",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Acquired brain injury and neurological disorders",
+   "type": "mcq",
+   "prompt": "The tremor and slowed movement of Parkinson's disease are mainly caused by:",
+   "options": [
+    "Loss of dopamine-producing neurons in the substantia nigra",
+    "Too much dopamine in the cerebellum",
+    "Damage to Broca's area",
+    "Sudden bursts of electrical activity in the cortex"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A psychologist argues that a child's shyness is largely inherited from her parents. This view emphasises",
+   "options": [
+    "nature",
+    "the social factor of the biopsychosocial approach",
+    "cultural learning",
+    "nurture"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-2",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "The biopsychosocial approach to understanding behaviour proposes that",
+   "options": [
+    "social factors are unimportant for mental health",
+    "behaviour is caused only by biological factors",
+    "behaviour results from the interaction of biological, psychological and social factors",
+    "psychological factors outweigh biological factors"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-3",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Which of the following is a psychological factor in the biopsychosocial approach?",
+   "options": [
+    "Neurotransmitter levels",
+    "Peer pressure",
+    "Pattern of negative thinking",
+    "Genetic predisposition"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-4",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Identical twins raised apart are found to have very similar personality traits. This finding is most likely used to support the influence of",
+   "options": [
+    "culture",
+    "schooling",
+    "genetics",
+    "parenting style"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-5",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A student who has a family history of anxiety (genetic predisposition) develops an anxiety disorder after a stressful family move and an unsupportive school environment. This best demonstrates that",
+   "options": [
+    "nature alone causes mental disorder",
+    "nurture alone causes mental disorder",
+    "biological, psychological and social factors can interact",
+    "social factors are irrelevant"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-6",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Explain the difference between nature and nurture, using the example of a child's language development. (3 marks)",
+   "model_answer": "Nature: genetic and biological factors that influence development, e.g. inherited capacity for language/brain structures (1); Nurture: environmental influences, e.g. exposure to language, interaction with caregivers (1); both interact, as a child needs both the biological capacity and exposure to language to develop speech (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-natu-7",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Using the biopsychosocial approach, describe one biological, one psychological and one social factor that may contribute to a teenager developing depression. (3 marks)",
+   "model_answer": "Biological: genetic predisposition, imbalance of neurotransmitters, or hormonal changes (1); Psychological: negative thought patterns, low self-esteem or poor coping skills (1); Social: bullying, family conflict, social isolation or lack of support (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-natu-8",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "written",
+   "prompt": "Explain one limitation of using twin studies to investigate the influence of nature and nurture. (2 marks)",
+   "model_answer": "Identical twins raised together share both genes and environment, so it is hard to separate the two influences (1); twins raised apart are rare, giving small samples, and they may still share prenatal or similar environments, limiting generalisability (1). Accept another valid limitation.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-natu-9",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Adoption studies investigate nature and nurture by comparing an adopted child's traits with those of",
+   "options": [
+    "their biological parents and their adoptive parents",
+    "only their adoptive parents, because genes have no influence on behaviour",
+    "other children raised in the same adoptive home",
+    "identical twins raised apart, because adopted children cannot be studied"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-10",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A toddler begins walking at about 12 months, around the same age as most toddlers, even though no one has taught her to walk. This best illustrates",
+   "options": [
+    "learning through reinforcement from parents",
+    "maturation, a genetically programmed sequence of physical development",
+    "social modelling from older siblings",
+    "cultural expectations about when children should walk"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-11",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A child learns to show respect to elders by taking part in daily family routines in which older relatives are greeted first. This is an example of",
+   "options": [
+    "genetic inheritance",
+    "maturation",
+    "socialisation through cultural learning, a form of nurture",
+    "a neurotransmitter imbalance"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-12",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "In twin studies, the concordance rate is the likelihood that both twins share a trait. Concordance for a trait is higher in identical twins than in non-identical twins. This pattern most strongly suggests",
+   "options": [
+    "the trait is determined entirely by the shared environment",
+    "the trait has no genetic component",
+    "environmental influences are stronger than genetic influences for every trait",
+    "a genetic influence on the trait"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-13",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Which pairing correctly classifies each factor as biological, psychological or social?",
+   "options": [
+    "family conflict: social; low self-esteem: psychological; hormone levels: biological",
+    "family conflict: biological; low self-esteem: social; hormone levels: psychological",
+    "family conflict: psychological; low self-esteem: biological; hormone levels: social",
+    "family conflict: social; low self-esteem: biological; hormone levels: psychological"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-14",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a nurture influence on a child's development?",
+   "options": [
+    "inheriting the same blood type as a parent",
+    "being taught to use a knife and fork by a parent at mealtimes",
+    "a grasp reflex that is present from birth",
+    "a voice that deepens during puberty"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-15",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A man loses his job and begins to feel persistently low. Which explanation best reflects the biopsychosocial approach?",
+   "options": [
+    "biological causes only, such as a change in brain chemistry",
+    "social causes only, namely the loss of income",
+    "several interacting factors, such as disrupted sleep, self-critical thinking and reduced contact with friends",
+    "psychological causes only, because biology plays no role in mood"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-16",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Which statement is the best example of reductionism in psychology?",
+   "options": [
+    "considering how thoughts, emotions and family relationships together affect a person's mood",
+    "using a model that includes biological, psychological and social levels of explanation",
+    "recognising that a person's behaviour is shaped by many interacting influences",
+    "explaining all anxiety disorders purely in terms of genes"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-17",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Children who are not exposed to spoken language during early childhood often have lasting difficulty acquiring language later. This best supports the idea of",
+   "options": [
+    "a critical period in which language exposure is needed for normal development",
+    "language being fully determined by genes present at birth",
+    "maturation alone, with no need for environmental input",
+    "language skills being unaffected by early experience"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-18",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Non-identical (dizygotic) twins share approximately what proportion of their genes?",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-19",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "Which statement about nature and nurture is most accurate?",
+   "options": [
+    "They operate separately, so each can be measured without reference to the other",
+    "They are two independent causes that never influence each other",
+    "Development results from the ongoing interaction of inherited and environmental factors",
+    "Nature determines development before birth, after which nurture has no further influence"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-natu-20",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Nature, nurture and the biopsychosocial approach",
+   "type": "mcq",
+   "prompt": "A health worker assesses a patient with chronic pain. Which approach best reflects the biopsychosocial model?",
+   "options": [
+    "prescribing medication only, because pain is a physical problem",
+    "referring the patient for counselling only, because pain is a mental problem",
+    "checking only physical symptoms, since social factors have no bearing on pain",
+    "assessing physical symptoms, stress and coping, and family and work circumstances together"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

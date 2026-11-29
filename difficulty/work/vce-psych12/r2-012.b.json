@@ -1,0 +1,604 @@
+{
+  "items": [
+    {
+      "id": "psych12a3-gp-4",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19",
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Taste-sensitivity classification applied to a scenario; distractors are plausible, so it is harder than recall."
+    },
+    {
+      "id": "psych12a3-gp-5",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q1",
+        "psychology-2024-mc-q19"
+      ],
+      "basis": "Recall of the gustatory pathway order with one clearly wrong distractor set."
+    },
+    {
+      "id": "psych12a3-gp-6",
+      "p": 52,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2020-e2-1",
+        "psychology-2023-e2-7a"
+      ],
+      "basis": "Three-mark sequence description; students often omit the transduction or cortex step."
+    },
+    {
+      "id": "psych12a3-gp-7",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-6b",
+        "psychology-2024-e2-1d"
+      ],
+      "basis": "Two-mark explanation of flavour integration; vague answers common."
+    },
+    {
+      "id": "psych12a3-gp-8",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1d",
+        "psychology-2024-e2-6b"
+      ],
+      "basis": "Two-mark applied explanation of supertaster versus non-taster difference."
+    },
+    {
+      "id": "psych12a3-gp-9",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q1",
+        "psychology-2021-mc-q2"
+      ],
+      "basis": "Direct recall of sour taste mechanism with clearly distinct distractors."
+    },
+    {
+      "id": "psych12a3-gp-10",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q5",
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Specific papillae location detail; no common knowledge anchor."
+    },
+    {
+      "id": "psych12a3-gp-11",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q5",
+        "psychology-2023-mc-q12"
+      ],
+      "basis": "Papillae function recall; a plausible distractor claims the most taste buds."
+    },
+    {
+      "id": "psych12a3-gp-12",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2",
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Numeric lifespan recall of receptor cells with close-looking distractors."
+    },
+    {
+      "id": "psych12a3-gp-13",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q1",
+        "psychology-2023-mc-q12"
+      ],
+      "basis": "Named term recall for sensory adaptation, widely taught."
+    },
+    {
+      "id": "psych12a3-gp-14",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q34",
+        "psychology-2023-mc-q12"
+      ],
+      "basis": "Scenario requiring identification of conditioned taste aversion."
+    },
+    {
+      "id": "psych12a3-gp-15",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q2",
+        "psychology-2021-mc-q1"
+      ],
+      "basis": "Single-fact recall of innate sweet preference."
+    },
+    {
+      "id": "psych12a3-gp-16",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q14",
+        "psychology-2021-mc-q5"
+      ],
+      "basis": "Genetic basis of taste variation is less familiar and needs inference."
+    },
+    {
+      "id": "psych12a3-gp-17",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q13",
+        "psychology-2021-mc-q5"
+      ],
+      "basis": "Tongue map myth requires knowing the revised view; distractors partly plausible."
+    },
+    {
+      "id": "psych12a3-gp-18",
+      "p": 68,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q4",
+        "psychology-2021-mc-q1"
+      ],
+      "basis": "Age-related change in taste recalled with a plausible decline distractor."
+    },
+    {
+      "id": "psych12a3-gp-19",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q5",
+        "psychology-2021-mc-q2"
+      ],
+      "basis": "Umami and glutamate association is common general knowledge."
+    },
+    {
+      "id": "psych12a3-gp-20",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q6",
+        "psychology-2021-mc-q1"
+      ],
+      "basis": "Evolutionary function of bitter taste; the protective answer is recognisable."
+    },
+    {
+      "id": "psych12a3-gp-21",
+      "p": 85,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q6",
+        "psychology-2021-mc-q1"
+      ],
+      "basis": "Temperature versus taste discrimination is an easy contrast."
+    },
+    {
+      "id": "psych12a3-gp-22",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19",
+        "psychology-2023-mc-q16"
+      ],
+      "basis": "Cross-modal sensory interaction example requires applying the term to a scenario."
+    },
+    {
+      "id": "psych12a3-gp-23",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19",
+        "psychology-2021-mc-q1"
+      ],
+      "basis": "Sensation versus perception distinction is core but the options are close."
+    },
+    {
+      "id": "psych12a3-gp-24",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2",
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Numeric recall of taste bud count with a range of plausible magnitudes."
+    },
+    {
+      "id": "psych12a3-gp-25",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q5",
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Cell type definition; the correct option is long and specific."
+    },
+    {
+      "id": "psych12a3-gp-26",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-6a",
+        "psychology-2021-mc-q1"
+      ],
+      "basis": "One-mark open naming; students may name only the tongue or throat generically."
+    },
+    {
+      "id": "psych12a3-gp-27",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-6a",
+        "psychology-2024-e2-6b"
+      ],
+      "basis": "One-mark description of fungiform papillae; needs both location and shape."
+    },
+    {
+      "id": "psych12a3-gp-28",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1d",
+        "psychology-2024-e2-1a"
+      ],
+      "basis": "Two-mark role of thalamus; the relay step is often omitted."
+    },
+    {
+      "id": "psych12a3-gp-29",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-6b",
+        "psychology-2024-e2-1d"
+      ],
+      "basis": "Two-mark explanation needing both the shared chemical stimulus and receptor activation."
+    },
+    {
+      "id": "psych12a3-gp-30",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-e2-7a",
+        "psychology-2024-e2-6b"
+      ],
+      "basis": "Two-mark evolutionary reasoning; the acidity link is inferable but must be stated."
+    },
+    {
+      "id": "psych12a3-gp-31",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1d",
+        "psychology-2024-e2-6a"
+      ],
+      "basis": "Two-mark comparison of receptor locations; both locations must be given."
+    },
+    {
+      "id": "psych12a3-gp-32",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-e2-2a",
+        "psychology-2024-e2-1a"
+      ],
+      "basis": "Three-mark multi-step explanation of receptor processes plus a second factor."
+    },
+    {
+      "id": "psych12a3-gp-33",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1a",
+        "psychology-2022-e2-4a"
+      ],
+      "basis": "Three-step transduction outline requires precise sequential recall."
+    },
+    {
+      "id": "vce-psych12-gu-c1",
+      "p": 85,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q1",
+        "psychology-2021-mc-q6"
+      ],
+      "basis": "Everyday link between smell and flavour; the correct option is the common-sense one."
+    },
+    {
+      "id": "psych12a3-dpi-1",
+      "p": 85,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-mc-q1",
+        "psychology-2021-mc-q6"
+      ],
+      "basis": "Basic recall of the Muller-Lyer illusion's defining feature."
+    },
+    {
+      "id": "psych12a3-dpi-2",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19",
+        "psychology-2023-mc-q16"
+      ],
+      "basis": "Ames room needs understanding of distorted room geometry; distractors seem plausible."
+    },
+    {
+      "id": "psych12a3-dpi-3",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19",
+        "psychology-2023-mc-q16"
+      ],
+      "basis": "Identify the Ponzo illusion from a scenario with a clear depth cue."
+    },
+    {
+      "id": "psych12a3-dpi-4",
+      "p": 68,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19",
+        "psychology-2023-mc-q16"
+      ],
+      "basis": "Illusion versus hallucination is a standard distinction with one clearly wrong distractor."
+    },
+    {
+      "id": "psych12a3-dpi-5",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q16",
+        "psychology-2024-mc-q19"
+      ],
+      "basis": "Constructive perception concept, with a plausible faulty-receptor distractor."
+    },
+    {
+      "id": "psych12a3-dpi-6",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1a",
+        "psychology-2021-e2-2a"
+      ],
+      "basis": "Three-mark depth-cue explanation of the moon illusion; reasoning steps are often incomplete."
+    },
+    {
+      "id": "psych12a3-dpi-7",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1d",
+        "psychology-2021-e2-2a"
+      ],
+      "basis": "Three-mark description and explanation; the fin-as-depth-cue reason is harder to produce."
+    },
+    {
+      "id": "psych12a3-dpi-8",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-6a",
+        "psychology-2024-e2-1d"
+      ],
+      "basis": "Two-mark definition plus example; the example is easy but the definition needs precision."
+    },
+    {
+      "id": "psych12a3-dpi-9",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q13",
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Hering illusion is less familiar; the distractors are close."
+    },
+    {
+      "id": "psych12a3-dpi-10",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q16",
+        "psychology-2022-mc-q13"
+      ],
+      "basis": "Penrose impossible figure requires reasoning about depth cues across corners."
+    },
+    {
+      "id": "psych12a3-dpi-11",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q16",
+        "psychology-2024-mc-q19"
+      ],
+      "basis": "Ambiguous figure term identified from a description of alternating views."
+    },
+    {
+      "id": "psych12a3-dpi-12",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2",
+        "psychology-2022-mc-q16"
+      ],
+      "basis": "Simultaneous brightness contrast; the distractors are intuitive but wrong."
+    },
+    {
+      "id": "psych12a3-dpi-13",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q13",
+        "psychology-2023-mc-q14"
+      ],
+      "basis": "Zollner illusion mechanism; the correct explanation is not commonly known."
+    },
+    {
+      "id": "psych12a3-dpi-14",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q16",
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Shading-based depth illusion requires knowing light and shadow cues; distractors are close."
+    },
+    {
+      "id": "psych12a3-dpi-15",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q14",
+        "psychology-2022-mc-q13"
+      ],
+      "basis": "Horizontal-vertical illusion needs the overestimation explanation over tempting alternatives."
+    },
+    {
+      "id": "psych12a3-dpi-16",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19",
+        "psychology-2023-mc-q16"
+      ],
+      "basis": "McGurk effect identified from a short scenario; the visual-influence option is recognisable."
+    },
+    {
+      "id": "psych12a3-dpi-17",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2023-mc-q16",
+        "psychology-2021-mc-q1"
+      ],
+      "basis": "Size-weight illusion explanation via expectation; common in examples."
+    },
+    {
+      "id": "psych12a3-dpi-18",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q2",
+        "psychology-2022-mc-q5"
+      ],
+      "basis": "Autokinetic effect explanation; the eye-movement and reference-point answer is less familiar."
+    },
+    {
+      "id": "psych12a3-dpi-19",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-mc-q19",
+        "psychology-2023-mc-q16"
+      ],
+      "basis": "Phi phenomenon named from a description; apparent motion must be distinguished from real motion."
+    },
+    {
+      "id": "psych12a3-dpi-20",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q16",
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Shepard tone is a specialist term with unfamiliar sensory content."
+    },
+    {
+      "id": "psych12a3-dpi-21",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2022-mc-q13",
+        "psychology-2024-mc-q2"
+      ],
+      "basis": "Poggendorff illusion explanation requires recognising the misperceived angle."
+    },
+    {
+      "id": "psych12a3-dpi-22",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1d",
+        "psychology-2020-e2-1"
+      ],
+      "basis": "Two-mark waterfall illusion needs both the aftereffect description and the neural adaptation process."
+    },
+    {
+      "id": "psych12a3-dpi-23",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1a",
+        "psychology-2020-e2-1"
+      ],
+      "basis": "Four-mark top-down processing explanation; full marks need several linked steps."
+    },
+    {
+      "id": "psych12a3-dpi-24",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1d",
+        "psychology-2024-e2-6a"
+      ],
+      "basis": "Two-mark Kanizsa description and explanation; the inferred contour mechanism is hard to state."
+    },
+    {
+      "id": "psych12a3-dpi-25",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2021-e2-2a",
+        "psychology-2024-e2-1a"
+      ],
+      "basis": "Three-mark Shepard table description and perspective-based explanation."
+    },
+    {
+      "id": "psych12a3-dpi-26",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-6b",
+        "psychology-2024-e2-1d"
+      ],
+      "basis": "Two-mark cross-cultural finding requires specific recall plus a conclusion about perception."
+    },
+    {
+      "id": "psych12a3-dpi-27",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-6a",
+        "psychology-2024-e2-6b"
+      ],
+      "basis": "One-mark definition of figure-ground with a familiar example."
+    },
+    {
+      "id": "psych12a3-dpi-28",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2024-e2-1a",
+        "psychology-2021-e2-2a"
+      ],
+      "basis": "Three-mark Ebbinghaus explanation; the contextual size comparison must be linked to perception."
+    },
+    {
+      "id": "psych12a3-dpi-29",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "psychology-2020-e2-1",
+        "psychology-2021-e2-2a"
+      ],
+      "basis": "Four-mark perceptual set explanation with a two-person scenario; needs several linked points."
+    }
+  ]
+}

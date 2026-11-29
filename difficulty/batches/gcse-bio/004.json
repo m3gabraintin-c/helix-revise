@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "dna-5",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "written",
+   "prompt": "Outline how DNA can be extracted from fruit.",
+   "model_answer": "Mash fruit with detergent (breaks membranes) and salt (clumps DNA), filter, then gently pour ice-cold ethanol on top. DNA precipitates as white strands at the boundary.",
+   "marks": 1
+  },
+  {
+   "id": "g05-dna-1",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "A DNA strand has the base sequence ATGCCA. What is the sequence of the complementary strand?",
+   "options": [
+    "CGTAAC",
+    "TACGGT",
+    "UACGGU",
+    "ATGCCA"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g05-dna-2",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "In a sample of DNA, 30% of the bases are adenine. What percentage are guanine?",
+   "options": [
+    "20%",
+    "30%",
+    "40%",
+    "70%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g05-dna-3",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "What is a nucleotide made of?",
+   "options": [
+    "An amino acid, a phosphate group and a base",
+    "Two bases joined by hydrogen bonds",
+    "A sugar and two phosphate groups",
+    "A sugar, a phosphate group and a base"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g05-dna-4",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "Which part of DNA forms the sugar-phosphate backbone and which part carries the genetic code?",
+   "options": [
+    "Backbone: phosphates only; code: sugars",
+    "Backbone: hydrogen bonds; code: phosphates",
+    "Backbone: bases; code: sugars",
+    "Backbone: sugar and phosphate; code: bases"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g05-dna-5",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "mcq",
+   "prompt": "Why is ice-cold ethanol added in the DNA extraction method?",
+   "options": [
+    "To separate the two DNA strands",
+    "To break open the cell membranes",
+    "To make DNA insoluble so it comes out of solution",
+    "To digest proteins"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g05-dna-6",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "written",
+   "prompt": "State the roles of detergent and salt in extracting DNA from fruit. (2 marks)",
+   "model_answer": "Detergent breaks down the cell membranes (and nuclear membrane) to release DNA; salt makes the DNA clump together.",
+   "marks": 2
+  },
+  {
+   "id": "g05-dna-7",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "written",
+   "prompt": "Explain why DNA from different species has the same structure but different genetic codes. (3 marks)",
+   "model_answer": "All DNA is made of the same four bases, sugar and phosphate in a double helix; the order (sequence) of bases differs between species; different sequences code for different amino acid sequences and so different proteins.",
+   "marks": 3
+  },
+  {
+   "id": "g05-dna-8",
+   "topic": "Genetics",
+   "subtopic": "Structure of DNA",
+   "type": "written",
+   "prompt": "Describe how complementary base pairing allows a DNA molecule to be copied accurately. (2 marks)",
+   "model_answer": "Each base can only pair with its complementary base (A with T, C with G); so each old strand acts as a template and the new strand has an identical sequence.",
+   "marks": 2
+  },
+  {
+   "id": "pro-1",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "Where does transcription take place?",
+   "options": [
+    "Ribosome",
+    "Nucleus",
+    "Mitochondria",
+    "Cell membrane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pro-2",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "How many bases code for one amino acid?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "pro-3",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "What brings amino acids to the ribosome?",
+   "options": [
+    "mRNA",
+    "tRNA",
+    "DNA",
+    "RNA polymerase"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pro-4",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "Which enzyme binds to the non-coding region in front of a gene to start transcription?",
+   "options": [
+    "DNA ligase",
+    "RNA polymerase",
+    "Amylase",
+    "Protease"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pro-5",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "written",
+   "prompt": "Describe translation.",
+   "model_answer": "mRNA attaches to a ribosome; tRNA brings specific amino acids; tRNA anticodons pair with complementary mRNA codons; amino acids are joined into a polypeptide chain in the order coded by the mRNA.",
+   "marks": 1
+  },
+  {
+   "id": "g05-pro-1",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "The DNA template strand reads TAC GGA. What is the sequence of the mRNA made from it?",
+   "options": [
+    "AUG CCU",
+    "UAC GGA",
+    "ATG CCU",
+    "ATG CCT"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g05-pro-2",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "Which of these is a difference between mRNA and DNA?",
+   "options": [
+    "mRNA is found only in the ribosome",
+    "mRNA is much longer than DNA",
+    "mRNA is double stranded",
+    "mRNA contains uracil instead of thymine"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g05-pro-3",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "Why must mRNA be made rather than the ribosome reading DNA directly?",
+   "options": [
+    "mRNA is made of amino acids",
+    "DNA is too small",
+    "DNA cannot leave the nucleus but ribosomes are in the cytoplasm",
+    "Ribosomes can only read RNA bases A and T"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g05-pro-4",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "An mRNA strand has 90 bases in its coding region. How many amino acids are in the polypeptide (ignoring any stop codon)?",
+   "options": [
+    "90",
+    "45",
+    "30",
+    "270"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g05-pro-5",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "mcq",
+   "prompt": "What determines the final shape and function of a protein?",
+   "options": [
+    "The number of ribosomes in the cell",
+    "The length of the mRNA only",
+    "The type of cell it is made in",
+    "The order of amino acids in the polypeptide, which folds up"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g05-pro-6",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "written",
+   "prompt": "Describe what happens during transcription. (3 marks)",
+   "model_answer": "RNA polymerase attaches to DNA at the start of a gene; the DNA strands unwind/separate; complementary RNA nucleotides pair with the template strand to make mRNA; the mRNA leaves the nucleus through a pore.",
+   "marks": 3
+  },
+  {
+   "id": "g05-pro-7",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "written",
+   "prompt": "Explain how the order of bases in a gene determines the order of amino acids in a protein. (3 marks)",
+   "model_answer": "Each triplet of bases (codon) codes for one amino acid; the mRNA codon sequence is copied from the gene; tRNA anticodons pair with the codons so the amino acids are joined in that order.",
+   "marks": 3
+  },
+  {
+   "id": "g05-pro-8",
+   "topic": "Genetics",
+   "subtopic": "Protein synthesis",
+   "type": "written",
+   "prompt": "Explain why a protein made of the same amino acids in a different order would have a different function. (2 marks)",
+   "model_answer": "Different order gives different bonds/interactions between amino acids, so it folds into a different 3D shape; the shape (e.g. active site) determines function.",
+   "marks": 2
+  },
+  {
+   "id": "mut-1",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "A mutation is:",
+   "options": [
+    "A change in the DNA base sequence",
+    "A type of cell division",
+    "A disease caused by bacteria",
+    "A gamete"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "mut-2",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "Most mutations:",
+   "options": [
+    "Are harmful",
+    "Have no effect or little effect on the phenotype",
+    "Always cause cancer",
+    "Improve proteins"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mut-3",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "A mutation in the non-coding region before a gene might:",
+   "options": [
+    "Change the amino acid sequence",
+    "Affect how much of the protein is made",
+    "Delete the chromosome",
+    "Change the cell membrane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mut-4",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "written",
+   "prompt": "Explain how a mutation could stop an enzyme working.",
+   "model_answer": "A changed base sequence can change the amino acid sequence, so the protein folds differently. The active site changes shape and the substrate no longer fits.",
+   "marks": 1
+  },
+  {
+   "id": "g05-mut-1",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "Which of these is a cause of mutations?",
+   "options": [
+    "Ionising radiation",
+    "Exercise",
+    "A high-protein diet",
+    "Photosynthesis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g05-mut-2",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "A mutation changes the DNA triplet CAA to CAG. Both code for the same amino acid. This is likely to have:",
+   "options": [
+    "A different protein shape",
+    "A non-functional enzyme",
+    "A change in chromosome number",
+    "No effect on the protein"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g05-mut-3",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "A single base is deleted near the start of a gene. Why is this often more damaging than a substitution?",
+   "options": [
+    "It only affects non-coding DNA",
+    "It stops mRNA being made at all",
+    "It changes every triplet after the deletion",
+    "It adds extra chromosomes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g05-mut-4",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "A mutation changes one amino acid in a structural protein but its shape is hardly altered. The most likely result is:",
+   "options": [
+    "The protein becomes an enzyme",
+    "The organism dies",
+    "No change to the phenotype",
+    "A new species forms"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g05-mut-5",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "mcq",
+   "prompt": "A gene mutation occurs in a body cell. Why is it not passed on to offspring?",
+   "options": [
+    "Body cells do not contain DNA",
+    "Only mutations in gametes are inherited",
+    "Mutations only affect RNA",
+    "Body cell mutations are always repaired"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g05-mut-6",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "written",
+   "prompt": "A mutation changes one amino acid in an enzyme. Explain how this could change the rate of the reaction it catalyses. (3 marks)",
+   "model_answer": "The amino acid sequence changes so the protein folds into a different shape; the active site changes shape; the substrate no longer fits as well (or not at all) so the rate is lower.",
+   "marks": 3
+  },
+  {
+   "id": "g05-mut-7",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "written",
+   "prompt": "Explain how a mutation in a non-coding region next to a gene could change the amount of protein made. (2 marks)",
+   "model_answer": "RNA polymerase may bind less well (or better) to the region; so less (or more) mRNA is transcribed and less (or more) protein is made.",
+   "marks": 2
+  },
+  {
+   "id": "g05-mut-8",
+   "topic": "Genetics",
+   "subtopic": "Mutations and protein function",
+   "type": "written",
+   "prompt": "Describe how a mutation can lead to a change in phenotype. (3 marks)",
+   "model_answer": "The mutation changes the DNA base sequence; this may change the amino acid sequence of the protein; the protein folds differently so its function changes, giving a different characteristic.",
+   "marks": 3
+  },
+  {
+   "id": "men-1",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "mcq",
+   "prompt": "Mendel carried out his experiments using:",
+   "options": [
+    "Fruit flies",
+    "Pea plants",
+    "Mice",
+    "Bacteria"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "men-2",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "mcq",
+   "prompt": "Why was Mendel's work not recognised in his lifetime?",
+   "options": [
+    "He made errors",
+    "Genes and chromosomes had not been discovered",
+    "He used computers",
+    "He published in English"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "men-3",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "written",
+   "prompt": "State one conclusion Mendel drew from his pea plant experiments.",
+   "model_answer": "Characteristics are passed on by inherited 'factors' (genes); these factors come in pairs; some factors are dominant over others; factors are not blended.",
+   "marks": 1
+  },
+  {
+   "id": "g05-men-1",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "mcq",
+   "prompt": "Why did Mendel's pea plants make good subjects for his experiments?",
+   "options": [
+    "They contain no genes",
+    "They have only one chromosome",
+    "They have short life cycles and obvious contrasting characteristics",
+    "They reproduce asexually only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g05-men-2",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "mcq",
+   "prompt": "Mendel crossed pure-breeding tall and pure-breeding dwarf plants. All the offspring were tall. What did this show?",
+   "options": [
+    "The offspring were mutants",
+    "Tall is the dominant characteristic",
+    "Dwarf is the dominant characteristic",
+    "Height is not inherited"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g05-men-3",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "mcq",
+   "prompt": "When Mendel crossed the tall offspring with each other, about 3 in 4 were tall and 1 in 4 dwarf. What did this suggest?",
+   "options": [
+    "The dwarf factor had been lost then reappeared by mutation",
+    "The dwarf factor was hidden in the first generation and passed on",
+    "Dwarf plants have no factors",
+    "Tall plants had no factors"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g05-men-4",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "mcq",
+   "prompt": "Which discovery, after Mendel's death, helped scientists to explain his 'inherited factors'?",
+   "options": [
+    "The microscope being invented",
+    "Photosynthesis being understood",
+    "Antibiotics being discovered",
+    "Chromosomes behaving in a way that matched his factors during meiosis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g05-men-5",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "mcq",
+   "prompt": "Which statement about Mendel's 'factors' matches the modern idea of genes?",
+   "options": [
+    "Factors blend together permanently",
+    "Factors are made of protein only",
+    "Each characteristic is controlled by a pair of factors, one from each parent",
+    "Factors are passed on only by the mother"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g05-men-6",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "written",
+   "prompt": "Explain why Mendel's work was only accepted after his death. (2 marks)",
+   "model_answer": "Chromosomes, genes and meiosis had not been discovered at the time, so there was no mechanism to explain his factors; later observations of chromosomes supported his conclusions.",
+   "marks": 2
+  },
+  {
+   "id": "g05-men-7",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "written",
+   "prompt": "Describe how Mendel's results supported the idea that inheritance is not a blending process. (2 marks)",
+   "model_answer": "Crossing tall and dwarf plants did not give medium plants; the dwarf characteristic reappeared unchanged in the next generation so the factors stayed separate.",
+   "marks": 2
+  },
+  {
+   "id": "g05-men-8",
+   "topic": "Genetics",
+   "subtopic": "Mendel's work",
+   "type": "written",
+   "prompt": "Suggest why Mendel's conclusions were reliable. (2 marks)",
+   "model_answer": "He used large numbers of plants/repeated the crosses many times; he counted offspring and looked at the ratios; he used pure-breeding plants and controlled pollination.",
+   "marks": 2
+  },
+  {
+   "id": "gen-1",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "An allele is:",
+   "options": [
+    "A different version of a gene",
+    "A whole chromosome",
+    "A type of gamete",
+    "A section of a cell membrane"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gen-2",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "An organism with alleles Bb is:",
+   "options": [
+    "Homozygous dominant",
+    "Homozygous recessive",
+    "Heterozygous",
+    "Haploid"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gen-3",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "Phenotype means:",
+   "options": [
+    "The alleles an organism has",
+    "The observable characteristics",
+    "The number of chromosomes",
+    "The DNA sequence"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gen-4",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "A recessive allele is only expressed when:",
+   "options": [
+    "One copy is present",
+    "Two copies are present",
+    "It is on the Y chromosome",
+    "The organism is diploid"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gen-5",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "written",
+   "prompt": "Define 'genome'.",
+   "model_answer": "The entire genetic material (all the DNA) of an organism.",
+   "marks": 1
+  },
+  {
+   "id": "g05-gen-1",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "A plant has the genotype tt, where T is tall and t is dwarf. Which describes it?",
+   "options": [
+    "Homozygous recessive and dwarf",
+    "Heterozygous and tall",
+    "Homozygous dominant and tall",
+    "Heterozygous and dwarf"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g05-gen-2",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "Which is an example of a genotype?",
+   "options": [
+    "Blood group A",
+    "Ff",
+    "Tall plant",
+    "Brown eyes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g05-gen-3",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "A gamete from an individual with the genotype Aa could carry:",
+   "options": [
+    "Either A or a",
+    "Both A and a",
+    "Only A",
+    "Only a"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g05-gen-4",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "Which statement about the genome is correct?",
+   "options": [
+    "It is one pair of alleles",
+    "It is all the genetic material in an organism",
+    "It is one gene",
+    "It is only the genes that are expressed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g05-gen-5",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "mcq",
+   "prompt": "A person with the genotype Dd shows the dominant phenotype. What does this show?",
+   "options": [
+    "The dominant allele is expressed when present with a recessive allele",
+    "The recessive allele has been deleted",
+    "The person must be homozygous",
+    "The alleles blend together"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g05-gen-6",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "written",
+   "prompt": "Explain the difference between a gene and an allele. (2 marks)",
+   "model_answer": "A gene is a section of DNA that codes for a protein / controls a characteristic; alleles are different versions of the same gene.",
+   "marks": 2
+  },
+  {
+   "id": "g05-gen-7",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "written",
+   "prompt": "Two parents with the dominant phenotype have a child with the recessive phenotype. Explain how this is possible. (3 marks)",
+   "model_answer": "Both parents must be heterozygous carriers; each passes on a recessive allele in their gamete; the child inherits two recessive alleles (homozygous recessive) so shows the recessive phenotype.",
+   "marks": 3
+  },
+  {
+   "id": "g05-gen-8",
+   "topic": "Genetics",
+   "subtopic": "Genetic terms",
+   "type": "written",
+   "prompt": "State why two organisms with the same genotype may not have identical phenotypes. (1 mark)",
+   "model_answer": "The environment also affects phenotype (e.g. diet, sunlight, climate).",
+   "marks": 1
+  },
+  {
+   "id": "mon-1",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "Two heterozygous parents (Tt × Tt) are crossed. What ratio of tall:short offspring is expected? (T = tall, dominant)",
+   "options": [
+    "1:1",
+    "3:1",
+    "1:3",
+    "All tall"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mon-2",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "A cross Tt × tt gives what probability of short offspring?",
+   "options": [
+    "0%",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

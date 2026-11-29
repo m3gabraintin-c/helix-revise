@@ -1,0 +1,1286 @@
+{
+ "batch": "difficulty/batches/general/r3-006.json",
+ "items": [
+  {
+   "id": "general-4-2-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7a",
+    "general-2024-e1-18",
+    "general-2024-e2-6b"
+   ],
+   "basis": "Nominal-to-effective conversion with quarterly compounding, several steps; the verified monthly-to-annual item scored 74 and the effective-rate derivation 30.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-20",
+    "general-2024-e1-22"
+   ],
+   "basis": "Simple interest solved for time in two steps; related interest-rate and finance-tool items score 48 and 70.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2023-e2-6b",
+    "general-2024-e2-5a"
+   ],
+   "basis": "Recurrence rule plus a 10-year value needing a power calculation; rounding across steps lowered scores in the verified item.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-2-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7c",
+    "general-2024-e1-20",
+    "general-2024-e2-6b"
+   ],
+   "basis": "Two interest methods compared, with a monthly exponent; the effective-versus-nominal comparison scored 30.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Flat-rate value after 3 years in one multiplication-free step; the reducing-balance distractor is plausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-2",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2024-e1-17"
+   ],
+   "basis": "Recognising a linear (flat-rate) recurrence from a description; the verified recurrence-recognition item scored 36, but this form is more direct.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "One-step linear solve (28000 - 2500n = 8000, n = 8) with a clear answer set. Judge B's 78 overstates it because the cited items are rate and multiplier conversions rather than a value solve; judge A's 60 is anchored on a harder unknown-rate item (48%). Settled between them.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-3-4",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Unit-cost depreciation with a single multiplication; the 39989.80 distractor catches misreads of the rate.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Unit-cost threshold with cents-to-dollars conversion and a division step; scale-error distractors are close.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-6",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21"
+   ],
+   "basis": "Annual flat-rate depreciation from two values, one subtraction and one division; 1833.33 catches a wrong divisor.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-19",
+    "general-2023-e1-21"
+   ],
+   "basis": "Two steps (0.75 x 2000 = 1500 per year, then a linear recurrence form) with three plausible misreads (-0.75, -2000, 0.75Vn). Cited conversion item is 72% but has one step; the depreciation-formula item is 48%. Sits between the judges.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-3-8",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-17",
+    "general-2023-e1-20"
+   ],
+   "basis": "Basic graph-shape recognition for flat-rate depreciation; two of four options are obviously wrong. The curved-decrease distractor is the real discrimination, and the geometric-recurrence item (36%) is the closest signal for that confusion. Judge B's 85 is slightly high given that trap; judge A's 60 underweights the easy options.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-3-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-18",
+    "general-2023-e1-19",
+    "general-2024-e1-17"
+   ],
+   "basis": "Conceptual statement about unit-cost depreciation; the correct option is the definition itself.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e1-22",
+    "general-2024-e1-19"
+   ],
+   "basis": "Five years of flat-rate depreciation (12% of 85 000); 44 857.21 is a reducing-balance trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-11",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19",
+    "general-2024-e1-22"
+   ],
+   "basis": "Counts years until a flat-rate value reaches scrap; requires one subtraction and division per year.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-12",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Derives a unit-cost rate from a value drop over distance; several options are unit-conversion errors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-13",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e1-22",
+    "general-2024-e1-22"
+   ],
+   "basis": "Unit-cost depreciation over three years of annual distance; two operations and a scale distractor (11 250).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21"
+   ],
+   "basis": "Finds a flat-rate percentage from a recurrence step; 92.5 is a complement trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-15",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2023-e1-21",
+    "general-2023-e1-22"
+   ],
+   "basis": "Finds the first whole year below a threshold for a linear rule; year 8 is a near-miss option.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2023-e1-19",
+    "general-2023-e1-21"
+   ],
+   "basis": "Compares flat-rate and reducing-balance methods conceptually; first-year equality is the non-obvious point.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-17",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vocabulary item (scrap value); no verified statistic tests terminology directly.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-18",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e1-22",
+    "general-2024-e1-19"
+   ],
+   "basis": "Converts a per-page unit cost into a yearly total over 12 months; several distractors reflect unit or period errors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-19",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2023-e2-6c"
+   ],
+   "basis": "Writes a flat-rate recurrence and evaluates it for 4 years; two linked steps for one mark.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5b",
+    "general-2023-e2-5c",
+    "general-2024-e2-8"
+   ],
+   "basis": "Divides a value drop by a per-kilometre rate; the written answer needs the unit conversion stated.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5a",
+    "general-2023-e2-6a",
+    "general-2024-e2-5a"
+   ],
+   "basis": "Linear rule and the zero-value year; both steps are direct and the arithmetic is simple.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6d",
+    "general-2024-e2-4b"
+   ],
+   "basis": "Written explanation contrasting fixed-amount and usage-based depreciation; precise wording earns the mark.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-5b",
+    "general-2023-e2-5b"
+   ],
+   "basis": "Written, 1 mark, about three steps: cents to dollars (1.2c = $0.012), annual scaling (40 000 cups), then three years and subtraction from 8500 gives 7060. The scaling step scored 0.7 but the cited item has a known 52-week error, and the unit trap plus multi-step total pull this below the MCQ base rate. Between the judges, closer to B.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-3-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e2-7bi",
+    "general-2024-e2-8"
+   ],
+   "basis": "Two-part flat-rate question: annual drop then percentage of purchase price; the percentage step is easy to skip.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-3-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7c",
+    "general-2023-e2-7d"
+   ],
+   "basis": "Written, 1 mark, but needs two depreciation calculations (14 000 and 13 400), a comparison, and the statement of which is lower. The closest cited item (7c, 30%) is the same kind of multi-step financial model; 7d (10%) is a longer reasoning item. Closer to B's 30 but allows for the simpler individual steps.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-4-3-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Unit-cost value after three years (0.25 x 2400 x 3); 37 600 is a year-count trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Reducing-balance value after 3 years at 20%; the 19 200 option reflects a flat-rate or two-year error.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-17",
+    "general-2024-e1-19"
+   ],
+   "basis": "Identifies the 0.88 multiplying factor from a 12% reducing-balance rate, the same conversion the verified item tests.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-3",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-19"
+   ],
+   "basis": "Reverse conversion from a multiplier 0.85 to a 15% rate; 85% and 0.85% are misreadings of the factor.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Second-year reducing-balance depreciation, which needs the year-one value first; 10 000 is a flat-rate trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-5",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2023-e1-22"
+   ],
+   "basis": "Iterates a reducing-balance rule until the value drops below a threshold; no calculator shortcut is given.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21"
+   ],
+   "basis": "Finds an unknown reducing-balance rate from two values, the same skill as the verified item (48).",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-7",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-18",
+    "general-2023-e1-20",
+    "general-2024-e1-17"
+   ],
+   "basis": "Conceptual: which method approaches zero; the reducing-balance option is recognisable.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-8",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-18",
+    "general-2023-e1-19",
+    "general-2024-e1-17"
+   ],
+   "basis": "Graph shape for reducing-balance: a decreasing curve that flattens, distinguished from the linear case.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-9",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e1-22",
+    "general-2024-e1-19"
+   ],
+   "basis": "Four-year reducing-balance value at 30% (0.7^4); 4287.50 and 2100.88 are plausible wrong powers.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-22",
+    "general-2024-e1-19"
+   ],
+   "basis": "Total depreciation over three years means value after 3 years subtracted from purchase; 6600 is the flat-rate trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Works back from a two-year reducing-balance value to the purchase price; the 0.64 factor must be divided by.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-17",
+    "general-2024-e1-17"
+   ],
+   "basis": "Three recurrence steps from V0 = 8000 at factor 0.9; the 6480 distractor is V2, a near-miss.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-13",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e1-22",
+    "general-2024-e1-22",
+    "general-2024-e1-24"
+   ],
+   "basis": "Compares flat and reducing-balance values after 3 years and finds the difference; several multi-step values.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-14",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-19",
+    "general-2024-e1-17"
+   ],
+   "basis": "Conceptual: reducing-balance dollar depreciation decreases each year, a standard property.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-15",
+   "p": 29,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e1-23"
+   ],
+   "basis": "Finds the annual rate for a half-life of 4 years (0.5^(1/4)); 8.4% and 15.9% are close options.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     28,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-16",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2024-e1-19"
+   ],
+   "basis": "Third-year depreciation as a difference of two values; 7680 is the year-3 value, a common confusion.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-17",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e1-22",
+    "general-2024-e1-19"
+   ],
+   "basis": "Five-step reducing-balance value at 0.92; the arithmetic needs a calculator, but the rule is direct.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-18",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-18",
+    "general-2023-e1-19",
+    "general-2024-e1-17"
+   ],
+   "basis": "Conceptual: reducing balance suits assets losing more value early; the correct option is the standard one.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2023-e2-6c"
+   ],
+   "basis": "Writes a reducing-balance recurrence and evaluates two steps; the factor 0.85 must be set up correctly.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-20",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5b",
+    "general-2023-e2-5c",
+    "general-2023-e2-6b"
+   ],
+   "basis": "Finds the first whole year below 10 000 by iterating a power; the answer needs a careful threshold check.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21",
+    "general-2023-e2-6c"
+   ],
+   "basis": "Finds the reducing-balance rate from a two-year value (0.64 gives 20%), the same skill as the verified item (48).",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6d",
+    "general-2024-e2-4b"
+   ],
+   "basis": "Written explanation that depreciation falls because the value base shrinks; reasoning rather than calculation.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-23",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5b",
+    "general-2023-e2-5c",
+    "general-2023-e2-6b",
+    "general-2023-e2-7c"
+   ],
+   "basis": "Two-part reducing-balance question: first-year drop and fourth-year drop after a cube; the fourth-year value is a multi-step carry.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-24",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7c",
+    "general-2023-e2-7d",
+    "general-2024-e2-8"
+   ],
+   "basis": "Compares flat and reducing-balance values after 3 years and states the lower one; multi-step with a comparison.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a",
+    "general-2023-e2-6b",
+    "general-2023-e2-6d",
+    "general-2024-e2-5a"
+   ],
+   "basis": "Names reducing-balance depreciation, writes the rule and evaluates a six-step power; the description part is direct.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-4-4-c1",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5b",
+    "general-2023-e2-5c",
+    "general-2023-e2-6b"
+   ],
+   "basis": "Finds the first year below 15 000 at 15% reducing balance, which needs iteration.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-5-1-1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-23",
+    "general-2024-e1-18",
+    "general-2024-e1-24"
+   ],
+   "basis": "Compound monthly growth over 3 years at 4.8% nominal; technology does the power, distractors are near-misses.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-5-1-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-23",
+    "general-2024-e2-6b"
+   ],
+   "basis": "Effective annual rate from a monthly nominal rate; the nominal-rate distractor 6.000% is a common confusion.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-5-1-3",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-18",
+    "general-2023-e1-23"
+   ],
+   "basis": "Same conversion as the verified item 2024-e1-18 (monthly factor 1.0025 to nominal annual 12 x 0.25% = 3%), same MCQ format and demand, so high confidence. The 3.04% effective-rate distractor is a real trap, shown by 2023-e1-23 (37%), which pulls it below the 74% anchor. Judge B's 60 is closer; judge A's 40 leans on a less similar item.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-5-1-4",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-23",
+    "general-2024-e2-6b"
+   ],
+   "basis": "Ranks compounding frequencies for effective rate; the highest-frequency option is the conceptual point.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-hc-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": ["chem-2018-wr-Q1aiii", "chem-2023-mc-Q23"],
+   "basis": "Tie-break: judge A's 50 leans on the closest match (2018 branched-alkane naming, mean 0.3/1), but part (a) and (c) are simpler alkene/alkyne names, so judge B's 65 is too high for a 3-part question. Settled at 55. Confidence capped at medium for VCE Units 1 & 2."
+  },
+  {
+   "id": "vce-chem12-hc-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["chem-2020-mc-Q7", "chem-2022-mc-Q16"],
+   "basis": "Tie-break: 4-option naming MCQ with plausible traps (wrong longest chain, wrong numbering). The dihaloalkane naming MCQ at 46% is the closer analogue; the 87% chloro-alcohol item has a clearer chain. Settled at 50, between the two judges, leaning to A's evidence."
+  },
+  {
+   "id": "chem12a2-fg-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified statistic, so this is a judgement on recall. The correct option is the only accurate definition and the distractors are weak. Settled at 70, between the judges' 60 and 75."
+  },
+  {
+   "id": "chem12a2-fg-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": ["chem-2020-mc-Q16", "chem-2021-mc-Q15"],
+   "basis": "Tie-break: the same skill (ranking boiling points by IMF) scored 20% in 2020-mc-Q16, which is the strongest verified evidence. Judge B's 60 relies on the less comparable 2021 flashpoint item at 56%. The stem's stated similar molar masses helps students, so settled at 45, close to judge A."
+  },
+  {
+   "id": "chem12a2-fg-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["chem-2021-mc-Q12", "chem-2023-wr-Q3bi"],
+   "basis": "Tie-break: two marks, one step to find n = 5 and then a molar mass sum where H-count errors are common. Molar-mass conversion analogues run at 70% (MCQ) and 77% (written, 2.3/3). The off-by-one risk pulls the score down. Settled at 60, close to judge A."
+  },
+  {
+   "id": "chem12a2-ap-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["chem-2023-mc-Q3", "chem-2021-mc-Q15"],
+   "basis": "Tie-break: explaining density by chain packing and dispersion forces is the same structure-property reasoning as the fatty-acid packing item (70%). The cross-link and hydrogen-bond distractors are plausible. Settled at 60, between the judges' 50 and 65."
+  },
+  {
+   "id": "chem12a2-ap-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified statistic. Hexane is the only saturated option and the other three are alkenes, so the item is direct recall of the C=C requirement. Settled at 80, between the judges' 65 and 85."
+  },
+  {
+   "id": "chem12a2-ap-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["chem-2023-mc-Q23", "chem-2020-mc-Q7"],
+   "basis": "Tie-break: the systematic name chloroethene is a recall item with a plausible chloroethane distractor. Alkene naming from structure scores 89%, and dihaloalkane naming 46%. A recall item sits between these, so settled at 62, between the judges' 68 and 50."
+  }
+ ]
+}

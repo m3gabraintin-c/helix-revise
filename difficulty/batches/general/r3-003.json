@@ -1,0 +1,817 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-2-3-25",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "written",
+   "prompt": "Explain why a high value of r² alone is not enough to conclude that a linear model is appropriate.",
+   "model_answer": "Data with a curved pattern can still give a high r². The residual plot must also be checked: a clear pattern in the residuals shows a linear model is not appropriate even if r² is high.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-3-c1",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Residuals and coefficient of determination",
+   "type": "mcq",
+   "prompt": "A residual plot for a least squares line shows a clear U-shaped pattern. This suggests that:",
+   "options": [
+    "The linear model fits well, because the residuals are close to zero",
+    "The relationship is non-linear, so a linear model is not appropriate",
+    "There are no outliers, so the linear model can be used safely",
+    "The correlation coefficient is close to zero, so there is no association"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-1",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "The main purpose of applying a transformation such as log x or y² to bivariate data is to:",
+   "options": [
+    "make all the residuals equal to zero",
+    "change the direction of the association",
+    "remove the need for a scatterplot",
+    "linearise a non-linear association so that a least squares line can be fitted"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-2",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A transformed model is y = 4 + 2 × log(x), where log is base 10. The predicted value of y when x = 100 is:",
+   "options": [
+    "8",
+    "204",
+    "6",
+    "404"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-3",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A transformed model is y = 3 + 0.5x². The predicted value of y when x = 6 is:",
+   "options": [
+    "6",
+    "21",
+    "12",
+    "36"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-4",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A transformed model is y = 20 + 60 × (1/x). The predicted value of y when x = 4 is:",
+   "options": [
+    "260",
+    "20",
+    "35",
+    "95"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-5",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A transformed model is log(y) = 1.2 + 0.3x, where log is base 10. The predicted value of y when x = 4, correct to the nearest whole number, is:",
+   "options": [
+    "2",
+    "11",
+    "0",
+    "251"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-6",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A scatterplot shows an increasing association that rises steeply at first and then flattens out (concave down). Which transformation is most likely to linearise the data?",
+   "options": [
+    "log x",
+    "x²",
+    "log y",
+    "1/y"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-7",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A scatterplot shows an increasing association that becomes steeper as x increases (concave up). Which transformation is most likely to linearise the data?",
+   "options": [
+    "log x",
+    "x²",
+    "1/x",
+    "y²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-8",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A scatterplot shows a decreasing association that falls steeply at first and then levels off (concave up). Which transformation is most likely to linearise the data?",
+   "options": [
+    "x²",
+    "y²",
+    "1/x",
+    "no transformation is needed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-9",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A scatterplot shows a decreasing association that falls slowly at first and then more steeply (concave down). Which transformation is most likely to linearise the data?",
+   "options": [
+    "log x",
+    "1/x",
+    "log y",
+    "y²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-10",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "After applying a log x transformation, which result best indicates the transformation has been successful?",
+   "options": [
+    "The residual plot for the transformed data shows no clear pattern",
+    "The value of r becomes negative",
+    "All the residuals are positive",
+    "The slope of the new line equals 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-11",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A model for plant height is height (cm) = 12 + 8 × log(age in days), where log is base 10. According to the model, height increases by 8 cm when:",
+   "options": [
+    "age increases by 1 day",
+    "log(age) increases by 1, i.e. age is multiplied by 10",
+    "age increases by 8 days",
+    "age is doubled"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-12",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A transformed model is 1/y = 0.05 + 0.01x. The predicted value of y when x = 5 is:",
+   "options": [
+    "0.1",
+    "20",
+    "10",
+    "16.67"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-13",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A transformed model is y² = 9 + 5x, where y > 0. The predicted value of y when x = 8 is:",
+   "options": [
+    "49",
+    "2401",
+    "24.5",
+    "7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-14",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "When a log y transformation is applied, the variable plotted on the vertical axis is:",
+   "options": [
+    "log y",
+    "y",
+    "log x",
+    "x"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-15",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A log x transformation cannot be applied to a data set if:",
+   "options": [
+    "some x-values are greater than 100",
+    "some of the x-values are zero or negative",
+    "some y-values are negative",
+    "the data set has more than 10 points"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-16",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A linear model fitted to some data gives r² = 0.71. An x² transformation gives r² = 0.93 and a log y transformation gives r² = 0.88. Based on r² alone, which model is preferred?",
+   "options": [
+    "the original linear model",
+    "the log y model",
+    "the x² model",
+    "all three are equally good"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-17",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A transformed model is y = 50 − 12 × log(x), where log is base 10. The predicted value of y when x = 1000 is:",
+   "options": [
+    "−11 950",
+    "86",
+    "38",
+    "14"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-18",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "The population of a regional Victorian town grows by a constant percentage each year. When population is plotted against year, which transformation is most likely to linearise the data?",
+   "options": [
+    "log y",
+    "1/x",
+    "y²",
+    "log x"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-19",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "written",
+   "prompt": "A transformed model is log(y) = 0.5 + 0.2x, where log is base 10. Predict y when x = 10, correct to one decimal place.",
+   "model_answer": "log(y) = 0.5 + 0.2 × 10 = 2.5, so y = 10^2.5 ≈ 316.2.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-20",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "written",
+   "prompt": "A transformed model is y = 15 + 4x². Predict y when x = 3.",
+   "model_answer": "y = 15 + 4 × 9 = 15 + 36 = 51.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-21",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "written",
+   "prompt": "Explain why data showing a clearly curved pattern should be transformed before a least squares regression line is used for prediction.",
+   "model_answer": "A least squares line assumes a linear relationship. Fitting it to curved data gives systematic errors (a patterned residual plot) and poor predictions. Transforming the data can make the relationship linear so the line fits well.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-22",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "written",
+   "prompt": "On a Victorian building site, the time (hours) to finish a job is modelled by time = 2 + 60 × (1/number of workers). Predict the time taken with 12 workers.",
+   "model_answer": "Time = 2 + 60 × (1/12) = 2 + 5 = 7 hours.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-23",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "written",
+   "prompt": "A scatterplot shows a decreasing, concave-up pattern. List the transformations that could linearise the data and describe how to choose the best one.",
+   "model_answer": "Suitable transformations are log x, 1/x, log y and 1/y. Apply each, then choose the one whose residual plot shows the most random scatter and which has the highest r².",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-24",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "written",
+   "prompt": "A linear model gives r² = 0.62. After a log x transformation, r² = 0.91. Interpret the value 0.91 in terms of the variables.",
+   "model_answer": "91% of the variation in y can be explained by the variation in log x.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-25",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "written",
+   "prompt": "A transformed model is y² = 10 + 2.5x, where y > 0. Predict y when x = 6.",
+   "model_answer": "y² = 10 + 2.5 × 6 = 25, so y = √25 = 5.",
+   "marks": 1
+  },
+  {
+   "id": "general-2-4-c1",
+   "topic": "Bivariate data & regression",
+   "subtopic": "Data transformations for linearity",
+   "type": "mcq",
+   "prompt": "A scatterplot shows y increasing with x at a decreasing rate (concave down). Which transformation is most likely to linearise it?",
+   "options": [
+    "Plot y against x²",
+    "Plot log(y) against x",
+    "Plot y against log(x)",
+    "Plot 1/y against x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-1",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "A pattern in a time series that repeats at regular, fixed intervals of one year or less is called",
+   "options": [
+    "seasonality",
+    "cycles",
+    "trend",
+    "irregular fluctuations"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-2",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Fluctuations in a time series that rise and fall over periods longer than one year, but not of a fixed length, are best described as",
+   "options": [
+    "seasonality",
+    "cycles",
+    "structural change",
+    "an outlier"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-3",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "A Victorian council changes the method it uses to count pedestrians in the CBD, causing a sudden and permanent jump in the recorded counts. This feature of the time series is called",
+   "options": [
+    "a cycle",
+    "seasonality",
+    "a structural change",
+    "an increasing trend"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-4",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Unpredictable, short-term variation in a time series that has no pattern is called",
+   "options": [
+    "seasonality",
+    "cycles",
+    "trend",
+    "irregular (random) fluctuation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-5",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Quarterly ice-cream sales at a St Kilda kiosk are highest in the January–March quarter every year. This pattern is evidence of",
+   "options": [
+    "seasonality",
+    "cycles",
+    "a decreasing trend",
+    "structural change"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-6",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "The number of sunspots recorded each year rises and falls over a period of roughly 11 years. This is an example of",
+   "options": [
+    "seasonality",
+    "cycles",
+    "irregular fluctuations",
+    "structural change"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-7",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Monthly visitor numbers at a Melbourne museum were unusually high in one single month because of a one-off international exhibition, and returned to normal the next month. This data point is best described as",
+   "options": [
+    "seasonality",
+    "a structural change",
+    "an outlier",
+    "a cycle"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-8",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "In a time series plot, the variable plotted on the horizontal axis is",
+   "options": [
+    "the response variable",
+    "the seasonal index",
+    "the residual",
+    "time, the explanatory variable"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-9",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Quarterly household electricity use in Ballarat has gradually risen over ten years, with a peak every winter quarter. The best description of the time series is",
+   "options": [
+    "an increasing trend with seasonality",
+    "a decreasing trend with cycles",
+    "an increasing trend with no seasonality",
+    "no trend, only irregular fluctuations"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-10",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "A time series shows a clear structural change in 2018, with a steady increasing trend after that. To forecast future values, the most appropriate approach is to fit a trend line to",
+   "options": [
+    "all of the data",
+    "only the data after the structural change",
+    "only the data before the structural change",
+    "the data either side of the change, averaged together"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-11",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "The monthly rainfall at Mildura over 20 years shows values going up and down with no repeating pattern and no long-term increase or decrease. This series is best described as showing",
+   "options": [
+    "an increasing trend",
+    "seasonality and an increasing trend",
+    "irregular fluctuations only",
+    "a structural change"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-12",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Which of the following time series is most likely to display seasonality?",
+   "options": [
+    "Victoria's population recorded each year from 2000 to 2025",
+    "The winning margin in each AFL Grand Final since 1990",
+    "Annual national road toll figures from 1990 to 2025",
+    "Monthly electricity use by Ballarat households over five years"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-13",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Which of the following time series is most likely to show a decreasing trend?",
+   "options": [
+    "The number of landline telephone services in Australia each year from 2005 to 2025",
+    "Monthly umbrella sales in Melbourne during one year",
+    "The number of smartphone users in Australia each year from 2010 to 2025",
+    "Daily maximum temperatures in Melbourne over one year"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-14",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "A time series is described as having 'no trend'. This means that",
+   "options": [
+    "there is no variation at all in the data",
+    "the general level of the series stays roughly constant over time",
+    "there is no seasonality",
+    "every data value is identical to the previous one"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-15",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Seasonality cannot be identified in a time series in which the data values are recorded",
+   "options": [
+    "monthly",
+    "quarterly",
+    "annually",
+    "weekly"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-16",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Which statement about irregular fluctuations in a time series is correct?",
+   "options": [
+    "They can be completely removed by deseasonalising",
+    "They occur at regular, predictable intervals",
+    "They only occur when the series has a trend",
+    "They are present to some degree in almost all time series data"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-17",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Quarterly sales data show a peak every four quarters. The period of this seasonality is",
+   "options": [
+    "one year",
+    "one quarter",
+    "two years",
+    "four years"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-18",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Which of the following data sets is a time series?",
+   "options": [
+    "The heights of 30 Year 12 students",
+    "The daily closing value of the ASX 200 index over one month",
+    "The number of siblings of each student in a class",
+    "The shoe sizes of players in an AFL squad"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-19",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "written",
+   "prompt": "Define the term 'trend' in the context of a time series.",
+   "model_answer": "A trend is a long-term, general increase or decrease in the values of a time series over time.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-20",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "written",
+   "prompt": "Explain the difference between seasonality and cycles in a time series.",
+   "model_answer": "Seasonality is a regular pattern that repeats over a fixed period of one year or less (e.g. every quarter or month of the year). Cycles are fluctuations over periods longer than one year and are generally not of a fixed length.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-21",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "written",
+   "prompt": "Monthly sales of air conditioners at a Melbourne store have risen steadily over six years, with a peak in January each year. Describe the features of this time series.",
+   "model_answer": "The series shows an increasing trend (sales rising over time) and seasonality (a peak each January, in summer), along with some irregular fluctuations.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-22",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "written",
+   "prompt": "A time series of weekly attendance at a Geelong swimming pool contains one week with an extremely high value due to a free-entry promotion. Explain why this value should be considered before fitting a least squares trend line.",
+   "model_answer": "The value is an outlier caused by a one-off event. Least squares lines are sensitive to outliers, so it could distort the slope and intercept and give misleading forecasts; it should be investigated and possibly excluded.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-23",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "written",
+   "prompt": "A café's weekly revenue drops suddenly and permanently to a lower level after a nearby office building closes. Name this feature and state how it affects the fitting of a trend line.",
+   "model_answer": "This is a structural change. A trend line used for forecasting should be fitted only to data after the change, because earlier data no longer reflects current conditions.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-24",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "written",
+   "prompt": "A time series plot shows the quarterly average price of unleaded petrol in Melbourne from 2015 to 2025. Identify the explanatory and response variables.",
+   "model_answer": "The explanatory variable is time (quarter); the response variable is the average petrol price.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-25",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "written",
+   "prompt": "Explain why it is important to identify seasonality in a time series before fitting a least squares trend line.",
+   "model_answer": "Seasonal variation can mask or distort the underlying trend, so a line fitted to raw seasonal data may be misleading. The data should first be deseasonalised so the trend line reflects the true long-term pattern.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-1-c1",
+   "topic": "Time series",
+   "subtopic": "Time series features and plots",
+   "type": "mcq",
+   "prompt": "Monthly ice-cream sales rise every summer and fall every winter, while overall sales slowly increase over ten years. These features are:",
+   "options": [
+    "Seasonality and an increasing trend",
+    "Cycles and an increasing trend",
+    "Irregular fluctuation only",
+    "Structural change and seasonality"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-1",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "The data values 12, 15, 18, 14, 20 are recorded at times t = 1 to 5. The 3-point moving mean smoothed value at t = 3 is closest to",
+   "options": [
+    "15.0",
+    "16.0",
+    "15.7",
+    "17.3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-2",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Weekly sales of a product at a Bendigo shop for five consecutive weeks are 8, 11, 9, 14 and 18. The 5-point moving mean smoothed value for week 3 is",
+   "options": [
+    "11",
+    "10",
+    "15",
+    "12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-3",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Three consecutive values in a time series are 22, 31 and 27. The 3-median smoothed value for the middle time period is",
+   "options": [
+    "27",
+    "26.7",
+    "31",
+    "22"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-4",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "A 3-point moving mean is applied to a time series of 12 data values. How many smoothed values are obtained?",
+   "options": [
+    "12",
+    "10",
+    "11",
+    "9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-5",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Two consecutive 4-point moving means in a quarterly time series are 52.5 and 55.5. The centred 4-point moving mean is",
+   "options": [
+    "52.5",
+    "55.5",
+    "54",
+    "108"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-6",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "When an even number of points (such as 4) is used for moving mean smoothing, centring is required because",
+   "options": [
+    "the smoothed values would otherwise be too large",
+    "an even number of points cannot remove seasonality",
+    "the median cannot be calculated for an even number of values",
+    "the smoothed values would otherwise fall between the original time periods"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

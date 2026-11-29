@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "methods-6-1-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Two-step antiderivative with an initial condition, written; close MCQ analogues sit at 86-90%, discounted for the extra evaluation step."
+  },
+  {
+   "id": "methods-6-1-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Chain-rule derivative check then a hence-antiderivative needing the 1/2 factor; the factor is a common slip."
+  },
+  {
+   "id": "methods-6-1-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Reciprocal-power antiderivative with a linear inner function; the 1/2 and sign slips make distractors attractive."
+  },
+  {
+   "id": "methods-6-2-1",
+   "p": 87,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Basic power-rule definite integral over [0,2] with a single step."
+  },
+  {
+   "id": "methods-6-2-2",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Linear integrand definite integral, a routine one-step evaluation."
+  },
+  {
+   "id": "methods-6-2-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q9",
+    "methods-2021-mc-q11"
+   ],
+   "basis": "Exponential with linear scaling needs the 1/2 factor; the e^2 - 1 distractor catches the omission."
+  },
+  {
+   "id": "methods-6-2-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q4"
+   ],
+   "basis": "Standard cosine integral with a routine evaluation at endpoints."
+  },
+  {
+   "id": "methods-6-2-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q4",
+    "methods-2021-mc-q11"
+   ],
+   "basis": "Logarithmic integral evaluates to 1 directly, though the e-limit and 0 distractors invite errors."
+  },
+  {
+   "id": "methods-6-2-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q12"
+   ],
+   "basis": "Same skill as the linear-combination integral property MCQ (38%), here with a constant term and a direct value."
+  },
+  {
+   "id": "methods-6-2-7",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q8"
+   ],
+   "basis": "Reversed-limit property, same skill as the swapped-limits additivity MCQ (41%), but a single step."
+  },
+  {
+   "id": "methods-6-2-8",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q8"
+   ],
+   "basis": "Additivity over adjacent intervals with given values, same skill and format as the 78% MCQ."
+  },
+  {
+   "id": "methods-6-2-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q4"
+   ],
+   "basis": "Sine integral over [0,pi] is routine; the 0 distractor catches the sign confusion."
+  },
+  {
+   "id": "methods-6-2-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q8",
+    "methods-2019-mc-q12"
+   ],
+   "basis": "Fundamental theorem derivative of a variable-limit integral; the two-step reasoning is often confused."
+  },
+  {
+   "id": "methods-6-2-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q9"
+   ],
+   "basis": "Solve a_squared = 9 after integrating 2x; the 81 and 4.5 distractors trap rushed working."
+  },
+  {
+   "id": "methods-6-2-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Integrate e^x then rearrange to a logarithm; the e-1 distractor catches the wrong rearrangement."
+  },
+  {
+   "id": "methods-6-2-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q5"
+   ],
+   "basis": "Odd-function symmetry gives zero, though students who compute the integral by hand may slip."
+  },
+  {
+   "id": "methods-6-2-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q4"
+   ],
+   "basis": "Substitution-style integral of sin(2x) needs the 1/2 factor and endpoint signs, so sign and factor errors are common."
+  },
+  {
+   "id": "methods-6-2-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Negative-power integral over [1,2]; the sign distractor -1/2 catches many."
+  },
+  {
+   "id": "methods-6-2-16",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q12"
+   ],
+   "basis": "Same skill as the linear-combination integral property MCQ (38%), requiring a separate evaluation of the 3x term."
+  },
+  {
+   "id": "methods-6-2-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Fractional-power integral; the 2/3 factor is easily forgotten."
+  },
+  {
+   "id": "methods-6-2-18",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Same skill as the MCQ deducing an antiderivative from a given derivative identity (66%), with the extra 1/2 factor adding difficulty."
+  },
+  {
+   "id": "methods-6-2-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Routine polynomial definite integral, one-mark written; sign errors at the lower limit are the main risk."
+  },
+  {
+   "id": "methods-6-2-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Exponential definite integral with a logarithmic upper limit; routine but the log step is a common slip."
+  },
+  {
+   "id": "methods-6-2-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q4"
+   ],
+   "basis": "Cosine with linear scaling needs the 1/3 factor and an exact trig value at pi/2."
+  },
+  {
+   "id": "methods-6-2-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Log integral set equal to 2 then solved for an exact k, requiring exponentiation."
+  },
+  {
+   "id": "methods-6-2-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q12",
+    "methods-2023-mc-q6"
+   ],
+   "basis": "Two parts combining reversed limits and linearity in written form; the sign on the reversed integral is often missed."
+  },
+  {
+   "id": "methods-6-2-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q9",
+    "methods-2021-mc-q11"
+   ],
+   "basis": "Shifted and scaled power integrand needs a substitution or expansion; the 1/2 factor is commonly missed."
+  },
+  {
+   "id": "methods-6-2-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q8"
+   ],
+   "basis": "Fundamental theorem with a variable upper limit and a chain-rule factor in the integrand, then evaluation."
+  },
+  {
+   "id": "methods-6-2-c1",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q12"
+   ],
+   "basis": "Reversed limits combined with linearity and a constant term, same skill as the integral property MCQ (38%)."
+  },
+  {
+   "id": "methods-6-3-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area under a simple parabola above the axis; routine but the area-versus-integral wording needs care."
+  },
+  {
+   "id": "methods-6-3-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Region below the axis needs the root setup and sign handling; the naive negative value is a strong distractor."
+  },
+  {
+   "id": "methods-6-3-3",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Total area under a full sine period needs the sign split; the naive signed integral of 0 is a strong trap."
+  },
+  {
+   "id": "methods-6-3-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between a line and a parabola needs intersection points and a difference of integrals."
+  },
+  {
+   "id": "methods-6-3-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area under an inverted parabola needs roots and a symmetric integral; the 64/3 double-count is a distractor."
+  },
+  {
+   "id": "methods-6-3-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Exponential area above the axis from 0 to 2, routine with the e^2 - 1 result."
+  },
+  {
+   "id": "methods-6-3-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area under 1/x is routine, but the log simplification to 2 log 2 needs care."
+  },
+  {
+   "id": "methods-6-3-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Cubic crosses the axis, so the area below must be made positive; the signed distractor 15/4 is common."
+  },
+  {
+   "id": "methods-6-3-9",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Integral expression for the area between two curves, same skill and MCQ format as the 41% trig item; the upper-minus-lower ordering is the key choice."
+  },
+  {
+   "id": "methods-6-3-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between a parabola and a line requires intersections and the correct integrand ordering."
+  },
+  {
+   "id": "methods-6-3-11",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Total area under cosine over [0, pi] needs the sign split; the signed 0 distractor is attractive."
+  },
+  {
+   "id": "methods-6-3-12",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area under a square-root curve needs the fractional-power integral with the 2/3 factor."
+  },
+  {
+   "id": "methods-6-3-13",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between a line and a parabola needs roots at -1 and 2 and a multi-term evaluation."
+  },
+  {
+   "id": "methods-6-3-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Conceptual total-area rule with a sign change; the absolute-value distractor competes with the correct difference."
+  },
+  {
+   "id": "methods-6-3-15",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between two exponentials needs the difference of integrals and an exact simplification."
+  },
+  {
+   "id": "methods-6-3-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Solve the area equation k squared = 16 for a positive k; the algebra is short."
+  },
+  {
+   "id": "methods-6-3-17",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Enclosed area between a cubic and a line needs three intersections and symmetry; the signed 0 is a strong distractor."
+  },
+  {
+   "id": "methods-6-3-18",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between two trig graphs over a fixed interval, same skill and MCQ format as the 41% shaded-area item."
+  },
+  {
+   "id": "methods-6-3-19",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area below the axis for a parabola requires the root setup and sign handling, written."
+  },
+  {
+   "id": "methods-6-3-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between two symmetric parabolas needs intersections and a double-sided integral, written."
+  },
+  {
+   "id": "methods-6-3-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Log area with exact limits e^2; routine but written."
+  },
+  {
+   "id": "methods-6-3-22",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Total area of sin(2x) needs two period-half sign splits; the signed answer 0 is the common trap."
+  },
+  {
+   "id": "methods-6-3-23",
+   "p": 20,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Cubic with three roots needs separate integrals on two intervals with signs, a multi-step written problem."
+  },
+  {
+   "id": "methods-6-3-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Solve e^k - 1 = 2 for the area parameter, requiring exponentiation to ln 3."
+  },
+  {
+   "id": "methods-6-3-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Conceptual explanation of signed versus total area, plus the value 4; the explanation is often vague."
+  },
+  {
+   "id": "methods-6-3-m1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1cii",
+    "methods-2022-e2-1dii",
+    "methods-2023-e2-1ciii"
+   ],
+   "basis": "Five-mark sequence: intersections are easy, the integral set-up and area are moderate, and the symmetry explanation is weak; mark-weighted mean about 58 percent."
+  },
+  {
+   "id": "methods-6-3-c1",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between sine and cosine over an interval where the curves cross inside, requiring sign reasoning and exact values; a hard written item."
+  },
+  {
+   "id": "methods-6-4-1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence on trapezium-rule approximation; anchored on the calculus base rate with a 3-value calculation and the exact-value distractor."
+  },
+  {
+   "id": "methods-6-4-2",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence on trapezium-rule approximation; two-strip square-root calculation with a non-trivial width is demanding."
+  },
+  {
+   "id": "methods-6-4-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence on trapezium-rule error direction; concavity-to-overestimate reasoning is conceptual and often confused."
+  },
+  {
+   "id": "methods-6-4-4",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence on trapezium-rule approximation; a reciprocal function with two strips requires careful function evaluations."
+  }
+ ]
+}

@@ -1,0 +1,536 @@
+{
+ "items": [
+  {
+   "id": "physics-2-3-25",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q2b",
+    "physics-2022-e1-Q1a"
+   ],
+   "basis": "Same skill (direction of magnetic force by right-hand rule), written 1 mark; 60% on the close match."
+  },
+  {
+   "id": "physics-2-3-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "One-step r = mv/qB substitution; no close radius item, magnetic-force calculation is about 85%."
+  },
+  {
+   "id": "physics-2-4-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Factual recall of the facility location; no evidence in the pack."
+  },
+  {
+   "id": "physics-2-4-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Bending magnets change direction only; related to magnetic force not changing speed (63%)."
+  },
+  {
+   "id": "physics-2-4-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of RF cavity function; no verified evidence on accelerator components."
+  },
+  {
+   "id": "physics-2-4-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Radiation from accelerating charges; the acceleration concept is shared with the magnetic force item (63%)."
+  },
+  {
+   "id": "physics-2-4-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "Electric field accelerates charges between electrodes; basic field concept, same area as the velocity selector item."
+  },
+  {
+   "id": "physics-2-4-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "KE = qV with a kV-to-V conversion; unit conversion and KE calculation items scored about 45%."
+  },
+  {
+   "id": "physics-2-4-7",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Same skill (magnetic force does no work, speed unchanged) in MCQ format at 63%."
+  },
+  {
+   "id": "physics-2-4-8",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Electric force does work along the field; contrast with magnetic force item (63%)."
+  },
+  {
+   "id": "physics-2-4-9",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Constant-radius condition needs B proportional to v; related radius-speed reasoning scored 58%."
+  },
+  {
+   "id": "physics-2-4-10",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the linac role; no verified evidence on accelerator components."
+  },
+  {
+   "id": "physics-2-4-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q5b"
+   ],
+   "basis": "Two-step: speed from accelerating voltage then radius; multi-step electron calculation scored 53%, with unit and power-of-ten traps."
+  },
+  {
+   "id": "physics-2-4-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Radius r = mv/qB scaling with mass; related radius-scaling item scored 58%."
+  },
+  {
+   "id": "physics-2-4-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a common synchrotron application; no evidence in the pack."
+  },
+  {
+   "id": "physics-2-4-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Speed scales with sqrt of voltage, so x4 voltage gives x2 speed; common error is proportional scaling. Related scaling item 58%."
+  },
+  {
+   "id": "physics-2-4-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q4b"
+   ],
+   "basis": "Lap time = circumference / c, one division with a powers-of-ten trap; period calculation scored 65%."
+  },
+  {
+   "id": "physics-2-4-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "KE = qV with charge 2e; the charge factor and unit conversion are the traps; KE calculation scored 45%."
+  },
+  {
+   "id": "physics-2-4-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Components parallel to plates are unchanged; a conceptual item near the magnetic force item (63%)."
+  },
+  {
+   "id": "physics-2-4-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q5",
+    "physics-2022-mc-Q3"
+   ],
+   "basis": "Direction of circulation for a negative charge needs the right-hand rule and charge sign; related direction items 51% and 83%."
+  },
+  {
+   "id": "physics-2-4-19",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Outline of five parts of the facility; no verified evidence on synchrotron structure."
+  },
+  {
+   "id": "physics-2-4-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Explain why accelerating charges radiate and need energy supply; written reasoning about acceleration, related to 63% item."
+  },
+  {
+   "id": "physics-2-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Speed from qV = mv^2/2 with a square root and a kV conversion; KE calculation with conversion scored 45%."
+  },
+  {
+   "id": "physics-2-4-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q1c"
+   ],
+   "basis": "Single substitution r = mv/qB after a prior speed answer; magnetic-force calculation scored about 85%."
+  },
+  {
+   "id": "physics-2-4-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Ratio r proportional to m gives 14/12 with no numbers needed; related scaling item 58%."
+  },
+  {
+   "id": "physics-2-4-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation that gas collisions scatter electrons; no verified evidence on vacuum or beam loss."
+  },
+  {
+   "id": "physics-2-4-25",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q5b"
+   ],
+   "basis": "Same skill (electron acceleration from E = V/d, F = qE, a = F/m), written; 53% on the close item, with cm-to-m conversion risk."
+  },
+  {
+   "id": "physics-2-4-c1",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Same skill (KE from electron gun voltage and speed with unit conversion), written; the KE item scored 45%."
+  },
+  {
+   "id": "physics-3-1-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Two-step: a from v and t, then F = ma; numerical mechanics MCQ scored 72%."
+  },
+  {
+   "id": "physics-3-1-2",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q7",
+    "physics-2022-mc-Q9"
+   ],
+   "basis": "Same skill (third-law pair for a book's weight); close MCQ items scored 47% and 52%."
+  },
+  {
+   "id": "physics-3-1-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8a"
+   ],
+   "basis": "Normal force in an accelerating lift; force-diagram item on an incline scored 70% but lift requires m(g+a), a common trap (686 N)."
+  },
+  {
+   "id": "physics-3-1-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Constant velocity means zero net force, so N = mg; related constant-velocity item scored 50%, but this is a simpler case."
+  },
+  {
+   "id": "physics-3-1-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8a"
+   ],
+   "basis": "a = g sin 30 from component resolution on a frictionless ramp; the cos-for-sin trap gives 8.5 m/s^2."
+  },
+  {
+   "id": "physics-3-1-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Connected-bodies force: a = 20/5 then 2 x 4 = 8 N; numerical mechanics MCQ scored 72%, but the connected-bodies trap (12 N) lowers it."
+  },
+  {
+   "id": "physics-3-1-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Atwood-type system: a = mg/(M+m); the system-level step and the 2.45 m/s^2 trap are common errors."
+  },
+  {
+   "id": "physics-3-1-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Tension from T = ma with a given; single step, but students may use mg (4.9 N)."
+  },
+  {
+   "id": "physics-3-1-9",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inertia explanation for a tram lurch; the forward-force misconception is common but no verified evidence matches."
+  },
+  {
+   "id": "physics-3-1-10",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q7",
+    "physics-2022-mc-Q9"
+   ],
+   "basis": "Same skill (equal and opposite forces between two bodies), MCQ; close items scored 47% and 52%."
+  },
+  {
+   "id": "physics-3-1-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8a"
+   ],
+   "basis": "Normal force N = mg cos 25 on an incline; resolution item scored 70%, with sin/cos confusion (21 N) as the trap."
+  },
+  {
+   "id": "physics-3-1-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Constant-velocity friction = mg sin 20; same skill as the 50% written item, but in MCQ form with a trig trap."
+  },
+  {
+   "id": "physics-3-1-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q8"
+   ],
+   "basis": "Terminal velocity: net force zero; conceptual falling-object item scored 68%, misconception on mass is the common trap."
+  },
+  {
+   "id": "physics-3-1-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Two steps: a = F/m then v^2 = 2as; the energy-based item scored 65%, and the factor-of-2 error gives 39 m."
+  },
+  {
+   "id": "physics-3-1-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7ai"
+   ],
+   "basis": "Resolve tension horizontally (cos 30) then F = ma; trig resolution item scored 80%, but two steps with a cos trap (3.8 m/s^2)."
+  },
+  {
+   "id": "physics-3-1-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Coupling tension pulls the two rear carriages: T = 2 x 20000 x 0.5; counting carriages is the common error."
+  },
+  {
+   "id": "physics-3-1-17",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mass unchanged, weight changes with g; mass/weight confusion is common but no verified evidence matches."
+  },
+  {
+   "id": "physics-3-1-18",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scale reading less than true weight means net downward acceleration; no verified evidence on apparent weight."
+  },
+  {
+   "id": "physics-3-1-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7ai",
+    "physics-2023-e1-Q8a"
+   ],
+   "basis": "N = mg - T sin 30; resolution item scored 80%, but the sign of the vertical component is a trap."
+  },
+  {
+   "id": "physics-3-1-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q4",
+    "physics-2022-mc-Q9"
+   ],
+   "basis": "Explain why third-law pairs do not cancel; the third-law pair item scored 10% written, 52% MCQ."
+  },
+  {
+   "id": "physics-3-1-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8a",
+    "physics-2022-e1-Q8a"
+   ],
+   "basis": "Lift decelerating while moving down gives upward a, N = m(g+a); direction-of-acceleration reasoning is the trap."
+  },
+  {
+   "id": "physics-3-1-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Three steps: weight component, friction subtraction, a = F/m; related incline-friction item scored 50%."
+  },
+  {
+   "id": "physics-3-1-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Atwood system: a and T both needed; multi-step system item, no close match. Same area incline item 50%."
+  },
+  {
+   "id": "physics-3-1-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8a",
+    "physics-2020-mc-Q8"
+   ],
+   "basis": "Evaluate the claim of an extra upward force; related extra-force misconception items scored 60% and 56%."
+  },
+  {
+   "id": "physics-3-1-25",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Net force then a = F/m; single subtraction and division, numerical mechanics item 72%."
+  },
+  {
+   "id": "physics-3-1-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Same as 3-1-6: force between blocks a = 8 N; connected-bodies trap (12 N)."
+  },
+  {
+   "id": "physics-3-2-1",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Same skill (horizontal projectile, horizontal distance) in MCQ format at 77%; t = sqrt(2h/g) then x = vt."
+  },
+  {
+   "id": "physics-3-2-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q9",
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Time to fall 20 m from horizontal launch; related horizontal projectile items 77% and 69%."
+  },
+  {
+   "id": "physics-3-2-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Conceptual apex velocity and acceleration; vertical projectile graph item 69%, velocity-zero misconception is the common trap."
+  },
+  {
+   "id": "physics-3-2-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9c",
+    "physics-2022-e1-Q10di"
+   ],
+   "basis": "Max height at 30 degrees: resolve v, then v^2 = 2gh; projectile height item 47%, angle-use item 85%."
+  },
+  {
+   "id": "physics-3-2-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Time of flight T = 2u sin 30 / g; same skill (time of flight) written at 70%, MCQ format."
+  },
+  {
+   "id": "physics-3-2-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10di"
+   ],
+   "basis": "Range R = v^2 sin 2 theta / g; angle error (30 vs 60 degrees) is the known trap, item scored 85%, but this needs the full range formula."
+  }
+ ]
+}

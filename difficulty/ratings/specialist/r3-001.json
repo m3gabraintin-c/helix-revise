@@ -1,0 +1,1167 @@
+{
+ "batch": "difficulty/batches/specialist/r3-001.json",
+ "items": [
+  {
+   "id": "specialist-1-3-9",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires factoring 30031 to see option A is composite; the other options are prime, so checking primality is the route.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-10",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive identification with a plausible wrong option (D) that swaps parity.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Tie-break: judge B's 70 kept, judge A's medium confidence kept (same area, Proof and logic, cite 2023-e1-8). Parity contradiction MCQ with weak distractors (negative, prime); judge B's low/[] was wrong since a same-area verified entry exists.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-3-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Tie-break: judge B's 60. One-mark contradiction proof is shorter than the cited 4-mark induction item (52.5% of marks), so judge A's 40 is too pessimistic for a 2-step argument.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-3-13",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contradiction set-up with one correct continuation among plausible wrong ones.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive of a compound statement; option C is a tempting converse-type distractor.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-15",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive needs the two residue classes mod 3; routine once the contrapositive is written.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Tie-break: judge B's 55. One-mark contradiction on 1/x; needs the p nonzero observation, otherwise routine. Judge A's 40 under-weights the short length relative to the cited item.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-3-17",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parity contradiction on a linear Diophantine equation; the even-left-side observation is the key step.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires knowing that a prime dividing a square divides the base; a common conceptual gap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-19",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negation of a disjunction under a sum condition; distractors mix the negation incorrectly.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Irrationality of a logarithm needing parity contradiction; more set-up than a simple proof, cited 4-mark proof is similar in demand.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-21",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-fact completion of a contradiction involving a surd; requires the closure of rationals under subtraction.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Tie-break: midway, judge A's 50 and B's 65 both defensible. Negated stem ('NOT valid') and converse-vs-contrapositive trap; same-area verified entry supports medium, not low.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-3-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pigeonhole-style contradiction; the correct option requires identifying the counting bound.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Tie-break: judge B's 55. One-mark contrapositive with parity algebra given in the stem; judge A's 40 is below the proof-and-logic anchor for a short item.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-3-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Contradiction via factorisation with a divisor argument; more insight than a routine proof.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same irrationality argument as 1-3-20; parity contradiction with logs.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Base-step identification for an inequality; the correct option needs the n=1 check computed, a common slip.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Conceptual recall that the inductive step is P(k) implies P(k+1); the cited induction proof uses the same structure.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-3",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identify the correct simplification of the inductive term; algebra is needed to rule out distractors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Tie-break: judge B's 70. Routine triangular-number induction, short and standard; judge A's 55 is below the cited 4-mark induction item's rate, which was for a harder derivative proof.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-4-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identify the term added at step k; the odd-number pattern is routine.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Choosing the rewriting that exposes the induction hypothesis; several plausible forms.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Algebra to show divisibility after substitution; the correct form factors 6 out.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Divisibility induction proof, short and standard; comparable to the cited 4-mark induction proof, at lower demand.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-9",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires checking small n carefully; 2^4 equals 4^2, so the boundary is easy to miscount.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-10",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires comparing factorial and power at small n; n=4 is the boundary.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two or three recursion steps to reach a5; the closed form is given, so this is computation.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-12",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Cubic-sum induction with heavier algebra than the cited 4-mark derivative induction proof.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-13",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identify the closed form that satisfies the induction; checking n=1 and n=2 distinguishes options.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Telescoping sum closed form; checking n=1 rules out most options.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Locate the flaw in the faulty horse argument; the overlap at n=2 is a conceptual trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Inequality by induction with a bound step; the algebra is short but the inequality direction needs care.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Scope of an induction conclusion starting at 3; the base-case reach is the key idea.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-18",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Only one rewriting exposes the factor of 3; the others leave an uncancelled term.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Apply a given geometric sum formula to n=10; computation with a distractor for off-by-one.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-20",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Divisibility induction proof, comparable to the cited induction proof.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Tie-break: between A's 55 and B's 40, closer to A. Testing n=1 (11-6=5) eliminates three options in one calculation; B's low/[] ignores the same-area verified entry, so medium with cite.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-4-22",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall the angle-addition identities used in de Moivre's inductive step.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-23",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sign condition needed for multiplying an inequality; a common oversight.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Tie-break: midway between A's 40 and B's 55, leaning B. Recurrence closed-form induction needs one substitution step, slightly harder than the sum formula.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-4-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Divisibility induction with binomial expansion; more algebra than the basic divisibility proofs.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-4-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same divisibility induction as 1-4-8; comparable to the cited induction proof.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-1",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Modulus of a complex number, a one-step calculation; cited polar-form item is similar but harder.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Tie-break: judge B's 70. Argument in the second quadrant; cited polar-argument item averaged 80% of 1 mark and examiner notes quadrant slips, so MCQ with quadrant distractors lands around 70.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-2-1-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Principal argument in the third quadrant with surd values; the -pi/6 distractor is tempting.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Polar conversion with principal argument; a routine one-mark item, similar to the cited polar conversion.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Tie-break: between A's 70 and B's 85. Routine exact-value conversion with a cos/sin swap distractor; cited related polar item at 80%, so 80 (2 stars). Cited item is Cartesian-to-polar, so medium.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-2-1-6",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic complex multiplication; no direct evidence, estimated from the course's typical arithmetic demand.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-7",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Division needs conjugate multiplication; the distractors come from sign slips.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-8",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equating real and imaginary parts after expansion; several algebra steps.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Conjugate of a polar form; the modulus is kept and the argument is negated, close to the cited polar item.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-3"
+   ],
+   "basis": "Tie-break: judge A's 70 is better than B's 55. Cited 2020 item is a harder 3-mark polar quotient/power task at 53%; this one-step polar product with a subtract-argument distractor should sit above it.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-2-1-11",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-3"
+   ],
+   "basis": "Divide polar forms and reduce the argument to principal; the cited polar quotient item is similar.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-2b",
+    "specialist-2020-e1-3"
+   ],
+   "basis": "Quotient with a conjugate denominator; multi-step Cartesian algebra similar to the cited polar quotient item.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-13",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a",
+    "specialist-2020-e1-3"
+   ],
+   "basis": "Reciprocal of a polar form; invert modulus and negate argument, close to the cited quotient item.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-7b"
+   ],
+   "basis": "Tie-break: judge B's 65. Judge A's 45 is too low for a standard i-power cycle reduction; the cited de Moivre power item is at 85%, which is closer in skill type than the 2018 polar-form item judge A cited.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-2-1-15",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic identity z times its conjugate equals a squared plus b squared; recall-level.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-1-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Square root of a complex number by equating parts; the cited quadratic-over-complex item is similar.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

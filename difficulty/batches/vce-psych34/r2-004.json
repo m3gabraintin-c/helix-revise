@@ -1,0 +1,781 @@
+{
+ "course": "vce-psych34",
+ "course_name": "Psychology (VCE · Units 3 & 4)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych34a3-sew-7",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "written",
+   "prompt": "Explain how a loss of connection to Country or culture could affect the SEWB of an Aboriginal or Torres Strait Islander young person. (3 marks)",
+   "model_answer": "Connection to Country and culture is part of identity and belonging in SEWB; its loss (e.g. through displacement or disconnection from community) may reduce sense of identity, spiritual connection and support; so could lead to lowered self-esteem, isolation and increased risk of a mental health problem; the domains are interrelated, so a loss in one affects others.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-sew-8",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "written",
+   "prompt": "A community health service wants to support SEWB in a remote Aboriginal community. Suggest two culturally appropriate strategies and justify each using a domain of SEWB. (4 marks)",
+   "model_answer": "Strategy 1: run programs led by elders/community members that include cultural activities (e.g. language, ceremony, art); justification: strengthens connection to culture and community; Strategy 2: Country-based programs such as caring for Country or on-Country camps; justification: strengthens connection to Country and spirituality/ancestors; other valid: family and kinship support groups; services should be culturally safe and community-controlled.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-se-c1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "mcq",
+   "prompt": "Which is NOT one of the seven domains of social and emotional wellbeing (SEWB) for Aboriginal and Torres Strait Islander peoples?",
+   "options": [
+    "Connection to Country",
+    "Connection to spirituality and ancestors",
+    "Connection to personal wealth",
+    "Connection to family and kinship"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sp-1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "mcq",
+   "prompt": "Which of the following is a defining feature of a specific phobia?",
+   "options": [
+    "Excessive, persistent fear of a specific object or situation that is out of proportion to the actual danger and leads to avoidance",
+    "Generalised worry about many everyday events",
+    "A brief and rational fear of a genuinely dangerous situation",
+    "Fear of being in social situations only"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sp-2",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "mcq",
+   "prompt": "Which of the following best describes the role of GABA in the development of a specific phobia?",
+   "options": [
+    "GABA causes the release of cortisol",
+    "GABA is not involved in anxiety",
+    "Dysfunction in GABA, an inhibitory neurotransmitter, can reduce its ability to calm the fear response, so anxiety is less regulated",
+    "GABA increases the activity of the amygdala and causes fear"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sp-3",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "mcq",
+   "prompt": "At age four, Ben was knocked over by a large dog and was terrified. He now feels intense fear when he sees any dog, even small ones. In terms of classical conditioning, the dog in this scenario after conditioning is the",
+   "options": [
+    "unconditioned stimulus",
+    "conditioned stimulus",
+    "unconditioned response",
+    "neutral stimulus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sp-4",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a social contributing factor to a specific phobia?",
+   "options": [
+    "Having a negative classical conditioning experience",
+    "Observing a parent react with extreme fear to spiders",
+    "Low levels of GABA",
+    "Hyperactivity of the amygdala caused by genetic variation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sp-5",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "mcq",
+   "prompt": "Which statement best describes the role of long-term potentiation (LTP) in specific phobia?",
+   "options": [
+    "It strengthens synaptic connections associated with the feared stimulus and fear response, making the fear memory more easily triggered",
+    "It causes the release of GABA",
+    "It is a type of operant conditioning",
+    "It weakens the synapses involved in the fear memory"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sp-6",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "written",
+   "prompt": "Using the biopsychosocial approach, explain how a specific phobia of flying could develop. Include one biological, one psychological and one social contributing factor. (4 marks)",
+   "model_answer": "Biological: dysfunction in GABA reduces inhibition of fear response / LTP strengthens the fear memory pathway; Psychological: a frightening experience of turbulence classically conditions fear of flying (flight = CS), or avoidance reinforces fear (negative reinforcement); Social: seeing a family member or media coverage showing fear of air travel (observational learning); overall these factors interact.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a3-sp-7",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "written",
+   "prompt": "Explain how the process of classical conditioning could lead to a phobia of lifts, identifying the UCS, UCR, CS and CR. (4 marks)",
+   "model_answer": "UCS: the frightening event (e.g. being trapped in a lift when it breaks down); UCR: fear/panic; before conditioning the lift is a neutral stimulus; after pairing, the lift becomes the CS; CR: fear response to the lift alone; generalisation to other enclosed spaces may follow.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a3-sp-8",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "written",
+   "prompt": "Explain why the avoidance of a feared object can maintain a specific phobia. (3 marks)",
+   "model_answer": "Avoiding the object reduces anxiety, which negatively reinforces the avoidance behaviour (anxiety relief is rewarding); the person never learns the feared stimulus is safe, so the conditioned response is not extinguished; the fear memory remains and the phobia persists.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-pf-c1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: contributing factors",
+   "type": "mcq",
+   "prompt": "Jake avoids every dog he sees, and his relief each time keeps his fear going. This perpetuation of the phobia is best explained by:",
+   "options": [
+    "Operant conditioning: avoidance is negatively reinforced by the removal of anxiety",
+    "Classical conditioning: each dog he sees becomes an unconditioned stimulus for relief",
+    "Operant conditioning: avoidance is positively punished by the removal of anxiety",
+    "Biological factors: his brain overproduces GABA each time he sees a dog"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-spi-1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "mcq",
+   "prompt": "Systematic desensitisation is best described as",
+   "options": [
+    "a drug therapy that increases GABA activity",
+    "a technique for identifying negative thoughts",
+    "an intervention in which the person is immediately exposed to the most feared stimulus until fear subsides",
+    "a gradual exposure to feared stimuli in a hierarchy from least to most feared while using relaxation to replace the fear response"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-spi-2",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "mcq",
+   "prompt": "A GABA agonist such as a benzodiazepine is used as a short-term treatment for specific phobia because it",
+   "options": [
+    "reduces anxiety by enhancing the inhibitory effect of GABA on neural activity",
+    "increases the release of adrenaline",
+    "removes the fear memory permanently",
+    "blocks the reuptake of serotonin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-spi-3",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "mcq",
+   "prompt": "Which of the following is a psychological intervention for specific phobia?",
+   "options": [
+    "Reducing caffeine intake",
+    "Increasing GABA with diet",
+    "Benzodiazepine medication",
+    "Cognitive behavioural therapy (CBT)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-spi-4",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "mcq",
+   "prompt": "A therapist works with a client who fears needles by repeatedly exposing her to the needle at full intensity in a safe setting until the fear subsides, without relaxation training. This is",
+   "options": [
+    "systematic desensitisation",
+    "cognitive restructuring",
+    "a GABA agonist",
+    "flooding"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-spi-5",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "mcq",
+   "prompt": "Which of the following is a social intervention for specific phobia?",
+   "options": [
+    "Cognitive restructuring",
+    "Psychoeducation delivered to the person's family so they understand the phobia and can support the treatment",
+    "Prescription of a benzodiazepine",
+    "Systematic desensitisation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-spi-6",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "written",
+   "prompt": "Outline the steps involved in systematic desensitisation for a person with a specific phobia of spiders. (4 marks)",
+   "model_answer": "Person learns a relaxation technique (e.g. deep breathing); a fear hierarchy is constructed from least feared (e.g. word 'spider') to most feared (holding one); person is gradually exposed at each step while relaxed; progression only occurs when anxiety is controlled; by counterconditioning, relaxation replaces fear as the response.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a3-spi-7",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "written",
+   "prompt": "Evaluate the use of benzodiazepines as the only treatment for a specific phobia. (3 marks)",
+   "model_answer": "Benefit: act quickly to reduce anxiety by increasing GABA's inhibitory effect, useful short-term; limitation: do not address the cause (e.g. learned fear), so symptoms may return when stopped; risks include drowsiness, tolerance and dependence; therefore best combined with psychological interventions such as CBT or exposure.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-spi-8",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "written",
+   "prompt": "Compare flooding and systematic desensitisation, giving one advantage and one disadvantage of flooding. (4 marks)",
+   "model_answer": "Both are exposure-based and rely on the person learning that the stimulus is not dangerous; systematic desensitisation is gradual with relaxation, flooding is immediate full-intensity exposure; advantage of flooding: often faster results / fewer sessions; disadvantage: very distressing, higher drop-out risk, needs careful consent and monitoring.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-pi-c1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Specific phobia: evidence-based interventions",
+   "type": "mcq",
+   "prompt": "Why are benzodiazepines not usually a long-term treatment for specific phobia?",
+   "options": [
+    "They block GABA receptors, which increases anxiety the longer they are taken",
+    "They are a psychological intervention, so they cannot be combined with medication",
+    "They reduce anxiety by enhancing GABA but do not change the learned fear, and can cause dependence",
+    "They work only for social phobias, not for specific phobias such as fear of spiders"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-pf-1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "mcq",
+   "prompt": "A protective factor in relation to mental wellbeing is best described as",
+   "options": [
+    "a characteristic or circumstance that reduces the likelihood of developing a mental health problem or helps a person cope with adversity",
+    "any event that causes stress",
+    "a diagnostic criterion for a mental disorder",
+    "a genetic condition that causes mental illness"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-pf-2",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "mcq",
+   "prompt": "Which of the following is a biological protective factor?",
+   "options": [
+    "Supportive friendships",
+    "Access to affordable housing",
+    "Self-efficacy",
+    "Regular physical exercise and adequate sleep"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-pf-3",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "mcq",
+   "prompt": "Which of the following is a psychological protective factor?",
+   "options": [
+    "Strong social connectedness with neighbours",
+    "A positive sense of self-efficacy and effective coping strategies",
+    "Genetic resilience",
+    "Economic security"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-pf-4",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "mcq",
+   "prompt": "Ayla has recently moved to a new city, but she keeps in regular contact with her family and has joined a local sports club. Which type of protective factor is most clearly shown?",
+   "options": [
+    "Genetic",
+    "Biological",
+    "Social",
+    "Cognitive only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-pf-5",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "mcq",
+   "prompt": "A study found that adolescents who reported higher levels of social support had lower rates of depressive symptoms. Which conclusion is best supported by this correlation?",
+   "options": [
+    "There is an association between social support and lower depressive symptoms, but causation cannot be concluded",
+    "Depressive symptoms cause low social support",
+    "Social support has no relationship with depressive symptoms",
+    "Social support causes a reduction in depressive symptoms"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-pf-6",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "written",
+   "prompt": "Distinguish between a risk factor and a protective factor for mental wellbeing, using an example of each. (3 marks)",
+   "model_answer": "Risk factor: increases the likelihood of developing a mental health problem (e.g. chronic stress, social isolation, poverty); protective factor: reduces the likelihood or buffers impact (e.g. social support, exercise, self-efficacy); they influence mental wellbeing in opposite directions and may interact.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-pf-7",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "written",
+   "prompt": "Identify one biological, one psychological and one social protective factor for mental wellbeing and briefly explain how each helps. (3 marks)",
+   "model_answer": "Biological: e.g. regular sleep or exercise, supports brain function and stress regulation; Psychological: e.g. self-efficacy or effective coping, helps person manage challenges; Social: e.g. family support or social connectedness, provides emotional/practical help and belonging.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-pf-8",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "written",
+   "prompt": "Max lost his job but his mental wellbeing has stayed relatively stable. Using at least two protective factors, suggest how this could be explained. (3 marks)",
+   "model_answer": "Social: strong support from family and friends provides emotional and practical help; Psychological: adaptive coping and self-efficacy let him actively search for work and view the situation as challenge; Biological: good sleep/exercise habits maintain stress regulation; protective factors buffer the effect of the stressor.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-pr-c1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Protective factors for mental wellbeing",
+   "type": "mcq",
+   "prompt": "Which set correctly matches a biological, a psychological and a social protective factor?",
+   "options": [
+    "Support from friends; adequate diet; mindfulness",
+    "Adequate sleep; cognitive behavioural strategies; support from family and friends",
+    "Cognitive behavioural strategies; adequate sleep; adequate diet",
+    "Social media use; avoidance; isolation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ed-1",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "In an experiment, the independent variable is",
+   "options": [
+    "the group that receives no treatment",
+    "the variable measured to determine the effect of the manipulation",
+    "the variable that the researcher manipulates or that differs between conditions",
+    "any variable that is not controlled"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ed-2",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A researcher tests whether caffeine improves reaction time. Participants in Group A are given a caffeinated drink and those in Group B are given a decaffeinated drink that looks identical. Group B is the",
+   "options": [
+    "control group",
+    "confounding variable",
+    "placebo-free group",
+    "experimental group"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ed-3",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A study uses the same participants in both the experimental and control conditions. This is a",
+   "options": [
+    "quasi-experimental design with no IV",
+    "between-subjects design",
+    "repeated measures design",
+    "matched participants design"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ed-4",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "A researcher wants to reduce the effect of order in a repeated measures design. Which strategy is most appropriate?",
+   "options": [
+    "Counterbalancing the order of conditions",
+    "Using a larger sample only",
+    "Using a single-blind procedure",
+    "Removing the control group"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ed-5",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "Which of the following describes a confounding variable?",
+   "options": [
+    "A variable that is measured as an outcome",
+    "A random error in measurement",
+    "A variable that the researcher intentionally manipulates",
+    "An extraneous variable that systematically varies with the IV and may affect the DV, making it hard to determine the cause of the effect"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ed-6",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "A researcher investigates whether listening to music during study improves exam scores. Identify the independent variable, the dependent variable and two variables that should be controlled. (4 marks)",
+   "model_answer": "IV: listening to music during study (music versus no music); DV: exam scores; controlled variables e.g. time spent studying, difficulty of material, prior knowledge, noise level, time of day, same exam.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a3-ed-7",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "Explain the purpose of random allocation and a placebo in an experiment. (3 marks)",
+   "model_answer": "Random allocation: assigns participants to groups by chance so each has equal likelihood of being in either; spreads participant characteristics evenly, reducing the effect of extraneous variables; placebo: an inactive treatment that looks like the real treatment; controls for participant expectation / placebo effect so differences can be attributed to the IV.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-ed-8",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "written",
+   "prompt": "A researcher compares sleep-deprived participants with participants who slept normally on a memory task. Group allocation is based on whether the participant stayed up the night before by choice. Explain why this is a limitation and how it could be improved. (3 marks)",
+   "model_answer": "Participants self-selected, so groups may differ in other ways (e.g. age, motivation, caffeine use) giving confounding variables; this weakens internal validity as the difference in memory may not be due to sleep; improvement: random allocation of participants to sleep-deprived or normal-sleep conditions by researcher.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-ed-c1",
+   "topic": "Research methods",
+   "subtopic": "Experimental design and variables",
+   "type": "mcq",
+   "prompt": "In a study of caffeine and reaction time, the caffeine group happened to include mostly experienced gamers. Gaming experience is best described as:",
+   "options": [
+    "The independent variable, because it was different between the two groups",
+    "A controlled variable, because it was kept the same within each group",
+    "The dependent variable, because reaction time was measured in the gamers",
+    "A confounding variable, because it differs systematically between groups and may affect the DV"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ds-1",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "mcq",
+   "prompt": "Which of the following is quantitative data?",
+   "options": [
+    "A transcript of an interview",
+    "A participant's description of how tired they feel in their own words",
+    "The number of words recalled from a list",
+    "A researcher's observation notes about a participant's mood"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ds-2",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "mcq",
+   "prompt": "The mean of a set of scores is 12, and the median is 8. Which of the following is the most likely explanation?",
+   "options": [
+    "There are a few unusually high scores",
+    "The mode is 12",
+    "The data are symmetrical",
+    "The data are negatively skewed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ds-3",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "mcq",
+   "prompt": "A p-value of 0.03 was obtained in an experiment with a significance level of 0.05. The correct interpretation is that",
+   "options": [
+    "the results are not statistically significant",
+    "the results are statistically significant, so the null hypothesis can be rejected at the 0.05 level, and there is a 3% probability that results at least this extreme occurred by chance alone if there were no effect",
+    "the hypothesis has a 97% chance of being true",
+    "the effect is large and important"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ds-4",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "mcq",
+   "prompt": "A study finds a correlation coefficient of −0.85 between hours of screen use before bed and hours of sleep. Which of the following is a valid statement?",
+   "options": [
+    "Screen use causes sleep loss",
+    "There is a strong negative association: more screen use is associated with less sleep",
+    "There is a weak positive association",
+    "There is no association"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ds-5",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "mcq",
+   "prompt": "A researcher concludes that a new therapy 'works' based on a significant difference between two groups in a study with only eight participants. The strongest criticism of this conclusion relates to",
+   "options": [
+    "the use of quantitative data",
+    "the use of random allocation",
+    "the small sample size limiting the generalisability of the results",
+    "the use of a control group"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ds-6",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "written",
+   "prompt": "The scores for six participants on a memory test are 5, 7, 7, 8, 9, 14. Calculate the mean and the median, and state which is the better measure of central tendency and why. (3 marks)",
+   "model_answer": "Mean = 50 ÷ 6 = 8.3 (8.33); median = (7 + 8) ÷ 2 = 7.5; the median is better as the score of 14 is an outlier that pulls the mean up, but median is not affected by extreme scores.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-ds-7",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "written",
+   "prompt": "Explain what is meant by statistical significance and why it does not guarantee that a result is practically important. (3 marks)",
+   "model_answer": "Statistical significance means the results are unlikely to be due to chance (p below the chosen level, e.g. 0.05), so the null hypothesis can be rejected; it does not give effect size; a very small difference can be significant in a large sample; so the result may have little real-world importance.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-ds-8",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "written",
+   "prompt": "A study reports that participants who exercised more had lower anxiety scores. Write a conclusion consistent with the results and identify one limitation in generalising it. (3 marks)",
+   "model_answer": "Conclusion: higher levels of exercise were associated with lower anxiety scores in the sample (correlation not causation); the results support / do not prove the hypothesis; limitation e.g. sample not representative (so cannot generalise), self-report bias, or uncontrolled third variables.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-ds-c1",
+   "topic": "Research methods",
+   "subtopic": "Data, statistics and conclusions",
+   "type": "mcq",
+   "prompt": "Hours of sleep lost by five participants were 2, 3, 3, 4 and 18. The best measure of central tendency to report is the:",
+   "options": [
+    "Mean (6), because it uses all the data",
+    "Median (3), because the outlier of 18 distorts the mean",
+    "Mode (3), because it is always the most accurate",
+    "Range (16), because it shows the spread"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ev-1",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "mcq",
+   "prompt": "Which ethical principle requires that participants are told they can leave a study at any time without penalty?",
+   "options": [
+    "Right to withdraw",
+    "Debriefing",
+    "Beneficence",
+    "Confidentiality"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ev-2",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "mcq",
+   "prompt": "A researcher uses deception in a study about conformity. Which action is essential after the study finishes?",
+   "options": [
+    "Preventing participants from withdrawing their data",
+    "Destroying the data",
+    "Debriefing the participants and explaining the true purpose",
+    "Offering payment only to those who complete the study"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ev-3",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "mcq",
+   "prompt": "Which of the following best describes internal validity?",
+   "options": [
+    "The extent to which the experiment measures what it claims to measure and the results are due to the IV, not other factors",
+    "The consistency of results over repeated trials",
+    "The extent to which the sample is large",
+    "The extent to which the results can be generalised to the population"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ev-4",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "mcq",
+   "prompt": "Which of the following would most improve the external validity of a study of sleep and mood in adolescents?",
+   "options": [
+    "Using a smaller sample to reduce costs",
+    "Using only participants who sleep poorly",
+    "Using a random sample from a range of schools across the state",
+    "Using only volunteers from one school"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ev-5",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "mcq",
+   "prompt": "A set of measurements is closely grouped, but all are far from the true value. These measurements are best described as",
+   "options": [
+    "accurate and precise",
+    "precise but not accurate",
+    "accurate but not precise",
+    "neither precise nor accurate"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-ev-6",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "written",
+   "prompt": "Identify and describe three ethical principles that must be followed when conducting research with human participants. (3 marks)",
+   "model_answer": "Informed consent: participants agree after being told the nature, risks and procedures (parental consent for minors); confidentiality: personal information and data are protected; voluntary participation / right to withdraw: free to leave at any time; also valid: debriefing, minimising harm (beneficence), deception only if justified.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-ev-7",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "written",
+   "prompt": "A researcher plans a study on sleep deprivation in students and wants to mislead participants about the study's purpose. Explain two conditions that must be met for this to be ethically acceptable. (3 marks)",
+   "model_answer": "Deception must be justified as necessary and no alternative method is available, with minimal risk of harm and approved by ethics committee; full debriefing after the study explaining the true purpose; participants must be able to withdraw their data / not be exposed to undue distress.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-ev-8",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "written",
+   "prompt": "Distinguish between reliability and validity in research, and suggest one way to improve the reliability of a questionnaire measuring stress. (3 marks)",
+   "model_answer": "Reliability: consistency of results if the study or measure is repeated; validity: whether the study measures what it claims and results are due to the IV (internal) / generalise (external); improve reliability e.g. standardised instructions, clearer or more questionnaire items, test-retest checks, or training of researchers.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-ev-c1",
+   "topic": "Research methods",
+   "subtopic": "Ethics and validity",
+   "type": "mcq",
+   "prompt": "A study uses only first-year university students, but its conclusions are applied to all adults. This mainly threatens the study's:",
+   "options": [
+    "Internal validity",
+    "External validity",
+    "Precision",
+    "Confidentiality"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain how a specific phobia of dogs could be precipitated by classical conditioning and perpetuated by operant conditioning.",
+   "model_answer": "Precipitation: a dog (NS) is paired with a frightening bite (UCS → fear as UCR), so dogs become a CS producing fear (CR). Perpetuation: avoiding dogs removes the anxiety, which negatively reinforces avoidance, so the fear is never extinguished.",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A double-blind procedure is used mainly to control:",
+   "options": [
+    "The placebo effect only",
+    "Both the placebo effect and the experimenter effect",
+    "Order effects",
+    "Participants' individual differences"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych34-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "In a within-subjects study, participants complete a memory test after a full night's sleep and again after partial sleep deprivation. Counterbalancing is used to:",
+   "options": [
+    "Control order effects such as practice and fatigue",
+    "Remove participant differences",
+    "Make the sample more representative",
+    "Ensure informed consent"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

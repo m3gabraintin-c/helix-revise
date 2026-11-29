@@ -1,0 +1,549 @@
+{
+ "items": [
+  {
+   "id": "methods12a2-uc-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Multi-step exact values summed; the pack's exact-value item is 31%, but these angles are standard recall."
+  },
+  {
+   "id": "methods12a2-uc-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Two-solution trig equation; students often give only pi/3, so the expected mean is about half."
+  },
+  {
+   "id": "methods12a2-uc-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Three steps (Pythagorean identity, quadrant sign, tan ratio) with sign errors likely."
+  },
+  {
+   "id": "methods12a2-uc-33",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard sector formulas and a radian-to-degree conversion; the pack has no sector statistic."
+  },
+  {
+   "id": "methods12a2-uc-34",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Three exact terms each needing quadrant and reference angle, then a sum over 4 marks."
+  },
+  {
+   "id": "methods12a2-uc-35",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Single exact value in quadrant 3; distractors test sign and root errors."
+  },
+  {
+   "id": "methods12a2-uc-36",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Negative-angle cosine with an exact value; distractors test sign and magnitude."
+  },
+  {
+   "id": "methods12a2-uc-37",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Coterminal reduction of a negative angle, then two exact values with signs."
+  },
+  {
+   "id": "methods12a2-uc-38",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two steps: solve the area for theta, then arc length; routine but no matching statistic."
+  },
+  {
+   "id": "vce-methods12-uc-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Sum of two exact values giving a surd-fraction answer; distractors are close in form."
+  },
+  {
+   "id": "methods12a2-sc-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Read amplitude and period directly; the 2pi period distractor is the trap."
+  },
+  {
+   "id": "methods12a2-sc-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Range of a reflected, shifted cosine; the reflection sign is the main trap."
+  },
+  {
+   "id": "methods12a2-sc-3",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q1",
+    "methods-2022-mc-q1"
+   ],
+   "basis": "Period of cosine with a scaled argument; single-step and widely answered correctly."
+  },
+  {
+   "id": "methods12a2-sc-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Reverse-engineer amplitude, midline and period from the graph features; several steps."
+  },
+  {
+   "id": "methods12a2-sc-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Count zeros of cos(2x) over one full period; undercounting is common."
+  },
+  {
+   "id": "methods12a2-sc-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Four-part written answer covering amplitude, period, range, translation and y-intercept."
+  },
+  {
+   "id": "methods12a2-sc-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Five key points of a reflected cosine plus a shape description; graph sketching is a known weakness."
+  },
+  {
+   "id": "methods12a2-sc-8",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2a",
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Build the model, then solve an inequality with two intervals; partial answers are common in the pack."
+  },
+  {
+   "id": "methods12a2-sc-9",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q1"
+   ],
+   "basis": "Period of sine with a divisor; same skill as the cosine period item."
+  },
+  {
+   "id": "methods12a2-sc-10",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude is the absolute value of the coefficient; the sign distractor is the trap."
+  },
+  {
+   "id": "methods12a2-sc-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Smallest positive zero of sin(2x) needs solving a trig equation; halving errors are common."
+  },
+  {
+   "id": "methods12a2-sc-12",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1",
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Range of a scaled, shifted sine; the reversed-sign distractor is the trap."
+  },
+  {
+   "id": "methods12a2-sc-13",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Maximum of a scaled, shifted cosine; adding the shift to the amplitude is the main distractor."
+  },
+  {
+   "id": "methods12a2-sc-14",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Horizontal shift direction is a known trap; one-step recognition."
+  },
+  {
+   "id": "methods12a2-sc-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Smallest positive maximum of cos(x+pi/3) needs solving; the answer sits at the end of the options."
+  },
+  {
+   "id": "methods12a2-sc-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Sine to cosine needs the correct leftward shift; the reversed direction is a common error."
+  },
+  {
+   "id": "methods12a2-sc-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Period from a 4pi coefficient; one step with a small amplitude distractor."
+  },
+  {
+   "id": "methods12a2-sc-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Count cycles of sin(3x) over [0,2pi] using the period."
+  },
+  {
+   "id": "methods12a2-sc-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Horizontal dilation by 1/2 from the y-axis; the factor direction is commonly confused."
+  },
+  {
+   "id": "methods12a2-sc-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Build a cosine rule from amplitude, period and maximum; the sine/cosine choice is the trap."
+  },
+  {
+   "id": "methods12a2-sc-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Count solutions of sin x = 0.3 over two periods; needs unit-circle reasoning."
+  },
+  {
+   "id": "methods12a2-sc-22",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q5"
+   ],
+   "basis": "Recognise odd symmetry of sine; other options test even/odd misconceptions."
+  },
+  {
+   "id": "methods12a2-sc-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "First positive maximum after dividing the argument by 2; the pi/2 distractor is common."
+  },
+  {
+   "id": "methods12a2-sc-24",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Reverse problem: find the function with period 2, which needs the period formula run backwards."
+  },
+  {
+   "id": "methods12a2-sc-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2diii"
+   ],
+   "basis": "Five key points over one full cycle; routine but three marks of sequenced working."
+  },
+  {
+   "id": "methods12a2-sc-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2a"
+   ],
+   "basis": "Find a, c and b from max, min and period; three routine parts."
+  },
+  {
+   "id": "methods12a2-sc-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2h"
+   ],
+   "basis": "Context model with period, extremes and a value at t=6; the pack's model items score about 60-90%."
+  },
+  {
+   "id": "methods12a2-sc-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Four-part transformation description with several dilations and reflection; the pack's sequence item is about 60%."
+  },
+  {
+   "id": "methods12a2-sc-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Rewrite the argument in completed-square form, then read translation, period and range; several steps."
+  },
+  {
+   "id": "methods12a2-sc-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2a"
+   ],
+   "basis": "Find a and b from amplitude and period, then substitute an exact value."
+  },
+  {
+   "id": "methods12a2-sc-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Coordinates of max, min and y-intercept; the pack shows coordinate-versus-value errors."
+  },
+  {
+   "id": "methods12a2-sc-32",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Range of a reflected, shifted sine in one line; the sign is the trap."
+  },
+  {
+   "id": "methods12a2-sc-33",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude and period of a reflected cosine; the sign of the amplitude is the trap."
+  },
+  {
+   "id": "methods12a2-sc-34",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Range of a reflected, shifted sine; the sign flip is the trap."
+  },
+  {
+   "id": "methods12a2-sc-35",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1",
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Four parameters (amplitude, midline, period, direction) to match; options can be checked at (0,1) but need several steps."
+  },
+  {
+   "id": "methods12a2-sc-36",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2ai",
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Ferris wheel model: period, maximum, minimum and value at t=10; routine with cos(pi/2)=0."
+  },
+  {
+   "id": "methods12a2-sc-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2a"
+   ],
+   "basis": "Find b from the period, then a from the point using sin(pi/3); rationalising adds a step."
+  },
+  {
+   "id": "vce-methods12-gs-c1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude, period and range of a shifted sine in one MCQ; the 2pi period distractor is the trap."
+  },
+  {
+   "id": "methods12a2-tan-1",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of tangent with a scaled argument; single-step pi/b rule."
+  },
+  {
+   "id": "methods12a2-tan-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11"
+   ],
+   "basis": "Asymptotes of tan(x/2) in an open interval; needs the general form and counting within the domain."
+  },
+  {
+   "id": "methods12a2-tan-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "General x-intercepts of a shifted tangent; the phase shift sign is a trap."
+  },
+  {
+   "id": "methods12a2-tan-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11",
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Count asymptotes of tan(3x) in an open interval; endpoint and counting errors."
+  },
+  {
+   "id": "methods12a2-tan-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Second solution of tan x = sqrt3 on [0,2pi]; the period-pi step is needed."
+  },
+  {
+   "id": "methods12a2-tan-6",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period, asymptotes and intercepts of a transformed tangent on a closed interval; several boundary cases."
+  },
+  {
+   "id": "methods12a2-tan-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Solve tan(2x)=1 over a doubled argument; students often miss the second solution in range."
+  },
+  {
+   "id": "methods12a2-tan-8",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain the asymptote at pi/2 with unit-circle quotient and one-sided limits; no matching statistic in the pack."
+  },
+  {
+   "id": "methods12a2-tan-9",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of tan(x/3); same skill as the tangent period item."
+  },
+  {
+   "id": "methods12a2-tan-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Range of tangent is all reals; recall, with the sine-range confusion as the trap."
+  },
+  {
+   "id": "methods12a2-tan-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact tangent in quadrant 2 with a surd denominator; sign and form traps."
+  },
+  {
+   "id": "methods12a2-tan-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16"
+   ],
+   "basis": "Exact tangent of a negative angle; needs the odd property."
+  }
+ ]
+}

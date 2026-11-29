@@ -1,0 +1,440 @@
+{
+ "items": [
+  {
+   "id": "physics12a2-abg-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Alpha is positive so deflects toward the negative plate; the toward-positive distractor is a common sign error, and no radiation-specific stat exists."
+  },
+  {
+   "id": "physics12a2-abg-27",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark practical reasoning with absorber logic and background subtraction; no comparable statistic."
+  },
+  {
+   "id": "physics12a2-abg-28",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark conceptual explanation of ionising power versus penetration; partial credit common."
+  },
+  {
+   "id": "physics12a2-abg-29",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark nuclear equation balancing; routine for a Year 11 student."
+  },
+  {
+   "id": "physics12a2-abg-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Deflection of charged particles in a magnetic field is the same skill type; the neutral gamma case adds a little difficulty."
+  },
+  {
+   "id": "physics12a2-abg-31",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two decay equations with daughter identification across four marks; multi-step with no close statistic."
+  },
+  {
+   "id": "vce-physics12-ab-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus increases Z by one; distractors mix alpha and beta rules, so recall is needed."
+  },
+  {
+   "id": "physics12a2-hla-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four half-lives from 24 h and 6 h, with plausible distractors such as 10 g and 20 g from miscounting."
+  },
+  {
+   "id": "physics12a2-hla-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of half-life is well taught; the distractors are clearly wrong except the near-miss on mass."
+  },
+  {
+   "id": "physics12a2-hla-3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires recognising a factor of 8 (three half-lives) to get 5.0 days; common errors give 7.5 or 2.5 days."
+  },
+  {
+   "id": "physics12a2-hla-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of the becquerel is direct recall."
+  },
+  {
+   "id": "physics12a2-hla-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Random nature of decay is conceptual; the heating and longest-survivor distractors are tempting."
+  },
+  {
+   "id": "physics12a2-hla-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two parts requiring halving counts (3 half-lives, then 5); moderate multi-step demand."
+  },
+  {
+   "id": "physics12a2-hla-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two halvings give 11 460 years, plus a conceptual assumption that is often omitted."
+  },
+  {
+   "id": "physics12a2-hla-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fraction of 1/16 is computed correctly by many, but the justification in part (b) is open-ended."
+  },
+  {
+   "id": "vce-physics12-hl-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Factor of 16 means four half-lives so 6 h; students who divide 24 h by 2 get 12 h or 8 h."
+  },
+  {
+   "id": "physics12a2-nff-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of fission is a direct recall item with clearly wrong distractors."
+  },
+  {
+   "id": "physics12a2-nff-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Coulomb repulsion reasoning is familiar; the other distractors are clearly wrong."
+  },
+  {
+   "id": "physics12a2-nff-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires linking binding energy per nucleon to energy release; the 'smaller binding energy' distractor is a close trap."
+  },
+  {
+   "id": "physics12a2-nff-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control-rod role is standard recall."
+  },
+  {
+   "id": "physics12a2-nff-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exactly one neutron per fission for steady power; 'two to three' is a common distractor."
+  },
+  {
+   "id": "physics12a2-nff-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Mass-energy conversion with unit change from MeV to J; the same mass-energy skill type scores about 50%."
+  },
+  {
+   "id": "physics12a2-nff-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark comparison recall of fission and fusion features; partial credit is typical."
+  },
+  {
+   "id": "physics12a2-nff-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of chain reaction and control; several linked ideas are needed."
+  },
+  {
+   "id": "vce-physics12-nf-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "One-step E = mc^2 with powers of ten, but the speed of light must be recalled; same mass-energy skill type scores about 50%."
+  },
+  {
+   "id": "physics12a2-rdb-1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gray as J/kg is standard recall with a distractor that mixes up sievert."
+  },
+  {
+   "id": "physics12a2-rdb-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Absorbed dose is energy divided by mass; the 0.40 Gy distractor catches students who skip the division."
+  },
+  {
+   "id": "physics12a2-rdb-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alpha damage linked to short path and dense ionisation is a standard conceptual point."
+  },
+  {
+   "id": "physics12a2-rdb-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Inverse-square scaling of dose rate; the same distance-scaling skill type scores about 55%, and the 20 µSv distractor catches inverse-linear thinking."
+  },
+  {
+   "id": "physics12a2-rdb-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chronic cancer risk is basic recall of radiation effects."
+  },
+  {
+   "id": "physics12a2-rdb-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step calculation with mJ to J conversion and a weighting factor; unit handling is error-prone."
+  },
+  {
+   "id": "physics12a2-rdb-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Inverse-square scaling over 3 hours plus three reduction methods; distance-scaling skill type scores about 55%."
+  },
+  {
+   "id": "physics12a2-rdb-8",
+   "p": 47,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of cell damage and radiotherapy with several required ideas; partial credit typical."
+  },
+  {
+   "id": "vce-physics12-rd-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equivalent dose needs the weighting factor multiplied, and the 22 mSv addition distractor is tempting."
+  },
+  {
+   "id": "physics12a2-cpd-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Q = It is a one-step calculation with no conversion."
+  },
+  {
+   "id": "physics12a2-cpd-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "W = QV is one step; the addition and division distractors are easily ruled out."
+  },
+  {
+   "id": "physics12a2-cpd-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conventional current direction outside the cell is a known misconception, and two options are close."
+  },
+  {
+   "id": "physics12a2-cpd-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electron count is a single division, but the power-of-ten arithmetic produces close distractors."
+  },
+  {
+   "id": "physics12a2-cpd-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ammeter in series and voltmeter in parallel is standard practical knowledge."
+  },
+  {
+   "id": "physics12a2-cpd-6",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three parts, each a single formula with unit conversion to minutes; mostly routine."
+  },
+  {
+   "id": "physics12a2-cpd-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark distinction between current and potential difference; definitions must be complete."
+  },
+  {
+   "id": "physics12a2-cpd-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Three-part calculation with power as energy per second; the power-as-energy-per-time skill scores about 56%."
+  },
+  {
+   "id": "vce-physics12-cp-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Q = It then divide by e; one conversion step from minutes to seconds."
+  },
+  {
+   "id": "physics12a2-rol-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "R = V/I is a direct one-step calculation; I/V is the common inversion."
+  },
+  {
+   "id": "physics12a2-rol-2",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two factors (length and diameter squared) must be combined to get R/2; the 2R and 4R distractors catch partial reasoning."
+  },
+  {
+   "id": "physics12a2-rol-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ohmic graph as a straight line through the origin is standard recall."
+  },
+  {
+   "id": "physics12a2-rol-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Filament resistance rising with temperature via lattice collisions is standard, but the explanation must be picked over plausible alternatives."
+  },
+  {
+   "id": "physics12a2-rol-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "P = V^2/R needs a formula choice; power-skill evidence scores about 56%, and the 3.0 W and 48 W distractors are tempting."
+  },
+  {
+   "id": "physics12a2-rol-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Proportional reasoning on length and cross-sectional area with diameter squared; several steps across three marks."
+  },
+  {
+   "id": "physics12a2-rol-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three resistance calculations plus a justification that the component is non-ohmic."
+  },
+  {
+   "id": "physics12a2-rol-8",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three routine calculations, with a minutes-to-seconds conversion in part (c)."
+  },
+  {
+   "id": "vce-physics12-ro-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interpreting a non-ohmic I-V curve as increasing resistance; the decreasing-resistance distractor is close."
+  },
+  {
+   "id": "physics12a2-spc-1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Series total resistance then Ohm's law; the 0.60 A distractor comes from dividing by the 20 Ω resistor alone."
+  },
+  {
+   "id": "physics12a2-spc-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parallel reciprocal sum gives 4.0 Ω; the 18 Ω sum distractor is a common error."
+  },
+  {
+   "id": "physics12a2-spc-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parallel lamps share the full supply voltage; halving to 6 V is the main trap."
+  },
+  {
+   "id": "physics12a2-spc-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Going out together signals series connection; the parallel option is the main distractor."
+  },
+  {
+   "id": "physics12a2-spc-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adding a parallel branch lowers total resistance and raises supply current; the direction of both changes must be known."
+  },
+  {
+   "id": "physics12a2-spc-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four parts with a parallel combination and a voltage-divider step, which lengthens the working."
+  },
+  {
+   "id": "physics12a2-spc-7",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Series total, then current and voltage drops; a routine three-mark working."
+  },
+  {
+   "id": "physics12a2-spc-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of parallel advantages; partial credit is typical."
+  }
+ ]
+}

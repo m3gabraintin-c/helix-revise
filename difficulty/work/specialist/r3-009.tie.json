@@ -1,0 +1,38 @@
+{
+ "items": [
+  {
+   "id": "specialist-6-2-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a"
+   ],
+   "basis": "Magnitude of a resultant (3-4-5 triple, so easy) then divide by mass; two steps. Judge a's 70 is too low for this simple calculation, and judge b's 85 is too high: the distractors 7 (adding components) and 10 (forgetting the mass) are classic traps, and the 2017 resultant-magnitude item scored 55%, so 75 is the reasoned middle. Judge a's evidence is the right area but a harder item; judge b cites none."
+  },
+  {
+   "id": "specialist-6-2-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-9a"
+   ],
+   "basis": "Vector sum, divide by mass, then a surd magnitude (sqrt 10). Judge a's 60 is slightly low: the 2017 item needed the force extracted from motion data first, so this item is easier than the 55% benchmark. Judge b's 75 has no evidence and ignores the non-integer magnitude. 65 sits between them, closer to a's evidence-anchored reasoning."
+  },
+  {
+   "id": "specialist-6-3-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1a"
+   ],
+   "basis": "Normal reaction mg cos 30 on a smooth incline, one resolution step, but with the sin/cos trap (24.50 = mg sin 30) and a calculator-based two-decimal answer. The 2020 normal-reaction item scored 55% over 2 marks, so this 1-mark MCQ is somewhat easier. Judge a's 60 and judge b's 75 both cite the same item; 65 is the midpoint leaning to a's view that the sin/cos trap keeps it below 75."
+  },
+  {
+   "id": "specialist-6-3-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: compare tan 35 (about 0.70) with mu = 0.8 for limiting friction. Distractor D (cos 35 > 0.8) gives the right outcome with wrong reasoning, and B reverses the inequality, so the criterion must be known exactly. No verified statistic matches, so the estimate sits near the mechanics MCQ base rate. Judge a's 55 is the better-supported estimate; judge b's 70 underweights these traps."
+  }
+ ]
+}

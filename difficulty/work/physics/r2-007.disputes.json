@@ -1,0 +1,89 @@
+{
+ "batch": "difficulty/batches/physics/r2-007.json",
+ "disputes": [
+  {
+   "id": "physics-5-1-9",
+   "a": {
+    "id": "physics-5-1-9",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q5"
+    ],
+    "basis": "Conceptual MCQ on which motion gives no flux change; the constant-velocity option is the trap."
+   },
+   "b": {
+    "id": "physics-5-1-9",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q5"
+    ],
+    "basis": "Conceptual NOT-question; the constant-field case is a common misread."
+   }
+  },
+  {
+   "id": "physics-5-1-c1",
+   "a": {
+    "id": "physics-5-1-c1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q5a"
+    ],
+    "basis": "Written emf for a field falling to zero with turns and area; same demand as 5-1-7 with a single calculation."
+   },
+   "b": {
+    "id": "physics-5-1-c1",
+    "p": 72,
+    "confidence": "high",
+    "evidence": [
+     "physics-2023-e1-Q5a"
+    ],
+    "basis": "Two-step written emf from a uniform field fall; close to a 75% written emf item."
+   }
+  },
+  {
+   "id": "physics-5-2-1",
+   "a": {
+    "id": "physics-5-2-1",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q5b"
+    ],
+    "basis": "Recall that Lenz's law follows from conservation of energy; momentum is the common alternative."
+   },
+   "b": {
+    "id": "physics-5-2-1",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q6b"
+    ],
+    "basis": "Recall of the conservation principle behind Lenz's law; Lenz application items scored 43%."
+   }
+  },
+  {
+   "id": "physics-5-3-3",
+   "a": {
+    "id": "physics-5-3-3",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q6"
+    ],
+    "basis": "EMF is maximum when the coil plane is parallel to the field; the flux-maximum option is the trap."
+   },
+   "b": {
+    "id": "physics-5-3-3",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q6"
+    ],
+    "basis": "Orientation of max emf in a rotating coil; the flux-max distractor is the usual trap."
+   }
+  }
+ ]
+}

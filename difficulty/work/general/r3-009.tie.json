@@ -1,0 +1,31 @@
+{
+ "items": [
+  {
+   "id": "general-6-1-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Tie-break: judge A's 68 leans on the order-rule MCQ (79%), which tests the order rule but not choosing the side and the column-of-ones matrix in a context. Judge B's 45 discounts the verified matrix-product item (mean 0.8/1) too far. The conceptual step is real, so the rating sits between the two, near the written matrices mean of 54%."
+  },
+  {
+   "id": "general-6-2-7",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Tie-break: same skill and format as the verified 39% MCQ on inverse statements, so the statistic is the anchor. Judge A's 62 gives no reason the 2026 item is easier than the report item. The item is plain recall of A inverse times A equals I with common misconception distractors, so a small upward move from 39 to 45."
+  },
+  {
+   "id": "general-6-2-22",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Tie-break: same non-invertible skill as the verified 50% MCQ, which asks for a parameter (harder than computing one determinant). Judge B's 40 over-weights the written explanation, and judge A's 58 ignores that the explanation step is added. The determinant is a single computation (3x2 minus 6), with a stated link to no inverse, so the rating sits near 55."
+  }
+ ]
+}

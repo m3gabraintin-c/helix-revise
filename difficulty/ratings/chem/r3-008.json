@@ -1,0 +1,1235 @@
+{
+ "batch": "difficulty/batches/chem/r3-008.json",
+ "items": [
+  {
+   "id": "chem34a2-nom-4",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q4",
+    "chem-2022-mc-Q16",
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Amine naming MCQ; chloro-alcohol naming is a close demand match but the functional group differs.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-nom-5",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "Same skill and MCQ format as chem-2023-mc-Q23 (naming an alkene from its structure, 89% correct), so the base is high. Lowered for the numbering trap: 3-methylbut-2-ene is a plausible distractor from wrong branch numbering. Judge a's 62 underweights the matching evidence; judge b's 80 ignores the trap.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem34a2-nom-6",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q7",
+    "chem-2020-wr-Q3c",
+    "chem-2023-wr-Q1d"
+   ],
+   "basis": "Two-part formula drawing at 2 marks; drawing and dihalide naming evidence sits near 46 to 50 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-nom-7",
+   "p": 36,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q1aiii",
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Explaining and correcting a non-longest-chain name; branched-alkane naming scored 30 percent.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     38,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-nom-8",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1dii",
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Ester naming plus formula at 2 marks; ester evidence sits at 43 and 50 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-1-c1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Locating OH and methyl positions in a branched alcohol MCQ; close to the 87 percent branched naming item.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C4H10 structural isomers (two) is a basic enumeration matching the structural isomer evidence.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C5H12 isomers (three) is harder than C4H10; no exact counting statistic is in the pack.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C6H14 isomers (five) needs systematic enumeration of chain and branch variants.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-4",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Identifying a structural-isomer pair among formula-mismatched and homologous distractors.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Recognising an acid as an isomer of an ester is a functional-group isomer case the pack does not test directly.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-6",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Same skill (identifying structural isomers) and MCQ format as chem-2022-mc-Q17 (56% correct). Propanone is the only C3H6O option; propan-1-ol, propanoic acid and propene are excluded by formula counting. Midpoint of the two judges' 65 and 50, nearer judge a.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-5-2-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C3H7Cl chloro-isomers (two) is a simple enumeration with no close statistic.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C4H9Br isomers (four) needs positional and branched enumeration.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-9",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aii",
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Definition recall of structural isomers, easier than the counting items.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Chain-isomer classification is often confused with positional isomers.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-11",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Positional-isomer classification of two alcohols is a basic recognition task.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Same area, but the skill is classifying isomer type (functional group vs positional), not identifying an isomer, so confidence is medium. Q17 at 56% is the nearest statistic. Midpoint of 60 and 45, with the positional-isomer confusion as a real pull.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-5-2-13",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Recognising a tertiary alcohol among C4H10O isomers depends on carbon substitution rules.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting the four C4H10O alcohols needs full enumeration including branched isomers.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-15",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Boiling-point ranking by branching; the matching ranking item scored 20 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-16",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C4H8 alkenes (three) requires enumerating double-bond positions and branching.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-17",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Same skill (structural isomers) and MCQ format as chem-2022-mc-Q17 (56% correct). Negative phrasing and the 2-methylhexane (C7) trap pull it down from the matching statistic. Midpoint of 60 and 45.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-5-2-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C4H8O2 carboxylic acids (two) needs enumeration past formula-mismatched distractors.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Judge a's evidence is the closer match: systematic naming of a branched alkane (1 mark) scored 30% (mean 0.3). Recalling the three C5H12 names is easier than systematic naming, but all three are needed for the single mark. Judge b's cited item is an MCQ on isomer identification, a weaker match. Judge a's 50 is slightly high; judge b's 35 is slightly low.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-5-2-20",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Two ester names are needed for one mark; ester naming evidence is at 43 percent.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Explaining boiling point through dispersion forces and surface area; ranking evidence scored 20 percent and force evidence 56 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii",
+    "chem-2020-wr-Q3c",
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Two condensed formulas and two alcohol names for one mark; drawing and alcohol naming evidence sits near 50 to 87 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-23",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aii"
+   ],
+   "basis": "One-line distinction of molecular formulas; the matching molecular versus structural formula item scored 80 percent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     82,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii",
+    "chem-2020-wr-Q3a"
+   ],
+   "basis": "Naming a simple chloroalkane positional isomer; the branched haloalkane naming item scored 60 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3eii"
+   ],
+   "basis": "The cited naming-a-ketone item scored 60% (mean 0.6), but this item adds an identification step (which C4H8O ketone) before naming, so it is a partial rather than same-demand match. Confidence is medium, not high. Midpoint of 35 and 50, nearer judge a's stated reasoning.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem34a2-iso-1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C4H10 structural isomers (two), same enumeration as chem-5-2-1.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-iso-2",
+   "p": 71,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q13"
+   ],
+   "basis": "Cis-trans recognition MCQ; the alkene cis-trans naming item scored 59 percent.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-iso-3",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q19"
+   ],
+   "basis": "Identifying the chiral carbon in a butanol isomer; the stereogenic carbon item scored 72 percent.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-iso-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q4ci"
+   ],
+   "basis": "Recognising that enantiomers differ in optical activity and chiral interactions; the optical isomer definition scored 50 percent.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-iso-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Counting C3H7Cl chloro-isomers (two), same enumeration as chem-5-2-7.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-iso-6",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q4ci",
+    "chem-2021-wr-Q3e",
+    "chem-2023-mc-Q13"
+   ],
+   "basis": "Three-mark explanation of restricted rotation and the two-groups requirement; a structured explanation scored 57 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-iso-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii",
+    "chem-2022-mc-Q17",
+    "chem-2022-mc-Q19"
+   ],
+   "basis": "Naming four alcohol isomers and identifying the chiral one needs full enumeration and stereo recognition.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a2-iso-8",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q4cii",
+    "chem-2023-wr-Q2cv"
+   ],
+   "basis": "Enantiomer and enzyme-fit explanation at 2 marks; the comparable active-site item scored 35 percent.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-2-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17",
+    "chem-2022-mc-Q19"
+   ],
+   "basis": "Counting C4H9Cl isomers and identifying the chiral one is a two-part enumeration.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-1",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q5",
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "Alkene hydration product; the matching reagent item scored 40 percent and the water-reactant MCQ 67 percent.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-2",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3f"
+   ],
+   "basis": "Classifying a simple alkene addition; reaction-type classification evidence sits near 60 to 70 percent.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1b"
+   ],
+   "basis": "chem-2022-wr-Q1b (drawing the organic product, 50% mean 0.5) is a written format needing regiochemistry drawn, so the match is medium. This MCQ only asks for a possible product, and the only addition product option is 2-chloropropane, so it is easier than the drawn item. Judge a's 70 holds up; judge b's high confidence and 45 do not fit the MCQ format.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-5-3-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3d"
+   ],
+   "basis": "Recall of the hydrogenation catalyst; reagent-naming evidence sits near 50 percent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-5",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Classifying haloalkane hydrolysis by NaOH as substitution; the matching classification item scored 70 percent.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3d",
+    "chem-2021-wr-Q6bi",
+    "chem-2022-wr-Q1b"
+   ],
+   "basis": "Predicting the amine product of a haloalkane with ammonia; product and reagent evidence sit near 50 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Full oxidation of a primary alcohol to an acid; the matching oxidation-product item scored 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Secondary alcohol oxidation to a ketone in MCQ format; the matching item scored 40 percent.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-9",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Tertiary alcohol with dichromate, a related oxidation-product skill with distractor-heavy observation options.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10a",
+    "chem-2020-wr-Q3f"
+   ],
+   "basis": "Recall of the dichromate colour change; qualitative test observation evidence sits near 50 percent.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-11",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10a",
+    "chem-2020-wr-Q3f"
+   ],
+   "basis": "Recall of the permanganate colour change; a similar observation recall skill.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-12",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5b"
+   ],
+   "basis": "Classifying esterification as condensation; compound-class identification evidence scored 80 percent.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q21"
+   ],
+   "basis": "chem-2022-mc-Q21 (catalysis statements, 66% correct) is an MCQ on catalysis, but it concerns enzymes and coenzymes, so the match is medium. Judge a's cited item (Q5b, compound class formed) does not test catalysts. The sulfuric acid catalyst role is basic recall, with oxidising agent as the main distractor, so 75 is set. Judge b's position holds up.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-5-3-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5di",
+    "chem-2021-mc-Q8",
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Predicting two products of acid hydrolysis of an amide; the peptide-bond hydrolysis item scored 70 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-15",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1",
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Definition recall of condensation; reaction classification evidence sits near 70 percent.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-16",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q5",
+    "chem-2022-wr-Q5b"
+   ],
+   "basis": "Recall of water as the eliminated small molecule; the water-reactant MCQ scored 67 percent.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-17",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Products of ester hydrolysis under base; hydrolysis product MCQs scored 46 and 71 percent.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-18",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6a",
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Classifying radical substitution of methane; reaction classification evidence sits near 70 percent.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-19",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "Equation, catalyst and reaction type in one mark; the matching hydration reagent item scored 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-5-3-20",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6a",
+    "chem-2021-wr-Q6bi"
+   ],
+   "basis": "Balanced equation for a haloalkane with hydroxide; balanced-equation evidence scored 80 percent.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

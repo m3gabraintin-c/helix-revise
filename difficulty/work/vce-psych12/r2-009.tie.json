@@ -1,0 +1,154 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-ob-5",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q29",
+    "psychology-2023-mc-q20"
+   ],
+   "basis": "Recognising a legitimate, uniformed authority as the factor that raises obedience; the other options are weaker. Judge a's key-knowledge recognition analogues (87-89%) are from sleep items, so I discount them a little. Judge b's 60 undervalues a one-step recognition item."
+  },
+  {
+   "id": "psych12a2-ob-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Three-mark describe-breach-and-fix item. Judge a's ethics analogues (75% and 60% on two-mark items) are on the same skill. Judge b's H-index item is an unrelated research-method explanation, so it is not used."
+  },
+  {
+   "id": "psych12a2-ob-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2022-mc-q15"
+   ],
+   "basis": "Defined study role with a confusable option (volunteer teacher). Key-knowledge MCQ precedents of 79-86% fit. Judge b's 85 is at the top of the range and is low confidence with no evidence."
+  },
+  {
+   "id": "psych12a2-ob-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19",
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Specific procedural detail of the allocation. The pack's allocation-confusion item (28%) is the closest analogue, which supports judge a's direction. The computer-random distractor is plausible, so I set it at the boundary rather than at 45. Judge b's 60 is not supported by evidence."
+  },
+  {
+   "id": "psych12a2-ob-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q27",
+    "psychology-2023-mc-q26"
+   ],
+   "basis": "One-step division (450/15) with a numeric answer. Judge a's comparable numerical MCQ precedent (62%) is a cautious anchor, and the one-step demand supports a higher figure. Judge b's 40 counts the switches by hand, which overstates the difficulty."
+  },
+  {
+   "id": "psych12a2-ob-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific detail of the baseline sample with no pack analogue. Two options share the number 40, which helps guessing, so the estimate is near the middle of the two judges' range."
+  },
+  {
+   "id": "psych12a2-ob-13",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific Hofling result with no pack analogue. The 21-of-22 figure is the only numeric option, but the plausible refusal and contrast options lower the estimate. Midpoint of the two judges."
+  },
+  {
+   "id": "psych12a2-ob-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Definition matched to a description of an abstract term. Judge a's concept MCQ precedents (45-84%) are wide, so the estimate sits in the middle. The moral-values distractor is plausible, so judge b's 50 is too low but not far off."
+  },
+  {
+   "id": "psych12a2-ob-17",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Ethics-approval body in Australia with three clearly wrong options. The pack's ethics MCQ precedent (75%) is the closest analogue. Judge b's 50 gives no evidence and overlooks how distinct the wrong options are."
+  },
+  {
+   "id": "psych12a2-ob-19",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Recognising observable stress signs with three clearly wrong options. Nervous-system key-knowledge MCQ precedents (87-88%) fit the skill type. Judge b's 70 is low confidence with no evidence."
+  },
+  {
+   "id": "psych12a2-ob-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two definitions and two examples across 3 marks. The distinguish-with-example precedents (57-90%) span a wide range; the obedience-conformity confusion is common, so the estimate is in the middle. Judge a's 65 and judge b's 40 are close to the two ends of this range."
+  },
+  {
+   "id": "psych12a2-ob-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-6b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two-mark mechanism explanation. Judge a's comparable two- and three-mark explanation items (about 55-57%) are the closer analogues. Judge b's 35 rests on one item and penalises the two-mark length too heavily."
+  },
+  {
+   "id": "psych12a2-cg-4",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q8",
+    "psychology-2024-mc-q29"
+   ],
+   "basis": "Identifying the factor that reduces conformity, with three distractors that each increase conformity. Key-knowledge MCQ precedents (87-88%) are a clear anchor, so the estimate is slightly below. Judge b's 60 has no evidence."
+  },
+  {
+   "id": "psych12a2-cg-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q12",
+    "psychology-2024-mc-q14"
+   ],
+   "basis": "Groupthink symptom where the other three options describe anti-groupthink practices, so elimination is easy. Stress and coping MCQ precedents (71% and 95%) bracket this. Judge b's 55 is low confidence with no evidence."
+  },
+  {
+   "id": "psych12a2-cg-14",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36",
+    "psychology-2023-mc-q39"
+   ],
+   "basis": "Deindividuation conditions, with the other three options clearly the opposite of the answer. Key-knowledge MCQ precedents (88-90%) fit. Judge b's 60 is low confidence with no evidence."
+  },
+  {
+   "id": "psych12a2-cg-20",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Asch interview finding with no pack analogue. The normative explanation (avoid looking foolish) is a standard point, and the other options are off-topic. Judge a's 70 and judge b's 55 are both low confidence, so the estimate sits in between, leaning toward judge a."
+  }
+ ]
+}

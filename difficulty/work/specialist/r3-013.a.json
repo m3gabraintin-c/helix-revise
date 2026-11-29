@@ -1,0 +1,543 @@
+{
+  "items": [
+    {
+      "id": "specialist-8-3-1",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6a"
+      ],
+      "basis": "One-step CI with known sigma and four distractors trapping the wrong z; written CI calculation scored 80%."
+    },
+    {
+      "id": "specialist-8-3-2",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6a"
+      ],
+      "basis": "Recall of the 99% z-value; 1.96 and 2.326 are common confusions."
+    },
+    {
+      "id": "specialist-8-3-3",
+      "p": 65,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Interpretation of a 95% CI where the probability-statement misconception is a plausible distractor."
+    },
+    {
+      "id": "specialist-8-3-4",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e2-6d"
+      ],
+      "basis": "Width halves when n quadruples; quartering is a common error and sample-size CI work scored 37%."
+    },
+    {
+      "id": "specialist-8-3-5",
+      "p": 85,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Conceptual: higher confidence level widens the interval."
+    },
+    {
+      "id": "specialist-8-3-6",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6a"
+      ],
+      "basis": "Midpoint of the interval gives the sample mean in one step."
+    },
+    {
+      "id": "specialist-8-3-7",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-6g"
+      ],
+      "basis": "Inverts the margin formula to find sigma with rounding; written CI arithmetic scored 50%."
+    },
+    {
+      "id": "specialist-8-3-8",
+      "p": 35,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2017-e2-6d",
+        "specialist-2023-e2-6c"
+      ],
+      "basis": "Minimum n for a margin bound needs a ceiling and the 138 distractor is a rounding trap; written sample-size items scored 37% and 30%."
+    },
+    {
+      "id": "specialist-8-3-9",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e2-6e",
+        "specialist-2023-e2-6eii"
+      ],
+      "basis": "Conclusion from an interval excluding the claimed value; over-strong distractors are plausible."
+    },
+    {
+      "id": "specialist-8-3-10",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6a"
+      ],
+      "basis": "Recall of the 90% z-value; 1.282 is the one-tailed trap."
+    },
+    {
+      "id": "specialist-8-3-11",
+      "p": 55,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2017-e1-4"
+      ],
+      "basis": "CI from sample data using sample s and sqrt(n); written version scored 50% with sample-versus-population sd errors."
+    },
+    {
+      "id": "specialist-8-3-12",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Conceptual: only increasing n narrows the interval."
+    },
+    {
+      "id": "specialist-8-3-13",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Conceptual: 95% of intervals capture mu, so 19 of 20; distractors 20 and 1 are plausible."
+    },
+    {
+      "id": "specialist-8-3-14",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-6g"
+      ],
+      "basis": "Total width (twice the margin) with SE and z; CI arithmetic scored 50% in written work."
+    },
+    {
+      "id": "specialist-8-3-15",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e1-4"
+      ],
+      "basis": "Recall of the large-sample interval using s; the s/n and root-inside distractors are the traps."
+    },
+    {
+      "id": "specialist-8-3-16",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-6g"
+      ],
+      "basis": "Back-solve sigma from the 95% interval then recompute at 99%; several steps."
+    },
+    {
+      "id": "specialist-8-3-17",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6a"
+      ],
+      "basis": "Margin is half the interval width; the 1.4 distractor is the full width."
+    },
+    {
+      "id": "specialist-8-3-18",
+      "p": 75,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Conceptual: lower confidence gives a narrower interval with the same centre."
+    },
+    {
+      "id": "specialist-8-3-19",
+      "p": 75,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2023-e2-6a"
+      ],
+      "basis": "One-mark CI from s and n with rounding; the same skill scored 80% in the 2023 written paper."
+    },
+    {
+      "id": "specialist-8-3-20",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Written interpretation of a CI; the long-run frequency wording is often misstated."
+    },
+    {
+      "id": "specialist-8-3-21",
+      "p": 30,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2017-e2-6d",
+        "specialist-2023-e2-6c"
+      ],
+      "basis": "Sample size for a 99% margin bound with ceiling; written sample-size items scored 37% and 30%."
+    },
+    {
+      "id": "specialist-8-3-22",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Written explanation of why the probability statement is wrong; conceptual."
+    },
+    {
+      "id": "specialist-8-3-23",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-6g"
+      ],
+      "basis": "Back-solves two quantities (mean and sigma) from one interval for one mark."
+    },
+    {
+      "id": "specialist-8-3-24",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e2-6e",
+        "specialist-2023-e2-6eii"
+      ],
+      "basis": "Comments on a claim using a 99% interval; needs the significance-level conclusion."
+    },
+    {
+      "id": "specialist-8-3-25",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall of three factors and the sqrt(n) halving; two parts."
+    },
+    {
+      "id": "specialist-8-3-c1",
+      "p": 30,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2017-e2-6d",
+        "specialist-2023-e2-6c"
+      ],
+      "basis": "Smallest n for margin at most 2 with sigma 12 and no options; written sample-size items scored 37% and 30%."
+    },
+    {
+      "id": "specialist-8-4-1",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e2-6c",
+        "specialist-2023-e2-6d"
+      ],
+      "basis": "Choosing one-tailed H0 and H1 for an underfill claim; one-tailed hypothesis items scored 70% and 90% written."
+    },
+    {
+      "id": "specialist-8-4-2",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Recall of the Type I error definition; error-type area."
+    },
+    {
+      "id": "specialist-8-4-3",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Recall of the Type II error definition; easily confused with Type I."
+    },
+    {
+      "id": "specialist-8-4-4",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-6c",
+        "specialist-2023-e2-6ei"
+      ],
+      "basis": "p-value definition; the 'probability H0 is true' distractor is a common misconception."
+    },
+    {
+      "id": "specialist-8-4-5",
+      "p": 82,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6eii"
+      ],
+      "basis": "One-step decision comparing p with alpha; written conclusion-from-p items scored 80%."
+    },
+    {
+      "id": "specialist-8-4-6",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6eii"
+      ],
+      "basis": "Reverse reasoning: only alpha = 0.05 exceeds p = 0.03; the 0.025 distractor is a trap."
+    },
+    {
+      "id": "specialist-8-4-7",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e2-6d",
+        "specialist-2023-e2-6ei"
+      ],
+      "basis": "Test statistic z = (xbar - mu)/(sigma/sqrt n); the distractor 3 traps students who omit the root."
+    },
+    {
+      "id": "specialist-8-4-8",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6ei"
+      ],
+      "basis": "Upper-tail p-value from z = 1.5; cdf-versus-tail confusion gives 0.9332."
+    },
+    {
+      "id": "specialist-8-4-9",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6ei"
+      ],
+      "basis": "Two-tailed doubling of the tail probability; 0.0228 is the one-tailed trap."
+    },
+    {
+      "id": "specialist-8-4-10",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Probability of Type I error equals the significance level; recall."
+    },
+    {
+      "id": "specialist-8-4-11",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Trade-off between error types when alpha falls; requires reasoning about Type II rising."
+    },
+    {
+      "id": "specialist-8-4-12",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6f"
+      ],
+      "basis": "Recall of the 5% upper-tail critical z of 1.645; 1.96 is the two-tailed trap."
+    },
+    {
+      "id": "specialist-8-4-13",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-6e",
+        "specialist-2023-e2-6f"
+      ],
+      "basis": "Critical sample mean for an upper-tailed test with SE 1; critical-mean items scored 50% and 60%."
+    },
+    {
+      "id": "specialist-8-4-14",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e2-6c"
+      ],
+      "basis": "Two-tailed alternative for 'differs from'; one-tailed hypotheses were a frequent error (70%)."
+    },
+    {
+      "id": "specialist-8-4-15",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-6d"
+      ],
+      "basis": "Non-rejection conclusion; 'H0 proven true' is a common misconception."
+    },
+    {
+      "id": "specialist-8-4-16",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Type II error in context; the distractors are reversed or contextually muddled."
+    },
+    {
+      "id": "specialist-8-4-17",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e2-6d"
+      ],
+      "basis": "Lower-tail z = -2 and p = 0.0228; the 0.0455 and 0.9772 distractors trap tail choice."
+    },
+    {
+      "id": "specialist-8-4-18",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Effect of larger n on Type II error; conceptual with a computation-free answer."
+    },
+    {
+      "id": "specialist-8-4-19",
+      "p": 55,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2023-e2-6ei",
+        "specialist-2017-e2-6e"
+      ],
+      "basis": "Full one-tailed test (z, p, conclusion); written hypothesis-test items scored 80% for p-value and 55% for full test."
+    },
+    {
+      "id": "specialist-8-4-20",
+      "p": 50,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2019-e2-6d",
+        "specialist-2019-e2-6e"
+      ],
+      "basis": "Two-tailed p-value and decisions at two levels; written p-value and conclusion items scored 60%."
+    },
+    {
+      "id": "specialist-8-4-21",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Written definition of a p-value; students often describe it as the probability H0 is true."
+    },
+    {
+      "id": "specialist-8-4-22",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Describes Type I and Type II errors in context for one mark; error-type area."
+    },
+    {
+      "id": "specialist-8-4-23",
+      "p": 50,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2018-e2-6e",
+        "specialist-2023-e2-6f"
+      ],
+      "basis": "Critical sample mean for a lower-tailed test; written critical-mean items scored 50% and 60%."
+    },
+    {
+      "id": "specialist-8-4-24",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Explains the link between a CI and a two-tailed test; conceptual synthesis."
+    },
+    {
+      "id": "specialist-8-4-25",
+      "p": 28,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Type II probability needing critical value and standardisation with rounding; same skill scored 40% and this has more steps."
+    },
+    {
+      "id": "specialist-8-4-c1",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-6g"
+      ],
+      "basis": "Type II definition written without options; same concept as 8-4-3."
+    },
+    {
+      "id": "specialist-challenge-1",
+      "p": 20,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e2-4b",
+        "specialist-2017-e2-4f"
+      ],
+      "basis": "Solving zbar = z^2 over complex numbers; related complex algebra items scored 50% and 0%."
+    },
+    {
+      "id": "specialist-challenge-2",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e1-2",
+        "specialist-2017-e2-2dii"
+      ],
+      "basis": "Trig definite integral needing reduction; integration items scored 48% and 30%."
+    },
+    {
+      "id": "specialist-challenge-3",
+      "p": 30,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e2-2e"
+      ],
+      "basis": "Distance requires splitting the integral at the sign change; distance-integral items scored 30%."
+    },
+    {
+      "id": "specialist-challenge-4",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e1-4",
+        "specialist-2018-e2-4b"
+      ],
+      "basis": "Classify two 3D lines as skew; needs non-parallel check and no-intersection solve; related line-intersection items scored 73% and 80%."
+    },
+    {
+      "id": "specialist-challenge-5",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-2b",
+        "specialist-2017-e2-4a"
+      ],
+      "basis": "Sixth roots of unity and argument ranges; de Moivre and polar-argument items scored 70% and 80%."
+    },
+    {
+      "id": "specialist-challenge-6",
+      "p": 40,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2017-e1-8b",
+        "specialist-2019-e1-1"
+      ],
+      "basis": "Separable DE with initial condition plus stating the interval of definition; comparable items scored 60% and 62.5%."
+    },
+    {
+      "id": "specialist-challenge-7",
+      "p": 60,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2023-e2-6ei",
+        "specialist-2018-e2-6c"
+      ],
+      "basis": "Two-tailed p-value from z; written p-value items scored 80% and 70%, with the 0.964 and 0.036 distractors."
+    },
+    {
+      "id": "specialist-challenge-8",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e1-2",
+        "specialist-2017-e2-2dii"
+      ],
+      "basis": "Integral of tan^2 needs the sec^2 identity and sign care; integration items scored 48% and 30%."
+    }
+  ]
+}

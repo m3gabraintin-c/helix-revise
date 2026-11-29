@@ -1,0 +1,851 @@
+{
+ "batch": "difficulty/batches/gcse-bio/r2-001.json",
+ "items": [
+  {
+   "id": "gcse-bio-contraception-c1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Condoms are the common contraceptive that also prevent STIs; recognition question with 4 options.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-assisted-reproductive-technology-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires knowing clomifene stimulates FSH/LH release; Higher-tier hormone detail, one plausible distractor.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-homeostasis-c1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core definition of homeostasis; negative feedback distractor is clear but positive feedback option may tempt.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-thermoregulation-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vasoconstriction mechanism is commonly confused with vasodilation; reasoning needed.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-controlling-blood-glucose-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin action needs the cell uptake and glycogen storage link; glucagon distractor is close.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-diabetes-c1",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Type 1 vs type 2 mechanism is a fine distinction with near-identical option wording.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-kidneys-and-osmoregulation-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Selective reabsorption of glucose in the nephron; needs the filtration and reabsorption chain.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-treating-kidney-failure-c1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dialysis gradient reasoning; the active transport distractor is plausible for Higher students.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-exchange-surfaces-and-the-alveoli-c1",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Emphysema reduces surface area; a mechanism-linked question with a clear answer.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-blood-and-its-components-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biconcave RBC shape and haemoglobin link is standard; distractors are easy to dismiss.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-blood-vessels-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Valve function explained by low blood pressure in veins; reasoning rather than recall.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-heart-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Full circulation sequence with four similar distractors; multi-step ordering.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-aerobic-and-anaerobic-respiration-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge a's 60 holds. Oxygen debt is a standard GCSE Higher idea and the distractors are distinguishable (A confuses anaerobic respiration with needing oxygen; D is implausible). Judge b's 'lactic acid distractor is close' does not hold: the lactic acid wording sits in the correct option, not a distractor.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-cardiac-output-c1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step calculation (5000/50 = 100 mL) plus a training explanation; written mean score.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-ecosystems-and-levels-of-organisation-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Community vs ecosystem vocabulary; recognition with close terms.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-abiotic-and-biotic-factors-c1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biotic vs abiotic factors; disease is clearly biotic.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-interdependence-c1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mutualism recognition from a named example; distractors are standard types of interaction.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-sampling-with-quadrats-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Scaling a quadrat mean to a population (14 per m2 x 200 m2); multi-step written estimate.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-energy-transfer-and-biomass-pyramids-c1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Efficiency calculation (120/2000 x 100) plus two loss reasons; written.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-human-impacts-on-biodiversity-c1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Eutrophication sequence has a tricky order and plausible distractors.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-conservation-and-biodiversity-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two, 75. The answer restates the stated purpose of seed banks and the other three options are weak, but recall of seed-bank purpose is not universal, so judge a's 80 is slightly high. Judge b's 65 underweights how direct the correct option is.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-food-security-c1",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trophic energy loss explains food security; distractors are plausible.",
+   "judges": {
+    "a": [
+     30,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-carbon-cycle-c1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Photosynthesis removing CO2 is a standard recall.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-water-cycle-c1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Desalination is a standard recall item.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-the-nitrogen-cycle-c1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Denitrification under anaerobic conditions requires linking waterlogging to bacterial type.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-decomposition-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mean rate of decay (15 g over 30 days = 0.5 g/day) plus conditions; written.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-indicator-species-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Indicator species reasoning from sample; the clean-water distractor is easy to exclude.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-cp-using-a-light-microscope-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Low-power objective purpose is practical knowledge; the highest-magnification distractor is tempting.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-cp-ph-and-amylase-activity-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equilibrating temperature before mixing is a core practical point with a plausible distractor.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-cp-osmosis-in-potato-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 70. Blotting to remove surface solution is taught directly in the practical, but distractor D (removing water from inside the cells) is a plausible misconception and A (stopping osmosis) is tempting. Sits between judge a's 75 and judge b's 60.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-cp-food-tests-c1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Benedict colour ranking requires recall of colour sequence; reversed-order distractor.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-cp-calorimetry-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 60. Insulating the tube and reducing heat loss are standard answers that many students give, but a 1-mark question asking for two improvements produces partial credit, and fewer students name a second valid improvement. Between judge a's 65 and judge b's 50.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-cp-antibiotics-and-bacterial-growth-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area of a circle from diameter (pi x 7^2 = about 154); multi-step arithmetic.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-cp-light-intensity-and-photosynthesis-c1",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water beaker purpose is a heat-control point; the CO2 distractor is plausible.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-cp-respiration-rate-in-small-organisms-c1",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Respirometer gas-volume logic; the soda lime distractor is a common confusion.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-cp-sampling-with-quadrats-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 70. A transect with regular quadrats for a gradient is standard practical design, and the other options are weak. Random placement is a classic misconception, so judge a's 60 is too low; judge b's 75 slightly overstates it.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-cp-temperature-and-decay-c1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzyme denaturation explanation for a temperature graph; several distractors are plausible.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-1",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step conversion (45 mm / 1500 = 0.03 mm = 30 um) with unit conversion; written.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-2",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse square law for light intensity; a Higher-tier idea with a tempting halves distractor.",
+   "judges": {
+    "a": [
+     30,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Carrier probability needs a genetic cross; the 1/4 distractor is a common error.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-4",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cardiac output at two heart rates and stroke volumes; multi-step calculation.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-5",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy pyramid through three transfers at 10%; multi-step.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-6",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Turgor explanation needs cell wall reasoning; written with partial credit.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Progesterone falling triggers menstruation; LH and FSH distractors are plausible.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "BMI calculation (95 / 1.80^2 = 29.3) with category; multi-step with close distractors.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gcse-bio-challenge-9",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: 55. Limiting factor is core GCSE content, but a 1-mark explanation needs the idea that another factor (CO2 or temperature) is limiting, and common answers only say light is saturated. Judge a's 55 holds; judge b's 40 contradicts its own 'standard reasoning' basis.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "gcse-bio-challenge-10",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MRSA explanation needs the full mutation-selection chain; written with a demanding answer.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     30,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

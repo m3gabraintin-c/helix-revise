@@ -1,0 +1,130 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-011.json",
+ "disputes": [
+  {
+   "id": "psych12a2-td-11",
+   "a": {
+    "id": "psych12a2-td-11",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12"
+    ],
+    "basis": "Context resolves an ambiguous shape; the physical-features option is easy to reject."
+   },
+   "b": {
+    "id": "psych12a2-td-11",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q10"
+    ],
+    "basis": "Same shape read two ways from surrounding sequence context; the physical-features distractor tempts students."
+   }
+  },
+  {
+   "id": "psych12a2-td-19",
+   "a": {
+    "id": "psych12a2-td-19",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q19"
+    ],
+    "basis": "Priming speeds recognition via expectation; the expectation explanation is less familiar."
+   },
+   "b": {
+    "id": "psych12a2-td-19",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q10"
+    ],
+    "basis": "Priming from a related word speeds recognition; bottom-up and transduction options are mechanism-level distractors."
+   }
+  },
+  {
+   "id": "psych12a3-dcg-4",
+   "a": {
+    "id": "psych12a3-dcg-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12"
+    ],
+    "basis": "Closure from an incomplete circle; less familiar than proximity but the scenario points to it."
+   },
+   "b": {
+    "id": "psych12a3-dcg-4",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q6"
+    ],
+    "basis": "Gestalt closure of a dotted circle; proximity is the close distractor."
+   }
+  },
+  {
+   "id": "psych12a3-dcg-6",
+   "a": {
+    "id": "psych12a3-dcg-6",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-3a"
+    ],
+    "basis": "Distinguishing two categories of cue with one example each."
+   },
+   "b": {
+    "id": "psych12a3-dcg-6",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2020-e2-5c",
+     "psychology-2020-e2-1"
+    ],
+    "basis": "Three-mark distinction with an example for each cue type; students often supply only two of the three parts."
+   }
+  },
+  {
+   "id": "psych12a3-dcg-11",
+   "a": {
+    "id": "psych12a3-dcg-11",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-mc-q12"
+    ],
+    "basis": "Texture gradient versus relative size; the size and packing cues are easily confused."
+   },
+   "b": {
+    "id": "psych12a3-dcg-11",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q3"
+    ],
+    "basis": "Texture gradient from pebble size and spacing; aerial perspective is a haze-based distractor."
+   }
+  },
+  {
+   "id": "psych12a3-gp-3",
+   "a": {
+    "id": "psych12a3-gp-3",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Smell and taste interaction explaining bland flavour during a cold; no close statistic."
+   },
+   "b": {
+    "id": "psych12a3-gp-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q3"
+    ],
+    "basis": "Flavour loss from a cold is an olfactory-gustatory interaction; the distractors describe receptor or cortex damage."
+   }
+  }
+ ]
+}

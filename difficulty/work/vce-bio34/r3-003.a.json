@@ -1,0 +1,547 @@
+{
+ "items": [
+  {
+   "id": "bio34a2-ap-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q22"
+   ],
+   "basis": "MHC I is on all nucleated cells, and MHC I vs II is a common confusion; the cited MHC item on antigen-presenting molecules is 53%."
+  },
+  {
+   "id": "bio34a2-ap-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q29"
+   ],
+   "basis": "Recall of dendritic cell migration to lymph nodes; the cited lymphatic-event MCQ is 71%."
+  },
+  {
+   "id": "bio34a2-ap-3",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q17"
+   ],
+   "basis": "Same skill and format as the cited lymphatic-system role MCQ (70%); the correct option is the only fully accurate one."
+  },
+  {
+   "id": "bio34a2-ap-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q29"
+   ],
+   "basis": "Clonal expansion of lymphocytes in nodes requires linking swelling to the immune response; cited lymphatic MCQ is 71%."
+  },
+  {
+   "id": "bio34a2-ap-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of lymphocyte maturation sites; no verified statistic matches."
+  },
+  {
+   "id": "bio34a2-ap-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bii"
+   ],
+   "basis": "Three-mark comparison of MHC I and II, requiring cell types and antigen sources; cited 4-mark immune-response item is 50%."
+  },
+  {
+   "id": "bio34a2-ap-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Two-mark explanation of MHC-based rejection; self/non-self recognition MCQ is 90%, but a written explanation is harder."
+  },
+  {
+   "id": "bio34a2-ap-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bii",
+    "biology-2020-e1-q5bi"
+   ],
+   "basis": "Three-mark multi-step chain (lymph transport, DC presentation, clonal selection) is demanding; cited lymphoid-tissue item is 50%, role item 60%."
+  },
+  {
+   "id": "vce-bio34-ap-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Requires reasoning that mature RBCs lack nuclei and MHC I; the MHC-recognition MCQ is 90%, but this application is harder."
+  },
+  {
+   "id": "bio34a2-hum-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Recall of humoral immunity targets; classification MCQ in the same area is 78%."
+  },
+  {
+   "id": "bio34a2-hum-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3a",
+    "biology-2022-mc-q27"
+   ],
+   "basis": "Requires knowing B cell activation needs T helper cytokines; antibody-role written item is 47%, first-responder MCQ 68%."
+  },
+  {
+   "id": "bio34a2-hum-3",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q28"
+   ],
+   "basis": "Variable-region antigen binding recall; the cited antibody-structure MCQ (variable regions) is 81%."
+  },
+  {
+   "id": "bio34a2-hum-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Term identification from a described action (neutralisation); the cited identify-from-action MCQ is 79%."
+  },
+  {
+   "id": "bio34a2-hum-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Secondary response due to memory B cells is standard recall; the cited immunity MCQ is 78%."
+  },
+  {
+   "id": "bio34a2-hum-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Same skill (sequence of antibody response) as the cited 5-mark item (58%); similar demand for 4 marks."
+  },
+  {
+   "id": "bio34a2-hum-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3a"
+   ],
+   "basis": "Two mechanisms (agglutination, opsonisation) in two marks; cited antibody-role item is 47%."
+  },
+  {
+   "id": "bio34a2-hum-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Antibody specificity explanation needs complementarity plus absence of memory cells; the self/non-self MCQ is 90%."
+  },
+  {
+   "id": "vce-bio34-hi-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3c"
+   ],
+   "basis": "Consequence of helper T loss requires linking to both humoral and cell-mediated arms; cited immune-prior-exposure item is 70%."
+  },
+  {
+   "id": "bio34a3-cmi-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that cytotoxic T cells destroy infected cells; no verified statistic matches."
+  },
+  {
+   "id": "bio34a3-cmi-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "MHC I vs MHC II confusion is a common trap; the MHC recognition MCQ is 90%."
+  },
+  {
+   "id": "bio34a3-cmi-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Perforin and granzymes inducing apoptosis; the cited programmed cell death MCQ is 96%."
+  },
+  {
+   "id": "bio34a3-cmi-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3c"
+   ],
+   "basis": "Helper T loss affects both clonal expansion and CTL activation; cited immune-prior-exposure item is 70%."
+  },
+  {
+   "id": "bio34a3-cmi-5",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Memory cell recall; the cited immunity MCQ is 78%."
+  },
+  {
+   "id": "bio34a3-cmi-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Same skill as the cited 5-mark immune sequence (58%); 4 marks with two T cell types makes it harder."
+  },
+  {
+   "id": "bio34a3-cmi-7",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Same skill (cytotoxic T cell action on infected cells) as the cited 2-mark item (75%); explaining why antibodies cannot help adds demand."
+  },
+  {
+   "id": "bio34a3-cmi-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Transplant rejection plus one risk of immunosuppression; written items on immunity average 50 to 70%."
+  },
+  {
+   "id": "vce-bio34-cm-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "One mark for a two-part explanation; cited cell-action item is 75% for 2 marks."
+  },
+  {
+   "id": "bio34a3-tiv-1",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Same skill (classifying immunity type) and format as the cited vaccine-immunity MCQ (78%)."
+  },
+  {
+   "id": "bio34a3-tiv-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Antivenom as short-term passive immunity needs duration reasoning; classification MCQ is 78%."
+  },
+  {
+   "id": "bio34a3-tiv-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4b"
+   ],
+   "basis": "Booster triggers secondary response; the cited written second-dose item is 65% for 2 marks, and the MCQ is easier."
+  },
+  {
+   "id": "bio34a3-tiv-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "mRNA vaccine mechanism is modern content with no verified statistic; the correct option is the only one describing antigen translation."
+  },
+  {
+   "id": "bio34a3-tiv-5",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q32"
+   ],
+   "basis": "Same skill (herd immunity and transmission chain) and format as the cited MCQ (83%)."
+  },
+  {
+   "id": "bio34a3-tiv-6",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Same skill (active vs passive immunity duration) as the cited 3-mark item (63%)."
+  },
+  {
+   "id": "bio34a3-tiv-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4b",
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "Primary vs secondary response explanation over 3 marks; cited second-dose item 65%, immune sequence 58%."
+  },
+  {
+   "id": "bio34a3-tiv-8",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q10ciii"
+   ],
+   "basis": "Same skill (explaining herd immunity) as the cited 2-mark item (75%)."
+  },
+  {
+   "id": "vce-bio34-tv-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q25"
+   ],
+   "basis": "Formula given; requires one-step calculation. The cited R0 reading item is 90%, but calculation adds demand."
+  },
+  {
+   "id": "bio34a3-edi-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q33"
+   ],
+   "basis": "Re-emerging disease recognition; the cited epidemic/pandemic MCQ is 89%."
+  },
+  {
+   "id": "bio34a3-edi-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10a"
+   ],
+   "basis": "Air travel speeding global spread is recall; cited epidemic-classification item is 80%."
+  },
+  {
+   "id": "bio34a3-edi-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q26"
+   ],
+   "basis": "Same skill (monoclonal antibody production) and format as the cited MCQ (60%)."
+  },
+  {
+   "id": "bio34a3-edi-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q27",
+    "biology-2023-mc-q28"
+   ],
+   "basis": "Mechanism of PD-1 blocking antibody needs reasoning about checkpoint signalling; cited antibody MCQs are 75% and 81%."
+  },
+  {
+   "id": "bio34a3-edi-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q12",
+    "biology-2022-mc-q31"
+   ],
+   "basis": "Ethical partnership and consent is a standard bioethics recall; cited bioethics MCQs are 84% and 71%."
+  },
+  {
+   "id": "bio34a3-edi-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c",
+    "biology-2020-e1-q10d"
+   ],
+   "basis": "Two factors each with explanation over 4 marks; social-factor item averages 50%, measures item 40% of 1 mark."
+  },
+  {
+   "id": "bio34a3-edi-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q27"
+   ],
+   "basis": "Three-mark explanation of targeted antibody therapy; cited humanised antibody MCQ is 75%, but written reasoning is harder."
+  },
+  {
+   "id": "bio34a3-edi-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q28"
+   ],
+   "basis": "Zoonotic emergence explanation in 2 marks; cited zoonotic control MCQ is 71%."
+  },
+  {
+   "id": "vce-bio34-ed-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q27"
+   ],
+   "basis": "PD-1 blocking keeps T cells active; the distractors are clearly wrong, but mechanism reasoning is needed."
+  },
+  {
+   "id": "bio34a3-mgd-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "Mutation as the only source of new alleles is basic recall; cited mutation-type item is 70%."
+  },
+  {
+   "id": "bio34a3-mgd-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "Frameshift from a single-base deletion requires understanding of codon reading; the point-mutation item is 70%."
+  },
+  {
+   "id": "bio34a3-mgd-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Distinguishing bottleneck from founder effect; the cited founder-effect MCQ is 64%."
+  },
+  {
+   "id": "bio34a3-mgd-4",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30",
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Small isolated populations drift most; cited low-diversity MCQs are 90% and 64%."
+  },
+  {
+   "id": "bio34a3-mgd-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9b"
+   ],
+   "basis": "Gene flow making gene pools similar; cited GM canola item is 70%, and the distractors are clearly separable."
+  },
+  {
+   "id": "bio34a3-mgd-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29",
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Three marks distinguishing two effects plus a similarity; cited founder MCQ 64%, drift explanation 43%."
+  },
+  {
+   "id": "bio34a3-mgd-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Same skill (identifying and explaining genetic drift) as the cited 3-mark item (43%); the calculation is simple."
+  },
+  {
+   "id": "bio34a3-mgd-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii"
+   ],
+   "basis": "Somatic vs germline significance over 2 marks; the cited mutation-absence item is 45%."
+  },
+  {
+   "id": "vce-bio34-mg-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Founder effect with allele frequency change; cited founder-effect MCQ is 64%, and gene flow is a plausible distractor."
+  },
+  {
+   "id": "bio34a3-nss-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Negated recall of natural selection requirements; cited selective-breeding MCQ is 90%."
+  },
+  {
+   "id": "bio34a3-nss-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q27"
+   ],
+   "basis": "Selection on dispersal at an invasion front; the Lamarckian distractor is easy to reject, and cited evolution MCQ is 77%."
+  },
+  {
+   "id": "bio34a3-nss-3",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q7c"
+   ],
+   "basis": "Same skill (selective breeding vs natural selection) as the cited dairy selective-breeding item (80%)."
+  },
+  {
+   "id": "bio34a3-nss-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q35"
+   ],
+   "basis": "Identifying the selection pressure requires separating colour from predation; cited selective-breeding MCQ is 79%."
+  },
+  {
+   "id": "bio34a3-nss-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30",
+    "biology-2022-mc-q35"
+   ],
+   "basis": "Monoculture vulnerability from low diversity; cited low-diversity MCQ 90%, maize selection MCQ 79%."
+  },
+  {
+   "id": "bio34a3-nss-6",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q7bi"
+   ],
+   "basis": "Same skill (explaining natural selection step by step) as the cited 3-mark item (40%); 4 marks with a given context."
+  }
+ ]
+}

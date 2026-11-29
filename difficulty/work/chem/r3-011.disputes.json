@@ -1,0 +1,171 @@
+{
+ "batch": "difficulty/batches/chem/r3-011.json",
+ "disputes": [
+  {
+   "id": "chem34a3-ir-8",
+   "a": {
+    "id": "chem34a3-ir-8",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q3a"
+    ],
+    "basis": "Ester has no O-H and a C=O band; standard IR reasoning, two marks."
+   },
+   "b": {
+    "id": "chem34a3-ir-8",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q8a"
+    ],
+    "basis": "Judging the student's claim and naming an ester absorption; pack IR items show students misreading C-H as O-H."
+   }
+  },
+  {
+   "id": "chem-6-3-8",
+   "a": {
+    "id": "chem-6-3-8",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q5d"
+    ],
+    "basis": "Identify the single-signal compound; needs equivalence reasoning across four options."
+   },
+   "b": {
+    "id": "chem-6-3-8",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q30"
+    ],
+    "basis": "Only propanone's six hydrogens are equivalent, so students must check equivalence across all four compounds."
+   }
+  },
+  {
+   "id": "chem-6-3-13",
+   "a": {
+    "id": "chem-6-3-13",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q7b"
+    ],
+    "basis": "Middle CH2 of 1-chloropropane is a sextet; needs neighbours counted on both sides."
+   },
+   "b": {
+    "id": "chem-6-3-13",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q30"
+    ],
+    "basis": "The middle CH2 has five neighbouring hydrogens, giving a sextet; the quintet distractor catches off-by-one counting."
+   }
+  },
+  {
+   "id": "chem-6-3-20",
+   "a": {
+    "id": "chem-6-3-20",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of two TMS properties; no matching statistic in the pack."
+   },
+   "b": {
+    "id": "chem-6-3-20",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q30"
+    ],
+    "basis": "Recall of TMS suitability (single signal, inert); students usually know these but must state two reasons."
+   }
+  },
+  {
+   "id": "chem-6-3-22",
+   "a": {
+    "id": "chem-6-3-22",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q7b"
+    ],
+    "basis": "Recognise an ethyl group from triplet and quartet; n+1 applied in both directions."
+   },
+   "b": {
+    "id": "chem-6-3-22",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q7d"
+    ],
+    "basis": "Inferring an ethyl group bonded to a non-hydrogen atom from splitting is reverse reasoning and hard to get right."
+   }
+  },
+  {
+   "id": "chem34a3-nmr-3",
+   "a": {
+    "id": "chem34a3-nmr-3",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q7b"
+    ],
+    "basis": "Same sextet item as chem-6-3-13; neighbour count on both sides."
+   },
+   "b": {
+    "id": "chem34a3-nmr-3",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q30"
+    ],
+    "basis": "Same sextet reasoning as chem-6-3-13; the quintet option tempts off-by-one counting."
+   }
+  },
+  {
+   "id": "chem-6-4-6",
+   "a": {
+    "id": "chem-6-4-6",
+    "p": 68,
+    "confidence": "high",
+    "evidence": [
+     "chem-2018-wr-Q5a"
+    ],
+    "basis": "Confirm a component by matching retention time to a standard; chromatogram identification."
+   },
+   "b": {
+    "id": "chem-6-4-6",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-mc-Q6"
+    ],
+    "basis": "Same skill: using HPLC retention times to identify a component, MCQ format; running a standard under identical conditions is the correct method."
+   }
+  },
+  {
+   "id": "chem-6-4-19",
+   "a": {
+    "id": "chem-6-4-19",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-mc-Q18"
+    ],
+    "basis": "Calibration proportion calculation for caffeine; same skill as cited entry, one step."
+   },
+   "b": {
+    "id": "chem-6-4-19",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q18"
+    ],
+    "basis": "Proportional calibration calculation (about 28 mg/L) in written form; the pack's calibration item is an MCQ reading."
+   }
+  }
+ ]
+}

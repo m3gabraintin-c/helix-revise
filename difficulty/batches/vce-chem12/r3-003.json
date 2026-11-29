@@ -1,0 +1,811 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a1-nr-16",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Titanium dioxide nanoparticles are used in some sunscreens. A main reason they are preferred to larger particles is that they",
+   "options": [
+    "are more reactive with sodium ions in sweat.",
+    "have a lower melting point than larger particles.",
+    "are made of a different element from bulk titanium dioxide.",
+    "absorb ultraviolet light but are small enough to appear transparent on the skin."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-17",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Nanoparticles of platinum are often more effective catalysts than the same mass of platinum foil mainly because they",
+   "options": [
+    "have a larger surface area, so more atoms are exposed to reactants.",
+    "have more protons in each atom.",
+    "are chemically different from bulk platinum.",
+    "have a higher density."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-18",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "In the reaction Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s), which statement is correct?",
+   "options": [
+    "Magnesium atoms gain electrons and copper ions lose electrons.",
+    "Magnesium and copper ions both lose electrons.",
+    "Magnesium atoms lose electrons and copper ions gain electrons.",
+    "Electrons are not transferred in this reaction."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-19",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Magnesium reacts very slowly with cold water but reacts quickly with steam. The products of the reaction with steam are",
+   "options": [
+    "magnesium hydroxide and oxygen gas.",
+    "magnesium oxide and hydrogen gas.",
+    "magnesium oxide and oxygen gas.",
+    "magnesium and hydrogen peroxide."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-20",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Aluminium is above zinc in the reactivity series, yet aluminium pots are used for cooking. This is because aluminium",
+   "options": [
+    "is less reactive than copper.",
+    "does not form any oxide when exposed to air.",
+    "cannot lose electrons easily.",
+    "is coated by a thin, unreactive layer of aluminium oxide that protects the metal beneath."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-21",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Iron nails are placed in dilute hydrochloric acid. The balanced equation for the reaction is",
+   "options": [
+    "2Fe(s) + 6HCl(aq) → 2FeCl₃(aq) + 3H₂(g)",
+    "Fe(s) + 2HCl(aq) → FeCl₂(aq) + H₂(g)",
+    "Fe(s) + HCl(aq) → FeCl(aq) + H₂(g)",
+    "Fe(s) + 2HCl(aq) → FeCl₂(aq) + Cl₂(g)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-22",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Magnesium powder reacts with dilute hydrochloric acid much faster than a magnesium ribbon of the same mass. This is best explained by the powder having",
+   "options": [
+    "a higher reactivity as an element.",
+    "a lower mass of magnesium atoms.",
+    "a different number of electrons per atom.",
+    "a greater surface area exposed to the acid."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-23",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "written",
+   "prompt": "Calculate the surface area to volume ratio of a cube with side length 10 nm and compare it with that of a cube with side length 1.0 cm. Give your answers in nm⁻¹. (3 marks)",
+   "model_answer": "Ratio for a cube = 6 ÷ side length, so for 10 nm: 6 ÷ 10 = 0.60 nm⁻¹ [1]; 1.0 cm = 1.0 × 10⁷ nm, so ratio = 6 ÷ (1.0 × 10⁷) = 6.0 × 10⁻⁷ nm⁻¹ [1]; the 10 nm cube's ratio is 10⁶ (one million) times larger [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-nr-24",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "A cube of side length 40 nm is compared with a cube of side length 20 nm of the same material. The surface area to volume ratio of the larger cube is",
+   "options": [
+    "twice that of the smaller cube",
+    "half that of the smaller cube",
+    "the same as the smaller cube",
+    "four times that of the smaller cube"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-25",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Which of the following reactions will occur?",
+   "options": [
+    "Cu(s) + ZnSO₄(aq)",
+    "Ag(s) + CuSO₄(aq)",
+    "Mg(s) + FeSO₄(aq)",
+    "Fe(s) + MgCl₂(aq)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-26",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "A concern about the use of nanoparticles in consumer products such as cosmetics is that they",
+   "options": [
+    "may cross cell membranes, and their long-term health effects are not yet well understood",
+    "always dissolve completely in water",
+    "have a smaller surface area to volume ratio than bulk material",
+    "cannot be detected by any instrument"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-27",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "What mass of zinc (M = 65.4 g mol⁻¹) must react with excess hydrochloric acid to produce 0.100 mol of hydrogen gas?",
+   "options": [
+    "13.1 g",
+    "6.54 g",
+    "3.27 g",
+    "0.654 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-28",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "Metal P reacts rapidly with cold water, metal Q reacts only with dilute acid, and metal R does not react with dilute acid. The order of decreasing reactivity is",
+   "options": [
+    "R > Q > P",
+    "Q > P > R",
+    "P > Q > R",
+    "P > R > Q"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-nr-29",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "written",
+   "prompt": "An iron nail is placed in a blue copper(II) sulfate solution. Describe two observations and write the net ionic equation for the reaction. (3 marks)",
+   "model_answer": "A reddish-brown deposit (copper) forms on the nail [1]; the blue colour of the solution fades (towards pale green) [1]; Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s) [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-nr-30",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "written",
+   "prompt": "Silver nanoparticles are used in some sports clothing. Describe one benefit and one potential risk of this use. (2 marks)",
+   "model_answer": "Benefit: the nanoparticles are antibacterial, which reduces odour (or the growth of bacteria) in the fabric [1]; risk: nanoparticles washed out of the clothing may enter waterways and harm aquatic organisms (or may be absorbed through skin with unknown effects) [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-nm-c1",
+   "topic": "Unit 1 AOS 1: Elements, bonding and properties",
+   "subtopic": "Nanomaterials and reactivity of metals",
+   "type": "mcq",
+   "prompt": "A 1 cm cube of metal is cut into 1 mm cubes. By what factor does the total surface area increase?",
+   "options": [
+    "1000",
+    "10",
+    "100",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "How many non-bonding (lone) pairs of electrons are on the nitrogen atom in an ammonia molecule, NH₃?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-2",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Which of the following molecules contains a triple covalent bond?",
+   "options": [
+    "O₂",
+    "H₂O",
+    "N₂",
+    "CH₄"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-3",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "In the Lewis structure of carbon dioxide, CO₂, the total number of lone pairs is",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-4",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "An ethene molecule, C₂H₄, contains a total of how many shared (bonding) pairs of electrons?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-5",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "A covalent bond is best described as",
+   "options": [
+    "the electrostatic attraction between oppositely charged ions.",
+    "the attraction between a lattice of cations and delocalised electrons.",
+    "the attraction between neighbouring molecules.",
+    "the electrostatic attraction between a shared pair of electrons and the nuclei of the two bonded atoms."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-6",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Describe the Lewis structure of methanal, CH₂O, stating the central atom, the type of each bond and the number of lone pairs on each atom. (3 marks)",
+   "model_answer": "Carbon is the central atom; C forms a double bond to O and single bonds to each of the two H atoms; O has two lone pairs while C and H have none (C and O have octets, H has 2 electrons).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-lc-7",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "For phosphorus trichloride, PCl₃, state the total number of valence electrons, the number of bonding pairs and the total number of lone pairs in the molecule. (3 marks)",
+   "model_answer": "Valence electrons: 5 + 3 × 7 = 26; 3 bonding pairs (three P–Cl single bonds); lone pairs: 1 on P + 3 on each Cl = 10 lone pairs (26 − 6 = 20 electrons).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-lc-8",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Explain why covalent molecular substances such as iodine, I₂, have low melting points and do not conduct electricity. (2 marks)",
+   "model_answer": "Melting only requires overcoming weak intermolecular (dispersion) forces between molecules, not the strong covalent bonds within them, so little energy is needed; the molecules are neutral and all electrons are localised in bonds or lone pairs, so there are no free charged particles to carry a current.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-lc-9",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "What is the total number of valence electrons that must be shown in the Lewis structure of sulfur dioxide, SO₂?",
+   "options": [
+    "12",
+    "16",
+    "18",
+    "20"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-10",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Which of the following molecules has a central atom that does NOT have a complete octet in its Lewis structure?",
+   "options": [
+    "NH₃",
+    "BF₃",
+    "H₂O",
+    "CF₄"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-11",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "How many lone pairs of electrons are present in total in the Lewis structure of tetrachloromethane, CCl₄?",
+   "options": [
+    "4",
+    "8",
+    "12",
+    "16"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-12",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Hydrazine, N₂H₄, contains one N–N single bond and four N–H single bonds. How many lone pairs of electrons are in the molecule?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-13",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "In stable covalent molecules such as CH₄ and CCl₄, how many covalent bonds does a carbon atom usually form?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-14",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Ethyne (acetylene), C₂H₂, has the structure H–C≡C–H. How many electrons are shared in the molecule in total?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-15",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Why is a hydrogen atom never the central atom in a Lewis structure?",
+   "options": [
+    "Hydrogen is a metal and does not form covalent bonds.",
+    "Hydrogen has no valence electrons.",
+    "Hydrogen needs eight electrons to be stable.",
+    "Hydrogen can form only one covalent bond because it needs just two electrons to fill its valence shell."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-16",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "How many lone pairs of electrons are on the chlorine atom in a molecule of hydrogen chloride, HCl?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-17",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Methanol, CH₃OH, has a carbon atom bonded to three H atoms and to an O atom, and the O atom is also bonded to one H atom. How many bonding pairs of electrons are in the molecule?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-18",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Which of the following carbon–carbon bonds is the shortest?",
+   "options": [
+    "C–C in ethane, C₂H₆",
+    "C=C in ethene, C₂H₄",
+    "C≡C in ethyne, C₂H₂",
+    "All are the same length."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-19",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "How many electrons are shared between two atoms in a double covalent bond?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-20",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "In the ammonium ion, NH₄⁺, one of the four N–H bonds can be described as a coordinate (dative) covalent bond. This is because",
+   "options": [
+    "both electrons in that bond were supplied by the nitrogen atom.",
+    "the hydrogen atom has donated two electrons.",
+    "that bond is an ionic bond.",
+    "the bond is a double bond."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-21",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "What is the total number of lone pairs in the Lewis structure of hydrogen cyanide, HCN?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-22",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Hydrogen peroxide, H₂O₂, has the structure H–O–O–H. How many lone pairs of electrons are in the molecule?",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-23",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "What is the total number of valence electrons shown in the Lewis structure of the carbonate ion, CO₃²⁻?",
+   "options": [
+    "22",
+    "23",
+    "26",
+    "24"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-24",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "Oxygen difluoride, OF₂, has an oxygen atom single-bonded to two fluorine atoms. What is the total number of lone pairs in the molecule?",
+   "options": [
+    "8",
+    "6",
+    "7",
+    "10"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-lc-25",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Distinguish between a bonding pair and a lone pair of electrons in a Lewis structure. (2 marks)",
+   "model_answer": "A bonding pair is a pair of electrons shared between two atoms, forming a covalent bond [1]. A lone pair is a pair of valence electrons that belongs to one atom only and is not involved in bonding [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-lc-26",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Nitrogen, N₂, has a bond energy of 945 kJ mol⁻¹, whereas oxygen, O₂, has a bond energy of 498 kJ mol⁻¹. Explain this difference in terms of the covalent bonds present. (3 marks)",
+   "model_answer": "N₂ contains a triple bond (three shared pairs) whereas O₂ contains a double bond (two shared pairs) [1]. More shared pairs mean a greater electrostatic attraction between the shared electrons and the two nuclei [1]. This makes the N≡N bond shorter and stronger, so more energy is needed to break it [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-lc-27",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Draw or describe the Lewis structure of carbon disulfide, CS₂, including the total number of valence electrons. (3 marks)",
+   "model_answer": "Total valence electrons = 4 + 2 × 6 = 16 [1]. Carbon is the central atom and forms a double bond to each sulfur atom (S=C=S) [1]. Each S atom has two lone pairs and C has none, so all atoms have an octet [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-lc-28",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Explain how the atoms in a water molecule, H₂O, achieve stable electron configurations by forming covalent bonds. (2 marks)",
+   "model_answer": "Oxygen (6 valence electrons) shares one electron with each of two hydrogen atoms, forming two single bonds, and has two lone pairs, giving it 8 electrons (an octet) [1]. Each hydrogen shares one pair, giving it 2 electrons in its valence shell, the same as helium [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-lc-29",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Explain why covalent bonds typically form between atoms of non-metals rather than between a metal and a non-metal. (2 marks)",
+   "model_answer": "Non-metal atoms have high and similar attractions for electrons, so neither atom can remove electrons completely from the other [1]. Instead they share electrons, so that each atom attains a stable noble-gas electron configuration [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-lc-30",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Compare the number of bonding pairs and lone pairs on the central atom in methane, CH₄, ammonia, NH₃, and water, H₂O. (3 marks)",
+   "model_answer": "In CH₄, the central C has 4 bonding pairs and 0 lone pairs [1]. In NH₃, the central N has 3 bonding pairs and 1 lone pair [1]. In H₂O, the central O has 2 bonding pairs and 2 lone pairs, so the central atom has an octet (4 pairs in total) in each molecule [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-lc-31",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "written",
+   "prompt": "Ethanol has the molecular formula C₂H₆O, with the atoms joined as CH₃–CH₂–OH. Determine the total number of valence electrons and describe the Lewis structure, including the number of bonding pairs and any lone pairs. (4 marks)",
+   "model_answer": "Total valence electrons = 2 × 4 + 6 × 1 + 6 = 20 [1]. All bonds are single bonds: C–C, C–O, O–H and five C–H bonds [1]. This gives 8 bonding pairs (16 electrons) [1]. The remaining 4 electrons form 2 lone pairs, both on the oxygen atom, and no other atom has lone pairs [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-chem12-ls-c1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Lewis structures and covalent bonding",
+   "type": "mcq",
+   "prompt": "In the Lewis structure of hydrogen cyanide, H–C≡N, the numbers of bonding pairs and lone pairs are:",
+   "options": [
+    "3 bonding pairs and 2 lone pairs",
+    "4 bonding pairs and 0 lone pairs",
+    "2 bonding pairs and 2 lone pairs",
+    "4 bonding pairs and 1 lone pair"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "According to VSEPR theory, the shape of an ammonia molecule, NH₃, is",
+   "options": [
+    "trigonal planar.",
+    "tetrahedral.",
+    "V-shaped.",
+    "trigonal pyramidal."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-2",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Which molecule is linear?",
+   "options": [
+    "H₂O",
+    "CO₂",
+    "H₂S",
+    "SO₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-3",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "The H–O–H bond angle in a water molecule is approximately",
+   "options": [
+    "90°",
+    "104.5°",
+    "109.5°",
+    "120°"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-4",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Which of the following molecules is tetrahedral in shape?",
+   "options": [
+    "PH₃",
+    "H₂S",
+    "SiH₄",
+    "HCN"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-5",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "The central carbon atom in methanal, CH₂O, has three regions of electron density and no lone pairs. The shape of the molecule and its approximate bond angle are",
+   "options": [
+    "trigonal planar, 120°",
+    "trigonal pyramidal, 107°",
+    "tetrahedral, 109.5°",
+    "linear, 180°"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-6",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "written",
+   "prompt": "Use VSEPR theory to explain why the water molecule is V-shaped rather than linear. (2 marks)",
+   "model_answer": "The O atom has four electron pairs (two bonding, two lone pairs) which repel each other and arrange themselves tetrahedrally to be as far apart as possible; the shape is described by the atoms only, so the two H atoms and O form a V (bent) shape with an angle of about 104.5°.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-vs-7",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "written",
+   "prompt": "Predict the shape and approximate bond angle for (a) hydrogen cyanide, HCN, and (b) tetrachlorosilane, SiCl₄. (2 marks)",
+   "model_answer": "(a) HCN: linear, 180° (two regions of electron density around C, no lone pairs); (b) SiCl₄: tetrahedral, 109.5° (four bonding pairs, no lone pairs on Si).",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-vs-8",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "written",
+   "prompt": "The H–N–H bond angle in ammonia is about 107°, whereas the H–C–H angle in methane is 109.5°. Explain this difference. (2 marks)",
+   "model_answer": "Both central atoms have four electron pairs arranged tetrahedrally; N in ammonia has one lone pair, which repels more strongly than bonding pairs, pushing the N–H bonds closer together and reducing the angle, while methane has four bonding pairs and no lone pairs.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-vs-9",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Boron trifluoride, BF₃, has three bonding pairs and no lone pairs around the central atom. Its shape is",
+   "options": [
+    "trigonal planar.",
+    "trigonal pyramidal.",
+    "V-shaped.",
+    "tetrahedral."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-10",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Which of the following molecules has a trigonal pyramidal shape?",
+   "options": [
+    "BF₃",
+    "NCl₃",
+    "CCl₄",
+    "OF₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-11",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "How many lone pairs of electrons are on the central atom of an OF₂ molecule?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-vs-12",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "VSEPR and molecular shape",
+   "type": "mcq",
+   "prompt": "Sulfur dioxide, SO₂, has two bonding regions and one lone pair on S. Its shape and approximate bond angle are",
+   "options": [
+    "linear, 180°",
+    "trigonal planar, 120°",
+    "tetrahedral, 109.5°",
+    "V-shaped, slightly less than 120°"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

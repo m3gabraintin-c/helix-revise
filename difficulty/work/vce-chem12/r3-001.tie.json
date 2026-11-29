@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "id": "chem12a1-ec-30",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Answer 5 is correct (Mn2+ is 3d5, half-filled). Judge B's 40 is closer: the ion configuration must be built first and the 3 and 7 distractors are plausible slips. Judge A's 55 overweights the half-filled rule, which many students do not apply. No pack entry tests electron configurations, so confidence is low."
+  },
+  {
+   "id": "vce-chem12-ec-c1",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Answer A (3d5) is correct. Both judges identified the right traps: the neutral-atom configuration (C) catches students who do not remove electrons, and D tests the 4s-before-3d order. Neither judge's number is clearly better, so the midpoint is used. No close pack evidence."
+  },
+  {
+   "id": "chem12a1-pt-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge B holds up better. Only option A gives the right mechanism, and the other three are off-concept, apart from the core-charge distractor. Judge A's 55 treats the distractors as stronger than they are. Recall-level item. No pack evidence."
+  },
+  {
+   "id": "chem12a1-pt-9",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A holds up better. Core charge is protons minus inner electrons (12 minus 10 = +2), a one-step recall. Judge B's 58 is pulled down by the +12 confusion, which is a real but minor trap given the four distinct options. No pack evidence."
+  },
+  {
+   "id": "chem12a1-pt-18",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A's 65 is closer. The B and D distractors ('more protons', 'higher core charge') are clearly wrong for an anion, so elimination helps. The extra-shell distractor (A) is the real trap. Judge B's 50 overstates the demand of the correct electron-repulsion reasoning. No pack evidence."
+  },
+  {
+   "id": "chem12a1-pt-19",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Between the two judges. It is a two-step item: identify phosphorus, then use valence electrons (5) as core charge. Judge B's +15 trap is clear, but students who recall the group-to-core-charge link pick it up. Judge A's 70 slightly overrates the two-step demand. No pack evidence."
+  },
+  {
+   "id": "chem12a1-pt-21",
+   "p": 63,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A holds up better. N is the highest first ionisation energy among the four, and students who apply the across-period trend land on it. Judge B's claim that beryllium is a common pick is weak, since Be sits below N, so the B-to-Be exception only trips students who ignore N. Judge B's 45 is too low. No pack evidence."
+  },
+  {
+   "id": "chem12a1-pt-26",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": ["chem-2018-wr-Q5b"],
+   "basis": "Between the two judges. Three marks for a trend plus explanation, so the expected mean lands near the written base rate. Judge A's medium confidence rests on chem-2018-wr-Q5b, a 3-mark explanation in terms of particle attraction. That is only a loose skill-type match, and its 30% mean is a low anchor, so the number stays at the midpoint. Judge B's 65 is slightly high given the common 'more shells' error."
+  },
+  {
+   "id": "chem12a1-pt-27",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge B holds up better. Lowest group 2 first ionisation energy is a direct down-group recall, and all distractors are in the same group, so the answer is clear once the trend is known. Judge A's 65 underrates a one-step recall. No pack evidence."
+  },
+  {
+   "id": "chem12a1-pt-30",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Between the two judges, nearer Judge A. Three marks need the jump located, the valence count, the group, and the element name, so a student who misses the justification loses marks. Judge B's 50 assumes the justification is routine. No pack evidence."
+  },
+  {
+   "id": "chem12a1-mb-8",
+   "p": 33,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge A's 25 is slightly low and Judge B's 40 slightly high. Quenching is likely stated correctly, but tempering's partial crystal rearrangement is rarely given in full, so the expected mean is about a third of the marks. No pack evidence."
+  },
+  {
+   "id": "chem12a1-mb-9",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge B holds up better. The keyword 'delocalised electrons' and the light-absorbing mechanism match the answer, and the cation-emission and trapped-photon distractors are weak. Judge A's 60 treats the distractors as stronger than they are. No pack evidence."
+  },
+  {
+   "id": "chem12a1-mb-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Between the two judges. Na < Mg < Al is correct (98, 650, 660 C). Students who reason from charge and delocalised electron density reach it, but the Mg/Al near-tie makes a recall error likely, which supports Judge B's concern. Judge A's 65 is slightly high. No pack evidence."
+  },
+  {
+   "id": "chem12a1-mb-20",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Between the two judges. D is correct (ions fixed, no mobile charge carriers). Option B, delocalised electrons too strongly held, is a plausible mix-up, which supports Judge B's concern, but students who know ionic lattices eliminate A and C easily. Judge A's 75 is slightly high. No pack evidence."
+  }
+ ]
+}

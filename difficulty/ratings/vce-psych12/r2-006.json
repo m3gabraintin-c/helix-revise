@@ -1,0 +1,1163 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-006.json",
+ "items": [
+  {
+   "id": "psych12a2-mw-2",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42",
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Recognising flourishing as the positive end of the continuum; wellbeing key-knowledge item was 88%.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the categorical approach; no pack entry on diagnostic classification.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Criticism of thresholds needs understanding of symptom-severity variation; no matching pack entry.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Feature recall of continuum vs categories; pack continuum item (all-or-nothing trap) scored 45%, so judge A's 78 is too high and judge B's 55 ignores the pack link. Middle value.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-mw-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42",
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Comparing two classification approaches; continuum item scored 45%, similar conceptual demand.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Applying healthy-person characteristics to a scenario; comparable 3-mark item scored 73%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42",
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Wellbeing and diagnosis as separate continua; all-or-nothing thinking item scored 45%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Locating a middle category on the continuum; same area as the 45% continuum item.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-10",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Comorbidity is a standard key term with the definition in the stem; judge A's 78 is slightly high against the 74% key-knowledge term item.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-mw-11",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Subthreshold or provisional judgement; no matching pack entry.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-12",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Functional impairment requirement; three distractors are clearly implausible, similar key-knowledge item scored 88%. Judge A's 65 underweights this.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-mw-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18",
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Inter-rater reliability sits among reliability/validity/stability distractors; pack shows repeatability-vs-reproducibility confusion (29%) and reproducibility/validity at 55%. Judge B's 60 fits better than A's 75.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-mw-14",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q30",
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Validity definition; validity item on measurement vs investigation scored 40%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-15",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "DSM cultural-consideration feature is specific and not in the pack.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36",
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Distinguishing psychological from emotional and social wellbeing; wellbeing items scored 88% and 74%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-17",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific DSM-5-TR symptom threshold recall; no relevant pack statistic.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of the DSM-5-TR; no pack entry.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Negative label consequence; other options are clearly wrong and the stigma/self-fulfilling point is standard course content. Judge A's 80 holds.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-mw-20",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Biopsychosocial statement is the only multi-factor option, so easy to pick; the factor-classification item (66%) is a reason not to go higher. Between 80 and 65, nearer A.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-mw-21",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Two separate continua versus one continuum; all-or-nothing item scored 45%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specifier function in DSM coding; no pack entry.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-23",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Main purpose of classification is basic recall; no pack entry.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Rating scale on a continuum is the only dimensional option and the stem is direct; the pack continuum item at 45% argues against going higher. Between A's 75 and B's 60.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-mw-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36",
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Social wellbeing components; wellbeing key-knowledge item scored 74%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-26",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming the WHO system; no pack entry.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-27",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Criteria change for research/clinical evidence; the other three options are plainly irrelevant. Judge A's 80 is close, judge B's 55 underweights the distractors.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-mw-28",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of comorbidity; no pack entry.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-29",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Provisional diagnosis definition plus an example; no pack entry.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-30",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a",
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Two examples of Keyes' components; healthy-person characteristics item scored 73%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-31",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18",
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Explaining reliability and validity together; related reliability items scored 29% and 55%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-32",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-7",
+    "psychology-2022-e2-3b"
+   ],
+   "basis": "Advantages and limitations of a classification approach; a rating-scale advantage/limitation item scored 45%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-33",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Explaining what dimensional ratings capture; continuum item scored 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Applying categorical and dimensional ideas to a scenario; applied scenario item scored 73%, but this needs both approaches.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-35",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cultural considerations in diagnosis; no relevant pack statistic.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-36",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Naming emotional wellbeing; wellbeing key-knowledge item scored 88%.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-37",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Identifying social wellbeing and two examples from a scenario; comparable 3-mark item scored 73%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-38",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-7"
+   ],
+   "basis": "Extended comparison of two approaches with a benefit; comparable extended response scored 46%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-mw-39",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Prevalence definition; no pack entry.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-mc-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common criticism of DSM and ICD; no pack entry.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Person perception definition is direct recall with the correct option the only process description; pack key-knowledge item scored 74%. Between A's 85 and B's 70, nearer B.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-2",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Halo effect scenario; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fundamental attribution error scenario; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37",
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Self-serving bias named in a sport scenario; pack scenario-matching items scored 54% and 59%. Judge A's 70 is above that band, B's 45 is below it.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37"
+   ],
+   "basis": "Identify the situational option among four statements; the other three are clearly dispositional. Between A's 80 and B's 65, slightly below A given the pack scenario item at 54%.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5a"
+   ],
+   "basis": "Three-mark written distinction with examples; pack internal/external distinction averaged 0.9 of 1 mark, but a 3-mark item needs both terms and examples. Judge A's 60 holds, B's 45 is too low.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-7",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying attribution bias from a two-part scenario; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Halo effect disadvantage in interviews; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Primacy effect definition; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Schema definition; correct option is the only organised-framework description but the term is less familiar than the key-knowledge item at 74%. Between A's 70 and B's 50, A holds.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-11",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kelley covariation combination; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "Self-fulfilling prophecy is direct recall with a clearly worded correct option; pack item scored 74%. Judge A's 75 holds.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-13",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cross-cultural fundamental attribution error finding; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-14",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horns effect definition; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Just world hypothesis example; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stereotype threat definition; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-17",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Confirmation bias scenario; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-18",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ultimate attribution error definition; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Non-verbal cue example; no person-perception entry in the pack.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-20",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q37"
+   ],
+   "basis": "Availability heuristic in a scenario; representativeness is a plausible distractor, and pack scenario-matching items sit at 54%. Between A's 65 and B's 45, slightly below A.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-21",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q38"
+   ],
+   "basis": "First-impression statement; the other three options contain clear errors (after long interaction, always accurate, only from speech). Judge A's 75 is slightly low, B's 40 underweights the distractors.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

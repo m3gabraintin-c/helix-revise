@@ -1,0 +1,430 @@
+{
+ "items": [
+  {
+   "id": "chem12a1-ec-27",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part configuration with a 3d-before-4s trap and an ion needing the 3d electron removed; no close pack entry."
+  },
+  {
+   "id": "chem12a1-ec-28",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual subshell reasoning; students often confuse block with the valence electron position."
+  },
+  {
+   "id": "chem12a1-ec-29",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-part item: ion configuration, unpaired-electron count and which electrons leave first."
+  },
+  {
+   "id": "chem12a1-ec-30",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs Mn2+ configuration then unpaired count; distractors 3 and 7 are plausible slips."
+  },
+  {
+   "id": "chem12a1-ec-31",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires counting to Z=32 from the configuration; 31 (gallium) is a close distractor."
+  },
+  {
+   "id": "chem12a1-ec-32",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Full bromine configuration plus bromide ion and the matching noble gas; multi-step recall."
+  },
+  {
+   "id": "vce-chem12-ec-c1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fe3+ configuration requires removing 4s before 3d; the 3d6 4s2 distractor catches neutral-atom thinking."
+  },
+  {
+   "id": "chem12a1-pt-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard core-charge explanation of radius decrease across a period; the shell-count distractor is easy to reject."
+  },
+  {
+   "id": "chem12a1-pt-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Argon is the highest in period 3; chlorine is a common wrong pick for students who forget noble gases."
+  },
+  {
+   "id": "chem12a1-pt-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core charge of sulfur is +6; +10 (inner electrons) is a tempting error."
+  },
+  {
+   "id": "chem12a1-pt-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognised reactivity explanation; the wrong options are clearly off-concept."
+  },
+  {
+   "id": "chem12a1-pt-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs identifying X as chlorine from core charge and shell count, then comparing with fluorine."
+  },
+  {
+   "id": "chem12a1-pt-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isoelectronic ion radius: needs nuclear charge comparison, not just electron count."
+  },
+  {
+   "id": "chem12a1-pt-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark trend description with shielding and distance; students often omit one factor."
+  },
+  {
+   "id": "chem12a1-pt-8",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describes increasing electronegativity across period 3 with a structural link; moderate demand."
+  },
+  {
+   "id": "chem12a1-pt-9",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Magnesium core charge is +2; +12 (nuclear charge) is a common confusion."
+  },
+  {
+   "id": "chem12a1-pt-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Largest radius down a group: sodium over lithium and magnesium is a standard recall."
+  },
+  {
+   "id": "chem12a1-pt-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electronegativity decreases down group 17; the wrong options hinge on core charge reasoning."
+  },
+  {
+   "id": "chem12a1-pt-12",
+   "p": 87,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fluorine is the most electronegative element; well-known recall."
+  },
+  {
+   "id": "chem12a1-pt-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Halogen reactivity decreases down the group; the reversed order is the main distractor."
+  },
+  {
+   "id": "chem12a1-pt-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Aluminium dips below magnesium; the first-ionisation dip is a known trap."
+  },
+  {
+   "id": "chem12a1-pt-15",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Group members share valence electron number; direct recall."
+  },
+  {
+   "id": "chem12a1-pt-16",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most metallic in period 3 is magnesium; aluminium is a plausible distractor."
+  },
+  {
+   "id": "chem12a1-pt-17",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mg2+ radius is smaller from loss of the third shell; option 1 is a clear wrong concept."
+  },
+  {
+   "id": "chem12a1-pt-18",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cl- larger than Cl needs electron-electron repulsion reasoning; the extra-shell distractor is tempting."
+  },
+  {
+   "id": "chem12a1-pt-19",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Phosphorus core charge is +5 from 15 protons minus 10 inner electrons; +15 is a clear trap."
+  },
+  {
+   "id": "chem12a1-pt-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Carbon has the larger radius because of its lower core charge; the other options are plainly wrong."
+  },
+  {
+   "id": "chem12a1-pt-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nitrogen exceeds beryllium and boron on IE; beryllium is a common pick."
+  },
+  {
+   "id": "chem12a1-pt-22",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rubidium has lower IE and larger radius than sodium; standard down-group recall."
+  },
+  {
+   "id": "chem12a1-pt-23",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neon versus argon IE needs the shielding and distance explanation."
+  },
+  {
+   "id": "chem12a1-pt-24",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition plus a single calculation (Al core charge +3) is short but needs the definition wording."
+  },
+  {
+   "id": "chem12a1-pt-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calcium versus magnesium reactivity over three marks needs radius, shielding and IE linked together."
+  },
+  {
+   "id": "chem12a1-pt-26",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Radius trend across period 3 with a core-charge explanation; the data make the pattern clear."
+  },
+  {
+   "id": "chem12a1-pt-27",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Barium has the lowest group 2 IE; direct down-group recall."
+  },
+  {
+   "id": "chem12a1-pt-28",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Isoelectronic ions: O2- is largest because it has the lowest nuclear charge; students often pick by charge alone."
+  },
+  {
+   "id": "chem12a1-pt-29",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Read the big jump between the second and third IE to find group 2; needs careful reading of the table."
+  },
+  {
+   "id": "chem12a1-pt-30",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark item: use the IE jump to identify the group, then the element; needs both steps correct."
+  },
+  {
+   "id": "chem12a1-pt-31",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Compares sodium and chlorine IE with an explanation of core charge and radius."
+  },
+  {
+   "id": "vce-chem12-pt-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same concept as pt-1 across Na to Cl; the shell-addition distractor is easy to reject."
+  },
+  {
+   "id": "chem12a1-mb-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the metallic bonding model: lattice of cations in a sea of delocalised electrons."
+  },
+  {
+   "id": "chem12a1-mb-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Malleability via layer sliding with non-directional bonding; standard model recall."
+  },
+  {
+   "id": "chem12a1-mb-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Asks which property the simple model does not explain; magnetism needs recall of the model's limits."
+  },
+  {
+   "id": "chem12a1-mb-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Annealing gives softer, more ductile steel; the hardening distractor is common."
+  },
+  {
+   "id": "chem12a1-mb-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electrical conduction by delocalised electrons; the cation-movement distractor is easy to reject."
+  },
+  {
+   "id": "chem12a1-mb-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark melting point comparison needs both higher charge and smaller cation size."
+  },
+  {
+   "id": "chem12a1-mb-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interstitial carbon disrupting layer slip; needs the mechanism, not just the fact."
+  },
+  {
+   "id": "chem12a1-mb-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark quench and temper explanation needs crystal structure changes for both treatments."
+  },
+  {
+   "id": "chem12a1-mb-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lustre from delocalised electrons absorbing and re-emitting light; the cation-emission distractor is weak."
+  },
+  {
+   "id": "chem12a1-mb-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thermal conduction by delocalised electrons; the covalent-carry distractor is clearly wrong."
+  },
+  {
+   "id": "chem12a1-mb-11",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Non-directional bonding explains drawing into wire; covalent-bond distractor is plausible."
+  },
+  {
+   "id": "chem12a1-mb-12",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Melting point order Na < Mg < Al requires recalling that aluminium is slightly above magnesium."
+  },
+  {
+   "id": "chem12a1-mb-13",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Group 1 melting points fall as cations grow; the wording of the correct option needs care."
+  },
+  {
+   "id": "chem12a1-mb-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brass as a substitutional alloy; the interstitial option is a common confusion."
+  },
+  {
+   "id": "chem12a1-mb-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Size mismatch disrupting layers explains harder brass; other options are clearly wrong."
+  },
+  {
+   "id": "chem12a1-mb-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Work hardening makes copper harder and more brittle; the annealing option is the main distractor."
+  },
+  {
+   "id": "chem12a1-mb-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alloys have lower conductivity from lattice disruption; the others are plainly wrong."
+  },
+  {
+   "id": "chem12a1-mb-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Mole-to-particle count with two valence electrons per Mg; the 3.01e23 distractor catches the one-electron error."
+  },
+  {
+   "id": "chem12a1-mb-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two-step: 1 mol electrons is 1/3 mol Al, then molar mass; the 27.0 g and 81.0 g distractors catch slips."
+  },
+  {
+   "id": "chem12a1-mb-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ionic solid has no mobile charge carriers; the delocalised-electron distractor is a common mix-up."
+  },
+  {
+   "id": "chem12a1-mb-21",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ions of like charge repel on shifting; the key reason needs the ionic lattice contrast."
+  }
+ ]
+}

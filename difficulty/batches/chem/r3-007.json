@@ -1,0 +1,805 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem34a2-bat-4",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "During discharge of a lithium-ion battery, which describes the movement of lithium ions?",
+   "options": [
+    "Li⁺ ions move from the graphite anode through the electrolyte to the metal oxide cathode.",
+    "Li⁺ ions move from the metal oxide cathode to the graphite anode.",
+    "Li⁺ ions move through the external circuit with the electrons.",
+    "Li atoms move through the separator to the anode."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-bat-5",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "Which factor best explains why a rechargeable battery gradually loses its capacity after many charge–discharge cycles?",
+   "options": [
+    "The electrolyte is converted into electrons.",
+    "Side reactions and physical degradation of the electrodes mean that not all products are reconverted into reactants.",
+    "The value of E° for each half-cell steadily increases.",
+    "The battery runs as a fuel cell after many cycles."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-bat-6",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "A lithium-ion cell discharges according to: anode LiC₆(s) → C₆(s) + Li⁺ + e⁻; cathode CoO₂(s) + Li⁺ + e⁻ → LiCoO₂(s). (a) Write the half-equation occurring at the graphite electrode during recharging. (b) State which terminal of the charger the graphite electrode is connected to, and explain. (3 marks)",
+   "model_answer": "(a) C₆(s) + Li⁺ + e⁻ → LiC₆(s); (b) the negative terminal of the charger; during recharge reduction occurs at the graphite electrode (it is the cathode), so it must be supplied with electrons from the negative terminal (it remains the negative electrode of the cell).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-bat-7",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "Write the overall equation for recharging a lead–acid battery, and identify the species oxidised and the species reduced during recharging. (3 marks)",
+   "model_answer": "2PbSO₄(s) + 2H₂O(l) → Pb(s) + PbO₂(s) + 4H⁺(aq) + 2SO₄²⁻(aq); PbSO₄ at the positive electrode is oxidised (Pb from +2 to +4 in PbO₂); PbSO₄ at the negative electrode is reduced (Pb from +2 to 0).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-bat-8",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "written",
+   "prompt": "Explain why lithium-ion batteries use a non-aqueous electrolyte, and give one safety concern associated with them. (2 marks)",
+   "model_answer": "Lithium is a very strong reductant (Li⁺/Li E° = −3.04 V) and would react with water to produce H₂ gas, and water would be reduced/oxidised in preference at the high cell voltage; safety concern: the organic electrolyte is flammable, so overcharging, damage or overheating can lead to thermal runaway and fire.",
+   "marks": 2
+  },
+  {
+   "id": "chem-4-3-c1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Rechargeable (secondary) cells",
+   "type": "mcq",
+   "prompt": "The electrode that acts as the anode while a rechargeable cell discharges becomes, during recharging:",
+   "options": [
+    "The cathode, connected to the negative terminal of the charger",
+    "The anode, connected to the positive terminal of the charger",
+    "The cathode, connected to the positive terminal of the charger",
+    "Inactive, because only one electrode reacts during recharging"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "To electroplate a brass key with silver, the key should be",
+   "options": [
+    "the cathode, connected to the negative terminal",
+    "the anode, connected to the positive terminal",
+    "the cathode, connected to the positive terminal",
+    "the anode, connected to the negative terminal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-2",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "In silver plating, the anode is usually made of",
+   "options": [
+    "graphite",
+    "pure silver",
+    "the object being plated",
+    "platinum"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-3",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "A suitable electrolyte for silver electroplating is a solution containing",
+   "options": [
+    "sodium chloride",
+    "copper(II) sulfate",
+    "silver ions, such as silver nitrate",
+    "dilute sulfuric acid only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-4",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "written",
+   "prompt": "Describe how a steel spoon could be electroplated with nickel. Include the electrodes, electrolyte and half-equations.",
+   "model_answer": "The spoon is the cathode (negative terminal) and a nickel bar is the anode (positive terminal), both in NiSO₄(aq), connected to a DC supply. Cathode: Ni²⁺ + 2e⁻ → Ni; anode: Ni → Ni²⁺ + 2e⁻.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-5",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "When an object is copper-plated using a copper anode and CuSO₄(aq) electrolyte, the concentration of Cu²⁺(aq)",
+   "options": [
+    "decreases steadily",
+    "increases steadily",
+    "falls to zero",
+    "remains approximately constant"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-6",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "In electrolytic refining of copper, silver and gold impurities in the impure anode",
+   "options": [
+    "fall to the bottom of the cell as anode sludge",
+    "are deposited on the pure copper cathode",
+    "are oxidised and remain dissolved in solution",
+    "form gases at the anode"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-7",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "In copper refining, zinc impurities in the anode",
+   "options": [
+    "fall to the bottom as sludge",
+    "are oxidised to Zn²⁺ but are not reduced at the cathode",
+    "are deposited at the cathode with copper",
+    "are reduced to zinc at the anode"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-8",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "written",
+   "prompt": "A watch is gold-plated from a solution containing Au(I) ions using 0.200 A for 15.0 minutes. Calculate the mass of gold deposited.",
+   "model_answer": "Q = 0.200 × 900 = 180 C; n(e⁻) = 180/96 500 = 1.865 × 10⁻³ mol = n(Au); m = 1.865 × 10⁻³ × 197.0 = 0.367 g.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-9",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares the anode in galvanic and electrolytic cells?",
+   "options": [
+    "The anode is positive in both cells",
+    "The anode is negative in both cells",
+    "The anode is negative in a galvanic cell and positive in an electrolytic cell",
+    "The anode is positive in a galvanic cell and negative in an electrolytic cell"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-10",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "Which statement about spontaneity is correct?",
+   "options": [
+    "Both types of cell involve spontaneous reactions",
+    "Electrolytic cell reactions are spontaneous; galvanic cell reactions are non-spontaneous",
+    "Neither type of cell involves redox reactions",
+    "Galvanic cell reactions are spontaneous; electrolytic cell reactions are non-spontaneous"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-11",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "A feature common to both galvanic and electrolytic cells is that",
+   "options": [
+    "reduction occurs at the cathode",
+    "the cathode is positive",
+    "an external power supply is required",
+    "a salt bridge is always required"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-12",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "written",
+   "prompt": "Compare galvanic and electrolytic cells in terms of energy conversion and the polarity of the anode.",
+   "model_answer": "Galvanic: chemical → electrical energy, anode negative. Electrolytic: electrical → chemical energy, anode positive.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-13",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "The energy transformation in a galvanic cell is",
+   "options": [
+    "electrical energy to chemical energy",
+    "chemical energy to electrical energy",
+    "electrical energy to light energy",
+    "thermal energy to chemical energy"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-14",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "Why does a typical electrolytic cell not need a salt bridge, whereas a galvanic cell does?",
+   "options": [
+    "Electrolytic cells do not need ions to move",
+    "Salt bridges only work with molten electrolytes",
+    "In a galvanic cell the half-cells are separated to stop direct reaction, so a salt bridge completes the circuit; electrolytic electrodes usually share one electrolyte",
+    "Galvanic cells have no electrolyte"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-15",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "An object is being chrome-plated from a Cr³⁺ solution. The half-equation at the object is",
+   "options": [
+    "Cr(s) → Cr³⁺(aq) + 3e⁻",
+    "2H₂O(l) → O₂(g) + 4H⁺(aq) + 4e⁻",
+    "Cr³⁺(aq) → Cr⁶⁺(aq) + 3e⁻",
+    "Cr³⁺(aq) + 3e⁻ → Cr(s)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-16",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "written",
+   "prompt": "Explain why the copper deposited at the cathode in electrolytic refining is purer than the anode.",
+   "model_answer": "Only Cu²⁺, the strongest oxidant present, is reduced at the cathode; more reactive impurities such as Zn and Fe remain in solution as ions, and less reactive Ag and Au fall as sludge.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-17",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "Before nickel plating, the steel object is thoroughly cleaned. The main reason is to",
+   "options": [
+    "ensure the plated metal adheres evenly to the surface",
+    "increase the voltage of the cell",
+    "make the object the anode",
+    "prevent nickel ions forming"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-18",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "In ideal silver plating using a silver anode, how does the mass lost by the anode compare with the mass gained by the cathode?",
+   "options": [
+    "The anode loses twice the mass gained by the cathode",
+    "They are equal",
+    "The cathode gains twice the mass lost by the anode",
+    "The anode does not lose mass"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-19",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "For the electrolysis of a solution to occur, the applied voltage must be",
+   "options": [
+    "less than the cell's E° difference",
+    "exactly zero",
+    "greater than the difference between the E° values of the couples involved",
+    "equal to the Faraday constant"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-20",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "written",
+   "prompt": "Explain why an inert graphite anode is not used when copper-plating an object from CuSO₄(aq).",
+   "model_answer": "Water rather than copper would be oxidised at the anode, producing O₂ and H⁺, so Cu²⁺ would not be replenished; its concentration would fall and the solution would become acidic, slowing and changing plating.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-21",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "Steel sheet can be electroplated with zinc. Zinc continues to protect the steel even when the coating is scratched because",
+   "options": [
+    "zinc is a weaker reductant than iron",
+    "zinc does not react with water or oxygen",
+    "iron is plated over the zinc",
+    "zinc is a stronger reductant than iron and is oxidised in preference"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-22",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "Which change would increase the rate at which metal is deposited in an electroplating cell (assuming no side reactions)?",
+   "options": [
+    "Increasing the current",
+    "Decreasing the current",
+    "Using a larger anode at the same current",
+    "Adding more water to dilute the electrolyte"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-23",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "In both galvanic and electrolytic cells, anions in the electrolyte migrate towards the",
+   "options": [
+    "cathode",
+    "anode",
+    "power supply",
+    "salt bridge only in electrolytic cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-24",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "written",
+   "prompt": "A plate with surface area 50.0 cm² is silver-plated using 2.00 A for 30.0 minutes. Given the density of silver is 10.5 g cm⁻³, calculate the thickness of the silver layer in micrometres.",
+   "model_answer": "Q = 3600 C; n(Ag) = 3600/96 500 = 0.03731 mol; m = 4.03 g; V = 4.03/10.5 = 0.3834 cm³; thickness = 0.3834/50.0 = 7.67 × 10⁻³ cm = 76.7 µm.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-25",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "written",
+   "prompt": "State the polarity of the cathode in a galvanic cell and in an electrolytic cell, and explain the difference.",
+   "model_answer": "Galvanic cathode is positive; electrolytic cathode is negative. In a galvanic cell electrons are consumed spontaneously at the cathode leaving it relatively positive; in an electrolytic cell the power supply pushes electrons onto the cathode, making it negative.",
+   "marks": 1
+  },
+  {
+   "id": "chem-4-4-c1",
+   "topic": "Electrolysis & rechargeable cells",
+   "subtopic": "Electroplating and comparing cell types",
+   "type": "mcq",
+   "prompt": "A spoon is silver-plated using a silver anode and an AgNO₃ electrolyte. Why does [Ag⁺] stay almost constant?",
+   "options": [
+    "Ag⁺ ions take no part in either reaction; only water is oxidised and reduced",
+    "Silver atoms are oxidised at the anode at the same rate as Ag⁺ ions are reduced at the cathode",
+    "Nitrate ions are reduced at the cathode, which releases Ag⁺ ions back into the solution",
+    "Water is oxidised at the anode, and this reaction produces new Ag⁺ ions"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CH₂OH?",
+   "options": [
+    "propan-1-ol",
+    "propan-2-ol",
+    "propanal",
+    "propanoic acid"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH(OH)CH₃?",
+   "options": [
+    "propan-1-ol",
+    "propan-2-ol",
+    "propanone",
+    "1-methylethanol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂COOH?",
+   "options": [
+    "ethanoic acid",
+    "butanoic acid",
+    "propanoic acid",
+    "propanal"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CHO?",
+   "options": [
+    "propanone",
+    "propan-1-ol",
+    "propanoic acid",
+    "propanal"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃COCH₂CH₃?",
+   "options": [
+    "butan-2-one",
+    "butanal",
+    "butan-2-ol",
+    "propanone"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH=CHCH₃?",
+   "options": [
+    "but-1-ene",
+    "but-2-ene",
+    "butane",
+    "but-3-ene"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?",
+   "options": [
+    "3-methylbutane",
+    "pentane",
+    "2-methylbutane",
+    "2-ethylpropane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CH₂CH₂Cl?",
+   "options": [
+    "4-chlorobutane",
+    "1-chloropropane",
+    "2-chlorobutane",
+    "1-chlorobutane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-9",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂NH₂?",
+   "options": [
+    "ethanamine",
+    "ethanamide",
+    "methanamine",
+    "ethylamide"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-10",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CONH₂?",
+   "options": [
+    "ethanamine",
+    "ethanamide",
+    "methanamide",
+    "propanamide"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-11",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃COOCH₂CH₃?",
+   "options": [
+    "methyl propanoate",
+    "ethyl methanoate",
+    "ethyl ethanoate",
+    "propyl ethanoate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-12",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "Which functional group is characteristic of all alcohols?",
+   "options": [
+    "carboxyl group (–COOH)",
+    "carbonyl group (C=O)",
+    "amino group (–NH₂)",
+    "hydroxyl group (–OH)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-13",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "Which of the following compounds contains a carbonyl (C=O) functional group?",
+   "options": [
+    "propanone",
+    "ethanol",
+    "ethene",
+    "chloroethane"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-14",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "Butan-2-ol, CH₃CH(OH)CH₂CH₃, is classified as which type of alcohol?",
+   "options": [
+    "primary",
+    "secondary",
+    "tertiary",
+    "quaternary"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-15",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "2-Methylpropan-2-ol, (CH₃)₃COH, is classified as which type of alcohol?",
+   "options": [
+    "primary",
+    "secondary",
+    "tertiary",
+    "an aldehyde"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-16",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CH(CH₃)CH₂OH?",
+   "options": [
+    "3-methylbutan-1-ol",
+    "2-methylbutan-4-ol",
+    "2-ethylpropan-1-ol",
+    "2-methylbutan-1-ol"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-17",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "Which general formula represents the alkane homologous series?",
+   "options": [
+    "CₙH₂ₙ₊₂",
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙH₂ₙ₊₁OH"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-18",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CHClCH₂CH₃?",
+   "options": [
+    "3-chlorobutane",
+    "2-chlorobutane",
+    "2-chloropropane",
+    "1-chlorobutane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-19",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "Give the IUPAC name of CH₃CH₂CH₂CH₂CH₂OH.",
+   "model_answer": "Pentan-1-ol.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-20",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "Write the condensed structural formula of 3-methylpentane.",
+   "model_answer": "CH₃CH₂CH(CH₃)CH₂CH₃",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-21",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "A student names a compound '3-methylbutane'. Explain why this name is incorrect and give the correct name.",
+   "model_answer": "The chain should be numbered from the end nearer the branch to give the lowest locant, so the correct name is 2-methylbutane.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-22",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "Give the IUPAC name of HCOOCH₃.",
+   "model_answer": "Methyl methanoate.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-23",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "Lactic acid, found in sour milk and fatigued muscles, has the formula CH₃CH(OH)COOH. Identify its two functional groups and give its IUPAC name.",
+   "model_answer": "Hydroxyl (–OH) and carboxyl (–COOH) groups; IUPAC name 2-hydroxypropanoic acid.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-24",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "Give the molecular formula of heptan-1-ol.",
+   "model_answer": "C₇H₁₆O (C₇H₁₅OH).",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-1-25",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "Ethanol (M = 46 g/mol) boils at 78 °C, whereas propane (M = 44 g/mol) boils at –42 °C. Explain the difference.",
+   "model_answer": "Ethanol molecules form hydrogen bonds between their –OH groups as well as dispersion forces, whereas propane has only weak dispersion forces; more energy is needed to separate ethanol molecules.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-nom-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH(CH₃)CH₂CH₃?",
+   "options": [
+    "Pentane",
+    "2-methylbutane",
+    "3-methylbutane",
+    "2-ethylpropane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-nom-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH₂CH(OH)CH₃?",
+   "options": [
+    "Butan-1-ol",
+    "Butan-3-ol",
+    "2-hydroxybutane",
+    "Butan-2-ol"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-nom-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃COOCH₂CH₃?",
+   "options": [
+    "Ethyl ethanoate",
+    "Methyl propanoate",
+    "Propyl methanoate",
+    "Ethyl methanoate"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "items": [
+  {
+   "id": "chem12a3-sl-20",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23"
+   ],
+   "basis": "Tie-break: Judge A holds up better. Conceptual mole-ratio recall, 1 mark, 4 options with a plausible mass distractor and a volume distractor that fails on the whole-equation states wording. Judge B rated confidence low with no evidence, but the pack has a same-skill-type stoichiometry entry, so low is wrong. Judge A 70 is slightly low for a recall item; 76 sits between the two estimates. The cited 30% entry is a harder ratio-counting computation, so it moves p only slightly."
+  },
+  {
+   "id": "chem12a3-sl-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Tie-break: Judge B holds up better. Judge A cites chem-2021-wr-Q6bii, which is atom economy (Organic area, mean 2.0/3 = 67%), so it does not test the same skill, and its own cited evidence averages above its p=45. chem-2018-wr-Q8cii is the closest stoichiometry written item (mean 1.1/2 = 55%). That item has a 12:1 ratio trap that this 1:1 reaction lacks, but this item adds a percentage-yield step, and partial credit is common per the examiner-note pattern. Expected mean about 60% of 3 marks, giving 3 stars."
+  }
+ ]
+}

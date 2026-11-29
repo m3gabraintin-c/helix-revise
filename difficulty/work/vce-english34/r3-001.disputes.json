@@ -1,0 +1,198 @@
+{
+ "batch": "difficulty/batches/vce-english34/r3-001.json",
+ "disputes": [
+  {
+   "id": "vce-english34-my-brilliant-career-c2",
+   "a": {
+    "id": "vce-english34-my-brilliant-career-c2",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Title irony is a conceptual reading with a plausible literal distractor."
+   },
+   "b": {
+    "id": "vce-english34-my-brilliant-career-c2",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Ironic title is a common recall point and the literal distractor is weak."
+   }
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-c3",
+   "a": {
+    "id": "vce-english34-my-brilliant-career-c3",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Effect of an authorial comment on expectations, with fairly clear distractors."
+   },
+   "b": {
+    "id": "vce-english34-my-brilliant-career-c3",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Effect of a direct-address line; the correct option is the clearest of the four."
+   }
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-cc1",
+   "a": {
+    "id": "vce-english34-my-brilliant-career-cc1",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Main effect of narrative address needs abstraction, and the distractors are plausible."
+   },
+   "b": {
+    "id": "vce-english34-my-brilliant-career-cc1",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Effect of direct address; the anti-romance option fits the text best, though the objective-narrator distractor is plausible."
+   }
+  },
+  {
+   "id": "vce-english34-memory-police-q1",
+   "a": {
+    "id": "vce-english34-memory-police-q1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "english-2020-eal-C1c",
+     "english-2021-eal-A1d"
+    ],
+    "basis": "Locating a quote and explaining its effect in one mark is a standard short response."
+   },
+   "b": {
+    "id": "vce-english34-memory-police-q1",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "english-2022-english-A",
+     "english-2018-eal-C1c"
+    ],
+    "basis": "Locating the list in Chapter 1 is easy, but explaining its effect is harder to articulate."
+   }
+  },
+  {
+   "id": "vce-english34-memory-police-i2",
+   "a": {
+    "id": "vce-english34-memory-police-i2",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Motive for hiding R requires plot understanding and careful reading of options."
+   },
+   "b": {
+    "id": "vce-english34-memory-police-i2",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reason for hiding R is a central plot point with a clearly superior answer."
+   }
+  },
+  {
+   "id": "vce-english34-memory-police-i3",
+   "a": {
+    "id": "vce-english34-memory-police-i3",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of the narrator profession from the text, with distinct distractors."
+   },
+   "b": {
+    "id": "vce-english34-memory-police-i3",
+    "p": 90,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Narrator's profession is a single-fact recall."
+   }
+  },
+  {
+   "id": "vce-english34-memory-police-c3",
+   "a": {
+    "id": "vce-english34-memory-police-c3",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Effect of understatement needs technique-level reasoning, distractors are moderately plausible."
+   },
+   "b": {
+    "id": "vce-english34-memory-police-c3",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Effect of calm narration; the normalisation answer is the key concept, though tone-based distractors are plausible."
+   }
+  },
+  {
+   "id": "vce-english34-memory-police-cc1",
+   "a": {
+    "id": "vce-english34-memory-police-cc1",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Allegorical effect of namelessness is abstract with plausible distractors."
+   },
+   "b": {
+    "id": "vce-english34-memory-police-cc1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Effect of anonymity; the allegory option fits best, though the twist-ending distractor is plausible."
+   }
+  },
+  {
+   "id": "vce-english34-educated-i1",
+   "a": {
+    "id": "vce-english34-educated-i1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of school absence with a plausible distractor about distance."
+   },
+   "b": {
+    "id": "vce-english34-educated-i1",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reason for no school is clearly marked; the father's distrust is the central answer."
+   }
+  },
+  {
+   "id": "vce-english34-educated-i2",
+   "a": {
+    "id": "vce-english34-educated-i2",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of which brother encouraged college, with two similar sibling distractors."
+   },
+   "b": {
+    "id": "vce-english34-educated-i2",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Family member recall; the other brother is a plausible confusion."
+   }
+  },
+  {
+   "id": "vce-english34-educated-i4",
+   "a": {
+    "id": "vce-english34-educated-i4",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Main conflict requires understanding of the memoir arc, distractors are plausible."
+   },
+   "b": {
+    "id": "vce-english34-educated-i4",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Main later conflict; the other options are clearly weaker than the correct one."
+   }
+  }
+ ]
+}

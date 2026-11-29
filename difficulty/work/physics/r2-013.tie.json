@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "physics-8-3-2",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2022-mc-Q20"
+      ],
+      "basis": "Tie-break: neither judge fully holds. Definition recall of a basic term with one clearly matching option. The 2022 definition MCQ scored 84%, a closer format match than the 2021 precision/accuracy item (87%). The precision-only distractor pulls it below that."
+    },
+    {
+      "id": "physics-8-3-22",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q17e"
+      ],
+      "basis": "Tie-break: judge B closer. One-step zero-offset subtraction, 1 mark. No evidence tests zero-offset correction; the 2023 derived-value item (85% of marks) only shows the arithmetic is easy. The +0.03 reading makes adding the likely sign slip, so the rating sits between the two judges."
+    },
+    {
+      "id": "physics-8-4-16",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-mc-Q2"
+      ],
+      "basis": "Tie-break: judge B closer. The formula is given, so the task is recognising a linear power relation. The 2023 MCQ on a power-law scaling item scored 55%, the closest skill match. The 2022 orbital-period item (63%) is multi-step and less direct, so judge A runs high."
+    },
+    {
+      "id": "physics-8-4-18",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-mc-Q10"
+      ],
+      "basis": "Tie-break: judge B holds. Area under an acceleration-time graph as change in velocity is basic graph reading. The 2021 area-under-graph item (23%) tests counting squares for a force-distance estimate, a different demand, so judge A over-weights it. The 2021 MCQ graph-reading item scored 69%, which places this just above that."
+    },
+    {
+      "id": "physics-challenge-4",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2021-e1-Q9a"
+      ],
+      "basis": "Tie-break: between the judges. One substitution: v = x*sqrt(k/m) = 6.3 m/s, 1 mark. The 2021 conservation-of-energy speed item (2 marks, 65%) is the closest skill match. The 2023 spring-energy MCQ (31%) tests energy difference, a different skill, so judge B runs low."
+    }
+  ]
+}

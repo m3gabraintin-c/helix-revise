@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "id": "general-4-1-6",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17"
+      ],
+      "basis": "Closed-form rule for geometric decay. Pack item on recognising the geometric recurrence form scored 36%, but the distractors here are weak (linear, swapped, 0.1^n), so the conversion is more doable than that recognition item."
+    },
+    {
+      "id": "general-4-2-3",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-24"
+      ],
+      "basis": "Single-step compound growth on a calculator. Simpler than the pack item at 46% (compound growth with regular payments); the simple-interest distractor 13000 is a known trap but affects only a minority."
+    },
+    {
+      "id": "general-4-2-4",
+      "p": 58,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-18"
+      ],
+      "basis": "Monthly growth factor from an annual rate is the reverse of the pack item at 74% (monthly factor to annual rate). The 1.06 annual-rate distractor is a common error, so it is set below 60."
+    },
+    {
+      "id": "general-4-2-7",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-18",
+        "general-2024-e2-6b"
+      ],
+      "basis": "Ranking compounding frequencies needs the effective-rate idea, which the written effective-rate item found hard (30%). Simple interest is clearly lowest, so the choice is between weekly, quarterly and annual."
+    },
+    {
+      "id": "general-4-2-14",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-6b"
+      ],
+      "basis": "Two recurrence steps on a calculator. The pack item on rounding across steps scored 40%, but here the intermediate value 6072 is exact, so rounding is not really the trap. Format differs (MCQ, not written), so medium."
+    },
+    {
+      "id": "general-4-2-17",
+      "p": 47,
+      "confidence": "high",
+      "evidence": [
+        "general-2024-e1-20"
+      ],
+      "basis": "Same skill and MCQ format as the pack item on rate from compound and simple interest (48%). The simple-rate distractor 5.33% is strong, so the estimate sits just below the pack figure."
+    },
+    {
+      "id": "general-4-2-18",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-6b"
+      ],
+      "basis": "Comparing two banks needs the monthly effective rate (about 4.49%). The pack item on effective versus nominal rate scored 30% in written form. The distractor saying monthly always gives more is a strong misconception."
+    }
+  ]
+}

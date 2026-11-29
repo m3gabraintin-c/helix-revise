@@ -1,0 +1,173 @@
+{
+ "batch": "difficulty/batches/vce-bio34/r3-000.json",
+ "disputes": [
+  {
+   "id": "bio34a1-trp-3",
+   "a": {
+    "id": "bio34a1-trp-3",
+    "p": 76,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q2c"
+    ],
+    "basis": "Poly-A tail recall for mRNA stability and export; RNA processing item in same area scored about 47% over 4 marks."
+   },
+   "b": {
+    "id": "bio34a1-trp-3",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q3"
+    ],
+    "basis": "Identifying the 3-prime poly-A tail as protecting mRNA and aiding export; the related 5-prime cap item averaged 39% with similar distractors."
+   }
+  },
+  {
+   "id": "bio34a1-trp-6",
+   "a": {
+    "id": "bio34a1-trp-6",
+    "p": 52,
+    "confidence": "high",
+    "evidence": [
+     "biology-2020-e1-q2c"
+    ],
+    "basis": "Outline of three processing steps (capping, splicing, poly-A); same RNA processing outline scored 47% for 4 marks."
+   },
+   "b": {
+    "id": "bio34a1-trp-6",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "biology-2020-e1-q2c"
+    ],
+    "basis": "Outline three processing steps (cap, poly-A tail, splicing); the 2020 item asking two steps plus importance averaged 48% of 4 marks."
+   }
+  },
+  {
+   "id": "bio34a1-trp-8",
+   "a": {
+    "id": "bio34a1-trp-8",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q2c"
+    ],
+    "basis": "Prokaryote/eukaryote comparison with a consequence for RNA processing; same processing area scored about 47%."
+   },
+   "b": {
+    "id": "bio34a1-trp-8",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q2c"
+    ],
+    "basis": "Structural reason (nuclear envelope, no nucleus in prokaryotes) plus one consequence; related 2020 RNA-processing item averaged 48%."
+   }
+  },
+  {
+   "id": "bio34a1-tgc-1",
+   "a": {
+    "id": "bio34a1-tgc-1",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q4"
+    ],
+    "basis": "Vocabulary of degeneracy versus overlapping codons; related codon-to-amino-acid item scored 33%, but this is definitional."
+   },
+   "b": {
+    "id": "bio34a1-tgc-1",
+    "p": 86,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q5"
+    ],
+    "basis": "Recall of degeneracy as more than one codon per amino acid; translation items generally average high (88%)."
+   }
+  },
+  {
+   "id": "bio34a1-tgc-2",
+   "a": {
+    "id": "bio34a1-tgc-2",
+    "p": 42,
+    "confidence": "high",
+    "evidence": [
+     "biology-2021-mc-q4"
+    ],
+    "basis": "Anticodon pairs antiparallel with the codon, the classic direction trap; same complementary-direction skill scored 37%."
+   },
+   "b": {
+    "id": "bio34a1-tgc-2",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q5"
+    ],
+    "basis": "Anticodon 3-UAC-5 pairs with codon 5-AUG-3; reversed-polarity trap; related translation-diagram item at 88%."
+   }
+  },
+  {
+   "id": "bio34a1-tgc-5",
+   "a": {
+    "id": "bio34a1-tgc-5",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q5"
+    ],
+    "basis": "Requires knowing UAA is a stop codon from the code table; translation diagram item in the same area scored 88%."
+   },
+   "b": {
+    "id": "bio34a1-tgc-5",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q7a"
+    ],
+    "basis": "UAU to UAA creates a stop codon and a truncated polypeptide; related point-mutation item averaged 70%."
+   }
+  },
+  {
+   "id": "bio34a1-gro-1",
+   "a": {
+    "id": "bio34a1-gro-1",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "biology-2023-e1-q1b"
+    ],
+    "basis": "Tryptophan as corepressor in trp repression; same trp operon item scored 58%, with inducer and repressor confusions."
+   },
+   "b": {
+    "id": "bio34a1-gro-1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q1b"
+    ],
+    "basis": "Tryptophan acts as a corepressor in the trp operon; the related repression versus attenuation item averaged 58% on 6 marks."
+   }
+  },
+  {
+   "id": "bio34a1-edm-2",
+   "a": {
+    "id": "bio34a1-edm-2",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10c"
+    ],
+    "basis": "Reverse transcriptase makes cDNA from mature mRNA; related insulin cloning item scored 40% but this is recall-level."
+   },
+   "b": {
+    "id": "bio34a1-edm-2",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q4"
+    ],
+    "basis": "Reverse transcriptase makes cDNA from mRNA; less familiar enzyme; related complementary-DNA item averaged 37%."
+   }
+  }
+ ]
+}

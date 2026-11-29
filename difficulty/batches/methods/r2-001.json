@@ -1,0 +1,799 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-2-1-16",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "What is the range of f: [0, 2] → R, f(x) = e^x − 1?",
+   "options": [
+    "[1, e²]",
+    "(−1, e² − 1]",
+    "[0, e²]",
+    "[0, e² − 1]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-17",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "A bacteria population is modelled by N(t) = 500e^(0.2t), where t is in hours. How long does it take the population to reach 2000?",
+   "options": [
+    "0.2log_{e}(4) hours",
+    "log_{e}(4)/5 hours",
+    "5log_{e}(4) hours",
+    "20 hours"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-18",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "written",
+   "prompt": "Describe a sequence of transformations that maps the graph of y = e^x onto the graph of y = 2e^(x − 1) + 3.",
+   "model_answer": "A dilation by a factor of 2 from the x-axis, then a translation of 1 unit in the positive x-direction and 3 units in the positive y-direction.",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-19",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "A cup of tea cools according to T = 20 + 70e^(−0.05t) °C, where t is in minutes. What temperature does the tea approach in the long term?",
+   "options": [
+    "70°C",
+    "90°C",
+    "20°C",
+    "0°C"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-20",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "A radioactive mass is modelled by M = 80e^(−kt) grams, t in years. If half the mass remains after 10 years, the value of k is",
+   "options": [
+    "1/20",
+    "log_{e}(2)/10",
+    "10log_{e}(2)",
+    "log_{e}(10)/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-21",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "written",
+   "prompt": "The graph of y = a log_{e}(x) + b passes through (1, 4) and (e, 10). Find a and b.",
+   "model_answer": "a = 6, b = 4.",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-22",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = ae^(bx) passes through (0, 3) and (1, 3e²). The values of a and b are",
+   "options": [
+    "a = 3, b = 2",
+    "a = 3, b = e²",
+    "a = 1, b = 3",
+    "a = 3e², b = 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-23",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "The graphs of y = e^x and y = log_{e}(x) are reflections of each other in the line",
+   "options": [
+    "y = x",
+    "y = 0 (the x-axis)",
+    "x = 0 (the y-axis)",
+    "y = −x"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-24",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = log_{e}(4 − x²)?",
+   "options": [
+    "(−∞, −2) ∪ (2, ∞)",
+    "[−2, 2]",
+    "(0, 2)",
+    "(−2, 2)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-25",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "written",
+   "prompt": "Find the range of h: (0, e²] → R, h(x) = 1 − log_{e}(x).",
+   "model_answer": "[−1, ∞)",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-c1",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "written",
+   "prompt": "Let \\(f(x) = \\log_e(2x - 4) + 1\\). State the equation of the asymptote and find the exact \\(x\\)-intercept.",
+   "model_answer": "Asymptote \\(x = 2\\); \\(x\\)-intercept \\(x = 2 + \\dfrac{1}{2e}\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-1",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Evaluate log_{2}(32).",
+   "options": [
+    "16",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-2",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "log_{e}(8) − log_{e}(2) is equal to",
+   "options": [
+    "log_{e}(4)",
+    "log_{e}(8)/log_{e}(2)",
+    "log_{e}(6)",
+    "log_{e}(16)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-3",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Evaluate 2log_{3}(6) − log_{3}(4).",
+   "options": [
+    "2",
+    "log_{3}(8)",
+    "3",
+    "1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-4",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "written",
+   "prompt": "Solve 2e^(3x) − 5 = 9 for x, giving an exact answer.",
+   "model_answer": "x = (1/3)log_{e}(7)",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-5",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve e^(2x) = 7 for x.",
+   "options": [
+    "x = log_{e}(3.5)",
+    "x = ½log_{e}(7)",
+    "x = 2log_{e}(7)",
+    "x = e^(7/2)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-6",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve 3^x = 10 for x.",
+   "options": [
+    "x = 10/3",
+    "x = log_{e}(10/3)",
+    "x = log_{e}(10)/log_{e}(3)",
+    "x = log_{e}(3)/log_{e}(10)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-7",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "written",
+   "prompt": "Solve log_{2}(x) + log_{2}(x + 2) = 3.",
+   "model_answer": "x = 2",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-8",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve log_{2}(x + 3) = 4.",
+   "options": [
+    "x = 5",
+    "x = 13",
+    "x = 16",
+    "x = 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-9",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve log_{e}(x) + log_{e}(x − 3) = log_{e}(10).",
+   "options": [
+    "x = 5 or x = −2",
+    "x = 5 only",
+    "x = −2 only",
+    "x = 10/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-10",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve e^(2x) − 5e^x + 6 = 0.",
+   "options": [
+    "x = 2 or x = 3",
+    "x = log_{e}(6)",
+    "x = −log_{e}(2) or x = −log_{e}(3)",
+    "x = log_{e}(2) or x = log_{e}(3)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-11",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "written",
+   "prompt": "Solve e^x − 6e^(−x) = 1 for x.",
+   "model_answer": "x = log_{e}(3)",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-12",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve e^(2x) − e^x − 12 = 0.",
+   "options": [
+    "x = 4 or x = −3",
+    "x = log_{e}(4) only",
+    "x = log_{e}(3) only",
+    "x = log_{e}(4) or x = log_{e}(−3)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-13",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "For x > 0, e^(3log_{e}(x)) simplifies to",
+   "options": [
+    "x^(1/3)",
+    "e^(3x)",
+    "x³",
+    "3x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-14",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "written",
+   "prompt": "Find the exact value of log_{e}(e²) + log_{e}(1) − 3log_{e}(e^(−1)).",
+   "model_answer": "5",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-15",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Evaluate log_{e}(√e).",
+   "options": [
+    "2",
+    "e/2",
+    "½",
+    "√e"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-16",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "If log_{a}(2) = p and log_{a}(3) = q, then log_{a}(12) equals",
+   "options": [
+    "2pq",
+    "p² + q",
+    "p + 2q",
+    "2p + q"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-17",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "log_{e}(x) − 2log_{e}(y) + log_{e}(z) can be written as",
+   "options": [
+    "log_{e}(xz/y²)",
+    "log_{e}(x/(y²z))",
+    "log_{e}(xz/(2y))",
+    "log_{e}(x − 2y + z)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-18",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "written",
+   "prompt": "Solve 5^(2x) = 3^(x + 1) for x, giving an exact answer and a value correct to three decimal places.",
+   "model_answer": "x = log_{e}(3)/(2log_{e}(5) − log_{e}(3)) = log_{e}(3)/log_{e}(25/3) ≈ 0.518",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-19",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve 2^(x + 1) = 5^x for x.",
+   "options": [
+    "x = log_{e}(2)/log_{e}(2.5)",
+    "x = 1/log_{e}(2.5)",
+    "x = log_{e}(5)/log_{e}(2) − 1",
+    "x = log_{e}(2)/log_{e}(5)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-20",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve log_{e}(2x − 1) = 3.",
+   "options": [
+    "x = (e³ + 1)/2",
+    "x = (e³ − 1)/2",
+    "x = 2",
+    "x = e³/2 + 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-21",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "written",
+   "prompt": "Solve log_{e}(x + 1) − log_{e}(x) = log_{e}(3).",
+   "model_answer": "x = ½",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-22",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve 4^x − 3 × 2^x − 4 = 0.",
+   "options": [
+    "x = log_{2}(3)",
+    "x = 2 or x = 0",
+    "x = 4",
+    "x = 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-23",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "Solve log_{3}(x) = −2.",
+   "options": [
+    "x = −6",
+    "x = 1/9",
+    "x = 9",
+    "x = −9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-24",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "mcq",
+   "prompt": "For x > 0, log_{e}(1/x²) is equal to",
+   "options": [
+    "1/(2log_{e}(x))",
+    "−log_{e}(2x)",
+    "−2log_{e}(x)",
+    "½log_{e}(x)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-25",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "written",
+   "prompt": "Two towns have populations P = 1200e^(0.04t) and Q = 900e^(0.07t), t years from now. Find when the populations are equal, correct to two decimal places.",
+   "model_answer": "t = (100/3)log_{e}(4/3) ≈ 9.59 years",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-2-c1",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Log laws and exponential equations",
+   "type": "written",
+   "prompt": "Solve \\(\\log_2(x) + \\log_2(x - 2) = 3\\).",
+   "model_answer": "\\(x = 4\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-1",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "What is the period of y = 3sin(2x)?",
+   "options": [
+    "π",
+    "2π",
+    "3",
+    "π/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-2",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "What is the amplitude of y = −4cos(x/2) + 1?",
+   "options": [
+    "−4",
+    "5",
+    "2",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-3",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "What is the period of y = tan(3x)?",
+   "options": [
+    "3π",
+    "2π/3",
+    "π/3",
+    "π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-4",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "written",
+   "prompt": "State the amplitude, period and range of y = −2cos(3x) + 1.",
+   "model_answer": "Amplitude 2, period 2π/3, range [−1, 3].",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-5",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "What is the range of y = 2sin(x) − 3?",
+   "options": [
+    "[−2, 2]",
+    "[−5, −1]",
+    "[−3, 2]",
+    "[−5, 1]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-6",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "What is the range of y = 5 − 3cos(2x)?",
+   "options": [
+    "[−3, 3]",
+    "[5, 8]",
+    "[2, 8]",
+    "[−8, −2]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-7",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "written",
+   "prompt": "A function of the form y = a sin(nx) + c, with a > 0 and n > 0, has a maximum of 10, a minimum of 2 and a period of 4. Find a, n and c.",
+   "model_answer": "a = 4, n = π/2, c = 6, so y = 4sin(πx/2) + 6.",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-8",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "What is the period of y = 2cos(πx/4)?",
+   "options": [
+    "8",
+    "4",
+    "π/8",
+    "8π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-9",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "The vertical asymptotes of y = tan(2x) occur at",
+   "options": [
+    "x = π/4 + kπ, k ∈ Z",
+    "x = π/4 + kπ/2, k ∈ Z",
+    "x = kπ/2, k ∈ Z",
+    "x = π/2 + kπ, k ∈ Z"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-10",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "For y = 3sin(x − π/4) + 2, what is the smallest x ≥ 0 at which the maximum occurs?",
+   "options": [
+    "x = 5π/4",
+    "x = 3π/4",
+    "x = π/4",
+    "x = π/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-11",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "written",
+   "prompt": "Find the x-intercepts of f(x) = 2sin(2x) + 1 for x ∈ [0, π].",
+   "model_answer": "x = 7π/12 and x = 11π/12",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-12",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "The water depth at a Port Phillip Bay pier is d(t) = 4 + 1.5cos(πt/6) metres, t hours after midnight. What is the period of the tide?",
+   "options": [
+    "24 hours",
+    "6 hours",
+    "12 hours",
+    "π/6 hours"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-13",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "Using d(t) = 4 + 1.5cos(πt/6) metres for the water depth at a pier, what is the minimum depth?",
+   "options": [
+    "2.5 m",
+    "1.5 m",
+    "4 m",
+    "5.5 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-14",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "written",
+   "prompt": "State the equations of the vertical asymptotes of y = tan(x/2) for x ∈ [−2π, 2π].",
+   "model_answer": "x = −π and x = π",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-15",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "Which function has amplitude 2 and period π?",
+   "options": [
+    "y = sin(2x) + 2",
+    "y = 2sin(2x)",
+    "y = 2sin(x/2)",
+    "y = ½sin(2x)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-16",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "The graph of y = sin(x) is translated π/3 units in the positive x-direction. The rule of the image is",
+   "options": [
+    "y = sin(x) − π/3",
+    "y = sin(x + π/3)",
+    "y = sin(3x − π)",
+    "y = sin(x − π/3)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-17",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "How many solutions does sin(2x) = 0.5 have for x ∈ [0, 2π]?",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-18",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "written",
+   "prompt": "Describe a sequence of transformations that maps y = sin(x) onto y = 3sin(2(x + π/4)) − 1.",
+   "model_answer": "A dilation by factor 3 from the x-axis, a dilation by factor ½ from the y-axis, then a translation of π/4 units in the negative x-direction and 1 unit in the negative y-direction.",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-19",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "The function f(x) = a sin(bx) + c, with a > 0, has a maximum value of 7 and a minimum value of 1. The values of a and c are",
+   "options": [
+    "a = 4, c = 3",
+    "a = 6, c = 1",
+    "a = 3, c = 4",
+    "a = 3, c = 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-20",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "The graph of y = cos(x − π/2) is identical to the graph of",
+   "options": [
+    "y = −cos(x)",
+    "y = cos(x)",
+    "y = −sin(x)",
+    "y = sin(x)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-21",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "written",
+   "prompt": "The temperature in Mildura on a summer day is T(t) = 18 − 6cos(πt/12) °C, t hours after midnight, 0 ≤ t ≤ 24. Find the maximum temperature and when it occurs.",
+   "model_answer": "The maximum is 24°C, at t = 12 (noon).",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-22",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "What is the period of y = 3tan(x/2)?",
+   "options": [
+    "π/2",
+    "6π",
+    "π",
+    "2π"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-3-23",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Circular function graphs and transformations",
+   "type": "mcq",
+   "prompt": "A Ferris wheel ride at a Melbourne festival has height h(t) = 20 − 18cos(πt/10) metres after t minutes. What is the maximum height?",
+   "options": [
+    "38 m",
+    "20 m",
+    "18 m",
+    "2 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

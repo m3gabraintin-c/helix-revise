@@ -1,0 +1,596 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-ad-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2018-mc-q9"
+   ],
+   "basis": "Gradient of a normal needs derivative then negative reciprocal, a two-step MCQ; the tangent-gradient distractor is common."
+  },
+  {
+   "id": "methods12a3-ad-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Tangent equation for a cubic at a given x: differentiate, evaluate, then line form, three marks."
+  },
+  {
+   "id": "methods12a3-ad-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2017-mc-q2"
+   ],
+   "basis": "Stationary points of a cubic plus nature test by sign change, four marks with several linked steps."
+  },
+  {
+   "id": "methods12a3-ad-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Closed-interval extrema need stationary points and endpoints compared; endpoint omission is common."
+  },
+  {
+   "id": "methods12a3-ad-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Open-box optimisation: derive the surface area from the volume constraint, then minimise; several algebra steps."
+  },
+  {
+   "id": "methods12a3-ad-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di",
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Normal line to a parabola at a point: evaluate, differentiate, take negative reciprocal, form the line."
+  },
+  {
+   "id": "methods12a3-ad-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Kinematics via velocity and acceleration with rest times; reads as derivative use in context, four marks."
+  },
+  {
+   "id": "methods12a3-ad-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Profit as revenue minus cost then maximise a quadratic; the profit set-up is the main hurdle."
+  },
+  {
+   "id": "methods12a3-ad-33",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5",
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Show a derivative is always positive so no stationary points; short, but needs a justification."
+  },
+  {
+   "id": "methods12a3-ad-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3d",
+    "methods-2024-mc-q15"
+   ],
+   "basis": "Stationary point of inflection needs recognising a repeated factor and no sign change; students often label a max or min."
+  },
+  {
+   "id": "methods12a3-ad-35",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Maximum height of a downward parabola in an MCQ; the vertex is quick by derivative or symmetry."
+  },
+  {
+   "id": "methods12a3-ad-36",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Instantaneous rate of change of s cubed at s = 3; average-rate confusion is the main error."
+  },
+  {
+   "id": "methods12a3-ad-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Rectangle perimeter minimisation with a fixed area; similar to the open-box skill but shorter."
+  },
+  {
+   "id": "methods12a3-ad-38",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4",
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Maximum temperature on a closed time interval: stationary point plus endpoints; endpoints are often skipped."
+  },
+  {
+   "id": "vce-methods12-ad-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q19",
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Open box from a square sheet: derive the cubic volume and maximise; one mark with answer only, so working is hard to show."
+  },
+  {
+   "id": "methods12a3-an-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Antiderivative of a quadratic with a constant term; the constant of integration and power rule are standard."
+  },
+  {
+   "id": "methods12a3-an-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Antiderivative of a linear derivative then use of f(1) = 5 to find c; two steps."
+  },
+  {
+   "id": "methods12a3-an-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Power rule for x to the fifth; the x to the sixth over 5 distractor is a common slip."
+  },
+  {
+   "id": "methods12a3-an-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Integrate a derivative, use the point to find c, then read the y-intercept; common in this skill."
+  },
+  {
+   "id": "methods12a3-an-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Recognise which function does not differentiate to 2x; mostly a check of the power rule."
+  },
+  {
+   "id": "methods12a3-an-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Antiderivative of a quadratic then constant from f(2) = 9, three marks, standard steps."
+  },
+  {
+   "id": "methods12a3-an-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Velocity to position using the initial condition, then evaluate at t = 3; three marks."
+  },
+  {
+   "id": "methods12a3-an-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Find a from a stationary point, then integrate and fix the constant; four linked steps."
+  },
+  {
+   "id": "methods12a3-an-9",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Antiderivative of a constant is 7x + c; a very routine MCQ."
+  },
+  {
+   "id": "methods12a3-an-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Negative-power integration gives a minus sign and a power of minus one; the 1/x distractor is common."
+  },
+  {
+   "id": "methods12a3-an-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2023-mc-q6"
+   ],
+   "basis": "Fractional-power integration: add one to the power and divide by the new power; many forget to divide."
+  },
+  {
+   "id": "methods12a3-an-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Sum of a linear term and a negative power; both terms integrate with the same rule but the second needs care."
+  },
+  {
+   "id": "methods12a3-an-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Given an antiderivative, differentiate to find the original function; a reverse of the usual skill."
+  },
+  {
+   "id": "methods12a3-an-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Expand the product then integrate term by term; expansion errors drive most wrong options."
+  },
+  {
+   "id": "methods12a3-an-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Conceptual reason for the constant of integration; recall rather than calculation, so weak match to evidence."
+  },
+  {
+   "id": "methods12a3-an-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Integrate 6x squared minus 2 and use f(0) = 3, then evaluate at 2; three steps with arithmetic."
+  },
+  {
+   "id": "methods12a3-an-17",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Integrate, find the vertex of the resulting parabola, and read its minimum; a multi-step MCQ."
+  },
+  {
+   "id": "methods12a3-an-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Position from velocity with an initial condition, then evaluate; sign errors in evaluation are common."
+  },
+  {
+   "id": "methods12a3-an-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Antiderivative of 3x squared then the constant from a point; a standard MCQ."
+  },
+  {
+   "id": "methods12a3-an-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Negative power with coefficient 4 and a constant factor; the sign and halving make it error prone."
+  },
+  {
+   "id": "methods12a3-an-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q4",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Divide each term by x before integrating; the division step is the main hurdle."
+  },
+  {
+   "id": "methods12a3-an-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Integrate a linear derivative, then find the maximum of the resulting quadratic at its turning point."
+  },
+  {
+   "id": "methods12a3-an-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Constant acceleration, so integrate once and substitute t = 3 with a negative initial velocity."
+  },
+  {
+   "id": "methods12a3-an-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Term-by-term antiderivative with +c, two marks; routine."
+  },
+  {
+   "id": "methods12a3-an-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Integrate a quadratic derivative, find c from f(0), then evaluate at x = 3; three steps."
+  },
+  {
+   "id": "methods12a3-an-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Integrate, use the point to find c, then read the y-intercept; standard with a sign-check."
+  },
+  {
+   "id": "methods12a3-an-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Height from velocity with initial height, then greatest height at v = 0; context and several steps."
+  },
+  {
+   "id": "methods12a3-an-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Give two antiderivatives and explain the constant; the explanation is what students often weaken on."
+  },
+  {
+   "id": "methods12a3-an-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Rewrite 2 over x squared as a negative power before integrating; the rewrite is the main hurdle."
+  },
+  {
+   "id": "methods12a3-an-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q4",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Factorise the difference of squares, cancel, then integrate; the cancellation step is key."
+  },
+  {
+   "id": "methods12a3-an-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Find k and c from two points on a curve with dy/dx = kx; simultaneous use of conditions."
+  },
+  {
+   "id": "methods12a3-an-32",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Acceleration to velocity to position with two initial conditions; two integrations, the main load."
+  },
+  {
+   "id": "methods12a3-an-33",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Explain by differentiating F and comparing with f; a short check of the definition."
+  },
+  {
+   "id": "methods12a3-an-34",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2024-mc-q4"
+   ],
+   "basis": "Integrate a cubic and a linear term; the 3x squared distractor and missing divisor are common."
+  },
+  {
+   "id": "methods12a3-an-35",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q5",
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Integrate 8x cubed, use (0, 5), then evaluate at x = 1; standard steps."
+  },
+  {
+   "id": "methods12a3-an-36",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Velocity to position with x(0) = 0, then evaluate at t = 3; a common motion skill."
+  },
+  {
+   "id": "methods12a3-an-37",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Integrate a quadratic derivative, use a negative input at f(-1), and solve for c; sign work."
+  },
+  {
+   "id": "methods12a3-an-38",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Volume from a rate with decimal coefficients and a constant, then evaluate at t = 10; context."
+  },
+  {
+   "id": "vce-methods12-an-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q2",
+    "methods-2019-mc-q5"
+   ],
+   "basis": "Antiderivative of a quadratic derivative with f(1) = 5, one mark with answer only."
+  },
+  {
+   "id": "vce-methods12-challenge-1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2023-mc-q19"
+   ],
+   "basis": "Discriminant condition for two distinct roots with a parameter, and the k not zero exclusion; a known trap."
+  },
+  {
+   "id": "vce-methods12-challenge-2",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Substitute for 2 to the x, solve the quadratic, then reject or keep each root; two solutions needed."
+  },
+  {
+   "id": "vce-methods12-challenge-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6",
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Inverse of a cubic evaluated at 9: solve x cubed = 8, a short step with a clear distractor set."
+  },
+  {
+   "id": "vce-methods12-challenge-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1",
+    "methods-2017-mc-q1"
+   ],
+   "basis": "Range of a transformed cosine, maximum at the minimum of cos; the sign flip is the trap."
+  },
+  {
+   "id": "vce-methods12-challenge-5",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Conditional probability on a reduced sample space of eleven outcomes; the common error is using the full sample space."
+  },
+  {
+   "id": "vce-methods12-challenge-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11",
+    "methods-2019-mc-q17"
+   ],
+   "basis": "Permutations with repeated letters, five letters with two identical; the division by 2 factorial is often missed."
+  }
+ ]
+}

@@ -1,0 +1,793 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "pho-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Where in the cell does photosynthesis happen?",
+   "options": [
+    "Mitochondria",
+    "Chloroplasts",
+    "Nucleus",
+    "Vacuole"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "pho-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Plants as producers are important because they:",
+   "options": [
+    "Make biomass that supplies energy to food chains",
+    "Decompose dead matter",
+    "Eat consumers",
+    "Make carbon dioxide"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "pho-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "written",
+   "prompt": "Give three uses of the glucose made in photosynthesis.",
+   "model_answer": "Respiration; converted to starch for storage; cellulose for cell walls; combined with nitrates to make amino acids/proteins; lipids for storage.",
+   "marks": 1
+  },
+  {
+   "id": "g11-pho-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "What is the word equation for photosynthesis?",
+   "options": [
+    "Carbon dioxide + oxygen → glucose + water",
+    "Glucose + water → carbon dioxide + oxygen",
+    "Glucose + oxygen → carbon dioxide + water",
+    "Carbon dioxide + water → glucose + oxygen"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g11-pho-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Photosynthesis is described as an endothermic reaction because it:",
+   "options": [
+    "Uses oxygen",
+    "Releases heat to the surroundings",
+    "Transfers energy from the environment (light) to the plant",
+    "Only happens at night"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g11-pho-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Where in a plant cell does photosynthesis take place?",
+   "options": [
+    "Mitochondria",
+    "Nucleus",
+    "Chloroplasts",
+    "Vacuole"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g11-pho-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Which substance is used to test a leaf for starch?",
+   "options": [
+    "Iodine solution",
+    "Biuret reagent",
+    "Limewater",
+    "Benedict's solution"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g11-pho-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "mcq",
+   "prompt": "Which is NOT a use of the glucose made in photosynthesis?",
+   "options": [
+    "Making amino acids with nitrate ions",
+    "Making chlorophyll from light",
+    "Respiration",
+    "Making cellulose for cell walls"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g11-pho-6",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "written",
+   "prompt": "Describe how glucose produced in photosynthesis is used or stored by a plant. (4 marks)",
+   "model_answer": "Used in respiration to release energy; converted to starch for storage; converted to cellulose for cell walls; used to make lipids (fats/oils) for storage in seeds; combined with nitrate ions to make amino acids then proteins.",
+   "marks": 4
+  },
+  {
+   "id": "g11-pho-7",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "written",
+   "prompt": "A leaf is dipped in boiling water, then heated in ethanol, then rinsed and iodine added. Explain why the leaf is heated in ethanol. (2 marks)",
+   "model_answer": "Ethanol removes (dissolves) chlorophyll / decolourises the leaf; so the colour change with iodine can be seen clearly.",
+   "marks": 2
+  },
+  {
+   "id": "g11-pho-8",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Photosynthesis",
+   "type": "written",
+   "prompt": "Explain why a variegated leaf, which has green and white areas, only turns blue-black with iodine in the green areas. (3 marks)",
+   "model_answer": "White areas have no chlorophyll / chloroplasts; so no photosynthesis occurs there; so no starch is made; green areas photosynthesise and store starch, giving a blue-black colour.",
+   "marks": 3
+  },
+  {
+   "id": "lim-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "Which is NOT a limiting factor of photosynthesis?",
+   "options": [
+    "Light intensity",
+    "Carbon dioxide concentration",
+    "Temperature",
+    "Oxygen concentration"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "lim-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "Light intensity is inversely proportional to:",
+   "options": [
+    "Distance",
+    "Distance squared",
+    "Temperature",
+    "CO₂"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "lim-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "A lamp is moved from 10 cm to 20 cm from a plant. The light intensity becomes:",
+   "options": [
+    "Half",
+    "A quarter",
+    "Double",
+    "The same"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "lim-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "On a graph of rate vs light intensity, the line levels off because:",
+   "options": [
+    "The plant dies",
+    "Another factor (e.g. CO₂ or temperature) has become limiting",
+    "Light is no longer needed",
+    "Enzymes are denatured"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "lim-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "written",
+   "prompt": "Explain why rate of photosynthesis falls at very high temperatures.",
+   "model_answer": "Enzymes controlling photosynthesis denature, so the active sites change shape and reactions slow.",
+   "marks": 1
+  },
+  {
+   "id": "g11-lim-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "A plant is in bright light and warm conditions but the rate of photosynthesis is low. The most likely limiting factor is:",
+   "options": [
+    "Soil pH",
+    "Oxygen concentration",
+    "Carbon dioxide concentration",
+    "Nitrogen"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g11-lim-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "Why do commercial growers sometimes burn paraffin in greenhouses?",
+   "options": [
+    "To kill pests",
+    "To increase carbon dioxide concentration and heat",
+    "To reduce humidity",
+    "To block excess light"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g11-lim-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "A lamp 20 cm from a plant gives a light intensity of 16 units. What is the intensity at 40 cm?",
+   "options": [
+    "4 units",
+    "32 units",
+    "2 units",
+    "8 units"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g11-lim-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "Which factor does a pondweed bubble-counting experiment usually vary?",
+   "options": [
+    "Colour of the beaker",
+    "Volume of the lab",
+    "Distance of the lamp from the pondweed",
+    "Mass of the pondweed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g11-lim-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "mcq",
+   "prompt": "The rate of photosynthesis increases with temperature up to about 45°C, then falls sharply. The fall is because:",
+   "options": [
+    "Water freezes",
+    "Carbon dioxide runs out",
+    "Enzymes denature",
+    "Chlorophyll turns white"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g11-lim-6",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "written",
+   "prompt": "Describe how you could use a pondweed to investigate the effect of light intensity on the rate of photosynthesis. (4 marks)",
+   "model_answer": "Place pondweed in water in a beaker with a lamp at a measured distance; count bubbles of oxygen released in a set time; repeat at different distances; control temperature (water bath) and CO₂ concentration (sodium hydrogencarbonate); repeat and calculate a mean.",
+   "marks": 4
+  },
+  {
+   "id": "g11-lim-7",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "written",
+   "prompt": "Explain why a graph of photosynthesis rate against CO₂ concentration levels off. (2 marks)",
+   "model_answer": "Another factor (light intensity or temperature) is now limiting; so increasing CO₂ no longer increases the rate.",
+   "marks": 2
+  },
+  {
+   "id": "g11-lim-8",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Limiting factors",
+   "type": "written",
+   "prompt": "A farmer grows tomatoes in a greenhouse. Suggest and explain three ways to increase yield by controlling limiting factors. (3 marks)",
+   "model_answer": "Artificial lighting to increase light intensity / extend day length; heaters to keep temperature near the optimum for enzymes; CO₂ enrichment to increase CO₂ concentration; each increases the rate of photosynthesis so more glucose and biomass.",
+   "marks": 3
+  },
+  {
+   "id": "xyl-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "Xylem vessels transport:",
+   "options": [
+    "Sugars",
+    "Water and mineral ions",
+    "Oxygen only",
+    "Hormones only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "xyl-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "Which feature describes xylem?",
+   "options": [
+    "Living cells with sieve plates",
+    "Dead cells with lignin and no end walls",
+    "Cells with many chloroplasts",
+    "Cells with root hairs"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "xyl-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "How do root hair cells take up mineral ions?",
+   "options": [
+    "Osmosis",
+    "Diffusion only",
+    "Active transport",
+    "Translocation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "xyl-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "written",
+   "prompt": "Explain how root hair cells are adapted for absorbing water.",
+   "model_answer": "Long hair-like extension gives a large surface area; thin cell wall gives short diffusion distance; many mitochondria for active transport of minerals.",
+   "marks": 1
+  },
+  {
+   "id": "g11-xyl-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "Which tissue forms the transport system carrying water up from the roots?",
+   "options": [
+    "Epidermis",
+    "Palisade mesophyll",
+    "Phloem",
+    "Xylem"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g11-xyl-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "What substance strengthens the walls of xylem vessels?",
+   "options": [
+    "Chitin",
+    "Cellulose only",
+    "Lignin",
+    "Starch"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g11-xyl-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "Which is a function of companion cells in the phloem?",
+   "options": [
+    "Provide energy for loading sucrose",
+    "Carry water upwards",
+    "Absorb light",
+    "Store starch only"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g11-xyl-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "Water enters a root hair cell by osmosis because the cell sap has:",
+   "options": [
+    "A lower water potential than the soil",
+    "The same water potential as the soil",
+    "No water",
+    "A higher water potential than the soil"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g11-xyl-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "mcq",
+   "prompt": "Phloem sieve tube cells have few organelles and holes in their end walls. What is the benefit of this?",
+   "options": [
+    "Allows light in",
+    "Increases the size of the nucleus",
+    "Lets sucrose solution flow easily between cells",
+    "Stops water leaving"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g11-xyl-6",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "written",
+   "prompt": "Describe the path taken by water from the soil to the air through a plant. (4 marks)",
+   "model_answer": "Absorbed by osmosis into root hair cells; moves across the root to the xylem; travels up the xylem to the leaf; evaporates from mesophyll cells and diffuses out through the stomata (transpiration).",
+   "marks": 4
+  },
+  {
+   "id": "g11-xyl-7",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "written",
+   "prompt": "Explain why root hair cells have many mitochondria. (2 marks)",
+   "model_answer": "Mineral ions are absorbed by active transport against the concentration gradient; which needs energy from respiration released in mitochondria.",
+   "marks": 2
+  },
+  {
+   "id": "g11-xyl-8",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Xylem, phloem and root hair cells",
+   "type": "written",
+   "prompt": "Explain two ways in which xylem vessels are adapted for their function. (4 marks)",
+   "model_answer": "No end walls between cells so form a continuous hollow tube; allows continuous flow of water; walls thickened with lignin; provide strength and stop vessels collapsing under tension / support the plant; dead cells with no cytoplasm so no obstruction.",
+   "marks": 4
+  },
+  {
+   "id": "trn-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "Transpiration is:",
+   "options": [
+    "The loss of water vapour from leaves",
+    "The movement of sugars",
+    "Absorption of light",
+    "Root growth"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "trn-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "Which conditions increase the rate of transpiration?",
+   "options": [
+    "Cold and humid",
+    "Warm, windy and dry",
+    "Dark and still",
+    "Cold and still"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "trn-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "What controls the opening and closing of stomata?",
+   "options": [
+    "Root hair cells",
+    "Guard cells",
+    "Phloem",
+    "Xylem"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "trn-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "Which apparatus measures water uptake by a shoot?",
+   "options": [
+    "Calorimeter",
+    "Potometer",
+    "Quadrat",
+    "Respirometer"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "trn-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "written",
+   "prompt": "An air bubble in a potometer moves 30 mm in 5 minutes. Calculate the rate of water uptake in mm/min.",
+   "model_answer": "30 ÷ 5 = 6 mm/min",
+   "marks": 1
+  },
+  {
+   "id": "g12-trn-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "Which statement best describes the transpiration stream?",
+   "options": [
+    "Sugars moving from leaves to roots in phloem",
+    "Water moving up xylem from roots to leaves, pulled by evaporation from the leaves",
+    "Oxygen diffusing into the leaf through stomata",
+    "Mineral ions being actively transported into root hairs"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g12-trn-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "Which adaptation of a leaf reduces water loss while still allowing gas exchange?",
+   "options": [
+    "Stomata that can close when water is scarce",
+    "Xylem vessels with no lignin",
+    "A very large number of stomata open at all times",
+    "A thin cuticle on the upper surface"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g12-trn-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "Why do most stomata in a typical leaf lie on the lower surface?",
+   "options": [
+    "Water enters the leaf there",
+    "Sugars leave the leaf there",
+    "To absorb more light",
+    "It is cooler and less exposed to sun and wind, so less water is lost"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g12-trn-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "On a hot, dry, windy day the rate of transpiration is high. Which explains the effect of wind?",
+   "options": [
+    "Wind lowers the temperature so evaporation stops",
+    "Wind closes the stomata",
+    "Wind blows away water vapour near the leaf, keeping the concentration gradient steep",
+    "Wind increases humidity around the leaf"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g12-trn-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "mcq",
+   "prompt": "A potometer is used to compare transpiration in still air and with a fan. Which variable must be kept the same?",
+   "options": [
+    "The speed of the fan",
+    "The species and size of the shoot, and the light and temperature",
+    "The distance the bubble moves",
+    "The time taken for the bubble to move"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g12-trn-6",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "written",
+   "prompt": "Explain how guard cells open and close a stoma. (3 marks)",
+   "model_answer": "Guard cells take in water by osmosis and become turgid; their uneven (thickened inner) walls make them bend apart so the stoma opens; when they lose water they become flaccid and the stoma closes.",
+   "marks": 3
+  },
+  {
+   "id": "g12-trn-7",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "written",
+   "prompt": "In a potometer experiment the bubble moved 42 mm in 6 minutes in the light, and 18 mm in 6 minutes in the dark. Calculate the rate of water uptake in each condition and suggest why they differ. (3 marks)",
+   "model_answer": "Light: 42 ÷ 6 = 7 mm/min; dark: 18 ÷ 6 = 3 mm/min; in the light the stomata are more open (guard cells turgid) so more water vapour is lost by transpiration and more water is taken up.",
+   "marks": 3
+  },
+  {
+   "id": "g12-trn-8",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Transpiration",
+   "type": "written",
+   "prompt": "Give two reasons why transpiration is useful to a plant despite the water lost.",
+   "model_answer": "It brings water up to the leaves for photosynthesis; it carries mineral ions up from the roots; it cools the leaf by evaporation; it keeps cells turgid to support the plant.",
+   "marks": 1
+  },
+  {
+   "id": "tra-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "Translocation is the movement of:",
+   "options": [
+    "Water in xylem",
+    "Sucrose in phloem",
+    "Oxygen through stomata",
+    "Minerals into roots"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "tra-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "Phloem cells have:",
+   "options": [
+    "Lignin walls",
+    "Sieve plates and companion cells",
+    "No cytoplasm",
+    "Root hairs"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "tra-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "Translocation requires energy because:",
+   "options": [
+    "Sucrose is actively loaded into the phloem",
+    "Water evaporates",
+    "Light is absorbed",
+    "It is passive"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "tra-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "written",
+   "prompt": "State two differences between xylem and phloem.",
+   "model_answer": "Xylem carries water and minerals; phloem carries sugars. Xylem moves one way (up); phloem moves both ways. Xylem cells are dead; phloem cells are living.",
+   "marks": 1
+  },
+  {
+   "id": "g12-tra-1",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "Where are sugars made and where are they delivered during translocation?",
+   "options": [
+    "Made in stomata, delivered to the air",
+    "Made in roots, delivered to leaves",
+    "Made in leaves (sources), delivered to growing and storage regions (sinks)",
+    "Made in xylem, delivered to phloem"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g12-tra-2",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "A metabolic poison that stops respiration reduces translocation. This is because:",
+   "options": [
+    "Water cannot enter the xylem",
+    "Active loading of sucrose into phloem needs energy from respiration",
+    "Stomata will not open",
+    "Sieve plates dissolve"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g12-tra-3",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "Which statement about phloem tissue is correct?",
+   "options": [
+    "It is made of living sieve tube cells with companion cells alongside",
+    "It only carries water upwards",
+    "It has no cytoplasm in any of its cells",
+    "It is made of dead cells strengthened with lignin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g12-tra-4",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "A plant stores energy in a potato tuber as starch rather than sucrose. Why is starch better for storage?",
+   "options": [
+    "It is easier to transport",
+    "It contains more nitrogen",
+    "It is soluble and affects osmosis in cells",
+    "It is insoluble and does not change the water potential of the cells"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g12-tra-5",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "mcq",
+   "prompt": "Which is a correct difference between translocation and transpiration?",
+   "options": [
+    "Transpiration needs energy from respiration in companion cells",
+    "Translocation moves water; transpiration moves sugars",
+    "Translocation can move substances in both directions; transpiration moves water upwards only",
+    "Translocation needs no living cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g12-tra-6",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "written",
+   "prompt": "Describe how phloem is adapted for transporting sugars. (3 marks)",
+   "model_answer": "Sieve tubes are living cells with perforated sieve plates between them so sap can flow; few organelles and little cytoplasm leaves space for flow; companion cells with many mitochondria provide energy for active loading.",
+   "marks": 3
+  },
+  {
+   "id": "g12-tra-7",
+   "topic": "Plant Structures and Their Functions",
+   "subtopic": "Translocation",
+   "type": "written",
+   "prompt": "Explain why sugars made in the leaves of a plant in summer are moved to the roots by autumn.",
+   "model_answer": "Sucrose is translocated from the leaves (source) in phloem to the roots (sink); converted to insoluble starch for storage; provides energy for growth next spring.",
+   "marks": 1
+  }
+ ]
+}

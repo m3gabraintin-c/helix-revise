@@ -1,0 +1,751 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics12a1-ccr-25",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A shiny metallised emergency blanket is wrapped around a person suffering from cold exposure mainly to",
+   "options": [
+    "reflect infrared radiation from the body back towards the person",
+    "increase conduction from the body to the air",
+    "absorb the infrared radiation emitted by the body",
+    "allow convection currents to carry energy away"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-26",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A copper rod conducts 12 W between its ends for a given temperature difference. A second rod of the same copper has half the length and twice the cross-sectional area, with the same temperature difference. It conducts at",
+   "options": [
+    "24 W",
+    "6.0 W",
+    "48 W",
+    "12 W"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-27",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "At night a breeze commonly blows from the land towards the sea because",
+   "options": [
+    "the land retains energy longer than the sea, so air over the land rises",
+    "the land cools faster than the sea, so warmer air over the sea rises and cooler air from the land replaces it",
+    "the sea cools faster than the land, so cool sea air is drawn inland",
+    "radiation from the land pushes air seawards"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-ccr-28",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "Radiators in a house are often placed low on a wall, near the floor. Explain how this helps heat the whole room. (2 marks)",
+   "model_answer": "Air next to the radiator is heated, expands and becomes less dense, so it rises [1]; cooler, denser air moves in to replace it, producing a convection current that circulates warm air around the room [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-ccr-29",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "Insulation in a ceiling is made of material with thermal conductivity 0.040 W m⁻¹ K⁻¹. The ceiling has an area of 12 m² and the insulation is 0.10 m thick. Calculate the rate of conduction through the ceiling when the temperature difference across it is 15 K. Use P = kAΔT/L. (3 marks)",
+   "model_answer": "Substitute into P = kAΔT/L [1]; P = 0.040 × 12 × 15 ÷ 0.10 [1]; P = 72 W [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ccr-30",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "Two identical cars are parked in the sun. One is painted matt black and the other is painted white. After an hour the black car is much hotter. Explain why. (2 marks)",
+   "model_answer": "The matt black surface is a good absorber of radiation, so it absorbs most of the radiation from the Sun [1]; the white surface reflects much of the incident radiation, so less energy is absorbed and the white car warms less [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-ccr-31",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "A down jacket is filled with fluffy feathers. Explain why it keeps the wearer warm. (3 marks)",
+   "model_answer": "The feathers trap many small pockets of air [1]; air is a poor conductor, so conduction of energy away from the body is reduced [1]; the pockets are too small for convection currents to form, so the trapped air stays still and convection loss is also reduced [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ccr-32",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "Distinguish between conduction and convection as methods of energy transfer. (2 marks)",
+   "model_answer": "Conduction transfers energy through a material by collisions or vibrations between neighbouring particles, with no overall movement of the material [1]; convection transfers energy by the bulk movement of a fluid, with heated, less dense fluid rising and cooler fluid sinking [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-ccr-33",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "A glass window has thermal conductivity 0.84 W m⁻¹ K⁻¹, an area of 1.5 m² and a thickness of 4.0 mm. Calculate the rate of conduction through the window when the temperature difference between its faces is 6.0 K. Use P = kAΔT/L. (3 marks)",
+   "model_answer": "Convert thickness to metres: L = 4.0 × 10⁻³ m [1]; P = 0.84 × 1.5 × 6.0 ÷ (4.0 × 10⁻³) [1]; P = 1.9 × 10³ W (1890 W) [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ccr-34",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "A person standing beside a campfire feels warm on the side of their body facing the fire, even though they are not above the flames. Explain why this is mainly due to radiation and not convection or conduction. (2 marks)",
+   "model_answer": "Convection currents carry heated air upwards, away from a person standing to the side, and air is a poor conductor [1]; the fire emits infrared radiation in all directions, which travels through the air and is absorbed by the person's skin [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-ccr-35",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "The fins on the back of a refrigerator are painted matt black and have a large surface area. Explain how these features help the refrigerator lose energy to the room. (3 marks)",
+   "model_answer": "A large surface area increases the area in contact with the air, so more energy is transferred by conduction to the air and convection [1]; matt black surfaces are good emitters of radiation, so more energy is radiated away [1]; warmed air near the fins rises and is replaced by cooler air, which maintains a convection current [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-ccr-36",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "written",
+   "prompt": "A metal spoon left in a bowl of hot soup soon feels hot at the handle, but a wooden spoon does not. Explain this difference. (2 marks)",
+   "model_answer": "Metal is a good thermal conductor, so energy is rapidly conducted along the spoon (by free electrons and vibrations) to the handle [1]; wood is a poor conductor, so energy travels along it very slowly and the handle stays cool [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-physics12-cc-c1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Conduction, convection and radiation",
+   "type": "mcq",
+   "prompt": "A vacuum flask keeps drinks hot mainly because:",
+   "options": [
+    "The vacuum stops conduction and convection, and the silvered walls reduce radiation",
+    "The vacuum stops radiation only, and the glass walls stop conduction",
+    "The glass is a good conductor, so heat spreads evenly and stays in",
+    "Convection currents in the vacuum carry heat back into the drink"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "The surface of the Sun has a temperature of about 5800 K. Using Wien's law with constant 2.898 × 10⁻³ m K, the peak wavelength of its radiation is closest to",
+   "options": [
+    "50 nm",
+    "500 nm",
+    "2.00 µm",
+    "5.00 µm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-2",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "As the temperature of a hot object (blackbody) increases, which of the following is true?",
+   "options": [
+    "The peak wavelength and total emitted power both increase",
+    "The peak wavelength does not change but total emitted power increases",
+    "The peak wavelength increases and total emitted power decreases",
+    "The peak wavelength decreases and total emitted power increases"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-3",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "The human body has a surface temperature of about 310 K. The peak of its thermal radiation lies in the",
+   "options": [
+    "ultraviolet region",
+    "visible region",
+    "infrared region",
+    "microwave region"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-4",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "Star A has a peak emission wavelength of 400 nm and star B has a peak emission wavelength of 800 nm. Assuming both behave as blackbodies, the surface temperature of star A compared with star B is",
+   "options": [
+    "the same",
+    "half as great",
+    "twice as great",
+    "four times as great"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-5",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "Two identical cups of hot coffee at 90 °C, one with a matte black surface and one with a shiny silver surface, are left in a room. Which statement is most likely correct about radiation from the cups?",
+   "options": [
+    "The matte black cup radiates more energy per second",
+    "Both radiate the same energy because they are at the same temperature",
+    "Neither cup radiates energy",
+    "The silver cup radiates more energy per second"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-6",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "The filament of a lamp has a peak emission wavelength of 1.45 µm. (a) Use Wien's law (constant 2.898 × 10⁻³ m K) to calculate the filament temperature. (b) In which region of the electromagnetic spectrum is the peak, and what does this suggest about the efficiency of the lamp for lighting? (3 marks)",
+   "model_answer": "(a) T = 2.898 × 10⁻³ / 1.45 × 10⁻⁶ = 2.00 × 10³ K; (b) peak lies in the infrared; most energy emitted is infrared, not visible, so the lamp is inefficient as a light source.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-7",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "The Earth has an average surface temperature of about 288 K. Calculate the peak wavelength of the radiation it emits and name the region of the spectrum. (constant 2.898 × 10⁻³ m K) (3 marks)",
+   "model_answer": "λmax = 2.898 × 10⁻³ / 288 (1); = 1.01 × 10⁻⁵ m, or about 10 µm (1); this is in the infrared region (1).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-8",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "Describe how the graph of intensity versus wavelength for a blackbody radiator changes when its temperature is increased. (3 marks)",
+   "model_answer": "The graph is a continuous curve with a single peak; as temperature increases the peak moves to a shorter wavelength; the intensity is greater at all wavelengths so the area under the curve (total power emitted) increases.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-9",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "Which statement correctly expresses Wien's law for a blackbody radiator?",
+   "options": [
+    "The product of the peak wavelength and the absolute temperature is constant",
+    "The peak wavelength is directly proportional to the absolute temperature",
+    "The peak wavelength is proportional to the square of the absolute temperature",
+    "The peak wavelength is independent of the absolute temperature"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-10",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "A tungsten-halogen lamp has a filament at 3000 K. Using Wien's law (constant 2.898 × 10⁻³ m K), its peak wavelength is closest to",
+   "options": [
+    "97 nm",
+    "970 nm",
+    "9.7 µm",
+    "97 µm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-11",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "A cooling object has its peak thermal emission at a wavelength of 10 µm. Using Wien's law (constant 2.898 × 10⁻³ m K), its temperature is closest to",
+   "options": [
+    "29 K",
+    "100 K",
+    "290 K",
+    "2900 K"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-12",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "A metal block is heated from 27 °C to 327 °C. Its peak emission wavelength will",
+   "options": [
+    "decrease by a factor of about 12",
+    "double",
+    "stay the same",
+    "halve"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-13",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "Two stars are observed, one appearing blue and one appearing red. Assuming both behave as blackbodies, which statement is correct?",
+   "options": [
+    "The blue star is hotter because its peak wavelength is shorter",
+    "The red star is hotter because its peak wavelength is longer",
+    "The stars have the same temperature but different sizes",
+    "The stars must have the same peak wavelength"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-14",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "Which statement about thermal radiation is correct?",
+   "options": [
+    "It is emitted only by objects hotter than 100 °C",
+    "It is emitted by all objects with a temperature above absolute zero",
+    "It is emitted only by objects that glow visibly",
+    "It is emitted only by objects in contact with air"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-15",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "Energy from the Sun reaches the Earth across the vacuum of space by",
+   "options": [
+    "conduction through the solar wind",
+    "convection currents in space",
+    "electromagnetic radiation",
+    "sound waves"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-16",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "An ideal blackbody is best described as an object that",
+   "options": [
+    "reflects all incident radiation and emits none",
+    "emits radiation only in the visible region",
+    "is always black in colour at every temperature",
+    "absorbs all incident radiation and emits the maximum possible thermal radiation for its temperature"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-17",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "On a hot sunny day, a person wearing a white shirt tends to feel cooler than a person wearing a black shirt. This is mainly because the white shirt",
+   "options": [
+    "reflects more of the incident radiation and absorbs less",
+    "absorbs more radiation and emits it all away",
+    "emits no thermal radiation",
+    "is a better conductor of heat"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-18",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "The inner walls of a vacuum flask are silvered. This reduces heat transfer mainly because the shiny surface",
+   "options": [
+    "prevents conduction through the glass",
+    "is a poor emitter and a good reflector of thermal radiation",
+    "increases convection inside the flask",
+    "absorbs radiation and stores it"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-19",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "A cup of tea has cooled until its temperature equals that of the surrounding room. Which statement is correct?",
+   "options": [
+    "The cup has stopped emitting thermal radiation",
+    "The cup emits radiation but absorbs none",
+    "The cup emits and absorbs radiation at the same rate",
+    "The cup absorbs radiation but emits none"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-20",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "A hot star has its peak emission at 290 nm. Using Wien's law (constant 2.898 × 10⁻³ m K), its surface temperature is closest to",
+   "options": [
+    "1.0 × 10² K",
+    "1.0 × 10³ K",
+    "1.0 × 10⁵ K",
+    "1.0 × 10⁴ K"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-21",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "Object X is at 300 K and object Y is at 900 K. Both behave as blackbodies. The ratio of the peak wavelength of X to the peak wavelength of Y is",
+   "options": [
+    "3",
+    "1/3",
+    "9",
+    "1/9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-22",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "The element of an electric stove at about 1000 K glows dull red. Using Wien's law (constant 2.898 × 10⁻³ m K), the peak of its emitted radiation is in the",
+   "options": [
+    "visible region, in the red",
+    "infrared region",
+    "ultraviolet region",
+    "X-ray region"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-23",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "The cosmic microwave background has a blackbody spectrum corresponding to a temperature of about 2.7 K. Its peak wavelength (constant 2.898 × 10⁻³ m K) is closest to",
+   "options": [
+    "1.1 µm",
+    "11 µm",
+    "1.1 mm",
+    "11 mm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-24",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "Solar hot water collector plates are painted matte black because a matte black surface",
+   "options": [
+    "reflects most of the Sun's radiation",
+    "emits no radiation of its own",
+    "is a good insulator",
+    "is a good absorber of radiation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-25",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "A pottery kiln wall is at 127 °C. Using Wien's law (constant 2.898 × 10⁻³ m K), the peak wavelength of the radiation it emits is closest to",
+   "options": [
+    "7.2 µm",
+    "23 µm",
+    "2.3 µm",
+    "0.72 µm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-26",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "On a graph of intensity versus wavelength for a blackbody, the area under the curve represents the",
+   "options": [
+    "peak wavelength",
+    "temperature of the object in kelvin",
+    "total power emitted per unit area",
+    "range of visible wavelengths emitted"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-wien-27",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "A star has a peak emission wavelength of 450 nm. Using Wien's law (constant 2.898 × 10⁻³ m K), calculate its surface temperature. (2 marks)",
+   "model_answer": "T = 2.898 × 10⁻³ / 4.50 × 10⁻⁷ [1]; T = 6.44 × 10³ K [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-wien-28",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "A metal sphere is heated from 800 K to 1600 K. State how the peak wavelength of its emitted radiation changes and describe the effect on the proportion of its radiation that is visible. (2 marks)",
+   "model_answer": "The peak wavelength halves because it is inversely proportional to the absolute temperature [1]; the peak moves towards the visible region so a greater proportion of the emitted radiation is visible and the sphere glows brighter [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-wien-29",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "A furnace operates at 1500 K and a nearby metal bench is at 300 K. Calculate the peak wavelength emitted by each and compare them. (constant 2.898 × 10⁻³ m K) (3 marks)",
+   "model_answer": "Furnace: λmax = 2.898 × 10⁻³ / 1500 = 1.93 × 10⁻⁶ m [1]; bench: λmax = 2.898 × 10⁻³ / 300 = 9.66 × 10⁻⁶ m [1]; the hotter furnace has a peak wavelength five times shorter than the bench [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-30",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "Explain why energy from the Sun can reach the Earth by radiation but not by conduction or convection. (2 marks)",
+   "model_answer": "Conduction and convection require a medium (particles) to carry the energy, and space between the Sun and Earth is almost a vacuum [1]; radiation is electromagnetic waves, which can travel through a vacuum without a medium [1].",
+   "marks": 2
+  },
+  {
+   "id": "physics12a1-wien-31",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "A dark-painted car and a white car are parked in the sun. Explain why the interior of the dark car heats up faster during the day, and why the dark car also loses energy by radiation more quickly at night. (3 marks)",
+   "model_answer": "A dark surface is a good absorber so it absorbs more of the Sun's incident radiation than the white surface [1]; good absorbers are also good emitters, so the dark surface has a higher emissivity [1]; therefore at night the dark car radiates more energy per second and cools faster [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-32",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "A vacuum flask has double glass walls with the space between them evacuated and the inner surfaces silvered. Explain how these features keep the contents hot. (3 marks)",
+   "model_answer": "The vacuum between the walls prevents conduction and convection across the gap [1]; the silvered surfaces are poor emitters of thermal radiation [1]; they also reflect radiation back towards the hot contents, so little energy is lost by radiation [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-33",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "Betelgeuse has a surface temperature of about 3500 K and Rigel about 12 000 K. Calculate the peak wavelength of each (constant 2.898 × 10⁻³ m K) and use your results to explain why Betelgeuse appears red while Rigel appears blue-white. (4 marks)",
+   "model_answer": "Betelgeuse: λmax = 2.898 × 10⁻³ / 3500 = 8.28 × 10⁻⁷ m [1]; Rigel: λmax = 2.898 × 10⁻³ / 12 000 = 2.42 × 10⁻⁷ m [1]; Betelgeuse's peak is in the infrared with its visible output strongest at the red end, so it appears red [1]; Rigel's peak is in the ultraviolet with strong output at the blue end of the visible, so it appears blue-white [1].",
+   "marks": 4
+  },
+  {
+   "id": "physics12a1-wien-34",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "The spectrum of a blackbody has its peak at 1.2 µm. (a) Calculate its temperature (constant 2.898 × 10⁻³ m K). (b) The temperature is then raised by 1000 K. Calculate the new peak wavelength. (3 marks)",
+   "model_answer": "(a) T = 2.898 × 10⁻³ / 1.2 × 10⁻⁶ = 2.42 × 10³ K [1]; (b) new temperature = 3.42 × 10³ K [1]; λmax = 2.898 × 10⁻³ / 3415 = 8.5 × 10⁻⁷ m [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-35",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "Calculate the peak wavelength of the thermal radiation emitted by boiling water at 100 °C (constant 2.898 × 10⁻³ m K) and state the region of the electromagnetic spectrum in which it lies. (3 marks)",
+   "model_answer": "T = 100 + 273 = 373 K [1]; λmax = 2.898 × 10⁻³ / 373 = 7.77 × 10⁻⁶ m [1]; this is in the infrared region [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-36",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "Define a blackbody and explain why a small hole in the wall of a closed, hollow cavity behaves very nearly like one. (3 marks)",
+   "model_answer": "A blackbody is an ideal object that absorbs all radiation incident on it and emits the maximum possible thermal radiation at its temperature [1]; radiation entering the small hole is reflected many times inside the cavity and is almost completely absorbed, so almost none escapes [1]; the radiation leaving the hole has a spectrum that depends only on the cavity temperature [1].",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-wien-37",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "written",
+   "prompt": "A thermal imaging camera views a cup of tea at 80 °C in a room at 20 °C. Calculate the peak wavelength emitted by the tea (constant 2.898 × 10⁻³ m K) and explain why the cup appears brighter in the image than the room. (4 marks)",
+   "model_answer": "T = 80 + 273 = 353 K [1]; λmax = 2.898 × 10⁻³ / 353 = 8.21 × 10⁻⁶ m, in the infrared [1]; the hotter tea emits more infrared radiation per second than its surroundings [1]; the camera detects this greater intensity so the cup appears brighter [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-physics12-tw-c1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Thermal radiation and Wien's law",
+   "type": "mcq",
+   "prompt": "A star's emission peaks at 500 nm. Using λ(max)T = 2.9 × 10⁻³ m K, its surface temperature is about:",
+   "options": [
+    "5800 K",
+    "580 K",
+    "1.5 × 10⁻⁹ K",
+    "58 000 K"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-1",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Which of the following is a greenhouse gas?",
+   "options": [
+    "methane, CH₄",
+    "argon, Ar",
+    "nitrogen, N₂",
+    "oxygen, O₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-2",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Which statement best describes the natural greenhouse effect?",
+   "options": [
+    "Greenhouse gases absorb visible light from the Sun and reflect it back to space",
+    "Greenhouse gases absorb infrared radiation emitted by the Earth and re-emit it in all directions, some returning to the surface",
+    "Greenhouse gases block all radiation from escaping the atmosphere",
+    "Greenhouse gases trap warm air near the ground and stop convection"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-3",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "The enhanced greenhouse effect is the",
+   "options": [
+    "cooling caused by volcanic eruptions",
+    "variation in solar output over 11-year cycles",
+    "natural warming caused by water vapour in the atmosphere",
+    "additional warming caused by increased concentrations of greenhouse gases from human activity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-4",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "As Arctic sea ice melts, the Earth's albedo in that region decreases. The most likely consequence is",
+   "options": [
+    "more sunlight absorbed, which warms the region further (a positive feedback)",
+    "no change in the energy absorbed",
+    "greater cloud formation that cancels the effect entirely",
+    "more sunlight reflected, which cools the region"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-5",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "If the average rate at which the Earth absorbs solar energy exceeds the average rate at which it radiates energy to space, the Earth's average temperature will",
+   "options": [
+    "fall to absolute zero",
+    "decrease until the rates are equal",
+    "increase until the rates are equal again",
+    "remain unchanged"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a1-gh-6",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "Distinguish between the natural greenhouse effect and the enhanced greenhouse effect, and state why the natural effect is important to life on Earth. (3 marks)",
+   "model_answer": "Natural greenhouse effect: warming from greenhouse gases that occur naturally in the atmosphere (e.g. H₂O, CO₂, CH₄); enhanced: additional warming due to increased greenhouse gas concentrations from human activity such as fossil fuel combustion; the natural effect keeps the Earth's average surface temperature at about 288 K (15 °C) rather than about 255 K (−18 °C), allowing liquid water.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-gh-7",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "Explain two ways global warming leads to a rise in sea level. (3 marks)",
+   "model_answer": "Thermal expansion: as the oceans warm, the water expands, increasing its volume; melting of land-based ice (glaciers and ice sheets, e.g. Greenland and Antarctica) adds water to the oceans; floating sea ice contributes little because it already displaces its own mass of water (any two, with explanation).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-gh-8",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "written",
+   "prompt": "The Sun's radiation peaks at about 500 nm, whereas the Earth's emitted radiation peaks at about 10 µm. Explain how this difference helps account for the greenhouse effect. (3 marks)",
+   "model_answer": "Sunlight is mostly visible and passes through the atmosphere largely unabsorbed to heat the surface; the Earth, at a much lower temperature, emits at longer wavelengths (infrared, by Wien's law); greenhouse gases absorb infrared strongly, trapping energy and re-emitting some back to the surface.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a1-gh-9",
+   "topic": "Unit 1: Thermal physics",
+   "subtopic": "Climate and the enhanced greenhouse effect",
+   "type": "mcq",
+   "prompt": "Which gas makes the largest contribution to the natural greenhouse effect?",
+   "options": [
+    "water vapour, H₂O",
+    "carbon dioxide, CO₂",
+    "methane, CH₄",
+    "ozone, O₃"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

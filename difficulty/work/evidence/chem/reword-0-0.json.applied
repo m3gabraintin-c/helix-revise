@@ -1,0 +1,132 @@
+{
+ "patches": {
+  "chem-2023-mc-Q1": {
+   "skill": "Recognising glucose oxidation during cellular respiration as an energy-releasing process."
+  },
+  "chem-2023-mc-Q2": {
+   "skill": "Comparing the energy outputs of fuel cells and galvanic cells."
+  },
+  "chem-2023-mc-Q3": {
+   "skill": "Relating C=C double bond count to how fatty acid chains pack and their melting behaviour."
+  },
+  "chem-2023-mc-Q4": {
+   "skill": "Judging how electrode polarity behaves in galvanic versus electrolytic cells."
+  },
+  "chem-2023-mc-Q6": {
+   "skill": "Assessing whether retention-time comparison supports qualitative identification in HPLC."
+  },
+  "chem-2023-mc-Q7": {
+   "skill": "Weighing environmental drawbacks of large-scale biofuel production."
+  },
+  "chem-2023-mc-Q8": {
+   "skill": "Interpreting the size of an equilibrium constant for ammonia synthesis."
+  },
+  "chem-2023-mc-Q9": {
+   "skill": "Composition of coal seam gas and its main hydrocarbon component."
+  },
+  "chem-2023-mc-Q10": {
+   "skill": "Linking an equilibrium expression's value to product versus reactant proportions."
+  },
+  "chem-2023-mc-Q11": {
+   "skill": "Defining reaction rate in terms of change in amount per unit time."
+  },
+  "chem-2023-mc-Q13": {
+   "skill": "Terminology for geometric isomers of unsaturated compounds containing C=C bonds."
+  },
+  "chem-2023-mc-Q14": {
+   "skill": "Effect of raising temperature on forward and reverse rates at equilibrium."
+  },
+  "chem-2023-mc-Q15": {
+   "skill": "Energy transformations in a petrol-powered drone."
+  },
+  "chem-2023-mc-Q17": {
+   "skill": "Calculating usable energy from a power station's stated efficiency."
+  },
+  "chem-2023-mc-Q18": {
+   "skill": "Reading a concentration from a calibration curve for diluted folic acid."
+  },
+  "chem-2023-mc-Q19": {
+   "skill": "Locating the double bond position in omega-6 fatty acids."
+  },
+  "chem-2023-mc-Q20": {
+   "skill": "Item where every response received the mark, so no single key applies."
+  },
+  "chem-2023-mc-Q21": {
+   "skill": "Causes of protein denaturation beyond temperature and pH changes."
+  },
+  "chem-2023-mc-Q24": {
+   "skill": "Writing half-equations for a propanol and oxygen fuel cell with acidic electrolyte."
+  },
+  "chem-2023-mc-Q26": {
+   "skill": "Identifying independent variables in an experimental investigation design."
+  },
+  "chem-2023-mc-Q27": {
+   "skill": "Relationship between biodiesel flow rate and viscosity."
+  },
+  "chem-2023-mc-Q28": {
+   "skill": "Applying standard half-cell potential data to a given electrochemical cell."
+  },
+  "chem-2023-mc-Q29": {
+   "skill": "Mechanism by which molecules become ionised in mass spectrometry."
+  },
+  "chem-2023-mc-Q30": {
+   "skill": "Placing peroxide and iron ion species on the electrochemical series."
+  },
+  "chem-2023-wr-Q1a": {
+   "skill": "Marking decision made when a question's wording contained flawed information."
+  },
+  "chem-2023-wr-Q1b": {
+   "skill": "Stating one of two acceptable points for this part."
+  },
+  "chem-2023-wr-Q1d": {
+   "skill": "Rebuilding a triglyceride's structure from its glycerol and fatty acid parts.",
+   "examiner_note": "Many students struggled to rebuild this triglyceride from its parts."
+  },
+  "chem-2023-wr-Q1e": {
+   "skill": "Explaining a polarity-based link between two substances in a mixture."
+  },
+  "chem-2023-wr-Q1fi": {
+   "skill": "Writing a reduction half-equation for oxygen in an alkaline electrolyte.",
+   "examiner_note": "A demanding item that many students found hard, showing trouble with redox interpretation."
+  },
+  "chem-2023-wr-Q1fii": {
+   "skill": "Design features that could improve a cathode's performance in a fuel cell."
+  },
+  "chem-2023-wr-Q1g": {
+   "skill": "Comparing fuel cell efficiency with direct combustion and giving the reason."
+  },
+  "chem-2023-wr-Q1h": {
+   "skill": "Giving a justified reason for a fuel property and linking it to a fuel cell application.",
+   "examiner_note": "Many responses gave a property but did not connect it to its practical effect."
+  },
+  "chem-2023-wr-Q2bi": {
+   "skill": "Describing what the glycaemic index measures about carbohydrate foods."
+  },
+  "chem-2023-wr-Q2bii": {
+   "skill": "Products formed when lactose is broken down by hydrolysis.",
+   "examiner_note": "A common misconception was that lactose hydrolysis gives two glucose units."
+  },
+  "chem-2023-wr-Q2cii": {
+   "skill": "Where partial charges are placed in a molecular structure.",
+   "examiner_note": "Credit was withheld when the charge was attached to hydrogen atoms in the structure."
+  },
+  "chem-2023-wr-Q2ciii": {
+   "skill": "Stating two valid features from a biochemical structure question."
+  },
+  "chem-2023-wr-Q2civ": {
+   "skill": "Identifying the chiral centre in the amino acid proline."
+  },
+  "chem-2023-wr-Q2cv": {
+   "skill": "Effect of using the wrong optical isomer on enzyme structure and function.",
+   "examiner_note": "Full credit required linking a wrong isomer to altered enzyme shape and function."
+  },
+  "chem-2023-wr-Q3ai": {
+   "skill": "Reporting a heat of combustion value per gram with correct units.",
+   "examiner_note": "Common unit errors, such as a kJ per gram form, were not credited."
+  },
+  "chem-2023-wr-Q3aii": {
+   "skill": "Writing a balanced thermochemical equation with enthalpy change per mole of fuel.",
+   "examiner_note": "Well answered overall; some used a per-gram enthalpy value, which does not fit a thermochemical equation."
+  }
+ }
+}

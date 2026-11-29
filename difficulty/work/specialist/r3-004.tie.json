@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "id": "specialist-3-2-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "One-step identity cosec^2 - cot^2 = 1. Distractors sec^2x and -1 are plausible slips. Trig identity simplification scored 80% on the same skill type (written, 1 mark), so 80 sits between the two judges."
+  },
+  {
+   "id": "specialist-3-2-21",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "cot(3pi/4) = -1 needs the reference angle and quadrant II sign. The sign slip gives distractor 1; no matching statistic, so judge B (65) holds over judge A (50) for a 4-option MCQ."
+  },
+  {
+   "id": "specialist-3-2-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "sin x sec x = tan x is a direct two-step quotient identity. Distractor 1 (confusing sec with cosec) is the main trap. Same skill type scored 80% (1 mark), so judge B (82) is closer than judge A (65)."
+  },
+  {
+   "id": "specialist-3-3-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-6"
+   ],
+   "basis": "Two exact inverse-tan values (pi/3 - pi/4 = pi/12) plus subtraction. Addition error gives 5pi/12, a plausible distractor. The inverse-trig evidence (40%, 3 marks) is a weaker match, so the rating lands between the judges at 50 (3 stars)."
+  },
+  {
+   "id": "specialist-3-4-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Needs Pythagoras for cos x = -4/5, then cos 2x = 7/25. cos 2x does not depend on the sign of cos x. Double-angle use scored 70% on 2 marks; the one-step MCQ with a fraction calculation puts it slightly below that. Judge B (65) holds over judge A (50)."
+  },
+  {
+   "id": "specialist-3-4-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Direct recognition of cos^2 - sin^2 as cos 2 theta with theta = 3x. Distractors cos 9x and 1 catch angle-addition and identity-mix-up errors. Double-angle use scored 70% on 2 marks, and this is a simpler single-step form, so judge B (75) holds over judge A (60)."
+  }
+ ]
+}

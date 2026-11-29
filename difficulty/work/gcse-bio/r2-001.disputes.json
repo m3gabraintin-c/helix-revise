@@ -1,0 +1,107 @@
+{
+ "batch": "difficulty/batches/gcse-bio/r2-001.json",
+ "disputes": [
+  {
+   "id": "gcse-bio-aerobic-and-anaerobic-respiration-c1",
+   "a": {
+    "id": "gcse-bio-aerobic-and-anaerobic-respiration-c1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reasoned GCSE Higher estimate with no pack statistic, judged on steps, distractors and recall demand."
+   },
+   "b": {
+    "id": "gcse-bio-aerobic-and-anaerobic-respiration-c1",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Oxygen debt explanation; the lactic acid distractor is close and tests a common misconception."
+   }
+  },
+  {
+   "id": "gcse-bio-conservation-and-biodiversity-c1",
+   "a": {
+    "id": "gcse-bio-conservation-and-biodiversity-c1",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reasoned GCSE Higher estimate with no pack statistic, judged on steps, distractors and recall demand."
+   },
+   "b": {
+    "id": "gcse-bio-conservation-and-biodiversity-c1",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Seed banks store genetic diversity; clear purpose with one strong distractor."
+   }
+  },
+  {
+   "id": "gcse-bio-cp-osmosis-in-potato-c1",
+   "a": {
+    "id": "gcse-bio-cp-osmosis-in-potato-c1",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reasoned GCSE Higher estimate with no pack statistic, judged on steps, distractors and recall demand."
+   },
+   "b": {
+    "id": "gcse-bio-cp-osmosis-in-potato-c1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Blotting removes surface solution; a common practical misconception is the mass of water inside."
+   }
+  },
+  {
+   "id": "gcse-bio-cp-calorimetry-c1",
+   "a": {
+    "id": "gcse-bio-cp-calorimetry-c1",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reasoned GCSE Higher estimate with no pack statistic, judged on steps, distractors and recall demand."
+   },
+   "b": {
+    "id": "gcse-bio-cp-calorimetry-c1",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two improvements in calorimetry, written; partial credit expected."
+   }
+  },
+  {
+   "id": "gcse-bio-cp-sampling-with-quadrats-c1",
+   "a": {
+    "id": "gcse-bio-cp-sampling-with-quadrats-c1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reasoned GCSE Higher estimate with no pack statistic, judged on steps, distractors and recall demand."
+   },
+   "b": {
+    "id": "gcse-bio-cp-sampling-with-quadrats-c1",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Transect for a gradient is standard practical design; the other options are clearly weaker."
+   }
+  },
+  {
+   "id": "gcse-bio-challenge-9",
+   "a": {
+    "id": "gcse-bio-challenge-9",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Reasoned GCSE Higher estimate with no pack statistic, judged on steps, distractors and recall demand."
+   },
+   "b": {
+    "id": "gcse-bio-challenge-9",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Limiting factor concept applied to light; standard reasoning."
+   }
+  }
+ ]
+}

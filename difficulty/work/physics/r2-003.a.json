@@ -1,0 +1,514 @@
+{
+ "items": [
+  {
+   "id": "physics-2-3-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3ci"
+   ],
+   "basis": "Deflection direction by the right-hand rule; the verified 2020-e1-Q3ci item (mean 0.4/1) has extra crossed-field conditions, so this plain version is easier."
+  },
+  {
+   "id": "physics-2-3-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "One-step r = mv/qB substitution with powers of ten; radius-in-field item 2020-mc-Q4 (58%) covers the same area."
+  },
+  {
+   "id": "physics-2-4-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the facility location; no verified statistic."
+  },
+  {
+   "id": "physics-2-4-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual purpose of bending magnets; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the RF cavity role; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of why synchrotron radiation is emitted; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electron gun acceleration by an electric field; recall-level, no matching statistic."
+  },
+  {
+   "id": "physics-2-4-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "One-step qV energy calculation with a kV prefix trap; voltage-to-energy item 2020-e1-Q3b (mean 1.5/2) is multi-step."
+  },
+  {
+   "id": "physics-2-4-7",
+   "p": 63,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Same skill and MCQ format (magnetic force does no work, speed unchanged); verified 2020-mc-Q3 is 63%."
+  },
+  {
+   "id": "physics-2-4-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q3"
+   ],
+   "basis": "Electric force does work along the field; same charged-particle force area as 2020-mc-Q3 (63%) but a different skill."
+  },
+  {
+   "id": "physics-2-4-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Booster field must rise with speed to hold the radius; inverse of the radius-speed scaling in 2020-mc-Q4 (58%)."
+  },
+  {
+   "id": "physics-2-4-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the linac's role with obviously wrong distractors; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q3b"
+   ],
+   "basis": "Two-step: speed from 100 V, then radius in a field; multi-step item 2020-e1-Q3b (mean 75%) with close MCQ distractors."
+  },
+  {
+   "id": "physics-2-4-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Radius proportional to mass at fixed speed and charge; scaling item 2020-mc-Q4 (58%) covers the same reasoning area."
+  },
+  {
+   "id": "physics-2-4-13",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a common synchrotron application; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Square-root proportionality of speed to voltage; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lap time from circumference and c, with power-of-ten distractors; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Kinetic energy from qV with charge 2e and kV conversion; KE unit-conversion item 2021-e1-Q8b (mean 45%)."
+  },
+  {
+   "id": "physics-2-4-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q3"
+   ],
+   "basis": "Parallel velocity component is unchanged between plates; same field-between-plates setting as 2021-mc-Q3 (56%) but a different skill."
+  },
+  {
+   "id": "physics-2-4-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q3"
+   ],
+   "basis": "Circulation direction using the right-hand rule; polarity item 2022-mc-Q3 (83%) uses the same rule, but the negative charge makes this harder."
+  },
+  {
+   "id": "physics-2-4-19",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Five-part written outline of accelerator components; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-20",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain synchrotron radiation and the need to supply energy; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Speed from qV = 1/2 mv^2; energy-to-speed item 2021-e1-Q9a (mean 65%) is in a different setting."
+  },
+  {
+   "id": "physics-2-4-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "One-step r = mv/qB with several significant figures; radius-in-field item 2020-mc-Q4 (58%)."
+  },
+  {
+   "id": "physics-2-4-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Ratio of radii for ions of different mass; r proportional to m, scaling item 2020-mc-Q4 (58%)."
+  },
+  {
+   "id": "physics-2-4-24",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vacuum explanation: gas collisions scatter electrons; no matching statistic."
+  },
+  {
+   "id": "physics-2-4-25",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-e1-Q5b"
+   ],
+   "basis": "Same skill (electron acceleration from the electric force between plates), written format; verified 2021-e1-Q5b mean 1.6/3 (53%)."
+  },
+  {
+   "id": "physics-2-4-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Two-part kinetic energy and speed from 5000 V; KE unit-conversion item 2021-e1-Q8b (mean 45%)."
+  },
+  {
+   "id": "physics-3-1-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "One-step F = ma after a kinematic step; numerical mechanics MCQ 2022-mc-Q8 (72%)."
+  },
+  {
+   "id": "physics-3-1-2",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q7",
+    "physics-2022-mc-Q9"
+   ],
+   "basis": "Same skill (Newton's third law pair) and MCQ format; verified 2022-mc-Q7 is 47% and 2022-mc-Q9 is 52%."
+  },
+  {
+   "id": "physics-3-1-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Normal force in an accelerating lift; numerical mechanics MCQ 2022-mc-Q8 (72%), with an apparent-weight trap lowering it."
+  },
+  {
+   "id": "physics-3-1-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Normal force at constant velocity down, N = mg; mechanics MCQ 2022-mc-Q8 (72%), with a zero-normal-force distractor."
+  },
+  {
+   "id": "physics-3-1-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "One-step a = g sin(theta) on a frictionless incline; incline item 2023-e1-Q8b (mean 50%) is multi-step with friction."
+  },
+  {
+   "id": "physics-3-1-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9"
+   ],
+   "basis": "Contact force between two pushed blocks; force-to-mass item 2020-mc-Q9 (49%) covers the same connected-body reasoning."
+  },
+  {
+   "id": "physics-3-1-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Two-step connected-mass acceleration with a hanging mass; numerical mechanics MCQ 2022-mc-Q8 (72%)."
+  },
+  {
+   "id": "physics-3-1-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Tension from a given acceleration, one step; numerical mechanics MCQ 2022-mc-Q8 (72%)."
+  },
+  {
+   "id": "physics-3-1-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inertia explanation of a lurch; a common misconception, but no matching verified statistic."
+  },
+  {
+   "id": "physics-3-1-10",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q7"
+   ],
+   "basis": "Same skill (equal and opposite forces between two bodies) and MCQ format; verified 2022-mc-Q7 is 47%."
+  },
+  {
+   "id": "physics-3-1-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Normal force on an incline needs mg cos(theta); incline item 2023-e1-Q8b (mean 50%) has the same trig-error trap."
+  },
+  {
+   "id": "physics-3-1-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Friction at constant velocity on an incline; same skill as 2023-e1-Q8b (mean 50%) but in MCQ form."
+  },
+  {
+   "id": "physics-3-1-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual terminal-velocity MCQ; no matching statistic."
+  },
+  {
+   "id": "physics-3-1-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Stopping distance from net force then kinematics; numerical mechanics MCQ 2022-mc-Q8 (72%)."
+  },
+  {
+   "id": "physics-3-1-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b"
+   ],
+   "basis": "Horizontal component of tension on a pulled body; tension-resolution item 2020-e1-Q8b (mean 50%), different format."
+  },
+  {
+   "id": "physics-3-1-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Internal coupling force in a train needs the carriages behind; numerical mechanics MCQ 2022-mc-Q8 (72%) with a multi-body trap."
+  },
+  {
+   "id": "physics-3-1-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Mass unchanged while weight scales with g on the Moon; surface-gravity item 2020-mc-Q2 (86%) covers the same weight-field idea."
+  },
+  {
+   "id": "physics-3-1-18",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Apparent weight direction from a scale reading; no matching statistic."
+  },
+  {
+   "id": "physics-3-1-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b"
+   ],
+   "basis": "Normal force with tension resolved at 30 degrees; written resolution item 2020-e1-Q8b (mean 50%)."
+  },
+  {
+   "id": "physics-3-1-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q4",
+    "physics-2022-mc-Q9"
+   ],
+   "basis": "Explain a third-law argument; written reaction-pair item 2021-e1-Q4 (mean 0.2/2) and 2022-mc-Q9 (52%) cover the same area."
+  },
+  {
+   "id": "physics-3-1-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Normal force in a lift decelerating while moving down; two-step numerical mechanics item 2022-mc-Q8 (72%)."
+  },
+  {
+   "id": "physics-3-1-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Net force down a ramp with friction, then a = F/m; incline friction item 2023-e1-Q8b (mean 50%)."
+  },
+  {
+   "id": "physics-3-1-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9"
+   ],
+   "basis": "Atwood machine acceleration and tension; connected-body force-to-mass item 2020-mc-Q9 (49%)."
+  },
+  {
+   "id": "physics-3-1-24",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaluate a claim of a continuing upward force; no matching statistic."
+  },
+  {
+   "id": "physics-3-1-25",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "One-step net force then a = F/m; numerical mechanics item 2022-mc-Q8 (72%)."
+  },
+  {
+   "id": "physics-3-1-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9"
+   ],
+   "basis": "Force between two pushed blocks, same setup as 3-1-6; force-to-mass item 2020-mc-Q9 (49%)."
+  },
+  {
+   "id": "physics-3-2-1",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Same skill (horizontal projectile displacement) and MCQ format; verified 2021-mc-Q9 is 77%."
+  },
+  {
+   "id": "physics-3-2-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q9"
+   ],
+   "basis": "Time of flight for a horizontal launch; horizontal projectile item 2021-mc-Q9 (77%) asks displacement, not time."
+  },
+  {
+   "id": "physics-3-2-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Velocity and acceleration at the apex; projectile item 2021-mc-Q10 (69%), with a zero-velocity distractor."
+  },
+  {
+   "id": "physics-3-2-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Maximum height from v sin(theta), two steps; projectile item 2021-mc-Q10 (69%)."
+  },
+  {
+   "id": "physics-3-2-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Time of flight from level ground, two steps; projectile item 2021-mc-Q10 (69%)."
+  },
+  {
+   "id": "physics-3-2-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Horizontal range at 30 degrees, several steps; projectile item 2021-mc-Q10 (69%)."
+  }
+ ]
+}

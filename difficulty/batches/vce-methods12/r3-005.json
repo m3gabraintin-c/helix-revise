@@ -1,0 +1,715 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a3-fp-20",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = x³, the gradient of the tangent at x = 2 is found from lim (h→0) [(2 + h)³ − 8]/h. This limit equals",
+   "options": [
+    "12",
+    "8",
+    "6",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-21",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = ax², where a is a constant, the derivative from first principles is",
+   "options": [
+    "ax",
+    "2ax",
+    "2a",
+    "2ax + h"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-22",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "The distance of a particle is s = t² metres after t seconds. Its instantaneous velocity at t = 1, from first principles, is the limit of [(1 + h)² − 1]/h as h → 0. This is",
+   "options": [
+    "1 m/s",
+    "0 m/s",
+    "2 m/s",
+    "2 + h m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-23",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find the derivative of f(x) = 4x² + 5. (3 marks)",
+   "model_answer": "[f(x + h) − f(x)]/h = [4(x + h)² + 5 − 4x² − 5]/h [1] = (8xh + 4h²)/h = 8x + 4h [1]; as h → 0, f′(x) = 8x [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-24",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to show that the derivative of f(x) = 1/x is f′(x) = −1/x². (4 marks)",
+   "model_answer": "[f(x + h) − f(x)]/h = [1/(x + h) − 1/x]/h [1]; combine over a common denominator: [x − (x + h)]/[x(x + h)] = −h/[x(x + h)] [1]; dividing by h gives −1/[x(x + h)] [1]; as h → 0, f′(x) = −1/x² [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-fp-25",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find f′(−2) for f(x) = x² − 5x. (3 marks)",
+   "model_answer": "f(−2) = 4 + 10 = 14 and f(−2 + h) = 4 − 4h + h² + 10 − 5h = 14 − 9h + h² [1]; [f(−2 + h) − f(−2)]/h = (−9h + h²)/h = −9 + h [1]; as h → 0, f′(−2) = −9 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-26",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find the derivative of f(x) = 2x³. (3 marks)",
+   "model_answer": "[2(x + h)³ − 2x³]/h = 2(3x²h + 3xh² + h³)/h [1] = 6x² + 6xh + 2h² [1]; as h → 0, f′(x) = 6x² [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-27",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Show, using one-sided limits of the first-principles quotient, that f(x) = |x| is not differentiable at x = 0. (3 marks)",
+   "model_answer": "The quotient at x = 0 is [f(h) − f(0)]/h = |h|/h [1]; for h > 0 this equals 1, so the limit from the right is 1 [1]; for h < 0 it equals −1, so the limit from the left is −1; the two limits differ, so f′(0) does not exist [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-28",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find the gradient of y = x² − x at x = 2, and hence find the equation of the tangent at x = 2. (4 marks)",
+   "model_answer": "f(2) = 2 and f(2 + h) = 4 + 4h + h² − 2 − h = 2 + 3h + h² [1]; [f(2 + h) − f(2)]/h = 3 + h [1]; as h → 0 the gradient is 3 [1]; tangent: y − 2 = 3(x − 2), so y = 3x − 4 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-fp-29",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use the first-principles derivative of f(x) = x² to find the coordinates of the point on y = x² where the tangent has gradient 6. (3 marks)",
+   "model_answer": "[(x + h)² − x²]/h = 2x + h [1]; as h → 0, f′(x) = 2x [1]; 2x = 6 gives x = 3, so the point is (3, 9) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-30",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "A student writes that the derivative of f(x) = x² is 2x + h. Explain the error and give the correct derivative. (2 marks)",
+   "model_answer": "2x + h is the gradient of the secant for a particular value of h; the derivative requires taking the limit as h → 0 [1]; this gives the correct derivative f′(x) = 2x [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-fp-31",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = x² + x, the expression [f(x + h) − f(x)]/h simplifies to",
+   "options": [
+    "2x + 1",
+    "2x + h + 1",
+    "2x + h",
+    "x + h + 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-32",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "The gradient of y = x³ at x = −1, found from lim (h→0) [(−1 + h)³ + 1]/h, is",
+   "options": [
+    "−3",
+    "1",
+    "3",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-33",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = 1/x, the expression [f(x + h) − f(x)]/h simplifies to",
+   "options": [
+    "1/(x(x + h))",
+    "−1/(x + h)",
+    "−1/x²",
+    "−1/(x(x + h))"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-34",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "mcq",
+   "prompt": "For f(x) = −x², first principles gives the derivative f′(x) =",
+   "options": [
+    "2x",
+    "−2x",
+    "−x",
+    "−2x − h"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-fp-35",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find the derivative of f(x) = 3x² − 2x + 1. (3 marks)",
+   "model_answer": "f(x + h) − f(x) = 3(2xh + h²) − 2h = 6xh + 3h² − 2h. [1] [f(x + h) − f(x)]/h = 6x + 3h − 2. [1] As h → 0, f′(x) = 6x − 2. [1]",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-fp-36",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to show that the derivative of f(x) = x⁴ is f′(x) = 4x³. (4 marks)",
+   "model_answer": "(x + h)⁴ = x⁴ + 4x³h + 6x²h² + 4xh³ + h⁴. [1] f(x + h) − f(x) = 4x³h + 6x²h² + 4xh³ + h⁴. [1] Dividing by h gives 4x³ + 6x²h + 4xh² + h³. [1] As h → 0, f′(x) = 4x³. [1]",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-fp-37",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find the gradient of y = x² + 2x at x = −1, and hence the equation of the tangent at that point. (3 marks)",
+   "model_answer": "f(−1 + h) = (−1 + h)² + 2(−1 + h) = −1 + h², and f(−1) = −1, so the quotient is h²/h = h. [1] As h → 0 the gradient is 0. [1] The tangent passes through (−1, −1), so its equation is y = −1. [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-dp-c1",
+   "topic": "Introductory calculus",
+   "subtopic": "Differentiation from first principles",
+   "type": "written",
+   "prompt": "Use first principles to find the derivative of f(x) = x² + 3x.",
+   "model_answer": "f′(x) = 2x + 3",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-1",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "If f(x) = 4x³ − 5x² + 7, then f′(x) is",
+   "options": [
+    "12x² − 10x + 7",
+    "12x² − 10x",
+    "4x² − 5x",
+    "12x³ − 10x²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-2",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "Let f(x) = (2x + 1)(x − 3). The value of f′(2) is",
+   "options": [
+    "1",
+    "3",
+    "−5",
+    "5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-3",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The gradient of the curve y = x³ − 3x is zero when",
+   "options": [
+    "x = 0",
+    "x = ±3",
+    "x = ±1",
+    "x = 3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-4",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "At which value of x is the gradient of y = x² − 4x equal to 6?",
+   "options": [
+    "x = 10",
+    "x = 5",
+    "x = 1",
+    "x = 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-5",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The derivative of f(x) = (x² + 1)² with respect to x is",
+   "options": [
+    "2(x² + 1)",
+    "4x³ + 2x",
+    "4x³ + 4x",
+    "x⁴ + 4x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-6",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Let f(x) = 2x³ − 9x² + 12x − 4. Find f′(x) and the values of x for which f′(x) = 0. (3 marks)",
+   "model_answer": "f′(x) = 6x² − 18x + 12 (1 mark); = 6(x − 1)(x − 2) (1 mark); so f′(x) = 0 when x = 1 or x = 2 (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-7",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "The curve y = x² + bx + c passes through (0, 3) and has gradient 2 at x = 1. Find b and c. (3 marks)",
+   "model_answer": "dy/dx = 2x + b (1 mark); at x = 1: 2 + b = 2, so b = 0 (1 mark); y(0) = c = 3 (1 mark). The curve is y = x² + 3.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-8",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "The height of a ball above the ground is h(t) = 20t − 5t² metres, t seconds after it is thrown upward. (a) Find h′(t). (b) Find when the velocity is zero and the height at that time. (3 marks)",
+   "model_answer": "(a) h′(t) = 20 − 10t (1 mark); (b) 20 − 10t = 0 gives t = 2 s (1 mark); h(2) = 40 − 20 = 20 m, the maximum height (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-9",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Find the gradient of the curve y = x³ − 4x² + x at x = 3. (2 marks)",
+   "model_answer": "dy/dx = 3x² − 8x + 1 [1]; at x = 3: 27 − 24 + 1 = 4 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-dp-10",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Find the equation of the tangent to y = x² − 3x + 2 at the point where x = 4. (3 marks)",
+   "model_answer": "dy/dx = 2x − 3, so the gradient at x = 4 is 5 [1]; y(4) = 16 − 12 + 2 = 6, so the point is (4, 6) [1]; y − 6 = 5(x − 4), so y = 5x − 14 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-11",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Find the coordinates of the points on y = x³ − 12x where the tangent is horizontal. (3 marks)",
+   "model_answer": "dy/dx = 3x² − 12 [1]; 3x² − 12 = 0 gives x = 2 or x = −2 [1]; the points are (2, −16) and (−2, 16) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-12",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Use first principles to find the derivative of f(x) = 3x² − x. (4 marks)",
+   "model_answer": "f(x + h) = 3(x² + 2xh + h²) − x − h [1]; f(x + h) − f(x) = 6xh + 3h² − h [1]; dividing by h gives 6x + 3h − 1 [1]; as h → 0, f′(x) = 6x − 1 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-dp-13",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Let f(x) = x³ − 2x. Find the average rate of change of f from x = 1 to x = 3, and the instantaneous rate of change at x = 2. (2 marks)",
+   "model_answer": "Average rate = (f(3) − f(1))/2 = (21 − (−1))/2 = 11 [1]; f′(x) = 3x² − 2, so f′(2) = 10 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-dp-14",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "The curve y = x² + bx + c has a stationary point at (2, −1). Find b and c. (3 marks)",
+   "model_answer": "dy/dx = 2x + b [1]; stationary at x = 2: 4 + b = 0, so b = −4 [1]; y(2) = 4 − 8 + c = −1, so c = 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-15",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Find the points on the curve y = x³ − 3x² + 2 at which the tangent is parallel to the line y = 9x + 5. (4 marks)",
+   "model_answer": "The required gradient is 9 [1]; dy/dx = 3x² − 6x [1]; 3x² − 6x = 9 gives (x − 3)(x + 1) = 0, so x = 3 or x = −1 [1]; the points are (3, 2) and (−1, −2) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-dp-16",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "A particle moves so that its position is s(t) = t³ − 9t² + 24t metres at t seconds. Find its velocity function, the times when it is momentarily at rest, and its positions at those times. (3 marks)",
+   "model_answer": "v(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4) [1]; v = 0 when t = 2 s and t = 4 s [1]; s(2) = 20 m and s(4) = 16 m [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-17",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Find the values of x for which f(x) = x² − 6x is decreasing. (2 marks)",
+   "model_answer": "f′(x) = 2x − 6 [1]; f is decreasing when f′(x) < 0, that is x < 3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-dp-18",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "The curve y = ax³ + bx passes through (1, 5) and has gradient 7 at x = 1. Find a and b. (3 marks)",
+   "model_answer": "From the point: a + b = 5 [1]; dy/dx = 3ax² + b, so 3a + b = 7 [1]; subtracting gives 2a = 2, so a = 1 and b = 4 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-19",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "If f(x) = 5x⁴ − 2x³ + x, then f′(1) equals",
+   "options": [
+    "15",
+    "14",
+    "4",
+    "20"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-20",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "If f(x) = 3x² − 6x + 1, then f′(−1) equals",
+   "options": [
+    "0",
+    "−12",
+    "−6",
+    "10"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-21",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The derivative of f(x) = x(x² − 4) is",
+   "options": [
+    "x³ − 4x",
+    "x² − 4",
+    "3x² − 4",
+    "3x³ − 4x"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-22",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The gradient of y = 2x³ − x² equals 8 when",
+   "options": [
+    "x = 2 only",
+    "x = 1 or x = −4/3",
+    "x = 4/3 only",
+    "x = −1 or x = 4/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-23",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "For x ≠ 3, let f(x) = (x² − 9)/(x − 3). Then f′(x) equals",
+   "options": [
+    "2x",
+    "1",
+    "x + 3",
+    "0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-24",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The function f(x) = 4x − x³ is increasing when",
+   "options": [
+    "x < −2/√3 or x > 2/√3",
+    "−2 < x < 2",
+    "−2/√3 < x < 2/√3",
+    "x > 0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-25",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "Using first principles, for f(x) = x² the expression (f(x + h) − f(x))/h simplifies to",
+   "options": [
+    "2x",
+    "x + h",
+    "2xh + h²",
+    "2x + h"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-26",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The function f(x) = 3x² + kx has f′(2) = 14. The value of k is",
+   "options": [
+    "2",
+    "−2",
+    "14",
+    "12"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-27",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The position of a cyclist is s(t) = t³ − 3t metres at time t seconds. Her velocity when t = 2 is",
+   "options": [
+    "2 m s⁻¹",
+    "6 m s⁻¹",
+    "9 m s⁻¹",
+    "3 m s⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-28",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The derivative of f(x) = x²(3 − x) is",
+   "options": [
+    "3 − 2x",
+    "6x − x²",
+    "2x(3 − 1)",
+    "6x − 3x²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-29",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "The derivative of f(x) = ½x⁴ − 2x² is",
+   "options": [
+    "2x³ − 4x",
+    "½x³ − 2x",
+    "2x³ − 2x",
+    "4x³ − 4x"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-30",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "On the curve y = x² − 6x + 5, the gradient is −2 at the point",
+   "options": [
+    "(2, −2)",
+    "(2, −3)",
+    "(4, −3)",
+    "(−2, 21)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-dp-31",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Let f(x) = x⁴ − 4x². Find f′(x) and hence the values of x for which f′(x) = 0. (3 marks)",
+   "model_answer": "f′(x) = 4x³ − 8x [1]; = 4x(x² − 2) [1]; so f′(x) = 0 when x = 0, x = √2 or x = −√2 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-32",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "The curve y = ax² − 3x has gradient 9 at x = 2. Find the value of a. (2 marks)",
+   "model_answer": "dy/dx = 2ax − 3 [1]; at x = 2: 4a − 3 = 9, so a = 3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a3-dp-33",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Let f(x) = (x² − 3x)(x + 2). Expand f(x), then find f′(x) and the value of f′(1). (3 marks)",
+   "model_answer": "f(x) = x³ − x² − 6x [1]; f′(x) = 3x² − 2x − 6 [1]; f′(1) = 3 − 2 − 6 = −5 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-34",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "The volume of water in a tank is V(t) = 100 + 12t − t² litres, t minutes after a tap is opened. Find V′(t) and the time at which the volume stops increasing. (3 marks)",
+   "model_answer": "V′(t) = 12 − 2t [1]; the volume stops increasing when V′(t) = 0 [1]; 12 − 2t = 0, so t = 6 minutes [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-35",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Find the values of x for which f(x) = x³ − 3x² − 9x is increasing. (3 marks)",
+   "model_answer": "f′(x) = 3x² − 6x − 9 = 3(x − 3)(x + 1) [1]; f is increasing when f′(x) > 0 [1]; so x < −1 or x > 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-36",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "Find the gradient of the curve y = x²(x − 3) at each of its x-intercepts. (3 marks)",
+   "model_answer": "y = x³ − 3x², so x-intercepts are x = 0 and x = 3 [1]; dy/dx = 3x² − 6x [1]; gradient is 0 at x = 0 and 27 − 18 = 9 at x = 3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-dp-37",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "written",
+   "prompt": "For f(x) = x² − 4x, find the value of c between x = 1 and x = 4 at which the instantaneous rate of change equals the average rate of change over [1, 4]. (3 marks)",
+   "model_answer": "Average rate = (f(4) − f(1))/3 = (0 − (−3))/3 = 1 [1]; f′(x) = 2x − 4 [1]; 2c − 4 = 1 gives c = 2.5 [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-dv-c1",
+   "topic": "Introductory calculus",
+   "subtopic": "Derivatives of polynomials",
+   "type": "mcq",
+   "prompt": "If f(x) = (2x − 1)(x² + 3), then f′(x) is:",
+   "options": [
+    "6x² − 2x + 6",
+    "4x",
+    "6x² − 2x + 3",
+    "2(x² + 3)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-1",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The equation of the tangent to y = x² − 3x at x = 2 is",
+   "options": [
+    "y = x − 4",
+    "y = x − 2",
+    "y = x + 4",
+    "y = −x + 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-2",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "The function f(x) = x³ − 12x has a local minimum at",
+   "options": [
+    "(2, −16)",
+    "(2, 16)",
+    "(−2, −16)",
+    "(−2, 16)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-ts-3",
+   "topic": "Introductory calculus",
+   "subtopic": "Tangents and stationary points",
+   "type": "mcq",
+   "prompt": "At x = a the gradient of a curve changes from negative to positive. The point (a, f(a)) is",
+   "options": [
+    "a local maximum",
+    "a stationary point of inflection",
+    "a local minimum",
+    "a point of discontinuity"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

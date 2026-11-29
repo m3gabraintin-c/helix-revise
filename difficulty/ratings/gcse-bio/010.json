@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/010.json",
+ "items": [
+  {
+   "id": "pho-3",
+   "p": 95,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall, plausible distractors are easy to reject.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     95,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pho-4",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple producer concept, one clearly correct option.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pho-5",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three uses needed for 1 mark; common ones (respiration, starch, cellulose) well known but some give only two.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-pho-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core word equation recall for a Higher Triple cohort; the reversed respiration-style distractors catch only a few students.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     91,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g11-pho-2",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Endothermic terminology tricky; heat-release distractor attracts some.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-pho-3",
+   "p": 95,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     95,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-pho-4",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iodine for starch is very familiar.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-pho-5",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "NOT-style question, chlorophyll option is fairly clear but negative framing costs some.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-pho-6",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4 marks for listing uses; most get 3, some miss amino acids/lipids.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-pho-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most students say ethanol removes chlorophyll, but fewer earn the second mark for linking this to seeing the iodine colour change clearly.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g11-pho-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-step causal chain (no chlorophyll, no photosynthesis, no starch); most students get two of the three links and the starch link is often left out.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "lim-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Oxygen clearly not a limiting factor for most.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "lim-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse square law wording; distance distractor attractive.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "lim-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The inverse square law is on the Edexcel Higher spec, but 'half' is a strong linear-thinking distractor, so p sits between the two judges.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "lim-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard graph interpretation.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "lim-5",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Denaturing of enzymes is well known, though some say enzymes 'die'.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-lim-1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "CO2 by elimination, fairly accessible.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-lim-2",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Greenhouse paraffin context less familiar but options guide to CO2.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-lim-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same inverse square skill with numbers; the linear-answer distractor of 8 units is attractive, so p matches lim-3.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g11-lim-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Practical variable, distance of lamp is standard.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-lim-5",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Enzymes denature is a very standard answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-lim-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Required practical method; control variables and repeats often missed.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-lim-7",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs naming another limiting factor and explaining; vague answers lose marks.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-lim-8",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Suggest-and-explain three ways; ways are known but explanations often thin.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "xyl-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core fact.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "xyl-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard xylem recall where the distractors are clearly wrong (sieve plates, chloroplasts, root hairs); 'no end walls' adds only slight friction.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "xyl-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Active transport for minerals well known, osmosis distractor.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "xyl-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Only 1 mark, so any one of the accepted features earns it; Haiku's partial-recall concern does not apply, and large surface area is very well known.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g11-xyl-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple recall.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-xyl-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lignin is standard recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-xyl-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Companion cell function is less secure for many.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-xyl-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water potential concept is abstract; many confuse high and low.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-xyl-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Structure-function, flow of sucrose is the sensible answer.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-xyl-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "4-mark pathway; students often omit osmosis, mesophyll evaporation or stomata.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g11-xyl-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students usually give energy from respiration, but often miss active transport of mineral ions against the gradient, so they lose a mark.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g11-xyl-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two adaptations each with explanation across 4 marks; explanations often incomplete.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "trn-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "trn-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard factors.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "trn-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Guard cells widely known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "trn-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Potometer is a named required practical.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "trn-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple division.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-trn-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Best-description MCQ, correct option clearly distinguished.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-trn-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Closing stomata is obvious answer.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-trn-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoning about cooler lower surface; light-absorption distractor tempting.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-trn-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The concentration gradient explanation is standard and the correct option is clearly worded, but 'closes the stomata' tempts some students.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-trn-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control variable reasoning; other options are plausible but clearly wrong on inspection.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-trn-6",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Turgid/flaccid and uneven wall thickening; third mark often missed.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-trn-7",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The two division marks are nearly guaranteed; the third mark needs the link between light and open stomata, which only about half of students make.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g12-trn-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two reasons needed for 1 mark; cooling and mineral transport often missed, some say photosynthesis only.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tra-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tra-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sieve plates and companion cells well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tra-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Active loading reasoning; 'passive' distractor attracts some.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "tra-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two differences for 1 mark; common contrasts are well known.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-tra-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Source and sink terminology but clear option.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-tra-2",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy from respiration for active loading is linkable.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-tra-3",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Several options contain partial truths; correct one is clear.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-tra-4",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insoluble and osmosis reasoning is abstract; soluble distractor tempting.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-tra-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparative statement, needs knowing bidirectional movement; distractors plausible.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-tra-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark adaptations; students mix up xylem and phloem features.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g12-tra-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1 mark requires source-to-sink or starch storage point; vague answers common.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

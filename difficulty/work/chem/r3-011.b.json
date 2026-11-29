@@ -1,0 +1,547 @@
+{
+ "items": [
+  {
+   "id": "chem34a3-ir-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q21"
+   ],
+   "basis": "Four ketone/alcohol/acid pairs compared above 1500 cm-1; the answer needs recognising that the two ketones share the same C=O band."
+  },
+  {
+   "id": "chem34a3-ir-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8a",
+    "chem-2018-wr-Q3a"
+   ],
+   "basis": "Three-compound IR discrimination needing a specific absorption for each, 3 marks, close to the pack's IR-reading items."
+  },
+  {
+   "id": "chem34a3-ir-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8a"
+   ],
+   "basis": "Explaining the broad O-H band needs hydrogen-bonding reasoning; a familiar explanation that students often state vaguely."
+  },
+  {
+   "id": "chem34a3-ir-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q8a"
+   ],
+   "basis": "Judging the student's claim and naming an ester absorption; pack IR items show students misreading C-H as O-H."
+  },
+  {
+   "id": "chem-6-2-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3a"
+   ],
+   "basis": "Broad O-H plus sharp C=O near 1710 cm-1 identifies a carboxylic acid; a standard MCQ identification."
+  },
+  {
+   "id": "chem-6-3-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Recall of TMS properties; the keyed option is a simple fact but two distractors are partly true."
+  },
+  {
+   "id": "chem-6-3-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5d"
+   ],
+   "basis": "Three H environments in ethanol is routine; the 6 distractor (total H count) is the main trap."
+  },
+  {
+   "id": "chem-6-3-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Applying n+1 to a CH3 next to CH2 is basic, with some students confusing it with the CH2 pattern."
+  },
+  {
+   "id": "chem-6-3-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q28"
+   ],
+   "basis": "Two 13C peaks in propan-2-ol requires recognising the symmetry of the two CH3 groups."
+  },
+  {
+   "id": "chem-6-3-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q28"
+   ],
+   "basis": "Butanone has four distinct carbons; students must count the carbonyl carbon and both ethyl and methyl carbons."
+  },
+  {
+   "id": "chem-6-3-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Peak-area ratio needs H counts per environment; the 3:2:3 answer is routine but the distractors are close."
+  },
+  {
+   "id": "chem-6-3-7",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Deuterated solvent recall; the keyed option is the only one about absence of 1H."
+  },
+  {
+   "id": "chem-6-3-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Only propanone's six hydrogens are equivalent, so students must check equivalence across all four compounds."
+  },
+  {
+   "id": "chem-6-3-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Methyl H next to a single CH give a doublet of area 9; the singlet distractor catches students who ignore neighbours."
+  },
+  {
+   "id": "chem-6-3-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Deshielding by electronegative atoms is a standard concept with one clearly correct option."
+  },
+  {
+   "id": "chem-6-3-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "A shift near 9.7 ppm identifies an aldehyde from a standard chemical shift table."
+  },
+  {
+   "id": "chem-6-3-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q28"
+   ],
+   "basis": "Pentan-3-one has three carbon environments via symmetry; the 5 distractor tests failure to use symmetry."
+  },
+  {
+   "id": "chem-6-3-13",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "The middle CH2 has five neighbouring hydrogens, giving a sextet; the quintet distractor catches off-by-one counting."
+  },
+  {
+   "id": "chem-6-3-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Treating the O-H proton as a singlet is a VCE convention, and the other options are not obviously wrong."
+  },
+  {
+   "id": "chem-6-3-15",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Recall that NMR uses radio waves; the other options are easily eliminated."
+  },
+  {
+   "id": "chem-6-3-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q28"
+   ],
+   "basis": "Requires counting distinct carbons in both alcohols; the both-three-peaks distractor is tempting."
+  },
+  {
+   "id": "chem-6-3-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Identify from two singlets at 2.1 and 11.5 ppm in a 3:1 ratio; the 11.5 ppm acid proton is the key clue."
+  },
+  {
+   "id": "chem-6-3-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5d"
+   ],
+   "basis": "Methyl propanoate has three H environments; counting distinct environments in an ester is moderately routine."
+  },
+  {
+   "id": "chem-6-3-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q7b"
+   ],
+   "basis": "Same n+1 splitting skill and 1-mark written format as the pack item; must predict two signals with patterns and areas."
+  },
+  {
+   "id": "chem-6-3-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Recall of TMS suitability (single signal, inert); students usually know these but must state two reasons."
+  },
+  {
+   "id": "chem-6-3-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q28"
+   ],
+   "basis": "Butan-2-ol has four distinct carbons; the written explanation must link environments to peaks."
+  },
+  {
+   "id": "chem-6-3-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7d"
+   ],
+   "basis": "Inferring an ethyl group bonded to a non-hydrogen atom from splitting is reverse reasoning and hard to get right."
+  },
+  {
+   "id": "chem-6-3-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "A single 1H signal for C3H6O points to propanone; students must check that all six H are equivalent."
+  },
+  {
+   "id": "chem-6-3-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q28"
+   ],
+   "basis": "Identifying propan-2-ol from two 13C peaks and then predicting its 1H pattern is multi-step; the pattern is the hardest part."
+  },
+  {
+   "id": "chem-6-3-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3ci"
+   ],
+   "basis": "Peak area proportional to H count is standard, but the explanation must link area to structure."
+  },
+  {
+   "id": "chem34a3-nmr-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Negatively worded NOT question; the keyed false statement is the upfield-versus-downfield shift claim for TMS."
+  },
+  {
+   "id": "chem34a3-nmr-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q28"
+   ],
+   "basis": "Same pentan-3-one 13C count as chem-6-3-12; three environments requires using symmetry."
+  },
+  {
+   "id": "chem34a3-nmr-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Same sextet reasoning as chem-6-3-13; the quintet option tempts off-by-one counting."
+  },
+  {
+   "id": "chem34a3-nmr-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Identify from two singlets (2.1 and 11.5 ppm) and a 3:1 ratio; needs chemical shift knowledge for the acid proton."
+  },
+  {
+   "id": "chem34a3-nmr-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Peak area proportional to the number of H atoms is a basic definition."
+  },
+  {
+   "id": "chem34a3-nmr-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7b"
+   ],
+   "basis": "Three-signal prediction with patterns and areas for 3 marks; handling the uncoupled OH singlet is the main hazard."
+  },
+  {
+   "id": "chem34a3-nmr-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7d"
+   ],
+   "basis": "Needs two real spectral differences; both isomers show three similar signals, so the difference depends on chemical shift."
+  },
+  {
+   "id": "chem34a3-nmr-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7c"
+   ],
+   "basis": "Identifying propan-2-ol from two 13C peaks and a doublet of area 6 is a 3-mark evidence-linking item."
+  },
+  {
+   "id": "chem-6-3-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q30"
+   ],
+   "basis": "Propan-2-ol ratio requires counting the OH hydrogen as its own environment; 6:1 is a near distractor."
+  },
+  {
+   "id": "chem-6-4-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q24"
+   ],
+   "basis": "Separation by differing adsorption on the stationary phase is a basic HPLC principle; molar-mass distractor is the trap."
+  },
+  {
+   "id": "chem-6-4-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "Retention time definition is recall; the distractors describe other processes."
+  },
+  {
+   "id": "chem-6-4-3",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q24"
+   ],
+   "basis": "Same skill as the pack item: relating analyte polarity to retention on polar and non-polar phases, MCQ format."
+  },
+  {
+   "id": "chem-6-4-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Quantitation by peak area against a calibration curve is recall; the pack's calibration item is a calculation."
+  },
+  {
+   "id": "chem-6-4-5",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q20"
+   ],
+   "basis": "Same skill: effect of a mobile-phase change on separation speed; increasing flow rate is a direct inference."
+  },
+  {
+   "id": "chem-6-4-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q6"
+   ],
+   "basis": "Same skill: using HPLC retention times to identify a component, MCQ format; running a standard under identical conditions is the correct method."
+  },
+  {
+   "id": "chem-6-4-7",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Same skill: titration concentration from aliquot and titrant; 1:1 stoichiometry keeps it to two steps."
+  },
+  {
+   "id": "chem-6-4-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Equivalence pH for a weak acid and strong base needs reasoning about the salt; the reverse-pH distractors are plausible."
+  },
+  {
+   "id": "chem-6-4-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9a"
+   ],
+   "basis": "Primary standard identity is recall; the pack's calibration item covers a related standards concept."
+  },
+  {
+   "id": "chem-6-4-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8c"
+   ],
+   "basis": "Rinsing the burette with its own solution is a standard titration precaution, at a similar level to the pack item."
+  },
+  {
+   "id": "chem-6-4-11",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Same skill: titration stoichiometry with a 2:1 acid-to-base ratio; the 1:1 trap (0.0541 M) catches many students."
+  },
+  {
+   "id": "chem-6-4-12",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Same skill: titration stoichiometry with a 5:1 redox ratio, MCQ format; the ratio step is the main hazard."
+  },
+  {
+   "id": "chem-6-4-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Dilution with water and the no-effect conclusion is systematic-error reasoning; the 'too low' distractor is common."
+  },
+  {
+   "id": "chem-6-4-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Burette rinsed with water gives a larger titre and a too-high result; the direction of the error is often reversed."
+  },
+  {
+   "id": "chem-6-4-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8a"
+   ],
+   "basis": "Concordance tolerance is a convention students often do not recall; the pack's precision item scored low."
+  },
+  {
+   "id": "chem-6-4-16",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Same skill: concentration from a titration aliquot, with one extra dilution-factor step."
+  },
+  {
+   "id": "chem-6-4-17",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "End point versus equivalence point is a common confusion; the keyed option is a definition."
+  },
+  {
+   "id": "chem-6-4-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4"
+   ],
+   "basis": "Indicator choice for a weak base and strong acid needs acidic equivalence reasoning; phenolphthalein is a frequent wrong pick."
+  },
+  {
+   "id": "chem-6-4-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q18"
+   ],
+   "basis": "Proportional calibration calculation (about 28 mg/L) in written form; the pack's calibration item is an MCQ reading."
+  },
+  {
+   "id": "chem-6-4-20",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q24"
+   ],
+   "basis": "Multi-step calculation with a dilution factor and % w/v conversion; the pack's titration item covers only the core step."
+  },
+  {
+   "id": "chem-6-4-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q9c"
+   ],
+   "basis": "Explaining why NaOH is not a primary standard needs its hygroscopic and CO2-absorbing nature; the pack has no direct item."
+  }
+ ]
+}

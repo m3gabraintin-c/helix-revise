@@ -1,0 +1,531 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-pm-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Three-point explanation of membrane damage at high temperature; the closest analogue is a short membrane-transport explanation that scored about 35% of marks."
+  },
+  {
+   "id": "vce-bio12-pm-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Recall of why glucose needs a carrier: large polar molecule cannot cross the hydrophobic bilayer; common distractors are plausible but wrong."
+  },
+  {
+   "id": "bio12a1-pt-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Recall of the carrier or channel difference between facilitated and simple diffusion; some students pick ATP or gradient distractors."
+  },
+  {
+   "id": "bio12a1-pt-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Standard hypertonic red blood cell outcome; the crenation vs lysis distinction is the main trap."
+  },
+  {
+   "id": "bio12a1-pt-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Plant cells do not burst because the cell wall resists expansion; the aquaporin and pump distractors attract students who lack the turgor concept."
+  },
+  {
+   "id": "bio12a1-pt-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Requires reading a mass-change table to locate the isotonic point; a data-reading task of similar demand to the table-description item."
+  },
+  {
+   "id": "bio12a1-pt-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Kinetic energy and diffusion rate is a direct recall with one correct option and clearly wrong distractors."
+  },
+  {
+   "id": "bio12a1-pt-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark definition of osmosis; students usually recall the water and partially permeable membrane idea but omit the concentration gradient."
+  },
+  {
+   "id": "bio12a1-pt-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Three-mark causal chain from chloride transport to water movement and mucus; multi-step reasoning with a likely loss of water-follow step."
+  },
+  {
+   "id": "bio12a1-pt-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark explanation linking glucose size or polarity and carrier-mediated transport; the second mark is often missed."
+  },
+  {
+   "id": "bio12a1-pt-9",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Small non-polar gas diffuses directly; the other three options are charged or large and clearly identifiable."
+  },
+  {
+   "id": "bio12a1-pt-10",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Isotonic equilibrium is a standard definition with distinct wrong options."
+  },
+  {
+   "id": "bio12a1-pt-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Requires identifying ATP as irrelevant to simple diffusion; the concentration gradient, area and temperature distractors are well known."
+  },
+  {
+   "id": "bio12a1-pt-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Active transport example is the sodium-potassium pump; the other options are clearly passive."
+  },
+  {
+   "id": "bio12a1-pt-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Term for membrane pulling away from cell wall is plasmolysis; crenation and lysis are close distractors but refer to animal cells."
+  },
+  {
+   "id": "bio12a1-pt-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "High surface area to volume ratio is a basic property with one obviously correct option."
+  },
+  {
+   "id": "bio12a1-pt-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Dialysis tubing requires applying size-based permeability; glucose passes and starch does not, a common reversal error."
+  },
+  {
+   "id": "bio12a1-pt-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Carrier saturation is the expected reason; the distractors are weak but the concept is abstract for Year 11."
+  },
+  {
+   "id": "bio12a1-pt-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Hypotonic definition and direction of water movement are standard recall."
+  },
+  {
+   "id": "bio12a1-pt-18",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Direction of diffusion from high to low concentration with a simple gas is routine."
+  },
+  {
+   "id": "bio12a1-pt-19",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage change calculation; the 0.12% and 10.7% distractors catch unit and division errors, and the pack has no matching calculation item."
+  },
+  {
+   "id": "bio12a1-pt-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the independent variable is a basic investigation-skill recall; no matching evidence entry."
+  },
+  {
+   "id": "bio12a1-pt-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Carrier specificity from binding-site shape is a conceptual recall; the ATP and water distractors are distinct."
+  },
+  {
+   "id": "bio12a1-pt-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Requires reasoning that Fick-type diffusion depends inversely on membrane thickness, a proportional-reasoning step that many students get wrong."
+  },
+  {
+   "id": "bio12a1-pt-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark definition of diffusion; students typically give the movement down a gradient but omit random movement."
+  },
+  {
+   "id": "bio12a1-pt-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Explanation of pigment leakage from heat-damaged membranes; the two-mark answer needs membrane damage and diffusion both."
+  },
+  {
+   "id": "bio12a1-pt-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Four-mark compare task requiring two similarities and two differences; partial credit is common."
+  },
+  {
+   "id": "bio12a1-pt-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Three-mark dialysis task explaining both the colour change and absence of starch; requires two-direction reasoning."
+  },
+  {
+   "id": "bio12a1-pt-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark role of aquaporins: facilitated water channels; the second mark for speed or specificity is often missed."
+  },
+  {
+   "id": "bio12a1-pt-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Four-mark isotonic and hypotonic explanation requiring two linked explanations; higher demand than the membrane analogue."
+  },
+  {
+   "id": "bio12a1-pt-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Three-mark explanation linking falling concentration gradient to net rate; requires conceptual reasoning on dynamic equilibrium."
+  },
+  {
+   "id": "vce-bio12-pt-c1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Plasmolysis in concentrated salt is a common teaching example; the swelling and bursting distractors are clearly wrong."
+  },
+  {
+   "id": "bio12a1-at-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Sodium-potassium pump direction and ATP use; several distractors mix up gradient directions, a moderate-demand recall."
+  },
+  {
+   "id": "bio12a1-at-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Neutrophil engulfment is phagocytosis; the exocytosis and pinocytosis distractors are plausible but distinct."
+  },
+  {
+   "id": "bio12a1-at-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Requires inferring active transport from respiratory inhibitor and uptake against gradient; similar inference to the glucose uptake item."
+  },
+  {
+   "id": "bio12a1-at-4",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Insulin release is a standard exocytosis example and the pathway item is answered at 74%."
+  },
+  {
+   "id": "bio12a1-at-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Plateau from carrier saturation requires reading a graph and applying oxygen dependence of active transport."
+  },
+  {
+   "id": "bio12a1-at-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Three-mark compare task contrasting energy use and carriers; typical partial credit on the energy mark."
+  },
+  {
+   "id": "bio12a1-at-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Two-mark description of endocytosis; the membrane-engulfment step is usually given but the vesicle formation detail often missed."
+  },
+  {
+   "id": "bio12a1-at-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Two-mark link between high energy demand and mitochondrial ATP production; requires applying a general principle."
+  },
+  {
+   "id": "bio12a1-at-9",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that ATP is hydrolysed for active transport; there is no close evidence match and the distractors are obviously non-energy molecules."
+  },
+  {
+   "id": "bio12a1-at-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Neurotransmitter release from a vesicle is the standard exocytosis example; the other options are clearly passive or channel-based."
+  },
+  {
+   "id": "bio12a1-at-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Fluid uptake by vesicle formation is pinocytosis; the phagocytosis and osmosis distractors are common."
+  },
+  {
+   "id": "bio12a1-at-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ratio calculation 1200 x 2/3 = 800; the 400 and 600 distractors catch ratio inversion, and no matching calculation evidence."
+  },
+  {
+   "id": "bio12a1-at-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step calculation from pump cycles to ATP use; no matching evidence and several arithmetic traps."
+  },
+  {
+   "id": "bio12a1-at-14",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Lysosome fusion with phagosome is a standard organelle-role recall; the distractors are obviously unrelated."
+  },
+  {
+   "id": "bio12a1-at-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Fluid bilayer enabling fusion is a structure-function recall; the cellulose distractor is common in plant-only thinking."
+  },
+  {
+   "id": "bio12a1-at-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Receptor-mediated endocytosis is a specific subtype; students often confuse it with general pinocytosis."
+  },
+  {
+   "id": "bio12a1-at-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "NOT-question on active transport; the gradient distractor is the correct answer, which the negation makes a moderate trap."
+  },
+  {
+   "id": "bio12a1-at-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Vesicle membrane fuses and adds to the plasma membrane during exocytosis; the other options are clearly wrong."
+  },
+  {
+   "id": "bio12a1-at-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Distinguishing bulk vesicle transport from carrier transport requires comparing two processes; the energy and gradient distractors are subtle."
+  },
+  {
+   "id": "bio12a1-at-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "One-mark naming of the Golgi apparatus; the function of secretory organelles appears in the organelle item at 55% for two marks."
+  },
+  {
+   "id": "bio12a1-at-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Two-mark distinction between endocytosis and simple diffusion; students often give the energy point only."
+  },
+  {
+   "id": "bio12a1-at-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Two-mark explanation of membrane flexibility during phagocytosis; relates to the neutrophil defence item at 69%."
+  },
+  {
+   "id": "bio12a1-at-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b"
+   ],
+   "basis": "Three-mark description of a multi-step pump cycle; ATP binding and conformational change are often missed."
+  },
+  {
+   "id": "bio12a1-at-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1bii"
+   ],
+   "basis": "Three-mark sequence of exocytosis for a digestive enzyme; the vesicle contents item at 55% for two marks is the closest match."
+  },
+  {
+   "id": "bio12a1-at-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1b",
+    "biology-2020-e1-q1bii"
+   ],
+   "basis": "Four-mark explanation of bulk transport plus a membrane property; requires two linked ideas and a property of the fluid bilayer."
+  },
+  {
+   "id": "vce-bio12-at-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Active uptake against a gradient stops without ATP; the diffusion and osmosis distractors are the typical errors."
+  },
+  {
+   "id": "bio12a1-bf-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Binary fission is the prokaryote reproduction method; no matching evidence but the recall is very basic."
+  },
+  {
+   "id": "bio12a1-bf-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sequence of binary fission steps; no matching evidence, and the distractors mix mitosis steps with fission."
+  }
+ ]
+}

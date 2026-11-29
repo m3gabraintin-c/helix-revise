@@ -1,0 +1,15 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-fdr-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3",
+    "methods-2021-mc-q9",
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Tie-break: f(x)=x² on [−2,3) has range [0,9). The minimum 0 sits inside the domain, so students must not take the endpoint value 4 as the minimum (kills [4,9)). The upper bound 9 is excluded because 3 is excluded from the domain (kills [0,9]). Both traps are strong, and the four options are all plausible, so this sits below the Functions MCQ base rate (55.7) and the Functions area mean (58.7). Judge A's p=25 is too low: it ignores that the minimum is attained in the interior and that the answer is a single standard step. Judge B's p=55 is too high: it ignores the half-open endpoint trap, and the closest pack analogue, methods-2018-mc-q3 (range of a reciprocal function on a half-open interval, 48% correct), sits below 55. Analogues: 2018-q3 at 48, 2021-q9 at 56, 2020-q18 at 43. Adjusted to 42 (4 stars). Pack data is Units 3&4 and is used only for analogous skills; confidence capped at medium."
+  }
+ ]
+}

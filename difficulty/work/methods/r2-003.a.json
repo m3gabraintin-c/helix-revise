@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "methods-3-2-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Sign choice and completing the square for the inverse of a restricted quadratic, with four plausible options."
+  },
+  {
+   "id": "methods-3-2-7",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Domain of the inverse is the range of f, found from endpoint values; the domain-versus-range slip is common."
+  },
+  {
+   "id": "methods-3-2-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Logarithmic inverse of an exponential with its domain required; short but multi-step."
+  },
+  {
+   "id": "methods-3-2-9",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Largest restricted domain containing -3 comes from the turning point, with a tempting [-3, inf) distractor."
+  },
+  {
+   "id": "methods-3-2-10",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Inverse of a shifted reciprocal needs swapping and rearranging; the rule that looks self-inverse catches students."
+  },
+  {
+   "id": "methods-3-2-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Recognise f inverse(21) as the x with f(x)=21, then one cube-root step."
+  },
+  {
+   "id": "methods-3-2-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Written counterexample plus turning-point domain; two-part reasoning."
+  },
+  {
+   "id": "methods-3-2-13",
+   "p": 88,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Reflection in y=x for inverse graphs is a standard fact; the matching 2017 item scored 88%."
+  },
+  {
+   "id": "methods-3-2-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Inverse of a shifted log needs exponential rearrangement and a domain/range swap; log-domain work is a known weakness."
+  },
+  {
+   "id": "methods-3-2-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Inverse of a square root is quick, but the inverse domain x >= 0 must be identified."
+  },
+  {
+   "id": "methods-3-2-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5ci"
+   ],
+   "basis": "Intersections of y=x^3 with the cube-root inverse need x^9 = x and three points; written, and the 2023 intersection item scored 60%."
+  },
+  {
+   "id": "methods-3-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5ci"
+   ],
+   "basis": "Intersection of a line with its inverse lies on y=x, so solve 2x-3=x; the 2023 intersection item scored 60%."
+  },
+  {
+   "id": "methods-3-2-18",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Inverse of an exponential involves a log and a shift; the 2018 inverse-constant item scored 83%."
+  },
+  {
+   "id": "methods-3-2-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Spotting the non one-to-one quadratic among four options is direct, though it needs a check of the turning point."
+  },
+  {
+   "id": "methods-3-2-20",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Log inverse with its range, written in two parts; giving the domain instead of the range is a known error."
+  },
+  {
+   "id": "methods-3-2-21",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Homographic inverse needs algebraic rearrangement; the 2024 inverse of a homographic scored 50%."
+  },
+  {
+   "id": "methods-3-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Reverse-engineering f from its inverse reverses the usual process, so sign and reciprocal slips are likely."
+  },
+  {
+   "id": "methods-3-2-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Identifying a self-inverse linear function among four options; f(x)=x-5 and 5x are tempting."
+  },
+  {
+   "id": "methods-3-2-24",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Inverse rule and domain for a reciprocal on a restricted domain; the domain is the range of f, often omitted."
+  },
+  {
+   "id": "methods-3-2-25",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Finding f inverse(3) by solving f(x)=3 without the rule is an unfamiliar shortcut for many students."
+  },
+  {
+   "id": "methods-3-2-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Smallest a is the vertex x-coordinate; the inverse rule and domain are needed for two parts."
+  },
+  {
+   "id": "methods-3-3-1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Domain of a sum is the intersection of the two domains; the 2023 domain-of-sum item scored 47%."
+  },
+  {
+   "id": "methods-3-3-2",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Intersection of (0, inf) and (-inf, 4] needs both domains; the 2023 domain-of-sum item scored 47%."
+  },
+  {
+   "id": "methods-3-3-3",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q16"
+   ],
+   "basis": "(fg)(x)=x^2-1 is a direct product expansion; the 2023 product item was harder at 69%."
+  },
+  {
+   "id": "methods-3-3-4",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Sum rule and domain intersection with square roots; written, two parts."
+  },
+  {
+   "id": "methods-3-3-5",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q1"
+   ],
+   "basis": "Evaluate a sum of two functions at a point, one substitution each."
+  },
+  {
+   "id": "methods-3-3-6",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Recognising the additive functional equation among four options; the 2018 functional identity item scored 74%."
+  },
+  {
+   "id": "methods-3-3-7",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Recognising the log as the solution of the product-to-sum identity; the other options are clearly wrong."
+  },
+  {
+   "id": "methods-3-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Proof with log laws; written, so the identity must be shown algebraically rather than by example."
+  },
+  {
+   "id": "methods-3-3-11",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q5"
+   ],
+   "basis": "Identifying the even function among four options; the symmetry-relation item scored 73%."
+  },
+  {
+   "id": "methods-3-3-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solve e^(k(x+1)) = 2e^(kx) for k = ln 2; exponent manipulation, and the 2017 exponential rearrangement scored 64%."
+  },
+  {
+   "id": "methods-3-3-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Test four candidates for f(2x) = f(x)^2; only the exponential works, which needs systematic checking."
+  },
+  {
+   "id": "methods-3-3-15",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Log addition law gives log(ab) in one step; the 2021 log-combining item scored 81%."
+  },
+  {
+   "id": "methods-3-3-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q16"
+   ],
+   "basis": "Find n from 2^n = 8 in a written power-function identity; one-step but needs care."
+  },
+  {
+   "id": "methods-3-3-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Exponential quotient law gives e^(a-b) directly, a single known identity."
+  },
+  {
+   "id": "methods-3-3-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Checking which property holds for x^2 among four options; the multiplicative property is the true one."
+  },
+  {
+   "id": "methods-3-3-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Range of x^2 - x needs completing the square for the minimum -1/4, combined with a sum of functions."
+  },
+  {
+   "id": "methods-3-3-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q16"
+   ],
+   "basis": "Factorise (x^2-1)(x+1) to (x-1)(x+1)^2 and list the intercepts; written factorisation step."
+  },
+  {
+   "id": "methods-3-3-21",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Domain of the product needs both the 1/x and log restrictions, intersected; omitting x = 0 is a common error."
+  },
+  {
+   "id": "methods-3-3-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q16"
+   ],
+   "basis": "Product of sine and cosine recognised as half of sin 2x; a standard double-angle recall."
+  },
+  {
+   "id": "methods-3-3-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Matching constant terms in a shifted functional equation gives b = 3; the constant shift makes the algebra error-prone."
+  },
+  {
+   "id": "methods-3-3-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q13"
+   ],
+   "basis": "Show f(0) = 0 by setting x = y = 0; short, but many students do not see the substitution."
+  },
+  {
+   "id": "methods-3-3-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q13"
+   ],
+   "basis": "Verifying an identity for ax^2 by expansion, with a conclusion for all a; written and multi-step."
+  },
+  {
+   "id": "methods-3-3-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Recognising the exponential as the solution of the product-to-product identity among four options."
+  },
+  {
+   "id": "methods-3-4-1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "No solution needs zero determinant and inconsistent constants; k = 4 is correct, k = -4 is a tempting sign error."
+  },
+  {
+   "id": "methods-3-4-2",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Infinitely many solutions needs proportional coefficients, k = 2; sign and reciprocal errors are common."
+  },
+  {
+   "id": "methods-3-4-3",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Unique solution needs a nonzero determinant, giving k not equal to plus or minus 2."
+  },
+  {
+   "id": "methods-3-4-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Written version of the infinitely-many-solutions condition, needing both ratios equal to give k = 6."
+  },
+  {
+   "id": "methods-3-4-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Parallel lines need equal gradients, m = -3; a short gradient match."
+  },
+  {
+   "id": "methods-3-4-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Infinitely many solutions from proportional equations; a = 3 by scaling the first equation."
+  },
+  {
+   "id": "methods-3-4-7",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Compare gradient and intercept of y = 5x + 4 with the first line; k = 6."
+  },
+  {
+   "id": "methods-3-4-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1e"
+   ],
+   "basis": "Solve a general 2 by 2 system in m and state the restriction 1 - 2m not equal to 0; multi-step parametric algebra."
+  },
+  {
+   "id": "methods-3-4-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Recognising the second equation as a multiple of the first gives infinitely many solutions; 'no solution' is the trap."
+  },
+  {
+   "id": "methods-3-4-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Solve a 2 by 2 system with k = 5 to a unique solution (7/2, 0) by elimination or CAS."
+  },
+  {
+   "id": "methods-3-4-11",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Back-substitution on a triangular system gives x = 1 in two steps."
+  },
+  {
+   "id": "methods-3-4-12",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Tangency via the discriminant of x^2 - kx + 1 = 0 gives k = plus or minus 2; the 2017 discriminant item scored 32%."
+  },
+  {
+   "id": "methods-3-4-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Zero determinant gives k^2 - k - 6 = 0, so k = 3 or -2; a quadratic from a parametric determinant."
+  },
+  {
+   "id": "methods-3-4-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Substituting k = 3 gives parallel, inconsistent lines, so no solution; 'infinitely many' is the trap."
+  },
+  {
+   "id": "methods-3-4-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Single intersection needs discriminant 1 + 4k = 0, so k = -1/4; a common sign error."
+  },
+  {
+   "id": "methods-3-4-16",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Three-equation linear system by elimination; CAS is allowed, but hand-algebra slips are common."
+  }
+ ]
+}

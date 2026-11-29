@@ -1,0 +1,805 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-4-2-23",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Partial fractions integration",
+   "type": "mcq",
+   "prompt": "A kangaroo population on a reserve is modelled by a logistic equation, requiring ∫ 1/(P(100 − P)) dP for 0 < P < 100. This integral equals",
+   "options": [
+    "(1/100)log_{e}((100 − P)/P) + c",
+    "(1/100)log_{e}(P/(100 − P)) + c",
+    "log_{e}(P(100 − P)) + c",
+    "100log_{e}(P/(100 − P)) + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-2-24",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Partial fractions integration",
+   "type": "written",
+   "prompt": "Find ∫ (3x − 1)/(x − 1)² dx.",
+   "model_answer": "3log_{e}|x − 1| − 2/(x − 1) + c",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-2-25",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Partial fractions integration",
+   "type": "written",
+   "prompt": "Show that 1/(N(1 − N)) = 1/N + 1/(1 − N) and hence find ∫ 1/(N(1 − N)) dN for 0 < N < 1.",
+   "model_answer": "log_{e}(N/(1 − N)) + c",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-2-c1",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Partial fractions integration",
+   "type": "mcq",
+   "prompt": "\\(\\displaystyle\\int \\frac{1}{x^2 - 1}\\,dx\\) equals:",
+   "options": [
+    "\\(\\log_e|x^2 - 1| + c\\)",
+    "\\(\\frac{1}{2}\\log_e\\left|\\dfrac{x + 1}{x - 1}\\right| + c\\)",
+    "\\(\\frac{1}{2}\\log_e\\left|\\dfrac{x - 1}{x + 1}\\right| + c\\)",
+    "\\(\\tan^{-1}(x) + c\\)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-1",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 1/√(4 − x²) dx equals",
+   "options": [
+    "sin⁻¹(x/2) + c",
+    "½sin⁻¹(x/2) + c",
+    "2sin⁻¹(x/2) + c",
+    "½tan⁻¹(x/2) + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-2",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 1/(9 + x²) dx equals",
+   "options": [
+    "tan⁻¹(x/3) + c",
+    "⅓tan⁻¹(x/3) + c",
+    "3tan⁻¹(x/3) + c",
+    "(1/9)tan⁻¹(x/9) + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-3",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "The value of ∫₀¹ 1/(1 + x²) dx is",
+   "options": [
+    "π/2",
+    "1",
+    "π/4",
+    "π/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-4",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "written",
+   "prompt": "Evaluate ∫₀^(√3) 1/(3 + x²) dx exactly.",
+   "model_answer": "π/(4√3) = √3π/12",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-5",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "The value of ∫₀^(3/2) 1/√(9 − x²) dx is",
+   "options": [
+    "π/3",
+    "π/2",
+    "1/6",
+    "π/6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-6",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ −1/√(1 − x²) dx, for −1 < x < 1, equals",
+   "options": [
+    "cos⁻¹(x) + c",
+    "sin⁻¹(x) + c",
+    "−cos⁻¹(x) + c",
+    "−tan⁻¹(x) + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-7",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 1/√(1 − 9x²) dx equals",
+   "options": [
+    "sin⁻¹(3x) + c",
+    "⅓sin⁻¹(3x) + c",
+    "3sin⁻¹(3x) + c",
+    "⅓sin⁻¹(x/3) + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-8",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "written",
+   "prompt": "Find ∫ (2x + 3)/(x² + 1) dx.",
+   "model_answer": "log_{e}(x² + 1) + 3tan⁻¹(x) + c",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-9",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 1/(x² + 2x + 5) dx equals",
+   "options": [
+    "tan⁻¹((x + 1)/2) + c",
+    "½tan⁻¹((x − 1)/2) + c",
+    "½tan⁻¹((x + 1)/2) + c",
+    "¼tan⁻¹((x + 1)/4) + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-10",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "The value of ∫₀² 4/(4 + x²) dx is",
+   "options": [
+    "π",
+    "π/4",
+    "π/8",
+    "π/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-11",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 1/√(5 − 4x − x²) dx equals",
+   "options": [
+    "sin⁻¹((x + 2)/3) + c",
+    "sin⁻¹((x − 2)/3) + c",
+    "⅓sin⁻¹((x + 2)/3) + c",
+    "sin⁻¹((x + 2)/9) + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-12",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "written",
+   "prompt": "Find ∫ 1/(x² − 6x + 13) dx.",
+   "model_answer": "½tan⁻¹((x − 3)/2) + c",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-13",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 1/(1 + 4x²) dx equals",
+   "options": [
+    "2tan⁻¹(2x) + c",
+    "½tan⁻¹(2x) + c",
+    "tan⁻¹(2x) + c",
+    "¼tan⁻¹(x/2) + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-14",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "Which integrand has antiderivative ½log_{e}(1 + x²)?",
+   "options": [
+    "1/(1 + x²)",
+    "2x/(1 + x²)",
+    "x/(1 + x²)",
+    "x²/(1 + x²)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-15",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ (x + 1)/(x² + 1) dx equals",
+   "options": [
+    "log_{e}(x² + 1) + tan⁻¹(x) + c",
+    "½log_{e}(x² + 1) + x + c",
+    "tan⁻¹(x) + c",
+    "½log_{e}(x² + 1) + tan⁻¹(x) + c"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-16",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "written",
+   "prompt": "Evaluate ∫₀¹ 1/√(2 − x²) dx.",
+   "model_answer": "π/4",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-17",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "The area enclosed by y = 6/(9 + x²), the x-axis, x = 0 and x = 3√3 is",
+   "options": [
+    "2π/3",
+    "π/3",
+    "π/2",
+    "2π"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-18",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "The maximal domain of f(x) = 1/√(25 − x²) is",
+   "options": [
+    "[−5, 5]",
+    "(−5, 5)",
+    "(−25, 25)",
+    "R"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-19",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 3/(1 + (x − 2)²) dx equals",
+   "options": [
+    "tan⁻¹(3(x − 2)) + c",
+    "⅓tan⁻¹(x − 2) + c",
+    "3tan⁻¹(x − 2) + c",
+    "3tan⁻¹(x + 2) + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-20",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "written",
+   "prompt": "Find ∫ (x + 2)/√(1 − x²) dx.",
+   "model_answer": "−√(1 − x²) + 2sin⁻¹(x) + c",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-21",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "The value of ∫₋₁¹ 1/√(4 − x²) dx is",
+   "options": [
+    "π/6",
+    "2π/3",
+    "π",
+    "π/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-22",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 1/(2x² + 8) dx equals",
+   "options": [
+    "¼tan⁻¹(x/2) + c",
+    "½tan⁻¹(x/2) + c",
+    "(1/8)tan⁻¹(x/2) + c",
+    "¼tan⁻¹(x/4) + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-23",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "∫ 1/√(9 − 4x²) dx equals",
+   "options": [
+    "⅓sin⁻¹(2x/3) + c",
+    "½sin⁻¹(2x/3) + c",
+    "½sin⁻¹(3x/2) + c",
+    "sin⁻¹(2x/3) + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-24",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "written",
+   "prompt": "Show that d/dx[x sin⁻¹(x) + √(1 − x²)] = sin⁻¹(x), and hence evaluate ∫₀¹ sin⁻¹(x) dx.",
+   "model_answer": "π/2 − 1",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-25",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "written",
+   "prompt": "Use the substitution u = x² to evaluate ∫₀¹ x/(1 + x⁴) dx.",
+   "model_answer": "π/8",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-3-c1",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Inverse circular function integrals",
+   "type": "mcq",
+   "prompt": "\\(\\displaystyle\\int_0^2 \\frac{1}{4 + x^2}\\,dx\\) equals:",
+   "options": [
+    "\\(\\frac{\\pi}{4}\\)",
+    "\\(\\frac{\\pi}{2}\\)",
+    "\\(\\frac{\\pi}{16}\\)",
+    "\\(\\frac{\\pi}{8}\\)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-1",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region under y = √x for 0 ≤ x ≤ 4 is rotated about the x-axis. The volume of the solid is",
+   "options": [
+    "8π",
+    "16π",
+    "4π",
+    "64π/3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-2",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region under y = x² for 0 ≤ x ≤ 1 is rotated about the x-axis. The volume is",
+   "options": [
+    "π/3",
+    "π/5",
+    "π/2",
+    "2π/5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-3",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region bounded by y = x², the y-axis and the line y = 4 (with x ≥ 0) is rotated about the y-axis. The volume is given by",
+   "options": [
+    "π∫₀² x⁴ dx",
+    "π∫₀⁴ y² dy",
+    "π∫₀⁴ y dy",
+    "2π∫₀⁴ y dy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-4",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "written",
+   "prompt": "Find the exact volume of the solid formed when the region under y = sin(x), 0 ≤ x ≤ π, is rotated about the x-axis.",
+   "model_answer": "π²/2",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-5",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "A sphere of radius r is generated by rotating y = √(r² − x²) about the x-axis. Its volume is given by",
+   "options": [
+    "π∫₋ᵣʳ √(r² − x²) dx",
+    "π∫₀ʳ (r² − x²) dx",
+    "π∫₋ᵣʳ (r − x)² dx",
+    "π∫₋ᵣʳ (r² − x²) dx"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-6",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The arc length of y = x^(3/2) from x = 0 to x = 4 is",
+   "options": [
+    "(8/27)(10√10 − 1)",
+    "(8/27)(10√10)",
+    "(4/27)(10√10 − 1)",
+    "(2/3)(10√10 − 1)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-7",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The surface area of the solid formed by rotating y = f(x), a ≤ x ≤ b, about the x-axis (with f(x) ≥ 0) is",
+   "options": [
+    "π∫ₐᵇ y² dx",
+    "2π∫ₐᵇ y√(1 + (dy/dx)²) dx",
+    "2π∫ₐᵇ √(1 + (dy/dx)²) dx",
+    "2π∫ₐᵇ y(1 + (dy/dx)²) dx"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-8",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "written",
+   "prompt": "Find the arc length of y = (2/3)x^(3/2) from x = 0 to x = 3.",
+   "model_answer": "14/3",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-9",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region under y = 2x for 0 ≤ x ≤ 3 is rotated about the x-axis to form a cone. Its volume is",
+   "options": [
+    "12π",
+    "108π",
+    "36π",
+    "18π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-10",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The length of the line segment y = 2x + 1 from x = 0 to x = 2 is",
+   "options": [
+    "√5",
+    "4",
+    "6",
+    "2√5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-11",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region enclosed between y = x and y = x² is rotated about the x-axis. The volume is",
+   "options": [
+    "2π/15",
+    "π/30",
+    "π/15",
+    "8π/15"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-12",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "written",
+   "prompt": "Find the exact surface area when y = √x, 0 ≤ x ≤ 2, is rotated about the x-axis.",
+   "model_answer": "13π/3",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-13",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "Rotating y = √(9 − x²), −3 ≤ x ≤ 3, about the x-axis, the surface area obtained is",
+   "options": [
+    "18π",
+    "36π",
+    "12π",
+    "108π"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-14",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region under y = eˣ for 0 ≤ x ≤ 1 is rotated about the x-axis. The volume is",
+   "options": [
+    "π(e − 1)",
+    "π(e² − 1)",
+    "π(e² − 1)/2",
+    "πe²/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-15",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region under y = sec(x) for 0 ≤ x ≤ π/4 is rotated about the x-axis. The volume is",
+   "options": [
+    "π/4",
+    "π²/4",
+    "2π",
+    "π"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-16",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "written",
+   "prompt": "The region enclosed by y = x² and y = 2x is rotated about the x-axis. Find the exact volume.",
+   "model_answer": "64π/15",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-17",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region bounded by y = log_{e}(x), the y-axis, y = 0 and y = 2 is rotated about the y-axis. The volume is",
+   "options": [
+    "π(e⁴ − 1)/2",
+    "π(e² − 1)",
+    "π(e⁴ − 1)",
+    "πe⁴/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-18",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The arc length of y = ⅓(x² + 2)^(3/2) from x = 0 to x = 1 is",
+   "options": [
+    "1/3",
+    "4/3",
+    "2",
+    "5/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-19",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The line y = 2x, 0 ≤ x ≤ 1, is rotated about the x-axis. The curved surface area is",
+   "options": [
+    "4√5π",
+    "√5π",
+    "2√5π",
+    "4π/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-20",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "written",
+   "prompt": "A ceramic bowl made in a Melbourne studio is formed by rotating y = x²/4 about the y-axis for 0 ≤ y ≤ 9, where units are cm. Find the capacity of the bowl in cm³, exactly and correct to one decimal place.",
+   "model_answer": "162π cm³ ≈ 508.9 cm³",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-21",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The region under y = 1/x for 1 ≤ x ≤ 3 is rotated about the x-axis. The volume is",
+   "options": [
+    "πlog_{e}(3)",
+    "2π",
+    "π/3",
+    "2π/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-22",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "The arc length of y = sin(x) from x = 0 to x = π is given by",
+   "options": [
+    "∫₀^π √(1 + cos²(x)) dx",
+    "∫₀^π √(1 + sin²(x)) dx",
+    "∫₀^π (1 + cos²(x)) dx",
+    "∫₀^π √(1 − cos²(x)) dx"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-23",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "mcq",
+   "prompt": "A garden water feature is modelled by rotating the curve y = 4 − x², x ≥ 0, about the y-axis for 0 ≤ y ≤ 3 (units in metres). Its volume is",
+   "options": [
+    "21π m³",
+    "15π/2 m³",
+    "8π m³",
+    "9π/2 m³"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-24",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "written",
+   "prompt": "Given ∫sec(x) dx = log_{e}|sec(x) + tan(x)| + c, find the arc length of y = log_{e}(cos(x)) from x = 0 to x = π/4.",
+   "model_answer": "log_{e}(√2 + 1)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-25",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "written",
+   "prompt": "Find the exact surface area generated when y = x³, 0 ≤ x ≤ 1, is rotated about the x-axis.",
+   "model_answer": "(π/27)(10√10 − 1)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-4-4-c1",
+   "topic": "Integration techniques & applications",
+   "subtopic": "Volumes, arc length and surface area",
+   "type": "written",
+   "prompt": "Find the exact length of the curve \\(y = \\frac{2}{3}x^{3/2}\\) from \\(x = 0\\) to \\(x = 3\\).",
+   "model_answer": "\\(\\frac{14}{3}\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-1",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "The general solution of dy/dx = 3x²y is:",
+   "options": [
+    "y = Ae^(x³)",
+    "y = x³ + A",
+    "y = Ae^(6x)",
+    "y = e^(x³) + A"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-2",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "Given dy/dx = y/x with y(1) = 3, the value of y(2) is:",
+   "options": [
+    "3e",
+    "6",
+    "12",
+    "3 + log_{e}(2)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-3",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "The solution of dy/dx = e^(−y) with y(0) = 0 is:",
+   "options": [
+    "y = −log_{e}(x + 1)",
+    "y = e^(−x) − 1",
+    "y = log_{e}(x + 1)",
+    "y = log_{e}(1 − x)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-4",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "Which of the following differential equations is separable?",
+   "options": [
+    "dy/dx = x + y",
+    "dy/dx = sin(x + y)",
+    "dy/dx = x² + y²",
+    "dy/dx = xy + x"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

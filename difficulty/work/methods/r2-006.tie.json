@@ -1,0 +1,34 @@
+{
+ "items": [
+  {
+   "id": "methods-5-1-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Repeated factor (x-1)^2 means f-prime does not change sign at x=1, so a stationary inflection. Judge b cites the closer topic (stationary points, MCQ, 62%) but that item is an easier horizontal-tangent check; judge a cites a conceptual rate-reasoning item at 39%. Blend of the two, 4-option MCQ with common max/min distractors."
+  },
+  {
+   "id": "methods-5-2-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Single-mark exponential population maximum (t=2, about 122) needs a product-rule derivative and solve, then evaluation. Judge b anchors on the 2022 max-from-model item (90%), but that item is probably easier as a sub-part and the cited match is not exact, so downgraded from high to medium. Judge a relies on the 25% second-derivative item, which is a different skill, so the estimate is raised from 35."
+  },
+  {
+   "id": "methods-5-2-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Cubic depth on [0,8]: derivative factors as 3(t-2)(t-6), two stationary points and two endpoints, with 42 reached at both t=2 and t=8. The endpoint check and reporting both maxima are a common trap, so harder than the 2022 max item (90%). Both judges correctly identify the trap; judge b evidence is the closer match, judge a evidence is a weaker fit."
+  }
+ ]
+}

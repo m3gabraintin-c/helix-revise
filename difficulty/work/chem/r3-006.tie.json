@@ -1,0 +1,13 @@
+{
+ "items": [
+  {
+   "id": "chem-4-3-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Tie-break: judge A (80) overstates ease. The only verified evidence, chem-2021-mc-Q29 (48% correct), tests the same skill, applying series-connection rules to reach an intended voltage, but as a 4-option MCQ rather than a written explanation. Judge B (60) underrates the item: the stem gives the 2 V cell voltage and the 12 V target, so the required idea is one step (voltages add in series), and the 1-mark written form is less exposed to distractor traps than the MCQ. Some loss from vague wording such as saying currents add or that the cells are in parallel. Settled at 70, the boundary between 2 and 3 stars."
+  }
+ ]
+}

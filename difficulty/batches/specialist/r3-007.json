@@ -1,0 +1,817 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-5-1-5",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "If dy/dx = 2y and y(0) = 5, then y(log_{e} 3) equals:",
+   "options": [
+    "45",
+    "15",
+    "30",
+    "10"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-6",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "The solution of dy/dx = 1 + y² with y(0) = 0 is:",
+   "options": [
+    "y = sin(x)",
+    "y = tan(x)",
+    "y = x + x³/3",
+    "y = tan⁻¹(x)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-7",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "Given dy/dx = x/y with y(0) = 2 and y > 0, the value of y when x = √5 is:",
+   "options": [
+    "√7",
+    "9",
+    "3",
+    "√5 + 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-8",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "Which function satisfies dy/dx = −2xy?",
+   "options": [
+    "y = e^(x²)",
+    "y = e^(−2x)",
+    "y = −x²e^(x)",
+    "y = e^(−x²)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-9",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "A population of possums modelled by dP/dt = kP doubles every 5 years. The value of k is:",
+   "options": [
+    "log_{e}(2)/5",
+    "5 log_{e}(2)",
+    "2/5",
+    "log_{e}(5)/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-10",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "A radioactive isotope decays according to dN/dt = −kN and has a half-life of 30 years. The fraction remaining after 90 years is:",
+   "options": [
+    "1/3",
+    "1/8",
+    "1/6",
+    "1/9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-11",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "The solution of dy/dx = x e^y with y(0) = 0 is:",
+   "options": [
+    "y = log_{e}(1 − x²/2)",
+    "y = −log_{e}(1 + x²/2)",
+    "y = −log_{e}(1 − x²/2)",
+    "y = log_{e}(1 + x²/2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-12",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "The solution of dy/dx = y² with y(0) = 1 is:",
+   "options": [
+    "y = 1/(1 + x)",
+    "y = e^(x²)",
+    "y = 1 − 1/x",
+    "y = 1/(1 − x)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-13",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "The solution of dy/dx = y², y(0) = 1, is y = 1/(1 − x). The largest interval containing x = 0 on which this solution is valid is:",
+   "options": [
+    "x < 1",
+    "x > 1",
+    "all real x except x = 1",
+    "x > −1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-14",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "Given dy/dx = y cos(x) and y(0) = 2, the value of y(π/2) is:",
+   "options": [
+    "2",
+    "2e",
+    "e²",
+    "2e^(π/2)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-15",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "Given dy/dx = y − 3 and y(0) = 5, the value of y(log_{e} 2) is:",
+   "options": [
+    "10",
+    "5",
+    "7",
+    "3 + 2 log_{e}(2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-16",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "The solution curve of dy/dx = −x/y passing through (0, 3) has equation:",
+   "options": [
+    "x² − y² = 9",
+    "y = 3 − x",
+    "y = 3 − x²",
+    "x² + y² = 9"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-17",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "Water leaks from a tank so that dV/dt = −2√V, where V is in litres and t in minutes. If V(0) = 100, the tank is empty when t equals:",
+   "options": [
+    "10",
+    "5",
+    "50",
+    "20"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-18",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "mcq",
+   "prompt": "The solution of dy/dx = e^(x − y) with y(0) = 0 is:",
+   "options": [
+    "y = e^x − 1",
+    "y = x",
+    "y = −x",
+    "y = log_{e}(2e^x − 1)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-19",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "written",
+   "prompt": "Solve dy/dx = xy² given y(0) = 1, stating y as a function of x.",
+   "model_answer": "∫ y^(−2) dy = ∫ x dx gives −1/y = x²/2 + c. y(0) = 1 gives c = −1, so y = 2/(2 − x²), valid for −√2 < x < √2.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-20",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "written",
+   "prompt": "Verify that y = 3e^(2x) − 1 is a solution of dy/dx = 2y + 2.",
+   "model_answer": "dy/dx = 6e^(2x). Also 2y + 2 = 2(3e^(2x) − 1) + 2 = 6e^(2x). Since both sides are equal, y = 3e^(2x) − 1 is a solution.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-21",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "written",
+   "prompt": "Solve dy/dx = (1 + y)/x for x > 0, given y(1) = 1.",
+   "model_answer": "∫ 1/(1 + y) dy = ∫ 1/x dx gives log_{e}|1 + y| = log_{e}(x) + c, so 1 + y = Ax. y(1) = 1 gives A = 2, so y = 2x − 1.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-22",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "written",
+   "prompt": "A bacteria culture grows at a rate proportional to its size. There are 500 bacteria initially and 1500 after 2 hours. Find N(t) and the time (to two decimal places) for the culture to reach 10 000.",
+   "model_answer": "N = 500e^(kt) with e^(2k) = 3, so k = log_{e}(3)/2 and N = 500 × 3^(t/2). For 10 000: 3^(t/2) = 20, so t = 2 log_{e}(20)/log_{e}(3) ≈ 5.45 hours.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-23",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "written",
+   "prompt": "Solve dy/dx = 4x√y given y(0) = 1, y ≥ 0.",
+   "model_answer": "∫ y^(−1/2) dy = ∫ 4x dx gives 2√y = 2x² + c. y(0) = 1 gives c = 2, so √y = x² + 1 and y = (x² + 1)².",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-24",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "written",
+   "prompt": "Solve dy/dx = 2x(y − 1) given y(0) = 4.",
+   "model_answer": "∫ 1/(y − 1) dy = ∫ 2x dx gives log_{e}|y − 1| = x² + c, so y − 1 = Ae^(x²). y(0) = 4 gives A = 3, so y = 1 + 3e^(x²).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-25",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "written",
+   "prompt": "Solve dy/dx = x e^(−y) given y(0) = 0.",
+   "model_answer": "e^y dy = x dx gives e^y = x²/2 + c. y(0) = 0 gives c = 1, so y = log_{e}(x²/2 + 1).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-1-c1",
+   "topic": "Differential equations",
+   "subtopic": "Separable first-order differential equations",
+   "type": "written",
+   "prompt": "Solve \\(\\dfrac{dy}{dx} = xy\\), given \\(y = 2\\) when \\(x = 0\\).",
+   "model_answer": "\\(y = 2e^{x^2/2}\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-1",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "For the logistic model dP/dt = 0.4P(1 − P/2000), the carrying capacity is:",
+   "options": [
+    "0.4",
+    "2000",
+    "800",
+    "1000"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-2",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "For dP/dt = 0.4P(1 − P/2000), the population is growing fastest when P equals:",
+   "options": [
+    "2000",
+    "500",
+    "1000",
+    "800"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-3",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "For dP/dt = 0.4P(1 − P/2000), the maximum rate of growth is:",
+   "options": [
+    "400 per unit time",
+    "800 per unit time",
+    "100 per unit time",
+    "200 per unit time"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-4",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "The solution of dP/dt = 0.4P(1 − P/2000) with P(0) = 200 is:",
+   "options": [
+    "P = 2000/(1 + 9e^(−0.4t))",
+    "P = 2000/(1 + 9e^(0.4t))",
+    "P = 2000/(1 + 10e^(−0.4t))",
+    "P = 200/(1 + 9e^(−0.4t))"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-5",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "For P = 2000/(1 + 9e^(−0.4t)), the time when P = 1000 is:",
+   "options": [
+    "0.4 log_{e}(9)",
+    "2.5 log_{e}(9)",
+    "2.5 log_{e}(10)",
+    "log_{e}(9)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-6",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "The model dN/dt = 0.02N(500 − N) has carrying capacity:",
+   "options": [
+    "0.02",
+    "250",
+    "500",
+    "10"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-7",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "Writing dN/dt = 0.02N(500 − N) in the form dN/dt = rN(1 − N/K), the value of r is:",
+   "options": [
+    "0.02",
+    "500",
+    "25",
+    "10"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-8",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "In a logistic model dP/dt = rP(1 − P/K) with r > 0, if the initial population P₀ is greater than K, then the population:",
+   "options": [
+    "decreases and approaches K",
+    "increases without bound",
+    "oscillates about K",
+    "decreases to 0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-9",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "The equilibrium solutions of dP/dt = 0.3P(1 − P/600) are:",
+   "options": [
+    "P = 300 only",
+    "P = 0 and P = 600",
+    "P = 0 and P = 300",
+    "P = 600 only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-10",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "The long-term value of P = 800/(1 + 7e^(−0.5t)) is:",
+   "options": [
+    "100",
+    "0",
+    "800",
+    "800/7"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-11",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "For the logistic model P = 1200/(1 + 3e^(−0.2t)), the initial population is:",
+   "options": [
+    "400",
+    "1200",
+    "3600",
+    "300"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-12",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "Which differential equation has solution P = 1000/(1 + 4e^(−0.5t))?",
+   "options": [
+    "dP/dt = 0.5P(1 − P/1000)",
+    "dP/dt = 0.5P(1 − P/4)",
+    "dP/dt = 4P(1 − P/1000)",
+    "dP/dt = 0.5P(1000 − P)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-13",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "A rumour spreads through a school of 1200 students at a rate proportional to both the number N who have heard it and the number who have not. The model is:",
+   "options": [
+    "dN/dt = kN",
+    "dN/dt = kN(1200 − N)",
+    "dN/dt = k(1200 − N)",
+    "dN/dt = kN/(1200 − N)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-14",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "When solving the logistic equation by separation, 1/(P(K − P)) is written in partial fractions as:",
+   "options": [
+    "(1/K)(1/P − 1/(K − P))",
+    "1/P + 1/(K − P)",
+    "(1/K)(1/P + 1/(K − P))",
+    "K(1/P + 1/(K − P))"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-15",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "Trout in a lake follow a logistic model with K = 5000, r = 0.6 per year and P(0) = 500. Correct to the nearest whole number, the population after 5 years is:",
+   "options": [
+    "10 043",
+    "2500",
+    "4549",
+    "3453"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-16",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "When P is very small compared with K, the logistic model dP/dt = rP(1 − P/K) is approximately:",
+   "options": [
+    "dP/dt = rP (exponential growth)",
+    "dP/dt = rK (linear growth)",
+    "dP/dt = 0 (no growth)",
+    "dP/dt = −rP (exponential decay)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-17",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "A koala population follows a logistic model with K = 400, P(0) = 50 and P(2) = 100. The value of r is:",
+   "options": [
+    "(1/2)log_{e}(2)",
+    "(1/2)log_{e}(7/3)",
+    "log_{e}(7/3)",
+    "(1/2)log_{e}(3/7)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-18",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "For dP/dt = 0.4P(1 − P/2000), the rate of change when P = 1500 is:",
+   "options": [
+    "450",
+    "600",
+    "150",
+    "200"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-19",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "written",
+   "prompt": "Solve dP/dt = 0.5P(1 − P/1000) given P(0) = 100.",
+   "model_answer": "Using partial fractions, (1/P + 1/(1000 − P)) dP = 0.5 dt, so log_{e}(P/(1000 − P)) = 0.5t + c. With P(0) = 100, P/(1000 − P) = (1/9)e^(0.5t), giving P = 1000/(1 + 9e^(−0.5t)).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-20",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "written",
+   "prompt": "For P = 1000/(1 + 9e^(−0.5t)), find the exact time at which P = 900.",
+   "model_answer": "1 + 9e^(−0.5t) = 10/9, so 9e^(−0.5t) = 1/9 and e^(−0.5t) = 1/81. Thus t = 2 log_{e}(81) = 8 log_{e}(3) ≈ 8.79.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-21",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "written",
+   "prompt": "Show that, for dP/dt = rP(1 − P/K) with r, K > 0, the growth rate is greatest when P = K/2.",
+   "model_answer": "Let f(P) = rP − rP²/K. f′(P) = r − 2rP/K = 0 gives P = K/2. f″(P) = −2r/K < 0, so this is a maximum, with maximum rate rK/4.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-22",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "written",
+   "prompt": "Flu spreads through a town of 10 000 people according to dN/dt = 0.0001N(10 000 − N), t in days, with N(0) = 10. Find N(t) and the time when half the town is infected.",
+   "model_answer": "r = 0.0001 × 10 000 = 1, K = 10 000, A = 9990/10 = 999, so N = 10 000/(1 + 999e^(−t)). N = 5000 when 999e^(−t) = 1, so t = log_{e}(999) ≈ 6.91 days.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-23",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "written",
+   "prompt": "Find P(t) for dP/dt = 2P − 0.01P² given P(0) = 50.",
+   "model_answer": "2P − 0.01P² = 2P(1 − P/200), so r = 2, K = 200. A = (200 − 50)/50 = 3, giving P = 200/(1 + 3e^(−2t)).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-24",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "written",
+   "prompt": "In the logistic model dP/dt = rP(1 − P/K), explain the meaning of r and K in the context of an animal population.",
+   "model_answer": "r is the intrinsic (per-capita) growth rate when the population is small and resources are unlimited. K is the carrying capacity: the maximum population the environment can sustain long-term, where births and deaths balance.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-25",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "written",
+   "prompt": "A logistic population has P(0) = 200, K = 1000 and P(3) = 400. Find the exact value of r.",
+   "model_answer": "A = 800/200 = 4. 400 = 1000/(1 + 4e^(−3r)) gives 1 + 4e^(−3r) = 2.5, so e^(−3r) = 3/8 and r = (1/3)log_{e}(8/3) ≈ 0.327.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-2-c1",
+   "topic": "Differential equations",
+   "subtopic": "Logistic growth models",
+   "type": "mcq",
+   "prompt": "A population satisfies \\(\\dfrac{dP}{dt} = 0.2P\\left(1 - \\dfrac{P}{500}\\right)\\). At what population is it growing fastest?",
+   "options": [
+    "500",
+    "100",
+    "0.2",
+    "250"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-1",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "Euler's method with step size 0.1 is applied to dy/dx = x + y, y(0) = 1. The first approximation y₁ is:",
+   "options": [
+    "1.11",
+    "1.2",
+    "1.1",
+    "1.0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-2",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "Euler's method with h = 0.1 is applied to dy/dx = x + y, y(0) = 1. The approximation to y(0.2) is:",
+   "options": [
+    "1.21",
+    "1.2",
+    "1.243",
+    "1.22"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-3",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "Using Euler's method with h = 0.5 for dy/dx = 2x, y(1) = 3, the estimate of y(2) is:",
+   "options": [
+    "5.5",
+    "6",
+    "5",
+    "6.5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-4",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "Euler's method will underestimate the true value of a solution over an interval where the solution curve is:",
+   "options": [
+    "concave down",
+    "concave up",
+    "decreasing",
+    "linear"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-5",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "When the step size in Euler's method is halved (over the same interval), the error in the final approximation typically:",
+   "options": [
+    "doubles",
+    "stays the same",
+    "decreases, approximately halving",
+    "becomes exactly zero"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-6",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "For dy/dx = f(x, y), Euler's method uses the iteration:",
+   "options": [
+    "yₙ₊₁ = yₙ + f(xₙ, yₙ)",
+    "yₙ₊₁ = h yₙ f(xₙ, yₙ)",
+    "yₙ₊₁ = yₙ − h f(xₙ, yₙ)",
+    "yₙ₊₁ = yₙ + h f(xₙ, yₙ)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-7",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "Euler's method with h = 0.5 is used for dy/dx = y, y(0) = 1. The estimate of y(1) is:",
+   "options": [
+    "2.25",
+    "2.5",
+    "2.718",
+    "2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-8",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "Euler's method with h = 0.5 is used for dy/dx = 1/x, y(1) = 0. The estimate of y(2) is:",
+   "options": [
+    "log_{e}(2)",
+    "5/6",
+    "0.75",
+    "0.5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-9",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "Euler's method with h = 0.2 is applied to dy/dx = xy, y(1) = 2. The value of y₁ is:",
+   "options": [
+    "2.48",
+    "2.2",
+    "2.4",
+    "2.04"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-10",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "In which slope field are all line segments along any vertical line x = a parallel to each other?",
+   "options": [
+    "dy/dx = y²",
+    "dy/dx = x + y",
+    "dy/dx = xy",
+    "dy/dx = x² − 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-11",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "In which slope field do all line segments along any horizontal line y = b have the same gradient?",
+   "options": [
+    "dy/dx = y(2 − y)",
+    "dy/dx = x(2 − x)",
+    "dy/dx = x − y",
+    "dy/dx = x/y"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-5-3-12",
+   "topic": "Differential equations",
+   "subtopic": "Euler's method and slope fields",
+   "type": "mcq",
+   "prompt": "In the slope field of dy/dx = x² − 3y, the gradient of the segment at (2, −1) is:",
+   "options": [
+    "1",
+    "7",
+    "−7",
+    "13"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

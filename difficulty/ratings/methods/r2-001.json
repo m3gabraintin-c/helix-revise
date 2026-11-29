@@ -1,0 +1,1239 @@
+{
+ "batch": "difficulty/batches/methods/r2-001.json",
+ "items": [
+  {
+   "id": "methods-2-1-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of an exponential on a closed domain, one substitution; endpoint reading is the main trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solve 500e^(0.2t)=2000 with logs in two steps; distractors reward skipping the log of the ratio.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-18",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Same skill and format: a written transformation sequence for an exponential. The matched 2-mark exam item averaged 1.2 of 2 (60%). Kept near that anchor, a little below it for the three-part dilation and double shift with a sign trap on the x-shift. Judge A's 55 is closer than B's 70, which sits above the evidence.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-2-1-19",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Long-run limit of a decaying exponential plus a constant; quick reasoning, 0 is the main distractor.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Decay equation solved for k with logs; the 1/20 distractor catches students who divide instead of taking logs.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Solve a pair of conditions for a log model; written with two unknowns and a simple substitution.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-22",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7",
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Fit y=ae^(bx) from two points; a from the y-intercept, then b via a logarithm.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-23",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Recall that e^x and ln x are reflections in y=x; a standard fact in a recognition format.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-24",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Maximal domain of a log of a quadratic; open versus closed endpoints is the weak point.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-25",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Range of a log-based function on a half-open interval, written; the open endpoint and sign flip are the traps.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Asymptote is simple, but the exact x-intercept needs solving log(2x-4)=-1 with an e term.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaluate log base 2 of 32 by recognising 2^5; very direct, no close pack entry.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-2",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Quotient law for logs in one step; the division-of-logs distractor is the only real trap.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-3",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Power law then quotient law, two steps; sign and power placement cause some errors.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Isolate the exponential, take ln and divide by 3; exact form required, and ln(7/3) is a common slip.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-5",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solve e^(2x)=7 for x with a log and halving; similar to rearranging exponentials.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-6",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Exponential with base 3 solved by change of base; the log(10/3) option is a common error.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10",
+    "methods-2021-mc-q2",
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Combine logs, solve a quadratic and reject the negative root by domain; the extraneous root check is often missed.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-8",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Log equation with base 2 solved by exponentiating once; a quick inverse.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-9",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10",
+    "methods-2021-mc-q2",
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Combine logs, solve a quadratic and reject x=-2 by domain; the both-roots distractor is the main trap.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-10",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Quadratic in e^x by substitution then logs; four plausible option forms.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-11",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Multiply through by e^x, factor a quadratic in e^x and take ln; several algebra steps, written.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Quadratic in e^x factorises cleanly; the main challenge is rejecting the negative root by domain.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-13",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Simplify e^(3 ln x) using inverse reasoning; the x^(1/3) and 3x distractors catch confused students.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-14",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Three log and exponential simplifications in one written line; each term is short.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-15",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Log of a square root gives one half; standard log law, with the e/2 distractor as the main trap.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-16",
+   "p": 49,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Express log_a(12) as 2 log_a 2 + log_a 3 using laws; the factor 2 is where students slip.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     48,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-17",
+   "p": 61,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q20",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Combine three log terms with a coefficient turned into a power; the coefficient step is commonly misapplied.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-18",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Unlike-base exponential forced into logs, exact and decimal answer; several algebra steps.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Unlike-base exponential solved with logs and gathering x terms; four plausible option forms.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Log equation with a linear argument; exponentiate then solve; the sign-error option is the main trap.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-21",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Combine logs of a quotient and solve a linear equation; written with a clean final value.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Substitution with base-2 powers, a quadratic and back-substitution; skipping a step leads to the x=0 distractor.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-23",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Log base 3 equal to -2 inverted to 1/9; the negative-exponent step is the main slip.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-24",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Power and reciprocal inside a log; applying the power law with a negative sign is the key step.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13",
+    "methods-2022-e2-2d",
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Equate two exponential populations, solve for an exact time and round to two decimals; several steps.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-2-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10",
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Log equation with base 2 and a shifted argument; the domain check removes one root and is often missed.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-1",
+   "p": 88,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Period of 3sin(2x) is pi, a direct recall of 2pi divided by the coefficient.",
+   "judges": {
+    "a": [
+     88,
+     "high"
+    ],
+    "b": [
+     88,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-2",
+   "p": 74,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude of a reflected cosine with a vertical shift; the sign and shift distractors are the traps.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-3",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of a tangent is pi over the coefficient; the pi distractor catches sine-formula use.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1",
+    "methods-2022-e2-2aii",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Written: amplitude, period and range of a transformed cosine in one mark; the range needs the shift.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Range of 2sin x - 3 from amplitude and shift; one-step reasoning with a sign trap in the shift.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Range of 5-3cos(2x) needs the reflection of the amplitude; the reversed-sign distractor is strong.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-2di",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Written: find a, n and c from max, min and period; the period-to-n conversion adds a step.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-8",
+   "p": 74,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q1",
+    "methods-2022-mc-q1"
+   ],
+   "basis": "Period of a cosine with argument pi x/4 is 8; standard period recall with one extra fraction step.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-9",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11",
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Asymptotes of tan(2x) need the pi/4 spacing per k; the spacing distractor is strong.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "First maximum after a phase shift; solve x - pi/4 = pi/2 and read the smallest value.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-11",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Written: solve sin(2x)=-1/2 on a restricted interval for two exact values; both roots must be found.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q1",
+    "methods-2022-mc-q1"
+   ],
+   "basis": "Period of a cosine tide model with pi t over 6 is 12 hours; standard period recall in a context.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Minimum of a cosine model is the shift minus amplitude; the 1.5 distractor forgets the shift.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1",
+    "methods-2024-mc-q15"
+   ],
+   "basis": "Written: asymptotes of tan(x/2) over an interval; students often list only one or miss boundary values.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-15",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Identify amplitude 2 and period pi together in an MCQ; distractors test each feature separately.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-16",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Horizontal translation of sin x right by pi/3 gives sin(x - pi/3); the sign of the shift is the common error.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-17",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Count solutions of sin(2x)=0.5 on [0,2pi]; the doubled argument gives four values, many count two.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-18",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Written: describe four transformations for a sine with dilations and an inside factor; order and reciprocal scaling are error-prone.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-19",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Solve a and c from max 7 and min 1 with a>0; the swapped a and c distractor is the main trap.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Recognise cos(x - pi/2) equals sin x; a standard identity, with the -sin distractor catching sign errors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-21",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Judge B's citation holds up and judge A's does not. The 2023 MCQ entry (amplitude and period) is a different skill and format. The 2022 written item on the maximum and minimum of a population model is the same skill and format, and it averaged 0.9 of 1 (90%). Adjusted down for the reflected cosine, where the maximum is not at t=0, and for the time component. The examiner note on giving coordinates where values are asked is directly relevant.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-2-3-22",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of 3tan(x/2) is 2pi; the reciprocal scaling of the tangent period is the key step.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-3-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1",
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Maximum height of a cosine Ferris wheel model is 20 + 18; the centre-value distractor (20) is the main trap.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

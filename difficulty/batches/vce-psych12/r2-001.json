@@ -1,0 +1,745 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a1-stru-21",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "How many lobes does each cerebral hemisphere contain?",
+   "options": [
+    "Two",
+    "Four",
+    "Three",
+    "Six"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-22",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which group of structures forms the link between the spinal cord and the rest of the brain?",
+   "options": [
+    "Limbic system",
+    "Cerebral cortex",
+    "Brainstem",
+    "Corpus callosum"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-23",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "The corpus callosum is made up mainly of which type of tissue?",
+   "options": [
+    "Grey matter",
+    "Blood vessels",
+    "Cerebrospinal fluid",
+    "White matter"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-24",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "In which lobe of the cerebrum is the hippocampus located?",
+   "options": [
+    "Temporal lobe",
+    "Frontal lobe",
+    "Parietal lobe",
+    "Occipital lobe"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-25",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Electrical stimulation of the primary visual cortex during brain surgery would most likely produce which experience?",
+   "options": [
+    "A sensation of touch on the hand",
+    "Flashes of light",
+    "A ringing sound in one ear",
+    "A sudden feeling of hunger"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-26",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which groove separates the frontal lobe from the parietal lobe?",
+   "options": [
+    "Lateral sulcus",
+    "Longitudinal fissure",
+    "Central sulcus",
+    "Calcarine fissure"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-27",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "The primary motor cortex has a much larger area devoted to the fingers and lips than to the back and legs. What does this suggest about the function of the motor cortex? (1 mark)",
+   "model_answer": "Body parts requiring fine, precise movement have a larger representation in the motor cortex [1]",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-28",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Name the lobe of the cerebral cortex in which Wernicke's area is located. (1 mark)",
+   "model_answer": "Temporal lobe [1]",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-stru-29",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "A stroke damages the right primary motor cortex. Explain why the weakness is seen on the left side of the body. (2 marks)",
+   "model_answer": "Motor pathways cross over in the lower brainstem, so each hemisphere controls the opposite side of the body [1]; the right motor cortex therefore controls the left side of the body, so the left side is weakened [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-stru-30",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Explain how the cerebellum contributes to learning a skill such as riding a bicycle. (2 marks)",
+   "model_answer": "The cerebellum fine-tunes movement, coordinating timing and balance as the skill is practised [1]; with repetition, movements become smoother and more automatic [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-stru-31",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Explain how the hypothalamus contributes to regulating the sleep-wake cycle. (2 marks)",
+   "model_answer": "The hypothalamus contains a group of cells (the suprachiasmatic nucleus) that acts as the body's internal clock [1]; it uses light signals from the eyes to regulate daily rhythms of sleepiness and alertness [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-stru-32",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "A person has damage to their left temporal lobe. Explain why they can still hear sounds in both ears. (2 marks)",
+   "model_answer": "Auditory pathways are bilateral, so each ear sends signals to both auditory cortices [1]; the right temporal lobe, which is undamaged, still receives input from both ears [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-stru-33",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "A patient whose corpus callosum has been surgically cut is shown the word 'key' only in their left visual field. Describe what they can do with their left hand and what they are unable to say, and explain why. (3 marks)",
+   "model_answer": "The left visual field is processed by the right hemisphere [1]; the right hemisphere controls the left hand, so the patient can point to or pick up a key with the left hand [1]; the patient cannot say 'key' aloud because the information cannot cross the severed corpus callosum to the left hemisphere's language areas [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-stru-34",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Research on London taxi drivers, who must memorise the city's streets, found that their hippocampus was larger than that of comparison participants. Explain what this suggests about the hippocampus. (3 marks)",
+   "model_answer": "The hippocampus is involved in spatial memory and navigation [1]; the larger hippocampus suggests that learning and storing detailed spatial maps is associated with changes in its structure [1]; the study is correlational, so it cannot prove that the training caused the enlargement [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-stru-35",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Explain how myelin increases the speed of messages travelling through the white matter of the brain. (3 marks)",
+   "model_answer": "Myelin is a fatty insulating sheath that wraps around axons [1]; it allows the electrical impulse to jump between gaps in the sheath, which is faster than travelling along the whole axon [1]; so messages travel more quickly between brain regions [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-stru-36",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "A patient has damage to the medulla oblongata and to the cerebellum. Describe one function affected by each structure, and explain why damage to the medulla is more likely to be life-threatening. (4 marks)",
+   "model_answer": "Medulla oblongata: controls automatic functions such as breathing and heart rate [1]; Cerebellum: coordinates balance and smooth voluntary movement [1]; Damage to the medulla can disrupt breathing and heart rate, which are essential for survival [1]; Cerebellum damage affects coordination but does not directly control vital functions, so it is less immediately life-threatening [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-stru-37",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Describe how the amygdala and the prefrontal cortex interact when a person perceives a threat, and explain how this interaction can help regulate fear. (4 marks)",
+   "model_answer": "The amygdala detects the threat and triggers a rapid fear response [1]; it sends signals that produce physiological arousal and an immediate reaction [1]; the prefrontal cortex evaluates the situation and sends regulatory signals that can dampen the amygdala's response [1]; this allows the person to respond to the threat in a controlled rather than impulsive way [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-stru-38",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "written",
+   "prompt": "Name each of the four lobes of the cerebral cortex and give one function of each. (4 marks)",
+   "model_answer": "Frontal lobe: voluntary movement, planning and decision-making [1]; Parietal lobe: processing touch, pain and temperature [1]; Temporal lobe: auditory processing and object recognition [1]; Occipital lobe: visual processing [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-stru-39",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Which brainstem structure acts as a bridge that relays signals between the cerebral cortex and the cerebellum?",
+   "options": [
+    "Medulla oblongata",
+    "Pons",
+    "Midbrain",
+    "Amygdala"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-sf-c1",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Structure and function of the brain",
+   "type": "mcq",
+   "prompt": "Damage to Wernicke's area (usually in the left temporal lobe) would most likely cause:",
+   "options": [
+    "Slow, effortful speech with good understanding of what others say",
+    "Fluent speech that makes little sense, and poor understanding of language",
+    "Loss of vision in both eyes, although language remains unaffected",
+    "Loss of balance and coordination when walking or reaching"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-1",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Synaptic pruning during adolescence refers to",
+   "options": [
+    "the elimination of weaker, rarely used synaptic connections",
+    "the production of myelin around all axons",
+    "the strengthening of connections through repeated use",
+    "the growth of new neurons in the hippocampus"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-2",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Long-term potentiation (LTP) is best described as",
+   "options": [
+    "the formation of the myelin sheath",
+    "a long-lasting strengthening of synaptic connections after repeated stimulation",
+    "the loss of neurons after injury",
+    "a weakening of synapses due to lack of stimulation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-3",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Compared with adults, the adolescent brain typically shows",
+   "options": [
+    "a prefrontal cortex that is still developing, with the limbic system relatively more active",
+    "no neuroplasticity",
+    "no synaptic pruning",
+    "a fully developed prefrontal cortex"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-4",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "A woman loses function in her left arm after a stroke damages part of her motor cortex. Over months of rehabilitation, a nearby undamaged region begins to control the arm. This is an example of",
+   "options": [
+    "adaptive plasticity involving rerouting",
+    "a reflex response",
+    "synaptic pruning",
+    "long-term depression"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-5",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Which of the following best describes sprouting?",
+   "options": [
+    "Neurons forming new dendrites and synaptic connections",
+    "Elimination of unused neural pathways",
+    "A decrease in the strength of a synapse",
+    "Loss of the myelin sheath"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-6",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Explain how neuroplasticity contributes to a person learning to play a new musical instrument. (3 marks)",
+   "model_answer": "Neuroplasticity is the brain's ability to change its structure and function in response to experience (1); repeated practice repeatedly activates the same neural pathways, strengthening synaptic connections through long-term potentiation (1); new synaptic connections may form (sprouting) while unused connections weaken or are pruned, making the neural network more efficient so skills improve (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-neur-7",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Describe two changes in the brain during adolescence and explain how one of them may be linked to risk-taking behaviour. (3 marks)",
+   "model_answer": "Changes (any two): synaptic pruning of unused connections; myelination increasing the speed of neural transmission; ongoing development of the prefrontal cortex; limbic system maturing earlier (1 for two changes identified); Link: the prefrontal cortex, responsible for judgement and impulse control, is still developing while the limbic system (reward and emotion) is highly active, so adolescents may be more prone to risk-taking (2).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-neur-8",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Distinguish between long-term potentiation and long-term depression. (2 marks)",
+   "model_answer": "LTP: long-lasting strengthening of synapses after frequent/repeated stimulation, making transmission more efficient (1); LTD: long-lasting weakening of synaptic connections after infrequent or low stimulation, which can lead to the connection being pruned (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-neur-9",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Neuroplasticity refers to the brain's ability to",
+   "options": [
+    "change its structure and function in response to experience",
+    "remain the same size whatever a person experiences",
+    "replace damaged neurons within days of an injury",
+    "keep its neural connections fixed once childhood ends"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-10",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Myelination during adolescence mainly leads to",
+   "options": [
+    "a reduction in the total number of synapses across the brain",
+    "faster transmission of nerve impulses along axons",
+    "the birth of new neurons in the cerebral cortex",
+    "a permanent weakening of rarely used synapses"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-11",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "In a study of licensed London taxi drivers, researchers found a larger posterior hippocampus than in matched non-drivers. The most appropriate conclusion is that",
+   "options": [
+    "the hippocampus is fixed in size and cannot be changed by experience",
+    "the hippocampus controls the hand movements used when driving",
+    "long-term, intensive spatial navigation is associated with structural change in the hippocampus",
+    "drivers have fewer neurons than non-drivers in every brain region"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-12",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "People who have been blind since early childhood sometimes show activity in the visual cortex when reading Braille by touch. This best illustrates",
+   "options": [
+    "a fixed, innate function of the visual cortex that cannot change",
+    "a reflex response in which touch automatically triggers vision",
+    "the loss of myelin in the somatosensory cortex",
+    "cross-modal reorganisation in response to altered sensory experience"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-13",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "The principle 'use it or lose it' in neuroplasticity means that",
+   "options": [
+    "neural connections that are rarely activated are more likely to be weakened or eliminated",
+    "skills, once learned, can never be forgotten or changed",
+    "neurons that are not used daily die within a year",
+    "the brain stops responding to experience after adolescence"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-14",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Rats raised in enriched environments, with more space, toys and social contact, show more dendritic branching and synapses in the cortex than rats kept in standard cages. This finding supports the idea that",
+   "options": [
+    "brain structure is set by genes and cannot be altered by the environment",
+    "experience can change the physical structure of the brain",
+    "dendritic branching decreases when animals are more active",
+    "enriched environments remove myelin from axons"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-15",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Between early adolescence and the mid-20s, grey matter volume in many cortical regions typically decreases, while white matter volume increases. Which processes best explain this pattern?",
+   "options": [
+    "neurogenesis and long-term potentiation",
+    "dendritic growth and the removal of myelin",
+    "synaptic pruning and myelination",
+    "long-term potentiation and the formation of new neurons"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-16",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "What is a 'critical period' in brain development?",
+   "options": [
+    "the time after which the brain can no longer form new synapses",
+    "the age at which the brain reaches its maximum weight",
+    "a stage when all neurons stop dividing and the brain is fully wired",
+    "a time of heightened sensitivity to particular experiences, such as exposure to language"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-17",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Children often recover more function than adults after a similar brain injury. The main reason is that children's brains",
+   "options": [
+    "are more plastic and better able to reorganise neural networks",
+    "have no synaptic pruning, so damage is less severe",
+    "are fully myelinated, so signals are not disrupted",
+    "have more neurons in the prefrontal cortex than adults do"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-18",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "After an arm amputation, some people feel pain in the missing limb. Brain-imaging studies have shown that the cortical area that once represented the hand may become responsive to touch on the face. This is an example of",
+   "options": [
+    "adaptive plasticity that restores the lost limb's function",
+    "maladaptive plasticity, in which reorganisation is linked to persistent pain",
+    "long-term potentiation of a spinal reflex arc",
+    "neurogenesis in the primary motor cortex"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-19",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Hebb's principle, often summarised as 'neurons that fire together wire together', best describes which process?",
+   "options": [
+    "the permanent removal of neurons that are inactive for long periods",
+    "all neurons in a network firing at the same time during learning",
+    "the strengthening of connections between neurons that are repeatedly active together",
+    "the removal of myelin from axons that are used most often"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-20",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Synapse density in the prefrontal cortex is highest in early childhood and declines during adolescence. This pattern is most consistent with",
+   "options": [
+    "neurogenesis increasing in the prefrontal cortex during adolescence",
+    "synaptic pruning of rarely used connections",
+    "a general strengthening of every synapse in the cortex",
+    "the formation of myelin around every synapse"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-21",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Which cells produce myelin in the central nervous system (the brain and spinal cord)?",
+   "options": [
+    "Schwann cells, which myelinate neurons throughout the central nervous system",
+    "astrocytes, which are the main source of neurotransmitters",
+    "oligodendrocytes, which form myelin sheaths around axons in the central nervous system",
+    "microglia, which carry nerve impulses along axons"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-22",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "When are most neurons in the cerebral cortex generated?",
+   "options": [
+    "during the teenage years",
+    "in adulthood in response to learning",
+    "during the first week after birth",
+    "before birth"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-23",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "What is the term for the creation of new neurons?",
+   "options": [
+    "neurogenesis",
+    "sprouting",
+    "potentiation",
+    "myelination"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-24",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Which of the following would be least likely to promote adaptive neuroplasticity?",
+   "options": [
+    "daily practice of a challenging new skill",
+    "a long period with little new sensory or mental stimulation",
+    "rehabilitation exercises after an injury",
+    "a varied environment with new learning opportunities"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-25",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Which statement best reflects current understanding of neuroplasticity across the lifespan?",
+   "options": [
+    "plasticity ends at the end of adolescence",
+    "plasticity is confined to the first year of life",
+    "plasticity continues throughout life, although it is generally greatest in childhood",
+    "plasticity occurs only in areas damaged by injury"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-26",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "State one way the adult brain can change after a skill is learned. (1 mark)",
+   "model_answer": "Frequently used synaptic connections can be strengthened, or new connections can form (sprouting) [1]",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-27",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "A footballer stops training for a year after a knee injury and finds that their skills have declined. Explain, using neuroplasticity, why this may have occurred. (2 marks)",
+   "model_answer": "The neural pathways for the skill are used less, so their synaptic connections are weakened and some are pruned [1]; without repeated activation the network becomes less efficient, so movements are slower and less accurate [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-neur-28",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Explain how myelination during adolescence may improve the performance of a coordinated sporting skill, such as a volleyball spike. (2 marks)",
+   "model_answer": "Myelin insulates axons, which speeds the transmission of nerve impulses [1]; faster and more reliable signals between the brain and muscles improve the timing and coordination of the movement [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-neur-29",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Researchers found that London taxi drivers have a larger posterior hippocampus than non-drivers. Explain one limitation of concluding that navigation experience caused this difference. (2 marks)",
+   "model_answer": "The study is correlational, so it shows an association rather than proving that navigation experience caused the difference [1]; people with stronger spatial abilities may have been more likely to choose taxi driving, so pre-existing differences may explain the result [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-neur-30",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Compare adaptive and maladaptive neuroplasticity, using one example of each. (4 marks)",
+   "model_answer": "Adaptive plasticity is change that improves function or helps the brain adjust to experience [1], for example reorganisation that restores a lost ability after injury [1]; maladaptive plasticity is change associated with harmful or unhelpful outcomes [1], for example cortical reorganisation linked to persistent phantom limb pain [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-neur-31",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Explain why children exposed to a second language in early childhood may become more fluent than adults who learn the same language. Refer to the critical period and plasticity in your answer. (3 marks)",
+   "model_answer": "Early childhood is a critical (sensitive) period when the brain is especially responsive to language input [1]; children's greater plasticity allows language networks to form readily and efficiently [1]; adults have reduced plasticity and build new connections more slowly, so fluency develops more slowly [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-neur-32",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Describe how a lack of stimulation in childhood could affect later brain development, referring to synaptic pruning. (3 marks)",
+   "model_answer": "Connections that are not stimulated are less likely to be maintained, so they are pruned [1]; the networks that remain are those that were activated, which may limit the range of skills developed [1]; later enriched experiences can partly reorganise these networks, so the effects are not always permanent [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-neur-33",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Evaluate the claim that adolescents cannot make good decisions because their brains are not yet developed. Use two pieces of neuroscientific evidence in your response. (4 marks)",
+   "model_answer": "Evidence: the prefrontal cortex, which supports planning and impulse control, continues developing into the mid-20s [1]; the limbic system, involved in reward and emotion, is highly responsive during adolescence, which can increase risk-taking [1]; evaluation: the claim is overstated, as adolescents can make good decisions and outcomes depend on context, emotional state and peer presence [1]; neuroplasticity means experience and training can improve decision-making skills, so development is not fixed [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-neur-34",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Explain why the brain's capacity to replace lost neurons is limited, and why recovery after injury depends mainly on rewiring existing networks. (4 marks)",
+   "model_answer": "Most neurons are generated before birth, and neurogenesis in the adult brain is limited and restricted to a few regions [1]; neurons lost to injury are generally not replaced in large numbers [1]; recovery therefore depends on changes in existing networks, such as sprouting, rerouting and strengthening of surviving synapses [1]; rehabilitation that repeatedly uses the affected function encourages these changes [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-neur-35",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Explain why an older adult can still learn a new language, referring to neuroplasticity. (2 marks)",
+   "model_answer": "Neuroplasticity continues across the lifespan, so new synaptic connections can form and existing ones can be strengthened with practice [1]; learning is typically slower than in childhood because plasticity is generally greater earlier in life [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-neur-36",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "A child with a squint has one eye covered by a patch for several months in early childhood. Later, the visual cortex responds less strongly to signals from that eye. This best illustrates",
+   "options": [
+    "a fixed, innate wiring of the visual cortex that experience cannot change",
+    "neurogenesis that replaces the visual neurons of the covered eye",
+    "experience-dependent plasticity during a critical period, in which reduced input from one eye weakens its cortical representation",
+    "a reflex that protects the eye from bright light"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-37",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "A man who has been blind since birth is trained to use a device that converts camera images into patterns of pressure on his tongue. After months of practice he can recognise the shapes of objects using the device. The most likely explanation is that",
+   "options": [
+    "his tongue has developed new sensory neurons that detect light",
+    "his myelin has been stripped from the nerves in his tongue, making signals faster",
+    "the device has permanently reactivated reflexes from his infancy",
+    "his brain has learned to interpret the new pattern of sensory input, which is a form of neuroplasticity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-neur-38",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "Explain why spaced, repeated practice is more likely than one long session to produce lasting changes in neural connections. (2 marks)",
+   "model_answer": "Lasting changes depend on repeated stimulation that strengthens synapses over time, through long-term potentiation [1]; spacing allows the changes to consolidate between sessions, whereas a single intense session produces only short-lived changes [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-neur-39",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "written",
+   "prompt": "A study finds that adolescents who practise juggling daily have more grey matter in motor regions than adolescents who do not. Explain why this finding is correlational, identify one reason it cannot show that juggling caused the difference, and describe one design that could test cause and effect. (3 marks)",
+   "model_answer": "The study measures an association between practice and brain structure without manipulating practice [1]; the groups may already differ, for example in motor ability or motivation, which could explain the difference [1]; randomly assigning adolescents to a juggling training group or a control group, and scanning both groups before and after training, would test cause and effect [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych12-np-c1",
+   "topic": "Unit 1 AOS 1: How does the brain function?",
+   "subtopic": "Neuroplasticity and adolescent brain development",
+   "type": "mcq",
+   "prompt": "Adolescents are more likely than adults to take risks with friends watching. A brain-based explanation is that:",
+   "options": [
+    "The prefrontal cortex develops before the amygdala, so their judgement is stronger than their emotions",
+    "Adolescents have no synaptic pruning, so they have too many connections to make clear decisions",
+    "The amygdala and reward systems develop earlier than the prefrontal cortex, which matures in the mid-20s",
+    "The cerebellum stops developing at 12, so adolescents cannot coordinate their decisions"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

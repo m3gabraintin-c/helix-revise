@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "specialist-5-3-13",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e1-8a"
+      ],
+      "basis": "Nullcline x-2y=0 gives y=x/2. Judge b is right that the y=2x inversion is a live distractor, and the slope-field evidence is weak (35% on a sketch item). Judge a at 60 is too high; 50 sits at the 3-star boundary."
+    },
+    {
+      "id": "specialist-5-3-14",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e1-8a"
+      ],
+      "basis": "Recognising y=1 as the equilibrium with horizontal segments is conceptual and common in the MCQ pool. Judge a at 75 is slightly high given weak slope-field reading (35%); judge b at 60 is too low. 70 is the midpoint."
+    },
+    {
+      "id": "specialist-5-3-c1",
+      "p": 50,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2018-e2-3e"
+      ],
+      "basis": "Same Euler-step skill and written format as the verified item (30% of marks, with working often missing). This item needs two steps at h=0.1 but is only 1 mark with a final answer, so it sits above the one-step result. Judge b at 50 holds; judge a at 65 ignores the second step."
+    },
+    {
+      "id": "specialist-5-4-4",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-8a"
+      ],
+      "basis": "Net rate of 5 in minus 3 out gives V = 200 + 2t, a one-step result. Verified evidence on the in-minus-out skill is 50% but written and unprompted. The MCQ options and plausible distractors (+5, +8, -2) help, so judge b at 80 is too high and judge a at 60 too low. Confidence stays medium, not low, since the same skill is verified."
+    },
+    {
+      "id": "specialist-5-4-16",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-3d"
+      ],
+      "basis": "Net fill rate of 1 L/min over a 40 L gap, with distractors 20 (outflow slip), 33.3 (initial volume ignored) and 100. Related time-to-fill/drain setup evidence is 60%. Judge a was right to cite the verified evidence; judge b labelled low despite that related entry. 60 is a fair midpoint."
+    },
+    {
+      "id": "specialist-6-1-19",
+      "p": 50,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2023-e1-3a"
+      ],
+      "basis": "Same skill (acceleration from v as a function of x via v dv/dx) and same written format as the verified 2023 item, which scored 45% of its 2 marks, with the v dv/dx form missed. This item is one chain-rule step with exp(-x), so it is a little easier. Judge b at 55 is slightly high; judge a at 40 underweights the direct match. 50 is the midpoint."
+    }
+  ]
+}

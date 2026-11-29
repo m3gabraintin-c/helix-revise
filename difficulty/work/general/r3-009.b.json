@@ -1,0 +1,548 @@
+{
+ "items": [
+  {
+   "id": "general-6-1-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9a",
+    "general-2024-e2-9b"
+   ],
+   "basis": "Two products plus a stated conclusion; single products score 80-90%, but the argument adds steps."
+  },
+  {
+   "id": "general-6-1-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Choosing the side and the column-of-ones matrix is conceptual with no close statistic."
+  },
+  {
+   "id": "general-6-1-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Equating corresponding entries is one step; the cited matrix-equation item scored 50% on a harder solve."
+  },
+  {
+   "id": "general-6-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Order of a product is routine (79% on the order-rule item), but CA-undefined adds a second part."
+  },
+  {
+   "id": "general-6-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9a",
+    "general-2024-e2-9b"
+   ],
+   "basis": "A cube needs two successive products; single-product items scored 80-90%."
+  },
+  {
+   "id": "general-6-1-c1",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Same skill (order rules for products) in the same MCQ format at 79%; reversed-order distractors pull it down."
+  },
+  {
+   "id": "general-6-2-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "A one-step 2x2 determinant; the closest item (non-invertible parameter) scored 50%, but this calculation is direct."
+  },
+  {
+   "id": "general-6-2-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "One-step 2x2 determinant with two negative entries; sign slips are the main risk."
+  },
+  {
+   "id": "general-6-2-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Inverse needs the determinant plus swap and sign changes; sign-variant distractors are close."
+  },
+  {
+   "id": "general-6-2-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Inverse with fractional entries and sign-variant distractors; matches the 39% inverse-statements area."
+  },
+  {
+   "id": "general-6-2-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Identify the zero-determinant matrix by checking each option; one-step per option."
+  },
+  {
+   "id": "general-6-2-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Same skill (parameter giving a non-invertible matrix) in MCQ format at 50%."
+  },
+  {
+   "id": "general-6-2-7",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Same skill (judging truth of statements about inverses) at 39%; the true statement is A inverse times A equals I."
+  },
+  {
+   "id": "general-6-2-8",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Diagonal matrix determinant is a single product; the sign of the product is the trap."
+  },
+  {
+   "id": "general-6-2-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Solving AX=B needs the inverse on the left; the ordering rule is a common confusion."
+  },
+  {
+   "id": "general-6-2-10",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Solving XA=B needs the inverse on the right; the reversed-side distractors are close."
+  },
+  {
+   "id": "general-6-2-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Entry of an inverse needs the determinant and the sign change; -5 is easily missed."
+  },
+  {
+   "id": "general-6-2-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Determinant with decimal entries is one step; sign and decimal slips are likely."
+  },
+  {
+   "id": "general-6-2-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Recall that A times its inverse is the identity; distractors are plausible matrices."
+  },
+  {
+   "id": "general-6-2-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Inverse of a diagonal matrix is the reciprocal of each diagonal entry; decimal and sign distractors."
+  },
+  {
+   "id": "general-6-2-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Non-square matrices have no inverse; order rules (79%) are related but the concept is distinct."
+  },
+  {
+   "id": "general-6-2-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Quadratic from the determinant gives two roots; students often report only one."
+  },
+  {
+   "id": "general-6-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Zero determinant means no unique solution; interpretive one-step, with a plausible 'exactly two solutions' distractor."
+  },
+  {
+   "id": "general-6-2-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-30"
+   ],
+   "basis": "Inverse with negative entries and det 1; sign-swapped distractors are close."
+  },
+  {
+   "id": "general-6-2-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b",
+    "general-2023-e2-9a"
+   ],
+   "basis": "Two results (determinant and inverse with fractional entries) in a written item; the matrix-equation items scored 30-50%."
+  },
+  {
+   "id": "general-6-2-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9a",
+    "general-2024-e2-9b"
+   ],
+   "basis": "Show AB equals I by multiplying two 2x2 matrices with negatives; routine products scored 80-90%."
+  },
+  {
+   "id": "general-6-2-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Determinant set to zero gives a quadratic in m with two roots; written format needs both values."
+  },
+  {
+   "id": "general-6-2-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Calculate the zero determinant and explain it; the explanation step lowers the score."
+  },
+  {
+   "id": "general-6-2-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Inverse then multiply on the left; the 2023 matrix-equation item scored 50% with a common 0.25 error."
+  },
+  {
+   "id": "general-6-2-24",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Right-multiplication by an inverse is a side error that many students make; the matrix-equation item scored 50%."
+  },
+  {
+   "id": "general-6-2-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Determinant set to 2 gives a single linear equation in x; one-step after the determinant."
+  },
+  {
+   "id": "general-6-2-c1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Same skill (k giving no inverse) in MCQ format at 50%; 12 - 3k requires one solve."
+  },
+  {
+   "id": "general-6-3-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Writing AX=B from two equations with signs; no close statistic, distractors swap rows and signs."
+  },
+  {
+   "id": "general-6-3-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Solutions are checked by substitution; the 2x2 solve is routine but has four choices."
+  },
+  {
+   "id": "general-6-3-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Product of a 2x2 inverse with a column; sign slips and swapped entries are common."
+  },
+  {
+   "id": "general-6-3-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Identify the zero-determinant pair; the other pairs need a quick determinant check each."
+  },
+  {
+   "id": "general-6-3-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Two-equation word problem on ticket counts; the answer needs a solve and distractors are close."
+  },
+  {
+   "id": "general-6-3-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Three-variable system solved by hand or technology; value of z is a multi-step solve."
+  },
+  {
+   "id": "general-6-3-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Order of the constant column for three equations; matrix order rules scored 79%."
+  },
+  {
+   "id": "general-6-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Rearrange to standard form before reading the coefficient matrix; order and sign errors are common."
+  },
+  {
+   "id": "general-6-3-9",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Same skill (parameter making a matrix singular) in MCQ format at 50%."
+  },
+  {
+   "id": "general-6-3-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Recognise that the second equation is a multiple of the first, giving infinitely many solutions."
+  },
+  {
+   "id": "general-6-3-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Parallel lines with different constants give no solutions; a recognition item."
+  },
+  {
+   "id": "general-6-3-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Two-equation price problem with a decimal answer; the solve is multi-step."
+  },
+  {
+   "id": "general-6-3-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Solving AX=B by hand or with an inverse; the swapped-value distractor is close."
+  },
+  {
+   "id": "general-6-3-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "Coefficient matrix from three equations with zero entries; placement of zeros is error-prone."
+  },
+  {
+   "id": "general-6-3-15",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Three-equation price system with several steps; a common multi-step error in the 2023 solve items."
+  },
+  {
+   "id": "general-6-3-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Substitute x=2, y=-1 into each system; a checking task across four options."
+  },
+  {
+   "id": "general-6-3-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Determinant of a 2x2 coefficient matrix; the cross-term sign is the trap (14 is a distractor)."
+  },
+  {
+   "id": "general-6-3-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Cow and chicken problem needs two equations and a solve; the answer 30 is the second unknown."
+  },
+  {
+   "id": "general-6-3-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Write the matrix equation and solve; two steps, one written mark."
+  },
+  {
+   "id": "general-6-3-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Set up two equations from a concert scenario and solve; setup is the main hurdle."
+  },
+  {
+   "id": "general-6-3-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Show a zero determinant and describe infinitely many solutions; two parts in one written mark."
+  },
+  {
+   "id": "general-6-3-22",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-27"
+   ],
+   "basis": "Find k and then distinguish no solutions from infinitely many; the second part is commonly missed."
+  },
+  {
+   "id": "general-6-3-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Three-variable system, written by hand or with technology; the 2023 matrix-equation items scored 30-50%."
+  },
+  {
+   "id": "general-6-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Inverse matrix method with a 2x2 inverse; the multiplication step is routine but the inverse needs care."
+  },
+  {
+   "id": "general-6-3-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Two-equation flour problem set up from a bakery scenario; setup and solve are both required."
+  },
+  {
+   "id": "general-6-3-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-9b"
+   ],
+   "basis": "Three-variable system solved with matrices; multi-step and time-consuming by hand."
+  },
+  {
+   "id": "general-6-4-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-28"
+   ],
+   "basis": "Identify a matrix containing only 0s and 1s; decimal and negative distractors are easy to reject."
+  },
+  {
+   "id": "general-6-4-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-31"
+   ],
+   "basis": "Permutation matrix needs exactly one 1 per row and column; zero-row and repeated-column distractors are plausible."
+  }
+ ]
+}

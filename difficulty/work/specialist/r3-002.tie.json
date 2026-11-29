@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "specialist-2-2-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2b"
+   ],
+   "basis": "Spotting the non-solution of z^4 = 81 needs the four roots at modulus 3 and 90 degree spacing, which 2023 seventh-roots listing (60%) only partly tests; the 4-option MCQ and quick check of each option lift it above the midpoint of the two judges, so p is 65."
+  },
+  {
+   "id": "specialist-2-2-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2b",
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Judge B's 'high' overstates the match: 2023 seventh roots (60%) has modulus 1 and no surd conversion, and this item needs all four roots of modulus 2 in Cartesian form for one mark, so it sits below 60 and near judge A's 35 and B's 50, giving 42."
+  },
+  {
+   "id": "specialist-2-3-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Factorising z^2 + 9 over C is a one-step difference-of-squares recognition that should be easier than the 2017 quadratic over C (50%, formula slips), so judge A's cited evidence is the better anchor and p is 72, between judge A's 80 and B's 65."
+  }
+ ]
+}

@@ -1,0 +1,488 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-008.json",
+ "items": [
+  {
+   "id": "physics12a3-wep-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2021-mc-Q12",
+    "physics-2023-mc-Q11"
+   ],
+   "basis": "Spring energy then KE-to-speed over two steps; spring-energy items in the pack run 31-68%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a3-wep-7",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Multi-step energy balance with friction loss and then W=Fd; the pack's energy-to-speed and incline-friction items sit near 50-65%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     47,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a3-wep-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three linked steps (mgh, power, efficiency) with the efficiency inversion as the main trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-we-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Two linked steps (mgh with g, then divide by time) on a 4-option MCQ. The 2020 power item (56%) is the closest verified match on power as energy per second, but it has no mgh step, so I sit between the judges (45 and 62) at 55. Forgetting g (53 W) and forgetting the division by time (2.1 kW) are the main traps. Caveat: that entry's key is unconfirmed.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a3-te-1",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2",
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "One-step formula substitution with the perpendicular force given; reciprocal distractors are easy to dismiss.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a3-te-2",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q8",
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Recall that both net force and net torque must be zero; the 'net force only' distractor is close.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a3-te-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9",
+    "physics-2022-mc-Q8",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Moment balance with a ratio; inverting the ratio gives the 2.7 m distractor.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a3-te-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1c",
+    "physics-2022-e1-Q7ai"
+   ],
+   "basis": "Torque with an angle needs the perpendicular component. Judge A's 35 is too low and judge B's 50 is too high. The 2023 written item (mean 0.8/2, sine or tangent used instead of cosine) is the closest verified match for the component error. The 2022 resolve-with-trig item (mean 1.6/2) shows that the trig itself is manageable, so the drop comes from choosing the right function. The 15 N m (no angle) and 13 N m (cosine) distractors are strong, which lands it in the 4-star band.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a3-te-5",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Conceptual lever-arm reasoning with clearly wrong distractors.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a3-te-6",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b",
+    "physics-2022-e1-Q7aii",
+    "physics-2023-e1-Q1b",
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Two moment and force equations with an off-centre load; the pack's multi-step force items run about 50%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a3-te-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q8b",
+    "physics-2022-e1-Q7aii",
+    "physics-2023-e1-Q1b",
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Hinge moment with two loads, then a vertical force balance; a harder version of te-6.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a3-te-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8c",
+    "physics-2023-e1-Q6a",
+    "physics-2023-e1-Q8c"
+   ],
+   "basis": "Three-mark conceptual explanation linking centre of mass, torque and the vertical line; explanation items in the pack run about 45%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-te-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q9",
+    "physics-2022-mc-Q8",
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Same moment-ratio scenario as physics12a3-te-3 with the answer options reordered.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q2"
+   ],
+   "basis": "Judge A's low confidence with no evidence is too cautious, since a verified one-step MCQ substitution item exists (86%), though it is a different area. Judge B's 60 is a bit low because the stem gives L directly, so only Q = mL is needed. The 8.4e4 J specific-heat distractor is a real trap for students who confuse latent and specific heat, so 65 is a middle value. Caveat: the cited entry's key is unconfirmed, and the area is not a match, which is why confidence stays at medium rather than high.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-physics12-challenge-2",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse-proportion reasoning on a peak-wavelength law the course may not formally cover; three of the four distractors are tempting.",
+   "judges": {
+    "a": [
+     30,
+     "low"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Refractive index v=c/n with a clear one-step formula, but students often multiply rather than divide.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-4",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exponential decay needs a trial-and-error or log step; the 10 and 5 distractors are tempting.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-5",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18a",
+    "physics-2020-mc-Q1"
+   ],
+   "basis": "Parallel-circuit conceptual item where the intuitive 'dimmer' misconception is a strong distractor.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-6",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q16a",
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Unit conversion kWh to J; the 3600 J distractor catches students who only convert hours.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10",
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Two standard uniform-acceleration formulas; the marks field says 1 for two answers, so the demand may be understated.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q10a",
+    "physics-2022-e1-Q7bi"
+   ],
+   "basis": "Momentum conservation with mass ratio and direction; the same-direction distractor catches sign errors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b",
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Efficiency inversion (mgh/0.75) with g not stated; the 3675 J multiply-by-0.75 error is common.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-challenge-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7ai",
+    "physics-2023-e1-Q1c"
+   ],
+   "basis": "Angle torque with the perpendicular case given as a hint; the cos-based 5.2 N m distractor is the main trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

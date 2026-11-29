@@ -1,0 +1,522 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-acqu-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Single-step recall of a stroke example; distractors are clearly traumatic."
+  },
+  {
+   "id": "psych12a1-acqu-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Contralateral control needs one inference; a common confusion with ipsilateral control."
+  },
+  {
+   "id": "psych12a1-acqu-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a"
+   ],
+   "basis": "Direct recall of dopamine in Parkinson's; the written Parkinson's item was around 53 percent."
+  },
+  {
+   "id": "psych12a1-acqu-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a"
+   ],
+   "basis": "Hippocampus and memory formation is a standard link; the analogous written item was weak."
+  },
+  {
+   "id": "psych12a1-acqu-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2"
+   ],
+   "basis": "Conceptual statement with one clearly wrong distractor per option."
+  },
+  {
+   "id": "psych12a1-acqu-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7a"
+   ],
+   "basis": "Two-mark recall of frontal lobe changes; two-mark nervous system items averaged about 65 percent."
+  },
+  {
+   "id": "psych12a1-acqu-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1c",
+    "psychology-2021-e2-6a"
+   ],
+   "basis": "Explaining neuroplasticity with a named rehabilitation example across three marks is demanding."
+  },
+  {
+   "id": "psych12a1-acqu-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Definitions plus two examples; a three-mark written item in nervous system averaged about 58 percent."
+  },
+  {
+   "id": "psych12a1-acqu-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Recall of Broca's aphasia symptoms; the main risk is confusing it with Wernicke's."
+  },
+  {
+   "id": "psych12a1-acqu-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Wernicke's pattern must be distinguished from Broca's; both options describe speech, which increases confusion."
+  },
+  {
+   "id": "psych12a1-acqu-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q2"
+   ],
+   "basis": "Specific neurotransmitter fact for Huntington's; dopamine is a strong distractor."
+  },
+  {
+   "id": "psych12a1-acqu-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4"
+   ],
+   "basis": "Acetylcholine and Alzheimer's is a well-taught link; distractors are weak."
+  },
+  {
+   "id": "psych12a1-acqu-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Specific fact recall of thiamine; the other options are weak distractors."
+  },
+  {
+   "id": "psych12a1-acqu-14",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q7",
+    "psychology-2022-mc-q8"
+   ],
+   "basis": "Concussion definition requires recognising the no-loss-of-consciousness case; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a1-acqu-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Coup-contrecoup definition with a long correct option; students must separate it from the single-site distractor."
+  },
+  {
+   "id": "psych12a1-acqu-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Mechanism recall for diffuse axonal injury; the distractors describe focal injuries that are easy to rule out."
+  },
+  {
+   "id": "psych12a1-acqu-17",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Scenario maps directly to anoxic injury from oxygen deprivation; distractors are clearly different injury types."
+  },
+  {
+   "id": "psych12a1-acqu-18",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Direct recall that MS attacks the myelin sheath."
+  },
+  {
+   "id": "psych12a1-acqu-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Corpus callosum function is a standard recall item with one distractor clearly unrelated."
+  },
+  {
+   "id": "psych12a1-acqu-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q20"
+   ],
+   "basis": "Retrograde amnesia definition; the anterograde distractor is a common confusion."
+  },
+  {
+   "id": "psych12a1-acqu-21",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Constraint-induced therapy is a specific rehabilitation fact; the correct option is the only plausible one, so it is moderate."
+  },
+  {
+   "id": "psych12a1-acqu-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Ischaemic versus haemorrhagic stroke requires a comparison; option A is a reversed distractor."
+  },
+  {
+   "id": "psych12a1-acqu-23",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Occipital lobe and vision is a direct recall item with clearly unrelated distractors."
+  },
+  {
+   "id": "psych12a1-acqu-24",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Epilepsy definition; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a1-acqu-25",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Early Alzheimer's memory symptom; the correct option is salient and the distractors are clearly other conditions."
+  },
+  {
+   "id": "psych12a1-acqu-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Two features across two marks; recall is accessible but the written format requires two distinct features."
+  },
+  {
+   "id": "psych12a1-acqu-27",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a"
+   ],
+   "basis": "Mechanistic explanation of plaques and tangles across three marks; the mechanism is hard for Year 11-12 students."
+  },
+  {
+   "id": "psych12a1-acqu-28",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific term (visual agnosia) with no close statistic in the pack; recall of an uncommon term."
+  },
+  {
+   "id": "psych12a1-acqu-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a",
+    "psychology-2023-e2-1c"
+   ],
+   "basis": "Four-mark comparison of left and right hemisphere effects requires two linked explanations, which are often incomplete."
+  },
+  {
+   "id": "psych12a1-acqu-30",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a"
+   ],
+   "basis": "Explaining confabulation mechanistically across two marks; the analogous hippocampal written item was weak."
+  },
+  {
+   "id": "psych12a1-acqu-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Two-mark explanation of cumulative damage; the mechanism needs linking, not just naming."
+  },
+  {
+   "id": "psych12a1-acqu-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a"
+   ],
+   "basis": "Three-mark explanation that L-dopa treats symptoms while degeneration continues; the Parkinson's written item was about 53 percent."
+  },
+  {
+   "id": "psych12a1-acqu-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Two-mark description of abnormal electrical discharge; moderate recall with a mechanistic element."
+  },
+  {
+   "id": "psych12a1-acqu-34",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a"
+   ],
+   "basis": "Three-mark explanation of diffuse hypoxic injury; students tend to describe rather than link to widespread damage."
+  },
+  {
+   "id": "psych12a1-acqu-35",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7a"
+   ],
+   "basis": "Two-mark recall of non-traumatic causes (tumour, infection, anoxia); plenty of valid answers available."
+  },
+  {
+   "id": "psych12a1-acqu-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7d"
+   ],
+   "basis": "Three-mark mechanism linking demyelination to slowed or blocked conduction; the written mechanism items averaged about 48 percent."
+  },
+  {
+   "id": "psych12a1-acqu-37",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Four marks needing two rehabilitation strategies plus a neuroplasticity explanation; multi-part and demanding."
+  },
+  {
+   "id": "psych12a1-acqu-38",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Frontal lobe personality change is a standard link; the other options are clearly unrelated."
+  },
+  {
+   "id": "psych12a1-acqu-39",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "Two-mark contrast of acute versus gradual onset; a plausible explanation is available but requires linking mechanism to timing."
+  },
+  {
+   "id": "vce-psych12-ab2-c1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-e2-3a"
+   ],
+   "basis": "Direct recall of dopamine neuron loss in the substantia nigra; the distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a1-natu-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-concept recall of the nature view; no close nature/nurture statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Definition of the biopsychosocial approach; a factor-classification MCQ averaged about 66 percent."
+  },
+  {
+   "id": "psych12a1-natu-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Identifying a psychological factor from four options; the distractors are a biological and genetic factor and a social one."
+  },
+  {
+   "id": "psych12a1-natu-4",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Twin study logic for genetic influence; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Interaction of factors requires applying the biopsychosocial model to a scenario."
+  },
+  {
+   "id": "psych12a1-natu-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing nature from nurture with a language example across three marks; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-7d",
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Three factors across three marks for teenage depression; biological protective-factor items averaged about 37 percent, so this is moderate."
+  },
+  {
+   "id": "psych12a1-natu-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limitation of twin studies across two marks; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adoption study design in a single MCQ; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-10",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Maturation is a direct recall term matched to the scenario; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-11",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Socialisation through cultural learning requires matching the scenario to a term; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-12",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Concordance logic needs inference from higher identical-twin rates; the shared-environment distractor is tempting."
+  },
+  {
+   "id": "psych12a1-natu-13",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Classifying three factors correctly; the options are close and require care."
+  },
+  {
+   "id": "psych12a1-natu-14",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nurture example from a clear everyday scenario; distractors are clearly biological."
+  },
+  {
+   "id": "psych12a1-natu-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Biopsychosocial explanation of low mood; the correct option is the only multi-factor one."
+  },
+  {
+   "id": "psych12a1-natu-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reductionism identified among close-sounding options; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-17",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Critical period inference from language deprivation; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-18",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dizygotic twin genetic share is a recall fact; no close statistic in the pack."
+  },
+  {
+   "id": "psych12a1-natu-19",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Statement of nature-nurture interaction; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a1-natu-20",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Biopsychosocial assessment of chronic pain; the correct option is the only multi-factor choice."
+  }
+ ]
+}

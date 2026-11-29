@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "id": "general-4-3-3",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e1-21",
+        "general-2024-e1-19"
+      ],
+      "basis": "One-step linear solve (28000 - 2500n = 8000, n = 8) with a clear answer set. Judge B's 78 overstates it because the cited items are rate and multiplier conversions rather than a value solve; judge A's 60 is anchored on a harder unknown-rate item (48%). Settled between them."
+    },
+    {
+      "id": "general-4-3-7",
+      "p": 52,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-19",
+        "general-2023-e1-21"
+      ],
+      "basis": "Two steps (0.75 x 2000 = 1500 per year, then a linear recurrence form) with three plausible misreads (-0.75, -2000, 0.75Vn). Cited conversion item is 72% but has one step; the depreciation-formula item is 48%. Sits between the judges."
+    },
+    {
+      "id": "general-4-3-8",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e1-17",
+        "general-2023-e1-20"
+      ],
+      "basis": "Basic graph-shape recognition for flat-rate depreciation; two of four options are obviously wrong. The curved-decrease distractor is the real discrimination, and the geometric-recurrence item (36%) is the closest signal for that confusion. Judge B's 85 is slightly high given that trap; judge A's 60 underweights the easy options."
+    },
+    {
+      "id": "general-4-3-23",
+      "p": 48,
+      "confidence": "medium",
+      "evidence": [
+        "general-2024-e2-5b",
+        "general-2023-e2-5b"
+      ],
+      "basis": "Written, 1 mark, about three steps: cents to dollars (1.2c = $0.012), annual scaling (40 000 cups), then three years and subtraction from 8500 gives 7060. The scaling step scored 0.7 but the cited item has a known 52-week error, and the unit trap plus multi-step total pull this below the MCQ base rate. Between the judges, closer to B."
+    },
+    {
+      "id": "general-4-3-25",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "general-2023-e2-7c",
+        "general-2023-e2-7d"
+      ],
+      "basis": "Written, 1 mark, but needs two depreciation calculations (14 000 and 13 400), a comparison, and the statement of which is lower. The closest cited item (7c, 30%) is the same kind of multi-step financial model; 7d (10%) is a longer reasoning item. Closer to B's 30 but allows for the simpler individual steps."
+    },
+    {
+      "id": "general-5-1-3",
+      "p": 62,
+      "confidence": "high",
+      "evidence": [
+        "general-2024-e1-18",
+        "general-2023-e1-23"
+      ],
+      "basis": "Same conversion as the verified item 2024-e1-18 (monthly factor 1.0025 to nominal annual 12 x 0.25% = 3%), same MCQ format and demand, so high confidence. The 3.04% effective-rate distractor is a real trap, shown by 2023-e1-23 (37%), which pulls it below the 74% anchor. Judge B's 60 is closer; judge A's 40 leans on a less similar item."
+    }
+  ]
+}

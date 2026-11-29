@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "specialist-3-4-16",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7",
+        "specialist-2018-e1-9a"
+      ],
+      "basis": "Judge A's step count is right: Pythagoras gives cos A and sin B, then the sum formula is applied. The verified evidence (about 80% on simpler identity items) is an upper bound, so the rating sits in the 3-star band rather than the 2-star band Judge B chose."
+    },
+    {
+      "id": "specialist-3-4-17",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e1-10a"
+      ],
+      "basis": "Judge B's reasoning holds. The item is a one-step reverse double-angle recognition with the answer sin(pi/4) and plausible distractors. The verified identity-simplification evidence (about 80%) is the closest match. Judge A's 50 undervalues a single recognition step, and the 2018 double-angle entry is an equation-solving task, not a reverse identity."
+    },
+    {
+      "id": "specialist-4-2-15",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e1-1a",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Neither judge is fully right. The question tests choosing division as the first step, and the trap option (direct partial fractions) is a common error, which argues against Judge B's 75. Judge A's 55 leans on whole-integral evidence that does not test the choice. The division entry (about 90%) matches the skill, and the partial-fraction entry (under 50%) shows the form-choice error is common, so a middle value is supported."
+    }
+  ]
+}

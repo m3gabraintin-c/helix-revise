@@ -1,0 +1,823 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-6-4-3",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A constant resultant force of 20 N acts for 0.3 s on a 2 kg particle that is initially at rest. Find its final speed.",
+   "options": [
+    "1.5 m/s",
+    "6 m/s",
+    "3 m/s",
+    "30 m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-4",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 2 kg trolley moving at 3 m/s collides and couples with a stationary 1 kg trolley. Find their common speed.",
+   "options": [
+    "1 m/s",
+    "1.5 m/s",
+    "3 m/s",
+    "2 m/s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-5",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 3 kg object at rest explodes into two pieces. A 1 kg piece moves off at 12 m/s. Find the speed of the 2 kg piece.",
+   "options": [
+    "6 m/s",
+    "4 m/s",
+    "12 m/s",
+    "24 m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-6",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 0.01 kg bullet is fired at 400 m/s from a 4 kg rifle that is initially at rest. Find the recoil speed of the rifle.",
+   "options": [
+    "0.1 m/s",
+    "1 m/s",
+    "10 m/s",
+    "160 m/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-7",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A force F = 6t² N acts on a 3 kg particle for 0 ≤ t ≤ 2 s. Find the magnitude of the impulse.",
+   "options": [
+    "8 N s",
+    "24 N s",
+    "16 N s",
+    "48 N s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-8",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "Which of the following is equivalent to the SI unit of momentum, kg m s⁻¹?",
+   "options": [
+    "N m",
+    "J s",
+    "kg m s⁻²",
+    "N s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-9",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 2 kg particle has velocity (3i − 4j) m/s. Find the magnitude of its momentum.",
+   "options": [
+    "10 kg m/s",
+    "2 kg m/s",
+    "5 kg m/s",
+    "14 kg m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-10",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 4 kg body moving at 5 m/s collides head-on with a 6 kg body moving at 2 m/s in the opposite direction, and they stick together. Find their common velocity.",
+   "options": [
+    "2.0 m/s in the original direction of the 4 kg body",
+    "0.8 m/s in the original direction of the 4 kg body",
+    "3.2 m/s in the original direction of the 4 kg body",
+    "0.8 m/s in the original direction of the 6 kg body"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-11",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 60 kg gymnast hits the mat at 7 m/s and is brought to rest in 0.5 s. Find the average force exerted by the mat, ignoring gravity during the impact.",
+   "options": [
+    "210 N",
+    "420 N",
+    "840 N",
+    "8400 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-12",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "Car airbags reduce injuries mainly because they",
+   "options": [
+    "reduce the change in momentum of the occupant",
+    "increase the occupant's momentum before impact",
+    "convert momentum into heat",
+    "increase the stopping time, reducing the average force for the same change in momentum"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-13",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 0.2 kg ball is dropped from rest. Find the magnitude of its momentum after falling for 2 s, ignoring air resistance.",
+   "options": [
+    "3.92 kg m/s",
+    "0.392 kg m/s",
+    "1.96 kg m/s",
+    "19.6 kg m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-14",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "The total momentum of a system of particles is conserved when",
+   "options": [
+    "the particles stick together after colliding",
+    "the resultant external force on the system is zero",
+    "there are no internal forces",
+    "all particles have equal mass"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-15",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 2 kg particle moving with velocity 4i m/s receives an impulse of 6j N s. Find its new speed.",
+   "options": [
+    "3 m/s",
+    "7 m/s",
+    "5 m/s",
+    "7.21 m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-16",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 5 kg body moving east at 2 m/s receives an impulse of 15 N s directed west. Find its new velocity.",
+   "options": [
+    "1 m/s east",
+    "3 m/s west",
+    "5 m/s east",
+    "1 m/s west"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-17",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 0.5 kg particle has displacement x = t³ − 2t metres. Find its momentum at t = 2 s.",
+   "options": [
+    "5 kg m/s",
+    "2 kg m/s",
+    "6 kg m/s",
+    "10 kg m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-18",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 1 kg particle moving at 3 m/s strikes a stationary 2 kg particle. Afterwards the 1 kg particle moves at 1 m/s in the opposite direction. Find the velocity of the 2 kg particle.",
+   "options": [
+    "1 m/s in the original direction of the 1 kg particle",
+    "2 m/s in the original direction of the 1 kg particle",
+    "1.5 m/s in the original direction of the 1 kg particle",
+    "2 m/s opposite to the original direction of the 1 kg particle"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-19",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "A 1500 kg car travelling at 20 m/s on the Hume Highway runs into the back of a stationary 1000 kg car, and the cars lock together. Find their common speed just after the collision.",
+   "model_answer": "1500 × 20 = 2500v, so v = 12 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-20",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "A 0.058 kg tennis ball arrives at 30 m/s and is returned in the opposite direction at 40 m/s. The racquet is in contact for 0.005 s. Find the average force on the ball.",
+   "model_answer": "Δp = 0.058(40 − (−30)) = 4.06 N s. F = 4.06/0.005 = 812 N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-21",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "A 2 kg particle starts from rest and is acted on by a resultant force F = (4 + 2t) N for 3 s. Find its speed at t = 3.",
+   "model_answer": "I = ∫₀³(4 + 2t) dt = 12 + 9 = 21 N s, so v = 21/2 = 10.5 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-22",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "An 80 kg astronaut at rest in space throws a 2 kg tool away at 5 m/s. Find the astronaut's recoil speed.",
+   "model_answer": "0 = 2 × 5 − 80V, so V = 10/80 = 0.125 m/s in the opposite direction.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-23",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "The velocity of a 3 kg particle changes from (2i + j) m/s to (5i − 3j) m/s. Find the impulse and its magnitude.",
+   "model_answer": "I = 3[(5i − 3j) − (2i + j)] = 3(3i − 4j) = (9i − 12j) N s, with magnitude 15 N s.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-24",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². A 0.5 kg ball is dropped from a height of 5 m and rebounds to a height of 1.8 m. Find the magnitude of the impulse from the ground.",
+   "model_answer": "Impact speed = √(2 × 9.8 × 5) ≈ 9.899 m/s. Rebound speed = √(2 × 9.8 × 1.8) ≈ 5.940 m/s. I = 0.5(9.899 + 5.940) ≈ 7.92 N s upward.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-25",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "Define impulse and state its relationship to momentum.",
+   "model_answer": "Impulse is the integral of force with respect to time, I = ∫F dt (Ft for a constant force). It equals the change in momentum: I = Δp = mv − mu.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-c1",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 0.5 kg ball travelling at 8 m/s hits a wall and rebounds at 6 m/s. The magnitude of the impulse on the ball is:",
+   "options": [
+    "7 N s",
+    "1 N s",
+    "14 N s",
+    "4 N s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-1",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "Find the magnitude of the vector 2i − 3j + 6k.",
+   "options": [
+    "7",
+    "5",
+    "√11",
+    "49"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-2",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "Which of the following is the unit vector in the direction of 3i + 4k?",
+   "options": [
+    "(1/7)(3i + 4k)",
+    "(1/5)(3i + 4k)",
+    "(1/25)(3i + 4k)",
+    "(1/√7)(3i + 4k)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-3",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "If a = i + 2j − k and b = 3i − j + 2k, then a·b equals",
+   "options": [
+    "1",
+    "5",
+    "−1",
+    "−3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-4",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The angle between the vectors i + j and j + k is",
+   "options": [
+    "π/4",
+    "π/6",
+    "π/2",
+    "π/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-5",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The vectors 2i + mj − k and mi + 3j + 4k are perpendicular when m equals",
+   "options": [
+    "4/5",
+    "−4/5",
+    "5/4",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-6",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The scalar resolute of a = 2i + j − 2k in the direction of b = 3i + 4k is",
+   "options": [
+    "2/5",
+    "−2/5",
+    "−2/3",
+    "−2/25"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-7",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The vector resolute of a = 4i + 2j in the direction of b = i + j is",
+   "options": [
+    "3√2(i + j)",
+    "6i + 6j",
+    "3i + 3j",
+    "i − j"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-8",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The vector resolute of a = 4i + 2j perpendicular to b = i + j is",
+   "options": [
+    "3i + 3j",
+    "−i + j",
+    "2i − 2j",
+    "i − j"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-9",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The vectors i + j + k, 2i − j + 3k and 4i + j + pk are linearly dependent when p equals",
+   "options": [
+    "5",
+    "3",
+    "−5",
+    "7"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-10",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The cosine of the angle that a = 2i − 2j + k makes with the positive x-axis is",
+   "options": [
+    "1/3",
+    "2/3",
+    "−2/3",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-11",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The points A(1, 2, 3), B(3, 5, 4) and C(7, 11, p) are collinear when p equals",
+   "options": [
+    "4",
+    "9",
+    "6",
+    "3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-12",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "Point P divides the line segment AB internally in the ratio 2 : 1 (AP : PB = 2 : 1). If A and B have position vectors a and b, then the position vector of P is",
+   "options": [
+    "(2a + b)/3",
+    "(a + b)/2",
+    "2b − a",
+    "(a + 2b)/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-13",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The vectors 3i − 6j + 2k and αi + 4j + βk are parallel. The values of α and β are",
+   "options": [
+    "α = −2, β = −4/3",
+    "α = 2, β = 4/3",
+    "α = −2, β = 4/3",
+    "α = −3/2, β = −3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-14",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "If |a| = 3, |b| = 4 and a·b = 6, then |a + b| equals",
+   "options": [
+    "7",
+    "√37",
+    "√13",
+    "37"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-15",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "If a and b are non-zero, non-parallel vectors with |a| = |b|, then the vectors a + b and a − b are",
+   "options": [
+    "parallel",
+    "equal",
+    "perpendicular",
+    "in the same direction"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-16",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "Correct to one decimal place, the angle between i + j + k and the positive x-axis is",
+   "options": [
+    "35.3°",
+    "45.0°",
+    "60.0°",
+    "54.7°"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-17",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "Given OA = 2i + j and OB = 5i + 5j, the distance AB is",
+   "options": [
+    "5",
+    "√85",
+    "7",
+    "√13"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-18",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "The angle between a = i − 2j + 2k and b = 2i + j + 2k is",
+   "options": [
+    "cos⁻¹(4/3)",
+    "cos⁻¹(4/9)",
+    "cos⁻¹(2/9)",
+    "cos⁻¹(−4/9)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-19",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "written",
+   "prompt": "The points A(3, 2, −1), B(2, 1, −1) and C(3, 0, 1) form a triangle. Use a scalar product to show that the triangle has a right angle at B.",
+   "model_answer": "BA = i + j and BC = i − j + 2k. BA·BC = 1 − 1 + 0 = 0, so BA ⊥ BC and the angle at B is 90°.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-20",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "written",
+   "prompt": "Find the vector resolute of a = 3i − j + 2k in the direction of b = i + 2j + 2k.",
+   "model_answer": "a·b = 3 − 2 + 4 = 5 and |b|² = 9, so the vector resolute is (5/9)(i + 2j + 2k).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-21",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "written",
+   "prompt": "Find all real values of m for which |mi + 2j − 2k| = 3√2.",
+   "model_answer": "m² + 4 + 4 = 18, so m² = 10 and m = ±√10.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-22",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "written",
+   "prompt": "Find the angle between a = 2i − j + k and b = i + j + 2k.",
+   "model_answer": "a·b = 2 − 1 + 2 = 3, |a| = |b| = √6, so cos θ = 3/6 = 1/2 and θ = 60° (π/3).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-23",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "written",
+   "prompt": "Use vectors to prove that the diagonals of a rhombus are perpendicular.",
+   "model_answer": "Let two adjacent sides be a and b with |a| = |b|. The diagonals are a + b and b − a. (a + b)·(b − a) = |b|² − |a|² = 0, so the diagonals are perpendicular.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-24",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "written",
+   "prompt": "Determine whether a = i + 2j − k, b = 3i − j + 2k and c = 5i + 3j are linearly dependent.",
+   "model_answer": "Try c = xa + yb. The k-components give −x + 2y = 0, so x = 2y; the i-components give 2y + 3y = 5, so y = 1 and x = 2. Check the j-components: 4 − 1 = 3. ✓ So c = 2a + b and the vectors are linearly dependent.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-25",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "written",
+   "prompt": "Point P divides AB internally in the ratio 3 : 2, where A is (1, −2, 4) and B is (6, 3, −1). Find the coordinates of P.",
+   "model_answer": "OP = (2a + 3b)/5 = (2 + 18, −4 + 9, 8 − 3)/5 = (4, 1, 1).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-1-c1",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Vector algebra and scalar product",
+   "type": "mcq",
+   "prompt": "For which value of \\(m\\) are \\(2\\mathbf{i} + m\\mathbf{j} - \\mathbf{k}\\) and \\(\\mathbf{i} - 3\\mathbf{j} + 4\\mathbf{k}\\) perpendicular?",
+   "options": [
+    "\\(-\\frac{2}{3}\\)",
+    "\\(\\frac{2}{3}\\)",
+    "\\(2\\)",
+    "\\(-2\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-1",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "i × j equals",
+   "options": [
+    "−k",
+    "0",
+    "k",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-2",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "(i + 2j) × (3i − j) equals",
+   "options": [
+    "7k",
+    "k",
+    "−5k",
+    "−7k"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-3",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "If a = i − j + 2k and b = 2i + j − k, then a × b equals",
+   "options": [
+    "−i + 5j + 3k",
+    "i − 5j − 3k",
+    "−i − 3j + 3k",
+    "3i + 5j − k"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-4",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "The area of the parallelogram with adjacent sides a = i − j + 2k and b = 2i + j − k is",
+   "options": [
+    "√35/2",
+    "√35",
+    "35",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-5",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "The area of the triangle with vertices A(1, 0, 1), B(2, 1, 0) and C(0, 2, 3) is",
+   "options": [
+    "√26",
+    "13",
+    "√26/2",
+    "√26/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-6",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "Which one of the following is true for all vectors a, b and c?",
+   "options": [
+    "a × b = b × a",
+    "a × (b × c) = (a × b) × c",
+    "|a × b| = |a||b|cos θ",
+    "a × b = −(b × a)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-7",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "If |a| = 4, |b| = 5 and the angle between a and b is 30°, then |a × b| equals",
+   "options": [
+    "10",
+    "10√3",
+    "20",
+    "5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-8",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "If a and b are non-zero vectors and a × b = 0, then",
+   "options": [
+    "a is perpendicular to b",
+    "a is parallel to b",
+    "a·b = 0",
+    "|a| = |b|"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-9",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "For any vectors a and b, a·(a × b) equals",
+   "options": [
+    "|a|²|b|",
+    "|a × b|",
+    "0",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-7-2-10",
+   "topic": "Vectors, lines & planes",
+   "subtopic": "Cross product and applications",
+   "type": "mcq",
+   "prompt": "A unit vector perpendicular to both i + j and j + k is",
+   "options": [
+    "(1/√3)(i + j + k)",
+    "i − j + k",
+    "(1/√2)(i − k)",
+    "(1/√3)(i − j + k)"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

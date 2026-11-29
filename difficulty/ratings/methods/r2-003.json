@@ -1,0 +1,1232 @@
+{
+ "batch": "difficulty/batches/methods/r2-003.json",
+ "items": [
+  {
+   "id": "methods-3-2-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Inverse of a restricted quadratic needs the correct branch sign; a common-error distractor set.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q15",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Domain of the inverse equals the range of f, which needs one evaluation step.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2023-e2-5b"
+   ],
+   "basis": "Exponential inverse with logs and a domain statement; several steps.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-9",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Largest domain containing -3 making x squared one-to-one; a one-step reasoning check.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-10",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Inverse of a reciprocal (homographic) function requires algebra with four options close together.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-11",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Evaluating f inverse at 21 reduces to solving 2x cubed plus 5 equals 21.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Written explanation of non-injectivity plus the turning point domain bound.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-13",
+   "p": 86,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Reflection of an inverse in y equals x is standard recall.",
+   "judges": {
+    "a": [
+     88,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q15",
+    "methods-2022-mc-q13",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Domain and range of an inverse with a log shift; range of f is needed as the domain of the inverse.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-15",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Matching inverse rule with its correct restricted domain; distractors differ only in domain.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5ci"
+   ],
+   "basis": "Intersections of a cubic with its inverse need solving x cubed equal to cube root of x, and extra-solution checks.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-17",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5ci"
+   ],
+   "basis": "Intersection of a line with its inverse lies on y equals x, a short but multi-step solve.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-18",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Inverse of e^(2x-1) needs a log, a shift and a divide by 2. The closest verified item is the 2022 written inverse-rule-and-domain question (2.2 of 3 marks, about 73%), with the examiner noting error-prone inverse forms. The 2018 log-constant item (83%) is a looser match. Four plausible distractors (sign and order slips) keep it below the 2018 figure. Judge a's 58 is slightly low and judge b's 45 is below its own evidence, so 62.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-3-2-19",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Recognising that a quadratic on all of R is not one-to-one; the other options are visibly one-to-one.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2023-e2-5b"
+   ],
+   "basis": "Inverse of a shifted log with range identified; written and two linked steps.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-21",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Rational function inverse needs swapping and rearranging a linear-in-x equation; options look similar.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Working back from an inverse to the original linear rule; the reversed-sign distractor is strong.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Self-inverse check of a linear function; the 5 minus x form is recognisable with a quick test.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2023-e2-5b"
+   ],
+   "basis": "Inverse of a reciprocal with a restricted domain, needing the range of f as the new domain.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-25",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Finding f inverse at a point by solving f(x)=3 avoids the rule, but the concept is less familiar.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-2-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Same skill as the 2022 MCQ on the bound that makes a quadratic one-to-one (74%), but this item is written with two parts: smallest a, then the inverse rule with its domain. The inverse needs the positive square root branch, a known error point. Written two-part demand without guessing support sits below the MCQ figure, so 50. Judge a's 55 is slightly high; judge b's 40 underweights the 74% evidence.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-3-3-1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Same skill, same format: domain of a sum of two functions with different domains, where the answer is the intersection. The 2023 item scored 47% and its examiner note names the same trap (forgetting the intersection). This item's distractor R is the same trap. Judge b's 75 leans on the 2021 maximal-domain item (70%), which is a looser match (no explicit different domains). Judge a's 62 is slightly high for the closest evidence, so 55.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-3-3-2",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Domain of a sum of log and root functions, where the intersection is half-open and often misread.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q16",
+    "methods-2024-mc-q8"
+   ],
+   "basis": "Product of two linear functions is a basic expansion; the distractor x squared minus 2x plus 1 is the common error.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q3",
+    "methods-2021-mc-q10"
+   ],
+   "basis": "Same skill as the 2023 sum-domain MCQ (47%). Format differs (written, rule and domain), so confidence is medium, not high. The written answer needs a closed-interval domain [-1, 3] with no guessing support, so it sits at about the MCQ figure. Judge b's 65 is supported only by the 2021 maximal-domain item (70%), which is a looser match.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-3-3-5",
+   "p": 91,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q1"
+   ],
+   "basis": "Evaluating a sum of functions at one point is a direct substitution.",
+   "judges": {
+    "a": [
+     92,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-6",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Recognising the additive functional equation picks out the linear map through the origin, not 5x plus 1.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-7",
+   "p": 71,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Recognising the logarithm from its product-to-sum property.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-8",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Show-that for the quotient law of logarithms: a one-line argument. The closest verified evidence is the 2021 MCQ on combining log terms (81%), which uses the same log laws, in the reverse direction. Written format and the need to state the law keep it below 81. Judge b's 78 is close. Judge a's 60 underweights the evidence, and its basis (show it algebraically) does not make the step harder.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-3-3-11",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q5"
+   ],
+   "basis": "Identifying an even function from its power terms; the mixed-power distractors are easy to rule out.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Finding k requires e to the k equal to 2, which is simple but needs the exponential property.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Testing f(2x) against f(x) squared for the exponential is a short check, but the x squared distractor tempts.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-15",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Sum of logs collapses to a log of the product, a standard law.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10",
+    "methods-2023-mc-q16"
+   ],
+   "basis": "Power rule gives 2 to the n equal to 8, a short but index-based step.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2",
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Exponential quotient law gives e^(a-b) directly, a one-step index law. No exact match in the pack. The nearest is the 2021 log-combination MCQ (81%), a similar law-recognition task. The 2018 functional-equation item (74%) is a weaker match. Distractors f(b-a) and f(a/b) are plausible, so not above about 75. Judge a's 75 is slightly high; judge b's 50 underweights the law-recognition evidence.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-3-3-18",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Checking which identity holds for x squared requires testing each of four options.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q9",
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Range of x squared minus x needs completing the square to get the minimum of minus one quarter.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-20",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a",
+    "methods-2023-mc-q16"
+   ],
+   "basis": "Factorising a product of polynomials and reading off the intercepts, including a repeated factor.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-21",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q13",
+    "methods-2023-mc-q3"
+   ],
+   "basis": "Domain of a product needs the domain of each factor and the restriction at zero, so both conditions are tested.",
+   "judges": {
+    "a": [
+     42,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q4",
+    "methods-2023-mc-q16"
+   ],
+   "basis": "Product of sine and cosine is a double-angle identity, recognised from the options.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-23",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10",
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Substituting into the modified additive equation to find b; an algebra step with a shifted constant.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10",
+    "methods-2017-mc-q13"
+   ],
+   "basis": "Written show-that: substitute x = y = 0 to get f(0) = 2f(0). The argument is one line, but students must see the substitution. The pack has no close match. The functional-identity evidence ranges from 46% (2017 identify-the-false-identity MCQ) to 74% (2018 identify-a-function-satisfying-an-equation MCQ). Midpoint, weighted towards the short argument, gives 65. Judge a's 55 and judge b's 70 both sit inside that range.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-3-3-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q13",
+    "methods-2022-e2-4c"
+   ],
+   "basis": "Expanding both sides of a quadratic identity is algebra-heavy but routine.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-3-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q10"
+   ],
+   "basis": "Recognising the exponential from the multiplicative functional equation.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "No solution needs the parallel case plus a consistency check, which is often skipped.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-2",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Infinite solutions requires both a determinant condition and a consistency check that removes one value.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-3",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Unique solution needs only the determinant condition, with a quadratic in k.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-4",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Written infinite-solutions case with a consistency check; the sign of k must be rejected.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-5",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Parallel lines need equal slopes; a quick gradient comparison.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-6",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Infinite solutions reduces to matching one equation to a scaled version of the other.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-7",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Rearranging to slope-intercept form then equating slopes; the rearrangement is the hurdle.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-8",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1e",
+    "methods-2023-mc-q4"
+   ],
+   "basis": "General solution in terms of m with the restriction m not equal to one half; several algebra steps.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-9",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Substituting k equals 6 shows proportional equations, so the infinite-solutions case is recognised.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Solving a specific 2 by 2 system by elimination; options give a quick check.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Back-substitution in a triangular system is direct.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-12",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Tangency needs a zero discriminant of a quadratic in x, a written two-value answer.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-13",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Non-unique case needs a determinant condition that gives a quadratic in k; the distractor pairs are close.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-14",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Substituting k equals 3 gives parallel equations with different constants, so no solution.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-15",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Tangency of a line and a parabola needs the discriminant set to zero; the sign is easy to lose.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4",
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Three-by-three linear system solved by elimination, written. The closest verified evidence is the 2023 MCQ on parameter values for a linear system (55%), same area and skill type. The 2022 item (calculus area, mean 0.7 of 1) notes that skipping technology led to algebra slips, which supports a by-hand penalty. Judge a's 68 leans on a calculus-area item, a weaker match. Judge b's 55 is closest to the evidence; 58 allows for a sign-error-prone elimination.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

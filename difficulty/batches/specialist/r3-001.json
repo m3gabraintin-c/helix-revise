@@ -1,0 +1,799 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-1-3-9",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "Which product shows that p₁p₂…pₖ + 1 (the product of the first k primes, plus 1) need not be prime?",
+   "options": [
+    "2 × 3 × 5 × 7 × 11 × 13 + 1",
+    "2 × 3 + 1",
+    "2 × 3 × 5 + 1",
+    "2 × 3 × 5 × 7 + 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-10",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "To prove 'If 3n + 2 is odd, then n is odd' for integers n, which contrapositive is proved?",
+   "options": [
+    "If n is odd, then 3n + 2 is odd.",
+    "If n is even, then 3n + 2 is even.",
+    "If 3n + 2 is even, then n is even.",
+    "If n is even, then 3n + 2 is odd."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-11",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "To prove log₂(3) is irrational, assume log₂(3) = p/q for positive integers p and q. This gives 2ᵖ = 3^q. Why is this a contradiction?",
+   "options": [
+    "2ᵖ is negative but 3^q is positive.",
+    "p must equal q.",
+    "2ᵖ is even but 3^q is odd.",
+    "Both sides are prime numbers."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-12",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "written",
+   "prompt": "Prove by contradiction that there is no smallest positive rational number.",
+   "model_answer": "Assume r is the smallest positive rational. Then r/2 is rational (a ratio of integers), positive, and r/2 < r. This contradicts r being the smallest, so no smallest positive rational exists.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-13",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "Prove by contradiction that there is no largest even integer. Assume N is the largest even integer. What is the next step?",
+   "options": [
+    "N/2 is an integer, a contradiction.",
+    "N − 2 is even and smaller than N, a contradiction.",
+    "N² is even, a contradiction.",
+    "N + 2 is even and greater than N, a contradiction."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-14",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "Which statement is a good way to prove 'If xy is irrational, then x is irrational or y is irrational'?",
+   "options": [
+    "If x and y are both rational, then xy is rational.",
+    "If x or y is irrational, then xy is irrational.",
+    "If xy is rational, then x and y are both rational.",
+    "If x and y are both irrational, then xy is irrational."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-15",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "To prove 'If n² is divisible by 3, then n is divisible by 3' by contrapositive, which cases must be considered?",
+   "options": [
+    "n = 2k and n = 2k + 1",
+    "n = 3k + 1 and n = 3k + 2",
+    "n = 3k only",
+    "n = 3k and n = 3k + 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-16",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "written",
+   "prompt": "Prove that if x is a non-zero irrational number, then 1/x is irrational.",
+   "model_answer": "Suppose 1/x is rational: 1/x = p/q with p, q integers and q ≠ 0. Since 1/x ≠ 0, p ≠ 0. Then x = q/p is rational, which contradicts x being irrational. So 1/x is irrational.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-17",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "To prove that no integers a and b satisfy 4a + 6b = 1, which observation produces the contradiction?",
+   "options": [
+    "The left side is always positive.",
+    "a and b would have to be equal.",
+    "The left side equals 2(2a + 3b), which is even, but 1 is odd.",
+    "The left side is divisible by 4."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-18",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "In proving √3 is irrational, assume √3 = p/q in lowest terms, so p² = 3q². Why must 3 divide p?",
+   "options": [
+    "Every perfect square is divisible by 3.",
+    "p² is even.",
+    "q is divisible by 3.",
+    "3 is prime and 3 | p², so 3 | p."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-19",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "To prove 'If a + b ≥ 20, then a ≥ 10 or b ≥ 10' by contradiction, what should be assumed?",
+   "options": [
+    "a + b ≥ 20, a < 10 and b < 10",
+    "a + b < 20, a < 10 and b < 10",
+    "a + b ≥ 20 and (a < 10 or b < 10)",
+    "a + b < 20 or a ≥ 10"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-20",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "written",
+   "prompt": "Prove that log₂(5) is irrational.",
+   "model_answer": "Since log₂(5) > 0, assume log₂(5) = p/q with p, q positive integers. Then 2^(p/q) = 5, so 2ᵖ = 5^q. The left side is even (p ≥ 1) and the right side is odd, a contradiction. Hence log₂(5) is irrational.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-21",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "To prove 2 + √3 is irrational, assume 2 + √3 = r with r rational. Which facts complete the proof?",
+   "options": [
+    "√3 = r + 2 would be irrational, which agrees with the assumption.",
+    "√3 = r − 2 would be rational, which contradicts that √3 is irrational (rationals are closed under subtraction).",
+    "r must be an integer, a contradiction.",
+    "(2 + √3)² is rational, a contradiction."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-22",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT a valid way to prove P ⇒ Q?",
+   "options": [
+    "Assume P and ¬Q, and derive a contradiction.",
+    "Prove ¬Q ⇒ ¬P.",
+    "Prove Q ⇒ P.",
+    "Assume P and deduce Q."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-23",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "mcq",
+   "prompt": "A Year 12 class has 13 students. To prove by contradiction that two of them were born in the same month, what is the reasoning?",
+   "options": [
+    "Assume all 13 share a birth month; this is impossible.",
+    "Assume two share a birth month; then 13 is prime, a contradiction.",
+    "Assume 13 students were born in 13 different months, which is possible.",
+    "Assume no two share a birth month; then there are at most 12 students, a contradiction."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-24",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "written",
+   "prompt": "Prove by contrapositive: for integers a and b, if ab is even then a is even or b is even.",
+   "model_answer": "Contrapositive: if a and b are both odd, then ab is odd. Let a = 2m + 1 and b = 2n + 1. Then ab = 4mn + 2m + 2n + 1 = 2(2mn + m + n) + 1, which is odd. Hence the original statement holds.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-25",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "written",
+   "prompt": "Prove that there are no positive integers x and y such that x² − y² = 1.",
+   "model_answer": "Assume such x and y exist. Then (x − y)(x + y) = 1. Since x + y ≥ 2 is a positive integer, the product of the integers x − y and x + y cannot be 1 (it would need x + y = 1). This is a contradiction.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-3-c1",
+   "topic": "Logic & proof",
+   "subtopic": "Contradiction and contrapositive proofs",
+   "type": "written",
+   "prompt": "Prove by contradiction that \\(\\log_2 3\\) is irrational.",
+   "model_answer": "Suppose \\(\\log_2 3 = \\frac{p}{q}\\) with \\(p, q\\) positive integers. Then \\(2^{p/q} = 3\\), so \\(2^p = 3^q\\). The left side is even and the right side is odd, a contradiction, so \\(\\log_2 3\\) is irrational.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-1",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "To prove 2ⁿ ≥ n + 1 for all n ∈ N by induction, what is the base step?",
+   "options": [
+    "Check n = 1: 2 > 2 holds.",
+    "Check n = 2: 4 ≥ 3 holds.",
+    "Assume 2ᵏ ≥ k + 1.",
+    "Check n = 1: 2¹ = 2 and 1 + 1 = 2, so 2 ≥ 2 holds."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-2",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "In the inductive step of a proof by mathematical induction, what must be shown?",
+   "options": [
+    "P(k) ⇒ P(k + 1) for every k in the domain",
+    "P(k + 1) ⇒ P(k)",
+    "P(1) ⇒ P(k)",
+    "P(k) is true for every k"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-3",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "To prove 1² + 2² + … + n² = n(n + 1)(2n + 1)/6, assume the result for n = k. Which expression must simplify to (k + 1)(k + 2)(2k + 3)/6?",
+   "options": [
+    "k(k + 1)(2k + 1)/6 + k²",
+    "k(k + 1)(2k + 1)/6 + (k + 1)²",
+    "k(k + 1)(2k + 1)/6 + (k + 1)",
+    "(k + 1)(k + 2)(2k + 3)/6 + (k + 1)²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-4",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "written",
+   "prompt": "Prove by mathematical induction that 1 + 2 + … + n = n(n + 1)/2 for all n ∈ N.",
+   "model_answer": "Base: n = 1, LHS = 1 = 1(2)/2. Assume 1 + … + k = k(k + 1)/2. Then 1 + … + k + (k + 1) = k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2, which is the formula for n = k + 1. By induction, the result holds for all n ∈ N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-5",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "To prove 1 + 3 + 5 + … + (2n − 1) = n² by induction, which term is added to k² in the inductive step?",
+   "options": [
+    "2k − 1",
+    "2k + 3",
+    "2k + 1",
+    "k + 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-6",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "To prove 3ⁿ − 1 is even by induction, which rewriting of 3^(k+1) − 1 is most useful?",
+   "options": [
+    "3(3ᵏ − 1) + 1",
+    "3ᵏ − 1 + 3",
+    "3(3ᵏ + 1) − 2",
+    "3(3ᵏ − 1) + 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-7",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "Assume 7ᵏ − 1 = 6m for an integer m. Which expression equals 7^(k+1) − 1 and shows it is divisible by 6?",
+   "options": [
+    "6(7m + 1)",
+    "6(7m) + 1",
+    "7(6m + 1)",
+    "6m + 7"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-8",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "written",
+   "prompt": "Prove by induction that 5ⁿ − 1 is divisible by 4 for all n ∈ N.",
+   "model_answer": "Base: 5¹ − 1 = 4. Assume 5ᵏ − 1 = 4m. Then 5^(k+1) − 1 = 5·5ᵏ − 1 = 5(4m + 1) − 1 = 20m + 4 = 4(5m + 1), which is divisible by 4. Hence true for all n ∈ N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-9",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "What is the smallest integer n₀ such that 2ⁿ > n² for all integers n ≥ n₀?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-10",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "What is the smallest natural number n for which n! > 2ⁿ?",
+   "options": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-11",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "A sequence has a₁ = 2 and a_{n+1} = 2aₙ − 1, and a_{n} = 2^(n−1) + 1 can be proved by induction. What is a₅?",
+   "options": [
+    "16",
+    "33",
+    "9",
+    "17"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-12",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "written",
+   "prompt": "Prove by induction that 1³ + 2³ + … + n³ = (n(n + 1)/2)² for all n ∈ N.",
+   "model_answer": "Base: n = 1 gives 1 = 1. Assume the sum to k is k²(k + 1)²/4. Then adding (k + 1)³ gives (k + 1)²[k² + 4(k + 1)]/4 = (k + 1)²(k + 2)²/4 = ((k + 1)(k + 2)/2)². Hence true for all n.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-13",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "Which formula for 1×2 + 2×3 + … + n(n + 1) can be proved by induction for all n ∈ N?",
+   "options": [
+    "n(n + 1)(n + 2)/3",
+    "n(n + 1)(n + 2)/6",
+    "n(n + 1)(2n + 1)/3",
+    "n²(n + 1)/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-14",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "Which closed form for 1/(1×2) + 1/(2×3) + … + 1/(n(n + 1)) can be proved by induction?",
+   "options": [
+    "1/(n + 1)",
+    "n/(n + 1)",
+    "(n + 1)/n",
+    "n/(2n + 1)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-15",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "A flawed 'proof' by induction claims that all horses are the same colour. At which step does the inductive argument fail?",
+   "options": [
+    "The base case n = 1, because one horse might be two colours",
+    "Going from n = 100 to n = 101, because the groups are too large",
+    "Going from n = 1 to n = 2, because the two overlapping groups of k horses have no horse in common",
+    "The base case n = 0, because there are no horses"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-16",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "written",
+   "prompt": "Prove by induction that 3ⁿ > 2n + 1 for all integers n ≥ 2.",
+   "model_answer": "Base: n = 2 gives 9 > 5. Assume 3ᵏ > 2k + 1 for some k ≥ 2. Then 3^(k+1) = 3·3ᵏ > 3(2k + 1) = 6k + 3 = (2k + 3) + 4k > 2k + 3 = 2(k + 1) + 1, since 4k > 0. Hence true for all n ≥ 2.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-17",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "Suppose P(3) is true and P(k) ⇒ P(k + 1) has been proved for all k ≥ 3. For which n is P(n) guaranteed to be true?",
+   "options": [
+    "All integers n ≥ 1",
+    "Only n = 3 and n = 4",
+    "All integers n ≤ 3",
+    "All integers n ≥ 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-18",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "To prove 4ⁿ + 5 is divisible by 3, which rewriting of 4^(k+1) + 5 is useful?",
+   "options": [
+    "4(4ᵏ + 5) − 15",
+    "4(4ᵏ + 5) − 5",
+    "4(4ᵏ + 5) + 15",
+    "4(4ᵏ + 5) − 20"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-19",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "Using 1 + 2 + 4 + … + 2^(n−1) = 2ⁿ − 1 (provable by induction), evaluate 1 + 2 + 4 + … + 2⁹.",
+   "options": [
+    "1024",
+    "1023",
+    "2047",
+    "511"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-20",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "written",
+   "prompt": "Prove by induction that 6ⁿ + 4 is divisible by 5 for all n ∈ N.",
+   "model_answer": "Base: 6 + 4 = 10 = 5 × 2. Assume 6ᵏ + 4 = 5m. Then 6^(k+1) + 4 = 6(6ᵏ + 4) − 20 = 30m − 20 = 5(6m − 4), which is divisible by 5. Hence true for all n ∈ N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-21",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "Which number divides 11ⁿ − 6 for every n ∈ N?",
+   "options": [
+    "3",
+    "7",
+    "5",
+    "10"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-22",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "In the inductive proof of de Moivre's theorem, (cos θ + i sin θ)ⁿ = cos(nθ) + i sin(nθ), which identities are needed?",
+   "options": [
+    "sin²A + cos²A = 1 only",
+    "cos 2A = 2cos²A − 1 only",
+    "tan(A + B) = (tan A + tan B)/(1 − tan A tan B)",
+    "cos A cos B − sin A sin B = cos(A + B) and sin A cos B + cos A sin B = sin(A + B)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-23",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "mcq",
+   "prompt": "To prove Bernoulli's inequality (1 + x)ⁿ ≥ 1 + nx by induction, both sides of (1 + x)ᵏ ≥ 1 + kx are multiplied by (1 + x). Which condition keeps the inequality valid?",
+   "options": [
+    "1 + x > 0",
+    "x > 0",
+    "x is an integer",
+    "k is even"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-24",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "written",
+   "prompt": "A sequence has a₁ = 1 and a_{n+1} = 3aₙ + 2. Prove by induction that aₙ = 2·3^(n−1) − 1.",
+   "model_answer": "Base: 2·3⁰ − 1 = 1 = a₁. Assume a_{k} = 2·3^(k−1) − 1. Then a_{k+1} = 3(2·3^(k−1) − 1) + 2 = 2·3ᵏ − 3 + 2 = 2·3ᵏ − 1, which is the formula for n = k + 1. Hence true for all n ∈ N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-25",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "written",
+   "prompt": "Prove by induction that n³ + 2n is divisible by 3 for all n ∈ N.",
+   "model_answer": "Base: 1 + 2 = 3. Assume k³ + 2k = 3m. Then (k + 1)³ + 2(k + 1) = k³ + 3k² + 3k + 1 + 2k + 2 = (k³ + 2k) + 3(k² + k + 1) = 3(m + k² + k + 1), which is divisible by 3. Hence true for all n ∈ N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-1-4-c1",
+   "topic": "Logic & proof",
+   "subtopic": "Mathematical induction",
+   "type": "written",
+   "prompt": "Prove by induction that \\(5^n - 1\\) is divisible by 4 for all \\(n \\in \\mathbb{N}\\).",
+   "model_answer": "Base: \\(5^1 - 1 = 4\\). Step: if \\(5^k - 1 = 4m\\), then \\(5^{k+1} - 1 = 5 \\cdot 5^k - 1 = 5(4m + 1) - 1 = 20m + 4 = 4(5m + 1)\\). So the statement holds for all \\(n \\in \\mathbb{N}\\).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-1",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "If z = 3 − 4i, what is |z|?",
+   "options": [
+    "5",
+    "7",
+    "25",
+    "√7"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-2",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "What is Arg(−1 + i)?",
+   "options": [
+    "−π/4",
+    "3π/4",
+    "π/4",
+    "−3π/4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-3",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "What is Arg(−√3 − i)?",
+   "options": [
+    "5π/6",
+    "−π/6",
+    "−5π/6",
+    "π/6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-4",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "written",
+   "prompt": "Express z = −3 + 3i in polar form using the principal argument.",
+   "model_answer": "z = 3√2 cis(3π/4)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-5",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "Express 2cis(π/3) in Cartesian form.",
+   "options": [
+    "√3 + i",
+    "2 + 2√3 i",
+    "1 − √3 i",
+    "1 + √3 i"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-6",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "Simplify (2 + 3i)(1 − i).",
+   "options": [
+    "5 + i",
+    "−1 + i",
+    "5 − i",
+    "2 − 3i"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-7",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "Simplify (3 + i)/(1 + i).",
+   "options": [
+    "2 + i",
+    "2 − i",
+    "1 − 2i",
+    "4 − 2i"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-8",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "written",
+   "prompt": "Find real numbers a and b such that (a + bi)(2 − i) = 5 + 5i.",
+   "model_answer": "a = 1, b = 3",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-9",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "If z = 4cis(−π/5), then z̄ equals",
+   "options": [
+    "4cis(4π/5)",
+    "−4cis(π/5)",
+    "4cis(π/5)",
+    "(1/4)cis(π/5)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-10",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "If z₁ = 2cis(π/4) and z₂ = 3cis(π/6), then z₁z₂ equals",
+   "options": [
+    "5cis(5π/12)",
+    "6cis(π/24)",
+    "6cis(π/12)",
+    "6cis(5π/12)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-11",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "If z₁ = 6cis(2π/3) and z₂ = 2cis(−π/2), then z₁/z₂ in polar form with principal argument is",
+   "options": [
+    "3cis(−5π/6)",
+    "3cis(π/6)",
+    "4cis(−5π/6)",
+    "12cis(π/6)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-12",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "written",
+   "prompt": "Given z = 1 + 2i, express z/z̄ in Cartesian form.",
+   "model_answer": "z/z̄ = −3/5 + (4/5)i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-13",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "If z = 2cis(π/3), then 1/z equals",
+   "options": [
+    "2cis(−π/3)",
+    "(1/2)cis(−π/3)",
+    "(1/2)cis(π/3)",
+    "−2cis(π/3)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-14",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "Simplify i²⁰²⁷.",
+   "options": [
+    "i",
+    "1",
+    "−i",
+    "−1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-15",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "mcq",
+   "prompt": "If z = a + bi where a, b ∈ R, then z z̄ equals",
+   "options": [
+    "a² − b²",
+    "2a",
+    "a² − b² + 2abi",
+    "a² + b²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-1-16",
+   "topic": "Complex numbers",
+   "subtopic": "Cartesian and polar forms",
+   "type": "written",
+   "prompt": "Find the square roots of 5 − 12i in Cartesian form.",
+   "model_answer": "±(3 − 2i)",
+   "marks": 1
+  }
+ ]
+}

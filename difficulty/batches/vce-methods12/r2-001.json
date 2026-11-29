@@ -1,0 +1,763 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a1-fdr-22",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "The set of all possible output values of a function is called the",
+   "options": [
+    "domain",
+    "rule",
+    "gradient",
+    "range"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-23",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "The relation y = x² (x ∈ R) is best described as",
+   "options": [
+    "one-to-one",
+    "one-to-many",
+    "many-to-one",
+    "many-to-many"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-24",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = √(x² − 4)?",
+   "options": [
+    "(−∞, −2] ∪ [2, ∞)",
+    "[−2, 2]",
+    "[2, ∞)",
+    "(−∞, −2) ∪ (2, ∞)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-25",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = x² − 6x + 5 when the domain is [0, 5]?",
+   "options": [
+    "[−4, 0]",
+    "[0, 5]",
+    "[−4, ∞)",
+    "[−4, 5]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-26",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = 3 − √(x + 2)?",
+   "options": [
+    "[3, ∞)",
+    "(−∞, −2]",
+    "(−∞, 3]",
+    "[−2, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-27",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "For g(x) = 3/(x + 2) − 1, state (a) the maximal domain, (b) the range, (c) the equations of the asymptotes. (4 marks)",
+   "model_answer": "(a) x + 2 ≠ 0, so domain = R \\ {−2} [1]. (b) 3/(x + 2) never equals 0, so g(x) never equals −1; range = R \\ {−1} [1]. (c) Vertical asymptote x = −2 [1]; horizontal asymptote y = −1 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-fdr-28",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "Write {x : x ≤ −3 or x > 2} in interval notation, and state the set of real numbers that is NOT in it. (2 marks)",
+   "model_answer": "(−∞, −3] ∪ (2, ∞) [1]. The numbers not in the set are (−3, 2] [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-fdr-29",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "Let f(x) = x² + 2x − 8. (a) Find the range of f when x ∈ R. (b) Find the range of f when the domain is [0, 3]. (4 marks)",
+   "model_answer": "(a) f(x) = (x + 1)² − 9, so the minimum is −9 and range = [−9, ∞) [1][1]. (b) The vertex x = −1 is outside [0, 3], so f is increasing on the domain [1]; f(0) = −8 and f(3) = 7, so range = [−8, 7] [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-fdr-30",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "(a) Show that y² = x − 1 does not define y as a function of x. (b) State the maximal domain and range of the function y = √(x − 1). (3 marks)",
+   "model_answer": "(a) When x = 5, y² = 4 so y = 2 or y = −2 [1]; one input gives two outputs, so a vertical line cuts the graph twice and it is not a function [1]. (b) Domain = [1, ∞) and range = [0, ∞) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-fdr-31",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "A farmer has 40 m of fencing to enclose a rectangular paddock of width w metres. (a) Write the area A as a function of w. (b) State the domain and range of A. (3 marks)",
+   "model_answer": "(a) Length = 20 − w, so A(w) = w(20 − w) = 20w − w² [1]. (b) Both side lengths must be positive, so domain = (0, 20) [1]. The maximum is A(10) = 100 and A approaches 0 at the ends, so range = (0, 100] [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-fdr-32",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "Let f(x) = |2x − 4|. (a) Write f as a piecewise function. (b) State its domain and range. (3 marks)",
+   "model_answer": "(a) f(x) = 2x − 4 for x ≥ 2 and f(x) = 4 − 2x for x < 2 [1]. (b) Domain = R [1]; absolute value is non-negative and 0 is reached at x = 2, so range = [0, ∞) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-fdr-33",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "The function f(x) = −x + 3 has domain [−2, 5). Find its range. (2 marks)",
+   "model_answer": "f is decreasing, so the largest value is f(−2) = 5, included [1]. The smallest value approaches f(5) = −2 but is not reached as x = 5 is excluded, so range = (−2, 5] [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-fdr-34",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "Let f(x) = x² − 2x, x ∈ R. (a) Show that f is not one-to-one. (b) Give a domain of the form [a, ∞) on which f is one-to-one. (3 marks)",
+   "model_answer": "(a) f(0) = 0 and f(2) = 0, so two different inputs give the same output [1]; equivalently a horizontal line such as y = 0 cuts the graph twice [1]. (b) The turning point is at x = 1, so restricting to [1, ∞) makes f one-to-one [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-fdr-35",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "The function f(x) = −x² + 4x − 1 has domain [0, 5]. What is its range?",
+   "options": [
+    "[−1, 3]",
+    "[−6, −1]",
+    "(−∞, 3]",
+    "[−6, 3]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-fdr-36",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "written",
+   "prompt": "Let f: [−2, 3) → R, f(x) = x² − 2x. Find the range of f. (3 marks)",
+   "model_answer": "f(x) = (x − 1)² − 1 so the minimum is f(1) = −1 [1]. f(−2) = 8 is included in the domain and exceeds the limiting value f(3) = 3 [1]. Range [−1, 8] [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-fd-c1",
+   "topic": "Functions and relations",
+   "subtopic": "Functions, relations, domain and range",
+   "type": "mcq",
+   "prompt": "The maximal domain of f(x) = √(x − 1) + 1/(x − 3) is:",
+   "options": [
+    "[1, ∞)",
+    "(1, ∞) \\ {3}",
+    "R \\ {3}",
+    "[1, 3) ∪ (3, ∞)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-1",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What are the coordinates of the turning point of y = x² − 6x + 4?",
+   "options": [
+    "(−3, −5)",
+    "(3, −5)",
+    "(3, 13)",
+    "(−6, 4)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-2",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "For which values of k does 2x² − 4x + k = 0 have no real solutions?",
+   "options": [
+    "k < −2",
+    "k > 2",
+    "k < 2",
+    "k > 8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-3",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What are the solutions of x² − 5x − 14 = 0?",
+   "options": [
+    "x = 7 or x = −2",
+    "x = −7 or x = 2",
+    "x = 14 or x = −1",
+    "x = 5 or x = −14"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-4",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "A parabola has a turning point at (2, −3) and passes through (0, 5). Which is its equation?",
+   "options": [
+    "y = 2(x − 2)² + 5",
+    "y = 2(x + 2)² − 3",
+    "y = (x − 2)² − 3",
+    "y = 2(x − 2)² − 3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-5",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What is the maximum value of y = −x² + 8x − 7?",
+   "options": [
+    "9",
+    "16",
+    "−7",
+    "7"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-6",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Solve 3x² + 2x − 4 = 0, giving exact solutions. (2 marks)",
+   "model_answer": "Quadratic formula: x = (−2 ± √(4 + 48))/6 [1] = (−2 ± √52)/6 = (−2 ± 2√13)/6 = (−1 ± √13)/3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-quad-7",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Sketch y = x² − 4x − 5, labelling the intercepts with both axes and the turning point. Give the coordinates. (4 marks)",
+   "model_answer": "y-intercept: (0, −5) [1]. x-intercepts: (x − 5)(x + 1) = 0, so (5, 0) and (−1, 0) [1]. Turning point: y = (x − 2)² − 9, so minimum at (2, −9) [1]. Upward-opening parabola through these points, symmetric about x = 2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-quad-8",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "The line y = 2x + k and the parabola y = x² + 1 are drawn on the same axes. (a) Find the value of k for which the line is a tangent to the parabola. (b) For what values of k do the graphs intersect at two points? (3 marks)",
+   "model_answer": "Set x² + 1 = 2x + k, so x² − 2x + (1 − k) = 0 [1]. Discriminant Δ = 4 − 4(1 − k) = 4k. (a) Tangent when Δ = 0, so k = 0 [1] (touching at (1, 2)). (b) Two intersections when Δ > 0, so k > 0 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-quad-9",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What is the equation of the axis of symmetry of y = x² + 10x + 3?",
+   "options": [
+    "x = −5",
+    "x = 5",
+    "x = 10",
+    "x = −10"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-10",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What is the y-intercept of y = 2(x − 3)² − 5?",
+   "options": [
+    "−5",
+    "13",
+    "−13",
+    "18"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-11",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What are the solutions of 2x² − 7x + 3 = 0?",
+   "options": [
+    "x = −½ or x = −3",
+    "x = 2 or x = 3",
+    "x = ½ or x = 3",
+    "x = −2 or x = −3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-12",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What is the discriminant of 3x² − 2x + 5?",
+   "options": [
+    "64",
+    "56",
+    "−11",
+    "−56"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-13",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "How many real solutions does x² − 6x + 9 = 0 have?",
+   "options": [
+    "Exactly one",
+    "None",
+    "Exactly two",
+    "Exactly three"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-14",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What is the range of y = x² − 4x + 7?",
+   "options": [
+    "y ≥ 7",
+    "y ≥ 3",
+    "y ≤ 3",
+    "y ≥ 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-15",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "The graph of y = x² is reflected in the x-axis, dilated by a factor of 3 from the x-axis, then translated 4 units to the right. What is the resulting equation?",
+   "options": [
+    "y = 3(x − 4)²",
+    "y = −3(x + 4)²",
+    "y = −3(x − 4)²",
+    "y = −(x − 4)² + 3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-16",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What is the sum of the solutions of 2x² − 12x + 5 = 0?",
+   "options": [
+    "−6",
+    "5/2",
+    "12",
+    "6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-17",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "A parabola has x-intercepts at x = −1 and x = 4 and passes through (0, 8). What is its equation?",
+   "options": [
+    "y = −2x² + 6x + 8",
+    "y = 2x² − 6x − 8",
+    "y = −2x² − 6x + 8",
+    "y = −x² + 3x + 4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-18",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "For which values of m does x² + mx + 9 = 0 have exactly one solution?",
+   "options": [
+    "m = 6 only",
+    "m = 6 or m = −6",
+    "m = 3 or m = −3",
+    "m = 18 or m = −18"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-19",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "A ball's height in metres after t seconds is h = −5t² + 20t + 1. What is its maximum height?",
+   "options": [
+    "20 m",
+    "41 m",
+    "1 m",
+    "21 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-20",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "How many intersections do y = x² − 4x and y = −5 have?",
+   "options": [
+    "None",
+    "One",
+    "Two",
+    "Cannot be determined"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-21",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What are the solutions of x² = 5x?",
+   "options": [
+    "x = 5 only",
+    "x = 0 or x = 5",
+    "x = 0 or x = −5",
+    "x = 25"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-22",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What is the solution set of x² − x − 6 < 0?",
+   "options": [
+    "x < −2 or x > 3",
+    "−3 < x < 2",
+    "−2 < x < 3",
+    "x < −3 or x > 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-23",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "What are the coordinates of the turning point of y = −2x² + 12x − 5?",
+   "options": [
+    "(−3, −59)",
+    "(3, −5)",
+    "(6, −5)",
+    "(3, 13)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-24",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "Which sequence of transformations maps the graph of y = x² to y = (x + 2)² − 3?",
+   "options": [
+    "Translate 2 units left and 3 units down",
+    "Translate 2 units right and 3 units down",
+    "Translate 2 units left and 3 units up",
+    "Translate 2 units right and 3 units up"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-25",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "A rectangle has a perimeter of 40 m. What is its maximum possible area?",
+   "options": [
+    "400 m²",
+    "100 m²",
+    "200 m²",
+    "80 m²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-26",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "Which expression gives the equation of the axis of symmetry of y = ax² + bx + c?",
+   "options": [
+    "x = b/(2a)",
+    "x = −b/a",
+    "x = −b/(2a)",
+    "x = −c/(2a)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-quad-27",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Solve 2x² − 5x − 3 = 0. (2 marks)",
+   "model_answer": "Factorise: (2x + 1)(x − 3) = 0 [1]. So x = −½ or x = 3 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-quad-28",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Express y = x² + 6x + 2 in the form y = (x − h)² + k and state the coordinates of the turning point. (2 marks)",
+   "model_answer": "Complete the square: y = (x + 3)² − 9 + 2 = (x + 3)² − 7 [1]. Turning point is (−3, −7) [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-quad-29",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Find the equation of the parabola with x-intercepts at (−2, 0) and (3, 0) that passes through (0, −12). Give your answer in the form y = ax² + bx + c. (3 marks)",
+   "model_answer": "Use y = a(x + 2)(x − 3) [1]. At x = 0: −6a = −12, so a = 2 [1]. y = 2(x + 2)(x − 3) = 2x² − 2x − 12 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-quad-30",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Find all values of k for which x² + kx + k + 3 = 0 has two distinct real solutions. (3 marks)",
+   "model_answer": "Δ = k² − 4(k + 3) = k² − 4k − 12 [1]. Δ = (k − 6)(k + 2), which is zero at k = 6 and k = −2 [1]. Two distinct solutions need Δ > 0, so k < −2 or k > 6 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-quad-31",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "A ball is thrown so that its height in metres after t seconds is h = −5t² + 15t. Find (a) when it returns to the ground and (b) its maximum height. (3 marks)",
+   "model_answer": "(a) −5t(t − 3) = 0, so the ball lands at t = 3 s [1]. (b) The maximum occurs midway at t = 1.5 s [1], where h = −5(2.25) + 22.5 = 11.25 m [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-quad-32",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Sketch y = −x² + 2x + 3, labelling the intercepts with both axes and the turning point. (4 marks)",
+   "model_answer": "y-intercept: (0, 3) [1]. x-intercepts: −(x − 3)(x + 1) = 0, so (3, 0) and (−1, 0) [1]. Turning point: y = −(x − 1)² + 4, so maximum at (1, 4) [1]. Downward-opening parabola through these points, symmetric about x = 1 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-quad-33",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Find the coordinates of the points of intersection of y = x² − 2x − 3 and y = 2x + 2. (3 marks)",
+   "model_answer": "Set equal: x² − 2x − 3 = 2x + 2, so x² − 4x − 5 = 0 [1]. (x − 5)(x + 1) = 0, so x = 5 or x = −1 [1]. Points are (5, 12) and (−1, 0) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-quad-34",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "A farmer has 60 m of fencing to enclose a rectangular paddock against a straight wall, so only three sides need fencing. Find the maximum possible area. (3 marks)",
+   "model_answer": "Let the two sides perpendicular to the wall be x m, so the third is (60 − 2x) m and A = x(60 − 2x) = −2x² + 60x [1]. Maximum at x = −60/(−4) = 15 [1]. A = 15 × 30 = 450 m² [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-quad-35",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Solve x² + 4x − 7 = 0 by completing the square, giving exact solutions. (2 marks)",
+   "model_answer": "(x + 2)² − 4 − 7 = 0, so (x + 2)² = 11 [1]. x = −2 ± √11 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-quad-36",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Describe the transformations that map y = x² to y = −2(x + 1)² + 5, and find the y-intercept of the image. (4 marks)",
+   "model_answer": "Reflection in the x-axis [1]. Dilation by a factor of 2 from the x-axis [1]. Translation 1 unit to the left and 5 units up [1]. y-intercept: y = −2(1) + 5 = 3, so (0, 3) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-quad-37",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "Show that y = 2x² − 3x + 4 has no x-intercepts, and find its minimum value. (3 marks)",
+   "model_answer": "Δ = 9 − 4(2)(4) = −23 [1]. Since Δ < 0 there are no real roots, so no x-intercepts [1]. Minimum at x = 3/4: y = 2(9/16) − 9/4 + 4 = 23/8 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-quad-38",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "written",
+   "prompt": "State the equation of the axis of symmetry of y = (x − 4)(x + 10). (1 mark)",
+   "model_answer": "The axis passes midway between the x-intercepts 4 and −10, so x = −3 [1].",
+   "marks": 1
+  },
+  {
+   "id": "vce-methods12-qf-c1",
+   "topic": "Functions and relations",
+   "subtopic": "Quadratic functions",
+   "type": "mcq",
+   "prompt": "For which value of c is the line y = 2x + c a tangent to the parabola y = x² + 1?",
+   "options": [
+    "c = 1",
+    "c = 0",
+    "c = 2",
+    "c = −1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-1",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = (x − 1)²(x + 2) is drawn. What happens at the point (1, 0)?",
+   "options": [
+    "The graph crosses the x-axis with a stationary point of inflection",
+    "The graph crosses the x-axis like a straight line",
+    "The graph touches the x-axis and turns (a local turning point)",
+    "The graph has a vertical asymptote"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-2",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "What is the y-intercept of y = (x + 1)(x − 2)(x − 3)?",
+   "options": [
+    "5",
+    "−1",
+    "6",
+    "−6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-3",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "What is the maximum number of turning points of the graph of a quartic polynomial function?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-4",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "A cubic graph has equation y = a(x − 1)(x + 2)(x − 4) and passes through (0, −16). What is a?",
+   "options": [
+    "−16",
+    "2",
+    "−2",
+    "8"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-5",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "How many x-intercepts does the graph of y = x⁴ − 5x² + 4 have?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-trf-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Two-step dilation and translation of a point; inverse-direction slip on x/2 is a common error."
+  },
+  {
+   "id": "methods12a1-trf-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Three transformations plus vertex and intercept follow-ups; many steps to track sign changes."
+  },
+  {
+   "id": "methods12a1-trf-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Four-part square-root transformation with domain, range and intercept; many steps and sign risk."
+  },
+  {
+   "id": "methods12a1-trf-32",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13",
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Standard vertex-form description and surd root finding; moderate number of steps."
+  },
+  {
+   "id": "methods12a1-trf-33",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13",
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Line translation by substitution; sign error on the x shift is the main risk."
+  },
+  {
+   "id": "methods12a1-trf-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Fit a from a point then describe a dilation plus reflection; combines several skills."
+  },
+  {
+   "id": "methods12a1-trf-35",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a",
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Complete the square and solve for x-intercepts in surd form across three parts."
+  },
+  {
+   "id": "methods12a1-trf-36",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Maps three features through a combined transformation and states nature; several steps."
+  },
+  {
+   "id": "methods12a1-trf-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Horizontal stretch-shift inside the argument reverses intuitive direction; distractors catch errors."
+  },
+  {
+   "id": "methods12a1-trf-38",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Reflection and combined shifts applied to a point; sign of the inner shift is the trap."
+  },
+  {
+   "id": "methods12a1-trf-39",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q18",
+    "methods-2018-mc-q3",
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Reciprocal-square transformation with asymptotes and range; many steps and abstraction."
+  },
+  {
+   "id": "vce-methods12-tg-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2018-mc-q6"
+   ],
+   "basis": "Dilation from the y-axis gives x/2 inside the square; students often apply it as an outer factor."
+  },
+  {
+   "id": "methods12a1-inv-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Routine linear inverse by swap and solve; sign error in the constant is a common distractor."
+  },
+  {
+   "id": "methods12a1-inv-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Needs the domain of f to give the range of the inverse; the range distractor is tempting."
+  },
+  {
+   "id": "methods12a1-inv-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Recognise a one-to-one cubic over R; quick recall of the one-to-one criterion."
+  },
+  {
+   "id": "methods12a1-inv-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Intersection of f with its inverse lies on y=x; students may pick intercepts instead."
+  },
+  {
+   "id": "methods12a1-inv-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Asymptote of the inverse is the swapped asymptote of f; two-step reasoning about reflection."
+  },
+  {
+   "id": "methods12a1-inv-6",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Four-part square-root inverse with domains of f and its inverse; many linked steps."
+  },
+  {
+   "id": "methods12a1-inv-7",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Complete the square to find the largest domain, then invert and state its domain; multi-step."
+  },
+  {
+   "id": "methods12a1-inv-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Algebraic composition of a rational function to show self-inverse; heavy algebra."
+  },
+  {
+   "id": "methods12a1-inv-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Single-step use of the inverse point property; distractors come from confusing the inverse."
+  },
+  {
+   "id": "methods12a1-inv-10",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Recall-only statement that an inverse exists iff the function is one-to-one."
+  },
+  {
+   "id": "methods12a1-inv-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Cube-root inverse with a constant shift; sign and order-of-operations distractors."
+  },
+  {
+   "id": "methods12a1-inv-12",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Swap coordinates of a known point; quick reflection-in-y=x idea."
+  },
+  {
+   "id": "methods12a1-inv-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Restricted-domain sign choice for the square-root inverse; principal-root trap."
+  },
+  {
+   "id": "methods12a1-inv-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Vertex location gives the largest left domain; the sign of the vertex value is tempting."
+  },
+  {
+   "id": "methods12a1-inv-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Domain of the inverse equals the range of f; requires the range of a shifted square root."
+  },
+  {
+   "id": "methods12a1-inv-16",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Inverse of an exponential is a log with the same base; standard recall."
+  },
+  {
+   "id": "methods12a1-inv-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6",
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Recognise a self-inverse linear function; distractors are plausible but quick to check."
+  },
+  {
+   "id": "methods12a1-inv-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Vertical asymptote of f becomes the horizontal asymptote of the inverse; two steps of reasoning."
+  },
+  {
+   "id": "methods12a1-inv-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Complete the square and pick the correct root branch for the inverse."
+  },
+  {
+   "id": "methods12a1-inv-20",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Find the inverse then solve a routine two-step linear equation."
+  },
+  {
+   "id": "methods12a1-inv-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Each pair must be tested; the sign distractor (3x and -3x) needs a composition check."
+  },
+  {
+   "id": "methods12a1-inv-22",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Domain of the inverse is the range of f; recall with a simple interval."
+  },
+  {
+   "id": "methods12a1-inv-23",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q18",
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Intersections of a cubic with its inverse include points off the origin; many students stop at one."
+  },
+  {
+   "id": "methods12a1-inv-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Inverse of a square root on x>=0 is x squared with a restricted domain; -sqrt(x) distractor is common."
+  },
+  {
+   "id": "methods12a1-inv-25",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Linear inverse with domain and range both R; short, three marks."
+  },
+  {
+   "id": "methods12a1-inv-26",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Rational inverse with domain and range; several algebra steps and asymptote reasoning."
+  },
+  {
+   "id": "methods12a1-inv-27",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Two composition checks for a linear pair; routine algebra."
+  },
+  {
+   "id": "methods12a1-inv-28",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Choose the negative root for the restricted domain and state both domains; multi-part."
+  },
+  {
+   "id": "methods12a1-inv-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Invert, find the domain, then solve the intersection and reject an extraneous root."
+  },
+  {
+   "id": "methods12a1-inv-30",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Rational inverse with domain and range of both functions; many algebra steps."
+  },
+  {
+   "id": "methods12a1-inv-31",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Explanation via the horizontal line test with an example; recall-based written answer."
+  },
+  {
+   "id": "methods12a1-inv-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Exponential inverse as a log with its domain taken from the range; domain statement is error-prone."
+  },
+  {
+   "id": "methods12a1-inv-33",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Cube-root inverse by substitution at 10; three short steps."
+  },
+  {
+   "id": "methods12a1-inv-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Simplify the absolute value on the restricted domain before inverting; domain reasoning needed."
+  },
+  {
+   "id": "methods12a1-inv-35",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Rearrange a linear formula and substitute; contextual but routine."
+  },
+  {
+   "id": "methods12a1-inv-36",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Square root with a negative sign; domain and range of the inverse need careful sign work."
+  },
+  {
+   "id": "methods12a1-inv-37",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Linear fraction inverse by swap; order-of-operations errors are common."
+  },
+  {
+   "id": "methods12a1-inv-38",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Restricted domain selects the positive root for evaluation; short."
+  },
+  {
+   "id": "methods12a1-inv-39",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Complete the square, state the inverse domain, then solve f(x)=x and reject a root outside the domain."
+  },
+  {
+   "id": "vce-methods12-if-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Inverse of a shifted square on x>=1; a distractor with the wrong root sign is tempting."
+  },
+  {
+   "id": "methods12a2-idx-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Multi-step index simplification with negative powers; common sign slip."
+  },
+  {
+   "id": "methods12a2-idx-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Fractional negative index with a cube root; standard rule application."
+  },
+  {
+   "id": "methods12a2-idx-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Rewrite 8 as 2 cubed and multiply indices; routine."
+  },
+  {
+   "id": "methods12a2-idx-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Simplify surds by extracting square factors; adding surds wrongly is the distractor trap."
+  },
+  {
+   "id": "methods12a2-idx-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Rationalise the denominator with a difference of squares; a few steps."
+  },
+  {
+   "id": "methods12a2-idx-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10",
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Express both sides in base 3 and equate indices; routine."
+  },
+  {
+   "id": "methods12a2-idx-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Multi-step fractional index product with negatives; many places for sign error."
+  },
+  {
+   "id": "methods12a2-idx-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Rationalise both fractions and add; show-that needs clean working."
+  }
+ ]
+}

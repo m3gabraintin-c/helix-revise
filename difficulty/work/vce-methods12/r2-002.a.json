@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-cq-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Four-step cubic factorise, intercepts, end behaviour and sign sketch; the single-intercept analogue scores about 90%, but the multi-part sketch lowers the mean."
+  },
+  {
+   "id": "methods12a1-cq-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Needs a squared-factor form and a scale factor from a point; the repeated-root cubic analogue scored 25%."
+  },
+  {
+   "id": "methods12a1-cq-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Quartic with a repeated root, behaviour at intercepts and a sign solution; multi-part abstract reasoning."
+  },
+  {
+   "id": "methods12a1-cq-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "One-step end-behaviour recall for an odd-degree cubic; the main trap is the sign of the leading term."
+  },
+  {
+   "id": "methods12a1-cq-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Recall of the maximum number of intercepts of a cubic; a common slip is choosing 4."
+  },
+  {
+   "id": "methods12a1-cq-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Recall of the minimum number of intercepts of a cubic; 0 and 3 are tempting distractors."
+  },
+  {
+   "id": "methods12a1-cq-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "A stationary point of inflection from an odd repeated factor is less familiar than the turning-point case."
+  },
+  {
+   "id": "methods12a1-cq-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "One substitution x = 0 into a factored form with a squared factor and negative coefficient, so sign errors are likely."
+  },
+  {
+   "id": "methods12a1-cq-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Students must recognise a single real root at the origin since x^2 + 4 > 0; the two- and three-root distractors are attractive."
+  },
+  {
+   "id": "methods12a1-cq-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Even-degree end behaviour with positive leading coefficient; students often apply the cubic pattern instead."
+  },
+  {
+   "id": "methods12a1-cq-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "A one-step translation to (x - 2)^3 - 1; reversing the signs of the shifts is the main error."
+  },
+  {
+   "id": "methods12a1-cq-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Reading the inflection point of a translated cube requires reversing the signs of the shifts, which is error-prone."
+  },
+  {
+   "id": "methods12a1-cq-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q19"
+   ],
+   "basis": "Sign analysis of a three-root product with four options; testing regions is multi-step and error-prone."
+  },
+  {
+   "id": "methods12a1-cq-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Repeated factors reduce the count of distinct roots; the distractor of 3 for the squared-factor case is common."
+  },
+  {
+   "id": "methods12a1-cq-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Identifying a cube with one intercept as a stationary inflection needs recognition of the odd repeated factor."
+  },
+  {
+   "id": "methods12a1-cq-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Dilation from the x-axis then translation; distractors 3(x^4 + 2) and (3x)^4 + 2 catch the order of operations."
+  },
+  {
+   "id": "methods12a1-cq-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "A four-mark sketch with a squared factor and leading-term sign; both intercept behaviour and end behaviour must be correct."
+  },
+  {
+   "id": "methods12a1-cq-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q2"
+   ],
+   "basis": "Substitution to a quadratic in x squared, then rejecting the non-real root; the algebra is multi-step."
+  },
+  {
+   "id": "methods12a1-cq-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "An equation built from roots, a squared factor and a point needs the scale factor solved; the repeated-root analogue scored 25%."
+  },
+  {
+   "id": "methods12a1-cq-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Two short end-behaviour statements; the even-degree negative-leading-coefficient case is a frequent slip."
+  },
+  {
+   "id": "methods12a1-cq-26",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Three-part transformation ending with an exact cube-root x-intercept, the hardest step."
+  },
+  {
+   "id": "methods12a1-cq-27",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q19"
+   ],
+   "basis": "Factorising x(x - 3)(x + 3) and writing a closed inequality; sign pattern and endpoint inclusion are common losses."
+  },
+  {
+   "id": "methods12a1-cq-28",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual explanation of end behaviour plus an example; no verified statistic of this form."
+  },
+  {
+   "id": "methods12a1-cq-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Four steps: form, solve a from a point, expand and evaluate the y-intercept; sign and arithmetic errors are common."
+  },
+  {
+   "id": "methods12a1-cq-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Showing a box volume is routine, but the domain reasoning and the open-box setup are where marks are lost."
+  },
+  {
+   "id": "methods12a1-cq-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Recognising a stationary inflection from an odd power factor is the key; the crossing-like-a-line distractor is tempting."
+  },
+  {
+   "id": "methods12a1-cq-32",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10"
+   ],
+   "basis": "Reflection in the y-axis replaces x with -x; four similar options differ by sign changes on two factors."
+  },
+  {
+   "id": "methods12a1-cq-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Solve a from a point on a product of squared factors; a common slip gives 9 by mishandling the squared factors."
+  },
+  {
+   "id": "methods12a1-cq-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Factorise to x(x + 2)^2 and tell touching from crossing roots; the distractors cover both errors."
+  },
+  {
+   "id": "methods12a1-cq-35",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Negative leading term with even degree gives both ends down; the sign trap is the main error."
+  },
+  {
+   "id": "methods12a1-cq-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Two simultaneous equations from factor conditions, then division to find the third root; multi-step algebra."
+  },
+  {
+   "id": "methods12a1-cq-37",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Perfect-square factorisation to (x^2 - 4)^2 and recognising touching behaviour at two intercepts."
+  },
+  {
+   "id": "vce-methods12-cq-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Four-option statement needs both the intercept behaviour and the y-intercept sign checked together."
+  },
+  {
+   "id": "methods12a1-frt-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "One substitution x = 2 with sign-sensitive arithmetic; distractors are sign and value slips."
+  },
+  {
+   "id": "methods12a1-frt-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Set P(-1) = 0 and solve a linear equation for k; the distractors are close values."
+  },
+  {
+   "id": "methods12a1-frt-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Identifying the factor needs testing candidate roots, and 2x - 1 requires x = 1/2."
+  },
+  {
+   "id": "methods12a1-frt-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Substitute x = 3 and solve a linear equation for a; a short, one-step calculation."
+  },
+  {
+   "id": "methods12a1-frt-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder with divisor 2x + 1 needs x = -1/2 substituted correctly; fractions cause slips."
+  },
+  {
+   "id": "methods12a1-frt-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Show P(2) = 0, divide to a quadratic and factorise fully; a standard three-step task."
+  },
+  {
+   "id": "methods12a1-frt-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Two simultaneous equations from factor and remainder conditions; the sign in P(-1) is error-prone."
+  },
+  {
+   "id": "methods12a1-frt-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Long division of a cubic and evaluating the remainder by substitution; the form must be checked."
+  },
+  {
+   "id": "methods12a1-frt-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder from a single substitution P(-2); the negative root is the main error source."
+  },
+  {
+   "id": "methods12a1-frt-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "P(3) = 0 gives k through one linear equation; arithmetic with 27 and 45 is the slip point."
+  },
+  {
+   "id": "methods12a1-frt-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Recall of the factor theorem statement; P(-a) is the common distractor."
+  },
+  {
+   "id": "methods12a1-frt-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Evaluate P(1) with a negative total; the distractor 7 comes from the sign of the constant."
+  },
+  {
+   "id": "methods12a1-frt-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Test each candidate root; x - 1 is the only one giving zero, but several candidates look plausible."
+  },
+  {
+   "id": "methods12a1-frt-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Quartic remainder at a negative root; slips occur when terms are dropped or signs are mishandled."
+  },
+  {
+   "id": "methods12a1-frt-15",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Non-monic divisor 3x - 2 needs the root 2/3 and careful fraction arithmetic; the answer is not a simple reading."
+  },
+  {
+   "id": "methods12a1-frt-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Solve for k from a remainder condition at a negative root; short but sign-heavy."
+  },
+  {
+   "id": "methods12a1-frt-17",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "The quotient needs long or synthetic division; options differ by sign and constant."
+  },
+  {
+   "id": "methods12a1-frt-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Factor theorem reasoning from P(2) = 0 gives x - 2; the x + 2 distractor is the main error."
+  },
+  {
+   "id": "methods12a1-frt-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Substitute x = 2 and solve for a; the sign of the answer is the trap."
+  },
+  {
+   "id": "methods12a1-frt-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder with divisor 2x - 1 needs root 1/2 and correct evaluation, giving a fraction answer."
+  },
+  {
+   "id": "methods12a1-frt-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Requires noticing P(-1) = 0 for an odd power, a conceptual shortcut rather than a long calculation."
+  },
+  {
+   "id": "methods12a1-frt-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Given the roots, the complete factorisation is direct; the signs of the roots are the trap."
+  },
+  {
+   "id": "methods12a1-frt-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Two conditions give a 2 by 2 system; students often choose the first option on a partial check."
+  },
+  {
+   "id": "methods12a1-frt-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Recall that the remainder on a linear divisor is a constant."
+  },
+  {
+   "id": "methods12a1-frt-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Substitute x = -1 and solve for k; sign handling of the cubic terms is the slip point."
+  },
+  {
+   "id": "methods12a1-frt-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Requires seeing P(x) - R = (x - a)Q(x); symbolic reasoning rather than calculation."
+  },
+  {
+   "id": "methods12a1-frt-27",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Two-mark direct substitution P(-1) with arithmetic; minor sign errors."
+  }
+ ]
+}

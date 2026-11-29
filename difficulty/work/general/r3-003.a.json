@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "general-2-3-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Written reasoning that r² must be checked against residuals; closest verified item (residual pattern judgement) averages 40%."
+  },
+  {
+   "id": "general-2-3-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Reading a U-shaped residual plot as non-linear is direct recall; regression MCQ evidence averages 48% but targets harder transformations."
+  },
+  {
+   "id": "general-2-4-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Recall that a transformation linearises an association; one clearly correct option."
+  },
+  {
+   "id": "general-2-4-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "One-step substitution with log10(100)=2 into a linear model; regression prediction MCQ averages 73%."
+  },
+  {
+   "id": "general-2-4-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "One-step substitution with squaring; regression prediction MCQ averages 73%."
+  },
+  {
+   "id": "general-2-4-4",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Single reciprocal substitution; slightly harder than direct substitution."
+  },
+  {
+   "id": "general-2-4-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Substitution then inverse log (10^2.4) with rounding; reciprocal-transform MCQ averages 48%."
+  },
+  {
+   "id": "general-2-4-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Matching a concave-down increasing shape to a transformation; no close verified item, transformation MCQ averages 48%."
+  },
+  {
+   "id": "general-2-4-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Matching a concave-up increasing shape to a transformation; plausible distractors."
+  },
+  {
+   "id": "general-2-4-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Decreasing concave-up shape with a 'no transformation' distractor; transformation MCQ averages 48%."
+  },
+  {
+   "id": "general-2-4-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Decreasing concave-down shape; four plausible transformations; transformation MCQ averages 48%."
+  },
+  {
+   "id": "general-2-4-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Recognising a patternless residual plot as success is conceptual recall."
+  },
+  {
+   "id": "general-2-4-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Interpreting a log-model change needs multiplicative reasoning; slope interpretation MCQ averages 73%."
+  },
+  {
+   "id": "general-2-4-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Two steps (substitute into 1/y, then invert); reciprocal-transform MCQ averages 48%."
+  },
+  {
+   "id": "general-2-4-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Substitution then square root with y>0; distractor 49 is tempting."
+  },
+  {
+   "id": "general-2-4-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "Identifying the plotted variable after a log y transform is direct recall; log-scaled display item averages 68%."
+  },
+  {
+   "id": "general-2-4-15",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Recall of the domain restriction on log x; one clear distractor set."
+  },
+  {
+   "id": "general-2-4-16",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Comparing r² across three models is the same skill as the 48% reciprocal-transform comparison, but the answer is just the largest r²."
+  },
+  {
+   "id": "general-2-4-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Three steps with log(1000)=3 and a subtraction; log-based prediction MCQ averages 73%."
+  },
+  {
+   "id": "general-2-4-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Recognising constant-percentage growth as exponential, so log y is needed; transformation recall."
+  },
+  {
+   "id": "general-2-4-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Written two-step prediction with inverse log and one-decimal rounding; reciprocal-transform MCQ averages 48%."
+  },
+  {
+   "id": "general-2-4-20",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-3e"
+   ],
+   "basis": "Direct substitution into a squared model; predicting from a regression equation (1 mark) averages 80%."
+  },
+  {
+   "id": "general-2-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Short written explanation linking a curved pattern to a linear model's poor fit; residual-pattern judgement averages 40%."
+  },
+  {
+   "id": "general-2-4-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3e"
+   ],
+   "basis": "Context substitution with a reciprocal term, one step; prediction from equation averages 80%."
+  },
+  {
+   "id": "general-2-4-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Written list of several transformations plus a selection rule for one 1-mark item."
+  },
+  {
+   "id": "general-2-4-24",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Contextual r² interpretation, same skill as the 50% written item, with a transformed-variable phrasing."
+  },
+  {
+   "id": "general-2-4-25",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3e"
+   ],
+   "basis": "Two-step written prediction (substitute, then square root with y>0); prediction item averages 80%."
+  },
+  {
+   "id": "general-2-4-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-12"
+   ],
+   "basis": "Choosing the transformation for a concave-down increasing pattern; plausible distractor plots."
+  },
+  {
+   "id": "general-3-1-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Recall of the seasonality definition with one clearly matching option."
+  },
+  {
+   "id": "general-3-1-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Cycle definition requires separating cycles from seasonality; plausible distractors."
+  },
+  {
+   "id": "general-3-1-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Recognising a structural change from a one-off method change; term recall."
+  },
+  {
+   "id": "general-3-1-4",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Irregular fluctuation recall; direct."
+  },
+  {
+   "id": "general-3-1-5",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Quarterly peak every January-March quarter identifies seasonality directly."
+  },
+  {
+   "id": "general-3-1-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Cycle versus seasonality with an 11-year period; needs the not-fixed-length idea."
+  },
+  {
+   "id": "general-3-1-7",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "A one-off spike is recognisably an outlier."
+  },
+  {
+   "id": "general-3-1-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1ci"
+   ],
+   "basis": "Identifying time as the explanatory variable on the horizontal axis; explanatory-variable item averages 90%."
+  },
+  {
+   "id": "general-3-1-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Two features (increasing trend and seasonality) must both be identified."
+  },
+  {
+   "id": "general-3-1-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Applying structural change to choose post-change data for a forecast trend line; 4-option MCQ."
+  },
+  {
+   "id": "general-3-1-11",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Must reject trend and seasonality to identify an irregular-only series."
+  },
+  {
+   "id": "general-3-1-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Identifying the seasonal series among four plausible options."
+  },
+  {
+   "id": "general-3-1-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Decreasing trend in landline use is a plausibility recognition item."
+  },
+  {
+   "id": "general-3-1-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Interpreting 'no trend' as a stable general level is direct."
+  },
+  {
+   "id": "general-3-1-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4a"
+   ],
+   "basis": "Seasonality needs a period of one year or less; annual data cannot show it. Period-of-seasonality item averages 30% written."
+  },
+  {
+   "id": "general-3-1-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Irregular fluctuations are present to some degree in almost all series; statement-truth MCQ with a 'completely removed' distractor."
+  },
+  {
+   "id": "general-3-1-17",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-4a"
+   ],
+   "basis": "Period of seasonality from quarterly peaks; closest item (period of a seasonal pattern) averages 30% written, but this is a 4-option MCQ."
+  },
+  {
+   "id": "general-3-1-18",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Identifying a time series from four options; direct recognition."
+  },
+  {
+   "id": "general-3-1-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "One-line written definition of trend; trend description item averages 30%, a definition is simpler."
+  },
+  {
+   "id": "general-3-1-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Two-concept written comparison of seasonality and cycles; closest item averages 30%."
+  },
+  {
+   "id": "general-3-1-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Multi-feature written description (trend, seasonality, irregularity); closest item averages 30%."
+  },
+  {
+   "id": "general-3-1-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Explaining least-squares sensitivity to an outlier is written reasoning; judgement item averages 40%."
+  },
+  {
+   "id": "general-3-1-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Naming a structural change and its effect on trend fitting, two ideas in one mark."
+  },
+  {
+   "id": "general-3-1-24",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-1ci"
+   ],
+   "basis": "Identifying the explanatory variable in context averages 90%; this asks for both variables, so lower."
+  },
+  {
+   "id": "general-3-1-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Written reasoning on why seasonality must be handled before a trend line; closest item averages 30%."
+  },
+  {
+   "id": "general-3-1-c1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Recognising seasonality plus an increasing trend in a monthly series; two features, one clear option."
+  },
+  {
+   "id": "general-3-2-1",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Three-value mean with one division; centred moving mean MCQ averages 70%."
+  },
+  {
+   "id": "general-3-2-2",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Five-value mean (60/5); direct calculation, same skill as the 70% MCQ."
+  },
+  {
+   "id": "general-3-2-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Median of three values requires ordering them; median MCQ averages 72%."
+  },
+  {
+   "id": "general-3-2-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Counting smoothed values (n minus 2); conceptual, four options."
+  },
+  {
+   "id": "general-3-2-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Averaging two 4-point means to get the centred mean; same skill as the 70% MCQ with a less familiar step."
+  },
+  {
+   "id": "general-3-2-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Conceptual reason for centring with an even number of points; no direct verified item."
+  }
+ ]
+}

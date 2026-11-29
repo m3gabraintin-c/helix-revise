@@ -1,0 +1,811 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-7-2-11",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "The observation that a beam of electrons produces a diffraction pattern when passed through a thin crystal provides evidence that:",
+   "options": [
+    "electrons are made of photons",
+    "light has particle-like properties",
+    "electrons have wave-like properties",
+    "electrons have no charge"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-12",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "written",
+   "prompt": "An X-ray beam of photon energy 8.0 keV and an electron beam produce the same diffraction pattern from a crystal. Calculate the kinetic energy of the electrons in eV. (mₑ = 9.11 × 10^-31 kg, c = 3.00 × 10^8 m s^-1, e = 1.60 × 10^-19 C)",
+   "model_answer": "Same pattern means same wavelength and hence the same momentum. p = E/c = (8000 × 1.60 × 10^-19)/3.00 × 10^8 = 4.27 × 10^-24 kg m s^-1. Electron Ek = p²/(2m) = 1.0 × 10^-17 J ≈ 62 eV.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-13",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "A 0.16 kg cricket ball is bowled at 40 m s^-1. Its de Broglie wavelength is approximately: (h = 6.63 × 10^-34 J s)",
+   "options": [
+    "4.1 × 10^-33 m",
+    "2.6 × 10^-36 m",
+    "9.7 × 10^33 m",
+    "1.0 × 10^-34 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-14",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "What is the momentum of an electron with a de Broglie wavelength of 0.20 nm? (h = 6.63 × 10^-34 J s)",
+   "options": [
+    "3.3 × 10^-24 kg m s^-1",
+    "1.3 × 10^-43 kg m s^-1",
+    "3.0 × 10^23 kg m s^-1",
+    "3.3 × 10^-25 kg m s^-1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-15",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "What speed must an electron have for its de Broglie wavelength to be 0.50 nm? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)",
+   "options": [
+    "7.3 × 10^5 m s^-1",
+    "1.5 × 10^6 m s^-1",
+    "1.5 × 10^9 m s^-1",
+    "1.3 × 10^-24 m s^-1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-16",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "written",
+   "prompt": "Explain why an electron microscope can produce images with greater detail than a light microscope.",
+   "model_answer": "Electrons accelerated through thousands of volts have de Broglie wavelengths far shorter than visible light (around 400–700 nm). Less diffraction occurs for a given aperture or feature size, so finer detail can be resolved.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-17",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "An electron has a de Broglie wavelength of 0.20 nm. What is its kinetic energy in eV? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg)",
+   "options": [
+    "6200 eV",
+    "19 eV",
+    "38 eV",
+    "3.3 eV"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-18",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "For a beam of electrons to show noticeable diffraction from a crystal, their de Broglie wavelength should be:",
+   "options": [
+    "much larger than the crystal",
+    "much smaller than the nucleus",
+    "exactly equal to the wavelength of visible light",
+    "similar to the spacing between atoms, around 10^-10 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-19",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "In an electron diffraction tube, the accelerating voltage is increased. The diffraction rings:",
+   "options": [
+    "move closer together",
+    "move further apart",
+    "stay the same size",
+    "become brighter but do not change size"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-20",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "written",
+   "prompt": "A neutron (mass 1.67 × 10^-27 kg) has a de Broglie wavelength of 0.10 nm. Calculate its speed. (h = 6.63 × 10^-34 J s)",
+   "model_answer": "v = h/(mλ) = 6.63 × 10^-34/(1.67 × 10^-27 × 1.0 × 10^-10) ≈ 4.0 × 10^3 m s^-1.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-21",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "A photon and an electron each have a wavelength of 0.25 nm. Which statement is correct?",
+   "options": [
+    "They have the same energy and the same momentum.",
+    "They have the same momentum, but the photon has more energy.",
+    "The electron has more momentum and more energy.",
+    "They have the same energy, but the electron has more momentum."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-22",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "An X-ray photon has an energy of 5.0 keV. What is its wavelength? (hc = 1.24 × 10^-6 eV m)",
+   "options": [
+    "2.5 nm",
+    "0.025 nm",
+    "0.25 nm",
+    "250 nm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-23",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "Approximately what accelerating voltage gives electrons a de Broglie wavelength of 0.10 nm? (h = 6.63 × 10^-34 J s, mₑ = 9.11 × 10^-31 kg, e = 1.60 × 10^-19 C)",
+   "options": [
+    "12 400 V",
+    "75 V",
+    "1.5 V",
+    "150 V"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-24",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "written",
+   "prompt": "Explain why the wave nature of a moving car is never observed.",
+   "model_answer": "A car's momentum is very large, so its de Broglie wavelength λ = h/(mv) is extremely small (around 10^-38 m), far smaller than any gap or obstacle. Diffraction is therefore negligible and no wave effects can be detected.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-25",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "written",
+   "prompt": "The speed of electrons in a diffraction tube is doubled. Describe and explain the change in the diffraction pattern.",
+   "model_answer": "The de Broglie wavelength halves because λ = h/(mv). Electrons diffract through smaller angles, so the rings become smaller and closer together (roughly half the radius for small angles).",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-2-c1",
+   "topic": "Light & matter",
+   "subtopic": "De Broglie wavelength and diffraction",
+   "type": "mcq",
+   "prompt": "An electron and a proton have the same kinetic energy. Compared with the proton, the electron's de Broglie wavelength is:",
+   "options": [
+    "The same",
+    "About 43 times shorter",
+    "About 43 times longer",
+    "About 1840 times longer"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-1",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "Hydrogen has energy levels E₁ = −13.6 eV, E₂ = −3.40 eV and E₃ = −1.51 eV. What is the energy of the photon emitted when an electron moves from n = 3 to n = 2?",
+   "options": [
+    "1.89 eV",
+    "1.51 eV",
+    "3.40 eV",
+    "4.91 eV"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-2",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "In hydrogen, E₂ = −3.40 eV and E₄ = −0.85 eV. What is the wavelength of the photon emitted in the n = 4 to n = 2 transition? (hc = 1.24 × 10^-6 eV m)",
+   "options": [
+    "292 nm",
+    "486 nm",
+    "365 nm",
+    "1460 nm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-3",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "What is the minimum energy needed to ionise a hydrogen atom in its ground state (E₁ = −13.6 eV)?",
+   "options": [
+    "10.2 eV",
+    "3.40 eV",
+    "13.6 eV",
+    "0 eV"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-4",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "written",
+   "prompt": "Calculate the frequency of the photon emitted when an electron in hydrogen moves from n = 3 (−1.51 eV) to n = 1 (−13.6 eV). (h = 4.14 × 10^-15 eV s)",
+   "model_answer": "ΔE = 13.6 − 1.51 = 12.09 eV. f = ΔE/h = 12.09/4.14 × 10^-15 = 2.92 × 10^15 Hz.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-5",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "Hydrogen atoms are excited to the n = 4 level. How many different photon energies can be emitted as they return to the ground state?",
+   "options": [
+    "3",
+    "4",
+    "10",
+    "6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-6",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "A photon of energy 11.0 eV passes through hydrogen gas in the ground state (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV). What is most likely to happen?",
+   "options": [
+    "The photon is not absorbed.",
+    "The photon excites an atom to n = 2 and a 0.8 eV photon continues.",
+    "The photon ionises an atom.",
+    "The photon excites an atom to n = 3."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-7",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "When white light passes through a cool gas and is then viewed with a spectroscope, the result is:",
+   "options": [
+    "a series of bright lines on a dark background",
+    "a continuous spectrum with dark lines at specific wavelengths",
+    "a continuous spectrum with no gaps",
+    "a single bright line"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-8",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "written",
+   "prompt": "Explain why the emission spectrum of a heated gas consists of discrete bright lines rather than a continuous spectrum.",
+   "model_answer": "Electrons in the atoms can only occupy specific, quantised energy levels. When an electron drops from a higher level to a lower level it emits a photon with energy equal to the difference, E = hf, so only specific frequencies and wavelengths appear.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-9",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "The emission spectrum of a gas consists of discrete lines because:",
+   "options": [
+    "photons travel at different speeds",
+    "the gas absorbs all other colours",
+    "the atoms' electron energy levels are quantised",
+    "electrons emit continuously as they orbit"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-10",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "Transitions in hydrogen ending on the n = 1 level (E₁ = −13.6 eV, E₂ = −3.40 eV) produce photons in which part of the electromagnetic spectrum?",
+   "options": [
+    "Visible",
+    "Infrared",
+    "Radio",
+    "Ultraviolet"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-11",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "Which hydrogen transition emits the photon of highest frequency? (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV, E₄ = −0.85 eV)",
+   "options": [
+    "n = 4 to n = 1",
+    "n = 4 to n = 3",
+    "n = 2 to n = 1",
+    "n = 4 to n = 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-12",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "written",
+   "prompt": "Explain how an absorption spectrum forms when white light passes through a cool gas.",
+   "model_answer": "Atoms in the gas absorb only photons whose energies exactly match differences between their energy levels. Those wavelengths are removed from the beam, and the re-emitted light goes in all directions, so dark lines appear on the continuous spectrum at those wavelengths.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-13",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "An atom has energy levels of −10.0 eV, −6.0 eV, −4.0 eV and −1.0 eV. Which photon energy could NOT be emitted by this atom?",
+   "options": [
+    "5.0 eV",
+    "7.0 eV",
+    "3.0 eV",
+    "9.0 eV"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-14",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "An atom has energy levels of −10.0 eV, −6.0 eV, −4.0 eV and −1.0 eV, and zero energy corresponds to a free electron. What is its ionisation energy from the ground state?",
+   "options": [
+    "9.0 eV",
+    "1.0 eV",
+    "10.0 eV",
+    "21.0 eV"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-15",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "In de Broglie's explanation of the stable electron orbits in the Bohr model, the circumference of an allowed orbit equals:",
+   "options": [
+    "half an electron wavelength",
+    "the wavelength of the emitted photon",
+    "the radius of the nucleus",
+    "a whole number of electron wavelengths"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-16",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "written",
+   "prompt": "An atom has energy levels E₁ = −8.0 eV, E₂ = −4.5 eV and E₃ = −2.0 eV. Atoms excited to E₃ return to the ground state. List all the photon energies that can be emitted.",
+   "model_answer": "E₃ → E₂: 2.5 eV; E₂ → E₁: 3.5 eV; E₃ → E₁: 6.0 eV.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-17",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "A fluorescent mineral absorbs ultraviolet light and emits visible light. This is best explained by:",
+   "options": [
+    "electrons dropping back to the ground state through intermediate energy levels",
+    "electrons gaining energy from the visible light",
+    "the ultraviolet photons slowing down inside the mineral",
+    "the mineral reflecting the ultraviolet light"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-18",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "A photon of energy 2.0 eV is absorbed by an atom. What is its wavelength? (hc = 1.24 × 10^-6 eV m)",
+   "options": [
+    "248 nm",
+    "620 nm",
+    "1240 nm",
+    "310 nm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-19",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "Sodium street lights emit yellow light of wavelength 589 nm. What energy gap in the sodium atom produces this light? (hc = 1.24 × 10^-6 eV m)",
+   "options": [
+    "0.475 eV",
+    "5.89 eV",
+    "2.11 eV",
+    "3.37 × 10^-19 eV"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-20",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "written",
+   "prompt": "A ground-state hydrogen atom (E₁ = −13.6 eV, E₂ = −3.40 eV) can be excited by an electron with 11.0 eV of kinetic energy, but not by a photon of 11.0 eV. Explain why.",
+   "model_answer": "A photon must be absorbed completely, so its energy must exactly equal a transition energy, and 11.0 eV matches none. A colliding electron can transfer only part of its kinetic energy, so it can give 10.2 eV to raise the atom to n = 2 and keep 0.8 eV.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-21",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "Atomic energy levels are usually given negative values. This indicates that:",
+   "options": [
+    "the electron has negative kinetic energy",
+    "the electron is moving towards the nucleus",
+    "energy is released when an electron is ionised",
+    "the electron is bound to the atom and energy must be supplied to free it"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-22",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "Dark lines in the spectrum of the Sun can be used to identify elements in its outer atmosphere because:",
+   "options": [
+    "each element absorbs a unique set of wavelengths matching its energy level differences",
+    "each element emits light of a single colour",
+    "hotter elements absorb all visible light",
+    "dark lines show where the Sun emits no light at all"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-23",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "An electron with kinetic energy 12.5 eV collides with a ground-state hydrogen atom (E₁ = −13.6 eV, E₂ = −3.40 eV, E₃ = −1.51 eV, E₄ = −0.85 eV). What is the highest level the atom can be excited to?",
+   "options": [
+    "n = 2",
+    "n = 3",
+    "n = 4",
+    "The atom is ionised."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-24",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "written",
+   "prompt": "Calculate the wavelength of the photon emitted in hydrogen's n = 2 to n = 1 transition (E₁ = −13.6 eV, E₂ = −3.40 eV), and state the region of the spectrum. (hc = 1.24 × 10^-6 eV m)",
+   "model_answer": "ΔE = 10.2 eV; λ = 1.24 × 10^-6/10.2 = 1.22 × 10^-7 m (about 122 nm), which is ultraviolet.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-25",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "written",
+   "prompt": "Use de Broglie's matter-wave idea to explain why electrons in an atom occupy only certain orbits.",
+   "model_answer": "An electron in an orbit behaves as a wave, and a stable orbit is one where a whole number of wavelengths fits around the circumference (nλ = 2πr), forming a standing wave. Other orbits would cause destructive interference, so only certain orbits and energies are allowed.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-3-c1",
+   "topic": "Light & matter",
+   "subtopic": "Atomic energy levels and spectra",
+   "type": "mcq",
+   "prompt": "Hydrogen's energy levels are −13.6, −3.4, −1.51 and −0.85 eV. Atoms excited to the −0.85 eV level can emit how many different photon energies, and what is the wavelength of the 3 → 2 transition?",
+   "options": [
+    "6 energies; about 656 nm",
+    "3 energies; about 656 nm",
+    "6 energies; about 365 nm",
+    "4 energies; about 122 nm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-1",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Young's double-slit experiment provided strong evidence that light:",
+   "options": [
+    "is made of photons",
+    "has mass",
+    "behaves as a wave",
+    "travels instantly"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-2",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Which experiment provides the clearest evidence for the particle nature of light?",
+   "options": [
+    "Young's double-slit experiment",
+    "Single-slit diffraction",
+    "Polarisation of light by a filter",
+    "The photoelectric effect"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-3",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Which statement best describes the current understanding of the nature of light?",
+   "options": [
+    "Light shows wave or particle behaviour depending on the experiment, and neither model alone explains all observations.",
+    "Light is purely a wave, and the photon model is only a mathematical convenience.",
+    "Light is purely a stream of particles, and interference is caused by photons colliding.",
+    "Light behaves as a wave in a vacuum and as a particle in matter."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-4",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "written",
+   "prompt": "Describe what is meant by the wave-particle duality of light, referring to one piece of evidence for each model.",
+   "model_answer": "Light shows both wave and particle behaviour, and which appears depends on the experiment. Young's double-slit interference pattern is evidence for the wave model; the photoelectric effect, with its threshold frequency and instant emission, is evidence for the photon (particle) model.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-5",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "A double-slit experiment is performed with light so dim that only one photon is in the apparatus at a time. Over a long time the screen shows:",
+   "options": [
+    "two bright bands opposite the slits",
+    "individual dots that gradually build up an interference pattern",
+    "a uniform glow with no pattern",
+    "no detection, because single photons cannot interfere"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-6",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Newton's particle model and Huygens' wave model made different predictions about light entering water. Experiment showed that light:",
+   "options": [
+    "speeds up in water, supporting the particle model",
+    "travels at the same speed, supporting neither model",
+    "slows down in water, supporting the wave model",
+    "speeds up in water, supporting the wave model"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-7",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "In a double-slit experiment, light of wavelength 600 nm passes through slits 0.30 mm apart onto a screen 2.0 m away. What is the fringe spacing?",
+   "options": [
+    "0.40 mm",
+    "40 mm",
+    "9.0 × 10^-11 m",
+    "4.0 mm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-8",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "written",
+   "prompt": "Explain how a double-slit experiment performed one photon at a time supports the idea of wave-particle duality.",
+   "model_answer": "Each photon is detected at a single point on the screen, showing particle behaviour. As many photons accumulate, they form the interference pattern, showing that the probability of where each photon lands is governed by wave interference.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-9",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "In a double-slit pattern, what is the path difference from the two slits to the second dark band from the centre?",
+   "options": [
+    "1.5λ",
+    "2λ",
+    "λ",
+    "0.5λ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-10",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Diffraction of a wave through a gap is most noticeable when:",
+   "options": [
+    "the gap is much larger than the wavelength",
+    "the wavelength is similar to or larger than the gap width",
+    "the wave has a very high frequency",
+    "the wave has a very large amplitude"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-11",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Solar sails can propel a spacecraft using sunlight. This works because photons:",
+   "options": [
+    "have rest mass that pushes the sail",
+    "heat the sail and create exhaust gases",
+    "carry momentum, which is transferred to the sail when they reflect",
+    "create a magnetic field around the sail"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-12",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "written",
+   "prompt": "A green laser (532 nm) shines on two slits 0.25 mm apart, and the pattern forms on a wall 1.5 m away. Calculate the fringe spacing.",
+   "model_answer": "Δx = λL/d = (5.32 × 10^-7 × 1.5)/2.5 × 10^-4 = 3.2 × 10^-3 m (3.2 mm).",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-13",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "A single slit produces a diffraction pattern on a screen. The slit is made narrower. The central bright band:",
+   "options": [
+    "becomes narrower",
+    "stays the same width",
+    "disappears",
+    "becomes wider"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-14",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "In the equation E = hf, which quantities describe a particle property and a wave property of light respectively?",
+   "options": [
+    "E (photon energy) and f (frequency)",
+    "f and E",
+    "h and E",
+    "h and f"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-15",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "In a double-slit experiment, the distance from the slits to the screen is doubled. The fringe spacing:",
+   "options": [
+    "halves",
+    "doubles",
+    "quadruples",
+    "is unchanged"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-16",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "written",
+   "prompt": "Explain why the results of Young's double-slit experiment could not be explained by Newton's particle model of light.",
+   "model_answer": "Newton's model predicts two bright bands behind the slits, with brightness simply adding where streams overlap. Young observed many alternating bright and dark bands, and the dark bands require destructive interference of waves, which particles cannot produce.",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-17",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Red laser light is replaced with blue laser light in a double-slit experiment, with everything else unchanged. The fringes:",
+   "options": [
+    "move further apart",
+    "stay in the same positions",
+    "move closer together",
+    "change only in brightness"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-7-4-18",
+   "topic": "Light & matter",
+   "subtopic": "Wave-particle duality of light",
+   "type": "mcq",
+   "prompt": "Which observation from Young's double-slit experiment cannot be explained by a simple particle model of light?",
+   "options": [
+    "Light travels in straight lines to the slits",
+    "Two bright regions appear behind the slits",
+    "Light carries energy to the screen",
+    "Dark bands appear where light from both slits arrives"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

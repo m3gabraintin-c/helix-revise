@@ -1,0 +1,1247 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-007.json",
+ "items": [
+  {
+   "id": "psych12a2-pp-22",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q2",
+    "psychology-2023-mc-q11"
+   ],
+   "basis": "Single-term definition where the three distractors describe unrelated concepts (first-meeting impressions, a bias, belief change), so the 'deliberate effort to control image' option is recognised by direct recall.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42",
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Requires separating two near-synonym terms; options A and D swap or merge the stereotype and prejudice definitions, so both definitions must be held precisely.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-24",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q2",
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Named-effect recall where the other three options are different named effects (false consensus, ingroup favouritism, spotlight), so the outgroup direction is the only detail to remember.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-25",
+   "p": 51,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Technical term with plausible rival names (spotlight effect, actor-observer bias) and no everyday meaning to lean on, so definition recall is harder than for a common word.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Tie-break: both judges cite weak analogues. The closest pack item is a scenario-to-concept MCQ with real-term distractors, scored 49. The 2021 item (24) applies fight-flight-freeze and is not a heuristic match, so it is a poor anchor. The correct option names 'prototype', which gives a cue, so set above 49 but below 60. Year 11 typical, so 55.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two marks need the availability heuristic named and linked to how repeated news reports make one brand's accidents easy to recall; the link is the usual missing mark.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-28",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-4c",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Four marks need the expectation-to-performance cycle explained step by step plus a valid break strategy; a multi-step causal explanation of this kind averaged about 40 percent.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-29",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1c",
+    "psychology-2022-e2-1a"
+   ],
+   "basis": "Three marks need primacy explained as early information weighting later judgement upward; students often describe the strong opening without the weighting mechanism.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Tie-break: judge b's 60 is high. Same format and mark value as the 2-mark stress-response explanation (mean 1.3 of 2, 65 percent), but stereotype threat is less familiar and the answer needs a two-step chain (anxiety, then lower performance). Settled at 55, between judge a's 45 and the analogue.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-7a",
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Tie-break: neither judge is fully right. The phobia-perpetuation 2-mark explanation (mean 0.7 of 2, 35 percent) is a hard item with a specific trap, and judge a leans on it. The 2-mark stress explanation (65 percent) is the same format. The just-world link is a familiar concept but needs a two-step causal chain. Bracketed at 50.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-32",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1aii",
+    "psychology-2022-e2-3a"
+   ],
+   "basis": "Identify-then-explain: any common cue (eye contact, handshake, posture) earns the identification mark, so the explanation of the effect on impression is the real drop point.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-33",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2ci",
+    "psychology-2022-e2-2c"
+   ],
+   "basis": "Three marks need confirmation bias applied across a season of observations, not just defined; the typical loss is describing the bias without tying it to the coach's judgement over time.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-34",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5c",
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Four marks require two concepts explained and linked into one maintenance mechanism; the combined explanation is the hardest part, and a comparable 3-mark explanation averaged 27 percent.",
+   "judges": {
+    "a": [
+     32,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two marks need the mood-influence mechanism (mood colours what is noticed and interpreted); students tend to name the mood without the mechanism, and a comparable explain-influence item averaged 57 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-36",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Tie-break: judge b's 70 overstates. The stem nearly defines illusory correlation (equal error rates, but one group's errors are recalled more easily), which is a clear cue. But the four options are all named biases, and the closest scenario MCQ scored 49. Settled between 50 and 70 at 60. Year 11 typical.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-pp-37",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two marks for defining the self-serving bias and giving one example; the definition (internal credit for success, external blame for failure) is usually given, while the example is the weak point.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-pp-38",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1c",
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Identify-and-explain with three marks: the heuristic (stereotyping or representativeness) is usually named, but the mechanism of judging the individual by group prototype is often missing.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-pp-c1",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Scenario plainly describes a dispositional judgement that ignores cancelled trains; the situational option is the opposite of what the scenario shows, so the item is recognition with one clear trap.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q2",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Direct recall of the affective component (feelings); the beliefs option is the cognitive component, the only obvious trap in a standard definition.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-2",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q11",
+    "psychology-2024-mc-q2"
+   ],
+   "basis": "Definition where three options describe clearly different constructs (conformity, attribution, pleasant feeling), so the tension definition is recognised directly.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "The smoker keeps the behaviour and revises the belief ('risk is overstated'), so the cue points to minimising the attitude; the behaviour-change option is the tempting wrong answer.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Only option C changes behaviour (cycling instead of driving); the other options alter cognitions or ignore the conflict, a clear contrast in strategy type.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q33",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Tie-break: neither judge's evidence tests dissonance directly. Judge a's analogue (misuse of reinforcement terms) scored 44; judge b's protective-factor scenario scored 66. Option D is a real near-miss because it reverses the direction of external justification, so the item is harder than a plain recall. Bracketed at 55.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ad-6",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2ci",
+    "psychology-2022-e2-6a"
+   ],
+   "basis": "Three components each named with a recycling example is a list recall; comparable three-part describe-with-example items averaged 73 percent.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1b",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Three marks need the discomfort from lying against valued honesty and one justified reduction strategy; both elements are needed, which pulls the average toward the middle.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b",
+    "psychology-2024-e2-5c"
+   ],
+   "basis": "Tie-break: judge b's 65 is the better-matched format (2-mark explanation, 65 percent), but the 'explain why' item with a specific trap scored 27 percent on 3 marks, so it pulls down. Several valid reasons are accepted, which helps. Settled at 60.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ad-9",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q2",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Only option A is an action (signing a petition); the other three are a belief or a feeling, so sorting the component type is the main demand.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-10",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "The attitude-strength cue is explicitly taught and the three distractors are obviously weak, unfounded or socially borrowed, so recognition is easy.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Scenario names a trusted model and no first-hand contact, pointing to observational learning; mere exposure and operant conditioning are plausible traps, so the item tests the mechanism.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-12",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q2",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Textbook definition (a learned, relatively enduring evaluation); the three distractors (mood, inborn trait, automatic behaviour) are clearly different constructs.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-13",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Only option A pairs a held belief with conflicting behaviour (skipping training while believing exercise matters); the other three show consistent beliefs and actions.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12",
+    "psychology-2024-mc-q15"
+   ],
+   "basis": "Tie-break: judge b is closer. Effort justification is a textbook dissonance case, and the correct option states the reason ('to justify their suffering'). Judge a's 55 analogue (classical vs operant trap) is harder than this item. The 72 analogue has a plausible distractor and supports 70 to 84. Year 11 typical, so 72.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ad-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Tie-break: judge b's 75 holds, but judge b's cited analogue (49, fight-flight-freeze) is unrelated, so the reasoning rests on the item itself. The stem is a standard post-decision dissonance case, the correct option mirrors the stem, and the other options are unrelated techniques or biases. The only plausible distractor is foot-in-the-door. The 72 scenario analogue supports 70 to 84. Settled at 75.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-ad-16",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Three of the four options would strengthen the attitude-behaviour link, and easy behaviour only raises it, so students must check the direction of each option.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-17",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "The absolute distractors (always, unrelated, only in childhood) are easy to reject, leaving the qualified bidirectional statement.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q15",
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Textbook neutral-stimulus pairing (drill sound with an unpleasant experience); the operant punishment option is the main trap, but the drill sound, not punishment, is the cue.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12",
+    "psychology-2024-mc-q15"
+   ],
+   "basis": "Praise after voicing a view is positive reinforcement; the classical and mere-exposure options fit less because nothing is paired with the view and exposure alone is not the cue.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-20",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q2",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "The affective statement uses an explicit feeling ('I feel frustrated'); the behaviour option (writing to the principal) is the only real distractor.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35",
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Requires both conditions (a valued belief and a freely chosen action); option A is the main trap because pressure reduces dissonance, so students must know the direction of the effect.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-22",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q2",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Only option C is firsthand (living through the flood and losing property); the other three are indirect sources, so the contrast is clear.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-23",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "The correct option needs the evaluation-versus-information distinction; option D reverses the two definitions and option A is a truth-based misconception, so the terms must be separated.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Requires mapping the belief to the cognitive component and the fear to the affective component; option C mislabels the components, which is the expected error.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-25",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Repeated exposure with no experience of the band points to the mere exposure effect; the other options need a prior belief or a request, which the vignette does not contain.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Seeking supportive colleagues is adding consonant cognitions; 'changing her behaviour' is the most tempting wrong answer, and 'ignoring the criticism' does not describe her actions.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-27",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Three marks need the affective component named, linked to the tri-component model and to behaviour change; students often describe emotion without the link, and comparable 3-mark explanations averaged 40 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2b",
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Four marks split between describing the dissonance and giving two distinct reduction strategies; students often give two versions of one strategy, which earns one mark.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b"
+   ],
+   "basis": "One-mark definition of a term used only in dissonance theory; the answer must name outside reward or pressure as the reason, and a comparable 1-mark name item averaged 50 percent.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-30",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two marks for the dissonance (unease after buying) and one reduction strategy; this is a standard post-purchase case, and a comparable 2-mark explanation averaged 65 percent.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-31",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b",
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two marks need one example where belief and feeling diverge (e.g. knows buses are cheap but dislikes the crowding); explaining why they diverge is the drop point.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-32",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5a",
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two marks for explaining a behaviour-to-belief change (self-perception or dissonance reduction) with an example; the example is easy, the mechanism is where marks are lost.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1d"
+   ],
+   "basis": "Two marks need a model being observed reading and the reinforcement that builds the attitude; a generic 'children copy parents' earns nothing, and a similar 2-mark process item averaged 40 percent.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-ad-34",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1aii",
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "One-word component name with the direct answer 'behavioural' and no competing term in the question; a comparable 1-mark name item averaged 70 percent.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-ac-c1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3",
+    "psychology-2024-mc-q15"
+   ],
+   "basis": "Scenario shows a belief adjusted to support a kept behaviour; the 'no affective component' option is the main trap, and the attribution option does not match the scenario.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-1",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q2",
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Textbook stereotype definition; the distractors describe a feeling, an unfair action and a direct-experience belief, which students separate easily.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Refusing to rent is an action, which cues discrimination, but prejudice is a close alternative, so the item tests the attitude-action distinction.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19",
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Tie-break: judge a is closer. Both pack analogues are term-to-category confusions and scored 28 and 29 percent, which is far below judge b's 65. Option D ('all cognitive') is easy to reject and some students will know prejudice is affective, so the floor is above chance. Settled at 45.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a2-sp-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2024-mc-q23"
+   ],
+   "basis": "Two near-miss options (reducing dissonance, seeking disconfirming evidence) are also cognitive, so students must pick the process that specifically maintains a stereotype.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three options clearly oppose contact theory (isolation, highlighting differences, competition), leaving cooperative contact on equal footing as the only fit.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a"
+   ],
+   "basis": "Three marks distinguishing attitude from action with a workplace example of each; students often give two discrimination examples, while a 2-mark distinguish-with-examples item averaged 90 percent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a2-sp-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b",
+    "psychology-2024-e2-8b"
+   ],
+   "basis": "Three marks need the CV results linked to stereotype-driven discrimination plus one workable strategy (e.g. blind shortlisting); the causal link is the usual drop point, and a comparable applied 3-mark item averaged 50 percent.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

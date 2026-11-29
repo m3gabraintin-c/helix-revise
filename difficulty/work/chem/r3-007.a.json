@@ -1,0 +1,543 @@
+{
+ "items": [
+  {
+   "id": "chem34a2-bat-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q23"
+   ],
+   "basis": "Ion movement in discharge not tested directly; nearest is the Li-ion recharge half-equation MCQ at 63%."
+  },
+  {
+   "id": "chem34a2-bat-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q4b"
+   ],
+   "basis": "Capacity loss on repeated recharge; the 2-mark written item scored 50%, MCQ format is easier."
+  },
+  {
+   "id": "chem34a2-bat-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q6ci",
+    "chem-2023-wr-Q6ciii"
+   ],
+   "basis": "Same skill: recharge half-equation and electrode polarity; related written items 50% and 20%."
+  },
+  {
+   "id": "chem34a2-bat-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q4c",
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Balanced cell equation written at 30%; lead-acid oxidation-state tracking MCQ at 62%; 3 marks."
+  },
+  {
+   "id": "chem34a2-bat-8",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q2b"
+   ],
+   "basis": "Same skill: cell safety hazards written at 35%; electrolyte reactivity reasoning adds demand."
+  },
+  {
+   "id": "chem-4-3-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ciii"
+   ],
+   "basis": "Electrode polarity swap on recharge; written version of this concept scored 20%, MCQ easier."
+  },
+  {
+   "id": "chem-4-4-1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q21"
+   ],
+   "basis": "Electroplating electrode roles; the 31% evidence item is multi-part, this is a single-step MCQ."
+  },
+  {
+   "id": "chem-4-4-2",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q21"
+   ],
+   "basis": "Anode material in electroplating; a single recall fact within the same skill as a 31% item."
+  },
+  {
+   "id": "chem-4-4-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q21"
+   ],
+   "basis": "Electrolyte choice for silver plating; same area, recall of a common fact."
+  },
+  {
+   "id": "chem-4-4-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q21"
+   ],
+   "basis": "Nickel-plating description with electrodes, electrolyte and half-equations; one mark but several elements."
+  },
+  {
+   "id": "chem-4-4-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q21"
+   ],
+   "basis": "Ion concentration in copper plating with a copper anode; conceptual, same electroplating area."
+  },
+  {
+   "id": "chem-4-4-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence on electrolytic refining; estimate from MCQ base rate."
+  },
+  {
+   "id": "chem-4-4-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence on impurity behaviour in refining; distractor B is subtle."
+  },
+  {
+   "id": "chem-4-4-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Charge-from-current-time calculation extended to mass; the 3-mark charge step scored 53%."
+  },
+  {
+   "id": "chem-4-4-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6cii"
+   ],
+   "basis": "Electrode polarity in galvanic versus electrolytic cells; related written polarity item scored 50%."
+  },
+  {
+   "id": "chem-4-4-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q9a"
+   ],
+   "basis": "Spontaneity of electrolysis; the defining-electrolysis item scored 24%, this MCQ is easier."
+  },
+  {
+   "id": "chem-4-4-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q6"
+   ],
+   "basis": "Shared feature of galvanic and electrolytic cells; comparison MCQ at 56%, this is simpler."
+  },
+  {
+   "id": "chem-4-4-12",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q6a"
+   ],
+   "basis": "Energy conversion (80%) plus anode polarity (50%) in one written mark; two ideas required."
+  },
+  {
+   "id": "chem-4-4-13",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6a"
+   ],
+   "basis": "Energy conversion in a galvanic cell; same concept scored 80%."
+  },
+  {
+   "id": "chem-4-4-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q6c"
+   ],
+   "basis": "Salt bridge need in galvanic cells; related written half-cell separation item scored 35%."
+  },
+  {
+   "id": "chem-4-4-15",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q22",
+    "chem-2021-mc-Q20"
+   ],
+   "basis": "Cathode half-equation for chrome plating; related half-equation MCQs scored 41% and 52%."
+  },
+  {
+   "id": "chem-4-4-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q13"
+   ],
+   "basis": "Strongest oxidant is reduced at the cathode; electrode-product prediction MCQ scored 29%."
+  },
+  {
+   "id": "chem-4-4-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q21"
+   ],
+   "basis": "Surface cleaning before plating; general electroplating knowledge in the same area."
+  },
+  {
+   "id": "chem-4-4-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Mass balance between anode and cathode via moles of electrons; calculation MCQ scored 62%."
+  },
+  {
+   "id": "chem-4-4-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2b"
+   ],
+   "basis": "Minimum voltage for non-spontaneous electrolysis; related written item scored 10%, MCQ easier."
+  },
+  {
+   "id": "chem-4-4-20",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q2d",
+    "chem-2022-mc-Q13"
+   ],
+   "basis": "Why water is oxidised instead of copper in plating; related items scored 35% and 29%."
+  },
+  {
+   "id": "chem-4-4-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q18"
+   ],
+   "basis": "Zinc protection by reductant strength; standard-potential MCQ scored 44%."
+  },
+  {
+   "id": "chem-4-4-22",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Current sets electron flow and deposition rate; a one-step concept."
+  },
+  {
+   "id": "chem-4-4-23",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence on anion migration direction; standard concept."
+  },
+  {
+   "id": "chem-4-4-24",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q9b"
+   ],
+   "basis": "Charge to mass to thickness using density; the charge step alone scored 40%, here there are extra steps."
+  },
+  {
+   "id": "chem-4-4-25",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q6cii"
+   ],
+   "basis": "Galvanic versus electrolytic cathode polarity; related written polarity item scored 50%."
+  },
+  {
+   "id": "chem-4-4-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q21"
+   ],
+   "basis": "Constant Ag+ in silver plating needs equal oxidation and reduction rates; related item scored 31%."
+  },
+  {
+   "id": "chem-5-1-1",
+   "p": 90,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Simple primary alcohol naming; the branched chloro-alcohol naming MCQ scored 87%."
+  },
+  {
+   "id": "chem-5-1-2",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Locant of OH in a secondary alcohol; written secondary-alcohol naming scored 50%."
+  },
+  {
+   "id": "chem-5-1-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6c"
+   ],
+   "basis": "Carboxylic acid naming; written version scored 70%."
+  },
+  {
+   "id": "chem-5-1-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Aldehyde naming; no aldehyde evidence, nearest naming MCQ scored 87%."
+  },
+  {
+   "id": "chem-5-1-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3eii"
+   ],
+   "basis": "Ketone naming; written ketone naming item scored 60%."
+  },
+  {
+   "id": "chem-5-1-6",
+   "p": 83,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "Alkene naming from structure, same format, scored 89%."
+  },
+  {
+   "id": "chem-5-1-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Branched alkane naming scored 30% written; MCQ format is easier but the 3-methyl distractor is a common error."
+  },
+  {
+   "id": "chem34a2-nom-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Branched alkane naming; written version scored 30%, MCQ format is easier."
+  },
+  {
+   "id": "chem-5-1-8",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Haloalkane naming, same format; the dihaloalkane naming MCQ scored 46%."
+  },
+  {
+   "id": "chem-5-1-18",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Chloroalkane naming, same format; locant choice is a common error."
+  },
+  {
+   "id": "chem-5-1-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Amine naming; no amine evidence, nearest naming MCQ scored 87%."
+  },
+  {
+   "id": "chem-5-1-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6d"
+   ],
+   "basis": "Amide naming; the amide recognition item scored 20%."
+  },
+  {
+   "id": "chem-5-1-11",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Ester naming, same format; the ester naming MCQ scored 43%."
+  },
+  {
+   "id": "chem-5-1-12",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Functional group identification; the written functional group item scored 90%."
+  },
+  {
+   "id": "chem-5-1-13",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Recognising a carbonyl compound; functional group item scored 90%."
+  },
+  {
+   "id": "chem-5-1-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4aii"
+   ],
+   "basis": "Alcohol classification; the secondary alcohol naming item scored 50%."
+  },
+  {
+   "id": "chem-5-1-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4aii"
+   ],
+   "basis": "Tertiary alcohol classification with an aldehyde distractor; related alcohol item scored 50%."
+  },
+  {
+   "id": "chem-5-1-16",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Branched alcohol naming with chain and locant choice, same format and skill."
+  },
+  {
+   "id": "chem-5-1-17",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aii"
+   ],
+   "basis": "General alkane formula recall; related formula item scored 80%."
+  },
+  {
+   "id": "chem-5-1-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6c"
+   ],
+   "basis": "Straight-chain alcohol naming written; carboxylic acid naming scored 70%."
+  },
+  {
+   "id": "chem-5-1-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3cii"
+   ],
+   "basis": "Condensed formula from a name; the structure drawing item scored 25%."
+  },
+  {
+   "id": "chem-5-1-21",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Explaining a numbering error in a branched alkane; same skill scored 30%."
+  },
+  {
+   "id": "chem-5-1-22",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q1diii"
+   ],
+   "basis": "Ester naming, written; the ester product naming item scored 60%."
+  },
+  {
+   "id": "chem-5-1-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a",
+    "chem-2021-wr-Q6c"
+   ],
+   "basis": "Two functional groups plus a hydroxy-acid name; components score 70-90% but the combined answer needs both."
+  },
+  {
+   "id": "chem-5-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aii"
+   ],
+   "basis": "Molecular formula from an alcohol name; related formula item scored 80%."
+  },
+  {
+   "id": "chem-5-1-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Hydrogen bonding explanation; the boiling-point ranking MCQ scored 20%."
+  },
+  {
+   "id": "chem34a2-nom-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Secondary alcohol naming in MCQ form; nearest branched alcohol naming MCQ scored 87%."
+  },
+  {
+   "id": "chem34a2-nom-3",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Ester naming, same format; the ester naming MCQ scored 43%."
+  }
+ ]
+}

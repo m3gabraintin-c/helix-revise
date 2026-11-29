@@ -1,0 +1,1202 @@
+{
+ "batch": "difficulty/batches/chem/r3-014.json",
+ "items": [
+  {
+   "id": "chem-7-3-24",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Same skill as chem-2023-wr-Q1e (vitamin solubility via intermolecular forces), which averaged 35 per cent on 2 marks; this is a 1-mark version.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-3-25",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Heat denaturation of an enzyme explained through protein structure; the matched item averaged 35 per cent.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-3-c1",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3",
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Solubility basis (nonpolar versus polar) recognised from options; two distractors are clearly wrong and the molar-mass one is a plausible trap.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-mc-Q15"
+   ],
+   "basis": "Recall of the standard fat energy value, 37 kJ per g; the distractors are other standard food values.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Three-term macronutrient energy sum; the matched 100 g food item averaged 63 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-3",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Single-step q = mcΔT with clear inputs; same skill as chem-2020-mc-Q18 (67 per cent).",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-4",
+   "p": 54,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19",
+    "chem-2022-mc-Q26"
+   ],
+   "basis": "Two-step calibration (electrical energy then divide by temperature rise); matched calibration MCQ was 66 per cent.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19",
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Calorimetry energy per gram needs a mass division as well as the heat step; the 4.08 kJ g-1 distractor catches the missed division.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci",
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Judge A is closer on the easy exclusions (molar mass, nitrogen and digestion speed are clearly wrong), but Judge B is closer on the concept. Q4ci scored 50% on a 2-mark fuel energy-per-gram comparison, and many students argued that a longer chain stores more energy, so the concept is not secure. Q3aiv (25%) is a harder written skill and only anchors the oxidation idea. Settled between the two at 62.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-7-4-7",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7b",
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "Divide a molar heat of combustion by molar mass; matched items averaged 55 to 70 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Heat loss and incomplete combustion as reasons for a low value; the matched item was 70 per cent and the wrong options are easy to exclude.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q19",
+    "chem-2022-mc-Q26"
+   ],
+   "basis": "Purpose of electrical calibration is conceptual; the matched calibration-data item was 57 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-10",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5biii",
+    "chem-2021-mc-Q3"
+   ],
+   "basis": "Recall of where starch digestion begins; amylase versus pepsin is the main trap.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-11",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5biii",
+    "chem-2021-mc-Q3"
+   ],
+   "basis": "Recall of protein digestion starting in the stomach with pepsin; other options are easy to rule out.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Bile emulsification versus lipase hydrolysis is a common mix-up; the matched triglyceride item was 71 per cent.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-13",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Same skill as the triglyceride hydrolysis-product items (71 and 46 per cent); distractors are clearly not fat products.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Classifying digestion as hydrolysis; the matched hydrolysis item was 70 per cent and the other reaction types are easy to rule out.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-15",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5a",
+    "chem-2022-mc-Q15"
+   ],
+   "basis": "Recall of aerobic respiration products; the distractors are plainly wrong.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Percentage of a daily target needs one division and a x100; the decimal-shift distractors catch slips; matched percentage item was 67 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-17",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8ci",
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Mass from energy divided by energy per gram; the matched fuel-mass item was 45 per cent and the 23.1 g distractor uses the carbohydrate value.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q22",
+    "chem-2022-wr-Q4cii"
+   ],
+   "basis": "Four-step spirit-burner efficiency calculation; the matched efficiency item was 37 per cent.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-19",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1ci",
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Calorimetry energy per gram from a temperature rise; matched item was 75 per cent, here on a 2.00 g sample with a 1-mark allocation.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-20",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Two-stage calibration then sample calculation; harder than the matched single-stage item (75 per cent).",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-21",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1cii",
+    "chem-2023-wr-Q8f"
+   ],
+   "basis": "Explain heat loss and suggest an improvement in one mark; matched heat-loss item was 70 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-22",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2023-wr-Q1c"
+   ],
+   "basis": "Describe enzyme, site and products of fat digestion; matched hydrolysis-product item was 60 per cent and the question has several linked parts.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Two reasons (energy per gram and storage without water); matched energy-per-gram item was 50 per cent and the water-storage point is not in the pack.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-24",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Sum of three macronutrient terms for a 30 g slice; matched energy-from-macronutrients item was 75 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-25",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5biii"
+   ],
+   "basis": "Explain human inability to digest cellulose using enzyme specificity; matched item was 70 per cent.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a3-en-1",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Three macronutrient terms summed for a cereal serve; matched 100 g food item was 63 per cent.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a3-en-2",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19",
+    "chem-2022-mc-Q26"
+   ],
+   "basis": "Calibration factor from electrical energy divided by temperature rise; matched calibration MCQ was 66 per cent, the 1.20 distractor is a common slip.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a3-en-3",
+   "p": 69,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Single-step q = mcΔT with a 15.0 °C rise; matched energy-from-specific-heat MCQ was 67 per cent.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     70,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a3-en-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Heat loss and incomplete combustion as the main cause of a low value; matched item was 70 per cent.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a3-en-5",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7b",
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "Divide molar energy by 180 g per mol; matched item was 70 per cent, and the distractors are order-of-magnitude slips.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a3-en-6",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Two-step calorimetry with a calibration factor on 2 marks; matched calorimetry item was 75 per cent.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a3-en-7",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7b",
+    "chem-2023-wr-Q3bi",
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Three-mark molar enthalpy calculation plus explanation; matched mole conversion was 77 per cent and matched calorimetry 75 per cent, but the combined demand is higher.",
+   "judges": {
+    "a": [
+     52,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem34a3-en-8",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Two-mark explanation from the composition of fats; matched oxidation-level energy item was 25 per cent.",
+   "judges": {
+    "a": [
+     32,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-7-4-c1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Three macronutrient terms summed for a snack; matched 100 g food items were 63 and 75 per cent.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plain definition of prevention; the correct option restates the principle and the others are clearly wrong.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applies a safer-solvents principle to a named solvent swap; distractors are plausible principle names.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Catalyst lowering activation energy at lower temperature; matched catalyst-role item was 90 per cent.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain why prevention beats treatment in one mark; conceptual reasoning with no matched statistic.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Judge A holds up better. The contrast (sugar cane versus crude-oil ethene) names the feedstock directly, and catalysis is the only plausible distractor. Judge B underweights that cue. The matched renewable-versus-non-renewable item was 70% but is written and about timescale. chem-2023-mc-Q7 (73%) is about biofuel trade-offs, so it only anchors the area.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-8-1-6",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy efficiency through ambient-condition catalysts; the other options are clearly poor practice.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-7",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Biodegradable surfactant maps directly to design for degradation; the other options name unrelated principles.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Name two principles and explain each for an enzyme catalyst; matched catalyst-role item was 90 per cent, but the two-principle structure adds demand.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-9",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Real-time analysis is the continuous-monitoring option; the other options are plainly off-topic.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inherently safer design is the on-demand generation option; the other three are clearly unsafe.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reducing derivatives means avoiding protecting groups; a recall item with plausible distractors.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-12",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One advantage and one disadvantage of supercritical CO2 in one mark; no matched statistic.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-13",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Judge A ignores the negated stem, and Judge B has no evidence for its low confidence. The catalyst-energy item scored 88% and makes the 400 C uncatalysed route recognisable. The LEAST wording, with three plausibly green options, pulls the estimate down from 70 to 66.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem-8-1-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Waste cooking oil to biodiesel points to renewable feedstock; the waste theme pulls some students toward prevention.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-15",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water as a green solvent; the correct option lists the key properties and the others are plainly false.",
+   "judges": {
+    "a": [
+     84,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-16",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Renewable versus non-renewable feedstock with examples; matched renewability item was 70 per cent, but the question has two parts.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-17",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Correct statement of green chemistry aims; the distractors are obviously false.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Safer pesticide design is the low-toxicity-but-effective option; the other options do not address design.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Green hydrogen linked to renewable electricity and no CO2; the distractors describe unrelated properties.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-20",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain how real-time analysis reduces pollution; conceptual with two linked points and no matched statistic.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Catalysts preferred for being used in small amounts and regenerated; matched catalyst-role item was 90 per cent.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bii",
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Haber process features against green principles; the correct option asserts atom economy and recycling, and the matched atom-economy MCQ was 46 per cent.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem-8-1-23",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "PLA as a microbially degradable polymer is the standard example of design for degradation; the other options are not degradable designs.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,781 @@
+{
+ "course": "vce-physics12",
+ "course_name": "Physics (VCE · Units 1 & 2)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "vce-physics12-sp-c1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Series and parallel circuits",
+   "type": "written",
+   "prompt": "A 6.0 Ω and a 3.0 Ω resistor are in parallel, and this combination is in series with a 4.0 Ω resistor across a 12 V supply. Find the current from the supply and the current in the 3.0 Ω resistor.",
+   "model_answer": "2.0 A; about 1.3 A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-epe-1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "mcq",
+   "prompt": "A heater connected to the 230 V mains supply draws a current of 8.0 A. What is the power of the heater?",
+   "options": [
+    "29 W",
+    "1.8 × 10³ W",
+    "0.035 W",
+    "1.8 × 10⁴ W"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-epe-2",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "mcq",
+   "prompt": "A 1200 W kettle operates for 5.0 minutes. How much electrical energy does it transfer?",
+   "options": [
+    "3.6 × 10⁵ J",
+    "3.6 × 10⁶ J",
+    "6.0 × 10³ J",
+    "1.2 × 10³ J"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-epe-3",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "mcq",
+   "prompt": "The current through a fixed ohmic resistor is doubled. What happens to the power dissipated in the resistor?",
+   "options": [
+    "It halves.",
+    "It doubles.",
+    "It is unchanged.",
+    "It becomes four times larger."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-epe-4",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "mcq",
+   "prompt": "A 6.0 Ω resistor and a 3.0 Ω resistor are connected in parallel. What is the equivalent resistance?",
+   "options": [
+    "18 Ω",
+    "2.0 Ω",
+    "4.5 Ω",
+    "9.0 Ω"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-epe-5",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "mcq",
+   "prompt": "A 2.0 kW heater runs for 3.0 hours. Electricity costs 30 cents per kWh. What is the cost?",
+   "options": [
+    "$1.80",
+    "$18",
+    "$0.60",
+    "$0.18"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-epe-6",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "written",
+   "prompt": "A 12 V battery of negligible internal resistance is connected across a 4.0 Ω resistor and an 8.0 Ω resistor in series. Calculate (a) the current in the circuit, (b) the potential difference across the 8.0 Ω resistor, and (c) the power dissipated in the 8.0 Ω resistor. (3 marks)",
+   "model_answer": "(a) R total = 4.0 + 8.0 = 12 Ω, so I = V/R = 12/12 = 1.0 A; (b) V = IR = 1.0 × 8.0 = 8.0 V; (c) P = VI = 8.0 × 1.0 = 8.0 W (equivalently I²R = 1.0² × 8.0 = 8.0 W).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a3-epe-7",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "written",
+   "prompt": "A 60 Ω resistor and a 120 Ω resistor are connected in parallel across a 240 V supply. Calculate (a) the current in each resistor, (b) the total current drawn from the supply, and (c) the total power dissipated. (4 marks)",
+   "model_answer": "(a) I₁ = 240/60 = 4.0 A and I₂ = 240/120 = 2.0 A (same voltage across each branch); (b) total current = 4.0 + 2.0 = 6.0 A (equivalent resistance 40 Ω, 240/40 = 6.0 A); (c) P = VI = 240 × 6.0 = 1440 W (960 W + 480 W).",
+   "marks": 4
+  },
+  {
+   "id": "physics12a3-epe-8",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "written",
+   "prompt": "An electric motor draws 500 W of electrical power and delivers 350 W of useful mechanical power. (a) Calculate its efficiency. (b) Calculate the energy transferred as waste heat in 10 minutes of operation. (3 marks)",
+   "model_answer": "(a) Efficiency = useful output / input = 350/500 = 0.70 = 70%; (b) waste power = 500 − 350 = 150 W; energy = Pt = 150 × (10 × 60) = 150 × 600 = 9.0 × 10⁴ J.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-pe-c1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical power and energy",
+   "type": "mcq",
+   "prompt": "A 2000 W heater runs for 3 hours a day for 30 days. At $0.30 per kWh, the cost is:",
+   "options": [
+    "$1.80",
+    "$540",
+    "$18",
+    "$54"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-es-1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "mcq",
+   "prompt": "What is the main safety function of the earth wire in a mains-powered appliance with a metal casing?",
+   "options": [
+    "It increases the resistance of the appliance to reduce power use.",
+    "It provides a low-resistance path to earth so that a fault current becomes large enough to blow the fuse or trip the circuit breaker.",
+    "It limits the normal operating current of the appliance.",
+    "It supplies the return path for the normal operating current."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-es-2",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "mcq",
+   "prompt": "A 230 V appliance has a power rating of 1.15 kW. Which fuse rating is most appropriate to protect it?",
+   "options": [
+    "5 A",
+    "30 A",
+    "10 A",
+    "2 A"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-es-3",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "mcq",
+   "prompt": "A residual current device (RCD) disconnects the supply when it detects",
+   "options": [
+    "any increase in the frequency of the supply.",
+    "a current in the live wire above 10 A.",
+    "a voltage drop across the neutral wire.",
+    "a difference between the current in the live and neutral wires of a few tens of milliamperes."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-es-4",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "mcq",
+   "prompt": "Why does a double-insulated appliance not require an earth wire?",
+   "options": [
+    "Its plug has two pins, which makes it safer.",
+    "Its casing and all user-accessible parts are non-conducting, so the live wire cannot make them live even if an internal fault occurs.",
+    "It operates at a lower voltage than other appliances.",
+    "The neutral wire acts as the earth."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-es-5",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "mcq",
+   "prompt": "Which statement best explains the danger of electric shock to a person?",
+   "options": [
+    "Direct current is always more dangerous than alternating current.",
+    "The danger depends on the size of the current through the body, the path it takes and how long it flows.",
+    "The danger depends only on the supply voltage and not on the current.",
+    "A shock is dangerous only if it lasts longer than one hour."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-es-6",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "written",
+   "prompt": "Explain how a fuse protects a household appliance circuit, and why the fuse is placed in the live wire rather than the neutral wire. (3 marks)",
+   "model_answer": "The fuse contains a thin wire that heats (I²R) and melts when the current exceeds its rating, breaking the circuit; this stops excessive current that could overheat wiring or start a fire; it is placed in the live wire so that when it blows the appliance is disconnected from the live (high potential) side, so the appliance does not remain at a dangerous potential.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a3-es-7",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "written",
+   "prompt": "A toaster with a metal casing is connected to the mains through a three-pin plug. A fault causes the live wire inside the toaster to touch the casing. Describe what happens if (a) the casing is connected to the earth wire, and (b) the toaster is not earthed. (3 marks)",
+   "model_answer": "(a) Earthed: a large current flows through the low-resistance earth wire, which blows the fuse or trips the circuit breaker/RCD, disconnecting the supply so the casing is no longer live; (b) not earthed: the casing becomes live at about 230 V but no large current flows, so the fuse does not blow; a person touching the casing then provides a path to earth and receives a (possibly lethal) shock.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a3-es-8",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "written",
+   "prompt": "A person with wet hands, with a body resistance of 1500 Ω, touches a live conductor at 230 V and a good earth. (a) Calculate the current through the person. (b) Explain why an RCD with a 30 mA trip threshold would protect the person but a 15 A circuit breaker would not. (3 marks)",
+   "model_answer": "(a) I = V/R = 230/1500 = 0.15 A (153 mA); (b) this leakage current (about 150 mA) is well above 30 mA, so the RCD detects the live-neutral imbalance and cuts the supply within milliseconds, before serious harm; the 15 A breaker only trips on current above 15 A, and 0.15 A is far below this, so it would not trip even though 0.15 A is dangerous to a person.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-es-c1",
+   "topic": "Unit 1: Electricity",
+   "subtopic": "Electrical safety",
+   "type": "mcq",
+   "prompt": "A residual current device (RCD) protects people by:",
+   "options": [
+    "Melting a thin wire when the current becomes too high for the wiring in the circuit",
+    "Connecting the neutral wire to earth so that any fault current flows safely away",
+    "Detecting a difference between the currents in the active and neutral wires, then cutting the power",
+    "Lowering the supply voltage whenever someone touches an exposed live part"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mg-1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "mcq",
+   "prompt": "On a position-time graph, the gradient of the graph at an instant represents",
+   "options": [
+    "acceleration.",
+    "displacement.",
+    "velocity.",
+    "distance travelled."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mg-2",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "mcq",
+   "prompt": "The area between a velocity-time graph and the time axis for an interval represents",
+   "options": [
+    "the average speed.",
+    "the change in acceleration.",
+    "the acceleration.",
+    "the displacement during the interval."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mg-3",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "mcq",
+   "prompt": "A cyclist's velocity increases uniformly from 0 to 20 m s⁻¹ in 5.0 s, then stays constant at 20 m s⁻¹ for a further 10 s. What is the total displacement over the 15 s?",
+   "options": [
+    "150 m",
+    "200 m",
+    "300 m",
+    "250 m"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mg-4",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "mcq",
+   "prompt": "The graph of position against time for an object is a curve with a gradient that becomes steadily more positive. The object is",
+   "options": [
+    "at rest.",
+    "moving at constant velocity in the positive direction.",
+    "accelerating in the positive direction.",
+    "decelerating while moving in the positive direction."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mg-5",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "mcq",
+   "prompt": "An object's velocity changes uniformly from +6.0 m s⁻¹ to −6.0 m s⁻¹ over 6.0 s. What is the total distance travelled in this time?",
+   "options": [
+    "9.0 m",
+    "18 m",
+    "36 m",
+    "0 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mg-6",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "written",
+   "prompt": "A velocity-time graph for a train consists of three straight sections: velocity rises uniformly from 0 to 12 m s⁻¹ in 4.0 s, stays at 12 m s⁻¹ for 6.0 s, then falls uniformly to 0 in the final 4.0 s. (a) Calculate the acceleration in each section. (b) Calculate the total displacement and the average velocity for the 14 s journey. (4 marks)",
+   "model_answer": "(a) Section 1: a = 12/4.0 = +3.0 m s⁻²; section 2: a = 0; section 3: a = (0 − 12)/4.0 = −3.0 m s⁻²; (b) displacement = area = ½ × 4.0 × 12 + 6.0 × 12 + ½ × 4.0 × 12 = 24 + 72 + 24 = 120 m; average velocity = 120/14 = 8.6 m s⁻¹ (8.57).",
+   "marks": 4
+  },
+  {
+   "id": "physics12a3-mg-7",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "written",
+   "prompt": "A position-time graph for a car shows: x = 0 at t = 0 rising in a straight line to x = 40 m at t = 8.0 s; constant at 40 m until t = 12 s; then a straight line back to x = 0 at t = 20 s. (a) Find the velocity in each of the three sections. (b) State the total displacement and the total distance travelled. (3 marks)",
+   "model_answer": "(a) 0–8 s: v = 40/8.0 = +5.0 m s⁻¹; 8–12 s: v = 0; 12–20 s: v = −40/8.0 = −5.0 m s⁻¹; (b) displacement = 0 m (returns to the start); distance = 40 + 40 = 80 m.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a3-mg-8",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "written",
+   "prompt": "A ball is thrown vertically upwards and returns to the launch height. Ignoring air resistance, with upwards taken as positive, describe the shape of its velocity-time graph and explain what the gradient, the time-axis intercept and the areas above and below the axis tell you. (3 marks)",
+   "model_answer": "The graph is a single straight line with a negative gradient (−9.8 m s⁻²) starting at a positive initial velocity; gradient = acceleration, which is constant and equal to −g throughout (including at the top); the intercept on the time axis is the instant at the top of the flight where v = 0; the area above the axis (upward displacement) equals the area below (downward displacement) because the ball returns to its launch height, so net displacement is zero.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-mg-c1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Motion graphs",
+   "type": "mcq",
+   "prompt": "A car speeds up uniformly from rest to 10 m/s in 4.0 s, then travels at 10 m/s for 6.0 s. Its displacement is:",
+   "options": [
+    "100 m",
+    "60 m",
+    "80 m",
+    "40 m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-eca-1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "mcq",
+   "prompt": "A car starts from rest and accelerates uniformly at 2.5 m s⁻² for 8.0 s. What is its final speed?",
+   "options": [
+    "10 m s⁻¹",
+    "3.2 m s⁻¹",
+    "80 m s⁻¹",
+    "20 m s⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-eca-2",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "mcq",
+   "prompt": "A car travelling at 25 m s⁻¹ brakes uniformly at 5.0 m s⁻² until it stops. What distance does it travel while braking?",
+   "options": [
+    "62.5 m",
+    "25 m",
+    "125 m",
+    "31 m"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-eca-3",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "mcq",
+   "prompt": "A stone is dropped from rest. Ignoring air resistance and using g = 9.8 m s⁻², how far does it fall in 2.0 s?",
+   "options": [
+    "39 m",
+    "19.6 m",
+    "4.9 m",
+    "9.8 m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-eca-4",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "mcq",
+   "prompt": "An object has known initial velocity u, acceleration a (constant) and displacement s. Which equation gives the final velocity v directly, without needing the time?",
+   "options": [
+    "s = ut + ½at²",
+    "s = ½(u + v)t",
+    "v = u + at",
+    "v² = u² + 2as"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-eca-5",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "mcq",
+   "prompt": "A ball is thrown vertically upwards at 14.7 m s⁻¹ from ground level. Taking g = 9.8 m s⁻² and ignoring air resistance, how long until it returns to ground level?",
+   "options": [
+    "1.5 s",
+    "3.0 s",
+    "1.2 s",
+    "4.5 s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-eca-6",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "written",
+   "prompt": "A train moving at 12 m s⁻¹ accelerates uniformly and covers 400 m in 20 s. Calculate (a) its acceleration and (b) its final speed. (3 marks)",
+   "model_answer": "(a) s = ut + ½at²: 400 = 12 × 20 + ½ × a × 20², so 400 = 240 + 200a and a = 0.80 m s⁻²; (b) v = u + at = 12 + 0.80 × 20 = 28 m s⁻¹ (check: average speed ½(12 + 28) = 20 m s⁻¹, 20 × 20 = 400 m).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a3-eca-7",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "written",
+   "prompt": "A driver travelling at 20 m s⁻¹ sees an obstacle. The driver's reaction time is 0.60 s, during which the speed stays constant, then the car brakes with a constant deceleration of 8.0 m s⁻² until it stops. Calculate the total stopping distance. (4 marks)",
+   "model_answer": "Reaction distance = 20 × 0.60 = 12 m; braking distance from v² = u² + 2as: 0 = 400 − 2(8.0)s, so s = 400/16 = 25 m; total stopping distance = 12 + 25 = 37 m.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a3-eca-8",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "written",
+   "prompt": "A stone is dropped from the top of a cliff and hits the water below after 3.0 s. Ignoring air resistance and using g = 9.8 m s⁻², calculate (a) the height of the cliff and (b) the speed of the stone as it hits the water. (3 marks)",
+   "model_answer": "(a) s = ½gt² = ½ × 9.8 × 3.0² = 44.1 m ≈ 44 m; (b) v = gt = 9.8 × 3.0 = 29.4 m s⁻¹ ≈ 29 m s⁻¹ (check: v² = 2gs = 2 × 9.8 × 44.1 = 864, v = 29.4).",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-ca-c1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Equations of constant acceleration",
+   "type": "written",
+   "prompt": "A driver travelling at 25 m/s reacts after 0.80 s, then brakes at 5.0 m/s². Find the total stopping distance.",
+   "model_answer": "82.5 m",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-nlm-1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "mcq",
+   "prompt": "A net force of 12 N acts on a 3.0 kg object on a smooth horizontal surface. What is the acceleration?",
+   "options": [
+    "9.0 m s⁻²",
+    "4.0 m s⁻²",
+    "36 m s⁻²",
+    "0.25 m s⁻²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-nlm-2",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "mcq",
+   "prompt": "A book rests on a table. Which force forms the Newton's third law pair with the gravitational force of Earth on the book?",
+   "options": [
+    "The normal force of the table on the book.",
+    "The gravitational force of the book on Earth.",
+    "The force of the book on the table.",
+    "The weight force of the table."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-nlm-3",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "mcq",
+   "prompt": "A 60 kg person stands on a bathroom scale in a lift that accelerates upwards at 1.5 m s⁻². Taking g = 9.8 m s⁻², what is the magnitude of the normal force on the person (the scale reading in newtons)?",
+   "options": [
+    "678 N",
+    "90 N",
+    "588 N",
+    "498 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-nlm-4",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "mcq",
+   "prompt": "A crate is dragged at constant velocity across a rough floor by a horizontal 20 N force. What is the magnitude of the friction force acting on the crate?",
+   "options": [
+    "0 N",
+    "greater than 20 N",
+    "less than 20 N",
+    "20 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-nlm-5",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "mcq",
+   "prompt": "A block slides from rest down a frictionless 30° incline. Taking g = 9.8 m s⁻², what is the magnitude of its acceleration?",
+   "options": [
+    "2.5 m s⁻²",
+    "9.8 m s⁻²",
+    "8.5 m s⁻²",
+    "4.9 m s⁻²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-nlm-6",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "written",
+   "prompt": "Two blocks of mass 2.0 kg and 3.0 kg are in contact on a frictionless horizontal surface. A horizontal 10 N force pushes the 2.0 kg block, which in turn pushes the 3.0 kg block. Calculate (a) the acceleration of the blocks and (b) the magnitude of the force the 2.0 kg block exerts on the 3.0 kg block. (3 marks)",
+   "model_answer": "(a) Treat as one system: a = F/m total = 10/(2.0 + 3.0) = 2.0 m s⁻²; (b) the net force on the 3.0 kg block is the contact force: F = ma = 3.0 × 2.0 = 6.0 N.",
+   "marks": 3
+  },
+  {
+   "id": "physics12a3-nlm-7",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "written",
+   "prompt": "A 1200 kg car starts from rest. The engine produces a forward force of 3000 N while resistive forces total 1000 N. Calculate (a) the acceleration, (b) the speed after 10 s, and (c) the distance travelled in 10 s. (4 marks)",
+   "model_answer": "(a) F_{net} = 3000 − 1000 = 2000 N, a = 2000/1200 = 1.67 m s⁻²; (b) v = u + at = 0 + 1.67 × 10 = 16.7 m s⁻¹; (c) s = ½at² = ½ × 1.67 × 10² = 83 m.",
+   "marks": 4
+  },
+  {
+   "id": "physics12a3-nlm-8",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "written",
+   "prompt": "A car brakes suddenly and an unrestrained passenger continues to move forward relative to the car. Use Newton's laws to explain why this happens and how a seatbelt reduces the risk of injury. (3 marks)",
+   "model_answer": "Newton's first law: with no net force acting on it, the passenger keeps moving at the car's original velocity while the car slows down, so appears to lurch forward; a seatbelt exerts a backward force on the passenger, so the passenger decelerates with the car (F = ma) and does not hit the dashboard or windscreen; the belt also spreads the force over a larger area/time, reducing injury.",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-nl-c1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Newton's laws of motion",
+   "type": "mcq",
+   "prompt": "A 60 kg person stands on scales in a lift that accelerates upwards at 2.0 m/s². The scales read:",
+   "options": [
+    "588 N",
+    "468 N",
+    "120 N",
+    "708 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mi-1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "What is the magnitude of the momentum of a 0.50 kg ball moving at 12 m s⁻¹?",
+   "options": [
+    "6.0 kg m s⁻¹",
+    "72 kg m s⁻¹",
+    "24 kg m s⁻¹",
+    "3.0 kg m s⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mi-2",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 2.0 kg trolley moving at 3.0 m s⁻¹ collides with a stationary 1.0 kg trolley and they stick together. What is their common velocity immediately after the collision?",
+   "options": [
+    "1.0 m s⁻¹",
+    "1.5 m s⁻¹",
+    "3.0 m s⁻¹",
+    "2.0 m s⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mi-3",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 0.15 kg ball hits a wall at 20 m s⁻¹ and rebounds in the opposite direction at 15 m s⁻¹. What is the magnitude of the impulse on the ball?",
+   "options": [
+    "3.0 N s",
+    "2.25 N s",
+    "0.75 N s",
+    "5.25 N s"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mi-4",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "Why do crumple zones in cars reduce the injury to occupants in a collision?",
+   "options": [
+    "They reduce the momentum of the car before the collision.",
+    "They increase the impulse, so the car stops more quickly.",
+    "They make the collision perfectly elastic.",
+    "They increase the time over which the car stops, reducing the average force for the same change in momentum."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mi-5",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 1.0 kg trolley moving at 4.0 m s⁻¹ collides with an identical stationary trolley. Afterwards, the first moves at 1.0 m s⁻¹ and the second at 3.0 m s⁻¹, both in the original direction. The collision is best described as",
+   "options": [
+    "inelastic, because momentum is conserved but kinetic energy is not.",
+    "elastic, because momentum is conserved.",
+    "elastic, because the trolleys separate afterwards.",
+    "inelastic, because momentum is not conserved."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-mi-6",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "A cricket ball of mass 0.16 kg travelling at 30 m s⁻¹ is hit straight back, leaving the bat at 40 m s⁻¹. The contact time is 5.0 ms. Calculate (a) the impulse delivered to the ball and (b) the average force exerted by the bat. (3 marks)",
+   "model_answer": "(a) Taking the final direction as positive: Δp = 0.16 × (40 − (−30)) = 0.16 × 70 = 11.2 N s; (b) F = Δp/Δt = 11.2/(5.0 × 10⁻³) = 2.2 × 10³ N (2240 N).",
+   "marks": 3
+  },
+  {
+   "id": "physics12a3-mi-7",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "A 1000 kg car moving at 15 m s⁻¹ collides with a stationary 2000 kg truck and the two vehicles lock together. (a) Calculate the speed of the combined wreckage immediately afterwards. (b) Calculate the kinetic energy lost. (c) Classify the collision. (4 marks)",
+   "model_answer": "(a) 1000 × 15 = 3000 v, so v = 5.0 m s⁻¹; (b) KE before = ½ × 1000 × 15² = 1.125 × 10⁵ J; KE after = ½ × 3000 × 5.0² = 3.75 × 10⁴ J; loss = 7.5 × 10⁴ J; (c) inelastic, because kinetic energy is not conserved (momentum is conserved).",
+   "marks": 4
+  },
+  {
+   "id": "physics12a3-mi-8",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "Two skaters, of mass 60 kg and 40 kg, stand at rest on frictionless ice and push apart. The 40 kg skater moves away at 3.0 m s⁻¹. (a) Find the velocity of the 60 kg skater. (b) Calculate the total kinetic energy after the push and state its source. (3 marks)",
+   "model_answer": "(a) Total momentum is zero: 60v + 40 × 3.0 = 0, so v = −2.0 m s⁻¹ (2.0 m s⁻¹ in the opposite direction); (b) KE = ½ × 40 × 3.0² + ½ × 60 × 2.0² = 180 + 120 = 300 J; this came from chemical energy stored in the skaters' muscles (momentum is conserved but kinetic energy increases).",
+   "marks": 3
+  },
+  {
+   "id": "vce-physics12-mi-c1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Momentum and impulse",
+   "type": "written",
+   "prompt": "A 0.15 kg ball arrives at 20 m/s and is hit straight back at 30 m/s. Find the impulse on the ball, and the average force if contact lasts 0.010 s.",
+   "model_answer": "7.5 N s; 750 N",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-wep-1",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "mcq",
+   "prompt": "A 50 N force acts at 60° to the horizontal on a box, moving it 4.0 m along the horizontal floor. How much work does the force do on the box?",
+   "options": [
+    "200 J",
+    "173 J",
+    "100 J",
+    "50 J"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-wep-2",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "mcq",
+   "prompt": "What is the kinetic energy of a 1000 kg car travelling at 20 m s⁻¹?",
+   "options": [
+    "2.0 × 10⁵ J",
+    "1.0 × 10⁴ J",
+    "2.0 × 10⁴ J",
+    "4.0 × 10⁵ J"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-wep-3",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "mcq",
+   "prompt": "The speed of a moving object is doubled. Its kinetic energy",
+   "options": [
+    "doubles.",
+    "increases by a factor of four.",
+    "increases by a factor of √2.",
+    "stays the same."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-wep-4",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "mcq",
+   "prompt": "A 0.20 kg ball is dropped from rest from a height of 5.0 m. Ignoring air resistance and taking g = 9.8 m s⁻², what is its speed just before hitting the ground?",
+   "options": [
+    "9.8 m s⁻¹",
+    "9.9 m s⁻¹",
+    "7.0 m s⁻¹",
+    "49 m s⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics12a3-wep-5",
+   "topic": "Unit 2: Motion",
+   "subtopic": "Work, energy and power",
+   "type": "mcq",
+   "prompt": "A crane lifts a 500 kg load vertically at a constant speed of 0.40 m s⁻¹. Taking g = 9.8 m s⁻², what is the power output of the crane's lifting force?",
+   "options": [
+    "1.0 kW",
+    "2.0 kW",
+    "4.9 kW",
+    "200 W"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

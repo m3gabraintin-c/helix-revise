@@ -1,0 +1,152 @@
+{
+ "patches": {
+  "biology-2020-mc-q1": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q2": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q3": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q4": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q5": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q6": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q7": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q8": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q9": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q10": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q12": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q13": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q14": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q15": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q16": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q17": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q18": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q19": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q20": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q21": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q22": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q23": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q24": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q25": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q26": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q27": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q28": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q29": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q30": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q31": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q33": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q35": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q36": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q37": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q38": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q39": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  },
+  "biology-2020-mc-q40": {
+   "verified": false,
+   "verify_note": "2020 MCQ answer key is not printed in the report. pct_correct was taken from the modal option, so it may belong to a distractor. Excluded from base_rates until the key is confirmed from the exam paper or assessor mark scheme."
+  }
+ }
+}

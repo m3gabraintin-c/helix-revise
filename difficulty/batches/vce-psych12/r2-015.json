@@ -1,0 +1,694 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a3-eth-25",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "Explain why the wording of a participant information statement should avoid technical jargon. (2 marks)",
+   "model_answer": "Informed consent requires participants to understand what the study involves, so the statement must be clear [1]; jargon may cause misunderstanding, meaning participants could agree without fully understanding the risks and procedures [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-eth-26",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "A researcher asks adults to complete a questionnaire about past experiences of family conflict. Describe three steps the researcher can take to minimise psychological harm to participants. (3 marks)",
+   "model_answer": "Tell participants that they can skip any question and withdraw at any time without penalty [1]; provide a debriefing at the end of the study that checks participants’ wellbeing [1]; give participants a list of support services, such as a counselling line [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-eth-27",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "A researcher observes children playing in a school playground without telling them or their parents. Identify two ethical concerns and suggest one way to address each. (4 marks)",
+   "model_answer": "Concern: the children cannot give informed consent and were not told they were being observed [1]; concern: their privacy is invaded because their behaviour is recorded without permission [1]; address the first by seeking ethics approval and consent from parents or guardians and the school, with the children’s assent where possible [1]; address the second by recording behaviour without identifying individuals and storing data securely [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-eth-28",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "Explain how offering a very large payment could compromise voluntary participation. (2 marks)",
+   "model_answer": "A large payment may pressure people, particularly those experiencing financial hardship, to take part even though they would otherwise decline [1]; their participation is then not free, and they may accept risks they would normally avoid [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-eth-29",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "A researcher tests a new drug on mice. Describe one example of how the researcher could apply each of the 3Rs. (3 marks)",
+   "model_answer": "Replacement: use cell cultures or computer models where possible instead of live mice [1]; reduction: collect multiple measurements from each mouse where scientifically appropriate, so fewer mice are needed [1]; refinement: use humane anaesthetic and appropriate housing to reduce pain and distress [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-eth-30",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "Describe three responsibilities of a Human Research Ethics Committee. (3 marks)",
+   "model_answer": "Reviewing research proposals to assess their risks, benefits and ethical acceptability [1]; approving a study, or requiring changes, before data collection begins [1]; monitoring approved research, including adverse events and any changes to procedures [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-eth-31",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "A researcher plans a study with people who have been diagnosed with depression. Identify four ethical considerations for this study and briefly explain each. (4 marks)",
+   "model_answer": "Informed consent: participants must understand the study and their right to withdraw, and agree without pressure [1]; minimising harm: questions about mood may cause distress, so the researcher should monitor wellbeing and stop if needed [1]; confidentiality: sensitive health information must be stored securely and not identifiable in reports [1]; duty of care: participants at risk should be given information about support services and referral procedures [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-eth-32",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "Explain why researchers must report their results honestly, even when the results do not support the hypothesis. (2 marks)",
+   "model_answer": "Other researchers, practitioners and the public rely on accurate reports to build knowledge and make decisions [1]; withholding unsupported results would distort the evidence base and waste participants’ contributions [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-eth-33",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "State the term for a researcher’s obligation to protect participants from harm during a study. (1 mark)",
+   "model_answer": "Duty of care [1]",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-et-c1",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A study uses deception that is necessary for its validity. Which procedure is then essential?",
+   "options": [
+    "Confidentiality, so that no one outside the study learns about the deception",
+    "Debriefing, so participants learn the true purpose and any harm is addressed",
+    "Paying participants more, to compensate them for being deceived",
+    "Using a larger sample, so the deception affects each person less"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-1",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A study’s results are said to be valid if",
+   "options": [
+    "the same results are obtained every time",
+    "the study measures what it claims to measure and the conclusions drawn are justified by the data",
+    "the sample is large",
+    "the participants were happy to take part"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-2",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "In a study of caffeine and reaction time, the experimenter knows which participants received caffeine and unintentionally encourages them more. This is an example of",
+   "options": [
+    "a placebo effect",
+    "an investigator effect",
+    "random error",
+    "a within-subjects design"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-3",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Participants in a control group are given a sugar pill but believe it is an active drug and report feeling better. This is the",
+   "options": [
+    "systematic error",
+    "investigator effect",
+    "placebo effect",
+    "order effect"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-4",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A stopwatch used in an experiment runs 0.5 seconds fast on every measurement. This is an example of",
+   "options": [
+    "systematic error",
+    "an outlier",
+    "a placebo effect",
+    "random error"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-5",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A researcher repeats an experiment several times and obtains very similar results each time. This shows the investigation has",
+   "options": [
+    "no confounding variables",
+    "high reliability (repeatability)",
+    "high external validity only",
+    "no errors"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-6",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "Distinguish between internal validity and external validity. (2 marks)",
+   "model_answer": "Internal validity is the extent to which the results are due to the manipulation of the IV and not other factors such as confounding variables (1); external validity is the extent to which the results can be generalised to other people, settings and times (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-vre-7",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "Explain the difference between random errors and systematic errors, and describe one way each could be reduced. (4 marks)",
+   "model_answer": "Random errors are unpredictable variations in measurement that vary in size and direction and affect precision (1); systematic errors are consistent biases in the same direction that affect accuracy (1); random errors reduced by taking repeated measurements and averaging, or using a larger sample (1); systematic errors reduced by calibrating equipment, standardising procedures, or using a control group/blinding (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-vre-8",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "A researcher testing a new memory strategy tells participants the expected outcome. Identify a threat to the study’s validity and describe how a double-blind procedure would address it. (3 marks)",
+   "model_answer": "Threat: participant expectations/demand characteristics or placebo effect, or investigator effect (1); in a double-blind procedure neither participants nor the researcher(s) collecting data know who is in the experimental or control group (1); this reduces the influence of expectations on responses and measurement, improving validity (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-vre-9",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A questionnaire measuring anxiety is given to the same group of people twice, one week apart, and their scores are almost identical both times. This shows that the questionnaire has high",
+   "options": [
+    "reliability",
+    "validity",
+    "a placebo effect",
+    "random allocation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-10",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Two observers independently watch the same video and count how often a child shares a toy. Their counts agree almost exactly. This shows high",
+   "options": [
+    "internal validity",
+    "inter-rater reliability",
+    "external validity",
+    "a placebo effect"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-11",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A test is designed to measure intelligence. It gives the same score each time a person sits it, but it actually measures how quickly people can read words. The test is",
+   "options": [
+    "valid and reliable",
+    "valid but not reliable",
+    "reliable but not valid",
+    "neither valid nor reliable"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-12",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Participants in a memory study work out what the researcher hopes to find and try harder to produce the expected result. This is an example of",
+   "options": [
+    "demand characteristics",
+    "a double-blind procedure",
+    "random error",
+    "external validity"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-13",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A reaction-time test is repeated on one participant five times, giving 241, 258, 236, 262 and 249 ms with no consistent pattern. The variation is best described as",
+   "options": [
+    "systematic error affecting accuracy",
+    "random error affecting precision",
+    "an outlier caused by the investigator",
+    "a placebo effect"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-14",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Which change is most likely to increase the reliability of a 10-item quiz that measures knowledge of one unit?",
+   "options": [
+    "Making the questions much easier so that most students score highly",
+    "Giving the quiz only once to a larger group of students",
+    "Adding more questions that assess the same unit content",
+    "Telling students that the quiz results will count towards their final grade"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-15",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A researcher tests the effect of background music on maths performance using students working on computers in a quiet laboratory. The researcher then claims the results apply to students studying at home. The main concern is",
+   "options": [
+    "internal validity",
+    "inter-rater reliability",
+    "random error",
+    "external validity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-16",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A set of kitchen scales always reads 2 g heavier than the true mass of any object placed on it. Which statement is correct?",
+   "options": [
+    "The scales have a systematic error, so their measurements are inaccurate",
+    "The scales have random error, so their measurements are imprecise",
+    "The scales are valid because their readings are perfectly consistent",
+    "Taking repeated measurements and averaging them will remove the 2 g offset"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-17",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Which of the following best describes an outlier in a set of data?",
+   "options": [
+    "A score that lies in the same direction as most other scores",
+    "A score that lies far from the rest of the data set",
+    "The mean of all the scores in the data set",
+    "A score recorded with an incorrectly calibrated instrument"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-18",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "All participants complete Task A and then Task B. Their performance on Task B is better, but the researcher cannot tell whether this is due to the tasks or to practice gained on Task A. This problem is called",
+   "options": [
+    "a placebo effect",
+    "random error",
+    "an order effect",
+    "a demand characteristic"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-19",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A trial compares a new teaching program with a standard one. Which procedure best reduces investigator effect when students rate the programs?",
+   "options": [
+    "Telling students in advance that the new program is expected to work",
+    "Having the teacher who delivers each program also collect the ratings",
+    "Asking students to rate the programs only after they know which program they received",
+    "Using an independent assessor who does not know which group each student is in to collect the ratings"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-20",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Two groups of students use different study methods to prepare for a test. The group using the new method had higher prior marks, and students were not randomly allocated to groups. Which is the main threat to internal validity?",
+   "options": [
+    "The group differences may reflect prior ability rather than the study method",
+    "The sample was too small to represent all students",
+    "The test was marked by only one teacher",
+    "The results were not published in a peer-reviewed journal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-21",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Which statement about reliability and validity is correct?",
+   "options": [
+    "Validity is necessary for reliability, but a valid measure need not be consistent",
+    "Reliability and validity are the same concept described in different terms",
+    "A valid measure must also be reliable, but a reliable measure may still be invalid",
+    "A measure can be valid whenever the sample is large, even when its results vary widely"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-22",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A researcher wants to check the accuracy of a new heart rate monitor. Which action would best assess its accuracy?",
+   "options": [
+    "Measure one participant's heart rate ten times and calculate the range",
+    "Compare the monitor's readings with those from a criterion (gold-standard) device on the same participants",
+    "Ask participants to rate how accurate they think the monitor is",
+    "Increase the sample to 500 participants to reduce error"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-23",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A survey asks people how often they exercise. Many respondents report exercising more than they actually do because they want to appear healthy. This is an example of",
+   "options": [
+    "random error",
+    "an investigator effect",
+    "social desirability bias",
+    "a confounding variable"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-24",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Before a main experiment, a researcher runs a small trial to check whether the instructions are clear and the timing of tasks works properly. What is the main purpose of this trial?",
+   "options": [
+    "To replace the need for a control group",
+    "To increase external validity by testing a large sample",
+    "To prove the hypothesis is correct",
+    "To identify and fix problems in the procedure before the full study"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-25",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "Which action would most reduce the effect of a confounding variable in an experiment?",
+   "options": [
+    "Standardising procedures so that all participants experience the same conditions apart from the independent variable",
+    "Increasing the number of trials each participant completes",
+    "Making the instructions deliberately vague",
+    "Telling participants the aim of the study before they begin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-26",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A researcher observes children's play through a one-way mirror, so the children do not know they are being watched. Which threat to validity is this procedure most likely to reduce?",
+   "options": [
+    "The investigator effect caused by researcher expectations",
+    "Participants changing their behaviour because they know they are being observed",
+    "Disagreement between observers recording the same behaviour",
+    "Random error in the timing of events"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-27",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "Explain what is meant by the reliability of a psychological test. (2 marks)",
+   "model_answer": "Reliability is the extent to which a test gives consistent results [1]; a reliable test produces similar scores when the same participants are tested again under the same conditions [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-vre-28",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "Define a confounding variable. (1 mark)",
+   "model_answer": "A variable other than the independent variable that changes systematically with it and may affect the dependent variable, so it provides an alternative explanation for the results [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-29",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "Identify the type of validity that is threatened when results from a study of adults cannot be applied to children. (1 mark)",
+   "model_answer": "External validity (generalisability) [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-vre-30",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "Explain how a pilot study can improve the reliability of a main experiment. (3 marks)",
+   "model_answer": "A pilot study tests the procedures, instructions and equipment with a small group before the main study [1]; problems such as unclear instructions or inconsistent timing are identified and corrected [1]; this leads to standardised procedures that produce more consistent results across all participants [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-vre-31",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "Explain how standardising instructions and procedures improves the reliability of an experiment. (2 marks)",
+   "model_answer": "Standardised procedures mean all participants experience the same conditions, reducing variation caused by differences in instructions or handling [1]; this produces more consistent results that can be repeated [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-vre-32",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "A digital thermometer is used to measure a water bath whose true temperature is 37.0 °C. Four readings are 37.8 °C, 37.6 °C, 37.7 °C and 37.5 °C. Calculate the mean reading, state the mean error, and identify the type of error present and what it affects. (4 marks)",
+   "model_answer": "Mean reading = 150.6 ÷ 4 = 37.65 °C [1]; mean error = 37.65 − 37.0 = +0.65 °C, so the thermometer reads too high [1]; this consistent offset in one direction is systematic error, which affects accuracy [1]; the small spread of readings (37.5–37.8 °C) shows low random error, so the thermometer is precise [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-vre-33",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "A researcher uses a questionnaire to measure stress, but several questions are worded in a confusing way. Explain how this could affect the questionnaire's reliability and validity. (3 marks)",
+   "model_answer": "Confusing wording means participants may interpret questions differently, producing inconsistent answers [1]; this lowers the reliability of the questionnaire [1]; responses may reflect confusion about the wording rather than stress, which lowers validity [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-vre-34",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "written",
+   "prompt": "State the difference between the accuracy and the precision of a measurement. (2 marks)",
+   "model_answer": "Accuracy is how close a measurement is to the true value [1]; precision is how close repeated measurements are to each other, showing consistency [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-psych12-vr-c1",
+   "topic": "Research methods",
+   "subtopic": "Validity, reliability and errors",
+   "type": "mcq",
+   "prompt": "A set of scales always reads 2 kg too high. Its measurements are:",
+   "options": [
+    "Accurate but not reliable, because of a random error",
+    "Affected only by random error, which averaging will remove",
+    "Reliable (consistent) but not accurate, because of a systematic error",
+    "Both accurate and valid, because the error is always the same"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Compare Piaget's pre-operational and concrete operational stages, using conservation as an example.",
+   "model_answer": "Pre-operational (about 2–7): thinking is egocentric and focused on appearance, so a child thinks a tall thin glass holds more juice. Concrete operational (about 7–11): children can conserve, understanding that quantity stays the same, and can think logically about concrete situations.",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Which ethical guideline was most clearly undermined in Milgram's original obedience study?",
+   "options": [
+    "Confidentiality, because names were published",
+    "Debriefing, because participants were never told anything",
+    "Voluntary participation, because participants were forced to attend",
+    "Withdrawal rights, because the experimenter used prods to make participants continue"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A 72-year-old reflects on her life and feels it had meaning and purpose. In Erikson's theory she has resolved the crisis of:",
+   "options": [
+    "Integrity versus despair",
+    "Generativity versus stagnation",
+    "Intimacy versus isolation",
+    "Identity versus role confusion"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A student who believes cheating is wrong cheats on a test. Explain how cognitive dissonance might change the student's attitude.",
+   "model_answer": "The conflict between the belief and the behaviour causes discomfort. Because the behaviour cannot be undone, the student may change the belief (for example, 'everyone cheats; it isn't a big deal') to reduce the dissonance.",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A person who believes a new diet works notices only the days they lose weight and forgets the days they gain. This shows:",
+   "options": [
+    "Confirmation bias",
+    "The availability heuristic",
+    "The anchoring bias",
+    "The halo effect"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "You see a circle with a small gap as a complete circle. This is the Gestalt principle of:",
+   "options": [
+    "Similarity",
+    "Proximity",
+    "Figure–ground",
+    "Closure"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Harlow's studies with infant rhesus monkeys showed that:",
+   "options": [
+    "Contact comfort was more important than food in forming attachment",
+    "Food was the main basis of attachment",
+    "Monkeys formed no attachment to surrogate mothers",
+    "Wire surrogates were preferred for comfort"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Use the biopsychosocial approach to explain why an adolescent might take part in risky driving.",
+   "model_answer": "Biological: the prefrontal cortex is still developing, while reward systems are highly active. Psychological: optimism bias ('it won't happen to me') and sensation-seeking. Social: peer pressure and wanting approval from friends in the car.",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Which neuroimaging technique would give the most detailed image of a small brain tumour's structure?",
+   "options": [
+    "PET",
+    "fMRI",
+    "MRI",
+    "EEG"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A researcher is unsure whether the order of conditions affected results in a within-subjects study. The best fix for future studies is:",
+   "options": [
+    "Using a smaller sample",
+    "Removing the control condition",
+    "Counterbalancing the order of conditions",
+    "Telling participants the hypothesis"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

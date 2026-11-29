@@ -1,0 +1,245 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-001.json",
+ "disputes": [
+  {
+   "id": "chem12a1-ec-30",
+   "a": {
+    "id": "chem12a1-ec-30",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Count of unpaired electrons in Mn2+ 3d5; the half-filled idea is taught in Unit 1 but distractors are plausible."
+   },
+   "b": {
+    "id": "chem12a1-ec-30",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Needs Mn2+ configuration then unpaired count; distractors 3 and 7 are plausible slips."
+   }
+  },
+  {
+   "id": "vce-chem12-ec-c1",
+   "a": {
+    "id": "vce-chem12-ec-c1",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Fe3+ needs the 4s electrons removed first and then one 3d electron; the 3d6 distractor is tempting."
+   },
+   "b": {
+    "id": "vce-chem12-ec-c1",
+    "p": 58,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Fe3+ configuration requires removing 4s before 3d; the 3d6 4s2 distractor catches neutral-atom thinking."
+   }
+  },
+  {
+   "id": "chem12a1-pt-4",
+   "a": {
+    "id": "chem12a1-pt-4",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Potassium's valence electron is further out and more shielded than sodium's; comparative MCQ with plausible distractors."
+   },
+   "b": {
+    "id": "chem12a1-pt-4",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recognised reactivity explanation; the wrong options are clearly off-concept."
+   }
+  },
+  {
+   "id": "chem12a1-pt-9",
+   "a": {
+    "id": "chem12a1-pt-9",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Core charge of magnesium is +2, a direct recall once the shell count is known."
+   },
+   "b": {
+    "id": "chem12a1-pt-9",
+    "p": 58,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Magnesium core charge is +2; +12 (nuclear charge) is a common confusion."
+   }
+  },
+  {
+   "id": "chem12a1-pt-18",
+   "a": {
+    "id": "chem12a1-pt-18",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Cl- is larger because the added electron increases repulsion with the same nuclear charge."
+   },
+   "b": {
+    "id": "chem12a1-pt-18",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Cl- larger than Cl needs electron-electron repulsion reasoning; the extra-shell distractor is tempting."
+   }
+  },
+  {
+   "id": "chem12a1-pt-19",
+   "a": {
+    "id": "chem12a1-pt-19",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Group 15 period 3 is phosphorus with core charge +5; a two-step recall."
+   },
+   "b": {
+    "id": "chem12a1-pt-19",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Phosphorus core charge is +5 from 15 protons minus 10 inner electrons; +15 is a clear trap."
+   }
+  },
+  {
+   "id": "chem12a1-pt-21",
+   "a": {
+    "id": "chem12a1-pt-21",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Highest first ionisation energy among listed elements, requiring the trend across and down."
+   },
+   "b": {
+    "id": "chem12a1-pt-21",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Nitrogen exceeds beryllium and boron on IE; beryllium is a common pick."
+   }
+  },
+  {
+   "id": "chem12a1-pt-26",
+   "a": {
+    "id": "chem12a1-pt-26",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q5b"
+    ],
+    "basis": "Describe a radius trend across period 3 and explain it; three marks need core charge reasoning as well as the trend."
+   },
+   "b": {
+    "id": "chem12a1-pt-26",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Radius trend across period 3 with a core-charge explanation; the data make the pattern clear."
+   }
+  },
+  {
+   "id": "chem12a1-pt-27",
+   "a": {
+    "id": "chem12a1-pt-27",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Lowest first ionisation energy in group 2, a group-down recall."
+   },
+   "b": {
+    "id": "chem12a1-pt-27",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Barium has the lowest group 2 IE; direct down-group recall."
+   }
+  },
+  {
+   "id": "chem12a1-pt-30",
+   "a": {
+    "id": "chem12a1-pt-30",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Use the big jump in ionisation energies to state group, justify it and name the element, three marks total."
+   },
+   "b": {
+    "id": "chem12a1-pt-30",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-mark item: use the IE jump to identify the group, then the element; needs both steps correct."
+   }
+  },
+  {
+   "id": "chem12a1-mb-8",
+   "a": {
+    "id": "chem12a1-mb-8",
+    "p": 25,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three marks describing quench and temper effects on crystal structure; both treatments and their structural outcomes must be stated."
+   },
+   "b": {
+    "id": "chem12a1-mb-8",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-mark quench and temper explanation needs crystal structure changes for both treatments."
+   }
+  },
+  {
+   "id": "chem12a1-mb-9",
+   "a": {
+    "id": "chem12a1-mb-9",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Lustre explained by delocalised electrons reflecting light; distractors are semi-plausible."
+   },
+   "b": {
+    "id": "chem12a1-mb-9",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Lustre from delocalised electrons absorbing and re-emitting light; the cation-emission distractor is weak."
+   }
+  },
+  {
+   "id": "chem12a1-mb-12",
+   "a": {
+    "id": "chem12a1-mb-12",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Order of melting points for Na, Mg and Al follows increasing charge and smaller radius."
+   },
+   "b": {
+    "id": "chem12a1-mb-12",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Melting point order Na < Mg < Al requires recalling that aluminium is slightly above magnesium."
+   }
+  },
+  {
+   "id": "chem12a1-mb-20",
+   "a": {
+    "id": "chem12a1-mb-20",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "MgO does not conduct because ions are fixed in the lattice, not because electrons are absent."
+   },
+   "b": {
+    "id": "chem12a1-mb-20",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Ionic solid has no mobile charge carriers; the delocalised-electron distractor is a common mix-up."
+   }
+  }
+ ]
+}

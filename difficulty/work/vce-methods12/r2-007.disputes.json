@@ -1,0 +1,86 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-007.json",
+ "disputes": [
+  {
+   "id": "methods12a2-log-16",
+   "a": {
+    "id": "methods12a2-log-16",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Exact solution as a log requires recognising log base 2 of 20; no calculator shortcut."
+   },
+   "b": {
+    "id": "methods12a2-log-16",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Writing an exponential solution as a log; distractor log_20 2 catches the base swap."
+   }
+  },
+  {
+   "id": "methods12a2-log-33",
+   "a": {
+    "id": "methods12a2-log-33",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-e2-5b",
+     "methods-2022-e2-4d"
+    ],
+    "basis": "Inverse of a log-type function with coefficient, domain and range; four linked steps."
+   },
+   "b": {
+    "id": "methods12a2-log-33",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4d"
+    ],
+    "basis": "Inverse of 2 log5 x - 1 needs swapping, solving logs, exponentiating, and stating domain and range."
+   }
+  },
+  {
+   "id": "methods12a2-log-34",
+   "a": {
+    "id": "methods12a2-log-34",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Proof with the quotient law; no close verified analogue in the Units 3&4 pack."
+   },
+   "b": {
+    "id": "methods12a2-log-34",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Proof of a log law from the quotient law and log_a 1 = 0; no verified pack entry tests this skill, so this is an estimate."
+   }
+  },
+  {
+   "id": "methods12a2-expm-2",
+   "a": {
+    "id": "methods12a2-expm-2",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Exact solution as a log base 5; no calculator shortcut is given."
+   },
+   "b": {
+    "id": "methods12a2-expm-2",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q8"
+    ],
+    "basis": "Exact solution x = log5 12 needs the log definition; distractor log12 5 catches a base swap."
+   }
+  }
+ ]
+}

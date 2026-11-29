@@ -1,0 +1,494 @@
+{
+ "items": [
+  {
+   "id": "psych12a3-eth-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b"
+   ],
+   "basis": "Two-mark explanation linking jargon to informed consent; applied ethics items average around 75%."
+  },
+  {
+   "id": "psych12a3-eth-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Three familiar harm-minimisation steps; recall-style ethics content."
+  },
+  {
+   "id": "psych12a3-eth-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Four marks needing two concerns and two linked remedies for an observation study."
+  },
+  {
+   "id": "psych12a3-eth-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Two-mark reasoning that large payment undermines voluntariness; a known guideline but needs written justification."
+  },
+  {
+   "id": "psych12a3-eth-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b"
+   ],
+   "basis": "Three 3Rs examples applied to a mouse study; specialised terminology."
+  },
+  {
+   "id": "psych12a3-eth-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Recall of three HREC responsibilities; institutional knowledge rarely covered at Year 11."
+  },
+  {
+   "id": "psych12a3-eth-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Four considerations, each explained, for a clinical sample; broad multi-part response."
+  },
+  {
+   "id": "psych12a3-eth-32",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8e"
+   ],
+   "basis": "Two-mark justification of honest reporting; reasoning is accessible but applied integrity items score low."
+  },
+  {
+   "id": "psych12a3-eth-33",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "One-mark recall of the term duty of care."
+  },
+  {
+   "id": "vce-psych12-et-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Four-option MCQ on debriefing after deception; distractors are clearly weaker."
+  },
+  {
+   "id": "psych12a3-vre-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q30"
+   ],
+   "basis": "Definition of validity MCQ; a related validity item scored 40%, so distractors can mislead."
+  },
+  {
+   "id": "psych12a3-vre-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Investigator effect named in a clear scenario; some confusion with other bias terms."
+  },
+  {
+   "id": "psych12a3-vre-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Placebo effect named in a clear scenario with a standard distractor set."
+  },
+  {
+   "id": "psych12a3-vre-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Identify systematic error from a consistent offset; one-step reasoning."
+  },
+  {
+   "id": "psych12a3-vre-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Repeatability recognised from consistent repeated results; repeatability terminology is often confused."
+  },
+  {
+   "id": "psych12a3-vre-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2021-e2-3d"
+   ],
+   "basis": "Two-mark distinction of internal and external validity; related validity items score 35-50%."
+  },
+  {
+   "id": "psych12a3-vre-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Four marks needing two error types with reductions; multi-part and abstract."
+  },
+  {
+   "id": "psych12a3-vre-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3d",
+    "psychology-2022-e2-3c"
+   ],
+   "basis": "Three marks combining a validity threat with a double-blind explanation."
+  },
+  {
+   "id": "psych12a3-vre-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Test-retest consistency recognised as high reliability; direct scenario."
+  },
+  {
+   "id": "psych12a3-vre-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Inter-rater reliability is a less familiar term; agreement between observers is clear."
+  },
+  {
+   "id": "psych12a3-vre-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22",
+    "psychology-2023-mc-q30"
+   ],
+   "basis": "Reliable-but-not-valid trap; students often equate consistency with validity."
+  },
+  {
+   "id": "psych12a3-vre-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Demand characteristics recognised from a clear scenario."
+  },
+  {
+   "id": "psych12a3-vre-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q27"
+   ],
+   "basis": "Random error inferred from unpatterned variation in reaction times; needs interpretation of spread."
+  },
+  {
+   "id": "psych12a3-vre-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Reliability increase via more items; a plausible distractor (larger group) competes."
+  },
+  {
+   "id": "psych12a3-vre-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e"
+   ],
+   "basis": "External validity identified from a lab-to-home generalisation scenario."
+  },
+  {
+   "id": "psych12a3-vre-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Systematic error from a constant offset; option D is a tempting trap."
+  },
+  {
+   "id": "psych12a3-vre-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q34"
+   ],
+   "basis": "Outlier definition is direct; a related standard deviation item scored 46%."
+  },
+  {
+   "id": "psych12a3-vre-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Order effect recognised in a within-subjects design; counterbalancing item scored 45%."
+  },
+  {
+   "id": "psych12a3-vre-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Investigator effect reduced by an independent assessor; control-method choice is a known trap."
+  },
+  {
+   "id": "psych12a3-vre-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q37"
+   ],
+   "basis": "Non-random allocation confounding recognised; an uncontrolled-variable item scored 13%."
+  },
+  {
+   "id": "psych12a3-vre-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22",
+    "psychology-2023-mc-q30"
+   ],
+   "basis": "Conceptual relationship between reliability and validity; four similar-sounding statements."
+  },
+  {
+   "id": "psych12a3-vre-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Accuracy checked against a criterion device; concept of comparison to a gold standard."
+  },
+  {
+   "id": "psych12a3-vre-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Social desirability bias named from a clear survey scenario."
+  },
+  {
+   "id": "psych12a3-vre-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q9"
+   ],
+   "basis": "Pilot study purpose is standard; distractors are clearly wrong."
+  },
+  {
+   "id": "psych12a3-vre-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6e"
+   ],
+   "basis": "Standardising procedures to control extraneous variables; some students confuse with other controls."
+  },
+  {
+   "id": "psych12a3-vre-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q30"
+   ],
+   "basis": "One-way mirror reduces reactivity; threat identification requires linking procedure to validity type."
+  },
+  {
+   "id": "psych12a3-vre-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Two-mark definition of reliability; requires consistency across repeated testing."
+  },
+  {
+   "id": "psych12a3-vre-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6e",
+    "psychology-2022-e2-3c"
+   ],
+   "basis": "One-mark definition of a confounding variable; short but needs systematic covariation."
+  },
+  {
+   "id": "psych12a3-vre-29",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e"
+   ],
+   "basis": "One-mark term for generalisability; direct recall."
+  },
+  {
+   "id": "psych12a3-vre-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3d"
+   ],
+   "basis": "Three-mark explanation of a pilot study's reliability benefit; multi-step reasoning."
+  },
+  {
+   "id": "psych12a3-vre-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3d"
+   ],
+   "basis": "Two-mark explanation of standardisation and repeatability; reasoning is familiar but needs linking."
+  },
+  {
+   "id": "psych12a3-vre-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Four marks combining a mean calculation with error type and precision; multi-step."
+  },
+  {
+   "id": "psych12a3-vre-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Three-mark link between confusing wording, reliability and validity; abstract application."
+  },
+  {
+   "id": "psych12a3-vre-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Two-mark accuracy versus precision; a commonly confused pair."
+  },
+  {
+   "id": "vce-psych12-vr-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Systematic error and accuracy from a constant offset; option A is a tempting trap."
+  },
+  {
+   "id": "vce-psych12-challenge-1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Piaget stage comparison with a conservation example; no close pack analogue."
+  },
+  {
+   "id": "vce-psych12-challenge-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Milgram withdrawal-rights breach recognised; ethics items are mixed in the pack."
+  },
+  {
+   "id": "vce-psych12-challenge-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Erikson integrity versus despair recall; no pack analogue."
+  },
+  {
+   "id": "vce-psych12-challenge-4",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark cognitive dissonance explanation; no pack analogue."
+  },
+  {
+   "id": "vce-psych12-challenge-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q23"
+   ],
+   "basis": "Confirmation bias from selective attention; judging evidence from limited cases scored 42%."
+  },
+  {
+   "id": "vce-psych12-challenge-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gestalt closure recall; no pack analogue."
+  },
+  {
+   "id": "vce-psych12-challenge-7",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Harlow contact-comfort finding recall; no pack analogue."
+  },
+  {
+   "id": "vce-psych12-challenge-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark biopsychosocial application to risky driving; no pack analogue."
+  },
+  {
+   "id": "vce-psych12-challenge-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q27"
+   ],
+   "basis": "Choosing MRI for structural detail; technique selection is comparable to a neuroimaging MCQ."
+  },
+  {
+   "id": "vce-psych12-challenge-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25"
+   ],
+   "basis": "Counterbalancing as the fix for order effects; a related item scored 45%."
+  }
+ ]
+}

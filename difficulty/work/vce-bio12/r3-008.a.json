@@ -1,0 +1,541 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-wb-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Three-part hormonal explanation; students often omit osmoreceptors or the ADH mechanism."
+  },
+  {
+   "id": "bio12a2-wb-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Needs a specific renal feature plus a linked osmosis explanation; the explanation is usually weak."
+  },
+  {
+   "id": "bio12a2-wb-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2c"
+   ],
+   "basis": "Two-step causal explanation linking sweat, ADH and concentration; many restate the observation."
+  },
+  {
+   "id": "bio12a2-wb-9",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12",
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Recall of a nephron location; common confusion with the loop of Henle and collecting duct."
+  },
+  {
+   "id": "bio12a2-wb-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q21"
+   ],
+   "basis": "Sequence ordering of four structures; the distractors differ only in the order of two steps."
+  },
+  {
+   "id": "bio12a2-wb-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Multi-step countercurrent reasoning; the correct option is clear but the mechanism is abstract."
+  },
+  {
+   "id": "bio12a2-wb-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Requires counting dissociated ions for NaCl before comparing; calculation-based MCQ with plausible distractors."
+  },
+  {
+   "id": "bio12a2-wb-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Negative feedback sequence; distractors contain reversed steps that are easy to mis-sequence."
+  },
+  {
+   "id": "bio12a2-wb-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Osmoregulation in a freshwater organism; the correct option needs the osmotic direction reasoned out."
+  },
+  {
+   "id": "bio12a2-wb-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Clinical link of ADH to dilute urine; the cause is recallable but the distractors are plausible."
+  },
+  {
+   "id": "bio12a2-wb-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Percentage calculation from two values; several distractors arise from order-of-magnitude slips."
+  },
+  {
+   "id": "bio12a2-wb-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recall of microvilli function; a standard surface-area concept with one clearly correct option."
+  },
+  {
+   "id": "bio12a2-wb-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recall that plasma proteins are retained; the distractors are small solutes known to be filtered."
+  },
+  {
+   "id": "bio12a2-wb-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires recall of a specific osmolarity ratio; no matching statistic in the pack."
+  },
+  {
+   "id": "bio12a2-wb-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Reasoning about water loss versus solute loss; a common misconception in the distractors."
+  },
+  {
+   "id": "bio12a2-wb-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "One-mark recall of the reabsorption region; the proximal tubule is recallable but the percentage is not."
+  },
+  {
+   "id": "bio12a2-wb-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2c"
+   ],
+   "basis": "Two-mark mechanism of hydrostatic pressure in filtration; students tend to describe the outcome, not the cause."
+  },
+  {
+   "id": "bio12a2-wb-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2c",
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Adaptation of a specific limb; the permeability asymmetry is frequently confused with the ascending limb."
+  },
+  {
+   "id": "bio12a2-wb-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Three-mark explanation of diffusion across a dialysis membrane; the gradient reasoning is often incomplete."
+  },
+  {
+   "id": "bio12a2-wb-25",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q10a"
+   ],
+   "basis": "Name-two-items recall; sweat, breath and faeces are familiar routes."
+  },
+  {
+   "id": "bio12a2-wb-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition of a technical term; no close statistic in the pack."
+  },
+  {
+   "id": "bio12a2-wb-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2b"
+   ],
+   "basis": "Two-mark role of a homeostatic response; students recall thirst but often omit the restorative link."
+  },
+  {
+   "id": "vce-bio12-wb-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Hormone response after dehydration; the correct option is the physiologically expected one."
+  },
+  {
+   "id": "bio12a2-mal-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Recall of autoimmune destruction of beta cells; a common, well-taught fact."
+  },
+  {
+   "id": "bio12a2-mal-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Insulin resistance versus deficiency; the single-allele distractor is easy to exclude."
+  },
+  {
+   "id": "bio12a2-mal-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q24"
+   ],
+   "basis": "Two-person data interpretation; students must relate both glucose and insulin to two diabetes types."
+  },
+  {
+   "id": "bio12a2-mal-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Recall of hyperthyroid symptoms; the feeling-hot option is the distinguishing cue."
+  },
+  {
+   "id": "bio12a2-mal-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Explains glucose spill-over through carrier saturation; a conceptual link not usually taught explicitly."
+  },
+  {
+   "id": "bio12a2-mal-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6b"
+   ],
+   "basis": "Three-mark comparison of two diseases; students often give only one management method."
+  },
+  {
+   "id": "bio12a2-mal-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6b"
+   ],
+   "basis": "Predict urine volume and concentration for central DI plus one symptom; most students get volume right."
+  },
+  {
+   "id": "bio12a2-mal-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Negative-feedback explanation of goitre; students frequently reverse the direction of TSH change."
+  },
+  {
+   "id": "bio12a2-mal-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Correct glucagon response to hypoglycaemia; the other options are clearly wrong, so elimination helps."
+  },
+  {
+   "id": "bio12a2-mal-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q19"
+   ],
+   "basis": "Exercise-related glucose uptake without full insulin response; the correct answer needs a conceptual leap."
+  },
+  {
+   "id": "bio12a2-mal-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Recall that iodine is part of thyroxine; a direct fact with one clearly correct option."
+  },
+  {
+   "id": "bio12a2-mal-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Discriminating DI from DM using urine and blood results; the correct option needs both signs."
+  },
+  {
+   "id": "bio12a2-mal-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q19"
+   ],
+   "basis": "Multi-step link from insulin deficiency to fat breakdown to acidic ketones."
+  },
+  {
+   "id": "bio12a2-mal-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Set-point concept during fever; the distractors describe real responses that are wrong for this context."
+  },
+  {
+   "id": "bio12a2-mal-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Diffusion down a gradient across dialysis membrane; the correct option is the only passive one."
+  },
+  {
+   "id": "bio12a2-mal-16",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Percentage decrease calculation from two values; a standard calculation with a clear answer."
+  },
+  {
+   "id": "bio12a2-mal-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Osmotic explanation of polyuria from glucose in filtrate; requires chaining two concepts."
+  },
+  {
+   "id": "bio12a2-mal-18",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Recall that kidneys excrete urea; the other options are not excretory wastes."
+  },
+  {
+   "id": "bio12a2-mal-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Three-mark explanation of insulin pump benefits; students often describe the device but not the mechanism."
+  },
+  {
+   "id": "bio12a2-mal-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Three-mark sequence of normal response and failure in type 1; both parts need precise detail."
+  },
+  {
+   "id": "bio12a2-mal-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four-mark explanation covering wastes and water and ion balance; a broad, multi-part answer."
+  },
+  {
+   "id": "bio12a2-mal-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2b"
+   ],
+   "basis": "Two-mark mechanism of an ADH analogue; the answer must link to permeability and reabsorption."
+  },
+  {
+   "id": "bio12a2-mal-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four-mark explanation linking enzyme denaturation and failed cooling; multi-step and abstract."
+  },
+  {
+   "id": "bio12a2-mal-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Two negative-feedback responses in one question; students often mis-explain the second direction."
+  },
+  {
+   "id": "bio12a2-mal-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Three-mark causal chain from insulin resistance to beta cell exhaustion; few students link the stages."
+  },
+  {
+   "id": "bio12a2-mal-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Three-mark explanation of brain energy needs; the link from glucose to ATP is often incomplete."
+  },
+  {
+   "id": "vce-bio12-mh-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Reasoning about why negative feedback fails with autoantibodies; a conceptual question with plausible distractors."
+  },
+  {
+   "id": "bio12a2-gen-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Definition of genome; a direct recall with one clearly correct option."
+  },
+  {
+   "id": "bio12a2-gen-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Definition of allele; the locus and chromosome-pair distractors are commonly confused."
+  },
+  {
+   "id": "bio12a2-gen-3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of specific genome numbers and coding fraction; no matching statistic in the pack."
+  },
+  {
+   "id": "bio12a2-gen-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Genotype terminology for one copy each of two alleles; homozygous and heterozygous are often confused."
+  },
+  {
+   "id": "bio12a2-gen-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Allele difference as nucleotide sequence; the other options are clearly unrelated."
+  },
+  {
+   "id": "bio12a2-gen-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Three-mark distinction of three related terms; students often merge genome and gene."
+  },
+  {
+   "id": "bio12a2-gen-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Two-mark comparison of prokaryote and eukaryote genome organisation; structural recall with comparison."
+  },
+  {
+   "id": "bio12a2-gen-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6cii"
+   ],
+   "basis": "Two-mark link from allele difference to phenotype via protein; the mechanism is often asserted without linking."
+  },
+  {
+   "id": "bio12a2-gen-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Haploid chromosome number of a gamete; the 46 distractor is the common error."
+  },
+  {
+   "id": "bio12a2-gen-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Definition of homologous pair; the sex-chromosome distractor is a common misconception."
+  }
+ ]
+}

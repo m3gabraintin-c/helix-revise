@@ -1,0 +1,811 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-3-4-17",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "mcq",
+   "prompt": "The line y = mx does not intersect the parabola y = x² + 1 when",
+   "options": [
+    "m < −2 or m > 2",
+    "−4 < m < 4",
+    "−2 < m < 2",
+    "m = ±2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-18",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "mcq",
+   "prompt": "The general solution of the system x + y = 4, 2x + 2y = 8 can be written, for t ∈ R, as",
+   "options": [
+    "x = t, y = t − 4",
+    "x = t, y = t + 4",
+    "x = t, y = 8 − 2t",
+    "x = t, y = 4 − t"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-19",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "mcq",
+   "prompt": "The horizontal line y = k meets the graph of y = x² − 4x + 3 at exactly one point when k equals",
+   "options": [
+    "−1",
+    "3",
+    "1",
+    "−4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-20",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "written",
+   "prompt": "The parabola y = ax² + bx + c passes through (0, 3), (1, 4) and (2, 9). Find a, b and c.",
+   "model_answer": "a = 2, b = −1, c = 3, so y = 2x² − x + 3.",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-21",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "mcq",
+   "prompt": "The system x + y + z = 1, x + 2y + z = 2, 2x + 3y + 2z = k has infinitely many solutions when k equals",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-22",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "mcq",
+   "prompt": "A Melbourne café sold 30 drinks: coffees at $5 each and teas at $4 each, taking $138 in total. How many coffees were sold?",
+   "options": [
+    "12",
+    "24",
+    "18",
+    "15"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-23",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "mcq",
+   "prompt": "When p = 2, the solution set of the system px + 4y = 8, x + py = 4 can be written, for t ∈ R, as",
+   "options": [
+    "x = t, y = 4 − 2t",
+    "x = 2t − 4, y = t",
+    "x = 4 + 2t, y = t",
+    "x = 4 − 2t, y = t"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-24",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "written",
+   "prompt": "Describe geometrically what it means for a system of two linear equations in x and y to have no solution, and state the condition on the coefficients.",
+   "model_answer": "The lines are parallel and distinct: they have the same gradient (the determinant of the coefficient matrix is 0) but are not multiples of each other.",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-25",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "written",
+   "prompt": "For which values of a does the system (a + 1)x + 2y = 3, 3x + ay = 4 have no solution? State when it has a unique solution.",
+   "model_answer": "No solution when a = 2 or a = −3; a unique solution for all other a.",
+   "marks": 1
+  },
+  {
+   "id": "methods-3-4-c1",
+   "topic": "Algebra of functions",
+   "subtopic": "Simultaneous equations with parameters",
+   "type": "mcq",
+   "prompt": "For which value of \\(k\\) does the system \\(kx + 2y = 3\\), \\(8x + ky = 6\\) have no solution?",
+   "options": [
+    "\\(k = 4\\)",
+    "\\(k = \\pm 4\\)",
+    "\\(k = -4\\)",
+    "\\(k = 0\\)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-1",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "Which expression defines f′(x) from first principles?",
+   "options": [
+    "lim(h→0) [f(x + h) − f(x)]/h",
+    "lim(h→0) [f(x + h) − f(x)]",
+    "lim(h→0) [f(x) − f(x + h)]/h",
+    "lim(h→0) [f(x + h) + f(x)]/h"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-2",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "For f(x) = x², the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:",
+   "options": [
+    "2x",
+    "2x + h",
+    "2x + h²",
+    "x + h"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-3",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "For f(x) = 3x² − 5x, the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:",
+   "options": [
+    "6x − 5",
+    "6x + 3h",
+    "6x + 3h − 5",
+    "3x + 6h − 5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-4",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "Evaluate lim(h→0) [(2 + h)³ − 8]/h.",
+   "options": [
+    "8",
+    "6",
+    "0",
+    "12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-5",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "For f(x) = 1/x, the difference quotient [f(x + h) − f(x)]/h simplifies (for h ≠ 0) to:",
+   "options": [
+    "−1/(x(x + h))",
+    "1/(x(x + h))",
+    "−1/x²",
+    "−h/(x(x + h))"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-6",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "The average rate of change of f(x) = x³ over the interval [1, 3] is:",
+   "options": [
+    "26",
+    "13",
+    "12",
+    "14"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-7",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "For f(x) = |x − 2|, which statement is true at x = 2?",
+   "options": [
+    "f is differentiable at x = 2 with f′(2) = 0",
+    "f is not continuous at x = 2",
+    "f is continuous but not differentiable at x = 2",
+    "f′(2) = 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-8",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "If f(x) = 4x^(3/2), then f′(x) equals:",
+   "options": [
+    "6x^(3/2)",
+    "(8/5)x^(5/2)",
+    "4√x",
+    "6√x"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-9",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "If y = 2/x³, then dy/dx equals:",
+   "options": [
+    "−6/x⁴",
+    "−6/x²",
+    "6/x⁴",
+    "−2/x⁴"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-10",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "If y = (x³ − 4x)/(2x) for x ≠ 0, then dy/dx equals:",
+   "options": [
+    "(3x² − 4)/2",
+    "x",
+    "x − 2",
+    "3x² − 4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-11",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "If f(x) = 5x⁴ − 2x + 7, then f′(−1) equals:",
+   "options": [
+    "−18",
+    "22",
+    "−22",
+    "18"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-12",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "The gradient of y = x³ − 3x is zero when:",
+   "options": [
+    "x = 0 and x = ±√3",
+    "x = ±3",
+    "x = 1 only",
+    "x = ±1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-13",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "f(x) = x² for x < 1 and f(x) = ax + b for x ≥ 1. For f to be differentiable at x = 1, the values of a and b are:",
+   "options": [
+    "a = 2, b = −1",
+    "a = 1, b = 0",
+    "a = 2, b = 1",
+    "a = −1, b = 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-14",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "For f(x) = x^(1/3), which statement about x = 0 is correct?",
+   "options": [
+    "f′(0) = 0",
+    "f is continuous at x = 0 but f′(0) does not exist",
+    "f′(0) = 1/3",
+    "f is not defined at x = 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-15",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "Evaluate lim(h→0) [√(9 + h) − 3]/h.",
+   "options": [
+    "1/3",
+    "3",
+    "1/6",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-16",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "Evaluate lim(h→0) [sin(π/3 + h) − sin(π/3)]/h.",
+   "options": [
+    "√3/2",
+    "−1/2",
+    "0",
+    "1/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-17",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "Which of the following functions is NOT differentiable for all real x?",
+   "options": [
+    "f(x) = |x + 1|",
+    "f(x) = x² + 1",
+    "f(x) = e^x",
+    "f(x) = sin(x)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-18",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "For f(x) = x², at what value of x does the instantaneous rate of change equal the average rate of change over [1, 3]?",
+   "options": [
+    "x = 4",
+    "x = 2",
+    "x = 1",
+    "x = 2.5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-19",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "written",
+   "prompt": "Use first principles to find the derivative of f(x) = x² + 4x.",
+   "model_answer": "[f(x + h) − f(x)]/h = [(x + h)² + 4(x + h) − x² − 4x]/h = (2xh + h² + 4h)/h = 2x + h + 4. As h → 0, f′(x) = 2x + 4.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-20",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "written",
+   "prompt": "Use first principles to show that the derivative of f(x) = x³ is 3x².",
+   "model_answer": "(x + h)³ − x³ = 3x²h + 3xh² + h³. Dividing by h gives 3x² + 3xh + h², and as h → 0 this tends to 3x².",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-21",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "written",
+   "prompt": "State the values of x at which f(x) = |x² − 4| is not differentiable, and explain why.",
+   "model_answer": "x = −2 and x = 2. At these points x² − 4 changes sign, so the graph reflects upward and forms sharp corners where the left and right gradients differ (−4 and 4 at x = 2, for example).",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-22",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "written",
+   "prompt": "If f(x) = x² + kx and f′(3) = 10, find k.",
+   "model_answer": "f′(x) = 2x + k, so f′(3) = 6 + k = 10, giving k = 4.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-23",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "written",
+   "prompt": "f(x) = ax² for x ≤ 2 and f(x) = 8x − b for x > 2. Find a and b so that f is differentiable at x = 2.",
+   "model_answer": "Gradients match: 2a(2) = 8, so a = 2. Continuity: a(2)² = 16 − b, so 8 = 16 − b and b = 8.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-24",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "written",
+   "prompt": "Find the coordinates of the points on y = x³ − 6x² + 9x + 1 where the gradient is zero.",
+   "model_answer": "dy/dx = 3x² − 12x + 9 = 3(x − 1)(x − 3) = 0, so x = 1 or 3. y(1) = 5 and y(3) = 1, giving (1, 5) and (3, 1).",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-25",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "written",
+   "prompt": "For f(x) = √x, find the average rate of change over [4, 9] and the instantaneous rate of change at x = 4.",
+   "model_answer": "Average rate = (3 − 2)/(9 − 4) = 1/5. f′(x) = 1/(2√x), so f′(4) = 1/4.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-1-c1",
+   "topic": "Differentiation",
+   "subtopic": "First principles and differentiability",
+   "type": "mcq",
+   "prompt": "Where is \\(f(x) = |x^2 - 4|\\) not differentiable?",
+   "options": [
+    "At \\(x = 0\\) only",
+    "At \\(x = -2\\) and \\(x = 2\\)",
+    "At \\(x = -2\\), \\(0\\) and \\(2\\)",
+    "It is differentiable everywhere"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-1",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "If y = (2x + 1)⁵, then dy/dx equals:",
+   "options": [
+    "10(2x + 1)⁴",
+    "5(2x + 1)⁴",
+    "10(2x + 1)⁵",
+    "2(2x + 1)⁴"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-2",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "If y = √(x² + 1), then dy/dx equals:",
+   "options": [
+    "1/(2√(x² + 1))",
+    "x/√(x² + 1)",
+    "2x/√(x² + 1)",
+    "x√(x² + 1)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-3",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "If y = 1/(3x − 2)², then dy/dx equals:",
+   "options": [
+    "−2/(3x − 2)³",
+    "6/(3x − 2)³",
+    "−6/(3x − 2)³",
+    "−6/(3x − 2)²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-4",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "The derivative of x²(x − 1)³ is:",
+   "options": [
+    "6x(x − 1)²",
+    "2x(x − 1)³ + 3x(x − 1)²",
+    "2x(x − 1)³ − 3x²(x − 1)²",
+    "2x(x − 1)³ + 3x²(x − 1)²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-5",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "The derivative of x/(x + 1) is:",
+   "options": [
+    "1/(x + 1)²",
+    "−1/(x + 1)²",
+    "(2x + 1)/(x + 1)²",
+    "x/(x + 1)²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-6",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "The derivative of (2x − 1)/(x + 3) is:",
+   "options": [
+    "−7/(x + 3)²",
+    "7/(x + 3)²",
+    "5/(x + 3)²",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-7",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "f(x) = g(x)h(x), where g(2) = 3, g′(2) = −1, h(2) = 4 and h′(2) = 5. Then f′(2) equals:",
+   "options": [
+    "−5",
+    "−19",
+    "11",
+    "12"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-8",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "f(x) = g(x²) and g′(4) = 3. Then f′(2) equals:",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-9",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "If y = u³ and u = 2x² − 1, then dy/dx at x = 1 equals:",
+   "options": [
+    "12",
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-10",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "For y = u/v, where u and v are functions of x, the quotient rule states dy/dx =",
+   "options": [
+    "(u·v′ − v·u′)/v²",
+    "(v·u′ − u·v′)/v²",
+    "(v·u′ + u·v′)/v²",
+    "u′/v′"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-11",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "The derivative of x√(x + 1) simplifies to:",
+   "options": [
+    "1/(2√(x + 1))",
+    "(3x + 2)/√(x + 1)",
+    "(3x + 2)/(2√(x + 1))",
+    "(x + 2)/(2√(x + 1))"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-12",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "If f(x) = (x² − 3)⁴, then f′(2) equals:",
+   "options": [
+    "4",
+    "32",
+    "8",
+    "16"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-13",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "f(x) = g(x)/h(x), where g(1) = 2, g′(1) = 3, h(1) = 1 and h′(1) = 4. Then f′(1) equals:",
+   "options": [
+    "−5",
+    "5",
+    "11",
+    "3/4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-14",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "The derivative of (x² + 1)/x is:",
+   "options": [
+    "(x² + 1)/x²",
+    "(x² − 1)/x²",
+    "2x",
+    "(1 − x²)/x²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-15",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "If y = (3x + 2)^(−1/2), then dy/dx equals:",
+   "options": [
+    "−(1/2)(3x + 2)^(−3/2)",
+    "(3/2)(3x + 2)^(−3/2)",
+    "−(3/2)(3x + 2)^(−3/2)",
+    "−(3/2)(3x + 2)^(−1/2)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-16",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "f(x) = [g(x)]³, where g(0) = 2 and g′(0) = −1. Then f′(0) equals:",
+   "options": [
+    "12",
+    "−3",
+    "−6",
+    "−12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-17",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "Which function requires both the product rule and the chain rule to differentiate?",
+   "options": [
+    "y = x(2x − 1)⁴",
+    "y = (2x − 1)⁴",
+    "y = x² + (2x − 1)",
+    "y = (x + 1)/(x − 1)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-18",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "mcq",
+   "prompt": "The derivative of (x + 1)²(x − 2) is:",
+   "options": [
+    "2(x + 1)",
+    "3(x² − 1)",
+    "3x² + 3",
+    "3x² − 4x"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-19",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "written",
+   "prompt": "Differentiate y = (x² − 5x)⁶.",
+   "model_answer": "dy/dx = 6(x² − 5x)⁵(2x − 5).",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-20",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "written",
+   "prompt": "Differentiate y = x³/(x − 2), giving your answer in factorised form.",
+   "model_answer": "dy/dx = [3x²(x − 2) − x³]/(x − 2)² = (2x³ − 6x²)/(x − 2)² = 2x²(x − 3)/(x − 2)².",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-21",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "written",
+   "prompt": "Find the values of x for which the gradient of y = x/(x² + 1) is zero.",
+   "model_answer": "dy/dx = [(x² + 1) − 2x²]/(x² + 1)² = (1 − x²)/(x² + 1)². This is zero when x = ±1.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-22",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "written",
+   "prompt": "For f(x) = x²√(4 − x), x < 4, find f′(x) and the values of x where f′(x) = 0.",
+   "model_answer": "f′(x) = 2x√(4 − x) − x²/(2√(4 − x)) = x(16 − 5x)/(2√(4 − x)). f′(x) = 0 when x = 0 or x = 16/5.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-23",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "written",
+   "prompt": "h(x) = f(g(x)), where g(1) = 3, g′(1) = 5 and f′(3) = −2. Find h′(1).",
+   "model_answer": "h′(1) = f′(g(1)) × g′(1) = f′(3) × 5 = −2 × 5 = −10.",
+   "marks": 1
+  },
+  {
+   "id": "methods-4-2-24",
+   "topic": "Differentiation",
+   "subtopic": "Chain, product and quotient rules",
+   "type": "written",
+   "prompt": "Use the chain rule to show that the derivative of 1/g(x) is −g′(x)/[g(x)]².",
+   "model_answer": "Write 1/g(x) = [g(x)]^(−1). By the chain rule, the derivative is −1 × [g(x)]^(−2) × g′(x) = −g′(x)/[g(x)]².",
+   "marks": 1
+  }
+ ]
+}

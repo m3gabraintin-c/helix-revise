@@ -1,0 +1,1189 @@
+{
+ "batch": "difficulty/batches/general/r3-002.json",
+ "items": [
+  {
+   "id": "general-2-1-17",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Picking two numerical variables for a scatterplot is easy recognition; distractors are mostly categorical pairs, and a related variable-type item scored 79.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-1-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of what r = -1 means, with a tempting 'slope exactly -1' distractor; related regression-interpretation MCQ scored 73.",
+   "judges": {
+    "a": [
+     68,
+     "low"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-1-19",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-3c",
+    "general-2024-e2-3d"
+   ],
+   "basis": "Written description of direction, form and strength for a given r; the same skill scored 60 and 80 in the pack, and students often mislabel strength.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-1-20",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining causation with a lurking-variable example needs more than recall; interpretation-in-context written items scored 40 and 60.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-1-21",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-1ci"
+   ],
+   "basis": "Identifying explanatory and response variables in a context is a short, familiar task; the closest item scored 90.",
+   "judges": {
+    "a": [
+     80,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-1-22",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires naming three specific non-causal explanations (common response, confounding, coincidence); no matching pack statistic.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-1-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why r is unsuitable for a curved form needs a conceptual reason; a form-description item scored 60.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3c",
+    "general-2024-e2-3d"
+   ],
+   "basis": "Judge B's medium confidence is right, but its cited item (MCQ slope reading, 73%) is a weak match. Judge A's low is wrong because verified written association-description items exist (2023 e2-3c at 60%, 2024 e2-3d at 80%). r=1 recognition is easy; the written link to positive slope is what costs marks, so 65 sits between the two judges.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-2-1-25",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Commenting that r = 0.05 does not rule out a non-linear relationship is a conceptual judgement; related form-description item scored 60.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-1-c1",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ interpreting a correlation without causal overreach; the causal and r-squared distractors are plausible and regression-interpretation MCQs scored 48 and 73.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1d",
+    "general-2024-e1-8"
+   ],
+   "basis": "One-step slope calculation b = r x sy / sx with a tempting inverted-ratio distractor; the regression equation item scored 50.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Single-step intercept a = ybar - b x xbar; the common sign and product errors are visible in the options; a regression-use MCQ scored 73.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core recall that least squares minimises the sum of squared residuals; no matching pack statistic.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that the line passes through the mean point; the median distractor is tempting but no matching pack statistic.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-5",
+   "p": 79,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Sign interpretation of a slope in context as an MCQ; the closest slope-interpretation MCQ scored 73 and this is a simpler equation.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-6",
+   "p": 79,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substituting x = 6 into a linear model and computing the result; the closest regression-prediction MCQ scored 73, and this is one step.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3d"
+   ],
+   "basis": "MCQ intercept meaning with a tempting slope-as-growth distractor; the written intercept-interpretation item scored 40.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-8",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Recalling the term for prediction within the data range is vocabulary-level; a related extrapolation item scored 40 in written form.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-9",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f",
+    "general-2024-e2-3h"
+   ],
+   "basis": "Classifying a 90-year-old prediction as extrapolation and unreliable is clear in the options; a related decide-extrapolation item scored 50.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-10",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Direct substitution into y = 3.4 + 1.2x; the closest regression-prediction MCQ scored 73 and the distractors are arithmetic traps.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-11",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Matching the sign of the slope to a negative r among four equations; the sign rule is the key step, and a related slope MCQ scored 73.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-12",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1d",
+    "general-2024-e1-8"
+   ],
+   "basis": "Slope from r and standard deviations with a sign and inverted-ratio trap; the summary-statistic regression item scored 50.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-13",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1d"
+   ],
+   "basis": "Two-step calculation of slope then intercept from summary statistics with several plausible distractors; the related regression-equation item scored 50.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-14",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1ci"
+   ],
+   "basis": "Identifying the response variable in a regression equation in context is short; the related variable-role item scored 90.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-15",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3e"
+   ],
+   "basis": "Units of a slope as dollars per kWh needs unit reasoning; a related slope-in-context written item scored 60.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-16",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that residuals of a least squares line sum to zero; the other options are clearly false for most students. No matching pack statistic.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-17",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitution into a linear model with a negative slope; closest regression-prediction MCQ scored 73 and the distractors include the sign and 209 traps.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     76,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-18",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f",
+    "general-2024-e2-3h"
+   ],
+   "basis": "Recognising that out-of-range predictions can be unrealistic; the plausible café-loss distractor and the extrapolation items scored 50 and 40.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-19",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1d"
+   ],
+   "basis": "Writing a regression equation from summary statistics in written form; the closest item (regression equation, written) scored 50.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-20",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-3e"
+   ],
+   "basis": "Interpreting a slope in context for a written answer; the closest item scored 60, and students often omit the 'on average' or units.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-21",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-3d"
+   ],
+   "basis": "Interpreting a negative intercept and judging whether it is meaningful; the closest intercept-interpretation item scored 40.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     35,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-22",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Explaining why extrapolation is less reliable is a conceptual explanation; the related extrapolation item scored 40.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f",
+    "general-2023-e2-3d",
+    "general-2024-e2-3e"
+   ],
+   "basis": "Both judges called this low, but verified written regression-interpretation items exist (extrapolation 40%, intercept 40%, slope 60%). Those are same area and skill type, so medium applies. The item needs an abstract residual-minimisation argument, which is harder than those items, so 35 (Judge A) is the better estimate over Judge B's 20.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     20,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "general-2-2-24",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-3e"
+   ],
+   "basis": "Substitution to predict a value plus classifying interpolation; the closest prediction item scored 80 and the extra interpolation step lowers it.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of 'least squares' that must mention squared residuals; partial answers are common. No matching pack statistic.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-2-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1d"
+   ],
+   "basis": "Equation of the least squares line from r and means and standard deviations; the closest written regression-equation item scored 50.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-1",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f",
+    "general-2024-e2-3gi"
+   ],
+   "basis": "Recall of residual as actual minus predicted; the reversed-sign distractor is the main trap. Related residual calculation item scored 50 in written form.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-2",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "One-step residual 50 - 54 with a sign distractor; the related residual calculation item scored 50.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Residual needs prediction then subtraction with a sign trap; the related residual calculation item scored 50.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gi"
+   ],
+   "basis": "Interpreting the sign of a residual as above the line and an underestimate; a related residual-to-scatterplot item scored 50.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3b",
+    "general-2024-e2-1e"
+   ],
+   "basis": "One-step r-squared conversion from r = 0.9 to 81%; the r-squared reading and interpretation items scored 70 and 50.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Choosing the correct direction of 'explained by' for r-squared; the reversed option is a well-known trap. Related r-squared interpretation item scored 50.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-7",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3b",
+    "general-2024-e2-1e"
+   ],
+   "basis": "Recovering r from r-squared needs the square root and the sign from the slope; the r-squared reading item scored 70.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-8",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Random residuals indicate a linear model is appropriate; the related residual-pattern item scored 40 but the MCQ options are direct.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-9",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "A clear U-shaped residual pattern signals non-linearity; the distractors are easy to reject, though the related residual-pattern item scored 40.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-10",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that a residual plot has residuals against the explanatory variable; the related residual-plot item scored 40 in written form.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-11",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Two-step: r-squared then complement to 64%; the 60% and 40% distractors catch slips. Related r-squared item scored 50.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-12",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3b",
+    "general-2024-e2-1e"
+   ],
+   "basis": "Squaring -0.85 to get 72.3% with a sign trap and 85% distractor; the r-squared reading item scored 70.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-13",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Requires four residual calculations to find the largest magnitude; the related residual calculation item scored 50.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-14",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising that r-squared cannot be negative is a conceptual check with simple options. No matching pack statistic.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-15",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires knowing r-squared is unchanged when regressing in the other direction; the reciprocal and squared distractors are plausible. No matching pack statistic.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-16",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Zero residual means the point lies on the line; a direct conceptual link to the related residual-to-scatterplot item (scored 50).",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-17",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "One-step residual 1180 - 1240 in a wage context with a sign trap; the related residual item scored 50.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires root of r-squared then a strength category, and the 'moderate' distractor is plausible; the strength-description item scored 80.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-19",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Written residual calculation (predicted 19, residual +2) plus sign interpretation; the closest predict-and-residual item scored 50 out of 2 marks.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-20",
+   "p": 49,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Interpreting r-squared in context for a written answer, with the response direction easy to reverse; the closest item scored 50.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     48,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3b",
+    "general-2023-e2-3c"
+   ],
+   "basis": "Finding r = -0.75 from r-squared with the sign from the negative slope, then describing strength; the r-squared reading item scored 70.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-22",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-3gii"
+   ],
+   "basis": "Describing the residual plot for a linear model and for a curved pattern in writing; the closest residual-pattern item scored 40.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-23",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3gi"
+   ],
+   "basis": "Interpreting a positive residual in a house-price context as an underestimate; a related residual-interpretation item scored 50.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "general-2-3-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3b",
+    "general-2024-e2-1e"
+   ],
+   "basis": "Squaring r = 0.6 to get 36% and then the 64% remainder; the r-squared reading item scored 70, and the 'other factors' wording adds some demand.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

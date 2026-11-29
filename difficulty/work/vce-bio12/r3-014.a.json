@@ -1,0 +1,543 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-adapt-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Recall of a structure-function link for a common feature, similar to identifying a function from a description; distractors are fairly clearly wrong."
+  },
+  {
+   "id": "bio12a3-adapt-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Function of a structure in a described scenario; the water-saving idea needs a short reasoning step."
+  },
+  {
+   "id": "bio12a3-adapt-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Pneumatophore function needs recall; anchoring is a plausible distractor."
+  },
+  {
+   "id": "bio12a3-adapt-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Classifying a nomadic movement by type requires the term distinction; weak analogue."
+  },
+  {
+   "id": "bio12a3-adapt-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Beak shape linked to seed diet is a direct structure-function application."
+  },
+  {
+   "id": "bio12a3-adapt-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Picking a physiological example from a short list is a classification with clear distractors."
+  },
+  {
+   "id": "bio12a3-adapt-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Salt-gland function for seabirds is familiar but needs the link to excess salt removal."
+  },
+  {
+   "id": "bio12a3-adapt-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Nocturnal foraging is an easy behavioural example; the classification is the main demand."
+  },
+  {
+   "id": "bio12a3-adapt-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Stomatal closure is physiological, a common confusion with behavioural responses."
+  },
+  {
+   "id": "bio12a3-adapt-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q17"
+   ],
+   "basis": "Two-step correction (misclassification of uric acid excretion) similar to spotting an incorrect statement."
+  },
+  {
+   "id": "bio12a3-adapt-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi"
+   ],
+   "basis": "Short definition plus one example; a 1-mark recall-style item carried over from a similar Units 3&4 definition."
+  },
+  {
+   "id": "bio12a3-adapt-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi"
+   ],
+   "basis": "Single-word classification of a structural feature; very direct."
+  },
+  {
+   "id": "bio12a3-adapt-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3b"
+   ],
+   "basis": "Three-mark explanation of a heat-reflection mechanism; a 2-mark explain item scored about 60 percent."
+  },
+  {
+   "id": "bio12a3-adapt-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four marks needing two physiological examples each explained; similar multi-mark explain items scored roughly 33 to 45 percent."
+  },
+  {
+   "id": "bio12a3-adapt-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b"
+   ],
+   "basis": "Latent heat mechanism is a conceptual explanation that students often state vaguely."
+  },
+  {
+   "id": "bio12a3-adapt-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Two examples with explanations for four marks; students usually give examples but explain weakly."
+  },
+  {
+   "id": "bio12a3-adapt-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2b",
+    "biology-2020-e1-q3a"
+   ],
+   "basis": "Three-mark comparison of leaf traits with light and water reasoning; similar explain items scored about 35 to 45 percent."
+  },
+  {
+   "id": "bio12a3-adapt-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi"
+   ],
+   "basis": "One physiological example (for instance salt-secreting cells) is familiar but students often name a behaviour instead."
+  },
+  {
+   "id": "vce-bio12-sa-c1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Single classification of a physiological adaptation with clearly distinct options."
+  },
+  {
+   "id": "bio12a3-aus-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Advantage of a seed-release adaptation after fire; a reasoning item at moderate demand."
+  },
+  {
+   "id": "bio12a3-aus-2",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires recall of the term epicormic shoots; no verified analogue in the pack."
+  },
+  {
+   "id": "bio12a3-aus-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Combination of several adaptations in one option set; distractors are plausible."
+  },
+  {
+   "id": "bio12a3-aus-4",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cluster roots and Proteaceae soil adaptation is specialised vocabulary with no verified analogue."
+  },
+  {
+   "id": "bio12a3-aus-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Capillary water collection is an unfamiliar mechanism needing transfer of the idea."
+  },
+  {
+   "id": "bio12a3-aus-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q8b",
+    "biology-2020-e1-q5bi"
+   ],
+   "basis": "Three named adaptations across three types; students often miss one type."
+  },
+  {
+   "id": "bio12a3-aus-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b",
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Explaining energy efficiency of hopping needs an elastic-energy idea; similar explain items scored 33 to 35 percent."
+  },
+  {
+   "id": "bio12a3-aus-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q8b"
+   ],
+   "basis": "Two features each with a short explanation; a 2-mark explain item scored about 60 percent."
+  },
+  {
+   "id": "bio12a3-aus-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Electroreception is a memorable fact but the option set is less familiar."
+  },
+  {
+   "id": "bio12a3-aus-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Salt excretion route in mangroves is specialised and distractors are plausible."
+  },
+  {
+   "id": "bio12a3-aus-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Water storage site in the frog is a recall item with fairly obvious distractors."
+  },
+  {
+   "id": "bio12a3-aus-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Advantage of dormant seed banks is a common reasoning item at moderate demand."
+  },
+  {
+   "id": "bio12a3-aus-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Cushion-plant function (heat and wind protection) needs transfer to an alpine context."
+  },
+  {
+   "id": "bio12a3-aus-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Drip tip function is a familiar rainforest idea with a near-obvious answer."
+  },
+  {
+   "id": "bio12a3-aus-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Lungfish breathing adaptation is familiar, though it needs care with option wording."
+  },
+  {
+   "id": "bio12a3-aus-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Basking as behavioural thermoregulation; students confuse it with physiological control."
+  },
+  {
+   "id": "bio12a3-aus-17",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16"
+   ],
+   "basis": "Spines as structural defence is direct recall with clear distractors."
+  },
+  {
+   "id": "bio12a3-aus-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Nodule bacteria fixing nitrogen is well taught; a common, direct item."
+  },
+  {
+   "id": "bio12a3-aus-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Migration to cool caves as avoidance of heat; needs reasoning about advantage."
+  },
+  {
+   "id": "bio12a3-aus-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7"
+   ],
+   "basis": "Surface area to volume reasoning is a two-step prediction with a plausible distractor."
+  },
+  {
+   "id": "bio12a3-aus-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3b"
+   ],
+   "basis": "One structural and one behavioural feature for koalas, two marks; typical examples are known but explanations are thin."
+  },
+  {
+   "id": "bio12a3-aus-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Three classifications in one item; errors on the nomadic and physiological cases are common."
+  },
+  {
+   "id": "bio12a3-aus-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Gliding energy saving explained over three marks; similar explain items scored about 45 percent or less."
+  },
+  {
+   "id": "bio12a3-aus-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Live birth in cold regions needs a link between maternal warmth and embryo survival; similar explain items scored about 35 percent."
+  },
+  {
+   "id": "bio12a3-aus-25",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi"
+   ],
+   "basis": "One-mark definition of ectotherm; a familiar term with a common misconception about body heat."
+  },
+  {
+   "id": "bio12a3-aus-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q8b"
+   ],
+   "basis": "Three adaptations with classification for the crocodile; the multi-part format lowers the mean."
+  },
+  {
+   "id": "bio12a3-aus-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Four features each explained for four marks; similar multi-mark explain items scored about 45 percent."
+  },
+  {
+   "id": "bio12a3-aus-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Cocoon water-loss mechanism is specific to this frog; explanation items scored about 35 percent."
+  },
+  {
+   "id": "bio12a3-aus-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Silvery hairy leaves are structural, but reflection and humid air layer add a classification step."
+  },
+  {
+   "id": "bio12a3-aus-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q15"
+   ],
+   "basis": "Large vascularised ears for heat loss is a familiar thermoregulation idea."
+  },
+  {
+   "id": "bio12a3-aus-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b"
+   ],
+   "basis": "Torpor as energy saving in winter; a two-mark explain item where students often describe without mechanism."
+  },
+  {
+   "id": "vce-bio12-au-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q24"
+   ],
+   "basis": "Fire-triggered seed release as an advantage is a moderate-demand reasoning item."
+  },
+  {
+   "id": "bio12a3-inter-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Keystone species definition has a common misconception (abundance) but no verified analogue."
+  },
+  {
+   "id": "bio12a3-inter-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Mutualism example with a clear benefit to each partner; moderate classification demand."
+  },
+  {
+   "id": "bio12a3-inter-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7"
+   ],
+   "basis": "Trophic cascade chain of effects; a multi-step prediction with plausible distractors."
+  },
+  {
+   "id": "bio12a3-inter-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Parasitism by mistletoe is a direct classification with clear distractors."
+  },
+  {
+   "id": "bio12a3-inter-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7"
+   ],
+   "basis": "Predator release leading to changes in other species; a two-step prediction."
+  },
+  {
+   "id": "bio12a3-inter-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q8b"
+   ],
+   "basis": "Three marks contrasting two competition types with two examples; students often give one correct example only."
+  },
+  {
+   "id": "bio12a3-inter-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Keystone reasoning for flying foxes needs a link to ecosystem-wide effects; similar explain items scored about 43 percent."
+  },
+  {
+   "id": "bio12a3-inter-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q7",
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Predicting population change in a food web and explaining it in two marks; prediction errors are common."
+  },
+  {
+   "id": "bio12a3-inter-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Commensalism defined by no effect on the host; a standard classification with clear distractors."
+  }
+ ]
+}

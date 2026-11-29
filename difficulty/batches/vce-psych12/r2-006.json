@@ -1,0 +1,805 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a2-mw-2",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "On the mental health continuum, a person who reports frequent positive emotions, feels they contribute to society and has a sense of purpose would most likely be described as",
+   "options": [
+    "having a dimensional deficit",
+    "languishing",
+    "flourishing",
+    "experiencing a categorical disorder"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-3",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "A clinician diagnoses a client with generalised anxiety disorder because the client meets a set number of specified symptoms from a diagnostic manual. This is an example of",
+   "options": [
+    "a categorical approach",
+    "a biopsychosocial approach",
+    "a cultural relativist approach",
+    "a dimensional approach"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-4",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "A key criticism of the categorical approach to classifying mental disorders is that it",
+   "options": [
+    "relies on a continuum of severity only",
+    "does not use any diagnostic criteria",
+    "cannot be used by clinicians",
+    "may ignore variation in symptom severity and treat people just below the threshold as having no disorder"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-5",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which of the following is a feature of the dimensional approach to mental disorders?",
+   "options": [
+    "Disorders are either present or absent",
+    "Symptoms are rated on a continuum of severity",
+    "Each disorder has a single biological cause",
+    "Classification does not consider the person's behaviour"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-6",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Distinguish between the categorical approach and the dimensional approach to classifying mental disorders. (3 marks)",
+   "model_answer": "Categorical approach: a disorder is diagnosed as present or absent when a person meets a set of specified criteria (e.g. DSM-5-TR); dimensional approach: symptoms are rated along a continuum of severity, so people differ in degree rather than kind; one valid difference in use, e.g. categorical gives a clear diagnosis that guides treatment, while dimensional captures severity and sub-threshold cases.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-mw-7",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Mia reports that she sleeps well, has close friends, copes with exam stress and feels she is learning and growing. Her friend Jo reports feeling empty, isolated and unmotivated most days, though he has no diagnosis. Using the mental health continuum, describe where each person is likely to sit and explain why. (3 marks)",
+   "model_answer": "Mia is likely flourishing; she shows positive emotional, social and psychological functioning (social connection, coping, personal growth); Jo is likely languishing; low emotional and social wellbeing even without a diagnosed disorder shows that mental health is not just the absence of disorder.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-mw-8",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Explain why a person can have a diagnosed mental disorder yet still experience a relatively high level of mental wellbeing at times. (2 marks)",
+   "model_answer": "Mental health is a continuum and wellbeing varies over time and across emotional, social and cognitive domains; with effective treatment, supports and coping strategies, a person with a disorder can function well and report positive wellbeing, so disorder and wellbeing are not opposites.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-mw-9",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "On Keyes' mental health continuum, which category lies between flourishing and languishing?",
+   "options": [
+    "moderately mentally healthy",
+    "mentally unwell with a diagnosed disorder",
+    "in remission",
+    "dimensionally deficient"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-10",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "A person who meets the diagnostic criteria for both major depressive disorder and generalised anxiety disorder at the same time is an example of",
+   "options": [
+    "a provisional diagnosis",
+    "comorbidity",
+    "a dimensional rating",
+    "a specifier"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-11",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "A clinician believes a client meets most, but not all, of the criteria for a disorder and needs more information before confirming it. The clinician may record",
+   "options": [
+    "a comorbid diagnosis",
+    "a remission specifier",
+    "a provisional diagnosis",
+    "a dimensional severity score"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-12",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which requirement, in addition to a set number of symptoms, is included in most DSM-5-TR disorder criteria?",
+   "options": [
+    "A brain scan showing structural abnormality",
+    "A minimum duration of ten years",
+    "Diagnosis made only by a psychiatrist",
+    "Clinically significant distress or impairment in important areas of functioning"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-13",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Inter-rater reliability in the classification of mental disorders refers to",
+   "options": [
+    "the extent to which different clinicians reach the same diagnosis for the same person",
+    "the extent to which a classification accurately describes the disorder it names",
+    "the stability of a diagnosis over a person's lifetime",
+    "the proportion of people who recover from a disorder"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-14",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "A diagnostic system has high validity when it",
+   "options": [
+    "is applied in the same way by every clinician",
+    "accurately identifies the condition it claims to describe",
+    "can be administered at a low cost",
+    "relies only on self-report"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-15",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which feature of the DSM-5-TR helps clinicians consider a client's cultural background when assessing symptoms?",
+   "options": [
+    "Removal of all symptom criteria for people from non-Western backgrounds",
+    "A rule that cultural background must not be recorded",
+    "The Cultural Formulation Interview",
+    "A requirement that only family members may give a diagnosis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-16",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which example best reflects psychological wellbeing in Keyes' model, rather than emotional or social wellbeing?",
+   "options": [
+    "Frequent positive emotions",
+    "High satisfaction with life overall",
+    "A sense of belonging to a community",
+    "A clear sense of purpose and direction in life"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-17",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "What is the minimum number of the nine listed symptoms of major depressive disorder required for a diagnosis under the DSM-5-TR?",
+   "options": [
+    "Five",
+    "Two",
+    "Nine",
+    "Three"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-18",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "The DSM-5-TR is best described as",
+   "options": [
+    "a fully dimensional system that rates every disorder on a continuum",
+    "a manual that classifies disorders mainly by criteria, with some severity specifiers",
+    "a biological test that confirms brain damage",
+    "a measure of a person's overall wellbeing"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-19",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which is a potential negative consequence of a diagnostic label?",
+   "options": [
+    "It guarantees that the person's wellbeing will improve",
+    "It removes all stigma attached to the condition",
+    "It can lead to stigma and self-fulfilling expectations about what a person can do",
+    "It makes further treatment unnecessary"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-20",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which statement best reflects the biopsychosocial view of mental wellbeing?",
+   "options": [
+    "Wellbeing is determined entirely by genetic inheritance",
+    "Wellbeing depends only on a person's income",
+    "Wellbeing is fixed at birth and cannot change",
+    "Wellbeing is shaped by biological, psychological and social factors together, such as sleep, relationships and coping"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-21",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Keyes' two-continuum model proposes that",
+   "options": [
+    "mental health and mental illness are related but separate continua",
+    "mental health and mental illness are opposite ends of one continuum",
+    "mental illness can only occur when wellbeing is low",
+    "a person cannot have a diagnosed disorder and high wellbeing at the same time"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-22",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "A specifier such as 'with anxious distress' added to a diagnosis is used to",
+   "options": [
+    "confirm that a biological cause is present",
+    "describe an additional feature of the diagnosed disorder",
+    "indicate that the person has no other disorders",
+    "replace the symptom threshold for the disorder"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-23",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which is a main purpose of classifying mental disorders into diagnostic categories?",
+   "options": [
+    "to predict exactly how every person will respond to treatment",
+    "to remove the need for clinical assessment",
+    "to allow clinicians to communicate, guide treatment and support research",
+    "to prove that a behaviour has a single cause"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-24",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which is an example of a dimensional measure of depression?",
+   "options": [
+    "A yes/no checklist that determines whether a person has major depression",
+    "A clinical interview that records whether five symptoms are present",
+    "A diagnosis of 'no disorder' for scores below a cut-off",
+    "A rating scale that scores symptom severity on a continuum"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-25",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which factor belongs to social wellbeing in Keyes' model?",
+   "options": [
+    "social contribution",
+    "life satisfaction",
+    "purpose in life",
+    "self-acceptance"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-26",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which classification system is published by the World Health Organization?",
+   "options": [
+    "DSM-5-TR",
+    "ICD-11",
+    "a biological test for depression",
+    "the Cultural Formulation Interview"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-27",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Diagnostic manuals are revised across editions. Which best explains why the diagnostic criteria for a disorder may change?",
+   "options": [
+    "the number of clinicians working in the field changes",
+    "the cost of treatment changes over time",
+    "research and clinical evidence about the symptoms and course of a disorder changes",
+    "patients request different labels"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-28",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Define comorbidity in the context of mental disorders. (1 mark)",
+   "model_answer": "The co-occurrence of two or more mental disorders in the same person at the same time [1]",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-29",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Explain what is meant by a provisional diagnosis and give one situation in which a clinician might use it. (2 marks)",
+   "model_answer": "A provisional diagnosis is recorded when a disorder is strongly suspected but there is insufficient information to confirm all criteria [1]; for example, symptoms are present but their duration cannot yet be established [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-mw-30",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Give an example of each of two components of psychological wellbeing in Keyes' model. (2 marks)",
+   "model_answer": "Self-acceptance, e.g. holding a positive view of oneself and one's past [1]; purpose in life, e.g. having goals that give one's life direction and meaning [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-mw-31",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Explain why both reliability and validity are important when classifying mental disorders. (3 marks)",
+   "model_answer": "Reliability means different clinicians reach the same diagnosis for the same person [1]; validity means the classification accurately describes the disorder it names [1]; without both, people may receive inconsistent or inaccurate diagnoses and inappropriate treatment [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-mw-32",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Discuss two advantages and two limitations of a categorical approach to classifying mental disorders. (4 marks)",
+   "model_answer": "Advantage: clear criteria give a diagnosis that supports consistent communication between clinicians [1]; advantage: a clear diagnosis can guide treatment decisions and eligibility for services [1]; limitation: people just below the threshold may be excluded, so their severity is ignored [1]; limitation: labels can oversimplify a complex experience and may create stigma [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-mw-33",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Explain what a dimensional rating can capture that a categorical diagnosis cannot. (2 marks)",
+   "model_answer": "The degree or severity of symptoms along a continuum [1]; changes over time, such as improvement or worsening, including people below a diagnostic cut-off who still have significant difficulties [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-mw-34",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Jade has been feeling low for three weeks. She has lost interest in activities, sleeps poorly and has little energy, and she has four of the nine symptoms listed for major depressive disorder. Explain whether a categorical approach would diagnose her, and describe how a dimensional approach would represent her presentation. (3 marks)",
+   "model_answer": "A categorical approach would not diagnose major depressive disorder, because Jade has four symptoms and five are required [1]; a dimensional approach would rate the severity of her symptoms, for example as mild to moderate [1]; this captures her real difficulties and allows her progress to be tracked over time [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-mw-35",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Give two reasons why a clinician should consider a client's cultural background before diagnosing a mental disorder. (2 marks)",
+   "model_answer": "Symptoms and distress may be expressed differently across cultures [1]; some beliefs or idioms of distress are culturally normal, so a clinician may mistake them for a disorder or miss a disorder [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-mw-36",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Identify the type of wellbeing that includes life satisfaction and frequent positive emotions. (1 mark)",
+   "model_answer": "Emotional wellbeing [1]",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-mw-37",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Mohammed has strong emotional wellbeing, but he reports that he does not belong to any community and feels he has nothing useful to offer others. Identify the dimension of wellbeing most affected and explain using two examples from his situation. (3 marks)",
+   "model_answer": "Social wellbeing is most affected [1]; he lacks social integration, as he does not feel he belongs to any community [1]; his social contribution is low, as he believes he has nothing useful to offer others [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-mw-38",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "written",
+   "prompt": "Explain how categorical and dimensional approaches can be used together in clinical practice, and identify one benefit of doing so. (4 marks)",
+   "model_answer": "A categorical diagnosis gives a clear classification for communication, service access and treatment guidelines [1]; a dimensional rating captures the severity of symptoms and how they change over time [1]; used together, the clinician can diagnose and also track severity for the same client [1]; benefit: a fuller picture guides treatment choices and allows progress to be monitored [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-mw-39",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "In mental health research, prevalence is best defined as",
+   "options": [
+    "the number of new cases of a disorder that begin during a set time period",
+    "the consistency with which two clinicians agree on the same diagnosis",
+    "the extent to which a diagnostic test measures what it claims to measure",
+    "the proportion of a population who have a disorder at a particular point in time or period"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-mc-c1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Mental wellbeing and categorising mental disorders",
+   "type": "mcq",
+   "prompt": "Which is a common criticism of categorical systems such as the DSM-5-TR and ICD-11?",
+   "options": [
+    "They assume a clear boundary between 'disordered' and 'normal', and labels can lead to stigma",
+    "They have no diagnostic criteria, so clinicians must diagnose using their own judgement",
+    "They are used only for physical illnesses, so they miss many mental disorders",
+    "They describe disorders on a continuum, so no diagnosis can ever be made"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Person perception refers to",
+   "options": [
+    "an enduring set of beliefs about a social group",
+    "the tendency to avoid people who are different",
+    "the process of forming impressions and making judgements about other people",
+    "the unconscious urge to behave like a majority"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-2",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "A new teacher assumes a student who is neatly dressed and attractive is also intelligent and hard-working. This is an example of",
+   "options": [
+    "the halo effect",
+    "the fundamental attribution error",
+    "the self-serving bias",
+    "confirmation bias"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-3",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Sam is late to a meeting and his manager concludes he is lazy, without considering that there was a train breakdown. This is best described as",
+   "options": [
+    "the self-serving bias",
+    "a stereotype threat",
+    "a situational attribution",
+    "the fundamental attribution error"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-4",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "After winning a trophy, a netballer says it was due to her hard training. After losing a final, she blames the umpiring. This pattern is called",
+   "options": [
+    "the self-serving bias",
+    "the fundamental attribution error",
+    "cognitive dissonance",
+    "the halo effect"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-5",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of an external (situational) attribution?",
+   "options": [
+    "'She failed the test because she is not clever.'",
+    "'He yelled at the waiter because he has a bad temper.'",
+    "'I was late because the road was closed for repairs.'",
+    "'They won because they are naturally talented.'"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-6",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Describe the difference between a dispositional attribution and a situational attribution, using one example of each. (3 marks)",
+   "model_answer": "Dispositional attribution: behaviour explained by internal characteristics such as personality, ability or attitudes; situational attribution: behaviour explained by external factors such as circumstances, other people or the environment; two appropriate examples, e.g. 'he is rude' (dispositional) vs 'he was stressed by a deadline' (situational).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-pp-7",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Priya sees a stranger snap at a shop assistant and concludes the stranger is an unpleasant person. Later, when Priya snaps at someone herself, she explains it was because she was exhausted. Identify the attribution bias illustrated and explain what it shows. (3 marks)",
+   "model_answer": "Actor-observer bias (a form of the fundamental attribution error when judging others); we explain others' behaviour dispositionally (unpleasant person); we explain our own behaviour situationally (being exhausted); we have more access to our own situational context than to others'.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-pp-8",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Explain one way in which the halo effect could disadvantage a job applicant in an interview. (2 marks)",
+   "model_answer": "An interviewer's unfavourable first impression of one trait (e.g. appearance, nervousness or accent) can generalise to unrelated traits; the applicant may be rated as less competent or reliable than their actual skills warrant, so they are unfairly judged.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-pp-9",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "The primacy effect in person perception refers to",
+   "options": [
+    "the tendency for information presented first to carry more weight in forming an impression than later information",
+    "the tendency for the most recent information to be remembered and weighted most heavily",
+    "the tendency to judge people more favourably when they share our attitudes",
+    "the belief that people generally get what they deserve in life"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-10",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Which of the following is the best description of a schema in person perception?",
+   "options": [
+    "a single, specific memory of meeting someone at a party",
+    "a mental framework of organised knowledge about a type of person or situation that guides expectations",
+    "a visible physical trait, such as height or hair colour, used to judge a person",
+    "a sudden emotional reaction to a stranger's appearance"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-11",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "In Kelley's covariation model, which combination of information would most strongly lead an observer to make a situational attribution?",
+   "options": [
+    "low consensus, low distinctiveness, high consistency",
+    "high consensus, low distinctiveness, low consistency",
+    "high consensus, high distinctiveness, high consistency",
+    "low consensus, high distinctiveness, low consistency"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-12",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Which of the following best describes a self-fulfilling prophecy?",
+   "options": [
+    "a belief that a person's personality is fixed and cannot change over time",
+    "the tendency to remember predictions that turned out correct and forget those that were wrong",
+    "a prediction that is accurate only because the predictor has more information",
+    "an expectation about someone that leads that person to behave in a way that confirms the expectation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-13",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Research comparing cultures suggests that the fundamental attribution error is",
+   "options": [
+    "generally more pronounced in individualist cultures than in many collectivist cultures",
+    "absent entirely in collectivist cultures, where people never explain behaviour through personal traits",
+    "a universal bias that affects all cultures to exactly the same degree",
+    "found only in people with a high level of formal education"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-14",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "The horns effect refers to",
+   "options": [
+    "the tendency to remember the first person met in a group",
+    "a negative impression formed from one unfavourable trait, which then colours judgements of other, unrelated traits",
+    "a positive impression formed from one favourable trait, which then colours judgements of other, unrelated traits",
+    "the belief that a person's appearance reveals their hidden character"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-15",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Which of the following best illustrates the just world hypothesis?",
+   "options": [
+    "A manager promotes the candidate who scored highest in the selection tests.",
+    "A driver who cut someone off is assumed to be careless, rather than rushed by an emergency.",
+    "A colleague says a worker who was dismissed must have deserved it, because bad things only happen to people who do something wrong.",
+    "A team member credits a win to their own skill but blames a loss on the referee."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-16",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Stereotype threat refers to",
+   "options": [
+    "a fear of being physically harmed by members of an outgroup",
+    "the tendency to agree with a majority opinion in order to avoid conflict",
+    "a belief that one's own group is superior to all others",
+    "a concern that one's performance will confirm a negative stereotype about one's group, which can itself reduce performance"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-17",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "After deciding her new neighbour is unfriendly, Mia notices every brief, abrupt moment and overlooks the friendly waves they give her. This best illustrates",
+   "options": [
+    "confirmation bias, the tendency to seek out and interpret information in ways that support an existing belief",
+    "the primacy effect, the tendency for early information to be remembered best",
+    "the halo effect, where one positive trait shapes judgements about other traits",
+    "cognitive dissonance, the discomfort created by holding conflicting beliefs or behaviours"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-18",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "The ultimate attribution error describes the tendency to",
+   "options": [
+    "rate every member of one's own group as more similar to one another than members of other groups",
+    "explain negative behaviour of outgroup members in terms of their character, but explain the same behaviour by ingroup members as the result of circumstances",
+    "assume that the behaviour of others is always caused by their situation rather than their personality",
+    "remember more information about outgroup members than about ingroup members"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-19",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a non-verbal cue that can shape a first impression?",
+   "options": [
+    "the content of a job applicant's résumé",
+    "the length of time a person has worked in their previous job",
+    "the tone of voice and eye contact an applicant uses during an interview",
+    "the wording of references written by former employers"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-20",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "A person judges how common a trait is among members of a group by how easily examples come to mind. This best illustrates",
+   "options": [
+    "the availability heuristic",
+    "the representativeness heuristic",
+    "the anchoring effect",
+    "the gambler's fallacy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-21",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Which of the following statements about first impressions is most accurate?",
+   "options": [
+    "First impressions form only after a long period of interaction, once a person has enough evidence.",
+    "First impressions form within seconds and can be difficult to change, even when new information contradicts them.",
+    "First impressions are always accurate because they are based on objective evidence.",
+    "First impressions are formed only from what a person says, not from how they look or behave."
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

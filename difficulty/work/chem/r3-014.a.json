@@ -1,0 +1,535 @@
+{
+ "items": [
+  {
+   "id": "chem-7-3-24",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Same skill as the 2023 vitamin-dissolving IMF item (35% on 2 marks); this is a simpler 1-mark version."
+  },
+  {
+   "id": "chem-7-3-25",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Heat-denaturation of an enzyme explained via protein structure scored about 35%; the bromelain chain adds a step."
+  },
+  {
+   "id": "chem-7-3-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Solubility and polarity MCQ; the pack has no direct item, but option D is the only sensible pairing."
+  },
+  {
+   "id": "chem-7-4-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q15"
+   ],
+   "basis": "Recall of standard food energy values; the closest pack item is a 55% recall MCQ, and this is simpler recall."
+  },
+  {
+   "id": "chem-7-4-2",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Macronutrient energy total scored 63% and 75% on same-method items; the MCQ drops working but adds distractors."
+  },
+  {
+   "id": "chem-7-4-3",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Energy absorbed by water from a temperature rise; the same calculation scored 67%."
+  },
+  {
+   "id": "chem-7-4-4",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q26",
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Calibration factor from electrical energy scored 57% and 66% on similar MCQs; this chain has more steps."
+  },
+  {
+   "id": "chem-7-4-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q19",
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Calorimetry to kJ per gram with a mass-unit trap; calibration MCQ 66%, per-gram calc 75%."
+  },
+  {
+   "id": "chem-7-4-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Fat vs carbohydrate energy comparison scored 50% on 2 marks; three of the four options are clearly wrong."
+  },
+  {
+   "id": "chem-7-4-7",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7b",
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "Energy per gram from molar enthalpy and molar mass scored 55% and 70%; the 2805 and 0.0642 options are slip traps."
+  },
+  {
+   "id": "chem-7-4-8",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Heat loss and incomplete combustion as the reason for undervalued results scored 70%."
+  },
+  {
+   "id": "chem-7-4-9",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q26",
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Purpose of electrical calibration is the same calibration-factor concept, scored 57% and 66%."
+  },
+  {
+   "id": "chem-7-4-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q3"
+   ],
+   "basis": "Site and enzyme of starch digestion is standard recall; the closest pack item is a related digestion MCQ at 53%."
+  },
+  {
+   "id": "chem-7-4-11",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q3"
+   ],
+   "basis": "Protein digestion begins in the stomach with pepsin; a related digestion MCQ scored 53%, but the distractors are obvious."
+  },
+  {
+   "id": "chem-7-4-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Bile's emulsifying role is not in the pack directly; a related lipid-digestion MCQ scored 46%."
+  },
+  {
+   "id": "chem-7-4-13",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q10",
+    "chem-2021-mc-Q8"
+   ],
+   "basis": "Products of triglyceride hydrolysis scored 46% and 71% on the same skill; distractors are clearly off-topic."
+  },
+  {
+   "id": "chem-7-4-14",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Classifying a hydrolysis reaction scored 70%; condensation is the only close distractor."
+  },
+  {
+   "id": "chem-7-4-15",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q15"
+   ],
+   "basis": "Naming respiration products is basic recall; the related respiration equation item scored 55%, but this is simpler."
+  },
+  {
+   "id": "chem-7-4-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Percentage of daily energy from a food's energy value; the food energy calc scored 75%, and the extra percentage step lowers it."
+  },
+  {
+   "id": "chem-7-4-17",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Mass of fuel from an energy value scored 55%; the three mass distractors come from using the wrong per-gram value."
+  },
+  {
+   "id": "chem-7-4-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4cii"
+   ],
+   "basis": "Efficiency needs fuel energy, water heat and a ratio; energy-from-fuel-mass scored 57%, and the pack has no efficiency item."
+  },
+  {
+   "id": "chem-7-4-19",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q8ei",
+    "chem-2021-wr-Q1ci"
+   ],
+   "basis": "Energy per gram from water heat and sample mass: 75% on a 2-mark version and 60% on the specific-heat step."
+  },
+  {
+   "id": "chem-7-4-20",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Two-stage calibration then per-gram calculation; the per-gram step alone scored 75%, but the chain is harder."
+  },
+  {
+   "id": "chem-7-4-21",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1cii",
+    "chem-2023-wr-Q8f"
+   ],
+   "basis": "Heat-loss explanation scored 70%; suggesting a method improvement scored about 45%."
+  },
+  {
+   "id": "chem-7-4-22",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q1c",
+    "chem-2021-mc-Q8"
+   ],
+   "basis": "Naming triglyceride hydrolysis products scored 60% and 71%; the question asks for a fuller description with enzyme and site."
+  },
+  {
+   "id": "chem-7-4-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ci"
+   ],
+   "basis": "Energy-per-gram comparison of fuels scored 50%; the stored-as-fat argument also needs hydration reasoning."
+  },
+  {
+   "id": "chem-7-4-24",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Macronutrient energy total for a serving: 63% and 75% on the same method, with a slightly longer sum."
+  },
+  {
+   "id": "chem-7-4-25",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5biii"
+   ],
+   "basis": "Human enzyme limits on digesting a plant polysaccharide scored 70%."
+  },
+  {
+   "id": "chem34a3-en-1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Cereal energy total from three macronutrients; 63% and 75% on the same method, with no working shown in the MCQ."
+  },
+  {
+   "id": "chem34a3-en-2",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q26",
+    "chem-2021-mc-Q19"
+   ],
+   "basis": "Calibration factor from electrical energy and temperature rise; 57% and 66% on similar MCQs."
+  },
+  {
+   "id": "chem34a3-en-3",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q18"
+   ],
+   "basis": "Energy absorbed by water from a temperature rise; the same calculation scored 67%."
+  },
+  {
+   "id": "chem34a3-en-4",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Heat loss as the reason a measured enthalpy is too small scored 70% on the same reasoning."
+  },
+  {
+   "id": "chem34a3-en-5",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q7b",
+    "chem-2023-wr-Q3ai"
+   ],
+   "basis": "Per-gram energy from molar enthalpy and molar mass scored 55% and 70% on similar items."
+  },
+  {
+   "id": "chem34a3-en-6",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q8ei"
+   ],
+   "basis": "Per-gram bomb calorimetry calculation scored 75% on a 2-mark version; this has the same structure."
+  },
+  {
+   "id": "chem34a3-en-7",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2022-wr-Q7b"
+   ],
+   "basis": "Three linked steps (q, moles, enthalpy) plus an explanation; moles from mass scored 77% and mass from energy 55%, and the enthalpy chain compounds errors."
+  },
+  {
+   "id": "chem34a3-en-8",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q3aiv"
+   ],
+   "basis": "Explaining why partly oxidised products hold more energy scored 25% on 2 marks; this composition explanation is the same reasoning."
+  },
+  {
+   "id": "chem-7-4-c1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2022-wr-Q6a"
+   ],
+   "basis": "Snack energy from macronutrient masses; same method as the other macronutrient items, scored 63% and 75%."
+  },
+  {
+   "id": "chem-8-1-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Prevention-first definition has no pack evidence, and the other three options are clearly wrong."
+  },
+  {
+   "id": "chem-8-1-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Safer solvent substitution has no pack evidence, and the scenario points directly to one option."
+  },
+  {
+   "id": "chem-8-1-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Catalyst role in energy terms scored 88-90%; the green-link reasoning and the 'consumed' distractor add demand."
+  },
+  {
+   "id": "chem-8-1-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining prevention over treatment has no pack evidence and needs two linked reasons."
+  },
+  {
+   "id": "chem-8-1-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q7",
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Renewable plant-based feedstock; biofuel and renewable-timescale items scored 70-73%, and the answer is fairly direct."
+  },
+  {
+   "id": "chem-8-1-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Ambient-temperature catalysis as energy efficiency; the catalyst energy item scored 88%, but the principle link adds some demand."
+  },
+  {
+   "id": "chem-8-1-7",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Designing a surfactant to degrade has no pack evidence, and atom economy and prevention are plausible distractors."
+  },
+  {
+   "id": "chem-8-1-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Two principles must be named and explained; the catalyst part scored 90%, but the two-principle format is harder."
+  },
+  {
+   "id": "chem-8-1-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Real-time analysis definition has no pack evidence, and only one option describes continuous monitoring."
+  },
+  {
+   "id": "chem-8-1-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inherently safer example has no pack evidence, and three of the options are clearly unsafe."
+  },
+  {
+   "id": "chem-8-1-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reducing derivatives has no pack evidence, and the petroleum-derivative option is a trap."
+  },
+  {
+   "id": "chem-8-1-12",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One advantage and one disadvantage of supercritical CO2 has no pack evidence, and the disadvantage needs pressure reasoning."
+  },
+  {
+   "id": "chem-8-1-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "The least green option is the 400 C uncatalysed route; catalyst energy reasoning scored 88%, and the other options are plausibly green."
+  },
+  {
+   "id": "chem-8-1-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Waste oil to biodiesel as a renewable feedstock; the renewable-timescale item scored 70%, but 'recycling' could mislead."
+  },
+  {
+   "id": "chem-8-1-15",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water as a green solvent has no pack evidence, and the non-toxic option is the only sensible one."
+  },
+  {
+   "id": "chem-8-1-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1a"
+   ],
+   "basis": "Renewable vs non-renewable with examples; the timescale item scored 70%, and this asks for a definition plus examples."
+  },
+  {
+   "id": "chem-8-1-17",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Green chemistry definition has no pack evidence, and the other options are clearly wrong."
+  },
+  {
+   "id": "chem-8-1-18",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Designing a safer pesticide has no pack evidence, and only one option describes lower toxicity."
+  },
+  {
+   "id": "chem-8-1-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Green hydrogen definition has no pack evidence, and the renewable-energy option is the most direct."
+  },
+  {
+   "id": "chem-8-1-20",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Real-time analysis explanation has no pack evidence and requires two linked points."
+  },
+  {
+   "id": "chem-8-1-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Catalysts regenerated versus reagents consumed; catalyst role items scored 88-90%, and the consumption contrast adds some demand."
+  },
+  {
+   "id": "chem-8-1-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27",
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "Atom economy of the Haber reaction; atom economy items scored 46% and 67%, and the answer is recognisable against the other distractors."
+  },
+  {
+   "id": "chem-8-1-23",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plastic design for degradation has no pack evidence, and only the PLA option describes microbial breakdown."
+  }
+ ]
+}

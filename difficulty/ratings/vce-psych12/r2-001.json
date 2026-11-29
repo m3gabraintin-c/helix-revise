@@ -1,0 +1,1254 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-001.json",
+ "items": [
+  {
+   "id": "psych12a1-stru-21",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Recall of a basic anatomical fact with a 4-option MCQ; same nervous-system MCQ area scored 81%.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2",
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Recall of brainstem role as a link structure; same area MCQs run 60-70%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Recall of white matter composition; a single-fact nervous-system MCQ, likely easy.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q16",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Locating the hippocampus among brain structures; the verified brain-structure MCQ scored 28% on a confusable structure.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-25",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5",
+    "psychology-2024-mc-q4"
+   ],
+   "basis": "Linking a brain area to its function in a surgical scenario; same area MCQ scored 71%.",
+   "judges": {
+    "a": [
+     74,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-26",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q1"
+   ],
+   "basis": "Recall of a cortical landmark with four plausible sulci; same area MCQ scored 61%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "One-mark inference from motor-cortex map; the verified written nervous-system item averaged 58%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-28",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming the lobe for Wernicke's area; no verified statistic covers language areas.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-29",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2021-e2-3a"
+   ],
+   "basis": "Two-step contralateral explanation of motor pathways; a verified 3-mark nervous-system item averaged 53%.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-30",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14",
+    "psychology-2024-e2-1a"
+   ],
+   "basis": "Explaining cerebellar role in skill learning; a verified procedural-memory item averaged 50%.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-31",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a",
+    "psychology-2020-e2-5b"
+   ],
+   "basis": "Two-mark hypothalamus link to sleep-wake regulation needs a suprachiasmatic clock point plus a light-signal point. Circadian item scored 70% and melatonin/body-clock item 47%, so the midpoint is reasonable. Judge a's 60 leans on the easier item; judge b's 45 leans on the harder one. Units 1&2 has no VCAA statistics, so this is an analogue estimate.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-stru-32",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a",
+    "psychology-2021-e2-6a",
+    "psychology-2024-e2-4b"
+   ],
+   "basis": "Bilateral auditory pathway reasoning requires counter-intuitive two-step logic; verified neural-pathway items averaged 25-33%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-33",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2021-e2-6a"
+   ],
+   "basis": "Split-brain visual-field reasoning across three marks; verified neural-pathway explanations scored 25-33%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     28,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Interpreting a correlational hippocampal finding with three marks; verified hippocampal item averaged 33%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3b",
+    "psychology-2023-e2-7c",
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Explaining myelin's effect on conduction speed; verified 2-4 mark nervous-system items averaged 42-45%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-36",
+   "p": 43,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-9",
+    "psychology-2024-e2-2a",
+    "psychology-2024-mc-q4"
+   ],
+   "basis": "Two structures with functions plus a life-threatening reason, four marks; verified extended nervous-system items averaged 42-53%.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-37",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-5b",
+    "psychology-2023-e2-1c",
+    "psychology-2024-mc-q40"
+   ],
+   "basis": "Amygdala-prefrontal interaction across four marks; verified 4-mark stress-response items averaged 40-52%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-38",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2023-e2-1c",
+    "psychology-2024-mc-q1"
+   ],
+   "basis": "Recall of four lobes with one function each, four marks; verified 4-mark annotation item averaged 52%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-stru-39",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2",
+    "psychology-2021-mc-q5",
+    "psychology-2024-mc-q1"
+   ],
+   "basis": "Recall of pons as the cerebellar relay; same nervous-system MCQ area averaged 61-64%.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-sf-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Expected deficit from Wernicke's damage among four MCQ options; same nervous-system MCQ area averaged 64%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-1",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a",
+    "psychology-2021-mc-q14",
+    "psychology-2021-mc-q15"
+   ],
+   "basis": "Defining synaptic pruning among four options; verified learning-and-memory MCQs averaged 58-62%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q36"
+   ],
+   "basis": "Defining LTP with a phobia distractor; the verified LTP-related MCQ scored 56%.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2022-mc-q7"
+   ],
+   "basis": "Adolescent-vs-adult brain comparison MCQ; verified learning-and-memory MCQs averaged 58%.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14",
+    "psychology-2023-mc-q36"
+   ],
+   "basis": "Recognising neuroplastic recovery after stroke in a scenario; verified brain-function scenario MCQ scored 64%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2022-mc-q5"
+   ],
+   "basis": "Definition of sprouting, a less familiar term; verified memory MCQs averaged 58%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d",
+    "psychology-2024-e2-1a"
+   ],
+   "basis": "Explaining plasticity in learning a skill with three marks; verified 3-mark procedural item averaged 50%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-7",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-8"
+   ],
+   "basis": "Two adolescent brain changes and a risk link across three marks; verified adolescent extended item averaged 43%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-8",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Distinguishing LTP from LTD with two marks; verified LTD definition item averaged 47%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-9",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q13",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Basic definition of neuroplasticity; verified learning-and-memory key-knowledge MCQ scored 86%.",
+   "judges": {
+    "a": [
+     84,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-10",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Myelination and transmission speed is core key knowledge. Two distractors are clearly off (synapse reduction is pruning, neurogenesis is a different process). Same-area nervous-system MCQ scored 84%. Judge b's cited 2024-mc-q3 (87%) actually supports a high rating, so its 60 is not justified by its own evidence.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q25",
+    "psychology-2023-mc-q9",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Correlational conclusion from a taxi-driver study; verified research-design MCQs averaged 45-51%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-12",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16",
+    "psychology-2023-mc-q36"
+   ],
+   "basis": "Cross-modal cortical activity example; verified brain-function scenario MCQ averaged 52%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Defining 'use it or lose it' as a plasticity principle; the verified memory MCQ averaged 58%.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Enriched environment changing brain structure is a direct application of the plasticity key knowledge. The 'genes only' distractor is obviously wrong. Same-area nervous-system MCQ scored 88%. Judge b's cited operant-discrimination item (47%) is a different skill, so it is discounted.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "The answer needs two named processes matched to a grey/white matter pattern, and the distractors each mix a real process with a wrong one. Same-area nervous-system MCQ averaged 64%. Judge a's 55 uses a learning-and-memory item that is not comparable. Judge b's 40 adds a distractor penalty that is not clearly larger here, so the midpoint is taken.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Defining a critical period; verified learning-and-memory MCQs averaged 58-62%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Child plasticity advantage is a stated key-knowledge idea, and the distractors (no pruning, fully myelinated, more prefrontal neurons) are fairly identifiable. Same-area nervous-system MCQ averaged 64%. Judge b's brain-function item is off-topic, so judge a's 70 holds, with the 64% evidence pulling it down slightly.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-18",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16",
+    "psychology-2023-mc-q36"
+   ],
+   "basis": "Phantom-limb cortical remapping example; verified brain-function scenario MCQ averaged 52%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-19",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Recall of a named principle (Hebb) matched to its description. Option C is recognisable and the distractors are plainly wrong. The closest analogue is a term-recall MCQ at 81%. Learning-and-memory MCQ averaged 64%, which pulls the rating down a little from the vocabulary result. Judge b's 47% operant item is a different skill, so it is discounted.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Synaptic pruning in adolescence is key knowledge, and the answer is recognisable. Distractors A and D are plainly wrong, but C (general strengthening) is a plausible trap. Same-area nervous-system MCQ averaged 64%. Judge b's sleep-area item is not comparable, so it is discounted.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q2"
+   ],
+   "basis": "Naming the CNS myelin-producing cells against close distractors; verified cellular-component MCQ scored 27%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q14",
+    "psychology-2024-mc-q1"
+   ],
+   "basis": "Timing of cortical neurogenesis, a detail item; verified learning MCQs averaged 58%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-23",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Direct recall of a single term. Sprouting is a near-distractor, but the other options are clearly unrelated. Same-area vocabulary and key-knowledge MCQs scored 81% and 88%. The 84 sits at the top of the 2-star band, not higher, because of the sprouting distractor. Judge b's 70 is slightly low for this recall level.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-24",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "The answer is the option with the least stimulation, so elimination is easy. The negative 'least likely' wording adds a small load. Same-area nervous-system MCQ scored 84%. Judge b's 45% avoidance-coping item is a different area, so it is discounted.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-25",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Lifespan plasticity is a stated idea. Three distractors use absolute wording ('ends', 'only', 'confined'), so they are easy to reject. The correct option carries a nuance ('generally greatest in childhood') that students can miss. Same-area nervous-system MCQ averaged 64%. Judge a's 72 is slightly high, and judge b's 45% item is off-topic.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-26",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d",
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "One-mark statement of adult brain change; verified written item on spinal reflexes averaged 60%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-27",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d",
+    "psychology-2021-e2-4e"
+   ],
+   "basis": "Skill decline explained by neuroplasticity with two marks; verified two-mark sleep-theory item averaged 60%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3b",
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Linking myelination to a sporting skill with two marks; verified two-mark neuromodulator item averaged 45%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-29",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7eii",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Limitation of a correlational study with two marks; verified two-mark evaluation item averaged 40%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-30",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-5b",
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Comparing two plasticity types with examples across four marks; verified 4-mark and extended items averaged 40-44%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3c",
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Critical period and second-language fluency across three marks; verified three-mark learning item averaged 43%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-32",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3b",
+    "psychology-2020-e2-5c"
+   ],
+   "basis": "Stimulation and synaptic pruning across three marks; verified four-mark learning item averaged 58%, with fewer marks here.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-33",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-8",
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Evaluating a claim with two pieces of evidence across four marks; verified extended adolescent item averaged 43%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-34",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Limits on neuron replacement and rewiring across four marks; verified three-mark nervous-system item averaged 40%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "Older-adult language learning with a neuroplasticity reason across two marks; verified two-mark learning item averaged 60%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-36",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Critical-period plasticity from a monocular-deprivation scenario. The key is the longest, most specific option, and two distractors are plainly wrong. The scenario framing and the term 'critical period' still demand application. Same-area brain-function scenario MCQ scored 52%. Judge a's basis (2023-mc-q19, a mnemonic item) is off-topic, so the rating rests on judge b's evidence with some upward adjustment for elimination.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-37",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5",
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Sensory substitution as neuroplasticity is an application of the key idea. The three distractors (new light-detecting neurons, myelin stripping, reactivated infant reflexes) are clearly wrong. Same-area nervous-system and brain-function MCQs scored 64%. Judge b's claim of 'more steps' is not supported by the question, which is a single application step.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-neur-38",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3c",
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "Explaining why spaced practice produces lasting change with two marks; verified three-mark learning item averaged 43%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-neur-39",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q25",
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Correlational limitation with three marks; verified research-limitation MCQ scored 35%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-np-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13",
+    "psychology-2024-mc-q40"
+   ],
+   "basis": "Brain-based explanation of adolescent risk-taking among four options; verified MCQ averaged 47%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

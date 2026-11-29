@@ -1,0 +1,781 @@
+{
+ "course": "vce-psych34",
+ "course_name": "Psychology (VCE · Units 3 & 4)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych34a2-eim-4",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "mcq",
+   "prompt": "Which of the following correctly matches a type of memory with an example?",
+   "options": [
+    "Classically conditioned response: feeling anxious when you hear a dentist's drill",
+    "Semantic memory: recalling what you ate for breakfast yesterday",
+    "Episodic memory: knowing how to tie shoelaces",
+    "Procedural memory: remembering your graduation day"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-eim-5",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes explicit memory from implicit memory?",
+   "options": [
+    "Explicit memory is unconscious and implicit memory is conscious",
+    "Explicit memory requires conscious recall and can be declared; implicit memory influences behaviour without conscious awareness",
+    "Explicit memory is stored only in the cerebellum",
+    "Implicit memory includes only episodic memory"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-eim-6",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "written",
+   "prompt": "Name the two types of explicit memory and give one example of each. (4 marks)",
+   "model_answer": "Episodic memory (1) with a suitable example, e.g. remembering your 10th birthday party or what you did yesterday (1); semantic memory (1) with a suitable example, e.g. knowing that Canberra is the capital of Australia (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-eim-7",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "written",
+   "prompt": "Jamal learnt to play the piano as a child and has not played for 20 years. He sits at a piano and finds his fingers move through a familiar piece, but he cannot recall where or when he learnt it. Identify the types of memory shown in this scenario, and justify each choice. (4 marks)",
+   "model_answer": "Procedural (implicit) memory (1) because he can perform the skill without conscious recall of how (1); episodic (explicit) memory failure/absence (1) because he cannot consciously recall the specific time and place of the learning (1). (Also acceptable: contrast between implicit retained and explicit lost.)",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-eim-8",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "written",
+   "prompt": "Explain why a person who has lost the ability to form new explicit memories may still be able to learn a new motor skill. (3 marks)",
+   "model_answer": "Explicit and implicit memories are stored and processed separately, involving different brain regions; the person's explicit memory system (e.g. hippocampus) is damaged, preventing formation of new conscious memories; implicit procedural memory (e.g. involving the cerebellum) remains intact so the skill improves with practice even though they cannot recall the practice sessions.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-ei-c1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Explicit and implicit memory",
+   "type": "mcq",
+   "prompt": "Sara feels anxious every time she sits in a dentist's waiting room, though she cannot recall any bad experience there. This anxiety is an example of:",
+   "options": [
+    "Episodic memory",
+    "Semantic memory",
+    "Explicit memory, because she is aware of the feeling",
+    "Implicit memory (classically conditioned)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-brm-1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "mcq",
+   "prompt": "Which brain region is primarily involved in the consolidation of new explicit memories?",
+   "options": [
+    "Brainstem",
+    "Cerebellum",
+    "Hippocampus",
+    "Amygdala"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-brm-2",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "mcq",
+   "prompt": "The amygdala's role in memory is best described as",
+   "options": [
+    "forming procedural memories for movement",
+    "attaching emotional significance to memories, especially fear-related, and enhancing their consolidation",
+    "short-term storage of visual information",
+    "storing semantic memories permanently"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-brm-3",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "mcq",
+   "prompt": "After surgery to remove both hippocampi, a patient can still learn to trace shapes in a mirror, with improved performance over days, but cannot remember doing the task. Which conclusion is best supported?",
+   "options": [
+    "Implicit memory is lost when the hippocampus is removed",
+    "Procedural memory depends on the hippocampus",
+    "Explicit memory formation depends on the hippocampus, while procedural learning does not",
+    "The amygdala is responsible for mirror tracing"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-brm-4",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "mcq",
+   "prompt": "Which of the following correctly matches a brain region with its role in memory?",
+   "options": [
+    "Neocortex: long-term storage of explicit memories",
+    "Cerebellum: consolidation of episodic memories",
+    "Hippocampus: storage of classically conditioned responses",
+    "Amygdala: formation of procedural memories"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-brm-5",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "mcq",
+   "prompt": "A person is attacked by a dog and later feels intense fear and an elevated heart rate whenever they hear barking, even though they cannot recall details of the attack. Which brain region is most likely involved in this emotional response?",
+   "options": [
+    "Prefrontal cortex only",
+    "Broca's area",
+    "Hippocampus",
+    "Amygdala"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-brm-6",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "written",
+   "prompt": "Describe the roles of the hippocampus and the cerebellum in memory. (3 marks)",
+   "model_answer": "Hippocampus: involved in the encoding and consolidation of new explicit (episodic and semantic) memories, which are then stored in the neocortex (1 to 2 marks); cerebellum: involved in the formation and storage of implicit memories such as procedural memory (motor skills) and classically conditioned responses (1 mark).",
+   "marks": 3
+  },
+  {
+   "id": "psych34a2-brm-7",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "written",
+   "prompt": "A man known as patient K has damage to his hippocampus following an accident. He can remember events from his childhood but cannot recall conversations from earlier the same day. He can learn a new sport with practice. Using your knowledge of brain regions in memory, explain these observations. (4 marks)",
+   "model_answer": "Childhood memories were already consolidated and are stored in the neocortex, so remain accessible (1); damaged hippocampus prevents consolidation of new explicit (episodic) memories, so recent conversations are not recalled (1 to 2); learning a sport is implicit procedural memory, involving the cerebellum, which is intact (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-brm-8",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "written",
+   "prompt": "Explain how the amygdala and the hippocampus work together when a person forms a memory of a frightening event. (3 marks)",
+   "model_answer": "The hippocampus encodes and consolidates the explicit details of the event, such as where and when it happened (1); the amygdala processes the emotional significance (fear) and enhances the strength of consolidation (1); together the memory is stronger and more vivid, with emotional response and factual details linked (1).",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-br-c1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Brain regions in memory",
+   "type": "mcq",
+   "prompt": "After surgery removing much of his hippocampi, a patient improved at a mirror-drawing task over several days but never remembered practising it. This suggests that:",
+   "options": [
+    "The hippocampus is needed to consolidate explicit memories, while procedural skills rely on other regions",
+    "The hippocampus stores all long-term memories, so his skills must have come from short-term memory",
+    "The cerebellum consolidates episodic memories, so he should have remembered the practice sessions",
+    "Procedural memories are stored in the amygdala, which also holds his memories of the sessions"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-ama-1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "mcq",
+   "prompt": "Autobiographical memory is best described as",
+   "options": [
+    "memory for facts learnt in school",
+    "memory of personal life experiences and personal knowledge about oneself",
+    "memory for skills and habits",
+    "memory that is only formed in childhood"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-ama-2",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "mcq",
+   "prompt": "Aphantasia is best described as",
+   "options": [
+    "an inability to recognise faces",
+    "a condition in which a person cannot voluntarily form mental images",
+    "a complete loss of long-term memory",
+    "a form of amnesia caused by damage to the amygdala"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-ama-3",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "mcq",
+   "prompt": "Compared with people who experience typical mental imagery, people with aphantasia are most likely to report that their autobiographical memories",
+   "options": [
+    "contain more visual details",
+    "are limited to procedural memories",
+    "are not available at all",
+    "contain fewer sensory and visual details, although they may still recall facts about the events"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-ama-4",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "mcq",
+   "prompt": "A researcher asks a person to 'picture your breakfast table this morning' and then describe it. The person says they know what was there (cereal, a glass of juice) but 'see nothing at all in my mind'. This is most consistent with",
+   "options": [
+    "aphantasia",
+    "synaesthesia",
+    "prosopagnosia",
+    "amnesia"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-ama-5",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "mcq",
+   "prompt": "Which of the following is an appropriate conclusion about aphantasia and memory from this type of evidence?",
+   "options": [
+    "People with aphantasia have better semantic than procedural memory",
+    "People with aphantasia cannot form episodic memories",
+    "Visual imagery may enrich the vividness of recalled episodes but is not required to remember what happened",
+    "Aphantasia is caused by damage to the cerebellum"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-ama-6",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "written",
+   "prompt": "Outline what is meant by autobiographical memory and name the two types of explicit memory it draws on. (3 marks)",
+   "model_answer": "Autobiographical memory is memory of events and information about one's own life (1); it draws on episodic memory (personal events and experiences) (1) and semantic memory (personal facts, e.g. where you went to school) (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych34a2-ama-7",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "written",
+   "prompt": "A study compares two groups on a task that asks participants to describe a past event, such as their last holiday, in as much detail as possible. Group A reports vivid mental imagery. Group B reports aphantasia. Group B gives fewer sensory details, but the number of factual details is similar across groups. Explain what these results suggest about the role of imagery in autobiographical memory. (3 marks)",
+   "model_answer": "Imagery contributes to the vividness and sensory richness of recalled events (1); factual (semantic/episodic) information can be retrieved without imagery (1); so imagery is not necessary for the retrieval of autobiographical information, but it influences the quality or detail of recollection (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych34a2-ama-8",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "written",
+   "prompt": "Identify one limitation of using self-report to investigate aphantasia, and suggest how a researcher could address it. (3 marks)",
+   "model_answer": "Limitation (1): imagery is subjective, so people may differ in how they interpret or rate vividness, so responses may be unreliable or biased; address (up to 2): use objective measures in addition, such as performance on tasks requiring imagery, physiological responses or comparing with brain imaging, or use standardised scales such as a validated vividness questionnaire and compare across a large sample.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-am-c1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Autobiographical memory and aphantasia",
+   "type": "mcq",
+   "prompt": "People with aphantasia often report less vivid autobiographical memories. The best explanation is that:",
+   "options": [
+    "They have no long-term memory, so they cannot store any events from their lives",
+    "They cannot voluntarily form mental images, which help people re-experience past events",
+    "Their hippocampus has been removed, so new memories cannot be consolidated",
+    "They cannot remember any facts about themselves, such as where they grew up"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-alz-1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "mcq",
+   "prompt": "Alzheimer's disease is best described as",
+   "options": [
+    "a disorder caused by a single traumatic head injury",
+    "a condition affecting only procedural memory",
+    "a temporary memory loss caused by sleep deprivation",
+    "a progressive neurodegenerative disease resulting in loss of neurons and increasing memory and cognitive impairment"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-alz-2",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "mcq",
+   "prompt": "Which of the following brain changes is characteristic of Alzheimer's disease?",
+   "options": [
+    "An increase in the number of neurons in the hippocampus",
+    "Build-up of amyloid plaques and neurofibrillary tangles, with neuron loss",
+    "Complete destruction of the cerebellum",
+    "Enlargement of the amygdala"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-alz-3",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "mcq",
+   "prompt": "Which of the following is most likely to be one of the earliest symptoms of Alzheimer's disease?",
+   "options": [
+    "Inability to recognise close family members",
+    "Loss of procedural memory for riding a bike",
+    "Loss of the ability to walk",
+    "Difficulty forming new episodic memories, such as forgetting recent conversations"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-alz-4",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "mcq",
+   "prompt": "Why might a person with advanced Alzheimer's disease still be able to play a piece on the piano they learnt many years ago?",
+   "options": [
+    "Procedural memory depends on regions such as the cerebellum that are affected later than the hippocampus and neocortex",
+    "Piano playing relies on semantic memory only",
+    "Alzheimer's disease does not affect long-term memories",
+    "The hippocampus is spared until the final stage"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-alz-5",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "mcq",
+   "prompt": "As Alzheimer's disease progresses, the loss of neurons in the neocortex is most likely to result in",
+   "options": [
+    "no changes to behaviour or personality",
+    "improved retrieval of semantic memories",
+    "decline in language, reasoning and stored explicit memories",
+    "improved attention"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-alz-6",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "written",
+   "prompt": "Describe two physical changes in the brain associated with Alzheimer's disease. (2 marks)",
+   "model_answer": "Any two: formation of amyloid plaques between neurons (1); neurofibrillary tangles of tau protein within neurons (1); loss of neurons and synapses (1); shrinkage (atrophy) of regions such as the hippocampus and neocortex (1); reduced levels of neurotransmitters such as acetylcholine (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych34a2-alz-7",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "written",
+   "prompt": "Margaret, aged 72, has been diagnosed with Alzheimer's disease. Her family notes that she often repeats questions and forgets recent events but can still make a cup of tea and recall her wedding day in detail. Using knowledge of memory, explain these observations. (4 marks)",
+   "model_answer": "Damage to the hippocampus affects consolidation of new explicit memories, so recent events and repeated questions are forgotten (1 to 2); making tea is a procedural (implicit) memory, which is stored in regions such as the cerebellum that are affected later (1); her wedding day is an old, consolidated episodic memory stored in the neocortex, which is initially less affected (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-alz-8",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "written",
+   "prompt": "Explain how the progression of Alzheimer's disease can have implications for a person's daily functioning and for their family. (3 marks)",
+   "model_answer": "As neurons are lost, memory, language and reasoning decline, leading to difficulty with daily tasks such as managing money, cooking or self-care, and eventually needing full-time care (1 to 2); family members may experience emotional, financial and physical strain as carers and may grieve as the person's personality and ability to recognise them changes (1).",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-ad-c1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Alzheimer's disease",
+   "type": "mcq",
+   "prompt": "Which pairing about Alzheimer's disease is correct?",
+   "options": [
+    "Amyloid plaques form inside neurons; tau tangles form between neurons",
+    "Both form only in the cerebellum",
+    "Amyloid plaques form between neurons; neurofibrillary tangles of tau form inside neurons",
+    "Tangles are made of GABA; plaques are made of glutamate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-mne-1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "mcq",
+   "prompt": "A student remembers the order of the planets by using the sentence 'My Very Educated Mother Just Served Us Noodles'. This mnemonic is an example of",
+   "options": [
+    "an acrostic",
+    "the method of loci",
+    "chunking",
+    "an acronym"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-mne-2",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of the method of loci?",
+   "options": [
+    "Repeating a list of words over and over",
+    "Remembering a phone number as three groups of digits",
+    "Imagining placing each item on a shopping list at a distinct location along a familiar route through your house",
+    "Using the word HOMES to remember the Great Lakes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-mne-3",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "mcq",
+   "prompt": "A person remembers the 10-digit number 0412345678 as 0412 345 678. This strategy is best described as",
+   "options": [
+    "the method of loci",
+    "an acrostic",
+    "a classically conditioned response",
+    "chunking"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-mne-4",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "mcq",
+   "prompt": "Why are mnemonics effective in improving memory?",
+   "options": [
+    "They increase the duration of sensory memory",
+    "They remove the need for attention",
+    "They erase irrelevant information from long-term memory",
+    "They organise information and link it to existing knowledge or cues, which improves encoding and retrieval"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-mne-5",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "mcq",
+   "prompt": "A student is asked to remember the following rainbow colours in order: red, orange, yellow, green, blue, indigo, violet. She uses ROY G. BIV. This is an example of",
+   "options": [
+    "an acrostic",
+    "an acronym",
+    "the method of loci",
+    "the serial position effect"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-mne-6",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "written",
+   "prompt": "Define a mnemonic and give one example of a mnemonic device. (2 marks)",
+   "model_answer": "A mnemonic is a memory aid or technique used to improve encoding and retrieval of information, often by organising it or linking it to something familiar (1); example: acronym, acrostic, method of loci or chunking, with a suitable example (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych34a2-mne-7",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "written",
+   "prompt": "Sam needs to memorise a list of 12 items for a presentation. Describe how Sam could use the method of loci to do this and explain why it may help recall. (4 marks)",
+   "model_answer": "Choose a familiar route or place, e.g. walking through a house (1); create a vivid image of each item and place it in a distinct location along the route in order (1 to 2); at recall, mentally walk the route and retrieve each item from its location (1); helps because locations provide retrieval cues and a sequence, and vivid imagery adds elaboration (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-mne-8",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "written",
+   "prompt": "Explain how chunking can overcome the limited capacity of short-term memory. (3 marks)",
+   "model_answer": "STM has a limited capacity of about 7 ± 2 items (1); chunking groups individual items into larger meaningful units (1); each chunk counts as one item, so more information can be held in STM and later transferred to LTM (1).",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-mn-c1",
+   "topic": "Unit 3 AOS 3: Memory",
+   "subtopic": "Mnemonics",
+   "type": "mcq",
+   "prompt": "Why are Songlines an effective mnemonic for storing large amounts of knowledge in oral cultures?",
+   "options": [
+    "They use the first letter of each word as a written cue, in the same way as an acronym or acrostic",
+    "They link knowledge to places on Country through story, song and movement, giving many retrieval cues",
+    "They work only for numbers and dates, which are linked to the rhythm of each song",
+    "They rely on writing the information down in sequence before it is sung aloud"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cms-1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "mcq",
+   "prompt": "Consciousness is best defined as",
+   "options": [
+    "the ability to control all bodily processes",
+    "the level of awareness a person has of their internal states and external environment",
+    "the same as being awake",
+    "a state that can only be measured by observation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cms-2",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "mcq",
+   "prompt": "Which of the following correctly identifies a measure used to record brain activity during sleep?",
+   "options": [
+    "Electrooculograph (EOG)",
+    "Reaction time test",
+    "Electromyograph (EMG)",
+    "Electroencephalograph (EEG)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cms-3",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "mcq",
+   "prompt": "In a sleep laboratory, an electrooculograph (EOG) is used to measure",
+   "options": [
+    "muscle tension in the chin",
+    "eye movements",
+    "brain waves",
+    "heart rate only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cms-4",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a subjective measure of a person's state of consciousness?",
+   "options": [
+    "Muscle tone measured using an EMG",
+    "Heart rate recorded by a monitor",
+    "Brain wave patterns on an EEG",
+    "A participant's description of their dreams or sleepiness after waking"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cms-5",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "mcq",
+   "prompt": "Researchers use video monitoring of participants while they sleep. What is an advantage of this method?",
+   "options": [
+    "It allows observation of behaviours such as body movements and sleep talking without the need for the participant's report",
+    "It measures the participant's thoughts accurately",
+    "It replaces the need for an EEG in sleep studies",
+    "It records brain wave frequency directly"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cms-6",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "written",
+   "prompt": "Describe what is meant by normal waking consciousness (NWC) and an altered state of consciousness (ASC), and give one example of an ASC. (3 marks)",
+   "model_answer": "NWC is a state in which a person is alert and aware of their thoughts, feelings and surroundings and can respond in a coordinated way (1); ASC is a state that differs from NWC in level of awareness, perception, attention or control (1); example: sleep, daydreaming, meditation, or a drug-induced state (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych34a2-cms-7",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "written",
+   "prompt": "A sleep researcher monitors a participant overnight using an EEG, an EOG and an EMG. Describe what each of these three measures records and how each could be used to identify REM sleep. (4 marks)",
+   "model_answer": "EEG: records electrical activity of the brain; REM shows fast, low-amplitude, beta-like waves similar to wakefulness (1); EOG: records eye movement; REM shows rapid eye movements (1); EMG: records muscle activity; REM shows muscle paralysis/very low muscle tone (1); one mark for linking at least two measures to the identification of REM (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-cms-8",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "written",
+   "prompt": "Explain one advantage and one limitation of using self-reports to study sleep and dreams. (3 marks)",
+   "model_answer": "Advantage (1): self-reports provide direct access to subjective experiences such as dream content and perceived sleep quality, which cannot be measured physiologically; limitation (2): people may forget or distort what they experienced, may not accurately judge how long they slept, and responses may be influenced by social desirability, so data may be unreliable or inaccurate.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-ms-c1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Consciousness and measuring sleep",
+   "type": "mcq",
+   "prompt": "During REM sleep, the expected EEG, EOG and EMG recordings are:",
+   "options": [
+    "EEG: delta waves; EOG: little activity; EMG: high muscle tone",
+    "EEG: alpha waves; EOG: no activity; EMG: high",
+    "EEG: sleep spindles; EOG: high; EMG: high",
+    "EEG: fast, low-amplitude (beta-like) waves; EOG: high activity; EMG: very low muscle tone"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-nrs-1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "mcq",
+   "prompt": "Which of the following correctly describes REM sleep?",
+   "options": [
+    "Slow delta waves and deep muscle relaxation, with no dreaming",
+    "Fast, low-amplitude brain waves, rapid eye movements and temporary muscle paralysis",
+    "Sleep spindles and K-complexes",
+    "Alpha waves and drowsiness"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-nrs-2",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "mcq",
+   "prompt": "Which feature is most characteristic of NREM stage 3 (slow-wave) sleep?",
+   "options": [
+    "Beta waves",
+    "Sleep spindles only",
+    "Large amplitude, low frequency delta waves",
+    "Rapid eye movements"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-nrs-3",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "mcq",
+   "prompt": "A participant's EEG shows theta waves interrupted by short bursts of high-frequency activity (sleep spindles) and large sharp waves (K-complexes). The participant is most likely in",
+   "options": [
+    "NREM stage 1",
+    "NREM stage 2",
+    "NREM stage 3",
+    "REM sleep"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-nrs-4",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "mcq",
+   "prompt": "During a typical night's sleep in a healthy young adult, what happens to the proportion of time spent in REM sleep across successive sleep cycles?",
+   "options": [
+    "REM occurs only in the first cycle",
+    "It decreases through the night",
+    "It stays exactly the same",
+    "It increases, with REM periods becoming longer toward morning"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-nrs-5",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "mcq",
+   "prompt": "A person who is woken during REM sleep is most likely to",
+   "options": [
+    "have no recall of any mental activity",
+    "be unable to move or open their eyes",
+    "show delta waves on EEG",
+    "report that they have been dreaming vividly"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-nrs-6",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "written",
+   "prompt": "Outline the typical physiological characteristics of NREM stage 1 sleep. (2 marks)",
+   "model_answer": "Light sleep, transition between wakefulness and sleep (1); brain waves slow from alpha to theta, with slower heart rate and breathing, reduced muscle tone and possible hypnic jerks, slow rolling eye movements (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych34a2-nrs-7",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "written",
+   "prompt": "Compare REM sleep and NREM stage 3 sleep in terms of brain wave activity, muscle tone and ease of waking. (4 marks)",
+   "model_answer": "Brain waves: REM is fast, low amplitude, similar to wakefulness; NREM 3 is slow, high amplitude delta waves (1); muscle tone: REM has paralysis (atonia) while NREM 3 has reduced but present muscle tone (1); ease of waking: REM is relatively easy to wake from (brain is active) while NREM 3 is hardest to wake from (1); one mark for correctly using comparative language or noting both stages for each criterion (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-nrs-8",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "written",
+   "prompt": "Explain why a person's sleep cycle is often described as a cycle rather than a linear progression through the stages, using one cycle as an example. (3 marks)",
+   "model_answer": "A person does not go straight from stage 1 through to REM; the order is NREM 1, 2, 3 and back through 2 before REM (1); the cycle lasts about 90 minutes and repeats 4 to 5 times per night (1); the proportions change across the night, with more deep sleep early and longer REM later (1).",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-nr-c1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "NREM and REM sleep",
+   "type": "mcq",
+   "prompt": "Across a typical night of adult sleep:",
+   "options": [
+    "REM dominates early cycles and NREM stage 3 dominates later",
+    "Every cycle has the same proportions",
+    "REM only occurs once, just before waking",
+    "NREM stage 3 is most common in early cycles, and REM periods get longer towards morning"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

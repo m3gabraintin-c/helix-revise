@@ -1,0 +1,781 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g21-food-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "mcq",
+   "prompt": "Which colour sequence is seen as the amount of reducing sugar increases in a Benedict's test?",
+   "options": [
+    "Blue → green → yellow → orange → brick red",
+    "Red → orange → yellow → green → blue",
+    "Blue → purple → lilac",
+    "Orange → brown → blue-black"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g21-food-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "written",
+   "prompt": "Describe how to test a liquid food sample for reducing sugars. (4 marks)",
+   "model_answer": "Add Benedict's reagent to the sample in a test tube; heat in a water bath (about 80 °C / hot water); for a few minutes; positive result is colour change from blue to green / yellow / orange / brick red.",
+   "marks": 4
+  },
+  {
+   "id": "g21-food-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "written",
+   "prompt": "A sample gives a blue-black colour with iodine and a purple colour with biuret reagent. What does it contain? (2 marks)",
+   "model_answer": "Starch; and protein.",
+   "marks": 2
+  },
+  {
+   "id": "g21-food-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "written",
+   "prompt": "Explain why a water bath is used rather than a Bunsen flame to heat the Benedict's test, and why ethanol is a hazard in the lipid test. (2 marks)",
+   "model_answer": "A water bath heats more gently / evenly so the liquid does not spit out; ethanol is flammable so must be kept away from naked flames.",
+   "marks": 2
+  },
+  {
+   "id": "cpc-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "mcq",
+   "prompt": "Energy per gram of food is calculated by:",
+   "options": [
+    "Energy transferred ÷ mass of food burned",
+    "Mass × temperature",
+    "Temperature ÷ mass",
+    "Mass of water ÷ energy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpc-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "mcq",
+   "prompt": "To make the result more accurate you could:",
+   "options": [
+    "Insulate the tube to reduce heat loss",
+    "Use more water without measuring",
+    "Use bigger flames",
+    "Stop reading the thermometer"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpc-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "written",
+   "prompt": "A 0.5 g crisp heats 25 g of water by 12 °C. Calculate energy per gram (4.2 J/g/°C).",
+   "model_answer": "Energy = 25 × 4.2 × 12 = 1260 J. 1260 ÷ 0.5 = 2520 J/g.",
+   "marks": 1
+  },
+  {
+   "id": "g21-cal-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "mcq",
+   "prompt": "In a food calorimetry experiment, what is the energy transferred to the water calculated from?",
+   "options": [
+    "Mass of water × specific heat capacity × temperature change",
+    "Mass of food × temperature",
+    "Volume of water ÷ time",
+    "Initial temperature × mass of food"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g21-cal-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "mcq",
+   "prompt": "A food heats 20 g of water from 20 °C to 45 °C. What energy is transferred to the water? (4.2 J/g/°C)",
+   "options": [
+    "420 J",
+    "1680 J",
+    "3780 J",
+    "2100 J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g21-cal-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "mcq",
+   "prompt": "Why is the energy value found in a school calorimetry experiment usually lower than the value on the food packet?",
+   "options": [
+    "Water absorbs all the energy",
+    "The thermometer adds energy",
+    "Some energy is lost to the surroundings and the food burns incompletely",
+    "The food gains energy from the air"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g21-cal-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "mcq",
+   "prompt": "Which change would improve the accuracy of the investigation?",
+   "options": [
+    "Using a thermometer reading to the nearest 10 °C",
+    "Putting the boiling tube close to the food and using a draught shield",
+    "Heating a larger volume of water without measuring it",
+    "Holding the food 20 cm below the tube"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g21-cal-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "mcq",
+   "prompt": "Which unit is commonly used to give the energy per gram of food on a packet?",
+   "options": [
+    "kJ per 100 g",
+    "°C per g",
+    "g per J",
+    "cm³ per g"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g21-cal-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "written",
+   "prompt": "A 0.8 g peanut heats 30 g of water by 40 °C. Calculate the energy released per gram of peanut. (4.2 J/g/°C) (3 marks)",
+   "model_answer": "Energy = 30 × 4.2 × 40 = 5040 J; 5040 ÷ 0.8 = 6300 J/g (6.3 kJ/g).",
+   "marks": 3
+  },
+  {
+   "id": "g21-cal-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "written",
+   "prompt": "Give two variables that must be controlled when comparing the energy in different foods. (2 marks)",
+   "model_answer": "Any two from: volume / mass of water; starting temperature of water; distance between the food and the tube; mass of food; same apparatus / same type of tube.",
+   "marks": 2
+  },
+  {
+   "id": "g21-cal-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "written",
+   "prompt": "Explain how the student could improve the reliability of the results when comparing two foods. (2 marks)",
+   "model_answer": "Repeat the experiment for each food and calculate a mean; ignore anomalous results / check repeats are close together.",
+   "marks": 2
+  },
+  {
+   "id": "cpb-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "mcq",
+   "prompt": "Why are agar plates incubated at 25 °C in schools?",
+   "options": [
+    "To kill bacteria",
+    "To reduce the chance of growing human pathogens",
+    "Bacteria only grow at 25 °C",
+    "To speed up growth"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpb-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "mcq",
+   "prompt": "A larger clear zone around an antibiotic disc means:",
+   "options": [
+    "The antibiotic is less effective",
+    "The antibiotic is more effective",
+    "The bacteria are resistant",
+    "No effect"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpb-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "mcq",
+   "prompt": "Area of a circular clear zone with radius 5 mm (π = 3.14)?",
+   "options": [
+    "15.7 mm²",
+    "78.5 mm²",
+    "31.4 mm²",
+    "25 mm²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpb-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "written",
+   "prompt": "Give two aseptic techniques used when culturing bacteria.",
+   "model_answer": "Sterilise the inoculating loop in a flame; tape the lid (not fully sealed); flame the neck of bottles; open lids minimally; sterilise equipment in an autoclave.",
+   "marks": 1
+  },
+  {
+   "id": "g21-abx-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "mcq",
+   "prompt": "Why should the lid of a Petri dish be taped with only two or four short pieces and not sealed all around?",
+   "options": [
+    "To let bacteria escape",
+    "To speed up incubation",
+    "To kill bacteria with air",
+    "To allow oxygen in so harmful anaerobic bacteria do not grow"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g21-abx-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "mcq",
+   "prompt": "A clear zone appears around an antibiotic disc on a bacterial lawn. What does this show?",
+   "options": [
+    "The agar has dried out",
+    "The antibiotic is a source of food",
+    "The antibiotic prevented bacteria growing nearby",
+    "The bacteria are resistant to the antibiotic"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g21-abx-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "mcq",
+   "prompt": "Why is a control disc soaked in sterile water often included on the plate?",
+   "options": [
+    "To measure the temperature",
+    "To show that the paper disc itself does not stop bacterial growth",
+    "To increase the rate of diffusion",
+    "To feed the bacteria"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g21-abx-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "mcq",
+   "prompt": "The diameter of a clear zone is 12 mm. What is its area? (π = 3.14)",
+   "options": [
+    "113 mm²",
+    "452 mm²",
+    "37.7 mm²",
+    "144 mm²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g21-abx-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "mcq",
+   "prompt": "Why are agar plates and culture media sterilised before use?",
+   "options": [
+    "To provide nutrients for bacteria",
+    "To make the agar set",
+    "To make bacteria resistant",
+    "To kill unwanted microorganisms that would contaminate the culture"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g21-abx-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "written",
+   "prompt": "Describe how you would use a sterile loop to transfer bacteria to a Petri dish safely. (3 marks)",
+   "model_answer": "Sterilise the loop by passing it through a flame; let it cool; remove lid only slightly / minimally and spread bacteria on the agar; replace lid and tape it.",
+   "marks": 3
+  },
+  {
+   "id": "g21-abx-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "written",
+   "prompt": "Antibiotic A gives a clear zone of diameter 14 mm and antibiotic B a zone of diameter 8 mm. Which is more effective, and why? Calculate the area of A's zone (π = 3.14). (3 marks)",
+   "model_answer": "A is more effective; because it has a larger clear zone / killed more bacteria; area = 3.14 × 7² = 153.9 mm² (about 154 mm²).",
+   "marks": 3
+  },
+  {
+   "id": "g21-abx-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "written",
+   "prompt": "Explain why cultures in schools are incubated at 25 °C or below, not at 37 °C. (2 marks)",
+   "model_answer": "37 °C is body temperature; it would encourage growth of human pathogens; 25 °C reduces the risk of harmful pathogens growing.",
+   "marks": 2
+  },
+  {
+   "id": "cpl-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "In the pondweed experiment, rate is measured by:",
+   "options": [
+    "Counting oxygen bubbles or volume of gas",
+    "Measuring CO₂ in air",
+    "Weighing the plant",
+    "Measuring temperature"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpl-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "Why is a beaker of water or LED lamp used?",
+   "options": [
+    "To control temperature changes from the lamp",
+    "To add CO₂",
+    "To change pH",
+    "To increase light"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpl-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "Which change will decrease the number of bubbles per minute?",
+   "options": [
+    "Moving the lamp further away",
+    "Moving the lamp closer",
+    "Adding sodium hydrogencarbonate",
+    "Raising temperature slightly"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpl-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "written",
+   "prompt": "Suggest why counting bubbles is not very accurate.",
+   "model_answer": "Bubbles vary in size; fast bubbles are hard to count; some oxygen dissolves in water. Using a gas syringe to measure volume is better.",
+   "marks": 1
+  },
+  {
+   "id": "g22-lip-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "In the pondweed experiment, the independent variable is usually:",
+   "options": [
+    "The temperature of the water",
+    "The mass of the pondweed",
+    "The distance between the lamp and the pondweed",
+    "The number of bubbles produced per minute"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-lip-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "Which gas makes up the bubbles given off by pondweed in bright light?",
+   "options": [
+    "Hydrogen",
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-lip-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "Sodium hydrogencarbonate is added to the water in the pondweed experiment to:",
+   "options": [
+    "Supply oxygen for respiration",
+    "Make the water warmer",
+    "Supply carbon dioxide so it is not limiting",
+    "Absorb extra light"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-lip-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "A lamp is moved from 10 cm to 20 cm from the pondweed. Light intensity is proportional to 1/d². How does light intensity change?",
+   "options": [
+    "It doubles",
+    "It stays the same",
+    "It falls to one quarter",
+    "It falls to one half"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-lip-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "At high light intensity the rate of photosynthesis stops increasing. This is because:",
+   "options": [
+    "Light is no longer absorbed by leaves",
+    "Oxygen has stopped being produced",
+    "Another factor, such as CO₂ concentration or temperature, is now limiting",
+    "The chlorophyll has been used up completely"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g22-lip-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "written",
+   "prompt": "Describe how you would use a gas syringe to find the effect of light intensity on the rate of photosynthesis in pondweed. (4 marks)",
+   "model_answer": "Place a piece of pondweed in a beaker of water with sodium hydrogencarbonate (CO₂ source), connected to a gas syringe (or inverted funnel and syringe); place a lamp at a measured distance from the beaker; leave to adjust then record the volume of oxygen collected in a set time (e.g. 2 minutes); repeat at different distances, keeping temperature (e.g. use a water bath / heat shield) and pondweed the same; calculate volume per minute for each distance.",
+   "marks": 4
+  },
+  {
+   "id": "g22-lip-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "written",
+   "prompt": "Pondweed produces 12 cm³ of oxygen in 4 minutes. Calculate the rate in cm³ per minute. (2 marks)",
+   "model_answer": "Rate = volume ÷ time; 12 ÷ 4 = 3 cm³ per minute.",
+   "marks": 2
+  },
+  {
+   "id": "g22-lip-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "written",
+   "prompt": "Explain why the pondweed should be left for a few minutes after moving the lamp before counting bubbles. (2 marks)",
+   "model_answer": "To allow the pondweed to adjust / photosynthesis rate to settle at the new light intensity; so the bubbles counted are produced at that light intensity and not the previous one.",
+   "marks": 2
+  },
+  {
+   "id": "cpr-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "What does soda lime do in a respirometer?",
+   "options": [
+    "Absorbs carbon dioxide",
+    "Produces oxygen",
+    "Heats the tube",
+    "Feeds the organisms"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpr-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "As organisms respire, the coloured liquid moves:",
+   "options": [
+    "Away from the organisms",
+    "Towards the organisms",
+    "Doesn't move",
+    "Up and down"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpr-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "What is the control in this experiment?",
+   "options": [
+    "A tube with glass beads of the same mass instead of organisms",
+    "A tube with more organisms",
+    "A tube at a higher temperature",
+    "No tube"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "cpr-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "written",
+   "prompt": "Give one ethical consideration when using live organisms.",
+   "model_answer": "Handle carefully; don't leave them too long; avoid contact with soda lime; return them to their habitat afterwards.",
+   "marks": 1
+  },
+  {
+   "id": "g22-rrs-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "Which organisms are suitable to use in a respirometer?",
+   "options": [
+    "Dry seeds",
+    "Boiled peas only",
+    "Large mammals",
+    "Germinating peas or woodlice"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-rrs-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "Why does the coloured liquid move towards the organisms in a respirometer?",
+   "options": [
+    "CO₂ is released into the tube",
+    "More oxygen is produced",
+    "The tube heats up and gas expands",
+    "Oxygen is used up and the CO₂ produced is absorbed, so the gas volume falls"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-rrs-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "The liquid moves 24 mm in 8 minutes. What is the rate of movement?",
+   "options": [
+    "0.33 mm per minute",
+    "192 mm per minute",
+    "16 mm per minute",
+    "3 mm per minute"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-rrs-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "To investigate the effect of temperature on respiration rate, the respirometer tubes should be placed in:",
+   "options": [
+    "Different light levels",
+    "Different sized tubes",
+    "A freezer only",
+    "Water baths at different temperatures"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-rrs-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "A student uses 5 g of woodlice in one tube and 10 g in another. What is the best way to compare their respiration rates?",
+   "options": [
+    "Use the tube with more woodlice only",
+    "Ignore the mass",
+    "Compare only the total distance moved",
+    "Calculate the movement per minute per gram of woodlice"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-rrs-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "written",
+   "prompt": "Explain why a control tube containing glass beads is set up. (2 marks)",
+   "model_answer": "The control shows whether changes in gas volume / liquid movement are due to the living organisms; glass beads do not respire, so any movement would be caused by other factors such as temperature or pressure changes.",
+   "marks": 2
+  },
+  {
+   "id": "g22-rrs-7",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "written",
+   "prompt": "Suggest why the organisms are kept on a mesh platform above the soda lime. (2 marks)",
+   "model_answer": "So the organisms do not touch the soda lime; as soda lime would harm / kill them (it is caustic); but the soda lime can still absorb the CO₂ produced from the air around them.",
+   "marks": 2
+  },
+  {
+   "id": "g22-rrs-8",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "written",
+   "prompt": "Describe how the results from a respirometer would change if the temperature was increased from 10 °C to 25 °C, and explain why. (3 marks)",
+   "model_answer": "The liquid would move faster / greater distance per minute at 25 °C; because respiration is controlled by enzymes and a higher temperature gives more kinetic energy and more frequent collisions, so respiration rate increases and oxygen is used up more quickly.",
+   "marks": 3
+  },
+  {
+   "id": "cpq-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "How can you place quadrats randomly in a field?",
+   "options": [
+    "Throw over your shoulder",
+    "Use a grid and random number generator for coordinates",
+    "Place where there are most plants",
+    "Place in a line"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpq-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Percentage cover estimates:",
+   "options": [
+    "The number of plants",
+    "The proportion of a quadrat's area covered by a species",
+    "The height of plants",
+    "Plant mass"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cpq-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "written",
+   "prompt": "Describe how to investigate how plant distribution changes from a hedge into an open field.",
+   "model_answer": "Lay a tape measure as a transect from the hedge; place a quadrat at regular intervals; count/estimate % cover of each species; measure abiotic factors like light intensity at each point; repeat with more transects.",
+   "marks": 1
+  },
+  {
+   "id": "g22-sq-1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Why should many quadrats be used in a sampling investigation?",
+   "options": [
+    "To make a random sample unnecessary",
+    "To damage fewer plants",
+    "To save time",
+    "To make the results more representative of the whole area"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-sq-2",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "A transect is used to study:",
+   "options": [
+    "The total number of species in a pond",
+    "Random distribution only",
+    "Soil pH only",
+    "How distribution changes along a line, such as from a path into woodland"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-sq-3",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Five 1 m² quadrats contain 4, 6, 3, 7 and 5 daisies. A field has an area of 800 m². What is the estimated population?",
+   "options": [
+    "5",
+    "40",
+    "800",
+    "4000"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-sq-4",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "Which is the best way to avoid bias when placing quadrats?",
+   "options": [
+    "Place them only near the edge",
+    "Choose easy-to-reach places",
+    "Place them where there are most plants",
+    "Use random numbers as coordinates on a grid"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-sq-5",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "A quadrat has 100 squares. A species covers about 35 of them. What is its percentage cover?",
+   "options": [
+    "350%",
+    "3.5%",
+    "65%",
+    "35%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g22-sq-6",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "written",
+   "prompt": "Describe how to find the mean number of dandelions per m² in a field using 0.25 m² quadrats. (3 marks)",
+   "model_answer": "Place quadrats at random positions (e.g. using random coordinates from a grid laid over the field); count the dandelions in each quadrat; calculate the mean number per quadrat then multiply by 4 to give the number per m² (a 0.25 m² quadrat is a quarter of 1 m²).",
+   "marks": 3
+  }
+ ]
+}

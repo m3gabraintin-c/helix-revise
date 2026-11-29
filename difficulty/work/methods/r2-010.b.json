@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "methods-7-2-13",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Solve E(X)=1.5-2p=1.1 with a parameter and sum-to-one check; one extra step over direct recall."
+  },
+  {
+   "id": "methods-7-2-14",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Linear equation for k from E(X)=3; one setup step with the answer as an option."
+  },
+  {
+   "id": "methods-7-2-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14"
+   ],
+   "basis": "Conceptual MCQ on variance under shifts and scaling; Var(X+5)=Var(X+5) style distractors tempt."
+  },
+  {
+   "id": "methods-7-2-16",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Expected profit as premium minus expected claim in an insurance context; two steps."
+  },
+  {
+   "id": "methods-7-2-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Standard deviation scales by |a|; variance-for-sd confusion is the main trap."
+  },
+  {
+   "id": "methods-7-2-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14"
+   ],
+   "basis": "Needs Var(X)=E(X^2)-E(X)^2 then scaling by 4; multi-step with a tempting 6."
+  },
+  {
+   "id": "methods-7-2-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Written mean and variance of a three-value distribution; arithmetic-heavy with two quantities for one mark."
+  },
+  {
+   "id": "methods-7-2-20",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written conceptual justification that the variance is unaffected by b; students often give vague reasons."
+  },
+  {
+   "id": "methods-7-2-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Expected net gain needs expected prize per ticket minus ticket price in a written context."
+  },
+  {
+   "id": "methods-7-2-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Mean and sd of a short discrete distribution to 3 dp; sd-versus-variance error is the main trap."
+  },
+  {
+   "id": "methods-7-2-23",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv",
+    "methods-2017-mc-q14"
+   ],
+   "basis": "Uses E(X^2)=Var+E^2 then expands E((X-1)^2); two identity steps."
+  },
+  {
+   "id": "methods-7-2-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Normalise kx to find k, then compute E(X); two written steps."
+  },
+  {
+   "id": "methods-7-2-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Two unknowns from sum-to-one and mean; a written 2x2 linear system."
+  },
+  {
+   "id": "methods-7-2-c1",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14"
+   ],
+   "basis": "One-step E(X^2)=Var+E^2; the E^2 distractor catches the common error."
+  },
+  {
+   "id": "methods-7-3-1",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Direct recall of the binomial mean np."
+  },
+  {
+   "id": "methods-7-3-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Direct recall of variance npq; the mean value is a tempting distractor."
+  },
+  {
+   "id": "methods-7-3-3",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Exact-count binomial with nCr at small n; standard MCQ."
+  },
+  {
+   "id": "methods-7-3-4",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Pr(X=0)=q^n with small n; distractors catch p instead of q."
+  },
+  {
+   "id": "methods-7-3-5",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q8"
+   ],
+   "basis": "At-least-one probability via complement, one step beyond the previous item."
+  },
+  {
+   "id": "methods-7-3-6",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Exact-count binomial with nCr at small n; standard MCQ."
+  },
+  {
+   "id": "methods-7-3-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Conceptual recognition of binomial conditions; hypergeometric distractor tempts."
+  },
+  {
+   "id": "methods-7-3-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q18"
+   ],
+   "basis": "Solve np=6 and np(1-p)=4.2 for n and p; two-equation MCQ."
+  },
+  {
+   "id": "methods-7-3-9",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q18"
+   ],
+   "basis": "Solve (1/2)^n=1/64 for n; one exponent step."
+  },
+  {
+   "id": "methods-7-3-10",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q7"
+   ],
+   "basis": "Complement of no sixes in four rolls; decimal answer to 3 dp; 4-option MCQ."
+  },
+  {
+   "id": "methods-7-3-11",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q17"
+   ],
+   "basis": "Smallest n for a cumulative bound; the strict inequality and n=13 trap."
+  },
+  {
+   "id": "methods-7-3-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Binomial sd via npq then square root; the variance option is a tempting distractor."
+  },
+  {
+   "id": "methods-7-3-13",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Expression for exact-count binomial; swapped p and q distractors."
+  },
+  {
+   "id": "methods-7-3-14",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Pr(X=6) equals (1/3)^6 with no combinatorial factor; 64/729 swaps p and q."
+  },
+  {
+   "id": "methods-7-3-15",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Cumulative binomial from two terms; the single-term distractor 3/8 is common."
+  },
+  {
+   "id": "methods-7-3-16",
+   "p": 86,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Expected count np in a context, one step."
+  },
+  {
+   "id": "methods-7-3-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q18"
+   ],
+   "basis": "Conceptual maximum of p(1-p) at 0.5; the 0.25 distractor tempts."
+  },
+  {
+   "id": "methods-7-3-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q18"
+   ],
+   "basis": "Solve (1-p)^5=0.32768 needing a fifth root; the 0.8 distractor is 1-p."
+  },
+  {
+   "id": "methods-7-3-19",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3ai"
+   ],
+   "basis": "Exact binomial for five trials to 4 dp; rounding slips are the main risk."
+  },
+  {
+   "id": "methods-7-3-20",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written recall of all four binomial conditions; students usually omit one."
+  },
+  {
+   "id": "methods-7-3-21",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-4d"
+   ],
+   "basis": "At-least-five from a binomial with two terms and 4 dp, written."
+  },
+  {
+   "id": "methods-7-3-22",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Solve np=8 and np(1-p)=4 for n and p, written; a two-step setup."
+  },
+  {
+   "id": "methods-7-3-23",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q17"
+   ],
+   "basis": "Smallest n for an at-least-one bound, written with logs or trial; strictness matters."
+  },
+  {
+   "id": "methods-7-3-24",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3aiii"
+   ],
+   "basis": "Conditional binomial as a ratio of two terms; small numbers."
+  },
+  {
+   "id": "methods-7-3-25",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3ai"
+   ],
+   "basis": "Exact binomial with 10 trials to 4 dp using technology."
+  },
+  {
+   "id": "methods-7-3-m1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3aiii",
+    "methods-2023-e2-4d"
+   ],
+   "basis": "Four-part binomial with a conditional and a smallest-n part; later parts are heavy."
+  },
+  {
+   "id": "methods-7-3-c1",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q18"
+   ],
+   "basis": "Solve n and p from mean and variance; mean-only distractors make the check necessary."
+  },
+  {
+   "id": "methods-7-4-1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Pr(A|B)=Pr(A and B)/Pr(B), one step."
+  },
+  {
+   "id": "methods-7-4-3",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Product rule for independent events; the 0.9 sum distractor tempts."
+  },
+  {
+   "id": "methods-7-4-5",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Addition rule for mutually exclusive events; one step."
+  },
+  {
+   "id": "methods-7-4-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Conceptual link between mutual exclusion and independence; a common confusion."
+  },
+  {
+   "id": "methods-7-4-7",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Multiplication rule Pr(A)Pr(B|A); the 0.65 addition distractor tempts."
+  },
+  {
+   "id": "methods-7-4-8",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Conceptual definition of independence via Pr(A|B)=Pr(A)."
+  },
+  {
+   "id": "methods-7-4-9",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q3",
+    "methods-2019-mc-q17"
+   ],
+   "basis": "Two reds without replacement, 5/8 times 4/7; the with-replacement distractor 25/64 tempts."
+  },
+  {
+   "id": "methods-7-4-10",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q12"
+   ],
+   "basis": "Conditional draw without replacement: 5 reds of 7 remaining; 5/8 is a with-replacement trap."
+  },
+  {
+   "id": "methods-7-4-11",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Total probability across two branches; omitting the no-condition branch is common."
+  },
+  {
+   "id": "methods-7-4-12",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Reverse conditional needs total probability then division, to 3 dp."
+  },
+  {
+   "id": "methods-7-4-13",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Intersection from union, then test independence against each option."
+  },
+  {
+   "id": "methods-7-4-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Complement-based Venn reasoning to get Pr(A and B') from Pr(A') and Pr(A and B)."
+  },
+  {
+   "id": "methods-7-4-15",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Total probability over two branches with given conditionals."
+  },
+  {
+   "id": "methods-7-4-16",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Bayes ratio with Pr(B) given; one division step after the intersection."
+  },
+  {
+   "id": "methods-7-4-17",
+   "p": 64,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Conditional probability by restricting to first die showing 3; one-step reasoning."
+  },
+  {
+   "id": "methods-7-4-18",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Complements under independence give 0.35; the 0.65 union distractor tempts."
+  },
+  {
+   "id": "methods-7-4-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Written show-independence: find intersection from union, then compare with product."
+  },
+  {
+   "id": "methods-7-4-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written explanation distinguishing mutually exclusive from independent events; answers often lack the probability link."
+  },
+  {
+   "id": "methods-7-4-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Total probability then reverse conditional in a written two-part tree context."
+  }
+ ]
+}

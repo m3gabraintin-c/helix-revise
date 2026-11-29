@@ -1,0 +1,1240 @@
+{
+ "patches": {
+  "chem-2023-mc-Q1": {
+   "skill": "Identifying the energy change in cellular respiration"
+  },
+  "chem-2023-mc-Q2": {
+   "skill": "Comparing energy outputs of fuel cells and galvanic cells"
+  },
+  "chem-2023-mc-Q3": {
+   "skill": "Relating C=C double bonds to fat packing and melting behaviour",
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2023-mc-Q4": {
+   "skill": "Judging whether electrode polarity changes in a cell"
+  },
+  "chem-2023-mc-Q5": {
+   "skill": "Identifying properties of coenzymes"
+  },
+  "chem-2023-mc-Q6": {
+   "skill": "Interpreting HPLC retention times for identification"
+  },
+  "chem-2023-mc-Q7": {
+   "skill": "Evaluating environmental effects of biofuel production"
+  },
+  "chem-2023-mc-Q8": {
+   "skill": "Interpreting an equilibrium constant value and its units",
+   "area": "Yield and rate: equilibrium, rates, green chemistry"
+  },
+  "chem-2023-mc-Q9": {
+   "skill": "Describing the composition of coal seam gas"
+  },
+  "chem-2023-mc-Q10": {
+   "skill": "Interpreting the size of an equilibrium constant"
+  },
+  "chem-2023-mc-Q11": {
+   "skill": "Defining reaction rate"
+  },
+  "chem-2023-mc-Q12": {
+   "skill": "Explaining the role of a catalyst in energy terms"
+  },
+  "chem-2023-mc-Q13": {
+   "skill": "Recognising cis and trans isomerism"
+  },
+  "chem-2023-mc-Q14": {
+   "skill": "Predicting rate changes of forward and reverse reactions with temperature"
+  },
+  "chem-2023-mc-Q15": {
+   "skill": "Identifying energy transformations in a petrol-powered device"
+  },
+  "chem-2023-mc-Q16": {
+   "skill": "Naming an ester from its structure",
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2023-mc-Q17": {
+   "skill": "Calculating useful energy from power station efficiency"
+  },
+  "chem-2023-mc-Q18": {
+   "skill": "Reading a concentration from a calibration curve"
+  },
+  "chem-2023-mc-Q19": {
+   "skill": "Locating C=C bonds in fatty acid chains"
+  },
+  "chem-2023-mc-Q20": {
+   "skill": "Interpreting an item with no keyed answer",
+   "verified": false
+  },
+  "chem-2023-mc-Q21": {
+   "skill": "Explaining causes of protein denaturation"
+  },
+  "chem-2023-mc-Q22": {
+   "skill": "Writing half-equations for electrochemical reactions"
+  },
+  "chem-2023-mc-Q23": {
+   "skill": "Naming an alkene from its structure"
+  },
+  "chem-2023-mc-Q24": {
+   "skill": "Writing half-equations for an alcohol fuel cell"
+  },
+  "chem-2023-mc-Q25": {
+   "skill": "Identifying components and reactions in a galvanic cell"
+  },
+  "chem-2023-mc-Q26": {
+   "skill": "Identifying independent variables in an investigation"
+  },
+  "chem-2023-mc-Q27": {
+   "skill": "Relating biodiesel viscosity to flow rate"
+  },
+  "chem-2023-mc-Q28": {
+   "skill": "Calculating cell potential from standard half-cell potentials"
+  },
+  "chem-2023-mc-Q29": {
+   "skill": "Explaining how ionisation occurs in mass spectrometry"
+  },
+  "chem-2023-mc-Q30": {
+   "skill": "Ordering species using the electrochemical series"
+  },
+  "chem-2023-wr-Q1a": {
+   "skill": "Recognising a flawed question and its mark treatment"
+  },
+  "chem-2023-wr-Q1b": {
+   "skill": "Identifying products of a reaction described in the stem"
+  },
+  "chem-2023-wr-Q1c": {
+   "skill": "Naming a hydrolysis product of a triglyceride"
+  },
+  "chem-2023-wr-Q1d": {
+   "skill": "Determining the formula of a triglyceride from its components",
+   "examiner_note": "Many students struggled to rebuild the triglyceride from its parts."
+  },
+  "chem-2023-wr-Q1e": {
+   "skill": "Using polarity to explain solubility of vitamin E in coconut oil"
+  },
+  "chem-2023-wr-Q1fi": {
+   "skill": "Writing a reduction half-equation for oxygen in alkaline conditions",
+   "examiner_note": "Redox half-equations remained difficult for many students."
+  },
+  "chem-2023-wr-Q1fii": {
+   "skill": "Justifying electrode design features"
+  },
+  "chem-2023-wr-Q1g": {
+   "skill": "Comparing fuel cell efficiency with direct combustion"
+  },
+  "chem-2023-wr-Q1h": {
+   "skill": "Explaining a fuel property and its effect on fuel flow",
+   "examiner_note": "Strong answers named a property (viscosity) and linked it to how the fuel moves through the cell."
+  },
+  "chem-2023-wr-Q2a": {
+   "skill": "Naming the bond that joins monosaccharide units"
+  },
+  "chem-2023-wr-Q2bi": {
+   "skill": "Explaining the glycaemic index concept"
+  },
+  "chem-2023-wr-Q2bii": {
+   "skill": "Identifying products of lactose hydrolysis",
+   "examiner_note": "Many believed lactose hydrolysis gives two glucose units rather than glucose and galactose."
+  },
+  "chem-2023-wr-Q2ci": {
+   "skill": "Classifying proline as non-essential"
+  },
+  "chem-2023-wr-Q2cii": {
+   "skill": "Showing charge on the correct atoms of an amino acid",
+   "examiner_note": "No credit was given where the charge was placed on the hydrogens."
+  },
+  "chem-2023-wr-Q2ciii": {
+   "skill": "Describing structural features of amino acids"
+  },
+  "chem-2023-wr-Q2civ": {
+   "skill": "Identifying a chiral carbon"
+  },
+  "chem-2023-wr-Q2cv": {
+   "skill": "Explaining how an incorrect optical isomer affects enzyme function",
+   "examiner_note": "The wrong isomer changes how the enzyme folds into its active shape."
+  },
+  "chem-2023-wr-Q3ai": {
+   "skill": "Interpreting a heat of combustion value",
+   "examiner_note": "Enthalpy values written with per-gram units were a common error and were not credited."
+  },
+  "chem-2023-wr-Q3aii": {
+   "skill": "Writing a thermochemical equation for combustion",
+   "examiner_note": "Well answered, though some used the per-gram value, which is not valid in a thermochemical equation."
+  },
+  "chem-2023-wr-Q3aiii": {
+   "skill": "Drawing an exothermic energy profile"
+  },
+  "chem-2023-wr-Q3aiv": {
+   "skill": "Comparing energy levels of combustion products",
+   "examiner_note": "Students blamed incomplete combustion rather than incomplete oxidation for the energy difference."
+  },
+  "chem-2023-wr-Q3bi": {
+   "skill": "Calculating amount of substance from mass and molar mass"
+  },
+  "chem-2023-wr-Q3bii": {
+   "skill": "Comparing flashpoints to judge fuel safety"
+  },
+  "chem-2023-wr-Q4ai": {
+   "skill": "Classifying an organic reaction type"
+  },
+  "chem-2023-wr-Q4aii": {
+   "skill": "Naming a secondary alcohol"
+  },
+  "chem-2023-wr-Q4b": {
+   "skill": "Skill not recoverable from the report; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill not recoverable: the cached report gives no mark-scheme text for this part; entry is unverified until the question paper is re-read."
+  },
+  "chem-2023-wr-Q4c": {
+   "skill": "Drawing an amide linkage in a product"
+  },
+  "chem-2023-wr-Q4d": {
+   "skill": "Calculating percentage atom economy"
+  },
+  "chem-2023-wr-Q5a": {
+   "skill": "Identifying renewable sources of methane"
+  },
+  "chem-2023-wr-Q5bi": {
+   "skill": "Writing an equilibrium constant expression"
+  },
+  "chem-2023-wr-Q5bii": {
+   "skill": "Calculating an equilibrium constant from an ICE table"
+  },
+  "chem-2023-wr-Q5c": {
+   "skill": "Describing changes to a graph's peak width and height"
+  },
+  "chem-2023-wr-Q6a": {
+   "skill": "Identifying energy conversion in a battery"
+  },
+  "chem-2023-wr-Q6b": {
+   "skill": "Identifying the oxidising agent in a redox reaction"
+  },
+  "chem-2023-wr-Q6ci": {
+   "skill": "Writing a reduction half-equation for an organic electrode"
+  },
+  "chem-2023-wr-Q6cii": {
+   "skill": "Identifying electrode polarity during discharge"
+  },
+  "chem-2023-wr-Q6ciii": {
+   "skill": "Explaining electrode polarity during recharge",
+   "examiner_note": "Many wrongly said the electrode polarity swaps on recharge; it does not."
+  },
+  "chem-2023-wr-Q7ai": {
+   "skill": "Determining molecular formula from mass spectrum data"
+  },
+  "chem-2023-wr-Q7aii": {
+   "skill": "Explaining the origin of an isotope peak in mass spectrometry"
+  },
+  "chem-2023-wr-Q7b": {
+   "skill": "Explaining splitting in a proton NMR spectrum"
+  },
+  "chem-2023-wr-Q7c": {
+   "skill": "Drawing isomers of a given molecular formula"
+  },
+  "chem-2023-wr-Q7d": {
+   "skill": "Linking bonds and functional groups to physical properties"
+  },
+  "chem-2023-wr-Q8a": {
+   "skill": "Explaining how surface area changes energy release"
+  },
+  "chem-2023-wr-Q8b": {
+   "skill": "Identifying measured quantities in a calorimetry experiment"
+  },
+  "chem-2023-wr-Q8c": {
+   "skill": "Identifying precautions in a calorimetry procedure"
+  },
+  "chem-2023-wr-Q8d": {
+   "skill": "Calculating temperature change in calorimetry"
+  },
+  "chem-2023-wr-Q8ei": {
+   "skill": "Calculating energy content from experimental data",
+   "examiner_note": "Many used the wrong energy figure, overlooking that the given masses were averages."
+  },
+  "chem-2023-wr-Q8eii": {
+   "skill": "Identifying errors that would inflate a measured energy",
+   "examiner_note": "Credit was given for a plausible error that would make the result higher than expected."
+  },
+  "chem-2023-wr-Q8f": {
+   "skill": "Suggesting a valid improvement to measurement accuracy",
+   "examiner_note": "Many suggested unsealing or sealing the can, which does not improve accuracy."
+  },
+  "chem-2023-wr-Q8g": {
+   "skill": "Drawing a conclusion from comparing energy results",
+   "examiner_note": "Credit was given for linking an identified error in the soybean results to a sound conclusion."
+  },
+  "chem-2023-wr-Q9a": {
+   "skill": "Defining electrolysis"
+  },
+  "chem-2023-wr-Q9b": {
+   "skill": "Calculating electrical charge from current and time"
+  },
+  "chem-2022-mc-Q1": {
+   "skill": "Identifying the purpose of an investigation"
+  },
+  "chem-2022-mc-Q2": {
+   "skill": "Classifying combustion from the sign of enthalpy"
+  },
+  "chem-2022-mc-Q3": {
+   "skill": "Identifying products of incomplete combustion"
+  },
+  "chem-2022-mc-Q4": {
+   "skill": "Locating oxidation and reduction in a fuel cell"
+  },
+  "chem-2022-mc-Q5": {
+   "skill": "Identifying sources of bias in an investigation"
+  },
+  "chem-2022-mc-Q6": {
+   "skill": "Comparing energy conversions in galvanic and fuel cells"
+  },
+  "chem-2022-mc-Q7": {
+   "skill": "Identifying protein structure levels that involve hydrogen bonding"
+  },
+  "chem-2022-mc-Q8": {
+   "skill": "Explaining why reactants are kept apart in fuel cells"
+  },
+  "chem-2022-mc-Q9": {
+   "skill": "Using a reference data table to answer a question"
+  },
+  "chem-2022-mc-Q10": {
+   "skill": "Identifying products of triglyceride hydrolysis"
+  },
+  "chem-2022-mc-Q11": {
+   "skill": "Relating energy diagrams to exothermic reactions"
+  },
+  "chem-2022-mc-Q12": {
+   "skill": "Explaining how pH affects amino acid side groups in enzymes"
+  },
+  "chem-2022-mc-Q13": {
+   "skill": "Identifying the species produced at a cathode"
+  },
+  "chem-2022-mc-Q14": {
+   "skill": "Writing a recharge equation for a vanadium redox battery"
+  },
+  "chem-2022-mc-Q15": {
+   "skill": "Relating enthalpy of respiration to energy per mole"
+  },
+  "chem-2022-mc-Q16": {
+   "skill": "Naming a chlorinated alcohol",
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2022-mc-Q17": {
+   "skill": "Identifying structural isomers"
+  },
+  "chem-2022-mc-Q18": {
+   "skill": "Using the electrochemical series to predict reactions"
+  },
+  "chem-2022-mc-Q19": {
+   "skill": "Identifying chiral carbon centres",
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2022-mc-Q20": {
+   "skill": "Using the electrochemical series to predict products"
+  },
+  "chem-2022-mc-Q21": {
+   "skill": "Distinguishing the roles of enzymes and coenzymes"
+  },
+  "chem-2022-mc-Q22": {
+   "skill": "Identifying the reaction at each electrode"
+  },
+  "chem-2022-mc-Q23": {
+   "skill": "Writing the recharge reaction of a lithium-ion battery"
+  },
+  "chem-2022-mc-Q24": {
+   "skill": "Explaining chromatographic separation by intermolecular interactions"
+  },
+  "chem-2022-mc-Q25": {
+   "skill": "Comparing hygroscopicity of biodiesel and petrol"
+  },
+  "chem-2022-mc-Q26": {
+   "skill": "Interpreting calibration factors of calorimeters"
+  },
+  "chem-2022-mc-Q27": {
+   "skill": "Calculating percentage atom economy"
+  },
+  "chem-2022-mc-Q28": {
+   "skill": "Interpreting 13C NMR spectra"
+  },
+  "chem-2022-mc-Q29": {
+   "skill": "Relating bond energies to reaction enthalpy"
+  },
+  "chem-2022-mc-Q30": {
+   "skill": "Using standard electrode potentials to rank oxidising and reducing agents"
+  },
+  "chem-2022-wr-Q1a": {
+   "skill": "Classifying the reaction type of an alkene conversion"
+  },
+  "chem-2022-wr-Q1b": {
+   "skill": "Drawing a product from a stated reaction",
+   "examiner_note": "Many drew 1-chlorobutane, which cannot form from this reaction."
+  },
+  "chem-2022-wr-Q1c": {
+   "skill": "Identifying the reagent for a base-promoted step"
+  },
+  "chem-2022-wr-Q1di": {
+   "skill": "Identifying an acid catalyst for esterification"
+  },
+  "chem-2022-wr-Q1dii": {
+   "skill": "Writing an esterification equation",
+   "examiner_note": "Some used 2-butanol from part 1 instead of the correct alcohol."
+  },
+  "chem-2022-wr-Q1diii": {
+   "skill": "Naming an ester product"
+  },
+  "chem-2022-wr-Q2a": {
+   "skill": "Calculating amount of carbon dioxide from gas data",
+   "examiner_note": "The most common error was calculating a mass of CO2 instead of an amount."
+  },
+  "chem-2022-wr-Q2bii": {
+   "skill": "Explaining the role of a membrane in an electrochemical cell",
+   "examiner_note": "A common wrong answer said the membrane separates reactants, rather than that it lets H+ ions pass."
+  },
+  "chem-2022-wr-Q2ci": {
+   "skill": "Writing the water electrolysis equation"
+  },
+  "chem-2022-wr-Q2cii": {
+   "skill": "Calculating electrical charge passed in electrolysis"
+  },
+  "chem-2022-wr-Q3ai": {
+   "skill": "Writing an equilibrium constant expression"
+  },
+  "chem-2022-wr-Q3aii": {
+   "skill": "Stating units of an equilibrium constant"
+  },
+  "chem-2022-wr-Q3bi": {
+   "skill": "Explaining how temperature changes an equilibrium constant",
+   "examiner_note": "Many did not show that both reactant and product concentrations had changed."
+  },
+  "chem-2022-wr-Q3bii": {
+   "skill": "Predicting rate change after a concentration change"
+  },
+  "chem-2022-wr-Q4ai": {
+   "skill": "Classifying a hydrolysis reaction"
+  },
+  "chem-2022-wr-Q4aii": {
+   "skill": "Explaining why essential amino acids must come from the diet",
+   "examiner_note": "A common mistake was claiming gelatin could simply condense back into collagen."
+  },
+  "chem-2022-wr-Q4bi": {
+   "skill": "Identifying dietary sources of vitamin C"
+  },
+  "chem-2022-wr-Q4bii": {
+   "skill": "Explaining how an antioxidant acts preferentially",
+   "examiner_note": "Stating that vitamin C is an antioxidant does not explain the mechanism asked for."
+  },
+  "chem-2022-wr-Q4ci": {
+   "skill": "Comparing energy content of two fuels",
+   "examiner_note": "Many wrongly argued that the longer carbon chain gives more energy per gram."
+  },
+  "chem-2022-wr-Q4cii": {
+   "skill": "Calculating energy released from fuel combustion"
+  },
+  "chem-2022-wr-Q5a": {
+   "skill": "Identifying functional groups in a reaction product"
+  },
+  "chem-2022-wr-Q5b": {
+   "skill": "Identifying the compound class formed"
+  },
+  "chem-2022-wr-Q5ci": {
+   "skill": "Explaining an isotope peak in a mass spectrum"
+  },
+  "chem-2022-wr-Q5cii": {
+   "skill": "Using peak pairs to determine relative isotope abundance",
+   "examiner_note": "Most discussed base peaks or fragments rather than how relative abundance is shown."
+  },
+  "chem-2022-wr-Q5d": {
+   "skill": "Interpreting hydrogen environments in NMR"
+  },
+  "chem-2022-wr-Q5e": {
+   "skill": "Drawing an isomer from a molecular formula"
+  },
+  "chem-2022-wr-Q6a": {
+   "skill": "Calculating energy released per 100 g of food"
+  },
+  "chem-2022-wr-Q6b": {
+   "skill": "Calculating temperature change in calorimetry"
+  },
+  "chem-2022-wr-Q6c": {
+   "skill": "Identifying valid improvements to a calorimetry method"
+  },
+  "chem-2022-wr-Q6d": {
+   "skill": "Ranking fatty acids by degree of unsaturation"
+  },
+  "chem-2022-wr-Q6e": {
+   "skill": "Explaining enzyme denaturation by heat"
+  },
+  "chem-2022-wr-Q6f": {
+   "skill": "Relating fatty acid unsaturation to melting point"
+  },
+  "chem-2022-wr-Q7a": {
+   "skill": "Writing a thermochemical equation for propane combustion"
+  },
+  "chem-2022-wr-Q7b": {
+   "skill": "Calculating mass of fuel from energy data"
+  },
+  "chem-2022-wr-Q7c": {
+   "skill": "Identifying electrode polarity in a fuel cell"
+  },
+  "chem-2022-wr-Q7d": {
+   "skill": "Writing an oxidation half-equation for propane"
+  },
+  "chem-2022-wr-Q7e": {
+   "skill": "Choosing an accepted response from a list"
+  },
+  "chem-2022-wr-Q8a": {
+   "skill": "Explaining why concordant titration results matter"
+  },
+  "chem-2022-wr-Q8b": {
+   "skill": "Calculating ethanol mass in a sample from titration data"
+  },
+  "chem-2022-wr-Q8c": {
+   "skill": "Identifying a valid precaution in a titration"
+  },
+  "chem-2022-wr-Q8d": {
+   "skill": "Explaining how acid type changes titre volume"
+  },
+  "chem-2022-wr-Q8e": {
+   "skill": "Predicting the product of ethanol oxidation"
+  },
+  "chem-2022-wr-Q8fi": {
+   "skill": "Interpreting how oxidation rate varies with concentration"
+  },
+  "chem-2022-wr-Q8fii": {
+   "skill": "Identifying factors that affect oxidation rate"
+  },
+  "chem-2022-wr-Q9a": {
+   "skill": "Defining flashpoint"
+  },
+  "chem-2021-mc-Q1": {
+   "skill": "Comparing the roles of cells in a rechargeable battery"
+  },
+  "chem-2021-mc-Q2": {
+   "skill": "Comparing molecular size and polarity of fuels"
+  },
+  "chem-2021-mc-Q3": {
+   "skill": "Explaining lactose intolerance"
+  },
+  "chem-2021-mc-Q4": {
+   "skill": "Distinguishing systematic from random errors"
+  },
+  "chem-2021-mc-Q5": {
+   "skill": "Item withdrawn; no keyed answer, excluded from citation",
+   "area": "Scientific investigation: methodology and data",
+   "verified": false
+  },
+  "chem-2021-mc-Q6": {
+   "skill": "Explaining which protein structure levels denaturation disrupts"
+  },
+  "chem-2021-mc-Q7": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2021-mc-Q8": {
+   "skill": "Describing hydrolysis products of a triglyceride"
+  },
+  "chem-2021-mc-Q9": {
+   "skill": "Calculating charge from moles of electrons",
+   "area": "Energy options: fuels, galvanic and fuel cells, electrolysis"
+  },
+  "chem-2021-mc-Q10": {
+   "skill": "Predicting half-equations from the electrochemical series"
+  },
+  "chem-2021-mc-Q11": {
+   "skill": "Matching spectroscopic data to a structure"
+  },
+  "chem-2021-mc-Q12": {
+   "skill": "Calculating amount of butane from mass"
+  },
+  "chem-2021-mc-Q13": {
+   "skill": "Tracking oxidation number changes in a lead-acid battery"
+  },
+  "chem-2021-mc-Q14": {
+   "skill": "Identifying the electrode reactant in a lead-acid battery"
+  },
+  "chem-2021-mc-Q15": {
+   "skill": "Relating intermolecular attraction to flashpoint"
+  },
+  "chem-2021-mc-Q16": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2021-mc-Q17": {
+   "skill": "Using the ideal gas law to find amount of oxygen",
+   "area": "Energy options: fuels, galvanic and fuel cells, electrolysis"
+  },
+  "chem-2021-mc-Q18": {
+   "skill": "Matching energy profiles to equations"
+  },
+  "chem-2021-mc-Q19": {
+   "skill": "Calculating energy from calorimeter calibration"
+  },
+  "chem-2021-mc-Q20": {
+   "skill": "Writing a reduction half-equation for nickel"
+  },
+  "chem-2021-mc-Q21": {
+   "skill": "Identifying half-equations in an electroplating cell"
+  },
+  "chem-2021-mc-Q22": {
+   "skill": "Calculating efficiency of an electrochemical process"
+  },
+  "chem-2021-mc-Q23": {
+   "skill": "Relating titre volume to concentration"
+  },
+  "chem-2021-mc-Q24": {
+   "skill": "Interpreting catalysed and uncatalysed energy profiles"
+  },
+  "chem-2021-mc-Q25": {
+   "skill": "Interpreting concentration-time graphs"
+  },
+  "chem-2021-mc-Q26": {
+   "skill": "Using the electrochemical series to rank species"
+  },
+  "chem-2021-mc-Q27": {
+   "skill": "Interpreting concentration-time graphs after a change"
+  },
+  "chem-2021-mc-Q28": {
+   "skill": "Identifying what changes an equilibrium constant"
+  },
+  "chem-2021-mc-Q29": {
+   "skill": "Connecting galvanic cells in series"
+  },
+  "chem-2021-mc-Q30": {
+   "skill": "Interpreting 1H NMR spectra"
+  },
+  "chem-2021-wr-Q1a": {
+   "skill": "Comparing two fuel sources over a common time basis",
+   "examiner_note": "Answers covering only one of the two materials earned no mark."
+  },
+  "chem-2021-wr-Q1bi": {
+   "skill": "Writing a thermochemical equation for methane combustion"
+  },
+  "chem-2021-wr-Q1bii": {
+   "skill": "Calculating energy per mass of biogas",
+   "examiner_note": "The stem's 1 kg information caused confusion, and many used the wrong quantity."
+  },
+  "chem-2021-wr-Q1ci": {
+   "skill": "Calculating heat absorbed by water",
+   "examiner_note": "Some wrongly used the density of water in the calculation."
+  },
+  "chem-2021-wr-Q1cii": {
+   "skill": "Identifying sources of energy loss in calorimetry"
+  },
+  "chem-2021-wr-Q2aii": {
+   "skill": "Writing an oxidation half-equation for magnesium"
+  },
+  "chem-2021-wr-Q2b": {
+   "skill": "Assessing health hazards of an electrochemical cell"
+  },
+  "chem-2021-wr-Q2c": {
+   "skill": "Explaining why electrolysis needs a molten electrolyte",
+   "examiner_note": "Many did not see the need for a molten salt and wrongly argued from aqueous electrolysis."
+  },
+  "chem-2021-wr-Q3a": {
+   "skill": "Defining essential amino acids"
+  },
+  "chem-2021-wr-Q3bi": {
+   "skill": "Identifying the peptide bond in a structure"
+  },
+  "chem-2021-wr-Q3bii": {
+   "skill": "Identifying an essential amino acid from its structure"
+  },
+  "chem-2021-wr-Q3c": {
+   "skill": "Explaining the effect of acid on protein structure",
+   "examiner_note": "Many assumed the presence of acid alone caused denaturation."
+  },
+  "chem-2021-wr-Q3di": {
+   "skill": "Identifying a feature of unsaturated fats"
+  },
+  "chem-2021-wr-Q3dii": {
+   "skill": "Naming a polyunsaturated fatty acid",
+   "examiner_note": "Understanding was present, but many answers lacked enough detail."
+  },
+  "chem-2021-wr-Q3e": {
+   "skill": "Comparing the structures of two carbohydrates",
+   "examiner_note": "Students did not clearly explain how the glycosidic links are oriented in each compound."
+  },
+  "chem-2021-wr-Q4a": {
+   "skill": "Describing features of a chemical energy process"
+  },
+  "chem-2021-wr-Q4bi": {
+   "skill": "Representing a reaction on an energy diagram"
+  },
+  "chem-2021-wr-Q4bii": {
+   "skill": "Showing direction of a process in a diagram"
+  },
+  "chem-2021-wr-Q4c": {
+   "skill": "Writing a balanced equation for a cell process"
+  },
+  "chem-2021-wr-Q4d": {
+   "skill": "Calculating energy released in a calorimetry test",
+   "examiner_note": "Correct numbers with wrong units were frequent."
+  },
+  "chem-2021-wr-Q4e": {
+   "skill": "Recognising an accepted response about an energy process"
+  },
+  "chem-2021-wr-Q4f": {
+   "skill": "Recognising an accepted response about energy output"
+  },
+  "chem-2021-wr-Q5a": {
+   "skill": "Calculating energy content from mass and energy values",
+   "examiner_note": "Well answered; the usual error was incorrect units."
+  },
+  "chem-2021-wr-Q5b": {
+   "skill": "Relating vitamin behaviour to cooking",
+   "examiner_note": "Many discussed denaturation of the vitamin itself, which was not the point."
+  },
+  "chem-2021-wr-Q5c": {
+   "skill": "Calculating amount of iodine from titration data"
+  },
+  "chem-2021-wr-Q5d": {
+   "skill": "Interpreting a titration calculation result"
+  },
+  "chem-2021-wr-Q6a": {
+   "skill": "Choosing valid structural options for a reaction product",
+   "examiner_note": "Many drew a structure for 1-bromopentane, which was not valid."
+  },
+  "chem-2021-wr-Q6bi": {
+   "skill": "Writing an equation for alcohol production",
+   "examiner_note": "The term 'sodium salt' caused confusion; the question required reactions that produce alcohols."
+  },
+  "chem-2021-wr-Q6bii": {
+   "skill": "Calculating percentage atom economy",
+   "examiner_note": "Consequential marks were allowed if the equation in 6bi was wrong."
+  },
+  "chem-2021-wr-Q6c": {
+   "skill": "Naming a carboxylic acid"
+  },
+  "chem-2021-wr-Q6d": {
+   "skill": "Drawing an amide group in skeletal form"
+  },
+  "chem-2021-wr-Q7a": {
+   "skill": "Identifying a compound from its data"
+  },
+  "chem-2021-wr-Q7b": {
+   "skill": "Eliminating candidate compounds using spectral data",
+   "examiner_note": "Many did not refer specifically to the O–H of an alcohol."
+  },
+  "chem-2021-wr-Q7ci": {
+   "skill": "Identifying fragment ions in mass spectrometry"
+  },
+  "chem-2021-wr-Q7cii": {
+   "skill": "Defining the measured quantity in mass spectrometry",
+   "examiner_note": "Basic instrumental theory was a challenge for many."
+  },
+  "chem-2021-wr-Q7ciii": {
+   "skill": "Explaining why ions must form for a peak to be detected"
+  },
+  "chem-2021-wr-Q8a": {
+   "skill": "Calculating a quantity from equilibrium data",
+   "examiner_note": "Several methods were accepted; one common method is shown as a model."
+  },
+  "chem-2021-wr-Q8b": {
+   "skill": "Stating two key points about a reaction"
+  },
+  "chem-2021-wr-Q8c": {
+   "skill": "Explaining how a concentration change affects a graph",
+   "examiner_note": "Including a concentration-time graph was not required, but it helped some students."
+  },
+  "chem-2021-wr-Q9a": {
+   "skill": "Stating two points about a measurement method"
+  },
+  "chem-2021-wr-Q9bi": {
+   "skill": "Stating an operating change for an instrument"
+  },
+  "chem-2021-wr-Q9bii": {
+   "skill": "Ordering the steps of an analytical procedure"
+  },
+  "chem-2021-wr-Q9ci": {
+   "skill": "Identifying a valid change to instrument operating conditions",
+   "examiner_note": "'Repeat more trials' is not a change to operating conditions and earned no credit."
+  },
+  "chem-2021-wr-Q9cii": {
+   "skill": "Explaining a measurement error from overlapping peaks",
+   "examiner_note": "Overlapping peaks are the source of the measurement error."
+  },
+  "chem-2021-wr-Q9d": {
+   "skill": "Identifying a concept relevant to a measurement"
+  },
+  "chem-2021-wr-Q9ei": {
+   "skill": "Identifying uncontrolled variables in an experiment"
+  },
+  "chem-2021-wr-Q9eii": {
+   "skill": "Relating an uncontrolled variable to result validity"
+  },
+  "chem-2021-wr-Q10a": {
+   "skill": "Describing a metabolic process in energy terms",
+   "examiner_note": "Many did not mention cellular respiration despite the instruction to include it."
+  },
+  "chem-2021-wr-Q10b": {
+   "skill": "Explaining a multi-stage process with key points"
+  },
+  "chem-2020-mc-Q1": {
+   "skill": "Identifying a polymer type from its monomer"
+  },
+  "chem-2020-mc-Q2": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q3": {
+   "skill": "Identifying direction of electron movement in a galvanic cell"
+  },
+  "chem-2020-mc-Q4": {
+   "skill": "Naming a compound with mixed functional groups"
+  },
+  "chem-2020-mc-Q5": {
+   "skill": "Identifying whether water is a reactant in a reaction",
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2020-mc-Q6": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "area": "Organic compounds: structure and synthesis",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q7": {
+   "skill": "Naming a dihaloalkane from its structure",
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2020-mc-Q8": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q9": {
+   "skill": "Interpreting a temperature-versus-time graph"
+  },
+  "chem-2020-mc-Q10": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q11": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q12": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "area": "Energy options: fuels, galvanic and fuel cells, electrolysis",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q13": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q14": {
+   "skill": "Adjusting an equilibrium constant when equation coefficients change"
+  },
+  "chem-2020-mc-Q15": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q16": {
+   "skill": "Relating boiling points to intermolecular bonding",
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2020-mc-Q17": {
+   "skill": "Interpreting a graph response to a change at a given time"
+  },
+  "chem-2020-mc-Q18": {
+   "skill": "Calculating energy absorbed by water in calorimetry"
+  },
+  "chem-2020-mc-Q19": {
+   "skill": "Predicting the effect of temperature on rate and equilibrium"
+  },
+  "chem-2020-mc-Q20": {
+   "skill": "Relating mobile phase properties to chromatographic separation"
+  },
+  "chem-2020-mc-Q21": {
+   "skill": "Interpreting an IR absorption region"
+  },
+  "chem-2020-mc-Q22": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q23": {
+   "skill": "Relating titration stoichiometry to moles of base"
+  },
+  "chem-2020-mc-Q24": {
+   "skill": "Calculating acid concentration from titration data"
+  },
+  "chem-2020-mc-Q25": {
+   "skill": "Skill not recoverable from the pack; re-read the question paper",
+   "verified": false,
+   "verify_note": "Skill stem not recoverable from the pack (placeholder skill); entry is unverified until the question paper is re-read."
+  },
+  "chem-2020-mc-Q26": {
+   "skill": "Explaining why batteries release heat"
+  },
+  "chem-2020-mc-Q27": {
+   "skill": "Relating heats of combustion to energy conversion"
+  },
+  "chem-2020-mc-Q28": {
+   "skill": "Writing a combustion equation for an organic acid"
+  },
+  "chem-2020-mc-Q29": {
+   "skill": "Distinguishing bonding types in protein structure",
+   "area": "Organic compounds: structure and synthesis"
+  },
+  "chem-2020-mc-Q30": {
+   "skill": "Using the electrochemical series to predict a reaction"
+  },
+  "chem-2020-wr-Q1a": {
+   "skill": "Drawing a line on a graph with correct start and end points"
+  },
+  "chem-2020-wr-Q1bi": {
+   "skill": "Applying Le Chatelier's principle to temperature and yield"
+  },
+  "chem-2020-wr-Q1bii": {
+   "skill": "Applying Le Chatelier's principle to pressure and yield",
+   "examiner_note": "Many explained using rates or yield instead of Le Chatelier's principle."
+  },
+  "chem-2020-wr-Q1c": {
+   "skill": "Writing an equilibrium constant expression",
+   "examiner_note": "The most common mistake was using CO2 instead of CO in the expression."
+  },
+  "chem-2020-wr-Q1d": {
+   "skill": "Calculating an equilibrium constant from initial amounts"
+  },
+  "chem-2020-wr-Q2a": {
+   "skill": "Identifying the electrode where reduction occurs"
+  },
+  "chem-2020-wr-Q2b": {
+   "skill": "Determining the minimum voltage needed for electrolysis",
+   "examiner_note": "Most missed that the calculated voltage must exceed the value shown for electrolysis to occur."
+  },
+  "chem-2020-wr-Q2c": {
+   "skill": "Writing an electrolysis equation in the correct direction",
+   "examiner_note": "Many wrote the reverse equation, showing confusion about direction."
+  },
+  "chem-2020-wr-Q2d": {
+   "skill": "Identifying the oxidising agent in an electrolysis reaction",
+   "examiner_note": "A common error was naming carbon rather than carbon dioxide."
+  },
+  "chem-2020-wr-Q2e": {
+   "skill": "Calculating charge and efficiency in electrolysis",
+   "examiner_note": "Errors included not converting moles of CO2 to moles of electrons, and misapplying the efficiency."
+  },
+  "chem-2020-wr-Q3a": {
+   "skill": "Naming an alkyl halide",
+   "examiner_note": "Hyphens separate numbers from letters only, not one letter from another."
+  },
+  "chem-2020-wr-Q3b": {
+   "skill": "Identifying reagents for an alkene hydration"
+  },
+  "chem-2020-wr-Q3c": {
+   "skill": "Drawing an organic product structure"
+  },
+  "chem-2020-wr-Q3d": {
+   "skill": "Identifying reagents for a two-step organic synthesis",
+   "examiner_note": "Confusion arose over which reagents formed compound L."
+  },
+  "chem-2020-wr-Q3ei": {
+   "skill": "Drawing oxidation products of alcohols",
+   "examiner_note": "Only secondary alcohols give ketones; many sketched invalid structures."
+  },
+  "chem-2020-wr-Q3eii": {
+   "skill": "Naming a ketone product"
+  },
+  "chem-2020-wr-Q3f": {
+   "skill": "Classifying an oxidation reaction"
+  },
+  "chem-2020-wr-Q4a": {
+   "skill": "Writing a recharge equation for a lithium battery",
+   "examiner_note": "Many misjudged the direction of the half-cell reactions during recharge."
+  },
+  "chem-2020-wr-Q4b": {
+   "skill": "Explaining the effect of repeated recharging on battery performance"
+  },
+  "chem-2020-wr-Q4c": {
+   "skill": "Evaluating a battery's energy and charge argument"
+  },
+  "chem-2020-wr-Q4d": {
+   "skill": "Relating CO2 absorption and release across battery cycles"
+  },
+  "chem-2020-wr-Q5a": {
+   "skill": "Writing an equation for aerobic respiration of glucose"
+  },
+  "chem-2020-wr-Q5bii": {
+   "skill": "Naming monosaccharides formed by hydrolysis"
+  },
+  "chem-2020-wr-Q5biii": {
+   "skill": "Explaining why humans cannot digest cellulose",
+   "examiner_note": "Reference to the substrate's shape not fitting human enzymes was also accepted."
+  },
+  "chem-2020-wr-Q5c": {
+   "skill": "Calculating energy content of a food from composition data",
+   "examiner_note": "Generally well handled, but some did not give the answer to two decimal places as asked."
+  },
+  "chem-2020-wr-Q5di": {
+   "skill": "Classifying a reaction that breaks peptide bonds"
+  },
+  "chem-2020-wr-Q5dii": {
+   "skill": "Showing protonated amino groups on a structure"
+  },
+  "chem-2020-wr-Q6a": {
+   "skill": "Writing a combustion equation for methane"
+  },
+  "chem-2020-wr-Q6b": {
+   "skill": "Calculating amount of gas from mass",
+   "examiner_note": "A common mistake was not converting temperature to kelvin."
+  },
+  "chem-2020-wr-Q6c": {
+   "skill": "Calculating energy released by a fuel",
+   "examiner_note": "Some used the wrong density for water when converting its mass."
+  },
+  "chem-2020-wr-Q6d": {
+   "skill": "Comparing environmental impacts of two methane sources",
+   "examiner_note": "Students made valid statements but rarely compared the environmental impact."
+  },
+  "chem-2020-wr-Q7a": {
+   "skill": "Explaining protein denaturation during cooking",
+   "examiner_note": "Students often did not link denaturation to placing the egg in hot water."
+  },
+  "chem-2020-wr-Q7bi": {
+   "skill": "Explaining chromatographic separation of esters",
+   "examiner_note": "Lost marks usually came from incomplete reasons linking attraction strength to separation."
+  },
+  "chem-2020-wr-Q7bii": {
+   "skill": "Identifying a polyunsaturated fatty acid from melting point data",
+   "examiner_note": "Some limited their answers to fatty acids that had melting point data."
+  },
+  "chem-2020-wr-Q7ci": {
+   "skill": "Calculating the formula of a triglyceride",
+   "examiner_note": "Arithmetic errors were common and fell when students worked from the correct formula."
+  },
+  "chem-2020-wr-Q7cii": {
+   "skill": "Relating C=C bonds to iodine required",
+   "examiner_note": "Some had difficulty counting the C=C bonds and linking them to the amount of iodine."
+  },
+  "chem-2020-wr-Q8a": {
+   "skill": "Ruling out an alcohol using IR evidence",
+   "examiner_note": "Many wrongly read the C–H absorption as an O–H peak."
+  },
+  "chem-2020-wr-Q8b": {
+   "skill": "Identifying spectral features of a compound"
+  },
+  "chem-2020-wr-Q8c": {
+   "skill": "Selecting a structure consistent with spectral data",
+   "examiner_note": "Some matched their chosen structure to the data rather than using the spectra alone."
+  },
+  "chem-2020-wr-Q9a": {
+   "skill": "Stating safety precautions for a laboratory procedure"
+  },
+  "chem-2020-wr-Q9b": {
+   "skill": "Identifying a variable that affects reaction rate"
+  },
+  "chem-2020-wr-Q9c": {
+   "skill": "Identifying variables measured or controlled in an experiment"
+  },
+  "chem-2020-wr-Q9di": {
+   "skill": "Describing how temperature affects reaction rate",
+   "examiner_note": "Most got the first mark, but many did not use correct terminology for the rest."
+  },
+  "chem-2020-wr-Q9dii": {
+   "skill": "Identifying a measured quantity in a rate experiment"
+  },
+  "chem-2020-wr-Q9e": {
+   "skill": "Stating the aim of a rate experiment",
+   "examiner_note": "Most responses did not focus on what was being tested: the effect of temperature on rate."
+  },
+  "chem-2020-wr-Q9f": {
+   "skill": "Suggesting suitable improvements to a rate experiment"
+  },
+  "chem-2020-wr-Q10a": {
+   "skill": "Classifying the type of chemical analysis",
+   "examiner_note": "Many did not realise that a qualitative analysis must involve an observation."
+  },
+  "chem-2020-wr-Q10b": {
+   "skill": "Describing the principle of IR spectroscopy"
+  },
+  "chem-2018-wr-Q1ai": {
+   "skill": "Drawing a structural formula that shows a functional group",
+   "examiner_note": "The most common error was not showing the O–H bond."
+  },
+  "chem-2018-wr-Q1aii": {
+   "skill": "Distinguishing molecular and structural formulas"
+  },
+  "chem-2018-wr-Q1aiii": {
+   "skill": "Naming a branched alkane systematically",
+   "examiner_note": "Systematic naming steps (longest chain, numbering, substituents) were a challenge."
+  },
+  "chem-2018-wr-Q1bi": {
+   "skill": "Identifying an alkene product of a reaction"
+  },
+  "chem-2018-wr-Q1bii": {
+   "skill": "Identifying a reagent for oxidising a primary alcohol"
+  },
+  "chem-2018-wr-Q1biii": {
+   "skill": "Drawing an amide structure from a reaction",
+   "examiner_note": "Common errors were a wrong amide group and extra O or H atoms."
+  },
+  "chem-2018-wr-Q2a": {
+   "skill": "Explaining temperature effects on reaction rate in terms of time",
+   "examiner_note": "Many ignored the time link and referred only to more collisions."
+  },
+  "chem-2018-wr-Q2b": {
+   "skill": "Explaining the role of a catalyst"
+  },
+  "chem-2018-wr-Q2c": {
+   "skill": "Calculating amount of hydrogen peroxide from a gas volume",
+   "examiner_note": "Many did not account for the stated fact that 1.00 L of solution gives 10.0 L of oxygen."
+  },
+  "chem-2018-wr-Q2d": {
+   "skill": "Designing a method to measure decomposition rate",
+   "examiner_note": "Some read the question as asking how quickly the solution decomposes at different temperatures, which was wrong."
+  },
+  "chem-2018-wr-Q3a": {
+   "skill": "Identifying bonds from IR absorptions",
+   "examiner_note": "Some named one bond as O–H although the compound contains only C, N and H."
+  },
+  "chem-2018-wr-Q3bi": {
+   "skill": "Interpreting the molecular ion peak in mass spectrometry",
+   "examiner_note": "Many did not refer to the m/z 73 peak on the spectrum."
+  },
+  "chem-2018-wr-Q3bii": {
+   "skill": "Distinguishing the base peak from the parent ion",
+   "examiner_note": "Students could not tell the base peak from the parent ion peak."
+  },
+  "chem-2018-wr-Q3biii": {
+   "skill": "Drawing structures for a formula from fragment data",
+   "examiner_note": "Most drew two structures, but some missed atoms, miscounted atoms or repeated structures."
+  },
+  "chem-2018-wr-Q3ci": {
+   "skill": "Classifying compounds from NMR or IR data",
+   "examiner_note": "Answered well by many students."
+  },
+  "chem-2018-wr-Q3cii": {
+   "skill": "Drawing a structure with given carbon environments",
+   "examiner_note": "Some thought there was an extra carbon in the amine link."
+  },
+  "chem-2018-wr-Q4a": {
+   "skill": "Using proline's structure to draw functional groups",
+   "examiner_note": "Attempts to draw its full structure were unnecessary and mostly unsuccessful."
+  },
+  "chem-2018-wr-Q4b": {
+   "skill": "Explaining how a vitamin affects enzyme activity",
+   "examiner_note": "Challenging for some students."
+  },
+  "chem-2018-wr-Q4ci": {
+   "skill": "Defining optical isomers",
+   "examiner_note": "Some gave cis/trans isomers or double-bond features instead."
+  },
+  "chem-2018-wr-Q4cii": {
+   "skill": "Explaining coenzyme specificity through active-site fit",
+   "examiner_note": "Many gave a bare statement about structure without explaining the fit."
+  },
+  "chem-2018-wr-Q4d": {
+   "skill": "Explaining why unsaturated fats differ from saturated fats",
+   "examiner_note": "Many said 'double bonds' without specifying C=C."
+  },
+  "chem-2018-wr-Q5a": {
+   "skill": "Interpreting chromatogram peaks for identification"
+  },
+  "chem-2018-wr-Q5b": {
+   "skill": "Explaining retention time in terms of intermolecular attraction",
+   "examiner_note": "Many answered about the data rather than the general principles of retention."
+  },
+  "chem-2018-wr-Q5ci": {
+   "skill": "Calculating product mass in a multi-step biofuel process",
+   "examiner_note": "The range of errors suggested difficulty in using the data provided."
+  },
+  "chem-2018-wr-Q5cii": {
+   "skill": "Calculating energy released by a fuel mass"
+  },
+  "chem-2018-wr-Q5d": {
+   "skill": "Linking hydroxyl groups to viscosity",
+   "examiner_note": "Many recognised the -OH group but struggled to link it to higher viscosity."
+  },
+  "chem-2018-wr-Q6ai": {
+   "skill": "Writing an oxidation half-equation for ethanol"
+  },
+  "chem-2018-wr-Q6aii": {
+   "skill": "Explaining the redox role of NAD+"
+  },
+  "chem-2018-wr-Q6bi": {
+   "skill": "Identifying electrodes in a galvanic cell"
+  },
+  "chem-2018-wr-Q6bii": {
+   "skill": "Calculating cell potential from standard potentials"
+  },
+  "chem-2018-wr-Q6biii": {
+   "skill": "Identifying direction of electron flow in a cell diagram"
+  },
+  "chem-2018-wr-Q6biv": {
+   "skill": "Describing observable changes at electrodes",
+   "examiner_note": "Mass changes were common but were not accepted as visible changes."
+  },
+  "chem-2018-wr-Q6c": {
+   "skill": "Explaining why half-cells must be separated",
+   "examiner_note": "Many did not consider half-cell separation, which is essential for electrical rather than heat energy."
+  },
+  "chem-2018-wr-Q7a": {
+   "skill": "Predicting colour change from a temperature shift",
+   "examiner_note": "Some read the exothermic forward reaction as endothermic and predicted a lighter colour."
+  },
+  "chem-2018-wr-Q7bi": {
+   "skill": "Calculating an equilibrium constant from concentrations",
+   "examiner_note": "Many used the equilibrium law but misread concentrations or omitted units."
+  },
+  "chem-2018-wr-Q7bii": {
+   "skill": "Predicting equilibrium shift after a concentration change"
+  },
+  "chem-2018-wr-Q8ai": {
+   "skill": "Explaining electrical connections in a fuel cell",
+   "examiner_note": "Many did not link oxidation of H2 at the negative electrode to the connection rule."
+  },
+  "chem-2018-wr-Q8aii": {
+   "skill": "Writing an oxygen reduction half-equation for alkaline conditions",
+   "examiner_note": "Many copied the acidic oxygen half-equation from the series rather than the one for this environment."
+  },
+  "chem-2018-wr-Q8bi": {
+   "skill": "Calculating charge from current and time",
+   "examiner_note": "Errors included ignoring that there were four cells and not converting time into seconds."
+  },
+  "chem-2018-wr-Q8bii": {
+   "skill": "Using the ideal gas law to find pressure"
+  },
+  "chem-2018-wr-Q8ci": {
+   "skill": "Calculating mass of fuel from energy values",
+   "examiner_note": "Many did not realise that kJ divided by kJ g–1 gives a mass in grams."
+  },
+  "chem-2018-wr-Q8cii": {
+   "skill": "Calculating CO2 moles from combustion stoichiometry",
+   "examiner_note": "Many did not recognise that 1 mol of fuel produces 12 mol of CO2."
+  },
+  "chem-2018-wr-Q8ciii": {
+   "skill": "Comparing CO2 output of two energy systems"
+  },
+  "chem-2018-wr-Q9a": {
+   "skill": "Identifying a calibration method"
+  },
+  "chem-2018-wr-Q9b": {
+   "skill": "Identifying a systematic error in an electrical calibration",
+   "examiner_note": "The question targeted systematic errors that apply only to the electrical calibration method."
+  },
+  "chem-2018-wr-Q9c": {
+   "skill": "Identifying limitations that affect accuracy but not reliability",
+   "examiner_note": "Challenging for many students."
+  },
+  "chem-2018-wr-Q9d": {
+   "skill": "Comparing two students' calibration results"
+  },
+  "chem-2018-wr-Q9e": {
+   "skill": "Calculating moles of a calibration standard and interpreting data",
+   "examiner_note": "The results showed many students were unfamiliar with chemical calibration."
+  },
+  "chem-2018-wr-Q10a": {
+   "skill": "Drawing a triglyceride structure with ester groups",
+   "examiner_note": "Many could not show the triglyceride structure or the correct placement of ester groups."
+  },
+  "chem-2018-wr-Q10b": {
+   "skill": "Explaining glycaemic index and how food form matters",
+   "examiner_note": "Some assumed the form in which coconut is eaten made no difference."
+  }
+ }
+}

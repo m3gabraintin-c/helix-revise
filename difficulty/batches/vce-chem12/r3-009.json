@@ -1,0 +1,787 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a2-ap-20",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "But-1-ene, CH₂=CHCH₂CH₃, undergoes addition polymerisation. Which is its repeating unit?",
+   "options": [
+    "–CH₂–CH₂–CH₂–CH₂–",
+    "–CH₂–CH(CH₂CH₃)–",
+    "–CH=CH–CH₂CH₃–",
+    "–CH₂–CH(CH₃)–"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-21",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Discarded polyethene bags persist in the environment for a very long time. The best reason is that:",
+   "options": [
+    "they dissolve to form toxic acids",
+    "the polymer contains many C=C bonds that are unreactive",
+    "its strong, non-polar saturated C–C and C–H backbone is not readily broken down by microorganisms",
+    "it reacts with oxygen to form a stable oxide layer"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-22",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "Define the terms 'monomer' and 'polymer', and state what type of bond in the monomer allows addition polymerisation. (3 marks)",
+   "model_answer": "A monomer is a small molecule that can join with many others to form a polymer [1]. A polymer is a very large molecule made of many repeating units joined together [1]. Addition polymerisation requires a carbon–carbon double bond (C=C) in the monomer [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ap-23",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "Propene, CH₂=CHCH₃, is polymerised to form polypropene. Write the equation for the formation of the polymer from n monomer molecules, showing the repeating unit. (2 marks)",
+   "model_answer": "n CH₂=CH(CH₃) → –[CH₂–CH(CH₃)]ₙ– [1] with the double bond opened and a methyl group on every second carbon of the chain, with no other product formed [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-ap-24",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "A sample of poly(vinyl chloride) has 2500 repeating units per chain. Calculate the molar mass of the polymer, in g mol⁻¹. (C = 12.0, H = 1.0, Cl = 35.5) (3 marks)",
+   "model_answer": "Repeating unit is –CH₂–CHCl– (same formula as chloroethene, C₂H₃Cl) [1]. M(C₂H₃Cl) = 2 × 12.0 + 3 × 1.0 + 35.5 = 62.5 g mol⁻¹ [1]. M(polymer) = 2500 × 62.5 = 1.56 × 10⁵ g mol⁻¹ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ap-25",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "5.60 kg of ethene is completely polymerised into polyethene. Calculate (a) the mass of polyethene formed and (b) the amount, in mol, of polymer chains if each chain contains 4.00 × 10³ ethene units. (M(C₂H₄) = 28.0 g mol⁻¹) (4 marks)",
+   "model_answer": "(a) No atoms are lost in addition polymerisation, so mass of polyethene = 5.60 kg [1]. (b) n(C₂H₄) = 5600 ÷ 28.0 = 200 mol [1]; each chain uses 4.00 × 10³ monomer units, so n(chains) = 200 ÷ 4.00 × 10³ [1] = 0.0500 mol [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-ap-26",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "A polymer has the repeating unit –CH₂–CCl₂–. Which compound is its monomer?",
+   "options": [
+    "CH₂=CCl₂",
+    "CHCl=CHCl",
+    "CH₃–CCl₃",
+    "CH₂Cl–CH₂Cl"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-27",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "A sample of polypropene has an average of 1500 repeating units per chain. What is its approximate average molar mass? (C₃H₆ = 42.0 g mol⁻¹)",
+   "options": [
+    "4.20 × 10⁴ g mol⁻¹",
+    "6.30 × 10⁴ g mol⁻¹",
+    "1.50 × 10³ g mol⁻¹",
+    "9.45 × 10⁴ g mol⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-28",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "The addition polymerisation of a single alkene monomer has an atom economy of 100%. This is because:",
+   "options": [
+    "the reaction is exothermic",
+    "a catalyst is used, so no waste forms",
+    "all atoms in the monomers end up in the single polymer product",
+    "the polymer produced has a very high molar mass"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-29",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "What is the percentage by mass of chlorine in PVC, (–CH₂–CHCl–)ₙ? (C = 12.0, H = 1.0, Cl = 35.5)",
+   "options": [
+    "73.2%",
+    "35.5%",
+    "28.4%",
+    "56.8%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-ap-30",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "Chloroethene is the monomer used to make PVC. Draw or describe a section of PVC containing three repeating units, and explain why the polymer chain contains no C=C double bonds. (3 marks)",
+   "model_answer": "The section is –CH₂–CHCl–CH₂–CHCl–CH₂–CHCl– (three –CH₂–CHCl– units joined end to end) [1]; during polymerisation one bond of the C=C in each monomer breaks [1]; the freed electrons form new single bonds to neighbouring monomers, so the backbone contains only C–C single bonds [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-ap-31",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "written",
+   "prompt": "A sample of PVC has an average molar mass of 1.25 × 10⁵ g mol⁻¹. The repeating unit is –CH₂–CHCl–, with M = 62.5 g mol⁻¹. Calculate the average number of repeating units per chain and the number of carbon atoms in the backbone of an average chain. (2 marks)",
+   "model_answer": "Number of repeating units = 1.25 × 10⁵ ÷ 62.5 = 2.00 × 10³ [1]; each unit contributes two backbone carbon atoms, so 2 × 2.00 × 10³ = 4.00 × 10³ carbon atoms [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-ap-c1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Addition polymers",
+   "type": "mcq",
+   "prompt": "Which monomer forms a polymer with the repeating unit –CH₂–CH(CH₃)–?",
+   "options": [
+    "Ethene",
+    "Propane",
+    "But-2-ene",
+    "Propene"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which statement best describes the structure and behaviour of a thermoplastic?",
+   "options": [
+    "Chains are joined by many covalent cross-links, so it chars rather than melts",
+    "It is a three-dimensional covalent network lattice",
+    "It contains ionic bonds between chains that break when heated",
+    "Chains are held together only by intermolecular forces, so it softens on heating and can be remoulded"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-2",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which feature distinguishes a thermosetting polymer from a thermoplastic?",
+   "options": [
+    "It has a lower average molar mass",
+    "It has extensive covalent cross-links between polymer chains",
+    "It is always made from renewable raw materials",
+    "It can only be made by addition polymerisation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-3",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which practice best reflects the principles of a circular economy for plastics?",
+   "options": [
+    "Burning all plastic waste in landfill gas flares",
+    "Producing single-use packaging that is thinner and cheaper",
+    "Designing products so their materials can be reused, repaired or recycled and kept in use for as long as possible",
+    "Exporting plastic waste overseas for disposal"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-4",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which polymer is commonly produced from a renewable feedstock such as corn starch or sugarcane?",
+   "options": [
+    "Polylactic acid (PLA)",
+    "Polyvinyl chloride (PVC)",
+    "Polytetrafluoroethene (PTFE)",
+    "Polystyrene"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-5",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Why can a thermoset such as cured epoxy resin not be recycled by melting and remoulding?",
+   "options": [
+    "It is too dense to be shredded",
+    "It dissolves in water when heated",
+    "It contains no carbon",
+    "Its covalent cross-links prevent the chains from flowing, and heating strongly enough to break them decomposes the polymer"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-6",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "Compare the linear economy and the circular economy models as they apply to plastic drink bottles made of PET. (3 marks)",
+   "model_answer": "In a linear economy, fossil fuels are extracted to make PET, bottles are used once and then sent to landfill or become litter (take–make–dispose); in a circular economy, bottles are designed for recovery, collected (e.g. through container deposit schemes) and mechanically or chemically recycled into new bottles; this reduces demand for new raw materials, energy use and waste, keeping the material in use for longer.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-tt-7",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "A car's brake pads contain a thermosetting resin. Explain, in terms of structure and bonding, why the resin does not soften when the brakes become very hot. (3 marks)",
+   "model_answer": "The resin chains are joined by covalent cross-links forming a rigid three-dimensional network; heating gives the chains energy, but the strong covalent cross-links prevent them from sliding past one another, so the material does not soften or melt; only at very high temperatures do covalent bonds break, causing decomposition (charring) rather than melting.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-tt-8",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "Polyethene can be made from ethene obtained by dehydrating ethanol fermented from sugarcane ('bio-PE'). Explain why bio-PE is described as bio-based but not biodegradable, and state one environmental advantage it still offers. (3 marks)",
+   "model_answer": "Bio-based means the carbon comes from a renewable biological feedstock (sugarcane); however, bio-PE is chemically identical to fossil-derived polyethene, so microorganisms cannot readily break it down and it is not biodegradable; an advantage is that it reduces use of finite fossil fuels, and the CO₂ absorbed by the sugarcane during growth can offset some of the emissions (and it can be recycled with ordinary PE).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-tt-9",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which of the following polymers is a thermoplastic?",
+   "options": [
+    "Bakelite",
+    "Polyethene",
+    "Vulcanised rubber",
+    "Melamine–formaldehyde resin"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-10",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Natural rubber is vulcanised by heating it with sulfur. What does this process do to the rubber?",
+   "options": [
+    "Breaks the polymer chains into monomers",
+    "Replaces the carbon–carbon double bonds with ionic bonds",
+    "Forms covalent sulfur cross-links between the polymer chains",
+    "Increases the length of each chain without joining them"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-11",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Why is a thermoplastic such as high-density polyethene (HDPE) well suited to mechanical recycling?",
+   "options": [
+    "It can be shredded, melted and reshaped because there are no covalent cross-links between its chains",
+    "It decomposes to its monomers when heated gently",
+    "It dissolves in water so impurities can be removed",
+    "It contains ionic bonds that can be broken by sorting"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-12",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "A manufacturer increases the extent of cross-linking in a polymer. Which change in properties is most likely?",
+   "options": [
+    "It becomes more flexible and has a lower melting point",
+    "It becomes more soluble in non-polar solvents",
+    "Its average molar mass of individual chains decreases",
+    "It becomes harder and more rigid and is less able to soften on heating"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-13",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "In the waste hierarchy that underpins a circular economy, which action is the most preferred?",
+   "options": [
+    "Recycling the material into new products",
+    "Reducing consumption so that less waste is created",
+    "Recovering energy by burning the waste",
+    "Disposing of the waste in landfill"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-14",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which process describes chemical recycling of a condensation polymer such as PET?",
+   "options": [
+    "Breaking the polymer down into its monomers or small molecules that are used to make new polymer",
+    "Melting the polymer and moulding it into a new shape",
+    "Burning the polymer to generate electricity",
+    "Burying the polymer so that microorganisms degrade it"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-15",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes a biodegradable polymer?",
+   "options": [
+    "It is always made from renewable plant materials",
+    "It cannot be recycled by any method",
+    "It is guaranteed to break down in landfill within a few months",
+    "It can be broken down by microorganisms into substances such as carbon dioxide, water and biomass"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-16",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "A plastic sample softens when heated and hardens again on cooling, and this can be repeated many times. What can be concluded?",
+   "options": [
+    "It is a thermoset with extensive cross-linking",
+    "It is a thermoplastic with no extensive covalent cross-links between chains",
+    "It is a covalent network lattice",
+    "It is an ionic compound"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-17",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which polymer type is most suitable for the handle of a saucepan that regularly gets hot?",
+   "options": [
+    "A thermoset, because its cross-links stop it softening",
+    "A thermoplastic with a low melting point, because it is easily moulded",
+    "A thermoplastic, because its chains can slide to absorb heat",
+    "A biodegradable polymer, because it can be composted"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-18",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "How does a container deposit scheme support a circular economy?",
+   "options": [
+    "It makes containers thinner so they use less plastic",
+    "It encourages burning of used containers for energy",
+    "It encourages return of used containers, providing a collected, relatively clean stream of material for recycling",
+    "It prevents any containers from being manufactured"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-19",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "A recycling facility receives 250 t of PET bottles and produces 180 t of reusable recycled PET. What percentage of the PET was recovered?",
+   "options": [
+    "28%",
+    "70%",
+    "139%",
+    "72%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-20",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Why must plastics generally be sorted by type before mechanical recycling?",
+   "options": [
+    "Different polymers have different melting points and mix poorly, so a mixture gives a weak, inconsistent product",
+    "All plastics have the same density, so they cannot be separated otherwise",
+    "Sorting converts thermosets into thermoplastics",
+    "Sorting removes the carbon from the polymers"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-21",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "What type of force mainly holds the polymer chains together in polyethene, allowing it to soften on heating?",
+   "options": [
+    "Covalent cross-links",
+    "Dispersion forces",
+    "Ionic bonds",
+    "Hydrogen bonds"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-22",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Why is burning waste plastic with energy recovery considered less desirable than recycling it in a circular economy?",
+   "options": [
+    "It cannot release any energy",
+    "It only works for thermosets",
+    "It produces only water as a product",
+    "It destroys the material, so new raw materials are needed, and releases carbon dioxide from the carbon in the plastic"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-tt-23",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "Polyethene bags can be recycled by melting, but a vulcanised rubber tyre cannot. Explain this difference in terms of structure and bonding. (3 marks)",
+   "model_answer": "Polyethene is a thermoplastic whose chains are held together only by weak dispersion forces [1]; heating overcomes these forces so the chains can slide and the material can be melted and remoulded [1]; vulcanised rubber has covalent sulfur cross-links between chains, which hold the chains in place, so it cannot melt and decomposes when heated strongly [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-tt-24",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "Distinguish between mechanical recycling and chemical recycling of PET. (3 marks)",
+   "model_answer": "Mechanical recycling involves sorting, cleaning, shredding and melting the PET so that it can be reshaped into new products without changing the polymer chemically [1]; chemical recycling breaks the polymer into monomers or small molecules (e.g. by hydrolysis) which are purified and repolymerised [1]; chemical recycling can give material equal in quality to new PET, whereas mechanical recycling often gives a lower-quality product because chains shorten and contaminants build up [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-tt-25",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "Place the following in order from most preferred to least preferred in the waste hierarchy and justify the order: landfill, recycling, reducing consumption. (3 marks)",
+   "model_answer": "Order: reducing consumption, then recycling, then landfill [1]; reducing consumption is best because less material and energy is used and no waste is created [1]; recycling keeps materials in use and saves raw materials, whereas landfill loses the material permanently and uses land [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-tt-26",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "A sorting plant receives 12.0 t of mixed plastic waste, of which 65% is PET. The plant recovers 70% of the PET as reusable material. Calculate the mass of PET recovered. (3 marks)",
+   "model_answer": "Mass of PET in waste = 0.65 × 12.0 [1] = 7.80 t [1]; mass recovered = 0.70 × 7.80 = 5.46 t [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-tt-27",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "A company makes yoghurt tubs from a cross-linked thermosetting polymer. Suggest a change that would improve the recyclability of the tubs and justify it. (2 marks)",
+   "model_answer": "Make the tubs from a thermoplastic such as polypropene or PET instead [1]; a thermoplastic can be melted and remoulded because it has no covalent cross-links, so it can be mechanically recycled [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-tt-28",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "Polylactic acid (PLA) is biodegradable, yet PLA cups sent to landfill often persist for years. Explain why, and state the advantage of sending them to industrial composting instead. (2 marks)",
+   "model_answer": "Landfill is cool and has little oxygen and moisture, so conditions are unsuitable for the microorganisms that degrade PLA, which needs the high temperatures and moisture of industrial composting [1]; composting allows PLA to break down into carbon dioxide, water and biomass, which can be returned to soil rather than being buried [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-tt-29",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "Define the term 'downcycling' and explain why mechanical recycling of plastics often leads to it. (3 marks)",
+   "model_answer": "Downcycling is recycling a material into a product of lower quality or value than the original [1]; during melting and reprocessing, polymer chains can shorten and impurities or mixed polymers contaminate the plastic [1]; this reduces strength and clarity, so the material is used for less demanding products such as park benches rather than new food-grade bottles [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-tt-30",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "written",
+   "prompt": "Evaluate a container deposit scheme as a way of moving towards a circular economy for plastic drink bottles. Give two benefits and one limitation. (4 marks)",
+   "model_answer": "Benefit: the refund encourages people to return bottles, increasing collection rates and reducing litter and landfill [1]; benefit: returned bottles form a clean, single-type stream that is easier to recycle into food-grade material, reducing demand for new fossil-fuel-based PET [1]; limitation: it covers only certain containers and relies on consumer participation, and collection and transport cost energy and money [1]; overall it keeps materials in use for longer but should be combined with reduction and reuse strategies [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a2-tt-31",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Which process is an example of mechanical recycling of a thermoplastic such as HDPE?",
+   "options": [
+    "Heating it with strong acid to regenerate the monomers",
+    "Burning it in an incinerator to generate electricity",
+    "Sorting, shredding, melting and remoulding the plastic into new items",
+    "Burying it in landfill so that it slowly breaks down"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-tt-c1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Thermoplastics, thermosets and the circular economy",
+   "type": "mcq",
+   "prompt": "Why can thermoplastics be melted and remoulded, but thermosets cannot?",
+   "options": [
+    "Thermoplastics have stronger covalent bonds within their chains, so they do not char when heated",
+    "Thermosets have covalent cross-links between chains; thermoplastics have only weak forces between chains",
+    "Thermosets are made from smaller monomers, so their chains are too short to flow when melted",
+    "Thermoplastics contain ions between their chains, which become mobile when the plastic is heated"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Water has a high specific heat capacity (4.18 J g⁻¹ °C⁻¹) compared with most liquids. This is mainly because:",
+   "options": [
+    "the O–H covalent bonds break when water is heated",
+    "water molecules are non-polar",
+    "extensive hydrogen bonding between molecules absorbs energy that would otherwise raise the kinetic energy of the molecules",
+    "water has a low molar mass"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-2",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "How much energy is needed to heat 250 g of water from 20.0 °C to 80.0 °C? (c = 4.18 J g⁻¹ °C⁻¹)",
+   "options": [
+    "62.7 kJ",
+    "20.9 kJ",
+    "1.05 kJ",
+    "6.27 × 10⁴ kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-3",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Ice floats on liquid water because:",
+   "options": [
+    "ice contains trapped air bubbles",
+    "the covalent bonds in ice are longer than in liquid water",
+    "ice molecules have a lower molar mass",
+    "hydrogen bonding holds the molecules in an open hexagonal lattice, so ice is less dense than liquid water"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-4",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Consider the hydrides H₂O, H₂S, H₂Se and H₂Te. Which has the highest boiling point, and why?",
+   "options": [
+    "H₂Te, because it has the strongest dispersion forces",
+    "H₂O, because its molecules form hydrogen bonds",
+    "H₂S, because it has the most polar bonds",
+    "H₂Se, because it has an intermediate molar mass"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-5",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "The molar heat of vaporisation of water at 100 °C is 40.7 kJ mol⁻¹. How much energy is needed to vaporise 9.00 g of water at its boiling point?",
+   "options": [
+    "40.7 kJ",
+    "81.4 kJ",
+    "20.4 kJ",
+    "366 kJ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-6",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "Melbourne's coastal suburbs typically have a smaller daily temperature range than inland towns such as Mildura. Explain this, referring to a property of water and its cause. (3 marks)",
+   "model_answer": "Water has a high specific heat capacity; this is because energy is used to disrupt the extensive hydrogen bonding between water molecules, so a large amount of energy is needed to change its temperature; large bodies of water such as Port Phillip Bay therefore absorb heat during the day and release it at night with only small temperature changes, moderating the air temperature of nearby land.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-wat-7",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "Describe a hydrogen bond between two water molecules, and explain why each water molecule can form up to four hydrogen bonds. (3 marks)",
+   "model_answer": "A hydrogen bond is an attraction between a hydrogen atom bonded to a highly electronegative atom (O) in one molecule and a lone pair on an O atom of a neighbouring molecule; the large electronegativity difference makes H strongly δ+ and O strongly δ−; each water molecule has two H atoms (each can bond to another molecule) and two lone pairs on O (each can accept a hydrogen bond), giving up to four hydrogen bonds.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a2-wat-8",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "written",
+   "prompt": "15.0 kJ of energy is absorbed by 200 g of water initially at 18.0 °C. Calculate the final temperature of the water. (c = 4.18 J g⁻¹ °C⁻¹) (2 marks)",
+   "model_answer": "ΔT = q ÷ (mc) = 15 000 ÷ (200 × 4.18) = 17.9 °C; final temperature = 18.0 + 17.9 = 35.9 °C.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a2-wat-9",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Which pair of substances can form hydrogen bonds with each other?",
+   "options": [
+    "CH₄ and H₂O",
+    "HCl and HCl",
+    "NH₃ and H₂O",
+    "CH₃Cl and CH₃Cl"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-10",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "A water molecule has a bent shape with a bond angle of about 104.5°. This is because the oxygen atom has:",
+   "options": [
+    "two bonding pairs and two lone pairs of electrons, which repel to give a bent shape",
+    "two bonding pairs and no lone pairs, giving a linear shape",
+    "four bonding pairs, giving a tetrahedral molecule",
+    "two double bonds to hydrogen atoms"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-11",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Water has a high surface tension. This is best explained by:",
+   "options": [
+    "strong covalent bonds between the hydrogen and oxygen atoms in each molecule",
+    "hydrogen bonds pulling surface molecules inwards towards neighbouring molecules",
+    "the low density of liquid water",
+    "water molecules being non-polar"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-12",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "When liquid water boils at 100 °C, which of the following occurs?",
+   "options": [
+    "The O–H covalent bonds break to form hydrogen and oxygen gas",
+    "The hydrogen atoms move to bond with different oxygen atoms",
+    "The covalent bonds become weaker but remain intact",
+    "Hydrogen bonds between water molecules are broken, but each molecule remains intact"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-13",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "How much energy is needed to raise the temperature of 150 g of water by 25.0 °C? (c = 4.18 J g⁻¹ °C⁻¹)",
+   "options": [
+    "15.7 kJ",
+    "0.627 kJ",
+    "3.75 kJ",
+    "1.57 kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-14",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "A sample of water absorbs 5.00 kJ of energy and its temperature rises by 10.0 °C. What is the mass of the sample? (c = 4.18 J g⁻¹ °C⁻¹)",
+   "options": [
+    "12.0 g",
+    "2.09 × 10⁵ g",
+    "120 g",
+    "0.120 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-wat-15",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Properties of water and hydrogen bonding",
+   "type": "mcq",
+   "prompt": "Sweating cools the body mainly because:",
+   "options": [
+    "water has a low specific heat capacity",
+    "evaporating sweat absorbs a large amount of energy from the skin to overcome hydrogen bonds",
+    "the covalent bonds in water release energy when they break",
+    "sweat is less dense than skin"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

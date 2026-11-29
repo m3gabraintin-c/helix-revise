@@ -1,0 +1,763 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a2-pp-22",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Impression management refers to",
+   "options": [
+    "the tendency to form impressions of others from first meetings",
+    "a bias in which people overestimate how much others notice their appearance and behaviour",
+    "the deliberate effort to control the image that others form of us",
+    "the process of changing one's own beliefs to match those of a group"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-23",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Which statement correctly distinguishes a stereotype from prejudice?",
+   "options": [
+    "A stereotype is a negative feeling towards a group; prejudice is a belief about the characteristics of that group.",
+    "Stereotypes and prejudice are the same thing, and both always involve overt discrimination.",
+    "A stereotype is a feeling of dislike; prejudice is the action of treating a group unfairly.",
+    "A stereotype is a belief about the characteristics of a group; prejudice is a negative attitude or feeling towards members of that group."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-24",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "The tendency to see members of an outgroup as more alike than members of one's own group is called",
+   "options": [
+    "the outgroup homogeneity effect",
+    "the false consensus effect",
+    "the ingroup favouritism effect",
+    "the spotlight effect"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-25",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "The belief that certain personality traits tend to occur together, so that knowing one trait allows an observer to predict others, is known as",
+   "options": [
+    "the spotlight effect",
+    "implicit personality theory",
+    "the actor-observer bias",
+    "cognitive dissonance"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-26",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of the representativeness heuristic?",
+   "options": [
+    "remembering a dramatic plane crash and overestimating the risk of air travel",
+    "accepting the first price offered as a reference point for negotiations",
+    "assuming a quiet, bookish person is more likely to be a librarian than a salesperson, because they match the librarian prototype",
+    "believing a coin is due to land tails after five heads in a row"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-27",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "After hearing several news reports about accidents involving one car brand, a driver concludes that drivers of that brand are reckless. Explain how the availability heuristic could lead to this inaccurate belief. (2 marks)",
+   "model_answer": "Vivid, widely reported accidents come to mind easily, so the driver overestimates how common such accidents are among the brand's drivers [1]; the judgement ignores base rates, so it is biased and inaccurate [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-pp-28",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "A teacher believes a Year 9 student is unlikely to succeed in mathematics and gives the student fewer challenging questions and less feedback. Over the term the student's confidence and results decline. Explain how this scenario illustrates a self-fulfilling prophecy, and identify one way the cycle could be broken. (4 marks)",
+   "model_answer": "The teacher's expectation shapes how they treat the student, reducing opportunities and feedback [1]; the student responds to these cues with lower confidence and effort, so their results decline [1]; the decline appears to confirm the original expectation, creating a self-reinforcing cycle [1]; the cycle could be broken by the teacher giving the student challenging tasks and feedback, or by the student being shown evidence that contradicts the expectation [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-pp-29",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "A marker reads a strong opening paragraph of a student's essay, then a weaker body, and awards a higher mark than the rest of the essay deserves. Explain how the primacy effect could account for this. (3 marks)",
+   "model_answer": "The strong opening is early information, which is given more weight in forming the overall impression [1]; the marker interprets the later, weaker paragraphs in light of that favourable first impression, so their weaknesses are underweighted [1]; the mark therefore does not accurately reflect the whole essay [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-pp-30",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Explain how stereotype threat could reduce the test performance of a student who is aware of a negative stereotype about their group's maths ability. (2 marks)",
+   "model_answer": "The student worries that poor performance will confirm the stereotype, which creates anxiety and pressure [1]; this anxiety uses up attention and working memory, lowering performance on the test [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-pp-31",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Explain how the just world hypothesis could lead an observer to blame the victim of a robbery. (2 marks)",
+   "model_answer": "The observer believes people get what they deserve, so the victim must have done something to bring the robbery on [1]; blaming the victim protects the observer's belief that the world is fair and that similar misfortune can be avoided [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-pp-32",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Identify one non-verbal cue an interviewer might use to form a first impression of a job applicant, and explain how it could affect that impression. (2 marks)",
+   "model_answer": "A non-verbal cue such as eye contact or tone of voice [1]; steady eye contact may lead the interviewer to judge the applicant as confident and honest, making the impression more favourable [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-pp-33",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "A coach believes a player is careless. Explain how confirmation bias could affect how the coach evaluates the player's performance across a season. (3 marks)",
+   "model_answer": "The coach notices and remembers the player's mistakes because they fit the belief [1]; the coach overlooks or discounts good plays that contradict it [1]; the belief is therefore maintained despite balanced evidence, so the evaluation is biased [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-pp-34",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Explain how the outgroup homogeneity effect and the ultimate attribution error can work together to maintain prejudice against an outgroup. (4 marks)",
+   "model_answer": "Outgroup homogeneity: members of the outgroup are seen as all alike, so one negative example is generalised to the whole group [1]; ultimate attribution error: negative behaviour by outgroup members is attributed to their dispositions, while the same behaviour by ingroup members is excused as situational [1]; negative outgroup behaviour is therefore seen as typical and inherent, while ingroup failings are explained away [1]; individual counter-examples are dismissed as exceptions, so the prejudice resists contrary evidence [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-pp-35",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Explain how a person's mood at the time of meeting a stranger could influence their first impression. (2 marks)",
+   "model_answer": "A positive mood can lead the person to interpret the stranger's ambiguous behaviour more favourably [1]; a negative mood can lead to more unfavourable judgements, so the impression reflects the perceiver's state as well as the stranger's behaviour [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-pp-36",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "A manager notices that employees from one social group make more mistakes than others, so concludes that the group is less capable. Records show that the groups make errors at the same rate, but the manager remembers the mistakes of this group more easily. This is an example of",
+   "options": [
+    "the fundamental attribution error",
+    "the self-serving bias",
+    "illusory correlation",
+    "the halo effect"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-pp-37",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "Explain the self-serving bias, and give one example of how it could affect a student's explanation of an exam result. (2 marks)",
+   "model_answer": "The tendency to attribute successes to internal, dispositional factors and failures to external, situational factors, which protects self-esteem [1]; for example, a student who does well credits her ability, but blames an unfair test when she does poorly [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-pp-38",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "written",
+   "prompt": "A small business owner rejects an applicant for an accounting role because he has a tattoo and plays in a band, and believes people like this are rarely good with numbers. Identify the heuristic involved and explain how it could lead to an unfair judgement. (3 marks)",
+   "model_answer": "The representativeness heuristic, in which a person is judged by how closely they match a stereotype or prototype of a group [1]; the owner ignores the applicant's qualifications and work history, which are better evidence of ability [1]; this could lead to rejecting a capable applicant for irrelevant reasons [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych12-pp-c1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Person perception and attributions",
+   "type": "mcq",
+   "prompt": "A classmate arrives late and you assume they are lazy, without considering that the trains were cancelled. This is an example of:",
+   "options": [
+    "A situational (external) attribution",
+    "The halo effect",
+    "Cognitive dissonance",
+    "The fundamental attribution error"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "In the tri-component model of attitudes, the 'affective' component is",
+   "options": [
+    "a person's beliefs about an object",
+    "a person's feelings about an object",
+    "a person's behaviour towards an object",
+    "a person's habits of thought"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-2",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Cognitive dissonance is best described as",
+   "options": [
+    "the tendency to conform to group norms",
+    "the tendency to attribute success to internal factors",
+    "a pleasant feeling when attitudes and behaviours match",
+    "an uncomfortable mental tension that arises when a person holds inconsistent cognitions or when behaviour conflicts with attitudes"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-3",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "A smoker who believes smoking is harmful keeps smoking and tells himself 'the risk is overstated and I'll quit later'. He is reducing dissonance by",
+   "options": [
+    "changing his behaviour",
+    "changing or minimising the importance of his attitude or belief",
+    "obeying an authority figure",
+    "applying the halo effect"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-4",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which of the following strategies would reduce cognitive dissonance by changing behaviour?",
+   "options": [
+    "Deciding the environment doesn't really matter",
+    "Ignoring information that conflicts with the attitude",
+    "A person who values the environment starts cycling instead of driving",
+    "Adding a new belief that driving is necessary"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-5",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Researchers find that people who are paid a small amount to tell others a boring task was interesting later rate the task as more enjoyable than those paid a large amount. This result is explained by",
+   "options": [
+    "greater cognitive dissonance in the small payment group, resolved by changing their attitude",
+    "greater conformity in the large payment group",
+    "the self-serving bias",
+    "greater external justification in the small payment group"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-6",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Describe the three components of the tri-component model of attitudes, using an example about recycling. (3 marks)",
+   "model_answer": "Cognitive: beliefs or thoughts about the object (e.g. recycling reduces landfill); affective: feelings about it (e.g. feeling proud or good about recycling); behavioural: how the person acts or intends to act (e.g. sorting rubbish into the recycling bin).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-ad-7",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Leila values honesty but tells a friend she loves a gift she actually dislikes. Using cognitive dissonance, explain what Leila is likely to experience and outline one way she might reduce it. (3 marks)",
+   "model_answer": "She experiences dissonance (psychological discomfort) because her behaviour conflicts with her attitude about honesty; reduction by changing the attitude (e.g. 'white lies are kind'), adding a new cognition (it avoided hurting her friend) or changing behaviour (telling the friend the truth); one strategy clearly linked to the scenario.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-ad-8",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Explain why attitudes do not always predict behaviour. (2 marks)",
+   "model_answer": "Behaviour can be shaped by situational factors such as social pressure, cost or convenience; attitudes may be weak or conflicting across components, or the person may not have the opportunity or ability to act on them.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ad-9",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of the behavioural component of an attitude?",
+   "options": [
+    "Signing a petition to ban single-use plastic bags",
+    "Believing that single-use plastic bags harm marine life",
+    "Feeling angry whenever a plastic bag is littered",
+    "Thinking reusable bags are more convenient to carry"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-10",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which of the following makes an attitude most likely to predict a person's behaviour?",
+   "options": [
+    "The attitude is held weakly and the person rarely thinks about it",
+    "The attitude is strong, based on direct personal experience and often thought about",
+    "The attitude is held only because the person's friends share it",
+    "The attitude is about a topic the person has never encountered"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-11",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "After years of hearing her older brother describe a certain sport as boring and pointless, Mia now dislikes the sport, even though she has never played it. Her attitude is most likely formed through",
+   "options": [
+    "operant conditioning, because she is rewarded each time she agrees with her brother",
+    "cognitive dissonance, because her beliefs about sport conflict with each other",
+    "observational learning from a trusted model",
+    "the mere exposure effect, because she has heard about the sport often"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-12",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which statement best defines an attitude?",
+   "options": [
+    "A temporary mood caused by the immediate environment",
+    "A fixed personality trait that is present from birth",
+    "A behaviour a person performs automatically without conscious thought",
+    "A learned and relatively enduring evaluation of a person, object or issue"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-13",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which situation is most likely to produce cognitive dissonance?",
+   "options": [
+    "A person who believes regular exercise is important skips every training session and then feels guilty",
+    "A person who enjoys swimming goes to the pool on a hot day",
+    "A person who likes pizza orders pizza for dinner",
+    "A person who thinks the sky is blue looks outside and sees a blue sky"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-14",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Recruits who endure a severe, painful initiation to join a club often come to rate the club more highly than recruits who had an easy entry. This is best explained by",
+   "options": [
+    "conformity, because the recruits copy the views of existing members",
+    "dissonance reduction, because the recruits increase the value they place on the club to justify their suffering",
+    "the self-serving bias, because the recruits credit their entry to their own ability",
+    "the halo effect, because the club's members seem attractive"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-15",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "After choosing between two equally attractive job offers, Rahul begins to rate the job he accepted as more appealing and the one he rejected as less appealing. This is best explained by",
+   "options": [
+    "the foot-in-the-door technique",
+    "dissonance reduction after a decision, by changing how the options are evaluated",
+    "the bystander effect",
+    "the fundamental attribution error"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-16",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which factor is most likely to weaken the link between a person's attitude and their behaviour?",
+   "options": [
+    "The behaviour is easy and inexpensive to perform",
+    "The attitude is specific to the behaviour in question",
+    "The person has had direct personal experience with the issue",
+    "Strong social pressure from peers to act against the attitude"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-17",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which statement about attitudes and behaviour is correct?",
+   "options": [
+    "Attitudes always fully determine behaviour, so behaviour never affects attitudes",
+    "Attitudes and behaviour are unrelated, so changing one never affects the other",
+    "Behaviour can change attitudes only in childhood, after which attitudes are fixed",
+    "Attitudes can influence behaviour, and behaviour can also change attitudes, so the influence can run in both directions"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-18",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "A child feels uneasy every time she hears the whirr of a dentist's drill. Later she feels uneasy at the sight of any dental clinic, even before anything painful happens. Her attitude towards dentists is best explained by",
+   "options": [
+    "classical conditioning, because a neutral stimulus has been repeatedly paired with an unpleasant experience",
+    "operant conditioning, because she is punished for going to the dentist",
+    "observational learning from her parents",
+    "cognitive dissonance, because her beliefs about dentists conflict with her feelings"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-19",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "A teenager receives praise from friends each time he speaks positively about a political party. Over time he begins to hold that view himself. This change is best explained by",
+   "options": [
+    "classical conditioning, because the party's name is paired with a neutral sound",
+    "operant conditioning, because positive reinforcement strengthens the expressed view",
+    "cognitive dissonance, because he is uncomfortable with his views",
+    "the mere exposure effect, because he hears the party's name often"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-20",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which statement reflects the affective component of an attitude towards a new school uniform policy?",
+   "options": [
+    "The policy costs families more money than the previous one",
+    "Uniforms have been part of this school's tradition for fifty years",
+    "I feel frustrated every time I have to put on the uniform",
+    "I wrote to the principal to ask for the policy to be reviewed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-21",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "According to Festinger's theory, cognitive dissonance is strongest when",
+   "options": [
+    "a person is pressured by an authority figure to do something they dislike",
+    "two trivial beliefs that the person rarely thinks about are inconsistent",
+    "a person is unaware of any inconsistency between their beliefs and actions",
+    "a valued belief conflicts with an action the person freely chose to take"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-22",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of an attitude formed through direct personal experience?",
+   "options": [
+    "Reading a news article about a flood in another state",
+    "Hearing a friend describe a flood from years ago",
+    "Living through a flood and losing property",
+    "Watching a documentary about flooding"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-23",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "What is the main difference between a belief and an attitude?",
+   "options": [
+    "Beliefs are always true, whereas attitudes can be false",
+    "There is no difference, as beliefs and attitudes are the same thing",
+    "Attitudes include an evaluation of something as good or bad, whereas beliefs are information a person holds about it",
+    "Beliefs include feelings of like or dislike, whereas attitudes are purely factual"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-24",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "Ravi believes that flying is much safer than driving, yet feels intense fear every time he boards a plane. Which statement best describes this situation?",
+   "options": [
+    "The cognitive and affective components of his attitude are inconsistent",
+    "His attitude is consistent because all of its components are positive",
+    "His belief about safety is the affective component, while the fear is the behavioural component",
+    "His attitude is consistent because he never acts on his fear"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-25",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "A new band's name appears on posters around campus many times. Without ever hearing their music, a student comes to like the band more. This is best explained by",
+   "options": [
+    "the mere exposure effect",
+    "cognitive dissonance, because the student's beliefs about the band are inconsistent",
+    "the foot-in-the-door technique",
+    "the self-serving bias, because the student credits their taste to their own judgement"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-26",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "After a friend criticises Lena's decision to leave her job, Lena spends time with colleagues who agree the move was sensible. Which dissonance-reduction strategy is she using?",
+   "options": [
+    "Changing her attitude towards her friend",
+    "Changing her behaviour by returning to her old job",
+    "Adding consistent cognitions by seeking support for her decision",
+    "Ignoring the criticism completely"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-27",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Explain why an advertisement that appeals to feelings may be more effective at changing behaviour than one that only presents facts. Use the tri-component model in your answer. (3 marks)",
+   "model_answer": "A message that only presents facts engages only the cognitive component, which may be insufficient because attitudes are also driven by emotion [1]; an appeal to feelings such as guilt or fear engages the affective component and can motivate action [1]; a stronger affective response makes it more likely that the behavioural component (intention to act) will change [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-ad-28",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Ana believes hunting is cruel. After her grandfather asks her, she spends a weekend helping at a hunting-club fundraiser. Describe the dissonance she may experience and outline two ways she could reduce it. (4 marks)",
+   "model_answer": "Her behaviour (helping) conflicts with her belief that hunting is cruel, creating cognitive dissonance [1]; the family request provides external justification, which may ease the tension somewhat [1]; she could change her attitude, e.g. by deciding that hunting is a tradition that is not truly cruel [1]; or she could change her behaviour or add a new cognition, e.g. by telling herself she helped only to support her family and declining future events [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-ad-29",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Explain what is meant by 'external justification' in cognitive dissonance. (1 mark)",
+   "model_answer": "A reason outside the person, such as a reward or pressure from others, that explains why they acted against their attitude, so less dissonance is felt [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ad-30",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Sofia buys a new phone, then reads reviews saying a competitor's model is better. Describe the dissonance she may feel and outline one way she could reduce it. (2 marks)",
+   "model_answer": "She feels tension because the new information conflicts with her decision to buy the phone [1]; she could reduce it by focusing on the strengths of her phone and devaluing the competitor's model [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ad-31",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Outline why a person's cognitive and affective components of an attitude towards public transport might be inconsistent, using an example. (2 marks)",
+   "model_answer": "The person may hold beliefs that public transport is cheap and efficient (cognitive) [1]; while also feeling anxious or annoyed about crowded trains (affective), so the two components do not match [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ad-32",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Describe how a person's behaviour can change the cognitive component of their attitude. Use an example. (2 marks)",
+   "model_answer": "Acting in a way that conflicts with a belief creates dissonance, so the person may change the belief to match the action [1]; e.g. someone who spends heavily on a brand comes to believe its products are superior to those of other brands [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ad-33",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Describe how observational learning can contribute to a child developing a positive attitude towards reading. (2 marks)",
+   "model_answer": "The child watches and imitates models, such as parents or teachers, who read enthusiastically [1]; the child sees reading valued or enjoyed and so adopts the attitude (e.g. wanting to read because a parent visibly enjoys books) [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ad-34",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "written",
+   "prompt": "Name the component of an attitude that consists of a person's actions or intentions to act towards an object. (1 mark)",
+   "model_answer": "Behavioural component [1].",
+   "marks": 1
+  },
+  {
+   "id": "vce-psych12-ac-c1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Attitudes and cognitive dissonance",
+   "type": "mcq",
+   "prompt": "A smoker knows smoking is harmful but keeps smoking, saying 'My grandfather smoked and lived to 90.' The smoker is:",
+   "options": [
+    "Showing an attitude that has no affective component at all",
+    "Reducing cognitive dissonance by changing a belief to fit the behaviour",
+    "Making the fundamental attribution error about his grandfather",
+    "Showing obedience to his grandfather as an authority figure"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "A stereotype is best defined as",
+   "options": [
+    "a negative feeling directed at a group",
+    "a generalised belief about the characteristics of members of a social group",
+    "an unfair action taken against a group",
+    "a belief formed through direct experience with every member of a group"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-2",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "A landlord refuses to rent a flat to a family because of their ethnic background. This behaviour is an example of",
+   "options": [
+    "discrimination",
+    "the halo effect",
+    "a stereotype",
+    "prejudice"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-3",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which statement correctly identifies the components of prejudice, stereotypes and discrimination?",
+   "options": [
+    "Stereotype: behavioural; prejudice: cognitive; discrimination: affective",
+    "Stereotype: cognitive; prejudice: affective; discrimination: behavioural",
+    "Stereotype: affective; prejudice: behavioural; discrimination: cognitive",
+    "All three are cognitive"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-4",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "An employer who believes older workers cannot learn new technology reads a CV of a skilled 60-year-old and still hires a younger applicant. Which cognitive process most helps maintain the employer's stereotype?",
+   "options": [
+    "Actively adopting a dimensional approach",
+    "Ignoring or discounting information that disconfirms it",
+    "Seeking out disconfirming evidence",
+    "Reducing dissonance by changing the belief"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-5",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which of the following would be most likely to reduce prejudice between two groups, according to contact research?",
+   "options": [
+    "Isolating the groups from each other",
+    "Cooperative contact between groups working towards shared goals on an equal footing",
+    "Highlighting differences between the groups",
+    "Competition between groups for limited resources"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-6",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Distinguish between prejudice and discrimination, using an example of each in a workplace. (3 marks)",
+   "model_answer": "Prejudice: an unjustified, usually negative, attitude or feeling towards people because of their group membership; discrimination: unfair behaviour or treatment of people because of their group membership; examples, e.g. disliking colleagues who wear a hijab (prejudice) vs. not promoting them because of it (discrimination).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sp-7",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "A study finds that identical CVs with names suggesting different ethnic backgrounds receive different numbers of interview offers. Identify what this shows about the relationship between stereotypes and discrimination, and propose one strategy to reduce it. (3 marks)",
+   "model_answer": "Stereotypes and prejudice can lead to discriminatory behaviour even when applicants' qualifications are identical; the employers' beliefs affected who was selected; strategy, e.g. blind CV screening, cooperative contact, or diversity training that challenges stereotypes.",
+   "marks": 3
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "items": [
+  {
+   "id": "physics-7-4-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Wave-model prediction for the photoelectric effect; distractor B is the observed result, a common trap, and a similar wave/particle classification item scored 62%."
+  },
+  {
+   "id": "physics-7-4-20",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q16"
+   ],
+   "basis": "Short photon-model explanation for one mark; students must link intensity to photon number, and a similar explain-which-model item averaged 45%."
+  },
+  {
+   "id": "physics-7-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q17a",
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Photon momentum from 2.0 eV needs eV-to-J conversion and p = E/c; distractor 3.2e-19 is a common energy-for-momentum slip."
+  },
+  {
+   "id": "physics-7-4-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b",
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "Double-slit wavelength from geometry with mm/m conversions; similar written fringe-geometry items averaged 40-50%, MCQ gives a small boost."
+  },
+  {
+   "id": "physics-7-4-23",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q14"
+   ],
+   "basis": "Conceptual MCQ that matter also shows wave-particle duality; the electron-wave evidence MCQ scored 68%, and distractor A is an obvious non-match."
+  },
+  {
+   "id": "physics-7-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a",
+    "physics-2022-e1-Q12a"
+   ],
+   "basis": "Path difference divided by wavelength gives 2.5 (dark) but students must justify; similar bright-fringe explanations averaged 30-45%."
+  },
+  {
+   "id": "physics-7-4-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q14f",
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "One-mark synthesis of two models of duality; similar photoelectric and double-slit support items averaged 63-70%, but integrating both pulls it down."
+  },
+  {
+   "id": "physics-7-4-c1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "physics-2022-mc-Q15"
+   ],
+   "basis": "MCQ asking for photoelectric evidence of the particle model, the same skill and format as an 81% item."
+  },
+  {
+   "id": "physics-8-1-1",
+   "p": 93,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10a"
+   ],
+   "basis": "Identifying the independent variable in a pendulum set-up is basic; a variable-identification item averaged 87%."
+  },
+  {
+   "id": "physics-8-1-2",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10a"
+   ],
+   "basis": "Identifying the dependent variable is basic; a variable-type identification item averaged 87%."
+  },
+  {
+   "id": "physics-8-1-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10a"
+   ],
+   "basis": "Choosing the controlled variable from four options is basic; the nearest variable-identification item averaged 87%."
+  },
+  {
+   "id": "physics-8-1-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual MCQ on why controlled variables are held constant; no close statistic in the pack."
+  },
+  {
+   "id": "physics-8-1-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing the best hypothesis among plausible distractors, including a variables statement; no close statistic in the pack."
+  },
+  {
+   "id": "physics-8-1-6",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Definition MCQ on validity; the closest item (defining uncertainty) scored 84%, but validity is a harder term."
+  },
+  {
+   "id": "physics-8-1-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q20"
+   ],
+   "basis": "Definition MCQ on repeatability with a long, similar-sounding option set; closest definition item scored 84%."
+  },
+  {
+   "id": "physics-8-1-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeatability versus reproducibility from a worked scenario; students often confuse the two and no statistic matches."
+  },
+  {
+   "id": "physics-8-1-9",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing the best action to improve validity; requires applying the controlled-variables idea to a context."
+  },
+  {
+   "id": "physics-8-1-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising two changed variables as a confounded design is a standard idea; no close statistic in the pack."
+  },
+  {
+   "id": "physics-8-1-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Laser safety is a recall-style MCQ with one clearly correct option."
+  },
+  {
+   "id": "physics-8-1-12",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Qualitative versus quantitative observation is a recognition task with one obviously non-numeric option."
+  },
+  {
+   "id": "physics-8-1-13",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing the design improvement needs judgement about range and number of values; no close statistic in the pack."
+  },
+  {
+   "id": "physics-8-1-14",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reason for timing 10 oscillations relates reaction-time uncertainty to percentage uncertainty; some students pick the systematic-error distractor."
+  },
+  {
+   "id": "physics-8-1-15",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising secondary data among four options is a recall-level task."
+  },
+  {
+   "id": "physics-8-1-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counter-intuitive: the sensor distance, not temperature, is the variable to control; plausible distractors reduce accuracy."
+  },
+  {
+   "id": "physics-8-1-17",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10a"
+   ],
+   "basis": "Identifying the dependent variable in an incline-trolley aim is basic; a variable-identification item averaged 87%."
+  },
+  {
+   "id": "physics-8-1-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Best design for testing proportionality needs at least five lengths and a graph; distractors are reasonable."
+  },
+  {
+   "id": "physics-8-1-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18b"
+   ],
+   "basis": "Identify IV, DV and two controlled variables for a coil set-up; the closest variables item scored 70% on two marks."
+  },
+  {
+   "id": "physics-8-1-20",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Writing a full hypothesis with a physics reason for the incline; students often omit the mechanism."
+  },
+  {
+   "id": "physics-8-1-21",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part written answer: why repeat measurements and one limitation; limitation is often missed."
+  },
+  {
+   "id": "physics-8-1-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining repeatability versus reproducibility in writing; students often give vague or swapped definitions."
+  },
+  {
+   "id": "physics-8-1-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two improvements to a clap-echo method need practical judgement; typical answers are generic."
+  },
+  {
+   "id": "physics-8-1-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Justifying five well-spread values needs reasoning about trend, non-linearity and gradient; few students cover all points."
+  },
+  {
+   "id": "physics-8-1-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Defining a controlled variable and its effect on the conclusion needs two linked ideas."
+  },
+  {
+   "id": "physics-8-1-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reason timing 10 oscillations reduces the reaction-time effect by a factor of 10; distractor 'removes systematic error' is tempting."
+  },
+  {
+   "id": "physics-8-2-1",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Definition MCQ for accuracy; the nearest definition item (precise but inaccurate) scored 87%."
+  },
+  {
+   "id": "physics-8-2-2",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Definition MCQ for precision; the nearest definition item scored 87%."
+  },
+  {
+   "id": "physics-8-2-3",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Classifying five g values as precise but not accurate; same skill and MCQ format as the 87% item, with a short calculation of the spread against 9.80."
+  },
+  {
+   "id": "physics-8-2-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Classifying wide-spread g values as accurate but not precise; same term pair as an 87% item, but needs the mean to be judged."
+  },
+  {
+   "id": "physics-8-2-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resolution of a millimetre rule is a direct recall of the smallest division."
+  },
+  {
+   "id": "physics-8-2-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Half the smallest division convention gives ±0.5 mm; the convention is recalled but the distractor ±1 mm is tempting."
+  },
+  {
+   "id": "physics-8-2-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Digital meter uncertainty equals resolution; students must recognise the convention and the two-decimal place."
+  },
+  {
+   "id": "physics-8-2-8",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage uncertainty of 0.05 in 2.50 is a one-step calculation; the 5% distractor is a common slip."
+  },
+  {
+   "id": "physics-8-2-9",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area with absolute uncertainty needs the percentage rule and conversion back, and the 0.2 distractor is a common error."
+  },
+  {
+   "id": "physics-8-2-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adding two lengths requires summing absolute uncertainties (0.3 cm); the 0.1 and 0.2 distractors are tempting."
+  },
+  {
+   "id": "physics-8-2-11",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Temperature change uncertainty requires adding absolute uncertainties (1.0 °C); the 0.5 °C distractor is a common slip."
+  },
+  {
+   "id": "physics-8-2-12",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage uncertainty in v² needs squaring rules (2 × 3.3%); several plausible distractors."
+  },
+  {
+   "id": "physics-8-2-13",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kinetic energy with percentage uncertainty needs both the value and a 2×5% power rule; multi-step and distractor-heavy."
+  },
+  {
+   "id": "physics-8-2-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Period from 10 oscillations divided by 10 keeps the uncertainty at 0.02 s; a one-step calculation with a clear division."
+  },
+  {
+   "id": "physics-8-2-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resistance reported to two significant figures from 0.35 A requires a sig fig decision; 34.3 and 34.29 are tempting."
+  },
+  {
+   "id": "physics-8-2-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing a micrometer for a thin wire is a recall-level instrument choice."
+  },
+  {
+   "id": "physics-8-2-17",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Speed with absolute uncertainty needs combined percentage uncertainty and conversion back; 0.6 distractor is a common slip."
+  },
+  {
+   "id": "physics-8-2-18",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of true value is a recognition task with one ideal-measurement option."
+  },
+  {
+   "id": "physics-8-2-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Written accuracy versus precision with an example; the closest definition item scored 87% as an MCQ, but the example needs writing."
+  },
+  {
+   "id": "physics-8-2-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mean and half-range uncertainty of five readings; a short calculation, but students often use the wrong spread measure."
+  },
+  {
+   "id": "physics-8-2-21",
+   "p": 25,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-step g from pendulum with propagated uncertainty; many steps and percentage combination."
+  },
+  {
+   "id": "physics-8-2-22",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resistance with propagated absolute uncertainty; multi-step percentage rules and conversion."
+  },
+  {
+   "id": "physics-8-2-23",
+   "p": 25,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Density with propagated uncertainty from a cube volume; cubed uncertainty rule and several steps."
+  },
+  {
+   "id": "physics-8-2-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why extra significant figures mislead; a conceptual short answer with a clear idea."
+  },
+  {
+   "id": "physics-8-2-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing percentage uncertainty for one versus twenty oscillations; multi-step with a factor-of-20 conclusion."
+  },
+  {
+   "id": "physics-8-2-c1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "physics-2021-mc-Q1"
+   ],
+   "basis": "Classifying four tightly clustered g values as precise but not accurate; same skill and format as the 87% item."
+  }
+ ]
+}

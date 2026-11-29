@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "apc-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "Which structure is found in plant cells but not in animal cells?",
+   "options": [
+    "Nucleus",
+    "Cell membrane",
+    "Cell wall",
+    "Ribosome"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "apc-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "Where does aerobic respiration take place in a cell?",
+   "options": [
+    "Ribosomes",
+    "Mitochondria",
+    "Chloroplasts",
+    "Vacuole"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "apc-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "What is the function of ribosomes?",
+   "options": [
+    "Controlling the cell's activities",
+    "Protein synthesis",
+    "Photosynthesis",
+    "Storing cell sap"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "apc-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "written",
+   "prompt": "Give two features of a sperm cell and explain how each helps it carry out its function.",
+   "model_answer": "Tail (flagellum) to swim to the egg; many mitochondria to release energy for swimming; acrosome containing enzymes to digest the egg's outer layer; haploid nucleus carrying genetic information.",
+   "marks": 1
+  },
+  {
+   "id": "apc-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "written",
+   "prompt": "Explain why root hair cells do not contain chloroplasts.",
+   "model_answer": "They are underground so receive no light, so they cannot photosynthesise. Chloroplasts would serve no purpose.",
+   "marks": 1
+  },
+  {
+   "id": "g01-apc-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "Which part of a plant cell contains cell sap and helps keep the cell turgid?",
+   "options": [
+    "Chloroplast",
+    "Permanent vacuole",
+    "Cytoplasm",
+    "Nucleus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-apc-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "What is the cell wall of a plant cell made of?",
+   "options": [
+    "Chitin",
+    "Cellulose",
+    "Starch",
+    "Protein"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-apc-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "In which part of a cell do most enzyme-controlled chemical reactions take place?",
+   "options": [
+    "Nucleus membrane",
+    "Ribosome only",
+    "Cytoplasm",
+    "Cell wall"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g01-apc-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "Which structure controls which substances enter and leave an animal cell?",
+   "options": [
+    "Mitochondrion",
+    "Cell wall",
+    "Cell membrane",
+    "Vacuole"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g01-apc-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "mcq",
+   "prompt": "A muscle cell has many more mitochondria than a skin cell. Why?",
+   "options": [
+    "It needs to make more protein for growth",
+    "It needs more energy released for contraction",
+    "It needs to photosynthesise",
+    "It needs a larger nucleus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-apc-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "written",
+   "prompt": "Name the structure that contains chlorophyll and explain why palisade cells contain many of them. (2 marks)",
+   "model_answer": "Chloroplasts contain chlorophyll; palisade cells contain many chloroplasts to absorb as much light as possible for photosynthesis.",
+   "marks": 2
+  },
+  {
+   "id": "g01-apc-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "written",
+   "prompt": "Describe the function of the nucleus in a cell. (2 marks)",
+   "model_answer": "Contains the genetic material (DNA/chromosomes); controls the activities of the cell.",
+   "marks": 2
+  },
+  {
+   "id": "g01-apc-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Animal and plant cells",
+   "type": "written",
+   "prompt": "A root hair cell has a long, thin extension. Explain how this adaptation helps the cell carry out its function. (2 marks)",
+   "model_answer": "It increases the surface area of the cell; so more water and mineral ions can be absorbed from the soil.",
+   "marks": 2
+  },
+  {
+   "id": "bac-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "Where is the genetic material found in a bacterial cell?",
+   "options": [
+    "In a nucleus",
+    "In chromosomal DNA loop and plasmids in the cytoplasm",
+    "In the mitochondria",
+    "In the cell wall"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bac-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "What is a plasmid?",
+   "options": [
+    "A small ring of DNA",
+    "A whip-like tail",
+    "A type of ribosome",
+    "A protective slime layer"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bac-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "What is the function of a flagellum?",
+   "options": [
+    "Respiration",
+    "Movement",
+    "Reproduction",
+    "Making proteins"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bac-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "written",
+   "prompt": "State two differences between a bacterial cell and an animal cell.",
+   "model_answer": "Bacteria have no nucleus (DNA loop free in cytoplasm); bacteria have a cell wall; bacteria may have plasmids and a flagellum; bacteria have no mitochondria; bacterial cells are much smaller.",
+   "marks": 1
+  },
+  {
+   "id": "g01-bac-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "Bacteria are described as prokaryotes. What does this mean?",
+   "options": [
+    "They have a nucleus",
+    "They have no nucleus",
+    "They have no cell wall",
+    "They have chloroplasts"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-bac-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "Which feature do bacterial cells and plant cells both have?",
+   "options": [
+    "Mitochondria",
+    "A cell wall",
+    "A permanent vacuole",
+    "Chloroplasts"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-bac-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "Roughly how large is a typical bacterial cell compared with a typical animal cell?",
+   "options": [
+    "Much smaller",
+    "About 1000 times larger",
+    "About 10 times larger",
+    "About the same size"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g01-bac-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "Which structure in a bacterium contains genes that may give resistance to antibiotics?",
+   "options": [
+    "Ribosome",
+    "Plasmid",
+    "Flagellum",
+    "Cell membrane"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-bac-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "mcq",
+   "prompt": "How do many bacteria reproduce?",
+   "options": [
+    "Meiosis",
+    "Fertilisation",
+    "Binary fission",
+    "Mitosis in a nucleus"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g01-bac-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "written",
+   "prompt": "Describe how a bacterial cell differs from a plant cell in the way its genetic material is arranged. (2 marks)",
+   "model_answer": "Bacterial DNA is a single loop free in the cytoplasm (plus plasmids) with no nucleus; plant cell DNA is in chromosomes enclosed in a nucleus.",
+   "marks": 2
+  },
+  {
+   "id": "g01-bac-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "written",
+   "prompt": "Name the part of a bacterial cell where proteins are made. (1 mark)",
+   "model_answer": "Ribosomes.",
+   "marks": 1
+  },
+  {
+   "id": "g01-bac-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Bacterial cells",
+   "type": "written",
+   "prompt": "A bacterial cell divides every 30 minutes. Assuming no cells die, how many bacteria will there be after 3 hours from one cell? Show your working. (2 marks)",
+   "model_answer": "3 hours = 6 divisions; 2^6 = 64 bacteria.",
+   "marks": 2
+  },
+  {
+   "id": "mic-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "A microscope has a ×10 eyepiece lens and a ×40 objective lens. What is the total magnification?",
+   "options": [
+    "×50",
+    "×400",
+    "×4",
+    "×4000"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mic-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "An image of a cell is 5 mm wide. The real cell is 0.05 mm wide. What is the magnification?",
+   "options": [
+    "×10",
+    "×100",
+    "×1000",
+    "×0.01"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mic-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "How many micrometres (µm) are in 1 millimetre?",
+   "options": [
+    "10",
+    "100",
+    "1000",
+    "1 000 000"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "mic-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "Why can electron microscopes show more detail than light microscopes?",
+   "options": [
+    "They use coloured stains",
+    "They have a higher resolution",
+    "They can view living cells",
+    "They are cheaper"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mic-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "written",
+   "prompt": "Write 0.000 004 m in standard form.",
+   "model_answer": "4 × 10⁻⁶ m",
+   "marks": 1
+  },
+  {
+   "id": "g01-mic-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "A cell measures 0.02 mm. What is this in micrometres?",
+   "options": [
+    "0.02 µm",
+    "2 µm",
+    "20 µm",
+    "200 µm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g01-mic-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "The image of a cell is 60 mm long and the magnification is ×300. What is the real length of the cell?",
+   "options": [
+    "0.2 mm",
+    "5 mm",
+    "18 000 mm",
+    "0.5 mm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g01-mic-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "What does resolution mean?",
+   "options": [
+    "The ability to distinguish two points that are close together as separate",
+    "The brightness of the image",
+    "The thickness of the specimen",
+    "How many times bigger an image is than the object"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g01-mic-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "Which is an advantage of a light microscope over an electron microscope?",
+   "options": [
+    "It can view living specimens",
+    "It can see ribosomes",
+    "Higher magnification",
+    "Higher resolution"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g01-mic-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "mcq",
+   "prompt": "What is 1 nanometre (nm) in micrometres (µm)?",
+   "options": [
+    "0.000 001 µm",
+    "0.001 µm",
+    "0.01 µm",
+    "1000 µm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-mic-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "written",
+   "prompt": "A student draws a cell 45 mm long. The real cell is 150 µm long. Calculate the magnification. (3 marks)",
+   "model_answer": "Convert 45 mm to 45 000 µm; magnification = 45 000 ÷ 150; = ×300.",
+   "marks": 3
+  },
+  {
+   "id": "g01-mic-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "written",
+   "prompt": "Describe how a student should prepare a slide of onion epidermis for a light microscope. (4 marks)",
+   "model_answer": "Peel a thin layer of epidermis; place it flat in a drop of water on a slide; add a drop of iodine (stain) to show structures; lower a coverslip at an angle to avoid air bubbles.",
+   "marks": 4
+  },
+  {
+   "id": "g01-mic-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Microscopes and magnification",
+   "type": "written",
+   "prompt": "Give two reasons why electron microscopes have helped scientists understand sub-cellular structures better than light microscopes. (2 marks)",
+   "model_answer": "Higher magnification; higher resolution so small structures such as ribosomes and internal details of mitochondria can be seen.",
+   "marks": 2
+  },
+  {
+   "id": "enz-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "mcq",
+   "prompt": "What type of molecule is an enzyme?",
+   "options": [
+    "Carbohydrate",
+    "Lipid",
+    "Protein",
+    "Nucleic acid"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "enz-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "mcq",
+   "prompt": "Why does an enzyme only work on one type of substrate?",
+   "options": [
+    "The substrate must fit the shape of the active site",
+    "Enzymes are used up in the reaction",
+    "Enzymes only work at 37 °C",
+    "Each cell only contains one enzyme"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "enz-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "written",
+   "prompt": "Describe the lock and key model of enzyme action.",
+   "model_answer": "The substrate (key) has a shape complementary to the enzyme's active site (lock). It binds to form an enzyme-substrate complex, the reaction happens, and the products are released. The enzyme is unchanged and can be reused.",
+   "marks": 1
+  },
+  {
+   "id": "g01-enz-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "mcq",
+   "prompt": "What is the name of the molecule that an enzyme acts on?",
+   "options": [
+    "Substrate",
+    "Catalyst",
+    "Active site",
+    "Product"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g01-enz-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "mcq",
+   "prompt": "Why are enzymes described as biological catalysts?",
+   "options": [
+    "They provide energy for reactions",
+    "They are used up in the reaction",
+    "They are living cells",
+    "They speed up reactions and are not used up"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g01-enz-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "mcq",
+   "prompt": "What is the active site of an enzyme?",
+   "options": [
+    "The product of the reaction",
+    "The part of the enzyme where the substrate binds",
+    "The place where enzymes are made",
+    "The outer membrane of an enzyme"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-enz-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "mcq",
+   "prompt": "Which statement about the enzyme-substrate complex is correct?",
+   "options": [
+    "It forms after the products are released",
+    "It forms when the substrate fits into the active site",
+    "It forms when the enzyme is denatured",
+    "It contains no substrate"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-enz-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "mcq",
+   "prompt": "Catalase breaks down hydrogen peroxide but not starch. This is because enzymes are",
+   "options": [
+    "specific",
+    "denatured",
+    "living",
+    "fast"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g01-enz-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "written",
+   "prompt": "Explain why an enzyme is unable to catalyse a reaction once its active site has changed shape. (2 marks)",
+   "model_answer": "The substrate no longer fits (is no longer complementary) the active site; so no enzyme-substrate complex can form.",
+   "marks": 2
+  },
+  {
+   "id": "g01-enz-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "written",
+   "prompt": "State two ways in which enzymes are important in living organisms. (2 marks)",
+   "model_answer": "They speed up metabolic reactions so they happen fast enough to sustain life; they work at body temperature; they allow reactions to be controlled; they break down large molecules in digestion.",
+   "marks": 2
+  },
+  {
+   "id": "g01-enz-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Enzymes and the active site",
+   "type": "written",
+   "prompt": "Explain why a protease enzyme cannot digest starch. (2 marks)",
+   "model_answer": "Starch does not have a shape complementary to the protease active site; so it cannot bind and no reaction occurs.",
+   "marks": 2
+  },
+  {
+   "id": "fea-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "mcq",
+   "prompt": "What happens to an enzyme when it is heated well above its optimum temperature?",
+   "options": [
+    "It works faster indefinitely",
+    "Its active site changes shape and it denatures",
+    "It turns into a substrate",
+    "Nothing happens"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "fea-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "mcq",
+   "prompt": "Why does increasing temperature (below the optimum) increase the rate of an enzyme reaction?",
+   "options": [
+    "Molecules have more kinetic energy so collide more often",
+    "The enzyme gets bigger",
+    "More enzyme is produced",
+    "The pH rises"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "fea-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "mcq",
+   "prompt": "A reaction takes 20 s to complete. What is the rate in s⁻¹?",
+   "options": [
+    "20",
+    "0.05",
+    "0.5",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "fea-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "written",
+   "prompt": "Explain why increasing substrate concentration eventually stops increasing the rate of reaction.",
+   "model_answer": "All the active sites become occupied (saturated), so enzyme concentration becomes the limiting factor.",
+   "marks": 1
+  },
+  {
+   "id": "g01-fea-1",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "mcq",
+   "prompt": "Pepsin works best at pH 2 and amylase works best at pH 7. This shows that",
+   "options": [
+    "enzymes work better in acid",
+    "pepsin is not an enzyme",
+    "all enzymes have the same optimum pH",
+    "different enzymes have different optimum pH values"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g01-fea-2",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "mcq",
+   "prompt": "What happens to the rate of an enzyme-catalysed reaction if the pH moves far from the optimum?",
+   "options": [
+    "It doubles",
+    "It increases",
+    "It stays the same",
+    "It decreases as the enzyme denatures"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g01-fea-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "mcq",
+   "prompt": "On a graph of rate against enzyme concentration (with excess substrate), what does the line show?",
+   "options": [
+    "Rate stays constant",
+    "Rate increases in proportion",
+    "Rate falls to zero",
+    "Rate rises and then falls sharply"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g01-fea-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "mcq",
+   "prompt": "The rate of an enzyme reaction doubles when the temperature is raised from 20 °C to 30 °C. What is the most likely reason?",
+   "options": [
+    "More frequent collisions with more energy",
+    "The pH increases",
+    "The substrate is used up",
+    "The enzyme denatures"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g01-fea-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "mcq",
+   "prompt": "In an experiment 3 cm³ of oxygen is made in 12 s. What is the mean rate of oxygen production?",
+   "options": [
+    "36 cm³/s",
+    "0.33 cm³/s",
+    "0.25 cm³/s",
+    "4 cm³/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g01-fea-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "written",
+   "prompt": "Describe how you would investigate the effect of pH on the rate at which amylase breaks down starch. (4 marks)",
+   "model_answer": "Mix amylase with starch solution and a buffer of a chosen pH; keep temperature constant in a water bath; take samples at intervals and test with iodine; record time for the iodine to stop turning blue-black; repeat with buffers of different pH.",
+   "marks": 4
+  },
+  {
+   "id": "g01-fea-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Factors affecting enzyme activity",
+   "type": "written",
+   "prompt": "A graph shows enzyme activity rising to 40 °C then dropping rapidly to zero by 60 °C. Explain the shape of the graph. (4 marks)",
+   "model_answer": "Rate increases up to 40 °C as particles have more kinetic energy and collide more often; 40 °C is the optimum; above it the bonds in the enzyme break and the active site changes shape; the enzyme denatures so substrate no longer fits and the rate falls to zero.",
+   "marks": 4
+  }
+ ]
+}

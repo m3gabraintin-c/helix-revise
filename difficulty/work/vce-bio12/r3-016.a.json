@@ -1,0 +1,6 @@
+{"items": [
+  {"id": "vce-bio12-challenge-7", "p": 65, "confidence": "medium", "evidence": ["biology-2021-mc-q10", "biology-2021-mc-q11"], "basis": "Apoptosis and cell-death MCQs in the pack run 50-70 percent; the cancer-evasion framing is an applied step, and the distractors are easy to reject, so it sits near the MCQ base rate."},
+  {"id": "vce-bio12-challenge-8", "p": 50, "confidence": "low", "evidence": [], "basis": "No sex-linked inheritance or probability item in the pack; the answer needs two-step Punnett reasoning, with the daughter condition halving the 1/2 chance of a daughter."},
+  {"id": "vce-bio12-challenge-9", "p": 60, "confidence": "low", "evidence": [], "basis": "No ecology or keystone species item in the pack; the 'most common' distractor is tempting, but the correct option is recall of a standard idea."},
+  {"id": "vce-bio12-challenge-10", "p": 55, "confidence": "medium", "evidence": ["biology-2021-e1-q5a", "biology-2020-e1-q4b"], "basis": "Signalling definition and pathway-ordering items score 40-57 percent; the 1-mark question needs both feedback types plus examples, close to the written base rate."}
+]}

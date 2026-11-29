@@ -1,0 +1,104 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-003.json",
+ "disputes": [
+  {
+   "id": "physics12a1-gh-10",
+   "a": {
+    "id": "physics12a1-gh-10",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conceptual IR-absorption explanation with plausible distractors; no Units 3&4 climate analog."
+   },
+   "b": {
+    "id": "physics12a1-gh-10",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of why CO2 absorbs infrared (molecular vibration match); no verified analogue in the pack."
+   }
+  },
+  {
+   "id": "physics12a1-gh-22",
+   "a": {
+    "id": "physics12a1-gh-22",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q19"
+    ],
+    "basis": "Multi-step power-of-ten calculation (0.80 x 5.1e14); option A is a power-of-ten error; analog calc MCQ is 70%."
+   },
+   "b": {
+    "id": "physics12a1-gh-22",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Area-scaled power-to-energy multiplication with powers of ten; no verified analogue."
+   }
+  },
+  {
+   "id": "physics12a1-wave-12",
+   "a": {
+    "id": "physics12a1-wave-12",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q12a"
+    ],
+    "basis": "v = c/n needs division; distractor 7.26e8 multiplies instead; Snell-type analog is 70%."
+   },
+   "b": {
+    "id": "physics12a1-wave-12",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q19"
+    ],
+    "basis": "Speed in a medium from refractive index; one-step division, with a multiplication distractor; analogous item at 70%."
+   }
+  },
+  {
+   "id": "physics12a1-wave-14",
+   "a": {
+    "id": "physics12a1-wave-14",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q13b"
+    ],
+    "basis": "Fringe spacing is inversely proportional to slit separation; the increase answer is a common inverse error; analog is 70%."
+   },
+   "b": {
+    "id": "physics12a1-wave-14",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q13b"
+    ],
+    "basis": "Fringe spacing response to a slit change needs the inverse relation; analogous fringe-prediction item at 70%."
+   }
+  },
+  {
+   "id": "physics12a1-wave-26",
+   "a": {
+    "id": "physics12a1-wave-26",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-e1-Q12d"
+    ],
+    "basis": "Wavelength in a medium is reduced by n; distractor 708 nm multiplies instead; analog is 45%."
+   },
+   "b": {
+    "id": "physics12a1-wave-26",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q19"
+    ],
+    "basis": "Wavelength in a medium from refractive index; one-step calculation, analogous item at 70%."
+   }
+  }
+ ]
+}

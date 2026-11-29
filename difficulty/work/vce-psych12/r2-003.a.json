@@ -1,0 +1,550 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-natu-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q8"
+   ],
+   "basis": "Cortisol is a hormone, so the biological category is clear, though the stem requires classifying a stress response."
+  },
+  {
+   "id": "psych12a1-natu-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Observational learning from a sibling is recognisable, but the four options include plausible maturation and inherited-temperament distractors."
+  },
+  {
+   "id": "psych12a1-natu-23",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q16"
+   ],
+   "basis": "Recall of prenatal environmental influence with one clearly environmental option; main risk is confusing before-birth with inherited factors."
+  },
+  {
+   "id": "psych12a1-natu-24",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Definition-recall MCQ with one option matching the standard description of the nature-nurture debate."
+  },
+  {
+   "id": "psych12a1-natu-25",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Applying the nature-nurture interaction idea to a talent scenario requires two steps and a plausible nurture-alone distractor."
+  },
+  {
+   "id": "psych12a1-natu-26",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Recognising the comprehensive biopsychosocial intervention is fairly direct since the correct option covers all three factor types."
+  },
+  {
+   "id": "psych12a1-natu-27",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a"
+   ],
+   "basis": "Two-mark definition with a simple example; most students can define socialisation but may give a vague definition."
+  },
+  {
+   "id": "psych12a1-natu-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2a"
+   ],
+   "basis": "One-mark definition of a less familiar term, so precise wording is needed to earn the mark."
+  },
+  {
+   "id": "psych12a1-natu-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Three marks require linking socioeconomic status to family stress and parenting, which many students describe without the link."
+  },
+  {
+   "id": "psych12a1-natu-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Four marks across three factor categories plus an interaction explanation, a multi-step demand with frequent partial answers."
+  },
+  {
+   "id": "psych12a1-natu-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7bi"
+   ],
+   "basis": "Two-mark evaluative reasoning about single-cause explanations, a skill with low typical marks."
+  },
+  {
+   "id": "psych12a1-natu-32",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4a"
+   ],
+   "basis": "One-mark classification of a home-language exposure as an environmental influence is a direct application."
+  },
+  {
+   "id": "psych12a1-natu-33",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b"
+   ],
+   "basis": "Heritable and present-at-birth are commonly conflated, and the two-mark answer needs both distinction and reason."
+  },
+  {
+   "id": "psych12a1-natu-34",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Explaining how coping moderates a stressor's effect is a familiar two-mark idea with a clear causal chain."
+  },
+  {
+   "id": "psych12a1-natu-35",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Four marks combine a biopsychosocial versus biological contrast with one factor per category, a multi-part demand."
+  },
+  {
+   "id": "psych12a1-natu-36",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3d"
+   ],
+   "basis": "Three-mark reasoning about why genes and environments cannot be experimentally manipulated, requiring ethics and confound reasoning."
+  },
+  {
+   "id": "psych12a1-natu-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b",
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Two-mark limitation with explanation for adoption studies, similar to the limitation-with-reason demands in the pack."
+  },
+  {
+   "id": "psych12a1-natu-38",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q37",
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Three parts (classify, correlation versus causation, third variable) are familiar but the causation point is often stated loosely."
+  },
+  {
+   "id": "psych12a1-natu-39",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Heritability interpretation is a classic misconception and the correct option requires careful wording about population variation."
+  },
+  {
+   "id": "vce-psych12-nn-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Classifying three named factors into biological, psychological and social is direct, with permuted distractors that only catch mis-categorisation."
+  },
+  {
+   "id": "psych12a1-emot-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q3"
+   ],
+   "basis": "Strange Situation avoidant classification is a standard recall item with clearly distinct distractor labels."
+  },
+  {
+   "id": "psych12a1-emot-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q14"
+   ],
+   "basis": "Describing a securely attached infant is recall with three clearly wrong distractors."
+  },
+  {
+   "id": "psych12a1-emot-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Requires recalling Harlow's contact-comfort result, with a tempting food-based distractor."
+  },
+  {
+   "id": "psych12a1-emot-4",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b"
+   ],
+   "basis": "Ethical concern about deprivation in Harlow's research is recognisable against distractors that are clearly off-topic."
+  },
+  {
+   "id": "psych12a1-emot-5",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q14"
+   ],
+   "basis": "Sensitive, consistent caregiving promoting secure attachment is a very direct recall item."
+  },
+  {
+   "id": "psych12a1-emot-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a"
+   ],
+   "basis": "Three marks to describe the Strange Situation procedure and what is measured requires several specific details."
+  },
+  {
+   "id": "psych12a1-emot-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a"
+   ],
+   "basis": "Two-mark distinction between two insecure types is a common confusion point requiring both behaviours to be stated."
+  },
+  {
+   "id": "psych12a1-emot-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Three marks need a classification, supporting behaviour and a limitation of a single observation, which is partly familiar."
+  },
+  {
+   "id": "psych12a1-emot-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q16"
+   ],
+   "basis": "Evolutionary explanation of attachment is recognisable, and the learning-theory distractor is clearly distinct."
+  },
+  {
+   "id": "psych12a1-emot-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Monotropy is a specific term, and the distractor about lifelong single attachment is a plausible misreading."
+  },
+  {
+   "id": "psych12a1-emot-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Recall of the specific stage name for early indiscriminate attachment, with the specific-attachment distractor close in wording."
+  },
+  {
+   "id": "psych12a1-emot-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Recognising stranger anxiety from a short scenario, with a plausible disorganised-attachment distractor."
+  },
+  {
+   "id": "psych12a1-emot-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Imprinting evidence supporting a biological, critical-period basis is recognisable among options with clear errors."
+  },
+  {
+   "id": "psych12a1-emot-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q16"
+   ],
+   "basis": "Learning-theory reasoning about feeding association is recognisable, with a nature-based distractor to rule out."
+  },
+  {
+   "id": "psych12a1-emot-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q13"
+   ],
+   "basis": "Recall of the approximate age for the social smile requires knowing a specific number range."
+  },
+  {
+   "id": "psych12a1-emot-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q22"
+   ],
+   "basis": "Recall of the age for self-conscious emotions, with the later range being the only plausible-looking option."
+  },
+  {
+   "id": "psych12a1-emot-17",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Co-regulation in a caregiver-comforting scenario is a direct application with clearly distinct distractors."
+  },
+  {
+   "id": "psych12a1-emot-18",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specific meta-analysis finding with no close pack analogue; the correct option requires recalling an unusual cross-cultural result."
+  },
+  {
+   "id": "psych12a1-emot-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Responsiveness predicting attachment strength is recalled against a feeding-based distractor that is easy to confuse."
+  },
+  {
+   "id": "psych12a1-emot-20",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q3"
+   ],
+   "basis": "Disorganised attachment behaviours are mixed with resistant and avoidant features, so most students would select a closer-sounding type."
+  },
+  {
+   "id": "psych12a1-emot-21",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q11"
+   ],
+   "basis": "Internal working model definition is recognisable, with a genetic-code distractor that is plausible but clearly wrong."
+  },
+  {
+   "id": "psych12a1-emot-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Rutter's adoption recovery finding is a specific recall item where the persistent-problems distractor is attractive."
+  },
+  {
+   "id": "psych12a1-emot-23",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q8"
+   ],
+   "basis": "Display rules are a defined term with one clearly correct option and clearly wrong distractors."
+  },
+  {
+   "id": "psych12a1-emot-24",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ekman's cross-cultural recognition finding is recalled directly, with no close pack analogue for this specific study."
+  },
+  {
+   "id": "psych12a1-emot-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-6e",
+    "psychology-2022-e2-1b"
+   ],
+   "basis": "Two-mark comparison of innate versus learned explanations requires stating both positions accurately."
+  },
+  {
+   "id": "psych12a1-emot-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4b",
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Three marks combine outlining Schaffer and Emerson's stages with explaining the challenge to learning theory, a multi-part demand."
+  },
+  {
+   "id": "psych12a1-emot-27",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a",
+    "psychology-2023-e2-5"
+   ],
+   "basis": "Four parts (definition, influence, method, study finding) with heavy recall; typical students cover only some parts."
+  },
+  {
+   "id": "psych12a1-emot-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Explaining stranger anxiety as evidence of specific attachment requires a two-step inference that is often stated without the reason."
+  },
+  {
+   "id": "psych12a1-emot-29",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5a"
+   ],
+   "basis": "Primary versus self-conscious emotions with examples is familiar material, with the age difference the main point of error."
+  },
+  {
+   "id": "psych12a1-emot-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d",
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Three marks require co-regulation and self-regulation reasoning, which students often describe without the developmental sequence."
+  },
+  {
+   "id": "psych12a1-emot-31",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7bi",
+    "psychology-2023-e2-7b"
+   ],
+   "basis": "Four marks of strength and limitation for a cross-cultural measure need culturally specific evaluation, a low-scoring evaluative skill."
+  },
+  {
+   "id": "psych12a1-emot-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1a",
+    "psychology-2023-e2-2a"
+   ],
+   "basis": "Two-mark explanation of a sensitive period requires defining the period and its consequence, a moderately familiar concept."
+  },
+  {
+   "id": "psych12a1-emot-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Three marks for explaining the secure base with an example; the concept is familiar but the explanation needs two linked points."
+  },
+  {
+   "id": "psych12a1-emot-34",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-8c"
+   ],
+   "basis": "Social smile description with timing and its role in bonding is a short two-mark recall with a familiar link."
+  },
+  {
+   "id": "psych12a1-emot-35",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-2a",
+    "psychology-2023-e2-5"
+   ],
+   "basis": "Four marks combining two links to later relationships with a longitudinal limitation and why it matters is a multi-part evaluative task."
+  },
+  {
+   "id": "psych12a1-emot-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Social referencing is a specific term, and stranger anxiety and secure base are plausible distractors for this scenario."
+  },
+  {
+   "id": "psych12a1-emot-37",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q36"
+   ],
+   "basis": "Early empathy in a toddler comforting a friend is recognisable, with distractors that are clearly off-topic."
+  },
+  {
+   "id": "psych12a1-emot-38",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Two marks asking for a frustration strategy and adult support is open-ended and forgiving of several valid answers."
+  },
+  {
+   "id": "psych12a1-emot-39",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d",
+    "psychology-2024-e2-5c"
+   ],
+   "basis": "Three marks explaining why emotion labelling aids regulation requires a causal chain across several points."
+  },
+  {
+   "id": "vce-psych12-ea-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Resistant attachment is identifiable from the contact-seeking and pushing-away description, but the disorganised option is a close distractor."
+  }
+ ]
+}

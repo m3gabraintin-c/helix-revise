@@ -1,0 +1,550 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-hc-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23",
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Naming three short hydrocarbons, one mark each; main risk is numbering and suffix errors."
+  },
+  {
+   "id": "chem12a2-hc-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5e",
+    "chem-2018-wr-Q1aii"
+   ],
+   "basis": "Writing condensed formulas from names requires placing branches and multiple bonds correctly."
+  },
+  {
+   "id": "chem12a2-hc-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Three-mark IMF explanation; students often omit the energy comparison with hydrogen bonds."
+  },
+  {
+   "id": "chem12a2-hc-27",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Three-step mole and mass stoichiometry with a 3:1 ratio, moderate arithmetic."
+  },
+  {
+   "id": "chem12a2-hc-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10a"
+   ],
+   "basis": "Describing a bromine water test with both observations; the saturated-butane case is often under-stated."
+  },
+  {
+   "id": "chem12a2-hc-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q7",
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Naming a branched alkane requires correct principal-chain choice and numbering; options not in batch."
+  },
+  {
+   "id": "chem12a2-hc-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q28",
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Balancing alkene combustion gives 6 mol O2; common slips are 4 or 5 mol."
+  },
+  {
+   "id": "chem12a2-hc-31",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Three-step mass to mole to volume with a 2:4 ratio trap and SLC molar volume."
+  },
+  {
+   "id": "vce-chem12-hc-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16",
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Naming a branched alkane with two methyls on one carbon; numbering from the wrong end is a likely distractor."
+  },
+  {
+   "id": "chem12a2-fg-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Recognising the carboxyl group in ethanoic acid is a basic identification task."
+  },
+  {
+   "id": "chem12a2-fg-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16",
+    "chem-2023-wr-Q4aii"
+   ],
+   "basis": "Naming a primary alkanol needs the -ol suffix and position 1; a simple but error-prone name."
+  },
+  {
+   "id": "chem12a2-fg-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual statement about homologous series; no close statistic in the pack."
+  },
+  {
+   "id": "chem12a2-fg-4",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Identifying a haloalkane from its structure; distractors may include other halogen-containing groups."
+  },
+  {
+   "id": "chem12a2-fg-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Comparing boiling points at similar molar mass requires recognising hydrogen bonding; the ranking evidence is harder."
+  },
+  {
+   "id": "chem12a2-fg-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Three-mark IMF explanation covering both the miscible and insoluble cases."
+  },
+  {
+   "id": "chem12a2-fg-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Apply the homologous series rule for n = 5 and a molar mass sum; C5H12O is a short calculation."
+  },
+  {
+   "id": "chem12a2-fg-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6c",
+    "chem-2023-wr-Q4aii"
+   ],
+   "basis": "Three parts naming functional groups and compounds; alkene and halo names are standard."
+  },
+  {
+   "id": "chem12a2-fg-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1diii"
+   ],
+   "basis": "Ester group in methyl ethanoate; confusion with the carboxyl group is the main risk."
+  },
+  {
+   "id": "chem12a2-fg-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "General formula CnH2n for an alkene; the distractors are the alkane and diene formulas."
+  },
+  {
+   "id": "chem12a2-fg-11",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Amine group in ethylamine is a direct recognition item."
+  },
+  {
+   "id": "chem12a2-fg-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing a same-series pair needs understanding of homologous series; no close statistic in the pack."
+  },
+  {
+   "id": "chem12a2-fg-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Explanation that boiling point rises with dispersion forces; distractors likely cite hydrogen bonding."
+  },
+  {
+   "id": "chem12a2-fg-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Single molar mass calculation for C3H6O2 with given atomic masses."
+  },
+  {
+   "id": "chem12a2-fg-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6c"
+   ],
+   "basis": "Naming butanoic acid from a structure; the -oic acid suffix is the main requirement."
+  },
+  {
+   "id": "chem12a2-fg-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16",
+    "chem-2023-wr-Q4aii"
+   ],
+   "basis": "Branched primary alkanol naming needs the chain and methyl position; numbering slips are likely."
+  },
+  {
+   "id": "chem12a2-fg-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6c"
+   ],
+   "basis": "Molecular formula of hexanoic acid, C6H12O2, from the name; a counting task."
+  },
+  {
+   "id": "chem12a2-fg-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Naming a dihaloalkane 1,2-dibromoethane; the locant prefix is the main trap."
+  },
+  {
+   "id": "chem12a2-fg-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Identifying the amine and carboxyl groups in aminoethanoic acid."
+  },
+  {
+   "id": "chem12a2-fg-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17",
+    "chem-2018-wr-Q1aii"
+   ],
+   "basis": "Two structural isomers of C3H7Cl with names; students may give only one position or misname."
+  },
+  {
+   "id": "chem12a2-fg-21",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aii",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Using CnH2n+2 with 22 H to get n = 10 and name decane; short and standard."
+  },
+  {
+   "id": "chem12a2-fg-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10a",
+    "chem-2018-wr-Q1bi"
+   ],
+   "basis": "Contrasting alkane and alkene structure and a bromine water test; three marks with two distinct parts."
+  },
+  {
+   "id": "chem12a2-fg-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Two-mark explanation using dispersion forces and size; students often omit the link to energy."
+  },
+  {
+   "id": "chem12a2-fg-24",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Naming two functional groups and giving their formulas; a recall task."
+  },
+  {
+   "id": "chem12a2-fg-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Three-step molar mass then percentage by mass; arithmetic is short but multi-step."
+  },
+  {
+   "id": "chem12a2-fg-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1dii",
+    "chem-2022-wr-Q1diii"
+   ],
+   "basis": "Naming the ester group, acid and alkanol from an ester; reverse reasoning about the parent compounds."
+  },
+  {
+   "id": "chem12a2-fg-27",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2022-wr-Q6d"
+   ],
+   "basis": "Three-mark explanation of solubility trend linking hydrogen bonding and chain length."
+  },
+  {
+   "id": "chem12a2-fg-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "General formula for alkanoic acids; the -COOH carbon count is a common slip."
+  },
+  {
+   "id": "chem12a2-fg-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Identifying an isomer of butanoic acid requires matching C4H8O2 structures; options not in batch."
+  },
+  {
+   "id": "chem12a2-fg-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16",
+    "chem-2023-wr-Q4aii"
+   ],
+   "basis": "Two naming parts with functional groups; pentan-3-ol numbering is the main trap."
+  },
+  {
+   "id": "chem12a2-fg-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Two-mark explanation of N-H hydrogen bonding versus dispersion forces in similar-mass molecules."
+  },
+  {
+   "id": "vce-chem12-fg-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6c"
+   ],
+   "basis": "Molecular formula of pentanoic acid, C5H10O2; a counting task with a possible formula distractor."
+  },
+  {
+   "id": "chem12a2-ap-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Recognising that a C=C double bond is needed for addition polymerisation."
+  },
+  {
+   "id": "chem12a2-ap-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeating unit of PVC from chloroethene; no close statistic in the pack."
+  },
+  {
+   "id": "chem12a2-ap-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Monomer for –CH2–CH(CH3)–; no close statistic in the pack."
+  },
+  {
+   "id": "chem12a2-ap-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "HDPE versus LDPE explained by packing and branching; structure-property reasoning."
+  },
+  {
+   "id": "chem12a2-ap-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Dividing 2.80 × 10^5 by 28.0 to get about 10 000 monomers; powers of ten are a slip risk."
+  },
+  {
+   "id": "chem12a2-ap-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Three parts: PTFE monomer, repeating unit and the addition mechanism explanation."
+  },
+  {
+   "id": "chem12a2-ap-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Two-mark explanation of how longer chains give stronger total dispersion forces and higher softening temperature."
+  },
+  {
+   "id": "chem12a2-ap-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open polymer equation with a structure-property link; no close statistic in the pack."
+  },
+  {
+   "id": "chem12a2-ap-9",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Identifying a correct statement about the products of ethene addition polymerisation."
+  },
+  {
+   "id": "chem12a2-ap-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing which compound cannot be an addition monomer; no close statistic in the pack."
+  },
+  {
+   "id": "chem12a2-ap-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Systematic name chloroethene for the PVC monomer; the common name vinyl chloride is a distractor."
+  },
+  {
+   "id": "chem12a2-ap-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass is conserved so the answer is 14.0 g; students may compute moles unnecessarily."
+  },
+  {
+   "id": "chem12a2-ap-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Role of the initiator in radical addition polymerisation; no close statistic in the pack."
+  },
+  {
+   "id": "chem12a2-ap-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Softening is due to weaker forces between chains, not bond breaking; a common misconception."
+  },
+  {
+   "id": "chem12a2-ap-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeating unit of polyacrylonitrile; no close statistic in the pack."
+  },
+  {
+   "id": "chem12a2-ap-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Backbone carbons for 500 monomers is 1000; the 500 answer is a likely trap."
+  },
+  {
+   "id": "chem12a2-ap-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Choosing the correct equation for polyethene formation from n ethene monomers."
+  },
+  {
+   "id": "chem12a2-ap-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "PVC's chlorine adds stronger intermolecular forces; students may cite covalent bonds."
+  },
+  {
+   "id": "chem12a2-ap-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10a"
+   ],
+   "basis": "Bromine water decolourises ethene but not saturated polyethene; the test is recognisable but the contrast needs care."
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-mol-29",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Two-step mass-to-mole then times Avogadro constant; standard multi-step calculation."
+  },
+  {
+   "id": "chem12a2-mol-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Three steps with an ion-counting trap (two ions per formula unit) on top of the mole conversion."
+  },
+  {
+   "id": "chem12a2-mol-31",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q5bii",
+    "chem-2022-wr-Q2cii"
+   ],
+   "basis": "Four linked steps (moles, water ratio, mass, hydrogen atoms) with several chances to slip."
+  },
+  {
+   "id": "chem12a2-mol-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Two conversions (molecules to moles to mass) with plausible distractors from skipping a step."
+  },
+  {
+   "id": "vce-chem12-mo-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mole conversion plus counting oxygen atoms in the nitrate formula; one mark but a trap-prone count."
+  },
+  {
+   "id": "chem12a2-emp-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4d",
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Molar mass of NH4NO3 then mass percentage of nitrogen; two nitrogen atoms are easy to miscount."
+  },
+  {
+   "id": "chem12a2-emp-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Percentage to mole ratio to empirical formula over three elements; ratio step is the difficulty."
+  },
+  {
+   "id": "chem12a2-emp-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Two steps: CH2 molar mass then divide 84 by 14 to get the multiplier."
+  },
+  {
+   "id": "chem12a2-emp-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Recognise which pair shares a CH ratio by comparing formulas; conceptual but requires reduction to simplest ratio."
+  },
+  {
+   "id": "chem12a2-emp-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4",
+    "chem-2022-mc-Q5"
+   ],
+   "basis": "Reasoning about experimental error sources; the unreacted-magnesium answer needs linking to a low oxygen ratio."
+  },
+  {
+   "id": "chem12a2-emp-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q5bii",
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Three marks chaining mole ratio, rounding to CH2, then scaling by molar mass; rounding trips students."
+  },
+  {
+   "id": "chem12a2-emp-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2cii"
+   ],
+   "basis": "Mass loss to moles of water, moles of anhydrous salt, then a ratio to find x."
+  },
+  {
+   "id": "chem12a2-emp-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Percentage of iron in Fe2O3 then chained through ore mass; part (b) combines two percentages."
+  },
+  {
+   "id": "chem12a2-emp-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "Single molar-mass and percentage step; distractors come from counting only carbon or oxygen."
+  },
+  {
+   "id": "chem12a2-emp-10",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Mass percentages to mole ratio of three elements (2:1:4) with close distractors differing by one subscript."
+  },
+  {
+   "id": "chem12a2-emp-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Compare molar mass to the empirical formula mass to find the multiplier; a common two-step recall."
+  },
+  {
+   "id": "chem12a2-emp-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Mass percentage of nitrogen in urea then applied to 50 g; two nitrogen atoms must be counted."
+  },
+  {
+   "id": "chem12a2-emp-13",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "Molar mass of the heptahydrate including seven waters, then percentage; the 104.7% distractor catches errors."
+  },
+  {
+   "id": "chem12a2-emp-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Mass to moles for two elements then ratio to 2:3; a standard but multi-step empirical formula."
+  },
+  {
+   "id": "chem12a2-emp-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: an empirical formula gives the simplest ratio of ions; the molecule-based distractors are tempting."
+  },
+  {
+   "id": "chem12a2-emp-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Moles of C and H then ratio 1:3 giving CH3; a standard two-step with close distractors."
+  },
+  {
+   "id": "chem12a2-emp-17",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall: molar mass is needed to scale an empirical formula; little calculation."
+  },
+  {
+   "id": "chem12a2-emp-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Percentage sulfur in two oxides; the 'more atoms means higher percentage' distractor is attractive."
+  },
+  {
+   "id": "chem12a2-emp-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Three chained steps: nitrogen fraction of ammonium sulfate, 90% purity, then 100 kg scaling."
+  },
+  {
+   "id": "chem12a2-emp-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q4",
+    "chem-2022-mc-Q5"
+   ],
+   "basis": "Reasoning about how an incomplete heating error changes x; one clear answer but a plausible distractor."
+  },
+  {
+   "id": "chem12a2-emp-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Mass percentages to ratio 2:3 for an iron oxide; standard but the Fe3O4 distractor is tempting."
+  },
+  {
+   "id": "chem12a2-emp-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai",
+    "chem-2023-wr-Q5bii"
+   ],
+   "basis": "Empirical formula, then the multiplier from molar mass; three linked steps with a C4H8O2 vs C2H4O choice."
+  },
+  {
+   "id": "chem12a2-emp-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "Molar mass of aluminium sulfate with many atoms, then oxygen percentage; counting error risk."
+  },
+  {
+   "id": "chem12a2-emp-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Two mole conversions then ratio 1:2 for PbO2; straightforward but three steps."
+  },
+  {
+   "id": "chem12a2-emp-25",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q5bii",
+    "chem-2023-wr-Q8d"
+   ],
+   "basis": "Combustion analysis: carbon from CO2, hydrogen from water with a factor of two, oxygen by difference, then ratio; many steps."
+  },
+  {
+   "id": "chem12a2-emp-26",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2cii"
+   ],
+   "basis": "Water fraction to moles, salt moles, then rounding to x = 10; rounding and mass-by-difference trip students."
+  },
+  {
+   "id": "chem12a2-emp-27",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Molar mass of the empirical formula and a factor of two; short two-step calculation."
+  },
+  {
+   "id": "chem12a2-emp-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8eii",
+    "chem-2021-wr-Q1cii"
+   ],
+   "basis": "Explaining two practical precautions; both reasons must be given and linked to accuracy."
+  },
+  {
+   "id": "chem12a2-emp-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q4d"
+   ],
+   "basis": "Percentage iron then a 1:1 mole ratio for FeS; three marks with simple numbers."
+  },
+  {
+   "id": "chem12a2-emp-30",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q5bii",
+    "chem-2023-wr-Q8d"
+   ],
+   "basis": "Four marks: mole ratio from percentages, empirical formula C3H2Cl, molar mass, then multiplier 2."
+  },
+  {
+   "id": "chem12a2-emp-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Chlorine mass by subtraction, moles of both, then ratio 1:3; the subtraction step is the trap."
+  },
+  {
+   "id": "vce-chem12-pc-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Two formulas from percentages and molar mass in one mark; both must be correct and the multiplier is six."
+  },
+  {
+   "id": "chem12a2-hc-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "IUPAC naming of a branched alkane; the 3-methylbutane distractor reflects a numbering error."
+  },
+  {
+   "id": "chem12a2-hc-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "Recognise the CnH2n alkene formula from four options; mainly recall."
+  },
+  {
+   "id": "chem12a2-hc-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count structural isomers of butane; recall that there are two, with the three-isomer distractor tempting."
+  },
+  {
+   "id": "chem12a2-hc-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23",
+    "chem-2023-mc-Q13"
+   ],
+   "basis": "Name an alkene with the double bond numbered from the lowest-locant end; pent-3-ene is a common error."
+  },
+  {
+   "id": "chem12a2-hc-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Recall that dispersion forces grow with molecular size; other options are clearly wrong bond or force types."
+  },
+  {
+   "id": "chem12a2-hc-6",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3a",
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Three naming parts: straight chain alkane, but-1-yne and 2-methylpropane; the branched part is the trap."
+  },
+  {
+   "id": "chem12a2-hc-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Three-mark explanation linking shape, surface contact and dispersion forces to boiling point; full reasoning needed."
+  },
+  {
+   "id": "chem12a2-hc-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q1bi"
+   ],
+   "basis": "Balanced combustion equation with states (water is liquid) plus a naming correction; two separate skills."
+  },
+  {
+   "id": "chem12a2-hc-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the alkane general formula for C7; C7H18 is a plausible slip."
+  },
+  {
+   "id": "chem12a2-hc-10",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16",
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Name a branched pentane by choosing the longest chain and lowest locants; 2-ethylbutane is a common error."
+  },
+  {
+   "id": "chem12a2-hc-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise an alkane from four formulas; the only option with single bonds only."
+  },
+  {
+   "id": "chem12a2-hc-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "Name an alkyne with the triple bond numbered from the correct end; pent-3-yne is a numbering trap."
+  },
+  {
+   "id": "chem12a2-hc-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "Choose the formula matching 2,2-dimethylpropane; requires reading the prefix into a structure."
+  },
+  {
+   "id": "chem12a2-hc-14",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Count hydrogens in but-2-yne (C4H6) from the triple-bond structure; a short count with a plausible 8 distractor."
+  },
+  {
+   "id": "chem12a2-hc-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Identify structural isomers by matching molecular formulas; the other options differ in formula."
+  },
+  {
+   "id": "chem12a2-hc-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16",
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Name 2,3-dimethylbutane by choosing the longest chain; several branched distractors look plausible."
+  },
+  {
+   "id": "chem12a2-hc-17",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Cyclohexane and hex-1-ene share a formula but differ in structure; the homologue distractor is tempting."
+  },
+  {
+   "id": "chem12a2-hc-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Forces in hexane are dispersion only; students often wrongly assume dipole forces from C-H polarity."
+  },
+  {
+   "id": "chem12a2-hc-19",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of physical state at SLC; hexane is the only liquid option."
+  },
+  {
+   "id": "chem12a2-hc-20",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q3"
+   ],
+   "basis": "Products of incomplete combustion of methane; recognising carbon monoxide is the key point."
+  },
+  {
+   "id": "chem12a2-hc-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23",
+    "chem-2020-mc-Q4"
+   ],
+   "basis": "Name a branched alkene with the double bond at C1; chain selection and locant rules both apply."
+  },
+  {
+   "id": "chem12a2-hc-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q3"
+   ],
+   "basis": "Recall of saturated versus unsaturated definitions with examples; short answer."
+  },
+  {
+   "id": "chem12a2-hc-23",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of three homologous-series general formulas; each mark is a formula, and the alkyne one is often mixed up."
+  }
+ ]
+}

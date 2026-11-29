@@ -1,0 +1,106 @@
+{
+  "items": [
+    {
+      "id": "specialist-5-1-5",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e1-1",
+        "specialist-2018-e1-8b"
+      ],
+      "basis": "Tie-break: separable IC solve y=5e^(2x) then evaluate e^(2 ln 3); 2019-e1-1 at 62.5% is the closest skill, 2018-e1-8b at 53%. Judge A's 82 overstates, judge B's 45 underweights a 4-option MCQ."
+    },
+    {
+      "id": "specialist-5-1-7",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e1-1",
+        "specialist-2018-e1-8b"
+      ],
+      "basis": "Tie-break: separate, integrate, apply IC, positive root; distractor 9 catches a missed square root. Judge A's evidence set fits better; 55 sits between the two judges and the 53-62% written anchors."
+    },
+    {
+      "id": "specialist-5-1-18",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2019-e1-1",
+        "specialist-2017-e1-8b"
+      ],
+      "basis": "Tie-break: separable with exponential split, recognising y=x; plausible e^x-1 distractor. Written separable anchors run 53-62%, minus a little for the exponent manipulation."
+    },
+    {
+      "id": "specialist-5-2-6",
+      "p": 78,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2023-e2-4c"
+      ],
+      "basis": "Tie-break: carrying capacity is a direct read (K=500) from dN/dt=0.02N(500-N); same skill as 2023-e2-4c at 80%. Judge A's 85 slightly high given the rearranged form; judge B's 65 underweights the direct read."
+    },
+    {
+      "id": "specialist-5-2-8",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-4f"
+      ],
+      "basis": "Tie-break: conceptual direction of logistic behaviour from P0>K; obvious distractors except decreases to 0. 2023-e2-4f (55%) shows shaky logistic-curve understanding, so judge A's 72 is nudged down."
+    },
+    {
+      "id": "specialist-5-2-12",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-4a"
+      ],
+      "basis": "Tie-break: reverse-engineer r=0.5, K=1000 from a logistic solution; 0.5P(1000-P) distractor is a strong trap. 2023-e2-4a (50%) is the same constants skill; MCQ recognition offsets the reverse direction."
+    },
+    {
+      "id": "specialist-5-2-15",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e2-4d"
+      ],
+      "basis": "Tie-break: must build A=9 from K, P0 and then evaluate at t=5 with a calculator (answer 3453). 2023-e2-4d (90%) covers only the evaluation step, so it is not a full match; 60 reflects the extra construction step."
+    },
+    {
+      "id": "specialist-5-2-21",
+      "p": 55,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2019-e2-3biii"
+      ],
+      "basis": "Tie-break: 'show a property using derivatives' matches 2019-e2-3biii (50%) in skill and format. Judge B's evidence is the right match; judge A's 2023-e2-4ei (20%) is a chain-rule second-derivative item and is a weaker match."
+    },
+    {
+      "id": "specialist-5-3-1",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e2-3e"
+      ],
+      "basis": "Tie-break: one Euler step y1=1+0.1(1)=1.1. The same skill was 30% written (2018-e2-3e), which pulls it down; MCQ with no working required lifts it back. Judge A's 75 ignores the weak written anchor."
+    },
+    {
+      "id": "specialist-5-3-10",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e1-8a"
+      ],
+      "basis": "Tie-break: recognising that dy/dx depending only on x makes vertical-line segments parallel; only x^2-1 qualifies. No close match; 2017-e1-8a (35%) is a slope-field sketch. Set to match 5-3-11, which has identical structure."
+    },
+    {
+      "id": "specialist-5-3-11",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2017-e1-8a"
+      ],
+      "basis": "Tie-break: horizontal-line constancy requires dy/dx depending only on y; y(2-y) is the only qualifying option. Identical structure to 5-3-10, so the same rating (62) is applied for consistency."
+    }
+  ]
+}

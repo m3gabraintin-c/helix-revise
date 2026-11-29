@@ -1,0 +1,799 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-3-4-15",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "Two ice skaters of mass 60 kg and 40 kg stand at rest and push off each other. The 40 kg skater moves off at 3.0 m/s. What is the speed of the 60 kg skater?",
+   "options": [
+    "2.0 m/s",
+    "3.0 m/s",
+    "4.5 m/s",
+    "1.2 m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-16",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "The total momentum of a system of colliding objects is conserved when:",
+   "options": [
+    "the collision is elastic",
+    "the net external force on the system is zero",
+    "the objects stick together",
+    "the objects have equal masses"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-17",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A car's braking force is constant. If the car's initial speed is doubled, its braking distance:",
+   "options": [
+    "is multiplied by 2",
+    "stays the same",
+    "is multiplied by 4",
+    "is multiplied by √2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-18",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "An object of mass 3.0 kg has a momentum of 12 kg m/s. What is its kinetic energy?",
+   "options": [
+    "18 J",
+    "72 J",
+    "4.0 J",
+    "24 J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-19",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "written",
+   "prompt": "A 3000 kg truck travelling at 10 m/s collides with a stationary 1000 kg car. Immediately after, the car moves forward at 12 m/s. Calculate the truck's velocity after the collision and determine whether the collision is elastic.",
+   "model_answer": "30 000 = 3000v + 1000 × 12, so v = 6.0 m/s forward. KE before = ½ × 3000 × 10² = 150 000 J; KE after = ½ × 3000 × 6² + ½ × 1000 × 12² = 54 000 + 72 000 = 126 000 J. KE is not conserved, so the collision is inelastic.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-20",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "written",
+   "prompt": "Explain how the crumple zones of a car reduce the force on occupants in a collision.",
+   "model_answer": "Crumple zones deform progressively, increasing the time over which the car (and its occupants) come to rest. The change in momentum is the same, so by F = Δp/Δt a longer stopping time means a smaller average force. They also absorb kinetic energy through deformation.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-21",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "written",
+   "prompt": "A toy launcher uses a spring with k = 400 N/m compressed by 0.10 m to fire a 50 g ball horizontally. Assuming all the elastic energy becomes kinetic energy, calculate the launch speed.",
+   "model_answer": "Es = ½ × 400 × 0.10² = 2.0 J. ½ × 0.050 × v² = 2.0, so v = √80 ≈ 8.9 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-22",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "written",
+   "prompt": "A 1500 kg car travelling at 20 m/s brakes to a stop in 40 m. Calculate the average braking force using energy methods.",
+   "model_answer": "KE = ½ × 1500 × 20² = 300 000 J. The work done by the brakes, F × 40, equals this KE, so F = 300 000/40 = 7500 N.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-23",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "written",
+   "prompt": "A 0.45 kg football is kicked from rest to 25 m/s, with a foot contact time of 0.010 s. Calculate the impulse on the ball and the average force from the foot.",
+   "model_answer": "Impulse = Δp = 0.45 × 25 = 11.25 ≈ 11 N s. Average force = 11.25/0.010 ≈ 1.1 × 10³ N.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-24",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "written",
+   "prompt": "A 2.0 kg ball is dropped from 1.25 m onto a floor and rebounds to 0.80 m. Calculate the impulse the floor exerts on the ball. (g = 9.8 m/s², ignore air resistance)",
+   "model_answer": "Impact speed = √(2 × 9.8 × 1.25) ≈ 4.95 m/s downwards; rebound speed = √(2 × 9.8 × 0.80) ≈ 3.96 m/s upwards. Impulse = 2.0 × (3.96 + 4.95) ≈ 17.8 N s upwards.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-25",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "written",
+   "prompt": "A 500 kg roller-coaster car starts from rest at a height of 30 m. Ignoring friction, calculate its speed at a point 12 m above the ground. (g = 9.8 m/s²)",
+   "model_answer": "Drop in height = 18 m. ½v² = gΔh, so v = √(2 × 9.8 × 18) = √352.8 ≈ 18.8 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "physics-3-4-c1",
+   "topic": "Motion & Newton's laws",
+   "subtopic": "Momentum, impulse, work and energy",
+   "type": "mcq",
+   "prompt": "A 2.0 kg trolley at 6.0 m/s collides with and sticks to a 1.0 kg trolley at rest. The kinetic energy lost is:",
+   "options": [
+    "0 J",
+    "24 J",
+    "36 J",
+    "12 J"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-1",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Which statement is Einstein's first postulate of special relativity?",
+   "options": [
+    "The laws of physics are the same in all inertial frames of reference.",
+    "The speed of light depends on the motion of its source.",
+    "Time passes at the same rate for all observers.",
+    "All motion is measured relative to a stationary aether."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-2",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Which statement is Einstein's second postulate of special relativity?",
+   "options": [
+    "The speed of light is greatest when the source moves towards the observer.",
+    "The speed of light in a vacuum is the same for all observers, regardless of the motion of the source or observer.",
+    "Light requires a medium, the aether, to travel through.",
+    "Nothing can travel at the speed of light, including light pulses in a vacuum."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-3",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "An inertial frame of reference is best described as a frame that is:",
+   "options": [
+    "moving at the speed of light",
+    "accelerating at a constant rate",
+    "not accelerating, so it is at rest or moving at constant velocity",
+    "attached to the surface of the Sun"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-4",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT an inertial frame of reference?",
+   "options": [
+    "A V/Line train travelling at a constant 120 km/h on a straight, level track",
+    "A spacecraft drifting with its engines off, far from any planets or stars",
+    "A laboratory bench at rest on Earth's surface (to a good approximation)",
+    "A car travelling around a roundabout at a constant 40 km/h"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-5",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "A spacecraft travelling at 0.50c relative to Earth switches on a forward-pointing headlight. What speed does an observer on Earth measure for the light from the headlight?",
+   "options": [
+    "c",
+    "1.5c",
+    "0.50c",
+    "1.25c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-6",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "A spacecraft moves away from Earth at 0.60c. A laser pulse is sent from Earth towards the spacecraft. What speed does the astronaut on the spacecraft measure for the pulse?",
+   "options": [
+    "0.40c",
+    "c",
+    "1.6c",
+    "0.60c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-7",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "What was the main result of the Michelson–Morley experiment?",
+   "options": [
+    "A clear fringe shift showed Earth's speed through the aether.",
+    "Light was found to travel faster in the direction of Earth's motion.",
+    "No significant change in the interference pattern was detected, giving no evidence for the aether.",
+    "Light was shown to need a medium to travel through space."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-8",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "A passenger in a windowless carriage of a smoothly moving train at constant velocity drops a ball and does several pendulum experiments. Which idea explains why she cannot work out the train's speed from these experiments?",
+   "options": [
+    "Light travels at the same speed for all observers.",
+    "Objects with mass cannot reach the speed of light.",
+    "Time dilation makes moving clocks run slow.",
+    "The laws of physics are the same in all inertial frames."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-9",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Proper time is the time interval between two events measured by an observer:",
+   "options": [
+    "for whom the two events occur at the same location",
+    "who is at rest on Earth",
+    "who is moving fastest relative to the events",
+    "who measures the longest time interval"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-10",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "The proper length of an object is the length measured by an observer who is:",
+   "options": [
+    "moving at the speed of light relative to the object",
+    "at rest relative to the object",
+    "moving at the greatest possible speed relative to the object",
+    "on Earth, regardless of the object's motion"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-11",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Two lightning strikes hit opposite ends of a long platform at the same time according to an observer standing on the platform. According to a passenger on a train moving rapidly along the platform, the strikes:",
+   "options": [
+    "must occur at the same time, because simultaneity is absolute",
+    "occur at the same time only if the train is accelerating",
+    "generally do not occur at the same time",
+    "occur at the same location"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-12",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Einstein was motivated to develop special relativity mainly by a conflict between:",
+   "options": [
+    "Newton's law of gravitation and Kepler's laws",
+    "the wave and particle models of electrons",
+    "Ohm's law and Faraday's law",
+    "Maxwell's electromagnetism, which predicts a fixed speed of light, and Galilean (classical) velocity addition"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-13",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Which quantity is measured to have the same value by all inertial observers, whatever their relative motion?",
+   "options": [
+    "The speed of light in a vacuum",
+    "The time interval between two events",
+    "The length of a moving rod",
+    "The kinetic energy of a moving particle"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-14",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "A train moves at speed v relative to the track and turns on its headlight. Using classical Galilean velocity addition, what speed would a trackside observer be predicted to measure for the light?",
+   "options": [
+    "c",
+    "c + v",
+    "c − v",
+    "v"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-15",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Which statement about the scope of special relativity is correct?",
+   "options": [
+    "It applies only to objects travelling at the speed of light.",
+    "It applies only to accelerating frames of reference.",
+    "It applies to observers in inertial (non-accelerating) frames of reference.",
+    "It applies only to light and not to objects with mass."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-16",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Why can a spacecraft with mass never reach the speed of light?",
+   "options": [
+    "Air resistance in space becomes too large near c.",
+    "The spacecraft's length would become negative.",
+    "The second postulate forbids objects from moving faster than 0.5c.",
+    "As v approaches c, the Lorentz factor approaches infinity, so infinite energy would be needed."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-17",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Lightning strikes the front and back of a fast-moving train simultaneously in the ground frame. A passenger sits exactly in the middle of the train. According to the passenger, which strike happened first?",
+   "options": [
+    "The strike at the front of the train",
+    "The strike at the back of the train",
+    "Both strikes happened at the same time",
+    "It depends on the colour of the light"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-18",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "Astronauts Ana and Ben pass each other in spacecraft moving at constant relative velocity. Each finds that the other's clock is running slow. Which statement is correct?",
+   "options": [
+    "Only Ana is correct, because she noticed it first.",
+    "Both are correct, because each is in an inertial frame and the situation is symmetric.",
+    "Only the faster astronaut is correct.",
+    "Neither is correct, because clocks always run at the same rate."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-19",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "written",
+   "prompt": "State Einstein's two postulates of special relativity.",
+   "model_answer": "1. The laws of physics are the same in all inertial frames of reference. 2. The speed of light in a vacuum is the same (c) for all observers, regardless of the motion of the source or observer.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-20",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "written",
+   "prompt": "Galileo argued that a person below deck on a smoothly sailing ship could not tell whether the ship was moving. Explain this using Einstein's first postulate.",
+   "model_answer": "The ship moving at constant velocity is an inertial frame. Since the laws of physics are the same in all inertial frames, any experiment below deck gives exactly the same result as on land, so there is no way to detect the ship's uniform motion.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-21",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "written",
+   "prompt": "Explain the significance of the null result of the Michelson–Morley experiment for the development of special relativity.",
+   "model_answer": "The experiment detected no change in the speed of light with Earth's motion, so there was no evidence for an aether. This supported the idea that light travels at the same speed c in all directions and for all observers, which became Einstein's second postulate.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-22",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "written",
+   "prompt": "Use the second postulate to explain why two events that are simultaneous for one observer may not be simultaneous for another observer moving relative to the first.",
+   "model_answer": "Light from each event travels at c in every frame. An observer moving towards one event meets its light sooner, and because they must also measure both light signals at speed c over equal distances in their own frame, they conclude that the events occurred at different times. So simultaneity depends on the frame.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-23",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "written",
+   "prompt": "Distinguish between an inertial and a non-inertial frame of reference, giving one example of each.",
+   "model_answer": "An inertial frame is not accelerating (at rest or moving at constant velocity), e.g. a tram travelling at constant speed along a straight track. A non-inertial frame is accelerating, e.g. a car braking or a car turning a corner.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-24",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "written",
+   "prompt": "A rocket travelling at 0.90c relative to Earth fires a laser pulse backwards, towards Earth. What speed does an observer on Earth measure for the pulse? Justify your answer.",
+   "model_answer": "c (3.0 × 10⁸ m/s). By Einstein's second postulate, the speed of light in a vacuum is the same for all observers, regardless of the motion of the source.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-25",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "written",
+   "prompt": "Two observers in relative motion measure different time intervals between the same pair of events. Explain why this is not a contradiction.",
+   "model_answer": "Time intervals are not absolute in special relativity; they depend on the observer's frame of reference. Each observer's measurement is correct in their own inertial frame, and no frame is preferred, so both measurements are valid.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-1-c1",
+   "topic": "Special relativity",
+   "subtopic": "Einstein's postulates and frames",
+   "type": "mcq",
+   "prompt": "A spaceship moving at 0.5c relative to Earth switches on its headlight. An observer on Earth measures the speed of the light as:",
+   "options": [
+    "1.5c",
+    "0.5c",
+    "It depends on the direction the Earth observer faces",
+    "c"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-1",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "What is the Lorentz factor γ for a spacecraft travelling at 0.60c?",
+   "options": [
+    "1.25",
+    "0.80",
+    "1.67",
+    "1.6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-2",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "What is the Lorentz factor γ for a particle travelling at 0.80c?",
+   "options": [
+    "0.60",
+    "1.67",
+    "1.25",
+    "2.78"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-3",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A proton in the Australian Synchrotron's booster ring is travelling at 0.99c. What is its Lorentz factor, to three significant figures?",
+   "options": [
+    "1.01",
+    "50.3",
+    "7.09",
+    "0.141"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-4",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "At what speed is the Lorentz factor equal to 2.0?",
+   "options": [
+    "0.50c",
+    "0.75c",
+    "0.707c",
+    "0.866c"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-5",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "Which equation correctly relates the dilated time Δt to the proper time Δt₀?",
+   "options": [
+    "Δt = γΔt₀",
+    "Δt = Δt₀/γ",
+    "Δt = γ²Δt₀",
+    "Δt = Δt₀ − γ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-6",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "An astronaut on a spacecraft travelling at 0.60c relative to Earth measures the time between her heartbeats as 1.00 s. What time between heartbeats would an observer on Earth measure?",
+   "options": [
+    "0.80 s",
+    "1.25 s",
+    "1.00 s",
+    "1.56 s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-7",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A spacecraft travels at 0.80c. The journey takes 6.0 years according to clocks on the spacecraft. How long does the journey take according to clocks on Earth?",
+   "options": [
+    "3.6 years",
+    "6.0 years",
+    "10 years",
+    "16.7 years"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-8",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "Observers on Earth measure a spacecraft's journey at 0.80c to take 20 years. How much does the astronaut age during the journey?",
+   "options": [
+    "33 years",
+    "20 years",
+    "7.2 years",
+    "12 years"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-9",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A Qantas aircraft cruises at 300 m/s. Which best describes the Lorentz factor for the aircraft relative to the ground?",
+   "options": [
+    "Very slightly greater than 1, about 1 + 5 × 10⁻¹³",
+    "Exactly 1",
+    "About 1.001",
+    "Slightly less than 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-10",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A clock on a spacecraft ticks once per second. Which observer measures the proper time between two ticks?",
+   "options": [
+    "An observer on Earth watching the spacecraft pass",
+    "An astronaut travelling with the clock on the spacecraft",
+    "An observer on a second spacecraft moving relative to the first",
+    "Any observer, because all observers measure the same interval"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-11",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "Which statement about the Lorentz factor γ is always true?",
+   "options": [
+    "0 ≤ γ ≤ 1",
+    "γ can be negative for objects moving away",
+    "γ ≥ 1",
+    "γ = 1 only at the speed of light"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-12",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "What is the Lorentz factor for an object moving at 0.50c?",
+   "options": [
+    "2.00",
+    "1.33",
+    "0.87",
+    "1.15"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-13",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A particle in an accelerator has a Lorentz factor of 5.0. What is its speed?",
+   "options": [
+    "0.980c",
+    "0.200c",
+    "0.960c",
+    "0.800c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-14",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A pion has a mean lifetime of 26 ns when at rest. Pions in a beam travel at 0.95c. What mean lifetime is measured in the laboratory?",
+   "options": [
+    "8.1 ns",
+    "83 ns",
+    "26 ns",
+    "25 ns"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-15",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "GPS satellites orbit at about 3.9 km/s. Considering special relativity alone, how do the satellite clocks behave compared with clocks on the ground?",
+   "options": [
+    "They run fast, as seen from the ground.",
+    "They run at exactly the same rate.",
+    "They run slow, as seen from the ground.",
+    "They stop completely."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-16",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A spacecraft's speed increases from 0.40c to 0.80c. Which describes the change in its Lorentz factor?",
+   "options": [
+    "It doubles from about 1.09 to about 2.18.",
+    "It increases from 1.25 to about 1.67.",
+    "It stays the same, because γ only depends on acceleration.",
+    "It increases from about 1.09 to about 1.67."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-17",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "A spacecraft passes Earth at 0.60c. While 50 minutes pass on Earth clocks, how much time do Earth observers measure passing on the spacecraft's clock?",
+   "options": [
+    "40 minutes",
+    "62.5 minutes",
+    "50 minutes",
+    "30 minutes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-18",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "mcq",
+   "prompt": "In the 'twin paradox', a twin travels to a distant star at high speed and returns, while her brother stays on Earth. Why is it the travelling twin who is younger when they reunite?",
+   "options": [
+    "Her heart beats more slowly because of the cold of space.",
+    "She changes inertial frames (accelerates) to turn around, so the situation is not symmetric.",
+    "Light travels faster on the return journey.",
+    "Her spacecraft gains mass, which slows down biological processes."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-19",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "written",
+   "prompt": "Calculate the Lorentz factor for a spacecraft travelling at 0.90c.",
+   "model_answer": "γ = 1/√(1 − 0.90²) = 1/√0.19 = 1/0.436 = 2.29",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-20",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "written",
+   "prompt": "A spacecraft travels at 0.70c to a distant star. The journey takes 20.0 years according to Earth observers. How much does the astronaut age during the journey?",
+   "model_answer": "γ = 1/√(1 − 0.49) = 1/√0.51 = 1.40. Δt₀ = Δt/γ = 20.0/1.40 = 14.3 years.",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-21",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "written",
+   "prompt": "An unstable particle has a lifetime of 1.8 μs in its own rest frame. In the laboratory its lifetime is measured as 9.0 μs. Calculate the Lorentz factor and the particle's speed.",
+   "model_answer": "γ = 9.0/1.8 = 5.0. 1 − v²/c² = 1/25 = 0.04, so v = √0.96 c = 0.98c (about 2.94 × 10⁸ m/s).",
+   "marks": 1
+  },
+  {
+   "id": "physics-4-2-22",
+   "topic": "Special relativity",
+   "subtopic": "Time dilation and Lorentz factor",
+   "type": "written",
+   "prompt": "Using the idea of a light clock (a light pulse bouncing between two mirrors), explain why a moving clock is measured to run slow.",
+   "model_answer": "To an outside observer the light in the moving clock follows a longer, diagonal path between the mirrors. Because the speed of light is the same (c) for all observers, the longer path takes more time, so each tick of the moving clock takes longer: it runs slow.",
+   "marks": 1
+  }
+ ]
+}

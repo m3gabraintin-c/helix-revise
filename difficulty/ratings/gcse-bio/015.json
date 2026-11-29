@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/015.json",
+ "items": [
+  {
+   "id": "g17-abf-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic biotic definition; predators clearly biotic.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-abf-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pathogen = biotic; 'physical' distractor minor.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-abf-4",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Option A clearly the long explanatory answer, others implausible.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-abf-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Light and CO2 fairly obvious; minor confusion possible.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-abf-6",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Many acceptable answers; some may list biotic or vague terms like 'weather'.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-abf-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No GCSE stats available. A three-mark causal chain (competitor takes resources, less left, fewer survive or reproduce); many students give only the first one or two links, so between the judges and closer to haiku.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g17-abf-8",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs two specific abiotic reasons; students may give vague answers like 'harder to dig'.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "int-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard definition.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "int-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard definition.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "int-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard Higher predator-prey lag MCQ with one plausible distractor (the predator peak coming first); most of a triple cohort gets it right.",
+   "judges": {
+    "haiku": [
+     62,
+     "low"
+    ],
+    "sonnet": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "int-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition that needs both the idea of dependence and that a change affects others; vague answers that just say 'living together' lose the mark.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g17-int-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tick parasite, easy.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-int-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nitrogen-fixing bacteria mutualism is well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     91,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-int-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The time-lag idea is familiar and the distractors are weak; 'rise before' catches a small number of students.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     86,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g17-int-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple one-step reasoning (fewer predators means more voles); option B contradicts itself, though 'extinct' or 'no change' tempt a few.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g17-int-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Correct option longest and clear.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-int-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs definition, example and effect of change; often incomplete.",
+   "judges": {
+    "haiku": [
+     58,
+     "low"
+    ],
+    "sonnet": [
+     66,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-int-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describe plus explain lag; often poorly articulated.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g17-int-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chain reasoning across three levels for 4 marks; partial credit typical.",
+   "judges": {
+    "haiku": [
+     48,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "qua-1",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bias is standard answer.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "qua-2",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Transect along gradient; some confusion with whole field.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "qua-3",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs conversion 4 per 0.25 m2 to 16 per m2; common error 400.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "qua-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One mark for two standard points (more quadrats, random placement); vague answers such as 'be careful' lose it.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-quad-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area-scaling is a well-known weak point: many students treat a 0.5 m quadrat as half of 1 m², which gives the distractor 24.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-quad-2",
+   "p": 91,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Random coordinates obvious.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-quad-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage cover for grass is familiar.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-quad-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of belt transect equipment; the distractors are clearly wrong.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-quad-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple mean; the main trap is dividing by 4 and ignoring the zero (distractor 5).",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     86,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-quad-6",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Routine population estimate using 1 m² quadrats, so there is no area conversion; the mean and scaling steps are standard and partial marks lift the mean score.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-quad-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Method description needs transect, intervals, replicates, control; often incomplete.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-quad-8",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs representative and reduce anomalies; vague 'more accurate' common.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ene-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "10% well known.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ene-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard definition.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ene-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple ratio.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "ene-4",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two reasons for 1 mark; some vague answers.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-ene-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "NOT question but absurd option.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-ene-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar recall with weak distractors.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-ene-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step efficiency with clean numbers; a few slip on the 1% or 0.1% distractors.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-ene-4",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoning about dry mass; distractors plausible.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-ene-5",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard idea.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-ene-6",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark efficiency calculation; a minority invert the ratio, and the method mark gives partial credit.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-ene-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs biomass lost and reasons; marks for linkage often missed.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-ene-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar farming ideas; ethics-free; some give vague answers.",
+   "judges": {
+    "haiku": [
+     58,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hib-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Eutrophication definition familiar.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hib-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear correct option.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hib-3",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Moderately less familiar but correct option obvious.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hib-4",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Full chain required (algae, light, death, bacteria, oxygen); students often skip bacterial respiration.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-hib-1",
+   "p": 96,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "CO2 very well known.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     96,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-hib-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Peat decomposing and releasing CO2 is taught explicitly; 'less CO2' still catches some students.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-hib-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious correct option.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-hib-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Habitat destruction obvious.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-hib-5",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Palm oil and cattle well known.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-hib-6",
+   "p": 64,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three routes; decomposition often missed.",
+   "judges": {
+    "haiku": [
+     62,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-hib-7",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two pollutants with effects; familiar but needs precision.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-hib-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark suggest question; students usually say habitat loss but often fail to develop three distinct linked points.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "cbd-1",
+   "p": 93,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     94,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cbd-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard definition.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cbd-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One mark for two common benefits (medicines, food, ecotourism); a few answers are too vague.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g18-con-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Seed bank clear.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g18-con-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear correct option.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

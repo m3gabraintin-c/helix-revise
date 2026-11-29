@@ -1,0 +1,164 @@
+{
+ "patches": {
+  "chem-2023-mc-Q1": {
+   "skill": "Classifying a cellular reaction of glucose with oxygen by its energy change.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q2": {
+   "skill": "Comparing the energy outputs of galvanic cells and fuel cells.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q3": {
+   "skill": "Relating the degree of unsaturation in fatty acid chains to how tightly molecules pack and melt.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q4": {
+   "skill": "Recognising which features of an electrochemical cell's electrodes stay fixed during operation.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q6": {
+   "skill": "Judging how HPLC retention times support identifying sample components.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q7": {
+   "skill": "Evaluating environmental trade-offs of biofuel production, such as land use and emissions.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q8": {
+   "skill": "Reading an equilibrium constant expression for an ammonia synthesis reaction, including units.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q9": {
+   "skill": "Recalling the main component of coal seam gas and its approximate share of the mixture.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q10": {
+   "skill": "Interpreting the size of an equilibrium constant as the balance between products and reactants.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q11": {
+   "skill": "Applying the definition of reaction rate as change in amount over time.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q13": {
+   "skill": "Recognising the cis and trans naming convention for alkenes.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q14": {
+   "skill": "Predicting how raising temperature changes forward and reverse rates in an equilibrium.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q15": {
+   "skill": "Tracing energy transformations in a petrol-powered device such as a drone.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q17": {
+   "skill": "Calculating useful energy delivered by a power station from its efficiency.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q18": {
+   "skill": "Reading a concentration from a calibration curve for a diluted solution.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q19": {
+   "skill": "Locating a double bond in an omega fatty acid from its naming convention.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q20": {
+   "skill": "Question with no single keyed correct answer, where every response was credited.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q21": {
+   "skill": "Explaining factors other than heat that disrupt protein structure.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q24": {
+   "skill": "Writing half-equations for a fuel cell using an alcohol fuel and an acid electrolyte.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q26": {
+   "skill": "Identifying which quantities a student deliberately alters in an experimental investigation.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q27": {
+   "skill": "Interpreting how a fuel's viscosity relates to its flow rate.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q28": {
+   "skill": "Using standard half-cell potentials to work out the overall cell voltage.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q29": {
+   "skill": "Describing how mass spectrometry ionises molecules before analysis.",
+   "examiner_note": null
+  },
+  "chem-2023-mc-Q30": {
+   "skill": "Ordering oxidising and reducing species on the electrochemical series to predict reactions.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q1a": {
+   "skill": "Handling a question with contradictory information, so the mark went to every candidate.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q1b": {
+   "skill": "Naming a feature of coconut oil's fatty acid makeup that links to rancidity.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q1d": {
+   "skill": "Rebuilding a triglyceride's formula from its glycerol and fatty acid parts.",
+   "examiner_note": "Few students could rebuild the triglyceride from its component molecules."
+  },
+  "chem-2023-wr-Q1e": {
+   "skill": "Explaining why a vitamin dissolves in an oil using intermolecular forces.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q1fi": {
+   "skill": "Writing a correctly stated reduction half-equation for oxygen in an alkaline fuel cell.",
+   "examiner_note": "Reported as hard for students, pointing to ongoing trouble with redox questions."
+  },
+  "chem-2023-wr-Q1fii": {
+   "skill": "Identifying design features that increase the active surface of a cathode.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q1g": {
+   "skill": "Comparing fuel cell efficiency with that of direct combustion.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q1h": {
+   "skill": "Giving a valid property of a fuel and linking it to its practical effect in a fuel cell.",
+   "examiner_note": "A strong answer names a property of the fuel, then explains how it would affect operation of the cell."
+  },
+  "chem-2023-wr-Q2bi": {
+   "skill": "Defining the glycaemic index of a food and explaining its link to blood glucose changes.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q2bii": {
+   "skill": "Identifying the sugar units that result from breaking down lactose.",
+   "examiner_note": "Common error: believing lactose breakdown yields two glucose molecules instead of glucose and a different sugar."
+  },
+  "chem-2023-wr-Q2cii": {
+   "skill": "Showing the nitrogen's hydrogen count and placing the positive charge correctly in a structure.",
+   "examiner_note": "Marks were withheld when the positive charge was placed on the hydrogens rather than the nitrogen."
+  },
+  "chem-2023-wr-Q2ciii": {
+   "skill": "Recalling chemical reactions that proline can take part in within proteins.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q2civ": {
+   "skill": "Identifying a chiral centre and describing the isomers it produces.",
+   "examiner_note": null
+  },
+  "chem-2023-wr-Q2cv": {
+   "skill": "Explaining how a wrong optical isomer in an enzyme affects its active site and substrate fit.",
+   "examiner_note": "Candidates often treated proline as the substrate rather than as part of the enzyme's amino acid sequence."
+  },
+  "chem-2023-wr-Q3ai": {
+   "skill": "Using a heat of combustion and a molar mass to find energy released for a given fuel mass.",
+   "examiner_note": "Units such as kJ per gram were commonly written but earned no marks."
+  },
+  "chem-2023-wr-Q3aii": {
+   "skill": "Writing a balanced thermochemical equation with states and a correctly signed enthalpy change.",
+   "examiner_note": "Well answered overall, though some used a per-gram enthalpy value that does not fit a thermochemical equation."
+  }
+ }
+}

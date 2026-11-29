@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "general-1-1-1",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Postcode is a label so nominal, but its numeric look tempts discrete; close match to the categorical-in-survey item."
+  },
+  {
+   "id": "general-1-1-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Continuous timing is a routine classification; same area, no exact match."
+  },
+  {
+   "id": "general-1-1-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Goal count is discrete; the main error is choosing continuous."
+  },
+  {
+   "id": "general-1-1-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Rating scale is ordinal; nominal is a common trap."
+  },
+  {
+   "id": "general-1-1-5",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-1"
+   ],
+   "basis": "Bar chart for categorical data is a routine display choice."
+  },
+  {
+   "id": "general-1-1-6",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Right-tail skew read from a shape; boxplot shape reading is similar."
+  },
+  {
+   "id": "general-1-1-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "Stem-plot place value with leaf unit 0.1 needs care; no stem-plot evidence."
+  },
+  {
+   "id": "general-1-1-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "Log-scale reading needs a power of 10; the value 3 is a trap."
+  },
+  {
+   "id": "general-1-1-9",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "Estimating 10 to the power 2.5 needs calculator work and several options are close."
+  },
+  {
+   "id": "general-1-1-10",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "Purpose of a log scale is conceptual; the correct option is a long statement."
+  },
+  {
+   "id": "general-1-1-11",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-12"
+   ],
+   "basis": "Bimodal shape is recognisable; data analysis MCQ area ran at 76 percent."
+  },
+  {
+   "id": "general-1-1-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Age bands are ordered so ordinal, but nominal is a common error."
+  },
+  {
+   "id": "general-1-1-13",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Count of siblings is discrete; routine classification."
+  },
+  {
+   "id": "general-1-1-14",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-1aii"
+   ],
+   "basis": "Percentage of a total from a supplied value; written version scored 0.8 of a mark."
+  },
+  {
+   "id": "general-1-1-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-1"
+   ],
+   "basis": "Dot plot for a small numerical set; concept-level area evidence only."
+  },
+  {
+   "id": "general-1-1-16",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Choosing the median for a skewed set relies on the median concept tested here."
+  },
+  {
+   "id": "general-1-1-17",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Mass is clearly numerical; easy variable classification."
+  },
+  {
+   "id": "general-1-1-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Negative skew from a long lower tail; reversal of the positive-skew trap."
+  },
+  {
+   "id": "general-1-1-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2",
+    "general-2023-e2-1a"
+   ],
+   "basis": "Classification plus a brief justification; phone numbers are a known trap."
+  },
+  {
+   "id": "general-1-1-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1a"
+   ],
+   "basis": "Explain discrete versus continuous with examples; a written definition is required."
+  },
+  {
+   "id": "general-1-1-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1ai"
+   ],
+   "basis": "Log calculation on a calculator with two-decimal rounding."
+  },
+  {
+   "id": "general-1-1-22",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-1aii"
+   ],
+   "basis": "Percentage of a total from a count; one-step calculation."
+  },
+  {
+   "id": "general-1-1-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Explaining the display choice for continuous data needs reasoning."
+  },
+  {
+   "id": "general-1-1-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-4"
+   ],
+   "basis": "A 2-unit rise on a log10 scale is a factor of 100; conceptual trap for many."
+  },
+  {
+   "id": "general-1-1-25",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Mean above median indicates right skew; short written reasoning needed."
+  },
+  {
+   "id": "general-1-1-c1",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-2"
+   ],
+   "basis": "Same postcode classification as general-1-1-1 in different wording."
+  },
+  {
+   "id": "general-1-2-1",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Median of seven ordered values; same skill and MCQ format."
+  },
+  {
+   "id": "general-1-2-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5",
+    "general-2024-e1-6"
+   ],
+   "basis": "IQR needs both quartiles; the mean distractor and a method choice add risk."
+  },
+  {
+   "id": "general-1-2-3",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Q1 of an even-sized set; five-number summary MCQ matches the skill."
+  },
+  {
+   "id": "general-1-2-4",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Upper fence after finding quartiles and IQR; multi-step IQR fence MCQ."
+  },
+  {
+   "id": "general-1-2-5",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Outlier test against the upper fence; the value 3 is a trap above the lower fence."
+  },
+  {
+   "id": "general-1-2-6",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-2ci"
+   ],
+   "basis": "Lower fence with a negative answer; written IQR and lower fence scored 0.9."
+  },
+  {
+   "id": "general-1-2-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Quartile percentage concept from the five-number summary."
+  },
+  {
+   "id": "general-1-2-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Above Q1 is 75 percent; common confusion with 50 percent."
+  },
+  {
+   "id": "general-1-2-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2b"
+   ],
+   "basis": "Whisker ends at the largest non-outlier; written whisker explanation scored 0.1."
+  },
+  {
+   "id": "general-1-2-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Skew from median position and whisker lengths; shape reading from a boxplot."
+  },
+  {
+   "id": "general-1-2-11",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Equal spacing in the five-number summary indicates symmetry."
+  },
+  {
+   "id": "general-1-2-12",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Range is one subtraction of two given values."
+  },
+  {
+   "id": "general-1-2-13",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "IQR is resistant to outliers; standard comparison concept."
+  },
+  {
+   "id": "general-1-2-14",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Q3 of ten values after a median split; five-number summary MCQ matches."
+  },
+  {
+   "id": "general-1-2-15",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Upper fence then a comparison; multi-step IQR fence."
+  },
+  {
+   "id": "general-1-2-16",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Median position for an odd count; distractor averages the two middle values."
+  },
+  {
+   "id": "general-1-2-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Only the range must change when the maximum changes; each statistic needs checking."
+  },
+  {
+   "id": "general-1-2-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2a"
+   ],
+   "basis": "Median near Q3 signals negative skew; the symmetric distractor tempts."
+  },
+  {
+   "id": "general-1-2-19",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Five-number summary of nine values written out; halving steps and upper-half median."
+  },
+  {
+   "id": "general-1-2-20",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-2cii"
+   ],
+   "basis": "Checks a value against the upper fence; written outlier check scored 0.8."
+  },
+  {
+   "id": "general-1-2-21",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-2ci"
+   ],
+   "basis": "IQR and fences from quartiles; written version scored 0.9."
+  },
+  {
+   "id": "general-1-2-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-2b"
+   ],
+   "basis": "Explaining median resistance in words; written boxplot explanation scored low."
+  },
+  {
+   "id": "general-1-2-23",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-2cii"
+   ],
+   "basis": "Fences from a five-number summary with outlier check and working."
+  },
+  {
+   "id": "general-1-2-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-5"
+   ],
+   "basis": "Percentage between minimum and Q3 needs the quartile concept."
+  },
+  {
+   "id": "general-1-2-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-2bii"
+   ],
+   "basis": "Comparing two summaries with reasons; written comparison scored 1.3 of 2."
+  },
+  {
+   "id": "general-1-2-c1",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-6"
+   ],
+   "basis": "Same outlier fence skill as general-1-2-5 with a different option set."
+  },
+  {
+   "id": "general-1-3-1",
+   "p": 88,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-1b"
+   ],
+   "basis": "Mean of five values; statistic calculation scored 0.9."
+  },
+  {
+   "id": "general-1-3-2",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "Sample SD by calculator; the population SD of 2.00 is a trap."
+  },
+  {
+   "id": "general-1-3-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "Effect of a shift on mean and SD; conceptual."
+  },
+  {
+   "id": "general-1-3-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "Effect of scaling on mean and SD; the SD multiplied by 4 distractor tempts."
+  },
+  {
+   "id": "general-1-3-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "Choosing mean and SD for symmetric data without outliers."
+  },
+  {
+   "id": "general-1-3-6",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1b"
+   ],
+   "basis": "Updated mean after one added value; statistic calculation."
+  },
+  {
+   "id": "general-1-3-7",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1b"
+   ],
+   "basis": "New mean after a ninth value; two-step arithmetic."
+  },
+  {
+   "id": "general-1-3-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-1e"
+   ],
+   "basis": "SD comparison read as spread; the larger-mean distractor is a trap."
+  }
+ ]
+}

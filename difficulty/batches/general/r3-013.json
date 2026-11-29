@@ -1,0 +1,805 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-8-3-1",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "The maximum-flow minimum-cut theorem states that the maximum flow through a network equals",
+   "options": [
+    "the capacity of the maximum cut",
+    "the sum of all edge capacities",
+    "the capacity of the minimum cut",
+    "the capacity of the largest edge leaving the source"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-2",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "A cut crosses three edges: capacity 8 directed from the source side to the sink side, capacity 5 directed from the sink side to the source side, and capacity 6 directed from the source side to the sink side. What is the capacity of the cut?",
+   "options": [
+    "14",
+    "19",
+    "8",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-3",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "A directed network has capacities S→A = 10, S→B = 8, A→B = 4, A→T = 6 and B→T = 12. What is the maximum flow from S to T?",
+   "options": [
+    "16",
+    "22",
+    "30",
+    "18"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-4",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "A directed network has capacities S→A = 7, S→B = 9, A→B = 3, A→T = 5 and B→T = 6. What is the maximum flow from S to T?",
+   "options": [
+    "13",
+    "11",
+    "16",
+    "17"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-5",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "In a flow network modelling water pipes in Mildura, the number on each directed edge represents",
+   "options": [
+    "the length of the pipe",
+    "the cost of laying the pipe",
+    "the maximum rate at which water can flow through that pipe",
+    "the amount of water stored at a vertex"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-6",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "A bipartite graph is one in which",
+   "options": [
+    "every vertex is joined to every other vertex",
+    "there are exactly two vertices of odd degree",
+    "the vertices can be split into two groups with edges only between the groups",
+    "the graph can be drawn without crossing edges"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-7",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "The Hungarian algorithm is used to",
+   "options": [
+    "find the shortest path between two vertices",
+    "allocate tasks to people one-to-one so the total cost is minimised",
+    "find the maximum flow through a network",
+    "find the critical path of a project"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-8",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "In the Hungarian algorithm, the first step for a cost matrix is usually to",
+   "options": [
+    "subtract the smallest number in each row from every number in that row",
+    "add the largest number in each row to every number in that row",
+    "delete the row with the largest total",
+    "divide every element by the smallest element"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-9",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "In the Hungarian algorithm for an n × n matrix, an optimal allocation can be made when",
+   "options": [
+    "the minimum number of lines needed to cover all zeros equals n",
+    "every row contains at least one zero",
+    "the minimum number of lines needed to cover all zeros is 1",
+    "all elements of the matrix are zero"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-10",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "To use the Hungarian algorithm to maximise total profit, the first step is to",
+   "options": [
+    "subtract the smallest element of each row",
+    "subtract every element from the largest element in the matrix",
+    "multiply every element by 2",
+    "add a dummy row of zeros"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-11",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "Three workers are allocated one job each. Costs ($100s): A: job 1 = 4, job 2 = 2, job 3 = 8; B: job 1 = 4, job 2 = 3, job 3 = 7; C: job 1 = 3, job 2 = 1, job 3 = 6. What is the minimum total cost?",
+   "options": [
+    "11",
+    "13",
+    "12",
+    "14"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-12",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "Three staff at a Shepparton cafe are allocated one task each. Times (minutes): A: task 1 = 9, task 2 = 6, task 3 = 7; B: task 1 = 5, task 2 = 8, task 3 = 4; C: task 1 = 6, task 2 = 3, task 3 = 9. Which allocation minimises the total time?",
+   "options": [
+    "A–3, B–1, C–2",
+    "A–2, B–3, C–1",
+    "A–1, B–3, C–2",
+    "A–2, B–1, C–3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-13",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "How many edges does the complete bipartite graph K3,4 have?",
+   "options": [
+    "7",
+    "21",
+    "12",
+    "14"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-14",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "In a flow network, for every vertex other than the source and sink,",
+   "options": [
+    "the flow in is double the flow out",
+    "the flow out is always zero",
+    "the flow in equals the largest capacity",
+    "the total flow in equals the total flow out"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-15",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "A cut in a flow network is",
+   "options": [
+    "a line that separates the source from the sink",
+    "a path from the source to the sink",
+    "the edge with the smallest capacity",
+    "a cycle containing the source"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-16",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "The Hungarian algorithm is to be applied with 4 workers but only 3 jobs. The usual approach is to",
+   "options": [
+    "add a dummy job column of zeros",
+    "remove the cheapest worker",
+    "add a row of very large numbers",
+    "halve every cost"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-17",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "The cuts in a flow network have capacities 23, 19, 27 and 21. What is the maximum flow through the network?",
+   "options": [
+    "21",
+    "23",
+    "27",
+    "19"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-18",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "When calculating the capacity of a cut, an edge directed from the sink side back to the source side",
+   "options": [
+    "is counted at full capacity",
+    "is counted at half capacity",
+    "is subtracted twice",
+    "contributes nothing to the capacity"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-19",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "written",
+   "prompt": "A directed network has capacities S→A = 6, S→B = 4, A→B = 2, A→T = 3 and B→T = 7. Find the maximum flow from S to T.",
+   "model_answer": "9",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-20",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "written",
+   "prompt": "Explain why an edge directed from the sink side to the source side of a cut is not included in the cut's capacity.",
+   "model_answer": "Flow along that edge travels back towards the source, so it cannot add to the flow crossing from the source side to the sink side.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-21",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "written",
+   "prompt": "Three Geelong plumbers P, Q and R each take one job. Costs ($): P: job 1 = 50, job 2 = 40, job 3 = 60; Q: job 1 = 45, job 2 = 55, job 3 = 50; R: job 1 = 55, job 2 = 45, job 3 = 40. Find the allocation with the minimum total cost.",
+   "model_answer": "P–2, Q–1, R–3 for a total of $125.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-22",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "written",
+   "prompt": "In the Hungarian algorithm, a row of a cost matrix is 4, 9, 6. Write the row after row reduction.",
+   "model_answer": "0, 5, 2",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-23",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "written",
+   "prompt": "Three swimmers A, B and C each swim one leg of a relay. Points scored: A: leg 1 = 7, leg 2 = 5, leg 3 = 8; B: leg 1 = 6, leg 2 = 9, leg 3 = 4; C: leg 1 = 8, leg 2 = 7, leg 3 = 6. Find the allocation that maximises the total points.",
+   "model_answer": "A–3, B–2, C–1, total 25 points.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-24",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "written",
+   "prompt": "In an allocation problem modelled by a bipartite graph, what is meant by a complete matching?",
+   "model_answer": "Every vertex in one group is paired with exactly one distinct vertex in the other group, so everyone is allocated exactly one task.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-25",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "written",
+   "prompt": "A cut crosses four edges: capacities 12, 9 and 4 directed from the source side to the sink side, and capacity 7 directed from the sink side to the source side. Find the capacity of the cut.",
+   "model_answer": "25",
+   "marks": 1
+  },
+  {
+   "id": "general-8-3-c1",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Flow networks and allocation problems",
+   "type": "mcq",
+   "prompt": "When calculating the capacity of a cut in a flow network, you should:",
+   "options": [
+    "Add only the edges that flow from the source side to the sink side",
+    "Add every edge the cut crosses",
+    "Subtract edges flowing back to the source side from the total",
+    "Use the smallest edge crossed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-1",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the minimum completion time?",
+   "options": [
+    "12 weeks",
+    "11 weeks",
+    "13 weeks",
+    "21 weeks"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-2",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the float of activity B?",
+   "options": [
+    "0 weeks",
+    "2 weeks",
+    "4 weeks",
+    "1 week"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-3",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). What is the earliest start time of activity E?",
+   "options": [
+    "4 weeks",
+    "3 weeks",
+    "8 weeks",
+    "5 weeks"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-4",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). Which activity is NOT critical?",
+   "options": [
+    "A",
+    "B",
+    "D",
+    "F"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-5",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "The float of an activity is calculated as",
+   "options": [
+    "earliest start time − latest start time",
+    "latest start time − earliest start time",
+    "duration − earliest start time",
+    "latest finish time + duration"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-6",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "The critical path of a project is",
+   "options": [
+    "the shortest path through the network",
+    "the longest path through the network, made up of activities with zero float",
+    "the path containing the most activities",
+    "the path with the most float"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-7",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "A dummy activity in a project network",
+   "options": [
+    "is an activity that can be deleted at no cost",
+    "has zero duration and is used to show a dependency correctly",
+    "always has the longest duration",
+    "has unlimited float"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-8",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Crashing a project means",
+   "options": [
+    "reducing the duration of activities, usually at extra cost, to shorten the project",
+    "deleting non-critical activities",
+    "adding dummy activities",
+    "starting every activity at its latest start time"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-9",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). Which is the critical path?",
+   "options": [
+    "A–C–E",
+    "A–D–E",
+    "B–C–E",
+    "B–D–E"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-10",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). What is the minimum completion time?",
+   "options": [
+    "11 days",
+    "10 days",
+    "21 days",
+    "12 days"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-11",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). What is the latest start time of activity C?",
+   "options": [
+    "Day 5",
+    "Day 6",
+    "Day 10",
+    "Day 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-12",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). If activity D is crashed by 2 days, what is the new minimum completion time?",
+   "options": [
+    "10 days",
+    "12 days",
+    "11 days",
+    "9 days"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-13",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "In critical path analysis, backward scanning is used to find",
+   "options": [
+    "the earliest start times of activities",
+    "the latest start times of activities",
+    "the number of dummy activities",
+    "the cost of crashing"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-14",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "An activity's immediate predecessors finish at weeks 7, 9 and 4. What is the activity's earliest start time?",
+   "options": [
+    "Week 9",
+    "Week 4",
+    "Week 7",
+    "Week 20"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-15",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "An activity of duration 3 weeks has two immediate successors with latest start times of week 12 and week 10. What is its latest start time?",
+   "options": [
+    "Week 7",
+    "Week 9",
+    "Week 10",
+    "Week 4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-16",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "An activity has an earliest start time of 4 days, a duration of 6 days and a latest start time of 7 days. What is its float?",
+   "options": [
+    "3 days",
+    "6 days",
+    "1 day",
+    "9 days"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-17",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "In the activity networks used in VCE General Mathematics, each activity is represented by",
+   "options": [
+    "a vertex",
+    "a face",
+    "a loop",
+    "a directed edge"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-18",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "mcq",
+   "prompt": "Project: A (3 weeks, no predecessor), B (4, no predecessor), C (2, after A), D (5, after A), E (3, after B and C), F (4, after D and E). Reducing which one of these activities by 1 week would reduce the minimum completion time to 11 weeks?",
+   "options": [
+    "B",
+    "A",
+    "C",
+    "D"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-19",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "written",
+   "prompt": "Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the minimum completion time and the critical path.",
+   "model_answer": "11 weeks; critical path A–C–D–E.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-20",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "written",
+   "prompt": "Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the float of activity B.",
+   "model_answer": "1 week.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-21",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "written",
+   "prompt": "Explain why crashing a non-critical activity does not reduce the minimum completion time of a project.",
+   "model_answer": "A non-critical activity is not on the longest path, so the critical path length (which sets the completion time) is unchanged.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-22",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "written",
+   "prompt": "Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Find the earliest start time of activity E.",
+   "model_answer": "Week 9.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-23",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "written",
+   "prompt": "Project: A (2 weeks, no predecessor), B (6, after A), C (3, after A), D (4, after C), E (2, after B and D). Activity D is crashed by 2 weeks. Find the new minimum completion time and the new critical path.",
+   "model_answer": "10 weeks; the critical path becomes A–B–E.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-24",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "written",
+   "prompt": "What is a dummy activity and why is it needed in a project network?",
+   "model_answer": "A dummy activity has zero duration and is drawn (usually dashed) to show a precedence relationship that cannot otherwise be represented correctly, or to keep two activities from sharing the same start and end vertices.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-25",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "written",
+   "prompt": "Project: A (5 days, no predecessor), B (3, no predecessor), C (4, after A), D (7, after B), E (2, after C and D). Find the float of activity A.",
+   "model_answer": "1 day.",
+   "marks": 1
+  },
+  {
+   "id": "general-8-4-c1",
+   "topic": "Networks & decision mathematics",
+   "subtopic": "Critical path analysis",
+   "type": "written",
+   "prompt": "A project has activities A (3 days), B (4, after A), C (2, after A), D (5, after B and C) and E (1, after C). Find the minimum completion time and the float of C.",
+   "model_answer": "12 days; float of C is 2 days",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A model is y = 2 + 3 log₁₀(x). The predicted value of y when x = 100 is:",
+   "options": [
+    "8",
+    "302",
+    "6.6",
+    "5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A least squares line has a negative slope and r² = 0.49. The correlation coefficient is:",
+   "options": [
+    "0.7",
+    "−0.49",
+    "0.49",
+    "−0.7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A connected planar graph has 8 vertices and 12 edges. The number of faces is:",
+   "options": [
+    "4",
+    "6",
+    "20",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A retiree invests $500 000 at 4.2% p.a. compounding monthly and withdraws $3000 at the end of each month. About how many years will the money last?",
+   "model_answer": "About 20.9 years (251 withdrawals, the last smaller)",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A $20 000 machine is depreciated either at a flat rate of 10% of its purchase price per year or by 15% reducing balance. Find the difference between the two values after 5 years.",
+   "model_answer": "$1125.89 (flat rate $10 000; reducing balance $8874.11)",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Multiplying the column matrix [a, b, c]ᵀ by the permutation matrix [[0, 0, 1], [1, 0, 0], [0, 1, 0]] gives:",
+   "options": [
+    "[b, c, a]ᵀ",
+    "[c, a, b]ᵀ",
+    "[c, b, a]ᵀ",
+    "[a, c, b]ᵀ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "In the project from the critical-path subtopic (A 3, B 4, C 2, D 5, E 1), D is shortened by 2 days at $500 per day. The new minimum completion time and cost are:",
+   "options": [
+    "8 days, $1000",
+    "10 days, $500",
+    "10 days, $1000",
+    "12 days, $1000"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Using the 68–95–99.7% rule, the percentage of a normal distribution above z = −1 is:",
+   "options": [
+    "16%",
+    "84%",
+    "68%",
+    "34%"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

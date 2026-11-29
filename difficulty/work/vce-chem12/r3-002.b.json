@@ -1,0 +1,462 @@
+{
+ "items": [
+  {
+   "id": "chem12a1-mb-22",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a common alloy; no matching statistic."
+  },
+  {
+   "id": "chem12a1-mb-23",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual charge-balance item; distractors fairly plausible."
+  },
+  {
+   "id": "chem12a1-mb-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-property explanation with mixed-up distractors; no matching statistic."
+  },
+  {
+   "id": "chem12a1-mb-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Three-step mole and Avogadro calculation with a delocalised-electron count per atom; mole conversion is similar, electron counting is not."
+  },
+  {
+   "id": "chem12a1-mb-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Explaining a melting-point difference from bonding strength; the closest verified item is an intermolecular-force ranking at 20%."
+  },
+  {
+   "id": "chem12a1-mb-27",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of a property of stainless steel; no matching statistic."
+  },
+  {
+   "id": "chem12a1-mb-28",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying an interstitial alloy from a short list; no matching statistic."
+  },
+  {
+   "id": "chem12a1-mb-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Inferring bond strength from a property; same reasoning type as the 20% intermolecular-force item."
+  },
+  {
+   "id": "chem12a1-mb-30",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the metallic bonding model; no matching statistic."
+  },
+  {
+   "id": "chem12a1-mb-31",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining alloy hardness via lattice disruption; no matching statistic."
+  },
+  {
+   "id": "vce-chem12-mb-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Comparing melting points from ion charge and electron count; reasoning type matches the 20% bonding-strength item, and the distractors are plausible."
+  },
+  {
+   "id": "chem12a1-ib-1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula of aluminium sulfate requires charge balancing; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual explanation of shattering; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing lattice energy by ion charge; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Electron transfer for magnesium oxide; the oxidation half-equation for magnesium is at 70%."
+  },
+  {
+   "id": "chem12a1-ib-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conductivity of molten ionic compounds; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Three steps: nitride formula, electron transfer and charge balance; the magnesium oxidation item is a single step."
+  },
+  {
+   "id": "chem12a1-ib-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming of compounds with Roman numerals and a polyatomic ion; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Identify the bonding type and explain melting point and conductivity; explanation reasoning matches the 20% bonding-strength item."
+  },
+  {
+   "id": "chem12a1-ib-9",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula of calcium phosphate with charge balancing; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-10",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Matching an ion to a noble-gas configuration; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stock name with Roman numeral; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-12",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dissolution by polar attraction; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Coordination number in NaCl; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting ions in a formula unit with a polyatomic ion; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meaning of an empirical formula for ionic compounds; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electron gain equation for oxide formation; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Explaining a melting-point difference from ion size and charge; reasoning matches the 20% bonding-strength item."
+  },
+  {
+   "id": "chem12a1-ib-18",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula of ammonium phosphate; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-19",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula from group numbers; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-20",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electron count of a sulfide ion; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-21",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four formulas, several with polyatomic ions; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-22",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining dissolution with polarity in three marks; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-23",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electron configurations and charge explanation; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describing an ionic lattice; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Electron transfer and formula of magnesium chloride; the magnesium oxidation half-equation is at 70%, and this has more steps."
+  },
+  {
+   "id": "chem12a1-ib-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula of chromium(III) hydroxide; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ion ratio in aluminium oxide; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-28",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Naming with Roman numeral; common confusion between II and III; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-29",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a soluble ionic compound; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-30",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula from electron configurations; no matching statistic."
+  },
+  {
+   "id": "chem12a1-ib-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Explaining a melting-point difference from ion charge and size; reasoning matches the 20% bonding-strength item."
+  },
+  {
+   "id": "chem12a1-ib-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Three steps: moles from mass, ions per formula unit, Avogadro scaling; mass-to-mole conversions are 75-77%, but the ion counting adds a common pitfall."
+  },
+  {
+   "id": "chem12a1-ib-33",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula, electron configurations and a shared-property explanation; no matching statistic."
+  },
+  {
+   "id": "vce-chem12-ib-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Formula of chromium(III) sulfate with charge balancing; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the nanoparticle size range; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a"
+   ],
+   "basis": "Surface area of a cube split into small cubes; the surface-area explanation item is at 75%, but the calculation is harder."
+  },
+  {
+   "id": "chem12a1-nr-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that potassium reacts vigorously with cold water; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-4",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of zinc and dilute acid products; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nanoscale colour explanation; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Two balanced equations with states; the balanced thermochemical equation item with states is at 65%."
+  },
+  {
+   "id": "chem12a1-nr-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30",
+    "chem-2023-mc-Q30"
+   ],
+   "basis": "Ranking metal reactivity from observations; electrochemical-series predictions sit at 48-55%."
+  },
+  {
+   "id": "chem12a1-nr-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a"
+   ],
+   "basis": "Explain nanoparticle effectiveness via surface area and state a concern; surface-area explanation is at 75%, but the answer needs two linked points."
+  },
+  {
+   "id": "chem12a1-nr-9",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the nanometre definition; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-10",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area to volume ratio calculation; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sodium in water gives alkaline solution; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-12",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of which metal is unreactive with dilute acid; no matching statistic."
+  },
+  {
+   "id": "chem12a1-nr-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30"
+   ],
+   "basis": "Displacement prediction for zinc in copper(II) sulfate; the electrochemical-series prediction item is at 55%."
+  },
+  {
+   "id": "chem12a1-nr-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q30",
+    "chem-2023-mc-Q30"
+   ],
+   "basis": "Ordering metals by reactivity; electrochemical-series ordering items are at 48-55%."
+  },
+  {
+   "id": "chem12a1-nr-15",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the hydrogen pop test; no matching statistic."
+  }
+ ]
+}

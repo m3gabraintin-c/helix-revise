@@ -1,0 +1,817 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem34a2-nom-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH(NH₂)CH₃?",
+   "options": [
+    "Propan-1-amine",
+    "Propan-2-amine",
+    "2-methylethanamine",
+    "Aminopropane-1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-nom-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "What is the IUPAC name of CH₃CH=C(CH₃)CH₃?",
+   "options": [
+    "3-methylbut-2-ene",
+    "2-methylbut-3-ene",
+    "2-methylbut-2-ene",
+    "Pent-2-ene"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-nom-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "Write the semi-structural (condensed) formula for (a) 3-methylpentanoic acid and (b) 1,2-dichloropropane. (2 marks)",
+   "model_answer": "(a) CH₃CH₂CH(CH₃)CH₂COOH (carbon 1 is the carboxyl carbon, methyl on carbon 3); (b) CH₂ClCHClCH₃.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a2-nom-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "A student named a compound '2-ethylbutane'. Explain why this name is incorrect and give the correct IUPAC name. (2 marks)",
+   "model_answer": "The name does not use the longest carbon chain: an ethyl group on carbon 2 of butane extends the main chain to 5 carbons; drawing it as CH₃CH(CH₂CH₃)CH₂CH₃ shows the longest chain is 5 carbons with a methyl on carbon 3, so the correct name is 3-methylpentane.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a2-nom-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "written",
+   "prompt": "Propan-1-ol reacts with butanoic acid. Name the ester produced and write its semi-structural formula. (2 marks)",
+   "model_answer": "Propyl butanoate; CH₃CH₂CH₂COOCH₂CH₂CH₃.",
+   "marks": 2
+  },
+  {
+   "id": "chem-5-1-c1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "IUPAC naming and functional groups",
+   "type": "mcq",
+   "prompt": "The IUPAC name of CH₃CH(CH₃)CH₂CH(OH)CH₃ is:",
+   "options": [
+    "2-methylpentan-4-ol",
+    "4-methylpentan-2-ol",
+    "4-methylpentan-1-ol",
+    "2-methylhexan-4-ol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the molecular formula C₄H₁₀?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the molecular formula C₅H₁₂?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the molecular formula C₆H₁₄?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Which pair of compounds are structural isomers?",
+   "options": [
+    "butan-1-ol and butanal",
+    "butan-1-ol and 2-methylpropan-2-ol",
+    "methanol and ethanol",
+    "propane and propene"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Which compound is a structural isomer of ethyl ethanoate (C₄H₈O₂)?",
+   "options": [
+    "butanal",
+    "butan-1-ol",
+    "butanoic acid",
+    "propyl ethanoate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Which compound is a structural isomer of propanal?",
+   "options": [
+    "propan-1-ol",
+    "propanoic acid",
+    "propene",
+    "propanone"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the formula C₃H₇Cl?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the formula C₄H₉Br?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-9",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Structural isomers are compounds that have",
+   "options": [
+    "the same structural formula but different molecular formulas",
+    "the same molecular formula and the same arrangement of atoms",
+    "the same molecular formula but different structural formulas",
+    "different molecular formulas but the same molar mass"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-10",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Pentane and 2,2-dimethylpropane are best described as",
+   "options": [
+    "positional isomers",
+    "functional group isomers",
+    "not isomers",
+    "chain isomers"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-11",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Propan-1-ol and propan-2-ol are best described as",
+   "options": [
+    "positional isomers",
+    "chain isomers",
+    "functional group isomers",
+    "not isomers"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-12",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Propanal and propanone are best described as",
+   "options": [
+    "chain isomers",
+    "functional group isomers",
+    "positional isomers",
+    "not isomers"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-13",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Which isomer of C₄H₁₀O is a tertiary alcohol?",
+   "options": [
+    "butan-2-ol",
+    "butan-1-ol",
+    "2-methylpropan-2-ol",
+    "2-methylpropan-1-ol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-14",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many alcohols have the molecular formula C₄H₁₀O?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-15",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Which isomer of C₅H₁₂ has the lowest boiling point?",
+   "options": [
+    "2,2-dimethylpropane",
+    "pentane",
+    "2-methylbutane",
+    "They all boil at the same temperature as they have the same molar mass"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-16",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Ignoring stereoisomers, how many alkenes have the molecular formula C₄H₈?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-17",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Which compound is NOT a structural isomer of hexane?",
+   "options": [
+    "2-methylpentane",
+    "3-methylpentane",
+    "2-methylhexane",
+    "2,3-dimethylbutane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-18",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many carboxylic acids have the molecular formula C₄H₈O₂?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-19",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Name the three structural isomers of C₅H₁₂.",
+   "model_answer": "Pentane, 2-methylbutane and 2,2-dimethylpropane.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-20",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Name the two esters with the molecular formula C₃H₆O₂.",
+   "model_answer": "Methyl ethanoate (CH₃COOCH₃) and ethyl methanoate (HCOOCH₂CH₃).",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-21",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Explain why pentane (36 °C) has a higher boiling point than its isomer 2,2-dimethylpropane (10 °C).",
+   "model_answer": "Pentane is an unbranched chain, so its molecules have a larger surface area of contact and stronger dispersion forces; the compact, branched 2,2-dimethylpropane has weaker dispersion forces.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-22",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Give the condensed structural formulas and names of the two alcohols with formula C₃H₈O.",
+   "model_answer": "CH₃CH₂CH₂OH, propan-1-ol; CH₃CH(OH)CH₃, propan-2-ol.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-23",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Explain why but-1-ene and butane are not isomers.",
+   "model_answer": "They have different molecular formulas: but-1-ene is C₄H₈ and butane is C₄H₁₀.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-24",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Give the name of the positional isomer of 1-chloropentane in which the chlorine is on the middle carbon.",
+   "model_answer": "3-Chloropentane.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-2-25",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Butanal and 2-methylpropanal are two carbonyl compounds with the formula C₄H₈O. Name the ketone that is also an isomer of these.",
+   "model_answer": "Butan-2-one (butanone), CH₃COCH₂CH₃.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-iso-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the molecular formula C₄H₁₀?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-iso-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Which compound can exist as cis and trans isomers?",
+   "options": [
+    "But-2-ene",
+    "But-1-ene",
+    "2-methylpropene",
+    "Ethene"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-iso-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Which molecule contains a chiral carbon atom?",
+   "options": [
+    "Propan-2-ol",
+    "Butan-2-ol",
+    "Butan-1-ol",
+    "2-methylpropan-2-ol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-iso-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "Two enantiomers of a compound are compared. In which property would they differ?",
+   "options": [
+    "Boiling point",
+    "Molar mass",
+    "Their interaction with plane-polarised light or with other chiral molecules, such as enzymes",
+    "Solubility in water"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-iso-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the formula C₃H₇Cl?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-iso-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Explain why but-2-ene exists as cis and trans isomers, but propene (CH₂=CHCH₃) does not. (3 marks)",
+   "model_answer": "There is no rotation about a carbon–carbon double bond, so groups attached to the double-bond carbons are fixed in position; in but-2-ene each double-bond carbon has two different groups (H and CH₃), so the CH₃ groups can be on the same side (cis) or opposite sides (trans); in propene one double-bond carbon has two identical H atoms, so swapping them gives the same molecule and no cis–trans isomers exist.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-iso-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Name the four structural isomers of C₄H₉OH that are alcohols, and identify which one is chiral. (3 marks)",
+   "model_answer": "Butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol; butan-2-ol is chiral because carbon 2 is bonded to four different groups (H, OH, CH₃, C₂H₅).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-iso-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "written",
+   "prompt": "Many medicines contain a chiral carbon. Explain why pharmaceutical companies may need to produce a single enantiomer rather than a mixture of both. (2 marks)",
+   "model_answer": "Biological receptors and enzymes are themselves chiral, so only one enantiomer may fit the active site and produce the desired effect; the other enantiomer may be inactive (wasting material) or cause harmful side effects, as in the case of thalidomide.",
+   "marks": 2
+  },
+  {
+   "id": "chem-5-2-c1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Structural and stereoisomers",
+   "type": "mcq",
+   "prompt": "How many structural isomers have the formula C₄H₉Cl, and how many of them have a chiral carbon?",
+   "options": [
+    "4 isomers; 2 are chiral",
+    "3 isomers; 1 is chiral",
+    "2 isomers; none is chiral",
+    "4 isomers; 1 is chiral"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-1",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Ethene reacts with steam in the presence of a phosphoric acid catalyst. What is the organic product?",
+   "options": [
+    "ethanol",
+    "ethane",
+    "ethanoic acid",
+    "ethanal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-2",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "What type of reaction occurs when ethene reacts with bromine?",
+   "options": [
+    "substitution",
+    "addition",
+    "condensation",
+    "hydrolysis"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-3",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Propene reacts with hydrogen chloride. Which of the following is a possible organic product?",
+   "options": [
+    "1,2-dichloropropane",
+    "3-chloropropene",
+    "2-chloropropane",
+    "propan-2-ol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-4",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Which catalyst is commonly used for the addition of hydrogen to an alkene?",
+   "options": [
+    "phosphoric acid",
+    "concentrated sulfuric acid",
+    "acidified permanganate",
+    "nickel"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-5",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Chloroethane reacts with aqueous sodium hydroxide to form ethanol. This reaction is classified as",
+   "options": [
+    "substitution",
+    "addition",
+    "condensation",
+    "oxidation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-6",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Chloroethane reacts with ammonia. What is the organic product?",
+   "options": [
+    "ethanamide",
+    "ethanamine",
+    "ethanol",
+    "ethene"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-7",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Propan-1-ol is heated under reflux with excess acidified potassium dichromate. What is the final organic product?",
+   "options": [
+    "propanone",
+    "propanal",
+    "propanoic acid",
+    "propene"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-8",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Propan-2-ol is heated with acidified potassium permanganate. What is the organic product?",
+   "options": [
+    "propanal",
+    "propanoic acid",
+    "no reaction occurs",
+    "propanone"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-9",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "2-Methylpropan-2-ol is warmed with acidified potassium dichromate. What is observed?",
+   "options": [
+    "no reaction occurs and the solution stays orange",
+    "2-methylpropanal forms and the solution turns green",
+    "2-methylpropanoic acid forms and the solution turns green",
+    "butan-2-one forms and the solution turns green"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-10",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "When acidified potassium dichromate oxidises an alcohol, the colour change observed is",
+   "options": [
+    "purple to colourless",
+    "orange to green",
+    "green to orange",
+    "colourless to purple"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-11",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "When acidified potassium permanganate oxidises an alcohol, the colour change observed is",
+   "options": [
+    "orange to green",
+    "colourless to purple",
+    "purple to colourless",
+    "green to orange"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-12",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Ethanoic acid reacts with ethanol in the presence of concentrated sulfuric acid. This reaction is classified as",
+   "options": [
+    "addition",
+    "substitution",
+    "hydrolysis",
+    "condensation (esterification)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-13",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "What is the main role of concentrated sulfuric acid in an esterification reaction?",
+   "options": [
+    "catalyst",
+    "oxidising agent",
+    "source of the ester group",
+    "neutralises the carboxylic acid"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-14",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "N-methylethanamide, CH₃CONHCH₃, is hydrolysed in acidic solution. What are the products?",
+   "options": [
+    "ethanamine and methanoic acid",
+    "ethanoic acid and methanamine",
+    "ethanol and methanamine",
+    "ethanoic acid and methanol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-15",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Which statement best describes a condensation reaction?",
+   "options": [
+    "a molecule is split by reaction with water",
+    "atoms are added across a double bond",
+    "two molecules join together with the loss of a small molecule such as water",
+    "one atom or group is replaced by another"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-16",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "What small molecule is eliminated when an ester forms from a carboxylic acid and an alcohol?",
+   "options": [
+    "hydrogen chloride",
+    "hydrogen",
+    "carbon dioxide",
+    "water"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-17",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Ethyl ethanoate is heated with aqueous sodium hydroxide. What are the products?",
+   "options": [
+    "sodium ethanoate and ethanol",
+    "ethanoic acid and sodium ethoxide",
+    "sodium ethanoate and water",
+    "ethanol and ethane"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-18",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "mcq",
+   "prompt": "Methane reacts with chlorine in UV light to form chloromethane and hydrogen chloride. This reaction is classified as",
+   "options": [
+    "addition",
+    "substitution",
+    "condensation",
+    "oxidation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-19",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Write a balanced equation for the reaction of ethene with steam and state the catalyst and reaction type.",
+   "model_answer": "C₂H₄(g) + H₂O(g) → CH₃CH₂OH(g); phosphoric acid (H₃PO₄) catalyst; addition reaction.",
+   "marks": 1
+  },
+  {
+   "id": "chem-5-3-20",
+   "topic": "Organic structure & reactions",
+   "subtopic": "Addition, substitution, oxidation, condensation, hydrolysis",
+   "type": "written",
+   "prompt": "Write a balanced equation for the reaction of 1-bromopropane with aqueous sodium hydroxide.",
+   "model_answer": "CH₃CH₂CH₂Br + NaOH → CH₃CH₂CH₂OH + NaBr (or CH₃CH₂CH₂Br + OH⁻ → CH₃CH₂CH₂OH + Br⁻).",
+   "marks": 1
+  }
+ ]
+}

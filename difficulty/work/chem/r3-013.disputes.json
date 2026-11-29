@@ -1,0 +1,86 @@
+{
+ "batch": "difficulty/batches/chem/r3-013.json",
+ "disputes": [
+  {
+   "id": "chem34a3-carb-1",
+   "a": {
+    "id": "chem34a3-carb-1",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q3e"
+    ],
+    "basis": "Sucrose disaccharide composition recall; related carbohydrate-structure item 57%."
+   },
+   "b": {
+    "id": "chem34a3-carb-1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q2bii"
+    ],
+    "basis": "Sucrose monosaccharide composition is recall; the verified sugar-units item scored 50 percent."
+   }
+  },
+  {
+   "id": "chem-7-3-8",
+   "a": {
+    "id": "chem-7-3-8",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q5",
+     "chem-2022-mc-Q21"
+    ],
+    "basis": "Zn2+ as inorganic cofactor versus coenzyme; related enzyme MCQs 42% and 66%."
+   },
+   "b": {
+    "id": "chem-7-3-8",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q5"
+    ],
+    "basis": "Classifying a metal ion as an inorganic cofactor; the verified coenzyme-property item scored 42 percent."
+   }
+  },
+  {
+   "id": "chem-7-3-16",
+   "a": {
+    "id": "chem-7-3-16",
+    "p": 92,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified statistic on vitamin D synthesis; recall of UV exposure is widely known."
+   },
+   "b": {
+    "id": "chem-7-3-16",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified statistic on vitamin D synthesis; estimate from common knowledge with a clear correct option."
+   }
+  },
+  {
+   "id": "chem-7-3-18",
+   "a": {
+    "id": "chem-7-3-18",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q2bii"
+    ],
+    "basis": "Lactase role in lactose breakdown; related lactose item 50%, MCQ recall simpler."
+   },
+   "b": {
+    "id": "chem-7-3-18",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "chem-2021-mc-Q3"
+    ],
+    "basis": "Lactose intolerance as lactase deficiency; the verified item on lactose digestion scored 53 percent."
+   }
+  }
+ ]
+}

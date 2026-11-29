@@ -1,0 +1,1240 @@
+{
+ "batch": "difficulty/batches/methods/r2-009.json",
+ "items": [
+  {
+   "id": "methods-6-4-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16"
+   ],
+   "basis": "Three left-endpoint rectangles on a quadratic need several evaluations, and the distractors sit close to the answer.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-6",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q15",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "One-step average value of x squared, with a clear formula but a tempting 9 distractor.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-7",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "Average of sin over a half period needs the integral and division by pi, and 0 is a tempting distractor.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q15",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "Average of e to the x needs integration and division by the interval length, with several close distractors.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5d",
+    "methods-2020-mc-q15"
+   ],
+   "basis": "Tie-break. Pure recall of the average-value formula with one plausible distractor (f(b)-f(a))/(b-a), the average rate of change. Judge a's 88 leans on 2020 Q15 (32%), a harder graph-reading item, which does not support a high rating. Judge b's 72 is closer to the verified evidence: the same average-value skill appears at 30% of marks in 2022 5d.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-6-4-10",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Context model where the sine term integrates to zero over a full period, but students often compute it or guess.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "Average of 1/x needs the log integral over the right length, and the endpoint-average distractor is common.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q15",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "Average of a linear function is a short calculation with simple distractors.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q15",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "Reverse use of the average definition to recover the integral, a one-step multiplication.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-14",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16"
+   ],
+   "basis": "Recall of trapezium rule weights, where the correct 1-2-...-2-1 pattern is easy to confuse with other forms.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16"
+   ],
+   "basis": "Two-strip trapezium on sine needs the rule and exact arithmetic with pi, and the answer is not obvious.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-16",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16",
+    "methods-2020-mc-q15"
+   ],
+   "basis": "Three trapezia from a table of speeds is multi-step, with several plausible totals.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-17",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q14",
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Set the average value equal to 12, then solve for k with a square root, across several steps with distractors.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-18",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16"
+   ],
+   "basis": "Conceptual statement about trapezium accuracy as strips increase; the word generally is the key.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16"
+   ],
+   "basis": "Written trapezium with five ordinates plus an over or under judgement, two parts for one mark.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Average value of cos over a quarter period, a short by-hand integral with pi in the denominator.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "Average of x cubed, then solve c cubed equal to that average, which is two steps with a cube root.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16",
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Two-strip trapezium on 1/x with fractions and a comparison to ln 2 across two parts.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q15",
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Average of a linear flow rate over an interval, a short context calculation.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-24",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16"
+   ],
+   "basis": "Right-endpoint rectangles with half-width steps and an under or over judgement take several arithmetic steps.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-25",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "Average of the square root function needs a fractional-power integral and division by 9.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-6-4-c1",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e",
+    "methods-2022-e2-5d"
+   ],
+   "basis": "Same average-of-sine item as methods-6-4-7 in a different format, with the same demand.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Normalising a linear pmf over four values is a short sum-to-one step with clear distractors.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-2",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Normalisation with weights x+1 needs a correct sum of 1, 2 and 3 before solving for k.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3ci",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Checking pmf validity by sum and non-negativity is a recognition task with one clear answer.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-4",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q12",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Tail probability from summing two given probabilities is direct and low-demand.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Mode is read off the largest probability; the risk is confusing mode with median or mean.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q12"
+   ],
+   "basis": "Median needs the cumulative distribution, and the midpoint distractor 2.5 attracts students.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-7",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Substitute into x squared over 30; students must recognise the normalising total.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-8",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Two-coin count probability is a very routine calculation.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Sum of two dice equal to seven needs outcome counting, and the 7/36 distractor is common.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Larger of two dice equal to 3 needs careful counting of outcomes, with 1/12 and 1/4 as tempting answers.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-11",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Two-draw without-replacement colour probability matches a verified 83 percent item; the random variable framing adds slight demand.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-12",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Normalisation 0.2 + a + 2a = 1 solves for a in one short algebraic step.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q12",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Tie-break. One subtraction from cumulative values, so easier than 2018 Q12 (58%, mean then a probability, multi-step) and 2024 Q3 (67%, conditional probability with parameter k). Judge b's 60 underweights that, and judge a's 75 ignores the salient 0.7 cumulative distractor, which is visible in the stem. Settled between them at 72.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-7-1-14",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3ci"
+   ],
+   "basis": "Recognising a continuous variable by its nature is conceptual with obvious distractors.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Normalising k over x needs summing a harmonic-type series, and the many close distractors add risk.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Solve for p from the pmf total, then add two probabilities, which is two linked steps.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-17",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2021-mc-q6"
+   ],
+   "basis": "Complement probability for at least one head is a standard, low-demand calculation.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-18",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Check the pmf sums to one, then add two values with mild arithmetic and several distractors.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-19",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3ai",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Normalise a quadratic-weighted pmf and solve for c, a short algebraic step.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-20",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3ai",
+    "methods-2022-e2-3ci"
+   ],
+   "basis": "Recall of the two pmf conditions is knowledge-level with a standard answer.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-21",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q12",
+    "methods-2022-e2-3ai"
+   ],
+   "basis": "Sum of two given probabilities over an interval is direct and routine.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2022-e2-3aii"
+   ],
+   "basis": "Counting absolute differences of two dice gives two probabilities, which needs careful enumeration.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-23",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3"
+   ],
+   "basis": "Full distribution of white counters without replacement needs three correct probabilities and is error-prone.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q12",
+    "methods-2022-e2-3bii"
+   ],
+   "basis": "Two unknowns from a cumulative condition and normalisation form a two-equation solve.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q12",
+    "methods-2022-e2-3ai"
+   ],
+   "basis": "Mode and median from a table; the median needs the cumulative step, which students often miss.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-1-c1",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiii",
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Find k, then a conditional probability over a truncated sum, with two linked steps.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Mean of a discrete table is a routine MCQ with a close verified analogue at 82 percent.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-2",
+   "p": 63,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q14"
+   ],
+   "basis": "Variance needs E(X squared) minus the mean squared, and the 3.7 distractor catches students who stop early.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-3",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Linear transform of an expectation is one step, with sign-error distractors.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Variance of a linear transform needs the scale factor squared, and the 6 distractor catches students.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Rearranging the variance formula to find E(X squared) is a two-step recall.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-6",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Fair die mean is a standard low-demand value.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14"
+   ],
+   "basis": "Variance of a fair die needs E(X squared) and the squared mean, and 91/6 is a common stopping point.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Expected profit needs expected payout minus cost, and the $2 distractor ignores the cost.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-9",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14"
+   ],
+   "basis": "Square root of a given variance is a one-step calculation with squared-value distractors.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14",
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Variance of 5 minus 2X needs the scale factor squared, with sign and squaring errors as distractors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-11",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Mean of a three-value table is the same skill as the verified 82 percent mean item.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-7-2-12",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q7"
+   ],
+   "basis": "Tie-break. Judge b's high confidence is not justified: 2019 Q7 has an unknown parameter, so it is a different demand, which makes this medium. Judge b's reasoning is also wrong on the calculation: it is sum of x squared over 10 (= 3), not a mean of x. Judge a's 62 undercounts a four-term sum that the 2019 item at 82% suggests is manageable. The common distractor 2.5 (unweighted mean) is plausible. Settled at 78.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

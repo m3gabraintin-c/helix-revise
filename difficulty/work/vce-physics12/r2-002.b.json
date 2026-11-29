@@ -1,0 +1,495 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-ccr-25",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step recall that reflective surfaces reduce radiative loss; the absorb distractor is the main trap."
+  },
+  {
+   "id": "physics12a1-ccr-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Compound proportional scaling (length inverse, area direct) gives a factor of four, and students often guess a factor of two."
+  },
+  {
+   "id": "physics12a1-ccr-27",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Land and sea breeze reasoning about relative cooling rates is a known misconception with plausible distractors."
+  },
+  {
+   "id": "physics12a1-ccr-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8c"
+   ],
+   "basis": "Two-mark explanation of a convection current; students often state only that warm air rises and miss the circulation step."
+  },
+  {
+   "id": "physics12a1-ccr-29",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5b"
+   ],
+   "basis": "Formula given with a three-step substitution and no unit conversion; errors come from arithmetic and dividing by L."
+  },
+  {
+   "id": "physics12a1-ccr-30",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark conceptual comparison of absorption and reflection by surface colour, a familiar idea."
+  },
+  {
+   "id": "physics12a1-ccr-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark explanation needing three linked mechanisms (still trapped air, poor conduction, no convection), so partial answers are common."
+  },
+  {
+   "id": "physics12a1-ccr-32",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q6a"
+   ],
+   "basis": "Two-mark distinction of conduction and convection; the bulk-movement point is often omitted."
+  },
+  {
+   "id": "physics12a1-ccr-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q5b",
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Three-step conduction calculation where mm to m conversion is a known error source."
+  },
+  {
+   "id": "physics12a1-ccr-34",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q6a"
+   ],
+   "basis": "Two-mark explanation contrasting radiation with convection and conduction, needing both a reason and a mechanism."
+  },
+  {
+   "id": "physics12a1-ccr-35",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark explanation of three design features that students often answer only partly."
+  },
+  {
+   "id": "physics12a1-ccr-36",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark conceptual contrast of metal and wood conductivity in a familiar context."
+  },
+  {
+   "id": "vce-physics12-cc-c1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-concept MCQ on vacuum flask mechanisms; the correct option covers all three mechanisms while distractors are partial."
+  },
+  {
+   "id": "physics12a1-wien-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "One substitution into Wien's law with nm conversion; decimal and power-of-ten distractors are the main traps."
+  },
+  {
+   "id": "physics12a1-wien-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual MCQ needing inverse wavelength and rising power together; the both-increase distractor is intuitive."
+  },
+  {
+   "id": "physics12a1-wien-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Placing a computed peak near 9 µm in the spectrum is a classification skill like a verified EM-spectrum MCQ."
+  },
+  {
+   "id": "physics12a1-wien-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Inverse proportional reasoning between peak wavelength and temperature, often confused with direct proportionality."
+  },
+  {
+   "id": "physics12a1-wien-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual emissivity comparison; the matte black answer is well known but the silver distractor is attractive."
+  },
+  {
+   "id": "physics12a1-wien-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Three-part answer with µm conversion, a 2000 K calculation and a spectrum-based efficiency explanation."
+  },
+  {
+   "id": "physics12a1-wien-7",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Multi-step calculation with unit conversion plus a spectral region identification."
+  },
+  {
+   "id": "physics12a1-wien-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Three-mark graph description (peak shift and higher intensity at all wavelengths) that students often answer partly."
+  },
+  {
+   "id": "physics12a1-wien-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the inverse relationship in Wien's law; the direct-proportionality distractor is the main trap."
+  },
+  {
+   "id": "physics12a1-wien-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "One substitution with nm to µm prefix conversion and several prefix distractors."
+  },
+  {
+   "id": "physics12a1-wien-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Requires rearranging Wien's law for temperature and converting µm, adding a step."
+  },
+  {
+   "id": "physics12a1-wien-12",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires converting Celsius to kelvin before judging a ratio; the 12-fold distractor comes from using Celsius values."
+  },
+  {
+   "id": "physics12a1-wien-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising that a blue star is hotter than a red one by Wien's law is a standard conceptual point."
+  },
+  {
+   "id": "physics12a1-wien-14",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that all objects above absolute zero emit thermal radiation; the other options are clearly wrong."
+  },
+  {
+   "id": "physics12a1-wien-15",
+   "p": 93,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that radiation crosses the vacuum of space; distractors are clearly wrong."
+  },
+  {
+   "id": "physics12a1-wien-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of a blackbody; the correct option is wordy but the others are clearly wrong."
+  },
+  {
+   "id": "physics12a1-wien-17",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common knowledge that white surfaces reflect more and absorb less radiation."
+  },
+  {
+   "id": "physics12a1-wien-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that silvered flask walls are good reflectors and poor emitters; the glass-conduction distractor is the main trap."
+  },
+  {
+   "id": "physics12a1-wien-19",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thermal equilibrium means emission and absorption rates are equal, a concept often confused with radiation stopping."
+  },
+  {
+   "id": "physics12a1-wien-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q18"
+   ],
+   "basis": "Wien's law at 290 nm gives about 10 000 K, and the powers-of-ten distractors make the MCQ error-prone."
+  },
+  {
+   "id": "physics12a1-wien-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "Ratio reasoning: peak wavelengths are inversely proportional to temperature, so the ratio is 3 not 1/3."
+  },
+  {
+   "id": "physics12a1-wien-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Classifying a 1000 K peak as infrared; the visible-red distractor is attractive because the element glows red."
+  },
+  {
+   "id": "physics12a1-wien-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Computing about 1.1 mm from 2.7 K across a wide range of prefix and magnitude distractors."
+  },
+  {
+   "id": "physics12a1-wien-24",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that matte black is a good absorber, a standard fact."
+  },
+  {
+   "id": "physics12a1-wien-25",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Requires converting 127 °C to 400 K before computing 7.2 µm; the Celsius-to-kelvin step is often missed."
+  },
+  {
+   "id": "physics12a1-wien-26",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area under a blackbody curve is total power per unit area; the distractors name plausible but wrong quantities."
+  },
+  {
+   "id": "physics12a1-wien-27",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Two-mark rearrangement and substitution with a nm to m conversion."
+  },
+  {
+   "id": "physics12a1-wien-28",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Two-mark explanation of how the peak shift changes the visible proportion, linking wavelength to visibility."
+  },
+  {
+   "id": "physics12a1-wien-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Two wavelength calculations plus a ratio comparison with powers of ten."
+  },
+  {
+   "id": "physics12a1-wien-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q7c"
+   ],
+   "basis": "Two-mark explanation: a vacuum stops conduction and convection, while radiation needs no medium."
+  },
+  {
+   "id": "physics12a1-wien-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark explanation linking absorptivity to emissivity and night-time cooling, a multi-link chain."
+  },
+  {
+   "id": "physics12a1-wien-32",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark explanation of flask features (vacuum, emissivity, reflection) where students often omit one."
+  },
+  {
+   "id": "physics12a1-wien-33",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Four marks: two wavelength calculations with powers of ten, then a colour explanation from peak position."
+  },
+  {
+   "id": "physics12a1-wien-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Two-part item: find T, add 1000 K, then recompute wavelength; the new-temperature step is a common slip."
+  },
+  {
+   "id": "physics12a1-wien-35",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Requires Celsius to kelvin conversion, a wavelength calculation and identifying the infrared region."
+  },
+  {
+   "id": "physics12a1-wien-36",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition plus a two-reason explanation of cavity behaviour; partial definitions are common."
+  },
+  {
+   "id": "physics12a1-wien-37",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Four marks: Celsius conversion, a wavelength calculation and a comparison explanation of brightness."
+  },
+  {
+   "id": "vce-physics12-tw-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Single substitution with nm conversion; the 580 K decimal-shift distractor is the main trap."
+  },
+  {
+   "id": "physics12a1-gh-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of methane as a greenhouse gas from a short list of gases."
+  },
+  {
+   "id": "physics12a1-gh-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual description of infrared absorption and re-emission; the block-all-radiation distractor is the trap."
+  },
+  {
+   "id": "physics12a1-gh-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of the enhanced greenhouse effect."
+  },
+  {
+   "id": "physics12a1-gh-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Albedo decrease leading to positive feedback; the cloud-cancels distractor is plausible."
+  },
+  {
+   "id": "physics12a1-gh-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy imbalance reasoning; the decrease distractor is a trap while the other options are clearly wrong."
+  },
+  {
+   "id": "physics12a1-gh-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark distinction plus the importance of the natural effect; students often give definitions without the temperature contrast."
+  },
+  {
+   "id": "physics12a1-gh-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark explanation of two mechanisms (thermal expansion and land ice melt) that is familiar but needs explanation."
+  },
+  {
+   "id": "physics12a1-gh-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three-mark explanation linking solar and terrestrial peak wavelengths to greenhouse absorption."
+  },
+  {
+   "id": "physics12a1-gh-9",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of water vapour as the largest natural greenhouse contributor; CO2 is a common distractor."
+  }
+ ]
+}

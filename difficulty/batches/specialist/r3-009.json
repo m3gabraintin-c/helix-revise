@@ -1,0 +1,781 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-6-1-21",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². A stone is dropped from rest off a 44.1 m cliff at the Twelve Apostles. Find the time it takes to reach the water and its speed on impact, ignoring air resistance.",
+   "model_answer": "44.1 = ½(9.8)t² gives t² = 9, so t = 3 s. Then v = 9.8 × 3 = 29.4 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-22",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "written",
+   "prompt": "A particle starts at x = 0 with velocity 6 m/s and has acceleration a = −2v. Find x in terms of t, and the limiting position of the particle.",
+   "model_answer": "v = 6e^(−2t), so x = ∫v dt = 3(1 − e^(−2t)). As t → ∞, x → 3 m.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-23",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "written",
+   "prompt": "A particle starts at the origin with velocity v = 4 − t² m/s. Find the distance travelled in the first 3 seconds.",
+   "model_answer": "x = 4t − t³/3. It changes direction at t = 2, where x = 16/3. Then x(3) = 3. Distance = 16/3 + (16/3 − 3) = 23/3 ≈ 7.67 m.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-24",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "written",
+   "prompt": "A V/Line train accelerates uniformly from 10 m/s to 30 m/s over a distance of 400 m. Find its acceleration and the time taken.",
+   "model_answer": "v² = u² + 2as: 900 = 100 + 800a, so a = 1 m/s². t = (30 − 10)/1 = 20 s.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-25",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "written",
+   "prompt": "A particle has displacement x = t³ − 3t² + 2 m. Find the time when its acceleration is zero and its velocity at that time.",
+   "model_answer": "v = 3t² − 6t and a = 6t − 6. a = 0 at t = 1 s, where v = 3 − 6 = −3 m/s (speed 3 m/s in the negative direction).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-1-c1",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Variable acceleration and v dv/dx",
+   "type": "written",
+   "prompt": "A particle moves in a straight line with acceleration \\(a = -4x\\) and velocity 6 m/s at \\(x = 0\\). Find its velocity in terms of \\(x\\) and its greatest distance from the origin.",
+   "model_answer": "\\(v^2 = 36 - 4x^2\\); greatest distance 3 m",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-1",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "A 1200 kg car accelerates at 2.5 m/s². What is the resultant force acting on it?",
+   "options": [
+    "3000 N",
+    "480 N",
+    "1200 N",
+    "29 400 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-2",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 70 kg person stands in a lift that is accelerating upwards at 1.2 m/s². Find the normal reaction force from the floor.",
+   "options": [
+    "84 N",
+    "770 N",
+    "602 N",
+    "686 N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-3",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 60 kg person stands in a lift that is accelerating downwards at 2 m/s². Find the normal reaction force from the floor.",
+   "options": [
+    "120 N",
+    "588 N",
+    "468 N",
+    "708 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-4",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "A book rests on a table. By Newton's third law, which force forms an action–reaction pair with the weight of the book?",
+   "options": [
+    "The normal force of the table on the book",
+    "The normal force of the book on the table",
+    "The friction force of the table on the book",
+    "The gravitational force of the book on the Earth"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-5",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the magnitude of their acceleration.",
+   "options": [
+    "2.45 m/s²",
+    "1.96 m/s²",
+    "4.9 m/s²",
+    "9.8 m/s²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-6",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the tension in the string.",
+   "options": [
+    "29.4 N",
+    "36.75 N",
+    "39.2 N",
+    "49 N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-7",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the acceleration of the system.",
+   "options": [
+    "2.45 m/s²",
+    "7.84 m/s²",
+    "1.96 m/s²",
+    "9.8 m/s²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-8",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the tension in the string.",
+   "options": [
+    "1.96 N",
+    "9.8 N",
+    "39.2 N",
+    "7.84 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-9",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "A 2000 kg truck tows a 500 kg trailer along a level road. The driving force is 5000 N and resistances are negligible. Find the tension in the tow bar.",
+   "options": [
+    "1000 N",
+    "2500 N",
+    "4000 N",
+    "5000 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-10",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "A resultant force F = (6i + 8j) N acts on a 2 kg particle. Find the magnitude of its acceleration.",
+   "options": [
+    "7 m/s²",
+    "5 m/s²",
+    "10 m/s²",
+    "14 m/s²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-11",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "A 0.5 kg particle starts from rest and is acted on by a resultant force F = 3t i newtons. Find its speed at t = 2 s.",
+   "options": [
+    "3 m/s",
+    "6 m/s",
+    "12 m/s",
+    "24 m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-12",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "A 1500 kg car travelling at 25 m/s brakes uniformly to rest over 50 m. Find the magnitude of the braking force.",
+   "options": [
+    "750 N",
+    "4687.5 N",
+    "18 750 N",
+    "9375 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-13",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Which statement best describes Newton's first law of motion?",
+   "options": [
+    "A body remains at rest or moves with constant velocity unless acted on by a non-zero resultant force",
+    "A body's acceleration is proportional to its mass",
+    "Every force has an equal and opposite force acting on the same body",
+    "A moving body always slows down unless a force keeps it moving"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-14",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 2 kg object falls from rest with air resistance 0.4v N, where v m/s is its speed. Find its terminal velocity.",
+   "options": [
+    "4.9 m/s",
+    "49 m/s",
+    "7.84 m/s",
+    "98 m/s"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-15",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.5v² N, where v m/s is its speed. Find its terminal velocity, correct to two decimal places.",
+   "options": [
+    "4.43 m/s",
+    "19.60 m/s",
+    "6.26 m/s",
+    "39.20 m/s"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-16",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.4v N, where v m/s is its downward speed. Which equation of motion is correct?",
+   "options": [
+    "dv/dt = 9.8 + 0.2v",
+    "dv/dt = 9.8 − 0.4v",
+    "dv/dt = 19.6 − 0.4v",
+    "dv/dt = 9.8 − 0.2v"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-17",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "The acceleration due to gravity on the Moon is about 1.6 m/s². What is the weight of a 10 kg mass on the Moon?",
+   "options": [
+    "16 N",
+    "1.6 N",
+    "10 N",
+    "98 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-18",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "mcq",
+   "prompt": "Blocks of 3 kg and 2 kg sit side by side and in contact on a smooth floor. A horizontal force of 15 N pushes the 3 kg block, which in turn pushes the 2 kg block. Find the contact force between the blocks.",
+   "options": [
+    "7.5 N",
+    "6 N",
+    "9 N",
+    "15 N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-19",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "written",
+   "prompt": "A 400 kg jet boat on Port Phillip Bay has a constant engine thrust of 800 N and experiences resistance 40v N. Find its terminal velocity and its acceleration when v = 10 m/s.",
+   "model_answer": "Terminal velocity: 40v = 800, so v = 20 m/s. At v = 10: a = (800 − 400)/400 = 1 m/s².",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-20",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². Masses of 2 kg and 6 kg hang over a smooth pulley and are released from rest. Find their speed after 1.5 s.",
+   "model_answer": "a = (6 − 2)g/8 = 4.9 m/s², so v = 4.9 × 1.5 = 7.35 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-21",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². An 800 kg lift is supported by a cable with tension 9000 N. Find the acceleration of the lift.",
+   "model_answer": "9000 − 800(9.8) = 800a gives 1160 = 800a, so a = 1.45 m/s² upward.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-22",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "written",
+   "prompt": "A 2 kg particle starts from rest and is acted on by a resultant force (4 − 2v) N. Find v in terms of t and its limiting speed.",
+   "model_answer": "2 dv/dt = 4 − 2v, so dv/dt = 2 − v. Solving gives v = 2(1 − e^(−t)), and v → 2 m/s.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-23",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "written",
+   "prompt": "Forces F₁ = (3i + 4j) N and F₂ = (−i + 2j) N act on a 2 kg particle. Find its acceleration vector and the magnitude of the acceleration.",
+   "model_answer": "R = 2i + 6j N, so a = i + 3j m/s². |a| = √10 ≈ 3.16 m/s².",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-24",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "written",
+   "prompt": "A 1200 kg car accelerates uniformly from rest to 27 m/s in 9 s on a level road against a constant resistance of 600 N. Find the driving force.",
+   "model_answer": "a = 27/9 = 3 m/s². D − 600 = 1200 × 3, so D = 4200 N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-25",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "written",
+   "prompt": "Explain, using Newton's second law, why a person in a lift whose cable has snapped (falling freely) would feel weightless.",
+   "model_answer": "For the person, mg − R = ma. In free fall a = g, so R = m(g − g) = 0. With no normal reaction from the floor, they feel weightless, even though their weight mg is unchanged.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-2-c1",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Newton's laws and connected particles",
+   "type": "written",
+   "prompt": "Masses of 3 kg and 2 kg hang on either side of a smooth, light pulley. Find the acceleration of the system and the tension in the string (\\(g = 9.8\\) m/s²).",
+   "model_answer": "\\(a = 1.96\\) m/s²; \\(T = 23.52\\) N",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-1",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 5 kg block slides down a smooth plane inclined at 30° to the horizontal. Find its acceleration.",
+   "options": [
+    "4.9 m/s²",
+    "8.49 m/s²",
+    "9.8 m/s²",
+    "24.5 m/s²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-2",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 5 kg block rests on a smooth plane inclined at 30° to the horizontal. Find the normal reaction force, correct to two decimal places.",
+   "options": [
+    "24.50 N",
+    "42.44 N",
+    "49.00 N",
+    "56.58 N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-3",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "A block on a rough plane is on the point of sliding when the angle of inclination is θ. The coefficient of friction μ equals",
+   "options": [
+    "sin θ",
+    "cos θ",
+    "tan θ",
+    "1/tan θ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-4",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 50 N is applied. Find its acceleration.",
+   "options": [
+    "0 m/s²",
+    "5 m/s²",
+    "7.94 m/s²",
+    "2.06 m/s²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-5",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 20 N is applied. What is the friction force on the box?",
+   "options": [
+    "20 N",
+    "0 N",
+    "9.4 N",
+    "29.4 N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-6",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 4 kg block slides down a rough plane inclined at 30° with μ = 0.2. Find its acceleration, correct to two decimal places.",
+   "options": [
+    "2.94 m/s²",
+    "3.20 m/s²",
+    "4.90 m/s²",
+    "6.60 m/s²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-7",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 6 kg lamp hangs in equilibrium from two light strings, each making an angle of 30° with the horizontal. Find the tension in each string.",
+   "options": [
+    "29.4 N",
+    "33.9 N",
+    "58.8 N",
+    "117.6 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-8",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "A particle is in equilibrium under three forces. Two of them have magnitudes 5 N and 12 N and act at right angles to each other. Find the magnitude of the third force.",
+   "options": [
+    "7 N",
+    "8.5 N",
+    "17 N",
+    "13 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-9",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "A particle is in equilibrium under forces F₁ = (2i − 3j) N, F₂ = (−5i + j) N and F₃. Find F₃.",
+   "options": [
+    "(3i + 2j) N",
+    "(−3i − 2j) N",
+    "(−3i + 2j) N",
+    "(3i − 2j) N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-10",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². An 8 kg trolley is pulled up a smooth ramp inclined at 20° at constant velocity by a force parallel to the ramp. Find the force, correct to two decimal places.",
+   "options": [
+    "0 N",
+    "26.81 N",
+    "73.67 N",
+    "78.40 N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-11",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 3 kg block is held at rest on a smooth plane inclined at 40° by a horizontal force P. Find P, correct to two decimal places.",
+   "options": [
+    "18.90 N",
+    "22.52 N",
+    "24.67 N",
+    "38.38 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-12",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 2 kg puck on a rough horizontal surface slows uniformly from 6 m/s to rest over 4.5 m. Find μ, correct to three decimal places.",
+   "options": [
+    "0.204",
+    "0.816",
+    "4.000",
+    "0.408"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-13",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Which statement about the friction force on a stationary block on a rough plane is correct?",
+   "options": [
+    "It acts to oppose the tendency of motion and has magnitude up to μR",
+    "It always equals μR",
+    "It always acts down the plane",
+    "It depends on the area of contact"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-14",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 20 kg crate is pulled along a rough horizontal floor (μ = 0.4) by a rope inclined at 30° above the horizontal with tension 100 N. Find its acceleration, correct to two decimal places.",
+   "options": [
+    "0.41 m/s²",
+    "1.41 m/s²",
+    "2.08 m/s²",
+    "4.33 m/s²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-15",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "A block is placed at rest on a rough plane inclined at 35°, with μ = 0.8. What happens?",
+   "options": [
+    "It slides, because sin 35° < 0.8",
+    "It slides, because tan 35° < 0.8",
+    "It stays at rest, because tan 35° ≈ 0.70 < 0.8",
+    "It stays at rest, because cos 35° > 0.8"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-16",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 5 kg block rests in equilibrium on a rough plane inclined at 20°, with μ = 0.5. Find the friction force, correct to two decimal places.",
+   "options": [
+    "23.02 N",
+    "24.50 N",
+    "46.04 N",
+    "16.76 N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-17",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "A body is said to be in 'limiting equilibrium' when",
+   "options": [
+    "it is at rest but on the point of moving, with friction equal to μR",
+    "it moves at constant velocity with no friction",
+    "the normal reaction is zero",
+    "the resultant force is at its maximum"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-18",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "Take g = 9.8 m/s². A 10 kg mass hangs in equilibrium from two strings inclined at 30° and 60° to the horizontal. Find the tension in the string inclined at 60°, correct to two decimal places.",
+   "options": [
+    "49.00 N",
+    "84.87 N",
+    "56.58 N",
+    "98.00 N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-19",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². A 6 kg block is projected up a rough plane inclined at 30° (μ = 0.25) at 8 m/s. How far up the plane does it travel before stopping?",
+   "model_answer": "Deceleration = g(sin 30° + 0.25 cos 30°) = 9.8(0.5 + 0.2165) ≈ 7.022 m/s². s = 64/(2 × 7.022) ≈ 4.56 m.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-20",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². A 10 kg block on a rough plane inclined at 30° (μ = 0.3) would slide down if left alone. Find the minimum force parallel to the plane needed to keep it at rest.",
+   "model_answer": "With friction acting up the plane at its limit: P = 98(sin 30° − 0.3 cos 30°) = 98(0.5 − 0.2598) ≈ 23.54 N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-21",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "written",
+   "prompt": "Show that a block on a rough plane is on the point of slipping when tan θ = μ, where θ is the angle of inclination.",
+   "model_answer": "Perpendicular to the plane, R = mg cos θ. Along the plane at the limit, mg sin θ = μR = μ mg cos θ. Dividing by mg cos θ gives tan θ = μ.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-22",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². A 12 kg sign hangs in equilibrium from two cables, each making an angle of 45° with the vertical. Find the tension in each cable.",
+   "model_answer": "2T cos 45° = 12g = 117.6, so T = 117.6/√2 ≈ 83.15 N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-23",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². A 15 kg sled is pushed at constant speed across a horizontal surface with μ = 0.12. Find the horizontal pushing force.",
+   "model_answer": "At constant speed the push equals friction: 0.12 × 15 × 9.8 = 17.64 N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-24",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "written",
+   "prompt": "Take g = 9.8 m/s². A 2 kg block on a rough horizontal table (μ = 0.25) is connected over a smooth pulley to a hanging 3 kg mass. Find the acceleration and the tension in the string.",
+   "model_answer": "a = (3g − 0.25 × 2g)/5 = (29.4 − 4.9)/5 = 4.9 m/s². T = 3(9.8 − 4.9) = 14.7 N.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-25",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "written",
+   "prompt": "Forces of 6 N due east and 8 N due north act on a particle. Find the magnitude and true bearing of a third force that keeps the particle in equilibrium.",
+   "model_answer": "The resultant of the first two is 10 N on a bearing of about 036.9°T. The third force is 10 N in the opposite direction, on a bearing of about 216.9°T (south-west).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-3-c1",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Friction, inclined planes and equilibrium",
+   "type": "mcq",
+   "prompt": "A block rests on a rough plane inclined at 30° and is on the point of sliding down. The coefficient of friction is:",
+   "options": [
+    "\\(\\frac{1}{2}\\)",
+    "\\(\\frac{\\sqrt{3}}{2}\\)",
+    "\\(\\sqrt{3}\\)",
+    "\\(\\frac{1}{\\sqrt{3}}\\)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-1",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "Find the momentum of a 0.16 kg cricket ball bowled at 35 m/s.",
+   "options": [
+    "5.6 kg m/s",
+    "0.56 kg m/s",
+    "98 kg m/s",
+    "218.75 kg m/s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-6-4-2",
+   "topic": "Kinematics & dynamics",
+   "subtopic": "Momentum and impulse",
+   "type": "mcq",
+   "prompt": "A 0.4 kg ball hits a wall at 10 m/s and rebounds in the opposite direction at 6 m/s. Find the magnitude of the impulse on the ball.",
+   "options": [
+    "1.6 N s",
+    "6.4 N s",
+    "4 N s",
+    "16 N s"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

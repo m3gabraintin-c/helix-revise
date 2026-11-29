@@ -1,0 +1,536 @@
+{
+ "items": [
+  {
+   "id": "general-3-2-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Conceptual effect of window size on smoothing and end values; the trap is thinking a larger window loses fewer values."
+  },
+  {
+   "id": "general-3-2-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Choosing a 4-point centred moving mean for quarterly data needs knowledge of even-point centring."
+  },
+  {
+   "id": "general-3-2-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Recall that monthly seasonality is removed with a 12-point centred moving mean."
+  },
+  {
+   "id": "general-3-2-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-14",
+    "general-2024-e1-13"
+   ],
+   "basis": "Requires sorting five values before taking the median; the unsorted middle value is a trap."
+  },
+  {
+   "id": "general-3-2-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Two-stage centring of a 4-point moving mean with several arithmetic steps."
+  },
+  {
+   "id": "general-3-2-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Recall that a 3-point moving mean gives no smoothed value for the first data point."
+  },
+  {
+   "id": "general-3-2-13",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Recall that a 7-point moving mean loses three values at each end."
+  },
+  {
+   "id": "general-3-2-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual advantage of median smoothing; distractors are clearly wrong."
+  },
+  {
+   "id": "general-3-2-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-13",
+    "general-2023-e1-14"
+   ],
+   "basis": "Median of three ordered values (2, 8, 9) at the centre point."
+  },
+  {
+   "id": "general-3-2-16",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Mean of three decimal values rounded to one decimal place."
+  },
+  {
+   "id": "general-3-2-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Reverse calculation: the week 5 value is found from the 5-point sum of 700 minus known values."
+  },
+  {
+   "id": "general-3-2-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Counting values lost at each end of an even-point centred moving mean (36 minus 12)."
+  },
+  {
+   "id": "general-3-2-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4a"
+   ],
+   "basis": "Three 3-point moving means by hand; simple but several calculations for one mark."
+  },
+  {
+   "id": "general-3-2-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-14"
+   ],
+   "basis": "Five-point window at t = 4 requires sorting five values before the median."
+  },
+  {
+   "id": "general-3-2-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Centred 4-point mean across five quarters with two-stage averaging."
+  },
+  {
+   "id": "general-3-2-22",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written explanation of median robustness to outliers; examiners expect context-linked reasoning."
+  },
+  {
+   "id": "general-3-2-23",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written explanation of why centring is needed for even-point averages; conceptual and multi-idea."
+  },
+  {
+   "id": "general-3-2-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4a"
+   ],
+   "basis": "Explanation linking a 12-month cycle to seasonal removal; many students define seasonality instead."
+  },
+  {
+   "id": "general-3-2-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4a"
+   ],
+   "basis": "Back-solves a 3-point moving mean from two known values; one step with a short calculation."
+  },
+  {
+   "id": "general-3-2-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Four-point centred moving mean for the third value, requiring two-stage averaging."
+  },
+  {
+   "id": "general-3-3-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Interpreting a seasonal index above 1 as percentage above the average."
+  },
+  {
+   "id": "general-3-3-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Interpreting a seasonal index below 1 as typically below average."
+  },
+  {
+   "id": "general-3-3-3",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Quarterly indices must total 4, so the missing index is 4 minus the three given."
+  },
+  {
+   "id": "general-3-3-4",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Recall that monthly seasonal indices total 12."
+  },
+  {
+   "id": "general-3-3-5",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "One-step deseasonalising by division; the trap is multiplying by the index."
+  },
+  {
+   "id": "general-3-3-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Re-seasonalising by multiplying; the trap is dividing by 0.9."
+  },
+  {
+   "id": "general-3-3-7",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Seasonal index from raw quarterly data needs the mean of 160 divided by 4 before a ratio."
+  },
+  {
+   "id": "general-3-3-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Knowing an index below 1 means values are divided to deseasonalise (so they increase)."
+  },
+  {
+   "id": "general-3-3-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Approximate percentage reduction equal to 1 minus 1/1.3, about 23 percent."
+  },
+  {
+   "id": "general-3-3-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Recall that an index of 1.00 means no seasonal effect relative to the average."
+  },
+  {
+   "id": "general-3-3-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual purpose of deseasonalising; distractors are fairly clear."
+  },
+  {
+   "id": "general-3-3-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Derives the winter index (4 minus 3.3) and interprets it as 30 percent below, with close distractors."
+  },
+  {
+   "id": "general-3-3-13",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Mean of a complete set of indices equals 1 because the totals fix the sum."
+  },
+  {
+   "id": "general-3-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-14"
+   ],
+   "basis": "Averages ratios across two years of quarterly data; several steps with close distractors."
+  },
+  {
+   "id": "general-3-3-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Index is actual divided by deseasonalised; the inverse 1.11 is a common trap."
+  },
+  {
+   "id": "general-3-3-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Multiply the deseasonalised value by the index: 640 times 1.25."
+  },
+  {
+   "id": "general-3-3-17",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Interpreting that deseasonalised sales rose while actual sales fell, with seasonal and trend reasoning."
+  },
+  {
+   "id": "general-3-3-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Finds the largest deviation from 1 (Q2, 0.30) rather than the largest index (Q4)."
+  },
+  {
+   "id": "general-3-3-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-4c"
+   ],
+   "basis": "Four seasonal indices from the mean of four seasonal totals (mean 100)."
+  },
+  {
+   "id": "general-3-3-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Deseasonalising by dividing 1530 by 0.85 (written)."
+  },
+  {
+   "id": "general-3-3-21",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Remaining index is 12 minus 11.08, but requires knowing the monthly total is 12."
+  },
+  {
+   "id": "general-3-3-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Interpreting an index of 1.35 as 35 percent above the average for January."
+  },
+  {
+   "id": "general-3-3-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Deseasonalise 56 000 by 1.12, then interpret the result in context."
+  },
+  {
+   "id": "general-3-3-24",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Percentage increase needed is 1/0.6 minus 1, about 66.7 percent; 40 or 60 percent are common errors."
+  },
+  {
+   "id": "general-3-3-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4b"
+   ],
+   "basis": "Explanation that an index below 1 makes the deseasonalised value larger than actual."
+  },
+  {
+   "id": "general-3-3-c1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-4c"
+   ],
+   "basis": "Seasonal indices from four quarterly values, then deseasonalising 150 by 1.2."
+  },
+  {
+   "id": "general-3-4-1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitutes t = 16 for 2030 in a linear trend; the t-coding is a trap."
+  },
+  {
+   "id": "general-3-4-2",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Interprets the slope of a trend line as the change per year."
+  },
+  {
+   "id": "general-3-4-3",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Multi-step: t-coding for 2026 quarter 3, trend substitution, then multiplying by a seasonal index."
+  },
+  {
+   "id": "general-3-4-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Conceptual reason that extrapolation far beyond the data is unreliable; the correct distractor is clear."
+  },
+  {
+   "id": "general-3-4-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Why deseasonalising is needed before fitting a trend; a conceptual reason with plausible distractors."
+  },
+  {
+   "id": "general-3-4-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting months from January 2023 to September 2025 with t = 1 (answer 33); off-by-one is common."
+  },
+  {
+   "id": "general-3-4-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Solves a decreasing linear model for the first year below 50 thousand (t greater than 20.4)."
+  },
+  {
+   "id": "general-3-4-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitutes t = 12 into the trend, multiplies by a seasonal index, and must handle thousands units."
+  },
+  {
+   "id": "general-3-4-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-1e"
+   ],
+   "basis": "Interpreting a coefficient of determination of 0.92 as variation explained, in MCQ form."
+  },
+  {
+   "id": "general-3-4-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Residual equals actual minus predicted (530 minus 516); sign errors are a trap."
+  },
+  {
+   "id": "general-3-4-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Recognises that predicting 2050 from data to 2024 is extrapolation and unreliable."
+  },
+  {
+   "id": "general-3-4-12",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Multi-step: t = 24 for December 2025, trend value, then multiply by 1.4."
+  },
+  {
+   "id": "general-3-4-13",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitutes 2030 into a regression equation with a negative intercept; one-step calculation."
+  },
+  {
+   "id": "general-3-4-14",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Interprets a trend slope as an average change per quarter."
+  }
+ ]
+}

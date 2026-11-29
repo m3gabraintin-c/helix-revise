@@ -1,0 +1,26 @@
+{
+ "batch": "difficulty/batches/vce-bio34/r3-002.json",
+ "disputes": [
+  {
+   "id": "bio34a2-pb-7",
+   "a": {
+    "id": "bio34a2-pb-7",
+    "p": 68,
+    "confidence": "high",
+    "evidence": [
+     "biology-2023-mc-q8"
+    ],
+    "basis": "Same plant-barrier skill verified at 72%; two written barriers against a fungus."
+   },
+   "b": {
+    "id": "bio34a2-pb-7",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q8"
+    ],
+    "basis": "Two named plant barriers against a fungus; the plant-barrier item sat at 72%, but the written form needs two specific answers."
+   }
+  }
+ ]
+}

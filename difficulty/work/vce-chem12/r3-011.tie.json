@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "id": "chem12a2-bl-19",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Definitional recall of conjugate base of a strong acid (very weak base). Judge b is right that the 'strong base' distractor is a real misconception, and judge a is right that the wording is abstract. No pack evidence. Midpoint of 40 and 60."
+    },
+    {
+      "id": "chem12a2-bl-31",
+      "p": 48,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "2-mark explanation needs both complete ionisation giving more ions and partial ionisation giving fewer ions, linked to conductivity. Vague 'HCl is stronger' answers are common and earn little. Judge a's concern holds, so the rating leans below the midpoint. No conductivity analogue in the pack."
+    },
+    {
+      "id": "chem12a2-ph-6",
+      "p": 40,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "3-mark open response needs two definitions plus two examples. Conflating strong with concentrated is a known Year 11 misconception, and full marks are rare. Judge a's 35 is a little low, judge b's 60 is too optimistic for a multi-part open answer. No pack evidence."
+    },
+    {
+      "id": "chem12a2-ph-16",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "MCQ on a log scale: a pH difference of 3 means a factor of 10^3. The naive 'three times greater' distractor is attractive. This is core taught content, so judge b's 60 is a bit high and judge a's 45 is a bit low. No pack evidence."
+    },
+    {
+      "id": "chem12a2-ph-25",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two-mark inverse log calculation, 10^-3.40 = 4.0 x 10^-4 mol/L. One inversion step with a calculator, but sig fig handling and calculator use cost marks. Partial credit for the expression. Midpoint between judges; no pack evidence."
+    },
+    {
+      "id": "chem12a3-rr-2",
+      "p": 68,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q13"
+      ],
+      "basis": "Oxidation number of Mn in MnO4- is a one-step calculation with a charge check, and the closest pack item (oxidation-number tracking across lead-acid electrodes, chem-2021-mc-Q13) scores 62%. That item is multi-step, so this one should sit above 62. Judge b's 70 is slightly high given the common charge-ignoring slip and the 4-option format; judge a's 55 underweights the simplicity. Medium confidence because the match is on skill type only."
+    }
+  ]
+}

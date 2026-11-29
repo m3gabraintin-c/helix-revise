@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "id": "physics-6-2-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12b",
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Tie-break: the coherence purpose is a standard recall fact in a 4-option MCQ with clearly weaker distractors, so judge b's 78 is a little high. Both cited double-slit written items (about 60-65% of marks) test which model the evidence supports, not the coherence purpose, so judge a's 65 is too low. Settle at 72."
+  },
+  {
+   "id": "physics-6-2-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Tie-break: the verified colour-order item (67%) is a 4-option MCQ on prism dispersion. This 1-mark written item needs the white centre, the violet-to-red order and the reason (delta x = lambda L / d), so judge a's 40 fits the demand better than judge b's 55. Settle at 45."
+  },
+  {
+   "id": "physics-6-3-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Tie-break: the stem gives both wavelengths, so the item reduces to applying the verified lambda/w rule (72%) in a 4-option MCQ. Judge a's 'AM faster' distractor is weak because all EM waves travel at c. Judge b's 75 is better supported; the context and key_unconfirmed on the anchor keep confidence at medium."
+  },
+  {
+   "id": "physics-6-3-9",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Tie-break: same skill (lambda/w ratio) and same MCQ format as the verified 72% item. Judge b's 72 is the better anchor. Judge a's 55 leans on a written window item (about 40% of marks) that tests explanation, not calculation. Settle at 70 for the mm-to-nm conversion and the inverted-ratio distractor (4 x 10^3), which pull slightly below the anchor."
+  },
+  {
+   "id": "physics-6-3-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Tie-break: the stem's 'wide apertures' wording points to the aperture-diffraction link, and the other three options are weak (wavelength change, polarisation, and an inverted diffraction claim). The resolution step is slightly beyond the verified ratio item, so judge a's 55 is too low. Judge b's 72 holds."
+  },
+  {
+   "id": "physics-6-3-c1",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Tie-break: same skill and format as the verified 72% lambda/w MCQ. Four ratios need unit conversion, but option A (0.5) is about 100 times larger than the next, so the answer is clear once the ratios are computed. Judge b's 82 is slightly high for the conversion load and judge a's 65 is slightly low. Settle at 76."
+  }
+ ]
+}

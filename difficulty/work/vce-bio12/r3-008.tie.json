@@ -1,0 +1,18 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-wb-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["biology-2021-mc-q21"],
+   "basis": "Tie-break: judge a's cited pack item is the closest verified skill type (4-option sequence ordering). Its 44% reflects a harder fossil-date context, and the nephron order is more familiar, so p is raised from 44 to 62. Judge b's low/80 cites no evidence. Units 1&2 has no VCAA statistic, so confidence is capped at medium."
+  },
+  {
+   "id": "bio12a2-wb-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["biology-2020-e1-q1bii", "biology-2021-e1-q2c"],
+   "basis": "Tie-break: two verified 2-mark written items give 55% (vesicle exit, two-point description) and 50% (mean 1.0 of 2, repeats given information). Judge a's 40 is below both and rests on a failure mode that is partly matched. The midpoint of the two stats is 50, so p=50."
+  }
+ ]
+}

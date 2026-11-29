@@ -1,0 +1,176 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-014.json",
+ "disputes": [
+  {
+   "id": "psych12a3-dac-13",
+   "a": {
+    "id": "psych12a3-dac-13",
+    "p": 88,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-8a"
+    ],
+    "basis": "Choosing a bar graph for categorical counts is a basic graph-selection item."
+   },
+   "b": {
+    "id": "psych12a3-dac-13",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-7c"
+    ],
+    "basis": "Choosing a bar graph for categorical counts is straightforward but graph-choice items are error-prone."
+   }
+  },
+  {
+   "id": "psych12a3-dac-17",
+   "a": {
+    "id": "psych12a3-dac-17",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Requires recognising two modes in a small set; no mode and single-mode distractors are tempting."
+   },
+   "b": {
+    "id": "psych12a3-dac-17",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q28"
+    ],
+    "basis": "Students often report only one mode; the bimodal set requires careful reading of frequencies."
+   }
+  },
+  {
+   "id": "psych12a3-eth-6",
+   "a": {
+    "id": "psych12a3-eth-6",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-1b"
+    ],
+    "basis": "Two ethical considerations for minors with explanation; analogous ethics application scored about 75%."
+   },
+   "b": {
+    "id": "psych12a3-eth-6",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-e2-5d"
+    ],
+    "basis": "Two ethical considerations for minors with explanation; parental consent is often missed."
+   }
+  },
+  {
+   "id": "psych12a3-eth-10",
+   "a": {
+    "id": "psych12a3-eth-10",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q9"
+    ],
+    "basis": "Withdrawal right breach is clearly signalled; other options are unrelated principles."
+   },
+   "b": {
+    "id": "psych12a3-eth-10",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q9"
+    ],
+    "basis": "Scenario requires identifying withdrawal rights; the confidentiality distractor is plausible."
+   }
+  },
+  {
+   "id": "psych12a3-eth-15",
+   "a": {
+    "id": "psych12a3-eth-15",
+    "p": 90,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Vulnerable group recognition; the correct option is clearly the one with consent limitations."
+   },
+   "b": {
+    "id": "psych12a3-eth-15",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Vulnerable groups needing safeguards is a basic recognition item."
+   }
+  },
+  {
+   "id": "psych12a3-eth-17",
+   "a": {
+    "id": "psych12a3-eth-17",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q9"
+    ],
+    "basis": "Teacher authority and voluntary participation is a recognisable pressure issue."
+   },
+   "b": {
+    "id": "psych12a3-eth-17",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q9"
+    ],
+    "basis": "Recognising coercion from a teacher's authority requires applying voluntary participation to a scenario."
+   }
+  },
+  {
+   "id": "psych12a3-eth-18",
+   "a": {
+    "id": "psych12a3-eth-18",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Ethics re-approval after procedure change; the correct option is the only one that seeks approval and informs participants."
+   },
+   "b": {
+    "id": "psych12a3-eth-18",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Approved study changes require re-approval and informing participants; scenario application needed."
+   }
+  },
+  {
+   "id": "psych12a3-eth-20",
+   "a": {
+    "id": "psych12a3-eth-20",
+    "p": 82,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifiable quote without permission maps to confidentiality and privacy; other options are unrelated."
+   },
+   "b": {
+    "id": "psych12a3-eth-20",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Identifying confidentiality breach from identifying workplace detail; the distractors are unrelated principles."
+   }
+  },
+  {
+   "id": "psych12a3-eth-21",
+   "a": {
+    "id": "psych12a3-eth-21",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Pilot study purpose; distractors are clearly wrong, though the wording requires care."
+   },
+   "b": {
+    "id": "psych12a3-eth-21",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Pilot study purpose: the distractors are tempting, and the ethical purpose must be distinguished."
+   }
+  }
+ ]
+}

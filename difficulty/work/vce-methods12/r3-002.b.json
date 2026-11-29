@@ -1,0 +1,585 @@
+{
+ "items": [
+  {
+   "id": "methods12a2-sol-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2017-mc-q12"
+   ],
+   "basis": "Three-solution trig equation with domain rescaling; a common place to lose a solution."
+  },
+  {
+   "id": "methods12a2-sol-35",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Two-solution cosine equation on a symmetric domain; sign and reflection are the main traps."
+  },
+  {
+   "id": "methods12a2-sol-36",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q18",
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Counting sine solutions of sin(2x)=0 on a closed interval; endpoint and period slips give 4 or 6."
+  },
+  {
+   "id": "methods12a2-sol-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q16",
+    "methods-2017-mc-q12"
+   ],
+   "basis": "Pythagorean substitution, quadratic, rejecting cos x = -2, then two solutions; several steps."
+  },
+  {
+   "id": "methods12a2-sol-38",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2017-mc-q12"
+   ],
+   "basis": "Half-angle sine equation needing domain rescaling and doubling back; multi-step with lost-solution risk."
+  },
+  {
+   "id": "vce-methods12-st-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Four solutions of sin(2x)=1/2 on a closed interval for one all-or-nothing mark."
+  },
+  {
+   "id": "methods12a2-prob-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Direct addition law with the intersection given; main distractor is omitting the intersection."
+  },
+  {
+   "id": "methods12a2-prob-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Independence product then addition law; two steps with a clear product distractor."
+  },
+  {
+   "id": "methods12a2-prob-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Complement of the union for mutually exclusive events; several sign and complement traps."
+  },
+  {
+   "id": "methods12a2-prob-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Single conditional probability from given values; direct use of the definition."
+  },
+  {
+   "id": "methods12a2-prob-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q12",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Reduced sample space after excluding art students; the 25/60 total-sample distractor catches many."
+  },
+  {
+   "id": "methods12a2-prob-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Five marks of Venn and conditional work ending in an independence justification."
+  },
+  {
+   "id": "methods12a2-prob-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Intersection from union, an independence check, then P(A|B') needing independence of complements."
+  },
+  {
+   "id": "methods12a2-prob-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Total probability then reversal from a two-branch tree; the reversal is the harder part."
+  },
+  {
+   "id": "methods12a2-prob-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Intersection from the union rule; the 1.1 distractor comes from adding instead of subtracting."
+  },
+  {
+   "id": "methods12a2-prob-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Independence test by the product rule; a correct choice needs the product, not a number match."
+  },
+  {
+   "id": "methods12a2-prob-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Multiplication from a given conditional probability; one step with a clear 0.5 distractor."
+  },
+  {
+   "id": "methods12a2-prob-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Complement of an intersection via P(A) minus P(A and B); a two-step identity."
+  },
+  {
+   "id": "methods12a2-prob-13",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Algebra with independence, P(A∪B)=P(A)+P(B)-P(A)P(B); students often subtract P(A) directly."
+  },
+  {
+   "id": "methods12a2-prob-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Two-set Venn from the union and neither count; standard inclusion-exclusion with one trap."
+  },
+  {
+   "id": "methods12a2-prob-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Complement of a union via De Morgan; the 0.15 distractor shows union and intersection confusion."
+  },
+  {
+   "id": "methods12a2-prob-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q12",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional on playing an instrument from a Venn; 20/100 and 20/60 are the traps."
+  },
+  {
+   "id": "methods12a2-prob-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Mutually exclusive events with non-zero probabilities are not independent; a conceptual misconception."
+  },
+  {
+   "id": "methods12a2-prob-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Union then complement for neither; two steps with direct formulas."
+  },
+  {
+   "id": "methods12a2-prob-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Complements of independent events multiply; P(A') and P(B') are needed first."
+  },
+  {
+   "id": "methods12a2-prob-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Conceptual choice of the independence condition; P(A|B)=P(B|A) is a symmetric-looking trap."
+  },
+  {
+   "id": "methods12a2-prob-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2022-mc-q12"
+   ],
+   "basis": "Bread-only count by subtracting the intersection from the total, then dividing by 80."
+  },
+  {
+   "id": "methods12a2-prob-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Conditional on not buying bread gives a reduced sample of 32; the 0.45 distractor uses the full sample."
+  },
+  {
+   "id": "methods12a2-prob-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Intersection from the conditional, then the union; two dependent steps."
+  },
+  {
+   "id": "methods12a2-prob-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Complement of an intersection (De Morgan); rule recall among four plausible forms."
+  },
+  {
+   "id": "methods12a2-prob-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "P(A) from the two parts then a conditional; 0.4 is the reverse conditional trap."
+  },
+  {
+   "id": "methods12a2-prob-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Total probability over two machines as a weighted sum; the 0.07 distractor adds the rates."
+  },
+  {
+   "id": "methods12a2-prob-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Intersection from the union, then conditional division; the answer also equals P(B), which may mislead."
+  },
+  {
+   "id": "methods12a2-prob-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Three short parts: union, an independence check and a conditional, each a single step."
+  },
+  {
+   "id": "methods12a2-prob-29",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Mutually exclusive union and complement; each part is a direct formula application."
+  },
+  {
+   "id": "methods12a2-prob-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q12",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Venn counts with a conditional on a complement sample; part (d) is the hardest."
+  },
+  {
+   "id": "methods12a2-prob-31",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Independence product, union, then P(A' and B) via complements; the last part is hardest."
+  },
+  {
+   "id": "methods12a2-prob-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Two conditionals, total probability, reversal and an independence reason; four steps."
+  },
+  {
+   "id": "methods12a2-prob-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Derive the intersection then compare products; short but needs a clear chain of reasoning."
+  },
+  {
+   "id": "methods12a2-prob-34",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Tree-style total probability then a reverse conditional, both in the 2024 MCQ style."
+  },
+  {
+   "id": "methods12a2-prob-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Intersection from the union, then the complement of the union; the 0.3 slip is common."
+  },
+  {
+   "id": "methods12a2-prob-36",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Venn counts, exactly-one probability, a conditional and an independence justification."
+  },
+  {
+   "id": "methods12a2-prob-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Written justification of a logical contradiction; students often give a numeric example, not reasoning."
+  },
+  {
+   "id": "methods12a2-prob-38",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Rearranging conditional formulas to find P(B), P(A) and P(A∪B); several dependent steps."
+  },
+  {
+   "id": "vce-methods12-pv-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Intersection from the union, then P(A and not B) by subtraction; 0.2 is the trap."
+  },
+  {
+   "id": "methods12a3-cp-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Identify independence from the product; the conditional-equals-marginal option is a near-miss."
+  },
+  {
+   "id": "methods12a3-cp-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Find P(B) from two parts, then divide; the 0.30 distractor stops one step early."
+  },
+  {
+   "id": "methods12a3-cp-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q3",
+    "methods-2019-mc-q17"
+   ],
+   "basis": "Without-replacement conditional on a reduced sample; 3/8 is the with-replacement trap."
+  },
+  {
+   "id": "methods12a3-cp-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Total probability from two conditionals; the 0.6 option multiplies incorrectly."
+  },
+  {
+   "id": "methods12a3-cp-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Union of independent events with the product term; 1.10 and 0.24 show common slips."
+  },
+  {
+   "id": "methods12a3-cp-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e",
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Conditional from counts, then compare with the marginal to test independence."
+  },
+  {
+   "id": "methods12a3-cp-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Solve a linear equation for P(B) after substituting independence; multi-step algebra."
+  },
+  {
+   "id": "methods12a3-cp-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Total probability then Bayes reversal rounded to three decimals; four marks in two steps."
+  },
+  {
+   "id": "methods12a3-cp-9",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Recall of the conditional probability definition; a direct identification."
+  },
+  {
+   "id": "methods12a3-cp-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Product rule for independent events; the 1.10 sum distractor is an obvious error."
+  },
+  {
+   "id": "methods12a3-cp-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Mutually exclusive events give a zero conditional; the 0.12 product option tempts some."
+  },
+  {
+   "id": "methods12a3-cp-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Multiply a conditional by the given marginal; 0.83 is the division error."
+  },
+  {
+   "id": "methods12a3-cp-13",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional on the even-outcome sample space of a die; 1/2 uses the unconditional probability."
+  },
+  {
+   "id": "methods12a3-cp-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Classic conditional on at least one head; the 1/2 distractor reflects the common error."
+  },
+  {
+   "id": "methods12a3-cp-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Intersection from the union, then conditional division; 0.3 stops at the intersection."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "batch": "difficulty/batches/methods/r2-007.json",
+ "disputes": [
+  {
+   "id": "methods-5-3-15",
+   "a": {
+    "id": "methods-5-3-15",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q2"
+    ],
+    "basis": "Sign analysis of a three-root cubic derivative with four plausible interval options."
+   },
+   "b": {
+    "id": "methods-5-3-15",
+    "p": 72,
+    "confidence": "high",
+    "evidence": [
+     "methods-2017-mc-q2"
+    ],
+    "basis": "Sign analysis of a factored derivative with three roots, MCQ; close to the cited derivative-sign item."
+   }
+  },
+  {
+   "id": "methods-6-1-17",
+   "a": {
+    "id": "methods-6-1-17",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q9"
+    ],
+    "basis": "Integrate a rate and add the initial volume in a context; forgetting the 50 L is a common error."
+   },
+   "b": {
+    "id": "methods-6-1-17",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q5",
+     "methods-2020-mc-q9"
+    ],
+    "basis": "Integrate a linear rate with an initial condition in an unfamiliar farm context."
+   }
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "batch": "difficulty/batches/vce-psych34/r2-005.json",
+ "items": [
+  {
+   "id": "vce-psych34-challenge-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1c",
+    "psychology-2022-mc-q16",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Dissociating amygdala (fear) from hippocampus (explicit memory) in a novel scenario with plausible mixed-up distractors; a 2022 brain-structure MCQ scored 28%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-challenge-5",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5c",
+    "psychology-2024-mc-q25"
+   ],
+   "basis": "Two-part affective versus cognitive comparison of sleep loss, but the 1-mark allocation keeps it brief; the related 4-mark item averaged about 43%.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-challenge-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Tie-break between 75 and 60. Single-concept MCQ with three clearly false distractors, so it sits above the 62% MCQ base rate. The only verified evidence is a 2-mark written recall item on neuromodulator characteristics that averaged 0.9 of 2 (45%), which shows the concept is not well retained, so the estimate is pulled below judge A's 75. Format differs from the evidence, so medium.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-psych34-challenge-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Naming a convenience sample and its limitation; distractors are easy to reject, but sampling-type MCQs have scored low (28%).",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-challenge-8",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5bi",
+    "psychology-2024-e2-5bii",
+    "psychology-2022-e2-3d"
+   ],
+   "basis": "Tie-break between 55 and 72. One mark is a brief answer, but it needs a stressor-versus-stress distinction plus transactional appraisal. The 2024 1-mark primary and secondary appraisal items (90% and 80%) match the appraisal content but test question-posing rather than explaining the model, so judge B's 72 is slightly high. The 2022 five-mark application of primary appraisal (mean 2.8 of 5, 56%) shows the harder demand, so the estimate lands between the two judges, in the 3-star band.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-psych34-challenge-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8e",
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Recognising beneficence among four ethical principles; ethics-guideline MCQs score well but ethics integrity items scored low (20%).",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych34-challenge-10",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-5d",
+    "psychology-2023-mc-q21",
+    "psychology-2024-mc-q17"
+   ],
+   "basis": "Applying zeitgebers to shift-work sleep requires choosing the correct light timing; a closely matched 2024 shift-work zeitgeber MCQ scored 19%.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

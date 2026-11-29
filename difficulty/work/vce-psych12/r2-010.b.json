@@ -1,0 +1,550 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-cg-24",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No pack statistic on Asch conformity proportions; 50% and 100% are plausible distractors."
+  },
+  {
+   "id": "psych12a2-cg-25",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Groupthink conditions have no pack match; the correct option is the only one with cohesion plus isolation plus time pressure."
+  },
+  {
+   "id": "psych12a2-cg-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Three-mark recall of Asch's procedure; outline items average 60% in the pack, but the detail is harder."
+  },
+  {
+   "id": "psych12a2-cg-27",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1b",
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Three-concept distinction over 4 marks; identify and outline items average 47-60%."
+  },
+  {
+   "id": "psych12a2-cg-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two-mark explanation of two mechanisms; explain items average 57%."
+  },
+  {
+   "id": "psych12a2-cg-29",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Three-mark causal chain for deindividuation; explain items average 57%, but this chain is longer."
+  },
+  {
+   "id": "psych12a2-cg-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b",
+    "psychology-2023-e2-1a"
+   ],
+   "basis": "Name three symptoms in a scenario; identify-in-scenario items average 60-80%, but three distinct symptoms are required."
+  },
+  {
+   "id": "psych12a2-cg-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5a",
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Distinguish conformity and obedience with examples; distinguish items average 90% (1 mark), outline items 60%."
+  },
+  {
+   "id": "psych12a2-cg-32",
+   "p": 25,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sherif's persistence finding has no pack statistic; the answer needs three linked points."
+  },
+  {
+   "id": "psych12a2-cg-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "One-mark definition; define-term items average 47%."
+  },
+  {
+   "id": "psych12a2-cg-34",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calculation (28 / 4 = 7) is easy, but the social loafing explanation has no pack match."
+  },
+  {
+   "id": "psych12a2-cg-35",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Four-mark evaluation of Asch's study; evaluate items average 50%, and this needs several limitations."
+  },
+  {
+   "id": "psych12a2-cg-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6b"
+   ],
+   "basis": "Two strategies and how each works; context-specific strategy item averages 67%, but full explanations are needed."
+  },
+  {
+   "id": "vce-psych12-cg-c1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Asch confederate dissent has no pack statistic; the correct option matches the known finding."
+  },
+  {
+   "id": "psych12a2-sv-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Sensation definition; confusion with perception lowers the rate. Nervous-system MCQs average 77%."
+  },
+  {
+   "id": "psych12a2-sv-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Retina identification is basic anatomy; nervous-system MCQs average 77%."
+  },
+  {
+   "id": "psych12a2-sv-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4",
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Rod and cone comparison with plausible distractors; nervous-system MCQs range 64-72%."
+  },
+  {
+   "id": "psych12a2-sv-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Accommodation term recall with four distinct terms."
+  },
+  {
+   "id": "psych12a2-sv-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Dark adaptation scenario; accommodation is a plausible distractor."
+  },
+  {
+   "id": "psych12a2-sv-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Four-mark pathway trace naming several structures; pathway item averages 58%, but every stage must be named."
+  },
+  {
+   "id": "psych12a2-sv-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1c"
+   ],
+   "basis": "Three-mark reasoning from fovea cones and peripheral rods; identify-and-justify items average 57%."
+  },
+  {
+   "id": "psych12a2-sv-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5a"
+   ],
+   "basis": "Two-mark sensation versus perception distinction; distinguish items average 90% at 1 mark, but two parts are needed."
+  },
+  {
+   "id": "psych12a2-sv-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Cornea versus lens for focusing power is a common confusion; nervous-system MCQs average 77%."
+  },
+  {
+   "id": "psych12a2-sv-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Pupil definition; the iris distractor is close."
+  },
+  {
+   "id": "psych12a2-sv-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Blind spot as the optic nerve exit point; needs a specific mechanism."
+  },
+  {
+   "id": "psych12a2-sv-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4"
+   ],
+   "basis": "Sclera recall; choroid and retina are close distractors."
+  },
+  {
+   "id": "psych12a2-sv-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Ciliary muscle and lens change for near objects; the direction of change is often confused."
+  },
+  {
+   "id": "psych12a2-sv-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Fovea identification; cone density and sharp vision are well-known."
+  },
+  {
+   "id": "psych12a2-sv-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Sensory adaptation in an everyday example; distractors are other perception terms."
+  },
+  {
+   "id": "psych12a2-sv-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4",
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Cone types distinguished by wavelength; requires recall of the basis for distinction."
+  },
+  {
+   "id": "psych12a2-sv-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Optic chiasm crossing of nasal fibres; a specific detail with a mid-level distractor."
+  },
+  {
+   "id": "psych12a2-sv-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Medium-wavelength cones mapped to red-green discrimination; common confusion with other colour pairs."
+  },
+  {
+   "id": "psych12a2-sv-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Light adaptation speed; the 30-minute distractor mixes it up with dark adaptation."
+  },
+  {
+   "id": "psych12a2-sv-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Reasoning from convergence to acuity; more demanding than recall."
+  },
+  {
+   "id": "psych12a2-sv-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Bipolar cell role between photoreceptors and ganglion cells; the answer is the only sensible one."
+  },
+  {
+   "id": "psych12a2-sv-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Occipital lobe as the visual cortex; a high-profile fact."
+  },
+  {
+   "id": "psych12a2-sv-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4"
+   ],
+   "basis": "Lateral geniculate nucleus is a specific structure name with low familiarity."
+  },
+  {
+   "id": "psych12a2-sv-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Convergence term; accommodation is a plausible distractor."
+  },
+  {
+   "id": "psych12a2-sv-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Retinal layer order is counterintuitive."
+  },
+  {
+   "id": "psych12a2-sv-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q4"
+   ],
+   "basis": "Vitreous versus aqueous humour is a common confusion."
+  },
+  {
+   "id": "psych12a2-sv-27",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Optic nerve function is a basic definition with clearly distinct distractors."
+  },
+  {
+   "id": "psych12a2-sv-28",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7a"
+   ],
+   "basis": "Two-mark description of iris and pupil; identify-and-justify items average 65%."
+  },
+  {
+   "id": "psych12a2-sv-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2c"
+   ],
+   "basis": "Three-mark explanation of cornea and lens; place-and-justify items average 53%."
+  },
+  {
+   "id": "psych12a2-sv-30",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two-mark reasoning on blind spot compensation; explain items average 57%, but two mechanisms are needed."
+  },
+  {
+   "id": "psych12a2-sv-31",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1c"
+   ],
+   "basis": "Three-mark rod explanation for a faint star; identify-and-justify items average 57%, but three linked steps are needed."
+  },
+  {
+   "id": "psych12a2-sv-32",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a"
+   ],
+   "basis": "Visual field loss from cortical damage via the chiasm; pathway items average 58%, but the chiasm step is hard."
+  },
+  {
+   "id": "psych12a2-sv-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5a"
+   ],
+   "basis": "Two-mark distinction of transduction and accommodation; distinguish items average 90% at 1 mark."
+  },
+  {
+   "id": "psych12a2-sv-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "One-mark definition of visual field; define items average 47%."
+  },
+  {
+   "id": "psych12a2-sv-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b"
+   ],
+   "basis": "Two effects of losing cones; identify items average 60%, but two effects are needed."
+  },
+  {
+   "id": "psych12a2-sv-36",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Three-mark evaluation of a rod-colour misconception; evaluate items average 50%."
+  },
+  {
+   "id": "psych12a2-sv-37",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2a",
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Four-mark contrast of pupil speed and photopigment regeneration; multi-step explanations average 50-58%."
+  },
+  {
+   "id": "vce-psych12-sv-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Ordering stages of sensation and perception; sensory-processing MCQ averages 59%, but six stages must be sequenced."
+  },
+  {
+   "id": "psych12a2-td-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Bottom-up begins with stimulus input; the sensory-processing MCQ averages 59% and the answer is the only stimulus-driven option."
+  },
+  {
+   "id": "psych12a2-td-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Context-driven word recognition; a top-down concept with a clear answer."
+  },
+  {
+   "id": "psych12a2-td-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Bottom-up versus top-down choice; the top-down distractor is plausible."
+  },
+  {
+   "id": "psych12a2-td-4",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Expectations and past experience as the top-down influence; the other options are clearly unrelated."
+  },
+  {
+   "id": "psych12a2-td-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Expectation-driven interpretation of an ambiguous shape; the emotional-context option is clearly best."
+  },
+  {
+   "id": "psych12a2-td-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5a",
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Four-mark distinction with an example each; distinguish items average 90% at 1 mark, outline items 60%."
+  },
+  {
+   "id": "psych12a2-td-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Two-mark explanation of ambiguous figure interpretation; explain items average 57%."
+  },
+  {
+   "id": "psych12a2-td-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6d"
+   ],
+   "basis": "Three-mark explanation combining two processes; explain items average 57%, but integration is harder."
+  }
+ ]
+}

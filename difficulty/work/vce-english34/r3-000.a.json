@@ -1,0 +1,604 @@
+{
+ "items": [
+  {
+   "id": "vce-english34-jane-eyre-q1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Who/when/reveals quote ID is familiar, but the 'what it reveals' explanation drops marks; similar 1-2 mark explain items average 45-60%."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Famous quote with a chapter-specific 'when' and a 'why important' explanation; similar explain items average 45-60%."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Requires locating the chapter and paraphrasing an argument about women's roles, so it sits near the explain-item average."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Identifying speaker and listener is easy, and the 'what it shows' part is a standard explanation."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Independence reading of the quote is fairly direct, so it should be among the easier quote items."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Needs the precise chapter plus a significance claim about self-respect, which many students state only vaguely."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Identifying St John is easy, but explaining why Jane rejects him (no love, marriage as duty) needs a reasoned answer."
+  },
+  {
+   "id": "vce-english34-jane-eyre-q8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Locating the closing chapter is easy, but explaining the significance of the wording is abstract."
+  },
+  {
+   "id": "vce-english34-jane-eyre-qc1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Linked two-quote comparison of how freedom shifts, a multi-step interpretive task closest to analytical essay demand."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plot recall of the red-room punishment after the John Reed fight; no MCQ statistic in the pack, so anchored on a 4-option item."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Character recall of Helen Burns, with Miss Temple and Brocklehurst as plausible distractors; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct plot recall of discovering Rochester's existing marriage; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs the reversal of Rochester's dependence (sight, hand, fortune) with Jane's inheritance; plausible distractors such as Bertha's death; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Open interpretive question on Bertha as gothic double and plot device, close to analytical interpretation demand."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Interpretive claim about religion and institutions at Lowood needs evidence and a stated position; analytical-interpretation demand."
+  },
+  {
+   "id": "vce-english34-jane-eyre-i7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Two contrasting threats to independence must both be identified and explained, a two-part interpretive task."
+  },
+  {
+   "id": "vce-english34-jane-eyre-ic1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Explaining the double reading and also a limitation is a two-part analytical task at high demand."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Narrative perspective is a direct first-person recall; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c2",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pathetic fallacy versus foreshadowing is an ambiguous term choice across plausible distractors; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising the bildungsroman form needs terminology knowledge and plausible distractors; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Explaining the effect of direct address needs identification plus effect, similar to 1-2 mark explain items."
+  },
+  {
+   "id": "vce-english34-jane-eyre-c5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Symbol interpretation of the red-room is a standard explain item, but several readings must be linked to the text."
+  },
+  {
+   "id": "vce-english34-jane-eyre-cc1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Explaining how the retrospective narrator shapes response requires an analytical link between narrative technique and reader response."
+  },
+  {
+   "id": "vce-english34-jane-eyre-e1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Plan (3 marks) plus 10-mark essay; essay mean near the 56% analytical-essay average, with the plan a bit easier."
+  },
+  {
+   "id": "vce-english34-jane-eyre-e2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Three-mark contention and topic sentence plan on settings; plan writing is harder for students than recall."
+  },
+  {
+   "id": "vce-english34-jane-eyre-ec1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Harder 'to what extent' contention on Rochester being diminished; sits well below the analytical-essay average."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Orsino identification is well known, but 'what it suggests about him' requires an inference about excess."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Viola's request to conceal her identity is a recognisable plot moment with a clear importance for the disguise."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Irony needs a clear view of Viola's disguise wooing Olivia for Orsino while loving him herself."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Maria speaking to Malvolio, linked to his downfall, needs both who and foreshadowing reasoning."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Describing Viola's love-triangle confusion requires a paraphrase of a dense Shakespearean image."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Sir Toby to Malvolio on revelry versus puritanism is a recognisable conflict with a clear answer."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Malvolio's letter context and the ironic ambition it reveals are standard but need a link to his character."
+  },
+  {
+   "id": "vce-english34-twelfth-night-q8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Malvolio's final vow needs the scene context and an explanation of why it matters to the ending."
+  },
+  {
+   "id": "vce-english34-twelfth-night-qc1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Linking two disguise lines and drawing a combined suggestion is a multi-step comparative interpretation."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Shipwreck-based motive is a clear plot recall with distinct distractors; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Maria forging the letter is recall, but Sir Toby is a plausible distractor; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resolution by the twins reappearing together is a clear plot recall; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Feste's role as a wise fool is a recognisable character function with plausible distractors; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Theme-based written explanation of love as folly is broad and needs textual evidence, analytical-interpretation demand."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Requires explaining how the audience's view shifts, a change-over-time interpretive claim."
+  },
+  {
+   "id": "vce-english34-twelfth-night-i7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Explaining how the subplot relates to the main plot needs a structural link, moderate analytical demand."
+  },
+  {
+   "id": "vce-english34-twelfth-night-ic1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Comic-or-cruel with shifting audience responses is a judgement-based interpretive task at high demand."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dramatic irony is a standard term with clearly distinct options; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The correct option is long and must be recognised over the broad 'everyone speaks verse' distractor; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Festive Twelfth Night meaning is a clear option among distinct distractors; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Explaining the effect of a paradoxical line needs identification of identity themes, similar to 1-2 mark meaning items."
+  },
+  {
+   "id": "vce-english34-twelfth-night-c5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Explaining how the closing song works as structure needs a considered and specific effect."
+  },
+  {
+   "id": "vce-english34-twelfth-night-cc1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dramatic irony in the letter scene is a clear answer with weak distractors; no MCQ statistic in pack."
+  },
+  {
+   "id": "vce-english34-twelfth-night-e1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Plan (3 marks) plus 10-mark disguise essay; essay mean near the 56% analytical-essay average."
+  },
+  {
+   "id": "vce-english34-twelfth-night-e2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Three-mark plan on Malvolio as victim or fool; plan writing is harder than recall."
+  },
+  {
+   "id": "vce-english34-twelfth-night-ec1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "english-2022-english-A",
+    "english-2018-eal-B",
+    "english-2019-eal-B"
+   ],
+   "basis": "Harder 'no one gets what they want' contention sits well below the analytical-essay average."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Locating the opening and explaining what it sets up needs a structural and tonal reading."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Irony of 'my brilliant career' needs both the when and an explanation of the ironic gap."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Grandmother's view on marriage is a direct character-and-value explanation of the kind students handle well."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Tone plus the target of criticism needs two linked parts, about average for explain items."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Linking the line to the ending needs a structural explanation of Sybylla's choice."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Identifying the conditional promise and what it shows about independence needs two linked points."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Nationalist identity line is a recognisable quote whose expression needs a reasoned explanation."
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "english-2019-eal-C1d",
+    "english-2018-eal-C1c",
+    "english-2021-eal-C1e"
+   ],
+   "basis": "Effect of the dash and self-deprecation on the gender critique needs a precise stylistic explanation."
+  }
+ ]
+}

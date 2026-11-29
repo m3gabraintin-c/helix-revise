@@ -1,0 +1,86 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-010.json",
+ "disputes": [
+  {
+   "id": "bio12a2-mei-22",
+   "a": {
+    "id": "bio12a2-mei-22",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q4c",
+     "biology-2023-e1-q7a"
+    ],
+    "basis": "3-mark comparison of two variation sources; compare-type item scores 63%, explain-type genetic-diversity item 43%."
+   },
+   "b": {
+    "id": "bio12a2-mei-22",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q7a"
+    ],
+    "basis": "Three-mark comparison of two variation mechanisms; the nearest verified item on genetic-diversity mechanisms (3 marks, 43%) is the same area, a different format."
+   }
+  },
+  {
+   "id": "bio12a2-mei-24",
+   "a": {
+    "id": "bio12a2-mei-24",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q9bi",
+     "biology-2020-e1-q11a"
+    ],
+    "basis": "3-mark chain of chromosome, chromatid and gamete counts; short multi-step calculation (table-completion item 90%, multi-step graph item 50%)."
+   },
+   "b": {
+    "id": "bio12a2-mei-24",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-part count after replication (chromosomes, chromatids, gamete number); chromatid counting is a common error."
+   }
+  },
+  {
+   "id": "bio12a2-gpe-23",
+   "a": {
+    "id": "bio12a2-gpe-23",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q2a"
+    ],
+    "basis": "2-mark explanation of variable severity from same genotype; written explain analogue 33%, the idea is familiar."
+   },
+   "b": {
+    "id": "bio12a2-gpe-23",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Variable severity with the same genotype needs modifiers or environment, not a recall answer."
+   }
+  },
+  {
+   "id": "bio12a3-mono-4",
+   "a": {
+    "id": "bio12a3-mono-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q4",
+     "biology-2022-mc-q4"
+    ],
+    "basis": "Incomplete dominance pink x pink gives 50% pink; 25% and 75% distractors are common; quantitative MCQs 33-77%."
+   },
+   "b": {
+    "id": "bio12a3-mono-4",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Incomplete dominance pink x pink gives 50% pink; the 25% distractor reflects dominance thinking."
+   }
+  }
+ ]
+}

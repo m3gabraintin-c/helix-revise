@@ -1,0 +1,1253 @@
+{
+ "batch": "difficulty/batches/methods/r2-006.json",
+ "items": [
+  {
+   "id": "methods-5-1-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q5",
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Product-rule stationary points of x^2 e^x need factorising e^x(x^2+2x) and finding two x-values.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-8",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Classifying a stationary point from a negative second derivative is routine but needs the link to a maximum.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3d",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "x^3 at the origin is a stationary inflection; the minimum distractor is a common misconception.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Factorise f' for a cubic, test turning points and substitute to get the minimum coordinates.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q14",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Solving cos x - sin x = 0 on a closed domain requires tan x = 1 and both quadrant solutions.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-12",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q18",
+    "methods-2024-mc-q20"
+   ],
+   "basis": "Maximum of sin x + cos x needs amplitude reasoning; the value 2 is a plausible wrong distractor.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-13",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q5"
+   ],
+   "basis": "Two stationary points of x^3 + kx need a sign argument on k in f' = 3x^2 + k.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-14",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2024-mc-q13"
+   ],
+   "basis": "Product-form cubic: differentiate, find turning points, then classify and evaluate the maximum.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Exponential derivative solved to give a logarithm; the half-log factor is the common slip.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q17",
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Minimum of x + 4/x on x > 0 needs differentiation of a reciprocal term and substitution back.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Repeated factor (x-1)^2 means f-prime does not change sign at x=1, so a stationary inflection. Judge b cites the closer topic (stationary points, MCQ, 62%) but that item is an easier horizontal-tangent check; judge a cites a conceptual rate-reasoning item at 39%. Blend of the two, 4-option MCQ with common max/min distractors.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-5-1-18",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6",
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Sign change of f' from negative to positive at x = -3 read from the factored form.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-19",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Same skill as stationary points of a cubic; factorised f' with two classified points and no context.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-20",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Two simultaneous conditions (zero slope and point on curve) give a and b; sign slips are common.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-21",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Short proof that 3x^2 + 3 is never zero; routine but requires a clear positivity justification.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-22",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Counterexample x^4 must show zero first and second derivatives with a minimum; conceptual and error-prone.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q7",
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Trig stationary point on an open interval needs solving -2 sin 2x = 0 and a nature check.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-24",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Log-linear derivative 1/x - 1 gives x = 1 and a maximum; routine two-step working.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2023-e2-3h"
+   ],
+   "basis": "Parameter from a local-minimum condition at x = 2, then evaluate the value; two-step with a sign check.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-1-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2018-mc-q5"
+   ],
+   "basis": "Discriminant of 3x^2 - 12x + k > 0 gives k < 12; the k < 0 distractor is tempting.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Two numbers with fixed sum maximising the product is a very routine optimisation.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Rectangle with fixed perimeter maximising area is routine; the square answer is expected.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-3",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Fenced paddock against a river needs a constraint and an area function set up from context.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-4",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Open-box cut-out optimisation needs the cubic volume derivative and rejection of the x = 6 root.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-5",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Same open-top box with given sheet size; substitute the maximising x into V, a close analogue scoring 63 percent.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     48,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-6",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Maximum of a quadratic profit model via vertex or derivative, then substitution, in an economic context.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-7",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Vertex x-value of a quadratic profit model; routine with a single step.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Linear constraint substituted into xy and maximised; the coefficient 2 adds a small step.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4",
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Absolute maximum on a closed interval needs endpoint comparison; the stationary value 2 is a distractor.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4",
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Absolute minimum on [-2, 2] needs endpoints and stationary values; -8 and -14 are endpoint slips.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-11",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Cylinder surface area with volume constraint, substitution and cube-root solving make it multi-step algebra.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-12",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q17",
+    "methods-2022-mc-q9"
+   ],
+   "basis": "Minimising a squared distance that becomes a quartic in x^2 gives heavy algebra and a surd answer.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     25,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-13",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Maximum height of a projectile quadratic via vertex or derivative is routine.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-14",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Cost with a 1/v term differentiated, set to zero and solved as v^2 = 3600.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-15",
+   "p": 46,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Rectangle under a curve with base on the axis; the 2017 analogue scored 58 percent on a cubic.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     48,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-16",
+   "p": 83,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Recall rule that absolute extremes come from stationary points in the interval and the endpoints.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-17",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Revenue p(500 - 10p) maximised and substituted; the 12 500 distractor is a halving slip.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Minimum sum of squares with fixed sum; the symmetric point is found by derivative or reasoning.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Fencing against a wall needs constraint substitution and minimisation, with two dimensions to report.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-20",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Square-base open box surface area with a volume constraint, cube-root solving and a final evaluation.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-21",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4",
+    "methods-2022-e2-2aii"
+   ],
+   "basis": "Cubic absolute max and min over [0, 3] need stationary values and both endpoints compared.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-22",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Single-mark exponential population maximum (t=2, about 122) needs a product-rule derivative and solve, then evaluation. Judge b anchors on the 2022 max-from-model item (90%), but that item is probably easier as a sub-part and the cited match is not exact, so downgraded from high to medium. Judge a relies on the 25% second-derivative item, which is a different skill, so the estimate is raised from 35.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-5-2-23",
+   "p": 29,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q15",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Rectangle in a semicircle needs a square-root area function and optimisation; set-up is demanding.",
+   "judges": {
+    "a": [
+     28,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-24",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2aii",
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Cubic depth on [0,8]: derivative factors as 3(t-2)(t-6), two stationary points and two endpoints, with 42 reached at both t=2 and t=8. The endpoint check and reporting both maxima are a common trap, so harder than the 2022 max item (90%). Both judges correctly identify the trap; judge b evidence is the closer match, judge a evidence is a weaker fit.",
+   "judges": {
+    "a": [
+     32,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-5-2-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Conceptual explanation that endpoints must be compared; written explanations of this kind score poorly.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-2-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Same rectangle-under-curve optimisation as a written item; the 2017 analogue scored 58 percent.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     48,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2",
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Decreasing interval of a quadratic from the sign of f'; endpoint inclusion and notation are routine.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Cubic increasing intervals need the stationary points and interval notation; the surd option adds load.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-3",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Sign of the derivative of e^(-x^2) read from the -2x factor; sign slips are common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Log-linear derivative 1/x - 2 gives x <= 1/2 within the domain x > 0.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-5",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Core definition that a positive derivative means strictly increasing; conceptual recall.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-6",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q16",
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Reverse reasoning: a cubic with turning points at -1 and 3 has an upright quadratic derivative.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6",
+    "methods-2021-mc-q8"
+   ],
+   "basis": "At a local maximum f' crosses from above to below; the direction of crossing is often confused.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-8",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6",
+    "methods-2023-e2-3d"
+   ],
+   "basis": "At a stationary inflection f' touches the axis; the crossing options are tempting.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6",
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Derivative of 1/x is -1/x^2, negative everywhere; the asymptote detail adds distractor load.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-10",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q16",
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Derivative of a quadratic with a maximum is a negative-gradient line through x = 2.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q16",
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Derivative of sin x is cos x; reading its zeros on [0, 2pi] is routine.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-12",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q16",
+    "methods-2021-mc-q8"
+   ],
+   "basis": "Derivative of sqrt(x) is 1/(2 sqrt x), read for sign, domain and shape together.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-13",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3d",
+    "methods-2023-mc-q5"
+   ],
+   "basis": "f' = 3(x+1)^2 >= 0 gives strictly increasing on R; the local minimum distractor misleads.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-5-3-14",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Linear f' with a sign change from negative to positive at x = 2 gives a local minimum.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-011.json",
+ "disputes": [
+  {
+   "id": "chem12a2-bl-19",
+   "a": {
+    "id": "chem12a2-bl-19",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conjugate base of a strong acid is a very weak base; the wording makes it less obvious."
+   },
+   "b": {
+    "id": "chem12a2-bl-19",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conjugate base of a strong acid is a very weak base; 'strong base' distractor is a common error."
+   }
+  },
+  {
+   "id": "chem12a2-bl-31",
+   "a": {
+    "id": "chem12a2-bl-31",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conductivity explanation must link full ionisation to ion number; vague answers are common."
+   },
+   "b": {
+    "id": "chem12a2-bl-31",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Conductivity explanation linking ion concentration to strength; no conductivity analogue in the pack."
+   }
+  },
+  {
+   "id": "chem12a2-ph-6",
+   "a": {
+    "id": "chem12a2-ph-6",
+    "p": 35,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-mark open explanation distinguishing strength from concentration with examples."
+   },
+   "b": {
+    "id": "chem12a2-ph-6",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Written distinction between strong and concentrated with examples; conceptual, 3 marks."
+   }
+  },
+  {
+   "id": "chem12a2-ph-16",
+   "a": {
+    "id": "chem12a2-ph-16",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Comparing [H3O+] from two pH values needs a factor of 1000 from logarithmic reasoning."
+   },
+   "b": {
+    "id": "chem12a2-ph-16",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Comparing [H3O+] from a pH difference of 3; log reasoning."
+   }
+  },
+  {
+   "id": "chem12a2-ph-25",
+   "a": {
+    "id": "chem12a2-ph-25",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Inverse logarithm for [H3O+] from pH 3.40 over two marks."
+   },
+   "b": {
+    "id": "chem12a2-ph-25",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Inverting pH to a concentration with 10^-pH; 2 marks, one inversion step."
+   }
+  },
+  {
+   "id": "chem12a3-rr-2",
+   "a": {
+    "id": "chem12a3-rr-2",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q13"
+    ],
+    "basis": "Oxidation number of Mn in a polyatomic ion; oxidation-number tracking item scores 62%."
+   },
+   "b": {
+    "id": "chem12a3-rr-2",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q13"
+    ],
+    "basis": "Oxidation number of Mn in MnO4- is a one-step calculation; the oxidation-number tracking analogue scores 62%."
+   }
+  }
+ ]
+}

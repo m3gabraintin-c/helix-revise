@@ -1,0 +1,48 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-004.json",
+ "disputes": [
+  {
+   "id": "methods12a1-pwr-21",
+   "a": {
+    "id": "methods12a1-pwr-21",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q6"
+    ],
+    "basis": "Inverse of 1/x is a standard fact but the four options require checking each."
+   },
+   "b": {
+    "id": "methods12a1-pwr-21",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q6"
+    ],
+    "basis": "Recognising that 1/x is self-inverse is moderately hard at this level; inverse-pair reasoning."
+   }
+  },
+  {
+   "id": "vce-methods12-ph-c1",
+   "a": {
+    "id": "vce-methods12-ph-c1",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q5",
+     "methods-2023-e2-1a"
+    ],
+    "basis": "Asymptotes and x-intercept of a shifted reciprocal; distractors differ in small details."
+   },
+   "b": {
+    "id": "vce-methods12-ph-c1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2020-mc-q5"
+    ],
+    "basis": "Asymptotes and x-intercept of a shifted reciprocal; the intercept step is the usual slip."
+   }
+  }
+ ]
+}

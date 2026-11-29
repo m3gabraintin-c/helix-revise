@@ -1,0 +1,89 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-009.json",
+ "disputes": [
+  {
+   "id": "chem12a2-tt-14",
+   "a": {
+    "id": "chem12a2-tt-14",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q7"
+    ],
+    "basis": "Chemical recycling of condensation polymers back to monomers is a standard recall point."
+   },
+   "b": {
+    "id": "chem12a2-tt-14",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q1"
+    ],
+    "basis": "Chemical recycling of a condensation polymer into monomers is less familiar than mechanical recycling."
+   }
+  },
+  {
+   "id": "chem12a2-tt-22",
+   "a": {
+    "id": "chem12a2-tt-22",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q7"
+    ],
+    "basis": "Only the correct option describes the drawback of destroying the material; the others are clearly wrong."
+   },
+   "b": {
+    "id": "chem12a2-tt-22",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q7"
+    ],
+    "basis": "Recognising why energy recovery loses material value; the correct option is clearly the most complete."
+   }
+  },
+  {
+   "id": "vce-chem12-tt-c1",
+   "a": {
+    "id": "vce-chem12-tt-c1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q3"
+    ],
+    "basis": "Explaining melt-and-remould behaviour; the correct option directly states the cross-link concept."
+   },
+   "b": {
+    "id": "vce-chem12-tt-c1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q3"
+    ],
+    "basis": "Explains melt-remould behaviour via cross-links versus weak forces; two options are close."
+   }
+  },
+  {
+   "id": "chem12a2-wat-1",
+   "a": {
+    "id": "chem12a2-wat-1",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q16"
+    ],
+    "basis": "Hydrogen bonding absorbing energy explains specific heat; the other distractors are clearly wrong."
+   },
+   "b": {
+    "id": "chem12a2-wat-1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q18"
+    ],
+    "basis": "Specific heat linked to hydrogen bonding absorbing energy; the correct option is conceptual but the distractors are weak."
+   }
+  }
+ ]
+}

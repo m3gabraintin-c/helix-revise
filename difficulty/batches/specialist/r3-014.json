@@ -1,0 +1,31 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Prove that if \\(n^2 + 2n\\) is odd then \\(n\\) is odd, for integers \\(n\\).",
+   "model_answer": "Contrapositive: if \\(n\\) is even, \\(n = 2k\\), then \\(n^2 + 2n = 4k^2 + 4k = 2(2k^2 + 2k)\\), which is even. So if \\(n^2 + 2n\\) is odd, \\(n\\) must be odd.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "\\(X_1\\) and \\(X_2\\) are independent, each \\(\\text{N}(5, 4)\\) (variance 4). Which statement is true?",
+   "options": [
+    "\\(\\text{Var}(X_1 + X_2) = \\text{Var}(2X_1) = 16\\)",
+    "\\(\\text{Var}(X_1 + X_2) = 8\\) but \\(\\text{Var}(2X_1) = 16\\)",
+    "\\(\\text{Var}(X_1 + X_2) = \\text{Var}(2X_1) = 8\\)",
+    "\\(\\text{Var}(X_1 + X_2) = 16\\) but \\(\\text{Var}(2X_1) = 8\\)"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

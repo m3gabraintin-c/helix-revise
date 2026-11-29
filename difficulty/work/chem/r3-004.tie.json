@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "id": "chem34a1-mbc-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12",
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Judge A's evidence holds: catalyst-role items score 88% (MCQ) and 90% (written), but the reversible-reaction wording and the forward-only distractor add some demand. Judge B's 55 relied on the 38% diagram item (chem-2021-mc-Q24), which tests reading an energy-profile diagram, not catalyst understanding, so it does not fit."
+  },
+  {
+   "id": "chem34a1-mbc-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Judge B's low confidence is not right: the pack has catalyst-area statistics (90% on the catalyst-role item), so medium applies. Neither judge has a statistic for catalyst type terminology. The catalytic-converter context and the homogeneous and enzyme distractors make it harder than the role items, so 60 sits between the two judges."
+  },
+  {
+   "id": "chem-3-3-13",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-wr-Q3bi",
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Both judges cite the same 52% item (chem-2022-wr-Q3bi), which is a 4-mark written question, so the MCQ should be easier. The judges missed chem-2021-mc-Q28 (22%, which factors alter K), an MCQ on the same K-and-temperature area, which pulls the estimate down from 72. 55 is between the judges' 58 and the lower evidence."
+  },
+  {
+   "id": "chem-3-4-2",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q14",
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Judge A holds: chem-2023-mc-Q14 (44%) is an MCQ on temperature effects on rates in an equilibrium, the closest match. Judge B's 2020 written item (65%) is a 2-mark Le Chatelier question, a weaker match. Neither judge cited chem-2020-mc-Q19 (22%, MCQ on temperature effects on rate and equilibrium position), which is the closest format match and supports the lower estimate."
+  },
+  {
+   "id": "chem-3-4-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q1bii"
+   ],
+   "basis": "Neither judge has a direct statistic for the economic reason for low pressure. Judge A's 35 is too low: the stem already says high pressure would raise yield, so option A contradicts it, and B and D are weak. The 2020 examiner note on candidates reasoning through yield instead of Le Chatelier argues for some difficulty. Judge B's 60 is supported only by a temperature item (chem-2020-wr-Q1bi), which is less relevant. The midpoint is 55, medium."
+  },
+  {
+   "id": "chem-3-4-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q7bii"
+   ],
+   "basis": "Judge B's high confidence is overstated: chem-2018-wr-Q7bii (47%) is the same skill (equilibrium shift after a concentration change) but a 3-mark written item, not an MCQ on dilution, so it is medium. Dilution is a known trap (the 'all species diluted equally' distractor), so Judge A's 40 is closer than B's 55. 45 is the final rating."
+  }
+ ]
+}

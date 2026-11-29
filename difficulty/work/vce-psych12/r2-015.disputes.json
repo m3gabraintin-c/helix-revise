@@ -1,0 +1,22 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-015.json",
+ "disputes": [
+  {
+   "id": "vce-psych12-challenge-6",
+   "a": {
+    "id": "vce-psych12-challenge-6",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Closure is a standard Gestalt term; proximity and figure-ground distractors are plausible."
+   },
+   "b": {
+    "id": "vce-psych12-challenge-6",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Gestalt closure recall; no pack analogue."
+   }
+  }
+ ]
+}

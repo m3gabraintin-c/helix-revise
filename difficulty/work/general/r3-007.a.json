@@ -1,0 +1,561 @@
+{
+ "items": [
+  {
+   "id": "general-5-1-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6a"
+   ],
+   "basis": "Recurrence needs the quarterly rate 5.4%/4 and the right growth factor; no exact format match in pack."
+  },
+  {
+   "id": "general-5-1-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-20"
+   ],
+   "basis": "Third-year interest needs two compounding steps; simple-interest distractor is tempting."
+  },
+  {
+   "id": "general-5-1-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-23"
+   ],
+   "basis": "Minimum whole months to double needs log or solver work and correct rounding up."
+  },
+  {
+   "id": "general-5-1-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-20",
+    "general-2023-e1-23"
+   ],
+   "basis": "Solving a nominal rate from a monthly-compounded growth over 4 years needs multi-step inversion."
+  },
+  {
+   "id": "general-5-1-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-23",
+    "general-2024-e2-6b"
+   ],
+   "basis": "Requires converting the monthly account to an effective rate and comparing; nominal-rate trap is common."
+  },
+  {
+   "id": "general-5-1-10",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-23"
+   ],
+   "basis": "Direct effective-rate conversion by calculator for quarterly compounding; same MCQ skill as the cited item, easier demand."
+  },
+  {
+   "id": "general-5-1-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-22"
+   ],
+   "basis": "Present value via finance solver with monthly periods; sign and period errors are likely."
+  },
+  {
+   "id": "general-5-1-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-19",
+    "general-2024-e1-18"
+   ],
+   "basis": "Converting a monthly rate to a multiplying factor is routine, but 1.042 is a common wrong choice."
+  },
+  {
+   "id": "general-5-1-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-20"
+   ],
+   "basis": "Two-year annual compounding versus simple interest; the 25 difference needs a two-step comparison."
+  },
+  {
+   "id": "general-5-1-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-18",
+    "general-2023-e1-21"
+   ],
+   "basis": "Reverse conversion from effective to nominal rate; the effective-rate value appears as a distractor."
+  },
+  {
+   "id": "general-5-1-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-21"
+   ],
+   "basis": "First-month interest is a single division by 12 applied to the balance; slips give 792 or 6.60."
+  },
+  {
+   "id": "general-5-1-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-22",
+    "general-2024-e1-22"
+   ],
+   "basis": "Finance solver sign conventions are error-prone and the correct set is not the intuitive one."
+  },
+  {
+   "id": "general-5-1-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-23"
+   ],
+   "basis": "Whole years to first exceed a threshold needs logs or iteration, and stopping at the first year over is required."
+  },
+  {
+   "id": "general-5-1-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-6b"
+   ],
+   "basis": "Conceptual statement about effective rates; the written evidence shows students struggle to apply the idea."
+  },
+  {
+   "id": "general-5-1-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-7a"
+   ],
+   "basis": "Effective rate from a monthly nominal rate with a calculator; same skill and format as the cited written item, simpler demand."
+  },
+  {
+   "id": "general-5-1-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-6a",
+    "general-2023-e2-7c"
+   ],
+   "basis": "Quarterly compound growth over 24 periods on a calculator; a single formula with a common exponent slip."
+  },
+  {
+   "id": "general-5-1-21",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-5d"
+   ],
+   "basis": "Recurrence needs the monthly rate from an annual rate; same conversion skill as the cited written item."
+  },
+  {
+   "id": "general-5-1-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-8",
+    "general-2024-e1-21"
+   ],
+   "basis": "Five-year monthly compound interest with total-interest subtraction; multi-step calculator work."
+  },
+  {
+   "id": "general-5-1-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-6b"
+   ],
+   "basis": "Written explanation of why more frequent compounding gives a higher effective rate; the cited item shows this is poorly answered."
+  },
+  {
+   "id": "general-5-1-24",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-21"
+   ],
+   "basis": "Reverse solve for a nominal monthly rate giving a 6% effective rate needs a root and three-decimal precision."
+  },
+  {
+   "id": "general-5-1-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-23"
+   ],
+   "basis": "Whole months to exceed a threshold needs logs and ceiling rounding; multi-step."
+  },
+  {
+   "id": "general-5-1-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-23"
+   ],
+   "basis": "Single effective-rate calculation for monthly compounding; same MCQ skill as the cited item, easier demand."
+  },
+  {
+   "id": "general-5-2-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7bii",
+    "general-2024-e1-21"
+   ],
+   "basis": "Monthly repayment from a 25-year reducing loan requires the annuity formula or a finance solver."
+  },
+  {
+   "id": "general-5-2-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6c",
+    "general-2023-e2-6a"
+   ],
+   "basis": "Recurrence for a reducing loan; sign of the repayment and the monthly rate conversion are the traps."
+  },
+  {
+   "id": "general-5-2-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-7a"
+   ],
+   "basis": "First-month loan interest is a single multiplication by the monthly rate; annual-interest distractor is a slip."
+  },
+  {
+   "id": "general-5-2-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-7a",
+    "general-2023-e2-5b"
+   ],
+   "basis": "One period of interest then a repayment; sign confusion gives 14395."
+  },
+  {
+   "id": "general-5-2-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-7c",
+    "general-2023-e1-22"
+   ],
+   "basis": "Balance after 60 months needs a finance solver with correct signs over several steps."
+  },
+  {
+   "id": "general-5-2-6",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-22"
+   ],
+   "basis": "Principal reduction equals repayment minus first-month interest; same skill as the cited finance-tool item."
+  },
+  {
+   "id": "general-5-2-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-21"
+   ],
+   "basis": "Total interest is total repayments minus principal; total repaid is a tempting distractor."
+  },
+  {
+   "id": "general-5-2-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-23"
+   ],
+   "basis": "Number of payments to clear a loan via solver or log formula, rounded up with a smaller final payment."
+  },
+  {
+   "id": "general-5-2-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual point about extra repayments; no matching statistic in the pack."
+  },
+  {
+   "id": "general-5-2-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interest-only balance stays at principal; conceptual with a compounding distractor, no matching statistic."
+  },
+  {
+   "id": "general-5-2-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7bii",
+    "general-2024-e2-5d"
+   ],
+   "basis": "Fortnightly repayment over 520 periods needs a solver; per-period rate conversion is error-prone."
+  },
+  {
+   "id": "general-5-2-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual point that principal share rises over the loan; no matching statistic in the pack."
+  },
+  {
+   "id": "general-5-2-13",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5b",
+    "general-2023-e1-22"
+   ],
+   "basis": "Interest in month 13 requires the balance after 12 repayments, a multi-step calculation."
+  },
+  {
+   "id": "general-5-2-14",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7bii",
+    "general-2024-e2-6a"
+   ],
+   "basis": "Deposit must be removed before the solver; the no-interest 630 distractor is attractive."
+  },
+  {
+   "id": "general-5-2-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-7c"
+   ],
+   "basis": "Balance after 36 monthly repayments via finance solver; multi-step with sign handling."
+  },
+  {
+   "id": "general-5-2-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-22"
+   ],
+   "basis": "Solver sign convention for a loan: PV and PMT signs are reversed from intuition."
+  },
+  {
+   "id": "general-5-2-17",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-7c",
+    "general-2023-e2-5b"
+   ],
+   "basis": "Principal repaid after 120 months needs the balance first; the balance distractor (382445) is a common slip."
+  },
+  {
+   "id": "general-5-2-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-5d",
+    "general-2023-e2-6a"
+   ],
+   "basis": "Reads a recurrence and converts 0.75% monthly to 9% p.a.; the 7.5% distractor catches errors."
+  },
+  {
+   "id": "general-5-2-19",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-8"
+   ],
+   "basis": "Count of full repayments plus a final smaller payment needs a multi-step recurrence or solver."
+  },
+  {
+   "id": "general-5-2-20",
+   "p": 20,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7bii",
+    "general-2023-e2-7d"
+   ],
+   "basis": "Balance after 24 months, then a new repayment over 276 months at a new rate; long multi-step."
+  },
+  {
+   "id": "general-5-2-21",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-5b",
+    "general-2024-e1-21"
+   ],
+   "basis": "First-year interest needs the balance after 12 months, then principal reduction; multi-step."
+  },
+  {
+   "id": "general-5-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-6b"
+   ],
+   "basis": "Written explanation of why interest share falls; a short causal argument for one mark."
+  },
+  {
+   "id": "general-5-2-23",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7bii",
+    "general-2023-e2-7d"
+   ],
+   "basis": "Two solver calculations for number of repayments at different amounts, then a difference."
+  },
+  {
+   "id": "general-5-2-24",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-5b"
+   ],
+   "basis": "Two recursion steps for a loan balance plus converting monthly rate to annual; same skill as cited item."
+  },
+  {
+   "id": "general-5-2-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-5b"
+   ],
+   "basis": "Interest-only monthly repayment and total over 60 months; short scaling steps."
+  },
+  {
+   "id": "general-5-2-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-8",
+    "general-2023-e2-7bii"
+   ],
+   "basis": "Two-part solver task: repayment then total interest over 300 payments."
+  },
+  {
+   "id": "general-5-3-1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-24"
+   ],
+   "basis": "Monthly perpetuity payment from principal and rate; same perpetuity skill as cited item, simpler inversion."
+  },
+  {
+   "id": "general-5-3-2",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-24"
+   ],
+   "basis": "Perpetuity principal from a monthly payment; same skill as cited item, with a 12-times annualisation trap."
+  },
+  {
+   "id": "general-5-3-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6c"
+   ],
+   "basis": "Annuity recurrence with monthly interest and withdrawal; the wrapped form is a distractor."
+  },
+  {
+   "id": "general-5-3-4",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-24"
+   ],
+   "basis": "Perpetuity principal from annual payment and annual rate; direct formula, multiplying-by-32 slip is tempting."
+  },
+  {
+   "id": "general-5-3-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-22",
+    "general-2023-e2-7bii"
+   ],
+   "basis": "Annuity payment for 240 monthly periods via solver; interest-only distractor is attractive."
+  },
+  {
+   "id": "general-5-3-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-7c",
+    "general-2023-e1-22"
+   ],
+   "basis": "Annuity balance after 60 periods via solver; no-interest distractor 150000 is tempting."
+  },
+  {
+   "id": "general-5-3-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-6c",
+    "general-2023-e1-24"
+   ],
+   "basis": "Perpetuity recurrence needs monthly interest and the withdrawal sign; some pick 1.03 annual rate."
+  },
+  {
+   "id": "general-5-3-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-24"
+   ],
+   "basis": "Quarterly perpetuity payment from principal and rate; direct formula, annual-rate distractor."
+  },
+  {
+   "id": "general-5-3-9",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-23"
+   ],
+   "basis": "Years an annuity lasts needs log or solver work with monthly interest; same time-to-solve skill."
+  },
+  {
+   "id": "general-5-3-10",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual: interest exceeding withdrawal makes balance grow; no matching statistic."
+  },
+  {
+   "id": "general-5-3-11",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-22",
+    "general-2024-e1-24"
+   ],
+   "basis": "Monthly payment to leave a residual balance needs solver or formula with terminal value; multi-step."
+  },
+  {
+   "id": "general-5-3-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-22",
+    "general-2024-e1-24"
+   ],
+   "basis": "Present value of a 25-year annuity via solver; no-interest 900000 distractor is tempting."
+  }
+ ]
+}

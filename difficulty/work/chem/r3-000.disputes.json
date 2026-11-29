@@ -1,0 +1,26 @@
+{
+ "batch": "difficulty/batches/chem/r3-000.json",
+ "disputes": [
+  {
+   "id": "chem34a1-cte-1",
+   "a": {
+    "id": "chem34a1-cte-1",
+    "p": 70,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-wr-Q3aii"
+    ],
+    "basis": "Complete combustion thermochemical equation with signed ΔH."
+   },
+   "b": {
+    "id": "chem34a1-cte-1",
+    "p": 52,
+    "confidence": "high",
+    "evidence": [
+     "chem-2022-mc-Q15"
+    ],
+    "basis": "Same skill and format as the verified thermochemical-equation MCQ (55%); this option set adds states, a scaled equation and the sign, so demand is slightly higher."
+   }
+  }
+ ]
+}

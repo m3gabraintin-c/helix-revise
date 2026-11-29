@@ -1,0 +1,769 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a3-adapt-13",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes the function of the thick, corky bark of a eucalypt trunk?",
+   "options": [
+    "It stores water that the tree can draw on during drought",
+    "It insulates the living cambium beneath, protecting it from heat during bushfires",
+    "It absorbs carbon dioxide for photosynthesis",
+    "It produces hormones that control the timing of flowering"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-14",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Desert mammals lose a large amount of water in exhaled breath. Which structural feature helps reduce this loss?",
+   "options": [
+    "Convoluted nasal passages that cool exhaled air, so water vapour condenses and is returned to the body",
+    "Rapid, shallow panting that increases evaporation from the tongue",
+    "Large lungs with a high breathing rate to take in more oxygen",
+    "Sweat glands spread over the whole body surface"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-15",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Mangroves growing in waterlogged, low-oxygen mud produce aerial roots called pneumatophores. What is their main function?",
+   "options": [
+    "They anchor the tree in soft mud and stop it being uprooted by tides",
+    "They excrete excess salt from the plant into the surrounding mud",
+    "They project above the mud and take in oxygen for the submerged roots",
+    "They absorb water from the mud only at night"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-16",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Many desert birds move long distances to areas where rain has recently fallen, because rainfall in these regions is unpredictable. This movement is best classified as",
+   "options": [
+    "physiological",
+    "structural",
+    "reproductive",
+    "behavioural"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-17",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "A seed-eating bird has a short, thick, cone-shaped beak. Which statement about this feature is correct?",
+   "options": [
+    "It is a physiological adaptation that increases the bird's production of digestive enzymes",
+    "It is a behavioural adaptation that makes the bird choose seeds over insects",
+    "It is a structural adaptation that lets the bird crack and husk hard seeds",
+    "It is a structural adaptation that stores water for use during dry periods"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-18",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Which of the following is a physiological adaptation to cold?",
+   "options": [
+    "Shivering, which generates heat through rapid muscle contractions",
+    "Sheltering in a shaded thicket during the hottest part of the day",
+    "Growing a dense, insulating coat of fur",
+    "Migrating to a warmer latitude in autumn"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-19",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Seabirds drink seawater and must remove the excess salt. Which feature achieves this?",
+   "options": [
+    "Thick plumage that keeps seawater away from the skin",
+    "Salt glands near the eyes that secrete a concentrated salt solution",
+    "Feeding only on prey that contains no salt",
+    "A large stomach that stores seawater for later use"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-20",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "A small nocturnal rodent in an arid zone restricts its foraging to the hours after sunset, when the air is cooler. This is best described as",
+   "options": [
+    "a physiological adaptation that lowers its metabolic rate",
+    "a structural adaptation that reduces its surface area",
+    "a physiological adaptation that increases its tolerance of heat",
+    "a behavioural adaptation that reduces heat stress"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-21",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "During drought, many eucalypts close their stomata around midday to reduce water loss. This response is best classified as",
+   "options": [
+    "structural, because the stomata are a physical feature of the leaf",
+    "behavioural, because the plant moves its leaves to shade them",
+    "physiological, because it is a regulated internal process",
+    "reproductive, because it limits flowering during drought"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-22",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "A bird living in a dry environment excretes uric acid, a paste-like waste, instead of urea. A student calls this a structural adaptation. Which correction is best?",
+   "options": [
+    "It is a physiological adaptation, because it is an internal metabolic process that conserves water",
+    "It is a behavioural adaptation, because the bird chooses a diet that produces less waste",
+    "It is still structural, because the kidneys are body organs",
+    "It is not an adaptation, because it does not involve any physical feature"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-23",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Define a behavioural adaptation and give one example from an Australian animal. (2 marks)",
+   "model_answer": "An action or behaviour carried out by an organism [1] that improves its chance of survival or reproduction, e.g. an echidna curling into a ball with its spines facing outwards when threatened [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-adapt-24",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Classify the thick, hard exoskeleton of a crab as a structural or physiological adaptation. (1 mark)",
+   "model_answer": "Structural [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-25",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Explain how a pale, reflective coat helps a desert mammal reduce heat gain from the environment. (3 marks)",
+   "model_answer": "Pale colours reflect a greater proportion of incoming solar radiation [1]; less radiant energy is absorbed by the skin [1]; so less heat is gained from the environment, and less evaporative cooling and water loss is needed [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-adapt-26",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Describe two physiological adaptations that help a small mammal in an alpine environment conserve body heat, and explain how each works. (4 marks)",
+   "model_answer": "Vasoconstriction: blood vessels in the skin narrow [1], reducing blood flow to the surface so less heat is lost to the air [1]; shivering: rapid, involuntary muscle contractions [1] release heat from the metabolism of the muscles [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-adapt-27",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Explain how sweating cools the human body, using the idea of latent heat. (2 marks)",
+   "model_answer": "Water evaporates from the skin surface [1], and the energy needed to change it from liquid to vapour (latent heat) is taken from the skin and blood, cooling the body [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-adapt-28",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Describe two behavioural adaptations that help a small mammal survive a cold winter, and explain how each works. (4 marks)",
+   "model_answer": "Huddling with other individuals [1], which reduces the surface area exposed to cold air per animal and so reduces heat loss [1]; sheltering in a nest or burrow lined with insulating material [1], which traps warm air and reduces exposure to wind and cold [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-adapt-29",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Explain why a leaf from a plant in a shaded rainforest understorey is typically larger and thinner than a leaf from a plant in an exposed, dry habitat. (3 marks)",
+   "model_answer": "Larger leaves provide more surface area for light capture in low light [1]; thin leaves shorten the diffusion path for CO₂ to reach the chloroplasts [1]; exposed, dry habitats favour smaller, thicker leaves, which reduce the surface area for water loss [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-adapt-30",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Give one example of a physiological adaptation that a marine fish uses to maintain its salt balance. (1 mark)",
+   "model_answer": "Chloride cells in the gills actively pump excess salt out of the body [1].",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-sa-c1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Which is a physiological adaptation?",
+   "options": [
+    "A kangaroo licking its forearms to cool down",
+    "A cactus having spines instead of leaves",
+    "A lizard basking in the morning sun",
+    "A desert rodent producing very concentrated urine"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Many Australian plants, such as some Banksia species, have serotinous fruits that stay closed until exposed to heat. The main advantage of this adaptation is that",
+   "options": [
+    "seeds are protected from insect pollinators",
+    "seeds are released after fire, when competition is reduced and nutrients from ash are available",
+    "seeds can only germinate in very cold conditions",
+    "the plant avoids being burnt in a fire"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-2",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "After bushfire, many eucalypts produce new shoots from buds protected beneath thick bark along their trunks. These are called",
+   "options": [
+    "lignotubers",
+    "epicormic buds",
+    "proteoid roots",
+    "stolons"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-3",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "The spinifex hopping mouse can survive in the Australian desert without drinking water. Which combination of adaptations best explains this?",
+   "options": [
+    "It sweats heavily and drinks dew",
+    "It produces very concentrated urine, obtains metabolic water from food and is nocturnal, staying in humid burrows during the day",
+    "It has a large body and thick fur to retain water",
+    "It hibernates through summer"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-4",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Many Australian soils are low in phosphorus. Plants in the family Proteaceae (e.g. Banksia, Hakea) are adapted to these soils by producing",
+   "options": [
+    "cluster (proteoid) roots that increase surface area and release compounds that free phosphorus from the soil",
+    "deep taproots that reach nitrogen in groundwater",
+    "pneumatophores that take in oxygen",
+    "leaves with very large surface areas"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-5",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "The thorny devil (Moloch horridus) lives in arid central Australia. Grooves between its scales draw water by capillary action towards its mouth. This adaptation is best classified as",
+   "options": [
+    "behavioural only",
+    "structural",
+    "physiological only",
+    "an example of aestivation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-6",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Red kangaroos live in hot, arid regions of Australia. Describe three adaptations (at least one structural, one physiological and one behavioural) that help red kangaroos survive heat and water shortage. (3 marks)",
+   "model_answer": "Structural: a dense network of blood vessels close to the skin of the forearms, which loses heat when licked; physiological: produces concentrated urine and can slow or pause embryo development (embryonic diapause) when conditions are poor; behavioural: rests in shade during the hottest part of the day and is mostly active at dawn, dusk and night, and licks forearms so evaporation cools the blood.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-aus-7",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Explain how hopping is an energy-efficient form of movement for kangaroos in arid environments where food is sparse. (2 marks)",
+   "model_answer": "Elastic tendons in the hind legs (e.g. the Achilles tendon) store energy on landing and release it in the next hop, so above a certain speed the energy cost of hopping barely rises with speed; this lets kangaroos travel long distances between scattered food and water sources with relatively little energy use.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-aus-8",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Eucalyptus leaves often hang vertically and have a thick waxy cuticle. Explain how these features help eucalypts survive in hot, dry Australian environments. (2 marks)",
+   "model_answer": "Vertically hanging leaves present their edge to the midday sun, so less light and heat are absorbed in the hottest part of the day, lowering leaf temperature and transpiration; the thick waxy cuticle is waterproof and reduces evaporation of water from the leaf surface.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-aus-9",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "The platypus hunts for invertebrates on river beds with its eyes, ears and nostrils closed. It locates its prey mainly using",
+   "options": [
+    "electroreceptors in its bill that detect the weak electric fields produced by prey",
+    "echolocation clicks produced by its tongue",
+    "a lateral line of sensory organs along its body",
+    "smell through its nostrils, which stay open underwater"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-10",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Grey mangroves (Avicennia marina) grow in salty tidal mud, where salt builds up in their tissues. They get rid of excess salt mainly by",
+   "options": [
+    "pumping salt into aerial roots (pneumatophores), which release it into the air",
+    "keeping their roots completely waterproof so that no salt can enter",
+    "secreting salt through salt glands on their leaves, where it crystallises and is shed",
+    "opening their stomata only at night so that salt cannot enter"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-11",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "The water-holding frog (Cyclorana platycephala) survives long dry periods in inland Australia. The water it needs during this time is stored in its",
+   "options": [
+    "lungs",
+    "stomach",
+    "gall bladder",
+    "urinary bladder"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-12",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Many annual wildflowers in the arid interior survive dry years as dormant seeds, germinating only after heavy rain. The main advantage of this strategy is that",
+   "options": [
+    "seeds germinate in the dry season, when temperatures are lower and competition is lower",
+    "seedlings germinate only when there is enough water to grow, flower and set seed before the soil dries out",
+    "the adult plants store water in their seed coats, which then germinate when needed",
+    "seeds are dispersed by wind during drought, when the ground is bare"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-13",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Cushion plants in the alpine areas of the Australian Alps grow as low, dense mounds close to the ground. Compared with taller plants nearby, the cushion is most likely to be",
+   "options": [
+    "exposed to higher wind speeds, which increase its rate of photosynthesis",
+    "more likely to lose water through its leaves because it is closer to the ground",
+    "warmer and less windy, which reduces heat loss and water loss",
+    "dispersed further from the parent plant by strong winds"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-14",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Many leaves of Australian rainforest trees have a pointed tip, called a drip tip. The function of this tip is to",
+   "options": [
+    "trap water on the leaf so it can be absorbed through the surface",
+    "increase the leaf's ability to absorb light in the shaded understorey",
+    "close the stomata at the tip, reducing transpiration",
+    "shed rainwater quickly, so the leaf dries and fungi and algae cannot grow on it"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-15",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "The Queensland lungfish (Neoceratodus forsteri) lives in slow, shallow waterholes that can become low in dissolved oxygen. It can survive these conditions because it",
+   "options": [
+    "gulps air at the surface and takes up oxygen through a single lung",
+    "burrows into dry mud and stays dormant until the next wet season",
+    "extracts oxygen from air through its gills while out of the water",
+    "stores oxygen in its swim bladder for later use"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-16",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Bearded dragons are reptiles that live in arid central Australia. Each morning they bask on rocks to warm their bodies before becoming active. Basking is best classified as",
+   "options": [
+    "a structural adaptation that improves heat absorption",
+    "a physiological adaptation that conserves water",
+    "a behavioural adaptation for regulating body temperature",
+    "a reproductive adaptation that increases mating success"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-17",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Echidnas are covered in sharp, pointed spines. These spines are best described as",
+   "options": [
+    "modified hairs",
+    "modified scales, like those of reptiles",
+    "modified feathers, like those of birds",
+    "modified claws that have grown along the back"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-18",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Many Australian native legumes, such as wattles (Acacia), grow in nitrogen-poor soils. Their roots form nodules containing bacteria that allow the plant to",
+   "options": [
+    "dissolve phosphate from rock particles so it can be absorbed",
+    "store nitrate in the root cells as a reserve of water",
+    "produce nitrogen gas that the plant uses to make chlorophyll",
+    "convert nitrogen gas (N₂) from the air into ammonia that the plant can use"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-19",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Bogong moths migrate each spring from inland plains to cool caves in the Australian Alps, where they rest through the hot summer. The main advantage of this behaviour is that the moths",
+   "options": [
+    "can feed on abundant nectar in the caves while they rest",
+    "avoid the high temperatures and dry conditions of the lowland plains, saving water and energy",
+    "grow faster in the cool conditions, so they reach adult size sooner",
+    "avoid predators that are active only in winter"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-20",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "A small desert rodent is 5 cm long and a larger rodent of the same body shape is 15 cm long. Compared with the larger rodent, the small rodent has a surface area to volume ratio that is",
+   "options": [
+    "three times greater",
+    "nine times greater",
+    "one-third as great",
+    "27 times greater"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-21",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Koalas feed almost entirely on eucalyptus leaves, which are low in energy and protein and contain toxic compounds. Describe one structural and one behavioural adaptation that help koalas cope with this diet. (2 marks)",
+   "model_answer": "Structural: a very long caecum (around 2 m) that houses microbes which ferment cellulose and help break down toxic compounds [1]; behavioural: sleeps for around 18 hours or more each day, which reduces energy use on a low-energy diet [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-aus-22",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Classify each of the following as structural, physiological or behavioural: (i) the nomadic movement of emus to areas that have recently received rain; (ii) the dense, waterproof fur of the platypus. (2 marks)",
+   "model_answer": "(i) behavioural: an action the emu performs to find food and water [1]; (ii) structural: a physical feature of the body covering [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-aus-23",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "The sugar glider is a nocturnal marsupial of eucalypt forests with a gliding membrane (patagium) stretched between its front and back legs. Explain how gliding helps the sugar glider find food in forests where food resources are patchy. (3 marks)",
+   "model_answer": "Gliding lets it cross between widely spaced trees with much less energy than travelling along the ground [1]; this allows it to reach scattered feeding sites, such as flowering eucalypts and trees with sap or insects, more quickly [1]; it avoids ground predators during travel, so more time and energy go into finding food [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-aus-24",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Some Australian skinks that live in cold alpine regions give birth to live young instead of laying eggs. Explain how this reproductive strategy helps the young survive in a cold environment. (2 marks)",
+   "model_answer": "The mother can bask and move between sunny and shaded sites to keep herself and her developing embryos warmer than the cold surroundings [1]; the young develop inside the mother, so they are protected from frost and cold, and are born early enough in the season to feed and grow before winter [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-aus-25",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Define the term ectotherm. (1 mark)",
+   "model_answer": "An animal whose body temperature depends mainly on external sources of heat, such as the sun, rather than on heat produced by its own metabolism [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-26",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Describe three adaptations of the saltwater crocodile (Crocodylus porosus) that help it survive in tropical northern Australian wetlands and coasts, and classify each as structural, physiological or behavioural. (3 marks)",
+   "model_answer": "Structural: tough, armoured skin of bony plates (scutes) that reduces water loss and protects against injury [1]; behavioural: basks on riverbanks in the morning to warm up before hunting [1]; behavioural: builds mound nests from vegetation whose decomposition generates heat for the eggs [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-aus-27",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Pigface (Carpobrotus) is a succulent groundcover that grows on sand dunes along the Australian coast. Describe four features of pigface that help it survive in hot, dry, windy coastal conditions. (4 marks)",
+   "model_answer": "Fleshy leaves store water and have a thick cuticle that reduces water loss [1]; a low, trailing growth habit reduces exposure to wind and heat [1]; stems root at the nodes, so the plant anchors itself in shifting sand [1]; it spreads vegetatively along the ground, allowing it to colonise and hold dune sand after disturbance [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-aus-28",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Describe how the water-holding frog's cocoon helps it survive a long dry period in inland Australia. (2 marks)",
+   "model_answer": "The frog sheds layers of skin that harden into a cocoon around its body while it sits in mud [1]; the cocoon reduces evaporative water loss from the skin, so the water stored in its body lasts longer [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-aus-29",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Some desert shrubs have silvery, hairy leaves. The hairs reflect sunlight and trap a layer of humid air against the leaf surface. These features are best classified as",
+   "options": [
+    "physiological",
+    "reproductive",
+    "structural",
+    "behavioural"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-30",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "The greater bilby of arid central Australia has large ears with many blood vessels close to the skin. The main function of these ears is most likely to",
+   "options": [
+    "lose body heat from the blood vessels in the ears, helping the bilby regulate its body temperature",
+    "detect predators from a long distance, as the ears of an owl do",
+    "store water in the blood vessels of the ears during dry periods",
+    "display the ears to attract mates, as in many other mammals"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-aus-31",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "written",
+   "prompt": "Explain how torpor helps the mountain pygmy-possum survive alpine winters when food is scarce. (2 marks)",
+   "model_answer": "Torpor lowers the animal's body temperature and metabolic rate, so it uses much less energy [1]; this allows it to survive on stored body fat and limited food through the cold winter months when food is scarce [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-au-c1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Adaptations to Australian environments",
+   "type": "mcq",
+   "prompt": "Some Banksia species release their seeds mainly after a fire. This is an advantage because:",
+   "options": [
+    "Fire kills all seed-eating animals permanently, so every seed survives",
+    "Seeds land on cleared ground with less competition and nutrients from ash",
+    "The seeds must be cooked before birds can eat and disperse them",
+    "Fire increases soil moisture, so seedlings never run short of water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "A keystone species is best defined as a species that",
+   "options": [
+    "is the most abundant species in an ecosystem",
+    "has a disproportionately large effect on ecosystem structure relative to its abundance",
+    "is always the top predator in a food web",
+    "is found only in one ecosystem"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-2",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Clownfish live among the stinging tentacles of sea anemones, gaining protection, while the anemone gains nutrients from clownfish waste and protection from some predators. This relationship is an example of",
+   "options": [
+    "parasitism",
+    "commensalism",
+    "mutualism",
+    "amensalism"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-3",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "In south-eastern Australian kelp forests, removing a predator of sea urchins led to a large increase in sea urchin numbers and the loss of most kelp. This chain of effects is best described as",
+   "options": [
+    "a trophic cascade",
+    "competitive exclusion",
+    "primary succession",
+    "biomagnification"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-4",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Mistletoe attaches to eucalypt branches and extracts water and nutrients from the host. The relationship between mistletoe and its host is",
+   "options": [
+    "mutualism",
+    "commensalism",
+    "parasitism",
+    "predation of a herbivore"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-5",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Dingoes have been suggested as a keystone species in parts of arid Australia. In areas where dingoes are controlled, red fox and feral cat numbers increase and small native mammal numbers decline. Which explanation best fits these observations?",
+   "options": [
+    "Dingoes compete with small native mammals for food",
+    "Dingoes suppress fox and cat numbers, reducing predation pressure on small native mammals",
+    "Foxes and cats are prey of small native mammals",
+    "Dingoes spread disease to foxes and cats only when their numbers are low"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-6",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Describe the difference between interspecific and intraspecific competition, and give an example of each in an Australian ecosystem. (3 marks)",
+   "model_answer": "Intraspecific competition is competition for limited resources between individuals of the same species, e.g. male red kangaroos competing for mates, or eucalypt seedlings of one species competing for light; interspecific competition is competition between individuals of different species for the same resource, e.g. introduced European honeybees and native bees competing for nectar and tree hollows, or rabbits and native herbivores competing for grasses.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-inter-7",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Flying foxes (fruit bats) feed on the nectar and fruit of many native trees. Explain why flying foxes could be considered a keystone species in Australian forests. (3 marks)",
+   "model_answer": "Flying foxes pollinate the flowers of many native trees (e.g. eucalypts) as they feed on nectar; they disperse seeds over long distances, often tens of kilometres, which helps regenerate forests and maintain gene flow between fragmented patches; because many plant species depend on them and, in turn, many other animals depend on those plants, losing flying foxes would have a disproportionately large effect on forest structure.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-inter-8",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "A food web contains the following feeding relationships: grass → grasshopper → magpie; grass → kangaroo → dingo; grasshopper → skink → kookaburra. Predict and explain the effect on the skink population if a disease greatly reduced the grasshopper population. (2 marks)",
+   "model_answer": "The skink population would decrease; grasshoppers are the skinks' food source, so less food would lead to lower survival and reproduction of skinks (and they may face greater predation pressure as kookaburras have less alternative prey).",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-inter-9",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Barnacles attach to the skin of a whale and filter plankton from the water that passes the whale. The whale is neither helped nor harmed by the barnacles. This relationship is best described as",
+   "options": [
+    "parasitism",
+    "commensalism",
+    "mutualism",
+    "competition"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

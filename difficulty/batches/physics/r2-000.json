@@ -1,0 +1,811 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-1-1-1",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "Two asteroids attract each other with a gravitational force F. If the distance between their centres is doubled, the new force is:",
+   "options": [
+    "F/4",
+    "F/2",
+    "2F",
+    "4F"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-2",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "The masses of two objects are both doubled and the distance between their centres is also doubled. The gravitational force between them:",
+   "options": [
+    "doubles",
+    "stays the same",
+    "quadruples",
+    "halves"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-3",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "What is the gravitational force exerted by Earth on a 70 kg bushwalker standing at Earth's surface? (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)",
+   "options": [
+    "70 N",
+    "6.87 N",
+    "687 N",
+    "2.74 × 10³ N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-4",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "written",
+   "prompt": "Calculate the gravitational force exerted by Mars (mass 6.42 × 10²³ kg, radius 3.39 × 10⁶ m) on a 2.0 kg rock sample sitting on its surface. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "model_answer": "F = GMm/R² = 6.67×10⁻¹¹ × 6.42×10²³ × 2.0 / (3.39×10⁶)² ≈ 7.5 N.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-5",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "Two 1000 kg cars are parked with their centres 5.0 m apart in a Melbourne car park. The gravitational force between them is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "options": [
+    "1.3 × 10⁻⁵ N",
+    "1.3 × 10⁻⁸ N",
+    "6.7 × 10⁻⁵ N",
+    "2.7 × 10⁻⁶ N"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-6",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "An apple falls from a tree in a Yarra Valley orchard. Compared with the force Earth exerts on the apple, the force the apple exerts on Earth is:",
+   "options": [
+    "equal in magnitude and opposite in direction",
+    "much smaller, because the apple's mass is smaller",
+    "much larger, because Earth's mass is larger",
+    "zero, because the apple is falling"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-7",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "The SI units of the universal gravitational constant G are:",
+   "options": [
+    "N kg⁻¹",
+    "N m² kg⁻²",
+    "N m kg⁻²",
+    "N m² kg²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-8",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "written",
+   "prompt": "When a ball is dropped, Earth and the ball exert equal and opposite gravitational forces on each other. Explain why we observe the ball accelerating but not Earth.",
+   "model_answer": "The forces are equal in size, but a = F/m. Earth's mass is about 10²⁴ times larger than the ball's, so Earth's acceleration is far too small to notice, while the ball accelerates at about 9.8 m s⁻².",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-9",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "The Moon (mass 7.35 × 10²² kg) orbits Earth at a mean centre-to-centre distance of 3.84 × 10⁸ m. The gravitational force between Earth and the Moon is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)",
+   "options": [
+    "7.62 × 10²⁸ N",
+    "5.17 × 10¹¹ N",
+    "1.98 × 10²⁰ N",
+    "3.52 × 10²² N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-10",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "If the distance between two spherical masses is tripled, the gravitational force between them becomes:",
+   "options": [
+    "1/3 of the original",
+    "3 times the original",
+    "1/6 of the original",
+    "1/9 of the original"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-11",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "One of two masses is halved and the separation of their centres is also halved. The gravitational force:",
+   "options": [
+    "doubles",
+    "halves",
+    "stays the same",
+    "quadruples"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-12",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "written",
+   "prompt": "Jupiter (mass 1.90 × 10²⁷ kg) and its moon Io (mass 8.93 × 10²² kg) are 4.22 × 10⁸ m apart, centre to centre. Calculate the gravitational force between them. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "model_answer": "F = GMm/r² = 6.67×10⁻¹¹ × 1.90×10²⁷ × 8.93×10²² / (4.22×10⁸)² ≈ 6.4 × 10²² N.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-13",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "The Sun (mass 1.99 × 10³⁰ kg) is 1.50 × 10¹¹ m from Earth. The gravitational force of the Sun on Earth is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)",
+   "options": [
+    "5.28 × 10³³ N",
+    "3.52 × 10²² N",
+    "1.98 × 10²⁰ N",
+    "5.90 × 10⁻³ N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-14",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "A spacecraft travels directly from Earth to the Moon (mass of Earth ≈ 81 × mass of the Moon). The point where the net gravitational force from Earth and the Moon is zero is located:",
+   "options": [
+    "exactly halfway between them",
+    "about 10% of the way from Earth to the Moon",
+    "about 90% of the way from Earth to the Moon",
+    "about 99% of the way from Earth to the Moon"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-15",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "Which statement about the gravitational force between two masses is correct?",
+   "options": [
+    "It can be attractive or repulsive depending on the masses",
+    "It acts perpendicular to the line joining their centres",
+    "It depends on the medium between the two masses",
+    "It is always attractive and acts along the line joining their centres"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-16",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "written",
+   "prompt": "Gravity is described as the weakest of the fundamental forces, yet it holds us firmly on the ground. Explain this apparent contradiction.",
+   "model_answer": "G is very small (6.67 × 10⁻¹¹), so the gravitational force between everyday objects is tiny. We feel a large force from Earth only because its mass is enormous (about 6 × 10²⁴ kg).",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-17",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "A 1500 kg satellite orbits at an altitude equal to one Earth radius above the surface. The gravitational force on it is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m)",
+   "options": [
+    "3.68 × 10³ N",
+    "1.47 × 10⁴ N",
+    "7.36 × 10³ N",
+    "1.64 × 10³ N"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-18",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "The gravitational force between two lead spheres in a Cavendish-type experiment is 8.0 × 10⁻⁹ N when their centres are 2.0 m apart. What is the force when their centres are 4.0 m apart?",
+   "options": [
+    "4.0 × 10⁻⁹ N",
+    "2.0 × 10⁻⁹ N",
+    "1.6 × 10⁻⁸ N",
+    "3.2 × 10⁻⁸ N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-19",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "In 1971 an Apollo astronaut dropped a hammer and a feather together on the Moon and they landed at the same time. The best explanation is that:",
+   "options": [
+    "the Moon exerts the same gravitational force on both objects",
+    "there is no gravity on the Moon",
+    "the gravitational acceleration a = GM/r² does not depend on the mass of the falling object",
+    "the feather and hammer have the same mass on the Moon"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-20",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "written",
+   "prompt": "A student claims that Earth pulls on the Moon with a larger force than the Moon pulls on Earth because Earth is more massive. Evaluate this claim.",
+   "model_answer": "The claim is incorrect. The forces are a Newton's third law pair, and F = GMm/r² uses both masses symmetrically, so the forces are equal in size and opposite in direction. Earth's larger mass means it accelerates less, not that it pulls harder.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-21",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "Using g = 9.8 N kg⁻¹ at Earth's surface, R = 6.37 × 10⁶ m and G = 6.67 × 10⁻¹¹ N m² kg⁻², the mass of Earth is calculated to be closest to:",
+   "options": [
+    "9.36 × 10¹⁷ kg",
+    "2.33 × 10¹⁶ kg",
+    "5.96 × 10³⁰ kg",
+    "5.96 × 10²⁴ kg"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-22",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "A student plots the gravitational force F between two fixed masses against 1/r², where r is their separation. The graph should be:",
+   "options": [
+    "a straight line through the origin",
+    "a straight line with negative gradient",
+    "a curve that rises then flattens",
+    "a horizontal line"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-23",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "Two 5.0 kg bowling balls sit with their centres 0.50 m apart. The gravitational force between them is: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "options": [
+    "3.3 × 10⁻⁹ N",
+    "6.7 × 10⁻⁹ N",
+    "1.7 × 10⁻⁹ N",
+    "6.7 × 10⁻¹⁰ N"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-24",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "written",
+   "prompt": "A spacecraft moves from an orbital radius of 7.0 × 10⁶ m out to 4.2 × 10⁷ m from Earth's centre. By what factor does the gravitational force on it decrease?",
+   "model_answer": "The radius increases by a factor of 4.2×10⁷/7.0×10⁶ = 6, so the force decreases by a factor of 6² = 36.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-25",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "written",
+   "prompt": "Two 50 kg masses attract each other with a gravitational force of 1.0 × 10⁻⁸ N. Calculate the distance between their centres. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "model_answer": "r = √(Gm₁m₂/F) = √(6.67×10⁻¹¹ × 2500 / 1.0×10⁻⁸) = √16.7 ≈ 4.1 m.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-1-c1",
+   "topic": "Gravitational fields",
+   "subtopic": "Newton's law of gravitation",
+   "type": "mcq",
+   "prompt": "The distance between two masses is tripled and one of the masses is doubled. The gravitational force between them becomes:",
+   "options": [
+    "2/9 of the original",
+    "2/3 of the original",
+    "6 times the original",
+    "4/9 of the original"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-1",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "Using g = GM/R², the gravitational field strength at Earth's surface is closest to: (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)",
+   "options": [
+    "6.25 × 10⁷ N kg⁻¹",
+    "1.54 × 10⁻⁶ N kg⁻¹",
+    "9.81 N kg⁻¹",
+    "4.91 N kg⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-2",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "The unit N kg⁻¹ for gravitational field strength is equivalent to:",
+   "options": [
+    "kg m s⁻¹",
+    "J kg",
+    "m s⁻¹",
+    "m s⁻²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-3",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "The International Space Station orbits about 400 km above Earth's surface. The gravitational field strength at its altitude is closest to: (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)",
+   "options": [
+    "8.7 N kg⁻¹",
+    "0 N kg⁻¹",
+    "9.8 N kg⁻¹",
+    "2.5 N kg⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-4",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "written",
+   "prompt": "Calculate the gravitational field strength at the 'surface' of Jupiter (mass 1.90 × 10²⁷ kg, radius 6.99 × 10⁷ m). (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "model_answer": "g = GM/R² = 6.67×10⁻¹¹ × 1.90×10²⁷ / (6.99×10⁷)² ≈ 25.9 N kg⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-5",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "At a height above Earth's surface equal to one Earth radius, the gravitational field strength is approximately:",
+   "options": [
+    "4.9 N kg⁻¹",
+    "2.45 N kg⁻¹",
+    "9.8 N kg⁻¹",
+    "1.09 N kg⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-6",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "The Moon has mass 7.35 × 10²² kg and radius 1.74 × 10⁶ m. The gravitational field strength at its surface is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "options": [
+    "2.82 × 10⁶ N kg⁻¹",
+    "9.8 N kg⁻¹",
+    "1.62 N kg⁻¹",
+    "0.27 N kg⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-7",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "Planet P has twice the mass and twice the radius of Earth. The gravitational field strength at its surface, compared with Earth's, is:",
+   "options": [
+    "the same",
+    "double",
+    "one quarter",
+    "half"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-8",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "written",
+   "prompt": "Distinguish between mass and weight, using an astronaut travelling from Earth to the Moon as an example.",
+   "model_answer": "Mass is the amount of matter in an object (kg) and stays the same everywhere. Weight is the gravitational force on it, W = mg (N), so it depends on g. A 90 kg astronaut has a mass of 90 kg on both Earth and the Moon, but weighs about 882 N on Earth and about 146 N on the Moon (g ≈ 1.62 N kg⁻¹).",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-9",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "A planet has the same average density as Earth but twice Earth's radius. Its surface gravitational field strength is:",
+   "options": [
+    "twice Earth's",
+    "the same as Earth's",
+    "four times Earth's",
+    "eight times Earth's"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-10",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "The direction of the gravitational field at any point near a planet is:",
+   "options": [
+    "away from the centre of the planet",
+    "towards the centre of mass of the planet",
+    "tangential to the planet's surface",
+    "in the direction the planet rotates"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-11",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "An 80 kg astronaut stands on Mars (mass 6.42 × 10²³ kg, radius 3.39 × 10⁶ m). Her weight on Mars is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "options": [
+    "784 N",
+    "80 N",
+    "298 N",
+    "3.73 N"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-12",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "written",
+   "prompt": "Planet X has 4 times the mass and 2 times the radius of Earth. Determine the gravitational field strength at its surface (g_{Earth} = 9.8 N kg⁻¹).",
+   "model_answer": "g ∝ M/R² = 4/2² = 1, so g_{X} = 9.8 N kg⁻¹, the same as Earth.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-13",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "In a gravitational field diagram, regions where the field lines are closer together indicate:",
+   "options": [
+    "a weaker gravitational field",
+    "a uniform gravitational field",
+    "zero gravitational field",
+    "a stronger gravitational field"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-14",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "Gravitational field strength at a point is best defined as:",
+   "options": [
+    "the gravitational force per unit mass on a small test mass placed at that point",
+    "the total gravitational force on any object at that point",
+    "the gravitational potential energy of a 1 kg mass at that point",
+    "the speed a falling object reaches at that point"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-15",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "At what altitude above Earth's surface is the gravitational field strength half its surface value? (R_{Earth} = 6.37 × 10⁶ m)",
+   "options": [
+    "6.37 × 10⁶ m",
+    "2.64 × 10⁶ m",
+    "3.19 × 10⁶ m",
+    "9.01 × 10⁶ m"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-16",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "written",
+   "prompt": "Show how the expression g = GM/r² follows from Newton's law of universal gravitation.",
+   "model_answer": "The force on a test mass m at distance r is F = GMm/r². Field strength is force per unit mass, g = F/m = (GMm/r²)/m = GM/r².",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-17",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "Two identical stars are some distance apart. The net gravitational field strength at the midpoint between them is:",
+   "options": [
+    "twice the field of one star at that point",
+    "the same as the field of one star at that point",
+    "zero",
+    "directed towards one of the stars"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-18",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "Over a region the size of a sports oval near Earth's surface, the gravitational field is modelled as uniform. This means the field lines are drawn:",
+   "options": [
+    "radiating outwards from the ground",
+    "converging to a point above the oval",
+    "curved, closer together at the edges",
+    "parallel, equally spaced and pointing downwards"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-19",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "Astronauts on the International Space Station float freely inside the cabin. This is because:",
+   "options": [
+    "they and the station are both in free fall, accelerating at the same rate towards Earth",
+    "the gravitational field at the station's altitude is zero",
+    "the station is beyond the reach of Earth's gravity",
+    "the station's mass cancels Earth's gravity"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-20",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "written",
+   "prompt": "A planet has a surface gravitational field strength of 3.7 N kg⁻¹ and a radius of 3.39 × 10⁶ m. Calculate its mass. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+   "model_answer": "M = gR²/G = 3.7 × (3.39×10⁶)² / 6.67×10⁻¹¹ ≈ 6.4 × 10²³ kg.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-21",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "A 10 kg box of equipment is taken from Earth to the Moon. On the Moon its mass is:",
+   "options": [
+    "1.6 kg",
+    "10 kg",
+    "16 kg",
+    "62 kg"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-22",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "Geostationary satellites orbit 4.22 × 10⁷ m from Earth's centre. The gravitational field strength at this radius is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)",
+   "options": [
+    "9.8 N kg⁻¹",
+    "9.44 × 10⁶ N kg⁻¹",
+    "0.224 N kg⁻¹",
+    "1.47 N kg⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-23",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "A space probe is at a distance of 3R from Earth's centre, where R is Earth's radius. The field strength there, as a fraction of the surface value, is:",
+   "options": [
+    "1/3",
+    "1/4",
+    "1/16",
+    "1/9"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-24",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "written",
+   "prompt": "The measured value of g at Earth's poles (about 9.83 N kg⁻¹) is slightly greater than at the equator (about 9.78 N kg⁻¹). Give one reason for this.",
+   "model_answer": "Earth is slightly flattened (an oblate spheroid), so the poles are closer to Earth's centre than the equator. Because g ∝ 1/r², g is larger at the poles. (Earth's rotation also reduces the effective g at the equator.)",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-25",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "written",
+   "prompt": "A spacecraft lies on the line between Earth and the Moon, 3.0 × 10⁸ m from Earth's centre and 8.4 × 10⁷ m from the Moon's centre. Calculate the net gravitational field strength there and state its direction. (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, M_{Moon} = 7.35 × 10²² kg)",
+   "model_answer": "g_{Earth} = GM_{E}/r² = 3.98×10¹⁴ / (3.0×10⁸)² ≈ 4.42×10⁻³ N kg⁻¹ towards Earth. g_{Moon} = GM_{M}/r² = 4.90×10¹² / (8.4×10⁷)² ≈ 6.95×10⁻⁴ N kg⁻¹ towards the Moon. Net ≈ 3.7×10⁻³ N kg⁻¹ towards Earth.",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-2-c1",
+   "topic": "Gravitational fields",
+   "subtopic": "Gravitational field strength",
+   "type": "mcq",
+   "prompt": "A planet has twice the mass of Earth and twice its radius. The gravitational field strength at its surface is about:",
+   "options": [
+    "9.8 N/kg",
+    "19.6 N/kg",
+    "2.45 N/kg",
+    "4.9 N/kg"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-1",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "The ISS orbits at a radius of 6.77 × 10⁶ m from Earth's centre. Its orbital speed is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)",
+   "options": [
+    "7.67 × 10³ m s⁻¹",
+    "5.88 × 10⁷ m s⁻¹",
+    "1.08 × 10⁴ m s⁻¹",
+    "2.42 × 10³ m s⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-2",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "The ISS (orbital radius 6.77 × 10⁶ m, speed 7.67 × 10³ m s⁻¹) has an orbital period closest to:",
+   "options": [
+    "15 minutes",
+    "92 minutes",
+    "24 hours",
+    "46 minutes"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-3",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "A geostationary satellite has a period of 24 hours. Its orbital radius from Earth's centre is closest to: (G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg)",
+   "options": [
+    "3.58 × 10⁷ m",
+    "6.37 × 10⁶ m",
+    "4.22 × 10⁷ m",
+    "1.78 × 10¹⁵ m"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-4",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "written",
+   "prompt": "Starting from Newton's law of gravitation and the centripetal force, derive Kepler's third law, T² = 4π²r³/(GM), for a satellite in circular orbit.",
+   "model_answer": "GMm/r² = mv²/r and v = 2πr/T. Substituting: GM/r² = 4π²r/T², which rearranges to T² = 4π²r³/(GM).",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-5",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "A satellite is moved to a circular orbit with four times the original radius. According to Kepler's third law, its period becomes:",
+   "options": [
+    "4 times as long",
+    "16 times as long",
+    "2 times as long",
+    "8 times as long"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-6",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "Two satellites, one of 500 kg and one of 2000 kg, are in circular orbits of the same radius around Earth. Compared with the lighter satellite, the heavier one has:",
+   "options": [
+    "the same speed and period",
+    "half the speed",
+    "twice the period",
+    "a quarter of the speed"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-7",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "mcq",
+   "prompt": "For a satellite in uniform circular orbit around Earth, the net force on the satellite is:",
+   "options": [
+    "zero, because its speed is constant",
+    "the gravitational force, directed towards Earth's centre",
+    "directed along its velocity",
+    "directed outwards, balancing gravity"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-1-3-8",
+   "topic": "Gravitational fields",
+   "subtopic": "Satellites, orbits and Kepler's law",
+   "type": "written",
+   "prompt": "A weather satellite is in a circular orbit with a period of 100 minutes. Calculate its altitude above Earth's surface. (Use G = 6.67 × 10⁻¹¹ N m² kg⁻², M_{Earth} = 5.97 × 10²⁴ kg, R_{Earth} = 6.37 × 10⁶ m.)",
+   "model_answer": "T = 6000 s. r = ∛(GMT²/4π²) = ∛(3.98×10¹⁴ × 6000² / 4π²) ≈ 7.13×10⁶ m. Altitude = 7.13×10⁶ − 6.37×10⁶ ≈ 7.6×10⁵ m (about 760 km).",
+   "marks": 1
+  }
+ ]
+}

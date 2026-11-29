@@ -1,0 +1,456 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-gen-11",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q1"
+   ],
+   "basis": "Recall of molecular definitions; pack has no genotype/phenotype item, DNA-role MCQ is the nearest same-area match."
+  },
+  {
+   "id": "bio12a2-gen-12",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step dominant/recessive genotype identification, 1 mark; no pack statistic for Mendelian crosses."
+  },
+  {
+   "id": "bio12a2-gen-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Recall that mutation is the source of new alleles; same evolution/genetic-diversity area, selective-breeding MCQ at 90%."
+  },
+  {
+   "id": "bio12a2-gen-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Requires separating individual genotype limits from population allele count; same area, no close match."
+  },
+  {
+   "id": "bio12a2-gen-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b"
+   ],
+   "basis": "Silent-mutation idea (codon degeneracy) is a common trap; analogous sequence-versus-protein reasoning scored 15%."
+  },
+  {
+   "id": "bio12a2-gen-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of human karyotype count; no pack statistic."
+  },
+  {
+   "id": "bio12a2-gen-17",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard genotype-environment idea with clearly distinct distractors; no pack statistic."
+  },
+  {
+   "id": "bio12a2-gen-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5bi"
+   ],
+   "basis": "Scientific-notation ratio calculation with near-miss distractors (x10 errors); analogous data-reading item at 50%."
+  },
+  {
+   "id": "bio12a2-gen-19",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Ordering nucleotide, gene, chromosome and genome is basic recall; nucleotide-subunit MCQ at 71%."
+  },
+  {
+   "id": "bio12a2-gen-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Basic eukaryotic chromosome structure; nucleic-acid structure MCQ at 71% is the nearest match."
+  },
+  {
+   "id": "bio12a2-gen-21",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6ci"
+   ],
+   "basis": "One-word recall of the genetic molecule; a naming item at 70% is the nearest written match."
+  },
+  {
+   "id": "bio12a2-gen-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part definition of SNP with a population-frequency element; no pack statistic."
+  },
+  {
+   "id": "bio12a2-gen-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5bi"
+   ],
+   "basis": "Doubling and scientific-notation step, 2 marks; short calculation with data, analogous item at 50%."
+  },
+  {
+   "id": "bio12a2-gen-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q10c"
+   ],
+   "basis": "Outline of a genomic application, 2 marks; PCR-role written item scored 70%."
+  },
+  {
+   "id": "bio12a2-gen-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bi"
+   ],
+   "basis": "Common misconception that dominance changes frequency; analogous allele-frequency explanation scored 40%."
+  },
+  {
+   "id": "bio12a2-gen-26",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bi"
+   ],
+   "basis": "Three-mark allele-frequency calculation with working; analogous allele-frequency item at 40%."
+  },
+  {
+   "id": "bio12a2-gen-27",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-line definition, 1 mark; no pack statistic."
+  },
+  {
+   "id": "bio12a2-gen-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Explain same genome with different gene expression, 2 marks; gene-expression MCQ on the same idea at 75%."
+  },
+  {
+   "id": "bio12a2-gen-29",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-line definition, 1 mark; no pack statistic."
+  },
+  {
+   "id": "vce-bio12-gg-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Allele definition MCQ; distractors are clearly wrong but one tests locus versus identity."
+  },
+  {
+   "id": "bio12a2-chr-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Somatic chromosome count MCQ; distractor for post-replication count is a common error."
+  },
+  {
+   "id": "bio12a2-chr-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Karyotype arrangement criteria recall; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q20"
+   ],
+   "basis": "Interpreting a karyotype to name a trisomy and sex; chromosome-change MCQ at 77% is same-area."
+  },
+  {
+   "id": "bio12a2-chr-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Homologous pair definition with four plausible distractors; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-5",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negatively phrased NOT question requires knowing which change a karyotype cannot detect; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-6",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of metaphase preference for karyotypes; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-part chromosome-number reasoning with gamete logic; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Three-mark nondisjunction explanation requiring justification; analogous justified explanation scored 33%."
+  },
+  {
+   "id": "bio12a2-chr-9",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Anaphase chromatid recall; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Centromere definition MCQ; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-11",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chromosome definition MCQ with clearly wrong distractors; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-12",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Deletion recognition from a one-line description; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-13",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inversion versus deletion or duplication; distractors are plausible; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Diploid-to-pairs conversion; distractor 8 is a common error; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-15",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "SRY location recall; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Crossing-over outcome recall; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-17",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Karyotype definition MCQ; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-18",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cell-type choice for karyotyping needs specific knowledge of culture; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trisomy naming from a short description; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-20",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Haploid cell recognition; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-21",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Karyotype notation for a 47,XXX female, 1 mark; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-22",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark compare of karyotype and pedigree definitions; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-23",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining X-Y non-homology needs gene and length reasoning; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q6a"
+   ],
+   "basis": "Four-mark explanation of two mechanisms with reasoning; analogous mechanism explanation scored 48%."
+  },
+  {
+   "id": "bio12a2-chr-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark ploidy calculation and explanation; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-26",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark comparison of two karyotypes with chromosome counts; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-27",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation of trisomy versus monosomy viability; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-28",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Staining technique recall, 1 mark; less commonly known; no pack statistic."
+  },
+  {
+   "id": "bio12a2-chr-29",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Karyotype notation interpretation with translocation, 3 marks; no pack statistic."
+  },
+  {
+   "id": "vce-bio12-ck-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Non-disjunction as cause of trisomy, MCQ; distractors include plausible crossing-over option; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Timing and location of crossing over recall; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Independent assortment cause, with crossing-over distractor; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-3",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting combinations for 2n=8 requires 2^n reasoning; distractor 64 is a common error; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "End products of meiosis recall; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-5",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamete outcome of MI nondisjunction; the half-normal distractor is common; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three differences between mitosis and meiosis, 3 marks; standard content; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation of crossing over; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three processes explaining sibling differences, 3 marks; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Vocabulary recall of bivalent or tetrad; distractors use related terms; no pack statistic."
+  },
+  {
+   "id": "bio12a2-mei-10",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Halving chromosome count for a gamete; distractor 64 is easy to avoid; no pack statistic."
+  }
+ ]
+}

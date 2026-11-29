@@ -1,0 +1,515 @@
+{
+ "items": [
+  {
+   "id": "chem-3-1-1",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Recall of collision theory's two conditions; no close statistic."
+  },
+  {
+   "id": "chem-3-1-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8c"
+   ],
+   "basis": "Concentration raises collision frequency; activation-energy distractor is common."
+  },
+  {
+   "id": "chem-3-1-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area effect is standard recall; no matching statistic."
+  },
+  {
+   "id": "chem-3-1-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Short written collision explanation; students often cite collisions without the rate link."
+  },
+  {
+   "id": "chem-3-1-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Volume halving to collision frequency; no matching statistic."
+  },
+  {
+   "id": "chem-3-1-6",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Temperature and proportion of energetic collisions; distractors are plausible."
+  },
+  {
+   "id": "chem-3-1-7",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Identifying the factor that does not change rate; variable-identification item."
+  },
+  {
+   "id": "chem-3-1-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Written explanation beyond collision frequency; evidence shows the energy link is often missed."
+  },
+  {
+   "id": "chem-3-1-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9c"
+   ],
+   "basis": "Mass-loss method for CO2; direction of mass change is the key point."
+  },
+  {
+   "id": "chem-3-1-10",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Definition recall of activation energy; energy-term items score high."
+  },
+  {
+   "id": "chem-3-1-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11"
+   ],
+   "basis": "Two-step reverse Ea reasoning; the sign of ΔH is a trap."
+  },
+  {
+   "id": "chem-3-1-12",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11"
+   ],
+   "basis": "Written reverse Ea calculation, one step beyond recall."
+  },
+  {
+   "id": "chem-3-1-13",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11"
+   ],
+   "basis": "Endothermic reverse Ea needs subtraction; the 130 distractor is strong."
+  },
+  {
+   "id": "chem-3-1-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8c"
+   ],
+   "basis": "Falling rate as reactants are used up; concentration-over-time idea."
+  },
+  {
+   "id": "chem-3-1-15",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trap: argon changes total pressure but not reactant concentrations; no matching statistic."
+  },
+  {
+   "id": "chem-3-1-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Mass to moles then rate; amount-from-mass is a similar skill."
+  },
+  {
+   "id": "chem-3-1-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2a",
+    "chem-2018-wr-Q2c"
+   ],
+   "basis": "Mass to moles to gas volume at molar volume; several steps."
+  },
+  {
+   "id": "chem-3-1-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q11"
+   ],
+   "basis": "Average rate over cumulative gas volume; adding volumes is a common slip."
+  },
+  {
+   "id": "chem-3-1-19",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Lower temperature reduces energetic collisions; applied context."
+  },
+  {
+   "id": "chem-3-1-20",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q2d"
+   ],
+   "basis": "Describing two rate methods; close to method-design evidence that scored 33%."
+  },
+  {
+   "id": "chem-3-1-21",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area explanation of dust explosion; no matching statistic."
+  },
+  {
+   "id": "chem-3-1-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Temperature raises both frequency and proportion; common distractors."
+  },
+  {
+   "id": "chem-3-1-23",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Orientation factor recall; no matching statistic."
+  },
+  {
+   "id": "chem-3-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8c",
+    "chem-2021-mc-Q25"
+   ],
+   "basis": "Graph shape from declining concentration; two-part explanation."
+  },
+  {
+   "id": "chem-3-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Correcting a common misconception about heat and activation energy."
+  },
+  {
+   "id": "chem34a1-ctr-1",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "Standard collision theory conditions recall."
+  },
+  {
+   "id": "chem34a1-ctr-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q9b"
+   ],
+   "basis": "Identifying the factor that does not change initial rate; volume distractor is tempting."
+  },
+  {
+   "id": "chem34a1-ctr-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Temperature doubling rate; same concept as chem-3-1-6."
+  },
+  {
+   "id": "chem34a1-ctr-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q9",
+    "chem-2021-mc-Q25"
+   ],
+   "basis": "Reading the gradient of a mass-loss graph; graph items scored low in evidence."
+  },
+  {
+   "id": "chem34a1-ctr-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q8c"
+   ],
+   "basis": "Higher gas particle concentration raises collision frequency."
+  },
+  {
+   "id": "chem34a1-ctr-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Two-mark surface-area explanation linked to collision frequency."
+  },
+  {
+   "id": "chem34a1-ctr-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2021-wr-Q8c"
+   ],
+   "basis": "Three-mark graph comparison: gradient, levelling time and equal final volume."
+  },
+  {
+   "id": "chem34a1-ctr-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Two-mark spoilage explanation linking temperature, collisions and activation energy."
+  },
+  {
+   "id": "chem-3-1-c1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a",
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Temperature effect on proportion of energetic collisions versus frequency."
+  },
+  {
+   "id": "chem-3-2-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total area equals particle count; standard recall."
+  },
+  {
+   "id": "chem-3-2-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distribution shape at higher temperature; several plausible distractors."
+  },
+  {
+   "id": "chem-3-2-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area beyond Ea as particles with enough energy; graph reading."
+  },
+  {
+   "id": "chem-3-2-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2a"
+   ],
+   "basis": "Written description of distribution change plus rate effect."
+  },
+  {
+   "id": "chem-3-2-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Catalyst lowers Ea and enlarges the area beyond it; similar catalyst diagram scored 38%."
+  },
+  {
+   "id": "chem-3-2-6",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Alternative pathway with lower Ea; catalyst role recall."
+  },
+  {
+   "id": "chem-3-2-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Catalysts do not change ΔH; related to factors that do not change equilibrium quantities."
+  },
+  {
+   "id": "chem-3-2-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q2b"
+   ],
+   "basis": "Written catalyst explanation referencing the distribution."
+  },
+  {
+   "id": "chem-3-2-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Catalyst at equilibrium: equal rate change; shift distractors are common."
+  },
+  {
+   "id": "chem-3-2-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heterogeneous catalyst classification; no matching statistic."
+  },
+  {
+   "id": "chem-3-2-11",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6e"
+   ],
+   "basis": "Enzyme denaturation above a temperature; same idea as a protein-structure written item."
+  },
+  {
+   "id": "chem-3-2-12",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Written definition with examples; no matching statistic."
+  },
+  {
+   "id": "chem-3-2-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total area unchanged with temperature; recall."
+  },
+  {
+   "id": "chem-3-2-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing curves at two temperatures; several plausible distractors."
+  },
+  {
+   "id": "chem-3-2-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Catalyst also lowers the reverse Ea; related catalyst diagram item."
+  },
+  {
+   "id": "chem-3-2-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q28"
+   ],
+   "basis": "Explaining no change in yield with a catalyst; K-related recall."
+  },
+  {
+   "id": "chem-3-2-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Homogeneous catalyst example; no matching statistic."
+  },
+  {
+   "id": "chem-3-2-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adsorption mechanism for a heterogeneous catalyst; no matching statistic."
+  },
+  {
+   "id": "chem-3-2-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area of a finely divided catalyst; no matching statistic."
+  },
+  {
+   "id": "chem-3-2-20",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining catalyst poisoning; no matching statistic."
+  },
+  {
+   "id": "chem-3-2-21",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q24"
+   ],
+   "basis": "Energy profile for a catalysed reaction; same skill as a catalyst diagram item at 38%."
+  },
+  {
+   "id": "chem-3-2-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11"
+   ],
+   "basis": "Catalysed reverse Ea adds |ΔH| to the new forward value."
+  },
+  {
+   "id": "chem-3-2-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q19"
+   ],
+   "basis": "Small temperature rise with large rate change; high-energy tail idea."
+  },
+  {
+   "id": "chem-3-2-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q11"
+   ],
+   "basis": "Written reverse Ea calculation for a catalysed reaction; two steps."
+  },
+  {
+   "id": "chem-3-2-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining the distribution's origin and tail; no matching statistic."
+  },
+  {
+   "id": "chem34a1-mbc-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Area beyond Ea as particles with energy at least Ea; standard recall."
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-7-4-22",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Pr(A) = 0.5, Pr(B) = 0.6 and Pr(A | B) = 0.4. Find Pr(A ∩ B) and Pr(B | A).",
+   "model_answer": "Pr(A ∩ B) = 0.24; Pr(B | A) = 0.48",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-23",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "In a Year 12 cohort, 60% study Mathematical Methods, 40% study Chemistry and 25% study both. Find the probability a Methods student also studies Chemistry, and determine whether the two subjects are chosen independently.",
+   "model_answer": "Pr(Chem | Methods) = 0.25/0.6 = 5/12 ≈ 0.417. Not independent, since 0.6 × 0.4 = 0.24 ≠ 0.25.",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-24",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "A and B are independent with Pr(A) = 0.3 and Pr(B) = 0.8. Find Pr(A ∪ B).",
+   "model_answer": "0.86",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-25",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "A box of 12 batteries contains 3 faulty ones. Two are drawn without replacement. Find the probability that exactly one is faulty.",
+   "model_answer": "9/22 ≈ 0.409",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-c1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "\\(\\Pr(A) = 0.4\\), \\(\\Pr(B) = 0.5\\) and \\(\\Pr(A \\cup B) = 0.7\\). Are \\(A\\) and \\(B\\) independent? Justify your answer.",
+   "model_answer": "Yes: \\(\\Pr(A \\cap B) = 0.2 = \\Pr(A)\\Pr(B)\\).",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-1",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "The continuous random variable X has probability density function f(x) = kx² for 0 ≤ x ≤ 3, and 0 elsewhere. The value of k is",
+   "options": [
+    "1/9",
+    "1/3",
+    "1/27",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-2",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. P(X < 0.5) is",
+   "options": [
+    "0.5",
+    "0.25",
+    "0.75",
+    "0.125"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-3",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. E(X) is",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "3/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-4",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. Var(X) is",
+   "options": [
+    "1/2",
+    "1/9",
+    "1/6",
+    "1/18"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-5",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "Each function below is defined on 0 ≤ x ≤ 2 and is 0 elsewhere. Which one is NOT a probability density function?",
+   "options": [
+    "f(x) = x − 1/2",
+    "f(x) = x/2",
+    "f(x) = 1/2",
+    "f(x) = 3x²/8"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-6",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X is a continuous random variable with probability density function f. For any real number a, P(X = a) is equal to",
+   "options": [
+    "f(a)",
+    "0",
+    "∫₋∞^a f(x) dx",
+    "1/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-7",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = (1/2)sin(x) for 0 ≤ x ≤ π, and 0 elsewhere. P(X < π/3) is",
+   "options": [
+    "1/2",
+    "3/4",
+    "1/4",
+    "√3/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-8",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. The median of X is",
+   "options": [
+    "1/2",
+    "2/3",
+    "1/4",
+    "1/√2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-9",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "The time, X hours, a customer waits on a phone help line has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. P(X > 2) is",
+   "options": [
+    "e^(−1)",
+    "1 − e^(−1)",
+    "e^(−2)",
+    "0.5e^(−1)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-10",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. E(X) is",
+   "options": [
+    "0.5",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-11",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "A continuous random variable X has E(X) = 5 and Var(X) = 4. Var(3X − 2) is",
+   "options": [
+    "12",
+    "34",
+    "36",
+    "10"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-12",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 1/6 for 2 ≤ x ≤ 8, and 0 elsewhere. P(3 < X < 5) is",
+   "options": [
+    "1/2",
+    "1/6",
+    "2/3",
+    "1/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-13",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 1/6 for 2 ≤ x ≤ 8, and 0 elsewhere. Var(X) is",
+   "options": [
+    "3",
+    "6",
+    "12",
+    "√3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-14",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "The probability density function of X is f(x) = k(4 − x) for 0 ≤ x ≤ 4, and 0 elsewhere. The value of k is",
+   "options": [
+    "1/4",
+    "1/8",
+    "1/16",
+    "1/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-15",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 2x for 0 ≤ x ≤ 1, and 0 elsewhere. P(X > 0.5 | X > 0.25) is",
+   "options": [
+    "0.75",
+    "0.9375",
+    "0.8",
+    "0.6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-16",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. The value of a such that P(X ≤ a) = 0.125 is",
+   "options": [
+    "0.354",
+    "0.25",
+    "0.042",
+    "0.5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-17",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. E(X) is",
+   "options": [
+    "3/4",
+    "1/2",
+    "3/5",
+    "1/4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-18",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. Var(X) is",
+   "options": [
+    "3/5",
+    "3/80",
+    "9/16",
+    "3/16"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-19",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "written",
+   "prompt": "The probability density function of X is f(x) = k/x for 1 ≤ x ≤ e², and 0 elsewhere. Find the value of k.",
+   "model_answer": "∫₁^(e²) k/x dx = k[log_{e}(x)]₁^(e²) = 2k = 1, so k = 1/2.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-20",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "written",
+   "prompt": "X has probability density function f(x) = (x + 1)/4 for 0 ≤ x ≤ 2, and 0 elsewhere. Find P(X > 1).",
+   "model_answer": "P(X > 1) = (1/4)[x²/2 + x]₁² = (1/4)(4 − 1.5) = 5/8 = 0.625.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-21",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "written",
+   "prompt": "X has probability density function f(x) = (1/2)sin(x) for 0 ≤ x ≤ π, and 0 elsewhere. Find E(X).",
+   "model_answer": "E(X) = (1/2)∫₀^π x sin(x) dx = (1/2)[−x cos(x) + sin(x)]₀^π = (1/2)(π) = π/2.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-22",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "written",
+   "prompt": "The lifetime, X years, of a phone battery has probability density function f(x) = 0.5e^(−0.5x) for x ≥ 0, and 0 elsewhere. Find the exact median lifetime.",
+   "model_answer": "Solve 1 − e^(−m/2) = 1/2, so e^(−m/2) = 1/2 and m = 2 log_{e}(2) ≈ 1.39 years.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-23",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "written",
+   "prompt": "State the two conditions a function f must satisfy to be a probability density function of a continuous random variable.",
+   "model_answer": "f(x) ≥ 0 for all x, and ∫₋∞^∞ f(x) dx = 1, so the total area under the graph is 1.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-24",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "written",
+   "prompt": "A continuous random variable X has E(X) = 3 and Var(X) = 2. Find E(X²).",
+   "model_answer": "Var(X) = E(X²) − [E(X)]², so E(X²) = 2 + 9 = 11.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-25",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "written",
+   "prompt": "X has probability density function f(x) = 3x² for 0 ≤ x ≤ 1, and 0 elsewhere. Find P(0.2 < X < 0.6).",
+   "model_answer": "P = [x³] from 0.2 to 0.6 = 0.216 − 0.008 = 0.208.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-1-c1",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Probability density functions",
+   "type": "mcq",
+   "prompt": "A continuous random variable has density \\(f(x) = 3x^2\\) for \\(0 \\le x \\le 1\\). Its median is:",
+   "options": [
+    "\\(\\dfrac{1}{2}\\)",
+    "\\(\\dfrac{1}{\\sqrt[3]{2}}\\)",
+    "\\(\\dfrac{3}{4}\\)",
+    "\\(\\dfrac{1}{\\sqrt{2}}\\)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-1",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "The mass of apples from a Goulburn Valley orchard is normally distributed with mean 70 g and variance 25 g². The probability that a randomly chosen apple has mass greater than 80 g is closest to",
+   "options": [
+    "0.0455",
+    "0.9772",
+    "0.0228",
+    "0.1587"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-2",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "Heights of Year 12 students at a Melbourne school are normally distributed with mean 172 cm and standard deviation 8 cm. Approximately 95% of students have heights between",
+   "options": [
+    "164 cm and 180 cm",
+    "148 cm and 196 cm",
+    "168 cm and 176 cm",
+    "156 cm and 188 cm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-3",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "Scores on a SAC are normally distributed with mean 65 and standard deviation 10. The standardised score (z-score) of a student who scored 78 is",
+   "options": [
+    "1.3",
+    "0.13",
+    "13",
+    "−1.3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-4",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "Jess scored 72 on a Methods test (mean 60, standard deviation 8) and 80 on an English test (mean 70, standard deviation 5). Relative to her classmates, which statement is correct?",
+   "options": [
+    "She did better in Methods (z = 1.5 compared with z = 2)",
+    "She did better in English (z = 2 compared with z = 1.5)",
+    "She did equally well in both tests",
+    "She did better in English because her raw score was higher"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-5",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "If Z is a standard normal random variable, P(Z < −1.5) is closest to",
+   "options": [
+    "0.9332",
+    "0.1336",
+    "0.0668",
+    "0.0228"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-6",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "X is normally distributed with mean 50. If P(X < a) = 0.3, then P(X > 100 − a) is",
+   "options": [
+    "0.7",
+    "0.4",
+    "0.6",
+    "0.3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-7",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "X is normally distributed with mean 50 and P(X > 60) = 0.1. The standard deviation of X is closest to",
+   "options": [
+    "7.80",
+    "6.08",
+    "12.82",
+    "11.11"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-8",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "If Z is a standard normal random variable, P(−0.5 < Z < 1.5) is closest to",
+   "options": [
+    "0.6915",
+    "0.6247",
+    "0.3753",
+    "0.5328"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-9",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "A Victorian dairy fills milk cartons with volumes normally distributed with mean 1000 mL and standard deviation 4 mL. The proportion of cartons containing between 996 mL and 1008 mL is closest to",
+   "options": [
+    "0.6827",
+    "0.9545",
+    "0.8186",
+    "0.8413"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-10",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "Bags of coffee beans have masses normally distributed with mean 250 g and standard deviation 10 g. The mass exceeded by only 5% of bags is closest to",
+   "options": [
+    "233.6 g",
+    "269.6 g",
+    "255.0 g",
+    "266.4 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-11",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "If X ~ N(μ, σ²) and Z = (X − μ)/σ, then the mean and standard deviation of Z are",
+   "options": [
+    "0 and 1",
+    "μ and σ",
+    "0 and σ",
+    "μ and 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-12",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "X is normally distributed with standard deviation 3 and P(X < 20) = 0.8. The mean of X is closest to",
+   "options": [
+    "22.52",
+    "17.48",
+    "19.16",
+    "17.60"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-13",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "X is normally distributed with P(X < 40) = 0.2 and P(X > 60) = 0.1. The standard deviation of X is closest to",
+   "options": [
+    "45.45",
+    "8.04",
+    "9.42",
+    "10.00"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-14",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "X is normally distributed with mean 20 and standard deviation 4. If Y = 3X + 5, then Y is normally distributed with",
+   "options": [
+    "mean 65 and standard deviation 17",
+    "mean 60 and standard deviation 12",
+    "mean 65 and standard deviation 48",
+    "mean 65 and standard deviation 12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-15",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "For any normal distribution, the proportion of values within 1.5 standard deviations of the mean is closest to",
+   "options": [
+    "0.8664",
+    "0.9332",
+    "0.6827",
+    "0.4332"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-16",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "If Z is a standard normal random variable, the value of c such that P(−c < Z < c) = 0.95 is closest to",
+   "options": [
+    "1.645",
+    "1.96",
+    "2.576",
+    "2.00"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-17",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "IQ scores are normally distributed with mean 100 and standard deviation 15. Given that a person's IQ is above 115, the probability that it is above 130 is closest to",
+   "options": [
+    "0.0228",
+    "0.1587",
+    "0.1434",
+    "0.8566"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-18",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "mcq",
+   "prompt": "The life of a brand of torch battery is normally distributed with mean 500 hours and standard deviation 40 hours. The probability that a battery lasts less than 450 hours is closest to",
+   "options": [
+    "0.8944",
+    "0.3944",
+    "0.2113",
+    "0.1056"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-19",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "written",
+   "prompt": "X is normally distributed with mean 80 and standard deviation 6. Find P(74 < X < 92), correct to four decimal places.",
+   "model_answer": "z-values are −1 and 2, so P = P(−1 < Z < 2) ≈ 0.9772 − 0.1587 = 0.8186.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-20",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "written",
+   "prompt": "Explain why, for a normally distributed random variable X, P(X ≤ a) = P(X < a).",
+   "model_answer": "X is continuous, so P(X = a) = 0. Including or excluding the endpoint therefore does not change the probability.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-21",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "written",
+   "prompt": "X ~ N(30, 5²). Find k such that P(X > k) = 0.15, correct to two decimal places.",
+   "model_answer": "P(Z > 1.0364) = 0.15, so k = 30 + 1.0364 × 5 ≈ 35.18.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-22",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "written",
+   "prompt": "X ~ N(50, 4²). Use the 68–95–99.7% rule to estimate the percentage of values between 42 and 54.",
+   "model_answer": "42 is 2σ below the mean and 54 is 1σ above. The estimate is 47.5% + 34% = 81.5%.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-23",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "written",
+   "prompt": "The lengths of snapper caught in Port Phillip Bay are normally distributed with mean 32 cm and standard deviation 5 cm. The legal minimum length is 28 cm. Find the probability that a randomly caught snapper is of legal length, correct to four decimal places.",
+   "model_answer": "z = (28 − 32)/5 = −0.8, so P(X ≥ 28) = P(Z ≥ −0.8) ≈ 0.7881.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-24",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "written",
+   "prompt": "Using the snapper distribution N(32, 5²) with a legal minimum length of 28 cm, find the probability that three independently caught snapper are all of legal length, correct to three decimal places.",
+   "model_answer": "Each is legal with probability ≈ 0.7881, so P(all three) ≈ 0.7881³ ≈ 0.490.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-25",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "written",
+   "prompt": "X is normally distributed with standard deviation 2 and P(X < 15) = 0.05. Find the mean of X, correct to two decimal places.",
+   "model_answer": "z for 0.05 is −1.6449, so 15 = μ − 1.6449 × 2, which gives μ ≈ 18.29.",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-2-c1",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Normal distribution and standardisation",
+   "type": "written",
+   "prompt": "\\(X\\) is normally distributed with \\(\\Pr(X > 60) = 0.1\\) and \\(\\Pr(X < 40) = 0.2\\). Find \\(\\mu\\) and \\(\\sigma\\), correct to two decimal places.",
+   "model_answer": "\\(\\mu \\approx 47.93\\), \\(\\sigma \\approx 9.42\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-1",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "In a large population, the proportion of people with a certain trait is p = 0.4. For random samples of size 100, E(P̂) is",
+   "options": [
+    "0.4",
+    "40",
+    "0.24",
+    "0.6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-2",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "In a large population p = 0.4. For random samples of size 100, the standard deviation of P̂ is closest to",
+   "options": [
+    "0.24",
+    "0.049",
+    "0.0024",
+    "0.49"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-8-3-3",
+   "topic": "Continuous random variables & inference",
+   "subtopic": "Distribution of sample proportions",
+   "type": "mcq",
+   "prompt": "If the sample size used to estimate a population proportion is multiplied by 4, the standard deviation of the sample proportion is",
+   "options": [
+    "quartered",
+    "doubled",
+    "halved",
+    "unchanged"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

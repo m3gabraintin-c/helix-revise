@@ -1,0 +1,1268 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-004.json",
+ "items": [
+  {
+   "id": "physics12a1-wave-32",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b",
+    "physics-2020-mc-Q14",
+    "physics-2023-mc-Q16"
+   ],
+   "basis": "Wavelength is one rearrangement of c = f*lambda, but the diffraction explanation needs a clear wavelength-to-obstacle comparison that students often leave vague.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-wave-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Refractive-index effect on fringe spacing needs a two-link chain (speed, then wavelength), which students often skip.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-wave-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b",
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "Rearranging the fringe formula is short, but the unit conversion and using fringe spacing rather than total distance cause errors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-physics12-wm-c1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2022-mc-Q12",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "One-step c = f*lambda with powers of ten; the 0.33 m and 30 m distractors catch inverted or misplaced powers.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Recall of spectrum ordering; gamma rays versus X-rays is the only real discrimination.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-2",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Recall that all EM waves share the speed c in a vacuum while frequency, wavelength and energy vary.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-3",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2022-mc-Q12",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Same single calculation as the wm item; 30 m and 0.33 m are inversion distractors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Matching radiation types to uses, close to a verified 2021 matching item.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-5",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Recognising 450 nm as visible from a wavelength range; recall-level.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Seven regions listed in order plus the inverse frequency-wavelength relation; multi-part recall.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17b",
+    "physics-2022-e1-Q12c",
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Two calculations with powers of ten and a distance-speed-time step; standard but error-prone.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17c",
+    "physics-2021-mc-Q14",
+    "physics-2023-mc-Q18"
+   ],
+   "basis": "Explaining why photon energy rises with frequency and giving a protection example; reasoning answers are often vague.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-9",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Identify the longest-wavelength region from recall of the spectrum order.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     92,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Tie-break for judge B. Same skill and format as 2023 Q19 (MCQ, frequency from wavelength, 70%). Judge A's 2022-e1-Q17a is a 4-mark multi-step written item (42.5%), a weaker match. One c/f step after a nm-to-m conversion, with 10^6 and 10^-15 distractors catching prefix errors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-em-11",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Conceptual: microwaves are absorbed by water molecules; the other options are common misconceptions.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-12",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Thermal imaging detects infrared emitted by warm bodies, a standard application.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-13",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2022-mc-Q12",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Wavelength from 2.45 GHz; the 8.17 m and 1.22 m distractors come from inverting or misplacing the frequency term.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Inverse proportion of wavelength to frequency in one conceptual step.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Identify ultrasound as a non-electromagnetic wave, a sound-versus-light discrimination.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-16",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Recall that EM waves are transverse oscillations of E and B fields; the longitudinal distractors are close.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Wavelength from 6.00 x 10^14 Hz, a single calculation with a nanometre-scale answer.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-18",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Travel time from distance and c; the 8.33 s and 1.2 x 10^-7 s distractors catch inversion and unit errors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-19",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Recall of gamma-ray medical uses.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-20",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Fluorescence (absorb UV, re-emit visible) is a recall-level conceptual item.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14",
+    "physics-2020-e1-Q5b"
+   ],
+   "basis": "Between the judges. Band recall for infrared comes from 2021 Q14 (EM types and uses MCQ, 70%). The micrometre-to-metre conversion trap is analogous to the mT-to-T conversion error in 2020 Q5b (60%). Judge B's 2023 Q19 tests frequency, not band recall, so it is weaker support.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-em-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Recall that mobile networks use microwaves.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     86,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14",
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Ordering the spectrum by wavelength; the reversed order is the main distractor.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-24",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Tie-break above judge A (55). The item needs band recognition with no calculation, so 2021 Q14 (band-to-use MCQ, 70%) is the closest evidence. Judge B's 2023 Q19 tests a calculation, not band identification. The radio/microwave boundary at 10 GHz is the main trap, so the answer stays below the 70% analogue.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-em-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Between the judges. Two shared properties and one differing property is recall, which 2022 Q11 (transverse vs longitudinal, 85%) supports. Three marks and the need to avoid generic answers match 2021 Q11 (2-mark written, 65%, generic-description note). Judge A's 65 is slightly high and judge B's 50 is low.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-em-26",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Between the judges, closer to judge B. A 2-mark explain-plus-name item; the application part is easy, but the explanation of thermal emission is often given superficially. 2021 Q11 (2-mark explanation, 65%) and 2021 Q14 (application recall, 70%) bracket it.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-em-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Contrast of ionising and non-ionising radiation with examples; a common weak area.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-28",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q14",
+    "physics-2021-e1-Q11",
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Three-step absorption-contrast explanation of X-ray imaging.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b",
+    "physics-2023-e1-Q13a",
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Radar echo needs the round trip halved; omitting the halving is the main error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-30",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14",
+    "physics-2023-mc-Q13",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Three comparisons (frequency, wavelength, photon energy) with direct recall.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-31",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Two UV applications, each with a linked property; recall plus brief reasoning.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-32",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2022-e1-Q17a",
+    "physics-2023-e1-Q13a",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Two frequency calculations with nanometre conversion plus a comparison over four marks.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-33",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Evaluating a misconception about wave speed; two marks need a justification.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-em-34",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2020-e1-Q17b"
+   ],
+   "basis": "Tie-break for judge B, slightly lowered. 2022 Q12c (find wavelength from frequency, 55%) is the closest skill match; judge A's 2022 Q17a is a multi-step electron de Broglie item and a weaker analogue. Two lambda = c/f calculations with GHz and MHz prefixes; 2020 Q17b (photon energy, unit trap, 60%) supports the prefix-error risk.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-physics12-em-c1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Place infrared between visible light and microwaves; ultraviolet is the main distractor.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-1",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2022-e1-Q13a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "One Snell's law calculation with an inverse sine; the 40 and 59 degree distractors come from misapplied sine.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Tie-break toward judge B. One rearrangement, n = c/v, with clean values, and a distractor (0.75) catching the inverted ratio. The analogues are 2021 Q12a (Snell's law, 70%) and 2023 Q12a (Snell's law, 75%). Judge A's 65 is too low for a one-step MCQ.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ref-3",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b",
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Bending away from the normal on leaving a higher-index medium; conceptual.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "TIR needs both higher-to-lower index and an angle above critical; the distractor wording is close.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-5",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2022-e1-Q13a",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Critical angle via inverse sine; the 48.2 and 33.7 degree distractors come from inverting the ratio.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2022-e1-Q13a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Four marks across Snell's law, speed and direction; each part is short.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-7",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Diamond critical angle plus an explanation of TIR sparkle, where the explanation is the harder mark.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11",
+    "physics-2021-e1-Q12a",
+    "physics-2022-e1-Q13b",
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Explaining apparent depth from refraction; the chain from bending to apparent position is often incomplete.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-9",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "Snell's law from air to water at 45 degrees; a sine calculation with a clear distractor at 45.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-10",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12",
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Between the judges. Refraction MCQ analogue 2023 Q12 (71%). 2022 Q12d (45%) is relevant because its examiner note is about skipping the speed-wavelength link, the misconception behind 'frequency changes'. Judge B's 2023 Q19 tests calculation, not frequency invariance, so it is weaker.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ref-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c",
+    "physics-2022-e1-Q12d",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Wavelength in a medium is lambda divided by n; the 900 nm distractor is the multiply-not-divide error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-12",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Recall of the Snell's law form; the swapped-sine option is the main distractor.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-13",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q13a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Two-step Snell's law from water to glass; the 30.0 degree distractor is the unchanged angle.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Critical angle from water to air via inverse sine; a one-step calculation.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-15",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b"
+   ],
+   "basis": "Optical fibre TIR needs a higher-index core and angles above critical; distractors test both conditions.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-16",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Refracted ray at the critical angle travels along the boundary; a definitional item with plausible distractors.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-17",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "Refractive index from two angles via a sine ratio; calculator-heavy.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-18",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d",
+    "physics-2022-e1-Q16a",
+    "physics-2022-mc-Q12",
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Speed and wavelength decrease while frequency is unchanged; the speed-increase distractor is a common misconception.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-19",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d",
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Bending towards the normal means a higher index and slower speed; a conceptual link.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics12a1-ref-20",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Tie-break for judge B. Normal incidence (no change of direction, slower speed) is a well-taught refraction case. The two plausible options differ on speed, so the trap is 'no change in speed'. 2023 Q12 (refraction MCQ, 71%) is the closest analogue. Judge A's Snell's-law written item does not test normal incidence.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics12a1-ref-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "Between the judges, closer to the middle. Both critical-angle analogues scored about 40-45% (2021 Q12b 40%, 2023 Q12b 45%), supporting judge A. The item is a single inverse-sine step (sin^-1(1.33/1.50) = 62.5), which is easier than those written items, supporting judge B. The 48.8 and 41.8 distractors are other critical angles and catch wrong-pair errors.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

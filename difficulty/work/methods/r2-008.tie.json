@@ -1,0 +1,31 @@
+{
+ "items": [
+  {
+   "id": "methods-6-2-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q11"
+   ],
+   "basis": "Fundamental theorem with a constant lower limit and the variable as upper limit gives the integrand directly (no chain-rule factor), then evaluation at x = 2. Judge B's chain-rule factor is wrong. Written format and the usual antiderivative-vs-integrand slip pull it below the 2022 MCQ (66%)."
+  },
+  {
+   "id": "methods-6-3-4",
+   "p": 57,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Standard area between a line and a parabola with intersections at 0 and 1, but it needs a top-minus-bottom integral and evaluation. The closest verified item (2018 Q19, 41%) is a harder trig integral-expression item, so the estimate sits between the two judges. Plausible distractors include 1/2 (area under y = x) and 5/6."
+  },
+  {
+   "id": "methods-6-4-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q16"
+   ],
+   "basis": "Two-strip trapezium on sqrt(x): h = 2, values 0, sqrt2, 2, giving 2sqrt2 + 2 with a surd-heavy by-hand calculation. The 2018 Q16 approximation item (49%) is the same skill type (approximation of an integral), so medium confidence holds. Judge B's low confidence and empty evidence overlooked it. The 4sqrt2+4 distractor (forgetting the 1/2) and the exact 16/3 are attractive."
+  }
+ ]
+}

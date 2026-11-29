@@ -1,0 +1,799 @@
+{
+ "course": "specialist",
+ "course_name": "Specialist Mathematics (VCE · Units 3 & 4)",
+ "pack": "specialist",
+ "questions": [
+  {
+   "id": "specialist-2-3-25",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "written",
+   "prompt": "Show that z = 2 is a root of z³ − 2z² + 9z − 18 = 0 and hence solve the equation over C.",
+   "model_answer": "z = 2, 3i, −3i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-3-c1",
+   "topic": "Complex numbers",
+   "subtopic": "Complex polynomials and factorisation",
+   "type": "written",
+   "prompt": "\\(1 + i\\) is a root of \\(z^3 + az + b = 0\\), where \\(a, b \\in \\mathbb{R}\\). Find \\(a\\), \\(b\\) and the other roots.",
+   "model_answer": "\\(a = -2\\), \\(b = 4\\); the other roots are \\(1 - i\\) and \\(-2\\)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-1",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set {z : |z − 2 + i| = 3} is a circle with centre",
+   "options": [
+    "−2 + i",
+    "2 + i",
+    "2 − i",
+    "−2 − i"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-2",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The Cartesian equation of {z : |z − 1| = |z + i|} is",
+   "options": [
+    "y = x",
+    "y = x − 1",
+    "x + y = 1",
+    "y = −x"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-3",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set {z : Arg(z) = π/4} is",
+   "options": [
+    "the ray y = x, x > 0",
+    "the line y = x",
+    "the ray y = x, x < 0",
+    "the ray y = x, x ≥ 0 including the origin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-4",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "written",
+   "prompt": "Find the Cartesian equation of {z : |z − 1 − i| = |z + 1 + i|}.",
+   "model_answer": "y = −x",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-5",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set {z : Re(z²) = 0} is",
+   "options": [
+    "a circle centred at the origin",
+    "the pair of lines y = x and y = −x",
+    "the hyperbola x² − y² = 1",
+    "the line y = x only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-6",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The area of the region {z : |z| ≤ 2, Re(z) ≥ 0} is",
+   "options": [
+    "4π",
+    "π",
+    "2π",
+    "8π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-7",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set {z : |z − 3| = 2|z|} is a circle with",
+   "options": [
+    "centre 1 and radius 2",
+    "centre −1 and radius 4",
+    "centre 3 and radius 2",
+    "centre −1 and radius 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-8",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "written",
+   "prompt": "Find the Cartesian equation of {z : |z − 2| = 2|z + 1|} and describe the locus.",
+   "model_answer": "(x + 2)² + y² = 4: a circle with centre −2 and radius 2",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-9",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set {z : Im(z) > 2} is",
+   "options": [
+    "the open half-plane above the line y = 2",
+    "the closed half-plane on and above y = 2",
+    "the half-plane to the right of x = 2",
+    "the half-plane below y = 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-10",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "Which of the following lies in the region {z : |z − i| < 1}?",
+   "options": [
+    "1 + i",
+    "0.5i",
+    "−i",
+    "2i"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-11",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set {z : Arg(z − 1) = π/2} is",
+   "options": [
+    "the vertical line x = 1",
+    "the vertical ray x = 1, y < 0",
+    "the vertical ray x = 1, y > 0",
+    "the horizontal ray y = 1, x > 0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-12",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "written",
+   "prompt": "Describe the region {z : 1 ≤ |z| ≤ 3} and find its area.",
+   "model_answer": "A closed annulus centred at the origin with inner radius 1 and outer radius 3; area = 8π.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-13",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set {z : |z + 2| = |z − 4|} is the line",
+   "options": [
+    "Re(z) = 3",
+    "Re(z) = −1",
+    "Im(z) = 1",
+    "Re(z) = 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-14",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "For z on the circle |z − 3 − 4i| = 2, the maximum value of |z| is",
+   "options": [
+    "7",
+    "5",
+    "3",
+    "9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-15",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The equation z z̄ = 9 represents",
+   "options": [
+    "a circle centred at the origin with radius 9",
+    "a circle centred at the origin with radius 3",
+    "the line Re(z) = 3",
+    "the point z = 3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-16",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "written",
+   "prompt": "Find the point of intersection of |z| = 2 and Arg(z) = 2π/3 in Cartesian form.",
+   "model_answer": "z = −1 + √3 i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-17",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The Cartesian equation of {z : |z − 2i| = |z|} is",
+   "options": [
+    "x = 1",
+    "y = 2",
+    "y = 1",
+    "y = −1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-18",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "Which point lies in the region {z : −π/4 < Arg(z) < π/4}?",
+   "options": [
+    "1 + 2i",
+    "−2",
+    "1 − 2i",
+    "3 + i"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-19",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The Cartesian equation of {z : |z + 1 − 2i| = √5} is",
+   "options": [
+    "(x + 1)² + (y − 2)² = 5",
+    "(x − 1)² + (y + 2)² = 5",
+    "(x + 1)² + (y − 2)² = 25",
+    "(x + 1)² + (y + 2)² = 5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-20",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "written",
+   "prompt": "Find the minimum value of |z| for z on the circle |z − 6 − 8i| = 4.",
+   "model_answer": "6",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-21",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "How many complex numbers satisfy both |z| = 2 and Arg(z) = π/3?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "infinitely many"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-22",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set {z : Arg(z + i) = −π/4} is",
+   "options": [
+    "the ray y = −x + 1, x > 0",
+    "the ray y = −x − 1, x < 0",
+    "the ray y = −x − 1, x > 0",
+    "the ray y = x − 1, x > 0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-23",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The points of intersection of |z| = 5 and Re(z) = 3 are",
+   "options": [
+    "4 ± 3i",
+    "3 + 4i only",
+    "±3 + 4i",
+    "3 ± 4i"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-24",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "written",
+   "prompt": "Find the Cartesian equation of {z : Im(z²) = 8}.",
+   "model_answer": "xy = 4 (a rectangular hyperbola)",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-25",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "written",
+   "prompt": "Find all z satisfying both |z − 2| = 2 and Re(z) = Im(z).",
+   "model_answer": "z = 0 and z = 2 + 2i",
+   "marks": 1
+  },
+  {
+   "id": "specialist-2-4-c1",
+   "topic": "Complex numbers",
+   "subtopic": "Regions and loci in the complex plane",
+   "type": "mcq",
+   "prompt": "The set \\(\\{z : |z - 2| = |z + 2i|\\}\\) is the line:",
+   "options": [
+    "\\(y = -x\\)",
+    "\\(y = x\\)",
+    "\\(y = x - 2\\)",
+    "\\(x = 1\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-1",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "What is the equation of the vertical asymptote of y = (2x + 1)/(x − 3)?",
+   "options": [
+    "x = 3",
+    "x = −3",
+    "x = −1/2",
+    "y = 2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-2",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "written",
+   "prompt": "Find the equations of all asymptotes of y = (x² − 4x + 7)/(x − 2).",
+   "model_answer": "x² − 4x + 7 = (x − 2)² + 3, so y = x − 2 + 3/(x − 2). Vertical asymptote x = 2; oblique asymptote y = x − 2.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-3",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "What is the equation of the horizontal asymptote of y = (2x + 1)/(x − 3)?",
+   "options": [
+    "y = 3",
+    "y = 2",
+    "y = 0",
+    "y = −1/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-4",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "written",
+   "prompt": "Find the coordinates and nature of the stationary points of y = x/(x² + 1).",
+   "model_answer": "dy/dx = (1 − x²)/(x² + 1)² = 0 at x = ±1. Local maximum (1, 1/2) and local minimum (−1, −1/2).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-5",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The graph of y = (x² + 3x + 5)/(x + 1) has an oblique asymptote with equation",
+   "options": [
+    "y = x + 1",
+    "y = x + 3",
+    "y = x + 2",
+    "y = x − 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-6",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The stationary points of y = x + 4/x are",
+   "options": [
+    "(1, 5) and (−1, −5)",
+    "(2, 2) and (−2, −2)",
+    "(4, 5) and (−4, −5)",
+    "(2, 4) and (−2, −4)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-7",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The vertical asymptote(s) of y = 1/(x² − 4) are",
+   "options": [
+    "x = 2 and x = −2",
+    "x = 2 only",
+    "x = 4",
+    "x = 4 and x = −4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-8",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "written",
+   "prompt": "Express y = (3x + 5)/(x + 1) in the form y = a + b/(x + 1) and state its asymptotes.",
+   "model_answer": "y = 3 + 2/(x + 1). Asymptotes: x = −1 and y = 3.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-9",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The range of y = 1/(x² + 1) is",
+   "options": [
+    "(0, 1)",
+    "(0, 1]",
+    "[0, 1]",
+    "(0, ∞)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-10",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "Which best describes the graph of y = (x² − 1)/(x − 1)?",
+   "options": [
+    "The line y = x + 1 with a hole at (1, 0)",
+    "A hyperbola with vertical asymptote x = 1",
+    "The line y = x + 1 with a hole at (1, 2)",
+    "The line y = x − 1 with a hole at (1, 0)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-11",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The x-coordinate of the stationary point of y = x² + 1/x is",
+   "options": [
+    "−1/∛2",
+    "1",
+    "∛2",
+    "1/∛2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-12",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "written",
+   "prompt": "The graph of y = (x² + k)/(x − 1) has a stationary point at x = 3. Find k.",
+   "model_answer": "k = 3",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-13",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The graph of y = x² + 1/x crosses the x-axis at",
+   "options": [
+    "x = −1",
+    "x = 1",
+    "x = 0",
+    "It does not cross the x-axis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-14",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The graph of y = (x + 2)/(x² − x − 6) has vertical asymptote(s)",
+   "options": [
+    "x = 3 and x = −2",
+    "x = 3 only",
+    "x = −3 and x = 2",
+    "x = −2 only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-15",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The range of y = 3 − 2/(x + 1) is",
+   "options": [
+    "R \\ {−2}",
+    "R \\ {−1}",
+    "R \\ {3}",
+    "(3, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-16",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "written",
+   "prompt": "Find the x-values where the graph of y = x + 1/x meets the line y = 5/2.",
+   "model_answer": "x = 2 or x = 1/2",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-17",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "As x → ±∞, the graph of y = (x³ + 1)/x approaches the curve",
+   "options": [
+    "y = 1",
+    "y = x",
+    "y = x³",
+    "y = x²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-18",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "Which equation has a graph with asymptotes x = −2 and y = 1?",
+   "options": [
+    "y = 1/(x + 2) + 1",
+    "y = 1/(x − 2) + 1",
+    "y = 1/(x + 1) − 2",
+    "y = 1/(x + 2) − 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-19",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "How many x-intercepts does the graph of y = x + 9/x have?",
+   "options": [
+    "1",
+    "0",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-20",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "written",
+   "prompt": "State the equations of the asymptotes and the y-intercept of y = (x² + 1)/(x² − 1).",
+   "model_answer": "y = 1 + 2/(x² − 1). Vertical asymptotes x = 1 and x = −1; horizontal asymptote y = 1; y-intercept (0, −1).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-21",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The oblique asymptote of y = (2x² + 3)/x is",
+   "options": [
+    "y = x",
+    "y = 2x + 3",
+    "y = 2x",
+    "y = 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-22",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The y-intercept of y = (x − 1)/(x + 2) is",
+   "options": [
+    "−2",
+    "1/2",
+    "1",
+    "−1/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-23",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "For x > 0, the minimum value of y = x + 1/x is",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "√2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-24",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "written",
+   "prompt": "Find the exact coordinates of the stationary point and the x-intercept of y = x² − 8/x.",
+   "model_answer": "Stationary point: 2x + 8/x² = 0 gives x³ = −4, so x = −∛4 and y = 3∛16 (≈ (−1.59, 7.56)). x-intercept: x³ = 8, so (2, 0).",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-25",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The range of y = 1/(x − 1)² + 2 is",
+   "options": [
+    "[2, ∞)",
+    "(2, ∞)",
+    "R \\ {2}",
+    "(1, ∞)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-1-c1",
+   "topic": "Functions & graphs",
+   "subtopic": "Rational functions and asymptotes",
+   "type": "mcq",
+   "prompt": "The asymptotes of the graph of \\(y = \\dfrac{2x^2 + 3x}{x + 1}\\) are:",
+   "options": [
+    "\\(x = -1\\) and \\(y = 2x\\)",
+    "\\(x = -1\\) and \\(y = 2\\)",
+    "\\(x = 1\\) and \\(y = 2x + 1\\)",
+    "\\(x = -1\\) and \\(y = 2x + 1\\)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-1",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of sec(π/3) is",
+   "options": [
+    "2",
+    "1/2",
+    "2/√3",
+    "√3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-2",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "written",
+   "prompt": "Prove that sec²x + cosec²x = sec²x cosec²x.",
+   "model_answer": "LHS = 1/cos²x + 1/sin²x = (sin²x + cos²x)/(sin²x cos²x) = 1/(sin²x cos²x) = sec²x cosec²x = RHS.",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-3",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of cosec(π/4) is",
+   "options": [
+    "1/√2",
+    "√2",
+    "1",
+    "2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-4",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "written",
+   "prompt": "Solve cosec x = −2 for 0 ≤ x ≤ 2π.",
+   "model_answer": "x = 7π/6 or x = 11π/6",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-5",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The exact value of cot(π/6) is",
+   "options": [
+    "2",
+    "1/√3",
+    "√3",
+    "√3/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "specialist-3-2-6",
+   "topic": "Functions & graphs",
+   "subtopic": "Reciprocal circular functions",
+   "type": "mcq",
+   "prompt": "The maximal domain of y = sec(x) is",
+   "options": [
+    "R",
+    "R \\ {kπ, k ∈ Z}",
+    "R \\ {2kπ, k ∈ Z}",
+    "R \\ {(2k + 1)π/2, k ∈ Z}"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

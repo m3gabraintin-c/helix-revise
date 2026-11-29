@@ -1,0 +1,136 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-003.json",
+ "disputes": [
+  {
+   "id": "chem12a1-nr-21",
+   "a": {
+    "id": "chem12a1-nr-21",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q2aii",
+     "chem-2021-mc-Q20"
+    ],
+    "basis": "Balancing a metal-acid equation requires the Fe2+ charge and H2 stoichiometry; distractors use FeCl3 and Cl2."
+   },
+   "b": {
+    "id": "chem12a1-nr-21",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-wr-Q6a",
+     "chem-2020-wr-Q5a"
+    ],
+    "basis": "Balancing a metal-acid equation requires knowing iron(II) chloride; FeCl3 and unbalanced options catch many."
+   }
+  },
+  {
+   "id": "chem12a1-nr-24",
+   "a": {
+    "id": "chem12a1-nr-24",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Scaling a cube from 20 nm to 40 nm halves the ratio; quick reasoning but the ratio concept is easily reversed."
+   },
+   "b": {
+    "id": "chem12a1-nr-24",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q8a"
+    ],
+    "basis": "Inverse proportion of surface area to volume with side length; doubling is a common error."
+   }
+  },
+  {
+   "id": "chem12a1-nr-30",
+   "a": {
+    "id": "chem12a1-nr-30",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q1h"
+    ],
+    "basis": "Two-part answer naming a benefit and a risk; students often give a property without linking it to the effect."
+   },
+   "b": {
+    "id": "chem12a1-nr-30",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Open two-part answer on silver nanoparticles; benefit and risk are commonly taught."
+   }
+  },
+  {
+   "id": "chem12a1-lc-1",
+   "a": {
+    "id": "chem12a1-lc-1",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Counting lone pairs on NH3 nitrogen; one lone pair is commonly confused with zero or three."
+   },
+   "b": {
+    "id": "chem12a1-lc-1",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Counting lone pairs on NH3 nitrogen is a basic Lewis skill."
+   }
+  },
+  {
+   "id": "chem12a1-lc-17",
+   "a": {
+    "id": "chem12a1-lc-17",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Counting bonding pairs in methanol across C-H, C-O and O-H bonds; common slip to 4 or 6."
+   },
+   "b": {
+    "id": "chem12a1-lc-17",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Bonding pairs in methanol are given explicitly but need careful counting of C-H, C-O and O-H bonds."
+   }
+  },
+  {
+   "id": "chem12a1-lc-19",
+   "a": {
+    "id": "chem12a1-lc-19",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Electrons shared in a double bond is four; many answer two per pair or one."
+   },
+   "b": {
+    "id": "chem12a1-lc-19",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Electrons shared in a double bond is basic, though the pair-versus-electron distinction catches some."
+   }
+  },
+  {
+   "id": "chem12a1-lc-30",
+   "a": {
+    "id": "chem12a1-lc-30",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Comparing bonding and lone pairs on the central atom across CH4, NH3 and H2O; three parts make it harder."
+   },
+   "b": {
+    "id": "chem12a1-lc-30",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q5d"
+    ],
+    "basis": "Comparing bonding and lone pairs on three central atoms is structured counting."
+   }
+  }
+ ]
+}

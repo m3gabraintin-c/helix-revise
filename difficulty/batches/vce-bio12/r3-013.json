@@ -1,0 +1,781 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a3-sex-11",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Bacteria reproduce by binary fission. Which statement about the offspring is correct?",
+   "options": [
+    "They are genetically different from the parent because of crossing over",
+    "They have half the number of chromosomes of the parent",
+    "They are genetically identical to the parent, apart from any new mutations",
+    "They are produced only after fertilisation between two bacteria"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-12",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Two parents each have 2n = 6. Ignoring crossing over, how many different zygotes can be formed when their gametes fuse at random?",
+   "options": [
+    "8",
+    "16",
+    "32",
+    "64"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-13",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares oogenesis and spermatogenesis?",
+   "options": [
+    "One primary oocyte forms one functional ovum and polar bodies, while one primary spermatocyte forms four functional sperm",
+    "Both processes produce four equal-sized functional gametes from one precursor cell",
+    "Oogenesis produces four functional ova, while spermatogenesis produces only one sperm",
+    "Polar bodies are a normal product of spermatogenesis, making each sperm smaller"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-14",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Which process is the ultimate source of new alleles in a population?",
+   "options": [
+    "Crossing over",
+    "Mutation",
+    "Independent assortment",
+    "Random fertilisation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-15",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Cavendish bananas are propagated from suckers, so almost all plants in a plantation are genetically identical. What is the main risk to the crop?",
+   "options": [
+    "A pathogen that infects one plant can spread to nearly all of them, destroying much of the crop",
+    "Crossing over will produce new alleles each season, making the crop unpredictable",
+    "Each plant will produce gametes with half the normal chromosome number, reducing fruit yield",
+    "Random fertilisation will produce zygotes with too many chromosomes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-16",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "A gamete with 12 chromosomes fuses with another gamete with 12 chromosomes. What are the chromosome number and ploidy of the zygote?",
+   "options": [
+    "12, haploid",
+    "6, haploid",
+    "24, haploid",
+    "24, diploid"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-17",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "What is a pair of sister chromatids?",
+   "options": [
+    "Two identical copies of one chromosome, joined at the centromere, formed by DNA replication",
+    "Two homologous chromosomes, one inherited from each parent",
+    "The two cells produced at the end of meiosis I",
+    "The two sex chromosomes in a human male"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-18",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "What is genetic diversity within a population?",
+   "options": [
+    "The total number of individuals in the population",
+    "The variety of alleles present among the individuals of the population",
+    "The number of different species living in the same habitat",
+    "The number of chromosomes in each cell of the population members"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-19",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "A human male has 47 chromosomes with an XXY karyotype (Klinefelter syndrome). What is the most likely cause?",
+   "options": [
+    "Crossing over between the X and Y chromosomes during mitosis",
+    "A mutation in the mitochondrial DNA of the zygote",
+    "Non-disjunction of the sex chromosomes during meiosis in one parent, producing a gamete with two sex chromosomes",
+    "Failure of DNA replication in the egg before fertilisation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-20",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "A cell from an organism with 2n = 4 undergoes meiosis. How many chromosomes does each resulting cell contain?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-21",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "A female mammal has 40 chromosomes in each somatic cell. How many chromosomes does a polar body formed during oogenesis contain?",
+   "options": [
+    "40",
+    "10",
+    "20",
+    "80"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-22",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Describe what happens at fertilisation and explain why it is needed to maintain the chromosome number of a species. (2 marks)",
+   "model_answer": "A haploid sperm nucleus fuses with a haploid ovum nucleus to form a diploid zygote [1]; this restores the diploid chromosome number that meiosis halved, so each generation keeps the same number [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-sex-23",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Explain how non-disjunction in meiosis II differs from non-disjunction in meiosis I in the gametes it produces. (3 marks)",
+   "model_answer": "Meiosis II non-disjunction: sister chromatids of one chromosome fail to separate in anaphase II, so two of the four gametes are normal and two are abnormal, one with an extra chromosome and one missing a chromosome [1]; meiosis I non-disjunction: a homologous pair fails to separate in anaphase I, so all four gametes are abnormal, two with an extra chromosome and two missing one [1]; so meiosis II non-disjunction produces a mix of normal and abnormal gametes, whereas meiosis I non-disjunction makes every gamete abnormal [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-sex-24",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Explain why a mutation in a gamete is more likely to affect future generations than a mutation in a body cell. (2 marks)",
+   "model_answer": "Gametes are the cells that fuse to form a zygote, so a mutation in a gamete's DNA can be passed on to the offspring [1]; mutations in body (somatic) cells are not inherited by offspring, so their effects are limited to that individual [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-sex-25",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Compare mitosis and meiosis in a diploid cell with respect to the number of divisions, the number and ploidy of the daughter cells, and the genetic identity of the daughter cells. (4 marks)",
+   "model_answer": "Mitosis has one division whereas meiosis has two divisions [1]; mitosis produces two daughter cells and meiosis produces four daughter cells [1]; mitosis daughter cells are diploid and meiosis daughter cells are haploid [1]; mitosis daughter cells are genetically identical to the parent cell, whereas meiosis daughter cells are genetically different from each other and from the parent [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-sex-26",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Explain how the random union of gametes at fertilisation contributes to genetic variation in offspring. Use the number of possible gamete combinations in your answer. (3 marks)",
+   "model_answer": "Any gamete from one parent can fuse with any gamete from the other, so each zygote combines a random gamete from each parent [1]; each gamete carries a random mix of maternal and paternal chromosomes from independent assortment, so each parent produces 2ⁿ different gametes [1]; the number of possible zygotes is therefore (2ⁿ) × (2ⁿ), a very large number of different combinations [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-sex-27",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "State the number of chromatids that each chromosome contains at the start of anaphase I. (1 mark)",
+   "model_answer": "Two sister chromatids, joined at the centromere [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-sex-28",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "written",
+   "prompt": "Describe how the sex chromosomes determine the sex of a human offspring. (2 marks)",
+   "model_answer": "Females have two X chromosomes (XX) and males have one X and one Y chromosome (XY) [1]; each ovum carries an X chromosome, and the sex of the offspring depends on whether the sperm that fertilises it carries an X (female) or a Y (male) [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-sr2-c1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Sexual reproduction and genetic diversity",
+   "type": "mcq",
+   "prompt": "Which process does NOT increase genetic variation among offspring?",
+   "options": [
+    "Mitosis",
+    "Crossing over",
+    "Independent assortment",
+    "Random fertilisation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "In somatic cell nuclear transfer (SCNT), the nucleus from a somatic cell of the animal to be cloned is inserted into",
+   "options": [
+    "a sperm cell from a male of the same species",
+    "an egg cell whose nucleus has been removed (enucleated)",
+    "a fertilised zygote that still contains its own nucleus",
+    "a stem cell taken from bone marrow"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-2",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Dolly the sheep was produced by SCNT using a nucleus from a Finn Dorset ewe's udder cell, an egg from a Scottish Blackface ewe, and a Scottish Blackface surrogate mother. Dolly's nuclear DNA was identical to that of",
+   "options": [
+    "the egg donor",
+    "the surrogate mother",
+    "the Finn Dorset nucleus donor",
+    "a combination of all three sheep"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-3",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Embryo splitting involves separating cells from an early embryo to produce several embryos that are implanted into surrogates. The offspring produced are",
+   "options": [
+    "genetically identical to the surrogate mothers",
+    "genetically identical to each other but not identical to either parent",
+    "genetically identical to the father only",
+    "all genetically different from each other"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-4",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Plant tissue culture (micropropagation) is used to produce large numbers of a rare orchid. Which statement is correct?",
+   "options": [
+    "The plantlets will show high genetic diversity because they form from many different cells",
+    "Small pieces of tissue are grown on sterile nutrient media with plant hormones to form genetically identical plantlets",
+    "The technique requires pollination and seed formation",
+    "The plantlets are haploid because they come from meristem cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-5",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Which is the most significant biological concern about using reproductive cloning to conserve an endangered species?",
+   "options": [
+    "Cloned animals cannot reproduce sexually",
+    "Cloning adds no new genetic diversity to a population that already has little",
+    "Cloned animals always have shorter lifespans than the donor",
+    "Cloning changes the species' chromosome number"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-6",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Outline the steps of somatic cell nuclear transfer to produce a cloned cow. (4 marks)",
+   "model_answer": "A somatic (body) cell is taken from the cow to be cloned and its nucleus extracted; an egg cell is taken from a donor cow and its nucleus removed (enucleated); the donor nucleus is inserted into (or the somatic cell fused with) the enucleated egg and an electric pulse or chemicals stimulate it to divide; the resulting embryo is grown in culture to an early embryo and implanted into the uterus of a surrogate cow, which gives birth to a calf genetically identical (in nuclear DNA) to the somatic cell donor.",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-clone-7",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "A cloned cat was found to have a different coat pattern from the cat that donated the nucleus. Suggest two reasons why a clone may not look exactly like its nuclear donor. (2 marks)",
+   "model_answer": "Gene expression is affected by the environment and by random events in development (e.g. X-chromosome inactivation in female cats determines coat patches), so the same genotype can give a different phenotype; the clone also has mitochondrial DNA from the egg donor and develops in a different uterine environment from the donor.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-clone-8",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Evaluate the use of reproductive cloning in agriculture, giving one benefit and one risk. (2 marks)",
+   "model_answer": "Benefit: animals or plants with desirable traits (e.g. high milk yield, disease resistance) can be copied exactly and quickly; risk: herds or crops of clones have low genetic diversity, so a single disease or environmental change could devastate them (also accept low success rates and health problems in cloned animals, or ethical concerns about animal welfare).",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-clone-9",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "In somatic cell nuclear transfer (SCNT), the mitochondrial DNA of the cloned embryo comes from which source?",
+   "options": [
+    "the somatic cell donor, because mitochondria are found in the nucleus",
+    "the surrogate mother's uterus",
+    "the cytoplasm of the egg donor, which is not removed when the egg nucleus is removed",
+    "the sperm donor, because fertilisation takes place"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-10",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "After a donor nucleus is placed in an enucleated egg, the reconstructed cell is given an electric pulse or chemicals. What is the purpose of this step?",
+   "options": [
+    "to activate the reconstructed egg so that it starts dividing as an embryo",
+    "to remove the donor nucleus from the egg",
+    "to cause meiosis so that the chromosome number is halved",
+    "to fuse the egg with a sperm cell so that it is fertilised"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-11",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "In SCNT, the donor nucleus must be reprogrammed. What does this mean?",
+   "options": [
+    "the donor DNA is permanently mutated to match the egg's DNA",
+    "the donor nucleus is replaced by a sperm nucleus",
+    "the donor cell's chromosomes are halved by meiosis before transfer",
+    "the egg cytoplasm switches on genes that were silenced during differentiation, so the nucleus can direct development of a whole organism"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-12",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Which statement correctly compares embryo splitting with somatic cell nuclear transfer (SCNT)?",
+   "options": [
+    "both produce offspring that are genetically identical to the parent that donated the nucleus",
+    "embryo splitting produces offspring that are identical to each other, whereas SCNT produces offspring with the nuclear DNA of the body cell donor",
+    "embryo splitting requires an enucleated egg, whereas SCNT does not",
+    "both produce offspring that are genetically identical to the surrogate mother"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-13",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Which plant tissue is most often used as the explant in micropropagation, and why?",
+   "options": [
+    "meristem tissue, because its cells divide actively and are often free of viruses",
+    "mature xylem, because it is fully differentiated and stable",
+    "pollen grains, because they are haploid and easy to sterilise",
+    "root hairs, because they live for a long time"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-14",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "In plant tissue culture, a medium with a high cytokinin to auxin ratio tends to promote which outcome?",
+   "options": [
+    "root formation",
+    "shoot formation",
+    "seed formation",
+    "leaf abscission"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-15",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Most attempts at SCNT fail or produce abnormal embryos. What is the most likely biological reason?",
+   "options": [
+    "the donor nucleus is too large to fit inside the egg cell",
+    "the surrogate's immune system destroys every embryo on contact",
+    "all the donor cell's chromosomes carry faulty alleles from the egg",
+    "the donor nucleus is not fully reprogrammed, so development is abnormal or stops early"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-16",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "A bull is cloned by SCNT, using a body cell from the bull and an enucleated egg from a different cow. Which statement about the sex of the clone is correct?",
+   "options": [
+    "the clone's sex is random, as in sexual reproduction",
+    "the clone's sex is determined by the surrogate mother",
+    "the clone's sex matches the nucleus donor, because the sex chromosomes are in the nucleus",
+    "the clone's sex matches the egg donor, because the egg determines sex"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-17",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Each explant produces 3 new plantlets in each subculture cycle, and every plantlet is subcultured in the next cycle. Starting with 1 explant, how many plantlets are produced after 4 subculture cycles?",
+   "options": [
+    "12",
+    "27",
+    "81",
+    "64"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-18",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Which is a disadvantage of plant tissue culture for producing many plants?",
+   "options": [
+    "it cannot produce plants with a desirable trait",
+    "it requires pollination and seed formation",
+    "it cannot produce more than one plant from a single leaf",
+    "repeated subculturing can cause mutations, leading to variation among the plantlets"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-19",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Which natural process gives the most similar result to plant tissue culture?",
+   "options": [
+    "pollination by insects, which mixes genes from two plants",
+    "vegetative reproduction, such as by runners or tubers, which gives genetically identical plants by mitosis",
+    "wind dispersal of seeds from a flower",
+    "meiosis in the anthers, which produces haploid pollen"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-20",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "A cow's body cell has 60 chromosomes. How many chromosomes does the embryo produced by SCNT contain?",
+   "options": [
+    "60",
+    "30",
+    "90",
+    "120"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-clone-21",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Explain why cells from an early embryo can be separated to produce several complete embryos. (2 marks)",
+   "model_answer": "Early embryo cells are undifferentiated and totipotent, so each can develop into any cell type [1]; each separated group of cells can therefore develop into a complete embryo [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-clone-22",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Explain why explants are grown in sterile conditions in plant tissue culture. (2 marks)",
+   "model_answer": "Sterile conditions prevent contamination by bacteria or fungi [1]; contaminants would compete with the explant for nutrients or kill the plant tissue [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-clone-23",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Describe how scientists could confirm that a cloned animal is genetically identical in nuclear DNA to its nucleus donor. (3 marks)",
+   "model_answer": "Collect DNA samples (e.g. from tissue or blood) from the clone and the donor [1]; compare DNA profiles or markers, such as microsatellites or sequence data, at several loci [1]; matching results at all loci indicate identical nuclear DNA [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-clone-24",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Explain why embryo splitting can produce only a limited number of viable offspring. (2 marks)",
+   "model_answer": "Only the cells of an early, undifferentiated embryo can each form a whole organism, and the embryo has a limited number of cells [1]; splitting it into too many pieces leaves each piece with too few cells to develop successfully [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-clone-25",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Compare micropropagation with SCNT in terms of the cells or tissues used, the conditions for growth, and the genetic outcome. (4 marks)",
+   "model_answer": "Micropropagation uses small pieces of plant tissue (explants, often meristem), whereas SCNT uses a body cell nucleus placed in an enucleated egg [1]; micropropagation grows explants on sterile nutrient media with hormones, whereas SCNT embryos are stimulated to divide and then implanted into a surrogate uterus [1]; both produce offspring genetically identical to the source of the nuclear DNA [1]; micropropagation involves no egg or sperm, whereas SCNT uses an egg but no sperm [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-clone-26",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Describe two welfare concerns about reproductive cloning of livestock. (2 marks)",
+   "model_answer": "Many cloned embryos fail or die before or soon after birth, so many animals suffer [1]; surviving clones may have health problems such as abnormal organ development or shortened lifespan [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-clone-27",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "In a cloning trial, 250 SCNT embryos were transferred into surrogate mothers and 12 calves were born alive. Calculate the percentage of transferred embryos that produced a live calf. Show your working. (2 marks)",
+   "model_answer": "Working: 12 ÷ 250 × 100 [1]; answer: 4.8% of transferred embryos produced a live calf [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-clone-28",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "written",
+   "prompt": "Explain why a harmful mutation in the nuclear DNA of a donor cell could affect many individuals if that cell is cloned. (2 marks)",
+   "model_answer": "Clones are genetically identical in nuclear DNA, so the same mutation is copied into every clone [1]; if the mutation is harmful, all of the clones are affected, so the problem is repeated across the population [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-rc-c1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Reproductive cloning",
+   "type": "mcq",
+   "prompt": "Dolly the sheep was made by putting the nucleus of an udder cell from sheep A into an enucleated egg from sheep B, then implanting the embryo into sheep C. Dolly's nuclear DNA matches:",
+   "options": [
+    "Sheep B",
+    "Sheep A",
+    "Sheep C",
+    "A mix of sheep A and B"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Which of the following is a behavioural adaptation?",
+   "options": [
+    "The thick fur of a mountain pygmy possum",
+    "A bearded dragon basking in the sun in the morning to raise its body temperature",
+    "Concentrated urine produced by a hopping mouse",
+    "The sunken stomata of a Banksia leaf"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-2",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "A desert mammal has a small surface area to volume ratio relative to a similar species living in a cooler habitat. Which statement about this feature is correct?",
+   "options": [
+    "It is a behavioural adaptation that increases heat loss",
+    "It is a structural adaptation that reduces heat loss",
+    "It is a structural adaptation that reduces heat gain from the environment and water loss",
+    "It is a physiological adaptation that increases evaporative cooling"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-3",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Which pair correctly matches a hydrophyte (aquatic plant) adaptation with its function?",
+   "options": [
+    "Stomata mainly on the upper surface of floating leaves - allows gas exchange with the air",
+    "Thick waxy cuticle on submerged leaves - reduces water loss",
+    "Extensive deep root system - reaches groundwater",
+    "Sunken stomata - traps humid air"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-4",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Many desert ectotherms enter a dormant state with lowered metabolic rate during hot, dry periods. This is called",
+   "options": [
+    "hibernation",
+    "aestivation",
+    "torpor in winter only",
+    "migration"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-5",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "A student lists the following features of a plant: (1) leaves reduced to spines, (2) CAM photosynthesis with stomata open at night, (3) shallow, widespread roots. Which features are physiological adaptations?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 3",
+    "2 and 3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-6",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Explain the difference between structural, physiological and behavioural adaptations, giving one example of each from an Australian animal. (3 marks)",
+   "model_answer": "Structural adaptations are physical features of the body, e.g. the large ears of the bilby, which lose heat; physiological adaptations are internal functions or processes, e.g. the spinifex hopping mouse producing highly concentrated urine to conserve water; behavioural adaptations are actions an organism carries out, e.g. kangaroos licking their forearms so evaporation cools the blood in surface vessels.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-adapt-7",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "Describe two structural adaptations of xerophytic plants and explain how each reduces water loss. (4 marks)",
+   "model_answer": "A thick waxy cuticle on leaves is waterproof, so less water evaporates through the leaf surface; sunken stomata or stomata in hair-lined pits trap a layer of humid air, which reduces the water vapour concentration gradient and slows transpiration (also accept: reduced leaf surface area/needle-like leaves lower the area for water loss; vertically hanging leaves, as in eucalypts, reduce heat absorbed in the midday sun; rolled leaves enclose stomata).",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-adapt-8",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "written",
+   "prompt": "In an investigation, the ear length of rabbit populations was measured at different latitudes in Australia. Rabbits in the hot, arid north had longer ears on average than rabbits in cooler southern regions. Propose an explanation for this pattern. (2 marks)",
+   "model_answer": "Longer ears have a larger surface area with many blood vessels, which increases heat loss to the environment by radiation and convection; in hot climates rabbits with longer ears are more likely to avoid overheating, survive and reproduce, so the trait becomes more common, while in cooler regions shorter ears reduce heat loss.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-adapt-9",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Which of the following is a physiological adaptation?",
+   "options": [
+    "A koala sleeping for most of the day in the fork of a eucalypt tree",
+    "A camel's body temperature rising by several degrees during the day rather than being held constant",
+    "Long, narrow leaves covered in a dense layer of hairs",
+    "A desert lizard burrowing underground during the hottest hours"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-10",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "A bird living in a cold alpine environment has feathers that trap a layer of warm air close to its skin. This feature is best classified as",
+   "options": [
+    "structural",
+    "physiological",
+    "behavioural",
+    "biochemical"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-11",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "A meerkat group posts a sentry that gives a warning call when a hawk approaches, while the rest of the group keeps foraging. Which statement about the sentry is correct?",
+   "options": [
+    "It is a structural adaptation that makes the meerkats harder to see",
+    "It is a physiological adaptation that increases the sentry's alertness",
+    "It is a behavioural adaptation that reduces the risk of predation for the group",
+    "It is a physiological adaptation that releases a chemical warning"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-adapt-12",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Structural, physiological and behavioural adaptations",
+   "type": "mcq",
+   "prompt": "Two cube-shaped models of an animal have sides of 2 cm and 4 cm. Which statement about surface area to volume ratio is correct?",
+   "options": [
+    "The 2 cm cube has the smaller ratio, because its surface area is smaller",
+    "Both cubes have the same ratio, because both have the same shape",
+    "The 2 cm cube has a ratio of 1.5 cm⁻¹ and the 4 cm cube has a ratio of 3 cm⁻¹",
+    "The 4 cm cube has the smaller ratio, at 1.5 cm⁻¹, which is half the 3 cm⁻¹ of the 2 cm cube"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

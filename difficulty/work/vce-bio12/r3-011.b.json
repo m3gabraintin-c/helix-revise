@@ -1,0 +1,508 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-mono-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Punnett probability for Ff x Ff is standard, but 50% and 75% are tempting errors for novices."
+  },
+  {
+   "id": "bio12a3-mono-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Gamete types for Aa are basic, with the 1:2 distractor a common slip."
+  },
+  {
+   "id": "bio12a3-mono-15",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Recognising AA x aa gives all dominant offspring needs little working."
+  },
+  {
+   "id": "bio12a3-mono-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Recessive phenotype implies two recessive alleles, but the 'recessive is hidden' misconception attracts many students."
+  },
+  {
+   "id": "bio12a3-mono-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Aa x aa gives 50% affected, a one-step Punnett with a 25% distractor."
+  },
+  {
+   "id": "bio12a3-mono-18",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Segregation of alleles into gametes is a core Year 11 definition."
+  },
+  {
+   "id": "bio12a3-mono-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Deducing both parents are Bb from a brown offspring needs a two-step inference."
+  },
+  {
+   "id": "bio12a3-mono-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Heterozygote definition is basic; distractors are easy to reject."
+  },
+  {
+   "id": "bio12a3-mono-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "One-step Dd x Dd Punnett count, with 2 and 3 as plausible errors."
+  },
+  {
+   "id": "bio12a3-mono-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Definition of a monohybrid cross is recall with clearly wrong distractors."
+  },
+  {
+   "id": "bio12a3-mono-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Explaining test-cross logic (only recessive gametes reveal the unknown allele) is often answered only partly."
+  },
+  {
+   "id": "bio12a3-mono-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Tt x Tt genotype ratio 1:2:1 is routine, with partial credit lost for wrong ordering or ratio form."
+  },
+  {
+   "id": "bio12a3-mono-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Two-step probability (1/4 x 1/4) with working is a common source of lost marks."
+  },
+  {
+   "id": "bio12a3-mono-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Four-part test-cross question with explanation; the explanation part is the hardest."
+  },
+  {
+   "id": "bio12a3-mono-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Carrier concept is well taught, but a full two-part explanation is needed for both marks."
+  },
+  {
+   "id": "bio12a3-mono-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Punnett, probability and reasoning about independence in a three-part question."
+  },
+  {
+   "id": "bio12a3-mono-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Standard F1/F2 monohybrid sequence; the pure-breeding and explanation parts lose marks."
+  },
+  {
+   "id": "bio12a3-mono-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Requires deducing Bb from the white offspring and a justification, which weaker students often skip."
+  },
+  {
+   "id": "vce-bio12-mc-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Test-cross ratio read from data (48:52 gives Tt), with the 'cannot be determined' distractor appealing."
+  },
+  {
+   "id": "bio12a3-dihy-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "9:3:3:1 from unlinked YyRr x YyRr is a standard result, with 1:1:1:1 a common confusion."
+  },
+  {
+   "id": "bio12a3-dihy-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Four equal gametes for AaBb is a direct recall of independent assortment."
+  },
+  {
+   "id": "bio12a3-dihy-3",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Requires recognising recombinants in the data and that the genes are linked; unlinked reasoning is a common error."
+  },
+  {
+   "id": "bio12a3-dihy-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Recombination frequency is 170/1000 with one step, but the total must be used correctly."
+  },
+  {
+   "id": "bio12a3-dihy-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Conceptual link between distance and recombination frequency, with 'never separated' a tempting distractor."
+  },
+  {
+   "id": "bio12a3-dihy-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Gamete lists and 1:1:1:1 phenotype ratio for a test cross, three marks across parts."
+  },
+  {
+   "id": "bio12a3-dihy-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Comparative explanation of independent assortment versus linkage needs both chromosome position and gamete outcome."
+  },
+  {
+   "id": "bio12a3-dihy-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Evaluating a conclusion from equal 250 counts requires noting the limitation of the test-cross data."
+  },
+  {
+   "id": "bio12a3-dihy-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "aabb probability for unlinked AaBb x AaBb is 1/16, with 1/4 and 3/16 as errors."
+  },
+  {
+   "id": "bio12a3-dihy-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Multiplying two single-gene probabilities (3/4 x 1/2) for A_bb."
+  },
+  {
+   "id": "bio12a3-dihy-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Genotype count (9) is easily confused with phenotype count (4) or gamete count (16)."
+  },
+  {
+   "id": "bio12a3-dihy-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Single calculation of 12% of 500 recombinants; the fractions must be applied correctly."
+  },
+  {
+   "id": "bio12a3-dihy-13",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of prophase I as the stage of crossing over; metaphase I is a plausible distractor."
+  },
+  {
+   "id": "bio12a3-dihy-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Gamete proportions for AB/ab at 20% recombination need (1-RF)/2 reasoning."
+  },
+  {
+   "id": "bio12a3-dihy-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Test-cross probability for one genotype from unlinked genes (1/2 x 1/2 of 300)."
+  },
+  {
+   "id": "bio12a3-dihy-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "9/16 of 800 for A_B_ is a multi-step dihybrid count, with 600 and 200 as traps."
+  },
+  {
+   "id": "bio12a3-dihy-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Crossing over definition between non-sister chromatids; the other options are clearly wrong."
+  },
+  {
+   "id": "bio12a3-dihy-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Test-cross rationale is recall; the 'crossing over prevented' distractor is clearly wrong but the reason itself needs understanding."
+  },
+  {
+   "id": "bio12a3-dihy-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Probability of Aa from AA x aa with Bb x Bb, a two-gene product (1/2)."
+  },
+  {
+   "id": "bio12a3-dihy-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "A_B_ from AaBb x aaBB is 1/2 x 1; common error is answering 3/4."
+  },
+  {
+   "id": "bio12a3-dihy-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Three unlinked genes give 2^3 = 8 gamete genotypes, with 6 and 16 as errors."
+  },
+  {
+   "id": "bio12a3-dihy-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Identifying the cross that gives 1:1:1:1 requires a dihybrid test cross reasoning."
+  },
+  {
+   "id": "bio12a3-dihy-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recombination from 150 of 1000 and linkage reasoning; two marks with clear steps."
+  },
+  {
+   "id": "bio12a3-dihy-24",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three marks requiring prophase I, chiasma and exchange of segments explained in sequence."
+  },
+  {
+   "id": "bio12a3-dihy-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of recombination frequency as percentage of recombinant offspring; wording is often incomplete."
+  },
+  {
+   "id": "bio12a3-dihy-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Four-mark question with gametes, ratio and a 1/8 x 320 calculation; the final part is where marks are lost."
+  },
+  {
+   "id": "bio12a3-dihy-27",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining two sources of variation, each needing a mechanism."
+  },
+  {
+   "id": "bio12a3-dihy-28",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recombinant and ab/ab counts from a 30% recombination test cross; gamete frequency (35%) is the hard step."
+  },
+  {
+   "id": "bio12a3-dihy-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "aaB_ requires 1/4 x 3/4 = 3/16 with working; the B_ part is often missed."
+  },
+  {
+   "id": "bio12a3-dihy-30",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Listing four gametes for AABbCc needs systematic combination of the Bb and Cc choices."
+  },
+  {
+   "id": "vce-bio12-dh-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising linkage with crossing over from a mostly parental test-cross result; unlinked is a tempting distractor."
+  },
+  {
+   "id": "bio12a3-ped-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unaffected parents with affected daughter points to autosomal recessive; X-linked recessive is a plausible distractor."
+  },
+  {
+   "id": "bio12a3-ped-2",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires knowing an affected mother passes the allele to all sons in X-linked recessive inheritance."
+  },
+  {
+   "id": "bio12a3-ped-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Autosomal dominant Hh x hh gives 50%, a one-step probability with 25% as a common error."
+  },
+  {
+   "id": "bio12a3-ped-4",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "X-linked carrier mother by a normal father, with a 1/2 son probability; 1/4 is a frequent error."
+  },
+  {
+   "id": "bio12a3-ped-5",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising X-linked dominant from paternal transmission pattern; autosomal dominant is a close distractor."
+  },
+  {
+   "id": "bio12a3-ped-6",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four parts including a conditional carrier probability (2/3) that most Year 11 students find hard."
+  },
+  {
+   "id": "bio12a3-ped-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two pedigree features (e.g. skipped generations, affected parent-child pattern) need specific wording."
+  },
+  {
+   "id": "bio12a3-ped-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining X-linked sex bias and father-to-son transmission; the second part is often answered vaguely."
+  },
+  {
+   "id": "bio12a3-ped-9",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Shaded square as affected male is a basic pedigree symbol convention."
+  },
+  {
+   "id": "bio12a3-ped-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Dd x Dd unaffected (dd) is 1/4; 3/4 is a misreading of the dominant condition."
+  }
+ ]
+}

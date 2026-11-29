@@ -1,0 +1,4 @@
+{"items": [
+{"id": "methods-1-4-16", "p": 30, "confidence": "medium", "evidence": ["methods-2020-mc-q13"], "basis": "Judge A's basis holds: the only verified match is the 2020 matrix-form transformation MCQ at 26%, which sits near the 25% guessing floor. This item is written with no options, so it is not easier than that MCQ, and it needs three composed steps plus mapping and matrix forms. Judge B's 45 has no evidence-based reason to sit above the matched statistic."},
+{"id": "methods-2-1-2", "p": 75, "confidence": "medium", "evidence": ["methods-2020-mc-q5"], "basis": "Neither judge's number is fully justified. The matched 2020 asymptote item is 83%, but on a hyperbola-type function, not an exponential, so it is medium rather than high. A's 65 treats it as harder than the evidence supports. B's 78 underweights the y = 0 and y = -4 distractors, which catch students who ignore the constant offset. 75 sits between the two, giving 2 stars."}
+]}

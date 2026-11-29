@@ -1,0 +1,68 @@
+{
+ "batch": "difficulty/batches/physics/r2-011.json",
+ "disputes": [
+  {
+   "id": "physics-7-2-13",
+   "a": {
+    "id": "physics-7-2-13",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q17"
+    ],
+    "basis": "Single substitution into h/(mv), but the 4.1e-33 m distractor catches dropped velocity; related MCQ on electron wave and velocity scored 78%."
+   },
+   "b": {
+    "id": "physics-7-2-13",
+    "p": 75,
+    "confidence": "high",
+    "evidence": [
+     "physics-2023-mc-Q17"
+    ],
+    "basis": "Single de Broglie calculation with a large-magnitude answer that is easy to misplace in powers of ten."
+   }
+  },
+  {
+   "id": "physics-7-2-18",
+   "a": {
+    "id": "physics-7-2-18",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q14b"
+    ],
+    "basis": "Recall that diffraction needs wavelength near atomic spacing; the related written ratio judgement scored 40%, but this is MCQ recall."
+   },
+   "b": {
+    "id": "physics-7-2-18",
+    "p": 78,
+    "confidence": "high",
+    "evidence": [
+     "physics-2020-mc-Q14"
+    ],
+    "basis": "Recall that diffraction needs wavelength comparable to the gap, applied to atomic spacing."
+   }
+  },
+  {
+   "id": "physics-7-4-3",
+   "a": {
+    "id": "physics-7-4-3",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q15"
+    ],
+    "basis": "Wave/particle classification at 62%; this is a statement-matching recall with a tempting 'wave in vacuum' distractor."
+   },
+   "b": {
+    "id": "physics-7-4-3",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q13b"
+    ],
+    "basis": "Recognise the duality statement; the other options are recognisable misconceptions."
+   }
+  }
+ ]
+}

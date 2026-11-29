@@ -1,0 +1,499 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-gh-10",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual IR-absorption explanation with plausible distractors; no Units 3&4 climate analog."
+  },
+  {
+   "id": "physics12a1-gh-11",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the albedo definition; distractor A confuses it with absorption."
+  },
+  {
+   "id": "physics12a1-gh-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Wien's law at 288 K needs unit conversion to micrometres; wavelength-from-variable analog is 55%."
+  },
+  {
+   "id": "physics12a1-gh-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q4"
+   ],
+   "basis": "T^4 proportional scaling; linear-scaling errors are tempting, analog scaling MCQ is 58%."
+  },
+  {
+   "id": "physics12a1-gh-14",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that livestock are a major methane source."
+  },
+  {
+   "id": "physics12a1-gh-15",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that ice cores record past CO2."
+  },
+  {
+   "id": "physics12a1-gh-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a positive feedback requires distinguishing it from a plausible negative one."
+  },
+  {
+   "id": "physics12a1-gh-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water-vapour positive feedback; distractor B tempts a negative-feedback answer."
+  },
+  {
+   "id": "physics12a1-gh-18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ocean acidification via carbonic acid; alkaline distractor is a common misconception."
+  },
+  {
+   "id": "physics12a1-gh-19",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs the disc-to-sphere area ratio (one quarter); 680 W m-2 is a common half-factor error."
+  },
+  {
+   "id": "physics12a1-gh-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step 340 x (1 - 0.30); distractor 102 is an albedo-only error."
+  },
+  {
+   "id": "physics12a1-gh-21",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thermal expansion of a 1000 m layer; factor-of-two and magnitude distractors."
+  },
+  {
+   "id": "physics12a1-gh-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Multi-step power-of-ten calculation (0.80 x 5.1e14); option A is a power-of-ten error; analog calc MCQ is 70%."
+  },
+  {
+   "id": "physics12a1-gh-23",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Permafrost thaw as a positive feedback; basic feedback concept."
+  },
+  {
+   "id": "physics12a1-gh-24",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Volcanic cooling via aerosol albedo; plausible distractor about infrared absorption."
+  },
+  {
+   "id": "physics12a1-gh-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "ppm definition with magnitude distractors (1000, 10^9); commonly mishandled."
+  },
+  {
+   "id": "physics12a1-gh-26",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fresh snow has the highest albedo; recall of common surfaces."
+  },
+  {
+   "id": "physics12a1-gh-27",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Weather versus climate distinction; recall with an inverted distractor."
+  },
+  {
+   "id": "physics12a1-gh-28",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark recall: more CO2 absorbs and re-emits more infrared back to the surface."
+  },
+  {
+   "id": "physics12a1-gh-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Wien's law rearranged for 330 K to 8.8 micrometres plus naming the region; wavelength-from-variable analog is 55%."
+  },
+  {
+   "id": "physics12a1-gh-30",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ice-core explanation needs three linked ideas (air bubbles, depth age, isotopes)."
+  },
+  {
+   "id": "physics12a1-gh-31",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Positive feedback definition plus permafrost chain; recall-based three marks."
+  },
+  {
+   "id": "physics12a1-gh-32",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark energy-balance chain of reasoning; high demand."
+  },
+  {
+   "id": "physics12a1-gh-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Three-step volume-to-depth calculation; multi-step numerical analog is 42%."
+  },
+  {
+   "id": "physics12a1-gh-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Power times time with powers of ten over three marks; multi-step numerical analog is 42%."
+  },
+  {
+   "id": "physics12a1-gh-35",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Carbonic acid lowers pH and impairs calcification; two-mark recall."
+  },
+  {
+   "id": "physics12a1-gh-36",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrasting two mechanisms; students often mix cooling and warming pathways."
+  },
+  {
+   "id": "physics12a1-gh-37",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Applying weather versus climate to a claim; reasoning demand over three marks."
+  },
+  {
+   "id": "vce-physics12-cg-c1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Greenhouse mechanism recall; distractor A is plausible but basic."
+  },
+  {
+   "id": "physics12a1-wave-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Rearranging c = f x lambda with powers of ten; frequency-wavelength calc analog is 70%."
+  },
+  {
+   "id": "physics12a1-wave-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Diffraction depends on wavelength-to-gap ratio; analog is 72%."
+  },
+  {
+   "id": "physics12a1-wave-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16"
+   ],
+   "basis": "Polarisation as evidence of transverse waves; analog polarisable-waves MCQ is 80%."
+  },
+  {
+   "id": "physics12a1-wave-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "Refraction changes to speed, wavelength and frequency; distractors keep wavelength or frequency; analog is 71%."
+  },
+  {
+   "id": "physics12a1-wave-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Path difference of 1.5 wavelengths gives destructive interference; the path-difference reasoning analog is 45%."
+  },
+  {
+   "id": "physics12a1-wave-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q17b",
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Three linked parts (frequency, v = c/n, wavelength in glass) with unit handling; analogs 60% and 45%."
+  },
+  {
+   "id": "physics12a1-wave-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Intensity change with polariser angle plus sound being longitudinal; crossed-polariser analog is 65%."
+  },
+  {
+   "id": "physics12a1-wave-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q16b"
+   ],
+   "basis": "Compare wavelength and doorway size with magnitudes; analog on diffraction through a window is 40%."
+  },
+  {
+   "id": "physics12a1-wave-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11"
+   ],
+   "basis": "EM wave field structure recognition; transverse-wave analog is 85%."
+  },
+  {
+   "id": "physics12a1-wave-10",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Ordering EM regions by wavelength; analog EM-radiation MCQ is 70%."
+  },
+  {
+   "id": "physics12a1-wave-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "f = c/lambda at 700 nm; distractor 4.29e17 is a power-of-ten error; analog is 70%."
+  },
+  {
+   "id": "physics12a1-wave-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "v = c/n needs division; distractor 7.26e8 multiplies instead; Snell-type analog is 70%."
+  },
+  {
+   "id": "physics12a1-wave-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13b"
+   ],
+   "basis": "Interference fringes as evidence for the wave model; analog is 60%."
+  },
+  {
+   "id": "physics12a1-wave-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Fringe spacing is inversely proportional to slit separation; the increase answer is a common inverse error; analog is 70%."
+  },
+  {
+   "id": "physics12a1-wave-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Shorter wavelength gives narrower fringes; analog fringe-spacing prediction is 70%."
+  },
+  {
+   "id": "physics12a1-wave-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "Fringe spacing from lambda L / d with mm and nm conversions; analog is 50%."
+  },
+  {
+   "id": "physics12a1-wave-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12a"
+   ],
+   "basis": "Destructive interference recognition in an MCQ; the written path-difference explanation analog is 30%."
+  },
+  {
+   "id": "physics12a1-wave-18",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Single-slit pattern recognition; diffraction analog is 72%."
+  },
+  {
+   "id": "physics12a1-wave-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q20"
+   ],
+   "basis": "Narrower slit widens the central maximum, counter to intuition; slit-width analog is 72%."
+  },
+  {
+   "id": "physics12a1-wave-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16"
+   ],
+   "basis": "Definition of polarised light; recall, analog is 80%."
+  },
+  {
+   "id": "physics12a1-wave-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16"
+   ],
+   "basis": "Unpolarised light gives half intensity; many expect zero or no change."
+  },
+  {
+   "id": "physics12a1-wave-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q11"
+   ],
+   "basis": "Three-filter trap where the middle filter transmits light; crossed-polariser analog is 65%."
+  },
+  {
+   "id": "physics12a1-wave-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q16"
+   ],
+   "basis": "Glare reduction from partially polarised reflection; applied polarisation context."
+  },
+  {
+   "id": "physics12a1-wave-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Coherence definition recognition; wave-model classification analog is 62%."
+  },
+  {
+   "id": "physics12a1-wave-25",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Incoherent globes give no stable pattern; distractor B is a misconception."
+  },
+  {
+   "id": "physics12a1-wave-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Wavelength in a medium is reduced by n; distractor 708 nm multiplies instead; analog is 45%."
+  },
+  {
+   "id": "physics12a1-wave-27",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14"
+   ],
+   "basis": "Diffraction is greatest for the longest wavelength; ratio reasoning analog is 72%."
+  },
+  {
+   "id": "physics12a1-wave-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13c"
+   ],
+   "basis": "Define coherence and link fixed phase to a stable pattern; analog double-slit explanation is 63%."
+  },
+  {
+   "id": "physics12a1-wave-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "Fringe spacing with mm-to-m conversion over three marks; analog is 50%."
+  },
+  {
+   "id": "physics12a1-wave-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12a"
+   ],
+   "basis": "Explaining fringe formation through path differences; the analog explanation is 30%."
+  },
+  {
+   "id": "physics12a1-wave-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12a"
+   ],
+   "basis": "Path difference in wavelengths (4.0) then bright fringe; analog bright-fringe explanation is 45%."
+  }
+ ]
+}

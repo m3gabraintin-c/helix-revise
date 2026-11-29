@@ -1,0 +1,787 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-5-3-15",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "If f′(x) = (x + 2)(x − 1)(x − 4), then f is strictly decreasing on",
+   "options": [
+    "[−2, 1] and [4, ∞)",
+    "[−2, 4]",
+    "(−∞, −2] and [1, 4]",
+    "(−∞, 1]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-16",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "The function f(x) = xe^x is strictly decreasing on",
+   "options": [
+    "[−1, ∞)",
+    "(−∞, 0]",
+    "[0, ∞)",
+    "(−∞, −1]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-18",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "If f is a differentiable even function, then f′ is",
+   "options": [
+    "an even function",
+    "an odd function",
+    "a constant function",
+    "never odd"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-19",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "written",
+   "prompt": "State the intervals on which f(x) = 2x³ − 3x² − 12x + 4 is strictly increasing.",
+   "model_answer": "(−∞, −1] and [2, ∞)",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-20",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "written",
+   "prompt": "Describe the key features of the graph of y = f′(x) for f(x) = x³ − 3x.",
+   "model_answer": "An upright parabola y = 3x² − 3 with x-intercepts at x = ±1, y-intercept −3 and vertex (0, −3).",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-21",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "written",
+   "prompt": "Show that f(x) = e^x − x is strictly increasing for x ≥ 0.",
+   "model_answer": "f′(x) = e^x − 1. For x > 0, e^x > 1 so f′(x) > 0, and f′(0) = 0 only at the single point x = 0, so f is strictly increasing on [0, ∞).",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-22",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "written",
+   "prompt": "The graph of y = f′(x) is negative for x < 1, zero at x = 1, positive for 1 < x < 5, zero at x = 5 and positive for x > 5. Describe the stationary points of f.",
+   "model_answer": "Local minimum at x = 1; stationary point of inflection at x = 5.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-23",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "written",
+   "prompt": "A cubic function f has a local maximum at (−2, 5) and a local minimum at (3, −1). State the values of x for which f′(x) < 0.",
+   "model_answer": "−2 < x < 3",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-24",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "written",
+   "prompt": "For f(x) = x + 2cos(x), 0 ≤ x ≤ 2π, find the interval on which f is strictly decreasing.",
+   "model_answer": "[π/6, 5π/6]",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-25",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "written",
+   "prompt": "Find the values of k for which f(x) = x³ + kx² + 3x is strictly increasing for all real x.",
+   "model_answer": "−3 ≤ k ≤ 3",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-3-c1",
+   "topic": "Applications of differentiation",
+   "subtopic": "Increasing, decreasing and derivative graphs",
+   "type": "mcq",
+   "prompt": "\\(f(x) = x^3 - 3x^2 - 9x + 1\\) is strictly decreasing on:",
+   "options": [
+    "\\([-1, 3]\\)",
+    "\\((-\\infty, -1]\\)",
+    "\\([3, \\infty)\\)",
+    "\\([-3, 1]\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-1",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Newton's method for solving f(x) = 0 uses the iteration",
+   "options": [
+    "x_{n+1} = x_{n} − f(x_{n})/f′(x_{n})",
+    "x_{n+1} = x_{n} + f(x_{n})/f′(x_{n})",
+    "x_{n+1} = x_{n} − f′(x_{n})/f(x_{n})",
+    "x_{n+1} = f(x_{n})/f′(x_{n})"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-2",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = x² − 5 with x₀ = 2, the value of x₁ is",
+   "options": [
+    "1.75",
+    "2.25",
+    "2.5",
+    "2.2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-3",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = x³ − 2x − 5 with x₀ = 2, the value of x₁ is",
+   "options": [
+    "1.9",
+    "2.2",
+    "2.1",
+    "2.01"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-4",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Newton's method is applied to f(x) = x² − 2 with x₀ = 1. Correct to four decimal places, x₂ is",
+   "options": [
+    "1.5000",
+    "1.4142",
+    "1.4286",
+    "1.4167"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-5",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Newton's method fails at the first step if the initial value x₀ is",
+   "options": [
+    "at a stationary point of f",
+    "a root of f(x) = 0",
+    "a negative number",
+    "greater than the root"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-6",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = e^x − 3 with x₀ = 1, the exact value of x₁ is",
+   "options": [
+    "1 − 3/e",
+    "3/e",
+    "e/3",
+    "e − 2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-7",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Geometrically, the value x₁ from Newton's method is",
+   "options": [
+    "the y-intercept of the tangent to y = f(x) at x = x₀",
+    "the x-intercept of the normal to y = f(x) at x = x₀",
+    "the x-intercept of the tangent to y = f(x) at x = x₀",
+    "the midpoint of x₀ and the true root"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-8",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = x³ + x − 1 with x₀ = 0, the value of x₁ is",
+   "options": [
+    "−1",
+    "0.5",
+    "0",
+    "1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-9",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = x³ + x − 1 with x₀ = 0 gives x₁ = 1. The value of x₂ is",
+   "options": [
+    "0.75",
+    "0.5",
+    "1.25",
+    "0.6823"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-10",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = cos(x) − x with x₀ = 0, the value of x₁ is",
+   "options": [
+    "−1",
+    "1",
+    "0",
+    "π/2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-11",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = x² − 7 with x₀ = 3, the exact value of x₁ is",
+   "options": [
+    "10/3",
+    "7/3",
+    "8/3",
+    "5/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-12",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "If x₀ is chosen very close to a stationary point of f, Newton's method will typically",
+   "options": [
+    "give x₁ = x₀",
+    "converge faster than usual",
+    "give x₁ exactly equal to the root",
+    "give an x₁ far from x₀, because the tangent is nearly horizontal"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-13",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = log_{e}(x) − 1 with x₀ = 2, the exact value of x₁ is",
+   "options": [
+    "4 − 2log_{e}(2)",
+    "2 − 2log_{e}(2)",
+    "2 + log_{e}(2)",
+    "2log_{e}(2)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-14",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "If f(x₀) = 0 exactly and f′(x₀) ≠ 0, Newton's method gives x₁ =",
+   "options": [
+    "0",
+    "x₀",
+    "an undefined value",
+    "x₀ − 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-15",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = x³ − x − 1 with x₀ = 1.5, the value of x₁ correct to three decimal places is",
+   "options": [
+    "1.652",
+    "1.500",
+    "1.348",
+    "1.325"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-16",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "To approximate ∛10 using Newton's method, a suitable equation to solve is",
+   "options": [
+    "x³ + 10 = 0",
+    "3x² − 10 = 0",
+    "x − 1000 = 0",
+    "x³ − 10 = 0"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-17",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = x² − 2x − 1 with x₀ = 2, the value of x₁ is",
+   "options": [
+    "2.5",
+    "1.5",
+    "2.25",
+    "3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-18",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "mcq",
+   "prompt": "Using Newton's method on f(x) = x³ − 3x + 1 with x₀ = 0, the exact value of x₁ is",
+   "options": [
+    "−1/3",
+    "1/3",
+    "3",
+    "−3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-19",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "written",
+   "prompt": "Use Newton's method with x₀ = 2 to find x₁ and x₂ for f(x) = x³ − 3x − 1. Give x₂ correct to four decimal places.",
+   "model_answer": "x₁ = 17/9 ≈ 1.8889, x₂ ≈ 1.8795",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-20",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "written",
+   "prompt": "Explain why Newton's method cannot be used on f(x) = x³ − 3x + 1 with x₀ = 1.",
+   "model_answer": "f′(x) = 3x² − 3, so f′(1) = 0. The tangent at x = 1 is horizontal and never meets the x-axis, so x₁ = 1 − f(1)/0 is undefined.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-21",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "written",
+   "prompt": "Use one step of Newton's method with x₀ = 1 to find the exact value of x₁ for the equation e^x = 3 − x.",
+   "model_answer": "x₁ = 3/(e + 1) ≈ 0.8068",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-22",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "written",
+   "prompt": "Use two iterations of Newton's method with x₀ = 3 to approximate √10, giving x₂ to five decimal places.",
+   "model_answer": "x₁ = 19/6 ≈ 3.16667, x₂ ≈ 3.16228",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-23",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "written",
+   "prompt": "State a suitable rule for deciding when to stop Newton's method when an answer is needed correct to three decimal places.",
+   "model_answer": "Stop when successive approximations agree to three decimal places, e.g. when |x_{n+1} − x_{n}| < 0.0005.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-24",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "written",
+   "prompt": "Find the x-intercept of the tangent to y = x³ − 5 at x = 2, and explain how this relates to Newton's method.",
+   "model_answer": "x = 1.75. This is x₁ from Newton's method for x³ − 5 = 0 with x₀ = 2.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-25",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "written",
+   "prompt": "Apply Newton's method to f(x) = x³ − 2x + 2 with x₀ = 0. Find x₁ and x₂ and comment on the result.",
+   "model_answer": "x₁ = 1 and x₂ = 0. The iterates cycle between 0 and 1, so the method fails to converge from this starting value.",
+   "marks": 1
+  },
+  {
+   "id": "methods-5-4-c1",
+   "topic": "Applications of differentiation",
+   "subtopic": "Newton's method",
+   "type": "written",
+   "prompt": "Use Newton's method with \\(x_0 = 2\\) to find \\(x_2\\) for \\(x^3 - 2x - 5 = 0\\), correct to four decimal places.",
+   "model_answer": "\\(x_1 = 2.1\\), \\(x_2 \\approx 2.0946\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-1",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Find ∫(3x² − 4x + 5) dx.",
+   "options": [
+    "x³ − 2x² + 5x + c",
+    "6x − 4 + c",
+    "x³ − 4x² + 5x + c",
+    "x³ − 2x² + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-2",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "An antiderivative of e^(3x) is",
+   "options": [
+    "3e^(3x)",
+    "(1/3)e^(3x)",
+    "e^(3x)",
+    "(1/4)e^(4x)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-3",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "For x > 0, ∫ (1/x) dx is",
+   "options": [
+    "−1/x² + c",
+    "1/(2x²) + c",
+    "log_{e}(x) + c",
+    "e^x + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-4",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "For x > −1/2, ∫ 1/(2x + 1) dx is",
+   "options": [
+    "2log_{e}(2x + 1) + c",
+    "log_{e}(2x + 1) + c",
+    "−1/(2x + 1)² + c",
+    "(1/2)log_{e}(2x + 1) + c"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-5",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Find ∫ sin(2x) dx.",
+   "options": [
+    "−(1/2)cos(2x) + c",
+    "(1/2)cos(2x) + c",
+    "−2cos(2x) + c",
+    "2cos(2x) + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-6",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Find ∫ cos(x/3) dx.",
+   "options": [
+    "(1/3)sin(x/3) + c",
+    "3sin(x/3) + c",
+    "−3sin(x/3) + c",
+    "−(1/3)sin(x/3) + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-7",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Find ∫ (2x − 1)⁴ dx.",
+   "options": [
+    "(1/5)(2x − 1)⁵ + c",
+    "(2/5)(2x − 1)⁵ + c",
+    "(1/10)(2x − 1)⁵ + c",
+    "8(2x − 1)³ + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-8",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Find ∫ √x dx.",
+   "options": [
+    "(3/2)x^(3/2) + c",
+    "(1/2)x^(−1/2) + c",
+    "(2/3)x^(1/2) + c",
+    "(2/3)x^(3/2) + c"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-9",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "For x ≠ 0, ∫ (1/x²) dx is",
+   "options": [
+    "−1/x + c",
+    "1/x + c",
+    "−2/x³ + c",
+    "log_{e}(x²) + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-10",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Given f′(x) = 6x² − 2 and f(1) = 5, the rule for f(x) is",
+   "options": [
+    "f(x) = 2x³ − 2x + 3",
+    "f(x) = 2x³ − 2x + 5",
+    "f(x) = 6x³ − 2x + 1",
+    "f(x) = 2x³ − 2x"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-11",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Given that d/dx(x log_{e}(x)) = log_{e}(x) + 1, ∫ log_{e}(x) dx for x > 0 is",
+   "options": [
+    "x log_{e}(x) + c",
+    "1/x + c",
+    "x log_{e}(x) − x + c",
+    "x log_{e}(x) + x + c"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-12",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Given that d/dx(x e^x) = e^x + x e^x, ∫ x e^x dx is",
+   "options": [
+    "x e^x + c",
+    "(x²/2)e^x + c",
+    "x e^x + e^x + c",
+    "x e^x − e^x + c"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-13",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Find ∫ (e^x + e^(−x)) dx.",
+   "options": [
+    "e^x − e^(−x) + c",
+    "e^x + e^(−x) + c",
+    "−e^x + e^(−x) + c",
+    "2e^x + c"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-14",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "For x < 1/2, ∫ 4/(1 − 2x) dx is",
+   "options": [
+    "2log_{e}(1 − 2x) + c",
+    "−2log_{e}(1 − 2x) + c",
+    "−4log_{e}(1 − 2x) + c",
+    "−8log_{e}(1 − 2x) + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-15",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Which of the following is an antiderivative of 2sin(x)cos(x)?",
+   "options": [
+    "cos²(x)",
+    "2sin²(x)",
+    "sin²(x)",
+    "sin(2x)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-16",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "For x > 0, ∫ (x² + 1)/x dx is",
+   "options": [
+    "x + log_{e}(x) + c",
+    "x²/2 − 1/x² + c",
+    "(x³/3 + x)log_{e}(x) + c",
+    "x²/2 + log_{e}(x) + c"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-17",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Water flows into a Gippsland farm tank at dV/dt = 20 − 2t litres per minute, for 0 ≤ t ≤ 10. The tank initially holds 50 L. The volume after 5 minutes is",
+   "options": [
+    "125 L",
+    "75 L",
+    "150 L",
+    "175 L"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-18",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "mcq",
+   "prompt": "Find ∫ e^(2x + 1) dx.",
+   "options": [
+    "2e^(2x + 1) + c",
+    "(1/2)e^(2x + 1) + c",
+    "e^(2x + 1) + c",
+    "(1/2)e^(2x) + c"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-19",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "written",
+   "prompt": "Find ∫ (4x³ − 6/x²) dx, x ≠ 0.",
+   "model_answer": "x⁴ + 6/x + c",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-20",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "written",
+   "prompt": "Find an antiderivative of 3cos(2x) − e^(−x).",
+   "model_answer": "(3/2)sin(2x) + e^(−x) (any constant may be added)",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-21",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "written",
+   "prompt": "Given f′(x) = e^(2x) and f(0) = 3, find f(x).",
+   "model_answer": "f(x) = (1/2)e^(2x) + 5/2",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-22",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "written",
+   "prompt": "Differentiate x sin(x), and hence find ∫ x cos(x) dx.",
+   "model_answer": "d/dx(x sin x) = sin x + x cos x, so ∫x cos x dx = x sin x + cos x + c",
+   "marks": 1
+  },
+  {
+   "id": "methods-6-1-23",
+   "topic": "Integration",
+   "subtopic": "Antiderivatives and integration rules",
+   "type": "written",
+   "prompt": "For x > 2/3, find ∫ 1/(3x − 2) dx.",
+   "model_answer": "(1/3)log_{e}(3x − 2) + c",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+  "patches": {
+    "chem-2020-wr-Q3ei": {
+      "skill": "Predicting the organic product of a secondary alcohol oxidation and choosing which structures are possible.",
+      "examiner_note": "Oxidation of a secondary alcohol gives only a ketone, yet many responses drew every candidate structure in the blank spaces."
+    },
+    "chem-2020-wr-Q4a": {
+      "skill": "Writing the overall equation for the recharge reaction of a lithium-based cell.",
+      "examiner_note": "Several candidates reversed one or more half-equations, misjudging which way each reaction runs when the cell is recharged."
+    },
+    "chem-2020-wr-Q4b": {
+      "skill": "Explaining how repeated recharging degrades a battery's usefulness over time.",
+      "examiner_note": null
+    },
+    "chem-2020-wr-Q4c": {
+      "skill": "Answering a battery-related question by applying one of two valid lines of reasoning.",
+      "examiner_note": null
+    },
+    "chem-2020-wr-Q4d": {
+      "skill": "Judging whether a gas taken in during one stage of a battery cycle is retained, and justifying the decision.",
+      "examiner_note": null
+    },
+    "chem-2020-wr-Q5a": {
+      "skill": "Writing the balanced equation for the aerobic breakdown of glucose in cells.",
+      "examiner_note": null
+    },
+    "chem-2020-wr-Q5biii": {
+      "skill": "Explaining a biological limit on human digestion of a plant polysaccharide, using enzymes.",
+      "examiner_note": "Answers that said the substrate's shape did not suit human digestive enzymes were also accepted."
+    },
+    "chem-2020-wr-Q5c": {
+      "skill": "Calculating the energy content of a 100 g food sample from its macronutrient masses and per-gram energy values.",
+      "examiner_note": "Most candidates managed this well; the main slip was giving the final value without the rounding the question specified."
+    },
+    "chem-2020-wr-Q5dii": {
+      "skill": "Drawing the ionised structure of a molecule with two basic amino groups.",
+      "examiner_note": null
+    },
+    "chem-2020-wr-Q6a": {
+      "skill": "Writing a balanced equation for the incomplete combustion of methane.",
+      "examiner_note": null
+    },
+    "chem-2020-wr-Q6b": {
+      "skill": "Converting a given mass of methane to an amount in moles using molar mass.",
+      "examiner_note": "A common slip was failing to convert the temperature into kelvin before using it in the calculation."
+    },
+    "chem-2020-wr-Q6c": {
+      "skill": "Calculating energy released from a given mass of methane using a per-gram energy value.",
+      "examiner_note": "Generally well answered; some candidates wrongly applied water's density (0.997 g/mL) when converting water's mass."
+    },
+    "chem-2020-wr-Q6d": {
+      "skill": "Comparing two fuel sources on their environmental effects.",
+      "examiner_note": "Many answers made two sound points, but most did not contrast the environmental impact of the two sources."
+    },
+    "chem-2020-wr-Q7a": {
+      "skill": "Explaining how heat alters protein structure when an egg is cooked.",
+      "examiner_note": "Many left out that heat from hot water is what triggered the denaturation."
+    },
+    "chem-2020-wr-Q7bi": {
+      "skill": "Explaining how chromatography separates a mixture by differences in how strongly components interact with a stationary phase.",
+      "examiner_note": "The examiners listed several recurring causes of lost marks on this part."
+    },
+    "chem-2020-wr-Q7bii": {
+      "skill": "Identifying a fatty acid that meets a stated condition, using melting point data.",
+      "examiner_note": "Some candidates restricted their answers to fatty acids for which melting point values were actually given."
+    },
+    "chem-2020-wr-Q7ci": {
+      "skill": "Deducing the molecular formula of a triglyceride formed from three fatty acids and glycerol.",
+      "examiner_note": "Arithmetic slips were common but much rarer once candidates first set out the right working."
+    },
+    "chem-2020-wr-Q7cii": {
+      "skill": "Calculating an amount in moles from a given mass and molar mass, then relating it to the iodine needed.",
+      "examiner_note": "Some struggled to count the C=C double bonds and so to link them to the iodine required."
+    },
+    "chem-2020-wr-Q8a": {
+      "skill": "Deciding whether a compound is an alcohol, using its infrared spectral data and structural features.",
+      "examiner_note": "Plenty of responses wrongly read the C-H peak as an O-H peak, and so concluded the compound was an alcohol."
+    },
+    "chem-2020-wr-Q8c": {
+      "skill": "Identifying features of the data that rule out or support candidate structures.",
+      "examiner_note": "Some candidates, though, forced their chosen structure to fit the data instead of reading it first."
+    },
+    "chem-2020-wr-Q9a": {
+      "skill": "Identifying a standard safety resource and precaution to consult before a practical involving hazardous chemicals.",
+      "examiner_note": null
+    },
+    "chem-2020-wr-Q9di": {
+      "skill": "Describing how temperature affects reaction rate, using correct scientific terminology and reference to the measured time.",
+      "examiner_note": "Most scored the opening point readily, while many missed the terminology needed for later points."
+    },
+    "chem-2020-wr-Q9e": {
+      "skill": "Identifying two valid aims or features of a practical testing how temperature affects reaction rate.",
+      "examiner_note": "Most answers missed the point of the practical, which was to find out how temperature changed the reaction rate."
+    },
+    "chem-2020-wr-Q10a": {
+      "skill": "Describing a qualitative test, including the observation that would confirm a result.",
+      "examiner_note": "Many also seemed unaware that a qualitative test has to rest on something observed."
+    }
+  }
+}

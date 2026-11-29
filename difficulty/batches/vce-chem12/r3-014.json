@@ -1,0 +1,757 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a3-gl-5",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "Equal volumes of hydrogen gas and carbon dioxide gas are at the same temperature and pressure. They contain the same:",
+   "options": [
+    "mass",
+    "number of molecules",
+    "density",
+    "number of atoms"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-6",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "Calculate the mass of 3.10 L of carbon dioxide gas at SLC. (2 marks)",
+   "model_answer": "n(CO₂) = V ÷ Vm = 3.10 ÷ 24.8 = 0.125 mol; m = 0.125 × 44.0 = 5.50 g.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-gl-7",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "A car airbag inflates when sodium azide decomposes: 2NaN₃(s) → 2Na(s) + 3N₂(g). Calculate the mass of NaN₃ needed to produce 60.0 L of N₂ at 25 °C and 120 kPa. (R = 8.31 J K⁻¹ mol⁻¹) (4 marks)",
+   "model_answer": "T = 298 K; n(N₂) = PV ÷ RT = (120 × 60.0) ÷ (8.31 × 298) = 2.91 mol; n(NaN₃) = 2/3 × 2.91 = 1.94 mol; M(NaN₃) = 23.0 + 3 × 14.0 = 65.0 g mol⁻¹, so m = 1.94 × 65.0 = 126 g.",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-gl-8",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "Using the kinetic molecular theory, explain why the pressure of a fixed amount of gas in a sealed rigid container increases when it is heated. (3 marks)",
+   "model_answer": "Heating increases the average kinetic energy of the gas particles, so they move faster; they collide with the container walls more often and with greater force; because the volume is fixed, the force per unit area of wall (pressure) increases.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-gl-9",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "What amount of nitrogen gas is present in 12.4 L of N₂ at SLC (25 °C and 100 kPa)?",
+   "options": [
+    "0.500 mol",
+    "0.554 mol",
+    "2.00 mol",
+    "307 mol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-10",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "What volume does 2.00 mol of methane gas occupy at STP (0 °C and 101.3 kPa)? (Vm = 22.4 L mol⁻¹)",
+   "options": [
+    "49.6 L",
+    "44.8 L",
+    "11.2 L",
+    "0.0893 L"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-11",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "A 300 mL sample of gas at 27 °C is cooled to −73 °C at constant pressure. What is its new volume?",
+   "options": [
+    "450 mL",
+    "100 mL",
+    "200 mL",
+    "811 mL"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-12",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "A gas occupies 4.0 L at 100 kPa and 300 K. Its pressure is doubled to 200 kPa and its temperature is doubled to 600 K. What is the new volume?",
+   "options": [
+    "4.0 L",
+    "1.0 L",
+    "16 L",
+    "2.0 L"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-13",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "What is the mass of 5.60 L of helium gas at STP? (Vm = 22.4 L mol⁻¹)",
+   "options": [
+    "4.00 g",
+    "0.903 g",
+    "1.00 g",
+    "22.4 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-14",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "What is the density of oxygen gas (O₂) at SLC, in g L⁻¹?",
+   "options": [
+    "0.775 g L⁻¹",
+    "0.714 g L⁻¹",
+    "32.0 g L⁻¹",
+    "1.29 g L⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-15",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "In the reaction 2H₂(g) + O₂(g) → 2H₂O(g), what volume of oxygen reacts completely with 10 L of hydrogen, with all gases measured at the same temperature and pressure?",
+   "options": [
+    "5.0 L",
+    "10 L",
+    "20 L",
+    "2.5 L"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-16",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "A 500 mL flask holds a gas at 100 kPa and 300 K. Using R = 8.31 J K⁻¹ mol⁻¹ and kPa and L as pressure and volume units, what amount of gas is present?",
+   "options": [
+    "20.1 mol",
+    "0.0201 mol",
+    "0.201 mol",
+    "0.00201 mol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-17",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "For a fixed amount of gas at constant temperature, which graph is a straight line passing through the origin?",
+   "options": [
+    "P against V",
+    "V against 1 ÷ P",
+    "P against T in °C",
+    "V against P²"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-18",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "Why is the molar volume of a gas at SLC (24.8 L mol⁻¹) greater than at STP (22.4 L mol⁻¹)?",
+   "options": [
+    "The gas molecules are larger at SLC",
+    "The gas has a greater number of molecules at SLC",
+    "The gas particles have a greater mass at SLC",
+    "The temperature is higher, so the gas particles move faster and spread further apart"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-19",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "What volume of carbon dioxide at SLC is produced when 10.0 g of calcium carbonate reacts completely with excess hydrochloric acid? CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)",
+   "options": [
+    "2.48 L",
+    "2.24 L",
+    "24.8 L",
+    "4.96 L"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-20",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "Four gas samples are at the same temperature and pressure. Which contains the greatest number of molecules?",
+   "options": [
+    "2.0 L of hydrogen",
+    "3.0 L of carbon dioxide",
+    "1.5 L of nitrogen",
+    "2.5 L of helium"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-21",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "mcq",
+   "prompt": "A sealed rigid container of gas at 300 K has its pressure doubled by heating. What is the final temperature?",
+   "options": [
+    "150 °C",
+    "600 °C",
+    "327 °C",
+    "54 °C"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-gl-22",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "Calculate the volume occupied by 8.00 g of methane, CH₄, at SLC. (2 marks)",
+   "model_answer": "n(CH₄) = m ÷ M = 8.00 ÷ 16.0 = 0.500 mol [1]; V = n × Vm = 0.500 × 24.8 = 12.4 L [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-gl-23",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "A 3.0 L sample of gas at 150 kPa is compressed at constant temperature to 1.2 L. Calculate the final pressure. (2 marks)",
+   "model_answer": "Boyle's law: P₁V₁ = P₂V₂ [1]; P₂ = 150 × 3.0 ÷ 1.2 = 375 kPa [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-gl-24",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "A 250 mL syringe of air at 15 °C is warmed to 45 °C at constant pressure. Calculate the final volume. (2 marks)",
+   "model_answer": "Temperatures in kelvin: T₁ = 288 K and T₂ = 318 K [1]; V₂ = 250 × 318 ÷ 288 = 276 mL [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-gl-25",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "A gas occupies 2.50 L at 27 °C and 200 kPa. Calculate its volume at 127 °C and 100 kPa. (3 marks)",
+   "model_answer": "Convert to kelvin: T₁ = 300 K, T₂ = 400 K [1]; combined gas law: P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂ [1]; V₂ = 2.50 × (200 ÷ 100) × (400 ÷ 300) = 6.67 L [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-gl-26",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "Magnesium reacts with hydrochloric acid: Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g). Calculate the mass of magnesium needed to produce 2.48 L of hydrogen gas at SLC. (3 marks)",
+   "model_answer": "n(H₂) = 2.48 ÷ 24.8 = 0.100 mol [1]; n(Mg) = n(H₂) = 0.100 mol, from the 1 : 1 ratio [1]; m(Mg) = 0.100 × 24.3 = 2.43 g [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-gl-27",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "A sample of unknown gas has a mass of 1.50 g and occupies 1.00 L at 27 °C and 100 kPa. Calculate the molar mass of the gas. (R = 8.31 J K⁻¹ mol⁻¹) (3 marks)",
+   "model_answer": "T = 300 K; n = PV ÷ RT = (100 × 1.00) ÷ (8.31 × 300) = 0.0401 mol [1]; M = m ÷ n [1]; M = 1.50 ÷ 0.0401 = 37.4 g mol⁻¹ [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-gl-28",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "Use the kinetic molecular theory to explain why the pressure of a fixed amount of gas increases when its volume is decreased at constant temperature. (2 marks)",
+   "model_answer": "With a smaller volume, the gas particles strike the container walls more frequently, as they have less distance to travel between collisions [1]; the average kinetic energy is unchanged (constant temperature), so the greater collision rate per unit area increases the pressure [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-gl-29",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "Explain why 1.0 L of hydrogen and 1.0 L of carbon dioxide at the same temperature and pressure contain the same number of molecules, even though CO₂ molecules are larger and heavier. (2 marks)",
+   "model_answer": "Gas particles are very far apart, so the volume of the gas is mostly empty space and the size of individual particles is negligible [1]; the volume of a gas therefore depends only on the number of particles (at fixed T and P), not on their identity (Avogadro's hypothesis) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-gl-30",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "Propane burns according to: C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(g). If 4.0 L of propane is burned completely, all gases being measured at the same temperature and pressure, calculate the volume of oxygen consumed and the volume of carbon dioxide produced. (3 marks)",
+   "model_answer": "At the same T and P, gas volumes are in the same ratio as the coefficients, so C₃H₈ : O₂ : CO₂ = 1 : 5 : 3 [1]; V(O₂) = 5 × 4.0 = 20 L [1]; V(CO₂) = 3 × 4.0 = 12 L [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-gl-31",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "Calculate the pressure, in kPa, of 0.0500 mol of an ideal gas in a 1.50 L container at 27 °C. (R = 8.31 J mol⁻¹ K⁻¹) (2 marks)",
+   "model_answer": "T = 27 + 273 = 300 K [1]; P = nRT ÷ V = (0.0500 × 8.31 × 300) ÷ 1.50 = 83.1 kPa [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-gl-c1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gas laws and molar volume",
+   "type": "written",
+   "prompt": "How many moles of gas are in a 2.00 L container at 150 kPa and 27 °C?",
+   "model_answer": "0.120 mol",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "In a titration, which piece of glassware is used to transfer an accurately known volume (an aliquot) of solution into the conical flask?",
+   "options": [
+    "Burette",
+    "Pipette",
+    "Volumetric flask",
+    "Measuring cylinder"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-2",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "A student rinses the burette with deionised water but not with the titrant before filling it. Compared with the true value, the result for the analyte concentration will be:",
+   "options": [
+    "unchanged, because the amount of titrant is the same",
+    "too low, because the titre is smaller",
+    "too high, because the diluted titrant gives a larger titre",
+    "too low, because the diluted titrant gives a larger titre"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-3",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "A 20.00 mL aliquot of NaOH solution is titrated with 0.100 mol L⁻¹ HCl. The mean concordant titre is 18.40 mL. What is the concentration of the NaOH?",
+   "options": [
+    "0.0920 mol L⁻¹",
+    "0.109 mol L⁻¹",
+    "0.184 mol L⁻¹",
+    "0.0460 mol L⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-4",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "A 25.00 mL aliquot of sulfuric acid is neutralised by 22.50 mL of 0.150 mol L⁻¹ NaOH: H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l). What is the concentration of the H₂SO₄?",
+   "options": [
+    "0.135 mol L⁻¹",
+    "0.150 mol L⁻¹",
+    "0.0338 mol L⁻¹",
+    "0.0675 mol L⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-5",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "Titres are usually considered concordant if they agree within 0.10 mL. Which set of titres is concordant?",
+   "options": [
+    "22.10 mL, 21.40 mL, 21.35 mL",
+    "21.35 mL, 21.40 mL, 21.30 mL",
+    "21.00 mL, 21.50 mL, 22.00 mL",
+    "20.80 mL, 21.35 mL, 21.90 mL"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-6",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "25.00 mL of vinegar is diluted to 250.0 mL in a volumetric flask. 20.00 mL aliquots of the diluted solution are titrated with 0.1050 mol L⁻¹ NaOH, giving a mean titre of 16.85 mL. Calculate the concentration of ethanoic acid (CH₃COOH, M = 60.0 g mol⁻¹) in the original vinegar in mol L⁻¹ and in % (m/v). (4 marks)",
+   "model_answer": "n(NaOH) = 0.1050 × 0.01685 = 1.769 × 10⁻³ mol = n(CH₃COOH) in the aliquot (1:1); c(diluted) = 1.769 × 10⁻³ ÷ 0.02000 = 0.08846 mol L⁻¹; c(original) = 0.08846 × 10 (dilution factor 250.0/25.00) = 0.885 mol L⁻¹; 0.885 × 60.0 = 53.1 g L⁻¹ = 5.31 % (m/v).",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-vt-7",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "For the titration of ethanoic acid with sodium hydroxide, explain whether phenolphthalein (colour change pH 8.3–10.0) or methyl orange (pH 3.1–4.4) is the more suitable indicator. (3 marks)",
+   "model_answer": "Phenolphthalein; at equivalence the solution contains ethanoate ions, a weak base, so the equivalence point pH is above 7 (about 8–9); the indicator must change colour within the steep pH change at equivalence, which phenolphthalein does, whereas methyl orange would change colour well before equivalence, giving a titre that is too small.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-vt-8",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "State three properties of a primary standard and explain why solid sodium hydroxide is not suitable as one. (3 marks)",
+   "model_answer": "Any three: high purity; known, stable chemical formula; does not absorb water or react with air (not hygroscopic or deliquescent); high molar mass to reduce weighing error; readily soluble; NaOH is unsuitable because it absorbs water from the air and reacts with atmospheric CO₂ (forming Na₂CO₃), so its mass does not reliably match the amount of NaOH.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-vt-9",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "What is a standard solution in volumetric analysis?",
+   "options": [
+    "A solution whose concentration is accurately known",
+    "A solution that has been made up to exactly 1.00 L",
+    "A solution of a primary standard only",
+    "A solution with a pH of exactly 7"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-10",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "How should the volume be read from a burette containing a colourless solution?",
+   "options": [
+    "At the top of the meniscus, with the eye above the liquid",
+    "At the bottom of the meniscus, with the eye level with the meniscus",
+    "At the bottom of the meniscus, with the eye looking down from above",
+    "At the top of the meniscus, with the eye level with the meniscus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-11",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "What is the difference between the end point and the equivalence point of a titration?",
+   "options": [
+    "They are always the same point by definition",
+    "The end point is where the reactants are in exact stoichiometric ratio; the equivalence point is where the indicator changes colour",
+    "The equivalence point is where the reactants are in exact stoichiometric ratio; the end point is where the indicator changes colour",
+    "The end point occurs before the first drop of titrant is added"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-12",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "A 25.00 mL aliquot of HCl is titrated with 0.0800 mol L⁻¹ NaOH. The mean titre is 20.50 mL. What is the concentration of the HCl?",
+   "options": [
+    "0.0328 mol L⁻¹",
+    "0.0976 mol L⁻¹",
+    "0.131 mol L⁻¹",
+    "0.0656 mol L⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-13",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "Just before a titration, a student rinses the conical flask with deionised water and leaves some water in it. What effect does this have on the calculated concentration of the analyte?",
+   "options": [
+    "No effect, because the amount of analyte in the flask is unchanged",
+    "The concentration will be too high, because the titre is larger",
+    "The concentration will be too low, because the analyte is diluted",
+    "The concentration will be too low, because the titre is smaller"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-14",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "A student rinses the pipette with deionised water, not with the analyte solution, before measuring the aliquot. The calculated analyte concentration will be:",
+   "options": [
+    "too high, because the titre is larger",
+    "too low, because the aliquot contains fewer moles of analyte",
+    "unchanged, because the pipette volume is fixed",
+    "too high, because the water adds to the moles of analyte"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-15",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "An air bubble is trapped in the tip of a burette at the start of a titration and is dislodged and escapes during the titration. How is the calculated analyte concentration affected?",
+   "options": [
+    "Too low, because less titrant was delivered than was read",
+    "Unchanged, because air has no mass",
+    "Too high, because the measured titre is larger than the volume of titrant actually delivered",
+    "Too low, because the titre is smaller than expected"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-16",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "A 20.00 mL aliquot of Na₂CO₃ solution is titrated with 0.100 mol L⁻¹ HCl: Na₂CO₃(aq) + 2HCl(aq) → 2NaCl(aq) + H₂O(l) + CO₂(g). The mean titre is 24.00 mL. What is the concentration of the Na₂CO₃?",
+   "options": [
+    "0.120 mol L⁻¹",
+    "0.0480 mol L⁻¹",
+    "0.0300 mol L⁻¹",
+    "0.0600 mol L⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-17",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "Which substance is the most suitable primary standard for making up a standard acid solution?",
+   "options": [
+    "Anhydrous sodium carbonate",
+    "Solid sodium hydroxide",
+    "Concentrated hydrochloric acid",
+    "Potassium permanganate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-18",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "1.325 g of anhydrous Na₂CO₃ (M = 106.0 g mol⁻¹) is dissolved in water and made up to 250.0 mL in a volumetric flask. What is the concentration of the solution?",
+   "options": [
+    "0.0125 mol L⁻¹",
+    "0.0500 mol L⁻¹",
+    "0.00500 mol L⁻¹",
+    "0.0100 mol L⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-19",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "Ammonia solution is titrated with hydrochloric acid. Which indicator is more suitable, and why?",
+   "options": [
+    "Phenolphthalein, because its colour change is at pH 8.3–10.0",
+    "Either indicator, because the equivalence point is at pH 7",
+    "Phenolphthalein, because ammonia is a base",
+    "Methyl orange, because the solution at equivalence contains NH₄⁺ and is acidic"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-20",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "Four titres are recorded: 23.60 mL, 22.45 mL, 22.40 mL and 22.50 mL. The first is a rough titre. What mean titre should be used in the calculation?",
+   "options": [
+    "22.45 mL",
+    "22.74 mL",
+    "22.40 mL",
+    "22.50 mL"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-21",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "A 20.00 mL aliquot of KOH solution is titrated with 0.0500 mol L⁻¹ H₂SO₄. The mean titre is 15.60 mL. What is the concentration of the KOH? (H₂SO₄(aq) + 2KOH(aq) → K₂SO₄(aq) + 2H₂O(l))",
+   "options": [
+    "0.0390 mol L⁻¹",
+    "0.0780 mol L⁻¹",
+    "0.156 mol L⁻¹",
+    "0.0641 mol L⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-22",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "mcq",
+   "prompt": "Why should only a few drops of indicator be added to the analyte in the conical flask?",
+   "options": [
+    "More indicator makes the colour change impossible to see",
+    "Indicators only work in very small amounts of water",
+    "Indicators are weak acids or bases, so a larger amount would react with the titrant and alter the titre",
+    "The indicator would otherwise change the concentration of the standard solution"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-vt-23",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "Describe how the burette, the pipette and the conical flask should each be rinsed before a titration, and justify the choice for the conical flask. (3 marks)",
+   "model_answer": "Burette is rinsed with a small amount of the titrant (standard solution) [1]; pipette is rinsed with a small amount of the analyte solution it will measure [1]; conical flask is rinsed with deionised water only, because the water does not change the moles of analyte in the aliquot, whereas rinsing with analyte would add extra moles and make the titre too large [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-vt-24",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "Explain why a rough titration is carried out first and why further titres must be concordant. (2 marks)",
+   "model_answer": "The rough titre gives an approximate end point so that later titrations can add titrant dropwise near the end point for accuracy [1]; concordant titres (within 0.10 mL) show that the results are reproducible and that random errors are small, so the mean is reliable [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-vt-25",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "Distinguish between the accuracy and the precision of a titration result, and explain how a titration could be precise but not accurate. (3 marks)",
+   "model_answer": "Accuracy is how close the result is to the true value [1]; precision is how close repeated measurements (titres) are to each other [1]; a systematic error, such as a burette not rinsed with titrant or a consistently misread meniscus, shifts all titres the same way so they are concordant (precise) but the result is wrong (inaccurate) [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-vt-26",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "10.00 mL of household ammonia (NH₃) cleaner is diluted to 500.0 mL in a volumetric flask. 25.00 mL aliquots of the diluted solution are titrated with 0.0950 mol L⁻¹ HCl, giving a mean titre of 21.30 mL. NH₃(aq) + HCl(aq) → NH₄Cl(aq). Calculate the concentration of NH₃ in the original cleaner in mol L⁻¹ and g L⁻¹ (M(NH₃) = 17.0 g mol⁻¹). (4 marks)",
+   "model_answer": "n(HCl) = 0.0950 × 0.02130 = 2.0235 × 10⁻³ mol = n(NH₃) in the aliquot (1:1) [1]; c(diluted) = 2.0235 × 10⁻³ ÷ 0.02500 = 0.0809 mol L⁻¹ [1]; c(original) = 0.08094 × 50 (dilution factor 500.0/10.00) = 4.05 mol L⁻¹ [1]; 4.047 × 17.0 = 68.8 g L⁻¹ [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-vt-27",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "Explain why bromothymol blue (colour change pH 6.0–7.6) is suitable for the titration of hydrochloric acid with sodium hydroxide, and why the choice of indicator is less critical for this titration than for ethanoic acid with sodium hydroxide. (3 marks)",
+   "model_answer": "The equivalence point of a strong acid with a strong base is at pH 7, which lies within the range of bromothymol blue [1]; the pH changes very steeply (from about 3 to 11) near equivalence, so a drop of titrant moves the pH through the whole range of the indicator [1]; therefore several indicators (such as phenolphthalein or methyl orange) give a nearly identical titre, whereas a weak acid has a smaller, higher-pH steep region so only some indicators are suitable [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-vt-28",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "0.6300 g of oxalic acid dihydrate, H₂C₂O₄·2H₂O (M = 126.0 g mol⁻¹), is dissolved and made up to 100.0 mL. A 20.00 mL aliquot is titrated with NaOH solution and the mean titre is 19.40 mL. H₂C₂O₄(aq) + 2NaOH(aq) → Na₂C₂O₄(aq) + 2H₂O(l). Calculate the concentration of the NaOH. (4 marks)",
+   "model_answer": "n(H₂C₂O₄·2H₂O) = 0.6300 ÷ 126.0 = 5.000 × 10⁻³ mol, so c = 5.000 × 10⁻³ ÷ 0.1000 = 0.0500 mol L⁻¹ [1]; n(H₂C₂O₄) in aliquot = 0.0500 × 0.02000 = 1.000 × 10⁻³ mol [1]; n(NaOH) = 2 × 1.000 × 10⁻³ = 2.000 × 10⁻³ mol [1]; c(NaOH) = 2.000 × 10⁻³ ÷ 0.01940 = 0.103 mol L⁻¹ [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-vt-29",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "Outline the steps for preparing 250.0 mL of a standard solution from a solid primary standard using a volumetric flask. (4 marks)",
+   "model_answer": "Accurately weigh the required mass of the primary standard (for example by difference) [1]; dissolve it in a beaker with deionised water, then transfer the solution to the volumetric flask, rinsing the beaker and funnel into the flask [1]; add deionised water until the bottom of the meniscus sits on the calibration mark at eye level [1]; stopper and invert the flask several times to mix thoroughly [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-chem12-va-c1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Volumetric analysis and titration",
+   "type": "written",
+   "prompt": "A 20.00 mL aliquot of sodium carbonate solution needs 18.40 mL of 0.100 M HCl to react completely: Na₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O. Find the concentration of the sodium carbonate.",
+   "model_answer": "0.0460 M",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "In gravimetric analysis, the precipitate is repeatedly dried and weighed until it reaches constant mass. This is done to:",
+   "options": [
+    "make the precipitate crystals larger",
+    "remove soluble impurities from the precipitate",
+    "ensure all water has been removed from the precipitate",
+    "convert the precipitate to its oxide"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-ga-2",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Gravimetric analysis",
+   "type": "mcq",
+   "prompt": "To find the chloride content of a sample, an excess of silver nitrate solution is added. The excess is used to:",
+   "options": [
+    "ensure that all chloride ions are precipitated as AgCl",
+    "increase the solubility of AgCl",
+    "prevent the AgCl from being washed away",
+    "react with any sodium ions present"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

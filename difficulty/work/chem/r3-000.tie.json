@@ -1,0 +1,14 @@
+{
+ "items": [
+  {
+   "id": "chem34a1-cte-1",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q15",
+    "chem-2023-wr-Q3aii"
+   ],
+   "basis": "Tie-break: same MCQ format as the verified glucose thermochemical-equation item (55%), but this item is recognition with one-feature distractors (gas water with a positive sign, CO product, unscaled ΔH on a doubled equation), so each wrong option fails on a single check. Judge a's 70 overreaches the written item (65% of marks), which required construction rather than selection; judge b's 52 weights the extra traps too heavily. The 60 sits between them."
+  }
+ ]
+}

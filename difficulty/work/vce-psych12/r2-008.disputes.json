@@ -1,0 +1,124 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-008.json",
+ "disputes": [
+  {
+   "id": "psych12a2-sp-12",
+   "a": {
+    "id": "psych12a2-sp-12",
+    "p": 63,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q3",
+     "psychology-2023-mc-q35"
+    ],
+    "basis": "Scenario linking two rare behaviours to a group, requiring recognition of illusory correlation among plausible biases."
+   },
+   "b": {
+    "id": "psych12a2-sp-12",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q17",
+     "psychology-2021-mc-q37"
+    ],
+    "basis": "Scenario needs recognition of illusory correlation from rare paired events; fundamental attribution error is a tempting distractor."
+   }
+  },
+  {
+   "id": "psych12a2-sp-19",
+   "a": {
+    "id": "psych12a2-sp-19",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q14",
+     "psychology-2021-mc-q21"
+    ],
+    "basis": "Definition of implicit prejudice requires separating automatic from explicit attitudes, a common point of confusion."
+   },
+   "b": {
+    "id": "psych12a2-sp-19",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q11",
+     "psychology-2023-mc-q35",
+     "psychology-2022-mc-q13"
+    ],
+    "basis": "Implicit prejudice is a less familiar definition, though distractors are distinct."
+   }
+  },
+  {
+   "id": "psych12a2-sp-26",
+   "a": {
+    "id": "psych12a2-sp-26",
+    "p": 52,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2021-mc-q14",
+     "psychology-2021-mc-q21"
+    ],
+    "basis": "Less familiar term (individuation) that is easily confused with deindividuation; the scenario-free stem gives little help."
+   },
+   "b": {
+    "id": "psych12a2-sp-26",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q11",
+     "psychology-2023-mc-q35",
+     "psychology-2022-mc-q13"
+    ],
+    "basis": "Individuation is a less familiar term; deindividuation is a close distractor."
+   }
+  },
+  {
+   "id": "psych12a2-hc-10",
+   "a": {
+    "id": "psych12a2-hc-10",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-mc-q3",
+     "psychology-2021-mc-q14"
+    ],
+    "basis": "Gambler-style sequence judged by representativeness; the fair-coin example is well known but the option set includes close heuristics."
+   },
+   "b": {
+    "id": "psych12a2-hc-10",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q11",
+     "psychology-2023-mc-q35",
+     "psychology-2022-mc-q13"
+    ],
+    "basis": "Representativeness with coin sequences requires reasoning about randomness; the distractors are unlike it."
+   }
+  },
+  {
+   "id": "psych12a2-hc-17",
+   "a": {
+    "id": "psych12a2-hc-17",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q25",
+     "psychology-2022-mc-q5"
+    ],
+    "basis": "Identifies base-rate neglect from a screening-test scenario; students must notice the 1-in-100 prevalence is ignored."
+   },
+   "b": {
+    "id": "psych12a2-hc-17",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2024-mc-q11",
+     "psychology-2023-mc-q35",
+     "psychology-2022-mc-q13"
+    ],
+    "basis": "Base rate neglect requires probability reasoning; the calculation is hard even with simple distractors."
+   }
+  }
+ ]
+}

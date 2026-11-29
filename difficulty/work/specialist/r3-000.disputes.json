@@ -1,0 +1,115 @@
+{
+ "batch": "difficulty/batches/specialist/r3-000.json",
+ "disputes": [
+  {
+   "id": "specialist-1-1-4",
+   "a": {
+    "id": "specialist-1-1-4",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-8"
+    ],
+    "basis": "Written converse and contrapositive with truth values and a counterexample."
+   },
+   "b": {
+    "id": "specialist-1-1-4",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-8"
+    ],
+    "basis": "Same area as a verified proof item (mean 52.5%); converse and contrapositive recall is one-step and easier than a multi-step proof."
+   }
+  },
+  {
+   "id": "specialist-1-1-14",
+   "a": {
+    "id": "specialist-1-1-14",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Counterexample to a square-root claim; option B fails the hypothesis."
+   },
+   "b": {
+    "id": "specialist-1-1-14",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors."
+   }
+  },
+  {
+   "id": "specialist-1-1-22",
+   "a": {
+    "id": "specialist-1-1-22",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Counterexample must lie in (0,1); students test larger x and reject them."
+   },
+   "b": {
+    "id": "specialist-1-1-22",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors."
+   }
+  },
+  {
+   "id": "specialist-1-2-17",
+   "a": {
+    "id": "specialist-1-2-17",
+    "p": 68,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Divisibility of a linear combination; only option B is a multiple of 3."
+   },
+   "b": {
+    "id": "specialist-1-2-17",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors."
+   }
+  },
+  {
+   "id": "specialist-1-2-23",
+   "a": {
+    "id": "specialist-1-2-23",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "N²+n+1 is odd for every n; distractors fail by testing or parity."
+   },
+   "b": {
+    "id": "specialist-1-2-23",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors."
+   }
+  },
+  {
+   "id": "specialist-1-2-24",
+   "a": {
+    "id": "specialist-1-2-24",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-8"
+    ],
+    "basis": "Completing the square to prove positivity; standard multi-step writing."
+   },
+   "b": {
+    "id": "specialist-1-2-24",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "specialist-2023-e1-8"
+    ],
+    "basis": "Same area as a verified proof item (mean 52.5%); completing the square is a standard step but students must recognise it."
+   }
+  }
+ ]
+}

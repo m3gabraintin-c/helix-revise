@@ -1,0 +1,521 @@
+{
+ "items": [
+  {
+   "id": "chem12a2-hc-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Three naming steps; the branched-alkane naming analogue scored low, and alkene/alkyne locants are error-prone."
+  },
+  {
+   "id": "chem12a2-hc-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1ai"
+   ],
+   "basis": "Writing condensed structures from names needs correct branch placement; analogue drawing task scored moderately."
+  },
+  {
+   "id": "chem12a2-hc-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Three-point IMF explanation; analogous IMF explanations scored about a third of marks."
+  },
+  {
+   "id": "chem12a2-hc-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2018-wr-Q8cii"
+   ],
+   "basis": "Three-step mass-to-mole-to-mass stoichiometry; analogous mole and combustion steps score well but chained steps lose marks."
+  },
+  {
+   "id": "chem12a2-hc-28",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bromine water test with two observations; no verified statistic on this test."
+  },
+  {
+   "id": "chem12a2-hc-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q7",
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Branched alkane naming MCQ with a plausible wrong-numbering distractor; analogous naming MCQs range widely."
+  },
+  {
+   "id": "chem12a2-hc-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Must balance alkene combustion; analogous combustion-equation MCQ scored 22 percent."
+  },
+  {
+   "id": "chem12a2-hc-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Three steps including volume at SLC; each step is routine but chaining them is error-prone."
+  },
+  {
+   "id": "vce-chem12-hc-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Single naming MCQ; the 3,3-dimethyl distractor is plausible but the others are weak."
+  },
+  {
+   "id": "chem12a2-fg-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Recognising a carboxyl group; the hydroxyl-only distractor is the main trap."
+  },
+  {
+   "id": "chem12a2-fg-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q4"
+   ],
+   "basis": "Simple primary alkanol naming; propan-2-ol distractor catches weaker students."
+  },
+  {
+   "id": "chem12a2-fg-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual recall of homologous series definition; no verified statistic."
+  },
+  {
+   "id": "chem12a2-fg-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising a haloalkane by its formula; very direct, no verified statistic."
+  },
+  {
+   "id": "chem12a2-fg-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Boiling-point ranking by IMF; chloroethane and molar-mass traps pull students away from hydrogen bonding."
+  },
+  {
+   "id": "chem12a2-fg-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Three-mark IMF explanation contrasting miscibility; analogous IMF explanations score about a third."
+  },
+  {
+   "id": "chem12a2-fg-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Series counting then molar mass; off-by-one in the series is a common error, no verified statistic."
+  },
+  {
+   "id": "chem12a2-fg-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6c",
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Three parts combining functional group recognition and naming; naming parts are moderate."
+  },
+  {
+   "id": "chem12a2-fg-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Ester group recognition; the carboxyl distractor is partly right, analogous ester naming scored 43 percent."
+  },
+  {
+   "id": "chem12a2-fg-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "Needs CnH2n for an alkene; alkene-structure MCQ scored high but formula reasoning adds demand."
+  },
+  {
+   "id": "chem12a2-fg-11",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Amino group recognition; amide distractor is the main trap, no verified statistic."
+  },
+  {
+   "id": "chem12a2-fg-12",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Homologous-series pair identification; no verified statistic."
+  },
+  {
+   "id": "chem12a2-fg-13",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Dispersion-force explanation; the bond-strength misconception distractor is attractive."
+  },
+  {
+   "id": "chem12a2-fg-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar mass of a carboxylic acid; needs correct molecular formula, analogous mass conversion scored 70 percent."
+  },
+  {
+   "id": "chem12a2-fg-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6c"
+   ],
+   "basis": "Naming a four-carbon carboxylic acid; carbon-count miscounts are common."
+  },
+  {
+   "id": "chem12a2-fg-16",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Branched alcohol naming with butan-1-ol and wrong-numbering distractors."
+  },
+  {
+   "id": "chem12a2-fg-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Molecular formula of a carboxylic acid; analogous carboxylic acid MCQ scored 22 percent."
+  },
+  {
+   "id": "chem12a2-fg-18",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q7"
+   ],
+   "basis": "Dihaloalkane naming; the 1,1-dibromo isomer is a plausible trap, analogue scored 46 percent."
+  },
+  {
+   "id": "chem12a2-fg-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Two functional groups in an amino acid; amide distractor is plausible for peptide-minded students."
+  },
+  {
+   "id": "chem12a2-fg-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7c"
+   ],
+   "basis": "Two structural isomers drawn and named; drawing isomers scored about 43 percent in analogue."
+  },
+  {
+   "id": "chem12a2-fg-21",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q7ai"
+   ],
+   "basis": "Derive alkane formula from H count; one algebra step, analogous formula derivation scored 65 percent."
+  },
+  {
+   "id": "chem12a2-fg-22",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Structure comparison plus bromine water test with observations; no verified statistic."
+  },
+  {
+   "id": "chem12a2-fg-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Dispersion forces explanation needing electron-count reasoning and energy point."
+  },
+  {
+   "id": "chem12a2-fg-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5a"
+   ],
+   "basis": "Two groups named with formulas; direct recall, analogue scored 90 percent."
+  },
+  {
+   "id": "chem12a2-fg-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Molar mass then percentage by mass; two-step calculation with analogous mass conversions at 70 to 77 percent."
+  },
+  {
+   "id": "chem12a2-fg-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Ester reverse-linkage: name the parent alcohol and acid; analogous ester naming scored 43 percent."
+  },
+  {
+   "id": "chem12a2-fg-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Three-point explanation of solubility trend; analogous IMF explanation scored 35 percent."
+  },
+  {
+   "id": "chem12a2-fg-28",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "General formula recall for alkanoic acids; no verified statistic."
+  },
+  {
+   "id": "chem12a2-fg-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Identify structural isomer by counting atoms; several close distractors."
+  },
+  {
+   "id": "chem12a2-fg-30",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q16",
+    "chem-2021-wr-Q6c"
+   ],
+   "basis": "Two naming parts plus functional group identification; branched naming analogue scored 87 percent."
+  },
+  {
+   "id": "chem12a2-fg-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15",
+    "chem-2018-wr-Q5b"
+   ],
+   "basis": "Hydrogen bonding explanation of boiling point; students often say polar instead of hydrogen bonds."
+  },
+  {
+   "id": "vce-chem12-fg-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Molecular formula of pentanoic acid; carboxylic acid formula analogue scored 22 percent."
+  },
+  {
+   "id": "chem12a2-ap-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Recall of the structural requirement for addition polymerisation; analogue on polymerisation type scored 73 percent."
+  },
+  {
+   "id": "chem12a2-ap-2",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeating unit of PVC; no verified statistic on polymer repeat units."
+  },
+  {
+   "id": "chem12a2-ap-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Back-derive monomer from repeat unit; no verified statistic."
+  },
+  {
+   "id": "chem12a2-ap-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Explain density via chain packing and dispersion forces; cross-link distractor is a trap."
+  },
+  {
+   "id": "chem12a2-ap-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar-mass division to get monomer count; must know monomer molar mass of 28."
+  },
+  {
+   "id": "chem12a2-ap-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3c"
+   ],
+   "basis": "Three parts: monomer, repeat unit and addition explanation; drawing analogue scored 50 percent."
+  },
+  {
+   "id": "chem12a2-ap-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Explain softening point via chain dispersion forces; analogous IMF explanation scored 35 percent."
+  },
+  {
+   "id": "chem12a2-ap-8",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open equation plus structure-based property; no verified statistic."
+  },
+  {
+   "id": "chem12a2-ap-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Products of addition polymerisation; condensation-type distractors catch students."
+  },
+  {
+   "id": "chem12a2-ap-10",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognise an alkane as not a monomer; direct recall, no verified statistic."
+  },
+  {
+   "id": "chem12a2-ap-11",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "Systematic name of chloroethene; chloroethane distractor is plausible."
+  },
+  {
+   "id": "chem12a2-ap-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass conservation in addition polymerisation; students may overthink with molar ratios."
+  },
+  {
+   "id": "chem12a2-ap-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Role of initiator in radical polymerisation; no verified statistic."
+  },
+  {
+   "id": "chem12a2-ap-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q29"
+   ],
+   "basis": "Softening explained by dispersion forces; covalent-bond-breaking distractor is common."
+  },
+  {
+   "id": "chem12a2-ap-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeat unit of acrylonitrile; no verified statistic."
+  },
+  {
+   "id": "chem12a2-ap-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Backbone carbon count (two per monomer); the 500 distractor is common."
+  },
+  {
+   "id": "chem12a2-ap-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6a"
+   ],
+   "basis": "Balanced polymerisation equation; equation-writing analogue scored 80 percent."
+  },
+  {
+   "id": "chem12a2-ap-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "PVC softening explained by dipole-dipole forces; hydrogen-bond distractor is plausible."
+  },
+  {
+   "id": "chem12a2-ap-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bromine test contrast between ethene and polyethene; no verified statistic."
+  }
+ ]
+}

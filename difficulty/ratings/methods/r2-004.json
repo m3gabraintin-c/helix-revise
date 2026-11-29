@@ -1,0 +1,1223 @@
+{
+ "batch": "difficulty/batches/methods/r2-004.json",
+ "items": [
+  {
+   "id": "methods-3-4-17",
+   "p": 44,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Discriminant condition for a parametric quadratic to have no real roots, same demand as the 32% item; the sign-flipped option is a plausible trap.",
+   "judges": {
+    "a": [
+     48,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Dependent linear system needs a parametric general solution; the sign-error option y = t − 4 is plausible.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-19",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q2"
+   ],
+   "basis": "Horizontal line tangent to a quadratic needs completing the square or a turning-point argument.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-20",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16",
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Three-unknown linear system from three points; routine but multi-step and written.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-21",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Three-variable system needs elimination and a consistency check on k; harder than the two-variable analogue.",
+   "judges": {
+    "a": [
+     32,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Standard two-equation word problem with a clear setup and a routine solve.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-23",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Substitute p = 2 to get dependent equations, then parametrise; the form distractors are plausible.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Written link between parallel distinct lines and a zero determinant, requiring both parts of the condition.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-25",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Needs the determinant condition plus a consistency check for each root, and students often stop after the determinant.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-3-4-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q4"
+   ],
+   "basis": "Determinant gives k = ±4, and a consistency check rules out k = 4; the k = 4 option is a common error.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-1",
+   "p": 89,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3b",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Recall of the limit definition of the derivative, a one-line recognition item.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2023-e2-3b"
+   ],
+   "basis": "Expand (x + h)² and cancel h in a routine difference quotient.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2023-e2-3b"
+   ],
+   "basis": "Difference quotient of a quadratic with a linear term; the 6x − 5 option drops the 3h term.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3a",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Expand (2 + h)³ and cancel h; recognising the limit as a derivative value is the hard step.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-5",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2023-e2-3a"
+   ],
+   "basis": "Combining reciprocal terms in the difference quotient is algebra-heavy with sign-error distractors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-6",
+   "p": 83,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q3",
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Average rate of change over an interval by direct substitution; same format as the 80% average-rate item.",
+   "judges": {
+    "a": [
+     84,
+     "high"
+    ],
+    "b": [
+     82,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q19"
+   ],
+   "basis": "Recognising |x − 2| as continuous but not differentiable at its corner; the distractors are plausible.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Power rule with a fractional index; the 6x^(3/2) option is an easy slip.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-9",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3"
+   ],
+   "basis": "Power rule with a negative index; the main risk is sign tracking.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q3",
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Simplify the quotient before differentiating; applying the quotient rule directly is a common error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-11",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Differentiate a quartic then substitute x = −1; sign handling is the main risk.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-12",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Solve f′(x) = 0 for a cubic; the ±√3 and ±3 options catch slips.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-13",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q9"
+   ],
+   "basis": "Piecewise function needs both continuity and matching gradients at x = 1, same skill as the 42% item.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q19"
+   ],
+   "basis": "Judge B evidence and reasoning hold: the only close match is the 2021 piecewise differentiability MCQ at 35%, same concept (continuous but not differentiable) with a similar trap. Judge A at 52 gives no reason to sit above that match. The power-rule distractor f′(0)=1/3 and the stationary-point distractor f′(0)=0 add pull, so 40 is the estimate.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-4-1-15",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3a",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Limit needs rationalising or recognising the derivative of √x at 9; the 1/3 option is tempting.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-16",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q4",
+    "methods-2023-e2-3a"
+   ],
+   "basis": "Recognise the limit as the derivative of sine at π/3, giving cos(π/3); recall is needed.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-17",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q19"
+   ],
+   "basis": "Identify which function fails differentiability; the corner of |x + 1| is quick to spot but needs the concept.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-18",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Neither judge is fully right. The 2022 item (39%) is the same average-versus-instantaneous idea but asks for a harder deduction of the function type, so this two-step calculation (average rate 4, then 2x=4) should be easier. Judge A at 62 is slightly high given the x=4 and midpoint traps. Judge B has high confidence without a same-demand match, so it is downgraded to medium. Estimate 58.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-4-1-19",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3b"
+   ],
+   "basis": "First principles expansion for a quadratic; routine but many written steps.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-20",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3a",
+    "methods-2023-e2-3b"
+   ],
+   "basis": "First principles for a cubic needs full expansion of (x + h)³ and the limit justified.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-21",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q19"
+   ],
+   "basis": "Written justification of the non-differentiable points of |x² − 4| with gradient reasoning; partial answers are common.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-22",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi",
+    "methods-2024-mc-q2"
+   ],
+   "basis": "Differentiate x² + kx and substitute x = 3 to solve for k; a short routine chain.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q9"
+   ],
+   "basis": "Piecewise differentiability needing gradient and continuity conditions solved together, written form.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     42,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-24",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Judge B holds. The 2023 written stationary-points-of-a-cubic item is the same skill and format with similar demand (mean 1.6 of 2, 80%), and its note says many gave only x values, which is the same failure this question tests. The one-mark version needs both coordinates, so it sits below 80. Judge A at 50 cites a rational-function item and does not match the format. Estimate 68.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-4-1-25",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-2f",
+    "methods-2023-e2-2c"
+   ],
+   "basis": "Average rate of change for √x over [4, 9] plus a derivative evaluation in one mark; the 45% average-rate item is close.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-1-c1",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q19"
+   ],
+   "basis": "Non-differentiable points of |x² − 4| as an MCQ; the x = 0 option is a plausible trap.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Single chain rule with a linear inner function; very routine.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Chain rule on a square root of a quadratic with simplification; same skill as the 36% square-root chain item, but simpler.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-3",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Chain rule on a reciprocal power, with factor and sign errors likely.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-4",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Product and chain rule combined; the product-rule step is error-prone and the distractors are close.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-5",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Quotient rule on a simple linear over linear function; the numerator sign is the usual slip.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-6",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Quotient rule with a numerator arithmetic step; slips in the numerator are common.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Judge B holds and Judge A does not. The 2023 MCQ on the gradient of a product from point data is the same skill, same format, and similar demand, and it was answered by only 22%. Judge A at 70 ignores that statistic. The values are given directly, so this should be easier than 22%, but a sign-error distractor (−19) and a 12 option keep it low. Estimate 40.",
+   "judges": {
+    "a": [
+     70,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-4-2-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Chain rule with an unspecified g evaluated at x = 2 via g′(4) and the inner derivative 2x.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Composite of a cube and a quadratic; needs a substitution at x = 1 after the chain rule.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-10",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Both judges cite the same match, which is a product-rule item and only a medium match for a quotient-rule recall. Judge A at 85 is high for a recall item with a numerator-order trap. Judge B at 65 has the right caution, and the 22% product-rule result suggests weak rule execution in this cohort. Estimate 68, which is 3 stars.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-4-2-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Product and chain rule with simplification to a single fraction; low success expected.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Power chain rule on a quadratic inner function evaluated at x = 2.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Quotient rule with given values; the numerator sign is a common slip.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Quotient rule on (x² + 1)/x, which needs simplification; the sign options are close.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Chain rule with a negative fractional index; the factor of 3/2 and the index are error-prone, as in the 36% item.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-16",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Chain rule on the cube of an unspecified function, evaluated from given values at a point.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11",
+    "methods-2024-mc-q16"
+   ],
+   "basis": "Both judges reason correctly that the answer has a visible product and power structure, but the item needs identifying which rules apply, not computing them. Judge A at 72 is high, and Judge B at 55 is low. The 2023 product item (22%) and the 2024 chain-rule-of-sqrt item (36%) both suggest weak combined-rule execution. Estimate 62.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-4-2-18",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Product rule then factoring to 3(x² − 1); the expanded distractors are plausible.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-19",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Chain rule on a polynomial inner function; standard written working.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-20",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Quotient rule followed by factorising to the required form; multi-step algebra.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Quotient rule then solving for a zero gradient; simplification to 1 − x² is error-prone.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-22",
+   "p": 21,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q11"
+   ],
+   "basis": "Product and chain rule with a square root, then simplification and solving; long and hard to finish.",
+   "judges": {
+    "a": [
+     22,
+     "medium"
+    ],
+    "b": [
+     20,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-23",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Chain rule in function notation; the main risk is forgetting the inner derivative.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-4-2-24",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q7"
+   ],
+   "basis": "Judge A at 62 is slightly high and Judge B at 48 is slightly low. The 2020 chain rule with an unspecified inner function was 70% as an MCQ, same skill but a different format. A written show-that adds rewriting and tidying the result (sign and exponent), which pulls it below that match. Estimate 56.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  }
+ ]
+}

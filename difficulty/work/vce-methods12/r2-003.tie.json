@@ -1,0 +1,41 @@
+{
+ "items": [
+  {
+   "id": "methods12a1-spe-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Factor out x then difference of squares, two routine steps in a 4-option MCQ. The cited cubic-intercept item was 90% correct. Zero-root omission (option A) is a real trap, so it sits below the 75 end of the disputed range."
+  },
+  {
+   "id": "methods12a1-spe-13",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Divide by 2 then take the real cube root. The unique real cube root is the main idea. Distractors are mostly sign or complex-root errors, which are less common than the 2023 cubic-intercept evidence suggests."
+  },
+  {
+   "id": "methods12a1-spe-36",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Factor x(x-5)(x+3), then add the three roots including 0. Three steps with sign-slip traps (-3 and the omitted zero), so harder than spe-1. The cited item is a simpler one-step intercept question, so it sets only a loose anchor."
+  },
+  {
+   "id": "methods12a1-pwr-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5d",
+    "methods-2022-e2-4c"
+   ],
+   "basis": "Two explicit substitutions give a=2 directly. The exponent step (2^n=8) is the main risk and is harder than the routine parts. The 2023 exponent item (10%) is a graph-reading context, so it bounds the estimate rather than setting it. Odd-function classification is supported by the 2022 item (70%)."
+  }
+ ]
+}

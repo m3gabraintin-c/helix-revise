@@ -1,0 +1,97 @@
+{
+ "batch": "difficulty/batches/vce-english34/r3-000.json",
+ "disputes": [
+  {
+   "id": "vce-english34-jane-eyre-q4",
+   "a": {
+    "id": "vce-english34-jane-eyre-q4",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "english-2019-eal-C1d",
+     "english-2018-eal-C1c",
+     "english-2021-eal-C1e"
+    ],
+    "basis": "Identifying speaker and listener is easy, and the 'what it shows' part is a standard explanation."
+   },
+   "b": {
+    "id": "vce-english34-jane-eyre-q4",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "english-2018-eal-C1c",
+     "english-2022-eal-C1d",
+     "english-2019-eal-C1d"
+    ],
+    "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent."
+   }
+  },
+  {
+   "id": "vce-english34-twelfth-night-q7",
+   "a": {
+    "id": "vce-english34-twelfth-night-q7",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "english-2019-eal-C1d",
+     "english-2018-eal-C1c",
+     "english-2021-eal-C1e"
+    ],
+    "basis": "Malvolio's letter context and the ironic ambition it reveals are standard but need a link to his character."
+   },
+   "b": {
+    "id": "vce-english34-twelfth-night-q7",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "english-2018-eal-C1c",
+     "english-2022-eal-C1d",
+     "english-2019-eal-C1d"
+    ],
+    "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Requires knowing the letter scene and the source of the line."
+   }
+  },
+  {
+   "id": "vce-english34-twelfth-night-i1",
+   "a": {
+    "id": "vce-english34-twelfth-night-i1",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Shipwreck-based motive is a clear plot recall with distinct distractors; no MCQ statistic in pack."
+   },
+   "b": {
+    "id": "vce-english34-twelfth-night-i1",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "No MCQ statistics in the pack; estimated from the stem and distractor plausibility. Shipwreck option is correct but 'arranged marriage' is a plausible distractor."
+   }
+  },
+  {
+   "id": "vce-english34-my-brilliant-career-q3",
+   "a": {
+    "id": "vce-english34-my-brilliant-career-q3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "english-2019-eal-C1d",
+     "english-2018-eal-C1c",
+     "english-2021-eal-C1e"
+    ],
+    "basis": "Grandmother's view on marriage is a direct character-and-value explanation of the kind students handle well."
+   },
+   "b": {
+    "id": "vce-english34-my-brilliant-career-q3",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "english-2018-eal-C1c",
+     "english-2022-eal-C1d",
+     "english-2019-eal-C1d"
+    ],
+    "basis": "Recall-plus-explanation 1-mark item; comparable 1-mark EAL explain items average about 50 per cent. Requires chapter-level recall of the grandmother's purpose."
+   }
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-ts-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Derivative then negative reciprocal; common slips give 2 or -2."
+  },
+  {
+   "id": "methods12a3-ts-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Vertex on the x-axis gives a substitution; two-step parameter problem."
+  },
+  {
+   "id": "methods12a3-ts-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent and normal to a cubic at a point, 4 marks, several calculations."
+  },
+  {
+   "id": "methods12a3-ts-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Cubic stationary points plus nature test, 4 marks; the cited entry is a 2-mark version."
+  },
+  {
+   "id": "methods12a3-ts-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Parallel-gradient condition to find a, then tangent equation, 3 marks."
+  },
+  {
+   "id": "methods12a3-ts-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Single derivative evaluation at a negative x; sign errors are the main risk."
+  },
+  {
+   "id": "methods12a3-ts-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q9"
+   ],
+   "basis": "Single linear step from f'(x)=0 for a quadratic."
+  },
+  {
+   "id": "methods12a3-ts-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Tangent equation; the distractor y=2x+2 catches students who skip the point."
+  },
+  {
+   "id": "methods12a3-ts-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Normal needs gradient, point and rearrangement; several error paths."
+  },
+  {
+   "id": "methods12a3-ts-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Recognise 3x^2+3 has no real zeros; the common error is choosing 1."
+  },
+  {
+   "id": "methods12a3-ts-14",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q18"
+   ],
+   "basis": "Vertex of a downward quadratic; distractor 3 is the x-value, not the maximum."
+  },
+  {
+   "id": "methods12a3-ts-15",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Derivative set equal to a given gradient, one linear solve."
+  },
+  {
+   "id": "methods12a3-ts-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Perpendicular gradient via negative reciprocal, then solve 2x; two-step."
+  },
+  {
+   "id": "methods12a3-ts-17",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent equation then x-intercept; sign and reciprocal traps."
+  },
+  {
+   "id": "methods12a3-ts-18",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Factorise the derivative quadratic; routine stationary point set."
+  },
+  {
+   "id": "methods12a3-ts-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Local maximum needs a sign or second-derivative test; answer is at the origin."
+  },
+  {
+   "id": "methods12a3-ts-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Stationary point with no sign change is a stationary inflection; common max/min confusion."
+  },
+  {
+   "id": "methods12a3-ts-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Derivative of 1/x then tangent through a point; several arithmetic steps."
+  },
+  {
+   "id": "methods12a3-ts-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Derivative at x=2 gives a linear equation in a; one solve."
+  },
+  {
+   "id": "methods12a3-ts-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Two conditions from stationary point and point on curve, solved together."
+  },
+  {
+   "id": "methods12a3-ts-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Stationary points of a quartic and comparison of values; several steps."
+  },
+  {
+   "id": "methods12a3-ts-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Normal at a stationary point is vertical; tangent-confusion distractors are strong."
+  },
+  {
+   "id": "methods12a3-ts-26",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q14"
+   ],
+   "basis": "Tangent meets the cubic again; factorising with a double root, multi-step."
+  },
+  {
+   "id": "methods12a3-ts-27",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Same skill (tangent equation) and written format; 3 marks, slightly more demand."
+  },
+  {
+   "id": "methods12a3-ts-28",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Quadratic vertex and nature, 3 marks, routine."
+  },
+  {
+   "id": "methods12a3-ts-29",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Cubic stationary points and nature, 4 marks, larger numbers than ts-7."
+  },
+  {
+   "id": "methods12a3-ts-30",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Point from a parallel-gradient condition, then tangent equation, 3 marks."
+  },
+  {
+   "id": "methods12a3-ts-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent then axis intercepts, multi-step, 3 marks."
+  },
+  {
+   "id": "methods12a3-ts-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Show no stationary points by showing f' has no real zeros, 2 marks."
+  },
+  {
+   "id": "methods12a3-ts-33",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1di"
+   ],
+   "basis": "Normal equation at a negative x, 4 marks, many steps."
+  },
+  {
+   "id": "methods12a3-ts-34",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Local minimum on the x-axis gives two conditions, parametric, 3 marks."
+  },
+  {
+   "id": "methods12a3-ts-35",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Simultaneous equations from a point and a gradient, 4 marks."
+  },
+  {
+   "id": "methods12a3-ts-36",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Horizontal tangents then tangent equations, 3 marks, moderate steps."
+  },
+  {
+   "id": "methods12a3-ts-37",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Show stationary inflection by sign analysis, 3 marks, reasoning-heavy."
+  },
+  {
+   "id": "methods12a3-ts-38",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Local maximum needs f' factorised and f evaluated at the point; several steps."
+  },
+  {
+   "id": "vce-methods12-ts-c1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c",
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Prompt asks for a tangent plus stationary points and nature but marks field says 1; rated on the full demand."
+  },
+  {
+   "id": "methods12a3-ad-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Maximum area under a perimeter constraint; routine optimisation MCQ."
+  },
+  {
+   "id": "methods12a3-ad-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "At rest needs v=0 and factorising; the t=0 distractor catches students."
+  },
+  {
+   "id": "methods12a3-ad-3",
+   "p": 36,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Same skill and format: cut-out square maximising an open box; product rule needed."
+  },
+  {
+   "id": "methods12a3-ad-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Marginal cost is the derivative evaluated at a point, one substitution."
+  },
+  {
+   "id": "methods12a3-ad-5",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Compare endpoints and stationary point on a closed interval."
+  },
+  {
+   "id": "methods12a3-ad-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Four-mark constrained optimisation with written justification; partial credit common."
+  },
+  {
+   "id": "methods12a3-ad-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Quadratic profit maximum with its value, 3 marks, two-step."
+  },
+  {
+   "id": "methods12a3-ad-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2f"
+   ],
+   "basis": "Multi-part particle motion: velocity, rest times, direction; the direction part is hardest."
+  },
+  {
+   "id": "methods12a3-ad-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Solve f'=0 for a cubic with two roots; routine."
+  },
+  {
+   "id": "methods12a3-ad-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Derivative at a point, one substitution."
+  },
+  {
+   "id": "methods12a3-ad-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Tangent equation from point and gradient; sign and point errors are common."
+  },
+  {
+   "id": "methods12a3-ad-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Derivative of area with respect to r, one substitution; 25 pi is the area itself."
+  },
+  {
+   "id": "methods12a3-ad-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Second derivative evaluated at a point, two differentiations."
+  },
+  {
+   "id": "methods12a3-ad-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Minimum of a quadratic via vertex or completing the square."
+  },
+  {
+   "id": "methods12a3-ad-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Recognise the stationary inflection of x^3; the x^4 distractor is a common confusion."
+  },
+  {
+   "id": "methods12a3-ad-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Check stationary point and endpoints on a closed interval; 18 is the maximum."
+  },
+  {
+   "id": "methods12a3-ad-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Optimise sum of squares under a sum constraint; substitution then derivative."
+  },
+  {
+   "id": "methods12a3-ad-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q3"
+   ],
+   "basis": "Average rate formula with one substitution; 8 is the usual slip."
+  },
+  {
+   "id": "methods12a3-ad-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Volume derivative with respect to r at r=2; 32 pi/3 is the volume itself."
+  },
+  {
+   "id": "methods12a3-ad-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Horizontal tangent: set derivative to zero, one linear step."
+  },
+  {
+   "id": "methods12a3-ad-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Local maximum of a cubic needs the value, not the x-coordinate; distractors trap."
+  },
+  {
+   "id": "methods12a3-ad-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Parallel tangent gives x=2, then evaluate y."
+  },
+  {
+   "id": "methods12a3-ad-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Direction change where velocity changes sign; one linear step after differentiating."
+  },
+  {
+   "id": "methods12a3-ad-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13"
+   ],
+   "basis": "Marginal cost is the derivative at a point, one substitution."
+  }
+ ]
+}

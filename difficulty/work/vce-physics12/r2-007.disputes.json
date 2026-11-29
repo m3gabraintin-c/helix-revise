@@ -1,0 +1,102 @@
+{
+ "batch": "difficulty/batches/vce-physics12/r2-007.json",
+ "disputes": [
+  {
+   "id": "physics12a3-epe-8",
+   "a": {
+    "id": "physics12a3-epe-8",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q7c"
+    ],
+    "basis": "Efficiency, then waste power and energy with a time conversion; two short steps."
+   },
+   "b": {
+    "id": "physics12a3-epe-8",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-e1-Q7c"
+    ],
+    "basis": "Efficiency is simple but the waste-energy part needs a power subtraction and a time conversion."
+   }
+  },
+  {
+   "id": "physics12a3-es-3",
+   "a": {
+    "id": "physics12a3-es-3",
+    "p": 68,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "RCD definition recall with clearly wrong distractors except the 'few tens of milliamperes' wording."
+   },
+   "b": {
+    "id": "physics12a3-es-3",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q8"
+    ],
+    "basis": "RCD trip condition needs the idea of live-neutral current imbalance; distractors are plausible."
+   }
+  },
+  {
+   "id": "physics12a3-es-5",
+   "a": {
+    "id": "physics12a3-es-5",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Recall of factors in electric shock; common knowledge with clear distractors."
+   },
+   "b": {
+    "id": "physics12a3-es-5",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-mc-Q3"
+    ],
+    "basis": "Current versus voltage as cause of shock is a common misconception among Year 11 students."
+   }
+  },
+  {
+   "id": "vce-physics12-es-c1",
+   "a": {
+    "id": "vce-physics12-es-c1",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "RCD purpose recall with clearly distinct distractors."
+   },
+   "b": {
+    "id": "vce-physics12-es-c1",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2021-mc-Q8"
+    ],
+    "basis": "RCD function MCQ on current imbalance; plausible distractors about voltage or overload."
+   }
+  },
+  {
+   "id": "physics12a3-eca-4",
+   "a": {
+    "id": "physics12a3-eca-4",
+    "p": 80,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Choosing the SUVAT equation that omits time; recall of a standard formula."
+   },
+   "b": {
+    "id": "physics12a3-eca-4",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-mc-Q2"
+    ],
+    "basis": "Recognising the time-free equation among four SUVAT forms; a recall-and-select task."
+   }
+  }
+ ]
+}

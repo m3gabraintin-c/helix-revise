@@ -1,0 +1,775 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a3-mono-13",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "Cystic fibrosis is caused by a recessive allele (f); the dominant allele (F) is normal. Two unaffected carriers (Ff) have a child. What is the probability that the child has cystic fibrosis?",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-14",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "A heterozygous plant with genotype Aa forms gametes by meiosis. Which statement about these gametes is correct?",
+   "options": [
+    "It produces one type of gamete, A, only",
+    "It produces two types, A and a, in a 1 : 1 ratio",
+    "It produces two types, A and a, in a 1 : 2 ratio",
+    "It produces four types of gamete, each carrying both alleles"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-15",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "Which cross would produce the greatest proportion of offspring with the dominant phenotype?",
+   "options": [
+    "Aa × aa",
+    "Aa × Aa",
+    "AA × aa",
+    "aa × aa"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-16",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "A plant shows the recessive phenotype for a gene with complete dominance. What can be concluded about its genotype?",
+   "options": [
+    "It is heterozygous, because recessive alleles are hidden",
+    "It has one dominant allele that is not expressed",
+    "Its genotype cannot be known from its phenotype",
+    "It has two copies of the recessive allele"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-17",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "Achondroplasia, a form of dwarfism, is caused by a dominant allele (A); the recessive allele (a) gives normal stature. A person with achondroplasia who is heterozygous (Aa) has children with a person of normal stature (aa). What is the probability that each child has achondroplasia?",
+   "options": [
+    "0%",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-18",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "According to Mendel's law of segregation, what happens to the two alleles of a gene during the formation of gametes?",
+   "options": [
+    "They separate, so each gamete receives one allele",
+    "They are copied, so each gamete receives both alleles",
+    "They fuse together before meiosis begins",
+    "They are always inherited from the same parent"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-19",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "Two black guinea pigs (black, B, is dominant to brown, b) are mated and produce a brown offspring. What can be concluded about the parents?",
+   "options": [
+    "Both parents must be homozygous dominant (BB)",
+    "Both parents must be heterozygous (Bb)",
+    "One parent must be brown",
+    "The brown offspring must have a new mutation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-20",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "Which statement about a heterozygous individual for a single gene with complete dominance is correct?",
+   "options": [
+    "It always shows the recessive phenotype",
+    "It is homozygous for the dominant allele",
+    "It produces only one type of gamete",
+    "It has two different alleles for the gene"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-21",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "In a Punnett square for Dd × Dd, how many of the four squares contain the genotype DD?",
+   "options": [
+    "0",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-22",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "What is a monohybrid cross?",
+   "options": [
+    "A cross between two homozygous individuals only",
+    "A cross between individuals that differ in two characteristics",
+    "A cross in which neither parent has a dominant allele",
+    "A cross between individuals that differ in one characteristic controlled by a single gene"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-23",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "Explain why an individual of unknown genotype is test-crossed with a homozygous recessive individual rather than with another individual showing the dominant phenotype. (2 marks)",
+   "model_answer": "The homozygous recessive partner contributes only recessive alleles, so each offspring's phenotype directly reflects the allele passed on by the unknown parent [1]; crossing with another dominant-phenotype individual can hide a recessive allele, because heterozygotes and homozygous dominant individuals look the same [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-mono-24",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "State the genotype ratio expected from a Tt × Tt cross. (1 mark)",
+   "model_answer": "1 TT : 2 Tt : 1 tt [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-mono-25",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "Two children are born to a pair of heterozygous parents (Aa × Aa). Calculate the probability that both children are aa, and show your working. (2 marks)",
+   "model_answer": "Probability that one child is aa = 1/4 [1]; both children aa = 1/4 × 1/4 = 1/16 (6.25%) [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-mono-26",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "In mice, a rough coat (R) is dominant to a smooth coat (r). A rough mouse of unknown genotype is test-crossed with a smooth mouse. (a) State the genotype of the smooth mouse and the gametes it can produce. (b) Predict the offspring if the rough mouse is RR, and if it is Rr. (c) Explain why smooth offspring would show that the unknown mouse carries an r allele. (4 marks)",
+   "model_answer": "(a) rr; produces only r gametes [1]; (b) RR gives all rough offspring (Rr) [1]; Rr gives about 1 rough : 1 smooth offspring [1]; (c) each smooth offspring must have received r from the unknown parent, since the smooth parent contributes only r [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-mono-27",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "Explain why a heterozygous individual can be described as a carrier of a recessive allele. (2 marks)",
+   "model_answer": "It has one copy of the recessive allele, which it can pass on to its offspring [1]; it shows the dominant phenotype because the dominant allele masks the recessive one [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-mono-28",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "Phenylketonuria is a recessive condition (p), with the normal allele P. Two parents who are both carriers (Pp) have a first child with the condition (pp). (a) Use a Punnett square to state the probability that their next child is a carrier (Pp). (b) State the probability that the next child is unaffected. (c) Explain why the first child's condition does not change these probabilities. (3 marks)",
+   "model_answer": "(a) 1/2 (two of four squares are Pp) [1]; (b) 3/4 (PP or Pp are unaffected) [1]; (c) each conception is an independent event, so earlier children do not change the chance for later ones [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-mono-29",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "In a monohybrid cross, pure-breeding red-flowered plants (RR) are crossed with pure-breeding white-flowered plants (rr). All F1 offspring are red. (a) Give the genotype of the F1 plants. (b) The F1 plants are self-pollinated. State the expected phenotypic ratio of the F2 generation. (c) Explain what pure-breeding means. (d) Explain why all F1 plants are red. (4 marks)",
+   "model_answer": "(a) Rr [1]; (b) 3 red : 1 white [1]; (c) homozygous for the trait, so it breeds true and produces offspring with the same phenotype for that trait when self-pollinated [1]; (d) the R allele is dominant, so the heterozygous Rr plants express red [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-mono-30",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "written",
+   "prompt": "In rabbits, black fur (B) is dominant to white fur (b). A black rabbit is mated with a white rabbit and produces a white offspring. Deduce the genotype of the black rabbit and justify your answer. (2 marks)",
+   "model_answer": "Bb [1]; the white offspring (bb) must have received a b allele from the black parent, so that parent carries b, and as it shows black it must be heterozygous [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-mc-c1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Monohybrid crosses and test crosses",
+   "type": "mcq",
+   "prompt": "A tall pea plant is crossed with a short plant (tt). The offspring are 48 tall and 52 short. The tall parent's genotype was:",
+   "options": [
+    "TT",
+    "tt",
+    "It cannot be determined",
+    "Tt"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "In peas, yellow seed (Y) is dominant to green (y) and round seed (R) is dominant to wrinkled (r). The genes are on different chromosomes. What is the expected phenotypic ratio from the cross YyRr × YyRr?",
+   "options": [
+    "9 : 3 : 3 : 1",
+    "1 : 1 : 1 : 1",
+    "3 : 1",
+    "1 : 2 : 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-2",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Which gametes can be produced by an individual with genotype AaBb, assuming the two genes are unlinked?",
+   "options": [
+    "AB and ab only",
+    "Aa and Bb",
+    "AB, Ab, aB and ab in equal proportions",
+    "AA, BB, aa and bb"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-3",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "A fruit fly heterozygous for two genes (genotype GgLl, with G and L inherited from the same parent) is test crossed with a ggll fly. The offspring are: 420 GgLl, 410 ggll, 85 Ggll and 85 ggLl. What best explains these results?",
+   "options": [
+    "The genes are unlinked and are assorting independently",
+    "The genes are linked, and the smaller classes are recombinants produced by crossing over",
+    "The genes are linked and no crossing over occurred",
+    "One of the alleles is lethal when homozygous"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-4",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Using the data in a test cross where 830 offspring show parental phenotypes and 170 show recombinant phenotypes, what is the recombination frequency between the two genes?",
+   "options": [
+    "8.3%",
+    "17%",
+    "20.5%",
+    "83%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-5",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Two genes on the same chromosome are far apart from each other. Compared with two genes located very close together on that chromosome, the far-apart genes will",
+   "options": [
+    "never be separated during meiosis",
+    "show a lower recombination frequency",
+    "show a higher recombination frequency, approaching that of unlinked genes",
+    "always be inherited together in the same gamete"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-6",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "In guinea pigs, black coat (B) is dominant to white (b) and rough coat (R) is dominant to smooth (r). The genes are unlinked. A black, rough guinea pig of genotype BbRr is crossed with a white, smooth guinea pig (bbrr). (a) List the gametes produced by each parent. (b) State the expected phenotypes of the offspring and their ratio. (3 marks)",
+   "model_answer": "(a) BbRr produces BR, Br, bR and br gametes in equal proportions; bbrr produces only br gametes; (b) offspring 1 black rough (BbRr) : 1 black smooth (Bbrr) : 1 white rough (bbRr) : 1 white smooth (bbrr), i.e. 1 : 1 : 1 : 1.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-dihy-7",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "Explain the difference between independent assortment and linkage, referring to the position of genes on chromosomes and the gametes produced. (3 marks)",
+   "model_answer": "Genes on different (non-homologous) chromosomes assort independently because the orientation of each homologous pair at metaphase I is random; this gives all allele combinations in gametes in equal proportions; linked genes are on the same chromosome and tend to be inherited together, so parental combinations of alleles are more common in gametes and new combinations only arise when crossing over occurs between the loci.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-dihy-8",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "A researcher test crosses a plant heterozygous for two genes and obtains 250 offspring of each of the four possible phenotypes. She concludes the two genes are on different chromosomes. Evaluate this conclusion. (2 marks)",
+   "model_answer": "The 1 : 1 : 1 : 1 ratio is consistent with independent assortment, so the genes are probably unlinked; however genes very far apart on the same chromosome can also recombine at close to 50%, so the result alone does not prove they are on different chromosomes.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-dihy-9",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "In a plant, both parents have genotype AaBb and the two genes are unlinked. What is the probability that an offspring has genotype aabb?",
+   "options": [
+    "1/4",
+    "1/8",
+    "1/16",
+    "3/16"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-10",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "In a cross between AaBb and Aabb, with the genes unlinked, what proportion of offspring are expected to show the dominant phenotype for gene A and the recessive phenotype for gene B (A_bb)?",
+   "options": [
+    "3/8",
+    "3/4",
+    "1/8",
+    "1/2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-11",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "How many different genotypes can be produced from a cross of AaBb × AaBb when the two genes are on different chromosomes?",
+   "options": [
+    "4",
+    "9",
+    "16",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-12",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Two genes on the same chromosome show 12% recombination. In a test cross producing 500 offspring, how many offspring are expected to show recombinant phenotypes?",
+   "options": [
+    "12",
+    "120",
+    "250",
+    "60"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-13",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "At which stage of meiosis does crossing over between genes on homologous chromosomes take place?",
+   "options": [
+    "Metaphase I",
+    "Anaphase II",
+    "Prophase I",
+    "Interphase"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-14",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "An individual has genotype AB/ab and genes A and B are linked, with a recombination frequency of 20%. Which gametes are produced, and in what proportions?",
+   "options": [
+    "40% AB, 40% ab, 10% Ab and 10% aB",
+    "25% each of AB, Ab, aB and ab",
+    "80% AB and 20% ab",
+    "10% AB, 10% ab, 40% Ab and 40% aB"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-15",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "A plant of genotype AaBb is test crossed with aabb. The genes are unlinked and the cross produces 300 offspring. How many offspring are expected to have genotype Aabb?",
+   "options": [
+    "25",
+    "75",
+    "150",
+    "300"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-16",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Two parents, both AaBb, have 800 offspring with the genes unlinked. How many offspring are expected to show both dominant phenotypes (A_B_)?",
+   "options": [
+    "200",
+    "400",
+    "600",
+    "450"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-17",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes crossing over?",
+   "options": [
+    "It occurs between sister chromatids during mitosis and produces identical daughter cells",
+    "It separates homologous chromosomes at anaphase I so that each gamete receives one chromosome of each pair",
+    "It exchanges segments between non-sister chromatids of homologous chromosomes, producing chromosomes with new combinations of alleles",
+    "It is the random orientation of homologous pairs at metaphase I"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-18",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Why is a homozygous recessive individual used in a test cross?",
+   "options": [
+    "It contributes only recessive alleles, so each offspring's phenotype reveals the allele passed on by the unknown parent",
+    "It ensures all offspring are heterozygous so the cross is easy to read",
+    "It prevents crossing over from occurring in the unknown parent",
+    "It makes every offspring show the dominant phenotype"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-19",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Individuals AABb and aaBb are crossed, with the genes unlinked. What proportion of offspring are expected to have genotype AaBb?",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-20",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Individuals AaBb and aaBB are crossed, with the genes unlinked. What proportion of offspring are expected to show both dominant phenotypes (A_B_)?",
+   "options": [
+    "3/4",
+    "1/4",
+    "1",
+    "1/2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-21",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "How many different gamete genotypes can an individual with genotype AaBbCc produce if the three genes are unlinked?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "16"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-22",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "Which cross would give a phenotypic ratio of 1 : 1 : 1 : 1 for two unlinked genes?",
+   "options": [
+    "AaBb × aabb",
+    "AaBb × AaBb",
+    "AABB × aabb",
+    "AaBB × AaBB"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-23",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "In tomatoes, round fruit (R) is dominant to elongated fruit (r), and purple stem (P) is dominant to green stem (p). The genes are on the same chromosome. A plant of genotype RP/rp is test crossed with an rp/rp plant, producing 1000 offspring: 425 round purple, 425 elongated green, 75 round green and 75 elongated purple. (a) Calculate the recombination frequency. (b) State whether the genes are linked, giving a reason. (2 marks)",
+   "model_answer": "(a) Recombination frequency = 150 ÷ 1000 × 100 = 15% [1]; (b) the genes are linked because recombinant phenotypes make up only 15% (less than 50%), so the parental phenotypes are far more common [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-dihy-24",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "Describe the stage of meiosis in which crossing over occurs, and explain how it produces recombinant gametes. (3 marks)",
+   "model_answer": "Crossing over occurs in prophase I [1]; homologous chromosomes pair and non-sister chromatids exchange equal segments at chiasmata [1]; the chromatids then carry new combinations of alleles, so the gametes formed from them are recombinant [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-dihy-25",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "Define recombination frequency. (1 mark)",
+   "model_answer": "The percentage of offspring (or gametes) that show recombinant phenotypes (or genotypes), calculated as recombinant ÷ total × 100 [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-dihy-26",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "In pea plants, tall (T) is dominant to dwarf (t) and red flowers (R) are dominant to white flowers (r). The genes are unlinked. A plant of genotype TtRr is crossed with a plant of genotype ttRr. (a) List the gametes produced by each parent. (b) State the expected phenotypic ratio of the offspring. (c) Calculate the expected number of tall white-flowered offspring from 320 offspring. (4 marks)",
+   "model_answer": "(a) TtRr produces TR, Tr, tR and tr in equal proportions [1]; ttRr produces tR and tr in equal proportions [1]; (b) tall red : tall white : dwarf red : dwarf white = 3 : 1 : 3 : 1 [1]; (c) 1/2 × 1/4 = 1/8, so 1/8 × 320 = 40 tall white offspring [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-dihy-27",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "Explain how independent assortment and crossing over each contribute to genetic variation in gametes. (2 marks)",
+   "model_answer": "Independent assortment: random orientation of homologous pairs at metaphase I produces different combinations of maternal and paternal chromosomes in gametes [1]; crossing over: exchange of segments between non-sister chromatids in prophase I produces new combinations of alleles on the same chromosome [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-dihy-28",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "An individual of genotype AB/ab is test crossed with an ab/ab individual. The genes are linked with a recombination frequency of 30%. (a) State the percentage of the AB/ab parent's gametes that are AB. (b) Calculate the expected number of recombinant offspring from 500 offspring. (c) Calculate the expected number of ab/ab offspring from 500 offspring. (3 marks)",
+   "model_answer": "(a) 35% of gametes are AB (70% parental, split equally) [1]; (b) 30% × 500 = 150 recombinant offspring [1]; (c) ab gametes are 35%, so 35% × 500 = 175 ab/ab offspring [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-dihy-29",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "Calculate the proportion of offspring from an AaBb × AaBb cross (genes unlinked) that have the genotype aaB_ (aaBB or aaBb). Show your working. (2 marks)",
+   "model_answer": "Probability of aa from Aa × Aa = 1/4 [1]; probability of B_ from Bb × Bb = 3/4, so aaB_ = 1/4 × 3/4 = 3/16 [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-dihy-30",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "written",
+   "prompt": "List all the gamete genotypes produced by an individual of genotype AABbCc, assuming the genes are unlinked. (1 mark)",
+   "model_answer": "ABC, ABc, AbC and Abc, each 25% [1].",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-dh-c1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Dihybrid crosses and linked genes",
+   "type": "mcq",
+   "prompt": "A test cross AaBb × aabb gives mostly AaBb and aabb offspring, with only a few Aabb and aaBb. This suggests that:",
+   "options": [
+    "The genes are on different chromosomes",
+    "Genes A and B are linked, and the few recombinants come from crossing over",
+    "There was a mistake, because the ratio must be 1 : 1 : 1 : 1",
+    "Both genes are X-linked"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "In a pedigree, two unaffected parents have an affected daughter. Which mode of inheritance is most strongly supported?",
+   "options": [
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "X-linked dominant",
+    "X-linked recessive"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-2",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "Which feature of a pedigree would rule out X-linked recessive inheritance?",
+   "options": [
+    "More males than females are affected",
+    "An affected male has an unaffected son",
+    "An affected female has an unaffected son",
+    "The trait skips a generation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-3",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "Huntington's disease is autosomal dominant. A man who is heterozygous for Huntington's disease has a child with a woman who does not carry the allele. What is the probability that the child will inherit the condition?",
+   "options": [
+    "0%",
+    "25%",
+    "50%",
+    "100%"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-4",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "Red-green colour blindness is X-linked recessive. A woman with normal vision whose father was colour blind has children with a man with normal vision. What is the probability that their first son will be colour blind?",
+   "options": [
+    "0",
+    "1/4",
+    "1/2",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-5",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "A pedigree shows a trait appearing in every generation. Every affected child has at least one affected parent, and affected fathers pass the trait to all of their daughters but none of their sons. The most likely mode of inheritance is",
+   "options": [
+    "autosomal recessive",
+    "autosomal dominant",
+    "X-linked dominant",
+    "Y-linked"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-6",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "Cystic fibrosis is an autosomal recessive condition. A couple who are both unaffected have a son with cystic fibrosis. (a) State the genotypes of the parents, using F and f. (b) Calculate the probability that their next child will be an unaffected carrier. (c) Their unaffected daughter wants to know the probability that she is a carrier. State this probability and explain it. (4 marks)",
+   "model_answer": "(a) Both parents are Ff; (b) Ff × Ff gives 1 FF : 2 Ff : 1 ff, so the probability of a carrier (Ff) child is 1/2; (c) the daughter is unaffected so she cannot be ff; of the remaining unaffected outcomes (1 FF : 2 Ff) two out of three are carriers, so her probability is 2/3.",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-ped-7",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "Describe two features you would look for in a pedigree to tell an autosomal dominant trait apart from an autosomal recessive trait. (2 marks)",
+   "model_answer": "Autosomal dominant traits usually appear in every generation and every affected person has at least one affected parent, whereas recessive traits can skip generations; two affected parents can have an unaffected child with a dominant trait, but two affected parents with a recessive trait (both homozygous recessive) will only have affected children.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-ped-8",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "written",
+   "prompt": "Haemophilia A is X-linked recessive. Explain why it is far more common in males than females, and explain why an affected male cannot pass the condition to his sons. (3 marks)",
+   "model_answer": "Males have one X chromosome (XY), so a single recessive allele (XʰY) is enough to cause haemophilia; females have two X chromosomes and need two copies of the recessive allele (XʰXʰ), which is much less likely; a father passes his Y chromosome, not his X, to his sons, so sons get their X from their mother and cannot inherit the allele from their father.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-ped-9",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "In a standard pedigree chart, what does a shaded square represent?",
+   "options": [
+    "An affected male",
+    "An affected female",
+    "An unaffected male",
+    "An unaffected female"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ped-10",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Pedigree charts and modes of inheritance",
+   "type": "mcq",
+   "prompt": "Two heterozygous parents (Dd) have children. The dominant allele D causes an autosomal dominant condition. What is the probability that a child is unaffected?",
+   "options": [
+    "1/2",
+    "1/4",
+    "3/4",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

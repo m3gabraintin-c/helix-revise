@@ -1,0 +1,440 @@
+{
+ "items": [
+  {
+   "id": "physics12a2-abg-26",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q2"
+   ],
+   "basis": "Positive alpha deflects toward the negative plate; field-direction analogue scored 92%."
+  },
+  {
+   "id": "physics12a2-abg-27",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q10dii"
+   ],
+   "basis": "Multi-absorber method description needs several linked steps; analogue scored about 43%."
+  },
+  {
+   "id": "physics12a2-abg-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q8c"
+   ],
+   "basis": "Two-part causal explanation; explanation-type analogue scored about 45%."
+  },
+  {
+   "id": "physics12a2-abg-29",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple nuclear equation with two balancing steps; no matching statistic in pack."
+  },
+  {
+   "id": "physics12a2-abg-30",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q3b"
+   ],
+   "basis": "Requires directions for three radiations in a field; magnetic direction analogue scored about 40%."
+  },
+  {
+   "id": "physics12a2-abg-31",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two decays with antineutrino and daughter identification; many lose marks; no pack match."
+  },
+  {
+   "id": "vce-physics12-ab-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Beta-minus Z+1 is simple but Ac/Th distractors catch errors; no pack match."
+  },
+  {
+   "id": "physics12a2-hla-1",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four halvings with a clear mass step; no pack match."
+  },
+  {
+   "id": "physics12a2-hla-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the half-life definition; plausible distractors are modest."
+  },
+  {
+   "id": "physics12a2-hla-3",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires ratio then three halvings; no pack match."
+  },
+  {
+   "id": "physics12a2-hla-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of becquerel definition; no pack match."
+  },
+  {
+   "id": "physics12a2-hla-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual decay statement; survivor-misconception distractor is common."
+  },
+  {
+   "id": "physics12a2-hla-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part half-life counting for 3 marks; no pack match."
+  },
+  {
+   "id": "physics12a2-hla-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Half-life age estimate plus an assumption; no pack match."
+  },
+  {
+   "id": "physics12a2-hla-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fraction calculation plus conceptual justification; no pack match."
+  },
+  {
+   "id": "vce-physics12-hl-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four halvings from a ratio of 16; no pack match."
+  },
+  {
+   "id": "physics12a2-nff-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fission definition recall with clear distractors; no pack match."
+  },
+  {
+   "id": "physics12a2-nff-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reason for fusion temperature; no pack match."
+  },
+  {
+   "id": "physics12a2-nff-3",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Binding energy reasoning with a mass-loss misconception distractor; no pack match."
+  },
+  {
+   "id": "physics12a2-nff-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Control-rod function recall; no pack match."
+  },
+  {
+   "id": "physics12a2-nff-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Steady-state neutron count; two-to-three distractor is tempting; no pack match."
+  },
+  {
+   "id": "physics12a2-nff-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8b"
+   ],
+   "basis": "Unit conversion with energy calculation over 3 marks; analogue scored about 45%."
+  },
+  {
+   "id": "physics12a2-nff-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-point comparison from recall; no pack match."
+  },
+  {
+   "id": "physics12a2-nff-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chain reaction and control explanation needing three linked points; no pack match."
+  },
+  {
+   "id": "vce-physics12-nf-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mass-to-energy step needs E=mc squared recall; no pack match."
+  },
+  {
+   "id": "physics12a2-rdb-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit definition recall with a sievert distractor; no pack match."
+  },
+  {
+   "id": "physics12a2-rdb-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dose calculation where forgetting the mass is a common error; no pack match."
+  },
+  {
+   "id": "physics12a2-rdb-3",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual comparison with clear distractors; no pack match."
+  },
+  {
+   "id": "physics12a2-rdb-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Inverse-square distance scaling; Coulomb distance-scaling analogue scored 55%."
+  },
+  {
+   "id": "physics12a2-rdb-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Chronic effect recall; no pack match."
+  },
+  {
+   "id": "physics12a2-rdb-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dose then weighted dose with unit prefixes; no pack match."
+  },
+  {
+   "id": "physics12a2-rdb-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q2"
+   ],
+   "basis": "Three-part answer with inverse-square dose calculation; distance-scaling analogue scored 55%."
+  },
+  {
+   "id": "physics12a2-rdb-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation of cell damage and radiotherapy; no pack match."
+  },
+  {
+   "id": "vce-physics12-rd-c1",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Weighting factor applied to dose; ignoring it is a common error; no pack match."
+  },
+  {
+   "id": "physics12a2-cpd-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single formula Q = It; no pack match."
+  },
+  {
+   "id": "physics12a2-cpd-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single formula W = VQ; no pack match."
+  },
+  {
+   "id": "physics12a2-cpd-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conventional current direction recall; electron-flow distractor is common; no pack match."
+  },
+  {
+   "id": "physics12a2-cpd-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Charge to electron count with exponent handling; no pack match."
+  },
+  {
+   "id": "physics12a2-cpd-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ammeter and voltmeter connection recall; no pack match."
+  },
+  {
+   "id": "physics12a2-cpd-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three single-step calculations, each formula-based; no pack match."
+  },
+  {
+   "id": "physics12a2-cpd-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing current and potential difference in words; no pack match."
+  },
+  {
+   "id": "physics12a2-cpd-8",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three formula steps with unit minutes conversion; no pack match."
+  },
+  {
+   "id": "vce-physics12-cp-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-part charge and electron count needing elementary charge; no pack match."
+  },
+  {
+   "id": "physics12a2-rol-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct R = V/I with clear distractors; no pack match."
+  },
+  {
+   "id": "physics12a2-rol-2",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Combined length and diameter proportionality gives R/2; common error is 2R; no pack match."
+  },
+  {
+   "id": "physics12a2-rol-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ohmic graph recall; no pack match."
+  },
+  {
+   "id": "physics12a2-rol-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Filament resistance explanation via lattice collisions; no pack match."
+  },
+  {
+   "id": "physics12a2-rol-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Power from V and R needs an extra step or P = V squared over R; no pack match."
+  },
+  {
+   "id": "physics12a2-rol-6",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Length and diameter scaling with area squared; several proportionality steps; no pack match."
+  },
+  {
+   "id": "physics12a2-rol-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18f"
+   ],
+   "basis": "Three resistance calculations plus ohmic justification; graph-resistance analogue scored about 35%."
+  },
+  {
+   "id": "physics12a2-rol-8",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three direct formula steps with energy conversion to joules; no pack match."
+  },
+  {
+   "id": "vce-physics12-ro-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Non-ohmic filament reasoning; resistance-decrease distractor is tempting; no pack match."
+  },
+  {
+   "id": "physics12a2-spc-1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Series total resistance then Ohm's law; no pack match."
+  },
+  {
+   "id": "physics12a2-spc-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parallel reciprocal sum; sum-of-resistances distractor is common; no pack match."
+  },
+  {
+   "id": "physics12a2-spc-3",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parallel voltage equals supply recall; no pack match."
+  },
+  {
+   "id": "physics12a2-spc-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Series reasoning from all lamps going out; no pack match."
+  },
+  {
+   "id": "physics12a2-spc-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adding parallel branch lowers total resistance; increase-misconception is common; no pack match."
+  },
+  {
+   "id": "physics12a2-spc-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-part mixed series-parallel calculation; no pack match."
+  },
+  {
+   "id": "physics12a2-spc-7",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Series resistors with Ohm's law and voltage division; no pack match."
+  },
+  {
+   "id": "physics12a2-spc-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-point explanation of parallel household wiring; no pack match."
+  }
+ ]
+}

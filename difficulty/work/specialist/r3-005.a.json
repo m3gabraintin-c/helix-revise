@@ -1,0 +1,569 @@
+{
+  "items": [
+    {
+      "id": "specialist-3-4-15",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e1-10a"
+      ],
+      "basis": "Recall of a standard compound angle identity; the sine-cosine distractor is a common mix-up."
+    },
+    {
+      "id": "specialist-3-4-16",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7",
+        "specialist-2018-e1-9a"
+      ],
+      "basis": "Three steps: find the missing cosine and sine from Pythagoras, then apply the sum formula."
+    },
+    {
+      "id": "specialist-3-4-17",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7"
+      ],
+      "basis": "Needs the double-angle formula in reverse plus a special angle value."
+    },
+    {
+      "id": "specialist-3-4-18",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7"
+      ],
+      "basis": "Requires rewriting sin x cos x as half a double-angle sine; the answer 1 is a tempting distractor."
+    },
+    {
+      "id": "specialist-3-4-19",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7"
+      ],
+      "basis": "Auxiliary-angle form needs the amplitude and the correct sign of the phase shift."
+    },
+    {
+      "id": "specialist-3-4-20",
+      "p": 70,
+      "confidence": "high",
+      "evidence": [
+        "specialist-2023-e1-10a"
+      ],
+      "basis": "Routine identity proof of one mark, closely matching the simplify-with-identity evidence."
+    },
+    {
+      "id": "specialist-3-4-21",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7",
+        "specialist-2018-e1-9a"
+      ],
+      "basis": "Two identities combined; the cot and tan distractors catch unsure students."
+    },
+    {
+      "id": "specialist-3-4-22",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7"
+      ],
+      "basis": "Half-angle identity for cos squared; the algebra is short but the form is easy to misremember."
+    },
+    {
+      "id": "specialist-3-4-23",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7"
+      ],
+      "basis": "Compound tangent formula with a fraction-heavy evaluation; 5/6 is a likely error."
+    },
+    {
+      "id": "specialist-3-4-24",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2023-e1-10a"
+      ],
+      "basis": "Multi-line derivation of a triple-angle identity; more steps than the simplify evidence."
+    },
+    {
+      "id": "specialist-3-4-25",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7"
+      ],
+      "basis": "Triple-angle form is memorised by many students; the sign-swapped distractor is a trap."
+    },
+    {
+      "id": "specialist-3-4-c1",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7"
+      ],
+      "basis": "Exact value needs the difference of angles and surd arithmetic; the sine-of-pi/12 distractor is close."
+    },
+    {
+      "id": "specialist-4-1-1",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2",
+        "specialist-2020-e1-7b"
+      ],
+      "basis": "Routine reverse chain rule; the factor 1/10 distractor is the main error."
+    },
+    {
+      "id": "specialist-4-1-2",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Routine substitution; forgetting the half factor is the usual slip."
+    },
+    {
+      "id": "specialist-4-1-3",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Substitution with a power of sine; sign and trig-swap distractors reduce p."
+    },
+    {
+      "id": "specialist-4-1-4",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "One-mark routine substitution with a fractional power; needs care with the factor."
+    },
+    {
+      "id": "specialist-4-1-5",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Standard result for tan x, but sign and cos/ln confusion is common."
+    },
+    {
+      "id": "specialist-4-1-6",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-7b"
+      ],
+      "basis": "Definite integral by substitution with simple limits; the 1/16 distractor catches limit slips."
+    },
+    {
+      "id": "specialist-4-1-7",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Requires rewriting x in terms of u and the du/2 factor; several steps."
+    },
+    {
+      "id": "specialist-4-1-8",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-7b"
+      ],
+      "basis": "Short substitution to a log; the factor of one half is the main slip."
+    },
+    {
+      "id": "specialist-4-1-9",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-7b"
+      ],
+      "basis": "Definite integral of sin with cos squared; limits and sign need care."
+    },
+    {
+      "id": "specialist-4-1-10",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Recognising ln x over x as a derivative; ln(ln x) is a tempting distractor."
+    },
+    {
+      "id": "specialist-4-1-11",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Log form of a rational integral; the factor 3 distractor is the main trap."
+    },
+    {
+      "id": "specialist-4-1-12",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Substitution with a linear shift produces two powers; several algebra steps."
+    },
+    {
+      "id": "specialist-4-1-13",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-7b"
+      ],
+      "basis": "Needs the terminal values and the factor of one half after substitution."
+    },
+    {
+      "id": "specialist-4-1-14",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Recognising sec squared times tan as a power of tan; the factor distractor is common."
+    },
+    {
+      "id": "specialist-4-1-15",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Denominator-derivative pattern gives a log; inverse tangent is a plausible distractor."
+    },
+    {
+      "id": "specialist-4-1-16",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-7b"
+      ],
+      "basis": "Definite integral needing substitution and evaluation at e, a multi-step working."
+    },
+    {
+      "id": "specialist-4-1-17",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-7b"
+      ],
+      "basis": "Definite integral of a log squared over x; the limits and the cube give the answer."
+    },
+    {
+      "id": "specialist-4-1-18",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Needs the power rule after substitution; sign and power errors are common."
+    },
+    {
+      "id": "specialist-4-1-19",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Choosing the substitution is the skill; the cube-minus-one inner expression is recognisable."
+    },
+    {
+      "id": "specialist-4-1-20",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Standard rewrite with sin squared, several steps before integrating."
+    },
+    {
+      "id": "specialist-4-1-21",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-7b"
+      ],
+      "basis": "Definite integral needing a sec identity and exact trig values at pi/3."
+    },
+    {
+      "id": "specialist-4-1-22",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Terminal values after substitution; u = 1 and 8 is a common mistake."
+    },
+    {
+      "id": "specialist-4-1-23",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Power of a sum in the denominator; sign and power after substitution catch students."
+    },
+    {
+      "id": "specialist-4-1-24",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2018-e1-7"
+      ],
+      "basis": "Half-angle identity then integrate; a standard but multi-step form."
+    },
+    {
+      "id": "specialist-4-1-25",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Substitution with a square root and changed limits; a long working for one mark."
+    },
+    {
+      "id": "specialist-4-1-c1",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-2"
+      ],
+      "basis": "Linear substitution with fractional powers; expansion and simplification required."
+    },
+    {
+      "id": "specialist-4-2-1",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Cover-up or substitution to find A; a short algebra step with a sign risk."
+    },
+    {
+      "id": "specialist-4-2-2",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Logarithm of a difference of squares; the sign inside the log is the common error."
+    },
+    {
+      "id": "specialist-4-2-3",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Partial fraction form with a repeated factor; the squared term is the key point."
+    },
+    {
+      "id": "specialist-4-2-4",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Full decomposition with a quadratic numerator; solving a small linear system."
+    },
+    {
+      "id": "specialist-4-2-5",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Form with an irreducible quadratic factor; the linear numerator is easy to omit."
+    },
+    {
+      "id": "specialist-4-2-6",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Definite integral of a partial fraction pair; the log simplification is error-prone."
+    },
+    {
+      "id": "specialist-4-2-7",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Decomposition by two substitutions; the sign of the second coefficient is a trap."
+    },
+    {
+      "id": "specialist-4-2-8",
+      "p": 30,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Full integral of a three-term decomposition; many steps for one mark."
+    },
+    {
+      "id": "specialist-4-2-9",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Improper fraction needs division first; the linear term is easy to drop."
+    },
+    {
+      "id": "specialist-4-2-10",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Log of a quotient from a partial fraction; the order of the log terms is the trap."
+    },
+    {
+      "id": "specialist-4-2-11",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Repeated linear factor coefficients; the squared term needs a careful substitution."
+    },
+    {
+      "id": "specialist-4-2-12",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Definite integral with a repeated log simplification; several steps to the form given."
+    },
+    {
+      "id": "specialist-4-2-13",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Repeated linear factor integral; the reciprocal term integrates to a non-log term."
+    },
+    {
+      "id": "specialist-4-2-14",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Quadratic denominator factorised then decomposed; several definite-integral steps."
+    },
+    {
+      "id": "specialist-4-2-15",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Conceptual check that the first step is division; a method choice rather than a calculation."
+    },
+    {
+      "id": "specialist-4-2-16",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Division then decomposition of a quadratic; the arctan-free log form needs care."
+    },
+    {
+      "id": "specialist-4-2-17",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Numerator is the derivative of the denominator; the log form is recognisable."
+    },
+    {
+      "id": "specialist-4-2-18",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Two-term decomposition with a sign on the first coefficient."
+    },
+    {
+      "id": "specialist-4-2-19",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Integral of a partial fraction pair; the coefficients on the logs are easy to swap."
+    },
+    {
+      "id": "specialist-4-2-20",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Definite integral with two log terms and a simplification to the given form."
+    },
+    {
+      "id": "specialist-4-2-21",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Finding A by substitution at the root; the fraction must be simplified exactly."
+    },
+    {
+      "id": "specialist-4-2-22",
+      "p": 30,
+      "confidence": "medium",
+      "evidence": [
+        "specialist-2020-e1-8",
+        "specialist-2017-e1-2"
+      ],
+      "basis": "Difference of squares with a 1/4 factor and log simplification; several sign risks."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "chem12a2-emp-4",
+      "p": 62,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: neither judge had a same-skill statistic. The pack has no empirical-formula or ratio-reduction entry, and the cited Q17 (structural isomers, 56%) only loosely shares the formula-comparison step, so confidence drops to low with evidence []. Set p between the two judges (A 70 unsupported, B 55 anchored to Q17): 8 formulas to reduce, but benzene/ethyne both reducing to CH is recognisable and the distractors are clearly different ratios. Anchored near the MCQ mean of 53.8, nudged up for the recognisable CH pair."
+    },
+    {
+      "id": "chem12a2-hc-2",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-mc-Q23"
+      ],
+      "basis": "Tie-break: judge A (60) cited Q13 (cis/trans naming convention, 59%), which tests a different skill. Judge B (75) cited Q23 (naming alkenes from structure, 89%), which is in the same organic alkene area but not a formula-recognition task, so neither is a close match. Medium is correct for same-area evidence. Recall of the CnH2n alkene formula is taught directly, with C5H12 (alkane) and C5H8 (alkyne-type) as distractors. Set p at 72, between the judges and close to B, since Q23 shows strong alkene familiarity. Lands 2 stars."
+    },
+    {
+      "id": "chem12a2-hc-12",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-mc-Q23"
+      ],
+      "basis": "Tie-break: both judges cited Q23 (alkene naming from structure, 89%), an analogous unsaturated-hydrocarbon naming skill, so medium is correct. A (45) and B (58) differ mainly on how much the numbering trap costs. The trap is real: pent-3-yne is the common error from numbering left to right, and pent-2-ene and pent-1-yne are wrong-suffix or wrong-locant distractors. Alkyne naming is harder than the 89% alkene result suggests, but a Year 11 student who applies the lowest-locant rule gets it. Set p at 55, the midpoint, which is close to the MCQ mean."
+    },
+    {
+      "id": "chem12a2-hc-13",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-mc-Q17",
+        "chem-2023-mc-Q23"
+      ],
+      "basis": "Tie-break: judge A (45) used Q17 (identifying structural isomers, 56%), the closer evidence, because it tests the same structural-formula reasoning and the 2-methylbutane distractor is a genuine isomer that can attract students. Judge B (60) used Q23, which is the reverse direction (structure to name), so it is a weaker match. Medium is right. The item requires reading the 2,2-dimethyl prefix into a 5-carbon structure, and the keyed answer C(CH3)4 is an unfamiliar condensed form. Set p at 50, nearer A because Q17 is the closer analogue and the isomer distractor is plausible."
+    }
+  ]
+}

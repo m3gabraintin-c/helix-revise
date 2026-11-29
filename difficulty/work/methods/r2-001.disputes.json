@@ -1,0 +1,47 @@
+{
+ "batch": "difficulty/batches/methods/r2-001.json",
+ "disputes": [
+  {
+   "id": "methods-2-1-18",
+   "a": {
+    "id": "methods-2-1-18",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "methods-2023-e2-5a"
+    ],
+    "basis": "Written transformation sequence for an exponential; order of dilation and translation is error-prone."
+   },
+   "b": {
+    "id": "methods-2-1-18",
+    "p": 70,
+    "confidence": "high",
+    "evidence": [
+     "methods-2023-e2-5a"
+    ],
+    "basis": "Describe a transformation sequence of e^x, written; the sign of the x-shift and dilation order are the errors."
+   }
+  },
+  {
+   "id": "methods-2-3-21",
+   "a": {
+    "id": "methods-2-3-21",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q1"
+    ],
+    "basis": "Locate maximum of a reflected cosine model; the minimum at t=0 is a common error."
+   },
+   "b": {
+    "id": "methods-2-3-21",
+    "p": 70,
+    "confidence": "high",
+    "evidence": [
+     "methods-2022-e2-2aii"
+    ],
+    "basis": "Written: max of a cosine temperature model and when it occurs; the time answer is easy to misread."
+   }
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "items": [
+  {
+   "id": "bio12a2-thermo-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Humid air limiting evaporation is a standard idea; distractors are weak."
+  },
+  {
+   "id": "bio12a2-thermo-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ectotherm behavioural thermoregulation needs a two-part classification; the endotherm distractor is tempting."
+  },
+  {
+   "id": "bio12a2-thermo-6",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark pathway recall (TRH, TSH, thyroxine, metabolic rate) with specific hormone names is demanding."
+  },
+  {
+   "id": "bio12a2-thermo-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation needs both vasodilation and heat loss; a partial answer is common."
+  },
+  {
+   "id": "bio12a2-thermo-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark stimulus-response answer with two effectors and feedback type; many students drop a component."
+  },
+  {
+   "id": "bio12a2-thermo-9",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of where peripheral thermoreceptors are; the other options are clearly wrong."
+  },
+  {
+   "id": "bio12a2-thermo-10",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Correct sequence is identifiable by eliminating options with out-of-order steps."
+  },
+  {
+   "id": "bio12a2-thermo-11",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fennec ear function needs the surface-area and blood-vessel idea; the trapped-air distractor is plausible."
+  },
+  {
+   "id": "bio12a2-thermo-12",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Huddling as a behavioural heat-loss response is a clear, direct match."
+  },
+  {
+   "id": "bio12a2-thermo-13",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ectotherm reliance on environment and behaviour; the other options are plainly wrong."
+  },
+  {
+   "id": "bio12a2-thermo-14",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surface area to volume reasoning is taught but the mouse-versus-elephant framing adds a step."
+  },
+  {
+   "id": "bio12a2-thermo-15",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Water conducts heat faster than air is a standard contrast; the other options are weak."
+  },
+  {
+   "id": "bio12a2-thermo-16",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Set-point shift during fever causes conservation responses, and the vasodilation distractor is a common trap."
+  },
+  {
+   "id": "bio12a2-thermo-17",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reduced sweat from dehydration is a direct link; the other distractors are clearly off."
+  },
+  {
+   "id": "bio12a2-thermo-18",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negative feedback definition; the correct option is recognisable by its wording."
+  },
+  {
+   "id": "bio12a2-thermo-19",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of normal core temperature; very familiar value."
+  },
+  {
+   "id": "bio12a2-thermo-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trapped air as an insulator is a standard idea; distractors are easy to reject."
+  },
+  {
+   "id": "bio12a2-thermo-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5bii"
+   ],
+   "basis": "Enzyme rate falling with temperature is analogous to a written enzyme-temperature explanation scored at half marks in the pack."
+  },
+  {
+   "id": "bio12a2-thermo-22",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20",
+    "biology-2023-e1-q5bii"
+   ],
+   "basis": "Denaturation is well known, but the two-mark answer needs both the protein-shape and metabolic-failure points."
+  },
+  {
+   "id": "bio12a2-thermo-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Subcutaneous fat conduction plus blood-supply reasoning is an unfamiliar application needing two linked points."
+  },
+  {
+   "id": "bio12a2-thermo-24",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step surface area and volume calculation with units; routine for most students but easy to slip."
+  },
+  {
+   "id": "bio12a2-thermo-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaporation from panting surfaces is a known idea, but the cooling link is often left implicit."
+  },
+  {
+   "id": "bio12a2-thermo-26",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three desert adaptations are recalled from common examples, so most students should score two or three."
+  },
+  {
+   "id": "vce-bio12-th-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the response that does not occur in the cold; vasodilation is the one to rule out."
+  },
+  {
+   "id": "bio12a2-bgr-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin source cell is standard recall; alpha and beta confusion pulls some students off."
+  },
+  {
+   "id": "bio12a2-bgr-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q14"
+   ],
+   "basis": "Glucagon signalling to liver is a hormone-pathway item, similar in skill to the pack's signal-transduction stage question."
+  },
+  {
+   "id": "bio12a2-bgr-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin rise after a meal is predictable from the glucose change; glucagon is the main distractor."
+  },
+  {
+   "id": "bio12a2-bgr-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "NOT-question reverses the usual framing, so students who know insulin's effects can still slip."
+  },
+  {
+   "id": "bio12a2-bgr-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q17"
+   ],
+   "basis": "Recognising that peptide hormones are digested by proteases; related to the pack's protein-nature item, not a close match."
+  },
+  {
+   "id": "bio12a2-bgr-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b"
+   ],
+   "basis": "Ordered multi-step feedback explanation is analogous to the pack's three-mark pathway ordering item."
+  },
+  {
+   "id": "bio12a2-bgr-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Liver roles under insulin and glucagon need both directions stated, so partial answers are likely."
+  },
+  {
+   "id": "bio12a2-bgr-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3a"
+   ],
+   "basis": "Explaining why cells need glucose is a related two-mark written explanation of fuel use in the pack."
+  },
+  {
+   "id": "bio12a2-bgr-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Set point as a range rather than a fixed value; distractors make the range idea the key."
+  },
+  {
+   "id": "bio12a2-bgr-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4c",
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Receptor specificity explains opposite hormone effects; the pack has related receptor and hydrophilic-signal items."
+  },
+  {
+   "id": "bio12a2-bgr-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Type 1 loss of insulin raises post-meal glucose; the distractors need reasoning about glucagon and insulin."
+  },
+  {
+   "id": "bio12a2-bgr-12",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin resistance definition is directly recalled."
+  },
+  {
+   "id": "bio12a2-bgr-13",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brain dependence on blood glucose with little storage is a standard point."
+  },
+  {
+   "id": "bio12a2-bgr-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glucose transport by facilitated diffusion with insulin raising transporter number is a two-part answer."
+  },
+  {
+   "id": "bio12a2-bgr-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exercise lowering glucose is reasoned from hormone roles; the correct option pairs two changes."
+  },
+  {
+   "id": "bio12a2-bgr-16",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hyperglycaemia recognised from a high value; the glycolysis option is an easy elimination."
+  },
+  {
+   "id": "bio12a2-bgr-17",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lipogenesis is a named process recalled from the glucose-storage pathway."
+  },
+  {
+   "id": "bio12a2-bgr-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hormone transport in blood giving slower, longer-lasting effects; nerve versus hormone contrast is familiar."
+  },
+  {
+   "id": "bio12a2-bgr-19",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage decrease calculation (9 to 4.5) is simple but the 200 percent and 25 percent distractors catch errors."
+  },
+  {
+   "id": "bio12a2-bgr-20",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4c",
+    "biology-2021-mc-q13"
+   ],
+   "basis": "Peptide hormone binding a surface receptor is analogous to the pack's receptor-location and peptide-hormone receptor items."
+  },
+  {
+   "id": "bio12a2-bgr-21",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hepatic portal vein carries absorbed glucose to the liver; the hepatic vein distractor is confusable."
+  },
+  {
+   "id": "bio12a2-bgr-22",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definitions of glycogenesis and glycogenolysis are recalled terms; both halves are needed for two marks."
+  },
+  {
+   "id": "bio12a2-bgr-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exercise lowering glucose needs uptake plus improved insulin response; the second point is harder."
+  },
+  {
+   "id": "bio12a2-bgr-24",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "40 percent rise on 5.5 needs a two-step calculation with working shown."
+  },
+  {
+   "id": "bio12a2-bgr-25",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark untreated type 1 explanation links fat and protein breakdown, renal threshold and osmotic water loss."
+  },
+  {
+   "id": "bio12a2-bgr-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6b"
+   ],
+   "basis": "Four-mark insulin and glucagon comparison; the pack's insulin written item is related but not the same skill."
+  },
+  {
+   "id": "bio12a2-bgr-27",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Endocrine versus exocrine pancreas roles need both functions named and linked to islets and acini."
+  },
+  {
+   "id": "bio12a2-bgr-28",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One reason for a narrow glucose range; brain glucose dependence is the usual answer."
+  },
+  {
+   "id": "bio12a2-bgr-29",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Insulin overdose hypoglycaemia reasoning across three marks; counter-regulation point is demanding."
+  },
+  {
+   "id": "bio12a2-bgr-30",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glycogen versus free glucose needs the osmotic argument plus rapid breakdown; uncommon reasoning."
+  },
+  {
+   "id": "vce-bio12-bg-c1",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Type 1 versus type 2 diabetes contrast; the correct option requires keeping the two causes straight."
+  },
+  {
+   "id": "bio12a2-wb-1",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "ADH made in hypothalamus and released from posterior pituitary; anterior pituitary is a common confusion."
+  },
+  {
+   "id": "bio12a2-wb-2",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "ADH increases collecting duct water permeability; the decreased-permeability distractor is close."
+  },
+  {
+   "id": "bio12a2-wb-3",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Osmoreceptors in the hypothalamus detect osmolarity; the other receptor types are clearly unrelated."
+  },
+  {
+   "id": "bio12a2-wb-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Drinking water suppresses ADH and gives dilute urine; both changes must be right, so guessing is costly."
+  },
+  {
+   "id": "bio12a2-wb-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Alcohol inhibiting ADH leads to more urine and dehydration; a direct chain of reasoning."
+  }
+ ]
+}

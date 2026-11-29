@@ -1,0 +1,85 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-016.json",
+ "items": [
+  {
+   "id": "vce-bio12-challenge-7",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q10",
+    "biology-2021-mc-q11",
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Single-concept MCQ on apoptosis and checkpoints with weak distractors; same topic as verified apoptosis items (96%, 70%, 50%), not the same question.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-challenge-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-step sex-linked probability (sex of child times allele from carrier mother); the pack has no verified Mendelian or sex-linked inheritance item.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-challenge-9",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Keystone species concept with a plausible misconception distractor (most abundant species); the pack has no verified ecology items.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio12-challenge-10",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q4b",
+    "biology-2021-e1-q2a",
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "1-mark written item needing two contrasting definitions plus examples; comparable short explanation items in the same signalling area averaged about 33-40% of marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

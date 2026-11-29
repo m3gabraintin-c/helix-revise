@@ -1,0 +1,173 @@
+{
+ "batch": "difficulty/batches/methods/r2-003.json",
+ "disputes": [
+  {
+   "id": "methods-3-2-18",
+   "a": {
+    "id": "methods-3-2-18",
+    "p": 58,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q7"
+    ],
+    "basis": "Inverse of an exponential involves a log and a shift; the 2018 inverse-constant item scored 83%."
+   },
+   "b": {
+    "id": "methods-3-2-18",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-4d"
+    ],
+    "basis": "Inverse of an exponential with a linear exponent; the log-and-divide step is error-prone."
+   }
+  },
+  {
+   "id": "methods-3-2-c1",
+   "a": {
+    "id": "methods-3-2-c1",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q5"
+    ],
+    "basis": "Smallest a is the vertex x-coordinate; the inverse rule and domain are needed for two parts."
+   },
+   "b": {
+    "id": "methods-3-2-c1",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q5"
+    ],
+    "basis": "Two-part written answer: smallest a for one-to-one, then the inverse rule and its domain."
+   }
+  },
+  {
+   "id": "methods-3-3-1",
+   "a": {
+    "id": "methods-3-3-1",
+    "p": 62,
+    "confidence": "high",
+    "evidence": [
+     "methods-2023-mc-q3"
+    ],
+    "basis": "Domain of a sum is the intersection of the two domains; the 2023 domain-of-sum item scored 47%."
+   },
+   "b": {
+    "id": "methods-3-3-1",
+    "p": 75,
+    "confidence": "high",
+    "evidence": [
+     "methods-2021-mc-q10"
+    ],
+    "basis": "Domain of a sum is the intersection of the two domains; a standard one-step check."
+   }
+  },
+  {
+   "id": "methods-3-3-4",
+   "a": {
+    "id": "methods-3-3-4",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "methods-2023-mc-q3"
+    ],
+    "basis": "Sum rule and domain intersection with square roots; written, two parts."
+   },
+   "b": {
+    "id": "methods-3-3-4",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q10"
+    ],
+    "basis": "Sum of two square roots needs the intersection of domains written as a closed interval."
+   }
+  },
+  {
+   "id": "methods-3-3-8",
+   "a": {
+    "id": "methods-3-3-8",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q2"
+    ],
+    "basis": "Proof with log laws; written, so the identity must be shown algebraically rather than by example."
+   },
+   "b": {
+    "id": "methods-3-3-8",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q10"
+    ],
+    "basis": "Show-that using the quotient law of logarithms; short and direct."
+   }
+  },
+  {
+   "id": "methods-3-3-17",
+   "a": {
+    "id": "methods-3-3-17",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q2"
+    ],
+    "basis": "Exponential quotient law gives e^(a-b) directly, a single known identity."
+   },
+   "b": {
+    "id": "methods-3-3-17",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q10"
+    ],
+    "basis": "Quotient of exponentials gives the exponential of a difference; the index law must be recognised."
+   }
+  },
+  {
+   "id": "methods-3-3-24",
+   "a": {
+    "id": "methods-3-3-24",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2017-mc-q13"
+    ],
+    "basis": "Show f(0) = 0 by setting x = y = 0; short, but many students do not see the substitution."
+   },
+   "b": {
+    "id": "methods-3-3-24",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2018-mc-q10"
+    ],
+    "basis": "Setting x and y to zero in the additive equation is a one-line argument."
+   }
+  },
+  {
+   "id": "methods-3-4-16",
+   "a": {
+    "id": "methods-3-4-16",
+    "p": 68,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-1di"
+    ],
+    "basis": "Three-equation linear system by elimination; CAS is allowed, but hand-algebra slips are common."
+   },
+   "b": {
+    "id": "methods-3-4-16",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q4"
+    ],
+    "basis": "Solving a 3 by 3 linear system by elimination in writing; several steps."
+   }
+  }
+ ]
+}

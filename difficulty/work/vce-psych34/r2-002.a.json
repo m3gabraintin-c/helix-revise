@@ -1,0 +1,528 @@
+{
+ "items": [
+  {
+   "id": "psych34a2-eim-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Matching memory types to examples is simple recall, with a plausible conditioning distractor."
+  },
+  {
+   "id": "psych34a2-eim-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Single-mark conceptual distinction between explicit and implicit memory, scored as an MCQ."
+  },
+  {
+   "id": "psych34a2-eim-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Recall of two explicit memory types with examples, a familiar recall demand."
+  },
+  {
+   "id": "psych34a2-eim-7",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2020-e2-3d"
+   ],
+   "basis": "Two justified identifications; students usually name procedural memory but justify weakly."
+  },
+  {
+   "id": "psych34a2-eim-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-1a"
+   ],
+   "basis": "Three-mark reasoning linking separate memory systems to brain regions in a new scenario."
+  },
+  {
+   "id": "vce-psych34-ei-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Conditioned anxiety without recall must be classed as implicit, with a tempting explicit distractor."
+  },
+  {
+   "id": "psych34a2-brm-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q16",
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Hippocampus-consolidation recall, with some confusion with cortical storage."
+  },
+  {
+   "id": "psych34a2-brm-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q16"
+   ],
+   "basis": "Amygdala emotional role recall; the hippocampus/cortex confusion pulls scores down."
+  },
+  {
+   "id": "psych34a2-brm-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Inference that procedural learning survives hippocampal loss, a common brain-region trap."
+  },
+  {
+   "id": "psych34a2-brm-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Region-role matching, where the correct pairing is clear but other pairings are close."
+  },
+  {
+   "id": "psych34a2-brm-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q16"
+   ],
+   "basis": "Amygdala fear response in a scenario; the hippocampus distractor is the main trap."
+  },
+  {
+   "id": "psych34a2-brm-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1a"
+   ],
+   "basis": "Three-mark description of two regions' roles, where students often describe only one region."
+  },
+  {
+   "id": "psych34a2-brm-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1c"
+   ],
+   "basis": "Four-mark case explanation linking damage to consolidation and intact procedural memory."
+  },
+  {
+   "id": "psych34a2-brm-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1b"
+   ],
+   "basis": "Three-mark explanation of amygdala and hippocampus interaction requires two valid linked points."
+  },
+  {
+   "id": "vce-psych34-br-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q21"
+   ],
+   "basis": "Same inference as brm-3 in MCQ form; the answer is clear but needs the dissociation idea."
+  },
+  {
+   "id": "psych34a2-ama-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q7"
+   ],
+   "basis": "Definition recall of autobiographical memory, a standard term."
+  },
+  {
+   "id": "psych34a2-ama-2",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Definition recall of aphantasia, with a clear correct option."
+  },
+  {
+   "id": "psych34a2-ama-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q17"
+   ],
+   "basis": "Comparison of vividness and detail, with the 'contain more visual details' trap."
+  },
+  {
+   "id": "psych34a2-ama-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Applied scenario identifying aphantasia from self-report; the other options are clearly unrelated."
+  },
+  {
+   "id": "psych34a2-ama-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Appropriate conclusion from evidence requires weighing imagery's role in vividness versus retrieval."
+  },
+  {
+   "id": "psych34a2-ama-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q7"
+   ],
+   "basis": "Three-mark definition plus naming two explicit types, both familiar."
+  },
+  {
+   "id": "psych34a2-ama-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-1c"
+   ],
+   "basis": "Three-mark interpretation of group differences, requiring a nuanced role for imagery."
+  },
+  {
+   "id": "psych34a2-ama-8",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "One limitation and one remedy for self-report; limitations of questionnaires are often well handled."
+  },
+  {
+   "id": "vce-psych34-am-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q16"
+   ],
+   "basis": "Best explanation of less vivid memories; the correct option is the clear mechanism."
+  },
+  {
+   "id": "psych34a2-alz-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of Alzheimer's disease; no matching evidence, so base rate for simple MCQ recall."
+  },
+  {
+   "id": "psych34a2-alz-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Brain-change recall with close distractors on neuron number and cerebellum."
+  },
+  {
+   "id": "psych34a2-alz-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Early symptom recall; the episodic memory option is the clearest."
+  },
+  {
+   "id": "psych34a2-alz-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explains preserved procedural memory with a staging idea that many students miss."
+  },
+  {
+   "id": "psych34a2-alz-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Consequence of neocortical loss, a direct effect recall."
+  },
+  {
+   "id": "psych34a2-alz-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two physical brain changes with a choice among several valid answers."
+  },
+  {
+   "id": "psych34a2-alz-7",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark case integrating hippocampal, procedural and consolidated memory."
+  },
+  {
+   "id": "psych34a2-alz-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark implications for daily life and family, mostly familiar content."
+  },
+  {
+   "id": "vce-psych34-ad-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pairing amyloid and tau locations; the pattern is recall with a close distractor."
+  },
+  {
+   "id": "psych34a2-mne-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Recognising an acronym-style sentence as a mnemonic, a simple identification."
+  },
+  {
+   "id": "psych34a2-mne-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Identifying the method of loci example, with an acronym distractor."
+  },
+  {
+   "id": "psych34a2-mne-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q18"
+   ],
+   "basis": "Chunking the number is applied; the strategy name is easy but the chunking idea needs care."
+  },
+  {
+   "id": "psych34a2-mne-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Why mnemonics work requires an explanation of encoding, not just naming."
+  },
+  {
+   "id": "psych34a2-mne-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Recognising a sequence device (ROYGBIV) as a mnemonic."
+  },
+  {
+   "id": "psych34a2-mne-6",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Two-mark definition plus one example, a standard recall task."
+  },
+  {
+   "id": "psych34a2-mne-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Four-mark plan for 12 items combining chunking and loci, with multiple steps to reason through."
+  },
+  {
+   "id": "psych34a2-mne-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q18"
+   ],
+   "basis": "Three-mark explanation of how chunking overcomes capacity limits, needing a causal link."
+  },
+  {
+   "id": "vce-psych34-mn-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-5"
+   ],
+   "basis": "Songlines as a mnemonic; the written version scores about 44%, so the MCQ form sits near the middle."
+  },
+  {
+   "id": "psych34a2-cms-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q25"
+   ],
+   "basis": "Consciousness definition recall; a continuum framing is the main trap."
+  },
+  {
+   "id": "psych34a2-cms-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q27"
+   ],
+   "basis": "Identifying EEG as the brain-activity measure, with several recognisable distractors."
+  },
+  {
+   "id": "psych34a2-cms-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q27"
+   ],
+   "basis": "EOG measures eye movement; a direct recall of a sleep measure."
+  },
+  {
+   "id": "psych34a2-cms-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Subjective measure example requires knowing self-report versus physiological measures."
+  },
+  {
+   "id": "psych34a2-cms-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q30"
+   ],
+   "basis": "Advantage of video monitoring requires recognising objective behavioural recording."
+  },
+  {
+   "id": "psych34a2-cms-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2022-e2-5b"
+   ],
+   "basis": "Describing NWC and altered states needs indicators; the matched 4-mark item scored about 40%."
+  },
+  {
+   "id": "psych34a2-cms-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-6c"
+   ],
+   "basis": "Explaining EEG, EOG and EMG signals together; the closest item scored about 25%."
+  },
+  {
+   "id": "psych34a2-cms-8",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "One advantage and one limitation of self-report; questionnaire limitations score well."
+  },
+  {
+   "id": "vce-psych34-ms-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6c"
+   ],
+   "basis": "REM signal pattern as an MCQ; the matched written item shows students struggle with EOG and EMG."
+  },
+  {
+   "id": "psych34a2-nrs-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q31"
+   ],
+   "basis": "Recognising the REM description, a standard feature recall."
+  },
+  {
+   "id": "psych34a2-nrs-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q30"
+   ],
+   "basis": "NREM stage 3 feature, where stage 2 and stage 3 features are easily confused."
+  },
+  {
+   "id": "psych34a2-nrs-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q27"
+   ],
+   "basis": "Reading an EEG pattern to identify stage 2 sleep, requiring interpretation of wave types."
+  },
+  {
+   "id": "psych34a2-nrs-4",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-mc-q26"
+   ],
+   "basis": "Changing proportion of sleep stages across a night; the matched item shows proportion versus time confusion."
+  },
+  {
+   "id": "psych34a2-nrs-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q22"
+   ],
+   "basis": "Woken during REM, a recall of dream-related waking outcome with a plausible alternative."
+  },
+  {
+   "id": "psych34a2-nrs-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a"
+   ],
+   "basis": "Two-mark physiological outline of stage 1, a fairly direct recall."
+  },
+  {
+   "id": "psych34a2-nrs-7",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2024-e2-7a"
+   ],
+   "basis": "Four-mark comparison across brain waves, muscle tone and eye movement, which students often fragment."
+  },
+  {
+   "id": "psych34a2-nrs-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-5a"
+   ],
+   "basis": "Three-mark explanation of cyclic structure, requiring reasoning about repeating stages."
+  },
+  {
+   "id": "vce-psych34-nr-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q26",
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Night-long sleep stage pattern as an MCQ, with distractors on proportion versus time."
+  }
+ ]
+}

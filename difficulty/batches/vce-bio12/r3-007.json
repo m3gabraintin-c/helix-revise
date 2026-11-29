@@ -1,0 +1,781 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a2-thermo-4",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Runners in a humid tropical marathon in Darwin are more likely to overheat than runners in a dry race at the same air temperature. The best explanation is that in humid air",
+   "options": [
+    "sweat glands stop producing sweat.",
+    "less sweat evaporates, so less heat is removed from the skin.",
+    "the hypothalamus cannot detect the rise in body temperature.",
+    "vasodilation cannot occur."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-5",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "A central bearded dragon (Pogona vitticeps) lies in the sun on a rock in the early morning, then moves into a burrow at midday. This is best described as",
+   "options": [
+    "physiological thermoregulation by an endotherm.",
+    "structural thermoregulation by an ectotherm.",
+    "behavioural thermoregulation by an ectotherm.",
+    "shivering thermogenesis."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-6",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Describe how the hypothalamus increases heat production through the thyroid gland when the body is cold. (2 marks)",
+   "model_answer": "The hypothalamus releases TRH, which stimulates the anterior pituitary to release TSH; TSH stimulates the thyroid to secrete thyroxine, which increases the metabolic (cellular respiration) rate of body cells, releasing more heat.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-thermo-7",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Explain why a person's skin often looks flushed (red) during hard exercise. (2 marks)",
+   "model_answer": "Exercise raises core temperature, which is detected and leads to vasodilation of arterioles supplying the skin; more warm blood flows close to the skin surface, making it look red and increasing heat loss by radiation.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-thermo-8",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "A bushwalker caught in a snowstorm near Mount Kosciuszko begins to cool. Use the stimulus-response model to explain how the body tries to return core temperature to normal. Include two different effector responses. (3 marks)",
+   "model_answer": "Stimulus: fall in skin and core temperature, detected by thermoreceptors in the skin and in the hypothalamus; the hypothalamus acts as modulator and sends nerve impulses to effectors; e.g. skeletal muscles shiver to produce heat, and smooth muscle in skin arterioles contracts (vasoconstriction) to reduce heat loss (also accept piloerection or a behavioural response such as putting on clothing or seeking shelter); this is negative feedback because the responses counteract the fall in temperature.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-thermo-9",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes peripheral thermoreceptors?",
+   "options": [
+    "They are located in the skin and detect changes in external temperature.",
+    "They are located in the hypothalamus and detect changes in the temperature of the blood.",
+    "They are effectors that contract to produce heat when the body is cold.",
+    "They are endocrine glands that secrete thyroxine in response to cold."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-10",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "A runner's core temperature rises above the set point during a race. Which sequence correctly describes how the body responds?",
+   "options": [
+    "Sweat glands secrete sweat, the hypothalamus detects the rise, thermoreceptors respond, and evaporation cools the skin.",
+    "Thermoreceptors detect the rise, the hypothalamus receives the impulses, sweat glands secrete sweat, and evaporation removes heat from the skin.",
+    "The hypothalamus secretes sweat, thermoreceptors send impulses to the sweat glands, and evaporation removes heat from the skin.",
+    "The thyroid gland releases thyroxine, the hypothalamus sends impulses to skeletal muscles, and shivering increases heat production."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-11",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "The large, thin ears of the desert fennec fox (Vulpes zerda) help the animal survive hot conditions mainly because they",
+   "options": [
+    "trap a layer of warm air against the head, reducing heat gain from the Sun.",
+    "absorb solar radiation, which warms the blood flowing through them.",
+    "have a large surface area with many blood vessels close to the skin, so heat is lost by radiation and convection.",
+    "reduce heat loss by stopping blood flow to the ears."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-12",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Huddling together in a tight group during a blizzard is an example of which type of response to a cold stimulus?",
+   "options": [
+    "A physiological response that is controlled by the hypothalamus.",
+    "A physiological response that increases heat production.",
+    "An endocrine response mediated by thyroxine.",
+    "A behavioural response that reduces heat loss."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-13",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Which statement about ectotherms is correct?",
+   "options": [
+    "They rely mainly on heat from the external environment and on behaviour to regulate their body temperature.",
+    "They maintain a constant core temperature by metabolic heat production alone.",
+    "Their body temperature is always higher than that of endotherms of the same size.",
+    "They cannot change their behaviour to alter how much heat they gain."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-14",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Why does a mouse lose heat from its body faster, per gram of body mass, than an elephant in the same cold environment?",
+   "options": [
+    "A mouse has a lower metabolic rate per gram of body mass, so it produces less heat.",
+    "A mouse has a larger surface area to volume ratio, so more heat is lost through its surface for each gram of body tissue.",
+    "An elephant has more sweat glands per gram of body mass, so it loses more heat by evaporation.",
+    "A mouse has a lower core temperature than an elephant, so heat flows out faster."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-15",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Why can a person in water at 20 °C lose body heat faster than a person standing in air at 20 °C?",
+   "options": [
+    "Water is denser than air, so it pushes heat out of the skin by pressure.",
+    "Water removes heat from the skin by evaporation more quickly than air does.",
+    "Water conducts heat away from the skin much more rapidly than air does.",
+    "Water stops the hypothalamus from detecting the change in body temperature."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-16",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "During an infection, pyrogens act on the hypothalamus and raise the set point to 39 °C. Which response occurs as the core temperature rises towards the new set point?",
+   "options": [
+    "Sweat glands increase their secretion to cool the blood.",
+    "Arterioles supplying the skin dilate, increasing heat loss by radiation.",
+    "Thermoreceptors stop sending impulses to the hypothalamus.",
+    "Vasoconstriction and shivering increase heat production and reduce heat loss."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-17",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "A hiker loses a large volume of water through sweating and does not drink enough. Why does dehydration reduce the body's ability to cool itself?",
+   "options": [
+    "The hypothalamus can no longer detect a rise in core temperature.",
+    "Less water is available to be secreted as sweat, so less sweat evaporates and less heat is removed.",
+    "Sweat becomes hotter than the skin, so it cannot evaporate.",
+    "Vasodilation of the arterioles is blocked, so blood cannot flow near the skin."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-18",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes negative feedback in the control of body temperature?",
+   "options": [
+    "The response to a change in temperature increases that change, moving the temperature further from the set point.",
+    "The response occurs only after the stimulus has stopped.",
+    "The responses counteract the change, moving the core temperature back towards the set point.",
+    "The responses have no effect on the stimulus that started them."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-19",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "The normal core body temperature of a healthy adult human is approximately",
+   "options": [
+    "37 °C",
+    "35 °C",
+    "39 °C",
+    "42 °C"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-20",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Dense fur reduces heat loss from a mammal's body mainly because",
+   "options": [
+    "it increases the rate of sweat evaporation from the skin.",
+    "trapped air is a poor conductor, so heat loss by conduction and convection is reduced.",
+    "it increases blood flow to the skin surface.",
+    "its hairs produce heat directly through cellular respiration."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-21",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "A lizard is sluggish on a cold morning. Explain why, in terms of body temperature and enzyme activity. (2 marks)",
+   "model_answer": "As the lizard's body temperature falls, enzyme-controlled reactions, including cellular respiration, slow down [1]; less energy is released and nerve impulses and muscle contraction slow, so the lizard moves sluggishly [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-thermo-22",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Heat stroke can occur when core temperature rises to around 40 °C. Explain why this is dangerous for body cells. (2 marks)",
+   "model_answer": "High temperature denatures enzymes and other proteins, so their shape and function are lost [1]; metabolic reactions, including cellular respiration, cannot proceed normally, damaging cells and organs [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-thermo-23",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Explain how a layer of subcutaneous fat (blubber) reduces heat loss from a marine mammal in cold water. (2 marks)",
+   "model_answer": "Fat has a low thermal conductivity, so heat conducts slowly from the warm core through the fat towards the surrounding water [1]; fat tissue has relatively few blood vessels, so less blood flows to the outer layer and less heat is carried to the skin surface [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-thermo-24",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Calculate the surface area to volume ratio of a cube-shaped body with sides of 2 cm. Show your working. (2 marks)",
+   "model_answer": "Surface area = 6 × 2² = 24 cm² [1]; volume = 2³ = 8 cm³, so the ratio is 24 : 8 = 3 : 1 (3 cm⁻¹) [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-thermo-25",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Dogs have few sweat glands. Explain how panting helps a dog lose heat. (2 marks)",
+   "model_answer": "Water evaporates from the moist surfaces of the tongue and respiratory tract [1]; the evaporation removes heat energy from the blood and body, cooling the dog [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-thermo-26",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "written",
+   "prompt": "Describe three adaptations that help desert animals reduce heat gain from their environment. (3 marks)",
+   "model_answer": "Light-coloured fur or skin reflects solar radiation [1]; nocturnal activity avoids the hottest part of the day [1]; burrowing into cooler soil or shade reduces heat gained from the environment [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-th-c1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "A person walks into a very cold room. Which response would NOT occur?",
+   "options": [
+    "Vasodilation of arterioles supplying the skin",
+    "Shivering of skeletal muscles to produce heat",
+    "Hairs standing on end to trap a layer of air",
+    "An increase in metabolic rate to release heat"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Insulin is secreted by",
+   "options": [
+    "alpha cells of the islets of Langerhans in the pancreas.",
+    "beta cells of the islets of Langerhans in the pancreas.",
+    "hepatocytes in the liver.",
+    "the adrenal medulla."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-2",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "When blood glucose concentration falls, glucagon acts mainly on the liver to",
+   "options": [
+    "stimulate glycogenesis, converting glucose into glycogen.",
+    "increase glucose uptake by muscle cells.",
+    "stimulate glycogenolysis, breaking glycogen down into glucose that enters the blood.",
+    "stop the pancreas releasing insulin."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-3",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "After a meal, a person's blood glucose rose from 4.8 mmol L⁻¹ to 8.0 mmol L⁻¹ within 30 minutes, then returned to 5 mmol L⁻¹ after two hours. Which change would be expected in the first 30 minutes after the meal?",
+   "options": [
+    "Insulin secretion increases",
+    "Glucagon secretion increases",
+    "Glycogen stores in the liver decrease",
+    "Glucose uptake by muscle cells decreases"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-4",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT an effect of insulin?",
+   "options": [
+    "Increasing glucose uptake by skeletal muscle and fat cells",
+    "Promoting the conversion of glucose to glycogen in the liver",
+    "Lowering blood glucose concentration",
+    "Stimulating the breakdown of glycogen into glucose"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-5",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Insulin cannot be taken as a tablet because it is a protein (peptide) hormone. The main reason a tablet would be ineffective is that insulin would",
+   "options": [
+    "be broken down by proteases in the stomach and small intestine before it reached the blood.",
+    "diffuse straight through the plasma membrane of gut cells.",
+    "be converted into glucose in the stomach.",
+    "bind to receptors in the stomach and lower stomach pH."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-6",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "A student skips breakfast and their blood glucose level begins to fall. Explain how negative feedback returns the level to normal. (3 marks)",
+   "model_answer": "The fall in blood glucose is detected by alpha cells (and beta cells) in the islets of Langerhans; alpha cells secrete more glucagon and beta cells secrete less insulin; glucagon causes liver cells to break glycogen down into glucose (glycogenolysis), which is released into the blood, so blood glucose rises back towards the set point and the stimulus is removed.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-bgr-7",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "Explain the role of the liver in regulating blood glucose concentration. (2 marks)",
+   "model_answer": "When blood glucose is high, insulin causes liver cells to take up glucose and store it as glycogen (glycogenesis); when blood glucose is low, glucagon causes liver cells to break glycogen down and release glucose into the blood (glycogenolysis), so the liver acts as a glucose store that buffers changes.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-bgr-8",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "During a frightening event, adrenaline is released and blood glucose rises. Explain how this rise is an advantage to the person. (2 marks)",
+   "model_answer": "Adrenaline stimulates the breakdown of glycogen in the liver (and muscles), releasing glucose; the extra glucose supplies muscle and brain cells with more fuel for cellular respiration, giving more ATP for a fight-or-flight response.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-bgr-9",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Which statement best describes the set point for blood glucose concentration in a healthy person?",
+   "options": [
+    "A narrow range, around 4–6 mmol L⁻¹ when fasting, that the body works to keep blood glucose within",
+    "A single fixed value of 5 mmol L⁻¹ that never changes, even after eating",
+    "The renal threshold, the concentration above which glucose first appears in urine",
+    "The concentration at which the pancreas stops secreting insulin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-10",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Insulin and glucagon are both peptide hormones, yet they have opposite effects on blood glucose. What explains their opposite effects?",
+   "options": [
+    "Both hormones bind to the same receptor, but glucagon binds to it more strongly",
+    "Each hormone binds to its own specific receptor on target cells, and the cell's response depends on which hormone binds",
+    "Glucagon passes through the plasma membrane, whereas insulin cannot cross it",
+    "Insulin and glucagon are secreted by the same cell type, so their effects cancel out"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-11",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "In type 1 diabetes, the immune system destroys the beta cells of the pancreatic islets. What is the most likely effect on blood glucose after a meal?",
+   "options": [
+    "Blood glucose falls below the set point because glucagon is no longer secreted",
+    "Blood glucose stays unchanged because insulin is only needed during fasting",
+    "Blood glucose rises higher and stays elevated for longer, because cells take up and store less glucose",
+    "Blood glucose returns to normal quickly because the liver makes its own insulin"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-12",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Type 2 diabetes is often linked to insulin resistance. Which description best matches insulin resistance?",
+   "options": [
+    "The pancreas stops producing insulin altogether",
+    "Insulin is secreted by the liver rather than the pancreas",
+    "Glucagon is secreted in excess by the alpha cells of the pancreas",
+    "Target cells respond less strongly than normal to a given concentration of insulin"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-13",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "The brain uses a large amount of energy but stores very little of it. Why does a fall in blood glucose quickly affect brain function?",
+   "options": [
+    "The brain relies almost entirely on glucose from the blood for cellular respiration and has very little stored energy",
+    "The brain stores large amounts of glycogen that it cannot access in an emergency",
+    "Insulin builds up in brain cells and blocks cellular respiration when glucose is low",
+    "The brain makes its own glucose from amino acids, so it does not depend on blood glucose"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-14",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Glucose is too polar to pass directly through the lipid bilayer of a cell membrane. How does glucose enter skeletal muscle cells, and what effect does insulin have on this?",
+   "options": [
+    "Active transport that uses ATP; insulin switches off the transport pumps",
+    "Facilitated diffusion through glucose transporter proteins; insulin increases the number of transporters in the membrane",
+    "Simple diffusion through the lipid bilayer; insulin makes the membrane more permeable to lipids",
+    "Osmosis through aquaporins; insulin opens more aquaporins"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-15",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "A person's blood glucose concentration is 4.2 mmol L⁻¹ before a 45-minute run and 3.1 mmol L⁻¹ after it. Which hormonal change is most consistent with this fall?",
+   "options": [
+    "Insulin secretion increases to lower blood glucose further",
+    "Glucagon secretion decreases because blood glucose is falling",
+    "Glucagon secretion increases and insulin secretion decreases, both of which help raise blood glucose",
+    "Neither hormone changes, because exercise does not affect blood glucose"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-16",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "A blood glucose concentration of 16 mmol L⁻¹ measured after a meal is best described as which condition?",
+   "options": [
+    "hyperglycaemia",
+    "hypoglycaemia",
+    "normoglycaemia",
+    "glycolysis"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-17",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Insulin promotes the conversion of excess glucose into fat for storage in adipose tissue. What is this process called?",
+   "options": [
+    "lipolysis",
+    "lipogenesis",
+    "glycogenolysis",
+    "proteolysis"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-18",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Why do hormones, rather than nerve impulses alone, play a major role in regulating blood glucose?",
+   "options": [
+    "Hormones travel along nerve axons and reach target cells faster than nerve impulses",
+    "Hormones act only on the cell that secreted them, so their responses are very localised",
+    "Hormones are carried in the blood to target cells throughout the body, giving slower but longer-lasting responses",
+    "Hormones are electrical signals that pass instantly across synapses"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-19",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Blood glucose falls from 9.0 mmol L⁻¹ to 4.5 mmol L⁻¹. What is the percentage decrease?",
+   "options": [
+    "25%",
+    "50%",
+    "100%",
+    "200%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-20",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Insulin is a peptide hormone that cannot cross the plasma membrane. Where does insulin bind to produce its effect on a target cell?",
+   "options": [
+    "Inside the nucleus, where it switches genes on directly",
+    "In the cytoplasm, where it binds to the enzymes of glycolysis",
+    "In the bloodstream, where it binds directly to glucose molecules",
+    "A specific receptor protein on the outer surface of the target cell membrane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-21",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "Glucose absorbed from a meal in the small intestine is carried to the liver by which blood vessel?",
+   "options": [
+    "The hepatic vein",
+    "The aorta",
+    "The hepatic portal vein",
+    "The renal artery"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-22",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "Define the terms glycogenesis and glycogenolysis. (2 marks)",
+   "model_answer": "Glycogenesis is the conversion of glucose into glycogen for storage [1]; glycogenolysis is the breakdown of glycogen into glucose [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-bgr-23",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "A person with type 2 diabetes is advised to take up regular exercise. Explain how exercise can help lower blood glucose. (2 marks)",
+   "model_answer": "Contracting muscle cells take up glucose from the blood, lowering blood glucose [1]; this improves the response of body cells to insulin and reduces the amount of insulin needed [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-bgr-24",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "A person's blood glucose concentration is 5.5 mmol L⁻¹ before a meal and rises by 40% after the meal. Calculate the blood glucose concentration after the meal. Show your working. (2 marks)",
+   "model_answer": "Increase = 0.40 × 5.5 = 2.2 mmol L⁻¹ [1]; new concentration = 5.5 + 2.2 = 7.7 mmol L⁻¹ [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-bgr-25",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "Explain why a person with untreated type 1 diabetes may lose weight and pass large volumes of urine. (3 marks)",
+   "model_answer": "Without insulin, body cells cannot take up glucose, so they break down stored fats and proteins for energy [1]; blood glucose rises above the renal threshold, so glucose is excreted in the urine [1]; the glucose draws water into the urine by osmosis, increasing urine output [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-bgr-26",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "Compare the roles of insulin and glucagon in regulating blood glucose concentration, including the conditions that trigger each hormone. (4 marks)",
+   "model_answer": "Insulin is secreted by beta cells when blood glucose is high [1]; glucagon is secreted by alpha cells when blood glucose is low [1]; insulin promotes glucose uptake by cells and the conversion of glucose into glycogen [1]; glucagon promotes the breakdown of liver glycogen into glucose, which is released into the blood [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a2-bgr-27",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "Explain why the pancreas is described as both an endocrine and an exocrine gland. (2 marks)",
+   "model_answer": "The islets of Langerhans secrete hormones directly into the blood, which is an endocrine function [1]; acinar cells secrete digestive enzymes into ducts that carry them to the small intestine, which is an exocrine function [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-bgr-28",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "State one reason why blood glucose concentration must be kept within a narrow range. (1 mark)",
+   "model_answer": "Cells, especially brain cells, need a constant supply of glucose for cellular respiration [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-bgr-29",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "Explain why an overdose of insulin can be dangerous, even though insulin normally lowers blood glucose as intended. (3 marks)",
+   "model_answer": "Blood glucose can fall well below the set point [1]; the brain depends on glucose for cellular respiration, so it is deprived of fuel, causing confusion and, in severe cases, unconsciousness [1]; the body's glucagon and adrenaline responses may not restore blood glucose quickly enough to prevent this [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-bgr-30",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "written",
+   "prompt": "Explain why glucose is stored as glycogen in liver and muscle cells rather than as free glucose in the cytoplasm. (2 marks)",
+   "model_answer": "Glycogen is a large, insoluble molecule, so storing glucose as glycogen does not raise the solute concentration of the cytoplasm and does not draw water into the cell by osmosis [1]; glycogen can be quickly broken down into glucose when the cell needs it [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-bg-c1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Blood glucose regulation",
+   "type": "mcq",
+   "prompt": "How does type 2 diabetes differ from type 1 diabetes?",
+   "options": [
+    "In type 2, the immune system destroys beta cells; in type 1, body cells respond poorly to insulin",
+    "In type 1, diet is the only cause; in type 2, a lack of exercise is the only cause",
+    "In type 2, body cells respond poorly to insulin; in type 1, the immune system destroys beta cells",
+    "In type 2, beta cells make too much glucagon; in type 1, alpha cells make no insulin"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "Antidiuretic hormone (ADH) is produced in the hypothalamus and released into the blood from the",
+   "options": [
+    "anterior pituitary gland.",
+    "posterior pituitary gland.",
+    "adrenal cortex.",
+    "kidney cortex."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-2",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "ADH helps the body retain water by",
+   "options": [
+    "increasing the rate of filtration at the glomerulus.",
+    "decreasing the permeability of the collecting ducts to water.",
+    "increasing the permeability of the distal tubules and collecting ducts to water, so more water is reabsorbed.",
+    "actively pumping urea back into the blood."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-3",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "The receptors that detect a rise in the solute concentration (osmolarity) of the blood are",
+   "options": [
+    "osmoreceptors in the hypothalamus.",
+    "baroreceptors in the aorta.",
+    "chemoreceptors in the stomach.",
+    "thermoreceptors in the skin."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-4",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "A person drinks 1.5 L of water in a short time. Which set of changes would be expected over the next hour?",
+   "options": [
+    "ADH secretion increases; a small volume of concentrated urine is produced",
+    "ADH secretion decreases; a small volume of concentrated urine is produced",
+    "ADH secretion increases; a large volume of dilute urine is produced",
+    "ADH secretion decreases; a large volume of dilute urine is produced"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-5",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "Alcohol inhibits the release of ADH. A person who has drunk a lot of alcohol would be expected to",
+   "options": [
+    "produce less urine and retain excess water.",
+    "produce more urine and become dehydrated.",
+    "produce urine that contains glucose.",
+    "have a decreased rate of glomerular filtration only."
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

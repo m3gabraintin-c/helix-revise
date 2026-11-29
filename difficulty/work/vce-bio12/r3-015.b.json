@@ -1,0 +1,498 @@
+{
+ "items": [
+  {
+   "id": "bio12a3-inter-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Naming a one-way inhibitory relationship is less familiar than the common terms; classification MCQ analogue."
+  },
+  {
+   "id": "bio12a3-inter-11",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Mutualism in lichens is a familiar textbook example with a clear description."
+  },
+  {
+   "id": "bio12a3-inter-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Brood parasitism is explicit in the stem; competition and mutualism distractors are plausible."
+  },
+  {
+   "id": "bio12a3-inter-13",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Predation is explicit in the stem (kills and eats)."
+  },
+  {
+   "id": "bio12a3-inter-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q14"
+   ],
+   "basis": "Distinguishing two defined terms via the correct statement; wrong options look plausible."
+  },
+  {
+   "id": "bio12a3-inter-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q17"
+   ],
+   "basis": "Ecosystem engineer needs recognising physical habitat modification; distractors are common animals or plants."
+  },
+  {
+   "id": "bio12a3-inter-16",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Decomposer recognition is a basic ecology item."
+  },
+  {
+   "id": "bio12a3-inter-17",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q14"
+   ],
+   "basis": "Competitive exclusion prediction needs the principle applied; coexistence distractors are plausible."
+  },
+  {
+   "id": "bio12a3-inter-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q14"
+   ],
+   "basis": "Resource partitioning requires inferring reduced competition from observed niche separation."
+  },
+  {
+   "id": "bio12a3-inter-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Two-step 10% calculation; the 2000 kJ distractor catches students who skip a level."
+  },
+  {
+   "id": "bio12a3-inter-20",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Primary consumer classification of a herbivore in a simple food chain."
+  },
+  {
+   "id": "bio12a3-inter-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interaction notation (+/0) has no analogue in the pack."
+  },
+  {
+   "id": "bio12a3-inter-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition; analogous short definition item scored 40 percent."
+  },
+  {
+   "id": "bio12a3-inter-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a"
+   ],
+   "basis": "Two-mark explain-why on energy loss; analogous explain-why item scored about 35 percent."
+  },
+  {
+   "id": "bio12a3-inter-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q20"
+   ],
+   "basis": "Two-mark description of mutual dependence; plant-microbe mutualism MCQ is the nearest analogue."
+  },
+  {
+   "id": "bio12a3-inter-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii"
+   ],
+   "basis": "Abstract two-mark reasoning about keystone versus abundance; analogue scored about 45 percent."
+  },
+  {
+   "id": "bio12a3-inter-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii"
+   ],
+   "basis": "Two-mark contrast of predation and parasitism; students often describe only one."
+  },
+  {
+   "id": "bio12a3-inter-27",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q3b"
+   ],
+   "basis": "Three-mark multi-step prediction through a food web; analogous predict-and-justify item scored 45 percent."
+  },
+  {
+   "id": "bio12a3-inter-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q9bii"
+   ],
+   "basis": "Three-mark explanation of ecosystem engineering effects; analogous explain-how item scored 50 percent."
+  },
+  {
+   "id": "bio12a3-inter-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Three chained 10% calculations; each step is simple but the chain must be carried through."
+  },
+  {
+   "id": "bio12a3-inter-30",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Four-mark multi-population and flow-on discussion; analogous discuss item scored 50 percent."
+  },
+  {
+   "id": "bio12a3-inter-31",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q36"
+   ],
+   "basis": "Fig-wasp mutualism needs recognising mutual dependence; the parasitism distractor is attractive."
+  },
+  {
+   "id": "vce-bio12-ks-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trophic cascade prediction from a keystone predator; no ecology analogue in the pack."
+  },
+  {
+   "id": "bio12a3-ik-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cultural burning as small, cool, patchy fires is taught directly; distractors are clearly wrong."
+  },
+  {
+   "id": "bio12a3-ik-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mosaic burning benefits; distractors are easy to eliminate."
+  },
+  {
+   "id": "bio12a3-ik-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Seasonal calendars based on local indicators; distractors clearly wrong."
+  },
+  {
+   "id": "bio12a3-ik-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Eel aquaculture inference needs the knowledge that Gunditjmara built systems; distractor C is easy."
+  },
+  {
+   "id": "bio12a3-ik-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q31"
+   ],
+   "basis": "Best statement about integrating knowledge with science; bioethics-principle MCQ analogue scored 71 percent."
+  },
+  {
+   "id": "bio12a3-ik-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Three-mark explanation linking cool burns to fuel reduction and biodiversity; analogous multi-part item scored 50 percent."
+  },
+  {
+   "id": "bio12a3-ik-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q10b"
+   ],
+   "basis": "Two-mark example plus reliability explanation; analogous reliability item scored 45 percent."
+  },
+  {
+   "id": "bio12a3-ik-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q10b"
+   ],
+   "basis": "Two sustainable-harvest suggestions; analogous suggest-steps item scored 45 percent."
+  },
+  {
+   "id": "bio12a3-ik-9",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Best description of TEK; distractors are clearly weaker."
+  },
+  {
+   "id": "bio12a3-ik-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Early burns reduce late-season fuel; distractors A and C are tempting but wrong."
+  },
+  {
+   "id": "bio12a3-ik-11",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Leaching removes water-soluble toxins; fermentation is a plausible distractor."
+  },
+  {
+   "id": "bio12a3-ik-12",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Indigenous Protected Area definition; distractor A is close in wording."
+  },
+  {
+   "id": "bio12a3-ik-13",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Leaving seed supports regeneration; distractors are obviously wrong."
+  },
+  {
+   "id": "bio12a3-ik-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Kinship obligations linking to care limits; distractor B is plausible."
+  },
+  {
+   "id": "bio12a3-ik-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Replanting tubers as tending; distractor A is superficially similar."
+  },
+  {
+   "id": "bio12a3-ik-16",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fire-triggered germination with reduced competition; distractor A is an easy trap."
+  },
+  {
+   "id": "bio12a3-ik-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rainforest fire sensitivity; distractor A is clearly wrong."
+  },
+  {
+   "id": "bio12a3-ik-18",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Daily drinking flight paths need behavioural inference; distractor D is plausible."
+  },
+  {
+   "id": "bio12a3-ik-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Following bee flight lines is a known technique; other options are unlikely."
+  },
+  {
+   "id": "bio12a3-ik-20",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Track freshness depends on edge sharpness and weathering; distractor D is a common misconception."
+  },
+  {
+   "id": "bio12a3-ik-21",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q12"
+   ],
+   "basis": "Consent and cultural restriction; bioethics MCQ analogue scored 84 percent."
+  },
+  {
+   "id": "bio12a3-ik-22",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Low tides expose intertidal shellfish; the other options are clearly weaker."
+  },
+  {
+   "id": "bio12a3-ik-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "One-mark definition; analogous define item scored 40 percent."
+  },
+  {
+   "id": "bio12a3-ik-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bii"
+   ],
+   "basis": "Two-mark justification of long-term local knowledge; analogue scored 45 percent."
+  },
+  {
+   "id": "bio12a3-ik-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11c"
+   ],
+   "basis": "Three-step plan for safe burns; analogous design item scored about 47 percent."
+  },
+  {
+   "id": "bio12a3-ik-26",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7c"
+   ],
+   "basis": "Two-mark justification of community involvement; analogous applied ethics item scored 50 percent."
+  },
+  {
+   "id": "bio12a3-ik-27",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Four-mark discussion chaining burn timing to emissions; analogous discuss item scored 50 percent."
+  },
+  {
+   "id": "bio12a3-ik-28",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Soaks work because groundwater is shallow; distractor A is plausible."
+  },
+  {
+   "id": "bio12a3-ik-29",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a"
+   ],
+   "basis": "Two-mark explanation of backing fire; analogous explain item scored about 35 percent."
+  },
+  {
+   "id": "bio12a3-ik-30",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q3a"
+   ],
+   "basis": "Two-mark explanation of fish-trap design; analogous explain item scored about 35 percent."
+  },
+  {
+   "id": "vce-bio12-ak-c1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Correct option is the clearest description; other options are obviously wrong."
+  },
+  {
+   "id": "vce-bio12-challenge-1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Surface-to-volume calculation plus interpretation; calculation analogue scored 80 percent but needs cube geometry."
+  },
+  {
+   "id": "vce-bio12-challenge-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Osmosis reasoning from mass data; membrane transport analogue scored about 35 percent."
+  },
+  {
+   "id": "vce-bio12-challenge-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Three differences in a compare item; analogous compare item scored 63 percent, meiosis content is harder."
+  },
+  {
+   "id": "vce-bio12-challenge-4",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dihybrid unlinked fraction needs ratio reasoning; no probability analogue in the pack."
+  },
+  {
+   "id": "vce-bio12-challenge-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inheritance inference from affected parents; recessive is a common misconception."
+  },
+  {
+   "id": "vce-bio12-challenge-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Compare nervous and endocrine signalling; analogous compare item scored about 63 percent."
+  }
+ ]
+}

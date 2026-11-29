@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "chem-4-2-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Two steps from electrons to copper mass with a 2:1 ratio trap; charge-to-mass MCQ scored 62%."
+  },
+  {
+   "id": "chem-4-2-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Multi-step written nickel calculation (charge, electrons, 2:1 ratio, mass); comparable multi-step charge work averages about half marks."
+  },
+  {
+   "id": "chem-4-2-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Three-step silver mass calculation with 2x and half-value distractors."
+  },
+  {
+   "id": "chem-4-2-6",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Recall of Faraday's first law wording; the other proportionality options are clearly wrong."
+  },
+  {
+   "id": "chem-4-2-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Series cells share charge, but the 2:1 electron-to-copper ratio is still needed; series reasoning scored 48%."
+  },
+  {
+   "id": "chem-4-2-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Four-step written time calculation with a seconds-to-minutes conversion."
+  },
+  {
+   "id": "chem-4-2-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9",
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Three-step zinc timing MCQ; half and double distractors catch the 2+ charge step."
+  },
+  {
+   "id": "chem-4-2-10",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Aluminium needs 3 electrons per ion plus a kg-to-g step; 1000x distractors catch unit slips."
+  },
+  {
+   "id": "chem-4-2-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Charge, electrons, 2:1 chlorine ratio, then molar volume; gas amount-to-volume reasoning scored 67%."
+  },
+  {
+   "id": "chem-4-2-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Four-step oxygen volume calculation where the 4-electron ratio is a common trap."
+  },
+  {
+   "id": "chem-4-2-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Charge, electron moles, metal moles and ion charge ratio in one MCQ."
+  },
+  {
+   "id": "chem-4-2-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Definition recall of the Faraday constant; distractors are clearly wrong."
+  },
+  {
+   "id": "chem-4-2-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Q = It reasoning shows charge is unchanged; the 'double' option is a tempting distractor."
+  },
+  {
+   "id": "chem-4-2-16",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Large-number multi-step aluminium calculation ending in tonnes, for only 1 mark."
+  },
+  {
+   "id": "chem-4-2-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Series cells share the same charge; the other options describe quantities that differ."
+  },
+  {
+   "id": "chem-4-2-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q2ci"
+   ],
+   "basis": "Electron-to-oxygen stoichiometry in water electrolysis (4 electrons per O2) with ratio traps."
+  },
+  {
+   "id": "chem-4-2-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Current from charge, electron moles and ion ratio; multi-step MCQ with 2x and half distractors."
+  },
+  {
+   "id": "chem-4-2-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q9a"
+   ],
+   "basis": "Stating Faraday's second law with an example, for one mark; electrolysis-definition writing averaged 24% of marks."
+  },
+  {
+   "id": "chem-4-2-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Electron count from 1 C using 1/e; Avogadro and mole-amount distractors catch confusion."
+  },
+  {
+   "id": "chem-4-2-22",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q22"
+   ],
+   "basis": "Efficiency needs theoretical mass then a ratio; the same efficiency skill scored 37%."
+  },
+  {
+   "id": "chem-4-2-23",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Charge from 0.0500 mol H2 (2 electrons per H2), same charge-from-moles skill at 62%; 9.65e4 C is a trap."
+  },
+  {
+   "id": "chem-4-2-24",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Ion charge from electron-to-metal ratio in a one-mark written calculation."
+  },
+  {
+   "id": "chem-4-2-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Series silver-to-copper stoichiometry with a 2:1 ratio and a mass conversion."
+  },
+  {
+   "id": "chem34a2-far-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "One-step charge = It with a minutes-to-seconds conversion; distractors cover unit slips."
+  },
+  {
+   "id": "chem34a2-far-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Copper mass from 0.200 mol electrons, needing the 2:1 step as in chem-4-2-3."
+  },
+  {
+   "id": "chem34a2-far-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Series silver-to-copper mass with a 2:1 ratio; the 1.08 g option is an obvious distractor."
+  },
+  {
+   "id": "chem34a2-far-4",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q9a"
+   ],
+   "basis": "Choosing the correct statement of Faraday's second law; the equivalence wording is subtle."
+  },
+  {
+   "id": "chem34a2-far-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Aluminium needs 3 electrons per ion plus a time conversion; 1/3 and 1 mol electron traps."
+  },
+  {
+   "id": "chem34a2-far-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q2e"
+   ],
+   "basis": "Three-mark chromium charge calculation; a comparable 3-mark charge calculation averaged 47%."
+  },
+  {
+   "id": "chem34a2-far-7",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Three-mark nickel ion-charge deduction; comparable 3-mark charge work averaged 53%."
+  },
+  {
+   "id": "chem34a2-far-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q2e",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Three-mark chlorine volume: charge, electrons, 2:1 ratio to Cl2, then molar volume."
+  },
+  {
+   "id": "chem-4-2-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8bi"
+   ],
+   "basis": "Two-to-three step silver timing calculation in one written mark; same charge-from-current skill."
+  },
+  {
+   "id": "chem-4-3-1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Same MCQ skill: a rechargeable cell behaves as an electrolytic cell on recharge; scored 82%."
+  },
+  {
+   "id": "chem-4-3-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Recall that discharge products must stay on the electrodes; other options are clearly wrong."
+  },
+  {
+   "id": "chem-4-3-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ciii"
+   ],
+   "basis": "Electrode label swap and connection to the charger's negative terminal; polarity confusion is a documented error."
+  },
+  {
+   "id": "chem-4-3-4",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q4a"
+   ],
+   "basis": "Overall battery equation written from memory; the lithium-cell overall equation scored 40%."
+  },
+  {
+   "id": "chem-4-3-5",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q14"
+   ],
+   "basis": "Anode half-equation in lead-acid discharge; the reactant-identification MCQ scored 46%."
+  },
+  {
+   "id": "chem-4-3-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Cathode reduction half-equation for lead-acid discharge; lead oxidation-state reasoning scored 62%."
+  },
+  {
+   "id": "chem-4-3-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Electrolyte density falls as acid is used and water formed; lead-acid discharge concept."
+  },
+  {
+   "id": "chem-4-3-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q4b"
+   ],
+   "basis": "One-mark explanation that insoluble PbSO4 stays on the electrodes; battery-recharge reasoning averaged 50%."
+  },
+  {
+   "id": "chem-4-3-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q23"
+   ],
+   "basis": "Lithium-ion movement on discharge; a common error is confusing ion and electron pathways."
+  },
+  {
+   "id": "chem-4-3-10",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q23"
+   ],
+   "basis": "Lithium-ion negative-electrode half-equation; the related Li-ion half-equation MCQ scored 63%."
+  },
+  {
+   "id": "chem-4-3-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified statistic on lithium's suitability for EVs; the distractors are clearly false."
+  },
+  {
+   "id": "chem-4-3-12",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q23"
+   ],
+   "basis": "Graphite electrode half-equation on recharge; same Li-ion half-equation skill, written for 1 mark."
+  },
+  {
+   "id": "chem-4-3-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q8"
+   ],
+   "basis": "Non-aqueous electrolyte because lithium reacts with water; reactivity reasoning scored 65%."
+  },
+  {
+   "id": "chem-4-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q6ciii"
+   ],
+   "basis": "Charger terminal for the electrode that is anode during recharge; recharge polarity reasoning scored 20%."
+  },
+  {
+   "id": "chem-4-3-15",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q4b"
+   ],
+   "basis": "Capacity loss from side reactions and electrode changes; distractors are clearly wrong."
+  },
+  {
+   "id": "chem-4-3-16",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q2b"
+   ],
+   "basis": "Why charger voltage must exceed cell EMF for a non-spontaneous reaction; the minimum-voltage item scored 10%."
+  },
+  {
+   "id": "chem-4-3-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q13"
+   ],
+   "basis": "Recall of gases from overcharging water; other options are clearly wrong, though electrode-product reasoning scored 29%."
+  },
+  {
+   "id": "chem-4-3-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q22"
+   ],
+   "basis": "NiMH anode half-equation needs a non-lead-acid cell; half-equation MCQs average about 41%."
+  },
+  {
+   "id": "chem-4-3-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q14"
+   ],
+   "basis": "Recharge overall equation as the reverse of discharge; the same skill scored 53%."
+  },
+  {
+   "id": "chem-4-3-20",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q6ciii"
+   ],
+   "basis": "Explaining that polarity stays fixed while labels swap; the equivalent 2-mark item scored 20%."
+  },
+  {
+   "id": "chem-4-3-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Identifying cobalt as the reduced species from oxidation-state reasoning at the cathode."
+  },
+  {
+   "id": "chem-4-3-22",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Recall of the non-rechargeable cell type; rechargeable-versus-primary reasoning scored 82%."
+  },
+  {
+   "id": "chem-4-3-23",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Lead oxidation-number change at the positive electrode; same lead-acid skill scored 62%."
+  },
+  {
+   "id": "chem-4-3-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q29"
+   ],
+   "basis": "Adding six 2 V cells in series is conceptually simple; series reasoning scored 48%."
+  },
+  {
+   "id": "chem-4-3-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open-ended advantage and disadvantage; no verified statistic on this item type."
+  },
+  {
+   "id": "chem34a2-bat-1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Same rechargeable-cell MCQ skill; the galvanic-cell distractor is the main trap."
+  },
+  {
+   "id": "chem34a2-bat-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q1"
+   ],
+   "basis": "Why lead-acid is rechargeable: insoluble discharge product stays on the electrodes; other options clearly wrong."
+  },
+  {
+   "id": "chem34a2-bat-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Electrolyte acid and density fall on discharge; the pH distractor is a plausible trap."
+  }
+ ]
+}

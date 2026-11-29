@@ -1,0 +1,781 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a2-sol-34",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve cos(3x) = −√3/2 for 0 ≤ x ≤ π. (3 marks)",
+   "model_answer": "3x ∈ [0, 3π] [1]; 3x = 5π/6, 7π/6 or 17π/6 [1]; x = 5π/18, 7π/18 or 17π/18 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-sol-35",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The solutions of 2cos(x) = √3 for −π ≤ x ≤ π are",
+   "options": [
+    "x = π/6, 11π/6",
+    "x = π/6, 5π/6",
+    "x = −π/6, π/6",
+    "x = −π/3, π/3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-36",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "mcq",
+   "prompt": "The number of solutions of sin(2x) = 0 for 0 ≤ x ≤ 2π is",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-sol-37",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve 2sin²x = 3cos x for 0 ≤ x ≤ 2π. (4 marks)",
+   "model_answer": "Use sin²x = 1 − cos²x to get 2cos²x + 3cos x − 2 = 0. [1] Factorise: (2cos x − 1)(cos x + 2) = 0. [1] cos x = −2 has no solution, so cos x = 1/2. [1] x = π/3 or 5π/3. [1]",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-sol-38",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve 2sin(x/2) = −1 for 0 ≤ x ≤ 4π. (3 marks)",
+   "model_answer": "sin(x/2) = −1/2 with 0 ≤ x/2 ≤ 2π. [1] x/2 = 7π/6 or 11π/6. [1] x = 7π/3 or 11π/3. [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-st-c1",
+   "topic": "Circular functions",
+   "subtopic": "Solving trigonometric equations",
+   "type": "written",
+   "prompt": "Solve sin(2x) = 1/2 for x ∈ [0, 2π].",
+   "model_answer": "x = π/12, 5π/12, 13π/12, 17π/12",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-1",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "For events A and B, P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2. P(A ∪ B) equals",
+   "options": [
+    "0.9",
+    "0.7",
+    "0.6",
+    "0.3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-2",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "A and B are independent events with P(A) = 0.3 and P(B) = 0.5. P(A ∪ B) equals",
+   "options": [
+    "0.80",
+    "0.15",
+    "0.65",
+    "0.35"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-3",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "A and B are mutually exclusive with P(A) = 0.35 and P(B) = 0.25. P(A′ ∩ B′) is",
+   "options": [
+    "0.40",
+    "0.60",
+    "0.0875",
+    "0.10"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-4",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(A ∩ B) = 0.12 and P(B) = 0.4. P(A | B) equals",
+   "options": [
+    "0.048",
+    "0.52",
+    "0.3",
+    "0.12"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-5",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "Of 60 students, 35 study music, 25 study art and 10 study both. One student who does not study art is chosen at random. The probability that this student studies music is",
+   "options": [
+    "10/35",
+    "25/60",
+    "35/60",
+    "25/35"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-6",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "Of 40 people surveyed, 22 own a dog, 18 own a cat and 8 own both. (a) How many own neither? (b) Find the probability a person owns a cat only. (c) Find P(dog | cat). (d) Are owning a dog and owning a cat independent? Justify. (5 marks)",
+   "model_answer": "(a) Union = 22 + 18 − 8 = 32, so 8 own neither; (b) cat only = 18 − 8 = 10, P = 10/40 = 1/4; (c) P(dog | cat) = 8/18 = 4/9; (d) P(dog) × P(cat) = 22/40 × 18/40 = 0.2475 but P(dog ∩ cat) = 8/40 = 0.2; not equal, so not independent.",
+   "marks": 5
+  },
+  {
+   "id": "methods12a2-prob-7",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "P(A) = 0.4, P(B) = 0.25 and P(A ∪ B) = 0.55. (a) Find P(A ∩ B). (b) Show that A and B are independent. (c) Find P(A | B′). (3 marks)",
+   "model_answer": "(a) P(A ∩ B) = 0.4 + 0.25 − 0.55 = 0.10; (b) P(A) × P(B) = 0.4 × 0.25 = 0.10 = P(A ∩ B), so independent; (c) independent events have independent complements, so P(A | B′) = P(A) = 0.4.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-prob-8",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "The probability of rain on a given day is 0.3. If it rains, the probability that Sam is late for school is 0.6; if it does not rain, it is 0.1. (a) Find P(Sam is late). (b) Given that Sam is late, find the probability that it rained. (4 marks)",
+   "model_answer": "(a) P(late) = 0.3 × 0.6 + 0.7 × 0.1 = 0.18 + 0.07 = 0.25; (b) P(rain | late) = P(rain ∩ late)/P(late) = 0.18/0.25 = 0.72.",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-prob-9",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "For events A and B, P(A) = 0.5, P(B) = 0.6 and P(A ∪ B) = 0.8. P(A ∩ B) equals",
+   "options": [
+    "0.3",
+    "1.1",
+    "0.1",
+    "0.2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-10",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(A) = 0.7, P(B) = 0.4 and P(A ∩ B) = 0.28. Which statement is correct?",
+   "options": [
+    "A and B are mutually exclusive",
+    "A and B are independent",
+    "P(A ∪ B) = 1.1",
+    "P(A | B) = 0.28"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-11",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(B) = 0.6 and P(A | B) = 0.5. P(A ∩ B) equals",
+   "options": [
+    "0.5",
+    "1.1",
+    "0.3",
+    "0.83"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-12",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(A) = 0.55 and P(A ∩ B) = 0.2. P(A ∩ B′) equals",
+   "options": [
+    "0.35",
+    "0.75",
+    "0.2",
+    "0.45"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-13",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "A and B are independent, P(A) = 0.5 and P(A ∪ B) = 0.85. P(B) equals",
+   "options": [
+    "0.35",
+    "0.85",
+    "0.7",
+    "0.5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-14",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "In a group of 50 people, 30 drink tea, 25 drink coffee and 10 drink neither. How many drink both?",
+   "options": [
+    "15",
+    "5",
+    "10",
+    "20"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-15",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(A ∩ B) = 0.15. P(A′ ∪ B′) equals",
+   "options": [
+    "0.15",
+    "0.70",
+    "0.55",
+    "0.85"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-16",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "Of 100 students, 60 play sport, 45 play an instrument and 20 do both. One student who plays an instrument is chosen at random. The probability that this student also plays sport is",
+   "options": [
+    "1/3",
+    "1/5",
+    "4/9",
+    "3/4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-17",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "A and B are mutually exclusive, P(A) = 0.3 and P(B) = 0.4. Which statement is correct?",
+   "options": [
+    "A and B are independent, since P(A ∩ B) = 0",
+    "A and B are independent, since P(A ∪ B) = 0.7",
+    "A and B are independent, since P(A) × P(B) = P(A ∪ B)",
+    "A and B are not independent, since P(A ∩ B) = 0 but P(A) × P(B) = 0.12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-18",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(A) = 0.45, P(B) = 0.35 and P(A ∩ B) = 0.1. The probability that neither A nor B occurs is",
+   "options": [
+    "0.3",
+    "0.2",
+    "0.7",
+    "0.55"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-19",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "A and B are independent with P(A) = 0.2 and P(B) = 0.5. P(A′ ∩ B′) equals",
+   "options": [
+    "0.3",
+    "0.6",
+    "0.4",
+    "0.1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-20",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "Which condition shows that events A and B are independent?",
+   "options": [
+    "P(A ∩ B) = 0",
+    "P(A ∪ B) = P(A) + P(B)",
+    "P(A | B) = P(B | A)",
+    "P(A | B) = P(A)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-21",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "Of 80 shoppers, 48 buy bread, 36 buy milk and 20 buy both. The probability that a randomly chosen shopper buys bread only is",
+   "options": [
+    "0.60",
+    "0.35",
+    "0.25",
+    "0.45"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-22",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "Of 80 shoppers, 48 buy bread, 36 buy milk and 20 buy both. Given that a shopper does not buy bread, the probability that they buy milk is",
+   "options": [
+    "0.2",
+    "0.5",
+    "0.45",
+    "0.8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-23",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(A) = 0.4, P(B) = 0.6 and P(A | B) = 0.5. P(A ∪ B) equals",
+   "options": [
+    "0.3",
+    "1.0",
+    "0.5",
+    "0.7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-24",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "(A ∩ B′)′ is equal to",
+   "options": [
+    "A′ ∩ B",
+    "A′ ∪ B",
+    "A ∪ B′",
+    "A′ ∪ B′"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-25",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(A ∩ B) = 0.36 and P(A ∩ B′) = 0.24. P(B | A) equals",
+   "options": [
+    "0.36",
+    "0.4",
+    "0.24",
+    "0.6"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-26",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "Machine X makes 60% of a factory's items and 2% of its items are defective. Machine Y makes the other 40% and 5% of its items are defective. The probability that a randomly chosen item is defective is",
+   "options": [
+    "0.035",
+    "0.032",
+    "0.07",
+    "0.016"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-27",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "P(A) = 0.3, P(B) = 0.5 and P(A ∪ B) = 0.65. P(B | A) equals",
+   "options": [
+    "0.15",
+    "0.30",
+    "0.50",
+    "0.65"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a2-prob-28",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "P(A) = 0.5, P(B) = 0.3 and P(A ∩ B) = 0.12. (a) Find P(A ∪ B). (b) Determine whether A and B are independent. (c) Find P(A | B). (3 marks)",
+   "model_answer": "(a) P(A ∪ B) = 0.5 + 0.3 − 0.12 = 0.68 [1]; (b) P(A) × P(B) = 0.15 ≠ 0.12 = P(A ∩ B), so not independent [1]; (c) P(A | B) = 0.12/0.3 = 0.4 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-prob-29",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "A and B are mutually exclusive with P(A) = 0.2 and P(B) = 0.45. (a) Find P(A ∪ B). (b) Find P(A′ ∩ B′). (c) Find P(A | B). (3 marks)",
+   "model_answer": "(a) P(A ∪ B) = 0.2 + 0.45 = 0.65 [1]; (b) P(A′ ∩ B′) = 1 − 0.65 = 0.35 [1]; (c) P(A | B) = P(A ∩ B)/P(B) = 0/0.45 = 0 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-prob-30",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "Of 120 students, 70 play netball, 50 play tennis and 30 play both. (a) How many play neither sport? (b) How many play netball only and how many play tennis only? (c) Find P(tennis | netball). (d) Find P(netball | does not play tennis). (4 marks)",
+   "model_answer": "(a) Union = 70 + 50 − 30 = 90, so 120 − 90 = 30 play neither [1]; (b) netball only = 70 − 30 = 40 and tennis only = 50 − 30 = 20 [1]; (c) P(tennis | netball) = 30/70 = 3/7 [1]; (d) not tennis = 120 − 50 = 70, of whom 40 play netball, so 40/70 = 4/7 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-prob-31",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "A and B are independent events with P(A) = 0.6 and P(B) = 0.25. (a) Find P(A ∩ B). (b) Find P(A ∪ B). (c) Find P(A′ ∩ B). (3 marks)",
+   "model_answer": "(a) P(A ∩ B) = 0.6 × 0.25 = 0.15 [1]; (b) P(A ∪ B) = 0.6 + 0.25 − 0.15 = 0.70 [1]; (c) A′ and B are independent, so P(A′ ∩ B) = 0.4 × 0.25 = 0.10 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-prob-32",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "P(A) = 0.5, P(B | A) = 0.4 and P(B | A′) = 0.2. (a) Find P(A ∩ B). (b) Find P(B). (c) Find P(A | B). (d) State, with a reason, whether A and B are independent. (4 marks)",
+   "model_answer": "(a) P(A ∩ B) = 0.5 × 0.4 = 0.20 [1]; (b) P(B) = 0.20 + 0.5 × 0.2 = 0.30 [1]; (c) P(A | B) = 0.20/0.30 = 2/3 [1]; (d) not independent, since P(B | A) = 0.4 ≠ 0.3 = P(B) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-prob-33",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "P(A) = 0.8, P(B) = 0.6 and P(A ∩ B′) = 0.32. Show that A and B are independent. (2 marks)",
+   "model_answer": "P(A ∩ B) = P(A) − P(A ∩ B′) = 0.8 − 0.32 = 0.48 [1]; P(A) × P(B) = 0.8 × 0.6 = 0.48 = P(A ∩ B), so A and B are independent [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-prob-34",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "In a year group, 40% of students are in the choir. Of those in the choir, 75% study drama; of those not in the choir, 25% study drama. (a) Find the probability that a randomly chosen student is in the choir and studies drama. (b) Find the probability that a student studies drama. (c) Given that a student studies drama, find the probability they are in the choir. (3 marks)",
+   "model_answer": "(a) P(choir ∩ drama) = 0.4 × 0.75 = 0.30 [1]; (b) P(drama) = 0.30 + 0.6 × 0.25 = 0.45 [1]; (c) P(choir | drama) = 0.30/0.45 = 2/3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a2-prob-35",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "P(A) = 0.4, P(B) = 0.5 and P(A ∪ B) = 0.7. Find P(A′ ∪ B′). (2 marks)",
+   "model_answer": "P(A ∩ B) = 0.4 + 0.5 − 0.7 = 0.2 [1]; A′ ∪ B′ = (A ∩ B)′, so P(A′ ∪ B′) = 1 − 0.2 = 0.8 [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-prob-36",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "Of 50 students, 28 study French, 20 study Japanese and 9 study both. (a) How many study neither language? (b) Find the probability that a student studies exactly one of the languages. (c) Find P(French | Japanese). (d) Are studying French and studying Japanese independent? Justify. (4 marks)",
+   "model_answer": "(a) Union = 28 + 20 − 9 = 39, so 50 − 39 = 11 study neither [1]; (b) French only = 19 and Japanese only = 11, so P = 30/50 = 3/5 [1]; (c) P(French | Japanese) = 9/20 [1]; (d) P(F) × P(J) = 0.56 × 0.4 = 0.224 but P(F ∩ J) = 9/50 = 0.18; not equal, so not independent [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a2-prob-37",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "Explain why two mutually exclusive events, each with a non-zero probability, cannot be independent. (2 marks)",
+   "model_answer": "Mutually exclusive events have P(A ∩ B) = 0 [1]; independence requires P(A ∩ B) = P(A) × P(B), which is non-zero when both probabilities are non-zero, so the two conditions contradict [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a2-prob-38",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "written",
+   "prompt": "P(A ∩ B) = 0.2, P(A | B) = 0.5 and P(B | A) = 0.4. (a) Find P(B). (b) Find P(A). (c) Find P(A ∪ B). (3 marks)",
+   "model_answer": "(a) P(B) = P(A ∩ B)/P(A | B) = 0.2/0.5 = 0.4 [1]; (b) P(A) = P(A ∩ B)/P(B | A) = 0.2/0.4 = 0.5 [1]; (c) P(A ∪ B) = 0.5 + 0.4 − 0.2 = 0.7 [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-methods12-pv-c1",
+   "topic": "Probability and counting",
+   "subtopic": "Probability rules and Venn diagrams",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.5, Pr(B) = 0.4 and Pr(A ∪ B) = 0.7. Pr(A ∩ B′) is:",
+   "options": [
+    "0.2",
+    "0.5",
+    "0.1",
+    "0.3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-1",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "For events A and B, Pr(A) = 0.4, Pr(B) = 0.5 and Pr(A ∩ B) = 0.2. Which statement is correct?",
+   "options": [
+    "A and B are mutually exclusive",
+    "A and B are independent",
+    "Pr(A | B) = 0.4 and Pr(B | A) = 0.4",
+    "Pr(A ∪ B) = 0.9"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-2",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A ∩ B) = 0.12 and Pr(A′ ∩ B) = 0.18. What is Pr(A | B)?",
+   "options": [
+    "0.12",
+    "0.30",
+    "0.40",
+    "0.60"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-3",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A bag contains 5 red and 3 blue counters. Two counters are drawn one after the other without replacement. Given that the first counter is red, the probability that the second is blue is",
+   "options": [
+    "3/8",
+    "2/7",
+    "5/7",
+    "3/7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-4",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.5, Pr(B | A) = 0.4 and Pr(B | A′) = 0.2. What is Pr(B)?",
+   "options": [
+    "0.30",
+    "0.60",
+    "0.20",
+    "0.45"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-5",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Events A and B are independent with Pr(A) = 0.3 and Pr(B) = 0.8. What is Pr(A ∪ B)?",
+   "options": [
+    "1.10",
+    "0.86",
+    "0.24",
+    "0.50"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-6",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Of 150 students surveyed, 90 own a car (C), 60 are in Year 12 (Y) and 36 are both Year 12 and own a car. (a) Find Pr(C | Y). (b) Are C and Y independent? Justify. (3 marks)",
+   "model_answer": "(a) Pr(C | Y) = 36/60 = 0.6 (1 mark); (b) Pr(C) = 90/150 = 0.6 (1 mark); Pr(C | Y) = Pr(C), so C and Y are independent (1 mark). Equivalent check: Pr(C ∩ Y) = 36/150 = 0.24 = 0.6 × 0.4.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-7",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "A and B are independent events with Pr(A) = 0.4 and Pr(A ∪ B) = 0.7. Find Pr(B). (3 marks)",
+   "model_answer": "Let Pr(B) = p. Independence: Pr(A ∩ B) = 0.4p (1 mark); Pr(A ∪ B) = 0.4 + p − 0.4p = 0.7 (1 mark); 0.6p = 0.3 so Pr(B) = 0.5 (1 mark). Check: 0.4 + 0.5 − 0.2 = 0.7.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a3-cp-8",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Machine X makes 60% of a factory's items and 3% of its items are defective. Machine Y makes the other 40% and 5% of its items are defective. An item is chosen at random. (a) Find the probability that it is defective. (b) Given that it is defective, find the probability that it came from machine X, correct to three decimal places. (4 marks)",
+   "model_answer": "(a) Pr(D) = 0.6 × 0.03 + 0.4 × 0.05 = 0.018 + 0.020 = 0.038 (2 marks); (b) Pr(X | D) = 0.018/0.038 (1 mark) = 9/19 ≈ 0.474 (1 mark).",
+   "marks": 4
+  },
+  {
+   "id": "methods12a3-cp-9",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Which expression gives Pr(A | B), where Pr(B) ≠ 0?",
+   "options": [
+    "Pr(A ∩ B)/Pr(B)",
+    "Pr(A ∩ B)/Pr(A)",
+    "Pr(A) × Pr(B)",
+    "Pr(A ∪ B)/Pr(B)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-10",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are independent events with Pr(A) = 0.6 and Pr(B) = 0.5. What is Pr(A ∩ B)?",
+   "options": [
+    "1.10",
+    "0.30",
+    "0.10",
+    "0.55"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-11",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are mutually exclusive with Pr(A) = 0.3 and Pr(B) = 0.4. What is Pr(A | B)?",
+   "options": [
+    "0.30",
+    "0.12",
+    "0",
+    "0.75"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-12",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A | B) = 0.5 and Pr(B) = 0.6. What is Pr(A ∩ B)?",
+   "options": [
+    "0.10",
+    "0.83",
+    "1.10",
+    "0.30"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-13",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A fair six-sided die is rolled. Given that the result is even, what is the probability that it is greater than 3?",
+   "options": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1/6"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-14",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Two fair coins are tossed. Given that at least one is a head, what is the probability that both are heads?",
+   "options": [
+    "1/4",
+    "1/3",
+    "1/2",
+    "2/3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a3-cp-15",
+   "topic": "Probability and counting",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.6, Pr(B) = 0.5 and Pr(A ∪ B) = 0.8. What is Pr(A | B)?",
+   "options": [
+    "0.6",
+    "0.3",
+    "0.5",
+    "0.75"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

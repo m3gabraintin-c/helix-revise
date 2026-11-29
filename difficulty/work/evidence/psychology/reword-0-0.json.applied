@@ -1,0 +1,24 @@
+{
+  "patches": {
+    "psychology-2023-e2-2a": {
+      "skill": "Name one effect that cortisol has when stress persists over time",
+      "examiner_note": null
+    },
+    "psychology-2024-e2-1d": {
+      "skill": "Link a neural strengthening process to the retention phase of modelled behaviour learning",
+      "examiner_note": "Students lost marks by omitting the repeated-stimulation element or by substituting 'mental image' for the correct term."
+    },
+    "psychology-2024-e2-8a": {
+      "skill": "Explain how kinship relates to First Nations knowledge systems",
+      "examiner_note": "Responses that restated the prompt, or covered kinship without tying it to knowledge systems, earned few marks."
+    },
+    "psychology-2024-e2-8b": {
+      "skill": "Connect songlines to cultural continuity and its protective role for emotional wellbeing",
+      "examiner_note": "Answers that only described songlines and never drew a link to continuity of culture."
+    },
+    "psychology-2024-e2-8c": {
+      "skill": "Outline the pathways by which family ties help people's social and emotional health",
+      "examiner_note": "Responses that repeated the question instead of explaining the process lost marks."
+    }
+  }
+}

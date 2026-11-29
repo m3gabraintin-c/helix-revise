@@ -1,0 +1,549 @@
+{
+ "items": [
+  {
+   "id": "general-8-3-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Max-flow min-cut theorem is a plain statement; the flow-cut MCQ in 2023 ran 40%."
+  },
+  {
+   "id": "general-8-3-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Sums only forward-crossing edges (8+6); the back edge of 5 is the common trap."
+  },
+  {
+   "id": "general-8-3-3",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Two candidate cuts both give 18; needs the minimum cut, not one arbitrary cut."
+  },
+  {
+   "id": "general-8-3-4",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Cut around S gives 16 but the minimum cut (11) must be found and checked."
+  },
+  {
+   "id": "general-8-3-5",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-33"
+   ],
+   "basis": "Meaning of an edge weight is a definition; the 2023 networks MCQ ran 56%, a harder item."
+  },
+  {
+   "id": "general-8-3-6",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-33"
+   ],
+   "basis": "Bipartite definition recall, one step."
+  },
+  {
+   "id": "general-8-3-7",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Purpose of the Hungarian algorithm is recall; the 2024 allocation calculation ran 19%."
+  },
+  {
+   "id": "general-8-3-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "First Hungarian step is row reduction; a standard step with column/row confusion possible."
+  },
+  {
+   "id": "general-8-3-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Optimality condition (lines equal n) is abstract; a line-count distractor is plausible."
+  },
+  {
+   "id": "general-8-3-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Maximisation conversion needs the largest element idea; several plausible distractors."
+  },
+  {
+   "id": "general-8-3-11",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "3x3 minimum-cost allocation (minimum 12) by enumeration; same skill and format as the 19% item."
+  },
+  {
+   "id": "general-8-3-12",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "3x3 minimum-time allocation (minimum 15); same skill and format as the 19% item."
+  },
+  {
+   "id": "general-8-3-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Edge count of K3,4 is 3x4; a counting step, close to the 75% degree-sum item."
+  },
+  {
+   "id": "general-8-3-14",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-33"
+   ],
+   "basis": "Flow conservation statement is recall."
+  },
+  {
+   "id": "general-8-3-15",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Definition of a cut is recall."
+  },
+  {
+   "id": "general-8-3-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Dummy-job padding for unequal numbers is a standard fix that is not always recalled."
+  },
+  {
+   "id": "general-8-3-17",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Max flow equals the smallest of four cut capacities (19); same min-cut skill."
+  },
+  {
+   "id": "general-8-3-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Back-edge rule is recall; the half-capacity distractor is plausible."
+  },
+  {
+   "id": "general-8-3-19",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-14a",
+    "general-2024-e2-14c"
+   ],
+   "basis": "Max flow equals the minimum cut of 9; needs a feasible flow and a cut search, where minimum-cut pairs ran 0.2."
+  },
+  {
+   "id": "general-8-3-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-14b"
+   ],
+   "basis": "Explaining why back edges are excluded; explaining the max-flow method ran 0.3."
+  },
+  {
+   "id": "general-8-3-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "3x3 minimum-cost allocation (minimum 125) written out; the allocation calculation ran 19%."
+  },
+  {
+   "id": "general-8-3-22",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Single row reduction gives 0, 5, 2; one-step arithmetic."
+  },
+  {
+   "id": "general-8-3-23",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-39"
+   ],
+   "basis": "Maximising points (maximum 25) needs the conversion step plus enumeration; the allocation calculation ran 19%."
+  },
+  {
+   "id": "general-8-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-13b"
+   ],
+   "basis": "Complete matching definition in own words; the 2023 Hamiltonian item ran 0.4."
+  },
+  {
+   "id": "general-8-3-25",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-14a"
+   ],
+   "basis": "Cut capacity sums forward edges only (12+9+4=25); same cut-value skill, one step."
+  },
+  {
+   "id": "general-8-3-c1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-40"
+   ],
+   "basis": "Choosing the correct cut-capacity method is a recall-level item."
+  },
+  {
+   "id": "general-8-4-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14a"
+   ],
+   "basis": "Minimum completion (12 weeks) by critical-path analysis; the written completion-time item ran 0.7."
+  },
+  {
+   "id": "general-8-4-2",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Float of B (1 week) needs earliest and latest times; the float item ran 0.1."
+  },
+  {
+   "id": "general-8-4-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Earliest start of E is the larger of 4 and 5; simple, but the earliest/latest item ran 0.3."
+  },
+  {
+   "id": "general-8-4-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Identifying the non-critical activity needs float reasoning."
+  },
+  {
+   "id": "general-8-4-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Float formula recall."
+  },
+  {
+   "id": "general-8-4-6",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14b"
+   ],
+   "basis": "Definition of the critical path is recall."
+  },
+  {
+   "id": "general-8-4-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15c"
+   ],
+   "basis": "Dummy activity definition is recall; the construction version of dummy ran 0.1."
+  },
+  {
+   "id": "general-8-4-8",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Crashing definition is recall; deleting non-critical activities is a plausible distractor."
+  },
+  {
+   "id": "general-8-4-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Critical path needs comparing path lengths (11 vs 12); the critical/float item ran 0.1."
+  },
+  {
+   "id": "general-8-4-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14a"
+   ],
+   "basis": "Minimum completion 12 days; the sum-of-durations distractor (21) is easy to pick."
+  },
+  {
+   "id": "general-8-4-11",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Latest start of C (day 6) needs a backward pass from E."
+  },
+  {
+   "id": "general-8-4-12",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "New completion of 11 needs the new critical path, not just D's reduced path (10)."
+  },
+  {
+   "id": "general-8-4-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14b"
+   ],
+   "basis": "Backward scanning gives latest start times; recall."
+  },
+  {
+   "id": "general-8-4-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-40"
+   ],
+   "basis": "Earliest start is the maximum of predecessor finish times (9); reading predecessors ran 32%, but this step is direct."
+  },
+  {
+   "id": "general-8-4-15",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Latest start (week 7) from two successors needs the minimum of their latest starts less duration."
+  },
+  {
+   "id": "general-8-4-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Float is latest start minus earliest start (3 days); simple, but float items ran 0.1 in written form."
+  },
+  {
+   "id": "general-8-4-17",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14c"
+   ],
+   "basis": "Activities are directed edges; a recall fact."
+  },
+  {
+   "id": "general-8-4-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Only activity A lies on both critical paths; the key letter B is the second option (activity A)."
+  },
+  {
+   "id": "general-8-4-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14a",
+    "general-2024-e2-15d"
+   ],
+   "basis": "Completion 11 with critical path A-C-D-E; two earliest-time steps and a path comparison."
+  },
+  {
+   "id": "general-8-4-20",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Float of B (1 week) needs earliest and latest times; same float skill and written format."
+  },
+  {
+   "id": "general-8-4-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Explaining that a non-critical crash does not change completion; the completion-change item ran 0.3."
+  },
+  {
+   "id": "general-8-4-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15d"
+   ],
+   "basis": "Earliest start of E (9 days) from two predecessors."
+  },
+  {
+   "id": "general-8-4-23",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d",
+    "general-2024-e2-15b"
+   ],
+   "basis": "New completion 10 with new critical path A-B-E; crash plus recompute."
+  },
+  {
+   "id": "general-8-4-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15c"
+   ],
+   "basis": "Definition and purpose of a dummy activity; the construction version ran 0.1, the definition is easier."
+  },
+  {
+   "id": "general-8-4-25",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15e"
+   ],
+   "basis": "Float of A (1 day) needs a backward pass; same float skill and written format."
+  },
+  {
+   "id": "general-8-4-c1",
+   "p": 30,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-14e"
+   ],
+   "basis": "Two parts: completion 12 days and float of C (2 days); same completion-or-float skill, which ran 0.1."
+  },
+  {
+   "id": "general-challenge-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitute x=100 into the model (8); the regression prediction item ran 73%."
+  },
+  {
+   "id": "general-challenge-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-8",
+    "general-2024-e2-1e"
+   ],
+   "basis": "Sign from the negative slope and r from r squared; the 0.49 and positive-sign distractors are plausible."
+  },
+  {
+   "id": "general-challenge-3",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Euler's formula with V=8, E=12 gives F=6; the face-count item ran 52% but needed a redraw."
+  },
+  {
+   "id": "general-challenge-4",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-7bi",
+    "general-2024-e2-7b"
+   ],
+   "basis": "Multi-step annuity time (about 21 years); the finance-tool written items ran 0.4 to 0.5."
+  },
+  {
+   "id": "general-challenge-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-19",
+    "general-2023-e1-21"
+   ],
+   "basis": "Two depreciation methods over 5 years (difference about $1126); the factor item ran 72% and the rate item 48%."
+  },
+  {
+   "id": "general-challenge-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25",
+    "general-2024-e2-9b"
+   ],
+   "basis": "Permutation-matrix product gives [c, a, b]; matrix multiplication items ran 79% and 0.8."
+  },
+  {
+   "id": "general-challenge-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14d"
+   ],
+   "basis": "Crash cost plus new completion; the stem gives durations but no precedence, so it cannot be checked against the subtopic project."
+  },
+  {
+   "id": "general-challenge-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No normal-distribution evidence in the pack; 68 and 34 are plausible distractors."
+  }
+ ]
+}

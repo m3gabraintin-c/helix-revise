@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "methods-8-3-4",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q16"
+   ],
+   "basis": "Normal-approx tail with sd and z steps; same-skill five-sample item averaged 41%."
+  },
+  {
+   "id": "methods-8-3-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recognising valid P̂ values as k/n; related sample-proportion MCQ averaged 47%."
+  },
+  {
+   "id": "methods-8-3-6",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q6",
+    "methods-2017-mc-q16"
+   ],
+   "basis": "Exact binomial probability after mapping P̂=0.2 to X=2; similar items 88% and 41%."
+  },
+  {
+   "id": "methods-8-3-7",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Terminology classification of a sample statistic; low-demand item in the same area."
+  },
+  {
+   "id": "methods-8-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Compares sd across four combinations; sample-size sd item averaged 54%."
+  },
+  {
+   "id": "methods-8-3-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Conceptual maximum of sd at p=0.5; the 0.25 distractor traps variance thinkers."
+  },
+  {
+   "id": "methods-8-3-10",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Solve n from an sd bound at p=0.5; same skill item averaged 54%."
+  },
+  {
+   "id": "methods-8-3-11",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q16"
+   ],
+   "basis": "Normal approximation with z=-2 then tail probability; related item 41%."
+  },
+  {
+   "id": "methods-8-3-12",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q16"
+   ],
+   "basis": "Exact binomial tail for a proportion threshold on four tosses; same skill item 41%."
+  },
+  {
+   "id": "methods-8-3-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q14"
+   ],
+   "basis": "Var(P̂)=p(1-p)/n; variance item averaged 62%, sd/variance confusion is the risk."
+  },
+  {
+   "id": "methods-8-3-14",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recall of the P̂=X/n definition; very low demand."
+  },
+  {
+   "id": "methods-8-3-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Judging simulation statements on spread and sample size; several plausible distractors."
+  },
+  {
+   "id": "methods-8-3-16",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a random sampling method; no relevant verified statistic."
+  },
+  {
+   "id": "methods-8-3-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q19"
+   ],
+   "basis": "Two-sided normal probability with sd from a sample proportion; normal probability item 57%."
+  },
+  {
+   "id": "methods-8-3-18",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Reverse solve of p(1-p)=0.09 giving 0.1 or 0.9; several close distractors."
+  },
+  {
+   "id": "methods-8-3-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Recall of P̂ definition, mean and sd formula in a short written answer."
+  },
+  {
+   "id": "methods-8-3-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "One-step sd calculation with rounding to four decimal places."
+  },
+  {
+   "id": "methods-8-3-21",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3ai"
+   ],
+   "basis": "Exact binomial with mapping to X=2; comparable written exact binomial item 0.9 of 1 mark."
+  },
+  {
+   "id": "methods-8-3-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4d"
+   ],
+   "basis": "Written justification of when the normal approximation fails; vague answers are common."
+  },
+  {
+   "id": "methods-8-3-23",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-4a"
+   ],
+   "basis": "Normal upper tail after an sd calculation with 3dp rounding; normal tail item 0.8 of 1."
+  },
+  {
+   "id": "methods-8-3-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Sd scales with 1/√n so n must be ×4; the halving trap gives 200."
+  },
+  {
+   "id": "methods-8-3-25",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3aii"
+   ],
+   "basis": "Exact binomial cumulative P(X≤2) with n=10 and 4dp; similar exact probability item 0.9 of 1."
+  },
+  {
+   "id": "methods-8-3-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3aiv"
+   ],
+   "basis": "Two-part sd and binomial tail using technology; binomial mean/sd item 70%."
+  },
+  {
+   "id": "methods-8-4-1",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q3",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Approximate 95% CI from a sample proportion; similar CI items 72% and 78%."
+  },
+  {
+   "id": "methods-8-4-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Interval width is 2M, not M; conceptual trap in CI structure."
+  },
+  {
+   "id": "methods-8-4-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "CI interpretation; the probability-statement misconception is common."
+  },
+  {
+   "id": "methods-8-4-4",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Conceptual effect of raising confidence level on width."
+  },
+  {
+   "id": "methods-8-4-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Recall z=1.645 for 90%; 1.282 is a close distractor."
+  },
+  {
+   "id": "methods-8-4-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Midpoint and half-width from endpoints; full-width distractor."
+  },
+  {
+   "id": "methods-8-4-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Reverse CI to sample size with 1.96 and p̂=0.5; recover-from-CI item 47%."
+  },
+  {
+   "id": "methods-8-4-8",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Smallest n for a margin bound needs the ceiling of 1067.1; rounding-down trap."
+  },
+  {
+   "id": "methods-8-4-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Width halved needs n×4; the multiply-by-2 distractor is common."
+  },
+  {
+   "id": "methods-8-4-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Judge a claim against the interval; wording of the conclusion matters."
+  },
+  {
+   "id": "methods-8-4-11",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q3",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "99% CI with z=2.576 for p̂=0.15; similar CI items 72% and 78%."
+  },
+  {
+   "id": "methods-8-4-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Conceptual factors affecting CI width; population size does not enter."
+  },
+  {
+   "id": "methods-8-4-13",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Expected number of covering intervals is 0.95×20=19; conceptual."
+  },
+  {
+   "id": "methods-8-4-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Probability all three intervals contain p via independence; independent-events item 60%."
+  },
+  {
+   "id": "methods-8-4-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Reverse CI to a sample size near 100; four plausible options."
+  },
+  {
+   "id": "methods-8-4-16",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Fixed parameter versus varying interval; the p-varies misconception is common."
+  },
+  {
+   "id": "methods-8-4-17",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q3",
+    "methods-2022-mc-q10"
+   ],
+   "basis": "Compute p̂=0.32 and a 95% CI with n=500; similar CI items."
+  },
+  {
+   "id": "methods-8-4-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Compare 90% and 95% intervals; conceptual reasoning on centre and width."
+  },
+  {
+   "id": "methods-8-4-19",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Written 95% CI with 3dp endpoints; CI item with technology 0.7 of 1."
+  },
+  {
+   "id": "methods-8-4-20",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Written CI interpretation; long-run wording errors are common."
+  },
+  {
+   "id": "methods-8-4-21",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Margin of error for 90% from p̂; similar CI item 0.7 of 1."
+  },
+  {
+   "id": "methods-8-4-22",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Smallest n from a margin bound with p̂=0.2; must round up to 385."
+  },
+  {
+   "id": "methods-8-4-23",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q5"
+   ],
+   "basis": "Reverse CI to p̂, M and n over several steps with rounding sensitivity."
+  },
+  {
+   "id": "methods-8-4-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q3"
+   ],
+   "basis": "Comment on a claim using the interval; 0.70 lies outside it."
+  },
+  {
+   "id": "methods-8-4-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-3cii"
+   ],
+   "basis": "Explain sources of approximation; vague explanations are common."
+  },
+  {
+   "id": "methods-8-4-c1",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q12"
+   ],
+   "basis": "Halving CI width needs n×4; same demand as 8-4-9."
+  },
+  {
+   "id": "methods-challenge-1",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q7"
+   ],
+   "basis": "Tangent through the origin needs two conditions solved together."
+  },
+  {
+   "id": "methods-challenge-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q17",
+    "methods-2018-mc-q19"
+   ],
+   "basis": "Area between curves with intersection points; related area items 21% and 41%."
+  },
+  {
+   "id": "methods-challenge-3",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Quadratic in e^x giving two solutions; dropping one root is common."
+  },
+  {
+   "id": "methods-challenge-4",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q11",
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Local minimum of a factored cubic; derivative and root selection."
+  },
+  {
+   "id": "methods-challenge-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability over five equally likely sum-8 outcomes; related items 48% and 66%."
+  },
+  {
+   "id": "methods-challenge-6",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-4i"
+   ],
+   "basis": "Normalise k/x to find k=1, then E(X)=e-1; exact mean item 0.6 of 1."
+  },
+  {
+   "id": "methods-challenge-7",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Average rate equals f'(c) so c=a/√3; deduce-from-rates item 39%."
+  },
+  {
+   "id": "methods-challenge-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q15"
+   ],
+   "basis": "Inverse gradient needs f(x)=3 gives x=1, then 1/6; inverse derivative item 55%."
+  },
+  {
+   "id": "methods-challenge-9",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q7",
+    "methods-2021-mc-q17"
+   ],
+   "basis": "Smallest n from 0.9^n<0.05 needs logs and rounding up; similar items 68% and 57%."
+  },
+  {
+   "id": "methods-challenge-10",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4",
+    "methods-2021-mc-q18"
+   ],
+   "basis": "Count solutions of sin(2x) over a doubled domain; forgetting the doubling gives 2."
+  }
+ ]
+}

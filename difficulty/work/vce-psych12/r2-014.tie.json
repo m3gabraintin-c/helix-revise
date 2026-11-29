@@ -1,0 +1,79 @@
+{
+ "items": [
+  {
+   "id": "psych12a3-dac-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7c",
+    "psychology-2023-e2-8a"
+   ],
+   "basis": "Tie-break: judge a is too high because the 2024 examiner note shows students choosing a line graph for categorical data, and a histogram is also a live distractor here. Judge b is too low because the 2023 bar-graph drawing item averaged 87 percent, so bar-graph knowledge is solid. Choosing among four options is easier than drawing, so 80."
+  },
+  {
+   "id": "psych12a3-dac-17",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Tie-break: judge b's medium evidence is a statistics-reading MCQ at 54 percent (2024 q28), which is the closest analogue, while judge a had no evidence. Students commonly give a single mode (3), and the mean (4.3) is a tempting trap. Two modes need careful reading of frequencies. Settled at 58."
+  },
+  {
+   "id": "psych12a3-eth-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Tie-break: both analogues are two-mark ethics application items, at 75 percent (2022 Little Albert) and 60 percent (2024 debriefing, with confusion over consent). Parental consent for minors is the specific point students often miss, and the item has three marks for two considerations with explanation. Midpoint leans toward judge a, settled at 62."
+  },
+  {
+   "id": "psych12a3-eth-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Tie-break: the 2024 q9 analogue, on voluntary participation versus withdrawal, scored 75 percent and its examiner note records students mixing the two. Here the scenario is explicit about withdrawal, so the right answer is clearer than in q9, but confidentiality is a plausible distractor. Settled at 80."
+  },
+  {
+   "id": "psych12a3-eth-15",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified analogue exists, so this rests on the item itself. Only one option names a group with limited capacity to consent, and the other options are plainly not vulnerable groups. This is recognition, but the base rate caps it short of 85. Settled at 82."
+  },
+  {
+   "id": "psych12a3-eth-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Tie-break: judge a is closer. The item is a direct voluntary-participation scenario, and the 2024 q9 analogue on voluntary participation scored 75 percent. The other three options are clearly off-topic, but the authority-pressure reasoning still has to be made. Settled at 75."
+  },
+  {
+   "id": "psych12a3-eth-18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified analogue exists. The correct option is the only one that seeks re-approval and informs participants, and the other three are clearly wrong, which favours judge a. But knowing that approval is specific to the approved procedure is less familiar to Year 11 students than basic recognition, which favours judge b. Settled at 75."
+  },
+  {
+   "id": "psych12a3-eth-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified analogue exists. Three of the four options are unrelated research-quality or replication terms, so judge a is right that elimination is easy, and the identifying quote maps directly to confidentiality and privacy. Judge b's concern is about distractors, which are unrelated, so they do not lower difficulty. Conservative estimate given no evidence: 80."
+  },
+  {
+   "id": "psych12a3-eth-21",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified analogue exists. The three distractors are clearly non-ethical purposes, so judge a's easier view holds, but judge b is right that the ethical framing of harm or distress must be distinguished from general pilot purposes. Settled at 78."
+  }
+ ]
+}

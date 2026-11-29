@@ -1,0 +1,577 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-wave-32",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q14",
+    "physics-2023-mc-Q16"
+   ],
+   "basis": "The one-step wavelength calculation is easy, but the size-comparison explanation of diffraction is where marks are lost."
+  },
+  {
+   "id": "physics12a1-wave-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "The analogous refractive-index fringe-spacing item scored 45%, and students often skip the speed-to-wavelength link."
+  },
+  {
+   "id": "physics12a1-wave-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b",
+    "physics-2021-e1-Q13a"
+   ],
+   "basis": "Three steps with mm-to-m conversions, and analogous fringe-geometry items scored 40-50%."
+  },
+  {
+   "id": "vce-physics12-wm-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "A one-step c/f calculation where the 0.33 m distractor catches f/c errors."
+  },
+  {
+   "id": "physics12a1-em-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Recall of the spectrum ordering, with gamma versus X-ray the main confusion."
+  },
+  {
+   "id": "physics12a1-em-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Speed of all EM waves in a vacuum is a basic recall fact, and analogous wave-type items scored 77-85%."
+  },
+  {
+   "id": "physics12a1-em-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "The same 100 MHz calculation as the worked item, where the 0.33 m distractor catches f/c errors."
+  },
+  {
+   "id": "physics12a1-em-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Pairing recall with mostly clearly wrong distractors, where the analogous uses-matching item scored 70%."
+  },
+  {
+   "id": "physics12a1-em-5",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "A single lookup of 450 nm against the visible band."
+  },
+  {
+   "id": "physics12a1-em-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Listing seven regions in order and stating an inverse relation, with analogous items at 70%."
+  },
+  {
+   "id": "physics12a1-em-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Nanometre-to-metre conversion then t = d/c, and the analogous multi-step item scored 42%."
+  },
+  {
+   "id": "physics12a1-em-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Explaining photon energy and DNA damage needs reasoning beyond recall, while naming protection is easy."
+  },
+  {
+   "id": "physics12a1-em-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Radio as the longest wavelength is standard recall."
+  },
+  {
+   "id": "physics12a1-em-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "Needs a nm-to-m conversion and c/f, where the wavelength-to-frequency MCQ scored 70% and the multi-step item 42%."
+  },
+  {
+   "id": "physics12a1-em-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Microwave heating by absorption in water is recall, and the misconception distractors are few."
+  },
+  {
+   "id": "physics12a1-em-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Thermal imaging detecting emitted infrared is a familiar application."
+  },
+  {
+   "id": "physics12a1-em-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2022-e1-Q17a"
+   ],
+   "basis": "GHz-to-Hz conversion with c/f, where the 1.22 m distractor catches a power-of-ten slip."
+  },
+  {
+   "id": "physics12a1-em-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Inverse wavelength-frequency relation, where the 'doubles' distractor catches a proportionality mix-up."
+  },
+  {
+   "id": "physics12a1-em-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Ultrasound is a mechanical wave, and the analogous wave-type item scored 77%."
+  },
+  {
+   "id": "physics12a1-em-16",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Transverse EM wave description, with the analogous transverse/longitudinal item at 85%."
+  },
+  {
+   "id": "physics12a1-em-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "c/f gives 5e-7 m, with distractors from inverting the formula and from power-of-ten slips."
+  },
+  {
+   "id": "physics12a1-em-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "A one-way d/c time, where the inverse distractor 8.33 s catches a c/d error and the analogous time item scored 70%."
+  },
+  {
+   "id": "physics12a1-em-19",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Gamma rays for sterilisation and cancer treatment is a standard application."
+  },
+  {
+   "id": "physics12a1-em-20",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Fluorescence recall, where the other options are clearly wrong."
+  },
+  {
+   "id": "physics12a1-em-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Needs a micrometre conversion and band boundaries, with a wrong-region slip common."
+  },
+  {
+   "id": "physics12a1-em-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Mobile networks use microwaves, and the other options are clearly off."
+  },
+  {
+   "id": "physics12a1-em-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14",
+    "physics-2021-mc-Q15"
+   ],
+   "basis": "Ordering four regions by wavelength, where the reversed-order distractor is a likely trap and the analogous colour-order item scored 67%."
+  },
+  {
+   "id": "physics12a1-em-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Recognising 10 GHz as microwave needs band boundaries, and 'radio' is a likely slip."
+  },
+  {
+   "id": "physics12a1-em-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Two shared properties plus one differing property, where the analogous wave-type items scored 77-85% but three marks needs more."
+  },
+  {
+   "id": "physics12a1-em-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Explaining thermal emission is needed, not just naming an application."
+  },
+  {
+   "id": "physics12a1-em-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Defining ionising radiation and giving examples in both categories, with the UV boundary a common confusion."
+  },
+  {
+   "id": "physics12a1-em-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Explaining absorption and contrast, where the contrast reasoning is often missing."
+  },
+  {
+   "id": "physics12a1-em-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q12b",
+    "physics-2023-e1-Q9a"
+   ],
+   "basis": "Halving for the round trip is a common omission, and the analogous whole-distance item scored 40%."
+  },
+  {
+   "id": "physics12a1-em-30",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Three directional comparisons of the spectrum, which is mostly recall."
+  },
+  {
+   "id": "physics12a1-em-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Two uses each linked to a property, where students often name uses without the property."
+  },
+  {
+   "id": "physics12a1-em-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Two nm-to-m frequency calculations plus a conclusion, and the analogous multi-step item scored 42%."
+  },
+  {
+   "id": "physics12a1-em-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q11",
+    "physics-2023-mc-Q13"
+   ],
+   "basis": "Recognising the claim as wrong is easy, but the second mark needs reasoning beyond recall."
+  },
+  {
+   "id": "physics12a1-em-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q17a",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Two GHz and MHz wavelength calculations, and the analogous multi-step item scored 42%."
+  },
+  {
+   "id": "vce-physics12-em-c1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q14"
+   ],
+   "basis": "Infrared sits between visible and microwave in the spectrum, which is recall."
+  },
+  {
+   "id": "physics12a1-ref-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12a",
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "One-step Snell's law with an inverse sine, where analogous Snell items scored 70-75% and calculator slips are common."
+  },
+  {
+   "id": "physics12a1-ref-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "A one-step n = c/v rearrangement, where the 2.25 distractor catches the inverted ratio."
+  },
+  {
+   "id": "physics12a1-ref-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "A qualitative refraction direction that is conceptually simpler than the analogous TIR decision, which scored 45%."
+  },
+  {
+   "id": "physics12a1-ref-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "The conditions for TIR, where analogous critical-angle items scored 40-45%."
+  },
+  {
+   "id": "physics12a1-ref-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "An inverse sine of 1/n, where analogous calculation items scored 40-50%."
+  },
+  {
+   "id": "physics12a1-ref-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q13a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "A four-mark Snell's law item with speed and direction, where the analogous four-mark item scored 50%."
+  },
+  {
+   "id": "physics12a1-ref-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q12b",
+    "physics-2021-e1-Q12b"
+   ],
+   "basis": "A critical-angle calculation plus a sparkle explanation, where the analogous TIR items scored 40-45%."
+  },
+  {
+   "id": "physics12a1-ref-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2022-e1-Q13b"
+   ],
+   "basis": "An apparent-depth explanation that needs the ray-direction reasoning, where the analogous prism-ray item scored 57%."
+  },
+  {
+   "id": "physics12a1-ref-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "A one-step Snell's law calculation at 45 degrees, with 45 degrees as a no-refraction distractor."
+  },
+  {
+   "id": "physics12a1-ref-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Frequency is unchanged across a boundary, a misconception that frequency changes, and the analogous refractive-index item scored 45%."
+  },
+  {
+   "id": "physics12a1-ref-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d",
+    "physics-2022-e1-Q12c"
+   ],
+   "basis": "Wavelength in glass is 600/1.5, and the unchanged-wavelength distractor is a common error."
+  },
+  {
+   "id": "physics12a1-ref-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Recall of Snell's law form, with analogous application items at 70-75%."
+  },
+  {
+   "id": "physics12a1-ref-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q13a",
+    "physics-2023-e1-Q12a"
+   ],
+   "basis": "Two refractive indices can be swapped, and the 34.3 degree distractor catches that."
+  },
+  {
+   "id": "physics12a1-ref-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "An inverse-sine critical angle for water, where analogous critical-angle items scored 40-45%."
+  },
+  {
+   "id": "physics12a1-ref-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b"
+   ],
+   "basis": "Optical fibres need a higher core index and TIR, and the angle-based distractor is the main trap."
+  },
+  {
+   "id": "physics12a1-ref-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "A conceptual ray at the critical angle that grazes the boundary, with a back-into-medium distractor."
+  },
+  {
+   "id": "physics12a1-ref-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q13a"
+   ],
+   "basis": "A trigonometric calculation of n from a sine ratio, where the analogous four-mark Snell item scored 50%."
+  },
+  {
+   "id": "physics12a1-ref-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d",
+    "physics-2022-mc-Q12"
+   ],
+   "basis": "Speed and wavelength both decrease, and the frequency-decreases distractor is common."
+  },
+  {
+   "id": "physics12a1-ref-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d"
+   ],
+   "basis": "Bending towards the normal means the second medium is optically denser and light is slower there."
+  },
+  {
+   "id": "physics12a1-ref-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a"
+   ],
+   "basis": "Normal incidence gives no deviation but a lower speed, and 'no change in speed' is a common error."
+  },
+  {
+   "id": "physics12a1-ref-21",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12b",
+    "physics-2023-e1-Q12b"
+   ],
+   "basis": "The critical angle from n1/n2 needs care, and the 41.8 and 48.8 distractors are other critical angles."
+  }
+ ]
+}

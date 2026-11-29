@@ -1,0 +1,1243 @@
+{
+ "batch": "difficulty/batches/methods/r2-000.json",
+ "items": [
+  {
+   "id": "methods-1-1-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7",
+    "methods-2022-mc-q16",
+    "methods-2023-e2-1d"
+   ],
+   "basis": "Needs turning-point values and a sign test on a cubic with a parameter; plausible distractors on the bounds.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-2-m1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2",
+    "methods-2023-e2-1a"
+   ],
+   "basis": "Three parts: simultaneous equations from remainder and factor conditions, then factorising, then an inequality; mean across parts about half marks.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-2-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q2"
+   ],
+   "basis": "Remainder over a quadratic divisor requires forming ax+b and using two remainder values; one mark but several steps.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-11",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Single translation of a turning point; common error is the sign of the shifts.",
+   "judges": {
+    "a": [
+     68,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Written rule after reflection, translation and dilation; order and sign errors are common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-13",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13",
+    "methods-2019-mc-q9"
+   ],
+   "basis": "Horizontal dilation by one half; the intercept doubling-versus-halving error is a likely distractor.",
+   "judges": {
+    "a": [
+     66,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q2",
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Domain of a reflected square-root function; reflection in the y-axis is easy to misapply.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13",
+    "methods-2020-mc-q18"
+   ],
+   "basis": "Range under a negative dilation and translation; the distractors check the sign handling.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Two points mapped under a combined dilation and translation, written answer for both.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-17",
+   "p": 79,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Asymptotes of a shifted reciprocal function; a direct read of the translations.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     80,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-18",
+   "p": 74,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Vertical asymptote of a shifted logarithm; sign of the horizontal shift is the main trap.",
+   "judges": {
+    "a": [
+     74,
+     "high"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-19",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q10"
+   ],
+   "basis": "Identify a horizontal dilation factor for sine; the reciprocal of the factor is the common error.",
+   "judges": {
+    "a": [
+     50,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10"
+   ],
+   "basis": "Show two single dilations give the same graph; needs algebraic recognition of 4x squared.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2018-mc-q18"
+   ],
+   "basis": "Equivalence of dilations from different axes needs reciprocal-square reasoning; distractors are close.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of a reciprocal square after a shift; the open-versus-closed bracket is the main error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of a reflected exponential after a vertical shift; a short sequence with clear distractors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Describe a sequence of transformations and state asymptotes of a reciprocal function, one mark.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2023-e2-5a",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Written rule and domain after a logarithmic dilation and reflection; the argument scaling is error-prone.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-3-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Choose the ordered sequence for a square-root graph with reflection and dilation; ordering is the discriminator.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Image rule of a parabola under a translation and dilation; the translation sign is a common slip.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-2",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Image of a point under a mapping; a direct substitution with a dilation and shift.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising the standard reflection in the x-axis mapping; a definitional recall item.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-4",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Written image rule requires inverting a scaled and translated mapping and reading off the new form.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2019-mc-q9",
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Recognise a coordinate mapping as a dilation from the y-axis; the factor direction is often reversed.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Image of a square-root graph under a reflection and dilation; sign placement inside the root is the trap.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-7",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q6",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Translation mapping for a shifted parabola; the sign reversal in the mapping is the main distractor.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Written mapping from a square-root form with a reflection and shift; several parameters to match.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q9"
+   ],
+   "basis": "Find the pre-image of a point under an affine mapping; requires solving two simple equations.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-10",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Convert a matrix form with translation vector into mapping notation; the matrix-to-mapping step is the difficulty.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-11",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q13",
+    "methods-2023-e2-5a",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Image of an exponential under a shift and dilation; the shift sign is the main error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-12",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q13",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Written mapping that returns a shifted parabola to the basic parabola; needs inverting both coordinates.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-13",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q9",
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Find the horizontal scale factor giving a vertical multiple of a cube; the reciprocal is the trap.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q9",
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Image of a line under a vertical dilation; straightforward substitution with clear distractors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-15",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Domain of a reflected logarithm after a vertical shift; the reflection changes the domain side.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-16",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Judge A's basis holds: the only verified match is the 2020 matrix-form transformation MCQ at 26%, which sits near the 25% guessing floor. This item is written with no options, so it is not easier than that MCQ, and it needs three composed steps plus mapping and matrix forms. Judge B's 45 has no evidence-based reason to sit above the matched statistic.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-1-4-17",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Image of a turning point under a scale and shift; direct substitution with two coordinates.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-18",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q9",
+    "methods-2022-mc-q6",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Inverse of an affine mapping; reversing the order of operations is the common error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Image of a reciprocal graph under a vertical dilation; the factor placement is the main check.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-20",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Written image rule and horizontal asymptote of an exponential under a scaled mapping.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-21",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q6",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Mapping for a shifted argument; the sign of the horizontal shift is reversed by many students.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q1",
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Period after a horizontal dilation by three; the 2 pi over 3 distractor catches inverted scaling.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-23",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Asymptotes after a combined shift and vertical dilation; both lines must be transformed correctly.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-24",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q6",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Conceptual comparison of two orders of transformation; needs explicit rule derivation for both.",
+   "judges": {
+    "a": [
+     25,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-25",
+   "p": 21,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q13",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Find four parameters matching a cubic image; open-ended multi-parameter matching, one mark.",
+   "judges": {
+    "a": [
+     20,
+     "medium"
+    ],
+    "b": [
+     22,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-1-4-c1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Identify the mapping from a vertex form with a dilation; the inverted shift sign is the main distractor.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of a dilated and shifted exponential; the open bracket at the asymptote is the main trap.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5"
+   ],
+   "basis": "Neither judge's number is fully justified. The matched 2020 asymptote item is 83%, but on a hyperbola-type function, not an exponential, so it is medium rather than high. A's 65 treats it as harder than the evidence supports. B's 78 underweights the y = 0 and y = -4 distractors, which catch students who ignore the constant offset. 75 sits between the two, giving 2 stars.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods-2-1-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q13",
+    "methods-2022-mc-q15"
+   ],
+   "basis": "Maximal domain of a log of a linear expression; the strict inequality is the usual error.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Inverse of an exponential with a shift and scale, with its domain; the log rearrangement and range are both needed.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-5",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Vertical asymptote of a shifted logarithm; direct reading of the horizontal shift.",
+   "judges": {
+    "a": [
+     72,
+     "high"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Inverse of an exponential with a vertical shift; the domain must be identified from the range.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Written asymptote, intercepts and range of a reflected exponential; several short parts in one mark.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Inverse of a shifted logarithm with a restricted domain; the exponential rearrangement is multi-step.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-9",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Y-intercept by substituting zero into a scaled and shifted exponential; a routine calculation.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Solve a shifted logarithm equation for its x-intercept; the exponential form is the key step.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5b",
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Written intercept and asymptote of a shifted log plus a justification about the domain.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-12",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Solve a scaled exponential equation for its x-intercept; a routine two-step rearrangement.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-13",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Rule after a reflection in the y-axis and a vertical shift; the sign of the exponent is the trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q13",
+    "methods-2022-e2-2d"
+   ],
+   "basis": "Solve an exponential decay model for the time to halve; logarithm use with a context.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods-2-1-15",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2023-e2-5a",
+    "methods-2024-mc-q12"
+   ],
+   "basis": "Rule of a logarithm dilated from the y-axis; the factor applied inside the log is often misplaced.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

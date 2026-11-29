@@ -1,0 +1,799 @@
+{
+ "course": "vce-methods12",
+ "course_name": "Mathematical Methods (VCE · Units 1 & 2)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods12a1-cq-6",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "Factorise f(x) = x³ − x² − 6x and sketch its graph, labelling all axis intercepts and describing the end behaviour. (4 marks)",
+   "model_answer": "f(x) = x(x² − x − 6) = x(x − 3)(x + 2) [1]. x-intercepts at −2, 0 and 3; y-intercept (0, 0) [1]. Positive leading coefficient, so y → −∞ as x → −∞ and y → ∞ as x → ∞ [1]. Graph crosses the axis at each intercept (three single factors), positive between −2 and 0 and negative between 0 and 3 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-cq-7",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "A cubic graph touches the x-axis at x = −3, crosses it at x = 2, and has y-intercept 18. Find its equation. State what happens to y as x → ∞. (3 marks)",
+   "model_answer": "Form: y = a(x + 3)²(x − 2) [1]. At x = 0: a(9)(−2) = −18a = 18, so a = −1 [1]. y = −(x + 3)²(x − 2). Leading coefficient negative, so y → −∞ as x → ∞ [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-cq-8",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "Consider f(x) = −x²(x − 2)(x + 3). (a) Describe the behaviour of the graph at each x-intercept and its end behaviour. (b) Solve f(x) > 0. (4 marks)",
+   "model_answer": "(a) x-intercepts at −3, 0, 2. At x = 0 the factor is squared so the graph touches the axis and turns (flat); crosses at −3 and 2 [1]. Leading coefficient −1 (degree 4), so y → −∞ at both ends [1]. (b) Test: f(1) = −1(−1)(4) = 4 > 0, f(−1) = −1(−3)(2) = 6 > 0, f(3) < 0, f(−4) < 0 [1]. So f(x) > 0 for −3 < x < 2, x ≠ 0, i.e. (−3, 0) ∪ (0, 2) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-cq-9",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "What happens to the graph of y = −2x³ + x as x → ∞?",
+   "options": [
+    "y → ∞",
+    "y → −∞",
+    "y → 0",
+    "y → −2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-10",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "What is the maximum number of x-intercepts of the graph of a cubic polynomial function?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-11",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "What is the minimum number of x-intercepts of the graph of a cubic polynomial function?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-12",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x³(x − 4) is drawn. What happens at the point (0, 0)?",
+   "options": [
+    "The graph crosses the x-axis with a stationary point of inflection",
+    "The graph touches the x-axis and turns",
+    "The graph crosses the x-axis like a straight line with non-zero gradient",
+    "The graph has a vertical asymptote"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-13",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "What is the y-intercept of y = −2(x − 1)²(x + 3)?",
+   "options": [
+    "6",
+    "−2",
+    "−6",
+    "3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-14",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "How many x-intercepts does the graph of y = x⁴ + 4x² have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-15",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "A quartic polynomial function has a positive leading coefficient. Which statement describes its end behaviour?",
+   "options": [
+    "y → −∞ as x → −∞ and as x → ∞",
+    "y → ∞ as x → −∞ and as x → ∞",
+    "y → −∞ as x → −∞ and y → ∞ as x → ∞",
+    "y → ∞ as x → −∞ and y → −∞ as x → ∞"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-16",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x³ is translated 2 units to the right and 1 unit down. What is the equation of the new graph?",
+   "options": [
+    "y = (x + 2)³ − 1",
+    "y = (x − 2)³ + 1",
+    "y = (x + 2)³ + 1",
+    "y = (x − 2)³ − 1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-17",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "What are the coordinates of the stationary point of inflection of y = (x + 3)³ − 4?",
+   "options": [
+    "(3, −4)",
+    "(−3, −4)",
+    "(−3, 4)",
+    "(3, 4)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-18",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "For which values of x is y = (x + 1)(x − 2)(x − 4) positive?",
+   "options": [
+    "x < −1 or 2 < x < 4",
+    "−1 < x < 4",
+    "−1 < x < 2 or x > 4",
+    "x > 4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-19",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "How many distinct x-intercepts does the graph of y = x⁴ − 4x³ + 4x² have?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-20",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "Which cubic function has exactly one x-intercept, where the graph crosses the axis with a stationary point of inflection?",
+   "options": [
+    "y = (x − 1)³",
+    "y = (x − 1)²(x + 1)",
+    "y = (x − 1)(x + 1)(x + 2)",
+    "y = −x(x − 1)²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-21",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x⁴ is dilated by a factor of 3 from the x-axis and then translated 2 units up. What is the equation of the image?",
+   "options": [
+    "y = 3(x⁴ + 2)",
+    "y = (3x)⁴ + 2",
+    "y = 3x⁴ + 2",
+    "y = x⁴/3 + 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-22",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "Sketch the graph of y = (x + 1)²(2 − x), labelling all axis intercepts and describing the end behaviour. (4 marks)",
+   "model_answer": "x-intercepts at x = −1 and x = 2 [1]. y-intercept: (1)²(2) = 2, so (0, 2) [1]. The factor (x + 1) is squared, so the graph touches the x-axis and turns at x = −1; it crosses at x = 2 [1]. The leading term is −x³ (negative), so y → ∞ as x → −∞ and y → −∞ as x → ∞ [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-cq-23",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "Find the x-intercepts of the graph of y = x⁴ − 3x² − 4. (3 marks)",
+   "model_answer": "Let u = x², so u² − 3u − 4 = 0 and (u − 4)(u + 1) = 0, giving (x² − 4)(x² + 1) = 0 [1]. x² = 4 gives x = ±2 [1]. x² = −1 has no real solutions, so the only x-intercepts are (−2, 0) and (2, 0) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-cq-24",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "A quartic graph touches the x-axis at x = 2, crosses it at x = −1 and x = 4, and passes through (0, 16). Find its equation. (3 marks)",
+   "model_answer": "Form: y = a(x − 2)²(x + 1)(x − 4) [1]. At x = 0: a(4)(1)(−4) = −16a = 16, so a = −1 [1]. y = −(x − 2)²(x + 1)(x − 4) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-cq-25",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "State the end behaviour of f(x) = −3x⁴ + 2x³ − 1 and of g(x) = 2x³ − x as x → −∞ and as x → ∞. (2 marks)",
+   "model_answer": "f has even degree and negative leading coefficient, so f(x) → −∞ as x → −∞ and as x → ∞ [1]. g has odd degree and positive leading coefficient, so g(x) → −∞ as x → −∞ and g(x) → ∞ as x → ∞ [1].",
+   "marks": 2
+  },
+  {
+   "id": "methods12a1-cq-26",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "The graph of y = x³ is reflected in the x-axis, then translated 3 units to the right and 2 units up. (a) Write the equation of the image. (b) State the coordinates of its stationary point of inflection. (c) Find its axes intercepts. (4 marks)",
+   "model_answer": "(a) y = −(x − 3)³ + 2 [1]. (b) The inflection point moves from (0, 0) to (3, 2) [1]. (c) y-intercept: −(−3)³ + 2 = 27 + 2 = 29, so (0, 29) [1]. x-intercept: (x − 3)³ = 2, so x = 3 + ∛2 ≈ 4.26 [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-cq-27",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "Solve x³ − 9x ≤ 0. (3 marks)",
+   "model_answer": "x³ − 9x = x(x − 3)(x + 3), with roots −3, 0 and 3 [1]. Positive leading coefficient: the graph is below the axis for x < −3 and for 0 < x < 3, and above for −3 < x < 0 and x > 3 [1]. So x³ − 9x ≤ 0 for x ≤ −3 or 0 ≤ x ≤ 3 (roots included) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-cq-28",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "Explain, using end behaviour, why every cubic graph has at least one x-intercept but a quartic graph may have none. Give an example of a quartic with no x-intercepts. (3 marks)",
+   "model_answer": "The ends of a cubic go in opposite directions (one up, one down), so the continuous graph must cross the x-axis at least once [1]. The ends of a quartic go in the same direction, so with a positive leading coefficient the graph can stay entirely above the axis [1]. Example: y = x⁴ + 1 (any quartic whose minimum is above the axis) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-cq-29",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "A cubic graph has x-intercepts at −2, 1 and 3 and passes through (2, 8). Find its equation and its y-intercept. (4 marks)",
+   "model_answer": "Form: y = a(x + 2)(x − 1)(x − 3) [1]. At x = 2: a(4)(1)(−1) = −4a = 8 [1]. So a = −2 and y = −2(x + 2)(x − 1)(x − 3) [1]. At x = 0: −2(2)(−1)(−3) = −12, so the y-intercept is (0, −12) [1].",
+   "marks": 4
+  },
+  {
+   "id": "methods12a1-cq-30",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "An open box is made from a 12 cm by 8 cm sheet of card by cutting a square of side x cm from each corner and folding up the sides. (a) Show that the volume is V = x(12 − 2x)(8 − 2x). (b) State the x-intercepts of V and the values of x that make sense for the box. (3 marks)",
+   "model_answer": "(a) The base is (12 − 2x) by (8 − 2x) and the height is x, so V = x(12 − 2x)(8 − 2x) [1]. (b) x-intercepts at x = 0, 4 and 6 [1]. The cut must be positive and less than half the shorter side, so 0 < x < 4 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-cq-31",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "Which statement describes the graph of y = (x + 1)(x − 2)³ at x = 2?",
+   "options": [
+    "It touches the x-axis at a turning point",
+    "It crosses the x-axis like a straight line",
+    "It crosses the x-axis with a stationary point of inflection",
+    "It has a minimum turning point on the x-axis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-32",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = x(x − 2)(x + 4) is reflected in the y-axis. What is the equation of the image?",
+   "options": [
+    "y = −x(x − 2)(x + 4)",
+    "y = x(x + 2)(x − 4)",
+    "y = −x(x − 2)(x − 4)",
+    "y = −x(x + 2)(x − 4)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-33",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "A quartic graph has rule y = a(x + 1)²(x − 3)² and passes through (0, 18). What is the value of a?",
+   "options": [
+    "2",
+    "6",
+    "3",
+    "9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-34",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "Which statement about the graph of y = x³ + 4x² + 4x is correct?",
+   "options": [
+    "It has three x-intercepts and crosses at each one",
+    "It has two x-intercepts: it touches the axis at x = −2 and crosses at x = 0",
+    "It has two x-intercepts: it crosses at x = −2 and touches at x = 0",
+    "It has one x-intercept at x = 0 only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-35",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "As x → −∞ and as x → ∞, what happens to y = 2x − x⁴?",
+   "options": [
+    "y → ∞ in both cases",
+    "y → ∞ as x → −∞ and y → −∞ as x → ∞",
+    "y → −∞ in both cases",
+    "y → −∞ as x → −∞ and y → ∞ as x → ∞"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-cq-36",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "The cubic f(x) = x³ + ax² + bx + 6 has x-intercepts at x = 1 and x = 2. Find a and b, and find the third x-intercept. (3 marks)",
+   "model_answer": "f(1) = 0 gives a + b = −7 and f(2) = 0 gives 4a + 2b = −14 [1]. Solving gives a = 0 and b = −7 [1]. f(x) = x³ − 7x + 6 = (x − 1)(x − 2)(x + 3), so the third intercept is x = −3 [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-cq-37",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "written",
+   "prompt": "Sketch the graph of y = x⁴ − 8x² + 16, labelling all intercepts and describing the behaviour at each x-intercept. (4 marks)",
+   "model_answer": "y = (x² − 4)² = (x − 2)²(x + 2)² [1]. x-intercepts at x = ±2, where the graph touches the axis (repeated factors) [1]. y-intercept (0, 16), which is a local maximum [1]. Positive leading coefficient so y → ∞ as x → ±∞, giving a W-shape [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-methods12-cq-c1",
+   "topic": "Polynomials",
+   "subtopic": "Cubic and quartic graphs",
+   "type": "mcq",
+   "prompt": "Which statement about y = −(x − 1)²(x + 2) is correct?",
+   "options": [
+    "It crosses the x-axis at x = 1 and touches at x = −2",
+    "It touches the x-axis at x = 1, crosses at x = −2, and its y-intercept is −2",
+    "Its y-intercept is 2 and y → ∞ as x → ∞",
+    "It has three distinct x-intercepts"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-1",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = x³ − 2x² + x − 5 is divided by (x − 2)?",
+   "options": [
+    "3",
+    "−5",
+    "−1",
+    "−3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-2",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "(x + 1) is a factor of P(x) = x³ + kx² − x − 2. What is the value of k?",
+   "options": [
+    "0",
+    "4",
+    "−2",
+    "2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-3",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which of the following is a factor of P(x) = 2x³ + x² − 13x + 6?",
+   "options": [
+    "x − 1",
+    "2x + 1",
+    "2x − 1",
+    "x − 3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-4",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "When P(x) = x³ + ax − 2 is divided by (x − 3) the remainder is 7. What is a?",
+   "options": [
+    "−9",
+    "−6",
+    "6",
+    "−3"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-5",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = 4x³ − x + 2 is divided by (2x + 1)?",
+   "options": [
+    "0",
+    "5",
+    "2",
+    "−1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-6",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Show that (x − 2) is a factor of P(x) = x³ − 3x² − 4x + 12 and hence factorise P(x) completely. (3 marks)",
+   "model_answer": "P(2) = 8 − 12 − 8 + 12 = 0, so (x − 2) is a factor [1]. Division gives P(x) = (x − 2)(x² − x − 6) [1] = (x − 2)(x − 3)(x + 2) [1].",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-7",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "The polynomial P(x) = x³ + ax² + bx − 6 has (x − 1) as a factor and leaves a remainder of 2 when divided by (x + 1). Find a and b. (3 marks)",
+   "model_answer": "P(1) = 0: 1 + a + b − 6 = 0, so a + b = 5 [1]. P(−1) = 2: −1 + a − b − 6 = 2, so a − b = 9 [1]. Adding: 2a = 14, a = 7 and b = −2 [1]. Check: P(x) = x³ + 7x² − 2x − 6; P(1) = 0 and P(−1) = 2.",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-8",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Divide P(x) = x³ + 2x² − 5x + 1 by (x − 2), and write P(x) in the form (x − 2)Q(x) + R. (3 marks)",
+   "model_answer": "Q(x) = x² + 4x + 3 [1]; remainder R = P(2) = 8 + 8 − 10 + 1 = 7 [1]. P(x) = (x − 2)(x² + 4x + 3) + 7 [1]. Check: (x − 2)(x² + 4x + 3) = x³ + 2x² − 5x − 6, and adding 7 gives P(x).",
+   "marks": 3
+  },
+  {
+   "id": "methods12a1-frt-9",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = x³ + 3x² − x + 4 is divided by (x + 2)?",
+   "options": [
+    "10",
+    "22",
+    "−6",
+    "2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-10",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "(x − 3) is a factor of P(x) = x³ − 5x² + kx − 3. What is the value of k?",
+   "options": [
+    "−7",
+    "7",
+    "3",
+    "21"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-11",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "According to the factor theorem, (x − a) is a factor of a polynomial P(x) if and only if",
+   "options": [
+    "P(−a) = 0",
+    "P(0) = a",
+    "P(a) = 0",
+    "P(a) = a"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-12",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = 2x³ − 3x² + x − 7 is divided by (x − 1)?",
+   "options": [
+    "7",
+    "−13",
+    "−1",
+    "−7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-13",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which of the following is a factor of P(x) = x³ + x² − 4x + 2?",
+   "options": [
+    "x + 1",
+    "x − 2",
+    "x − 1",
+    "x + 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-14",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = x⁴ − 3x² + 2x − 1 is divided by (x + 1)?",
+   "options": [
+    "−1",
+    "−5",
+    "3",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-15",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = 3x³ − 2x² + x + 4 is divided by (3x − 2)?",
+   "options": [
+    "14/9",
+    "22",
+    "2/3",
+    "14/3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-16",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "When P(x) = x³ + kx − 4 is divided by (x + 2) the remainder is −2. What is k?",
+   "options": [
+    "−3",
+    "−5",
+    "5",
+    "−1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-17",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "When P(x) = x³ − 2x² − 5x + 7 is divided by (x − 3), what is the quotient?",
+   "options": [
+    "x² − 5x − 20",
+    "x² + x − 2",
+    "x² + x − 8",
+    "x² − 2x − 5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-18",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "P(x) is a polynomial and P(2) = 0. Which statement must be true?",
+   "options": [
+    "(x + 2) is a factor of P(x)",
+    "The remainder when P(x) is divided by (x + 2) is 0",
+    "(x − 2) is a factor of P(x)",
+    "P(0) = 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-19",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "(x − 2) is a factor of P(x) = x³ + ax² − x + 6. What is the value of a?",
+   "options": [
+    "−3",
+    "3",
+    "−4",
+    "4"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-20",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = 2x³ + 5x² − 4x + 3 is divided by (2x − 1)?",
+   "options": [
+    "6",
+    "5/2",
+    "3",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-21",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "What is the remainder when P(x) = x²¹ + 1 is divided by (x + 1)?",
+   "options": [
+    "2",
+    "1",
+    "−2",
+    "0"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-22",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "Which is the complete factorisation of P(x) = x³ − 6x² + 11x − 6, given that P(1) = P(2) = P(3) = 0?",
+   "options": [
+    "(x + 1)(x + 2)(x + 3)",
+    "(x − 1)(x − 2)(x + 3)",
+    "(x − 1)(x − 2)(x − 3)",
+    "(x − 1)(x + 2)(x − 3)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-23",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "(x − 1) and (x + 2) are both factors of P(x) = x³ + ax² + bx − 2. What are a and b?",
+   "options": [
+    "a = 2, b = −1",
+    "a = 3, b = −2",
+    "a = −1, b = 2",
+    "a = 1, b = 0"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-24",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "A polynomial P(x) of degree 4 is divided by (x − a). The remainder is always",
+   "options": [
+    "A constant",
+    "Of degree one",
+    "Of the same degree as P(x)",
+    "Of degree three"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-25",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "(x + 1) is a factor of P(x) = 2x³ − x² − 5x + k. What is k?",
+   "options": [
+    "2",
+    "4",
+    "−4",
+    "−2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-26",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "mcq",
+   "prompt": "When P(x) is divided by (x − a) the remainder is R. Which of the following must be a factor of P(x) − R?",
+   "options": [
+    "(x + a)",
+    "(x − R)",
+    "(x + R)",
+    "(x − a)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods12a1-frt-27",
+   "topic": "Polynomials",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "Find the remainder when P(x) = 2x³ − x² + 3x − 4 is divided by (x + 1). (2 marks)",
+   "model_answer": "By the remainder theorem the remainder is P(−1) [1]. P(−1) = −2 − 1 − 3 − 4 = −10 [1].",
+   "marks": 2
+  }
+ ]
+}

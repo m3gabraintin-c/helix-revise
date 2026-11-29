@@ -1,0 +1,69 @@
+{
+ "batch": "difficulty/batches/methods/r2-006.json",
+ "disputes": [
+  {
+   "id": "methods-5-1-17",
+   "a": {
+    "id": "methods-5-1-17",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-mc-q17"
+    ],
+    "basis": "Double root of f prime means no sign change, a stationary inflection; conceptual and easy to misjudge."
+   },
+   "b": {
+    "id": "methods-5-1-17",
+    "p": 48,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2023-mc-q5"
+    ],
+    "basis": "Repeated factor (x-1)^2 gives no sign change, so students must recognise a stationary inflection."
+   }
+  },
+  {
+   "id": "methods-5-2-22",
+   "a": {
+    "id": "methods-5-2-22",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2g",
+     "methods-2022-e2-2e"
+    ],
+    "basis": "Product-rule derivative of an exponential population model and evaluation to the nearest whole number; multi-step."
+   },
+   "b": {
+    "id": "methods-5-2-22",
+    "p": 55,
+    "confidence": "high",
+    "evidence": [
+     "methods-2022-e2-2aii"
+    ],
+    "basis": "Population model maximum from a product-rule derivative with exponential, plus an endpoint check; close to the 2022 rabbit item."
+   }
+  },
+  {
+   "id": "methods-5-2-24",
+   "a": {
+    "id": "methods-5-2-24",
+    "p": 32,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2g"
+    ],
+    "basis": "Cubic depth model needs stationary points and endpoints checked over 0 to 8; both maxima must be reported."
+   },
+   "b": {
+    "id": "methods-5-2-24",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2022-e2-2aii"
+    ],
+    "basis": "Cubic depth over [0, 8] gives 42 at both a stationary point and an endpoint, and both must be reported."
+   }
+  }
+ ]
+}

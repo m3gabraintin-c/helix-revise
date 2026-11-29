@@ -1,0 +1,508 @@
+{
+ "items": [
+  {
+   "id": "specialist-1-3-9",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Must factor 30031 to see option A is composite; the other options are prime, so the check is a primality test."
+  },
+  {
+   "id": "specialist-1-3-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive identification with a swapped-parity distractor (D) and a converse distractor (A)."
+  },
+  {
+   "id": "specialist-1-3-11",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parity contradiction (even versus odd) with clearly silly distractors."
+  },
+  {
+   "id": "specialist-1-3-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Short 1-mark contradiction proof of a simple order property; same area as the cited 4-mark proof but much shorter."
+  },
+  {
+   "id": "specialist-1-3-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing the correct next contradiction step among plausible wrong continuations."
+  },
+  {
+   "id": "specialist-1-3-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive of an 'or' statement; converse-type distractor C is tempting."
+  },
+  {
+   "id": "specialist-1-3-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contrapositive needs the two non-multiples of 3 (residue classes); routine once the contrapositive is written."
+  },
+  {
+   "id": "specialist-1-3-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Short 1-mark contradiction proof about reciprocals; same area as the cited proof, lower demand."
+  },
+  {
+   "id": "specialist-1-3-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parity argument on 4a+6b; distractors A, B and D are easy to reject."
+  },
+  {
+   "id": "specialist-1-3-18",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires recognising the prime-divisibility lemma (3 | p squared implies 3 | p); distractors are clearly irrelevant."
+  },
+  {
+   "id": "specialist-1-3-19",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negating 'or' correctly (both a and b below 10) is a known trap; distractor C is the common wrong negation."
+  },
+  {
+   "id": "specialist-1-3-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "1-mark irrationality proof needing a parity contradiction on 2^p = 5^q; harder setup than the cited induction proof."
+  },
+  {
+   "id": "specialist-1-3-21",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising the rational-closure contradiction under subtraction; distractor A restates the assumption."
+  },
+  {
+   "id": "specialist-1-3-22",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identify the one invalid proof method (converse); the other three are standard."
+  },
+  {
+   "id": "specialist-1-3-23",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pigeonhole contradiction reasoning; the correct option needs the 13-students-at-most-12-months argument."
+  },
+  {
+   "id": "specialist-1-3-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "1-mark contrapositive parity proof; standard once the contrapositive is set up."
+  },
+  {
+   "id": "specialist-1-3-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "1-mark proof needing a factorisation and integer-divisibility argument; same area, different technique."
+  },
+  {
+   "id": "specialist-1-3-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same irrationality contradiction as 1-3-20 with base 3; parity argument on 2^p = 3^q."
+  },
+  {
+   "id": "specialist-1-4-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Base-case check of a simple inequality; common trap is treating 2 > 2 as true."
+  },
+  {
+   "id": "specialist-1-4-2",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Recall of the inductive-step requirement; distractors are clearly wrong."
+  },
+  {
+   "id": "specialist-1-4-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Algebra needed to show the inductive step simplifies to the target; several distractors are close."
+  },
+  {
+   "id": "specialist-1-4-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Standard 1-mark induction proof of a triangular-number formula; same skill type as the cited proof, lower demand."
+  },
+  {
+   "id": "specialist-1-4-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identify the added term in a sum-of-odds induction; the next-term distractor (2k+3) is a common slip."
+  },
+  {
+   "id": "specialist-1-4-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Choosing the most useful rewriting of 3^(k+1) - 1; A and D look similar and A is a common slip."
+  },
+  {
+   "id": "specialist-1-4-7",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Factorising 7^(k+1) - 1 into 6 times an integer; the other options fail on arithmetic."
+  },
+  {
+   "id": "specialist-1-4-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "1-mark divisibility induction with a clean factor-out step."
+  },
+  {
+   "id": "specialist-1-4-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Find the threshold where 2^n exceeds n squared; n=4 gives equality, a common trap."
+  },
+  {
+   "id": "specialist-1-4-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Direct check of n! against 2^n; short computation, distractor 3 is close."
+  },
+  {
+   "id": "specialist-1-4-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Compute terms of a recurrence (or use the closed form); distractor 33 is the wrong power."
+  },
+  {
+   "id": "specialist-1-4-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Sum-of-cubes induction needs a factorisation step; close in demand to the cited derivative induction."
+  },
+  {
+   "id": "specialist-1-4-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identify the closed form by checking small cases; n=1 eliminates B and C."
+  },
+  {
+   "id": "specialist-1-4-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Telescoping-type closed form; n=1 does not separate A from B, so n=2 is needed."
+  },
+  {
+   "id": "specialist-1-4-15",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Conceptual location of the failing step in the horses paradox; distractors are plausible."
+  },
+  {
+   "id": "specialist-1-4-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Inequality induction with a base case and a strict-inequality step; several algebra steps."
+  },
+  {
+   "id": "specialist-1-4-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Scope of conclusions from base case plus inductive step; common error is claiming all n."
+  },
+  {
+   "id": "specialist-1-4-18",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Choosing the rewriting 4(4^k + 5) - 15; the other constants are close."
+  },
+  {
+   "id": "specialist-1-4-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Apply the given geometric-sum formula with 2^10 - 1; off-by-one distractors."
+  },
+  {
+   "id": "specialist-1-4-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "1-mark divisibility induction with a clean rewriting step."
+  },
+  {
+   "id": "specialist-1-4-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Identify a divisor of 11^n - 6 by checking n=1 and n=2; distractors 10 and 3 fail quickly."
+  },
+  {
+   "id": "specialist-1-4-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Recognise the two angle-addition identities needed in the de Moivre induction."
+  },
+  {
+   "id": "specialist-1-4-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Recognise the sign condition needed when multiplying an inequality by (1 + x)."
+  },
+  {
+   "id": "specialist-1-4-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Recurrence-to-closed-form induction, a few algebra steps; standard form."
+  },
+  {
+   "id": "specialist-1-4-25",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Cubic divisibility induction needs expansion of (k+1)^3; a few more steps than the 1-mark items."
+  },
+  {
+   "id": "specialist-1-4-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same 5^n - 1 divisibility induction as 1-4-8, with the same demand."
+  },
+  {
+   "id": "specialist-2-1-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Modulus of a complex number with a direct formula; distractor 25 is the squared modulus."
+  },
+  {
+   "id": "specialist-2-1-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Principal argument with a quadrant trap; the cited polar-form item had students misplace the quadrant."
+  },
+  {
+   "id": "specialist-2-1-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2dii"
+   ],
+   "basis": "Principal argument in the third quadrant; the cited principal-argument item had 20 percent correct."
+  },
+  {
+   "id": "specialist-2-1-4",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Convert a Cartesian complex number to polar form with principal argument; same skill as the cited item (mean 0.8 of 1)."
+  },
+  {
+   "id": "specialist-2-1-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a"
+   ],
+   "basis": "Polar-to-Cartesian conversion, the reverse of the cited polar-form item; a standard exact-value angle."
+  },
+  {
+   "id": "specialist-2-1-6",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Expand and simplify a product of two complex numbers; routine arithmetic, distractor 2 - 3i is easy to reject."
+  },
+  {
+   "id": "specialist-2-1-7",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Division by a complex number via conjugate; a few steps, distractors are close."
+  },
+  {
+   "id": "specialist-2-1-8",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e2-2bi"
+   ],
+   "basis": "Find real constants so a complex relation holds; same skill as the cited item (mean 1.3 of 2) with a similar 1-mark demand."
+  },
+  {
+   "id": "specialist-2-1-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conjugate of a polar-form number; the argument sign is the trap, distractors are plausible."
+  },
+  {
+   "id": "specialist-2-1-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-2"
+   ],
+   "basis": "Multiply polar forms by multiplying moduli and adding arguments; the cited polar-power item was 50 percent."
+  },
+  {
+   "id": "specialist-2-1-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-2dii"
+   ],
+   "basis": "Polar division needs the argument adjusted to the principal range; the cited principal-argument item had 20 percent correct."
+  },
+  {
+   "id": "specialist-2-1-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2bi"
+   ],
+   "basis": "Quotient by a conjugate in Cartesian form; same complex-arithmetic area as the cited item, one fewer step."
+  },
+  {
+   "id": "specialist-2-1-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-2"
+   ],
+   "basis": "Reciprocal in polar form; same polar-operation skill as the cited item, one step shorter."
+  },
+  {
+   "id": "specialist-2-1-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Power of i with a cycle-of-four argument; distractor i is tempting."
+  },
+  {
+   "id": "specialist-2-1-15",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that z times its conjugate is a squared plus b squared; distractor a squared minus b squared is common."
+  },
+  {
+   "id": "specialist-2-1-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4b"
+   ],
+   "basis": "Square root of a complex number by equating real and imaginary parts; the cited quadratic-over-complex item had sign and formula slips."
+  }
+ ]
+}

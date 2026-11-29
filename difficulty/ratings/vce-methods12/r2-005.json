@@ -1,0 +1,1271 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r2-005.json",
+ "items": [
+  {
+   "id": "methods12a1-trf-29",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Two-step point image with a scale on x/2; the 2018 point-image item scored 48%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Three transformations then vertex and y-intercept; dilation and point-image items scored 47-48%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3",
+    "methods-2022-e2-4a",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Four-mark square-root transformation needing domain, range and x-intercept.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-32",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13",
+    "methods-2020-mc-q5",
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Describing a reflected and translated parabola and solving with a surd; axis-of-symmetry item scored 53%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-33",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Line translation by substitution with sign care; point-on-transformed-graph item scored 65%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-34",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2020-mc-q13",
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Find a parabola from vertex and a point, then describe its transformations; sequence item scored 60%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-35",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1a",
+    "methods-2023-e2-1d",
+    "methods-2023-mc-q2"
+   ],
+   "basis": "Complete the square with leading coefficient 4 and solve; the translation-to-repeated-root item scored 25%.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-36",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Combined translation and dilation of intercepts and turning point, plus a nature check.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-37",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4",
+    "methods-2020-mc-q13"
+   ],
+   "basis": "Tie-break between 35 and 50. Closest pack item (2018 Q4, image of a point under dilation and translation) scored 48%, and the inside-argument horizontal scale and shift reverses the intuitive direction, so the 2018 result is the anchor. The 2020 matrix item (26%) adds matrix demand, so it pulls the estimate down only slightly. Distractors (14,-1), (2,-1) and (-1,-1) each catch a specific sign or shift error. Judge A's 35 is slightly too low; Judge B's 50 ignores the reversal.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a1-trf-38",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Reflection, shift and translation of a point with four options; closely similar point-image skill.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-trf-39",
+   "p": 29,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q18",
+    "methods-2018-mc-q3",
+    "methods-2020-mc-q5",
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Multi-step reciprocal-square transformation with asymptotes and range; asymptote items scored 78-83% but the full chain is much harder.",
+   "judges": {
+    "a": [
+     28,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-tg-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q10",
+    "methods-2018-mc-q4",
+    "methods-2018-mc-q6"
+   ],
+   "basis": "Dilation from the y-axis and translation; scaling inside the bracket is a common trap; image-point items scored 47-48%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2018-mc-q7",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Linear inverse by swapping and solving; a sign slip produces a distractor.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q2",
+    "methods-2022-mc-q5",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Range of the inverse equals the domain of f; the inverse domain/range item scored 47%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Recognising a cubic is one-to-one on R; the one-to-one and domain item scored 74%.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2019-mc-q15"
+   ],
+   "basis": "Intersection of f and f inverse lies on y=x; an x-intercept distractor is tempting; inverse-related item scored 55%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-5",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2022-mc-q2",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Asymptote of the inverse swaps with the asymptote of f; two-step reasoning; inverse homographic item scored 50%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-6",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Square-root inverse with domain and range; the written inverse-with-domain item scored 73% for Units 3&4.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-7",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Choose the largest domain for one-to-one, then invert and state its domain; restriction choice is a known weakness.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-e2-5b",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Show-that with two composites of rational functions; working is often too brief (60% in pack).",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Inverse value is the input giving the output; conceptual item with plausible reciprocal distractors.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-10",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Recall that an inverse exists exactly when the function is one-to-one.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2019-mc-q15",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Cube-root inverse of a shifted cubic; inverse item scored 55%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-12",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Swap coordinates of a point on the inverse; graph-of-inverse item scored 88%.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Restricted domain selects the negative root; the plus-minus distractor is common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Turning point x-coordinate sets the bound; a y-value distractor is tempting.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-15",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2022-mc-q5",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Domain of the inverse equals the range of f; the domain/range choice was the issue in the pack item.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-16",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Exponential inverse is a base-3 log; log item scored 83%.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6",
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Tie-break between 60 and 75. The self-inverse linear check is a single swap-and-solve with no domain issue, so it sits above the 2022 Q6 inverse-identification item (47%), which failed mainly on domain and range. 2017 Q6 (88%, graph of an inverse) supports that basic inverse recognition is well learned. The sign and reciprocal distractors keep it below 85.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a1-inv-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2022-mc-q2",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Horizontal asymptote of the inverse comes from the vertical asymptote of f; two-step reasoning.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-19",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Complete the square to fix the domain, then invert with the correct root sign.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-20",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q4",
+    "methods-2017-mc-q6"
+   ],
+   "basis": "Evaluate an inverse at a point by solving a linear equation; composite evaluation item scored 75%.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Identify an inverse pair; a same-skill pack item scored 47%, but Units 1&2 allow only medium confidence.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-22",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q5",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Domain of the inverse is the given range of f; quick once the rule of inverse domains is known.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-23",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2018-mc-q18",
+    "methods-2021-mc-q18"
+   ],
+   "basis": "Count intersections of a cubic and its inverse; the counting-solutions item scored 39%.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-24",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q6",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Tie-break between 45 and 60. The correct option requires the restricted domain x >= 0 on the inverse. The 2022 Q6 examiner note says domain and range, not the rule, was the failure point, and the x-squared-for-all-R distractor targets exactly that error. The 2022 Q5 domain item (74%) shows students handle domain restriction for quadratics better, so the estimate sits in the middle, not at Judge B's 45.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a1-inv-25",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4a",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Linear inverse with domain and range; simple but domain statements are often omitted.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-26",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q5",
+    "methods-2022-e2-4d",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Homographic inverse with domain and range; multi-step rearrangement and exclusions.",
+   "judges": {
+    "a": [
+     32,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-27",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-e2-5b",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Show-that inverse by checking both composites; a short two-line calculation.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-28",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Inverse of a restricted quadratic needs the correct root sign plus domain and range.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-29",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2023-e2-1ci"
+   ],
+   "basis": "Inverse plus intersection with rejection of an extraneous root; multi-step.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-30",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2022-e2-4d",
+    "methods-2024-mc-q6"
+   ],
+   "basis": "Rearranging a homographic with y on both sides, then domain and range; four marks.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-31",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bii",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Tie-break between 50 and 65. The 3-mark item needs a horizontal line test justification with a counterexample plus a valid restricted domain. The 2022 restricted-domain item scored 60% of 1 mark, and examiner notes say reasoning is often thin. Judge A's 65 leans on the 2017 graph MCQ, which does not test written justification. Written base rate for the pack is 51.4%, so the estimate sits near it.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a1-inv-32",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7",
+    "methods-2022-e2-4d",
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Log inverse of a shifted exponential with domain and range; the range of the inverse is the tricky part.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-33",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q6",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Cube-root inverse and evaluation; cube roots are less familiar at Year 11.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-34",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q18",
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Absolute-value piece on a restricted domain, then inverse with domain and range; split-domain item scored 43%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-35",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Rearrange a linear formula for C and substitute; formula rearrangement item scored 64%.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-36",
+   "p": 33,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d"
+   ],
+   "basis": "Inverse of a negative square root needs sign and domain/range care; common errors noted.",
+   "judges": {
+    "a": [
+     36,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-37",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Tie-break between 45 and 60. Judge B's 45 is taken from a rearrangement item that is not a linear fraction. The 2022 Section B inverse rule-and-domain item averaged 2.2 of 3 (about 73%), which supports competence with inverse rules. The reciprocal and sign distractors, plus the order-of-operations trap, keep it below 70.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a1-inv-38",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Evaluate an inverse under a restricted domain, selecting the positive root.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a1-inv-39",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q5"
+   ],
+   "basis": "Inverse with domain plus intersection where an extraneous root must be rejected.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-methods12-if-c1",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q2",
+    "methods-2022-e2-4d",
+    "methods-2022-mc-q6"
+   ],
+   "basis": "Inverse of a shifted restricted square with domain; sign and domain distractors.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-idx-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Multi-step index simplification with negative powers; a similar algebraic simplification item scored 47%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-idx-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Tie-break between 50 and 70. Both judges cite the same pack entry, which is an algebraic rearrangement (64%) rather than an index-law item, so the evidence is same-area only and supports medium. The task has three steps (cube root, square, reciprocal), and the sign and reciprocal distractors target those steps, so it lands between the two estimates.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-idx-3",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Rewrite base 8 as a power of 2; index/log manipulation item scored 81%.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-idx-4",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surd simplification; no pack entry covers surds.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-idx-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Tie-break on confidence and value. Judge B's low confidence is not right: the Algebra area has a verified entry (2017 Q8, 64%), so the rating is medium. The rationalisation takes several arithmetic steps (difference of squares, then simplify with the denominator 4), and the distractors catch sign and arithmetic slips. Judge A's 50 is slightly high for that multi-step demand.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "methods12a2-idx-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Equate indices after a common base; exponential-equation item scored 64%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-idx-7",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8",
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Multi-part index law simplification with fractional and negative powers.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "methods12a2-idx-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Show-that rationalising a sum of surd fractions; no pack entry covers this.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

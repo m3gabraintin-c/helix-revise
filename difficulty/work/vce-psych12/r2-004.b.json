@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-cogn-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Recognising object permanence from one familiar hidden-object scenario; generic recall MCQ."
+  },
+  {
+   "id": "psych12a1-cogn-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q19"
+   ],
+   "basis": "Conservation recognised from a familiar liquid-transformation scenario with a clear answer set."
+  },
+  {
+   "id": "psych12a1-cogn-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1aii"
+   ],
+   "basis": "Recall of four stage names in order, with reversed-order distractors that look similar."
+  },
+  {
+   "id": "psych12a1-cogn-4",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Direct recall linking hypothetical thinking to formal operations; other options are other stages."
+  },
+  {
+   "id": "psych12a1-cogn-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q3"
+   ],
+   "basis": "Accommodation versus assimilation in a schema-change scenario; students often confuse the two terms."
+  },
+  {
+   "id": "psych12a1-cogn-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two-mark definition plus example; definition is familiar but the example needs a perspective-taking case."
+  },
+  {
+   "id": "psych12a1-cogn-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Three-mark contrast plus example; students often define both terms without a usable example."
+  },
+  {
+   "id": "psych12a1-cogn-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3b"
+   ],
+   "basis": "Open limitation with many accepted answers, but a 2-mark answer needs a developed reason."
+  },
+  {
+   "id": "psych12a1-cogn-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Primary versus secondary circular reaction in one infant scenario, with close distractors."
+  },
+  {
+   "id": "psych12a1-cogn-10",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Symbolic play recognised from an obvious pretend-use scenario."
+  },
+  {
+   "id": "psych12a1-cogn-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q16"
+   ],
+   "basis": "Reversibility named from a familiar clay scenario; centration is a plausible distractor."
+  },
+  {
+   "id": "psych12a1-cogn-12",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Animism recognised from a common child belief; other options are clearly unrelated."
+  },
+  {
+   "id": "psych12a1-cogn-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q17"
+   ],
+   "basis": "Hypothetico-deductive reasoning must be matched to a controlled-variable design; transductive and centration are plausible."
+  },
+  {
+   "id": "psych12a1-cogn-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q28"
+   ],
+   "basis": "Decentration applied to a two-dimension comparison; centration is a close distractor."
+  },
+  {
+   "id": "psych12a1-cogn-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Contrary-to-fact reasoning is the most abstract task; the concrete-task distractors are easy to exclude."
+  },
+  {
+   "id": "psych12a1-cogn-16",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Deferred imitation of a previously seen action; symbolic play is a plausible distractor."
+  },
+  {
+   "id": "psych12a1-cogn-17",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Schema definition recognised; only one option describes a changing mental framework."
+  },
+  {
+   "id": "psych12a1-cogn-18",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q5"
+   ],
+   "basis": "Equilibration needs cognitive conflict and adjustment held together; the other three options are clearly wrong."
+  },
+  {
+   "id": "psych12a1-cogn-19",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Stage-age limitation is a standard evaluative point; the other options are clearly wrong."
+  },
+  {
+   "id": "psych12a1-cogn-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Combinatorial reasoning is an uncommon term for systematic listing; close distractors."
+  },
+  {
+   "id": "psych12a1-cogn-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Transductive reasoning named from a causal-leap scenario; inductive is a plausible distractor."
+  },
+  {
+   "id": "psych12a1-cogn-22",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Egocentrism shown in a standard three-mountains scenario; options are clearly distinct concepts."
+  },
+  {
+   "id": "psych12a1-cogn-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Class inclusion is a common misconception point; the wooden-versus-red comparison is a classic trap."
+  },
+  {
+   "id": "psych12a1-cogn-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q24"
+   ],
+   "basis": "Cognitive conflict as the driver is key-knowledge recall; the maturation distractor is clearly excluded."
+  },
+  {
+   "id": "psych12a1-cogn-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q3"
+   ],
+   "basis": "Operation needs internalised, reversible action distinguished from physical action; terminology confusion is common."
+  },
+  {
+   "id": "psych12a1-cogn-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two marks: define primary and secondary circular reactions with one example each; both examples are required."
+  },
+  {
+   "id": "psych12a1-cogn-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1b"
+   ],
+   "basis": "Three-mark multi-step explanation of disequilibrium to equilibrium; students commonly omit a step."
+  },
+  {
+   "id": "psych12a1-cogn-28",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Two-mark explanation of the child as a little scientist; familiar idea but needs two linked points."
+  },
+  {
+   "id": "psych12a1-cogn-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7d"
+   ],
+   "basis": "Four-mark comparison with examples needs two contrasting definitions and two examples; generic answers are common."
+  },
+  {
+   "id": "psych12a1-cogn-30",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1c"
+   ],
+   "basis": "Three applied teaching strategies, many acceptable; students must tie each to stage features."
+  },
+  {
+   "id": "psych12a1-cogn-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Identify deductive reasoning and justify validity in two marks; type is familiar, validity justification less secure."
+  },
+  {
+   "id": "psych12a1-cogn-32",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Two-mark explanation of qualitative stage differences needs a mechanism, and students tend to restate the idea."
+  },
+  {
+   "id": "psych12a1-cogn-33",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Describe a conservation task and the response that shows conservation; procedure is familiar, two-part answer."
+  },
+  {
+   "id": "psych12a1-cogn-34",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "One strength plus its educational importance in two marks; students often name a strength without the link."
+  },
+  {
+   "id": "psych12a1-cogn-35",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-1aii"
+   ],
+   "basis": "One-mark difference between two named stages; both stage names are familiar, the contrast is the demand."
+  },
+  {
+   "id": "psych12a1-cogn-36",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-4e"
+   ],
+   "basis": "Explaining seriation needs the ability named and why it is absent; students tend to describe rather than explain."
+  },
+  {
+   "id": "psych12a1-cogn-37",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q3"
+   ],
+   "basis": "Artificialism is a less familiar term; animism and egocentrism are plausible distractors."
+  },
+  {
+   "id": "psych12a1-cogn-38",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q5"
+   ],
+   "basis": "Accommodation in a novel scenario; assimilation is a plausible distractor that many students select."
+  },
+  {
+   "id": "psych12a1-cogn-39",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2c"
+   ],
+   "basis": "Two-stage contrast with justification needs both stage labels and the reasoning difference."
+  },
+  {
+   "id": "vce-psych12-pg-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Conservation failure maps to preoperational; concrete operational is a plausible distractor for an older child."
+  },
+  {
+   "id": "psych12a1-psyc-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Identity versus role confusion recalled directly for adolescence; other crises are clearly distinct."
+  },
+  {
+   "id": "psych12a1-psyc-2",
+   "p": 92,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Trust versus mistrust for consistent care is a basic recall item with clearly distinct options."
+  },
+  {
+   "id": "psych12a1-psyc-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q42"
+   ],
+   "basis": "Age-to-crisis mapping is ambiguous for a 4-year-old; initiative versus guilt is a plausible competing answer."
+  },
+  {
+   "id": "psych12a1-psyc-4",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Lifespan development as a strength is recalled easily; the other options are clearly incorrect."
+  },
+  {
+   "id": "psych12a1-psyc-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Praise for skill-building points directly to industry; the other options are clearly opposed."
+  },
+  {
+   "id": "psych12a1-psyc-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Three-mark explanation of a psychosocial crisis and its outcomes; students often list without linking."
+  },
+  {
+   "id": "psych12a1-psyc-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2c"
+   ],
+   "basis": "Three-mark application of identity versus role confusion to a 16-year-old; applying the stage is the demand."
+  },
+  {
+   "id": "psych12a1-psyc-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Two-mark comparison of focus areas; both theorists are familiar, but comparing needs parallel statements."
+  },
+  {
+   "id": "psych12a1-psyc-9",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Intimacy versus isolation in young adulthood is direct recall with distinct options."
+  },
+  {
+   "id": "psych12a1-psyc-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Mentoring and lasting contribution points to generativity; the other crises are clearly unrelated."
+  },
+  {
+   "id": "psych12a1-psyc-11",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Looking back with few regrets maps to integrity; despair is the only close distractor."
+  },
+  {
+   "id": "psych12a1-psyc-12",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Planning and leading play points to initiative; industry and identity are plausible distractors."
+  },
+  {
+   "id": "psych12a1-psyc-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q22"
+   ],
+   "basis": "Criticism of Erikson's concepts is untestable; the other options are clearly wrong evaluative claims."
+  },
+  {
+   "id": "psych12a1-psyc-14",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Hope as the virtue from trust is a recalled term; will is a close distractor."
+  },
+  {
+   "id": "psych12a1-psyc-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Age range for generativity recalled; adjacent ranges are plausible distractors."
+  },
+  {
+   "id": "psych12a1-psyc-16",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Stagnation description must be matched precisely; the self-focus option is the key and the others are close."
+  },
+  {
+   "id": "psych12a1-psyc-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21"
+   ],
+   "basis": "Initiative versus guilt age range recalled; the 1-3 year option is a plausible distractor."
+  },
+  {
+   "id": "psych12a1-psyc-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q24"
+   ],
+   "basis": "Feeling behind peers at school age maps to industry versus inferiority; identity is a plausible distractor."
+  },
+  {
+   "id": "psych12a1-psyc-19",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Trust versus mistrust as the first crisis is basic recall."
+  },
+  {
+   "id": "psych12a1-psyc-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q34"
+   ],
+   "basis": "Secure identity preparing for intimacy requires linking two stages; the other options are later or unrelated."
+  }
+ ]
+}

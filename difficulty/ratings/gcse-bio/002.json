@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/002.json",
+ "items": [
+  {
+   "id": "g03-act-3",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard link of mitochondria to energy for active uptake; distractor osmosis is tempting.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-act-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires linking no oxygen to no aerobic respiration to less energy; clear distractors.",
+   "judges": {
+    "haiku": [
+     62,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-act-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs to recall against concentration gradient; students may mix up direction.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-act-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Energy and gradient direction are well-drilled contrasts for Higher Triple students; some lose a mark for one-sided statements that do not compare.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-act-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark chain where many students say enzymes or kinetic energy and skip the respiration-to-energy-to-active-transport link, so they often score only 1-2.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     42,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-act-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four marks needing both sites with gradient and purpose; partial credit typical.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mit-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     92,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mit-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of metaphase; some confusion with anaphase.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mit-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interphase DNA replication is well known; option phrasing clear.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mit-4",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cancer as uncontrolled division is standard.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mit-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Growth, repair, asexual reproduction well known; 1 mark for two reasons.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-mit-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Order PMAT is common recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-mit-2",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Anaphase chromatids pulled apart is standard.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-mit-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straight recall that mitosis keeps 46; the 23 distractor catches a minority who confuse it with meiosis.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-mit-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Option C is a plausible distractor but D is clear.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-mit-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trap: 2/18 gives 11% versus 2/20 gives 10%; many students pick 11%.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-mit-6",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three marks describing chromosome behaviour; students often omit chromatids or condensing.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-mit-7",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Edexcel-style mitotic index proportion calculation with method credit; Higher candidates manage 30/200 x 24 fairly well, though some invert it or stop at 15%.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-mit-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard cancer explanation; most get uncontrolled division and tumour, and fewer clearly link the mutation to the genes controlling the cell cycle.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "gpc-1",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Differentiation early in animals is known but options 'throughout life' tempting.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gpc-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meristems well known.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gpc-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentile meaning is often taught, but the reversed option 'heavier' and the '75% of normal mass' option are plausible traps.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "gpc-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open response but easily satisfied by monitoring growth.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-gpc-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The other options are clearly weak, so moving up percentile lines reads easily as faster-than-average growth.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-gpc-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Blood pressure clearly not plotted.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-gpc-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious sensible action.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-gpc-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Range of normal values requires some reasoning; distractors plausible.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-gpc-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The 50th percentile means half are shorter, which is easy, but the '50' distractor fools some who read the percentile number as a count.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-gpc-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Free-response definition with no options; reversal errors and vague 'large head' answers are common, though Higher students often state it correctly.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-gpc-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Most get one mark for being within the normal range; the consistent-growth-along-the-curve second mark is often missed.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-gpc-8",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Diet and illness easy to give.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "stc-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic definition.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "stc-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meristems well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "stc-3",
+   "p": 81,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Embryonic stem cells can become any cell type.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "stc-4",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Advantage and risk easily recalled.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-stc-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Differentiation definition; distractors weak.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-stc-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bone marrow stem cells known.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-stc-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Embryos obvious.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-stc-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rejection advantage commonly taught.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-stc-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Meristem cells as undifferentiated or stem-like is core recall, and the distractors are weak, though the 'any type of plant cell' wording may give some pause.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g03-stc-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Extinction and quick production recall; wording of two reasons needs to be distinct.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-stc-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four marks needing two for and two against; students often give only one each.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-stc-8",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs differentiate into insulin-producing cells and replace; vague answers lose marks.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "neu-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Myelin sheath well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "neu-2",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sensory neurone recall.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "neu-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "CNS is brain and spinal cord.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "neu-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs both functions for one mark; dendrite function sometimes vague.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-neu-1",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Muscle as effector standard; eye distractor.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-neu-2",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Relay neurone function known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-neu-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear reasoning option.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-neu-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stimulus-receptor-coordinator-effector order known.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-neu-5",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Myelin sheath speeds impulses.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-neu-6",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Need two differences; structural difference rarely known, direction easier.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-neu-7",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three adaptations with function; fairly common content.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g03-neu-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reflex pathway well taught; students may omit relay neurone or specify wrongly.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "syn-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Neurotransmitter diffusion standard.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "syn-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reflex arc order well known.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "syn-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bypass conscious brain standard.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "syn-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Protects from harm, rapid; easy mark.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g04-syn-1",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Synapse definition clear.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

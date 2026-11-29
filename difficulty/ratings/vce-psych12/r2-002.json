@@ -1,0 +1,1224 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-002.json",
+ "items": [
+  {
+   "id": "psych12a1-acqu-1",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Non-traumatic ABI example is direct recall with obviously traumatic distractors.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-2",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q2",
+    "psychology-2021-mc-q4",
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Contralateral control is standard recall, but a left-right confusion distractor is tempting.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a"
+   ],
+   "basis": "Parkinson's dopamine loss is well taught; the pack's comparable item is written (53%), so MCQ recall is easier.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-4",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a"
+   ],
+   "basis": "Hippocampus and new memory is recall-based, but the pack's hippocampal amnesia item averaged 33% written.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2",
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Conceptual statement with one clearly correct option; distractors are absolute claims.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7a",
+    "psychology-2023-e2-7c",
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Two recalled frontal-lobe changes is accessible, though pack written recall items average 40-45%.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-7",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a",
+    "psychology-2022-e2-1c",
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Neuroplasticity explanation plus a rehab example over 3 marks; the pack's plasticity-based extended item averaged 44%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a",
+    "psychology-2020-e2-1"
+   ],
+   "basis": "Tie-break: both judges used distinguish-type Units 3&4 items. The 2022 2-mark distinguish-with-examples item averaged 90 percent, and the 2020 4-mark differences item averaged 57.5 percent. A 3-mark item needing a definition and example for each type falls between them. Year 11 typical, so 65.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-acqu-9",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5",
+    "psychology-2022-mc-q9"
+   ],
+   "basis": "Broca's speech profile is standard recall; distractors are unrelated to language production.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5",
+    "psychology-2022-mc-q9"
+   ],
+   "basis": "Wernicke's fluent-but-meaningless pattern is standard recall, with Broca's pattern as a near confusion.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-11",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a",
+    "psychology-2022-mc-q2",
+    "psychology-2023-mc-q14"
+   ],
+   "basis": "Huntington's GABA loss is easily confused with Parkinson's dopamine loss, a strong distractor.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q5",
+    "psychology-2021-mc-q4"
+   ],
+   "basis": "Tie-break: the Alzheimer and acetylcholine link is well taught, so judge a is right that it is familiar. Judge b is right that dopamine is a strong distractor. Pack neurotransmitter MCQs (2022 q5 at 39, 2024 q2 at 27) test synapse mechanics, not this recall, so they do not justify a low rating. Nervous system MCQ mean is 62.1. Settled at 65.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a1-acqu-13",
+   "p": 59,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Thiamine and Korsakoff is specific recall with no pack evidence; vitamin distractors are implausible.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-14",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2022-mc-q7",
+    "psychology-2022-mc-q8"
+   ],
+   "basis": "Concussion without loss of consciousness is the only accurate statement; other options are absolute claims.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-15",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5"
+   ],
+   "basis": "Coup-contrecoup needs a precise definition, and two partly true distractors lower accuracy.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-16",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q5",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Diffuse axonal injury mechanism is recall-based and the alternative mechanisms are clearly distinct.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-17",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Anoxic injury after cardiac arrest is signalled directly in the stem.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-18",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q7",
+    "psychology-2022-mc-q6"
+   ],
+   "basis": "Myelin attack in MS is standard recall with clearly wrong alternatives.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-19",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q5",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Corpus callosum function is standard recall; the other options are unrelated.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-20",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a",
+    "psychology-2021-mc-q20"
+   ],
+   "basis": "Retrograde versus anterograde amnesia is a common confusion, with the anterograde-type distractor in A.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2023-mc-q37"
+   ],
+   "basis": "CIMT is a specialised term, but the correct option is the only plausible rehab approach.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-22",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1",
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Ischaemic versus haemorrhagic stroke is core recall; option A reverses the definitions as a trap.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-23",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Occipital lobe and vision is a direct recall item with clearly unrelated distractors.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     90,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-24",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6",
+    "psychology-2021-mc-q7"
+   ],
+   "basis": "Epilepsy definition is direct recall; the other options describe other disorders.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-25",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q21",
+    "psychology-2024-mc-q20"
+   ],
+   "basis": "Early Alzheimer's memory symptom is direct recall; memory key-knowledge MCQs average 81%.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     88,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a",
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Two Huntington's features is recall, but disorder-description written items in the pack average around 53%.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-27",
+   "p": 31,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a",
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Mechanistic explanation of plaques and tangles disrupting signalling over 3 marks is demanding for Year 11.",
+   "judges": {
+    "a": [
+     30,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-28",
+   "p": 32,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Visual agnosia is a specialised term and the wording invites a prosopagnosia confusion; no pack evidence.",
+   "judges": {
+    "a": [
+     35,
+     "low"
+    ],
+    "b": [
+     30,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-29",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1c",
+    "psychology-2024-e2-2a"
+   ],
+   "basis": "Hemisphere-specific effects over 4 marks need linked language, attention and spatial reasoning; comparable written items average 40-50%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-30",
+   "p": 34,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a"
+   ],
+   "basis": "Mechanistic explanation of confabulation is demanding; the pack's memory-mechanism written item averaged 33%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-31",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a",
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Repeated-injury effects need a cumulative-damage explanation, and partial answers are common.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-32",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a"
+   ],
+   "basis": "L-dopa explanation needs symptom-treatment versus no-neuron-replacement reasoning; the pack's Parkinson's written item averaged 53%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-33",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b",
+    "psychology-2023-e2-7c"
+   ],
+   "basis": "Seizure description is recall of abnormal electrical discharge over 2 marks; comparable identification items average 60%.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-34",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-6a",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Drowning causing widespread hypoxic damage needs reasoning about diffuse effects over 3 marks; the comparable written item averaged 40%.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-35",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-2b",
+    "psychology-2023-e2-7a"
+   ],
+   "basis": "Listing two non-stroke causes is recall; comparable identification items averaged 60%.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-36",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a",
+    "psychology-2023-e2-7c",
+    "psychology-2023-e2-7d"
+   ],
+   "basis": "Explaining myelin loss effects on signal speed needs a mechanism over 3 marks; comparable written items average 45-53%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-37",
+   "p": 39,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-7",
+    "psychology-2024-e2-2a",
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Two rehab strategies plus a neuroplasticity explanation over 4 marks is multi-step; extended items average 44-46%.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-38",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q6"
+   ],
+   "basis": "Frontal-lobe personality change is direct recall; other options describe unrelated functions.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-acqu-39",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3d",
+    "psychology-2023-e2-2a",
+    "psychology-2024-e2-9"
+   ],
+   "basis": "Contrasting sudden and gradual onset needs two reasons; partial answers are likely.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-ab2-c1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3a",
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Parkinson's tremor from dopamine neuron loss is standard recall; the too-much-dopamine distractor is a moderate trap.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-1",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a nature explanation is a direct definition; the comparable factor-classification MCQ averaged 66%.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Biopsychosocial definition is direct recall with clearly wrong alternatives.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-3",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Classifying a negative thinking pattern as psychological is standard; biological and social distractors are clear.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-4",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Twin study result pointing to genetics is a direct recall item; no pack analogue.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Interaction of genetic and environmental factors is recall-based; the pack's interacting-factor items are mid-range.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-6",
+   "p": 49,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining nature versus nurture with an example over 3 marks; the comparable 3-mark explanation averaged 40%.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-7",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-6a",
+    "psychology-2022-e2-7d",
+    "psychology-2023-mc-q35",
+    "psychology-2024-e2-2b"
+   ],
+   "basis": "Naming one factor of each type is accessible, but teen-specific examples across 3 marks add demand.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-8",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining a research-method limitation is familiar, but twin-study limitations such as shared environment are less known.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-9",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Adoption study design is a direct recall item with clearly weaker distractors.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-10",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Maturation as a genetically programmed sequence is standard, and the walking scenario is clear.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-11",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cultural socialisation example is direct recall, though some students may confuse it with maturation or modelling.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-12",
+   "p": 69,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Concordance pattern implying a genetic influence needs interpretation; distractors include overstated claims.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Three-way factor classification is multi-step, and partial errors are common.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-14",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parental teaching of table manners is an obvious nurture example.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-15",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Biopsychosocial explanation of low mood is recognisable; the correct option is the only multi-factor one.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reductionism is a specific term; the correct option requires recognising a single-cause explanation.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Critical period for language is standard; the other options are clearly wrong.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dizygotic twins sharing 50% is standard recall; 25% is a common confusion.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-19",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nature-nurture interaction is a direct conceptual statement with absolute distractors.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a1-natu-20",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Multi-factor assessment of chronic pain is a scenario application; the biopsychosocial option is distinct.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

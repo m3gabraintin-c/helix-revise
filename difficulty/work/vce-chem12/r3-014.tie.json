@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "chem12a3-gl-5",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q17"
+      ],
+      "basis": "Tie-break: Avogadro concept (equal volume, same T and P gives equal molecule count) is a single conceptual step, but the mass, density and number-of-atoms distractors are tempting. Judge A wrongly rated confidence low because verified chem-2021-mc-Q17 covers the same gas-law skill type, so medium applies. Judge B 75 is slightly high given the atoms distractor; settled at 70."
+    },
+    {
+      "id": "chem12a3-gl-12",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2018-wr-Q8bii",
+        "chem-2021-mc-Q17"
+      ],
+      "basis": "Tie-break: combined gas law with two changes that cancel. Distractors 2.0 L (ignores temperature), 16 L and 1.0 L (inverted ratios) are built on the common errors, and the verified written entry chem-2018-wr-Q8bii scored 0.6 on a single-mark ideal gas law pressure item. Sits between Judge A 45 and Judge B 60, nearer B for the short cancellation."
+    },
+    {
+      "id": "chem12a3-vt-13",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q4"
+      ],
+      "basis": "Tie-break: water in the flask does not change moles of analyte, so the answer is no effect. Students often expect dilution to matter, and two of the four options are too-low distractors, so the item is not trivial. Verified chem-2021-mc-Q4 (62 percent correct, titration error reasoning) is a same-area match. Judge A 48 underweights the clear conceptual answer, Judge B 65 slightly overweights the misconception risk; settled at 60."
+    }
+  ]
+}

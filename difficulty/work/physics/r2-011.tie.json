@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "id": "physics-7-2-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": ["physics-2023-mc-Q17"],
+   "basis": "Tie-break: Judge A's concern holds. The 4.1e-33 m distractor is the dropped-velocity trap (h/m without v), a real error route for a single-step MCQ. Judge B's 75 is reasonable for a one-substitution item, but its 'high' confidence overstates the match: physics-2023-mc-Q17 (78%, verified by code) tests linking electron wave properties to velocity, which is a conceptual link rather than the same macro-object calculation. Same area and skill type, so medium. Midpoint leaning toward the one-step demand: 70."
+  },
+  {
+   "id": "physics-7-2-18",
+   "p": 76,
+   "confidence": "high",
+   "evidence": ["physics-2020-mc-Q14"],
+   "basis": "Tie-break: Judge B holds. physics-2020-mc-Q14 (72%, verified) tests the same skill (diffraction depends on wavelength to gap ratio) in the same MCQ format and similar demand, so high confidence is justified. Judge A cited physics-2023-e1-Q14b (40%), but that is a 2-mark written interpretation item (computing the ratio and judging it), which is a harder format than this recall MCQ. The correct option is the only one at atomic spacing scale, and distractors are easily dismissed, so 76 rather than 78."
+  },
+  {
+   "id": "physics-7-4-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": ["physics-2020-mc-Q15"],
+   "basis": "Tie-break: Judge A holds more closely. physics-2020-mc-Q15 (62%, verified) is an MCQ on wave versus particle model statements, the closest format and skill match. Judge B's 85 relies on recognising misconceptions but cites physics-2021-e1-Q13b, a 2-mark written item (mean 1.2/2, about 60%) that asks which model double-slit results support, a different format and demand. The 'wave in vacuum, particle in matter' distractor and 'purely a wave' option are tempting, and the single best-statement answer is somewhat easier than the 2020 classification item, so 72 rather than 62 or 85."
+  }
+ ]
+}

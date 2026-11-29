@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/004.json",
+ "items": [
+  {
+   "id": "dna-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1-mark recall of practical method; needs detergent/salt/ethanol detail, often vague.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-dna-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard base pairing; U distractor catches some.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-dna-2",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs A=T then G=C calculation; 70% and 30% distractors tempt.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-dna-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic nucleotide recall.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-dna-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward recall with plausible wrong options.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-dna-5",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Practical reason for ethanol; students often confuse with other steps.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-dna-6",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two roles; detergent well known, salt role often missed.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-dna-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark explain; sequence order to protein link needed.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-dna-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Template and complementary pairing; commonly answered partially.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pro-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straight recall of where transcription happens, but the ribosome option catches students who mix up transcription and translation.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "pro-2",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Triplet code well known.",
+   "judges": {
+    "haiku": [
+     88,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pro-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "tRNA recall; mRNA distractor.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "pro-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The only real enzyme option is RNA polymerase. DNA ligase is a mild distractor and amylase and protease are easy to reject, so elimination works even without the promoter-region detail.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "pro-5",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describe translation; needs several points but 1 mark available.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-pro-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Transcription from template with U; some pick DNA-like.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-pro-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Uracil vs thymine well known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-pro-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reasoned recall, clear correct option.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-pro-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple division by 3; 45 and 270 distractors.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-pro-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear correct option.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-pro-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "3-mark describe; needs RNA polymerase and complementary mRNA steps.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-pro-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multi-step linking of codon, mRNA, tRNA.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-pro-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common shape-function answer but needs bonding/folding link.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mut-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic definition.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mut-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common misconception that most are harmful.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mut-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Higher-tier idea; amino acid option tempting.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mut-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard explain-enzyme-mutation chain, 1 mark.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-mut-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Easy recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-mut-2",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The stem says both triplets code for the same amino acid, which points almost directly to 'no effect'. A few students may still pick a shape change on reflex.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g05-mut-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Frameshift concept, moderately known.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-mut-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "'Shape hardly altered' points to no change in phenotype, and the other options (becomes an enzyme, dies, new species) are extreme and easy to reject.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g05-mut-5",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamete mutations inherited, commonly known.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-mut-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard 3-mark chain, many give 2 of 3.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-mut-7",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Specialist RNA polymerase binding idea; often poorly answered.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-mut-8",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard chain mutation to phenotype.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "men-1",
+   "p": 95,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Very basic recall.",
+   "judges": {
+    "haiku": [
+     95,
+     "low"
+    ],
+    "sonnet": [
+     95,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "men-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar textbook fact, and 'He made errors' is the only half-plausible distractor; the other two are absurd.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "men-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open conclusion; many accepted answers.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-men-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Clear correct option.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-men-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic dominance.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-men-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interpretation of 3:1; moderate abstraction.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-men-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of chromosome discovery link.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-men-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-men-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark explanation. Most students give 'genes and chromosomes not yet discovered' for one mark, and fewer add the second point (no mechanism, or later chromosome work supported him).",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g05-men-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining blending vs particulate with evidence is harder.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-men-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Suggest reliability; large numbers commonly given, second point less so.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gen-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic definition.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gen-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Heterozygous well known.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gen-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic definition.",
+   "judges": {
+    "haiku": [
+     92,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gen-4",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recessive concept.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "gen-5",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-mark definition that is commonly taught. Some students confuse it with 'gene' or write 'all the genes' without saying 'all the genetic material', which loses the mark.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g05-gen-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Straightforward genotype terms.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-gen-2",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Easy genotype vs phenotype.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-gen-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gamete segregation basic.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-gen-4",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Genome definition with plausible distractors.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-gen-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Core dominance idea. The homozygous and blending options tempt only a small share of Higher-tier students.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g05-gen-6",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Gene vs allele, commonly muddled.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-gen-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar carrier explanation, 3 marks.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g05-gen-8",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Environment, easy 1 mark.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mon-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classic 3:1 ratio.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mon-2",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple Punnett, 50% well known.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

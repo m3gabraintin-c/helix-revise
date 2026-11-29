@@ -1,0 +1,164 @@
+{
+  "patches": {
+    "chem-2023-wr-Q3aiii": {
+      "skill": "Drawing an energy profile diagram that shows a reaction releasing energy.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q3aiv": {
+      "skill": "Explaining why partial oxidation products carry more energy than complete combustion products.",
+      "examiner_note": "Students often pinned the energy gap on the combustion label rather than on the extent of oxidation."
+    },
+    "chem-2023-wr-Q3bi": {
+      "skill": "Calculating moles of ethanol from a given mass and its molar mass.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q3bii": {
+      "skill": "Comparing the flashpoints of two fuels to judge which is easier to ignite.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q4c": {
+      "skill": "Drawing a correct amide functional group within a molecular structure.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q4d": {
+      "skill": "Applying the percentage atom economy formula to a synthesis reaction.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q5a": {
+      "skill": "Naming a source from which biogas can be produced.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q5c": {
+      "skill": "Using the required comparative terms to describe a change shown in a graph.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q6b": {
+      "skill": "Identifying the oxidising agent in a redox reaction from its formula.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q6ciii": {
+      "skill": "Explaining whether electrode polarity stays the same between discharge and recharge.",
+      "examiner_note": "Students often said electrode polarity swaps during recharge, which is incorrect."
+    },
+    "chem-2023-wr-Q7ai": {
+      "skill": "Deriving a molecular formula from supplied analytical data.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q7aii": {
+      "skill": "Explaining a small peak one mass unit above the molecular ion in a mass spectrum.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q7b": {
+      "skill": "Explaining how neighbouring hydrogens produce peak splitting in an NMR spectrum.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q7c": {
+      "skill": "Drawing a structure consistent with a given molecular formula.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q7d": {
+      "skill": "Explaining how differences in bonding or functional groups account for an observed difference between compounds.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q8a": {
+      "skill": "Explaining how changing a sample's surface area affects its combustion.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q8b": {
+      "skill": "Naming a measurable quantity used to calculate energy released in a calorimetry experiment.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q8c": {
+      "skill": "Linking a procedural step to a safety or accuracy precaution taken during an experiment.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q8d": {
+      "skill": "Calculating a temperature change from initial and final readings.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q8ei": {
+      "skill": "Calculating energy content per gram from measured mass and temperature change data.",
+      "examiner_note": "Many students used a per-gram figure without noticing the given masses were averages."
+    },
+    "chem-2023-wr-Q8eii": {
+      "skill": "Identifying a justifiable experimental error that would make the measured energy content too high.",
+      "examiner_note": "Credit needed an error whose effect pushed the energy result above the expected value."
+    },
+    "chem-2023-wr-Q8f": {
+      "skill": "Proposing a realistic modification to a calorimetry setup that would improve measurement accuracy.",
+      "examiner_note": "Many students suggested removing holes in the can or sealing it against heat loss; these were not accepted as accuracy improvements."
+    },
+    "chem-2023-wr-Q8g": {
+      "skill": "Comparing energy content of two bean types and drawing a conclusion from the results.",
+      "examiner_note": "Credit was available for noticing the soybean error and drawing a valid conclusion from it."
+    },
+    "chem-2023-wr-Q9a": {
+      "skill": "Defining electrolysis and describing what happens during it.",
+      "examiner_note": null
+    },
+    "chem-2023-wr-Q9b": {
+      "skill": "Relating charge passed through an electrolysis cell to current and time.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q1": {
+      "skill": "Recognising where an investigation's aim is located within a written report.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q2": {
+      "skill": "Interpreting the sign of an enthalpy change to identify an exothermic reaction such as combustion.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q3": {
+      "skill": "Identifying the products formed when a hydrocarbon burns with limited oxygen.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q4": {
+      "skill": "Assigning oxidation and reduction half-reactions to the electrodes of a fuel cell.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q5": {
+      "skill": "Distinguishing sources of systematic error in an investigation's method and interpretation.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q6": {
+      "skill": "Comparing the energy conversions that occur in galvanic cells and fuel cells.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q7": {
+      "skill": "Comparing the levels of protein structure and the bonds that stabilise each.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q8": {
+      "skill": "Explaining why electrochemical cells need separated reactants to send electrons through an external circuit.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q9": {
+      "skill": "Locating and applying data from a Data Book table in an organic chemistry question.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q10": {
+      "skill": "Identifying the products formed when triglycerides are hydrolysed.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q11": {
+      "skill": "Matching an energy profile diagram to the enthalpy change of a reaction.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q12": {
+      "skill": "Relating pH-dependent charge of amino acid side groups to changes in enzyme shape.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q13": {
+      "skill": "Predicting the electrolysis product at the cathode from the oxidising species present.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q14": {
+      "skill": "Writing the recharging equation for a redox battery as the reverse of discharge.",
+      "examiner_note": null
+    },
+    "chem-2022-mc-Q15": {
+      "skill": "Recalling the balanced equation and enthalpy change for glucose respiration.",
+      "examiner_note": null
+    }
+  }
+}

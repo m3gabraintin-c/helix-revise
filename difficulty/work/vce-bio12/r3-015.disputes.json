@@ -1,0 +1,200 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-015.json",
+ "disputes": [
+  {
+   "id": "bio12a3-inter-31",
+   "a": {
+    "id": "bio12a3-inter-31",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Mutualism with explicit mutual dependence in the keyed option."
+   },
+   "b": {
+    "id": "bio12a3-inter-31",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q36"
+    ],
+    "basis": "Fig-wasp mutualism needs recognising mutual dependence; the parasitism distractor is attractive."
+   }
+  },
+  {
+   "id": "bio12a3-ik-3",
+   "a": {
+    "id": "bio12a3-ik-3",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Seasonal calendar recall."
+   },
+   "b": {
+    "id": "bio12a3-ik-3",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Seasonal calendars based on local indicators; distractors clearly wrong."
+   }
+  },
+  {
+   "id": "bio12a3-ik-5",
+   "a": {
+    "id": "bio12a3-ik-5",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Role of Indigenous knowledge in modern management; the keyed option is clearly most complete."
+   },
+   "b": {
+    "id": "bio12a3-ik-5",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2022-mc-q31"
+    ],
+    "basis": "Best statement about integrating knowledge with science; bioethics-principle MCQ analogue scored 71 percent."
+   }
+  },
+  {
+   "id": "bio12a3-ik-7",
+   "a": {
+    "id": "bio12a3-ik-7",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Needs an example plus a reliability explanation; no pack entry."
+   },
+   "b": {
+    "id": "bio12a3-ik-7",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q10b"
+    ],
+    "basis": "Two-mark example plus reliability explanation; analogous reliability item scored 45 percent."
+   }
+  },
+  {
+   "id": "bio12a3-ik-10",
+   "a": {
+    "id": "bio12a3-ik-10",
+    "p": 65,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Early burns reduce late-season fuel; the hot-fire distractor is tempting."
+   },
+   "b": {
+    "id": "bio12a3-ik-10",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Early burns reduce late-season fuel; distractors A and C are tempting but wrong."
+   }
+  },
+  {
+   "id": "bio12a3-ik-12",
+   "a": {
+    "id": "bio12a3-ik-12",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Indigenous Protected Area definition; the lease distractor is plausible."
+   },
+   "b": {
+    "id": "bio12a3-ik-12",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Indigenous Protected Area definition; distractor A is close in wording."
+   }
+  },
+  {
+   "id": "bio12a3-ik-15",
+   "a": {
+    "id": "bio12a3-ik-15",
+    "p": 75,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Replanting tubers; other options are plainly off."
+   },
+   "b": {
+    "id": "bio12a3-ik-15",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Replanting tubers as tending; distractor A is superficially similar."
+   }
+  },
+  {
+   "id": "bio12a3-ik-16",
+   "a": {
+    "id": "bio12a3-ik-16",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Heat and smoke triggering germination plus reduced competition needs two-step reasoning."
+   },
+   "b": {
+    "id": "bio12a3-ik-16",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Fire-triggered germination with reduced competition; distractor A is an easy trap."
+   }
+  },
+  {
+   "id": "bio12a3-ik-24",
+   "a": {
+    "id": "bio12a3-ik-24",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Two-mark explanation of the value of place-based knowledge; no pack entry."
+   },
+   "b": {
+    "id": "bio12a3-ik-24",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2020-e1-q7bii"
+    ],
+    "basis": "Two-mark justification of long-term local knowledge; analogue scored 45 percent."
+   }
+  },
+  {
+   "id": "bio12a3-ik-28",
+   "a": {
+    "id": "bio12a3-ik-28",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Groundwater reasoning; other options are clearly wrong."
+   },
+   "b": {
+    "id": "bio12a3-ik-28",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Soaks work because groundwater is shallow; distractor A is plausible."
+   }
+  },
+  {
+   "id": "vce-bio12-challenge-4",
+   "a": {
+    "id": "vce-bio12-challenge-4",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Dihybrid cross with two recessive traits; 1/16 is standard but 9/16 and 3/16 are common distractors."
+   },
+   "b": {
+    "id": "vce-bio12-challenge-4",
+    "p": 45,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Dihybrid unlinked fraction needs ratio reasoning; no probability analogue in the pack."
+   }
+  }
+ ]
+}

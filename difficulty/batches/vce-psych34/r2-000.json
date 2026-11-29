@@ -1,0 +1,793 @@
+{
+ "course": "vce-psych34",
+ "course_name": "Psychology (VCE · Units 3 & 4)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych34a1-div-1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "mcq",
+   "prompt": "Which of the following correctly lists the two main divisions of the nervous system?",
+   "options": [
+    "Central nervous system and peripheral nervous system",
+    "Sympathetic nervous system and parasympathetic nervous system",
+    "Brain and spinal cord",
+    "Somatic nervous system and autonomic nervous system"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-div-2",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "mcq",
+   "prompt": "The somatic nervous system is best described as the division that",
+   "options": [
+    "controls involuntary functions such as heart rate and digestion",
+    "carries sensory information to the CNS and motor commands from the CNS to skeletal muscles",
+    "prepares the body for a threat by increasing heart rate",
+    "restores the body to a resting state after a threat has passed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-div-3",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "mcq",
+   "prompt": "While sitting a VCE exam, Priya notices that her heart is pounding, her pupils have dilated and her digestion has slowed. Which division is most directly responsible for these changes?",
+   "options": [
+    "Somatic nervous system",
+    "Sympathetic nervous system",
+    "Central nervous system",
+    "Parasympathetic nervous system"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-div-4",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "mcq",
+   "prompt": "Which of the following is a function of the parasympathetic nervous system?",
+   "options": [
+    "Stimulating the release of adrenaline from the adrenal glands",
+    "Dilating the bronchioles to increase oxygen intake",
+    "Slowing the heart rate and stimulating digestion",
+    "Moving the skeletal muscles of the legs during running"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-div-5",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "mcq",
+   "prompt": "A person suffers damage to the afferent neurons of the spinal nerves in their left arm. The most likely result is that they",
+   "options": [
+    "can feel touch on the arm but cannot move it",
+    "can move the arm but cannot feel touch on it",
+    "lose both heart rate regulation and digestion",
+    "lose all conscious thought"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-div-6",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "written",
+   "prompt": "Distinguish between the central nervous system and the peripheral nervous system, giving one component of each. (3 marks)",
+   "model_answer": "CNS consists of the brain and spinal cord and processes information and coordinates responses; PNS consists of all the nerves outside the brain and spinal cord (e.g. spinal nerves, cranial nerves) and carries messages between the CNS and the rest of the body; any correct component of each (e.g. brain / somatic nervous system).",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-div-7",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "written",
+   "prompt": "Describe the role of the sympathetic and parasympathetic nervous systems in the autonomic nervous system, using heart rate as an example. (3 marks)",
+   "model_answer": "The autonomic nervous system controls involuntary functions of internal organs and glands; the sympathetic nervous system arouses the body in response to a threat, e.g. increases heart rate; the parasympathetic nervous system calms the body and returns it to homeostasis, e.g. decreases heart rate back to normal.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-div-8",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "written",
+   "prompt": "Tom accidentally touches a hot pan, pulls his hand away and then feels his heart racing. Identify which divisions of the nervous system were involved in (a) pulling his hand away and (b) his racing heart. Justify each. (4 marks)",
+   "model_answer": "(a) Somatic nervous system; motor neurons carried a command to skeletal muscles in his arm to move it voluntarily/consciously (or by reflex via the spinal cord); sensory neurons carried the pain message to the CNS; (b) Autonomic nervous system, specifically the sympathetic nervous system; the involuntary increase in heart rate is an arousal response to a perceived threat.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-dns-c1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Divisions of the nervous system",
+   "type": "mcq",
+   "prompt": "Which of these is NOT an effect of sympathetic nervous system activation?",
+   "options": [
+    "Increased heart rate",
+    "Increased digestion and saliva production",
+    "Dilated pupils",
+    "Release of glucose from the liver"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-con-1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of an unconscious response?",
+   "options": [
+    "Deciding to answer a question in class",
+    "Walking to the bus stop while thinking about dinner",
+    "Blinking when dust blows into the eye",
+    "Planning a route to a friend's house"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-con-2",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "mcq",
+   "prompt": "A spinal reflex differs from a conscious response because in a spinal reflex",
+   "options": [
+    "the response is controlled by the sympathetic nervous system only",
+    "the response is processed in the spinal cord without needing to reach the brain first",
+    "the brain makes a deliberate decision before the muscle moves",
+    "only sensory neurons are involved"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-con-3",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "mcq",
+   "prompt": "The correct order of neural transmission in a spinal reflex is",
+   "options": [
+    "sensory neuron, interneuron in spinal cord, motor neuron, effector",
+    "interneuron, sensory neuron, brain, motor neuron",
+    "sensory neuron, brain, motor neuron, effector",
+    "motor neuron, interneuron, sensory neuron, effector"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-con-4",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "mcq",
+   "prompt": "Which of the following is the best reason a spinal reflex is adaptive?",
+   "options": [
+    "It uses fewer neurotransmitters than conscious responses",
+    "It only occurs in the parasympathetic nervous system",
+    "It allows greater conscious control over movement",
+    "It produces a response faster than one routed through the brain, reducing potential harm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-con-5",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "mcq",
+   "prompt": "Ayesha is reading a book when she hears a loud bang. She jerks her head up before she realises what the noise was. She then looks around, deliberately deciding to investigate. The deliberate decision to investigate is best described as",
+   "options": [
+    "an unconscious response because it involved the spinal cord",
+    "a conscious response because it involved awareness and voluntary control",
+    "a spinal reflex because it was fast",
+    "an autonomic response because it followed a startle"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-con-6",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "written",
+   "prompt": "Define a spinal reflex and explain why it can occur without conscious awareness. (3 marks)",
+   "model_answer": "A spinal reflex is an unconscious, automatic and involuntary response to a stimulus; the sensory neuron sends the message to the spinal cord where it is passed via an interneuron to a motor neuron that triggers the muscle; the brain is not required to process the message, so it occurs before awareness of the stimulus is registered.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-con-7",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "written",
+   "prompt": "Compare conscious and unconscious responses in terms of speed and the role of the brain, using one example of each. (4 marks)",
+   "model_answer": "Conscious responses involve awareness and voluntary control with the brain processing information, so are slower, e.g. deciding to catch a ball; unconscious responses occur automatically without awareness or brain-based decision making, so are usually faster, e.g. withdrawing a hand from a sharp object via spinal reflex; correct example of each given; comparison of both speed and brain involvement.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a1-con-8",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "written",
+   "prompt": "A nurse taps just below Jamal's kneecap and his lower leg kicks out. Identify the type of response, describe the pathway of the neural message, and explain why Jamal cannot stop the kick by deciding not to. (4 marks)",
+   "model_answer": "Unconscious spinal reflex; sensory neuron detects the stretch and sends a message to the spinal cord, then via an interneuron to a motor neuron that causes the thigh muscle to contract; the response is processed at the spinal cord without the brain deciding; it is involuntary and occurs too quickly for conscious control to intervene.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-cu-c1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Conscious and unconscious responses",
+   "type": "mcq",
+   "prompt": "Someone touches a hot pan and pulls their hand away before they feel pain. The best explanation is that:",
+   "options": [
+    "The brain sends the withdrawal message before it has processed the pain, so the movement comes first",
+    "Motor neurons in the hand detect the heat directly and contract the arm muscles",
+    "Interneurons in the spinal cord link sensory and motor neurons, so the response starts before the pain message reaches the brain",
+    "The autonomic nervous system takes over the arm's skeletal muscles in an emergency"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ntm-1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "mcq",
+   "prompt": "Which of the following best describes the role of an excitatory neurotransmitter?",
+   "options": [
+    "It stops the presynaptic neuron from producing action potentials",
+    "It decreases the likelihood that the postsynaptic neuron will fire",
+    "It increases the likelihood that the postsynaptic neuron will fire",
+    "It destroys the postsynaptic receptor sites"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ntm-2",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "mcq",
+   "prompt": "Which neurotransmitter is the main inhibitory neurotransmitter in the central nervous system?",
+   "options": [
+    "GABA",
+    "Dopamine",
+    "Acetylcholine",
+    "Glutamate"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ntm-3",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "mcq",
+   "prompt": "Neuromodulators differ from neurotransmitters because neuromodulators",
+   "options": [
+    "are produced only by the gut",
+    "are only released by the peripheral nervous system",
+    "alter the effect of neurotransmitters on the postsynaptic neuron, often across many neurons",
+    "always directly cause the postsynaptic neuron to fire"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ntm-4",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "mcq",
+   "prompt": "In the synapse, after a neurotransmitter is released from the presynaptic neuron it",
+   "options": [
+    "crosses the synaptic gap and binds to receptor sites on the postsynaptic neuron",
+    "travels back along the axon of the presynaptic neuron",
+    "is converted to an electrical impulse in the synaptic gap",
+    "binds to receptors on the presynaptic vesicles"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ntm-5",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "mcq",
+   "prompt": "A drug blocks GABA from binding to its receptors on postsynaptic neurons in a region of the brain. The most likely effect is",
+   "options": [
+    "increased inhibition of those neurons",
+    "decreased likelihood that the neurons will be excited",
+    "increased likelihood that the neurons will fire",
+    "no change in neural activity"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ntm-6",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "written",
+   "prompt": "Describe the difference between an excitatory neurotransmitter and an inhibitory neurotransmitter, naming one example of each. (3 marks)",
+   "model_answer": "Excitatory neurotransmitters increase the likelihood that the postsynaptic neuron will fire an action potential, e.g. glutamate; inhibitory neurotransmitters decrease the likelihood that the postsynaptic neuron will fire, e.g. GABA; both bind to receptor sites on the postsynaptic neuron.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-ntm-7",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "written",
+   "prompt": "Outline the process of neurotransmission at a chemical synapse. (4 marks)",
+   "model_answer": "An action potential arrives at the axon terminal of the presynaptic neuron; vesicles release neurotransmitter into the synaptic gap; neurotransmitter diffuses across the gap and binds to complementary receptor sites on the postsynaptic neuron; this has an excitatory or inhibitory effect on the postsynaptic neuron, making it more or less likely to fire.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a1-ntm-8",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "written",
+   "prompt": "Dopamine is described as a neuromodulator. Explain how a neuromodulator differs in its effect from a neurotransmitter such as glutamate. (3 marks)",
+   "model_answer": "Glutamate is a neurotransmitter that directly acts at the synapse to excite the postsynaptic neuron; a neuromodulator such as dopamine does not by itself simply transmit the signal but influences/regulates the effect of neurotransmitters; it can change the sensitivity or responsiveness of neurons, often over many neurons at once, thereby adjusting the strength of neural communication.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-nt-c1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Neurotransmitters and neuromodulators",
+   "type": "mcq",
+   "prompt": "A drug blocks GABA receptors on post-synaptic neurons. The most likely effect is:",
+   "options": [
+    "Deep relaxation and sleepiness, as with benzodiazepines",
+    "Less glutamate release, so neurons fire less readily",
+    "Improved memory consolidation through stronger LTP",
+    "More neural excitation, such as anxiety or even seizures"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ltp-1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "mcq",
+   "prompt": "Synaptic plasticity refers to",
+   "options": [
+    "the permanent loss of neurons through ageing",
+    "the ability of synapses to change in strength in response to activity",
+    "the speed at which an action potential travels along an axon",
+    "the production of new neurons in the gut"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ltp-2",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "mcq",
+   "prompt": "Long-term potentiation (LTP) is best described as",
+   "options": [
+    "the death of unused neurons",
+    "the temporary storage of information in short-term memory",
+    "a long-lasting weakening of synaptic connections",
+    "a long-lasting strengthening of synaptic connections following repeated stimulation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ltp-3",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "mcq",
+   "prompt": "Which neurotransmitter plays a key role in LTP?",
+   "options": [
+    "GABA",
+    "Glutamate",
+    "Cortisol",
+    "Adrenaline"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ltp-4",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "mcq",
+   "prompt": "Long-term depression (LTD) results in",
+   "options": [
+    "an increase in the number of action potentials produced by the postsynaptic neuron",
+    "a stronger synaptic connection due to frequent firing",
+    "a weaker synaptic connection due to infrequent or low-level stimulation",
+    "the formation of new neurotransmitters"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ltp-5",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "mcq",
+   "prompt": "A student practises vocabulary using spaced repetition, and over several weeks recalls the words more easily. Which neural change is the most likely contributor?",
+   "options": [
+    "Long-term potentiation of the relevant synapses",
+    "A decrease in glutamate release from the relevant neurons",
+    "Increased GABA activity at the relevant synapses",
+    "Long-term depression of the relevant synapses"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-ltp-6",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "written",
+   "prompt": "Define long-term potentiation and state its relevance to learning. (3 marks)",
+   "model_answer": "LTP is a long-lasting increase in the strength of synaptic transmission between neurons following repeated stimulation; it makes it easier for the presynaptic neuron to trigger the postsynaptic neuron; it is a cellular basis of learning and memory because strengthened pathways support retention of new information.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-ltp-7",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "written",
+   "prompt": "Explain how the neurotransmitter glutamate contributes to long-term potentiation. (3 marks)",
+   "model_answer": "Glutamate is released from the presynaptic neuron into the synapse and binds to receptors on the postsynaptic neuron; repeated stimulation leads to more/stronger receptor activity (e.g. more receptors on the postsynaptic membrane) so the postsynaptic neuron responds more strongly; this strengthens the synapse, producing LTP.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-ltp-8",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "written",
+   "prompt": "Contrast long-term potentiation and long-term depression, and explain why both are important for the functioning of neural circuits. (4 marks)",
+   "model_answer": "LTP strengthens synaptic connections after high-frequency/repeated activity; LTD weakens synaptic connections after low-frequency/infrequent activity; LTP supports the formation and consolidation of memories; LTD removes or weakens unused or unnecessary connections, which refines neural circuits and allows flexibility in learning.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-sp-c1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Synaptic plasticity and long-term potentiation",
+   "type": "mcq",
+   "prompt": "A student practises violin every day for a year, then stops for several months. Which best describes the changes at the synapses involved?",
+   "options": [
+    "Long-term depression while practising, then long-term potentiation after stopping",
+    "Only pruning, because adults do not form new connections",
+    "No change, because the skill is stored in muscle memory",
+    "Long-term potentiation while practising, then long-term depression after stopping"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gas-1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "mcq",
+   "prompt": "Stress is best defined as",
+   "options": [
+    "a type of mental disorder",
+    "a response that only occurs with negative events",
+    "an event that always leads to illness",
+    "a state of threat or challenge that causes a physiological and psychological response"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gas-2",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "mcq",
+   "prompt": "Eustress differs from distress in that eustress",
+   "options": [
+    "has no physiological effects",
+    "is a negative stress response that damages health",
+    "is a positive form of stress that can motivate and enhance performance",
+    "occurs only in the exhaustion stage of the GAS"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gas-3",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "mcq",
+   "prompt": "In the fight-flight-freeze response, which hormone released by the adrenal medulla increases heart rate and blood flow to muscles?",
+   "options": [
+    "Adrenaline",
+    "Insulin",
+    "Melatonin",
+    "Cortisol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gas-4",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "mcq",
+   "prompt": "According to Selye's general adaptation syndrome (GAS), in which stage does the body's resistance to the stressor fall below normal and the person becomes susceptible to illness?",
+   "options": [
+    "Resistance",
+    "Exhaustion",
+    "Alarm reaction: shock phase",
+    "Alarm reaction: counter-shock phase"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gas-5",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "mcq",
+   "prompt": "During the resistance stage of the GAS, the body typically",
+   "options": [
+    "shows a sharp drop in blood pressure and body temperature",
+    "maintains elevated cortisol levels while attempting to cope with the stressor",
+    "returns fully to homeostasis because the stressor has been removed",
+    "activates the freeze response only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gas-6",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "written",
+   "prompt": "Describe the alarm reaction stage of the general adaptation syndrome, including its two phases. (3 marks)",
+   "model_answer": "Alarm reaction is the initial response to a stressor; shock phase: the body's resistance temporarily drops (e.g. decreased heart rate and blood pressure) as it perceives the stressor; counter-shock phase: the sympathetic nervous system is activated, adrenaline and cortisol are released, increasing heart rate and mobilising energy for fight-flight-freeze.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-gas-7",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "written",
+   "prompt": "Explain how the role of cortisol differs from the role of adrenaline in the stress response. (3 marks)",
+   "model_answer": "Adrenaline is released rapidly by the adrenal medulla and produces immediate effects such as increased heart rate and blood flow; cortisol is released more slowly by the adrenal cortex via the HPA axis and acts over a longer period, releasing glucose and maintaining energy supply; prolonged high cortisol is associated with the resistance and exhaustion stages and negative health effects.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-gas-8",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "written",
+   "prompt": "Dana has spent eight months caring for a sick relative, working full time and sleeping poorly. She has recently developed frequent colds and feels constantly drained. Use the GAS to explain her symptoms. (4 marks)",
+   "model_answer": "Her prolonged stress corresponds to the resistance stage, where she has been coping with elevated physiological arousal; over time her bodily resources were depleted so she has entered the exhaustion stage; in exhaustion, resistance to stress falls below normal and the immune system is weakened, explaining the frequent colds; feeling drained reflects depleted energy resources from sustained cortisol and arousal.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-gas-c1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Stress responses and the GAS",
+   "type": "mcq",
+   "prompt": "In Selye's General Adaptation Syndrome, why is a person in the resistance stage more likely to catch a cold?",
+   "options": [
+    "Resistance falls below normal throughout this stage",
+    "High cortisol levels over a long period suppress the immune system",
+    "The sympathetic nervous system is switched off",
+    "Adrenaline levels are at their lowest"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-tmc-1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "mcq",
+   "prompt": "The transactional model of stress and coping was developed by",
+   "options": [
+    "Skinner",
+    "Selye",
+    "Lazarus and Folkman",
+    "Bandura"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-tmc-2",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "mcq",
+   "prompt": "According to the transactional model, stress is best seen as",
+   "options": [
+    "a transaction between the individual and the environment, depending on appraisal",
+    "a purely physiological response",
+    "an unavoidable outcome of any demand",
+    "an objective property of an event that affects everyone equally"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-tmc-3",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "mcq",
+   "prompt": "In primary appraisal, a person decides whether an event is",
+   "options": [
+    "a physiological or psychological demand",
+    "controllable or uncontrollable",
+    "irrelevant, benign-positive or stressful",
+    "approach or avoidance coping"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-tmc-4",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "mcq",
+   "prompt": "Secondary appraisal involves",
+   "options": [
+    "deciding whether an event is relevant to wellbeing",
+    "evaluating whether one has the resources and abilities to cope with the event",
+    "the body's physiological reaction in the alarm stage",
+    "stopping to think about the event after it has passed"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-tmc-5",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "mcq",
+   "prompt": "Two students receive identical news that their exam will be moved forward by a week. Mia views it as a challenge she can prepare for; Leo views it as a threat he cannot handle. According to the transactional model, the difference is best explained by their",
+   "options": [
+    "different primary and secondary appraisals",
+    "differences in their parasympathetic response",
+    "levels of cortisol before the news",
+    "differences in the event itself"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-tmc-6",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "written",
+   "prompt": "Distinguish between primary appraisal and secondary appraisal in the transactional model of stress and coping. (3 marks)",
+   "model_answer": "Primary appraisal is the initial evaluation of an event as irrelevant, benign-positive or stressful; secondary appraisal is the evaluation of one's ability and resources to cope with the event; if resources are judged inadequate the situation is more likely to be experienced as stressful.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a1-tmc-7",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "written",
+   "prompt": "Hannah has just been told she must give a presentation to her whole year level next week. She feels nervous, but thinks she has presented well before and has time to practise. Using the transactional model, describe her primary and secondary appraisal. (4 marks)",
+   "model_answer": "Primary appraisal: she judges the presentation as stressful (a challenge/threat) because it is relevant to her wellbeing; secondary appraisal: she assesses her coping resources positively (past experience, time to practise); because she believes she can cope, she is likely to experience it as a challenge, leading to lower stress; coping strategies are chosen in response.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a1-tmc-8",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "written",
+   "prompt": "Explain one strength and one limitation of the transactional model of stress and coping. (3 marks)",
+   "model_answer": "Strength: it recognises individual differences in appraisal so explains why the same event is stressful for one person but not another (and links to coping choices); limitation: it focuses on cognitive appraisal and may underplay physiological aspects of stress or the role of objective stressor severity; appraisal is difficult to measure objectively and relies on self-report.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-tm-c1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Transactional model of stress and coping",
+   "type": "mcq",
+   "prompt": "Mia sees a new job as a chance to grow, although she knows it will be demanding. She then decides her friends and her mentor can help her manage it. Her two appraisals are:",
+   "options": [
+    "Primary appraisal: benign-positive; secondary appraisal: threat",
+    "Primary appraisal: irrelevant; secondary appraisal: challenge",
+    "Primary appraisal: harm/loss; secondary appraisal: benign-positive",
+    "Primary appraisal: stressful (challenge); secondary appraisal: evaluating her coping resources"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gba-1",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "mcq",
+   "prompt": "The gut-brain axis refers to",
+   "options": [
+    "the bidirectional communication between the gastrointestinal tract and the central nervous system",
+    "the one-way flow of signals from the brain to the stomach",
+    "the transfer of food from the stomach to the brain",
+    "a neural pathway connecting the brain and the gut only through the spinal cord"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gba-2",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "mcq",
+   "prompt": "The enteric nervous system is",
+   "options": [
+    "found only in the spinal cord",
+    "a network of neurons embedded in the walls of the gastrointestinal tract",
+    "the part of the brain that regulates hunger only",
+    "a division of the somatic nervous system"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gba-3",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "mcq",
+   "prompt": "The vagus nerve contributes to the gut-brain axis by",
+   "options": [
+    "carrying signals between the gut and the brain in both directions",
+    "storing neurotransmitters in the stomach",
+    "controlling skeletal muscle movement",
+    "producing the gut microbiota"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gba-4",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "mcq",
+   "prompt": "Which statement about gut microbiota and mental health is best supported by the gut-brain axis?",
+   "options": [
+    "Gut microbiota are only affected by diet and have no effect on the brain",
+    "Gut microbiota only exist in the central nervous system",
+    "Gut microbiota are unrelated to the nervous system",
+    "Gut microbiota can influence the production of neurotransmitters such as serotonin, which may affect mood and stress responses"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gba-5",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "mcq",
+   "prompt": "A researcher finds that stressed participants experience more digestive discomfort than non-stressed participants. This finding is most consistent with",
+   "options": [
+    "signals from the brain affecting gut function via the gut-brain axis",
+    "the gut being unable to communicate with the brain",
+    "the enteric nervous system being unrelated to stress",
+    "the parasympathetic nervous system being fully activated"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a1-gba-6",
+   "topic": "Unit 3 AOS 1: The nervous system and stress",
+   "subtopic": "Gut-brain axis",
+   "type": "written",
+   "prompt": "Explain what is meant by the statement that communication in the gut-brain axis is 'bidirectional'. (2 marks)",
+   "model_answer": "Signals travel from the brain to the gut (e.g. stress altering digestion); and signals also travel from the gut to the brain (e.g. gut microbiota and gut-produced chemicals influencing mood and stress response).",
+   "marks": 2
+  }
+ ]
+}

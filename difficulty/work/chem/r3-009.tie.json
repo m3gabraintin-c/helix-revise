@@ -1,0 +1,80 @@
+{
+ "items": [
+  {
+   "id": "chem-5-3-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q10a",
+    "chem-2022-wr-Q1a"
+   ],
+   "basis": "Bromine water test is standard 1-mark recall, but the model answer needs the colour change stated. Judge b cites the closer skill (qualitative test) but that item averaged 17% and its note flags students not linking tests to observations, so 78 is too high. Judge a 65 is the better fit."
+  },
+  {
+   "id": "chem34a2-rxn-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1di",
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Same skill as chem-2022-wr-Q1di (esterification catalyst, 40% mean), but that item is written, so high confidence is overstated. The MCQ format helps with distractors (UV addition, NaOH catalyst are weak). Judge b cites a different skill (naming esters) at 43%, so 72 is too high."
+  },
+  {
+   "id": "chem-5-4-8",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Judge b is right: chem-2020-mc-Q16 is the same skill (boiling point from intermolecular forces) in the same MCQ format and scored 20%. Judge a cites a flashpoint item on a different property, so medium is weaker. The item is a two-compound conceptual case, easier than the three-compound ranking, so 60 rather than 50."
+  },
+  {
+   "id": "chem-5-4-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1di"
+   ],
+   "basis": "Judge a has the matching skill (esterification reagents, 40% mean) but the format is written, so high is overstated and medium fits. Judge b cites a different skill (ester naming, 43%) so its 68 is weak. Dichromate and steam/H3PO4 are plausible traps, pulling it to about 55."
+  },
+  {
+   "id": "chem34a2-syn-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bii"
+   ],
+   "basis": "chem-2021-wr-Q6bii is the same skill (percentage atom economy) in the same written 3-mark format, averaging 2.0/3 (67%), so it is a closer match than judge a MCQ at 46% (1 mark). The equilibrium yield suggestion is the extra demand (students often offer temperature or catalyst, both wrong), which pulls the expected mean from about 67% to 55%."
+  },
+  {
+   "id": "chem34a2-phys-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15",
+    "chem-2023-wr-Q1e"
+   ],
+   "basis": "Judge b is closer: the MCQ format matches chem-2021-mc-Q15 (IMF explanation, 56%). Judge a leans on a written 2-mark solubility item (35%) that tests production, not recognition. Two distractors (reacts with water, fewer hydrogens) are clearly wrong, so 65 holds."
+  },
+  {
+   "id": "chem-5-5-c1",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Judge b is right on the evidence: chem-2020-mc-Q16 is the same skill (ranking by boiling point via intermolecular forces) in the same MCQ format, scoring 20%. Judge a cites a written ranking item (53%) with a different format, so 60 is too high. Here the molar masses are given and the H-bonded alcohol is easier to spot than in the 2020 item, so 45 rather than 35."
+  },
+  {
+   "id": "chem-6-1-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5ci",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Both judges cite the same written isotope items (10% and 3%), but those are written and the target is MCQ, so high is overstated and medium fits. Recognising chlorine 35/37 from the 3:1 cue is easier than writing an explanation. The carbon-isotope and H-loss distractors are plausible, so 50 is the estimate."
+  }
+ ]
+}

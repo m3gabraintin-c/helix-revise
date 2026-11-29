@@ -1,0 +1,805 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-1-1-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which of the following fuels is renewable?",
+   "options": [
+    "Biogas produced by anaerobic digestion of food waste",
+    "Natural gas from Bass Strait",
+    "Brown coal from the Latrobe Valley",
+    "Petrodiesel"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which equation correctly represents the fermentation of glucose by yeast?",
+   "options": [
+    "C₆H₁₂O₆(aq) + 6O₂(g) → 6CO₂(g) + 6H₂O(l)",
+    "C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g)",
+    "C₆H₁₂O₆(aq) → 3C₂H₅OH(aq)",
+    "C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2O₂(g)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Biodiesel is produced industrially by",
+   "options": [
+    "fermenting glucose with yeast under anaerobic conditions",
+    "fractional distillation of crude oil",
+    "reacting a triglyceride with methanol in the presence of a strong base catalyst",
+    "anaerobic digestion of animal manure"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Explain why bioethanol produced from sugar cane is not completely carbon neutral in practice.",
+   "model_answer": "Fossil fuels are burnt to power farm machinery, make fertilisers, transport the crop and heat the distillation process, so the total CO₂ released exceeds the CO₂ absorbed by the crop during photosynthesis.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which by-product is formed alongside biodiesel during transesterification of a triglyceride?",
+   "options": [
+    "Ethanol",
+    "Carbon dioxide",
+    "Methane",
+    "Glycerol"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "The main combustible component of biogas is",
+   "options": [
+    "methane",
+    "hydrogen",
+    "ethanol",
+    "carbon monoxide"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Biodiesel is more viscous than petrodiesel mainly because biodiesel molecules",
+   "options": [
+    "form hydrogen bonds with each other through O–H groups",
+    "are generally larger and contain polar ester groups, giving stronger intermolecular forces",
+    "contain ionic bonds",
+    "have a lower molar mass"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Name the two products formed when a triglyceride reacts with methanol in the presence of KOH, and state which one is used as the fuel.",
+   "model_answer": "Fatty acid methyl esters (biodiesel) and glycerol; the methyl esters are the biodiesel fuel.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-9",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Biodiesel absorbs water from the atmosphere more readily than petrodiesel because",
+   "options": [
+    "it contains O–H groups that hydrogen bond with each other",
+    "its molecules are non-polar alkanes",
+    "the oxygen atoms in its ester groups can form hydrogen bonds with water molecules",
+    "it has a lower boiling point"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-10",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Bioethanol is sometimes described as 'carbon neutral' because",
+   "options": [
+    "burning ethanol produces no carbon dioxide",
+    "ethanol contains no carbon atoms",
+    "fermentation absorbs carbon dioxide from the air",
+    "the CO₂ released when it burns is approximately equal to the CO₂ absorbed by the crop during photosynthesis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-11",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which statement about coal is correct?",
+   "options": [
+    "It formed from plant material compressed and heated over millions of years",
+    "It is a renewable fuel because plants are still growing",
+    "It is mainly composed of methane",
+    "It forms from the fermentation of sugars"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-12",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Explain why biodiesel is more hygroscopic than petrodiesel.",
+   "model_answer": "Biodiesel contains ester functional groups whose oxygen atoms can accept hydrogen bonds from water molecules, so it attracts and absorbs water. Petrodiesel consists of non-polar hydrocarbons that cannot hydrogen bond with water.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-13",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which of the following is a fossil fuel?",
+   "options": [
+    "Bioethanol",
+    "Liquefied petroleum gas (LPG)",
+    "Biodiesel",
+    "Biogas"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-14",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "A Victorian company wants to produce bioethanol without competing with food production. Which feedstock is most suitable?",
+   "options": [
+    "Wheat grain",
+    "Sugar cane juice",
+    "Wheat straw left after harvest",
+    "Corn grain"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-15",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Compared with petrodiesel, biodiesel typically has",
+   "options": [
+    "a higher energy content per gram",
+    "no oxygen atoms in its molecules",
+    "a lower viscosity",
+    "a lower energy content per gram"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-16",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Give one advantage and one disadvantage of using E10 (10% ethanol) instead of regular unleaded petrol.",
+   "model_answer": "Advantage: ethanol is renewable and can lower net greenhouse emissions (it also burns more cleanly). Disadvantage: ethanol releases less energy per gram than petrol, so fuel consumption increases (or it absorbs water, or crops compete with food).",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-17",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "The best reason crude-oil-derived fuels are classified as non-renewable is that",
+   "options": [
+    "they form over millions of years, far more slowly than they are consumed",
+    "they release carbon dioxide when burnt",
+    "they are liquids at room temperature",
+    "they contain sulfur impurities"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-18",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which set of conditions is used to produce ethanol by fermentation?",
+   "options": [
+    "Yeast, plentiful oxygen, 100 °C",
+    "Yeast, anaerobic conditions, about 30–40 °C",
+    "Nickel catalyst, high pressure, 200 °C",
+    "Concentrated sulfuric acid, 300 °C"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-19",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Ethanol is separated from the fermentation mixture by",
+   "options": [
+    "filtration",
+    "transesterification",
+    "fractional distillation",
+    "electrolysis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-20",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Distinguish between a renewable and a non-renewable fuel, using one Australian example of each.",
+   "model_answer": "A renewable fuel can be replaced by natural processes within a relatively short (human) timescale, e.g. biogas from a Gippsland dairy farm. A non-renewable fuel is used faster than it can be replaced, taking millions of years to form, e.g. Latrobe Valley brown coal.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-21",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which statement about biogas is correct?",
+   "options": [
+    "It is produced by aerobic decomposition of waste",
+    "It consists mainly of hydrogen gas",
+    "It is classified as a fossil fuel",
+    "It contains a significant proportion of carbon dioxide, which lowers its energy content per kilogram compared with pure methane"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-22",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "In complete transesterification, one triglyceride molecule reacts with how many methanol molecules?",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-23",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Petrodiesel is composed mainly of",
+   "options": [
+    "fatty acid methyl esters",
+    "hydrocarbons such as long-chain alkanes",
+    "alcohols",
+    "carbohydrates"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-24",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "A dairy farm in northern Victoria captures gas from its manure ponds to run a generator. Explain why this gas is classified as a renewable fuel.",
+   "model_answer": "The gas is biogas, mainly methane, produced by anaerobic bacteria digesting manure. The manure is continuously replaced by the cows' feed, which is regrown each season, so the fuel source is replenished within a short timescale.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-1-25",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Explain, in terms of intermolecular forces, why ethanol mixes completely with water but octane does not.",
+   "model_answer": "Ethanol has a polar O–H group that forms hydrogen bonds with water molecules, so it is miscible. Octane is non-polar and has only dispersion forces, which cannot compete with the hydrogen bonding between water molecules, so it does not dissolve.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ffb-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which statement best explains why bioethanol is classified as a renewable fuel while petrol is not?",
+   "options": [
+    "Bioethanol releases no carbon dioxide when it burns.",
+    "Bioethanol has a higher energy content per gram than petrol.",
+    "The plant material used to make bioethanol can be regrown on a human timescale, whereas petrol comes from crude oil formed over millions of years.",
+    "Bioethanol is produced by fractional distillation, which uses less energy than refining."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ffb-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Biodiesel is produced from vegetable oils by a reaction with methanol in the presence of a catalyst such as KOH. This reaction is called",
+   "options": [
+    "fermentation.",
+    "transesterification.",
+    "anaerobic digestion.",
+    "cracking."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ffb-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "A dairy farm in Gippsland collects cow manure in a sealed tank where bacteria break it down without oxygen. The main combustible product is",
+   "options": [
+    "methane.",
+    "ethanol.",
+    "hydrogen.",
+    "carbon monoxide."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ffb-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Compared with petrodiesel of similar chain length, biodiesel tends to be more viscous and to gel at higher temperatures. The best explanation is that biodiesel molecules",
+   "options": [
+    "are non-polar and form only weak dispersion forces.",
+    "contain ester groups that add dipole–dipole attractions between molecules.",
+    "form hydrogen bonds with each other through O–H groups.",
+    "are much smaller than petrodiesel molecules."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ffb-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Which of the following is a disadvantage of bioethanol compared with petrol as a transport fuel?",
+   "options": [
+    "Bioethanol produces more soot when it burns.",
+    "Bioethanol cannot be blended with petrol.",
+    "Bioethanol is non-renewable.",
+    "Bioethanol absorbs water from the air, which can cause corrosion and phase separation in fuel tanks."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ffb-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Write a balanced equation, including states, for the production of ethanol by the fermentation of glucose, and name the organism that catalyses it. (2 marks)",
+   "model_answer": "C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g); the reaction is catalysed by enzymes in yeast (anaerobic conditions).",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-ffb-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Some people describe biofuels as 'carbon neutral'. Explain the reasoning behind this claim and give one reason why it is not entirely accurate. (3 marks)",
+   "model_answer": "The CO₂ released when a biofuel burns was absorbed from the atmosphere by the plants during photosynthesis, so in theory there is no net increase in atmospheric CO₂; however, fossil fuels are used in farming, fertiliser production, harvesting, transport and processing (e.g. distillation), so there is a net release of CO₂; land clearing for crops can also release CO₂.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-ffb-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "written",
+   "prompt": "Coal, crude oil and natural gas are fossil fuels. Describe how they formed and explain why this makes them non-renewable. (2 marks)",
+   "model_answer": "They formed from the remains of ancient plants and marine organisms buried and subjected to heat and pressure over millions of years; they are used far faster than they are formed, so supplies cannot be replenished on a human timescale.",
+   "marks": 2
+  },
+  {
+   "id": "chem-1-1-c1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Fossil fuels and biofuels",
+   "type": "mcq",
+   "prompt": "Biodiesel is often described as carbon neutral. The best reason this is not strictly true is that:",
+   "options": [
+    "Burning biodiesel releases more CO₂ than the crop absorbed from the air while it was growing",
+    "Biodiesel releases carbon that was absorbed millions of years ago, just as fossil fuels do",
+    "Biodiesel contains no carbon, so its emissions cannot be balanced by growing new plants",
+    "Fossil fuels are used to grow, harvest and transport the crop and to make the methanol used to process it"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Which equation represents the complete combustion of methane?",
+   "options": [
+    "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+    "CH₄(g) + O₂(g) → CO₂(g) + 2H₂(g)",
+    "2CH₄(g) + 3O₂(g) → 2CO(g) + 4H₂O(l)",
+    "CH₄(g) + O₂(g) → C(s) + 2H₂O(l)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-2",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "In the balanced equation for the complete combustion of octane, 2C₈H₁₈ + xO₂ → 16CO₂ + 18H₂O, the value of x is",
+   "options": [
+    "12.5",
+    "25",
+    "17",
+    "50"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-3",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Incomplete combustion of a hydrocarbon fuel in a poorly ventilated room is most likely to produce",
+   "options": [
+    "carbon dioxide and hydrogen gas",
+    "only carbon dioxide and water",
+    "carbon monoxide, soot and water",
+    "methane and oxygen"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-4",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "Write a balanced thermochemical equation, including states at SLC, for the complete combustion of ethanol. The molar heat of combustion of ethanol is 1364 kJ mol⁻¹.",
+   "model_answer": "C₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l)   ΔH = −1364 kJ mol⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-5",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Carbon monoxide from a faulty gas heater is dangerous mainly because it",
+   "options": [
+    "is a strong acid that burns the lungs",
+    "is a potent greenhouse gas that warms the room",
+    "reacts with water in the body to form methane",
+    "binds strongly to haemoglobin, reducing oxygen transport in the blood"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-6",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Given CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ mol⁻¹, what is ΔH for 2CH₄(g) + 4O₂(g) → 2CO₂(g) + 4H₂O(l)?",
+   "options": [
+    "−1780 kJ mol⁻¹",
+    "−890 kJ mol⁻¹",
+    "−445 kJ mol⁻¹",
+    "+1780 kJ mol⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-7",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Given CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ mol⁻¹, what is ΔH for CO₂(g) + 2H₂O(l) → CH₄(g) + 2O₂(g)?",
+   "options": [
+    "−890 kJ mol⁻¹",
+    "+890 kJ mol⁻¹",
+    "+445 kJ mol⁻¹",
+    "−1780 kJ mol⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-8",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "The molar heat of combustion of hydrogen is 286 kJ mol⁻¹. Write the thermochemical equation for the combustion of 2 mol of hydrogen gas at SLC.",
+   "model_answer": "2H₂(g) + O₂(g) → 2H₂O(l)   ΔH = −572 kJ mol⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-9",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "For an exothermic reaction, which statement is correct?",
+   "options": [
+    "The products have higher enthalpy than the reactants and ΔH is positive",
+    "The products have lower enthalpy than the reactants and ΔH is positive",
+    "The products have lower enthalpy than the reactants and ΔH is negative",
+    "The reactants and products have equal enthalpy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-10",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Which of the following processes is endothermic?",
+   "options": [
+    "Combustion of ethanol",
+    "Cellular respiration",
+    "Combustion of hydrogen",
+    "Photosynthesis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-11",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "The molar heat of combustion of butane is 2876 kJ mol⁻¹. Which thermochemical equation is correct?",
+   "options": [
+    "2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l)   ΔH = −5752 kJ mol⁻¹",
+    "2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l)   ΔH = −2876 kJ mol⁻¹",
+    "C₄H₁₀(g) + 13O₂(g) → 4CO₂(g) + 5H₂O(l)   ΔH = −2876 kJ mol⁻¹",
+    "2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l)   ΔH = +5752 kJ mol⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-12",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "Explain why ΔH for an exothermic reaction is given a negative sign.",
+   "model_answer": "ΔH = H(products) − H(reactants). In an exothermic reaction energy is released to the surroundings, so the products have less enthalpy than the reactants and ΔH is negative.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-13",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "For an exothermic reaction, the activation energy of the reverse reaction is",
+   "options": [
+    "less than the activation energy of the forward reaction",
+    "greater than the activation energy of the forward reaction",
+    "equal to the activation energy of the forward reaction",
+    "equal to ΔH of the forward reaction"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-14",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "A reaction has a forward activation energy of 120 kJ mol⁻¹ and ΔH = −80 kJ mol⁻¹. The activation energy of the reverse reaction is",
+   "options": [
+    "40 kJ mol⁻¹",
+    "80 kJ mol⁻¹",
+    "200 kJ mol⁻¹",
+    "120 kJ mol⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-15",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "A reaction has a forward activation energy of 50 kJ mol⁻¹ and ΔH = +30 kJ mol⁻¹. The activation energy of the reverse reaction is",
+   "options": [
+    "80 kJ mol⁻¹",
+    "30 kJ mol⁻¹",
+    "50 kJ mol⁻¹",
+    "20 kJ mol⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-16",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "Given C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l), ΔH = −2220 kJ mol⁻¹, determine ΔH for 6CO₂(g) + 8H₂O(l) → 2C₃H₈(g) + 10O₂(g).",
+   "model_answer": "ΔH = +4440 kJ mol⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-17",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "The enthalpy change for the combustion of methane is more negative when the water product is liquid rather than gaseous because",
+   "options": [
+    "condensing water vapour to liquid releases additional energy",
+    "liquid water has more enthalpy than water vapour",
+    "more oxygen is consumed when liquid water forms",
+    "gaseous water cannot be formed by combustion"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-18",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Which statement best describes the energy changes during the combustion of a fuel?",
+   "options": [
+    "The energy absorbed breaking bonds is greater than the energy released forming bonds",
+    "The energy absorbed breaking bonds in the reactants is less than the energy released forming bonds in the products",
+    "Bond breaking releases energy and bond forming absorbs energy",
+    "No bonds are broken; energy comes only from forming new bonds"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-19",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Propane burns according to C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l). How many moles of oxygen are needed to completely burn 2.0 mol of propane?",
+   "options": [
+    "5.0 mol",
+    "2.5 mol",
+    "10 mol",
+    "7.0 mol"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-20",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "A gas heater in a Ballarat house is operating with a blocked air vent. Explain what type of combustion is likely to occur and name the possible products.",
+   "model_answer": "With limited oxygen, incomplete combustion occurs. Products include carbon monoxide, carbon (soot) and water, along with less carbon dioxide; less energy is released per mole of fuel.",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-21",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "What mass of carbon dioxide is produced by the complete combustion of 1.00 mol of propane, C₃H₈?",
+   "options": [
+    "44.0 g",
+    "88.0 g",
+    "176 g",
+    "132 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-22",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "What volume of CO₂, measured at SLC (25 °C, 100 kPa, molar volume 24.8 L mol⁻¹), is produced by the complete combustion of 0.500 mol of butane, C₄H₁₀?",
+   "options": [
+    "49.6 L",
+    "12.4 L",
+    "24.8 L",
+    "99.2 L"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-23",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Which balanced equation represents the incomplete combustion of methane to form carbon monoxide?",
+   "options": [
+    "CH₄(g) + O₂(g) → CO(g) + 2H₂O(l)",
+    "2CH₄(g) + 3O₂(g) → 2CO(g) + 4H₂O(l)",
+    "CH₄(g) + 2O₂(g) → CO(g) + 2H₂O(l)",
+    "2CH₄(g) + O₂(g) → 2C(s) + 4H₂O(l)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-24",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "Given CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), ΔH = −890 kJ mol⁻¹ and H₂O(l) → H₂O(g), ΔH = +44 kJ mol⁻¹, calculate ΔH for the combustion of methane when water is produced as a gas.",
+   "model_answer": "ΔH = −890 + 2(+44) = −802 kJ mol⁻¹",
+   "marks": 1
+  },
+  {
+   "id": "chem-1-2-25",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "written",
+   "prompt": "Balance the equation for the complete combustion of pentane, C₅H₁₂, and state the mole ratio of CO₂ produced to pentane consumed.",
+   "model_answer": "C₅H₁₂(l) + 8O₂(g) → 5CO₂(g) + 6H₂O(l); the mole ratio CO₂ : C₅H₁₂ is 5 : 1.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-cte-1",
+   "topic": "Fuels & thermochemistry",
+   "subtopic": "Combustion and thermochemical equations",
+   "type": "mcq",
+   "prompt": "Which equation correctly represents the complete combustion of propane at SLC?",
+   "options": [
+    "C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l)  ΔH = −2220 kJ mol⁻¹",
+    "C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(g)  ΔH = +2220 kJ mol⁻¹",
+    "C₃H₈(g) + 3O₂(g) → 3CO(g) + 4H₂O(l)  ΔH = −2220 kJ mol⁻¹",
+    "2C₃H₈(g) + 10O₂(g) → 6CO₂(g) + 8H₂O(l)  ΔH = −2220 kJ mol⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

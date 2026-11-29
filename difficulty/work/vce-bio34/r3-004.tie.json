@@ -1,0 +1,33 @@
+{
+ "items": [
+  {
+   "id": "bio34a3-aar-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Tie-break: horizontal gene transfer mechanisms are a recall item with no plasmid or conjugation statistic in the pack. Judge b cites the transgenic-plant MCQ (82 percent) as same-area evidence, but that item tests naming a transgenic plant, a lighter skill. Judge a gave no evidence. Anchored at the MCQ mean (70.1), with a 4-option distractor set and common vertical-versus-horizontal confusion."
+  },
+  {
+   "id": "bio34a3-frd-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q33"
+   ],
+   "basis": "Tie-break: superposition in undisturbed strata is basic relative-dating reasoning, so judge b is closer than a discount to 70. The only cited item (absolute-dating method, 52 percent) is a different skill, so it argues for a modest discount, not a deep one. Settled between the two judges at 75."
+  },
+  {
+   "id": "bio34a3-hev-3",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q26",
+    "biology-2023-e1-q8a",
+    "biology-2023-e1-q8b"
+   ],
+   "basis": "Tie-break: judge a cites the Denisovan-range MCQ (same MCQ format, inference from fossil evidence, 88 percent), which is a close match for format and demand. Judge b cites the Neanderthal-DNA written explain items (2 marks each, mean 1.0), which show the topic is harder when students must explain. The inference step is harder than a range lookup, so the answer is the MCQ mean-anchored midpoint, 70."
+  }
+ ]
+}

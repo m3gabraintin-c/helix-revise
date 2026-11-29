@@ -1,0 +1,68 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-002.json",
+ "disputes": [
+  {
+   "id": "bio12a1-pt-1",
+   "a": {
+    "id": "bio12a1-pt-1",
+    "p": 85,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q12"
+    ],
+    "basis": "Basic recall MCQ distinguishing facilitated from simple diffusion; only the 'requires ATP' distractor is easy to reject."
+   },
+   "b": {
+    "id": "bio12a1-pt-1",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q1a"
+    ],
+    "basis": "Recall of the carrier or channel difference between facilitated and simple diffusion; some students pick ATP or gradient distractors."
+   }
+  },
+  {
+   "id": "bio12a1-pt-6",
+   "a": {
+    "id": "bio12a1-pt-6",
+    "p": 50,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q5a"
+    ],
+    "basis": "Two-mark definition; students often omit the partially permeable membrane or the water-gradient element."
+   },
+   "b": {
+    "id": "bio12a1-pt-6",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q1a"
+    ],
+    "basis": "Two-mark definition of osmosis; students usually recall the water and partially permeable membrane idea but omit the concentration gradient."
+   }
+  },
+  {
+   "id": "bio12a1-at-2",
+   "a": {
+    "id": "bio12a1-at-2",
+    "p": 90,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q15"
+    ],
+    "basis": "Phagocytosis of a bacterium by a neutrophil is standard recall."
+   },
+   "b": {
+    "id": "bio12a1-at-2",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q15"
+    ],
+    "basis": "Neutrophil engulfment is phagocytosis; the exocytosis and pinocytosis distractors are plausible but distinct."
+   }
+  }
+ ]
+}

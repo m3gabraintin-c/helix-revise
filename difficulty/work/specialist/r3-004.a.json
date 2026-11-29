@@ -1,0 +1,474 @@
+{
+ "items": [
+  {
+   "id": "specialist-3-2-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ range of cosec; sine-range distractor is a common confusion; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Two values with sign reasoning and the 1+cot2=cosec2 route; 1 mark; trig identity evidence at 80% for a 1-mark identity task."
+  },
+  {
+   "id": "specialist-3-2-9",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic MCQ on cot asymptotes; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-10",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ on period of sec(2x); the 2pi distractor catches students who do not halve the period."
+  },
+  {
+   "id": "specialist-3-2-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Standard Pythagorean identity recall; trig identity evidence at 80% on a 1-mark task."
+  },
+  {
+   "id": "specialist-3-2-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "1 mark for a full solution set of four values after a sec/tan substitution; the 3-mark double-angle equation evidence sits at 80%, so this is a steeper demand per mark."
+  },
+  {
+   "id": "specialist-3-2-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ requiring quadrant sign for sec; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-14",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ requiring quadrant sign for cot with a 12/5 sign-error distractor; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard identity MCQ; sec2x distractor is plausible; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-1ai"
+   ],
+   "basis": "1 mark for two turning points and an asymptote of sec on an open interval; asymptote evidence in the pack is 40%."
+  },
+  {
+   "id": "specialist-3-2-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ on period of 3cosec(x/2) needing period scaling; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ solving sec x = 2 on a closed interval; requires reciprocal and quadrant selection."
+  },
+  {
+   "id": "specialist-3-2-19",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ on range after vertical stretch and shift of sec; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-20",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "1-mark simplification of a trig expression using reciprocal identities; same skill and format as the 2023 entry (80%), slightly more algebra."
+  },
+  {
+   "id": "specialist-3-2-21",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ requiring cot at 3pi/4 with sign and quadrant reasoning; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-22",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ requiring sec at 7pi/6 with quadrant sign and reciprocal of cos; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Identity simplification MCQ; trig identity evidence at 80% on a 1-mark task, but MCQ options add discrimination."
+  },
+  {
+   "id": "specialist-3-2-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-3a"
+   ],
+   "basis": "1 mark combining period and amplitude to fix a and b from a sec graph; dilation evidence on an inverse trig graph is 80%, but this is a two-parameter fit."
+  },
+  {
+   "id": "specialist-3-2-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ counting solutions of cot x = 1 on a closed interval; no matching statistic."
+  },
+  {
+   "id": "specialist-3-2-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Quadratic in tan after sec2 substitution on a half-open interval; double-angle equation evidence is 80% on 3 marks, this is a 1-mark task."
+  },
+  {
+   "id": "specialist-3-3-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic exact inverse sine MCQ; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-2",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Two-step double angle with sin inverse substitution; double-angle evidence at 70% on a 2-mark task."
+  },
+  {
+   "id": "specialist-3-3-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ on exact inverse cosine with range awareness; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-1a",
+    "specialist-2017-e1-10b"
+   ],
+   "basis": "Domain and range of a transformed inverse cosine; domain/range evidence sits at 75% and 55% on 2-mark items."
+  },
+  {
+   "id": "specialist-3-3-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ on exact inverse tangent with principal-range awareness; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-6",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the principal range of inverse cosine; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-3b"
+   ],
+   "basis": "Maximal domain of a transformed inverse sine needs solving a linear inequality; hybrid-domain evidence is 50%."
+  },
+  {
+   "id": "specialist-3-3-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "1-mark solve of an inverse tangent equation with exact surd result; trig equation evidence is 80% on 3 marks."
+  },
+  {
+   "id": "specialist-3-3-9",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ on range after scaling and shifting inverse tangent; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Composition of cos and inverse sine needing a right-triangle or identity step; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-11",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Composition of sin and inverse cosine with a negative argument needing quadrant reasoning; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10a"
+   ],
+   "basis": "Proof of a composed inverse tangent identity; the matching show-identity evidence is 90% but its note records students copying answers."
+  },
+  {
+   "id": "specialist-3-3-13",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Classic inverse-composition trap where 5pi/6 is outside the principal range; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-14",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inverse cosine of cosine of a negative angle needs range awareness; common error is -pi/3; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-15",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Composition tan(cos inverse) needing a right-triangle derivation; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-16",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-6"
+   ],
+   "basis": "Multi-step tangent addition with a range argument to pick the principal branch; inverse-trig related evidence is 40% on 3 marks."
+  },
+  {
+   "id": "specialist-3-3-17",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ on maximal domain of inverse cosine of a scaled argument; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-18",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "MCQ on range after vertical stretch of inverse sine; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-19",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Difference of inverse tangents needing exact values and principal range; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-6"
+   ],
+   "basis": "Inverse sine of sine at 2pi/3 with an explanation; the inverse-function confusion evidence is 40% on 3 marks."
+  },
+  {
+   "id": "specialist-3-3-21",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the inverse sine and cosine sum identity; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-22",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Secant of an inverse tangent needs a right-triangle step to get sqrt(5); no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-23",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct inverse sine evaluation MCQ; distractors include reciprocal and root values; no matching statistic."
+  },
+  {
+   "id": "specialist-3-3-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-1a",
+    "specialist-2017-e1-10b"
+   ],
+   "basis": "Domain and range of a composed inverse sine with a quadratic argument; domain/range evidence is 75% and 55% on 2-mark items."
+  },
+  {
+   "id": "specialist-3-3-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3b"
+   ],
+   "basis": "Horizontal asymptotes of inverse tangent; horizontal-asymptote evidence is 70% on a 1-mark item, but a common error is writing x-values."
+  },
+  {
+   "id": "specialist-3-3-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-3b"
+   ],
+   "basis": "MCQ on maximal domain of a transformed inverse sine needing a linear inequality; hybrid-domain evidence is 50%."
+  },
+  {
+   "id": "specialist-3-4-1",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exact sin75 needs a compound-angle expansion with a surd; no matching statistic."
+  },
+  {
+   "id": "specialist-3-4-2",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-10a"
+   ],
+   "basis": "1-mark proof by expansion of two compound-angle identities; same show-identity format as the 2017 entry (90%), with a note that students copy answers."
+  },
+  {
+   "id": "specialist-3-4-3",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exact cos105 needs a compound-angle expansion and sign check; no matching statistic."
+  },
+  {
+   "id": "specialist-3-4-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "1-mark solve of cos2x = cosx on a closed interval with four solutions; double-angle equation evidence is 80% on 3 marks."
+  },
+  {
+   "id": "specialist-3-4-5",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Exact tan(pi/12) needs half-angle or difference reasoning; no matching statistic."
+  },
+  {
+   "id": "specialist-3-4-6",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic double angle recall for sin2x; no matching statistic."
+  },
+  {
+   "id": "specialist-3-4-7",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Negated-identity MCQ; the 1-2cos2 distractor is a near match; no matching statistic."
+  },
+  {
+   "id": "specialist-3-4-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "1-mark solve of sin2x = sinx on a closed interval giving five solutions; double-angle equation evidence is 80% on 3 marks."
+  },
+  {
+   "id": "specialist-3-4-9",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "sin2x from sin and quadrant; requires cos sign then product; no matching statistic."
+  },
+  {
+   "id": "specialist-3-4-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "cos2x from sin with quadrant independence; double-angle evidence is 70% on a 2-mark task."
+  },
+  {
+   "id": "specialist-3-4-11",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "tan2x from tan with a negative denominator step; no matching statistic."
+  },
+  {
+   "id": "specialist-3-4-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Half-angle exact value via double angle needing a nested surd and sign choice; double-angle evidence is 70% on 2 marks."
+  },
+  {
+   "id": "specialist-3-4-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10b"
+   ],
+   "basis": "Recognise cos2 - sin2 as cos6x; double-angle recognition evidence is 70% on 2 marks."
+  },
+  {
+   "id": "specialist-3-4-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "sin(x+pi/2) as cos x with sign; common sign error; no matching statistic."
+  }
+ ]
+}

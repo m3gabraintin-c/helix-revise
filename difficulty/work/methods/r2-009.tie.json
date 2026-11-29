@@ -1,0 +1,33 @@
+{
+  "items": [
+    {
+      "id": "methods-6-4-9",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-5d",
+        "methods-2020-mc-q15"
+      ],
+      "basis": "Tie-break. Pure recall of the average-value formula with one plausible distractor (f(b)-f(a))/(b-a), the average rate of change. Judge a's 88 leans on 2020 Q15 (32%), a harder graph-reading item, which does not support a high rating. Judge b's 72 is closer to the verified evidence: the same average-value skill appears at 30% of marks in 2022 5d."
+    },
+    {
+      "id": "methods-7-1-13",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q12",
+        "methods-2024-mc-q3"
+      ],
+      "basis": "Tie-break. One subtraction from cumulative values, so easier than 2018 Q12 (58%, mean then a probability, multi-step) and 2024 Q3 (67%, conditional probability with parameter k). Judge b's 60 underweights that, and judge a's 75 ignores the salient 0.7 cumulative distractor, which is visible in the stem. Settled between them at 72."
+    },
+    {
+      "id": "methods-7-2-12",
+      "p": 78,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2019-mc-q7"
+      ],
+      "basis": "Tie-break. Judge b's high confidence is not justified: 2019 Q7 has an unknown parameter, so it is a different demand, which makes this medium. Judge b's reasoning is also wrong on the calculation: it is sum of x squared over 10 (= 3), not a mean of x. Judge a's 62 undercounts a four-term sum that the 2019 item at 82% suggests is manageable. The common distractor 2.5 (unweighted mean) is plausible. Settled at 78."
+    }
+  ]
+}

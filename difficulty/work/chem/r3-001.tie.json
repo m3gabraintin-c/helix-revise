@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "id": "chem34a1-cte-5",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q6a",
+    "chem-2020-mc-Q28"
+   ],
+   "basis": "Judge A's evidence holds up better. Written incomplete methane combustion balancing averaged 80%, and the 22% balancing MCQ is a harder carboxylic acid equation. This ethanol item is a 4-option MCQ where the wrong options fail a simple O-atom count, so it sits between the two. Judge B's 40 undervalued the simpler written item."
+  },
+  {
+   "id": "chem-1-2-c1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-mc-Q28",
+    "chem-2020-wr-Q6a"
+   ],
+   "basis": "Both judges agree on high confidence and on the 25 and 9 traps. The task needs balancing (x = 8.5), then doubling to whole numbers (17). The 8.5 option catches students who stop early. Q28 (22%) is the closest balancing MCQ, and this item is simpler because the products are given. Judge A's 50 was slightly generous and Judge B's 32 slightly harsh, so 40 is the midpoint."
+  },
+  {
+   "id": "chem34a1-eep-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q24",
+    "chem-2023-mc-Q12"
+   ],
+   "basis": "No close match exists, so medium. Judge A's Q12 (88%) is a catalyst recognition MCQ, which overstates the demand of a 2-mark explanation. Judge B's cited Q3aiv is about incomplete oxidation energy, not activation energy, so it does not support the 40% reading. Q24 (38%) covers activation-energy profile reasoning and is the more relevant evidence. The written explanation requires stating collisions and Ea, so the estimate lands near the middle, about 52."
+  },
+  {
+   "id": "chem34a1-gse-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6c",
+    "chem-2021-wr-Q1bii"
+   ],
+   "basis": "Judge B's medium is correct. Neither cited item matches the format (both are written) or the input (Q6c uses mass, Q1bii runs the reverse direction), so high is not justified. Q6c (1.9/3, about 63%) is the same substance and energy release, and Q1bii (1.6/3, about 53%) is the same volume-to-energy at SLC chain. The MCQ format, the 24.8 L/mol step, and the 890 trap option support a value near the middle of those, about 60."
+  },
+  {
+   "id": "chem-1-4-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q7",
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Judge A's 60 underweights a recall item. The stem asks for the standard explanation of water's high specific heat, and the distractors (large molecules, ionic bonds, non-polar) are easy to reject. Judge B's 78 is closer, but Q7 tests protein structure levels rather than this skill, so confidence is medium. Q16 (20%) is an IMF ranking task that is harder than recall, so it sets only a minor downward pull. Final 80."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "vce-chinese-sl34-challenge-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified entry matches an agree/disagree proverb task. 1 mark for a view plus a reason, so easier than the 45 estimate, but producing the reason in Chinese keeps it below the 65 estimate."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified entry matches a personal experience narrative. 1 mark for an open, rehearsable experience plus its impact, so 75 is slightly high once the reflection and past-tense narration are required."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-6",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified entry matches a 把 sentence-order MCQ. Distractors are ungrammatical word-order variants that a student who knows the 把 pattern can reject, but the 把 construction is a common trap, so 65 sits between the two estimates."
+  },
+  {
+   "id": "vce-chinese-sl34-challenge-7",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified entry matches an experiential 过 MCQ. 过 is a standard form and 着 and 在 are easy to reject, but 了 is a real distractor, so 70 is between the two estimates."
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "items": [
+  {
+   "id": "specialist-6-1-21",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1c"
+   ],
+   "basis": "Two-step free-fall SUVAT, one mark; the constant-acceleration distance item in 2020 was 50%, but this is a more direct recall."
+  },
+  {
+   "id": "specialist-6-1-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c"
+   ],
+   "basis": "Solve a=-2v as a differential equation and take a limit; the 2018 a=v dv/dx item was 50% and this needs an integration step."
+  },
+  {
+   "id": "specialist-6-1-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5d"
+   ],
+   "basis": "Needs the turning point and a distance split; the 2018 distance-from-velocity part was 30%."
+  },
+  {
+   "id": "specialist-6-1-24",
+   "p": 86,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-2a"
+   ],
+   "basis": "Single substitution into v^2 = u^2 + 2as, one mark; the 2017 constant-acceleration speed item was 90%."
+  },
+  {
+   "id": "specialist-6-1-25",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Differentiate twice and read off a=0 and v; a calculus-led kinematics item, weaker than the 2023 acceleration-from-velocity item (45%)."
+  },
+  {
+   "id": "specialist-6-1-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a",
+    "specialist-2018-e2-5c"
+   ],
+   "basis": "Derive v^2 in x from a=-4x and find max distance; similar to the 2023 and 2018 variable-acceleration items, which were 45% and 50%."
+  },
+  {
+   "id": "specialist-6-2-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "F = ma with one substitution; base rate for a one-mark MCQ of this kind."
+  },
+  {
+   "id": "specialist-6-2-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Apparent weight in an upward lift needs N = m(g+a); a common distractor is using only g."
+  },
+  {
+   "id": "specialist-6-2-3",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Apparent weight in a downward lift; the sign of the acceleration term is a common error."
+  },
+  {
+   "id": "specialist-6-2-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Newton's third law pairing is conceptual, and the distractors are plausible."
+  },
+  {
+   "id": "specialist-6-2-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Connected masses over a pulley; tension or acceleration needs two equations."
+  },
+  {
+   "id": "specialist-6-2-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same pulley system asked for a different quantity; a sign or setup error is likely."
+  },
+  {
+   "id": "specialist-6-2-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Block on a smooth table connected over a pulley; system-of-equations MCQ."
+  },
+  {
+   "id": "specialist-6-2-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Same table-and-pulley setup asked for a different quantity."
+  },
+  {
+   "id": "specialist-6-2-9",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trailer tow: a from the system, then tension in the coupling; two steps with a common error of using the wrong mass."
+  },
+  {
+   "id": "specialist-6-2-10",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Magnitude of the resultant over mass; a short calculation with a magnitude step."
+  },
+  {
+   "id": "specialist-6-2-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Integrate a variable force to get speed; the answer depends on integrating correctly from rest."
+  },
+  {
+   "id": "specialist-6-2-12",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Uniform deceleration from v and s, then F = ma; two steps."
+  },
+  {
+   "id": "specialist-6-2-13",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual statement of Newton's first law; distractors are close in wording."
+  },
+  {
+   "id": "specialist-6-2-14",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Terminal-speed setup with a linear drag term; requires equating forces."
+  },
+  {
+   "id": "specialist-6-2-15",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Terminal speed with quadratic drag needs a square root; common algebra slips."
+  },
+  {
+   "id": "specialist-6-2-16",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing the correct equation of motion for drag; conceptual setup with sign-direction distractors."
+  },
+  {
+   "id": "specialist-6-2-17",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Weight equals mass times lunar g; one substitution."
+  },
+  {
+   "id": "specialist-6-2-18",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Contact force within a pushed pair; needs the system acceleration then one body's equation."
+  },
+  {
+   "id": "specialist-6-2-19",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5bi"
+   ],
+   "basis": "Drag-resisted motion with constant thrust; the 2018 equation-of-motion item with resistance was 60%."
+  },
+  {
+   "id": "specialist-6-2-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-5cii"
+   ],
+   "basis": "Connected particles over a pulley released from rest; the 2019 connected-particles item was 60%."
+  },
+  {
+   "id": "specialist-6-2-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1b"
+   ],
+   "basis": "Net force from tension and weight then a = F/m; the 2020 Newton's second law item was 70%."
+  },
+  {
+   "id": "specialist-6-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c"
+   ],
+   "basis": "Solve a variable-force differential equation for v(t) and a limit; close to the 2018 DE item at 50%."
+  },
+  {
+   "id": "specialist-6-2-23",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Resultant of two vectors then a = F/m with a vector magnitude; no direct evidence."
+  },
+  {
+   "id": "specialist-6-2-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1b"
+   ],
+   "basis": "Constant acceleration from kinematics then Newton's second law with resistance; the 2020 item was 70%."
+  },
+  {
+   "id": "specialist-6-2-25",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation of apparent weightlessness in free fall; written reasoning with no close evidence."
+  },
+  {
+   "id": "specialist-6-2-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-5cii"
+   ],
+   "basis": "Pulley system with two masses; the 2019 connected-particles item was 60%."
+  },
+  {
+   "id": "specialist-6-3-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Smooth-incline acceleration g sin theta; a standard one-step setup."
+  },
+  {
+   "id": "specialist-6-3-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e1-1a"
+   ],
+   "basis": "Normal reaction on a smooth incline; the 2020 normal-reaction item was 55%, but this is simpler."
+  },
+  {
+   "id": "specialist-6-3-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limiting friction gives mu = tan theta; a conceptual rearrangement."
+  },
+  {
+   "id": "specialist-6-3-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horizontal push with friction on a box; friction is limiting, so the net force needs care."
+  },
+  {
+   "id": "specialist-6-3-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Push below limiting friction, so the box stays still; the trap is using kinetic friction."
+  },
+  {
+   "id": "specialist-6-3-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Friction on a rough incline with two resolutions and a subtraction; common sign errors."
+  },
+  {
+   "id": "specialist-6-3-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two symmetric strings supporting a lamp; resolve vertically."
+  },
+  {
+   "id": "specialist-6-3-8",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-force equilibrium with a right angle; the third force is the resultant magnitude."
+  },
+  {
+   "id": "specialist-6-3-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equilibrium force is the negative sum of the others; a vector addition."
+  },
+  {
+   "id": "specialist-6-3-10",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Constant-speed ramp pull on a smooth incline; mg sin theta with a trig evaluation."
+  },
+  {
+   "id": "specialist-6-3-11",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Horizontal holding force on a smooth incline: P = mg tan theta."
+  },
+  {
+   "id": "specialist-6-3-12",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Deceleration from v and s, then friction and mu; several steps."
+  },
+  {
+   "id": "specialist-6-3-13",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual statement about static friction on a stationary block."
+  },
+  {
+   "id": "specialist-6-3-14",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rope at an angle with friction reduced by the vertical component; many steps and common errors."
+  },
+  {
+   "id": "specialist-6-3-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Compare tan 35 with mu = 0.8 to see the block stays at rest; conceptual."
+  },
+  {
+   "id": "specialist-6-3-16",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Static friction on a rough incline in equilibrium with a rounding requirement."
+  },
+  {
+   "id": "specialist-6-3-17",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of limiting equilibrium; recall."
+  },
+  {
+   "id": "specialist-6-3-18",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two strings at different angles with resolution in both directions; the 60-degree tension needs solving simultaneous equations."
+  },
+  {
+   "id": "specialist-6-3-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-1b"
+   ],
+   "basis": "Deceleration on a rough incline then a distance; the 2018 incline acceleration item was 60%."
+  },
+  {
+   "id": "specialist-6-3-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-1b"
+   ],
+   "basis": "Minimum holding force with limiting friction on a rough incline; close to the 2018 incline item at 60%."
+  },
+  {
+   "id": "specialist-6-3-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-9b"
+   ],
+   "basis": "Derive a given result from resolving in two directions; the 2019 derivation item was 27%, but this is a short proof."
+  },
+  {
+   "id": "specialist-6-3-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-9a"
+   ],
+   "basis": "Resolve vertically for two symmetric cables; the 2019 vertical-resolution item was 50%."
+  },
+  {
+   "id": "specialist-6-3-23",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Constant speed means push equals friction; one substitution."
+  },
+  {
+   "id": "specialist-6-3-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-5cii"
+   ],
+   "basis": "Connected block-and-pulley with friction on a table; the 2019 connected-particles item was 60%."
+  },
+  {
+   "id": "specialist-6-3-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Equilibrium third force needs a resultant magnitude and bearing; the bearing convention is error-prone."
+  },
+  {
+   "id": "specialist-6-3-c1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limiting friction on a 30-degree incline gives mu = tan 30; a conceptual rearrangement."
+  },
+  {
+   "id": "specialist-6-4-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Momentum is mass times velocity; one substitution."
+  },
+  {
+   "id": "specialist-6-4-2",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Impulse from a reversal requires adding the speeds; the sign is a common error."
+  }
+ ]
+}

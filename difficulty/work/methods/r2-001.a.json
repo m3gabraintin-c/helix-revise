@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "methods-2-1-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q3"
+   ],
+   "basis": "Range of a shifted exponential on a closed domain; endpoint and offset slips are common."
+  },
+  {
+   "id": "methods-2-1-17",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solve an exponential growth model for t with a log step and a rescale by 500."
+  },
+  {
+   "id": "methods-2-1-18",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Written transformation sequence for an exponential; order of dilation and translation is error-prone."
+  },
+  {
+   "id": "methods-2-1-19",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q2"
+   ],
+   "basis": "Read the long-run asymptote of a transformed exponential; the t=0 value is a plausible distractor."
+  },
+  {
+   "id": "methods-2-1-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solve 1/2 = e^(-10k) for k; requires a log step and recognising ln(2)."
+  },
+  {
+   "id": "methods-2-1-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q7"
+   ],
+   "basis": "Two-point system for a and b in a log model; b falls out from ln(1)=0."
+  },
+  {
+   "id": "methods-2-1-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Two-point system for an exponential model; the y-intercept gives a directly."
+  },
+  {
+   "id": "methods-2-1-23",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q2"
+   ],
+   "basis": "Recall that an exponential and its inverse log are reflections in y=x."
+  },
+  {
+   "id": "methods-2-1-24",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-mc-q13"
+   ],
+   "basis": "Maximal domain of a log of a quadratic; students often drop the strict inequality or pick the wrong interval."
+  },
+  {
+   "id": "methods-2-1-25",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2022-e2-4a"
+   ],
+   "basis": "Range of a reflected log function on a restricted domain; the domain is often given instead of the range."
+  },
+  {
+   "id": "methods-2-1-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Asymptote of a shifted log plus an exact x-intercept requiring an exp step; two parts for 1 mark."
+  },
+  {
+   "id": "methods-2-2-1",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Evaluate log base 2 of 32 directly."
+  },
+  {
+   "id": "methods-2-2-2",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Combine two log terms with the quotient law."
+  },
+  {
+   "id": "methods-2-2-3",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Power law then quotient law to get log_3(9); two steps."
+  },
+  {
+   "id": "methods-2-2-4",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Isolate the exponential then take a log; exact answer with a 1/3 factor."
+  },
+  {
+   "id": "methods-2-2-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solve e^(2x)=7 by taking ln and halving; log(3.5) is a plausible distractor."
+  },
+  {
+   "id": "methods-2-2-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Solve 3^x=10 needing change of base; several distractors look equivalent."
+  },
+  {
+   "id": "methods-2-2-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Combine logs, form a quadratic and reject the negative root against the domain."
+  },
+  {
+   "id": "methods-2-2-8",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Convert a log equation to exponential form with one step."
+  },
+  {
+   "id": "methods-2-2-9",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Combine logs then reject the root x=-2 by domain; the option allowing both roots is a common error."
+  },
+  {
+   "id": "methods-2-2-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Quadratic in e^x with substitution and two log solutions; several distractors."
+  },
+  {
+   "id": "methods-2-2-11",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Substitution u=e^x giving a quadratic, then one log; multi-step with a negative-root rejection."
+  },
+  {
+   "id": "methods-2-2-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Quadratic in e^x; the negative root must be rejected to get only ln(4)."
+  },
+  {
+   "id": "methods-2-2-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Simplify e to the power of a log, needs the power-of-log identity; abstraction is moderate."
+  },
+  {
+   "id": "methods-2-2-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Evaluate log terms of e with powers and a zero log; short arithmetic."
+  },
+  {
+   "id": "methods-2-2-15",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Log of a square root of e; one power law."
+  },
+  {
+   "id": "methods-2-2-16",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Express log_a(12) via factorisation and log laws; common distractors."
+  },
+  {
+   "id": "methods-2-2-17",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q2"
+   ],
+   "basis": "Combine a sum and difference of logs with a coefficient on a log term."
+  },
+  {
+   "id": "methods-2-2-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Solve an exponential equation with different bases then evaluate to 3 dp; calculator-heavy multi-step."
+  },
+  {
+   "id": "methods-2-2-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Unequal bases require logs of both sides and factoring for x; the exact form is hard to reach."
+  },
+  {
+   "id": "methods-2-2-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Log to exponential form then rearrange for x; two steps."
+  },
+  {
+   "id": "methods-2-2-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Combine logs into a fraction and solve a linear equation; check of domain needed."
+  },
+  {
+   "id": "methods-2-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Substitute u=2^x to a quadratic, then reject u=-1; several plausible distractors."
+  },
+  {
+   "id": "methods-2-2-23",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Convert log_3(x)=-2 to x=3^(-2); one step with a negative exponent."
+  },
+  {
+   "id": "methods-2-2-24",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q20"
+   ],
+   "basis": "Apply power law with a negative index; the -ln(2x) distractor is plausible."
+  },
+  {
+   "id": "methods-2-2-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Equate two exponential populations and solve a log with a two-decimal answer; contextual multi-step."
+  },
+  {
+   "id": "methods-2-2-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q10"
+   ],
+   "basis": "Log equation giving a quadratic, reject the negative root for the domain."
+  },
+  {
+   "id": "methods-2-3-1",
+   "p": 88,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Period of a dilated sine from 2pi divided by the coefficient."
+  },
+  {
+   "id": "methods-2-3-2",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Amplitude is |a| regardless of sign and shift; the signed -4 is a plausible distractor."
+  },
+  {
+   "id": "methods-2-3-3",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of tan(3x) is pi/3; tangent period is less familiar than sine."
+  },
+  {
+   "id": "methods-2-3-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Three quantities (amplitude, period, range) from one function; reflection does not change amplitude."
+  },
+  {
+   "id": "methods-2-3-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Range after vertical shift and amplitude; sign handling of the shift is the main trap."
+  },
+  {
+   "id": "methods-2-3-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Range of a reflected cosine with a shift; reflection and shift order matter."
+  },
+  {
+   "id": "methods-2-3-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Build a sine model from max, min and period, needing a, c and n with no shortcut."
+  },
+  {
+   "id": "methods-2-3-8",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "methods-2018-mc-q1"
+   ],
+   "basis": "Period of cosine with a scaled argument; one division."
+  },
+  {
+   "id": "methods-2-3-9",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q11"
+   ],
+   "basis": "Asymptotes of tan(2x) need the period halved; many students give the wrong spacing."
+  },
+  {
+   "id": "methods-2-3-10",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Find the first maximum after a phase shift; the sign of the shift is a common error."
+  },
+  {
+   "id": "methods-2-3-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Solve sin(2x)=-1/2 on [0,pi] with reference angles and a domain check; two solutions."
+  },
+  {
+   "id": "methods-2-3-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q1"
+   ],
+   "basis": "Period of a tide model from the coefficient of t; applied context adds a step."
+  },
+  {
+   "id": "methods-2-3-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Minimum of a shifted cosine is the shift minus the amplitude."
+  },
+  {
+   "id": "methods-2-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Asymptotes of tan(x/2) on a closed interval; need both the spacing and endpoint check."
+  },
+  {
+   "id": "methods-2-3-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Identify the amplitude and period from options; quick match."
+  },
+  {
+   "id": "methods-2-3-16",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q13"
+   ],
+   "basis": "Horizontal translation of sine; sign is the trap."
+  },
+  {
+   "id": "methods-2-3-17",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "methods-2020-mc-q4"
+   ],
+   "basis": "Count solutions of sin(2x)=0.5 on a doubled interval; common undercount."
+  },
+  {
+   "id": "methods-2-3-18",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Written sequence of transformations including a horizontal dilation and a phase shift; the order matters."
+  },
+  {
+   "id": "methods-2-3-19",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Solve max/min system for a and c; the option check is quick."
+  },
+  {
+   "id": "methods-2-3-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q4"
+   ],
+   "basis": "Recognise cos(x-pi/2)=sin(x); requires a known identity."
+  },
+  {
+   "id": "methods-2-3-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q1"
+   ],
+   "basis": "Locate maximum of a reflected cosine model; the minimum at t=0 is a common error."
+  },
+  {
+   "id": "methods-2-3-22",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q1"
+   ],
+   "basis": "Period of tan(x/2) is 2pi; the vertical scale does not change it."
+  },
+  {
+   "id": "methods-2-3-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q1"
+   ],
+   "basis": "Maximum of a Ferris wheel model is the shift plus the amplitude; a short applied step."
+  }
+ ]
+}

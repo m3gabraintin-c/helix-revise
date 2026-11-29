@@ -1,0 +1,1216 @@
+{
+ "batch": "difficulty/batches/vce-bio34/r3-001.json",
+ "items": [
+  {
+   "id": "bio34a1-edm-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b",
+    "biology-2022-mc-q6"
+   ],
+   "basis": "Two-part conceptual explanation (defence against phages plus methylation protection); the methylation link is less commonly known, so below the written base rate.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-edm-8",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2022-mc-q6"
+   ],
+   "basis": "Probability calculation with (1/4)^n plus a comparison argument; multi-step and not a typical VCE biology skill.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-edm-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q6"
+   ],
+   "basis": "Directional cloning advantage with two enzymes; the keyed option is correct but the reasoning is less familiar than the distractors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-cas-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q16",
+    "biology-2021-mc-q28"
+   ],
+   "basis": "Recall of CRISPR natural function as phage defence; distractors are clearly off-topic, though CRISPR is sometimes confused with repair.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-cas-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "sgRNA function is conceptually central; the 'cut both strands' distractor is plausible for students who have not separated roles.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-cas-3",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Term recall (PAM) with clearly unrelated distractors; the main risk is not knowing the term.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-cas-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "NHEJ outcome requires linking repair pathway to frameshift; the HDR-style insertion distractor is tempting.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-cas-5",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Applied cane-toad scenario requiring PAM reasoning over a plausible 'random cut' distractor; unfamiliar context.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-cas-6",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c",
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Three-step description of spacer acquisition and crRNA guidance; sequence detail is demanding and the 4-mark CRISPR item averaged about 42 percent.",
+   "judges": {
+    "a": [
+     38,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-cas-7",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "Explaining HDR-based insertion of a corrected sequence needs both the donor template and homology; 2 marks but fairly demanding.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-cas-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Open-ended one advantage and one concern; most students can name specificity or cost and off-target or germline issues.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-cr-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5a"
+   ],
+   "basis": "PAM requirement stated as the reason for no cut; the 'too similar' distractor is weak, so it is moderately easy.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-pcr-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q28",
+    "biology-2021-mc-q30"
+   ],
+   "basis": "Recall of PCR temperature stages; the distractors swap temperatures, so students must know the sequence precisely.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-pcr-2",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q28"
+   ],
+   "basis": "Heat stability of Taq is a standard PCR fact; distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-pcr-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2021-mc-q28"
+   ],
+   "basis": "Exponential doubling calculation 5 x 2^10 = 5120; the 1024 distractor catches students who forget the starting copies.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-pcr-4",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q11c",
+    "biology-2023-mc-q10"
+   ],
+   "basis": "Electrophoresis migration from the negative phosphate backbone is standard; the distractors are weak.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-pcr-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q11a"
+   ],
+   "basis": "Estimating a fragment size between the 100 and 300 bp ladder bands; interpolation is simple but students can slip on the direction.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-pcr-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2b",
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Primer function (3' end) and the need for two primers on opposite strands are two linked points; the two-strand reasoning is often incomplete.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-pcr-7",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q11a",
+    "biology-2021-mc-q28",
+    "biology-2023-e1-q10c"
+   ],
+   "basis": "Three-mark forensic STR application combining PCR and gel comparison; multi-step and context-heavy.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-pcr-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11a",
+    "biology-2021-mc-q32"
+   ],
+   "basis": "Missing-ladder consequence plus one control; the negative control is standard, the ladder reasoning is moderate.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-pcr-c1",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci",
+    "biology-2021-mc-q28"
+   ],
+   "basis": "Doubling calculation 3 x 2^10 = 3072; the 1024 distractor is strong for students who drop the starting copies.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-rpt-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that plasmids are small circular replicating DNA; distractors are clearly wrong.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-rpt-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calcium chloride plus heat shock is the standard transformation method; distractors are obviously unrelated.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-rpt-3",
+   "p": 61,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ampicillin selection shows uptake but not insert; the 'contain the gene' distractor is tempting.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-rpt-4",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Blue-white screening requires reasoning that an insert disrupts lacZ; the 'took up plasmid without insert' distractor is plausible.",
+   "judges": {
+    "a": [
+     52,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-rpt-5",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b"
+   ],
+   "basis": "Introns explain why the genomic gene is unsuitable; the keyed option is clear but the 'too small' and 'cannot read code' distractors are weak.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-rpt-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Same skill (outline cloning steps for a human gene in bacteria, 3 marks); the matching item averaged 1.2 of 3 marks, about 40 percent.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-rpt-7",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c",
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Two-part explanation of inefficient uptake and selectable marker; the marker idea is familiar but the inefficiency reasoning is less so.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-rpt-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10b"
+   ],
+   "basis": "Two reasons from a list of four expression failures; the cited 2-mark item (15 percent) tests reverse-engineering a gene from protein, a harder skill, so it only partly anchors this. Midpoint of the two judges, pulled toward the lower view.",
+   "judges": {
+    "a": [
+     32,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "vce-bio34-rp-c1",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "White colonies from insert-disrupted lacZ under ampicillin; the blue-colony distractors are plausible if the lacZ logic is shaky.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gmo-1",
+   "p": 83,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Same skill (identifying transgenic organisms) and format; the definition-based key is straightforward.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     84,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gmo-2",
+   "p": 83,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Same skill (useful traits in GM crops), MCQ; the Bt toxin benefit is a standard example.",
+   "judges": {
+    "a": [
+     82,
+     "high"
+    ],
+    "b": [
+     84,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gmo-3",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Same skill (GM crop trait purpose), MCQ; Golden Rice beta-carotene is a well-known example with clearly wrong distractors.",
+   "judges": {
+    "a": [
+     84,
+     "high"
+    ],
+    "b": [
+     86,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gmo-4",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Agrobacterium T-DNA transfer is specialised knowledge; distractors are weak but the mechanism is less commonly recalled.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gmo-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30",
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Selection of resistant ryegrass by repeated herbicide use; the 'transgene moved' distractor is plausible for students who blame canola.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gmo-6",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c",
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Three-mark multi-step Agrobacterium method (T-DNA insertion, infection, selection, tissue culture); demanding and detailed.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gmo-7",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "One biological benefit and one risk for Bt crops; common answers (reduced sprays, pest resistance) are accessible.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a1-gmo-8",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Same skill (social and economic implications of GM crops), written; the for-and-against structure needs two distinct points.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-gmo-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9a",
+    "biology-2023-mc-q9"
+   ],
+   "basis": "Set-inclusion logic (all transgenic are GMO, not vice versa); the 'every GMO contains foreign DNA' distractor is tempting.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-enz-1",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q17"
+   ],
+   "basis": "Induced fit versus lock-and-key is a standard distinction; the lock-and-key distractor is plausible.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-enz-2",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q17"
+   ],
+   "basis": "Same skill (enzyme action and activation energy), MCQ; the correct statement is standard, though the matched 2022 item averaged only 54 percent.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-enz-3",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q5",
+    "biology-2023-mc-q15"
+   ],
+   "basis": "Coenzyme identity, loaded form and pathway must all match; the four-way matching has plausible mismatches.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-enz-4",
+   "p": 67,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q17"
+   ],
+   "basis": "Correction of a coenzyme-as-protein misconception; the correct option is the only organic non-protein molecule, but the wording is long.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     66,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-enz-5",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q17",
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Blocked-step logic: the substrate of E2 accumulates; the alphabetised option list and the letter-indexed key add confusion.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-enz-6",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6cii"
+   ],
+   "basis": "Same skill (tertiary structure linked to function), written; the matched item averaged about 30 percent and this one needs a three-mark chain.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     38,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-enz-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4a"
+   ],
+   "basis": "ATP/ADP coupling in three linked steps; the cycle is familiar but a full coupling explanation needs care.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-enz-8",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4a"
+   ],
+   "basis": "Same skill (coenzymes carrying electrons in respiration), written; the loaded/unloaded contrast is a commonly missed distinction.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-ec-c1",
+   "p": 53,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q5"
+   ],
+   "basis": "NADP+ versus NADPH roles across stages; the correct option is subtle and the distractors reverse location or role.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-inh-1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Same skill (effect of an inhibitor binding away from the active site), MCQ; competitive is a tempting distractor.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-inh-2",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Same skill (denaturation by high temperature explains loss of activity), MCQ; the 'temporary inactivation' distractor is the main trap.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     75,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-inh-3",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q11"
+   ],
+   "basis": "Same skill: naming the factor that limits a rate at a plateau, 4-option MCQ. The stem says adding enzyme raises the plateau, a strong clue, so it sits above the cited 74 percent.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a2-inh-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Competitive inhibition is overcome by more substrate; a standard idea, with weak distractors.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-inh-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q19",
+    "biology-2023-mc-q20"
+   ],
+   "basis": "pH change altering R-group charges and active-site shape; the 'digested by alkaline solution' distractor is plausible.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-inh-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q4b",
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Three-mark contrast of irreversible and reversible inhibition with pesticide reasoning; requires full chain of explanation.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-inh-7",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q20"
+   ],
+   "basis": "3-mark written item needing two linked explanations: low kinetic energy and collisions at 10 C, and denaturation at 60 C. Denaturation is familiar (the cited MCQ on denaturation averaged 91 percent), but the low-temperature mechanism is often answered vaguely. Written base rate is 55 percent of marks.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a2-inh-8",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1b",
+    "biology-2023-e1-q4a"
+   ],
+   "basis": "End-product feedback inhibition and its benefit; a standard idea, but the regulatory mechanism needs precise wording.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-bio34-fe-c1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Competitive inhibition from substrate reversal is a standard one-step inference. The cited MCQ (66 percent) is about predicting an inhibitor drug effect, same format and area but not the same skill, so medium. The non-competitive distractor is tempting.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "bio34a2-ps-1",
+   "p": 86,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q9",
+    "biology-2023-mc-q16"
+   ],
+   "basis": "Same skill (locating the light-dependent stage in a plant cell), MCQ; the matched item averaged 75 percent and this one is a simple recall.",
+   "judges": {
+    "a": [
+     86,
+     "high"
+    ],
+    "b": [
+     85,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-ps-2",
+   "p": 64,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q5",
+    "biology-2023-mc-q15"
+   ],
+   "basis": "Same skill (inputs and outputs of photosynthesis stages), MCQ; the Calvin cycle row requires recognising CO2, NADPH and ATP as inputs.",
+   "judges": {
+    "a": [
+     62,
+     "high"
+    ],
+    "b": [
+     66,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "bio34a2-ps-3",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q10"
+   ],
+   "basis": "Oxygen-18 tracer reasoning through water splitting to O2; the glucose and CO2 distractors are plausible for students who do not trace the atom.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

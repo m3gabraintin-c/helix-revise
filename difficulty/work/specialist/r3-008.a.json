@@ -1,0 +1,550 @@
+{
+ "items": [
+  {
+   "id": "specialist-5-3-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Slope-field nullcline reading; only a related written slope-field item is verified, and the MCQ base rate is adjusted for one-step reasoning."
+  },
+  {
+   "id": "specialist-5-3-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Equilibrium line with horizontal segments; related slope-field evidence only, conceptual and easy to recognise."
+  },
+  {
+   "id": "specialist-5-3-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Requires separating variables to recognise circles; related separable-DE evidence at about 60%, lowered for distractor plausibility."
+  },
+  {
+   "id": "specialist-5-3-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-3biii"
+   ],
+   "basis": "Qualitative logistic behaviour from a DE; related derived-property logistic evidence at 50%."
+  },
+  {
+   "id": "specialist-5-3-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Substitute y = x + 1 into y - x; simple but needs the substitution; related slope-field evidence only."
+  },
+  {
+   "id": "specialist-5-3-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Two Euler steps by hand in an MCQ; related one-step Euler evidence is written at 30%, adjusted up for the simpler format."
+  },
+  {
+   "id": "specialist-5-3-19",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Same Euler skill and written format; three steps by hand for one mark, so p sits below the one-step evidence at 30%."
+  },
+  {
+   "id": "specialist-5-3-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Conceptual over/underestimate for Euler on a convex increasing curve; related Euler evidence only, with a justification required."
+  },
+  {
+   "id": "specialist-5-3-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Describe several slope-field features in one mark; related slope-field evidence at 35%, adjusted for a partial-credit describe task."
+  },
+  {
+   "id": "specialist-5-3-22",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Same Euler skill and written format; two steps plus comparison with the exact arctan value, so p is near the one-step evidence."
+  },
+  {
+   "id": "specialist-5-3-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Two gradient evaluations and a symmetry statement; related slope-field evidence only, with routine substitution."
+  },
+  {
+   "id": "specialist-5-3-24",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Same Euler skill and written format; four steps plus a percentage error, so p is below the one-step evidence at 30%."
+  },
+  {
+   "id": "specialist-5-3-25",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Same Euler skill and written format; two steps with a logarithm evaluation, so p is above the one-step evidence at 30%."
+  },
+  {
+   "id": "specialist-5-3-c1",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Same Euler skill and written format; two simple steps of x + y, so p is above the one-step evidence at 30%."
+  },
+  {
+   "id": "specialist-5-4-1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a"
+   ],
+   "basis": "Setting up rate in minus rate out for a tank; related rate-difference evidence at 50%, with a distractor for ignoring the outflow concentration."
+  },
+  {
+   "id": "specialist-5-4-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Long-term limit of a first-order tank model; related separable DE with initial condition at 62.5%."
+  },
+  {
+   "id": "specialist-5-4-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Solution of a linear first-order tank DE with initial condition; related DE evidence at 62.5%, lowered for the MCQ sign and exponential form."
+  },
+  {
+   "id": "specialist-5-4-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a"
+   ],
+   "basis": "Volume change as net of inflow and outflow; related rate-difference evidence at 50%."
+  },
+  {
+   "id": "specialist-5-4-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a",
+    "specialist-2018-e2-3ci"
+   ],
+   "basis": "DE with time-varying volume in the denominator; related tank and rate evidence at 50% and 50%, lowered for the extra step."
+  },
+  {
+   "id": "specialist-5-4-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Recognise a pure-water tank with rate constant 20/500; related tank separable-DE evidence at 53%."
+  },
+  {
+   "id": "specialist-5-4-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Half-life of exponential decay from a tank model with ln 2; related tank DE solution evidence at 53%."
+  },
+  {
+   "id": "specialist-5-4-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Steady-state concentration needs Q/V with V = 100; related tank DE evidence at 53%, with close distractors."
+  },
+  {
+   "id": "specialist-5-4-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a"
+   ],
+   "basis": "Interpreting the Q/20 term as an outflow rate; related rate-term evidence at 50%."
+  },
+  {
+   "id": "specialist-5-4-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3d"
+   ],
+   "basis": "Net outflow of 2 L/min empties 100 L in 50 min; related time-to-drain evidence at 60%."
+  },
+  {
+   "id": "specialist-5-4-11",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3f"
+   ],
+   "basis": "Limiting value of a cooling rate equation; related limiting-level evidence at 35%, adjusted up for a direct equilibrium reading."
+  },
+  {
+   "id": "specialist-5-4-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3f"
+   ],
+   "basis": "Long-term amount from balancing infusion and elimination; related limiting-level evidence at 35%, adjusted for simplicity."
+  },
+  {
+   "id": "specialist-5-4-13",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Solve A = 25(1 - e^(-0.2t)) for t with logarithms; related tank DE solution evidence at 53%, lowered for the log manipulation."
+  },
+  {
+   "id": "specialist-5-4-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3d",
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Separate and integrate dh/dt = -0.5 sqrt(h); related time-to-drain and separable evidence at 60% and 53%."
+  },
+  {
+   "id": "specialist-5-4-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Direct substitution and evaluation of an exponential model; related tank solution evidence at 53%, raised for a routine evaluation."
+  },
+  {
+   "id": "specialist-5-4-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3d"
+   ],
+   "basis": "Net inflow of 1 L/min gives the overflow time; related time-to-fill evidence at 60%, lowered for the volume set-up."
+  },
+  {
+   "id": "specialist-5-4-17",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Solve a constant-volume tank DE with nonzero initial amount; related tank solution evidence at 53%, lowered for the sign and constant handling."
+  },
+  {
+   "id": "specialist-5-4-18",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a"
+   ],
+   "basis": "Conceptual assumption of perfect mixing; related rate-term evidence at 50%, raised for a recall-style item."
+  },
+  {
+   "id": "specialist-5-4-19",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Same tank separable-DE skill and written format; solve, then evaluate at 50 min, so p is near the 53% tank evidence."
+  },
+  {
+   "id": "specialist-5-4-20",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b",
+    "specialist-2018-e1-8a"
+   ],
+   "basis": "Tank with decreasing volume needs a varying-volume DE; related tank evidence at 53% and 50%, lowered for the changing volume."
+  },
+  {
+   "id": "specialist-5-4-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3d"
+   ],
+   "basis": "Exact time from an exponential model requires logarithms; related time-to-drain evidence at 60%, lowered for the exact-form demand."
+  },
+  {
+   "id": "specialist-5-4-22",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Same linear tank DE skill and written format; solve and find the steady state, so p is near the tank evidence at 53%."
+  },
+  {
+   "id": "specialist-5-4-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8a"
+   ],
+   "basis": "Two named assumptions for a tank model; related rate-term evidence at 50%, with partial credit possible."
+  },
+  {
+   "id": "specialist-5-4-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Newton cooling with exact k and a second time; related separable-DE evidence at 53%, with a different model type."
+  },
+  {
+   "id": "specialist-5-4-25",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Linear DE with a constant outflow and a root in time; related tank DE evidence at 53%, lowered for the two-part exact demand."
+  },
+  {
+   "id": "specialist-5-4-c1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Same constant-volume tank DE skill and written format; solve with initial amount, so p is near the tank evidence."
+  },
+  {
+   "id": "specialist-6-1-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Acceleration from v(x) via v dv/dx; related acceleration-from-velocity-function evidence at 45%, adjusted up for a short MCQ."
+  },
+  {
+   "id": "specialist-6-1-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Recognising the valid form of acceleration; related v dv/dx evidence only, with a conceptual distractor."
+  },
+  {
+   "id": "specialist-6-1-3",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Integrate a linear acceleration with an initial condition; related DE-with-initial-condition evidence at 62.5%."
+  },
+  {
+   "id": "specialist-6-1-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c"
+   ],
+   "basis": "Integrate a v dv/dx equation with a rest condition; related v dv/dx evidence at 50%, lowered for the extra integration."
+  },
+  {
+   "id": "specialist-6-1-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Solve dv/dt = 2v with an initial condition; related separable-DE evidence at 62.5%."
+  },
+  {
+   "id": "specialist-6-1-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2018-e2-5d"
+   ],
+   "basis": "Separate a v dv/dx equation with a = -v^2; related v dv/dx evidence at 50% and 30%, lowered for the chain of steps."
+  },
+  {
+   "id": "specialist-6-1-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Differentiate v^2 = 9 - x^2 and recover a = -x; related acceleration-from-velocity evidence at 45%."
+  },
+  {
+   "id": "specialist-6-1-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1d"
+   ],
+   "basis": "Distance from a sign change of velocity needs two intervals; related distance-by-integration evidence at 60%, lowered for the sign-change trap."
+  },
+  {
+   "id": "specialist-6-1-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1biii"
+   ],
+   "basis": "Maximum acceleration magnitude from a displacement by differentiation; related acceleration-magnitude evidence at 55%."
+  },
+  {
+   "id": "specialist-6-1-10",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2a"
+   ],
+   "basis": "Constant deceleration stopping distance with a unit conversion; related constant-acceleration evidence at 90%, lowered for the km/h conversion."
+  },
+  {
+   "id": "specialist-6-1-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2a"
+   ],
+   "basis": "Maximum height under constant gravity from v^2 = 2gh; related constant-acceleration evidence at 90%, lowered for the arithmetic."
+  },
+  {
+   "id": "specialist-6-1-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2020-e2-5e"
+   ],
+   "basis": "Speed from a = x + 1 via v dv/dx and integration; related evidence at 50% and 35%, lowered for the nested integration."
+  },
+  {
+   "id": "specialist-6-1-13",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5eii"
+   ],
+   "basis": "Time from integrating a velocity function over x; related time-integral evaluation at 40%, lowered for the set-up."
+  },
+  {
+   "id": "specialist-6-1-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-5e"
+   ],
+   "basis": "Half-time for a = -0.1v; related velocity-dependent resistance evidence at 35%, adjusted up for the single-step DE solve."
+  },
+  {
+   "id": "specialist-6-1-15",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5d"
+   ],
+   "basis": "Distance for a velocity change under a = -0.1v; related distance-for-velocity-change evidence at 30%."
+  },
+  {
+   "id": "specialist-6-1-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-1d"
+   ],
+   "basis": "Average speed needs path length not displacement; related distance-by-integration evidence at 60%, lowered for the path trap."
+  },
+  {
+   "id": "specialist-6-1-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-2e"
+   ],
+   "basis": "Total distance for a two-phase trapezoidal motion; related two-phase distance evidence at 30%, raised for the simple piecewise area."
+  },
+  {
+   "id": "specialist-6-1-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5d"
+   ],
+   "basis": "Double integration of a = cos t with initial conditions; related integration-to-distance evidence at 30%, adjusted for the simpler integrals."
+  },
+  {
+   "id": "specialist-6-1-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-3a"
+   ],
+   "basis": "Acceleration from v = e^(-x) via v dv/dx with chain rule; related acceleration-from-velocity evidence at 45%."
+  },
+  {
+   "id": "specialist-6-1-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-5c",
+    "specialist-2020-e2-5e"
+   ],
+   "basis": "Velocity at x = 2 from a = 3x^2 via v dv/dx with initial condition; related evidence at 50% and 35%."
+  }
+ ]
+}

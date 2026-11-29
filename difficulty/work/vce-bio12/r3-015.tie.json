@@ -1,0 +1,89 @@
+{
+  "items": [
+    {
+      "id": "bio12a3-inter-31",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2022-mc-q36"
+      ],
+      "basis": "Tie-break: both judges agree the keyed option is the only one where both partners benefit and depend on each other, so the stem is clear. A (75, low, no evidence) is slightly high because the parasitism distractor is attractive to students who focus on the wasp laying eggs in the fig. B (62) is the more cautious view. The closest verified item is Q36 at 74 percent, a classify-a-described-relationship MCQ. It is the same skill type but a different area, so it supports only a medium rating. Set at 72, between the two judges."
+    },
+    {
+      "id": "bio12a3-ik-3",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: B (70) says the distractors are clearly wrong, which argues for a higher figure. A (85) is a little high for recall of a locally specific calendar basis. The three distractors are obviously wrong, so this is an easy MCQ. No pack entry covers Indigenous calendars. Set at 80, above the 70 MCQ mean."
+    },
+    {
+      "id": "bio12a3-ik-5",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2022-mc-q31"
+      ],
+      "basis": "Tie-break: both judges agree the keyed option is the most complete. Distractors B (replaces monitoring) and D (no consultation) are plainly wrong, and A (historical only) is easy to reject. A (85) is slightly high, and B (70) under-weights the easy distractors. The cited Q31 at 71 percent is a best-link MCQ on a bioethics principle. It is the same skill type but a different area, so medium is correct. Set at 80."
+    },
+    {
+      "id": "bio12a3-ik-7",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2023-e1-q10b"
+      ],
+      "basis": "Tie-break: A (45) and B (30) are close. The item needs a specific example and a reliability reason, so it is a two-part written answer with more demand than the analogue. Q10b, a 2-mark reliability item at 45 percent, is the same skill type (explain why a method is reliable), so medium applies. Recalling a concrete indicator example is harder than the analogue, so set at 40, below 45 and above B."
+    },
+    {
+      "id": "bio12a3-ik-10",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: A (65) and B (50) differ by 15 points. Three of the four options are clearly wrong for early burns, but the hot-fire distractor is tempting, so the item is not trivial. No pack entry covers fire management. Set at 60, the midpoint, which is about 3 stars and reasonable for a Year 11 case-study MCQ."
+    },
+    {
+      "id": "bio12a3-ik-12",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: A (75) and B (60). The keyed definition is the most detailed and the other options are easy to eliminate, so A's view is closer. B's reason that distractor A is close in wording does not hold, since A describes a lease for grazing. The pack has no IPA entry. Set at 70."
+    },
+    {
+      "id": "bio12a3-ik-15",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: A (75) and B (60). Option A, digging every tuber, is plainly wrong. Option B (avoiding the patch) is the tempting misconception for students who think conservation means no disturbance, which argues against the higher figure. The keyed option is clear. B's claim that distractor A is similar is not supported. Set at 70."
+    },
+    {
+      "id": "bio12a3-ik-16",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: A (60) and B (45). The keyed option is the only complete two-part mechanism, and the 'patchy' and 'cool' cues make it inferable. Distractors A (all seeds killed) and C (all competition removed) are real misconceptions and somewhat tempting, which is why this sits below A. No pack entry covers fire-triggered germination. Set at 55."
+    },
+    {
+      "id": "bio12a3-ik-24",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "biology-2020-e1-q7bii"
+      ],
+      "basis": "Tie-break: A (60, low, no evidence) and B (45, medium, cites Q7bii). The closest verified item is a 2-mark reasons item at 45 percent, which is the same skill type (give reasons in a written answer) but a different area, so medium holds. The stem gives a clear direction, so the answer is guided and should score a little above the analogue. Set at 55, between the two."
+    },
+    {
+      "id": "bio12a3-ik-28",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: A (60) and B (45). The keyed option is correct, and B (rain stored for years) and D (floodwater never drains) are clearly wrong. Dew (A) is a plausible misconception that pulls the rate down. No pack entry covers groundwater. Set at 55."
+    },
+    {
+      "id": "vce-bio12-challenge-4",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Tie-break: A (60) and B (45). The answer is 1/16 from (1/4)(1/4), and the standard Punnett square reaches it. Distractors 9/16 and 3/16 are common. The pack has no Mendelian or probability entry, so confidence stays low. Set at 60, the upper view, because a student who builds the square gets it right."
+    }
+  ]
+}

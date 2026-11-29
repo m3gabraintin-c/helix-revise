@@ -1,0 +1,12 @@
+{
+  "patches": {
+    "general-2024-e2-12c": {
+      "skill": "Uses a transition matrix to project a population while accounting for departures.",
+      "examiner_note": "Frequent error: forgetting to remove those who left before projecting the next state."
+    },
+    "general-2024-e2-15c": {
+      "skill": "Adds a dummy task to an activity network so precedence is shown correctly.",
+      "examiner_note": "Common slip: the dummy edge was left without its directional arrow or identifier."
+    }
+  }
+}

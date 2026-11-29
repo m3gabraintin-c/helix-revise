@@ -1,0 +1,799 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a1-cogn-1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A toddler searches for a toy that has been hidden under a blanket. According to Piaget, this shows the child has developed",
+   "options": [
+    "object permanence",
+    "abstract reasoning",
+    "conservation",
+    "egocentrism"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-2",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 5-year-old says that a tall thin glass contains more juice than a short wide glass, after watching the same amount poured from one to the other. This indicates the child has not yet acquired",
+   "options": [
+    "object permanence",
+    "conservation",
+    "assimilation",
+    "symbolic play"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-3",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "In which order do Piaget's stages of cognitive development occur?",
+   "options": [
+    "Sensorimotor, concrete operational, preoperational, formal operational",
+    "Concrete operational, sensorimotor, preoperational, formal operational",
+    "Preoperational, sensorimotor, concrete operational, formal operational",
+    "Sensorimotor, preoperational, concrete operational, formal operational"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-4",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 13-year-old can think about hypothetical situations, e.g. 'What if everyone had the same income?'. According to Piaget, this thinking is characteristic of the",
+   "options": [
+    "preoperational stage",
+    "sensorimotor stage",
+    "formal operational stage",
+    "concrete operational stage"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-5",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A child who has only seen small dogs calls a cat 'doggy', then learns that cats are different and creates a new category. In Piaget's terms, creating the new category is an example of",
+   "options": [
+    "object permanence",
+    "assimilation",
+    "accommodation",
+    "egocentrism"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-6",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Describe egocentrism in the preoperational stage and give an example. (2 marks)",
+   "model_answer": "Egocentrism is the inability to see a situation from another person's perspective (1); Example: a child holding a picture up so only they can see it while describing it to a parent, or assuming others see the same view they do (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-7",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Explain the difference between assimilation and accommodation, using an example. (3 marks)",
+   "model_answer": "Assimilation: fitting new information into an existing schema (1); Accommodation: modifying an existing schema or creating a new one when new information doesn't fit (1); Example: a child with a 'bird' schema sees a bat, first calls it a bird (assimilation), then adjusts the schema or forms a new one for bat (accommodation) (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-cogn-8",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Explain one limitation of Piaget's theory of cognitive development. (2 marks)",
+   "model_answer": "Piaget may have underestimated children's abilities because tasks were complex or language-heavy, and later research shows younger children can succeed on simplified tasks (1+1). Accept other valid limitations such as the stages being less rigid than proposed or a lack of focus on social and cultural influences.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-9",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A baby repeatedly kicks their legs to make a mobile above the cot move, and keeps kicking to see the mobile move again. Piaget would describe this as a",
+   "options": [
+    "secondary circular reaction",
+    "primary circular reaction",
+    "deferred imitation",
+    "symbolic play"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-10",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 4-year-old uses a banana as a telephone during pretend play. This shows the child is using",
+   "options": [
+    "classification",
+    "symbolic play",
+    "conservation of number",
+    "reversibility"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-11",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 9-year-old recognises that a ball of clay rolled into a sausage can be rolled back into a ball, returning it to its original shape. This understanding is called",
+   "options": [
+    "egocentrism",
+    "animism",
+    "reversibility",
+    "centration"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-12",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 4-year-old says the sun is sad because it is hidden behind the clouds. This belief that inanimate objects have human feelings is called",
+   "options": [
+    "animism",
+    "centration",
+    "conservation",
+    "hypothetical reasoning"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-13",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 15-year-old designs an experiment to test whether the length of a pendulum affects its swing time, changing only that variable and holding the others constant. Piaget would link this to",
+   "options": [
+    "egocentric reasoning",
+    "hypothetico-deductive reasoning",
+    "transductive reasoning",
+    "centration"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-14",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 9-year-old comparing two rectangular blocks considers both their length and their width at the same time when deciding which has more space. This ability to consider several features at once is called",
+   "options": [
+    "centration",
+    "animism",
+    "decentration",
+    "egocentrism"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-15",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "According to Piaget, which task would a child in the concrete operational stage find most difficult?",
+   "options": [
+    "Sorting buttons by colour and then by size",
+    "Ordering five cups from smallest to largest",
+    "Conserving the number of counters after they are spaced out",
+    "Working out what would follow from a contrary-to-fact premise, such as 'If Earth had two moons...'"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-16",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "An 18-month-old copies a parent's action of wiping a table, which the parent did the previous day. Piaget would describe this as",
+   "options": [
+    "deferred imitation",
+    "symbolic play",
+    "animism",
+    "reversibility"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-17",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "In Piaget's theory, a schema is best described as",
+   "options": [
+    "a fixed genetic trait that cannot change with experience",
+    "a mental framework used to organise and interpret experience, which changes with development",
+    "a reflex present at birth that remains unchanged throughout life",
+    "the process of balancing new and existing knowledge"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-18",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "In Piaget's theory, equilibration refers to",
+   "options": [
+    "a child's tendency to see the world only from their own viewpoint",
+    "the grouping of objects by a shared feature",
+    "the drive to resolve cognitive conflict by adjusting schemas when new information does not fit",
+    "the ability to mentally undo an action"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-19",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "Which statement describes a limitation of Piaget's theory of cognitive development?",
+   "options": [
+    "It has had no influence on modern developmental psychology",
+    "It proposed that children think differently from adults",
+    "It assumed children reason logically in every task from birth",
+    "It assumed the same stage ages apply to all children, and cross-cultural research has found variation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-20",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 14-year-old lists every possible arrangement of three differently coloured beads in a row to find how many arrangements exist. This systematic thinking is called",
+   "options": [
+    "combinatorial reasoning",
+    "transductive reasoning",
+    "centration",
+    "seriation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-21",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 4-year-old reasons that because she wore her red shirt, the rain started. Which type of reasoning does Piaget describe here?",
+   "options": [
+    "inductive reasoning",
+    "transductive reasoning",
+    "deductive reasoning",
+    "combinatorial reasoning"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-22",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "In Piaget's three mountains task, a 4-year-old chooses a picture showing the view from their own seat when asked which picture shows what a doll can see. This indicates",
+   "options": [
+    "conservation of mass",
+    "reversibility",
+    "egocentrism",
+    "formal operational thought"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-23",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 6-year-old is shown 4 red beads and 2 blue beads, all made of wood, and is asked whether there are more wooden beads or more red beads. She answers 'more red beads'. Which concept has she not yet developed?",
+   "options": [
+    "class inclusion (hierarchical classification)",
+    "animism",
+    "egocentrism",
+    "reversibility"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-24",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "According to Piaget, what is the main driving force of cognitive development?",
+   "options": [
+    "Direct teaching from adults and formal schooling",
+    "Active exploration and the resolution of cognitive conflict",
+    "Maturation alone, with the environment playing no role",
+    "Language acquisition from social reinforcement"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-25",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "In Piaget's theory, an operation is best described as",
+   "options": [
+    "a physical action performed on an object only",
+    "a reflex that happens automatically",
+    "an internalised, reversible mental action that can be organised into logical systems",
+    "an emotional response to a new situation"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-26",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Describe the difference between a primary and a secondary circular reaction, giving one example of each. (2 marks)",
+   "model_answer": "A primary circular reaction repeats an action on the infant's own body, e.g. repeatedly sucking the thumb [1]; a secondary circular reaction repeats an action on an object to produce an effect in the environment, e.g. repeatedly shaking a rattle to hear the sound [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-27",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Describe the process of equilibration and explain how it drives cognitive development. (3 marks)",
+   "model_answer": "New information that conflicts with existing schemas creates cognitive disequilibrium [1]; the child uses assimilation and accommodation to resolve the conflict [1]; this produces a new, more stable state of understanding (equilibrium) that moves development to a higher level [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-cogn-28",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Explain Piaget's view of the child as a 'little scientist'. (2 marks)",
+   "model_answer": "Children form and test their own theories about the world, much like scientists [1]; they actively explore and revise their schemas when evidence does not fit their current understanding [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-29",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Compare concrete operational and formal operational thinking, giving one example of each. (4 marks)",
+   "model_answer": "Concrete operational thinking applies logic to concrete, observable objects and events [1], e.g. ordering objects by weight to work out which is heaviest [1]; formal operational thinking applies logic to abstract and hypothetical ideas and possibilities [1], e.g. reasoning about how a society would change if a rule were removed, or testing a hypothesis in a science experiment [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a1-cogn-30",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "A teacher is planning lessons for a group of 9-year-old children. Identify three ways the teacher could structure the lessons in line with Piaget's theory. (3 marks)",
+   "model_answer": "Use hands-on, concrete materials so children can manipulate objects and test ideas [1]; include activities involving reversibility and conservation, such as pouring liquids or rearranging counters [1]; introduce abstract concepts only after concrete examples, rather than expecting hypothetical reasoning [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-cogn-31",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "A 16-year-old reasons: 'Every student who passes has studied. Mia did not study, so she cannot have passed.' Identify the type of reasoning shown and explain why it is valid. (2 marks)",
+   "model_answer": "Deductive reasoning [1]; it is valid because the conclusion must follow logically from the premises: if every student who passes has studied and Mia did not study, then Mia cannot have passed [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-32",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Explain why Piaget described the stages of development as qualitatively different rather than as a gradual increase in knowledge. (2 marks)",
+   "model_answer": "Each stage involves a different kind of reasoning, not simply more information [1]; each stage builds on and reorganises the structures of the previous stage rather than adding to them [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-33",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Describe how a conservation task is carried out and what response shows that conservation has developed. (2 marks)",
+   "model_answer": "The child sees a quantity transformed in appearance, and is then asked whether the amount is still the same [1]; a child who says it is the same and gives a reason such as 'nothing was added or taken away' or 'it can be changed back' shows conservation [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-34",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Identify one strength of Piaget's theory and explain why it is important for education. (2 marks)",
+   "model_answer": "The theory emphasises that children are active learners and that teaching should match their stage of thinking [1]; this helps teachers design hands-on activities suited to the child's level rather than expecting abstract reasoning too early [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-35",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "State one key cognitive difference between sensorimotor and preoperational thinking. (1 mark)",
+   "model_answer": "Sensorimotor thinking is based on physical actions and sensory experience, whereas preoperational thinking involves the use of symbols and mental representations [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-36",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "A 5-year-old is given ten sticks of different lengths and places them in a random arrangement rather than in order from shortest to longest. Explain this response using Piaget's theory. (2 marks)",
+   "model_answer": "Seriation, the systematic ordering of items along a dimension such as length, is not yet developed in preoperational children [1]; the child cannot yet mentally compare and organise all the sticks, so the arrangement is random [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-cogn-37",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 5-year-old believes that the wind is made by people blowing air through giant machines. Piaget would describe this belief as",
+   "options": [
+    "animism, because the wind is treated as alive",
+    "artificialism, because natural events are believed to be made by people",
+    "egocentrism, because the child cannot see the view of others",
+    "conservation, because the child understands that the volume of air is constant"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-38",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A 2-year-old has only used a spoon to scoop soft food. When given a bowl of hard, sticky porridge, she changes the way she holds the spoon and uses a different movement to scrape the bowl. Piaget would describe this change as",
+   "options": [
+    "assimilation, because she fits the new bowl into her existing spoon schema",
+    "centration, because she focuses on only one feature of the bowl",
+    "reversibility, because she can undo the movement she made",
+    "accommodation, because she modifies her existing schema to fit the new situation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-cogn-39",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "written",
+   "prompt": "Explain why Piaget would predict that a 12-year-old can solve a multi-variable problem that a 7-year-old cannot. (2 marks)",
+   "model_answer": "A 12-year-old is in the formal operational stage, so can reason abstractly and systematically test combinations of variables [1]; a 7-year-old is in the concrete operational stage, so reasoning is tied to concrete, observable objects and does not yet extend to systematic testing of many variables [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-psych12-pg-c1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Cognitive development and Piaget",
+   "type": "mcq",
+   "prompt": "A child watches juice poured from a short wide glass into a tall thin glass, then says the tall glass has more. She is most likely in Piaget's:",
+   "options": [
+    "Concrete operational stage",
+    "Sensorimotor stage, because she lacks object permanence",
+    "Pre-operational stage, because she cannot yet conserve",
+    "Formal operational stage"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-1",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "According to Erikson, the main psychosocial crisis of adolescence is",
+   "options": [
+    "intimacy versus isolation",
+    "trust versus mistrust",
+    "identity versus role confusion",
+    "initiative versus guilt"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-2",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "An infant whose needs are met consistently by a caregiver is most likely to resolve which of Erikson's crises positively?",
+   "options": [
+    "Industry versus inferiority",
+    "Trust versus mistrust",
+    "Generativity versus stagnation",
+    "Autonomy versus shame and doubt"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-3",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "A 4-year-old is repeatedly criticised for trying to dress herself and begins to doubt her abilities and feel ashamed. This is most consistent with unsuccessful resolution of the crisis of",
+   "options": [
+    "initiative versus guilt",
+    "trust versus mistrust",
+    "autonomy versus shame and doubt",
+    "identity versus role confusion"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-4",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which of the following is a strength of Erikson's theory?",
+   "options": [
+    "It is based on controlled laboratory experiments",
+    "It recognises that development continues across the lifespan",
+    "It provides precise age limits for each crisis",
+    "It proves that crises must be resolved in order"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-5",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "A 10-year-old who is praised for completing school projects and learning new skills is most likely to develop",
+   "options": [
+    "role confusion",
+    "stagnation",
+    "a sense of industry",
+    "a sense of mistrust"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-6",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Explain what Erikson meant by a 'psychosocial crisis' and describe how successful resolution may affect later development. (3 marks)",
+   "model_answer": "A psychosocial crisis is a conflict between the individual's psychological needs and the demands of society at each stage (1); successful resolution leads to a psychological strength or virtue (e.g. hope, will) (1); unsuccessful resolution may make later crises harder to resolve, though earlier crises can be revisited (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-psyc-7",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "A 16-year-old is trying different friend groups, hobbies and styles and is unsure about future career plans. Using Erikson's theory, explain what this behaviour represents. (3 marks)",
+   "model_answer": "The teenager is in the identity versus role confusion stage (1); exploring different roles, values and peer groups helps form a sense of self (1); if this goes well, a stable identity develops, otherwise they may experience role confusion and uncertainty about who they are (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a1-psyc-8",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "written",
+   "prompt": "Compare Piaget's and Erikson's theories in terms of what each focuses on. (2 marks)",
+   "model_answer": "Piaget focuses on cognitive development (how thinking and reasoning develop through stages) (1); Erikson focuses on psychosocial development, the development of identity and social relationships through crises across the lifespan (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a1-psyc-9",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which psychosocial crisis does Erikson associate with young adulthood, when people form close and committed relationships with others?",
+   "options": [
+    "Generativity versus stagnation",
+    "Identity versus role confusion",
+    "Intimacy versus isolation",
+    "Integrity versus despair"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-10",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "A 45-year-old who mentors younger colleagues and contributes to their community feels that their work is making a lasting difference. Which crisis has this person most likely resolved successfully?",
+   "options": [
+    "Generativity versus stagnation",
+    "Intimacy versus isolation",
+    "Industry versus inferiority",
+    "Integrity versus despair"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-11",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "An 80-year-old looks back on their life, feels that it was meaningful and has few regrets. According to Erikson, this reflects successful resolution of which crisis?",
+   "options": [
+    "Identity versus role confusion",
+    "Generativity versus stagnation",
+    "Intimacy versus isolation",
+    "Integrity versus despair"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-12",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "A 5-year-old starts planning a pretend shop with friends, assigns roles and takes charge of organising the game. Which crisis is this child most likely resolving successfully?",
+   "options": [
+    "Autonomy versus shame and doubt",
+    "Initiative versus guilt",
+    "Industry versus inferiority",
+    "Identity versus role confusion"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-13",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which of the following is a criticism of Erikson's theory?",
+   "options": [
+    "Its concepts are easy to test using controlled experiments",
+    "It is based on large-scale longitudinal experiments",
+    "Its concepts are difficult to test scientifically",
+    "Its stages are rigidly fixed to exact ages"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-14",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Erikson proposed that successfully resolving each crisis produces a core strength, or virtue. Which virtue results from resolving trust versus mistrust?",
+   "options": [
+    "Hope",
+    "Will",
+    "Competence",
+    "Fidelity"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-15",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Erikson links the crisis of generativity versus stagnation to which approximate age range?",
+   "options": [
+    "18 to 40 years",
+    "40 to 65 years",
+    "6 to 12 years",
+    "65 years and over"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-16",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Which description of stagnation, the unsuccessful outcome of generativity versus stagnation, is most accurate?",
+   "options": [
+    "Regret and despair about one's past life",
+    "Feeling unable to form close relationships with others",
+    "Little sense of contributing to others or future generations, with a focus on oneself",
+    "Doubt about being able to act independently"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-17",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Within Erikson's model, which age range is most closely associated with the crisis of initiative versus guilt?",
+   "options": [
+    "3 to 5 years",
+    "1 to 3 years",
+    "6 to 12 years",
+    "12 to 18 years"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-18",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "An 11-year-old who struggles with reading and feels they are falling behind classmates is most likely to be working through which crisis?",
+   "options": [
+    "Initiative versus guilt",
+    "Industry versus inferiority",
+    "Identity versus role confusion",
+    "Intimacy versus isolation"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-19",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "In Erikson's theory, which crisis is experienced first in the lifespan?",
+   "options": [
+    "Autonomy versus shame and doubt",
+    "Initiative versus guilt",
+    "Trust versus mistrust",
+    "Industry versus inferiority"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a1-psyc-20",
+   "topic": "Unit 1 AOS 2: What influences psychological development?",
+   "subtopic": "Psychosocial development and Erikson",
+   "type": "mcq",
+   "prompt": "Erikson's theory suggests that an adolescent who forms a secure identity is better prepared for which later stage?",
+   "options": [
+    "Intimacy versus isolation",
+    "Trust versus mistrust",
+    "Autonomy versus shame and doubt",
+    "Integrity versus despair"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

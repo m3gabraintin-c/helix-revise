@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "id": "general-7-4-19",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-12bi"
+   ],
+   "basis": "One-step recurrence with three terms and arithmetic, close to a single state calculation."
+  },
+  {
+   "id": "general-7-4-20",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Applies S(n+1)=TS(n)+B once with two-row arithmetic, matching the state-update rule."
+  },
+  {
+   "id": "general-7-4-21",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9b"
+   ],
+   "basis": "Verification needs a matrix product and an addition; same arithmetic type, different task."
+  },
+  {
+   "id": "general-7-4-22",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-32"
+   ],
+   "basis": "Working back through earlier states needs the inverse transition matrix, a multi-step task."
+  },
+  {
+   "id": "general-7-4-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3d"
+   ],
+   "basis": "Contextual interpretation of a constant term; such interpretation items score low."
+  },
+  {
+   "id": "general-7-4-24",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Column-sum insight plus one matrix step and a short explanation."
+  },
+  {
+   "id": "general-7-4-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-12c"
+   ],
+   "basis": "Requires seeing the total grows by the column-sum constant over five steps; projection items score low."
+  },
+  {
+   "id": "general-7-4-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-25"
+   ],
+   "basis": "One-step matrix update with four options and simple distractors."
+  },
+  {
+   "id": "general-8-1-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Handshaking result: degree sum equals twice the edges; a single recall step."
+  },
+  {
+   "id": "general-8-1-2",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Applies Euler's formula to count faces of a planar graph."
+  },
+  {
+   "id": "general-8-1-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Rearranges Euler's formula to find edges from faces and vertices."
+  },
+  {
+   "id": "general-8-1-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Recall of the odd-vertex condition for an Euler trail."
+  },
+  {
+   "id": "general-8-1-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Recall of the even-degree condition for an Euler circuit."
+  },
+  {
+   "id": "general-8-1-6",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Counts odd-degree vertices and applies the Euler trail condition."
+  },
+  {
+   "id": "general-8-1-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Needs the idea that each added edge fixes two odd vertices, a multi-step reasoning task."
+  },
+  {
+   "id": "general-8-1-8",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Definition recall of a Hamiltonian path."
+  },
+  {
+   "id": "general-8-1-9",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Definition recall of a simple graph."
+  },
+  {
+   "id": "general-8-1-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Needs the complete-graph edge formula; distractors are close."
+  },
+  {
+   "id": "general-8-1-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Loop-degree convention is a common trap for students."
+  },
+  {
+   "id": "general-8-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Requires noticing the odd degree sum; the other options look plausible."
+  },
+  {
+   "id": "general-8-1-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-11a"
+   ],
+   "basis": "Recall of adjacency matrix symmetry; the distractors are weak."
+  },
+  {
+   "id": "general-8-1-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-13c"
+   ],
+   "basis": "Recall of a bridge and its effect on connectivity."
+  },
+  {
+   "id": "general-8-1-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Recall of the trail definition, distinct from path and cycle."
+  },
+  {
+   "id": "general-8-1-16",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Applies Euler's formula to find vertices from edges and faces."
+  },
+  {
+   "id": "general-8-1-17",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Context-based recognition of an Euler circuit."
+  },
+  {
+   "id": "general-8-1-18",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Identifies a Hamiltonian cycle from a short route description."
+  },
+  {
+   "id": "general-8-1-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Sums the degrees and halves the total; a short written calculation."
+  },
+  {
+   "id": "general-8-1-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Written explanation using the odd-degree count of K4."
+  },
+  {
+   "id": "general-8-1-21",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-13a"
+   ],
+   "basis": "Writes an Euler trail, which requires checking degree conditions as well as the route."
+  },
+  {
+   "id": "general-8-1-22",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Justifies an Euler circuit from connectivity and even degrees."
+  },
+  {
+   "id": "general-8-1-23",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Applies Euler's formula with a written answer."
+  },
+  {
+   "id": "general-8-1-24",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Constructs a Hamiltonian cycle that starts and ends at a given vertex."
+  },
+  {
+   "id": "general-8-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Written contrast of two definitions; students often blur the two."
+  },
+  {
+   "id": "general-8-1-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Needs the degree parity idea and the minimum number of added edges; distractors are plausible."
+  },
+  {
+   "id": "general-8-2-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Recall of the tree edge count (vertices minus one)."
+  },
+  {
+   "id": "general-8-2-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Needs the spanning tree edge count and a subtraction."
+  },
+  {
+   "id": "general-8-2-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Recall of the tree properties; the NOT statement needs careful reading."
+  },
+  {
+   "id": "general-8-2-4",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Recall of Prim's rule, a common confusion with Kruskal."
+  },
+  {
+   "id": "general-8-2-5",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Applies an MST method to a four-vertex graph; several steps with a cycle check."
+  },
+  {
+   "id": "general-8-2-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "MST on a seven-edge graph with several cycle checks and close distractors."
+  },
+  {
+   "id": "general-8-2-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Recall of Kruskal's rule."
+  },
+  {
+   "id": "general-8-2-8",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Finds the shortest path by comparing several routes."
+  },
+  {
+   "id": "general-8-2-9",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Compares four routes in a seven-edge network with close lengths."
+  },
+  {
+   "id": "general-8-2-10",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Recall of the non-negative weight condition for Dijkstra."
+  },
+  {
+   "id": "general-8-2-11",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Recognises that a connected graph with n-1 edges is a tree."
+  },
+  {
+   "id": "general-8-2-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Context recognition that the task is a minimum spanning tree."
+  },
+  {
+   "id": "general-8-2-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Recall that one added edge creates exactly one cycle."
+  },
+  {
+   "id": "general-8-2-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Recall that removing a tree edge disconnects the graph."
+  },
+  {
+   "id": "general-8-2-15",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "First step of Prim's: the cheapest edge at A."
+  },
+  {
+   "id": "general-8-2-16",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Requires building the MST and identifying the rejected edge."
+  },
+  {
+   "id": "general-8-2-17",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Compares a few routes between four towns; the shortest is not the direct link."
+  },
+  {
+   "id": "general-8-2-18",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Recall of the spanning tree edge count."
+  },
+  {
+   "id": "general-8-2-19",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Written: the spanning tree has n-1 edges, so 5 must be removed from 10."
+  },
+  {
+   "id": "general-8-2-20",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Full Kruskal run on a nine-edge graph with a written answer."
+  },
+  {
+   "id": "general-8-2-21",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15a"
+   ],
+   "basis": "Lists a shortest path in a five-edge network by comparing routes."
+  },
+  {
+   "id": "general-8-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15a"
+   ],
+   "basis": "Written explanation of why the MST and the shortest path differ."
+  },
+  {
+   "id": "general-8-2-23",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Written tree edge-count with a reason."
+  },
+  {
+   "id": "general-8-2-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Reverse of the tree edge count, giving vertices from edges."
+  },
+  {
+   "id": "general-8-2-25",
+   "p": 38,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15a"
+   ],
+   "basis": "Compares several routes in a seven-edge network to find the shortest."
+  },
+  {
+   "id": "general-8-2-c1",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Edges to remove equals edges minus (vertices minus one); a two-step count."
+  }
+ ]
+}

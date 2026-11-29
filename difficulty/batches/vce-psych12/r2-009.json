@@ -1,0 +1,793 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a2-hc-31",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Define the term base rate. (1 mark)",
+   "model_answer": "The overall frequency or proportion of a condition or event in a population, which should inform judgements about an individual case [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-32",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Define the false consensus effect and describe how it could affect a person's judgement of others. (4 marks)",
+   "model_answer": "The tendency to overestimate how many other people share one's own beliefs, attitudes or behaviours [1]; the person treats their own views as typical of the majority [1]; this can lead to misperceiving social norms, such as believing most people support a policy simply because the person does [1]; it can also lead to inaccurate predictions of others' behaviour and a reduced understanding of differing views [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-hc-33",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Explain the illusion of control and give an example. (2 marks)",
+   "model_answer": "The belief that one can influence outcomes that are actually determined by chance [1]; e.g. a player who believes that choosing 'lucky' numbers improves their chance of winning a lottery [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-hc-34",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Explain how the availability heuristic and the representativeness heuristic differ. Give a different example for each. (4 marks)",
+   "model_answer": "Availability heuristic: likelihood is judged by how easily examples come to mind [1]; e.g. a resident who recalls several recent local burglaries overestimates the crime rate in their suburb [1]; representativeness heuristic: likelihood is judged by how closely something matches a prototype or category [1]; e.g. judging an unfamiliar man who is neatly dressed and punctual to be an accountant because he matches that stereotype [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych12-hb-c1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "After heavy news coverage of a plane crash, a person decides flying is more dangerous than driving. This reflects:",
+   "options": [
+    "The anchoring bias: the first figure heard sets the estimate of risk",
+    "The false-consensus bias: assuming others share the same fear of flying",
+    "The halo effect: one bad feature makes the whole airline seem unsafe",
+    "The availability heuristic: vivid, easily recalled examples seem more common"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Obedience is best defined as",
+   "options": [
+    "following the orders or commands of an authority figure",
+    "agreeing with a group in public but not in private",
+    "copying the behaviour of a role model",
+    "changing behaviour to match the behaviour of a majority"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-2",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "In Milgram's obedience study, about what percentage of participants delivered the maximum 450-volt shock?",
+   "options": [
+    "Around 95%",
+    "Around 10%",
+    "Around 25%",
+    "Around 65%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-3",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "In Milgram's variations, obedience dropped significantly when",
+   "options": [
+    "the experimenter left the room and gave instructions by telephone",
+    "the study was held at Yale University",
+    "the participant was paid more",
+    "the learner was in a different room from the teacher"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-4",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Which ethical concern was most strongly raised about Milgram's original study?",
+   "options": [
+    "Participants were not randomly assigned to groups",
+    "The sample was too large",
+    "Lack of a control group",
+    "Participants experienced psychological distress and were deceived about the true purpose"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-5",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Which factor would most likely increase obedience?",
+   "options": [
+    "The authority figure wears a uniform and appears legitimate",
+    "The presence of another person who refuses to obey",
+    "The authority figure being far away",
+    "The person taking responsibility for their actions"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-6",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Outline two situational factors that increased obedience in Milgram's research. (2 marks)",
+   "model_answer": "Authority figure physically present/close to the participant; prestigious or legitimate setting (e.g. Yale), lab coat; learner at a distance from the participant; gradual escalation of shocks (any two, each described).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ob-7",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "A junior nurse administers a dose of medication that she suspects is too high because the senior doctor insists it is correct. Using obedience research, explain two reasons she might comply. (3 marks)",
+   "model_answer": "Perceived legitimacy and expertise of the authority figure (doctor in a hospital setting); diffusion of responsibility, believing the doctor is responsible for the outcome; a third factor such as the pressure of hierarchy or gradual escalation; at least two reasons linked to the scenario.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-ob-8",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Describe one ethical guideline that Milgram's study may have breached and explain how a modern researcher could address it. (3 marks)",
+   "model_answer": "Breach identified, e.g. informed consent (participants were deceived), or protection from harm/withdrawal rights (participants were pressed to continue); explanation of how it is breached; modern approach, e.g. full debriefing, ethics committee approval, risk assessment, stopping at lower shock levels, or allowing withdrawal without pressure.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-ob-9",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "In Milgram's original study, what was the role of the 'learner'?",
+   "options": [
+    "an actor who pretended to receive the shocks and gave scripted responses",
+    "a fellow volunteer who was randomly assigned the teacher role",
+    "a researcher who secretly operated the shock generator",
+    "a student who had agreed to take part in a separate memory test"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-10",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "How were participants assigned to the 'teacher' role in Milgram's study?",
+   "options": [
+    "They chose their own role after reading a description of each task",
+    "The draw was rigged so the real participant always became the teacher and the confederate the learner",
+    "The experimenter selected teachers using a personality test",
+    "A computer assigned roles at random, giving each person an equal chance of either role"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-11",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Milgram's shock generator labelled switches from 15 volts to 450 volts in 15-volt steps. How many switches did it have?",
+   "options": [
+    "15",
+    "45",
+    "30",
+    "300"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-12",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Who were the participants in Milgram's original baseline study?",
+   "options": [
+    "120 Yale undergraduate students who received course credit",
+    "40 psychiatric patients referred by hospital staff",
+    "400 volunteers recruited from military training camps",
+    "40 men aged 20 to 50 from a range of occupations, recruited through newspaper advertisements"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-13",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "In Hofling et al.'s (1966) hospital study, what did the researchers find?",
+   "options": [
+    "21 of the 22 nurses were prepared to give an unauthorised dose on the phone order of an unknown doctor",
+    "Most nurses refused the order because the drug label clearly stated the maximum dose",
+    "All 22 nurses checked the dose with a pharmacist before administering it",
+    "Nurses only obeyed when the doctor was physically present on the ward"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-14",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Milgram explained obedience using the idea of an 'agentic state'. Which description best fits this state?",
+   "options": [
+    "feeling personally responsible for every outcome of one's actions",
+    "seeing oneself as the agent of an authority figure, so responsibility is shifted to that authority",
+    "copying the behaviour of the majority to avoid standing out",
+    "refusing orders that conflict with one's personal moral values"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-15",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "A student changes her answer on a multiple-choice quiz to match the answer most of her classmates gave. This is best described as",
+   "options": [
+    "obedience, because she is following the group's instructions",
+    "compliance, because she responded to a direct request",
+    "conformity, because she changed her behaviour to match the majority",
+    "identification, because she wants to be like her classmates"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-16",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Milgram later tested female participants in a similar procedure. His results showed that",
+   "options": [
+    "women obeyed far less, with only about one in five going to 450 volts",
+    "women refused to continue beyond 150 volts in every case",
+    "women could not be tested because they refused to take the teacher role",
+    "women obeyed at roughly the same rate as men"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-17",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "A modern researcher in Australia planning an obedience study must first have the proposal approved by which body?",
+   "options": [
+    "a human research ethics committee (HREC), which reviews a study before it begins",
+    "the Victorian Curriculum and Assessment Authority, which reviews all research",
+    "a university's marketing department, which checks the study's appeal to participants",
+    "the researcher's own supervisor alone, with no external review"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-18",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "A bus driver is told by a dispatcher to skip a scheduled stop and is assured that the company will take full responsibility. According to obedience research, what effect does this assurance have?",
+   "options": [
+    "It reduces obedience, because the driver feels more personal responsibility for the outcome",
+    "It increases obedience, because the driver may feel less responsible for the outcome",
+    "It has no effect, because only the driver's personality determines compliance",
+    "It makes the driver more likely to refuse, because the assurance makes the instruction seem unsafe"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-19",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Milgram reported that many teachers showed visible signs of stress while continuing to administer shocks. Which signs were reported?",
+   "options": [
+    "calm, detached acceptance with no visible reaction",
+    "immediate refusal to continue after the first protest",
+    "nervous laughter, trembling and sweating",
+    "cheering when the learner stopped answering"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-20",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "In Milgram's baseline study, how was obedience measured?",
+   "options": [
+    "the number of questions the teacher answered correctly",
+    "how long the teacher waited before pressing the switch",
+    "the number of times the teacher asked the experimenter for advice",
+    "the highest shock level the teacher was willing to administer"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-21",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "Which individual-difference explanation of obedience did Adorno and colleagues (1950) propose?",
+   "options": [
+    "the authoritarian personality, a set of traits linked to submission to authority",
+    "the agentic personality, a tendency to shift responsibility to others",
+    "the conformist personality, a tendency to match the majority",
+    "the Machiavellian personality, a tendency to manipulate others"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-22",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "A key strength of Milgram's research procedure was that it",
+   "options": [
+    "had high ecological validity because it used real-world authority figures",
+    "used over 1000 participants, making the results generalisable",
+    "was highly standardised, which allowed it to be replicated",
+    "removed all ethical concerns through full debriefing"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-23",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Explain why many of Milgram's teachers kept administering shocks even while showing signs of conflict. (2 marks)",
+   "model_answer": "Teachers experienced conflict between their own values (not harming another person) and the experimenter's instructions [1]; continuing despite this shows that the authority's demands can override personal conscience, a key finding of the study [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ob-24",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Describe the difference between obedience and conformity, giving one example of each. (3 marks)",
+   "model_answer": "Obedience is following a direct order or command from an authority figure [1]; conformity is changing behaviour to match a group or majority without a direct order [1]; valid examples of each, e.g. a soldier following a commander's order (obedience) and a teenager adopting the clothing style of friends (conformity) [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-ob-25",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Evaluate the strengths and limitations of Milgram's obedience research. (4 marks)",
+   "model_answer": "Strength: the standardised procedure (set shock levels, scripted prods and a confederate learner) allowed the study to be replicated [1]; strength: later replications have supported the general finding that ordinary people obey strongly, adding reliability [1]; limitation: the original sample was small and all male, limiting generalisability [1]; limitation: deception and psychological distress raise serious ethical concerns [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-ob-26",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Explain the purpose of the experimenter's standard verbal prods in Milgram's study. (2 marks)",
+   "model_answer": "The prods were scripted instructions to continue (e.g. 'The experiment requires that you continue') [1]; they standardised the pressure so every participant received the same instructions, allowing fair comparison [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ob-27",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Burger (2009) replicated Milgram's procedure but stopped at 150 volts. Explain why he stopped at this point and what the replication showed. (3 marks)",
+   "model_answer": "The study was stopped for ethical reasons, to reduce the risk of psychological harm to participants [1]; 150 volts is where the learner first protests and asks to be released, so the most distressing shocks were avoided [1]; obedience up to that point was similar to Milgram's original results, supporting the replicability of the findings [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-ob-28",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Define 'legitimate authority' as it applies to obedience. (1 mark)",
+   "model_answer": "An authority figure whose power is seen as rightful or accepted, for example because of their position, expertise or the institution they represent [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-ob-29",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Explain how the gradual increase in shock levels in Milgram's study may have increased obedience. (2 marks)",
+   "model_answer": "Each step was only slightly higher than the last, so refusing at any point felt inconsistent with having already complied [1]; once teachers had continued through earlier levels they were committed to going on, a foot-in-the-door effect [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ob-30",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Explain one advantage and one limitation of conducting obedience research in a controlled laboratory. (2 marks)",
+   "model_answer": "Advantage: variables such as shock levels and prods can be controlled, so cause-and-effect conclusions and replication are possible [1]; limitation: the artificial setting may reduce ecological validity, so results may not generalise to everyday situations [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-ob-31",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "written",
+   "prompt": "Explain how Milgram's research suggests that obedience depends on the situation rather than on fixed personality traits. (3 marks)",
+   "model_answer": "Participants were ordinary people from varied occupations, and most obeyed to the maximum, suggesting obedience is common rather than limited to unusual personalities [1]; obedience changed substantially when situational features changed, such as the authority figure's presence or the learner's proximity, which fixed traits cannot explain [1]; so the situation is a key determinant of obedience [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych12-ob-c1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Obedience",
+   "type": "mcq",
+   "prompt": "In variations of Milgram's obedience study, which change led to a large drop in obedience?",
+   "options": [
+    "The 'learner' was moved to a separate room, out of the teacher's sight",
+    "The study was run in a university building with an official appearance",
+    "The experimenter wore a grey lab coat and spoke in a firm, calm voice",
+    "The experimenter gave instructions by telephone instead of in person"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Conformity refers to",
+   "options": [
+    "refusing to change one's opinion",
+    "doing the opposite of what a group does",
+    "obeying a direct order from an authority figure",
+    "adjusting one's behaviour or beliefs to match those of a group or social norm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-2",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "In Asch's line-judgement experiments, a participant tended to give an incorrect answer when",
+   "options": [
+    "alone in a room",
+    "all other group members, who were confederates, gave the same incorrect answer",
+    "one confederate gave the correct answer",
+    "the task was very difficult"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-3",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "A teenager starts wearing a style of shoes because everyone in the group does, even though she privately dislikes them. This is an example of",
+   "options": [
+    "informational influence",
+    "obedience",
+    "internalisation",
+    "normative influence leading to compliance"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-4",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Which of the following would most likely reduce conformity in an Asch-type task?",
+   "options": [
+    "Having the participant respond publicly in front of the group",
+    "Having at least one other person disagree with the majority",
+    "Making the task more ambiguous",
+    "Increasing the size of the majority to 15 people"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-5",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Social loafing occurs when",
+   "options": [
+    "a group makes riskier decisions than individuals",
+    "individuals put in less effort when working in a group than when working alone",
+    "individuals put in more effort when in a group",
+    "people follow orders blindly"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-6",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Describe two factors that influence the level of conformity to a group. (2 marks)",
+   "model_answer": "Group size (conformity increases up to a point, e.g. 3 or 4 members); unanimity (a dissenter reduces conformity); also task ambiguity, group status or whether responses are public/private (any two, each described).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-cg-7",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Zoe is in a group project in which the marks are given to the whole group only. She does less work than she would on her own. Identify the concept shown and suggest two ways a teacher could reduce it. (3 marks)",
+   "model_answer": "Social loafing; make individual contributions identifiable or assess them individually; use smaller groups or give each member a defined role; (any two strategies, linked to the concept).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-cg-8",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "written",
+   "prompt": "Distinguish between normative influence and informational influence, using an example for each. (3 marks)",
+   "model_answer": "Normative influence: conforming to be accepted or avoid rejection by the group (e.g. wearing a brand because friends do); informational influence: conforming because the group is seen as having correct information in an ambiguous situation (e.g. copying others' choice of exit in an unfamiliar building); clear difference in motivation (belonging vs accuracy).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-cg-9",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "In Sherif's (1935) autokinetic experiments, a single point of light in a dark room appeared to move. When participants heard others' estimates, their own estimates converged towards a shared figure. This is an example of",
+   "options": [
+    "normative influence, where people conform to be accepted by the group",
+    "informational influence, where people look to others to judge an ambiguous situation",
+    "obedience to an authority figure",
+    "social loafing, where individuals reduce their effort in a group"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-10",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "A meta-analysis of Asch-type conformity studies carried out in many countries (Bond & Smith, 1996) found that conformity rates tended to be higher in",
+   "options": [
+    "individualist cultures, which emphasise personal independence and self-expression",
+    "urban populations, which have more anonymous contact with others",
+    "collectivist cultures, which emphasise group harmony and belonging",
+    "every culture equally, because conformity is entirely innate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-11",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "In Latané, Williams and Harkins's (1979) study, participants made as much noise as they could by clapping or shouting, either alone or in groups. As group size increased, the noise produced by each person",
+   "options": [
+    "increased, because people feel more energised in a crowd",
+    "stayed the same, showing that group size makes no difference",
+    "increased only when the participants could see one another",
+    "decreased, showing social loafing"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-12",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Group polarisation refers to the tendency for",
+   "options": [
+    "groups to always reach a compromise between the most extreme positions held by members",
+    "group discussion to strengthen members' initial shared views, so the group decision becomes more extreme than the average individual decision",
+    "members to become less confident in their views after hearing others",
+    "groups to split into two equal factions when they cannot agree"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-13",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Which of the following is a symptom of groupthink, as described by Janis?",
+   "options": [
+    "an illusion of invulnerability, in which members believe the group cannot make a serious mistake",
+    "members deliberately seeking criticism from outside experts",
+    "a leader inviting open disagreement before a decision is made",
+    "decision makers repeatedly testing alternative options against evidence"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-14",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Deindividuation is most likely to occur when people",
+   "options": [
+    "are asked to state their own names and identify themselves to the group",
+    "work on a task alone with a clear personal goal",
+    "are anonymous in a large crowd and feel less personally accountable",
+    "are paid individually for each contribution they make"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-15",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "In a variation of Asch's study, participants wrote their answers privately instead of stating them aloud in front of the group. Conformity in this condition was",
+   "options": [
+    "higher, because participants felt more pressure to appear consistent",
+    "lower than when answers were given publicly",
+    "unchanged, because the group could still hear the other answers",
+    "eliminated entirely, because private responses removed all social pressure"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-16",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "According to Moscovici's research on minority influence, a minority is most likely to change the majority's view when it",
+   "options": [
+    "is made up of high-status members of the group",
+    "gives different answers on every trial so that its position is unpredictable",
+    "is consistent and confident in its position over time",
+    "gives the same answer as the majority in public but a different answer in private"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-17",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "In Asch's (1951) line-judgement experiment, each participant completed 18 trials. How many of these trials were critical trials, in which the confederates gave the same incorrect answer?",
+   "options": [
+    "12",
+    "6",
+    "18",
+    "9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-18",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "In an Asch-type study, a participant conformed on 4 of the 12 critical trials. What percentage of the critical trials did the participant conform on?",
+   "options": [
+    "22%",
+    "25%",
+    "40%",
+    "33%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-19",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "On a crowded train, a passenger collapses. Other passengers look around, see that no one is responding, and conclude that the situation is not serious. This is best explained by",
+   "options": [
+    "normative influence, as passengers want to avoid standing out",
+    "informational influence, as passengers use others' inaction as evidence about the situation",
+    "obedience, as passengers are following a driver's instructions",
+    "social loafing, as individuals reduce effort when working in a group"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-20",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "In Asch's post-experiment interviews, some participants who had given the group's wrong answer said that",
+   "options": [
+    "they had not been paying attention to the task at all",
+    "they had been told in advance that the confederates would give wrong answers",
+    "they knew the correct answer but gave the group's answer to avoid looking foolish",
+    "their answers had been recorded for a later study on memory"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-21",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Which of the following conditions is most likely to reduce social loafing in a team?",
+   "options": [
+    "a task that team members see as meaningful and important",
+    "a task in which only the group's total output is measured",
+    "a larger team in which each member's role is undefined",
+    "a reward shared equally by all members, regardless of individual effort"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-22",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "A factory worker wears safety goggles only when the supervisor is on the floor. Privately, he thinks the rule is unnecessary. This is an example of",
+   "options": [
+    "internalisation",
+    "compliance",
+    "identification",
+    "informational influence"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-cg-23",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Conformity and group influence",
+   "type": "mcq",
+   "prompt": "Deutsch and Gerard (1955) proposed that conformity is driven by two needs. These are the need for accurate information and",
+   "options": [
+    "the need for independence and self-expression",
+    "the need to obey legitimate authority",
+    "the need to win arguments within the group",
+    "the need to be liked and accepted by others"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

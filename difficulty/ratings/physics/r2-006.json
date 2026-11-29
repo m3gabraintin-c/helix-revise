@@ -1,0 +1,1221 @@
+{
+ "batch": "difficulty/batches/physics/r2-006.json",
+ "items": [
+  {
+   "id": "physics-4-2-23",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Two-step gamma-to-speed inversion; closest verified item is the speed-from-Lorentz-factor question.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Conceptual justification of why time dilation is negligible at everyday speeds.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-25",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Compute gamma then one dilation multiplication; the 2-mark dilation calculation averaged 30%.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-2-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b",
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Single gamma step in a 4-option MCQ. Judge A cited a 2021 item testing the wrong skill (naming the effect); Q10b (calculating with gamma, 65 percent) is the closer computation. The 2021 MC relativity item at 49 percent pulls the estimate down. Both judges fall in the 3-star band; 58 sits in it without relying on either judge alone.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-3-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Recall of L = L0/gamma, a direct formula choice with no calculation.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10a"
+   ],
+   "basis": "Recall that length contraction acts only along the direction of motion.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b",
+    "physics-2023-e1-Q10b"
+   ],
+   "basis": "Single gamma=1.25 step dividing 100 m; the 125 m distractor is the multiplication error.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "One gamma calculation at 0.8c; the 0.72 m distractor reflects squaring the factor.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10a"
+   ],
+   "basis": "Requires knowing width is unchanged for lengthwise motion; contraction-everywhere is a common trap.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-6",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Contract a 4.0 ly distance by gamma=1.25 at 0.6c; the 5.0 ly distractor is the inverted factor.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a"
+   ],
+   "basis": "Needs distance over speed then dilation or contraction; the Earth-frame 6.7-year distractor is a trap.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Conceptual: the observer at rest with the spacecraft measures its proper length.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-9",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Factual recall that muons are produced by cosmic-ray collisions high in the atmosphere.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-10",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20",
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Single classical step, v times lifetime (about 650 m); the relativity distractors are the trap.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a",
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Requires gamma-dilated lifetime then distance; the 650 m distractor is the undilated answer.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-12",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Conceptual frame-switching explanation of muon arrival; muon explanations averaged 40%.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b",
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Divide 10 km by gamma=10; the 100 km multiplication distractor catches inverted factors.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Recognition MCQ with one clearly correct option and absurd distractors, so easier than the written explanation. Judge A (70) overreaches given that 2022 Q11 averaged 40 percent and the examiner flagged frame muddling. Judge B (55) underrates the MCQ format. 62 keeps it at 3 stars.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-3-15",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20",
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Requires knowing relative speed is shared between frames; plausible distractors on lifetime and time.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b",
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Inverts length contraction to find speed; the 0.6c distractor is the common error.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-17",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Apply contraction to the moving train; the 250 m distractor comes from multiplying by gamma.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-18",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Contraction of the tunnel in the train frame; reversed-frame reasoning is a common trap.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-19",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Two-step gamma then division for a 0.9c contraction; gamma calculation is a known error point.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "One-mark rest-frame explanation with the trap of answering contracted. Judge B (70) ignores that the rest-frame reasoning in 2020 Q11b averaged 45 percent (on 2 marks) and that the question is set up to catch the reflex answer. Judge A (50) is closer but slightly low for a 1-mark item. 55 is in the 3-star band.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-3-21",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a",
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Multi-step: gamma, dilated lifetime, then distance; combining steps typically loses marks.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b"
+   ],
+   "basis": "Single division by a gamma already computed; straightforward once gamma is known.",
+   "judges": {
+    "a": [
+     60,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Explanation requiring both frames; muddling frames was the recorded error on the muon question.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Solve 1/gamma=0.6 for v; ratio inverted to a speed with square-root algebra.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-25",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Identify proper-length observers by frame; the frame reasoning is the key difficulty.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-3-c1",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11a",
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Multi-step gamma, dilation and distance for one mark; several calculation steps.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Recall that rest energy is proportional to mass; a clear concept item.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9",
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Single mc² calculation with powers-of-ten distractors that catch unit slips.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Two steps: gamma=1.25 then (gamma-1)mc²; the classical half-mv² trap is common.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Recall that total energy is gamma mc²; direct formula choice.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Recall of relativistic kinetic energy; the gamma mc² distractor is a frequent confusion.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-6",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Rearrange E=mc² for mass rate with powers of ten; multi-power calculation is error-prone.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Conceptual recall that fission products have less mass than reactants.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-8",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Work equals relativistic KE; gamma=5/3 then multiply; the classical-formula trap is common.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-9",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11",
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Conceptual reasoning on energy diverging near c; plausible distractors on mass and direction.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-10",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Total energy gamma x 938 MeV with GeV conversion; the 938 MeV distractor catches skipped steps.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-11",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Annihilation releases 2mc²; the single mc² distractor catches students who miss the pair.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Conceptual: mass change from energy loss is tiny; the exactly-same distractor is tempting.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Multi-step: 0.7 percent fraction, then E=mc squared, with power-of-ten traps (9.0e16 forgets the fraction, 6.3e11 is a kg-to-g slip). Judge A (50) rests on the 2022 Q9 explanation at 50 percent, but that is an explanation item and the MCQ has a calculation step. Judge B (35) overweights speculative power-of-ten errors. 45 is in the 4-star band.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-4-14",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Setting KE equal to rest energy gives gamma=2 directly; short reasoning.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Compute (gamma-1) x 0.511 MeV; the rest-energy distractor is the common slip.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-16",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Single E=mc² step with g to kg conversion; the 9.0e10 unit-slip distractor is common.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-17",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q20",
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Conceptual: energy rises sharply near c while speed barely changes.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-18",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Rearrange E=mc² with an energy conversion to find mass; powers of ten raise error rate.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-19",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9",
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Multi-step: energy from power and time, then mass from E/c²; powers of ten increase error.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-20",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Compute gamma, total energy and kinetic energy at 0.8c; the KE skill is verified but not total energy.",
+   "judges": {
+    "a": [
+     35,
+     "high"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-21",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11",
+    "physics-2023-e1-Q10c"
+   ],
+   "basis": "Explain the infinite-energy argument from gamma; needs the energy formula and a limit idea.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-22",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Requires the low-speed approximation of gamma to show the classical limit. The skill is an explanation, not a calculation. Judge A cited 2020 Q11b, whose explanatory reasoning is closest in structure. Judge B cited 2022 Q11, which tests frame reasoning and is not an approximation skill. Both judges give 4 stars, so 38 keeps that and avoids the 30 boundary.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "physics-4-4-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Kinetic energy to gamma then speed; two-step relativistic algebra.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Explain fusion energy via mass defect; the 2022 mass-change question averaged 50%.",
+   "judges": {
+    "a": [
+     45,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q10a"
+   ],
+   "basis": "Gamma from energy ratio then speed; two-step algebra with a square root.",
+   "judges": {
+    "a": [
+     40,
+     "high"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-4-4-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Mass-loss rate from power divided by c²; powers-of-ten recall similar to item 6.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-1-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q5a",
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "Recall of the weber as the SI unit of flux; very direct.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-1-2",
+   "p": 74,
+   "confidence": "high",
+   "evidence": [
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "Flux through a flat loop perpendicular to the field (BA); the verified loop-flux MCQ averaged 59 percent and this is simpler.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-1-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "Parallel orientation gives zero flux; the BA distractor is a common mistake.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "physics-5-1-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q6a",
+    "physics-2023-mc-Q6"
+   ],
+   "basis": "Definition of flux plus phi = B-perp times A; recall with a precise perpendicular-component term.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

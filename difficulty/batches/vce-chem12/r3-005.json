@@ -1,0 +1,793 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a1-im-8",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "Identify all the types of intermolecular forces present between molecules in each of: (a) methane, CH₄ (b) hydrogen chloride, HCl (c) ammonia, NH₃. (3 marks)",
+   "model_answer": "(a) CH₄: dispersion forces only (non-polar); (b) HCl: dispersion and dipole–dipole forces; (c) NH₃: dispersion, dipole–dipole and hydrogen bonding.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-im-9",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which of the following has the highest boiling point?",
+   "options": [
+    "CH₄",
+    "SiH₄",
+    "GeH₄",
+    "SnH₄"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-10",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes a hydrogen bond between two ammonia molecules?",
+   "options": [
+    "An attraction between an H atom bonded to N in one molecule and the lone pair on the N atom of a neighbouring molecule",
+    "An attraction between the N atom of one molecule and the N atom of another molecule",
+    "A covalent bond formed when an H atom is shared between two N atoms",
+    "An attraction between temporary dipoles in neighbouring molecules"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-11",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "The only type of intermolecular force acting between carbon dioxide molecules, CO₂, is",
+   "options": [
+    "dipole–dipole attraction.",
+    "dispersion forces.",
+    "hydrogen bonding.",
+    "ionic attraction."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-12",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which list shows the types of attraction in order of increasing strength?",
+   "options": [
+    "Hydrogen bond, dispersion force, covalent bond",
+    "Covalent bond, hydrogen bond, dispersion force",
+    "Dispersion force, hydrogen bond, covalent bond",
+    "Dispersion force, covalent bond, hydrogen bond"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-13",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Ethanol, CH₃CH₂OH, boils at 78 °C, whereas dimethyl ether, CH₃OCH₃, which has the same molecular formula, boils at −24 °C. The best explanation is that",
+   "options": [
+    "dimethyl ether has stronger covalent bonds.",
+    "dimethyl ether has more electrons than ethanol.",
+    "ethanol molecules can form hydrogen bonds with each other.",
+    "ethanol is non-polar."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-14",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which of the following molecules has dipole–dipole forces between its molecules?",
+   "options": [
+    "CHCl₃",
+    "CCl₄",
+    "CO₂",
+    "BF₃"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-15",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "When solid iodine, I₂, sublimes on gentle heating, which interactions are overcome?",
+   "options": [
+    "Covalent bonds between iodine atoms",
+    "Dispersion forces between I₂ molecules",
+    "Hydrogen bonds between I₂ molecules",
+    "Ionic bonds between iodine atoms"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-16",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Octane, C₈H₁₈, boils at 126 °C but butane, C₄H₁₀, boils at −1 °C. This is mainly because octane has",
+   "options": [
+    "hydrogen bonding between its molecules.",
+    "a greater dipole moment.",
+    "stronger covalent bonds.",
+    "more electrons and a larger surface area, giving stronger dispersion forces."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-17",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which substance can form the greatest number of hydrogen bonds per molecule?",
+   "options": [
+    "H₂O",
+    "HF",
+    "NH₃",
+    "CH₃OH"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-18",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "When liquid water boils, which of the following occurs?",
+   "options": [
+    "O–H covalent bonds break to form hydrogen and oxygen gases.",
+    "Hydrogen bonds between molecules are overcome, but the molecules remain H₂O.",
+    "Ionic bonds between H⁺ and OH⁻ break.",
+    "The molecules are converted to H₂O₂."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-19",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Glycerol, C₃H₅(OH)₃, is much more viscous than ethanol, C₂H₅OH. The best explanation is that glycerol",
+   "options": [
+    "has weaker dispersion forces.",
+    "is non-polar.",
+    "has covalent bonds between molecules.",
+    "has three –OH groups per molecule, so it forms more hydrogen bonds."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-20",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Dispersion forces between non-polar molecules arise from",
+   "options": [
+    "temporary dipoles caused by momentary uneven distribution of electrons.",
+    "permanent dipoles caused by differences in electronegativity.",
+    "the sharing of electrons between molecules.",
+    "hydrogen atoms attached to nitrogen, oxygen or fluorine."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-21",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Hydrogen chloride, HCl, boils at −85 °C and fluorine, F₂, boils at −188 °C, even though both have 18 electrons. The better explanation is that",
+   "options": [
+    "HCl forms hydrogen bonds.",
+    "HCl is polar, so it has dipole–dipole forces as well as dispersion forces.",
+    "F₂ has stronger covalent bonds.",
+    "F₂ is polar."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-22",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which list shows increasing boiling points?",
+   "options": [
+    "H₂O, HCl, Ne",
+    "HCl, H₂O, Ne",
+    "Ne, HCl, H₂O",
+    "Ne, H₂O, HCl"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-23",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "Define a hydrogen bond and state the conditions needed for one to form. (2 marks)",
+   "model_answer": "A hydrogen bond is an attractive intermolecular force between a hydrogen atom covalently bonded to a highly electronegative atom (N, O or F) in one molecule and a lone pair on a N, O or F atom of a neighbouring molecule [1]; the molecule must therefore contain H bonded directly to N, O or F and the other atom must have a lone pair [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-im-24",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "The boiling points of methane, ethane, propane and butane are −162 °C, −89 °C, −42 °C and −1 °C respectively. Explain this trend. (3 marks)",
+   "model_answer": "These are non-polar molecules, so only dispersion forces act between them [1]; the number of electrons and the molecular size increase from methane to butane [1]; stronger dispersion forces mean more energy is needed to separate the molecules, so the boiling point rises [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-im-25",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "Ethanol, C₂H₅OH, boils at 78 °C, while propane, C₃H₈, boils at −42 °C, even though both have 26 electrons. Explain this difference. (3 marks)",
+   "model_answer": "Both have similar numbers of electrons, so their dispersion forces are of similar strength [1]; ethanol has an H atom bonded directly to O, so its molecules form hydrogen bonds [1]; hydrogen bonds are stronger than the dispersion forces alone in propane, so more energy is needed to boil ethanol [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-im-26",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "Distinguish between intramolecular and intermolecular forces, and state which type is overcome when water boils. (2 marks)",
+   "model_answer": "Intramolecular forces (covalent bonds) act within a molecule, whereas intermolecular forces act between separate molecules [1]; when water boils only intermolecular forces (hydrogen bonds and dispersion forces) are overcome, and the O–H covalent bonds stay intact [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-im-27",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "Water boils at 100 °C, hydrogen fluoride at 20 °C and ammonia at −33 °C. All three form hydrogen bonds. Explain why water has the highest boiling point. (3 marks)",
+   "model_answer": "Each water molecule has two H atoms and two lone pairs, so it can form up to four hydrogen bonds [1]; HF has only one H atom per molecule and NH₃ has only one lone pair, so each can form fewer hydrogen bonds per molecule [1]; more extensive hydrogen bonding in water requires more energy to overcome, giving the highest boiling point [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-im-28",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "At room temperature fluorine, F₂, is a gas but iodine, I₂, is a solid. Explain why. (2 marks)",
+   "model_answer": "Both are non-polar, so only dispersion forces act between molecules [1]; I₂ has many more electrons and is larger than F₂, so its dispersion forces are much stronger, which holds the molecules in a solid at room temperature [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-im-29",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "At the same temperature, which of these liquids has the highest vapour pressure?",
+   "options": [
+    "Propan-1-ol, C₃H₇OH",
+    "Butan-1-ol, C₄H₉OH",
+    "Pentan-1-ol, C₅H₁₁OH",
+    "Ethanol, C₂H₅OH"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-30",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which substance can form hydrogen bonds with water molecules but not with other molecules of its own kind?",
+   "options": [
+    "Propanone, CH₃COCH₃",
+    "Ethanol, CH₃CH₂OH",
+    "Ammonia, NH₃",
+    "Ethanoic acid, CH₃COOH"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-im-31",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "Describe the forces overcome when (a) solid carbon dioxide sublimes and (b) liquid ethanol evaporates, and state whether any covalent bonds are broken in either process. (3 marks)",
+   "model_answer": "(a) Subliming CO₂ overcomes only the weak dispersion forces between molecules [1]; (b) evaporating ethanol overcomes hydrogen bonds (as well as dipole–dipole and dispersion forces) between molecules [1]; no covalent bonds within the molecules are broken in either process [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-im-32",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "written",
+   "prompt": "Propanone, CH₃COCH₃ (M = 58.0 g mol⁻¹), boils at 56 °C, while propan-1-ol, CH₃CH₂CH₂OH (M = 60.0 g mol⁻¹), boils at 97 °C. Explain this difference. (2 marks)",
+   "model_answer": "The two molecules have similar molar masses, so their dispersion forces are of similar strength, but propan-1-ol has an O–H group and forms hydrogen bonds between its molecules whereas propanone has only dipole–dipole and dispersion forces [1]; the hydrogen bonds are stronger, so more energy is needed to separate the molecules of propan-1-ol, giving it the higher boiling point [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-im-c1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Intermolecular forces",
+   "type": "mcq",
+   "prompt": "Which shows the boiling points of the hydrogen halides from highest to lowest?",
+   "options": [
+    "HI > HBr > HCl > HF",
+    "HF > HCl > HBr > HI",
+    "HCl > HBr > HI > HF",
+    "HF > HI > HBr > HCl"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "In diamond, each carbon atom is",
+   "options": [
+    "covalently bonded to three other carbon atoms in flat layers.",
+    "covalently bonded to four other carbon atoms in a tetrahedral arrangement.",
+    "ionically bonded to four neighbouring carbon ions.",
+    "part of a C₆₀ molecule."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-2",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Graphite conducts electricity because",
+   "options": [
+    "each carbon atom has one delocalised electron that can move along the layers.",
+    "it contains free carbon ions.",
+    "dispersion forces between layers carry charge.",
+    "all of its valence electrons are held in covalent bonds."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-3",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Which substance has a covalent network lattice structure?",
+   "options": [
+    "Carbon dioxide, CO₂",
+    "Iodine, I₂",
+    "Silicon dioxide, SiO₂",
+    "Sodium chloride, NaCl"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-4",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Graphite is used as a dry lubricant because",
+   "options": [
+    "its covalent bonds are weak.",
+    "it has a low melting point.",
+    "it reacts with metal surfaces to form a slippery coating.",
+    "the weak dispersion forces between its layers allow the layers to slide over each other."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-5",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Graphene is",
+   "options": [
+    "a single layer of carbon atoms arranged in hexagons, as in one layer of graphite.",
+    "a spherical molecule of 60 carbon atoms.",
+    "a three-dimensional tetrahedral carbon network.",
+    "an alloy of carbon and iron."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-6",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Diamond and graphite are both made only of carbon. Explain why diamond is very hard and does not conduct electricity, whereas graphite is soft and conducts electricity. (3 marks)",
+   "model_answer": "In diamond each C is covalently bonded to four others in a rigid 3D tetrahedral network, so it is very hard, and all valence electrons are localised in bonds so it cannot conduct; in graphite each C bonds to three others in layers held together by weak dispersion forces, so layers slide and it is soft; the fourth electron of each C is delocalised within the layers, so graphite conducts.",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-cl-7",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Silicon dioxide melts at about 1700 °C, whereas carbon dioxide sublimes at −78 °C. Explain this difference in terms of structure and bonding. (2 marks)",
+   "model_answer": "SiO₂ is a covalent network lattice, so melting requires breaking many strong covalent Si–O bonds throughout the structure; CO₂ consists of discrete non-polar molecules, so only weak dispersion forces between molecules must be overcome.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-cl-8",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Carbon nanotubes are rolled sheets of graphene. Suggest one use of carbon nanotubes and link it to a specific property and its structural explanation. (2 marks)",
+   "model_answer": "Use: e.g. reinforcing lightweight sports equipment or composite materials, or as tiny electrical conductors in electronics; property and explanation: very high tensile strength because of the strong covalent bonds in the continuous hexagonal carbon network, or electrical conductivity because of the delocalised electrons in the graphene structure.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-cl-9",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Diamond has a very high melting point because",
+   "options": [
+    "weak dispersion forces between its molecules are very strong.",
+    "ionic bonds between carbon ions are broken on melting.",
+    "many strong covalent bonds throughout the lattice must be broken.",
+    "its delocalised electrons hold the carbon atoms together."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-10",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Within a single layer of graphite, the carbon atoms are arranged",
+   "options": [
+    "in hexagonal rings, with each carbon covalently bonded to three others.",
+    "in a tetrahedral arrangement, with each carbon bonded to four others.",
+    "in hexagonal rings, with each carbon bonded to four others.",
+    "as separate C₆₀ molecules."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-11",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Allotropes are best defined as",
+   "options": [
+    "atoms of the same element with different numbers of neutrons.",
+    "different elements with the same crystal structure.",
+    "compounds with the same empirical formula but different properties.",
+    "different structural forms of the same element in the same state."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-12",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Buckminsterfullerene, C₆₀, has a much lower sublimation point than diamond because",
+   "options": [
+    "each carbon atom in C₆₀ has only one covalent bond.",
+    "only weak dispersion forces between C₆₀ molecules need to be overcome.",
+    "the covalent bonds within C₆₀ molecules are weaker than those in diamond.",
+    "C₆₀ is held together by ionic bonding."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-13",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Diamond does not conduct electricity because",
+   "options": [
+    "it contains positive and negative ions that are fixed in position.",
+    "its layers are held together by weak forces.",
+    "all four valence electrons of each carbon atom are localised in covalent bonds.",
+    "it is a non-metal, and non-metals never conduct."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-14",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "In the covalent network lattice of silicon dioxide, each silicon atom is bonded to",
+   "options": [
+    "four oxygen atoms, and each oxygen atom is bonded to two silicon atoms.",
+    "two oxygen atoms, and each oxygen atom is bonded to four silicon atoms.",
+    "four oxygen atoms, and each oxygen atom is bonded to four silicon atoms.",
+    "one oxygen atom by a double bond, forming discrete SiO₂ molecules."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-15",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT an allotrope of carbon?",
+   "options": [
+    "Graphene",
+    "Carbon nanotube",
+    "Buckminsterfullerene",
+    "Silicon carbide"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-16",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "How many covalent bonds does each carbon atom form in a C₆₀ molecule?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-17",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Silicon carbide, SiC, is used as an abrasive on sandpaper and grinding wheels. This use is best explained by it being",
+   "options": [
+    "a covalent network lattice, so it is very hard.",
+    "an ionic lattice, so it is hard but brittle.",
+    "a covalent molecular substance with strong dispersion forces.",
+    "a metallic lattice with delocalised electrons."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-18",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Which of the following lists the substances in order of increasing melting point?",
+   "options": [
+    "Diamond, silicon dioxide, carbon dioxide",
+    "Silicon dioxide, carbon dioxide, diamond",
+    "Carbon dioxide, diamond, silicon dioxide",
+    "Carbon dioxide, silicon dioxide, diamond"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-19",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Graphite is soft and slippery, yet it sublimes only above 3600 °C. This is because",
+   "options": [
+    "its layers are held by strong covalent bonds, but its atoms within layers are not bonded.",
+    "strong covalent bonds within layers make melting difficult, but weak dispersion forces between layers allow sliding.",
+    "it is a covalent molecular substance with weak forces between molecules.",
+    "its delocalised electrons make it metallic and so soft."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-20",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "A diamond has a mass of 0.50 g. Approximately how many carbon atoms does it contain? (M(C) = 12.0 g mol⁻¹; Nᴀ = 6.02 × 10²³ mol⁻¹)",
+   "options": [
+    "2.5 × 10²¹",
+    "2.5 × 10²²",
+    "3.6 × 10²⁴",
+    "1.5 × 10²⁵"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-21",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Graphite conducts electricity well along its layers but very poorly between layers. This is because",
+   "options": [
+    "delocalised electrons can move within a layer but not easily from one layer to the next.",
+    "ions can move within layers but not between them.",
+    "covalent bonds between layers are broken by an applied voltage.",
+    "the layers are positively charged and repel each other."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-22",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "A carbon nanotube can be best described as",
+   "options": [
+    "a sheet of graphene rolled into a cylinder.",
+    "a hollow sphere of 60 carbon atoms.",
+    "a tetrahedral network of carbon atoms in a long tube.",
+    "a stack of graphene layers held together by covalent bonds."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-23",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Compare the structures of diamond and silicon dioxide and state two properties they share as a result. (3 marks)",
+   "model_answer": "Both are covalent network lattices, with atoms joined by strong covalent bonds in a continuous three-dimensional arrangement [1]; in diamond each C bonds to four C atoms, while in SiO₂ each Si bonds to four O and each O to two Si [1]; shared properties include very high melting point and hardness, and being non-conductors of electricity [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-cl-24",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Describe the structure of buckminsterfullerene, C₆₀, and explain why it is much softer than diamond. (3 marks)",
+   "model_answer": "C₆₀ is a discrete spherical molecule of 60 carbon atoms arranged in hexagons and pentagons, with each carbon bonded to three others [1]; in the solid, separate C₆₀ molecules are held together only by weak dispersion forces [1]; these are easily overcome, whereas diamond is a rigid network of strong covalent bonds throughout [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a1-cl-25",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Explain why graphene is able to conduct electricity. (2 marks)",
+   "model_answer": "Each carbon atom in graphene forms three covalent bonds with neighbouring carbons, leaving one valence electron that is not used in bonding [1]; this electron is delocalised across the sheet and is free to move when a voltage is applied, carrying charge [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-cl-26",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Diamond is used on drill bits and graphite is used in electrodes. For each use, link the property that makes it suitable to the structure of the allotrope. (4 marks)",
+   "model_answer": "Drill bits use hardness of diamond [1]; because each C is covalently bonded to four others in a rigid three-dimensional tetrahedral lattice [1]; electrodes use the electrical conductivity of graphite [1]; because each C bonds to only three others, leaving one delocalised electron per atom that can move through the layers [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a1-cl-27",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "A student states that diamond melts at a very high temperature because strong dispersion forces between carbon atoms must be overcome. Identify the error and give the correct explanation. (2 marks)",
+   "model_answer": "The error is that diamond is not held together by dispersion forces between molecules, as it contains no discrete molecules [1]; it is a covalent network lattice and melting requires breaking many strong covalent bonds between carbon atoms [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-cl-28",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "In a sheet of graphene, each carbon atom forms",
+   "options": [
+    "four covalent bonds and has no delocalised electrons.",
+    "three covalent bonds and contributes one delocalised electron.",
+    "two covalent bonds and contributes two delocalised electrons.",
+    "three covalent bonds and has no delocalised electrons."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-29",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Graphite has a lower density than diamond mainly because",
+   "options": [
+    "graphite contains fewer carbon atoms per mole.",
+    "graphite has weaker covalent bonds than diamond.",
+    "the layers in graphite are widely spaced and held only by weak dispersion forces.",
+    "the carbon atoms in graphite are smaller than those in diamond."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-30",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "A solid is very hard, melts above 2500 °C and does not conduct electricity either as a solid or when molten. It is most likely to be a",
+   "options": [
+    "metallic lattice.",
+    "ionic lattice.",
+    "molecular lattice.",
+    "covalent network lattice."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a1-cl-31",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Graphene is being investigated for use in flexible electronic displays. Link two structural features of graphene to the properties that make it suitable. (2 marks)",
+   "model_answer": "Each carbon atom has one delocalised electron that is free to move across the sheet, so graphene conducts electricity [1]; the strong covalent bonds in the one-atom-thick hexagonal sheet make it strong yet flexible [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a1-cl-32",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "written",
+   "prompt": "Explain why graphite conducts electricity but silicon dioxide does not. (2 marks)",
+   "model_answer": "In graphite each carbon atom has one delocalised electron that is free to move along the layers and carry charge [1]; in silicon dioxide all valence electrons are held in localised covalent bonds, so there are no mobile charge carriers [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-chem12-cl-c1",
+   "topic": "Unit 1 AOS 1: Covalent substances",
+   "subtopic": "Covalent lattices and carbon allotropes",
+   "type": "mcq",
+   "prompt": "Graphite conducts electricity but diamond does not, because in graphite:",
+   "options": [
+    "There are carbon ions between the layers that move when a voltage is applied",
+    "The covalent bonds are weaker, so electrons break free from them easily",
+    "Each carbon is bonded to four others, which spreads electrons through the lattice",
+    "Each carbon is bonded to three others, leaving one delocalised electron per atom"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a2-rm-1",
+   "topic": "Unit 1 AOS 2: Quantifying and classifying materials",
+   "subtopic": "Relative masses and mass spectrometry",
+   "type": "mcq",
+   "prompt": "Chlorine has two naturally occurring isotopes, ³⁵Cl and ³⁷Cl, and a relative atomic mass of 35.45. Taking the relative isotopic masses as 35 and 37, what is the percentage abundance of ³⁵Cl?",
+   "options": [
+    "22.5%",
+    "50.0%",
+    "75.5%",
+    "77.5%"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

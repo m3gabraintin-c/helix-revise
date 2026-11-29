@@ -1,0 +1,47 @@
+{
+ "batch": "difficulty/batches/chem/r3-007.json",
+ "disputes": [
+  {
+   "id": "chem-4-3-c1",
+   "a": {
+    "id": "chem-4-3-c1",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q6ciii"
+    ],
+    "basis": "Electrode polarity swap on recharge; written version of this concept scored 20%, MCQ easier."
+   },
+   "b": {
+    "id": "chem-4-3-c1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q4"
+    ],
+    "basis": "Electrode role reversal on recharge; same area MCQ on fixed electrode features scores 79%, but the reversal is a common confusion."
+   }
+  },
+  {
+   "id": "chem-4-4-2",
+   "a": {
+    "id": "chem-4-4-2",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "chem-2021-mc-Q21"
+    ],
+    "basis": "Anode material in electroplating; a single recall fact within the same skill as a 31% item."
+   },
+   "b": {
+    "id": "chem-4-4-2",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-mc-Q21"
+    ],
+    "basis": "Anode material in silver plating; same area electroplating item is 31%, but this recall item is much simpler."
+   }
+  }
+ ]
+}

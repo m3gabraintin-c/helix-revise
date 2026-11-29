@@ -1,0 +1,479 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-cp-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Independence property with abstract 'must be true' options; distractors are plausible and need conceptual reasoning."
+  },
+  {
+   "id": "methods12a3-cp-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Single-step product of a conditional probability with a marginal; low demand with a tempting 0.9 sum distractor."
+  },
+  {
+   "id": "methods12a3-cp-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Conditional probability read from a count table; common error is dividing by the total class size."
+  },
+  {
+   "id": "methods12a3-cp-19",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q17"
+   ],
+   "basis": "Same skill as the two-marble without-replacement item (43%); must track the reduced pack."
+  },
+  {
+   "id": "methods12a3-cp-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Recognising Pr(A|B)=Pr(A) as independence is direct, though mutually exclusive is a tempting confusion."
+  },
+  {
+   "id": "methods12a3-cp-21",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Multi-step: total probability for Pr(B) then Bayes for Pr(A|B); two-branch reverse conditional, demanding."
+  },
+  {
+   "id": "methods12a3-cp-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Needs independence of complements and a product; the 0.70 union distractor catches students who misread the event."
+  },
+  {
+   "id": "methods12a3-cp-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Requires checking independence by comparing Pr(A and B) with the product; several distractors invite guessing."
+  },
+  {
+   "id": "methods12a3-cp-24",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q8"
+   ],
+   "basis": "With-replacement product of two identical draws is routine, with a 0.16 red-red distractor."
+  },
+  {
+   "id": "methods12a3-cp-25",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Complement of a conditional probability is a one-step idea; no close verified statistic in the pack."
+  },
+  {
+   "id": "methods12a3-cp-26",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Law of total probability over two branches; the 0.045 distractor (condition only) catches incomplete reasoning."
+  },
+  {
+   "id": "methods12a3-cp-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q20"
+   ],
+   "basis": "Needs recognising A is independent of B' before using the product; many students compute the ratio instead."
+  },
+  {
+   "id": "methods12a3-cp-28",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q17"
+   ],
+   "basis": "Two-stage without-replacement tree; part (b) needs both orders, which students often miss."
+  },
+  {
+   "id": "methods12a3-cp-29",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Two-step: multiply for the intersection then divide by Pr(B); the common error is skipping the division."
+  },
+  {
+   "id": "methods12a3-cp-30",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q9",
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Bayes with total probability over a rare condition and rounding to 3 dp across 4 marks; demanding."
+  },
+  {
+   "id": "methods12a3-cp-31",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Chains a subtraction with the independence product to solve for Pr(B); multi-step with three marks."
+  },
+  {
+   "id": "methods12a3-cp-32",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Proof-style written argument for complements under independence; few students produce a complete justification."
+  },
+  {
+   "id": "methods12a3-cp-33",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e"
+   ],
+   "basis": "Conditional probabilities from a two-way table are routine, but the independence justification needs a clear comparison."
+  },
+  {
+   "id": "methods12a3-cp-34",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Inclusion-exclusion for the intersection then a conditional check for independence over three marks."
+  },
+  {
+   "id": "methods12a3-cp-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q15"
+   ],
+   "basis": "Conditional probability via sample-space listing of dice sums; manageable but error-prone when counting cases."
+  },
+  {
+   "id": "methods12a3-cp-36",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q14"
+   ],
+   "basis": "Exactly-one with independent events is two products and a sum; the main risk is missing one case."
+  },
+  {
+   "id": "methods12a3-cp-37",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-4e",
+    "methods-2024-mc-q9"
+   ],
+   "basis": "Total probability to find Pr(B|A), then Bayes, then an independence check: three linked steps across four marks."
+  },
+  {
+   "id": "methods12a3-cp-38",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q3"
+   ],
+   "basis": "Direct conditional division, but the conditioning event is B', which adds a small trap."
+  },
+  {
+   "id": "vce-methods12-ci-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q11"
+   ],
+   "basis": "Requires computing Pr(F|S)=0.6 and comparing with Pr(F); the independence test is the main hurdle."
+  },
+  {
+   "id": "methods12a3-pc-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Arrangements with repeated letters need division by factorials; no verified counting statistic in the pack."
+  },
+  {
+   "id": "methods12a3-pc-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single combination; main risk is confusing it with permutations (336 distractor)."
+  },
+  {
+   "id": "methods12a3-pc-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordered selection of 4 from 7; the 35 and 210 distractors catch combination/permutation confusion."
+  },
+  {
+   "id": "methods12a3-pc-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multiplication principle with a leading-digit restriction; short and direct."
+  },
+  {
+   "id": "methods12a3-pc-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Solve n(n-1)/2=45; solvable by trial or quadratic, with clear distractors."
+  },
+  {
+   "id": "methods12a3-pc-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Block method for adjacent pairs and complement subtraction; over three marks, the block idea is a common hurdle."
+  },
+  {
+   "id": "methods12a3-pc-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Exact-count selection over several cases summed; analogous to the exactly-two-from-a-group item (40%), and easy to miss a case."
+  },
+  {
+   "id": "methods12a3-pc-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Restricted last digit then ordered filling; two-stage counting with no verified statistic in the pack."
+  },
+  {
+   "id": "methods12a3-pc-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Factorial simplification 7x6 with a direct answer."
+  },
+  {
+   "id": "methods12a3-pc-10",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires nCr symmetry or direct evaluation; the 90 distractor from 10P2 tempts some."
+  },
+  {
+   "id": "methods12a3-pc-11",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four distinct letters, 4!, a routine arrangement."
+  },
+  {
+   "id": "methods12a3-pc-12",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ordered podium places from 8 runners; the 56 combination distractor catches some."
+  },
+  {
+   "id": "methods12a3-pc-13",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct permutation 5x4 with a clear formula."
+  },
+  {
+   "id": "methods12a3-pc-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repeated letters T and O in five letters; dividing by 2! twice is the key step."
+  },
+  {
+   "id": "methods12a3-pc-15",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "nP2=56 reduces to n(n-1)=56; trial or quadratic is needed and the distractors are close."
+  },
+  {
+   "id": "methods12a3-pc-16",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multiplication principle over three independent choices."
+  },
+  {
+   "id": "methods12a3-pc-17",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Requires the symmetry nCr = nC(n-r) to get k=7; a conceptual step that many miss."
+  },
+  {
+   "id": "methods12a3-pc-18",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Handshakes are unordered pairs, 12C2; the 132 ordered distractor is a common error."
+  },
+  {
+   "id": "methods12a3-pc-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Repetition allowed, so 5^3; the 60 permutation distractor catches some."
+  },
+  {
+   "id": "methods12a3-pc-20",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two alternating patterns then arrangements within each group; a multi-step case with a tempting 36."
+  },
+  {
+   "id": "methods12a3-pc-21",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Diagonals from 6C2 minus edges; the formula is less familiar at this level."
+  },
+  {
+   "id": "methods12a3-pc-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Exact composition of a group from two sets multiplied; same exact-count selection skill as the 40% item."
+  },
+  {
+   "id": "methods12a3-pc-23",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four distinct digits from nine ordered; separates permutations from repetition cases."
+  },
+  {
+   "id": "methods12a3-pc-24",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multinomial arrangement with repeated I, S and P; the factorial-division step is error-prone."
+  },
+  {
+   "id": "methods12a3-pc-25",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fixing one person then choosing 3 from 8; the 84 and 126 distractors tempt students who misplace the fixed person."
+  },
+  {
+   "id": "methods12a3-pc-26",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Odd-last-digit restriction then ordered filling; two-stage counting with a plausible 60 distractor."
+  },
+  {
+   "id": "methods12a3-pc-27",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct evaluation of nCr and nPr with working; standard at this level."
+  },
+  {
+   "id": "methods12a3-pc-28",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Restricted first digit with repetition allowed; the 3 choices for the first digit is the main check."
+  },
+  {
+   "id": "methods12a3-pc-29",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Solving n(n-1)=12 as a quadratic and rejecting the negative root."
+  },
+  {
+   "id": "methods12a3-pc-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q11"
+   ],
+   "basis": "Three parts: unrestricted nCr, exact-women selection product, and a complement count; the exact-count part is analogous to the 40% item."
+  },
+  {
+   "id": "methods12a3-pc-31",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Evaluating two combinations and checking a Pascal identity; the calculation is short once the values are found."
+  },
+  {
+   "id": "methods12a3-pc-32",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Medal allocation with a fixed runner; needs a case or complement approach and is easy to miscount."
+  },
+  {
+   "id": "methods12a3-pc-33",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Part (a) restricted permutation is routine; part (b) needs casework on the last digit, which lowers the mean."
+  },
+  {
+   "id": "methods12a3-pc-34",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sum of two combinations for mutually exclusive cases; a short problem with a common 2^6 misstep."
+  },
+  {
+   "id": "methods12a3-pc-35",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Blocks for couples plus internal swaps; two counting ideas combined, a common error source."
+  },
+  {
+   "id": "methods12a3-pc-36",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two combination products with a large calculation; the setup of exactly-two-hearts is the hard part."
+  }
+ ]
+}

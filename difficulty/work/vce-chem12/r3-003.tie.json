@@ -1,0 +1,62 @@
+{
+  "items": [
+    {
+      "id": "chem12a1-nr-21",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-wr-Q2aii",
+        "chem-2021-mc-Q20"
+      ],
+      "basis": "Judge A's evidence is the closer fit (MCQ reduction/oxidation half-equation skills at 52% and 70%), so the middle of the two estimates is taken. Judge B's FeCl3 and Cl2 distractor reasoning holds, but its 2020 written-equation evidence is a looser match. Four options give a floor near 25%."
+    },
+    {
+      "id": "chem12a1-nr-24",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-wr-Q8a"
+      ],
+      "basis": "Judge B's citation is verified and shares the surface-area concept, so medium is justified; Judge A's low confidence undersold it. The 'twice' distractor reverses the inverse relationship, so the middle of 45 and 60 is used."
+    },
+    {
+      "id": "chem12a1-nr-30",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2023-wr-Q1h"
+      ],
+      "basis": "Judge A's citation is verified and is the closer analogue: the 2023 fuel-property item linking a property to its effect averaged 0.4 of 2 marks. The risk part is the harder element, so Judge A's 55 is adjusted down. Judge B's 70 had no evidence and is not supported."
+    },
+    {
+      "id": "chem12a1-lc-1",
+      "p": 80,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "No verified pack entry tests Lewis lone-pair counting, so confidence is low. Single-step recall of the one lone pair on NH3 is basic, but 0 and 3 are plausible distractors. Judge A's 70 is too low and Judge B's 85 is slightly high, so 80 is used."
+    },
+    {
+      "id": "chem12a1-lc-17",
+      "p": 55,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "No verified pack evidence. The bond list is given, but the distractor 7 (total pairs including O lone pairs) and the miscount 4 are attractive. Both judges are in range, so the midpoint of 45 and 60 is used."
+    },
+    {
+      "id": "chem12a1-lc-19",
+      "p": 72,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "No verified pack evidence. A double bond shares four electrons is recall, but the pair-versus-electron confusion (2) is common. Judge B's 75 is slightly high and Judge A's 60 is low, so 72 is used."
+    },
+    {
+      "id": "chem12a1-lc-30",
+      "p": 58,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2022-wr-Q5d"
+      ],
+      "basis": "Judge B's citation is verified: structured counting of structural features at 65% of 2 marks, a related skill type rather than a close match, so medium holds. Judge A's low confidence undersold it. Three central atoms and three marks, with H2O's two lone pairs a common slip, give a rating between 50 and 65."
+    }
+  ]
+}

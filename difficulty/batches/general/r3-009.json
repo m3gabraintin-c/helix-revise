@@ -1,0 +1,787 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-6-1-21",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "written",
+   "prompt": "Using A = [[1, 1], [0, 1]] and B = [[1, 0], [1, 1]], show that matrix multiplication is not commutative.",
+   "model_answer": "AB = [[2, 1], [1, 1]] but BA = [[1, 1], [1, 2]], so AB ≠ BA.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-22",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "written",
+   "prompt": "A Geelong café records daily sales in a 3 × 4 matrix S (rows = Friday, Saturday, Sunday; columns = four menu items). What matrix should S be multiplied by, and on which side, to produce the total number of items sold each day?",
+   "model_answer": "Post-multiply S by the 4 × 1 column matrix of ones, [[1], [1], [1], [1]]. S × [[1], [1], [1], [1]] gives a 3 × 1 matrix of daily totals.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-23",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "written",
+   "prompt": "Find x and y given [[x + 2, 5], [3, 2y]] = [[7, 5], [3, -8]].",
+   "model_answer": "x = 5 and y = −4.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-24",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "written",
+   "prompt": "A has order 2 × 3, B has order 3 × 3 and C has order 3 × 1. State the order of ABC and determine whether CA is defined.",
+   "model_answer": "ABC has order 2 × 1. CA is not defined.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-25",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "written",
+   "prompt": "Given A = [[1, 1], [0, 1]], find A³.",
+   "model_answer": "A³ = [[1, 3], [0, 1]].",
+   "marks": 1
+  },
+  {
+   "id": "general-6-1-c1",
+   "topic": "Matrices",
+   "subtopic": "Matrix arithmetic and order",
+   "type": "mcq",
+   "prompt": "A is 2 × 3 and B is 3 × 4. Which of these products is defined, and what is its order?",
+   "options": [
+    "BA, of order 3 × 3",
+    "AB, of order 3 × 3",
+    "BA, of order 4 × 2",
+    "AB, of order 2 × 4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-1",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The determinant of [[5, 2], [3, 4]] is",
+   "options": [
+    "26",
+    "2",
+    "14",
+    "−14"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-2",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The determinant of [[-2, 3], [4, -1]] is",
+   "options": [
+    "14",
+    "10",
+    "−14",
+    "−10"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-3",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The inverse of [[4, 3], [1, 1]] is",
+   "options": [
+    "[[1, -3], [-1, 4]]",
+    "[[-1, 3], [1, -4]]",
+    "[[1, -1], [-3, 4]]",
+    "[[4, -3], [-1, 1]]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-4",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The inverse of [[2, 1], [4, 3]] is",
+   "options": [
+    "[[3, -1], [-4, 2]]",
+    "[[1.5, -0.5], [-2, 1]]",
+    "[[-1.5, 0.5], [2, -1]]",
+    "[[1.5, 0.5], [2, 1]]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-5",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "Which one of the following matrices does not have an inverse?",
+   "options": [
+    "[[6, 4], [2, 3]]",
+    "[[3, 2], [2, 3]]",
+    "[[6, 4], [3, 2]]",
+    "[[1, 0], [0, -1]]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-6",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "For what value of k is the matrix [[k, 6], [2, 3]] singular?",
+   "options": [
+    "k = 3",
+    "k = −4",
+    "k = 9",
+    "k = 4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-7",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "If A is a 2 × 2 matrix with an inverse, which statement is true?",
+   "options": [
+    "A⁻¹A = I",
+    "A⁻¹ is found by taking the reciprocal of each element",
+    "every square matrix has an inverse",
+    "a non-square matrix has an inverse when its determinant is non-zero"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-8",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The determinant of [[3, 0], [0, -4]] is",
+   "options": [
+    "−1",
+    "−12",
+    "12",
+    "7"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-9",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "A, B and X are 2 × 2 matrices, A has an inverse, and AX = B. Then X equals",
+   "options": [
+    "BA⁻¹",
+    "AB⁻¹",
+    "A⁻¹B",
+    "B⁻¹A"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-10",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "A, B and X are 2 × 2 matrices, A has an inverse, and XA = B. Then X equals",
+   "options": [
+    "A⁻¹B",
+    "AB⁻¹",
+    "B⁻¹A",
+    "BA⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-11",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "If A = [[3, 5], [1, 2]], what is the element in row 1, column 2 of A⁻¹?",
+   "options": [
+    "−5",
+    "5",
+    "−1",
+    "2"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-12",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The determinant of [[0.5, 2], [1.5, 4]] is",
+   "options": [
+    "5",
+    "−1",
+    "1",
+    "−5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-13",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "If A is an invertible 2 × 2 matrix, then AA⁻¹ equals",
+   "options": [
+    "[[0, 0], [0, 0]]",
+    "[[1, 1], [1, 1]]",
+    "[[1, 0], [0, 1]]",
+    "[[0, 1], [1, 0]]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-14",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The inverse of [[1, 0], [0, 4]] is",
+   "options": [
+    "[[1, 0], [0, -4]]",
+    "[[-1, 0], [0, -0.25]]",
+    "[[4, 0], [0, 1]]",
+    "[[1, 0], [0, 0.25]]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-15",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "Matrix P has order 2 × 3. Which statement is true?",
+   "options": [
+    "P has no inverse because it is not square",
+    "P⁻¹ exists and has order 3 × 2",
+    "P⁻¹ exists if no element of P is zero",
+    "P⁻¹ exists and has order 2 × 3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-16",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The matrix [[a, 2], [3, a]] has a determinant of 10. The possible values of a are",
+   "options": [
+    "a = 4 only",
+    "a = 4 or a = −4",
+    "a = 2 or a = −2",
+    "a = √10 or a = −√10"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-17",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The coefficient matrix of a pair of simultaneous linear equations has determinant 0. What can be concluded?",
+   "options": [
+    "The unique solution is x = 0, y = 0",
+    "The equations have exactly two solutions",
+    "The equations do not have a unique solution",
+    "The solution is X = B"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-18",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "The inverse of [[2, -3], [-1, 2]] is",
+   "options": [
+    "[[2, -3], [-1, 2]]",
+    "[[-2, 3], [1, -2]]",
+    "[[2, 1], [3, 2]]",
+    "[[2, 3], [1, 2]]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-19",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "written",
+   "prompt": "Find the determinant and inverse of A = [[6, 2], [5, 2]].",
+   "model_answer": "det(A) = 12 − 10 = 2; A⁻¹ = ½[[2, −2], [−5, 6]] = [[1, -1], [-2.5, 3]].",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-20",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "written",
+   "prompt": "Show that B = [[3, -1], [-5, 2]] is the inverse of A = [[2, 1], [5, 3]].",
+   "model_answer": "AB = [[2×3 + 1×(−5), 2×(−1) + 1×2], [5×3 + 3×(−5), 5×(−1) + 3×2]] = [[1, 0], [0, 1]] = I, so B = A⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-21",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "written",
+   "prompt": "Find the values of m for which [[m, 4], [m, m]] has no inverse.",
+   "model_answer": "m = 0 or m = 4.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-22",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "written",
+   "prompt": "Explain why the matrix [[3, -6], [-1, 2]] has no inverse.",
+   "model_answer": "Its determinant is 3×2 − (−6)(−1) = 6 − 6 = 0, so it is singular and has no inverse.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-23",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "written",
+   "prompt": "Solve for the 2 × 2 matrix X: [[2, 1], [1, 1]]X = [[5, 3], [3, 2]].",
+   "model_answer": "X = A⁻¹B where A⁻¹ = [[1, −1], [−1, 2]], so X = [[2, 1], [1, 1]].",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-24",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "written",
+   "prompt": "Solve for the 2 × 2 matrix X: X[[1, 2], [0, 1]] = [[3, 4], [1, 5]].",
+   "model_answer": "X = BA⁻¹ where A⁻¹ = [[1, −2], [0, 1]], so X = [[3, -2], [1, 3]].",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-25",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "written",
+   "prompt": "The matrix [[4, x], [2, 3]] has a determinant of 2. Find x.",
+   "model_answer": "x = 5.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-2-c1",
+   "topic": "Matrices",
+   "subtopic": "Determinants and inverse matrices",
+   "type": "mcq",
+   "prompt": "For which value of k does the matrix [[2, k], [3, 6]] have no inverse?",
+   "options": [
+    "k = 9",
+    "k = 0",
+    "k = −4",
+    "k = 4"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-1",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "Which matrix equation represents the simultaneous equations 2x + 3y = 13 and x − y = 4?",
+   "options": [
+    "[[2, 3], [1, -1]][[x], [y]] = [[13], [4]]",
+    "[[2, 1], [3, -1]][[x], [y]] = [[13], [4]]",
+    "[[2, 3], [1, 1]][[x], [y]] = [[13], [4]]",
+    "[[2, 3], [1, -1]][[x], [y]] = [[4], [13]]"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-2",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "The solution to 2x + 3y = 13 and x − y = 4 is",
+   "options": [
+    "x = 1, y = 5",
+    "x = 5, y = 1",
+    "x = 2, y = 3",
+    "x = 4, y = 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-3",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "For a system AX = B, A⁻¹ = [[3, -1], [-2, 1]] and B = [[7], [9]]. Then X is",
+   "options": [
+    "[[12], [5]]",
+    "[[30], [−5]]",
+    "[[12], [−5]]",
+    "[[−12], [5]]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-4",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "Which pair of simultaneous equations does not have a unique solution?",
+   "options": [
+    "x + 2y = 5 and 2x + 3y = 8",
+    "x − y = 1 and x + y = 3",
+    "3x + y = 7 and x + 3y = 5",
+    "x + 2y = 5 and 2x + 4y = 8"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-5",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "A Ballarat theatre sold 40 tickets: adult tickets at $25 and child tickets at $15, for a total of $820. How many adult tickets were sold?",
+   "options": [
+    "22",
+    "18",
+    "20",
+    "24"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-6",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "The system x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 has a unique solution. What is the value of z?",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "6"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-7",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "Three simultaneous equations in three unknowns are written as AX = B. What is the order of B?",
+   "options": [
+    "1 × 3",
+    "3 × 3",
+    "3 × 1",
+    "3 × 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-8",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "What is the coefficient matrix for the equations 4x − y = 2 and 3y + x = 7?",
+   "options": [
+    "[[4, -1], [3, 1]]",
+    "[[4, 1], [1, 3]]",
+    "[[4, -1], [7, 2]]",
+    "[[4, -1], [1, 3]]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-9",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "For which value of k do kx + 2y = 3 and 6x + 4y = 1 not have a unique solution?",
+   "options": [
+    "k = 3",
+    "k = 2",
+    "k = 6",
+    "k = 12"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-10",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "Which best describes the solutions of 2x + y = 4 and 4x + 2y = 8?",
+   "options": [
+    "exactly one solution",
+    "infinitely many solutions",
+    "no solutions",
+    "exactly two solutions"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-11",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "Which best describes the solutions of x + y = 3 and x + y = 5?",
+   "options": [
+    "infinitely many solutions",
+    "exactly one solution",
+    "no solutions",
+    "exactly two solutions"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-12",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "At a Melbourne café, 3 coffees and 2 muffins cost $20.50, and 2 coffees and 4 muffins cost $23.00. What is the price of one muffin?",
+   "options": [
+    "$4.50",
+    "$3.00",
+    "$4.00",
+    "$3.50"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-13",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "The system AX = B has A = [[1, 2], [3, 4]] and B = [[5], [11]]. The solution is",
+   "options": [
+    "x = 1, y = 2",
+    "x = 2, y = 1",
+    "x = −1, y = 3",
+    "x = 3, y = 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-14",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "What is the coefficient matrix for the system 3a − 2b + c = 4, a + 4c = 9, 2b − c = 1?",
+   "options": [
+    "[[3, -2, 1], [1, 4, 0], [2, -1, 0]]",
+    "[[3, -2, 1], [1, 0, 4], [0, 2, -1]]",
+    "[[3, 1, 0], [-2, 0, 2], [1, 4, -1]]",
+    "[[3, -2, 1], [1, 4, 9], [2, -1, 1]]"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-15",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "A school canteen prices satisfy s + d + f = 9.50, 2s + d = 13 and s + 2d + 2f = 14, where s, d and f are the prices (in dollars) of a sandwich, a drink and a piece of fruit. What is the price of a drink?",
+   "options": [
+    "$5.00",
+    "$1.50",
+    "$3.00",
+    "$2.50"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-16",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "The values x = 2 and y = −1 are the solution of which system?",
+   "options": [
+    "x + 3y = 5 and 2x − y = 3",
+    "x − 3y = −1 and 2x + y = 3",
+    "3x + y = 7 and x − y = 3",
+    "x + 3y = −1 and 2x − y = 5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-17",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "What is the determinant of the coefficient matrix for 5x − 2y = 1 and 3x + 4y = 24?",
+   "options": [
+    "26",
+    "14",
+    "−14",
+    "23"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-18",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "mcq",
+   "prompt": "A Gippsland farmer has cows and chickens with 50 heads and 140 legs in total. How many chickens are there?",
+   "options": [
+    "20",
+    "30",
+    "25",
+    "35"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-19",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "written",
+   "prompt": "Write 3x + 2y = 12 and x − y = −1 as a matrix equation and solve it.",
+   "model_answer": "[[3, 2], [1, -1]][[x], [y]] = [[12], [−1]]; x = 2, y = 3.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-20",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "written",
+   "prompt": "A concert at Rod Laver Arena sells 500 tickets: adult tickets at $40 and concession tickets at $25. Takings total $17 000. Set up a pair of equations and find the number of each ticket type sold.",
+   "model_answer": "a + c = 500 and 40a + 25c = 17 000; a = 300 adult and c = 200 concession tickets.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-21",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "written",
+   "prompt": "Show that 3x − 6y = 9 and x − 2y = 3 do not have a unique solution, and describe the solution set.",
+   "model_answer": "det = 3×(−2) − (−6)×1 = 0, so there is no unique solution. The first equation is 3 times the second, so the lines coincide and there are infinitely many solutions.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-22",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "written",
+   "prompt": "Find k such that 2x + ky = 5 and 4x + 6y = 1 have no unique solution, and state whether the system then has no solutions or infinitely many.",
+   "model_answer": "k = 3. The equations become 2x + 3y = 5 and 2x + 3y = 0.5, which are parallel lines, so there are no solutions.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-23",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "written",
+   "prompt": "Solve the system x + y + z = 10, x − y = 1, y + 2z = 9.",
+   "model_answer": "x = 4, y = 3, z = 3.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-24",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "written",
+   "prompt": "Use the inverse matrix method to solve AX = B where A = [[2, 1], [5, 3]] and B = [[4], [11]].",
+   "model_answer": "A⁻¹ = [[3, -1], [-5, 2]] (det = 1), so X = A⁻¹B = [[12 − 11], [−20 + 22]] = [[1], [2]], i.e. x = 1, y = 2.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-25",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "written",
+   "prompt": "A Melbourne bakery makes 120 loaves of sourdough and rye each day. A sourdough loaf uses 0.5 kg of flour and a rye loaf uses 0.4 kg, and 56 kg of flour is used in total. How many of each loaf are made?",
+   "model_answer": "s + r = 120 and 0.5s + 0.4r = 56, giving 80 sourdough and 40 rye loaves.",
+   "marks": 1
+  },
+  {
+   "id": "general-6-3-c1",
+   "topic": "Matrices",
+   "subtopic": "Simultaneous equations using matrices",
+   "type": "written",
+   "prompt": "Solve x + y + z = 6, 2x − y + z = 3, x + 2y − z = 2 using matrices.",
+   "model_answer": "x = 1, y = 2, z = 3",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-1",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Which one of the following is a binary matrix?",
+   "options": [
+    "[[0, 2], [1, 0]]",
+    "[[1, -1], [0, 1]]",
+    "[[0, 1], [1, 0]]",
+    "[[0.5, 1], [1, 0]]"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-6-4-2",
+   "topic": "Matrices",
+   "subtopic": "Binary, permutation, communication, dominance matrices",
+   "type": "mcq",
+   "prompt": "Which one of the following is a permutation matrix?",
+   "options": [
+    "[[1, 1, 0], [0, 0, 1], [0, 0, 0]]",
+    "[[1, 0, 0], [0, 1, 0], [1, 0, 0]]",
+    "[[0, 1, 0], [1, 0, 1], [0, 0, 0]]",
+    "[[0, 0, 1], [1, 0, 0], [0, 1, 0]]"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

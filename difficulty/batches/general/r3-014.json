@@ -1,0 +1,31 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain why a residual can be large even when r is close to 1.",
+   "model_answer": "r measures overall linear association; one point can still lie far from the line (an outlier) while the rest fit closely.",
+   "marks": 1
+  },
+  {
+   "id": "general-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A quantity follows Vₙ₊₁ = 1.02Vₙ − 300 with V₀ = 10 000. This could model:",
+   "options": [
+    "An investment at 2% with additions of 300",
+    "Flat-rate depreciation of 2%",
+    "A loan at 2% interest per period with repayments of 300",
+    "A perpetuity paying 300"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

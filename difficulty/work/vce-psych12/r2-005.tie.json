@@ -1,0 +1,21 @@
+{
+ "items": [
+  {
+   "id": "psych12a1-typi-2",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q10",
+    "psychology-2022-mc-q43"
+   ],
+   "basis": "Definitional recall of adaptive with a one-step stem. Both cited items are harder context-application items (q10 at 45%, q43 at 28%), so they cap the rating without anchoring it down. Judge a (72) reads the distractors as tighter than they are; judge b (86) is high for a 4-option item where maladaptive is a plausible misreading. Set 80."
+  },
+  {
+   "id": "psych12a1-typi-19",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The stem names the non-statistical criterion and all three distractors are statistical rarity, so the item is cued. Judge a (55) underweights that cue. Judge b (78) cited psychology-2022-mc-q10, which concerns avoidance coping, not atypicality criteria, so it does not support the rating. No verified statistic on norm versus statistical criteria, so low. Set 70 for a Year 11 student who may read unusual as atypical."
+  }
+ ]
+}

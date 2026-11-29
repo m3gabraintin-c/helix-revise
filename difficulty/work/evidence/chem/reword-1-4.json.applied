@@ -1,0 +1,139 @@
+{
+ "patches": {
+  "chem-2021-wr-Q6d": {
+   "skill": "Recognising an amide group and drawing it correctly in a skeletal structure."
+  },
+  "chem-2021-wr-Q7b": {
+   "skill": "Using spectral evidence to rule out candidate compounds by the functional groups they lack.",
+   "examiner_note": "Many candidates failed to tie the spectral feature to the specific bond in an alcohol."
+  },
+  "chem-2021-wr-Q7ci": {
+   "skill": "Identifying fragment ions in a mass spectrum that match a given molecular structure."
+  },
+  "chem-2021-wr-Q7cii": {
+   "skill": "Naming what the horizontal axis of a mass spectrum measures.",
+   "examiner_note": "Understanding the underlying principles of instrumental analysis techniques proved difficult for many students."
+  },
+  "chem-2021-wr-Q7ciii": {
+   "skill": "Explaining why a particular ionic species is needed for a spectral peak to appear."
+  },
+  "chem-2021-wr-Q8a": {
+   "skill": "Constructing a stepwise equilibrium-based argument; more than one valid approach was possible.",
+   "examiner_note": "A sample response is shown to illustrate one of several acceptable routes."
+  },
+  "chem-2021-wr-Q8b": {
+   "skill": "Naming the two essential points a complete response needed to include."
+  },
+  "chem-2021-wr-Q8c": {
+   "skill": "Linking a reaction change to how a reactant's concentration responds over time.",
+   "examiner_note": "Supplementing the written link with a concentration-time graph was not required but helped some students."
+  },
+  "chem-2021-wr-Q9ci": {
+   "skill": "Stating a valid adjustment to an instrument's operating settings; several answers accepted.",
+   "examiner_note": "Repeating trials was a frequent wrong answer, since it does not alter the instrument's operating conditions."
+  },
+  "chem-2021-wr-Q9cii": {
+   "skill": "Explaining how overlapping signal peaks introduce error into a measurement.",
+   "examiner_note": "Overlapping peaks were the main issue candidates needed to identify."
+  },
+  "chem-2021-wr-Q9d": {
+   "skill": "Stating one acceptable scientific concept; any single one earned the mark."
+  },
+  "chem-2021-wr-Q9ei": {
+   "skill": "Identifying experimental variables that were left uncontrolled in the described procedure."
+  },
+  "chem-2021-wr-Q9eii": {
+   "skill": "Connecting an uncontrolled variable's effect to the validity of experimental results."
+  },
+  "chem-2021-wr-Q10a": {
+   "skill": "Listing the required points in a multi-part explanation of an energy-producing process.",
+   "examiner_note": "Many candidates omitted cellular respiration even though the question clearly asked for it."
+  },
+  "chem-2021-wr-Q10b": {
+   "skill": "Listing the points required for full marks on a multi-part question."
+  },
+  "chem-2020-mc-Q1": {
+   "skill": "Recognising the type of polymerisation that forms a carbohydrate storage molecule from glucose units."
+  },
+  "chem-2020-mc-Q3": {
+   "skill": "Tracking electron flow between the oxidation and reduction sites of a galvanic cell."
+  },
+  "chem-2020-mc-Q4": {
+   "skill": "Naming a compound by applying functional group priority rules to a molecule with two functional groups."
+  },
+  "chem-2020-mc-Q5": {
+   "skill": "Identifying which reactions in a set involve water as a reactant."
+  },
+  "chem-2020-mc-Q14": {
+   "skill": "Using an equilibrium constant to predict the new value after the equation is rescaled."
+  },
+  "chem-2020-mc-Q16": {
+   "skill": "Ranking molecular substances by boiling point using their intermolecular force strengths."
+  },
+  "chem-2020-mc-Q17": {
+   "skill": "Interpreting how a gradual graph response after a change indicates which variable was altered."
+  },
+  "chem-2020-mc-Q18": {
+   "skill": "Calculating energy transferred to water from a temperature rise using specific heat capacity."
+  },
+  "chem-2020-mc-Q19": {
+   "skill": "Predicting how a temperature change affects both the speed of reaction and the equilibrium position."
+  },
+  "chem-2020-mc-Q20": {
+   "skill": "Explaining how changing a mobile-phase property affects separation speed in chromatography."
+  },
+  "chem-2020-mc-Q21": {
+   "skill": "Matching an absorption peak position in an infrared spectrum to a bond type."
+  },
+  "chem-2020-mc-Q23": {
+   "skill": "Working out the stoichiometric ratio of base to acid from the number of acidic groups in a molecule."
+  },
+  "chem-2020-mc-Q24": {
+   "skill": "Calculating an unknown concentration from a titration using a known aliquot volume and titrant concentration."
+  },
+  "chem-2020-mc-Q26": {
+   "skill": "Explaining why an electrochemical energy source releases heat alongside electrical output."
+  },
+  "chem-2020-mc-Q27": {
+   "skill": "Interpreting what a fuel's combustion energy value says about its usable energy output."
+  },
+  "chem-2020-mc-Q28": {
+   "skill": "Writing and balancing a combustion equation for a carboxylic acid."
+  },
+  "chem-2020-wr-Q1bii": {
+   "skill": "Identifying conditions that shift an equilibrium position, and explaining the shift.",
+   "examiner_note": "Many candidates reasoned through rates or yield instead of applying Le Chatelier's principle."
+  },
+  "chem-2020-wr-Q1c": {
+   "skill": "Writing an equilibrium constant expression from a balanced equation, including the correct species.",
+   "examiner_note": "A frequent error was substituting the wrong carbon oxide into the expression."
+  },
+  "chem-2020-wr-Q2b": {
+   "skill": "Deciding the minimum cell voltage needed to drive a non-spontaneous electrolysis reaction.",
+   "examiner_note": "Most candidates did not recognise that the calculated value had to exceed the threshold for electrolysis to occur."
+  },
+  "chem-2020-wr-Q2c": {
+   "skill": "Writing a balanced half-equation for the electrolysis reaction, with the correct direction.",
+   "examiner_note": "A frequent problem was writing the reaction backwards, pointing to confusion over which way the process runs."
+  },
+  "chem-2020-wr-Q2d": {
+   "skill": "Identifying the correct oxidising agent in a described electrolysis reaction.",
+   "examiner_note": "Some candidates named the element rather than the compound that acts as the oxidising agent."
+  },
+  "chem-2020-wr-Q2e": {
+   "skill": "Working through a multi-step charge calculation that includes an efficiency percentage.",
+   "examiner_note": "Candidates often skipped converting between substance and electron amounts, and misapplying the efficiency percentage was the bigger problem."
+  },
+  "chem-2020-wr-Q3a": {
+   "skill": "Naming a branched haloalkane using IUPAC conventions for numbering and punctuation.",
+   "examiner_note": "Hyphens belong only between numbers and letters, not between two parts of a name made of letters."
+  },
+  "chem-2020-wr-Q3c": {
+   "skill": "Drawing a structure for a stated molecule; several valid drawn forms were credited."
+  },
+  "chem-2020-wr-Q3d": {
+   "skill": "Naming reagents that would produce a given intermediate in an organic synthesis sequence.",
+   "examiner_note": "Many candidates misread the reagents that were used to make the intermediate in the sequence."
+  }
+ }
+}

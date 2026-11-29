@@ -1,0 +1,781 @@
+{
+ "course": "vce-chem12",
+ "course_name": "Chemistry (VCE · Units 1 & 2)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem12a3-rr-10",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "What is the oxidation number of nitrogen in the ammonium ion, NH₄⁺?",
+   "options": [
+    "−3",
+    "+3",
+    "−4",
+    "+5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-11",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "What is the oxidation number of oxygen in hydrogen peroxide, H₂O₂?",
+   "options": [
+    "−2",
+    "0",
+    "+1",
+    "−1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-12",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "In the reaction 2Mg(s) + O₂(g) → 2MgO(s), the reducing agent is:",
+   "options": [
+    "O₂(g)",
+    "MgO(s)",
+    "Mg(s)",
+    "O²⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-13",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "Which is the correctly balanced half-equation for the reduction of hydrogen peroxide to water in acidic solution?",
+   "options": [
+    "H₂O₂(aq) + 2H⁺(aq) → 2H₂O(l) + 2e⁻",
+    "H₂O₂(aq) + 2e⁻ → 2H₂O(l)",
+    "H₂O₂(aq) + 2H⁺(aq) + 2e⁻ → 2H₂O(l)",
+    "H₂O₂(aq) + H⁺(aq) + e⁻ → 2H₂O(l)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-14",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "Chlorine gas reacts with bromide ions: Cl₂(aq) + 2Br⁻(aq) → 2Cl⁻(aq) + Br₂(aq). How many electrons are accepted by each Cl₂ molecule?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-15",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "Which of the following changes represents a reduction?",
+   "options": [
+    "MnO₄⁻ → Mn²⁺",
+    "Fe²⁺ → Fe³⁺",
+    "SO₃²⁻ → SO₄²⁻",
+    "Cl⁻ → Cl₂"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-16",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "Which is the correct half-equation for the oxidation of iodide ions to iodine?",
+   "options": [
+    "I₂(aq) + 2e⁻ → 2I⁻(aq)",
+    "2I⁻(aq) + 2e⁻ → I₂(aq)",
+    "I⁻(aq) → I₂(aq) + e⁻",
+    "2I⁻(aq) → I₂(aq) + 2e⁻"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-17",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "In the combustion of methane, CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l), which statement is correct?",
+   "options": [
+    "Oxygen is oxidised from 0 to −2",
+    "Carbon is oxidised from −4 to +4",
+    "Hydrogen is reduced from +1 to 0",
+    "Carbon is reduced from +4 to −4"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-18",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "Zinc metal is added to silver nitrate solution. Which is the correctly balanced overall ionic equation?",
+   "options": [
+    "Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s)",
+    "Zn(s) + Ag⁺(aq) → Zn²⁺(aq) + Ag(s)",
+    "2Zn(s) + Ag⁺(aq) → 2Zn²⁺(aq) + Ag(s)",
+    "Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + Ag(s)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-19",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "Which is the correctly balanced half-equation for the oxidation of sulfite ions to sulfate ions in acidic solution?",
+   "options": [
+    "SO₃²⁻(aq) + 2H⁺(aq) → SO₄²⁻(aq) + H₂O(l) + 2e⁻",
+    "SO₃²⁻(aq) + H₂O(l) + 2e⁻ → SO₄²⁻(aq) + 2H⁺(aq)",
+    "SO₃²⁻(aq) + H₂O(l) → SO₄²⁻(aq) + 2H⁺(aq) + 2e⁻",
+    "SO₃²⁻(aq) + H₂O(l) → SO₄²⁻(aq) + 2H⁺(aq) + e⁻"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-20",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "In the reaction Fe(s) + 2H⁺(aq) → Fe²⁺(aq) + H₂(g), which species is reduced?",
+   "options": [
+    "Fe(s)",
+    "Fe²⁺(aq)",
+    "H₂(g)",
+    "H⁺(aq)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-21",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "What is the oxidation number of chlorine in the chlorate ion, ClO₃⁻?",
+   "options": [
+    "+3",
+    "+5",
+    "+7",
+    "−1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-22",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "A piece of copper wire is placed in silver nitrate solution. Which observation is consistent with a redox reaction occurring?",
+   "options": [
+    "The solution turns blue and a silver-coloured solid forms",
+    "The solution stays colourless and the copper wire is unchanged",
+    "The solution turns blue and a gas is released",
+    "The solution turns colourless and a brown solid forms"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-23",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "In acidic solution, nitrate ions are reduced to nitrogen monoxide: NO₃⁻(aq) + 4H⁺(aq) + ?e⁻ → NO(g) + 2H₂O(l). How many electrons are needed on the left side?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rr-24",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "Determine the oxidation number of sulfur in each of H₂S, S₈, SO₂ and SO₄²⁻. (4 marks)",
+   "model_answer": "H₂S: S = −2 as each H is +1 [1]. S₈: S = 0 as it is an uncombined element [1]. SO₂: S = +4 as each O is −2 [1]. SO₄²⁻: S = +6 since S + 4(−2) = −2 [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-rr-25",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "Sulfur dioxide is oxidised to sulfate ions by acidified permanganate ions, which are reduced to Mn²⁺. Write the balanced half-equation for the oxidation of SO₂ in acidic solution and combine it with the reduction half-equation to give the overall equation. (4 marks)",
+   "model_answer": "Oxidation: SO₂(g) + 2H₂O(l) → SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻ [1]. Reduction: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l) [1]. Multiply oxidation by 5 and reduction by 2 so 10 electrons cancel [1]. Overall: 5SO₂(g) + 2MnO₄⁻(aq) + 2H₂O(l) → 5SO₄²⁻(aq) + 2Mn²⁺(aq) + 4H⁺(aq) [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-rr-26",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "Magnesium ribbon reacts with dilute hydrochloric acid and bubbles of gas form. Write the oxidation and reduction half-equations, the overall ionic equation, and name the species oxidised. (4 marks)",
+   "model_answer": "Oxidation: Mg(s) → Mg²⁺(aq) + 2e⁻ [1]. Reduction: 2H⁺(aq) + 2e⁻ → H₂(g) [1]. Overall: Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g) [1]. Mg is the species oxidised (0 to +2) [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-rr-27",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "Use oxidation numbers to show that Fe₂O₃(s) + 2Al(s) → Al₂O₃(s) + 2Fe(s) is a redox reaction, and identify the oxidising agent and the reducing agent. (4 marks)",
+   "model_answer": "Fe changes from +3 to 0, so it is reduced [1]. Al changes from 0 to +3, so it is oxidised [1]. Oxidising agent is Fe₂O₃ [1]. Reducing agent is Al [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-rr-28",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "Explain, using oxidation numbers, why Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g) is a redox reaction whereas NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l) is not. (2 marks)",
+   "model_answer": "In the zinc reaction Zn changes from 0 to +2 and H changes from +1 to 0, so oxidation numbers change and it is redox [1]. In the NaOH and HCl reaction every element keeps its oxidation number (Na +1, O −2, H +1, Cl −1), so it is not redox [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-rr-29",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "A 0.486 g strip of magnesium reacts completely with excess copper(II) sulfate solution: Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s). Calculate the mass of copper deposited. M(Mg) = 24.3 g mol⁻¹, M(Cu) = 63.5 g mol⁻¹. (3 marks)",
+   "model_answer": "n(Mg) = 0.486 ÷ 24.3 = 0.0200 mol [1]. The mole ratio Mg : Cu is 1 : 1, so n(Cu) = 0.0200 mol [1]. m(Cu) = 0.0200 × 63.5 = 1.27 g [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-rr-30",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "Explain why oxidation and reduction must always occur together in a redox reaction. (2 marks)",
+   "model_answer": "Electrons lost in oxidation cannot exist freely in solution, so they must be gained by another species in reduction [1]. The number of electrons lost by the reducing agent equals the number gained by the oxidising agent [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-rr-31",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "written",
+   "prompt": "In acidic solution, hydrogen peroxide oxidises Fe²⁺ to Fe³⁺ and is itself reduced to water. Write the two half-equations and the overall balanced equation. (3 marks)",
+   "model_answer": "Reduction: H₂O₂(aq) + 2H⁺(aq) + 2e⁻ → 2H₂O(l) [1]; oxidation: Fe²⁺(aq) → Fe³⁺(aq) + e⁻ [1]; overall (oxidation half-equation × 2): H₂O₂(aq) + 2Fe²⁺(aq) + 2H⁺(aq) → 2Fe³⁺(aq) + 2H₂O(l) [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-chem12-rx-c1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Redox reactions and half-equations",
+   "type": "mcq",
+   "prompt": "When the half-equation for MnO₄⁻(aq) → Mn²⁺(aq) is balanced in acidic solution, the number of electrons is:",
+   "options": [
+    "5, on the right side",
+    "5, on the left side",
+    "3, on the left side",
+    "8, on the left side"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Which metal, when added to iron(II) sulfate solution, will displace iron?",
+   "options": [
+    "Copper",
+    "Silver",
+    "Zinc",
+    "Lead"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-2",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "A strip of copper is placed in silver nitrate solution. What would be observed over time?",
+   "options": [
+    "No change, because copper is less reactive than silver",
+    "Grey-silver crystals form on the copper and the solution turns blue",
+    "A brown coating forms on the silver and the solution becomes colourless",
+    "Bubbles of hydrogen gas form on the copper"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-3",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Using the electrochemical series, which of these is the strongest reducing agent?",
+   "options": [
+    "Mg(s)",
+    "Zn(s)",
+    "Cu(s)",
+    "Ag(s)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-4",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Metal X reacts with a solution of Y²⁺ ions, coating X with Y. Metal Z shows no reaction with solutions of X²⁺ or Y²⁺. What is the order of reactivity, from most to least reactive?",
+   "options": [
+    "Z > Y > X",
+    "Y > X > Z",
+    "Z > X > Y",
+    "X > Y > Z"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-5",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Potassium is not used to displace less reactive metals from their aqueous salt solutions because:",
+   "options": [
+    "potassium is too unreactive to reduce metal ions",
+    "potassium reacts vigorously with the water itself, producing hydrogen gas and hydroxide ions",
+    "potassium forms an insoluble coating that stops the reaction",
+    "K⁺ ions are very strong oxidising agents"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-6",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "A piece of zinc is placed in lead(II) nitrate solution. Predict whether a reaction occurs, justify your prediction using the electrochemical series, and write the balanced ionic equation with states. (3 marks)",
+   "model_answer": "A reaction occurs; Pb²⁺(aq) (E° = −0.13 V) is a stronger oxidising agent than Zn²⁺(aq) (E° = −0.76 V), so Zn(s) is a stronger reductant than Pb(s) and can reduce Pb²⁺; Zn(s) + Pb²⁺(aq) → Zn²⁺(aq) + Pb(s) (grey crystals of lead form as zinc dissolves).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-rs-7",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "Explain why copper(II) sulfate solution should not be stored in an iron container. Include a balanced equation. (2 marks)",
+   "model_answer": "Iron is a stronger reducing agent than copper (Fe²⁺/Fe is below Cu²⁺/Cu in the electrochemical series), so iron is oxidised and the container corrodes while copper metal deposits; Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s).",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-rs-8",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "A student places four metals, A, B, C and D, into solutions of each other's nitrates (all ions are 2+). Metal A reacts with solutions of B²⁺, C²⁺ and D²⁺. Metal B reacts only with D²⁺. Metal C reacts with B²⁺ and D²⁺. Metal D reacts with none. (a) List the metals from most to least reactive. (b) Identify the strongest oxidising agent among the four ions. (3 marks)",
+   "model_answer": "(a) A > C > B > D, since each metal displaces only those below it; (b) D²⁺ is the strongest oxidising agent; because D is the weakest reductant, its ion most readily gains electrons (every other metal can reduce D²⁺).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-rs-9",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Which of these metals reacts with cold water to produce hydrogen gas and a metal hydroxide solution?",
+   "options": [
+    "Sodium",
+    "Iron",
+    "Copper",
+    "Lead"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-10",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "A silver wire is placed in copper(II) sulfate solution. Which statement is correct?",
+   "options": [
+    "Copper metal deposits on the wire and the solution becomes colourless",
+    "Hydrogen gas bubbles form on the wire",
+    "No reaction occurs, because Ag is a weaker reducing agent than Cu",
+    "The wire dissolves and the solution turns blue"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-11",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "A clean iron nail is placed in blue copper(II) sulfate solution. Which observation is expected after some time?",
+   "options": [
+    "No change, as iron is less reactive than copper",
+    "Silver crystals form on the nail and the solution turns colourless",
+    "The nail dissolves completely and the solution turns brown",
+    "A reddish-brown coating forms on the nail and the blue colour fades to a pale green"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-12",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "In the reaction Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), which species is the oxidising agent?",
+   "options": [
+    "Cu²⁺(aq)",
+    "Zn(s)",
+    "Zn²⁺(aq)",
+    "Cu(s)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-13",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Which of the following combinations will result in a displacement reaction?",
+   "options": [
+    "Copper metal in zinc sulfate solution",
+    "Silver metal in lead(II) nitrate solution",
+    "Lead metal in silver nitrate solution",
+    "Iron metal in magnesium chloride solution"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-14",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "An iron nail is left in excess copper(II) sulfate solution until 0.100 mol of copper has deposited. What mass of iron has dissolved? (Fe = 55.8)",
+   "options": [
+    "6.35 g",
+    "2.79 g",
+    "11.2 g",
+    "5.58 g"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-15",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Metal M displaces copper from copper(II) sulfate solution but does not react with zinc sulfate solution. M is best placed:",
+   "options": [
+    "between zinc and copper in the reactivity series",
+    "above zinc in the reactivity series",
+    "below copper in the reactivity series",
+    "at the same position as zinc"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-16",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Which of these metals will NOT produce hydrogen gas when added to dilute hydrochloric acid?",
+   "options": [
+    "Magnesium",
+    "Iron",
+    "Copper",
+    "Zinc"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-17",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Aluminium is more reactive than zinc, yet aluminium cookware does not visibly react with water. The best explanation is that aluminium:",
+   "options": [
+    "is a weaker reducing agent than zinc",
+    "has a thin, unreactive coating of aluminium oxide that protects the metal beneath",
+    "does not lose electrons to form ions",
+    "reacts with water to form a gas that blocks the surface"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-18",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "A copper wire is placed in excess silver nitrate solution and 0.0500 mol of copper reacts. What mass of silver is deposited? (Ag = 107.9)",
+   "options": [
+    "5.40 g",
+    "3.18 g",
+    "10.8 g",
+    "21.6 g"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-19",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "In a metal displacement reaction, a more reactive metal atom displaces a less reactive metal ion from solution because the more reactive metal:",
+   "options": [
+    "gains electrons more readily than the less reactive metal ion",
+    "has a larger atomic mass than the metal ion",
+    "loses electrons to the less reactive metal ion, which is reduced to metal",
+    "is always a solid while the other metal is always a liquid"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-20",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "A piece of magnesium ribbon is placed in copper(II) sulfate solution. Describe two observations and write the balanced ionic equation with states. (3 marks)",
+   "model_answer": "A reddish-brown solid (copper) deposits on the magnesium [1]; the blue colour of the solution fades [1]; Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s) [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-rs-21",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "Describe an experiment, using only strips of Zn, Pb, Cu and Ag and solutions of their nitrates, to determine the order of reactivity of these four metals. State the expected order. (4 marks)",
+   "model_answer": "Place a strip of each metal into a solution of each of the other metals' nitrates (or a systematic set of pairs) and observe for deposits of metal [1]; a reaction (metal deposit on the strip) shows the strip is more reactive than the metal in solution [1]; zinc displaces all three others, silver displaces none [1]; order from most to least reactive: Zn > Pb > Cu > Ag [1].",
+   "marks": 4
+  },
+  {
+   "id": "chem12a3-rs-22",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "Aluminium foil is placed in copper(II) chloride solution. Write the oxidation half-equation, the reduction half-equation and the overall balanced ionic equation. (3 marks)",
+   "model_answer": "Oxidation: Al(s) → Al³⁺(aq) + 3e⁻ [1]; reduction: Cu²⁺(aq) + 2e⁻ → Cu(s) [1]; overall: 2Al(s) + 3Cu²⁺(aq) → 2Al³⁺(aq) + 3Cu(s) [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-rs-23",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "A 3.27 g piece of zinc (Zn = 65.4) is added to excess copper(II) sulfate solution and all of the zinc reacts. Calculate the mass of copper formed. (Cu = 63.5) (3 marks)",
+   "model_answer": "n(Zn) = 3.27 ÷ 65.4 = 0.0500 mol [1]; Zn + Cu²⁺ → Zn²⁺ + Cu, so n(Cu) = n(Zn) = 0.0500 mol [1]; m(Cu) = 0.0500 × 63.5 = 3.18 g [1].",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-rs-24",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "Explain why zinc reacts with dilute hydrochloric acid to produce hydrogen gas, but copper does not. (2 marks)",
+   "model_answer": "Zinc lies below hydrogen in the reactivity series, so Zn is a stronger reducing agent than H₂ and can reduce H⁺ to H₂ [1]; copper lies above hydrogen, so it is a weaker reducing agent than H₂ and cannot reduce H⁺ [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-rs-25",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "Explain why an iron nail placed in magnesium sulfate solution shows no change. Refer to reducing agents in your answer. (2 marks)",
+   "model_answer": "Iron is a weaker reducing agent than magnesium (Fe²⁺/Fe lies above Mg²⁺/Mg in the electrochemical series) [1]; so Fe(s) cannot transfer electrons to Mg²⁺ and no displacement occurs [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-rs-26",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "written",
+   "prompt": "Define a metal displacement reaction in terms of electron transfer, and give one example with a balanced ionic equation. (2 marks)",
+   "model_answer": "A reaction in which a more reactive metal transfers electrons to the ion of a less reactive metal, so the more reactive metal is oxidised and the ion is reduced to the metal [1]; e.g. Mg(s) + 2Ag⁺(aq) → Mg²⁺(aq) + 2Ag(s) [1].",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-rs-27",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Which metal reacts with aqueous Pb(NO₃)₂ but not with aqueous Zn(NO₃)₂?",
+   "options": [
+    "Cu",
+    "Ag",
+    "Mg",
+    "Fe"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-rs-28",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Excess zinc powder is added to 50.0 mL of 0.100 mol L⁻¹ CuSO₄(aq). What mass of copper (63.5 g mol⁻¹) is deposited?",
+   "options": [
+    "0.636 g",
+    "0.318 g",
+    "0.159 g",
+    "3.18 g"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-chem12-rs-c1",
+   "topic": "Unit 2 AOS 1: Chemicals and water",
+   "subtopic": "Reactivity series and metal displacement",
+   "type": "mcq",
+   "prompt": "Which combination will react?",
+   "options": [
+    "Copper metal in zinc sulfate solution",
+    "Silver metal in copper(II) sulfate solution",
+    "Copper metal in silver nitrate solution",
+    "Lead metal in zinc nitrate solution"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-1",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "5.85 g of sodium chloride (M = 58.5 g mol⁻¹) is dissolved in water to make 250.0 mL of solution. What is the concentration?",
+   "options": [
+    "0.0234 mol L⁻¹",
+    "0.100 mol L⁻¹",
+    "0.400 mol L⁻¹",
+    "23.4 mol L⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-2",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "25.0 mL of 2.00 mol L⁻¹ HCl is diluted with water to a final volume of 500.0 mL. What is the new concentration?",
+   "options": [
+    "0.100 mol L⁻¹",
+    "0.0100 mol L⁻¹",
+    "0.400 mol L⁻¹",
+    "1.00 mol L⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-3",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "A sample of drinking water contains 15 ppm of calcium ions. Assuming the density of the water is 1.00 g mL⁻¹, this is equivalent to:",
+   "options": [
+    "15 g L⁻¹",
+    "15 mg L⁻¹",
+    "1.5 mg L⁻¹",
+    "15 µg L⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-4",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "What is the concentration of sulfate ions in a 0.200 mol L⁻¹ solution of aluminium sulfate, Al₂(SO₄)₃?",
+   "options": [
+    "0.200 mol L⁻¹",
+    "0.400 mol L⁻¹",
+    "1.00 mol L⁻¹",
+    "0.600 mol L⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-5",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "mcq",
+   "prompt": "12.0 g of glucose is dissolved to make 300 mL of solution. What is the concentration in % (m/v)?",
+   "options": [
+    "0.0400 % (m/v)",
+    "4.00 % (m/v)",
+    "12.0 % (m/v)",
+    "25.0 % (m/v)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem12a3-cd-6",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "A technician needs 2.00 L of 0.250 mol L⁻¹ NaOH, prepared from a 10.0 mol L⁻¹ stock solution. Calculate the volume of stock solution required and outline how the solution would be prepared. (2 marks)",
+   "model_answer": "V₁ = c₂V₂ ÷ c₁ = 0.250 × 2.00 ÷ 10.0 = 0.0500 L = 50.0 mL of stock; measure 50.0 mL accurately (pipette/burette), transfer to a 2.00 L volumetric flask and make up to the mark with deionised water, then mix.",
+   "marks": 2
+  },
+  {
+   "id": "chem12a3-cd-7",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "A 200 mL sample of river water near a farm contains 0.48 mg of nitrate ions, NO₃⁻. Express the nitrate concentration in (a) ppm (mg L⁻¹) and (b) mol L⁻¹. (3 marks)",
+   "model_answer": "(a) 0.48 mg ÷ 0.200 L = 2.4 mg L⁻¹ = 2.4 ppm; (b) M(NO₃⁻) = 14.0 + 3 × 16.0 = 62.0 g mol⁻¹; c = 2.4 × 10⁻³ g L⁻¹ ÷ 62.0 g mol⁻¹ = 3.9 × 10⁻⁵ mol L⁻¹ (2 significant figures).",
+   "marks": 3
+  },
+  {
+   "id": "chem12a3-cd-8",
+   "topic": "Unit 2 AOS 2: Measuring and analysing chemicals",
+   "subtopic": "Concentration units and dilution",
+   "type": "written",
+   "prompt": "10.0 mL of 0.500 mol L⁻¹ CuSO₄ is diluted to 100.0 mL. Then 5.00 mL of this solution is diluted to 50.0 mL. Calculate the final concentration and the amount, in mol, of Cu²⁺ in the final 50.0 mL. (3 marks)",
+   "model_answer": "First dilution: 0.500 × 10.0 ÷ 100.0 = 0.0500 mol L⁻¹; second dilution: 0.0500 × 5.00 ÷ 50.0 = 0.00500 mol L⁻¹ (5.00 × 10⁻³ mol L⁻¹); n(Cu²⁺) = 0.00500 × 0.0500 L = 2.50 × 10⁻⁴ mol (equal to the moles in the 5.00 mL aliquot).",
+   "marks": 3
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "batch": "difficulty/batches/vce-bio12/r3-009.json",
+ "disputes": [
+  {
+   "id": "bio12a2-gen-15",
+   "a": {
+    "id": "bio12a2-gen-15",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-e1-q10b"
+    ],
+    "basis": "Silent-mutation idea (codon degeneracy) is a common trap; analogous sequence-versus-protein reasoning scored 15%."
+   },
+   "b": {
+    "id": "bio12a2-gen-15",
+    "p": 58,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Needs knowledge of genetic-code degeneracy to eliminate the plausible distractors; no matching evidence."
+   }
+  },
+  {
+   "id": "bio12a2-gen-27",
+   "a": {
+    "id": "bio12a2-gen-27",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-line definition, 1 mark; no pack statistic."
+   },
+   "b": {
+    "id": "bio12a2-gen-27",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Definition of homozygous; basic recall."
+   }
+  },
+  {
+   "id": "bio12a2-gen-29",
+   "a": {
+    "id": "bio12a2-gen-29",
+    "p": 85,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "One-line definition, 1 mark; no pack statistic."
+   },
+   "b": {
+    "id": "bio12a2-gen-29",
+    "p": 72,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Definition of haploid; basic recall."
+   }
+  },
+  {
+   "id": "bio12a2-chr-3",
+   "a": {
+    "id": "bio12a2-chr-3",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q20"
+    ],
+    "basis": "Interpreting a karyotype to name a trisomy and sex; chromosome-change MCQ at 77% is same-area."
+   },
+   "b": {
+    "id": "bio12a2-chr-3",
+    "p": 68,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Karyotype recognition of trisomy 21 in a male; Klinefelter-type distractor."
+   }
+  },
+  {
+   "id": "bio12a2-chr-27",
+   "a": {
+    "id": "bio12a2-chr-27",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Three-mark explanation of trisomy versus monosomy viability; no pack statistic."
+   },
+   "b": {
+    "id": "bio12a2-chr-27",
+    "p": 25,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "3-mark explanation of why trisomy 21 survives but monosomies are lethal; no matching evidence."
+   }
+  },
+  {
+   "id": "vce-bio12-ck-c1",
+   "a": {
+    "id": "vce-bio12-ck-c1",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Non-disjunction as cause of trisomy, MCQ; distractors include plausible crossing-over option; no pack statistic."
+   },
+   "b": {
+    "id": "vce-bio12-ck-c1",
+    "p": 78,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Cause of trisomy 21 via non-disjunction; the most-common-error distractors are clear."
+   }
+  },
+  {
+   "id": "bio12a2-mei-5",
+   "a": {
+    "id": "bio12a2-mei-5",
+    "p": 40,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Gamete outcome of MI nondisjunction; the half-normal distractor is common; no pack statistic."
+   },
+   "b": {
+    "id": "bio12a2-mei-5",
+    "p": 55,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Consequences of nondisjunction in meiosis I; requires tracing both meiotic divisions."
+   }
+  }
+ ]
+}

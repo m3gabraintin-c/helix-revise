@@ -1,0 +1,652 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "gcse-bio-contraception-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Contraception",
+   "type": "mcq",
+   "prompt": "Which contraceptive method also reduces the risk of sexually transmitted infections?",
+   "options": [
+    "The contraceptive pill",
+    "Condoms",
+    "A contraceptive implant",
+    "The intrauterine device"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-assisted-reproductive-technology-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Assisted reproductive technology",
+   "type": "mcq",
+   "prompt": "Clomifene therapy helps some women become pregnant by:",
+   "options": [
+    "Causing more FSH and LH to be released, so eggs mature and are released",
+    "Fertilising eggs outside the body before they are placed in the uterus",
+    "Blocking oestrogen permanently so that the uterus lining stays thick",
+    "Preventing the uterus lining from thickening so an embryo can implant"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-homeostasis-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Homeostasis",
+   "type": "mcq",
+   "prompt": "Which statement best describes homeostasis?",
+   "options": [
+    "Maintaining a constant internal environment despite changes, mostly by negative feedback",
+    "Keeping all body processes running as fast as possible, mostly by positive feedback",
+    "Changing the internal environment to match the external surroundings at all times",
+    "Producing as many hormones as possible so the body can react to any change"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-thermoregulation-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "Vasoconstriction reduces heat loss because:",
+   "options": [
+    "Blood vessels move deeper into the skin",
+    "Sweat production increases",
+    "The heart stops pumping to the skin",
+    "Less blood flows through capillaries near the skin surface"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-controlling-blood-glucose-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Controlling blood glucose",
+   "type": "mcq",
+   "prompt": "After a meal, insulin lowers blood glucose mainly by:",
+   "options": [
+    "Causing the liver and muscles to convert stored glycogen back into glucose",
+    "Causing cells to take up glucose and the liver and muscles to convert it to glycogen",
+    "Increasing the release of glucagon, which converts glucose into glycogen",
+    "Making the kidneys excrete the extra glucose in the urine after a meal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-diabetes-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Diabetes",
+   "type": "mcq",
+   "prompt": "Why is type 2 diabetes often managed first with diet and exercise, whereas type 1 is not?",
+   "options": [
+    "In type 1 the body still makes insulin but responds poorly; in type 2 no insulin is made",
+    "Type 2 is caused only by diet, while type 1 is caused only by a lack of exercise",
+    "In type 2 the body still makes insulin but responds poorly; in type 1 no insulin is made",
+    "Exercise produces insulin, which replaces the insulin missing in type 2 diabetes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-kidneys-and-osmoregulation-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "The kidneys and osmoregulation",
+   "type": "mcq",
+   "prompt": "Glucose is normally absent from urine because:",
+   "options": [
+    "Glucose molecules are too large to be filtered out of the blood in the glomerulus",
+    "The liver removes all the glucose from the blood before it reaches the kidneys",
+    "All the filtered glucose is selectively reabsorbed back into the blood in the nephron",
+    "ADH breaks down the glucose in the collecting duct before the urine is formed"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-treating-kidney-failure-c1",
+   "topic": "Animal Coordination, Control and Homeostasis",
+   "subtopic": "Treating kidney failure",
+   "type": "mcq",
+   "prompt": "During dialysis, urea leaves the blood but glucose does not, because the dialysis fluid:",
+   "options": [
+    "Has the same glucose concentration as normal blood but contains no urea",
+    "Contains more urea than blood, so urea leaves the blood by active transport",
+    "Contains no glucose, so glucose molecules cannot cross the membrane",
+    "Is pure water, which lets only urea molecules diffuse through it"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-exchange-surfaces-and-the-alveoli-c1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Exchange surfaces and the alveoli",
+   "type": "mcq",
+   "prompt": "Emphysema destroys alveolar walls. The main effect is that:",
+   "options": [
+    "The alveoli become larger, so oxygen diffuses into the blood more quickly",
+    "Surface area for gas exchange falls, so less oxygen diffuses into the blood",
+    "More carbon dioxide diffuses from the air in the alveoli into the blood",
+    "The diffusion distance decreases, because the alveolar walls are thinner"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-blood-and-its-components-c1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood and its components",
+   "type": "mcq",
+   "prompt": "Red blood cells have no nucleus. The advantage is:",
+   "options": [
+    "They can divide faster to replace cells lost in bleeding",
+    "More space for haemoglobin, so more oxygen can be carried",
+    "They can make antibodies against pathogens in the blood",
+    "They can squeeze through capillary walls into the tissues"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-blood-vessels-c1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Blood vessels",
+   "type": "mcq",
+   "prompt": "Veins have valves but arteries do not because:",
+   "options": [
+    "Arteries carry less blood, so backflow cannot happen in them",
+    "Veins carry oxygenated blood, which needs valves to keep moving",
+    "Blood in veins is at low pressure, so valves prevent backflow",
+    "Valves raise the blood pressure in veins to match the arteries"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-heart-c1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "The heart",
+   "type": "mcq",
+   "prompt": "Which is the correct order of blood flow from the body back to the body?",
+   "options": [
+    "Vena cava → left atrium → left ventricle → pulmonary vein → lungs → pulmonary artery → right atrium → right ventricle → aorta",
+    "Pulmonary vein → right atrium → right ventricle → aorta → body → vena cava → left atrium → left ventricle → pulmonary artery",
+    "Vena cava → right atrium → right ventricle → pulmonary vein → lungs → pulmonary artery → left atrium → left ventricle → aorta",
+    "Vena cava → right atrium → right ventricle → pulmonary artery → lungs → pulmonary vein → left atrium → left ventricle → aorta"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-aerobic-and-anaerobic-respiration-c1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Aerobic and anaerobic respiration",
+   "type": "mcq",
+   "prompt": "Why does a person keep breathing fast after hard exercise has stopped?",
+   "options": [
+    "The muscles are still contracting hard and need oxygen for anaerobic respiration",
+    "Carbon dioxide is no longer produced, so breathing must remove the extra oxygen",
+    "Extra oxygen is needed to break down the lactic acid that built up (the oxygen debt)",
+    "Anaerobic respiration keeps producing oxygen, which must be breathed out"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cardiac-output-c1",
+   "topic": "Exchange and Transport in Animals",
+   "subtopic": "Cardiac output",
+   "type": "written",
+   "prompt": "An athlete's cardiac output at rest is 5.0 L/min and their heart rate is 50 beats/min. Calculate their stroke volume, and explain why it is larger than an untrained person's.",
+   "model_answer": "100 mL (0.10 L) per beat; training strengthens the heart muscle, so more blood is pumped per beat.",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-ecosystems-and-levels-of-organisation-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Ecosystems and levels of organisation",
+   "type": "mcq",
+   "prompt": "All the populations of different species living in one habitat make up:",
+   "options": [
+    "A population",
+    "An ecosystem",
+    "A community",
+    "An organism"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-abiotic-and-biotic-factors-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Abiotic and biotic factors",
+   "type": "mcq",
+   "prompt": "Which is a biotic factor affecting a population of rabbits?",
+   "options": [
+    "A change in the pH of the soil in their habitat",
+    "A rise in the average temperature of the area",
+    "A fall in light intensity under the woodland",
+    "A new disease spreading through the population"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-interdependence-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Interdependence",
+   "type": "mcq",
+   "prompt": "Clover and the nitrogen-fixing bacteria in its root nodules are an example of:",
+   "options": [
+    "Parasitism",
+    "Mutualism",
+    "Predation",
+    "Competition"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-sampling-with-quadrats-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Sampling with quadrats",
+   "type": "written",
+   "prompt": "The mean number of daisies in a 0.25 m² quadrat is 3.5. The field is 200 m². Estimate the daisy population.",
+   "model_answer": "2800 daisies",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-energy-transfer-and-biomass-pyramids-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Energy transfer and biomass pyramids",
+   "type": "written",
+   "prompt": "Producers in a food chain contain 2000 kJ of energy and the primary consumers contain 120 kJ. Calculate the efficiency of energy transfer, and give two reasons why energy is lost.",
+   "model_answer": "6%; energy is lost in respiration (as heat), in egested material and in parts not eaten.",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-human-impacts-on-biodiversity-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Human impacts on biodiversity",
+   "type": "mcq",
+   "prompt": "Which is the correct order of events in eutrophication?",
+   "options": [
+    "Fertiliser runoff → plants grow → algae die → decomposers release oxygen → fish die",
+    "Fertiliser runoff → algal bloom → light blocked, plants die → decomposers use up oxygen → fish die",
+    "Algal bloom → fertiliser runoff → plants die → oxygen levels rise → fish die",
+    "Fertiliser runoff → fish die → decomposers use up oxygen → algal bloom → plants die"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-conservation-and-biodiversity-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Conservation and biodiversity",
+   "type": "mcq",
+   "prompt": "Why are seed banks useful for conservation?",
+   "options": [
+    "They store genetic diversity of plant species that could be lost from the wild",
+    "They make stored plant species grow faster when they are replanted",
+    "They remove invasive plant species from habitats to protect native ones",
+    "They breed plants that are more tolerant of air pollution in cities"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-food-security-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Food security",
+   "type": "mcq",
+   "prompt": "Increasing meat consumption reduces global food security mainly because:",
+   "options": [
+    "Meat contains less protein than crops, so more food is needed to meet people's needs",
+    "Meat spoils faster than crops, so more of the food produced is wasted before it is eaten",
+    "Livestock farming uses less land than crops, so fewer farms are left growing food",
+    "Energy is lost at each trophic level, so more crops are needed to feed livestock than people"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-carbon-cycle-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The carbon cycle",
+   "type": "mcq",
+   "prompt": "Which process removes carbon dioxide from the atmosphere?",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Combustion",
+    "Decomposition"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-water-cycle-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The water cycle",
+   "type": "mcq",
+   "prompt": "In areas of drought, potable water can be produced from seawater by:",
+   "options": [
+    "Desalination (for example by distillation or reverse osmosis)",
+    "Fermenting the seawater with yeast to remove the salt",
+    "Adding fertiliser so that algae absorb the dissolved salt",
+    "Freezing seawater and drinking the liquid that remains"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-the-nitrogen-cycle-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "The nitrogen cycle",
+   "type": "mcq",
+   "prompt": "Waterlogged soils often become less fertile because:",
+   "options": [
+    "Anaerobic conditions favour denitrifying bacteria, which convert nitrates to nitrogen gas",
+    "Anaerobic conditions favour nitrifying bacteria, which convert nitrates into ammonium ions",
+    "Plants absorb too many nitrates from wet soil, so the soil quickly runs out of them",
+    "Nitrogen-fixing bacteria work faster in water, using up all of the soil's nitrates"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-decomposition-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Decomposition",
+   "type": "written",
+   "prompt": "A 50 g sample of leaf litter decomposes to 35 g in 30 days. Calculate the mean rate of decay, and give two conditions that would increase it.",
+   "model_answer": "0.5 g/day; warmer temperatures (up to the decomposers' optimum), more water and more oxygen.",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-indicator-species-c1",
+   "topic": "Ecosystems and Material Cycles",
+   "subtopic": "Indicator species",
+   "type": "mcq",
+   "prompt": "A stream has many bloodworms and sludgeworms but no stonefly nymphs. This indicates that the water:",
+   "options": [
+    "Is clean and well oxygenated",
+    "Is polluted, with low oxygen levels",
+    "Has high sulfur dioxide levels",
+    "Is too cold for any life"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-using-a-light-microscope-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Using a light microscope",
+   "type": "mcq",
+   "prompt": "Why should you start with the lowest-power objective lens?",
+   "options": [
+    "It gives the highest magnification, so cells are easiest to find and focus on",
+    "It gives a wider field of view to find the specimen and reduces the risk of damaging the slide",
+    "It improves the resolution, so the smallest organelles can be seen clearly",
+    "It lets more light through, which stains the cells so they are easier to see"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-ph-and-amylase-activity-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: pH and amylase activity",
+   "type": "mcq",
+   "prompt": "Why are the amylase and starch solutions placed separately in the water bath before mixing?",
+   "options": [
+    "So the iodine cannot react with the starch before timing starts",
+    "So the pH of each solution changes to the value being tested",
+    "So they reach the set temperature before the reaction begins",
+    "So the enzyme is partly denatured before it meets the starch"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-osmosis-in-potato-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Osmosis in potato",
+   "type": "mcq",
+   "prompt": "Why are potato cylinders blotted dry before they are weighed?",
+   "options": [
+    "To stop osmosis continuing while the cylinders are weighed",
+    "To kill the cells so that their mass no longer changes",
+    "To remove surface solution that would add to the mass",
+    "To remove the water from inside the cells before weighing"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-food-tests-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Food tests",
+   "type": "mcq",
+   "prompt": "Benedict's test results ranked from the least to the most reducing sugar are:",
+   "options": [
+    "Brick red, orange, yellow, green, blue",
+    "Purple, blue, green, red",
+    "Blue, green, yellow, orange, brick red",
+    "Blue-black, orange, red"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-calorimetry-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Calorimetry",
+   "type": "written",
+   "prompt": "Suggest two improvements to the boiling-tube calorimetry method that would make the energy values closer to the true values.",
+   "model_answer": "Insulate the tube (or use a lid) to reduce heat loss; place the burning food closer to the tube; make sure the food burns completely, relighting if needed; stir the water.",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-antibiotics-and-bacterial-growth-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Antibiotics and bacterial growth",
+   "type": "written",
+   "prompt": "A clear zone around an antibiotic disc has a diameter of 14 mm. Calculate its area.",
+   "model_answer": "About 154 mm²",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-light-intensity-and-photosynthesis-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Light intensity and photosynthesis",
+   "type": "mcq",
+   "prompt": "In the pondweed experiment, a beaker of water is placed between the lamp and the pondweed. Its purpose is to:",
+   "options": [
+    "Supply extra carbon dioxide to the pondweed as it photosynthesises",
+    "Absorb heat from the lamp so that temperature does not change",
+    "Focus the light so that the pondweed receives a higher intensity",
+    "Collect the oxygen produced so that its volume can be measured"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-respiration-rate-in-small-organisms-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Respiration rate in small organisms",
+   "type": "mcq",
+   "prompt": "In a respirometer, soda lime absorbs carbon dioxide. As the organisms respire, the coloured liquid moves towards them because:",
+   "options": [
+    "They release extra oxygen as they respire, which pushes the liquid towards them",
+    "They use up oxygen, and the CO₂ they release is absorbed, so the gas volume falls",
+    "Soda lime releases gas as it absorbs CO₂, which pulls the liquid towards them",
+    "Their respiration warms the air, which contracts and pulls the liquid towards them"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-sampling-with-quadrats-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Sampling with quadrats",
+   "type": "mcq",
+   "prompt": "To study how plant distribution changes from a path into a field, the best method is to:",
+   "options": [
+    "Place quadrats randomly across the field",
+    "Count plants only next to the path",
+    "Use one large quadrat",
+    "Place quadrats at regular intervals along a transect"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-cp-temperature-and-decay-c1",
+   "topic": "Core Practicals",
+   "subtopic": "CP: Temperature and decay",
+   "type": "mcq",
+   "prompt": "The rate of decay is fastest at 35 °C and slow at both 5 °C and 70 °C. The best explanation is that:",
+   "options": [
+    "Decomposers are killed by cold and also by heat, so they only survive near 35 °C",
+    "Heat always speeds up decay, but water evaporates at 70 °C and this stops it",
+    "Decomposers stop feeding at 5 °C and form spores at 70 °C, so nothing is digested",
+    "Decomposer enzymes work slowly in the cold and are denatured at high temperatures"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A cell's image is 45 mm long at a magnification of × 1500. Calculate its actual length in micrometres.",
+   "model_answer": "30 µm",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A lamp is moved from 10 cm to 5 cm from a plant. The light intensity:",
+   "options": [
+    "Doubles",
+    "Halves",
+    "Stays the same",
+    "Increases four times"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Both parents are carriers of cystic fibrosis. What is the probability that a child is a carrier?",
+   "options": [
+    "1/4",
+    "3/4",
+    "1/2",
+    "0"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "During exercise, heart rate rises from 70 to 140 beats/min and stroke volume from 70 to 100 mL. Cardiac output rises from:",
+   "options": [
+    "4.9 L/min to 9.8 L/min",
+    "140 L/min to 240 L/min",
+    "4.9 L/min to 14 L/min",
+    "7.0 L/min to 14 L/min"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Producers contain 10 000 kJ. If 10% of the energy passes to each level, how much reaches tertiary consumers?",
+   "options": [
+    "100 kJ",
+    "10 kJ",
+    "1000 kJ",
+    "1 kJ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain why a plant cell placed in pure water does not burst, but an animal cell does.",
+   "model_answer": "Water enters both cells by osmosis. The plant cell swells until its membrane presses against the strong cellulose cell wall, which stops it bursting (it becomes turgid). The animal cell has no cell wall, so it swells and bursts.",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "If fertilisation does not happen, the uterus lining breaks down because:",
+   "options": [
+    "Oestrogen levels rise",
+    "LH surges",
+    "Progesterone levels fall",
+    "FSH levels rise"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A woman is 1.80 m tall and has a mass of 95 kg. Her BMI and category (25–29.9 overweight, 30+ obese) are:",
+   "options": [
+    "52.8; obese",
+    "26.1; overweight",
+    "31.5; obese",
+    "29.3; overweight"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain why the rate of photosynthesis stops increasing when light intensity rises above a certain level.",
+   "model_answer": "Another factor, such as carbon dioxide concentration or temperature, becomes the limiting factor, so extra light makes no difference to the rate.",
+   "marks": 1
+  },
+  {
+   "id": "gcse-bio-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain how the over-use of antibiotics has led to the spread of MRSA.",
+   "model_answer": "Random mutations made some bacteria resistant. Antibiotics killed non-resistant bacteria, so resistant ones survived, reproduced and passed on the resistance allele. With repeated antibiotic use, resistant strains such as MRSA became common.",
+   "marks": 1
+  }
+ ]
+}

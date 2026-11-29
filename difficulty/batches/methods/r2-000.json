@@ -1,0 +1,819 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-1-1-c1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Polynomial graphs and key features",
+   "type": "mcq",
+   "prompt": "For which values of \\(k\\) does \\(x^3 - 3x + k = 0\\) have three distinct real solutions?",
+   "options": [
+    "\\(-2 < k < 2\\)",
+    "\\(k < 2\\)",
+    "\\(k > -2\\)",
+    "\\(k < -2\\) or \\(k > 2\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-2-m1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "multipart",
+   "title": "Finding unknown coefficients",
+   "stem": "Let \\(p(x) = x^3 + ax^2 - 4x + b\\), where \\(a\\) and \\(b\\) are real constants. When \\(p(x)\\) is divided by \\(x - 1\\) the remainder is \\(-6\\), and \\(x + 2\\) is a factor of \\(p(x)\\).",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Show that \\(a = 1\\) and \\(b = -4\\).",
+     "marks": 2,
+     "answer": "The two conditions give \\(a + b = -3\\) and \\(4a + b = 0\\), and solving these simultaneously gives \\(a = 1\\) and \\(b = -4\\)."
+    },
+    {
+     "label": "b",
+     "question": "Hence express \\(p(x)\\) as a product of linear factors.",
+     "marks": 2,
+     "answer": "\\(p(x) = (x + 2)(x + 1)(x - 2)\\)"
+    },
+    {
+     "label": "c",
+     "question": "Hence solve \\(p(x) \\le 0\\).",
+     "marks": 1,
+     "answer": "\\(x \\in (-\\infty, -2] \\cup [-1, 2]\\)"
+    }
+   ],
+   "marks": 5
+  },
+  {
+   "id": "methods-1-2-c1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Factor and remainder theorems",
+   "type": "written",
+   "prompt": "When \\(P(x)\\) is divided by \\(x - 1\\) the remainder is 3, and when divided by \\(x + 2\\) the remainder is \\(-3\\). Find the remainder when \\(P(x)\\) is divided by \\((x - 1)(x + 2)\\).",
+   "model_answer": "\\(2x + 1\\)",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-11",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "The graph of y = f(x) has a turning point at (2, 5). Where is the corresponding turning point of y = f(x − 1) − 3?",
+   "options": [
+    "(3, 2)",
+    "(1, 2)",
+    "(3, 8)",
+    "(1, 8)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-12",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "written",
+   "prompt": "The graph of y = x² is reflected in the x-axis, then translated 3 units up, then dilated by a factor of 2 from the x-axis. Find the rule of the image.",
+   "model_answer": "y = 6 − 2x²",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-13",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "The graph of y = f(x) has an x-intercept at (4, 0). What is the corresponding x-intercept of y = f(2x)?",
+   "options": [
+    "(8, 0)",
+    "(2, 0)",
+    "(4, 0)",
+    "(−4, 0)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-14",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "Let f(x) = √(x − 1). What is the domain of y = f(−x)?",
+   "options": [
+    "[1, ∞)",
+    "(−∞, 1]",
+    "(−∞, −1]",
+    "[−1, ∞)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-15",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "The range of y = f(x) is [0, 4]. What is the range of y = −3f(x) + 1?",
+   "options": [
+    "[1, 13]",
+    "[−12, 0]",
+    "[−11, −1]",
+    "[−11, 1]"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-16",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "written",
+   "prompt": "The graph of y = f(x) has a turning point at (−1, 4) and a y-intercept at (0, 3). Find the corresponding points on the graph of y = 2f(x + 3) − 1.",
+   "model_answer": "(−4, 7) and (−3, 5)",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-17",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "What are the equations of the asymptotes of y = 2/(x − 3) + 1?",
+   "options": [
+    "x = 3 and y = 1",
+    "x = −3 and y = 1",
+    "x = 3 and y = 2",
+    "x = 1 and y = 3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-18",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "What is the equation of the vertical asymptote of y = log_{e}(x + 2) − 1?",
+   "options": [
+    "x = 2",
+    "x = −2",
+    "x = −1",
+    "x = 0"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-19",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "Which transformation maps y = sin(x) onto y = sin(2x)?",
+   "options": [
+    "A dilation by a factor of 2 from the y-axis",
+    "A dilation by a factor of 2 from the x-axis",
+    "A dilation by a factor of ½ from the y-axis",
+    "A dilation by a factor of ½ from the x-axis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-20",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "written",
+   "prompt": "Show that the graph of y = (2x)² can be obtained from y = x² by two different single dilations, and name them.",
+   "model_answer": "Since (2x)² = 4x², it is either a dilation by factor ½ from the y-axis or a dilation by factor 4 from the x-axis.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-21",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "Dilating y = x² by a factor of 3 from the y-axis gives the same graph as dilating y = x² by what factor from the x-axis?",
+   "options": [
+    "9",
+    "1/3",
+    "3",
+    "1/9"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-22",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "What is the range of y = 1/(x − 1)² − 2?",
+   "options": [
+    "(−2, ∞)",
+    "[−2, ∞)",
+    "(−∞, −2)",
+    "R \\ {−2}"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-23",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "The graph of y = e^x is reflected in the x-axis and then translated 4 units up. What is the range of the image?",
+   "options": [
+    "(4, ∞)",
+    "(−∞, 4)",
+    "(−∞, −4)",
+    "(−4, ∞)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-24",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "written",
+   "prompt": "Describe the transformations that map y = 1/x onto y = 3/(x − 2) + 1, and state the asymptotes of the image.",
+   "model_answer": "Dilation by a factor of 3 from the x-axis, then a translation 2 units right and 1 unit up. Asymptotes: x = 2 and y = 1.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-25",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "written",
+   "prompt": "The graph of y = log_{e}(x) is dilated by a factor of 3 from the y-axis and then reflected in the x-axis. Find the rule of the image and state its domain.",
+   "model_answer": "y = −log_{e}(x/3), with domain (0, ∞).",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-3-c1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Dilations, reflections and translations",
+   "type": "mcq",
+   "prompt": "Which sequence of transformations maps the graph of \\(y = \\sqrt{x}\\) onto the graph of \\(y = 3\\sqrt{2 - x} + 1\\)?",
+   "options": [
+    "Reflection in the \\(y\\)-axis, translation 2 units right, dilation by factor 3 from the \\(x\\)-axis, translation 1 unit up",
+    "Reflection in the \\(y\\)-axis, translation 2 units left, dilation by factor 3 from the \\(x\\)-axis, translation 1 unit up",
+    "Reflection in the \\(x\\)-axis, translation 2 units right, dilation by factor 3 from the \\(y\\)-axis, translation 1 unit up",
+    "Translation 2 units right, reflection in the \\(x\\)-axis, dilation by factor 3 from the \\(x\\)-axis, translation 1 unit up"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Find the image of y = x² under the transformation T(x, y) = (x + 2, 3y).",
+   "options": [
+    "y = 3(x + 2)²",
+    "y = (1/3)(x − 2)²",
+    "y = 3(x − 2)²",
+    "y = 3x² + 2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-2",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "What is the image of the point (3, 4) under T(x, y) = (2x, y − 1)?",
+   "options": [
+    "(1.5, 3)",
+    "(6, 5)",
+    "(5, 3)",
+    "(6, 3)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-3",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Which mapping represents a reflection in the x-axis?",
+   "options": [
+    "(x, y) → (x, −y)",
+    "(x, y) → (−x, y)",
+    "(x, y) → (−x, −y)",
+    "(x, y) → (y, x)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-4",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "written",
+   "prompt": "Find the rule of the image of y = x² under T(x, y) = (x/2 − 1, 3y + 2).",
+   "model_answer": "y = 12(x + 1)² + 2",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-5",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "The transformation T(x, y) = (x/2, y) is which of the following?",
+   "options": [
+    "A dilation by a factor of 2 from the y-axis",
+    "A dilation by a factor of ½ from the y-axis",
+    "A dilation by a factor of ½ from the x-axis",
+    "A dilation by a factor of 2 from the x-axis"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-6",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Find the image of y = √x under T(x, y) = (−x, 2y + 1).",
+   "options": [
+    "y = −2√x + 1",
+    "y = 2√(−x) − 1",
+    "y = 2√(−x) + 1",
+    "y = √(−2x) + 1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-7",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Which transformation maps y = x² onto y = (x − 1)² + 5?",
+   "options": [
+    "T(x, y) = (x − 1, y + 5)",
+    "T(x, y) = (x + 1, y − 5)",
+    "T(x, y) = (x − 1, y − 5)",
+    "T(x, y) = (x + 1, y + 5)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-8",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "written",
+   "prompt": "Find a transformation T, written as T(x, y) = (…, …), that maps y = √x onto y = 1 − √(x + 3).",
+   "model_answer": "T(x, y) = (x − 3, −y + 1)",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-9",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Under T(x, y) = (3x − 1, −y + 2), which point maps to (5, −4)?",
+   "options": [
+    "(2, 6)",
+    "(14, 6)",
+    "(2, −2)",
+    "(4/3, 6)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-10",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "The transformation [x'; y'] = [[2, 0], [0, −1]][x; y] + [0; 3] (rows separated by semicolons) is equivalent to which mapping?",
+   "options": [
+    "T(x, y) = (2x + 3, −y)",
+    "T(x, y) = (2x, −y + 3)",
+    "T(x, y) = (−x, 2y + 3)",
+    "T(x, y) = (2x, −(y + 3))"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-11",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Find the image of y = e^x under T(x, y) = (x − 3, 2y).",
+   "options": [
+    "y = 2e^(x − 3)",
+    "y = ½e^(x + 3)",
+    "y = 2e^(x + 3)",
+    "y = e^(2x + 3)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-12",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "written",
+   "prompt": "Find a transformation that maps y = 2(x + 1)² − 3 back onto y = x².",
+   "model_answer": "T(x, y) = (x + 1, (y + 3)/2)",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-13",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Which transformation maps y = x³ onto y = 8x³?",
+   "options": [
+    "T(x, y) = (2x, y)",
+    "T(x, y) = (x, y/8)",
+    "T(x, y) = (8x, y)",
+    "T(x, y) = (x/2, y)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-14",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Find the image of the line y = 2x + 1 under T(x, y) = (x, 3y).",
+   "options": [
+    "y = 6x + 3",
+    "y = 2x + 3",
+    "y = (2/3)x + 1/3",
+    "y = 6x + 1"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-15",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "What is the domain of the image of y = log_{e}(x) under T(x, y) = (−x, y + 4)?",
+   "options": [
+    "(0, ∞)",
+    "(−∞, 0)",
+    "(−4, ∞)",
+    "(−∞, 4)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-16",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "written",
+   "prompt": "A transformation is a dilation by a factor of 2 from the y-axis, then a reflection in the x-axis, then a translation 3 units left. Write it in mapping notation and in matrix form.",
+   "model_answer": "T(x, y) = (2x − 3, −y); matrix form [x'; y'] = [[2, 0], [0, −1]][x; y] + [−3; 0].",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-17",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "The point (−1, 2) is a turning point of y = f(x). What is the corresponding turning point after T(x, y) = (2x + 1, y − 3)?",
+   "options": [
+    "(−1, 5)",
+    "(0, −1)",
+    "(−1, −1)",
+    "(−3, −1)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-18",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "What is the inverse of the transformation T(x, y) = (2x + 4, y − 1)?",
+   "options": [
+    "T⁻¹(x, y) = ((x + 4)/2, y + 1)",
+    "T⁻¹(x, y) = (x/2 − 4, y + 1)",
+    "T⁻¹(x, y) = ((x − 4)/2, y − 1)",
+    "T⁻¹(x, y) = ((x − 4)/2, y + 1)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-19",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Find the image of y = 1/x under T(x, y) = (x, −2y).",
+   "options": [
+    "y = −2/x",
+    "y = −1/(2x)",
+    "y = 2/x",
+    "y = 1/(2x)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-20",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "written",
+   "prompt": "Find the rule and the equation of the horizontal asymptote of the image of y = e^x under T(x, y) = (2x, y + 1).",
+   "model_answer": "y = e^(x/2) + 1, horizontal asymptote y = 1.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-21",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Which mapping takes the graph of y = f(x) onto the graph of y = f(x + 5) − 2?",
+   "options": [
+    "(x, y) → (x + 5, y − 2)",
+    "(x, y) → (x − 5, y − 2)",
+    "(x, y) → (x − 5, y + 2)",
+    "(x, y) → (x + 5, y + 2)"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-22",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "What is the period of the image of y = sin(x) under T(x, y) = (3x, y)?",
+   "options": [
+    "2π/3",
+    "2π",
+    "6π",
+    "3π"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-23",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "What are the asymptotes of the image of y = 1/x under T(x, y) = (x + 1, 2y − 3)?",
+   "options": [
+    "x = −1 and y = −3",
+    "x = 1 and y = 3",
+    "x = −1 and y = 3",
+    "x = 1 and y = −3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-24",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "written",
+   "prompt": "Compare the images of y = f(x) under T₁(x, y) = (2x + 2, y) and T₂(x, y) = (2(x + 2), y).",
+   "model_answer": "T₁ gives y = f((x − 2)/2); T₂ gives y = f((x − 4)/2). T₁ is a dilation by factor 2 from the y-axis then a translation 2 right; T₂ is a translation 2 right then the dilation (total shift 4 right), so the images differ by 2 units horizontally.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-25",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "written",
+   "prompt": "Find values of a, b, c and d such that T(x, y) = (ax + b, cy + d) maps y = x³ onto y = 1 − (2x − 4)³.",
+   "model_answer": "One possible answer: a = ½, b = 2, c = −1, d = 1.",
+   "marks": 1
+  },
+  {
+   "id": "methods-1-4-c1",
+   "topic": "Polynomials & transformations",
+   "subtopic": "Transformation mapping notation",
+   "type": "mcq",
+   "prompt": "Which transformation maps the graph of \\(y = x^2\\) onto the graph of \\(y = -2(x + 1)^2 + 3\\)?",
+   "options": [
+    "\\((x, y) \\to (x - 1,\\ -2y + 3)\\)",
+    "\\((x, y) \\to (x + 1,\\ -2y + 3)\\)",
+    "\\((x, y) \\to (x - 1,\\ -2(y + 3))\\)",
+    "\\((x, y) \\to (x + 1,\\ 3 - 2y)\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-1",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "What is the range of f: R → R, f(x) = 2e^(3x) − 5?",
+   "options": [
+    "[−5, ∞)",
+    "(−5, ∞)",
+    "(−∞, −5)",
+    "R"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-2",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "What is the equation of the horizontal asymptote of y = 3 − 4e^(−x)?",
+   "options": [
+    "y = 3",
+    "y = −4",
+    "y = 0",
+    "y = −3"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-3",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "What is the maximal domain of f(x) = log_{e}(2x − 6)?",
+   "options": [
+    "(3, ∞)",
+    "(−3, ∞)",
+    "[3, ∞)",
+    "(6, ∞)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-4",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "written",
+   "prompt": "Find the rule and domain of the inverse of f: R → R, f(x) = 3e^(x/2) − 1.",
+   "model_answer": "f⁻¹(x) = 2log_{e}((x + 1)/3), with domain (−1, ∞).",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-5",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "What is the equation of the vertical asymptote of y = log_{e}(x + 4) − 2?",
+   "options": [
+    "x = 4",
+    "x = −4",
+    "x = −2",
+    "y = −2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-6",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "Find the inverse of f: R → R, f(x) = e^(2x) + 1.",
+   "options": [
+    "f⁻¹(x) = ½log_{e}(x) − 1, x > 0",
+    "f⁻¹(x) = ½log_{e}(x − 1), x > 1",
+    "f⁻¹(x) = 2log_{e}(x − 1), x > 1",
+    "f⁻¹(x) = log_{e}(2x − 2), x > 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-7",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "written",
+   "prompt": "For y = 2 − e^x, state the equation of the asymptote, the axis intercepts and the range.",
+   "model_answer": "Asymptote y = 2; y-intercept (0, 1); x-intercept (log_{e}(2), 0); range (−∞, 2).",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-8",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "Find the inverse of f: (2, ∞) → R, f(x) = log_{e}(x − 2) + 3.",
+   "options": [
+    "f⁻¹(x) = e^(x + 3) − 2",
+    "f⁻¹(x) = e^(x − 2) + 3",
+    "f⁻¹(x) = e^x − 1",
+    "f⁻¹(x) = e^(x − 3) + 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-9",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "What are the coordinates of the y-intercept of y = 3e^(2x) − 5?",
+   "options": [
+    "(0, −2)",
+    "(0, −5)",
+    "(0, −8)",
+    "(0, 3)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-10",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "Find the x-intercept of y = log_{e}(x) + 2.",
+   "options": [
+    "x = −2",
+    "x = −e²",
+    "x = e^(−2)",
+    "x = e²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-11",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "written",
+   "prompt": "For g: (1, ∞) → R, g(x) = log_{e}(x − 1) + 1, find the x-intercept and the asymptote, and explain why there is no y-intercept.",
+   "model_answer": "x-intercept x = 1 + e^(−1); vertical asymptote x = 1; there is no y-intercept because x = 0 is not in the domain.",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-12",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "Find the x-intercept of y = 2e^x − 6.",
+   "options": [
+    "x = log_{e}(2)",
+    "x = log_{e}(6)",
+    "x = log_{e}(3)",
+    "x = 3"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-13",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = e^x is reflected in the y-axis and then translated 2 units up. The rule of the image is",
+   "options": [
+    "y = −e^x − 2",
+    "y = e^(−x + 2)",
+    "y = −e^x + 2",
+    "y = e^(−x) + 2"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-14",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "written",
+   "prompt": "A car's value is modelled by V = 32 000e^(−0.15t) dollars, t years after purchase. Find, correct to two decimal places, how long it takes for the value to halve.",
+   "model_answer": "t = log_{e}(2)/0.15 ≈ 4.62 years.",
+   "marks": 1
+  },
+  {
+   "id": "methods-2-1-15",
+   "topic": "Exponential, log & circular functions",
+   "subtopic": "Exponential and logarithmic graphs",
+   "type": "mcq",
+   "prompt": "The graph of y = log_{e}(x) is dilated by a factor of 3 from the y-axis. The rule of the image is",
+   "options": [
+    "y = (1/3)log_{e}(x)",
+    "y = log_{e}(x/3)",
+    "y = log_{e}(3x)",
+    "y = 3log_{e}(x)"
+   ],
+   "answer": "B",
+   "marks": 1
+  }
+ ]
+}

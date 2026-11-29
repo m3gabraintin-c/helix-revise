@@ -1,0 +1,554 @@
+{
+ "items": [
+  {
+   "id": "chem34a2-nom-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q4",
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Amine position naming from a structure; verified naming MCQs scored 63% and 43%."
+  },
+  {
+   "id": "chem34a2-nom-5",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q23"
+   ],
+   "basis": "Alkene naming from a structure (verified 89% on a simpler item); branch-numbering trap lowers it."
+  },
+  {
+   "id": "chem34a2-nom-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3c",
+    "chem-2023-wr-Q1d"
+   ],
+   "basis": "Two semi-structural drawings, one mark each; verified drawing items scored 30-50%."
+  },
+  {
+   "id": "chem34a2-nom-7",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Explain and correct an invalid branched-alkane name; verified systematic naming item scored 30%."
+  },
+  {
+   "id": "chem34a2-nom-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Name and draw an ester from reactants; verified ester-naming item scored 43%."
+  },
+  {
+   "id": "chem-5-1-c1",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q16"
+   ],
+   "basis": "Branched alcohol naming with locant choice; verified analogue scored 87%, numbering trap present."
+  },
+  {
+   "id": "chem-5-2-1",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C4H10 isomers, the simplest case; verified isomer-identification MCQ scored 56%."
+  },
+  {
+   "id": "chem-5-2-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C5H12 isomers (three); larger alkane raises demand over C4H10."
+  },
+  {
+   "id": "chem-5-2-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C6H14 isomers (five) needs systematic enumeration; no verified item this size."
+  },
+  {
+   "id": "chem-5-2-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Pick the isomer pair by checking molecular formulas; distractors are homologues and formula mismatches."
+  },
+  {
+   "id": "chem-5-2-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Ester isomer by formula; propyl ethanoate is a formula trap, butanoic acid needs carbon counting."
+  },
+  {
+   "id": "chem-5-2-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Functional-group isomer of an aldehyde by formula; ketone identification."
+  },
+  {
+   "id": "chem-5-2-7",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "C3H7Cl has two isomers; common error is counting a third."
+  },
+  {
+   "id": "chem-5-2-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C4H9Br isomers including branched forms; enumeration needed."
+  },
+  {
+   "id": "chem-5-2-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aii"
+   ],
+   "basis": "Definition of structural isomers; verified molecular versus structural formula item scored 80%."
+  },
+  {
+   "id": "chem-5-2-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Classify pentane and 2,2-dimethylpropane as chain isomers; needs recognising branching differences."
+  },
+  {
+   "id": "chem-5-2-11",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Positional isomer classification of propanols; moderate, common demand."
+  },
+  {
+   "id": "chem-5-2-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Functional-group isomer classification of aldehyde and ketone; positional distractor."
+  },
+  {
+   "id": "chem-5-2-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Identify tertiary alcohol by carbons on the OH carbon; two primary-alcohol distractors."
+  },
+  {
+   "id": "chem-5-2-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C4H10O alcohols (four); students often miss a branched isomer."
+  },
+  {
+   "id": "chem-5-2-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q16",
+    "chem-2021-mc-Q15"
+   ],
+   "basis": "Boiling point of C5H12 isomers by branching; verified ranking item scored 20%, IMF item 56%."
+  },
+  {
+   "id": "chem-5-2-16",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C4H8 alkenes ignoring stereoisomers; enumeration including double-bond position."
+  },
+  {
+   "id": "chem-5-2-17",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Identify the non-isomer of hexane by carbon count; 2-methylhexane is C7."
+  },
+  {
+   "id": "chem-5-2-18",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C4H8O2 carboxylic acids (two); undercounting is common."
+  },
+  {
+   "id": "chem-5-2-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Three named C5H12 isomers in 1 mark; verified naming item scored 30%, recall is easier."
+  },
+  {
+   "id": "chem-5-2-20",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q16"
+   ],
+   "basis": "Two named esters for C3H6O2 needs recall of both; verified ester-naming item scored 43%."
+  },
+  {
+   "id": "chem-5-2-21",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q15",
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Boiling point explained by surface area and dispersion forces; verified IMF items 56% and 20%."
+  },
+  {
+   "id": "chem-5-2-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Formulas and names of two C3H8O alcohols in 1 mark; verified naming item scored 30%."
+  },
+  {
+   "id": "chem-5-2-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aii"
+   ],
+   "basis": "Explain non-isomers by molecular formula; verified formula-distinction item scored 80%."
+  },
+  {
+   "id": "chem-5-2-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii"
+   ],
+   "basis": "Name a positional chloroalkane isomer; systematic naming is a verified weak point."
+  },
+  {
+   "id": "chem-5-2-25",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3eii"
+   ],
+   "basis": "Name the ketone isomer of C4H8O; needs identification and naming; verified ketone naming scored 60%."
+  },
+  {
+   "id": "chem34a2-iso-1",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C4H10 isomers, identical to chem-5-2-1; verified isomer item scored 56%."
+  },
+  {
+   "id": "chem34a2-iso-2",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-mc-Q13"
+   ],
+   "basis": "Cis/trans recognition; verified cis/trans MCQ scored 59%, but-2-ene is the simplest case."
+  },
+  {
+   "id": "chem34a2-iso-3",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "chem-2022-mc-Q19"
+   ],
+   "basis": "Chiral carbon recognition; verified stereogenic-carbon item scored 72%."
+  },
+  {
+   "id": "chem34a2-iso-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q4ci"
+   ],
+   "basis": "Property difference of enantiomers; verified optical-isomer definition item scored 50%, distractors are weak."
+  },
+  {
+   "id": "chem34a2-iso-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17"
+   ],
+   "basis": "Count of C3H7Cl isomers; verified isomer item scored 56%."
+  },
+  {
+   "id": "chem34a2-iso-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q13",
+    "chem-2018-wr-Q4ci"
+   ],
+   "basis": "Three-mark explanation of why cis/trans needs restricted rotation and two different groups; verified related items about 50%."
+  },
+  {
+   "id": "chem34a2-iso-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q1aiii",
+    "chem-2022-mc-Q19"
+   ],
+   "basis": "Four alcohol names plus chiral identification in 3 marks; naming item 30%, chiral item 72%."
+  },
+  {
+   "id": "chem34a2-iso-8",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "chem-2023-wr-Q2cv",
+    "chem-2018-wr-Q4cii"
+   ],
+   "basis": "Single enantiomer via receptor and enzyme fit; verified active-site-fit items scored 35% and 40%."
+  },
+  {
+   "id": "chem-5-2-c1",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q17",
+    "chem-2022-mc-Q19"
+   ],
+   "basis": "Count of C4H9Cl isomers and number of chiral ones; combines counting with stereochemistry."
+  },
+  {
+   "id": "chem-5-3-1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "Ethene hydration to ethanol with phosphoric acid; verified hydration reagents item scored 40% but is a recall item."
+  },
+  {
+   "id": "chem-5-3-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3f"
+   ],
+   "basis": "Addition of bromine to ethene; verified reaction classification scored 60%, addition is more basic."
+  },
+  {
+   "id": "chem-5-3-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q1b"
+   ],
+   "basis": "Possible product of propene with HCl; verified product-drawing item scored 50%, MCQ with one plausible option."
+  },
+  {
+   "id": "chem-5-3-4",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3d"
+   ],
+   "basis": "Catalyst for alkene hydrogenation; verified reagent identification scored 50%, nickel is standard recall."
+  },
+  {
+   "id": "chem-5-3-5",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q4ai"
+   ],
+   "basis": "Chloroalkane with NaOH classified as substitution; verified hydrolysis classification scored 70%."
+  },
+  {
+   "id": "chem-5-3-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q6bi"
+   ],
+   "basis": "Chloroethane with ammonia gives amine; verified equation item scored 65%, amide distractor."
+  },
+  {
+   "id": "chem-5-3-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Excess dichromate oxidises primary alcohol to acid; verified oxidation-product item scored 40%, aldehyde stop is common."
+  },
+  {
+   "id": "chem-5-3-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Secondary alcohol under permanganate gives ketone; verified secondary-alcohol item scored 40%, ketone-only product."
+  },
+  {
+   "id": "chem-5-3-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3ei"
+   ],
+   "basis": "Tertiary alcohol does not oxidise; verified secondary-alcohol oxidation item shows oxidation limits."
+  },
+  {
+   "id": "chem-5-3-10",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3f"
+   ],
+   "basis": "Dichromate colour change recall; verified oxidation classification scored 60%, colour recall is basic."
+  },
+  {
+   "id": "chem-5-3-11",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q3f"
+   ],
+   "basis": "Permanganate decolourisation recall; slightly less familiar than dichromate."
+  },
+  {
+   "id": "chem-5-3-12",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5b"
+   ],
+   "basis": "Esterification classified as condensation; verified compound-class item scored 80%."
+  },
+  {
+   "id": "chem-5-3-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5b"
+   ],
+   "basis": "Concentrated sulfuric acid as catalyst in esterification; oxidising-agent distractor is common."
+  },
+  {
+   "id": "chem-5-3-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2020-wr-Q5di"
+   ],
+   "basis": "Amide hydrolysis in acid; ester hydrolysis MCQ 71% and peptide cleavage item 70%, but amine product is less familiar."
+  },
+  {
+   "id": "chem-5-3-15",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q1"
+   ],
+   "basis": "Definition of condensation; verified polymerisation-type item scored 73%."
+  },
+  {
+   "id": "chem-5-3-16",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5b"
+   ],
+   "basis": "Water eliminated in ester formation; basic recall, verified compound-class item scored 80%."
+  },
+  {
+   "id": "chem-5-3-17",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-mc-Q8",
+    "chem-2022-mc-Q10"
+   ],
+   "basis": "Ester hydrolysis products with NaOH; verified hydrolysis-product MCQs scored 71% and 46%."
+  },
+  {
+   "id": "chem-5-3-18",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6a"
+   ],
+   "basis": "Methane with chlorine classed as substitution; verified combustion equation item scored 80%."
+  },
+  {
+   "id": "chem-5-3-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "chem-2020-wr-Q3b"
+   ],
+   "basis": "One mark for equation, catalyst and reaction type; verified alkene hydration item scored 40%."
+  },
+  {
+   "id": "chem-5-3-20",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "chem-2021-wr-Q6bi"
+   ],
+   "basis": "Balanced equation for alkyl halide hydrolysis; verified equation-writing item scored 65%."
+  }
+ ]
+}

@@ -1,0 +1,811 @@
+{
+ "course": "general",
+ "course_name": "General Mathematics (VCE · Units 3 & 4)",
+ "pack": "general",
+ "questions": [
+  {
+   "id": "general-3-2-7",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Increasing the number of points used in moving mean smoothing (e.g. from 3 to 7) generally",
+   "options": [
+    "produces a smoother plot but loses more values at each end",
+    "produces a less smooth plot and loses fewer values",
+    "has no effect on the smoothness of the plot",
+    "increases the number of smoothed values obtained"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-8",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Which smoothing method is most appropriate for removing seasonality from quarterly data?",
+   "options": [
+    "3-point moving mean",
+    "4-point centred moving mean",
+    "3-median smoothing",
+    "5-median smoothing"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-9",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "For monthly data that show seasonality, the most appropriate moving mean to remove the seasonal pattern is a",
+   "options": [
+    "3-point moving mean",
+    "4-point centred moving mean",
+    "12-point centred moving mean",
+    "5-point moving mean"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-10",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Five consecutive values in a time series are 6, 9, 4, 12 and 7. The 5-median smoothed value for the middle time period is",
+   "options": [
+    "7.6",
+    "4",
+    "9",
+    "7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-11",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Quarterly sales (in $'000) for five consecutive quarters are 20, 24, 30, 26 and 28. The centred 4-point moving mean for the third quarter is",
+   "options": [
+    "26",
+    "25",
+    "27",
+    "25.6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-12",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "When 3-point moving mean smoothing is applied to a time series, the first data value",
+   "options": [
+    "is unchanged in the smoothed series",
+    "has no smoothed value",
+    "is doubled",
+    "is replaced by the overall mean"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-13",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "When 7-point moving mean smoothing is applied to a time series, how many values are lost at each end of the series?",
+   "options": [
+    "7",
+    "6",
+    "3",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-14",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "An advantage of median smoothing over moving mean smoothing is that median smoothing",
+   "options": [
+    "always produces a smoother plot",
+    "does not lose any values at the ends",
+    "can be used only with an even number of points",
+    "is less affected by outliers"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-15",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "The values 5, 9, 2, 8, 6 are recorded at t = 1 to 5. The 3-median smoothed value at t = 3 is",
+   "options": [
+    "8",
+    "6.3",
+    "2",
+    "6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-16",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Daily maximum temperatures (°C) in Shepparton on three consecutive days were 18.2, 21.5 and 23.0. The 3-point moving mean smoothed temperature for the middle day, correct to one decimal place, is",
+   "options": [
+    "21.5",
+    "20.9",
+    "31.4",
+    "20.2"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-17",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "Weekly gym attendances for weeks 1 to 4 were 132, 145, 138 and 150. The 5-point moving mean smoothed value for week 3 is 140. The attendance in week 5 was",
+   "options": [
+    "140",
+    "145",
+    "135",
+    "128"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-18",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "mcq",
+   "prompt": "A 12-point centred moving mean is applied to 36 consecutive monthly values. How many smoothed values are obtained?",
+   "options": [
+    "25",
+    "30",
+    "33",
+    "24"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-19",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "written",
+   "prompt": "The values 4, 7, 10, 7, 13 are recorded at t = 1 to 5. Calculate the 3-point moving mean smoothed values.",
+   "model_answer": "t = 2: (4+7+10)/3 = 7; t = 3: (7+10+7)/3 = 8; t = 4: (10+7+13)/3 = 10. No values for t = 1 and t = 5.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-20",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "written",
+   "prompt": "The values 15, 22, 18, 30, 25, 19, 27 are recorded at t = 1 to 7. Find the 5-median smoothed value at t = 4.",
+   "model_answer": "Use t = 2 to 6: 22, 18, 30, 25, 19. Ordered: 18, 19, 22, 25, 30, so the median is 22.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-21",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "written",
+   "prompt": "Quarterly sales at a Ballarat store were Q1: 40, Q2: 52, Q3: 48, Q4: 60, then the next Q1: 44. Calculate the centred 4-point moving mean for Q3.",
+   "model_answer": "First 4-mean: (40+52+48+60)/4 = 50. Second 4-mean: (52+48+60+44)/4 = 51. Centred value for Q3 = (50 + 51)/2 = 50.5.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-22",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "written",
+   "prompt": "Explain why median smoothing may be preferred to moving mean smoothing for a time series containing an outlier.",
+   "model_answer": "The median is resistant to extreme values, so an outlier has little influence on median-smoothed values, whereas it would pull the moving means up or down.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-23",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "written",
+   "prompt": "Explain why centring is needed when smoothing with an even number of points.",
+   "model_answer": "With an even number of points, each moving mean lies midway between two time periods. Averaging consecutive pairs of these means (centring) places the smoothed values at the original time periods.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-24",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "written",
+   "prompt": "Explain why a 12-point centred moving mean is suitable for smoothing monthly data that display seasonality.",
+   "model_answer": "Each 12-point mean averages over one full year of months, so the high and low seasonal months cancel out, removing the seasonal pattern and revealing the trend. Centring aligns the means with actual months.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-25",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "written",
+   "prompt": "In a time series, the 3-point moving mean smoothed value at t = 5 is 24. The values at t = 4 and t = 5 are 20 and 27. Find the value at t = 6.",
+   "model_answer": "The three values sum to 3 × 24 = 72, so y₆ = 72 − 20 − 27 = 25.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-2-c1",
+   "topic": "Time series",
+   "subtopic": "Moving mean and median smoothing",
+   "type": "written",
+   "prompt": "Quarterly values are 10, 14, 18, 12, 16. Find the four-point centred moving mean for the third value.",
+   "model_answer": "14.25",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-1",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The seasonal index for summer sales at a Torquay surf shop is 1.20. This means that summer sales are typically",
+   "options": [
+    "20% above the seasonal average",
+    "20% below the seasonal average",
+    "1.20 times the annual total",
+    "120 units above the seasonal average"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-2",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The seasonal index for the June quarter is 0.85. This means that June-quarter values are typically",
+   "options": [
+    "85% below the quarterly average",
+    "15% below the quarterly average",
+    "15% above the quarterly average",
+    "85% of the annual total"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-3",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The seasonal indices for quarters 1, 2 and 3 are 1.10, 0.95 and 0.80. The seasonal index for quarter 4 is",
+   "options": [
+    "1.05",
+    "0.85",
+    "1.15",
+    "1.25"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-4",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "For monthly data, the seasonal indices for all twelve months must add to",
+   "options": [
+    "1",
+    "100",
+    "4",
+    "12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-5",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "Sales in a quarter were 480 units and the seasonal index for that quarter is 1.2. The deseasonalised sales figure is",
+   "options": [
+    "400",
+    "576",
+    "384",
+    "360"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-6",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The deseasonalised number of visitors to a Grampians campground in autumn is 250. The autumn seasonal index is 0.9. The actual number of visitors is",
+   "options": [
+    "277.8",
+    "225",
+    "250",
+    "230"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-7",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "A business recorded quarterly sales of 30, 50, 40 and 40 (in $'000) in one year. Using this year's data, the seasonal index for quarter 2 is",
+   "options": [
+    "0.80",
+    "0.3125",
+    "1.25",
+    "1.50"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-8",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The seasonal index for the third quarter is 0.80. To deseasonalise third-quarter figures, they must be",
+   "options": [
+    "decreased by 20%",
+    "increased by 20%",
+    "decreased by 80%",
+    "increased by 25%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-9",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The seasonal index for December sales is 1.30. To deseasonalise December sales, the actual figure must be reduced by approximately",
+   "options": [
+    "23%",
+    "30%",
+    "70%",
+    "77%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-10",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "A seasonal index of 1.00 for a particular month indicates that",
+   "options": [
+    "values in that month are always zero",
+    "values in that month are typically equal to the monthly average",
+    "there is no trend in the data",
+    "that month has the largest seasonal effect"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-11",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The main reason for deseasonalising time series data is to",
+   "options": [
+    "remove the trend so that seasonality can be seen",
+    "eliminate all irregular fluctuations",
+    "remove the seasonal effect so that the underlying trend can be seen",
+    "increase the number of data values"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-12",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The seasonal indices for summer, autumn and spring are 1.4, 0.9 and 1.0. Which of the following gives the winter seasonal index and its correct interpretation?",
+   "options": [
+    "0.7; winter values are typically 70% below the seasonal average",
+    "1.3; winter values are typically 30% above the seasonal average",
+    "0.7; winter values are typically 30% above the seasonal average",
+    "0.7; winter values are typically 30% below the seasonal average"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-13",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The mean of a complete set of quarterly seasonal indices is always",
+   "options": [
+    "1",
+    "4",
+    "0",
+    "0.25"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-14",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "In year 1, quarterly values were 20, 30, 25, 25; in year 2 they were 36, 44, 40, 40. Seasonal indices are found by averaging each year's ratio of the quarterly value to that year's quarterly mean. The seasonal index for quarter 1 is",
+   "options": [
+    "0.80",
+    "0.85",
+    "0.90",
+    "1.15"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-15",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "Actual sales for July were $18 000 and the deseasonalised sales for July were $20 000. The seasonal index for July is",
+   "options": [
+    "1.11",
+    "0.1",
+    "0.9",
+    "2000"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-16",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The seasonal index for quarter 4 is 1.25 and the deseasonalised value for that quarter is 640. The actual value is",
+   "options": [
+    "512",
+    "680",
+    "160",
+    "800"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-17",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "Between quarter 2 and quarter 3, actual sales at a café fell, but deseasonalised sales rose from 820 to 860. This suggests that",
+   "options": [
+    "the fall in actual sales is due to seasonal effects and the underlying trend is upward",
+    "the café's sales are in long-term decline",
+    "the seasonal indices were calculated incorrectly",
+    "there is no seasonality in the café's sales"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-18",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "mcq",
+   "prompt": "The quarterly seasonal indices for a business are Q1: 1.05, Q2: 0.70, Q3: 1.10, Q4: 1.15. In which quarter do values differ most from the quarterly average?",
+   "options": [
+    "Quarter 4",
+    "Quarter 2",
+    "Quarter 3",
+    "Quarter 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-19",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "written",
+   "prompt": "A Phillip Island tour company had seasonal visitor numbers (in hundreds) of summer 120, autumn 90, winter 60, spring 130 in one year. Calculate the seasonal index for each season.",
+   "model_answer": "Seasonal mean = (120+90+60+130)/4 = 400/4 = 100. SIs: summer 1.2, autumn 0.9, winter 0.6, spring 1.3.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-20",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "written",
+   "prompt": "Actual sales for a quarter were 1530 units and the seasonal index for that quarter is 0.85. Calculate the deseasonalised sales.",
+   "model_answer": "Deseasonalised = 1530 ÷ 0.85 = 1800 units.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-21",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "written",
+   "prompt": "The seasonal indices for eleven months of the year add to 11.08. Find the seasonal index for the remaining month.",
+   "model_answer": "Monthly indices sum to 12, so the remaining index = 12 − 11.08 = 0.92.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-22",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "written",
+   "prompt": "A Torquay surf shop has a seasonal index of 1.35 for January. Interpret this value.",
+   "model_answer": "January sales are typically 35% above the average monthly sales.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-23",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "written",
+   "prompt": "Actual sales in quarter 4 were $56 000 and the Q4 seasonal index is 1.12. Calculate the deseasonalised sales and interpret the result.",
+   "model_answer": "Deseasonalised sales = 56 000 ÷ 1.12 = $50 000. This is the level of sales that would be expected in Q4 if there were no seasonal effect.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-24",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "written",
+   "prompt": "The seasonal index for winter is 0.6. By what percentage must winter figures be increased to deseasonalise them? Give your answer correct to one decimal place.",
+   "model_answer": "Dividing by 0.6 multiplies by 1/0.6 ≈ 1.6667, so winter figures must be increased by approximately 66.7%.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-25",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "written",
+   "prompt": "Explain why a deseasonalised value can be greater than the actual value.",
+   "model_answer": "If the seasonal index for that season is less than 1, dividing the actual value by it gives a larger number. This happens in seasons where values are typically below average.",
+   "marks": 1
+  },
+  {
+   "id": "general-3-3-c1",
+   "topic": "Time series",
+   "subtopic": "Seasonal indices and deseasonalising",
+   "type": "written",
+   "prompt": "A business's quarterly sales in one year were 80, 120, 100 and 100. Find the seasonal indices, and then deseasonalise sales of 150 in a later Q2.",
+   "model_answer": "Indices 0.8, 1.2, 1.0, 1.0; deseasonalised value 125",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-1",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "The number of visitors to a regional Victorian gallery is modelled by visitors = 1250 + 35t, where t = 1 represents 2015. The predicted number of visitors in 2030 is",
+   "options": [
+    "1775",
+    "1845",
+    "1810",
+    "1285"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-2",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "For the trend line visitors = 1250 + 35t, where t is the year number, the slope indicates that",
+   "options": [
+    "there were 35 visitors in the first year",
+    "the number of visitors increases by 35% each year",
+    "the number of visitors will be 1250 after 35 years",
+    "the number of visitors increases by an average of 35 each year"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-3",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Deseasonalised quarterly sales are modelled by deseasonalised sales = 420 + 12.5t, where t = 1 is quarter 1 of 2022. The seasonal index for quarter 3 is 0.88. The forecast actual sales for quarter 3 of 2026, correct to one decimal place, are",
+   "options": [
+    "578.6",
+    "657.5",
+    "747.2",
+    "567.6"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-4",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Forecasts made using a trend line far beyond the time period of the data are less reliable because",
+   "options": [
+    "they involve interpolation within the data",
+    "they involve extrapolation, assuming the trend continues unchanged",
+    "the slope of the line changes over time",
+    "trend lines cannot be used for forecasting"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-5",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Quarterly data showing strong seasonality should be deseasonalised before fitting a least squares trend line because",
+   "options": [
+    "least squares lines can only be fitted to data with no trend",
+    "deseasonalising removes all random variation",
+    "seasonal variation can distort the slope and intercept of the trend line",
+    "it increases the number of data values"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-6",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Monthly data are numbered with t = 1 for January 2023. The value of t for September 2025 is",
+   "options": [
+    "32",
+    "21",
+    "34",
+    "33"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-7",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "The annual number of newspaper subscribers (in thousands) in a Victorian town is modelled by subscribers = 86.4 − 1.8t, where t = 1 is 2011. According to the model, the first year in which subscribers will fall below 50 thousand is",
+   "options": [
+    "2031",
+    "2030",
+    "2020",
+    "2032"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-8",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Deseasonalised quarterly sales (in thousands) are modelled by deseasonalised sales = 2.4 + 0.15t. The seasonal index for quarter 4 is 1.25. The forecast actual sales for the quarter 4 period with t = 12 are",
+   "options": [
+    "3360",
+    "5250",
+    "4200",
+    "5437.5"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-9",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "A least squares trend line fitted to deseasonalised sales against time has a coefficient of determination of 0.92. This means that",
+   "options": [
+    "92% of the forecasts will be correct",
+    "sales increase by 92% each time period",
+    "92% of the variation in deseasonalised sales is explained by the variation in time",
+    "the correlation coefficient is 0.92"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-10",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "A trend line is given by y = 340 + 22t. At t = 8 the actual value was 530. The residual at t = 8 is",
+   "options": [
+    "−14",
+    "530",
+    "516",
+    "14"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-11",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "A trend line fitted to annual data from 2010 to 2024 is used to predict a value for 2050. This prediction",
+   "options": [
+    "is an extrapolation and is likely to be unreliable",
+    "is an interpolation and is reliable",
+    "is exact because it lies on the line",
+    "cannot be calculated from a trend line"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-12",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Deseasonalised monthly sales are modelled by deseasonalised sales = 1500 − 20t, where t = 1 is January 2024. The December seasonal index is 1.4. The forecast actual sales for December 2025 are",
+   "options": [
+    "728.6",
+    "1428",
+    "1020",
+    "1456"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-13",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "The average price of a product (in dollars) is modelled by price = −3550 + 1.8 × year. The predicted price in 2030 is",
+   "options": [
+    "$102.20",
+    "$3654.00",
+    "$104.00",
+    "$105.80"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "general-3-4-14",
+   "topic": "Time series",
+   "subtopic": "Forecasting with trend lines",
+   "type": "mcq",
+   "prompt": "Deseasonalised quarterly sales are modelled by deseasonalised sales = 860 + 14.2t, where t is the quarter number. The value 14.2 indicates that",
+   "options": [
+    "actual sales increase by exactly 14.2 every quarter",
+    "sales increase by 14.2 per year",
+    "deseasonalised sales were 14.2 in the first quarter",
+    "deseasonalised sales increase by an average of 14.2 per quarter"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

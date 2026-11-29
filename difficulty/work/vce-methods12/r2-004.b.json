@@ -1,0 +1,538 @@
+{
+  "items": [
+    {
+      "id": "methods12a1-pwr-9",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-mc-q2"
+      ],
+      "basis": "Domain of a shifted reciprocal is a one-step read of the asymptote; the sign of the shift is the only trap."
+    },
+    {
+      "id": "methods12a1-pwr-10",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q3"
+      ],
+      "basis": "Range of a reciprocal with a vertical shift; a sign error on the shift is the common distractor."
+    },
+    {
+      "id": "methods12a1-pwr-11",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q5"
+      ],
+      "basis": "Quadrants of a/x follow from the sign of a; a recall-level item with one reasoning step."
+    },
+    {
+      "id": "methods12a1-pwr-12",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q18"
+      ],
+      "basis": "Needs even symmetry and domain R for a fractional power; several distractors are even but restricted."
+    },
+    {
+      "id": "methods12a1-pwr-13",
+      "p": 82,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-mc-q15"
+      ],
+      "basis": "Domain of a basic square root; closed-bracket notation is the only likely slip."
+    },
+    {
+      "id": "methods12a1-pwr-14",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q5"
+      ],
+      "basis": "Builds the hyperbola from asymptotes then solves for a using a point; the sign of a is the trap."
+    },
+    {
+      "id": "methods12a1-pwr-15",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-1ci"
+      ],
+      "basis": "Intersection count needs algebra to reach -x^2 = 1 with no real solution; a sketch helps."
+    },
+    {
+      "id": "methods12a1-pwr-16",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q4"
+      ],
+      "basis": "Dilation from the y-axis by 3 gives 3/x; students often write 1/(3x) or add 3."
+    },
+    {
+      "id": "methods12a1-pwr-17",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-3a"
+      ],
+      "basis": "One-step limit reading from the graph of 1/x; the left-side sign is the main error."
+    },
+    {
+      "id": "methods12a1-pwr-18",
+      "p": 50,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Negative fractional index with a cube root and reciprocal; no close verified statistic."
+    },
+    {
+      "id": "methods12a1-pwr-19",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q10"
+      ],
+      "basis": "Real solutions of a fractional power equation need both +8 and -8; the half-answer distractor is strong."
+    },
+    {
+      "id": "methods12a1-pwr-20",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-1ci"
+      ],
+      "basis": "Intersections of root graphs require finding the origin as well as (1,1); students often miss (0,0)."
+    },
+    {
+      "id": "methods12a1-pwr-21",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-mc-q6"
+      ],
+      "basis": "Recognising that 1/x is self-inverse is moderately hard at this level; inverse-pair reasoning."
+    },
+    {
+      "id": "methods12a1-pwr-22",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2017-mc-q13"
+      ],
+      "basis": "Rewriting a rational expression into shifted form by division; algebra-heavy with close distractors."
+    },
+    {
+      "id": "methods12a1-pwr-23",
+      "p": 80,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q1"
+      ],
+      "basis": "Substitute x = -2 into a hyperbola; one-step arithmetic with a sign trap."
+    },
+    {
+      "id": "methods12a1-pwr-24",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q3"
+      ],
+      "basis": "Range of a squared reciprocal plus shift; the squared term and open interval are tricky."
+    },
+    {
+      "id": "methods12a1-pwr-25",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q7"
+      ],
+      "basis": "Find a from a point on y = a/x; short substitution with a negative sign to handle."
+    },
+    {
+      "id": "methods12a1-pwr-26",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q5"
+      ],
+      "basis": "Three routine reads from a shifted hyperbola; sign errors on x = -1 are the main loss."
+    },
+    {
+      "id": "methods12a1-pwr-27",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-2b"
+      ],
+      "basis": "Builds the form from asymptotes and solves for a dilation constant from a point; multi-step."
+    },
+    {
+      "id": "methods12a1-pwr-28",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-4c"
+      ],
+      "basis": "Odd-function algebra with a power of -3 plus a domain statement; substitution slips are common."
+    },
+    {
+      "id": "methods12a1-pwr-29",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-4d"
+      ],
+      "basis": "Algebraic division into shifted form, then asymptotes and intercept; several linked steps."
+    },
+    {
+      "id": "methods12a1-pwr-30",
+      "p": 45,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Exact fractional powers of 16 and 125 need root-then-power ordering; no close verified statistic."
+    },
+    {
+      "id": "methods12a1-pwr-31",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-5a"
+      ],
+      "basis": "Ordered dilation, reflection and translation to a reciprocal; order and sign choices cause loss."
+    },
+    {
+      "id": "methods12a1-pwr-32",
+      "p": 70,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Inverse-proportion word problem with three routine steps; no close verified statistic."
+    },
+    {
+      "id": "methods12a1-pwr-33",
+      "p": 35,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Two fractional-power equations needing reciprocal-power inversion across several steps."
+    },
+    {
+      "id": "methods12a1-pwr-34",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-1ci"
+      ],
+      "basis": "Equate powers, solve x^4 = x^2, then compare magnitudes for |x| > 1; three linked steps."
+    },
+    {
+      "id": "methods12a1-pwr-35",
+      "p": 42,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-4d",
+        "methods-2024-mc-q6"
+      ],
+      "basis": "Inverse of a shifted reciprocal with domain and range; domain omission is a known error."
+    },
+    {
+      "id": "methods12a1-pwr-36",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q5"
+      ],
+      "basis": "Y-intercept by substituting x = 0 into a shifted reciprocal; one step with a sign trap."
+    },
+    {
+      "id": "methods12a1-pwr-37",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2017-mc-q1"
+      ],
+      "basis": "Range of a shifted cube root; the all-real answer surprises many students."
+    },
+    {
+      "id": "methods12a1-pwr-38",
+      "p": 35,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-mc-q2",
+        "methods-2022-e2-4bii"
+      ],
+      "basis": "Four linked parts including x-intercepts of a squared reciprocal; many stop before the intercepts."
+    },
+    {
+      "id": "methods12a1-pwr-39",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-4c"
+      ],
+      "basis": "Solve for k from a point, evaluate, then explain evenness; the explanation mark is often lost."
+    },
+    {
+      "id": "vce-methods12-ph-c1",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q5"
+      ],
+      "basis": "Asymptotes and x-intercept of a shifted reciprocal; the intercept step is the usual slip."
+    },
+    {
+      "id": "methods12a1-trf-1",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2019-mc-q13"
+      ],
+      "basis": "Reflection then translation of a parabola; order and sign of the reflection are the traps."
+    },
+    {
+      "id": "methods12a1-trf-2",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2019-mc-q13"
+      ],
+      "basis": "Point mapping through a dilation and translations; the inverse shift of x is the common error."
+    },
+    {
+      "id": "methods12a1-trf-3",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2024-mc-q12"
+      ],
+      "basis": "Horizontal dilation factor is easily inverted; a one-step idea with a common reversal."
+    },
+    {
+      "id": "methods12a1-trf-4",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q4"
+      ],
+      "basis": "Three transformations including a y-axis reflection; sign tracking across steps."
+    },
+    {
+      "id": "methods12a1-trf-5",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q3"
+      ],
+      "basis": "Range of a reflected and shifted square root; needs sign reasoning on the root."
+    },
+    {
+      "id": "methods12a1-trf-6",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-5a"
+      ],
+      "basis": "Ordered dilation and reflection plus vertex and y-intercept; three linked outputs."
+    },
+    {
+      "id": "methods12a1-trf-7",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2019-mc-q13"
+      ],
+      "basis": "Point-by-point mapping under reflection and translation across three points."
+    },
+    {
+      "id": "methods12a1-trf-8",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-4c"
+      ],
+      "basis": "Dilation then y-axis reflection of a cubic, then a point image check; four marks of linked work."
+    },
+    {
+      "id": "methods12a1-trf-9",
+      "p": 88,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2017-mc-q1"
+      ],
+      "basis": "Left translation of a parabola is one-step recall; the sign of the shift is the only trap."
+    },
+    {
+      "id": "methods12a1-trf-10",
+      "p": 85,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2017-mc-q6"
+      ],
+      "basis": "Reflection in the x-axis is basic recall of y = -f(x)."
+    },
+    {
+      "id": "methods12a1-trf-11",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q4"
+      ],
+      "basis": "Dilation from the y-axis by 1/3 maps x to 3x; a common inversion error."
+    },
+    {
+      "id": "methods12a1-trf-12",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-mc-q15"
+      ],
+      "basis": "Domain of a left-shifted square root; the sign of the shift is the trap."
+    },
+    {
+      "id": "methods12a1-trf-13",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2017-mc-q1"
+      ],
+      "basis": "Range of a reflected, shifted parabola from vertex and reflection; sign reasoning needed."
+    },
+    {
+      "id": "methods12a1-trf-14",
+      "p": 75,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q5"
+      ],
+      "basis": "Asymptotes of a shifted reciprocal read from the form; the sign in x = 2 is the trap."
+    },
+    {
+      "id": "methods12a1-trf-15",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2019-mc-q13"
+      ],
+      "basis": "Line reflected in the y-axis changes slope sign only; intercept changes are a common error."
+    },
+    {
+      "id": "methods12a1-trf-16",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2024-mc-q12"
+      ],
+      "basis": "Horizontal dilation halves x-intercepts; many students double them."
+    },
+    {
+      "id": "methods12a1-trf-17",
+      "p": 62,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2019-mc-q13"
+      ],
+      "basis": "Translate up then reflect in the x-axis; order determines the sign of the constant."
+    },
+    {
+      "id": "methods12a1-trf-18",
+      "p": 48,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q6"
+      ],
+      "basis": "Expanding a quadratic after a horizontal shift; algebra with a shifted argument."
+    },
+    {
+      "id": "methods12a1-trf-19",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q4"
+      ],
+      "basis": "Dilation from the y-axis stretches intercepts by 3; the common error is dividing by 3."
+    },
+    {
+      "id": "methods12a1-trf-20",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q6"
+      ],
+      "basis": "Y-intercept of a transformed parabola by evaluating the shifted argument at x = 0."
+    },
+    {
+      "id": "methods12a1-trf-21",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q4"
+      ],
+      "basis": "Domain of f(x - 3) by shifting endpoints; the direction of the shift is the trap."
+    },
+    {
+      "id": "methods12a1-trf-22",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q3"
+      ],
+      "basis": "Range under reflection and shift; the reflection flips the endpoints."
+    },
+    {
+      "id": "methods12a1-trf-23",
+      "p": 50,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2019-mc-q13"
+      ],
+      "basis": "Complete the square to read horizontal and vertical shifts; two-step algebra."
+    },
+    {
+      "id": "methods12a1-trf-24",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2018-mc-q4"
+      ],
+      "basis": "Reflect then shift a square root; the image has argument 2 - x which trips students."
+    },
+    {
+      "id": "methods12a1-trf-25",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-mc-q2"
+      ],
+      "basis": "Find dilation and vertex form from a vertex and a point; several linked steps."
+    },
+    {
+      "id": "methods12a1-trf-26",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2019-mc-q13"
+      ],
+      "basis": "Y-axis reflection of a cubic changes only the odd-power sign; still a sign trap."
+    },
+    {
+      "id": "methods12a1-trf-27",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-1a"
+      ],
+      "basis": "Complete the square and read the translation; standard but two linked parts."
+    },
+    {
+      "id": "methods12a1-trf-28",
+      "p": 40,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-5a"
+      ],
+      "basis": "Dilation, reflection and translation of a reciprocal, then asymptotes and intercepts; three marks of outputs."
+    }
+  ]
+}

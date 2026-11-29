@@ -1,0 +1,811 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "vce-psych12-se-c1",
+   "topic": "Research methods",
+   "subtopic": "Sampling and experimental designs",
+   "type": "mcq",
+   "prompt": "What is the difference between random sampling and random allocation?",
+   "options": [
+    "They are the same thing",
+    "Random sampling selects participants from a population; random allocation assigns them to conditions",
+    "Random allocation selects participants; random sampling assigns them to groups",
+    "Random sampling is only used in within-subjects designs"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-1",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Which of the following is quantitative data?",
+   "options": [
+    "An interview transcript",
+    "A participant’s description of how nervous she felt",
+    "The number of errors made on a task",
+    "A researcher’s observation notes about mood"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-2",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "The scores of seven participants on a memory test are 4, 5, 5, 6, 7, 8, 9. The median is",
+   "options": [
+    "6",
+    "7",
+    "6.3",
+    "5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-3",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A set of scores has one very high outlier. Which measure of central tendency is most affected by the outlier?",
+   "options": [
+    "Range",
+    "Median",
+    "Mode",
+    "Mean"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-4",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A researcher finds that the experimental group had a higher mean score than the control group, but concludes the result is not generalisable beyond the sample. Which feature of the study would most justify this conclusion?",
+   "options": [
+    "The use of a convenience sample from one school",
+    "A well-defined operational definition of the DV",
+    "Use of a control group",
+    "Random allocation to groups"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-5",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A conclusion in a research report should",
+   "options": [
+    "introduce new variables",
+    "ignore results that were unexpected",
+    "restate the hypothesis only",
+    "state whether the results support the hypothesis, relate to the aim, and acknowledge limitations"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-6",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "Participants completed a reaction-time test. Times (in ms) were: 210, 220, 230, 240, 250, 250, 260. Calculate the mean and state the mode. (2 marks)",
+   "model_answer": "Mean = (210 + 220 + 230 + 240 + 250 + 250 + 260) ÷ 7 = 1660 ÷ 7 ≈ 237.1 ms (1); mode = 250 ms (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dac-7",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "Distinguish between qualitative and quantitative data and give one example of each in a psychology study. (3 marks)",
+   "model_answer": "Qualitative data are descriptive, non-numerical information about qualities or experiences (1); quantitative data are numerical measurements that can be statistically analysed (1); examples: interview responses or observation notes (qualitative); scores on a questionnaire, time taken or number correct (quantitative) (1 for both examples).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dac-8",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "A study found that the mean memory score for the sleep-deprived group was lower than for the control group. The researcher concluded that sleep deprivation causes poorer memory. Evaluate whether this conclusion is justified if the groups were not randomly allocated. (3 marks)",
+   "model_answer": "The conclusion may not be justified (1); without random allocation, participant variables (e.g. age, ability, motivation) may differ between groups and act as confounding variables (1); so the difference may not be due only to sleep deprivation and a causal conclusion cannot be confidently drawn (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dac-9",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Which measure of central tendency can be used with nominal (categorical) data, such as the most popular colour chosen by a group?",
+   "options": [
+    "Mean",
+    "Median",
+    "Range",
+    "Mode"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-10",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Which of the following measures the spread of a set of scores rather than their central tendency?",
+   "options": [
+    "Range",
+    "Mean",
+    "Median",
+    "Mode"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-11",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Six participants scored 12, 15, 18, 20, 22 and 25 on a memory test. What is the median score?",
+   "options": [
+    "18",
+    "19",
+    "20",
+    "22"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-12",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Four participants scored 6, 8, 10 and 12 on a task. What is the mean score?",
+   "options": [
+    "8",
+    "36",
+    "9",
+    "10"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-13",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A researcher records how many students in a class chose each of four lunch options. Which graph is most appropriate for displaying these data?",
+   "options": [
+    "Scatterplot",
+    "Bar graph",
+    "Line graph",
+    "Histogram"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-14",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A researcher wants to show whether hours of practice and test score are related, with each participant shown as one point. Which graph should be used?",
+   "options": [
+    "Pie chart",
+    "Line graph",
+    "Scatterplot",
+    "Bar graph"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-15",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "In a sample of 40 participants, 30 completed the task. What percentage of participants completed the task?",
+   "options": [
+    "75%",
+    "30%",
+    "25%",
+    "133%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-16",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "The experimental group had a mean score of 14.5 and the control group a mean score of 11.2. What is the difference between the two means?",
+   "options": [
+    "25.7",
+    "3.3",
+    "2.7",
+    "0.33"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-17",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Scores on a quiz were 2, 3, 3, 5, 5 and 8. Which statement about the mode is correct?",
+   "options": [
+    "The mode is 3 only",
+    "The mode is 4.3",
+    "There is no mode",
+    "There are two modes, 3 and 5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-18",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A researcher predicted that the experimental group would score higher on a memory test than the control group. Both groups had a mean score of 15.0. Which statement is the most appropriate conclusion?",
+   "options": [
+    "The hypothesis was supported because both groups completed the same memory test",
+    "The hypothesis was not supported, as the sample showed no difference between the group means",
+    "The hypothesis was partly supported, because equal means still indicate a small effect",
+    "The results prove that the independent variable has no effect on memory in the population"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-19",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A study found that people who spent more hours on social media each night had lower sleep quality scores. Which conclusion is most appropriate?",
+   "options": [
+    "Social media use causes poorer sleep quality",
+    "Poorer sleep quality causes people to spend more time on social media",
+    "Social media use and sleep quality are unrelated in this study",
+    "Social media use is associated with lower sleep quality, but this design cannot establish that one causes the other"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-20",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Which graph is most appropriate for showing how the average reaction time of one group changed across five practice sessions?",
+   "options": [
+    "Pie chart",
+    "Histogram of individual scores",
+    "Line graph",
+    "Table of individual scores"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-21",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A group’s mean score on a test rose from 40 before training to 46 after training. By what percentage did the mean increase?",
+   "options": [
+    "6%",
+    "13%",
+    "46%",
+    "15%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-22",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Five participants’ scores were 14, 9, 22, 17 and 11. What is the range of these scores?",
+   "options": [
+    "13",
+    "31",
+    "22",
+    "9"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-23",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Researchers read participants’ open-ended responses and identify recurring themes, such as ‘feeling rushed’ or ‘lack of sleep’. Which data-analysis approach is being used?",
+   "options": [
+    "Calculating the median",
+    "Constructing a scatterplot",
+    "Thematic analysis of qualitative data",
+    "Calculating the range"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-24",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A study with eight participants found a large difference between the means of two groups. Which statement is the most accurate?",
+   "options": [
+    "The difference is certain to exist in the wider population",
+    "A result from eight participants is more reliable than one from 80 participants",
+    "Sample size has no effect on the results of a study",
+    "A small sample can produce unstable results that may not replicate, so the finding should be interpreted cautiously"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-25",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "Five reaction times (in seconds) were 0.42, 0.38, 0.45, 0.40 and 0.35. What is the mean reaction time?",
+   "options": [
+    "0.40 s",
+    "2.00 s",
+    "0.45 s",
+    "0.42 s"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-26",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "Define generalisability as it applies to the conclusion of a research report. (1 mark)",
+   "model_answer": "The extent to which the findings of a study, based on its sample, can be applied to the wider population or other settings [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-dac-27",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "A researcher reports that 45 of 60 participants improved after training. Calculate the percentage of participants who improved, and state whether the number of participants who improved is quantitative or qualitative data. (2 marks)",
+   "model_answer": "45 ÷ 60 × 100 = 75% [1]; the number of participants who improved is numerical, so it is quantitative data [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dac-28",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "Scores on a concentration test for five participants were 4, 7, 9, 10 and 12. Calculate the median and the range. (2 marks)",
+   "model_answer": "Median = 9, the middle value of the ordered scores [1]; range = 12 − 4 = 8 [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dac-29",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "Explain why a researcher should state the limitations of a study when writing its conclusion. (3 marks)",
+   "model_answer": "Limitations, such as a small or non-random sample or reliance on self-report, affect how confidently the results can be interpreted [1]; stating them shows the extent to which the findings can be generalised [1]; this avoids overstating the findings or implying causation that the design cannot support [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dac-30",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "A researcher tested 15 first-year university students’ reaction times before and after they drank a caffeinated drink. Reaction times improved, and the student concluded that caffeine improves reaction time for all adults. Give two reasons this conclusion is not justified, and suggest a better wording for it. (3 marks)",
+   "model_answer": "The sample is small and specific (15 first-year university students), so the finding cannot be generalised to all adults [1]; with no control group, practice effects or other factors could explain the improvement, so caffeine cannot be confirmed as the cause [1]; a better conclusion would state that reaction times improved after caffeine in this sample of 15 students, and that further research is needed [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dac-31",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "A researcher compares an experimental group (mean 18.4, n = 20) and a control group (mean 15.1, n = 20) from a single school. Calculate the difference between the means, and write a suitable conclusion that acknowledges the limitations of the study. (4 marks)",
+   "model_answer": "Difference = 18.4 − 15.1 = 3.3 [1]; the experimental group had the higher mean score [1]; suggested conclusion: the intervention was associated with higher scores in this sample of 40 students [1]; the result may not generalise beyond this one school, a limitation that should be acknowledged [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a3-dac-32",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "Explain the difference between a conclusion stating that results ‘support’ a hypothesis and one stating that results ‘prove’ it. (2 marks)",
+   "model_answer": "‘Support’ means the data are consistent with the hypothesis [1]; ‘prove’ overstates certainty, as a single study with a limited sample cannot establish a claim beyond doubt [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-dac-33",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "Reaction times (in ms) for six participants were 310, 295, 330, 305, 320 and 300. Calculate the mean, the median and the range. (3 marks)",
+   "model_answer": "Mean = 1860 ÷ 6 = 310 ms [1]; median = (305 + 310) ÷ 2 = 307.5 ms [1]; range = 330 − 295 = 35 ms [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-dac-34",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "written",
+   "prompt": "A researcher leaves out three participants’ results because their scores were unusually high, and then concludes that the intervention ‘works for everyone’. Evaluate this conclusion. (4 marks)",
+   "model_answer": "Excluding participants because of their results, rather than a pre-stated criterion, biases the data and reduces validity [1]; the conclusion ignores the three excluded participants, so the findings do not reflect the whole group tested [1]; the claim that the intervention ‘works for everyone’ overgeneralises beyond the sample studied [1]; a justified conclusion would report the exclusions and limit its claims to the participants tested [1].",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych12-da-c1",
+   "topic": "Research methods",
+   "subtopic": "Data analysis and conclusions",
+   "type": "mcq",
+   "prompt": "A study used 20 Year 11 volunteers from one Melbourne school. Its results can most validly be generalised to:",
+   "options": [
+    "All adolescents worldwide, because adolescent brains develop in the same way",
+    "Only the population the sample came from, and only if the sample represents it",
+    "All Australians, because the school was in Australia's second-largest city",
+    "Anyone at all, because the results were found to be statistically significant"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-1",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "Informed consent in research means that participants",
+   "options": [
+    "are not told the aim at any stage",
+    "are paid for taking part",
+    "are told about the nature of the study, procedures and risks and agree to take part voluntarily",
+    "can never withdraw"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-2",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A researcher keeps participants’ names separate from their data and ensures that only the research team can access the data. This protects",
+   "options": [
+    "confidentiality",
+    "deception",
+    "voluntary participation",
+    "debriefing"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-3",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A study involves deceiving participants about its true aim. The most appropriate ethical safeguard to follow the experiment is",
+   "options": [
+    "paying the participants",
+    "a debriefing session",
+    "destroying the data",
+    "removing the control group"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-4",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "Which of the following best represents the principle of voluntary participation?",
+   "options": [
+    "Participants are told they must complete the study to receive course credit",
+    "Participants choose to take part without pressure or coercion and may withdraw at any time without penalty",
+    "Participants are offered a gift for staying",
+    "Participants are told they cannot leave once they begin"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-5",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "The 3Rs applying to the use of animals in research are",
+   "options": [
+    "respect, responsibility and review",
+    "random, representative and relevant",
+    "replacement, reduction and refinement",
+    "reliability, replication and reporting"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-6",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "A researcher wants to study stress in Year 10 students (aged 15–16) using a questionnaire. Describe two ethical considerations the researcher must address. (3 marks)",
+   "model_answer": "Informed consent must be obtained from the students and from their parents/guardians as they are under 18 (1); confidentiality and privacy of responses must be maintained, e.g. de-identified data stored securely (1); other acceptable: right to withdraw, voluntary participation, minimising distress with support available (1 for explaining how each is addressed).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-eth-7",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "Explain the purpose of a debriefing session and what it should include. (3 marks)",
+   "model_answer": "Debriefing occurs at the end of the study to ensure participants leave in the same state in which they entered (1); it explains the true aim and any deception used and answers questions (1); it checks for distress/offers support and gives participants the opportunity to withdraw their data (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych12a3-eth-8",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "Explain why the use of deception in psychological research may be considered ethical in some circumstances. (2 marks)",
+   "model_answer": "Deception may be necessary because knowing the true aim could alter participants’ behaviour and invalidate the results (1); it is acceptable only if the potential benefits outweigh the risks, there is no suitable alternative, it causes no more than minimal harm, and participants are fully debriefed (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych12a3-eth-9",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A questionnaire is described as anonymous when",
+   "options": [
+    "the researcher knows participants’ names but does not publish them",
+    "no one, including the researcher, can link any response to the person who gave it",
+    "participants are told the aim of the study before they begin",
+    "the data is stored on a password-protected computer"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-10",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A participant asks to leave a study halfway through. The researcher asks them to finish first, as the data would otherwise be wasted. Which ethical principle is breached?",
+   "options": [
+    "confidentiality",
+    "the 3Rs",
+    "replication",
+    "the right to withdraw"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-11",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A researcher is testing a memory task that may cause mild frustration. Which action best reflects the principle of minimising harm?",
+   "options": [
+    "stopping the task and offering support if a participant becomes very distressed",
+    "increasing the difficulty of the task so that the results are more dramatic",
+    "keeping the frustration hidden so that participants respond more naturally",
+    "continuing the task because the participant consented at the start"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-12",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A psychology student plans to collect data from adults about their sleep habits. Before data collection begins, the study should be approved by",
+   "options": [
+    "the student’s own tutor only",
+    "the journal in which the results will be submitted",
+    "a Human Research Ethics Committee",
+    "the participants’ employers"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-13",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of research misconduct?",
+   "options": [
+    "reporting a result that was not statistically significant",
+    "sharing preliminary results at a conference before journal publication",
+    "using a pilot study to refine procedures before the main study",
+    "presenting another researcher’s ideas as your own without citing them"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-14",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "Which statement best describes the cost-benefit principle in research ethics?",
+   "options": [
+    "research with high risk is acceptable as long as the findings are eventually published",
+    "risks can be ignored once participants have signed a consent form",
+    "benefits only count if they increase the researcher’s career prospects",
+    "a study should proceed only if its potential benefits outweigh the risks to participants"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-15",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "Which group would most need additional ethical safeguards in psychological research?",
+   "options": [
+    "adults with cognitive impairments who may be unable to give fully informed consent",
+    "adult volunteers who respond to a newspaper advertisement",
+    "adults who have completed a university degree",
+    "participants who are paid for their time"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-16",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "What should a participant information statement include?",
+   "options": [
+    "the researcher’s private bank account details",
+    "the predicted results of the study, so participants can judge its value",
+    "the purpose, procedures and risks of the study, and how to contact the researcher or ethics committee",
+    "a list of the names of other participants"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-17",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A teacher invites students in their class to take part in a university researcher’s survey during class time, in front of their peers. What is the main ethical concern?",
+   "options": [
+    "the study will have too many participants to analyse",
+    "students may feel pressured to take part because of the teacher’s authority, threatening voluntary participation",
+    "the students may already know the researcher, which biases the results",
+    "the study cannot be published in a school journal"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-18",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A researcher changes the procedures of an approved study so that participants now complete a much longer task. What should the researcher do?",
+   "options": [
+    "continue without telling anyone, because the original approval still applies",
+    "inform only the journal that will publish the results",
+    "destroy all data collected under the original procedures",
+    "seek ethics approval for the changes and inform participants so they can decide whether to continue"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-19",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "During an interview, a participant discloses that they are at risk of harming themselves. What is the most ethical response?",
+   "options": [
+    "provide support and a referral to appropriate services, recognising that confidentiality has limits when a person is at risk",
+    "keep it confidential and continue the interview as normal",
+    "publish the disclosure in the findings to highlight the issue",
+    "withdraw the participant’s data and end the interview without comment"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-20",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A researcher publishes a direct quote from a participant, with enough workplace detail that colleagues could identify them, and does not ask for permission. Which ethical principle is breached?",
+   "options": [
+    "validity",
+    "reliability",
+    "confidentiality and privacy",
+    "replication"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-21",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "What is the main ethical purpose of a pilot study?",
+   "options": [
+    "to guarantee that the main study will produce significant results",
+    "to identify problems that could harm or distress participants before the main study begins",
+    "to avoid needing ethics approval for the main study",
+    "to replace the need for informed consent in the main study"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-22",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A participant withdraws from a study after their data has been collected. What should the researcher do with that data?",
+   "options": [
+    "keep it, because it has already been collected and paid for",
+    "publish it anonymously in an appendix, because the participant consented to the study",
+    "share it with other researchers as long as names have been removed",
+    "remove it from the dataset where practicable and exclude it from analysis"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-23",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "mcq",
+   "prompt": "A researcher finds that a new therapy harmed some participants, but leaves this out of the final report to protect the therapy’s reputation. Which ethical principle is breached?",
+   "options": [
+    "honesty and integrity in reporting results",
+    "the 3Rs for the use of animals in research",
+    "random allocation of participants to groups",
+    "the right to privacy of participants"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a3-eth-24",
+   "topic": "Research methods",
+   "subtopic": "Ethics in psychological research",
+   "type": "written",
+   "prompt": "Explain the difference between anonymity and confidentiality in research. (2 marks)",
+   "model_answer": "Anonymity means that no one, including the researcher, can link a participant to their data [1]; confidentiality means the researcher knows who the participant is but does not disclose or publish identifying information [1].",
+   "marks": 2
+  }
+ ]
+}

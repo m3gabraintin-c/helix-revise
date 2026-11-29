@@ -1,0 +1,1176 @@
+{
+ "batch": "difficulty/batches/vce-psych12/r2-014.json",
+ "items": [
+  {
+   "id": "vce-psych12-se-c1",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19"
+   ],
+   "basis": "Sampling vs allocation is a commonly confused pair; a close analogous item scored 28%.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-1",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising quantitative data is a basic MCQ; distractors are clearly qualitative.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-2",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Median of seven ordered values is a simple one-step read, with mild risk of picking the mean.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-3",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q34"
+   ],
+   "basis": "Mean is the measure most distorted by outliers; students sometimes pick the mean vs SD confusion.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-4",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Requires linking a convenience sample to limited generalisability; moderate abstraction.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-5",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Correct conclusion is the only complete option; distractors are obviously incomplete.",
+   "judges": {
+    "a": [
+     88,
+     "low"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8c",
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Two-step calculation (mean with division by 7, plus mode) with rounding risk.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-7",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8c"
+   ],
+   "basis": "Three marks requiring definitions and two examples; partial answers are common.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-8",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3c",
+    "psychology-2022-e2-3c"
+   ],
+   "basis": "Requires evaluating causation without random allocation and naming confounds; abstract reasoning.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-9",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mode for categorical data is a direct recall item with a clear answer.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-10",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q27"
+   ],
+   "basis": "Range as spread is a basic definition; distractors are other central-tendency measures.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Even-count median requires averaging the two middle values; picking 20 is a common error.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-12",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Simple mean of four values; the distractor 8 (median) and 36 (sum) catch careless work.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7c",
+    "psychology-2023-e2-8a"
+   ],
+   "basis": "Tie-break: judge a is too high because the 2024 examiner note shows students choosing a line graph for categorical data, and a histogram is also a live distractor here. Judge b is too low because the 2023 bar-graph drawing item averaged 87 percent, so bar-graph knowledge is solid. Choosing among four options is easier than drawing, so 80.",
+   "judges": {
+    "a": [
+     88,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-dac-14",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8a",
+    "psychology-2024-e2-7c"
+   ],
+   "basis": "Scatterplot for paired individual scores is a standard graph-choice item.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-15",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single-step percentage calculation (30/40 = 75%) with a clear distractor set.",
+   "judges": {
+    "a": [
+     86,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-16",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single subtraction of two means; 2.7 distractor catches a subtraction slip.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-17",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Tie-break: judge b's medium evidence is a statistics-reading MCQ at 54 percent (2024 q28), which is the closest analogue, while judge a had no evidence. Students commonly give a single mode (3), and the mean (4.3) is a tempting trap. Two modes need careful reading of frequencies. Settled at 58.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-dac-18",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Requires concluding no support for a hypothesis from equal means; distractors contain tempting overstatements.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-19",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q37"
+   ],
+   "basis": "Correlational design conclusion; the correct option is the most hedged and must be recognised.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-20",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-7c"
+   ],
+   "basis": "Line graph for change across sessions is a standard choice; distractors are clearly unsuitable.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-21",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Percentage increase uses the original mean as the base; 13% (6/46) is a likely error.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-22",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Range is a one-step subtraction (22 - 9 = 13).",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-23",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising thematic analysis of open-ended responses requires knowing qualitative methods terms.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-24",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q23"
+   ],
+   "basis": "Correct option is the cautious one; distractors are clearly wrong, but sample-size reasoning is tested.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-25",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mean of five decimals; distractor 2.00 (sum) catches a missed division.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-26",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e"
+   ],
+   "basis": "One-mark definition of generalisability requires precise wording beyond recall.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-27",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8c"
+   ],
+   "basis": "Percentage plus a data-type classification; the classification part is a common slip.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-28",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Median of an odd-count ordered list and a range subtraction; both are routine.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-2d",
+    "psychology-2023-e2-8dii"
+   ],
+   "basis": "Three-mark explanation of why limitations matter; students often list limitations without explaining impact.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-30",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3d",
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "Two reasons plus a reworded conclusion; needs generalisation and causation reasoning together.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     38,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-31",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3d",
+    "psychology-2023-e2-6b"
+   ],
+   "basis": "Four marks combining a calculation, a conclusion and a limitation; multi-step with written demand.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-32",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q23"
+   ],
+   "basis": "Distinguishing support from proof is a conceptual point that students often state loosely.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "Three statistics on six values; the even-count median is a known trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-dac-34",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8di",
+    "psychology-2023-e2-8dii"
+   ],
+   "basis": "Four-mark evaluation of biased exclusion and overgeneralisation; requires multiple linked criticisms.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-psych12-da-c1",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-3e",
+    "psychology-2024-mc-q10"
+   ],
+   "basis": "Choosing the population a sample can validly generalise to; the distractor set includes overgeneralisations.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Informed consent definition is a core, well-taught concept; distractors are obviously wrong.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-2",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Confidentiality is a basic ethics term matched to a clear scenario.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     85,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Debriefing as the safeguard for deception is standard; the written debriefing item was harder.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Voluntary participation is clearly described in the correct option; mixing with withdrawal is the risk.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-5",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the 3Rs; a memorised term that students either know or do not.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-6",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Tie-break: both analogues are two-mark ethics application items, at 75 percent (2022 Little Albert) and 60 percent (2024 debriefing, with confusion over consent). Parental consent for minors is the specific point students often miss, and the item has three marks for two considerations with explanation. Midpoint leans toward judge a, settled at 62.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-eth-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Three-mark explanation of debriefing content; students often confuse it with consent.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-8",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-1b",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Justifying deception needs a balanced cost-benefit argument with conditions.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-9",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Anonymity definition is distinguished from confidentiality by the correct option; some confusion likely.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Tie-break: the 2024 q9 analogue, on voluntary participation versus withdrawal, scored 75 percent and its examiner note records students mixing the two. Here the scenario is explicit about withdrawal, so the right answer is clearer than in q9, but confidentiality is a plausible distractor. Settled at 80.",
+   "judges": {
+    "a": [
+     85,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-eth-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Minimising harm in a clear scenario; the correct action is the obvious ethical one.",
+   "judges": {
+    "a": [
+     90,
+     "medium"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-12",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "HREC approval is a basic requirement with an obvious correct option.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-13",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Plagiarism as misconduct is a common, readily recognised example.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cost-benefit principle needs precise wording; the correct option is distinguishable from risk-ignoring distractors.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-15",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified analogue exists, so this rests on the item itself. Only one option names a group with limited capacity to consent, and the other options are plainly not vulnerable groups. This is recognition, but the base rate caps it short of 85. Settled at 82.",
+   "judges": {
+    "a": [
+     90,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-eth-16",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Participant information statement contents: the correct option is clear but requires recall of components.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Tie-break: judge a is closer. The item is a direct voluntary-participation scenario, and the 2024 q9 analogue on voluntary participation scored 75 percent. The other three options are clearly off-topic, but the authority-pressure reasoning still has to be made. Settled at 75.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-eth-18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified analogue exists. The correct option is the only one that seeks re-approval and informs participants, and the other three are clearly wrong, which favours judge a. But knowing that approval is specific to the approved procedure is less familiar to Year 11 students than basic recognition, which favours judge b. Settled at 75.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-eth-19",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Limits of confidentiality in risk disclosure; correct option is clear but the principle is nuanced.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-20",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified analogue exists. Three of the four options are unrelated research-quality or replication terms, so judge a is right that elimination is easy, and the identifying quote maps directly to confidentiality and privacy. Judge b's concern is about distractors, which are unrelated, so they do not lower difficulty. Conservative estimate given no evidence: 80.",
+   "judges": {
+    "a": [
+     82,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-eth-21",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: no verified analogue exists. The three distractors are clearly non-ethical purposes, so judge a's easier view holds, but judge b is right that the ethical framing of harm or distress must be distinguished from general pilot purposes. Settled at 78.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "psych12a3-eth-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q9"
+   ],
+   "basis": "Withdrawn data handling is a specific principle; distractors include plausible but incorrect reuse.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-23",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Honesty in reporting harms is a clear scenario with an obvious ethical principle.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "psych12a3-eth-24",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-8e",
+    "psychology-2024-e2-5d"
+   ],
+   "basis": "Two-mark distinction between anonymity and confidentiality; the two terms are often swapped.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

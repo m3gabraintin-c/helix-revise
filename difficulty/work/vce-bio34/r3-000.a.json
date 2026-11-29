@@ -1,0 +1,547 @@
+{
+ "items": [
+  {
+   "id": "bio34a1-nas-1",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Same skill (DNA nucleotide components vs RNA) scored 71%; the ribose/uracil distractors are common, so slightly above that."
+  },
+  {
+   "id": "bio34a1-nas-2",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Two-step base-pairing calculation (A=T, G=C) with a 44% trap; same nucleotide area, no calculation statistic."
+  },
+  {
+   "id": "bio34a1-nas-3",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q1"
+   ],
+   "basis": "Phosphodiester linkage is basic recall; same polymerisation area scored 84%, distractor peptide bond is easy to rule out."
+  },
+  {
+   "id": "bio34a1-nas-4",
+   "p": 85,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Recognising uracil as the RNA-only base is the same DNA vs RNA skill (71% on a harder mixed item)."
+  },
+  {
+   "id": "bio34a1-nas-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2",
+    "biology-2021-mc-q1"
+   ],
+   "basis": "Requires reasoning that more G-C pairs (three hydrogen bonds) raise melting temperature; no close statistic."
+  },
+  {
+   "id": "bio34a1-nas-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Short written explanation of strand polarity; needs both directions named; same structure-area written item scored 65%."
+  },
+  {
+   "id": "bio34a1-nas-7",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Writing a complementary strand with 5' and 3' labels is the same complementary-sequence skill that scored 37%."
+  },
+  {
+   "id": "bio34a1-nas-8",
+   "p": 43,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q2b"
+   ],
+   "basis": "Comparing mRNA and tRNA roles and structure; same tRNA/mRNA role item scored 45% for 2 marks, 3 marks here."
+  },
+  {
+   "id": "vce-bio34-nas-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q2"
+   ],
+   "basis": "Needs reasoning that unequal A/U and G/C ratios with uracil imply single-stranded RNA; no matching statistic."
+  },
+  {
+   "id": "bio34a1-trp-1",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q3"
+   ],
+   "basis": "Transcription direction and promoter binding; same transcription area item was 39% but that was multi-part, distractors here are clear."
+  },
+  {
+   "id": "bio34a1-trp-2",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Complement of template with 5' to 3' direction and U substitution; matches the complementary-sequence skill at 37%."
+  },
+  {
+   "id": "bio34a1-trp-3",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Poly-A tail recall for mRNA stability and export; RNA processing item in same area scored about 47% over 4 marks."
+  },
+  {
+   "id": "bio34a1-trp-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Requires understanding of alternative splicing combinations; exon/mature mRNA item in same area scored 77%."
+  },
+  {
+   "id": "bio34a1-trp-5",
+   "p": 74,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Intron removal explains shorter mature mRNA; same exon-length concept scored 77%."
+  },
+  {
+   "id": "bio34a1-trp-6",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Outline of three processing steps (capping, splicing, poly-A); same RNA processing outline scored 47% for 4 marks."
+  },
+  {
+   "id": "bio34a1-trp-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c",
+    "biology-2021-e1-q2d"
+   ],
+   "basis": "Alternative splicing gives many proteins from few genes; related processing and exon items scored 30-47%."
+  },
+  {
+   "id": "bio34a1-trp-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q2c"
+   ],
+   "basis": "Prokaryote/eukaryote comparison with a consequence for RNA processing; same processing area scored about 47%."
+  },
+  {
+   "id": "vce-bio34-trp-c1",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Near-duplicate of the complementary-strand direction skill; the copy-of-template and wrong-direction distractors are the traps."
+  },
+  {
+   "id": "bio34a1-tgc-1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4"
+   ],
+   "basis": "Vocabulary of degeneracy versus overlapping codons; related codon-to-amino-acid item scored 33%, but this is definitional."
+  },
+  {
+   "id": "bio34a1-tgc-2",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q4"
+   ],
+   "basis": "Anticodon pairs antiparallel with the codon, the classic direction trap; same complementary-direction skill scored 37%."
+  },
+  {
+   "id": "bio34a1-tgc-3",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q4"
+   ],
+   "basis": "900 nt is 300 codons, minus the stop codon gives 299; the off-by-one trap matches the codon-counting skill at 33%."
+  },
+  {
+   "id": "bio34a1-tgc-4",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q3"
+   ],
+   "basis": "Ribosome role in peptide bond formation; same ribosome-in-translation skill scored 36% but distractors here are easy to rule out."
+  },
+  {
+   "id": "bio34a1-tgc-5",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q5"
+   ],
+   "basis": "Requires knowing UAA is a stop codon from the code table; translation diagram item in the same area scored 88%."
+  },
+  {
+   "id": "bio34a1-tgc-6",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q2b"
+   ],
+   "basis": "Describe tRNA role in translation for 3 marks; the tRNA role item scored 45% for 2 marks."
+  },
+  {
+   "id": "bio34a1-tgc-7",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q5"
+   ],
+   "basis": "Translating codons and explaining stop codon; translation item scored 88%, but this has a written explanation."
+  },
+  {
+   "id": "bio34a1-tgc-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c",
+    "biology-2023-e1-q6a"
+   ],
+   "basis": "Universal genetic code allows bacterial expression; related gene-into-bacteria cloning items scored 40-48%."
+  },
+  {
+   "id": "vce-bio34-tgc-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q4"
+   ],
+   "basis": "Each of Met and Trp has one codon, so the answer is 1; the degeneracy misapplication trap is common; codon-counting area scored 33%."
+  },
+  {
+   "id": "bio34a1-gro-1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Tryptophan as corepressor in trp repression; same trp operon item scored 58%, with inducer and repressor confusions."
+  },
+  {
+   "id": "bio34a1-gro-2",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q2c"
+   ],
+   "basis": "Regulatory versus structural gene roles; same regulatory gene identification scored 50%, reversed distractor is tempting."
+  },
+  {
+   "id": "bio34a1-gro-3",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Repressor mutation causes continued transcription at high trp; reasoning about the trp operon item scored 58%."
+  },
+  {
+   "id": "bio34a1-gro-4",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Attenuation at high trp needs the terminator-forming pathway; same attenuation item scored 58%, the stalling distractor is for low trp."
+  },
+  {
+   "id": "bio34a1-gro-5",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Interpreting a time course of trpE expression after tryptophan addition; same trp operon item scored 58%."
+  },
+  {
+   "id": "bio34a1-gro-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Describe repressor inactivity at low trp for 2 marks; the trp operon item scored 58%."
+  },
+  {
+   "id": "bio34a1-gro-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q2a"
+   ],
+   "basis": "Advantage of regulated expression (saving energy and resources); related regulation justification item scored 33%."
+  },
+  {
+   "id": "bio34a1-gro-8",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Attenuation with RNA polymerase already transcribing, 3 marks; same attenuation item scored 58%."
+  },
+  {
+   "id": "vce-bio34-gr-c1",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q1b"
+   ],
+   "basis": "Operator mutation keeps genes on at high trp, distractor on energy waste is the answer; same trp operon item scored 58%."
+  },
+  {
+   "id": "bio34a1-psp-1",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q6ci"
+   ],
+   "basis": "Naming the primary structure level is the same skill as naming insulin's structure level (70%); text-based definition is easier."
+  },
+  {
+   "id": "bio34a1-psp-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6cii"
+   ],
+   "basis": "Secondary structure stabilised by backbone hydrogen bonds; related protein structure item scored 30%, but definitional recall is easier."
+  },
+  {
+   "id": "bio34a1-psp-3",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q1"
+   ],
+   "basis": "Identifying quaternary structure from a description; same structure-level identification skill scored 61% on a diagram."
+  },
+  {
+   "id": "bio34a1-psp-4",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a"
+   ],
+   "basis": "Proteome definition is vocabulary; the protein and amino acid area items scored 65%."
+  },
+  {
+   "id": "bio34a1-psp-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q6cii"
+   ],
+   "basis": "Elimination of distractors points to extra stabilising bonds; the structure-function item scored 30%, but this is simpler."
+  },
+  {
+   "id": "bio34a1-psp-6",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q1a",
+    "biology-2021-mc-q1"
+   ],
+   "basis": "Describing condensation to form a peptide bond with water release; related condensation and amino acid items scored 65-84%."
+  },
+  {
+   "id": "bio34a1-psp-7",
+   "p": 32,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q6cii"
+   ],
+   "basis": "Linking a substitution to a changed active site over 3 marks; same structure-function linking skill scored 30%."
+  },
+  {
+   "id": "bio34a1-psp-8",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Same genome, different proteomes via selective gene expression; matching item on protein diversity scored 75%."
+  },
+  {
+   "id": "vce-bio34-ps-c1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q6"
+   ],
+   "basis": "Alternative splicing and post-translational modification explain protein diversity; same protein diversity item scored 75%."
+  },
+  {
+   "id": "bio34a1-sec-1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Ordering rough ER, vesicle, Golgi and secretion; same secretory pathway organelle item scored 74%."
+  },
+  {
+   "id": "bio34a1-sec-2",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Golgi role in modifying, sorting and packaging; same organelle role item scored 74%, this is a standard recall."
+  },
+  {
+   "id": "bio34a1-sec-3",
+   "p": 90,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q1bi"
+   ],
+   "basis": "Exocytosis naming; the same process item scored 80%, distractors are clearly different processes."
+  },
+  {
+   "id": "bio34a1-sec-4",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Ordering labelled radioactivity through the secretory pathway; same organelle sequence item scored 74%."
+  },
+  {
+   "id": "bio34a1-sec-5",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q1bii"
+   ],
+   "basis": "Vesicle budding failure leads to accumulation in rough ER; same vesicle transport item scored 55%."
+  },
+  {
+   "id": "bio34a1-sec-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Rough ER role in insulin synthesis for 2 marks; same organelle function item scored 55%."
+  },
+  {
+   "id": "bio34a1-sec-7",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Explaining rough ER and mitochondria in secretory cells; same organelle function item scored 55%, reasoning is familiar."
+  },
+  {
+   "id": "bio34a1-sec-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4a",
+    "biology-2020-e1-q1bii"
+   ],
+   "basis": "Multi-step export from transcription to exocytosis for 3 marks; related multi-step immune response scored 58%, vesicle item 55%."
+  },
+  {
+   "id": "vce-bio34-psp-c1",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q5"
+   ],
+   "basis": "Ordering radioactivity through rough ER, Golgi, secretory vesicle and membrane; same organelle sequence item scored 74%."
+  },
+  {
+   "id": "bio34a1-edm-1",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q6"
+   ],
+   "basis": "EcoRI 5' AATT overhang requires reading the cutting diagram carefully; restriction enzyme features item scored 79%."
+  },
+  {
+   "id": "bio34a1-edm-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Reverse transcriptase makes cDNA from mature mRNA; related insulin cloning item scored 40% but this is recall-level."
+  },
+  {
+   "id": "bio34a1-edm-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Ligase forming phosphodiester bonds; related cloning item scored 40%, but ligase function is basic recall."
+  },
+  {
+   "id": "bio34a1-edm-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No matching statistic; counting fragments from linear versus circular DNA with a trap for the circular case."
+  },
+  {
+   "id": "bio34a1-edm-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q10c"
+   ],
+   "basis": "Same enzyme gives complementary sticky ends for annealing; related cloning item scored 40%."
+  },
+  {
+   "id": "bio34a1-edm-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q30"
+   ],
+   "basis": "Distinguishing polymerase and ligase in 2 marks; related DNA copying item scored 46%."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "id": "chem34a2-nom-5",
+   "p": 72,
+   "confidence": "high",
+   "evidence": ["chem-2023-mc-Q23"],
+   "basis": "Same skill and MCQ format as chem-2023-mc-Q23 (naming an alkene from its structure, 89% correct), so the base is high. Lowered for the numbering trap: 3-methylbut-2-ene is a plausible distractor from wrong branch numbering. Judge a's 62 underweights the matching evidence; judge b's 80 ignores the trap."
+  },
+  {
+   "id": "chem-5-2-6",
+   "p": 60,
+   "confidence": "high",
+   "evidence": ["chem-2022-mc-Q17"],
+   "basis": "Same skill (identifying structural isomers) and MCQ format as chem-2022-mc-Q17 (56% correct). Propanone is the only C3H6O option; propan-1-ol, propanoic acid and propene are excluded by formula counting. Midpoint of the two judges' 65 and 50, nearer judge a."
+  },
+  {
+   "id": "chem-5-2-12",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": ["chem-2022-mc-Q17"],
+   "basis": "Same area, but the skill is classifying isomer type (functional group vs positional), not identifying an isomer, so confidence is medium. Q17 at 56% is the nearest statistic. Midpoint of 60 and 45, with the positional-isomer confusion as a real pull."
+  },
+  {
+   "id": "chem-5-2-17",
+   "p": 55,
+   "confidence": "high",
+   "evidence": ["chem-2022-mc-Q17"],
+   "basis": "Same skill (structural isomers) and MCQ format as chem-2022-mc-Q17 (56% correct). Negative phrasing and the 2-methylhexane (C7) trap pull it down from the matching statistic. Midpoint of 60 and 45."
+  },
+  {
+   "id": "chem-5-2-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": ["chem-2018-wr-Q1aiii"],
+   "basis": "Judge a's evidence is the closer match: systematic naming of a branched alkane (1 mark) scored 30% (mean 0.3). Recalling the three C5H12 names is easier than systematic naming, but all three are needed for the single mark. Judge b's cited item is an MCQ on isomer identification, a weaker match. Judge a's 50 is slightly high; judge b's 35 is slightly low."
+  },
+  {
+   "id": "chem-5-2-25",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": ["chem-2020-wr-Q3eii"],
+   "basis": "The cited naming-a-ketone item scored 60% (mean 0.6), but this item adds an identification step (which C4H8O ketone) before naming, so it is a partial rather than same-demand match. Confidence is medium, not high. Midpoint of 35 and 50, nearer judge a's stated reasoning."
+  },
+  {
+   "id": "chem-5-3-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": ["chem-2022-wr-Q1b"],
+   "basis": "chem-2022-wr-Q1b (drawing the organic product, 50% mean 0.5) is a written format needing regiochemistry drawn, so the match is medium. This MCQ only asks for a possible product, and the only addition product option is 2-chloropropane, so it is easier than the drawn item. Judge a's 70 holds up; judge b's high confidence and 45 do not fit the MCQ format."
+  },
+  {
+   "id": "chem-5-3-13",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["chem-2022-mc-Q21"],
+   "basis": "chem-2022-mc-Q21 (catalysis statements, 66% correct) is an MCQ on catalysis, but it concerns enzymes and coenzymes, so the match is medium. Judge a's cited item (Q5b, compound class formed) does not test catalysts. The sulfuric acid catalyst role is basic recall, with oxidising agent as the main distractor, so 75 is set. Judge b's position holds up."
+  }
+ ]
+}

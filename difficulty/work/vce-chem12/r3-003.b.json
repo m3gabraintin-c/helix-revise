@@ -1,0 +1,471 @@
+{
+ "items": [
+  {
+   "id": "chem12a1-nr-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of why nanoparticles are transparent in sunscreen; the other options are clearly wrong."
+  },
+  {
+   "id": "chem12a1-nr-17",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a"
+   ],
+   "basis": "Surface area effect on catalysis is standard; only one option names surface area."
+  },
+  {
+   "id": "chem12a1-nr-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-mc-Q4",
+    "chem-2021-mc-Q13"
+   ],
+   "basis": "Identifying oxidised and reduced species in a displacement equation; reversed options catch some students."
+  },
+  {
+   "id": "chem12a1-nr-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the products of magnesium with steam; hydrogen peroxide is a plausible distractor."
+  },
+  {
+   "id": "chem12a1-nr-20",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the protective oxide layer on aluminium; the stem points toward the answer."
+  },
+  {
+   "id": "chem12a1-nr-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6a",
+    "chem-2020-wr-Q5a"
+   ],
+   "basis": "Balancing a metal-acid equation requires knowing iron(II) chloride; FeCl3 and unbalanced options catch many."
+  },
+  {
+   "id": "chem12a1-nr-22",
+   "p": 88,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a"
+   ],
+   "basis": "Surface area explains the faster reaction; only one option refers to exposed area."
+  },
+  {
+   "id": "chem12a1-nr-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Three-mark surface area to volume calculation with a cm to nm conversion; unit conversion is a common failure point."
+  },
+  {
+   "id": "chem12a1-nr-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a"
+   ],
+   "basis": "Inverse proportion of surface area to volume with side length; doubling is a common error."
+  },
+  {
+   "id": "chem12a1-nr-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q30",
+    "chem-2022-mc-Q30"
+   ],
+   "basis": "Predicting a displacement needs the reactivity series; three options are no-reaction pairs."
+  },
+  {
+   "id": "chem12a1-nr-26",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the stated health concern about nanoparticles; other options are clearly false."
+  },
+  {
+   "id": "chem12a1-nr-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "A 1:1 mole ratio followed by a molar mass multiplication; 13.1 g from a 2:1 ratio catches some."
+  },
+  {
+   "id": "chem12a1-nr-28",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-mc-Q30"
+   ],
+   "basis": "Reactivity order from reaction observations; a short logical chain suited to Year 11."
+  },
+  {
+   "id": "chem12a1-nr-29",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q7d",
+    "chem-2021-wr-Q2aii"
+   ],
+   "basis": "Two observations plus a charge-balanced net ionic equation; Fe2+ versus Fe3+ is a typical slip."
+  },
+  {
+   "id": "chem12a1-nr-30",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Open two-part answer on silver nanoparticles; benefit and risk are commonly taught."
+  },
+  {
+   "id": "vce-chem12-nm-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q8a"
+   ],
+   "basis": "Cutting a cube raises surface area by 10 while volume is unchanged; a factor of 1000 is a common trap."
+  },
+  {
+   "id": "chem12a1-lc-1",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting lone pairs on NH3 nitrogen is a basic Lewis skill."
+  },
+  {
+   "id": "chem12a1-lc-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising a triple bond in N2 is basic recall."
+  },
+  {
+   "id": "chem12a1-lc-3",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total lone pairs in CO2 requires counting both oxygens; a common slip is counting only one."
+  },
+  {
+   "id": "chem12a1-lc-4",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Shared pairs in ethene require counting the double bond as two pairs; many students count one."
+  },
+  {
+   "id": "chem12a1-lc-5",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q29"
+   ],
+   "basis": "Definition of a covalent bond; the bonding-type analogue is moderately well answered."
+  },
+  {
+   "id": "chem12a1-lc-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5e",
+    "chem-2020-wr-Q3c"
+   ],
+   "basis": "Lewis structure of methanal with bond types and lone pairs across three parts; structure drawing is error-prone."
+  },
+  {
+   "id": "chem12a1-lc-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5e",
+    "chem-2022-wr-Q5d"
+   ],
+   "basis": "Valence electron count and lone pair total for PCl3; the 10 lone pairs total is easy to miscount."
+  },
+  {
+   "id": "chem12a1-lc-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q1e",
+    "chem-2020-mc-Q16"
+   ],
+   "basis": "Low melting point of covalent molecules needs intermolecular forces rather than covalent bonds; a common confusion."
+  },
+  {
+   "id": "chem12a1-lc-9",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total valence electrons for SO2 requires correct counting of sulfur and oxygen."
+  },
+  {
+   "id": "chem12a1-lc-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying the incomplete octet in BF3 among four molecules; the other three all satisfy the octet."
+  },
+  {
+   "id": "chem12a1-lc-11",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total lone pairs in CCl4 requires three pairs on each chlorine; undercounting is common."
+  },
+  {
+   "id": "chem12a1-lc-12",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lone pairs in hydrazine need the bond count and valence electrons; 1 or 3 are plausible errors."
+  },
+  {
+   "id": "chem12a1-lc-13",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Carbon forming four covalent bonds is core recall."
+  },
+  {
+   "id": "chem12a1-lc-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total shared electrons in ethyne requires counting all bonds including the triple bond."
+  },
+  {
+   "id": "chem12a1-lc-15",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reason hydrogen is never central relies on its single bond capacity; the wording is abstract."
+  },
+  {
+   "id": "chem12a1-lc-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lone pairs on chlorine in HCl are a direct count after the bond is identified."
+  },
+  {
+   "id": "chem12a1-lc-17",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bonding pairs in methanol are given explicitly but need careful counting of C-H, C-O and O-H bonds."
+  },
+  {
+   "id": "chem12a1-lc-18",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Triple bond being shortest is a basic bond-length recall."
+  },
+  {
+   "id": "chem12a1-lc-19",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Electrons shared in a double bond is basic, though the pair-versus-electron distinction catches some."
+  },
+  {
+   "id": "chem12a1-lc-20",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Coordinate (dative) bonding in NH4+ is a less familiar concept for Year 11 students."
+  },
+  {
+   "id": "chem12a1-lc-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lone pairs in HCN are on nitrogen only; students may wrongly assign none because of the triple bond."
+  },
+  {
+   "id": "chem12a1-lc-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lone pairs in H2O2 require two per oxygen; 2 or 3 are plausible miscounts."
+  },
+  {
+   "id": "chem12a1-lc-23",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Valence electron total for the carbonate ion requires adding the 2- charge correctly."
+  },
+  {
+   "id": "chem12a1-lc-24",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Total lone pairs in OF2 requires counting on both fluorines and oxygen."
+  },
+  {
+   "id": "chem12a1-lc-25",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguishing bonding and lone pairs is a standard definitional answer."
+  },
+  {
+   "id": "chem12a1-lc-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q6f"
+   ],
+   "basis": "Bond energy difference from triple versus double bond needs the link to shared pairs and attraction."
+  },
+  {
+   "id": "chem12a1-lc-27",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5e"
+   ],
+   "basis": "Valence electron total and a correct CS2 structure with octets across three marks."
+  },
+  {
+   "id": "chem12a1-lc-28",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Octet explanation for water is a standard two-mark answer."
+  },
+  {
+   "id": "chem12a1-lc-29",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Why non-metals share electrons needs the idea of similar electron attraction; the answer is conceptual."
+  },
+  {
+   "id": "chem12a1-lc-30",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5d"
+   ],
+   "basis": "Comparing bonding and lone pairs on three central atoms is structured counting."
+  },
+  {
+   "id": "chem12a1-lc-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5e"
+   ],
+   "basis": "Four-mark ethanol valence electron, bond and lone pair analysis; multi-step and easy to miscount."
+  },
+  {
+   "id": "vce-chem12-ls-c1",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bonding and lone pairs in HCN require counting the triple bond as three pairs."
+  },
+  {
+   "id": "chem12a1-vs-1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Ammonia shape needs the lone pair distinction; trigonal pyramidal is often confused with tetrahedral."
+  },
+  {
+   "id": "chem12a1-vs-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Linear CO2 is a basic shape recall."
+  },
+  {
+   "id": "chem12a1-vs-3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the water bond angle value; several plausible angles are offered."
+  },
+  {
+   "id": "chem12a1-vs-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a tetrahedral molecule needs the four-pair geometry recognised among similar hydrides."
+  },
+  {
+   "id": "chem12a1-vs-5",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three electron regions give trigonal planar geometry; tetrahedral is a common confusion."
+  },
+  {
+   "id": "chem12a1-vs-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "VSEPR explanation of the V-shape of water; a conceptual two-mark answer."
+  },
+  {
+   "id": "chem12a1-vs-7",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two shape and angle predictions; HCN linear and SiCl4 tetrahedral are standard."
+  },
+  {
+   "id": "chem12a1-vs-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining a smaller bond angle in ammonia needs lone pair repulsion reasoning."
+  },
+  {
+   "id": "chem12a1-vs-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Trigonal planar geometry for BF3 with three bonding pairs."
+  },
+  {
+   "id": "chem12a1-vs-10",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising trigonal pyramidal NCl3 among planar and tetrahedral distractors."
+  },
+  {
+   "id": "chem12a1-vs-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lone pairs on the central atom of OF2 are two; a direct count."
+  },
+  {
+   "id": "chem12a1-vs-12",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "V-shape with an angle slightly less than 120 needs the lone pair effect on SO2."
+  }
+ ]
+}

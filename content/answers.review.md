@@ -1,9 +1,14 @@
-# answers.json review sample (40 of 278)
+# answers.json review sample (40 of 284)
 
 ## specialist-x4#0
 - Question: Find the normal reaction force on the crate.
 - Model answer: 146 N
 - Extracted: `{"v": 146.0, "tol": 0.5, "unit": "N", "units": ["N"]}`
+
+## vce-spec12-x2#1
+- Question: Find \(\cos\theta\), where \(\theta = \angle AOC\).
+- Model answer: \(\cos\theta = \dfrac{4}{5}\)
+- Extracted: `{"v": 0.8, "tol": 1e-09}`
 
 ## vce-physics12-x2#1
 - Question: Calculate the distance travelled in the 5.0 s.
@@ -79,6 +84,11 @@
 - Question: Calculate the activity remaining after 24 hours.
 - Model answer: 50 MBq
 - Extracted: `{"v": 50.0, "tol": 0.5, "unit": "MBq", "units": ["MBq"]}`
+
+## vce-spec12-x4#4
+- Question: How many of these integers are divisible by 4, 6 or 10 (at least one of them)?
+- Model answer: \(74\)
+- Extracted: `{"v": 74.0, "tol": 0.0}`
 
 ## methods-7-3-21
 - Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
@@ -189,13 +199,3 @@
 - Question: A neutron (mass 1.67 × 10^-27 kg) has a de Broglie wavelength of 0.10 nm. Calculate its speed. (h = 6.63 × 10^-34 J s)
 - Model answer: v = h/(mλ) = 6.63 × 10^-34/(1.67 × 10^-27 × 1.0 × 10^-10) ≈ 4.0 × 10^3 m s^-1.
 - Extracted: `{"v": 4000.0, "tol": 50.0, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
-
-## physics-3-1-25
-- Question: A car tows a 500 kg trailer with a horizontal force of 1500 N. The trailer experiences 300 N of resistance. Calculate the trailer's acceleration.
-- Model answer: Net force = 1500 − 300 = 1200 N, so a = 1200/500 = 2.4 m/s².
-- Extracted: `{"v": 2.4, "tol": 0.05, "unit": "m s^-2", "units": ["m s^-2", "m s⁻²", "m/s^2"]}`
-
-## vce-physics12-ca-c1
-- Question: A driver travelling at 25 m/s reacts after 0.80 s, then brakes at 5.0 m/s². Find the total stopping distance.
-- Model answer: 82.5 m
-- Extracted: `{"v": 82.5, "tol": 0.05, "unit": "m", "units": ["m"]}`

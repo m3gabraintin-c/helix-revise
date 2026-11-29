@@ -1,0 +1,49 @@
+{
+ "batch": "difficulty/batches/vce-psych34/r2-005.json",
+ "disputes": [
+  {
+   "id": "vce-psych34-challenge-6",
+   "a": {
+    "id": "vce-psych34-challenge-6",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-7c"
+    ],
+    "basis": "Single-concept MCQ on neuromodulator characteristics where three of four options are clearly false; the related written item averaged 0.9 of 2 marks."
+   },
+   "b": {
+    "id": "vce-psych34-challenge-6",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2023-e2-7c"
+    ],
+    "basis": "Neuromodulator characteristic recall; the distractors are clearly wrong, but a 2-mark neuromodulator item averaged 45%."
+   }
+  },
+  {
+   "id": "vce-psych34-challenge-8",
+   "a": {
+    "id": "vce-psych34-challenge-8",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "psychology-2022-e2-3d",
+     "psychology-2020-e2-2c"
+    ],
+    "basis": "One-mark written item needing a stressor versus stress distinction plus transactional appraisal; related appraisal items averaged 42 to 56 percent of marks."
+   },
+   "b": {
+    "id": "vce-psych34-challenge-8",
+    "p": 72,
+    "confidence": "high",
+    "evidence": [
+     "psychology-2024-e2-5bi",
+     "psychology-2024-e2-5bii"
+    ],
+    "basis": "Stressor versus stress and transactional appraisal, with 1-mark primary and secondary appraisal items averaging about 80-90%."
+   }
+  }
+ ]
+}

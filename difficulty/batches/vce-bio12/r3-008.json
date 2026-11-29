@@ -1,0 +1,763 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a2-wb-6",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "On a hot day a worker sweats heavily and drinks very little. Explain how the body reduces further water loss. (3 marks)",
+   "model_answer": "Water loss in sweat raises the solute concentration of the blood, which is detected by osmoreceptors in the hypothalamus; the hypothalamus causes more ADH to be released from the posterior pituitary (and thirst is stimulated); ADH increases the permeability of the distal tubules and collecting ducts to water, so more water is reabsorbed into the blood and a small volume of concentrated urine is produced.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-wb-7",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "The spinifex hopping mouse (Notomys alexis) lives in the arid interior of Australia and produces some of the most concentrated urine of any mammal. Suggest one feature of its kidneys and explain how it helps the mouse conserve water. (2 marks)",
+   "model_answer": "Very long loops of Henle (relative to kidney size); these build a very high solute concentration in the medulla, so a large amount of water moves by osmosis out of the collecting ducts and is reabsorbed, leaving a very small volume of highly concentrated urine. (Also accept high ADH levels or highly permeable collecting ducts with matching explanation.)",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-wb-8",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "Explain why urine is usually darker in colour on a hot day when a person has not drunk much water. (2 marks)",
+   "model_answer": "Water lost by sweating raises blood solute concentration, so more ADH is released and more water is reabsorbed from the collecting ducts; the same amount of urea and pigment is dissolved in a smaller volume of water, so the urine is more concentrated and darker.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-wb-9",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "Ultrafiltration of the blood takes place in the",
+   "options": [
+    "collecting duct.",
+    "loop of Henle.",
+    "glomerulus and Bowman's capsule.",
+    "distal convoluted tubule."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-10",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "Which sequence correctly shows the path of filtrate through the nephron?",
+   "options": [
+    "Bowman's capsule → loop of Henle → proximal convoluted tubule → distal convoluted tubule → collecting duct",
+    "Bowman's capsule → proximal convoluted tubule → loop of Henle → distal convoluted tubule → collecting duct",
+    "Bowman's capsule → distal convoluted tubule → proximal convoluted tubule → loop of Henle → collecting duct",
+    "Bowman's capsule → proximal convoluted tubule → distal convoluted tubule → loop of Henle → collecting duct"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-11",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "The ascending limb of the loop of Henle is impermeable to water but actively pumps sodium and chloride ions out of the filtrate. What is the main result?",
+   "options": [
+    "Water is reabsorbed into the blood, concentrating the filtrate as it rises.",
+    "Glucose is pumped into the filtrate, making the medulla more dilute.",
+    "Urea is secreted into the collecting duct in large amounts.",
+    "The filtrate becomes more dilute, and the surrounding medulla becomes more concentrated."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-12",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "Which solution has the highest osmolarity?",
+   "options": [
+    "0.4 mol L⁻¹ sodium chloride solution",
+    "0.6 mol L⁻¹ glucose solution",
+    "0.5 mol L⁻¹ urea solution",
+    "0.3 mol L⁻¹ glucose solution"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-13",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "After eating a very salty meal, which sequence describes the negative feedback loop that brings blood osmolarity back to normal?",
+   "options": [
+    "Blood osmolarity falls, ADH release rises, and more water is reabsorbed, so osmolarity falls further.",
+    "Blood osmolarity rises, ADH release rises, more water is reabsorbed, and osmolarity falls back towards normal.",
+    "Blood osmolarity rises, ADH release falls, less water is reabsorbed, and osmolarity rises further.",
+    "Blood osmolarity rises, ADH release rises, less water is reabsorbed, and osmolarity rises further."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-14",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "A freshwater fish has blood that is more concentrated than the surrounding water. Which statement describes how it maintains water balance?",
+   "options": [
+    "It drinks large volumes of water and excretes a small volume of concentrated urine.",
+    "It drinks seawater and excretes the excess salt in concentrated urine.",
+    "It takes in very little water by mouth and excretes a large volume of dilute urine.",
+    "It loses water by osmosis through its gills and must drink to replace it."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-15",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "A person with diabetes insipidus produces very large volumes of dilute urine. What is the most likely cause?",
+   "options": [
+    "Too little ADH is produced, or the collecting ducts do not respond to ADH.",
+    "Too much ADH is released from the posterior pituitary.",
+    "Too little insulin is produced by the pancreas.",
+    "The glomerulus filters the blood at a much lower pressure."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-16",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "The kidneys filter about 180 L of plasma each day but excrete about 1.5 L of urine. Approximately what percentage of the filtrate is excreted as urine?",
+   "options": [
+    "1.2%",
+    "0.83%",
+    "8.3%",
+    "12%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-17",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "The cells lining the proximal convoluted tubule have many microvilli. What is the main advantage of this feature?",
+   "options": [
+    "They allow the tubule to filter blood at a higher pressure.",
+    "They produce ADH, which increases water reabsorption.",
+    "They increase the surface area for reabsorption of substances from the filtrate.",
+    "They make the tubule wall impermeable to water and solutes."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-18",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "Which substance is normally present in blood plasma but absent from normal urine?",
+   "options": [
+    "plasma proteins",
+    "urea",
+    "creatinine",
+    "excess sodium ions"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-19",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "When ADH levels are high, the maximum osmolarity of human urine is roughly how many times that of blood plasma?",
+   "options": [
+    "about the same",
+    "about 40 times",
+    "about 100 times",
+    "about 4 times"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-20",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "Sweat is hypotonic compared with blood plasma. Why does heavy sweating tend to increase blood osmolarity?",
+   "options": [
+    "Sweat contains more solute than plasma, so the blood loses solute.",
+    "Sweat loses more water than solute, leaving the blood more concentrated.",
+    "Sweat contains large amounts of urea, which raises blood osmolarity.",
+    "Sweating increases the glomerular filtration rate, so less water is reabsorbed."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-21",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "Name the region of the nephron where about 65% of the filtered water and solutes are reabsorbed. (1 mark)",
+   "model_answer": "Proximal convoluted tubule [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-22",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "Describe the role of blood pressure in ultrafiltration in the glomerulus. (2 marks)",
+   "model_answer": "Blood pressure forces water and small solutes (such as glucose, urea and ions) out of the glomerular capillaries and into Bowman's capsule [1]; blood cells and large molecules are too big to pass through the filtration membrane, so they remain in the blood [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-wb-23",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "Describe how the descending limb of the loop of Henle is adapted to help produce a concentrated medulla. (2 marks)",
+   "model_answer": "The descending limb is permeable to water [1]; water moves out of the filtrate by osmosis into the more concentrated medulla, so the filtrate becomes more concentrated as it descends [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-wb-24",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "Explain how a dialysis machine removes urea from a patient's blood, referring to the membrane and the concentration gradient. (3 marks)",
+   "model_answer": "Blood flows past a semi-permeable (dialysis) membrane [1]; urea diffuses across the membrane from the blood, where its concentration is higher, into the dialysis fluid, where it is lower [1]; small waste molecules pass through the membrane while blood cells and large proteins are retained in the blood [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-wb-25",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "Name two routes, other than urine, by which water leaves the body. (2 marks)",
+   "model_answer": "Sweat from the skin [1]; water vapour in exhaled air [1] (water lost in faeces is also accepted).",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-wb-26",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "Define osmolarity. (1 mark)",
+   "model_answer": "The total concentration of dissolved solute particles in a solution, measured in osmol L⁻¹ [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-wb-27",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "written",
+   "prompt": "Describe the role of thirst in restoring water balance after a person loses a large volume of water. (2 marks)",
+   "model_answer": "Osmoreceptors in the hypothalamus detect the rise in blood osmolarity and stimulate the sensation of thirst [1]; the person drinks water, which dilutes the blood back towards normal [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-wb-c1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Water balance",
+   "type": "mcq",
+   "prompt": "After a long run on a hot day without drinking, a person's body will most likely:",
+   "options": [
+    "Release less ADH, so the collecting ducts reabsorb more water and urine becomes dilute",
+    "Stop the kidneys filtering blood, so no urine is produced until the person drinks",
+    "Release more ADH, so the collecting ducts reabsorb more water and urine becomes concentrated",
+    "Release more insulin, which makes the kidneys retain more water and salt"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Type 1 diabetes mellitus is caused by",
+   "options": [
+    "the immune system destroying the beta cells of the pancreas, so little or no insulin is produced.",
+    "body cells becoming less responsive to insulin.",
+    "the posterior pituitary failing to release ADH.",
+    "the liver producing too much glucagon."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-2",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Which statement best describes type 2 diabetes mellitus in its early stages?",
+   "options": [
+    "The pancreas cannot produce any insulin.",
+    "It is always caused by a single inherited allele.",
+    "Insulin is produced, but target cells respond poorly to it (insulin resistance).",
+    "Blood glucose is abnormally low."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-3",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Two adults fasted overnight and then had their blood glucose and blood insulin measured. Person P: glucose 9.5 mmol L⁻¹, insulin higher than normal. Person Q: glucose 12 mmol L⁻¹, insulin almost undetectable. The most likely conclusion is that",
+   "options": [
+    "P has type 1 diabetes and Q has type 2 diabetes.",
+    "both P and Q have type 1 diabetes.",
+    "P is healthy and Q has diabetes insipidus.",
+    "P has type 2 diabetes and Q has type 1 diabetes."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-4",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "In Graves' disease, the thyroid gland secretes too much thyroxine. Which symptom would be expected?",
+   "options": [
+    "Weight gain and feeling cold all the time",
+    "Weight loss, a fast heart rate and feeling hot",
+    "Very low blood glucose after meals",
+    "Producing large volumes of dilute urine because ADH is absent"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-5",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Glucose is often found in the urine of a person with untreated diabetes mellitus because",
+   "options": [
+    "the glomerulus becomes permeable to glucose only in diabetes.",
+    "insulin is normally needed for glucose to be filtered.",
+    "the amount of glucose in the filtrate is greater than the nephron's carriers can reabsorb.",
+    "glucose is actively secreted into the collecting duct."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-6",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "Compare type 1 and type 2 diabetes mellitus in terms of their cause and how each is commonly managed. (3 marks)",
+   "model_answer": "Type 1 is an autoimmune disease in which beta cells are destroyed, so little or no insulin is made; type 2 involves insulin resistance (cells respond poorly to insulin), sometimes with reduced insulin output later, and is linked to genetics, obesity and inactivity; type 1 is managed with insulin injections or a pump, while type 2 is often first managed with diet, exercise and weight loss, then oral medication and sometimes insulin.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mal-7",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "In central diabetes insipidus, the posterior pituitary releases little or no ADH. Predict the volume and concentration of urine produced and explain one other symptom the person may show. (3 marks)",
+   "model_answer": "Without ADH, the distal tubules and collecting ducts stay poorly permeable to water, so little water is reabsorbed; the person produces a very large volume of dilute urine; as a result they lose water and become dehydrated, and blood solute concentration rises, which is detected by osmoreceptors, so they feel extreme thirst and drink large amounts.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mal-8",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "A diet lacking iodine means the thyroid cannot make enough thyroxine. Such people often develop a goitre (an enlarged thyroid). Use negative feedback to explain why. (3 marks)",
+   "model_answer": "Thyroxine normally inhibits the release of TRH from the hypothalamus and TSH from the anterior pituitary (negative feedback); with low thyroxine, this inhibition is removed, so TSH levels stay high; continuous TSH stimulation makes thyroid cells grow and divide, so the gland enlarges, yet it still cannot make thyroxine without iodine.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mal-9",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "A person with type 1 diabetes injects too much insulin. Which homeostatic response would help restore blood glucose?",
+   "options": [
+    "Beta cells release more insulin, which lowers blood glucose further.",
+    "Alpha cells release glucagon, which stimulates the liver to break down glycogen and release glucose.",
+    "The posterior pituitary releases more ADH so that glucose is excreted in the urine.",
+    "The thyroid releases less thyroxine, which raises blood glucose immediately."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-10",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Regular aerobic exercise helps people with type 2 diabetes lower their blood glucose. Which explanation is most accurate?",
+   "options": [
+    "Exercise stimulates the pancreas to secrete more glucagon, which lowers blood glucose.",
+    "Exercise causes the liver to convert glucose into fat, permanently removing insulin resistance.",
+    "Working muscles take up glucose from the blood, even when the response to insulin is weak.",
+    "Exercise increases the release of ADH, which removes glucose from the blood in the urine."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-11",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Why is iodine essential for the production of thyroxine?",
+   "options": [
+    "Iodine is a component of the thyroxine molecule, so thyroxine cannot be made without it.",
+    "Iodine activates the liver enzyme that breaks down glycogen.",
+    "Iodine is needed to make insulin, which thyroid cells use to divide.",
+    "Iodine is required for ADH to bind to receptors in the collecting ducts."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-12",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "A person passes large volumes of dilute urine. Which test result would point to diabetes insipidus rather than diabetes mellitus?",
+   "options": [
+    "Urine contains glucose, and blood glucose is high.",
+    "Urine is concentrated and contains glucose.",
+    "Blood glucose is high, and urine contains ketones.",
+    "Urine contains no glucose, and blood glucose is normal."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-13",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Why does untreated type 1 diabetes sometimes lead to ketoacidosis?",
+   "options": [
+    "Excess insulin causes the liver to release large amounts of ketones into the blood.",
+    "Without insulin, cells cannot use glucose effectively, so fats are broken down for energy and acidic ketones build up.",
+    "The kidneys reabsorb too much glucose, which makes the blood acidic.",
+    "ADH secretion increases, concentrating ketones in the blood."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-14",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "During a fever caused by an infection, what happens in the hypothalamus?",
+   "options": [
+    "It stops detecting body temperature, so sweating stops.",
+    "It increases heat loss by dilating skin arterioles to cool the body.",
+    "Its temperature set point is raised, so the body conserves and produces heat until it reaches the new set point.",
+    "It secretes TSH, which increases metabolic rate in all cells until the fever breaks."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-15",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "During haemodialysis, how does urea move across the dialysis membrane?",
+   "options": [
+    "From the blood into the dialysis fluid, by diffusion down a concentration gradient.",
+    "From the dialysis fluid into the blood, because the fluid contains more urea.",
+    "Only by active transport using ATP, so that it is removed from the blood faster.",
+    "Not at all, because the membrane is impermeable to all waste products."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-16",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "A person's blood glucose falls from 16.0 mmol L⁻¹ to 8.0 mmol L⁻¹ after treatment. What is the percentage decrease?",
+   "options": [
+    "8%",
+    "100%",
+    "200%",
+    "50%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-17",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Why does diabetes mellitus with very high blood glucose cause increased urine volume (polyuria)?",
+   "options": [
+    "Glucose left in the filtrate lowers its water potential, so less water is reabsorbed by osmosis.",
+    "Excess insulin makes the nephrons produce more filtrate.",
+    "High blood glucose stimulates ADH secretion, which increases water loss.",
+    "Glucose is actively secreted into the collecting duct, which increases urine volume."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-18",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "Which substance would be expected to build up in the blood of a person with kidney failure?",
+   "options": [
+    "Oxygen",
+    "Glycogen",
+    "Urea",
+    "Pepsin"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-mal-19",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "Explain how an insulin pump helps a person with type 1 diabetes manage blood glucose more closely than daily injections. (3 marks)",
+   "model_answer": "The pump delivers a small, continuous (basal) dose of insulin over 24 hours, similar to the steady insulin release of a healthy pancreas between meals [1]; it can also deliver extra bolus doses at mealtimes, so insulin is available as glucose enters the blood after eating [1]; the dose can be adjusted for activity and food, so blood glucose stays closer to the normal range and hyperglycaemia or hypoglycaemia is less likely [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mal-20",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "Describe the normal response to a rise in blood glucose after a high-carbohydrate meal, and explain why this response does not occur in type 1 diabetes. (3 marks)",
+   "model_answer": "Beta cells in the islets of Langerhans detect the rise and secrete insulin into the blood [1]; insulin causes liver and muscle cells to take up glucose and store it as glycogen, so blood glucose falls back towards normal [1]; in type 1 diabetes the beta cells have been destroyed by the immune system, so no insulin is released and glucose stays high in the blood [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mal-21",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "Explain why a person with kidney failure needs regular dialysis, referring to the effects on blood wastes and on water and ion balance. (4 marks)",
+   "model_answer": "The failed kidneys cannot excrete urea and other nitrogenous wastes, so these build up in the blood [1]; excess water and ions such as potassium also accumulate, which can cause swelling, high blood pressure and heart problems [1]; in haemodialysis, blood flows past a semi-permeable membrane and wastes diffuse into the dialysis fluid down their concentration gradient [1]; the dialysis fluid has suitable ion concentrations so useful ions are not lost, and excess water can be removed by applying pressure to the blood side [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a2-mal-22",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "Central diabetes insipidus can be treated with desmopressin, a synthetic form of ADH. Explain how this treatment reduces the volume of urine produced. (2 marks)",
+   "model_answer": "Desmopressin binds to receptors on the cells of the distal tubule and collecting duct, increasing their permeability to water [1]; more water is reabsorbed by osmosis, so less urine is produced and it is more concentrated [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-mal-23",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "A person working outdoors in extreme heat has stopped sweating and has a body temperature of 41 °C. Explain why this is dangerous, referring to the effect of the high temperature and to the failed homeostatic responses. (4 marks)",
+   "model_answer": "Sweating and the evaporation of sweat are the main cooling responses, so with sweating stopped much less heat is lost from the body [1]; heat is still produced by metabolism and gained from the environment, so body temperature keeps rising [1]; at this temperature enzymes and proteins begin to denature, disrupting metabolic reactions and damaging cells, especially in the brain [1]; the negative feedback responses have failed to return the body to its set point, so the condition becomes life-threatening without rapid cooling [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a2-mal-24",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "During an infection the hypothalamic set point rises to 39 °C. A person whose body temperature is 37 °C now has cold skin and shivers. After recovery the set point returns to 37 °C, and their body temperature is 38.5 °C, so they begin sweating. Explain both responses using negative feedback. (3 marks)",
+   "model_answer": "At 37 °C with a set point of 39 °C, the body detects its temperature as too low, so it shivers and constricts skin blood vessels to produce and conserve heat [1]; with the set point back at 37 °C and body temperature at 38.5 °C, the temperature is detected as too high, so the body sweats and dilates skin arterioles to lose heat [1]; in both cases the responses oppose the change and stop once body temperature returns to the set point [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mal-25",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "Explain how insulin resistance can lead to beta cell exhaustion in type 2 diabetes, and why blood glucose becomes harder to control over time. (3 marks)",
+   "model_answer": "Target cells respond poorly to insulin, so blood glucose stays high and the beta cells are stimulated to secrete more insulin [1]; over years the beta cells are overworked and can be damaged, so their insulin output falls [1]; with less insulin and continuing resistance, glucose uptake and storage decline, so blood glucose rises further and is harder to control [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-mal-26",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "written",
+   "prompt": "Explain why a person with hypoglycaemia (very low blood glucose) may feel shaky and confused, referring to the energy needs of the brain. (3 marks)",
+   "model_answer": "The brain relies almost entirely on glucose as its energy source for cellular respiration [1]; low blood glucose reduces the glucose supplied to brain cells, so less ATP is produced and neurons cannot function normally, causing confusion [1]; the body responds by releasing adrenaline and glucagon, and the adrenaline causes shakiness [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-mh-c1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Malfunctions of homeostasis",
+   "type": "mcq",
+   "prompt": "In Graves' disease, antibodies bind to and activate TSH receptors on the thyroid. Why does negative feedback fail to lower the high thyroxine levels?",
+   "options": [
+    "The antibodies stimulate the thyroid regardless of TSH, so reducing TSH has no effect",
+    "The pituitary stops making TSH completely, raising thyroxine",
+    "Thyroxine has no effect on the hypothalamus",
+    "The thyroid stops responding to everything"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-1",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "An organism's genome is best defined as",
+   "options": [
+    "the set of alleles it has for one trait.",
+    "the complete set of genetic material (DNA) present in its cells.",
+    "all the proteins expressed by one cell.",
+    "the genes found on its sex chromosomes."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-2",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "An allele is",
+   "options": [
+    "a section of DNA that never codes for a protein.",
+    "the position of a gene on a chromosome.",
+    "one of the alternative forms of a gene, found at the same locus.",
+    "a pair of identical chromosomes."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-3",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "Which statement about the human nuclear genome is correct?",
+   "options": [
+    "It contains about 3 billion base pairs, and less than 2% codes for proteins.",
+    "It contains about 3 million base pairs, all of which code for proteins.",
+    "It contains about 200 000 protein-coding genes.",
+    "Every human has an identical genome sequence."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-4",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "In vinegar flies, the gene for wing shape has an allele for normal wings and an allele for vestigial wings. A fly has one copy of each allele. This fly is",
+   "options": [
+    "homozygous, and must have vestigial wings.",
+    "haploid for the wing shape gene.",
+    "homozygous dominant for wing shape.",
+    "heterozygous for the wing shape gene."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-5",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "Two people have different alleles of the gene that codes for an enzyme. The difference between these alleles is most likely",
+   "options": [
+    "the number of chromosomes in each cell.",
+    "a difference in the sequence of nucleotide bases in the gene.",
+    "the type of sugar in the DNA backbone.",
+    "the locus of the gene on the chromosome."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-6",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Distinguish between the terms genome, gene and allele. (3 marks)",
+   "model_answer": "Genome: the complete set of DNA (genetic material) of an organism; gene: a section of DNA at a particular locus that carries the code for a functional product such as a protein; allele: one of the different forms (variants) of a gene, with a slightly different base sequence, found at the same locus.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-gen-7",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Describe two differences between the organisation of the genome in a prokaryote, such as Escherichia coli, and in a eukaryote, such as a human. (2 marks)",
+   "model_answer": "Prokaryotes usually have a single circular chromosome found free in the cytosol (nucleoid region), while eukaryotes have several linear chromosomes inside a nucleus; prokaryotes often also carry small circular plasmids, whereas eukaryotes have DNA in mitochondria (and chloroplasts) and much more non-coding DNA wound around histone proteins.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gen-8",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "written",
+   "prompt": "Explain how two different alleles of the same gene can result in different phenotypes. (2 marks)",
+   "model_answer": "The alleles have different base sequences, so they may code for a different amino acid sequence; this changes the shape and function of the protein (or stops it being made or working), which changes the observable characteristic.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-gen-9",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "A typical human body cell contains 46 chromosomes. How many chromosomes does a human egg cell contain?",
+   "options": [
+    "46",
+    "23",
+    "92",
+    "44"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-gen-10",
+   "topic": "Unit 2 AOS 1: Inheritance",
+   "subtopic": "Genomes, genes and alleles",
+   "type": "mcq",
+   "prompt": "Which statement describes a pair of homologous chromosomes?",
+   "options": [
+    "A pair of chromosomes with the same genes at the same loci, one inherited from each parent.",
+    "Two identical copies of one chromosome, produced by DNA replication.",
+    "The X and Y chromosomes of a male, which are homologous along their full length.",
+    "Two chromosomes that carry only non-coding DNA."
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-gh-10",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual recall that CO2 absorbs infrared because its molecular vibration frequencies match IR. No verified analogue in the pack. Judge A (55) under-weights the recall; judge B (72) is slightly high because option B is also the longest, most specific option, which is a test-wise cue. Distractors (denser, visible absorption, larger quantity) are plausible but shallow. Rated 68, a little under B."
+  },
+  {
+   "id": "physics12a1-gh-22",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Net power = 0.80 W m^-2 x 5.1e14 m^2, a single multiplication in powers of ten, but the question needs the per-area to total conversion. Judge A's 45 overweights the power-of-ten trap (A is 10x low). Judge B's 60 has no verified analogue. Closest verified item is the 2023 MCQ calculation at 70% (same format and similar one-step calc demand, different skill). Rated 58, between the judges, nearer B."
+  },
+  {
+   "id": "physics12a1-wave-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q12a",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "v = c/n is a one-step division from the refractive index definition; the 7.26e8 distractor multiplies. Judge A (55) overrates the trap. Judge B (68) cites the 2023 MCQ at 70%, which is a frequency-from-wavelength item, a loose match. The 2021 Snell's-law written item (mean 1.4/2, 70%) supports a rating near 70 but needs the n relation, not just a formula. Rated 65, medium."
+  },
+  {
+   "id": "physics12a1-wave-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q13b"
+   ],
+   "basis": "Fringe spacing is inversely proportional to slit separation, so moving slits closer increases spacing. The intuitive answer (decrease) is the trap. The verified 2023 Q13b on fringe-spacing prediction is 70% (mean 0.7/1), same skill but a written format. Judge A (50) is too low for a one-step relation; judge B (65) is slightly high given the inverse-direction trap. Rated 60."
+  },
+  {
+   "id": "physics12a1-wave-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q12d",
+    "physics-2023-mc-Q19"
+   ],
+   "basis": "Wavelength in a medium is lambda_air / n, a one-step division. The trap is the common belief that wavelength stays the same (532 nm) or that it multiplies (708 nm). The 2022 Q12d examiner note says students skip the speed-wavelength link, and that item averaged 0.9/2 (45%). Judge B (65) leans on the 2023 MCQ, a different skill, so it overrates. Judge A's 50 is closer. Rated 55."
+  }
+ ]
+}

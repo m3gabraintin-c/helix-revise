@@ -1,0 +1,41 @@
+{
+  "items": [
+    {
+      "id": "vce-methods12-challenge-7",
+      "p": 60,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2022-e2-1c"
+      ],
+      "basis": "Tangent-gradient matching then substitution, a 1-mark written task; closest verified evidence is a tangent-equation part with 75% of marks, but this needs an extra gradient-matching step."
+    },
+    {
+      "id": "vce-methods12-challenge-8",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2020-mc-q2"
+      ],
+      "basis": "Factor/remainder theorem to find two parameters from two simultaneous equations; the verified remainder-theorem MCQ with one parameter was 56%, and this needs both values right."
+    },
+    {
+      "id": "vce-methods12-challenge-9",
+      "p": 65,
+      "confidence": "high",
+      "evidence": [
+        "methods-2021-mc-q2",
+        "methods-2019-mc-q20"
+      ],
+      "basis": "Standard log-law MCQ with 4 options; the verified combine-logs MCQ scored 81% and the harder different-base log MCQ 47%, and this needs factoring 12 and the power law."
+    },
+    {
+      "id": "vce-methods12-challenge-10",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-1b"
+      ],
+      "basis": "Differentiate a cubic, solve for rest, then substitute back for position at two times; the verified cubic stationary-point part scored 80% of marks but no kinematics entry exists in the pack."
+    }
+  ]
+}

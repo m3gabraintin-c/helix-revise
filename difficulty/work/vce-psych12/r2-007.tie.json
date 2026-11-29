@@ -1,0 +1,90 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-pp-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Tie-break: both judges cite weak analogues. The closest pack item is a scenario-to-concept MCQ with real-term distractors, scored 49. The 2021 item (24) applies fight-flight-freeze and is not a heuristic match, so it is a poor anchor. The correct option names 'prototype', which gives a cue, so set above 49 but below 60. Year 11 typical, so 55."
+  },
+  {
+   "id": "psych12a2-pp-30",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Tie-break: judge b's 60 is high. Same format and mark value as the 2-mark stress-response explanation (mean 1.3 of 2, 65 percent), but stereotype threat is less familiar and the answer needs a two-step chain (anxiety, then lower performance). Settled at 55, between judge a's 45 and the analogue."
+  },
+  {
+   "id": "psych12a2-pp-31",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-7a",
+    "psychology-2022-e2-2b"
+   ],
+   "basis": "Tie-break: neither judge is fully right. The phobia-perpetuation 2-mark explanation (mean 0.7 of 2, 35 percent) is a hard item with a specific trap, and judge a leans on it. The 2-mark stress explanation (65 percent) is the same format. The just-world link is a familiar concept but needs a two-step causal chain. Bracketed at 50."
+  },
+  {
+   "id": "psych12a2-pp-36",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q3"
+   ],
+   "basis": "Tie-break: judge b's 70 overstates. The stem nearly defines illusory correlation (equal error rates, but one group's errors are recalled more easily), which is a clear cue. But the four options are all named biases, and the closest scenario MCQ scored 49. Settled between 50 and 70 at 60. Year 11 typical."
+  },
+  {
+   "id": "psych12a2-ad-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q33",
+    "psychology-2023-mc-q35"
+   ],
+   "basis": "Tie-break: neither judge's evidence tests dissonance directly. Judge a's analogue (misuse of reinforcement terms) scored 44; judge b's protective-factor scenario scored 66. Option D is a real near-miss because it reverses the direction of external justification, so the item is harder than a plain recall. Bracketed at 55."
+  },
+  {
+   "id": "psych12a2-ad-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-2b",
+    "psychology-2024-e2-5c"
+   ],
+   "basis": "Tie-break: judge b's 65 is the better-matched format (2-mark explanation, 65 percent), but the 'explain why' item with a specific trap scored 27 percent on 3 marks, so it pulls down. Several valid reasons are accepted, which helps. Settled at 60."
+  },
+  {
+   "id": "psych12a2-ad-14",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12",
+    "psychology-2024-mc-q15"
+   ],
+   "basis": "Tie-break: judge b is closer. Effort justification is a textbook dissonance case, and the correct option states the reason ('to justify their suffering'). Judge a's 55 analogue (classical vs operant trap) is harder than this item. The 72 analogue has a plausible distractor and supports 70 to 84. Year 11 typical, so 72."
+  },
+  {
+   "id": "psych12a2-ad-15",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Tie-break: judge b's 75 holds, but judge b's cited analogue (49, fight-flight-freeze) is unrelated, so the reasoning rests on the item itself. The stem is a standard post-decision dissonance case, the correct option mirrors the stem, and the other options are unrelated techniques or biases. The only plausible distractor is foot-in-the-door. The 72 scenario analogue supports 70 to 84. Settled at 75."
+  },
+  {
+   "id": "psych12a2-sp-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-mc-q19",
+    "psychology-2023-mc-q18"
+   ],
+   "basis": "Tie-break: judge a is closer. Both pack analogues are term-to-category confusions and scored 28 and 29 percent, which is far below judge b's 65. Option D ('all cognitive') is easy to reject and some students will know prejudice is affective, so the floor is above chance. Settled at 45."
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-ct-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recall of a cell theory principle; the 'many cells' distractor is plausible for novices."
+  },
+  {
+   "id": "bio12a1-ct-2",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "One-step SA and volume calculation for a cube, with several common-error distractors (6:1, 2:1)."
+  },
+  {
+   "id": "bio12a1-ct-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q24"
+   ],
+   "basis": "Interpreting how SA:V changes with size; the volume-vs-SA distractor is partly true and confusing."
+  },
+  {
+   "id": "bio12a1-ct-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q35"
+   ],
+   "basis": "Reasoning from an agar-cube practical; students must connect SA:V to percentage of cube changed."
+  },
+  {
+   "id": "bio12a1-ct-5",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recognising a structural adaptation that raises SA:V; distractors are mostly obviously wrong."
+  },
+  {
+   "id": "bio12a1-ct-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Two-mark written explanation linking cell size, SA:V and exchange; partial credit common."
+  },
+  {
+   "id": "bio12a1-ct-7",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Three-mark multi-step calculation of two SA:V ratios plus a comparison."
+  },
+  {
+   "id": "bio12a1-ct-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "Two-mark recall of how microscopy supported cell theory; written, specific history."
+  },
+  {
+   "id": "bio12a1-ct-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q29"
+   ],
+   "basis": "Identifying what a classic experiment supports; spontaneous-generation distractor is tempting."
+  },
+  {
+   "id": "bio12a1-ct-10",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Choosing the smallest cube for highest SA:V; inverse relationship is intuitive once known."
+  },
+  {
+   "id": "bio12a1-ct-11",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q40"
+   ],
+   "basis": "Evaluating a claim about doubling side length; the correct halving result is counter-intuitive."
+  },
+  {
+   "id": "bio12a1-ct-12",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Reverse calculation: SA to volume to SA:V, with several intermediate steps."
+  },
+  {
+   "id": "bio12a1-ct-13",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Reverse calculation from volume needs a cube root before SA:V, a demanding multi-step item."
+  },
+  {
+   "id": "bio12a1-ct-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Volume scale factor for a cube (cube of the side ratio); the squared-factor distractor (9) is common."
+  },
+  {
+   "id": "bio12a1-ct-15",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of typical animal cell diameter; no matching statistic in the pack."
+  },
+  {
+   "id": "bio12a1-ct-16",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Unit conversion mm to µm; no matching statistic in the pack."
+  },
+  {
+   "id": "bio12a1-ct-17",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Multi-step SA:V for a rectangular prism; several surfaces to sum before dividing."
+  },
+  {
+   "id": "bio12a1-ct-18",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recall of which instrument resolves fine internal structures."
+  },
+  {
+   "id": "bio12a1-ct-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Comparing typical cell sizes; bacterium is clearly smallest once sizes are known."
+  },
+  {
+   "id": "bio12a1-ct-20",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of two named scientists and dates; no analogous statistic in the pack."
+  },
+  {
+   "id": "bio12a1-ct-21",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Comparing total SA and SA:V of one large cube against eight small cubes; multi-concept."
+  },
+  {
+   "id": "bio12a1-ct-22",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q29"
+   ],
+   "basis": "Recall of the calibration tool for a microscope; distractors clearly unrelated."
+  },
+  {
+   "id": "bio12a1-ct-23",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Two shapes, two SA and volume calculations and a comparison; several near-miss distractors."
+  },
+  {
+   "id": "bio12a1-ct-24",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Three-mark multi-step calculation of SA, volume and ratio for a prism."
+  },
+  {
+   "id": "bio12a1-ct-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11cii"
+   ],
+   "basis": "Two-mark evaluation of a student claim; the misconception (more membrane means better exchange) is common."
+  },
+  {
+   "id": "bio12a1-ct-26",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q5a"
+   ],
+   "basis": "Two-mark distinction between two microscope terms; both must be defined accurately."
+  },
+  {
+   "id": "bio12a1-ct-27",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Two-mark magnification calculation with mm to µm conversion."
+  },
+  {
+   "id": "bio12a1-ct-28",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark recall of a named scientist's contribution; no analogous statistic in the pack."
+  },
+  {
+   "id": "bio12a1-ct-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Three-mark description of a trend plus a surface-area versus volume explanation."
+  },
+  {
+   "id": "vce-bio12-cs-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Predicting SA:V change when side length doubles; the 'doubles' distractor is a common error."
+  },
+  {
+   "id": "bio12a1-pe-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q3"
+   ],
+   "basis": "Recognising a structure common to prokaryotes and eukaryotes; ribosome items in the pack were harder but this is basic recall."
+  },
+  {
+   "id": "bio12a1-pe-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Classifying a cell from a list of features; requires reasoning from no nucleus and plasmids."
+  },
+  {
+   "id": "bio12a1-pe-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Distinguishing plant from animal cells by a feature visible under light microscopy."
+  },
+  {
+   "id": "bio12a1-pe-4",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Comparing size ranges of prokaryotes and eukaryotes; reversed-range distractor is plausible."
+  },
+  {
+   "id": "bio12a1-pe-5",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q12"
+   ],
+   "basis": "Recognising prokaryotic DNA organisation; the plasmid-only distractor is tempting."
+  },
+  {
+   "id": "bio12a1-pe-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Two-mark list of two structural differences; several acceptable answers make it accessible."
+  },
+  {
+   "id": "bio12a1-pe-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q1a"
+   ],
+   "basis": "Identifying cell type from organelles and justifying with two features, two marks."
+  },
+  {
+   "id": "bio12a1-pe-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark explanation of advantages of compartmentalisation; requires linking organelles to metabolic efficiency."
+  },
+  {
+   "id": "bio12a1-pe-9",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of bacterial cell wall polymer; cellulose distractor is a common confusion."
+  },
+  {
+   "id": "bio12a1-pe-10",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that mitochondria carry 70S ribosomes; less well-known fact among four organelles."
+  },
+  {
+   "id": "bio12a1-pe-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of plasmid function; distractors are clearly unrelated."
+  },
+  {
+   "id": "bio12a1-pe-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Calculation with mm to µm conversion and division by magnification; the µm-only distractor is common."
+  },
+  {
+   "id": "bio12a1-pe-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining resolution differences between microscopes; wavelength reasoning is abstract."
+  },
+  {
+   "id": "bio12a1-pe-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Choosing the strongest evidence for endosymbiosis; the correct option is distinct from the others."
+  },
+  {
+   "id": "bio12a1-pe-15",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of bacterial capsule and its role in resisting immune attack."
+  },
+  {
+   "id": "bio12a1-pe-16",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining rapid bacterial growth via binary fission; the mitosis distractor is close."
+  },
+  {
+   "id": "bio12a1-pe-17",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a eukaryote from four organisms; bacteria and cyanobacteria are familiar as prokaryotes."
+  },
+  {
+   "id": "bio12a1-pe-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Single calculation of how many small cells fit a diameter; division step with scale."
+  },
+  {
+   "id": "bio12a1-pe-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recognising prokaryotic cytoplasm contents; the 'no ribosomes' distractor is clearly wrong to some."
+  },
+  {
+   "id": "bio12a1-pe-20",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Identifying a plastid organelle from a list of features."
+  },
+  {
+   "id": "bio12a1-pe-21",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q19"
+   ],
+   "basis": "Explaining drug selectivity from a described target; requires cell-type knowledge."
+  },
+  {
+   "id": "bio12a1-pe-22",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of bacterial attachment structure; the mitochondria and nucleus distractors are easy to eliminate."
+  },
+  {
+   "id": "bio12a1-pe-23",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q4"
+   ],
+   "basis": "Working out which size change gives a target SA:V; requires inverse reasoning about two cube sizes."
+  },
+  {
+   "id": "bio12a1-pe-24",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q3"
+   ],
+   "basis": "One-mark recall of ribosome function; the pack's ribosome items were harder MCQs."
+  },
+  {
+   "id": "bio12a1-pe-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark explanation of turgor pressure and cell firmness; requires linking vacuole, membrane and wall."
+  },
+  {
+   "id": "bio12a1-pe-26",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Two-mark magnification calculation with unit conversion and an image size of 10 mm."
+  },
+  {
+   "id": "bio12a1-pe-27",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Two-mark recall of membrane role common to both cell types; accessible."
+  },
+  {
+   "id": "bio12a1-pe-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q11ci"
+   ],
+   "basis": "Three-mark calculation of SA and volume and an explanation of exchange efficiency."
+  },
+  {
+   "id": "bio12a1-pe-29",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q10ci"
+   ],
+   "basis": "Three-mark multi-step magnification calculation with conversion; several steps where errors compound."
+  },
+  {
+   "id": "bio12a1-pe-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q9c"
+   ],
+   "basis": "Four-mark comparison of two cell types across four criteria; requires structured multi-point answer."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "batch": "difficulty/batches/chem/r3-014.json",
+ "disputes": [
+  {
+   "id": "chem-7-4-6",
+   "a": {
+    "id": "chem-7-4-6",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2022-wr-Q4ci"
+    ],
+    "basis": "Fat vs carbohydrate energy comparison scored 50% on 2 marks; three of the four options are clearly wrong."
+   },
+   "b": {
+    "id": "chem-7-4-6",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q3aiv"
+    ],
+    "basis": "Fat versus carbohydrate energy linked to oxidation state; the matched oxidation-level item was only 25 per cent, but the options are easy to exclude."
+   }
+  },
+  {
+   "id": "chem-8-1-5",
+   "a": {
+    "id": "chem-8-1-5",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q7",
+     "chem-2021-wr-Q1a"
+    ],
+    "basis": "Renewable plant-based feedstock; biofuel and renewable-timescale items scored 70-73%, and the answer is fairly direct."
+   },
+   "b": {
+    "id": "chem-8-1-5",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q1a"
+    ],
+    "basis": "Renewable feedstock applied to fermentation; matched renewable-versus-non-renewable item was 70 per cent, and the distractors name other principles."
+   }
+  },
+  {
+   "id": "chem-8-1-13",
+   "a": {
+    "id": "chem-8-1-13",
+    "p": 70,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-mc-Q12"
+    ],
+    "basis": "The least green option is the 400 C uncatalysed route; catalyst energy reasoning scored 88%, and the other options are plausibly green."
+   },
+   "b": {
+    "id": "chem-8-1-13",
+    "p": 50,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Negatively worded question asking for the least green change; the high-temperature uncatalysed route is recognisable but the negation adds demand."
+   }
+  }
+ ]
+}

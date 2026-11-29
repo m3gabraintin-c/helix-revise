@@ -1,0 +1,113 @@
+{
+ "batch": "difficulty/batches/general/r3-004.json",
+ "disputes": [
+  {
+   "id": "general-3-2-21",
+   "a": {
+    "id": "general-3-2-21",
+    "p": 48,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e2-4a",
+     "general-2024-e1-15"
+    ],
+    "basis": "Two-stage centred 4-point mean with five values; close match to written smoothed-value item."
+   },
+   "b": {
+    "id": "general-3-2-21",
+    "p": 35,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-15"
+    ],
+    "basis": "Centred 4-point mean across five quarters with two-stage averaging."
+   }
+  },
+  {
+   "id": "general-3-2-25",
+   "a": {
+    "id": "general-3-2-25",
+    "p": 42,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-4a"
+    ],
+    "basis": "Reverse calculation from a 3-point mean is multi-step; same area, no close match."
+   },
+   "b": {
+    "id": "general-3-2-25",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e2-4a"
+    ],
+    "basis": "Back-solves a 3-point moving mean from two known values; one step with a short calculation."
+   }
+  },
+  {
+   "id": "general-3-3-7",
+   "a": {
+    "id": "general-3-3-7",
+    "p": 58,
+    "confidence": "high",
+    "evidence": [
+     "general-2024-e1-16"
+    ],
+    "basis": "Seasonal index from one year of quarterly data; close match to the index item."
+   },
+   "b": {
+    "id": "general-3-3-7",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "general-2023-e1-16"
+    ],
+    "basis": "Seasonal index from raw quarterly data needs the mean of 160 divided by 4 before a ratio."
+   }
+  },
+  {
+   "id": "general-3-4-3",
+   "a": {
+    "id": "general-3-4-3",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-10",
+     "general-2024-e1-16"
+    ],
+    "basis": "Substitution then seasonal adjustment in two steps; same skills, no close match."
+   },
+   "b": {
+    "id": "general-3-4-3",
+    "p": 25,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-10"
+    ],
+    "basis": "Multi-step: t-coding for 2026 quarter 3, trend substitution, then multiplying by a seasonal index."
+   }
+  },
+  {
+   "id": "general-3-4-12",
+   "a": {
+    "id": "general-3-4-12",
+    "p": 38,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-10",
+     "general-2024-e1-16"
+    ],
+    "basis": "Trend substitution over 24 periods then seasonal multiplication; multi-step, same skills."
+   },
+   "b": {
+    "id": "general-3-4-12",
+    "p": 25,
+    "confidence": "medium",
+    "evidence": [
+     "general-2024-e1-10"
+    ],
+    "basis": "Multi-step: t = 24 for December 2025, trend value, then multiply by 1.4."
+   }
+  }
+ ]
+}

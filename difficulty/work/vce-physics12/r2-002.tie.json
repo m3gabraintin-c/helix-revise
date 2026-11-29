@@ -1,0 +1,31 @@
+{
+ "items": [
+  {
+   "id": "physics12a1-ccr-25",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Tie-break: single-step recall that a metallised surface reflects IR back to the body. Judge A (55) over-weighted the 'absorbs' distractor, which a student who knows the blanket reflects will not pick; Judge B (72) was right on the answer but its low confidence ignored the conceptual-MCQ analog. Medium is kept because physics-2020-mc-Q15 (62%, conceptual recognition MCQ) is the same skill type, though the match is loose."
+  },
+  {
+   "id": "physics12a1-wien-14",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Tie-break: the correct statement (all bodies above absolute zero emit) is a standard recall, and the other three options are clearly wrong. Judge A (60) gave too much weight to the 'only hot objects' misconception, which the 100 C distractor only partly tests. Judge B (80) was closer, slightly lowered for the misconception. Medium supported by physics-2020-mc-Q15 (62%, same conceptual skill type, loose match); Judge B's low confidence under-read this."
+  },
+  {
+   "id": "physics12a1-wien-16",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q15"
+   ],
+   "basis": "Tie-break: definitional recall of an ideal blackbody. The 'always black' distractor is a real trap for students who equate blackbody with black colour, and the long correct option is a test-wise cue that partly offsets it. Judge A (55) slightly under-read the recall; Judge B (70) ignored the trap. Medium via physics-2020-mc-Q15 (62%, same conceptual-MCQ skill type, loose match)."
+  }
+ ]
+}

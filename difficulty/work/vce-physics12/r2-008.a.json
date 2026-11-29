@@ -1,0 +1,211 @@
+{
+ "items": [
+  {
+   "id": "physics12a3-wep-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q12",
+    "physics-2021-e1-Q9a"
+   ],
+   "basis": "Two-part energy question: spring PE is routine, converting to speed needs KE; part mean around 60%."
+  },
+  {
+   "id": "physics12a3-wep-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q9a",
+    "physics-2023-e1-Q8b"
+   ],
+   "basis": "Energy lost to friction then friction force from W=Fs; extra step makes part (b) harder."
+  },
+  {
+   "id": "physics12a3-wep-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13",
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Three short parts; mgh and P=E/t are routine, the efficiency step is the weak point."
+  },
+  {
+   "id": "vce-physics12-we-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-mc-Q13"
+   ],
+   "basis": "Two-step power calculation; distractors catch forgotten g and missed division by time."
+  },
+  {
+   "id": "physics12a3-te-1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "One-step torque with perpendicular force; distractors catch operation errors."
+  },
+  {
+   "id": "physics12a3-te-2",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Conceptual equilibrium conditions; plausible force-only distractors."
+  },
+  {
+   "id": "physics12a3-te-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Torque balance with rearrangement; the 2.0 m distractor tempts non-scaling."
+  },
+  {
+   "id": "physics12a3-te-4",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7ai"
+   ],
+   "basis": "Torque at an angle needs the sine component; cosine error gives the 13 N m distractor."
+  },
+  {
+   "id": "physics12a3-te-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Conceptual lever-arm idea that is common knowledge at this level."
+  },
+  {
+   "id": "physics12a3-te-6",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1b",
+    "physics-2022-e1-Q7aii"
+   ],
+   "basis": "Two supports need a torque equation then a force sum; multi-step with two unknowns."
+  },
+  {
+   "id": "physics12a3-te-7",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q1b",
+    "physics-2022-e1-Q7aii"
+   ],
+   "basis": "Hinge torque with beam weight and load, then vertical force balance; multi-step."
+  },
+  {
+   "id": "physics12a3-te-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-e1-Q8c"
+   ],
+   "basis": "Written explanation linking centre of mass and restoring torque; such answers score poorly."
+  },
+  {
+   "id": "vce-physics12-te-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-mc-Q8"
+   ],
+   "basis": "Same torque-balance seesaw as te-3 with options reordered."
+  },
+  {
+   "id": "vce-physics12-challenge-1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Single formula Q=mL with recall of latent heat; no comparable pack entry."
+  },
+  {
+   "id": "vce-physics12-challenge-2",
+   "p": 30,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs inverse peak-wavelength to temperature reasoning; no pack entry."
+  },
+  {
+   "id": "vce-physics12-challenge-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2023-mc-Q12"
+   ],
+   "basis": "One-step n=c/v; the 1.5e8 distractor catches misuse of n."
+  },
+  {
+   "id": "vce-physics12-challenge-4",
+   "p": 35,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs repeated halving or logs to fall below 1%; no pack entry."
+  },
+  {
+   "id": "vce-physics12-challenge-5",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q18a"
+   ],
+   "basis": "Parallel-circuit reasoning; the common misconception that brightness drops is a strong distractor."
+  },
+  {
+   "id": "vce-physics12-challenge-6",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q16a"
+   ],
+   "basis": "kWh to J unit conversion; the 3600 J distractor catches a common error."
+  },
+  {
+   "id": "vce-physics12-challenge-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-mc-Q10"
+   ],
+   "basis": "Standard two-step uniform acceleration; two values needed for one mark."
+  },
+  {
+   "id": "vce-physics12-challenge-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7bi",
+    "physics-2020-e1-Q10a"
+   ],
+   "basis": "Momentum conservation with direction; losing the opposite-direction sign is likely."
+  },
+  {
+   "id": "vce-physics12-challenge-9",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q8d"
+   ],
+   "basis": "Two-step efficiency calculation with g assumed; efficiency direction errors are common."
+  },
+  {
+   "id": "vce-physics12-challenge-10",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q7ai"
+   ],
+   "basis": "Torque at 30 degrees needs sine; the cosine-based 5.2 N m distractor is attractive."
+  }
+ ]
+}

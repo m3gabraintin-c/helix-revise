@@ -1,0 +1,111 @@
+{
+ "batch": "difficulty/batches/physics/r2-005.json",
+ "disputes": [
+  {
+   "id": "physics-3-4-16",
+   "a": {
+    "id": "physics-3-4-16",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-mc-Q7"
+    ],
+    "basis": "Conceptual condition for momentum conservation; the 'elastic' distractor is a common misconception."
+   },
+   "b": {
+    "id": "physics-3-4-16",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2022-mc-Q7"
+    ],
+    "basis": "Conservation condition is conceptual; nearest verified third-law MCQ was 47%."
+   }
+  },
+  {
+   "id": "physics-4-2-3",
+   "a": {
+    "id": "physics-4-2-3",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q10a"
+    ],
+    "basis": "Lorentz factor at 0.99c to 3 s.f.; calculator-dependent and sensitive near c."
+   },
+   "b": {
+    "id": "physics-4-2-3",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q10a"
+    ],
+    "basis": "Three-figure gamma near c; nearest gamma item was 60% with reciprocal errors."
+   }
+  },
+  {
+   "id": "physics-4-2-10",
+   "a": {
+    "id": "physics-4-2-10",
+    "p": 72,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q11b"
+    ],
+    "basis": "Identify the proper-time observer; MCQ version of the verified proper-time reasoning item at 45%."
+   },
+   "b": {
+    "id": "physics-4-2-10",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q11b",
+     "physics-2020-e1-Q11a"
+    ],
+    "basis": "Identify the proper-time observer; nearest verified item was 45%."
+   }
+  },
+  {
+   "id": "physics-4-2-11",
+   "a": {
+    "id": "physics-4-2-11",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q10a"
+    ],
+    "basis": "Recall that gamma is always at least 1; conceptual MCQ, easier than calculations."
+   },
+   "b": {
+    "id": "physics-4-2-11",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q10a"
+    ],
+    "basis": "Property of gamma; nearest gamma item was 60%."
+   }
+  },
+  {
+   "id": "physics-4-2-18",
+   "a": {
+    "id": "physics-4-2-18",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q11b"
+    ],
+    "basis": "Twin paradox asymmetry from acceleration; conceptual with obvious distractors."
+   },
+   "b": {
+    "id": "physics-4-2-18",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2020-e1-Q11b"
+    ],
+    "basis": "Twin paradox asymmetry from acceleration; nearest explanation item was 45%."
+   }
+  }
+ ]
+}

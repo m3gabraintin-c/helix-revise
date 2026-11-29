@@ -1,0 +1,68 @@
+{
+ "batch": "difficulty/batches/physics/r2-008.json",
+ "disputes": [
+  {
+   "id": "physics-5-4-2",
+   "a": {
+    "id": "physics-5-4-2",
+    "p": 30,
+    "confidence": "high",
+    "evidence": [
+     "physics-2020-mc-Q7"
+    ],
+    "basis": "Same skill and MCQ format (transformer with DC); evidence reports 16 percent but its key is unconfirmed, so p sits low rather than at the floor."
+   },
+   "b": {
+    "id": "physics-5-4-2",
+    "p": 50,
+    "confidence": "high",
+    "evidence": [
+     "physics-2020-mc-Q7"
+    ],
+    "basis": "Steady DC gives no induced emf; matched item scored 16% and examiners cite forgetting the changing-flux requirement."
+   }
+  },
+  {
+   "id": "physics-5-4-17",
+   "a": {
+    "id": "physics-5-4-17",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q4b"
+    ],
+    "basis": "Qualitative step-down rules with clearly separated options; the related transformer item is written and scores 45 percent."
+   },
+   "b": {
+    "id": "physics-5-4-17",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "physics-2023-e1-Q4b"
+    ],
+    "basis": "Step-down turns-and-current relationship; near-duplicate distractors B and D make the choice harder."
+   }
+  },
+  {
+   "id": "physics-6-1-20",
+   "a": {
+    "id": "physics-6-1-20",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "physics-2022-e1-Q12c"
+    ],
+    "basis": "Same skill (wavelength from frequency and speed) in written form; the comparable item scores 55 percent, and this one is a clean one-step calculation."
+   },
+   "b": {
+    "id": "physics-6-1-20",
+    "p": 52,
+    "confidence": "high",
+    "evidence": [
+     "physics-2022-e1-Q12c"
+    ],
+    "basis": "lambda=v/f with 4.6x10^14 Hz and exponent handling; matched wavelength-from-frequency item scored 55%."
+   }
+  }
+ ]
+}

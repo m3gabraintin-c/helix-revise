@@ -1,0 +1,793 @@
+{
+ "course": "vce-psych12",
+ "course_name": "Psychology (VCE · Units 1 & 2)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych12a2-sp-8",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Explain how a stereotype can be self-perpetuating. (2 marks)",
+   "model_answer": "People notice and remember information that supports the stereotype (confirmation of belief) while ignoring exceptions; this reinforces the belief and may shape behaviour towards the group in ways that elicit stereotype-consistent responses.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-sp-9",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Prejudice is best defined as",
+   "options": [
+    "a generalised belief about the characteristics of a social group",
+    "an unjustified, usually negative, attitude towards members of a group because of their group membership",
+    "unfair treatment of people because of their group membership",
+    "an accurate judgement about the typical behaviour of a group"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-10",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which term describes the tendency to evaluate and treat members of one's own group more favourably than members of other groups?",
+   "options": [
+    "out-group homogeneity",
+    "illusory correlation",
+    "in-group favouritism",
+    "fundamental attribution error"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-11",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "A student says, 'All the people from that suburb are the same; I can't tell any of them apart,' yet describes the members of their own school as individuals with different personalities. Which bias does the first statement most clearly illustrate?",
+   "options": [
+    "out-group homogeneity effect",
+    "in-group favouritism",
+    "the halo effect",
+    "self-serving bias"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-12",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "A teacher notices that two rare, unusual misbehaviours both occurred among students from a minority group, and concludes the two behaviours are linked to that group. Which cognitive error most likely explains this conclusion?",
+   "options": [
+    "self-fulfilling prophecy",
+    "just-world hypothesis",
+    "fundamental attribution error",
+    "illusory correlation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-13",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "When a person meets a member of a stereotyped group who does not fit the stereotype, they may treat that person as a rare exception and keep the stereotype for the rest of the group. This process is known as",
+   "options": [
+    "subtyping",
+    "conformity",
+    "scapegoating",
+    "realistic group conflict"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-14",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "A teacher expects a student from a particular group to struggle with maths, so gives them easier tasks and less feedback. The student's results decline and the teacher concludes the expectation was right. This is an example of",
+   "options": [
+    "fundamental attribution error",
+    "in-group favouritism",
+    "self-fulfilling prophecy",
+    "realistic group conflict"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-15",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "A company requires all staff to attend full-time meetings during business hours. This excludes many people with caring responsibilities, most of whom are women, even though the company does not intend to disadvantage them. This is best described as",
+   "options": [
+    "prejudice",
+    "institutional discrimination",
+    "a stereotype",
+    "in-group favouritism"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-16",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which statement about stereotypes is correct?",
+   "options": [
+    "Stereotypes are always negative",
+    "Stereotypes are feelings rather than beliefs",
+    "Stereotypes can only be formed through direct experience with a group",
+    "Stereotypes can be positive or negative, and may be accurate, partly accurate or inaccurate"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-17",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "In a laboratory study, participants are randomly placed into two groups using a meaningless criterion. When asked to allocate rewards between members of the two groups, they consistently give more to their own group. What does this finding best show?",
+   "options": [
+    "Prejudice requires a long history of conflict between groups",
+    "Simply being categorised into a group can produce in-group favouritism",
+    "Stereotypes are only formed through direct contact with group members",
+    "Discrimination requires a negative attitude towards the other group"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-18",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "During an economic downturn, a community blames a small immigrant group for rising unemployment, even though there is no evidence the group caused it. This is an example of",
+   "options": [
+    "scapegoating",
+    "the contact hypothesis",
+    "self-serving bias",
+    "out-group homogeneity"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-19",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which statement best describes implicit prejudice?",
+   "options": [
+    "An openly stated negative attitude that a person is willing to report",
+    "An automatic, often unintentional negative association with a group that a person may not consciously endorse",
+    "A stereotype that a person has deliberately chosen to adopt",
+    "Discrimination that is carried out in secret"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-20",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which strategy most directly targets the cognitive component of prejudice?",
+   "options": [
+    "Enforcing laws that prohibit discriminatory hiring",
+    "Providing education that challenges inaccurate stereotypes",
+    "Separating groups to avoid conflict",
+    "Repeating media images that show the group in typical roles"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-21",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "A woman feels anger whenever she hears about a particular group, but has never treated any member of that group unfairly. Which statement is correct?",
+   "options": [
+    "She holds prejudice, the affective component, without having discriminated",
+    "She shows discrimination because she feels anger",
+    "She holds a stereotype, the cognitive component, without any prejudice",
+    "She holds no prejudice because she has not acted on her feelings"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-22",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "In social identity theory, which process involves sorting people, including oneself, into groups such as 'us' and 'them'?",
+   "options": [
+    "social categorisation",
+    "social comparison",
+    "social identification",
+    "conformity"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-23",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of discrimination rather than prejudice?",
+   "options": [
+    "A manager privately believes women are less committed to their careers",
+    "A manager feels uneasy whenever a female colleague joins a meeting",
+    "A manager promotes a less qualified male colleague over a female colleague because of gender",
+    "A manager describes people from one ethnic group as loud and disorganised"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-24",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which statement best describes the role of stereotypes in social cognition?",
+   "options": [
+    "They are behaviours that result directly from prejudice",
+    "They always reflect accurate knowledge, so they should never be challenged",
+    "They are only held by people who are prejudiced",
+    "They simplify information processing about groups, but can lead to errors"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-25",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which change would most effectively reduce a self-fulfilling prophecy in a classroom where teachers expect some students to struggle?",
+   "options": [
+    "Telling teachers in advance which students are expected to struggle",
+    "Grouping students by their expected ability",
+    "Lowering expectations for all students",
+    "Giving every student the same challenging tasks and the same quality of feedback"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-26",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which term describes judging a person by their unique characteristics rather than by the group they belong to?",
+   "options": [
+    "social facilitation",
+    "deindividuation",
+    "individuation",
+    "reactance"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-27",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "State what is meant by an out-group. (1 mark)",
+   "model_answer": "A social group that a person does not belong to, which is often perceived as different from, and less favourably than, their own in-group. [1]",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-sp-28",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Explain how an illusory correlation can lead to the formation of a stereotype. (2 marks)",
+   "model_answer": "People overestimate the link between rare, distinctive behaviours and a minority group, because such pairings stand out in memory. [1] This leads people to believe the group is associated with that behaviour, which becomes a stereotype. [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-sp-29",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Outline how the out-group homogeneity effect can contribute to prejudice. (2 marks)",
+   "model_answer": "Members of an out-group are seen as more alike than members of the in-group, so individual differences are overlooked. [1] This makes it easier to apply one negative belief to all out-group members, supporting prejudice. [1]",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-sp-30",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Distinguish between direct discrimination and institutional discrimination, giving one example of each. (3 marks)",
+   "model_answer": "Direct discrimination: a person or organisation deliberately treats someone less favourably because of their group membership, e.g. refusing to hire someone because of their religion. [1] Institutional discrimination: a policy or practice that appears neutral disadvantages a group regardless of intent, e.g. a roster that excludes people with caring responsibilities. [1] Both produce unfair outcomes based on group membership; the key difference is intent. [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sp-31",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Explain why individuating information about a member of a stereotyped group can reduce the influence of the stereotype on judgements of that person. (3 marks)",
+   "model_answer": "Individuating information gives specific personal details that the stereotype does not describe. [1] Because a stereotype is a generalisation, this makes it less likely to be applied to the person. [1] Judgements then rely on the person's own characteristics rather than their group membership. [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sp-32",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Explain how a common in-group identity could reduce prejudice between two groups. (3 marks)",
+   "model_answer": "Recategorisation places members of both groups within a shared, superordinate category, so they are seen as one in-group. [1] Former out-group members are then evaluated more favourably as part of the shared group. [1] This weakens the us-versus-them boundary, reducing prejudice and in-group bias. [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sp-33",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Explain how social identity theory accounts for in-group favouritism. Refer to categorisation, identification and comparison in your answer. (3 marks)",
+   "model_answer": "Categorisation: people sort themselves and others into groups, creating in-groups and out-groups. [1] Identification: people adopt their group's identity, which becomes part of their self-concept. [1] Comparison: people compare their in-group with out-groups and evaluate their own group more positively to protect self-esteem, leading to favouritism. [1]",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-sp-34",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Using the terms cognitive, affective and behavioural, explain why a law banning discriminatory hiring may not eliminate prejudice. (4 marks)",
+   "model_answer": "Laws target the behavioural component by making discriminatory actions illegal. [1] Prejudice also has affective (feelings) and cognitive (stereotype) components, which laws do not directly change. [1] A person may stop discriminating while still holding negative feelings and stereotypes, so prejudice can persist. [1] Interventions that change beliefs and feelings, such as education and positive contact, are needed to address these components. [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-sp-35",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "A community experiences conflict between two groups competing for limited jobs. Using realistic group conflict theory, explain how this competition may increase prejudice, and outline one strategy that could reduce it. (4 marks)",
+   "model_answer": "Competition for scarce resources creates real conflicts of interest between the groups. [1] Groups come to see each other as rivals, increasing hostility and negative stereotypes of the out-group. [1] Realistic group conflict theory predicts that prejudice increases as competition intensifies. [1] A strategy such as introducing superordinate goals that require both groups to cooperate can reduce the conflict. [1]",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-sp-36",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "written",
+   "prompt": "Explain how the just-world hypothesis can encourage prejudice against a disadvantaged group. (2 marks)",
+   "model_answer": "Believing that people get what they deserve leads people to see members of a disadvantaged group as responsible for their own misfortune. [1] This justifies unfair treatment or indifference towards the group, supporting prejudice and discrimination. [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-psych12-sp-c1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Stereotypes, prejudice and discrimination",
+   "type": "mcq",
+   "prompt": "Which condition is most important for intergroup contact to reduce prejudice?",
+   "options": [
+    "The groups are simply placed together in the same room for a long period of time",
+    "One group is given more status, so the other group learns to respect it",
+    "The groups work cooperatively, with equal status, towards a shared goal supported by authority",
+    "The groups compete for a prize, so they get to know each other's strengths"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-1",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "A heuristic is best described as",
+   "options": [
+    "a type of long-term memory",
+    "a systematic, step-by-step method that guarantees the correct answer",
+    "a mental shortcut that allows quick judgements and decisions but may lead to errors",
+    "an inherited reflex"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-2",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "After seeing news reports of several shark attacks, Tom decides swimming at the beach is very dangerous, even though attacks are rare. Which heuristic is Tom using?",
+   "options": [
+    "Availability heuristic",
+    "Affect heuristic only",
+    "Confirmation heuristic",
+    "Representativeness heuristic"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-3",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Ayesha assumes a quiet, bookish person at a party is more likely to be a librarian than a salesperson, ignoring that there are far more salespeople. This is the",
+   "options": [
+    "self-serving bias",
+    "availability heuristic",
+    "representativeness heuristic",
+    "confirmation bias"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-4",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Which of the following best describes confirmation bias?",
+   "options": [
+    "Seeking, interpreting and remembering information that supports existing beliefs while overlooking contradictory evidence",
+    "Overestimating one's own abilities",
+    "Attributing one's failures to external causes",
+    "Judging an event as likely because it is easy to recall"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-5",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "A voter reads only articles that support her preferred party and dismisses opposing articles as unreliable. This is an example of",
+   "options": [
+    "the representativeness heuristic",
+    "the halo effect",
+    "the hindsight bias",
+    "confirmation bias"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-6",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Define a cognitive bias and explain how it differs from a heuristic. (3 marks)",
+   "model_answer": "Cognitive bias: a systematic error in thinking or judgement that can affect decisions; heuristic: a mental shortcut or rule of thumb used to make quick decisions; heuristics are the strategies and biases are the systematic errors that can result, e.g. availability heuristic causing overestimation of vivid events.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-hc-7",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "After a plane crash is widely covered in the news, Ben cancels his flight and drives 800 km instead. Identify the heuristic involved and explain why his decision may be poorly reasoned. (3 marks)",
+   "model_answer": "Availability heuristic; the vivid crash coverage makes plane crashes easy to recall, so he overestimates their probability; statistically driving is riskier per distance travelled, so the decision relies on a biased estimate rather than actual risk.",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-hc-8",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Explain one advantage and one disadvantage of using heuristics in everyday decision making. (2 marks)",
+   "model_answer": "Advantage: fast and efficient, saving time and cognitive effort when information is limited; disadvantage: can lead to errors or biased judgements, e.g. ignoring base rates or overestimating vivid events.",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-hc-9",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "A shopper sees a jacket labelled 'Was $300, now $120'. Even though $300 was never a real selling price, the figure makes $120 seem like a bargain. Which bias is most directly involved?",
+   "options": [
+    "Availability heuristic",
+    "Anchoring effect",
+    "Hindsight bias",
+    "Representativeness heuristic"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-10",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Most people judge the sequence H T H T T H as more likely to come from a fair coin than the sequence H H H H H H, even though both sequences have the same probability. Which heuristic best explains this judgement?",
+   "options": [
+    "Affect heuristic",
+    "Representativeness heuristic",
+    "Recognition heuristic",
+    "Anchoring and adjustment"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-11",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Eli rejects a new medicine without reading the trial results because he dislikes the company that makes it. Which heuristic is he most likely using?",
+   "options": [
+    "Affect heuristic",
+    "Availability heuristic",
+    "Representativeness heuristic",
+    "Recognition heuristic"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-12",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "After a team loses a grand final, a fan says, 'The signs were there all along; I knew they would lose.' Which bias does this statement show?",
+   "options": [
+    "Belief perseverance",
+    "Self-serving bias",
+    "Hindsight bias",
+    "Confirmation bias"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-13",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Liam is sure that most students at his school prefer online lectures, because all his friends do. A survey later finds only 35% agree. Which bias is Liam showing?",
+   "options": [
+    "Belief perseverance",
+    "Hindsight bias",
+    "Optimism bias",
+    "False consensus effect"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-14",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "A teacher is told that a student's gifted test results were fabricated, yet still believes the student is gifted because of those results. Which bias is involved?",
+   "options": [
+    "Belief perseverance",
+    "Hindsight bias",
+    "Framing effect",
+    "Halo effect"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-15",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Most drivers rate their own driving as better than average. Which bias best explains this?",
+   "options": [
+    "Gambler's fallacy",
+    "Confirmation bias",
+    "Overconfidence (illusory superiority)",
+    "Availability heuristic"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-16",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "A treatment is described as having a '90% survival rate' rather than a '10% mortality rate'. People are more willing to choose it when framed this way, though the facts are identical. Which bias is at work?",
+   "options": [
+    "Framing effect",
+    "Availability heuristic",
+    "Recognition heuristic",
+    "Hindsight bias"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-17",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "A screening test correctly identifies a condition 95% of the time. The condition affects 1 in 100 people. Maya tests positive and concludes she has a 95% chance of having the condition, without considering how rare the condition is. Which error is she making?",
+   "options": [
+    "Base rate neglect",
+    "Affect heuristic",
+    "Anchoring effect",
+    "Self-serving bias"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-18",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "A gambler believes that blowing on a pair of dice before rolling them will make a high score more likely. Which bias is shown?",
+   "options": [
+    "Gambler's fallacy",
+    "Illusion of control",
+    "Hindsight bias",
+    "Halo effect"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-19",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "After six reds in a row on a roulette wheel, Jin bets heavily on black because black is 'due'. Which error is Jin making?",
+   "options": [
+    "Illusion of control",
+    "Hindsight bias",
+    "Gambler's fallacy",
+    "Affect heuristic"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-20",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Ruby keeps watching a film she finds dull because she has already paid for the ticket. Which bias is she showing?",
+   "options": [
+    "Confirmation bias",
+    "Recognition heuristic",
+    "Sunk cost fallacy",
+    "Halo effect"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-21",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Most smokers believe they are less likely than other smokers to develop lung disease. Which bias is this?",
+   "options": [
+    "Self-serving bias",
+    "Hindsight bias",
+    "Confirmation bias",
+    "Optimism bias"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-22",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Asked which of two cities has the larger population, a person chooses the one they have heard of and knows nothing else about. Which heuristic is being used?",
+   "options": [
+    "Availability heuristic",
+    "Anchoring and adjustment",
+    "Recognition heuristic",
+    "Affect heuristic"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-23",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Which statement about cognitive biases is accurate?",
+   "options": [
+    "They are deliberate choices people make after careful reasoning",
+    "They are systematic errors in thinking that can occur without the person being aware of them",
+    "They only affect people with low levels of intelligence",
+    "They can be removed completely by making one conscious decision"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-24",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "A teacher rates a student's essays highly on every criterion because the student is polite and well presented. Which bias is most evident?",
+   "options": [
+    "Hindsight bias",
+    "Availability heuristic",
+    "Confirmation bias",
+    "Halo effect"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-25",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "mcq",
+   "prompt": "Linda is described as outspoken and concerned with social justice. Most people judge 'Linda is a bank teller and active in the feminist movement' as more probable than 'Linda is a bank teller', although the first can never be more likely than the second. Which error is this?",
+   "options": [
+    "Base rate neglect",
+    "Framing effect",
+    "Self-serving bias",
+    "Conjunction fallacy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-26",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Explain how the anchoring effect could influence the final salary agreed in a job negotiation. (2 marks)",
+   "model_answer": "The first salary figure offered acts as an anchor or reference point [1]; later offers and the final agreement are adjusted insufficiently away from that figure, so the outcome is pulled towards it [1].",
+   "marks": 2
+  },
+  {
+   "id": "psych12a2-hc-27",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Name the bias in which people believe, once an outcome is known, that it was predictable all along. (1 mark)",
+   "model_answer": "Hindsight bias [1].",
+   "marks": 1
+  },
+  {
+   "id": "psych12a2-hc-28",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "A doctor diagnoses a patient whose symptoms closely match her textbook description of a rare virus, without considering how uncommon the virus is in the community. Identify the heuristic involved and explain the error. (3 marks)",
+   "model_answer": "Representativeness heuristic: the diagnosis is judged by how closely the symptoms resemble the doctor's prototype of the virus [1]; base rate (prevalence) information is ignored, so the likelihood of this rare virus is overestimated [1]; the judgement relies on resemblance rather than the statistical probability of the illness [1].",
+   "marks": 3
+  },
+  {
+   "id": "psych12a2-hc-29",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Jade has kept investing in a failing business because she has already spent a large amount of money on it. Name the bias, explain why it is an error, and suggest one strategy to reduce it. (4 marks)",
+   "model_answer": "Sunk cost fallacy [1]; her decision is driven by past, unrecoverable costs rather than the expected future costs and benefits [1]; past investment should be irrelevant to whether further investment is worthwhile [1]; a strategy such as evaluating only future prospects or seeking an independent, objective review [1].",
+   "marks": 4
+  },
+  {
+   "id": "psych12a2-hc-30",
+   "topic": "Unit 2 AOS 1: Social cognition and social influence",
+   "subtopic": "Heuristics and cognitive biases",
+   "type": "written",
+   "prompt": "Explain how the recognition heuristic can lead to a correct judgement, and describe one situation in which it would fail. (3 marks)",
+   "model_answer": "When only one option is recognised, that option is chosen [1]; this can be accurate because recognition often correlates with the quantity being judged, such as a city's population [1]; it fails when recognition reflects factors unrelated to the judged criterion, such as a small town being well known because of a famous sporting team [1].",
+   "marks": 3
+  }
+ ]
+}

@@ -1,0 +1,1086 @@
+{
+ "batch": "difficulty/batches/gcse-bio/005.json",
+ "items": [
+  {
+   "id": "mon-3",
+   "p": 77,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Standard carrier cross, 1 mark; some confuse 0.25 with 0.5 or 0.75.",
+   "judges": {
+    "haiku": [
+     72,
+     "low"
+    ],
+    "sonnet": [
+     82,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "mon-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bb is easy, but the single mark also needs the reasoning that the bb child got one b from each parent, which some students leave out.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-mono-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "1/4 of 200 = 50 is very familiar to a Higher Triple cohort; the main trap is 150 (picking the dominant class).",
+   "judges": {
+    "haiku": [
+     68,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-mono-2",
+   "p": 83,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall; distractor B is genotype.",
+   "judges": {
+    "haiku": [
+     78,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-mono-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "RR x rr, all Rr, very routine.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-mono-4",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students must work back from 1:1 to the test cross Aa x aa; Aa x Aa and AA x aa are plausible distractors.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-mono-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multiplying independent probabilities (1/4 x 1/4) is a step beyond the usual Punnett work, and 1/4 and 1/8 are strong distractors.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-mono-6",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A well-practised Bb x Bb diagram; marks are lost mainly on gamete labelling or a missing ratio statement.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-mono-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students often give the independent 25% chance idea but miss the small-sample point, so half marks are typical.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-mono-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Define heterozygous plus explain masking; second mark often vague.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sex-1",
+   "p": 94,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall.",
+   "judges": {
+    "haiku": [
+     94,
+     "low"
+    ],
+    "sonnet": [
+     95,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sex-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Basic recall, 50%.",
+   "judges": {
+    "haiku": [
+     82,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sex-3",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall; some choose mother.",
+   "judges": {
+    "haiku": [
+     84,
+     "low"
+    ],
+    "sonnet": [
+     87,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "sex-4",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two facts needed, 46 and 2; sex chromosome count sometimes missed.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-sexd-1",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mother gives X only; distractor B plausible.",
+   "judges": {
+    "haiku": [
+     78,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-sexd-2",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The 50% answer is widely taught, but the gambler's fallacy draws some students to 75%.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     84,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-sexd-3",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall Y gives male.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-sexd-4",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "23 chromosomes in a gamete is standard recall; 23 with 2 sex chromosomes is a plausible distractor.",
+   "judges": {
+    "haiku": [
+     62,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-sexd-5",
+   "p": 84,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Routine Punnett, 1:1.",
+   "judges": {
+    "haiku": [
+     78,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-sexd-6",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A standard XX x XY diagram that most students can draw; marks are lost on gametes or the missing 50:50 statement.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-sexd-7",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Both ideas are needed (equal X and Y sperm, equal chance of fertilisation); many answers just say 50% chance and get 1 mark.",
+   "judges": {
+    "haiku": [
+     42,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-sexd-8",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Familiar idea that sperm decides sex; the second mark (eggs always carry X) is sometimes left out.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "cod-1",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three alleles recall; some say 2 or 4.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cod-2",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Direct codominance.",
+   "judges": {
+    "haiku": [
+     84,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "cod-3",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simple recall of IOIO for group O, and the distractors are easy to rule out.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "cod-4",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Yes is easy, but the single mark needs the explanation that each parent passes on IO; some answers are vague.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-cod-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall; the blending option catches a minority of students.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-cod-2",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs the cross AB x OO; options that include AB or O attract weaker students.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-cod-3",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students must see that both parents carry IO because the child is group O; a common item, and the distractors are clearly wrong for a careful student.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-cod-4",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A 2x2 Punnett square gives 1/4 AB; 0.5 is a tempting distractor.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-cod-5",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Needs IO to be recognised as recessive; the IAIB option catches some students.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-cod-6",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students usually state that IA is dominant but often miss the masking or same-phenotype point needed for the second mark.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-cod-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three marks: the possible groups (A, B, AB) and the reason none can be O. Some students leave out A or B, or give an incomplete reason.",
+   "judges": {
+    "haiku": [
+     38,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-cod-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Describing codominance needs both alleles expressed; vague answers.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "slk-1",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Common explanation, plausible distractors.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "slk-2",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall of the carrier genotype XBXb with clear options.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "slk-3",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conditional probability for a son (0.5); 0.25, which is the answer over all children, is a common error.",
+   "judges": {
+    "haiku": [
+     55,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "slk-4",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Father passes Y to son; clear but students phrase poorly.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-slk-1",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Daughters get Xb from the father and XB from the mother, so all are carriers; this needs a quick cross.",
+   "judges": {
+    "haiku": [
+     58,
+     "low"
+    ],
+    "sonnet": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-slk-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sons get their X from the mother, so all are colour-blind; a fairly direct inference.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-slk-3",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explanation recall.",
+   "judges": {
+    "haiku": [
+     80,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-slk-4",
+   "p": 74,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mother must be carrier; inference.",
+   "judges": {
+    "haiku": [
+     70,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-slk-5",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "The probability is over all children (0.25), and 0.5 (carrier among daughters) is a strong distractor.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-slk-6",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-mark sex-linked diagram; notation slips and stating 1/4 instead of half of sons cost marks.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     68,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-slk-7",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Students must reason from XhXh that the father is affected and the mother is affected or a carrier; answers are often incomplete.",
+   "judges": {
+    "haiku": [
+     35,
+     "low"
+    ],
+    "sonnet": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-slk-8",
+   "p": 44,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calculation plus explanation, 3 marks; sex-linked cross demanding.",
+   "judges": {
+    "haiku": [
+     40,
+     "low"
+    ],
+    "sonnet": [
+     48,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "var-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Height classic continuous.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "var-2",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Environmental variation recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "var-3",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Genes and environment.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     90,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "var-4",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Environment causes differences; simple inference.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-var-1",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tongue rolling; some think it's continuous.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-var-2",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Mutation; meiosis distractor.",
+   "judges": {
+    "haiku": [
+     85,
+     "low"
+    ],
+    "sonnet": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-var-3",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "A scar is an obvious environmental variation, though the mutation option attracts a few students.",
+   "judges": {
+    "haiku": [
+     60,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "g06-var-4",
+   "p": 76,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Random fusion; some pick diploid or mitosis.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     78,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-var-5",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Interpret bell curve; option C wordy but correct.",
+   "judges": {
+    "haiku": [
+     75,
+     "low"
+    ],
+    "sonnet": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-var-6",
+   "p": 54,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three marks: meiosis mixing, random fertilisation; often vague.",
+   "judges": {
+    "haiku": [
+     50,
+     "low"
+    ],
+    "sonnet": [
+     58,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-var-7",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Environmental cause, two marks.",
+   "judges": {
+    "haiku": [
+     65,
+     "low"
+    ],
+    "sonnet": [
+     72,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "g06-var-8",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Examples and basic definitions are usually right, but the distinction is often vague, so marks are partial.",
+   "judges": {
+    "haiku": [
+     45,
+     "low"
+    ],
+    "sonnet": [
+     62,
+     "low"
+    ]
+   },
+   "resolved_by": "opus"
+  },
+  {
+   "id": "hgp-1",
+   "p": 89,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     88,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "hgp-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Obvious correct option.",
+   "judges": {
+    "haiku": [
+     90,
+     "low"
+    ],
+    "sonnet": [
+     93,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ],
+ "salvaged_from": "wf_baffdcb0-835 journal"
+}

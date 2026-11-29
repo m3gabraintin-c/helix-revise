@@ -1,0 +1,412 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-8-4-6",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which property makes thermoplastics such as PET easier to recycle than thermosetting polymers?",
+   "options": [
+    "They have strong covalent cross-links between chains.",
+    "They are biodegradable.",
+    "They soften on heating and can be remoulded, because there are only weak forces between chains and no cross-links.",
+    "They do not melt at any temperature."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-7",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "In chemical (feedstock) recycling of plastics, polymers are:",
+   "options": [
+    "melted and remoulded into a new shape.",
+    "shredded and buried in landfill.",
+    "burned to generate electricity.",
+    "broken down into monomers or small molecules that can be used to make new polymers or chemicals."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-8",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "written",
+   "prompt": "Give one advantage and one disadvantage of using bioethanol produced from sugar cane as a fuel in terms of sustainability.",
+   "model_answer": "Advantage: it is made from a renewable feedstock and is close to carbon neutral, since the CO₂ released on combustion was absorbed during plant growth. Disadvantage: growing sugar cane uses land, water and fertiliser that may compete with food crops, and processing (e.g. distillation) requires energy.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-9",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which of the following is a sustainability benefit of producing biodiesel from canola oil compared with diesel from crude oil?",
+   "options": [
+    "The carbon released on combustion was recently absorbed from the atmosphere by the canola plants, so net CO₂ emissions are lower.",
+    "Biodiesel releases no CO₂ when it burns.",
+    "Biodiesel has a higher energy content per kilogram than petrodiesel.",
+    "Growing canola requires no land or water."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-10",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "A concern about producing biofuels from food crops such as wheat or sugar cane is that:",
+   "options": [
+    "biofuels cannot be used in vehicles.",
+    "land and water used for fuel crops may compete with food production.",
+    "they are made from non-renewable feedstocks.",
+    "their combustion releases sulfur dioxide in large amounts."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-11",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which practice best represents 'industrial symbiosis' in a circular economy?",
+   "options": [
+    "Each factory treating all its own waste on site",
+    "Building factories far apart to reduce pollution concentration",
+    "Using waste heat and by-product CO₂ from one factory to warm greenhouses at a neighbouring business",
+    "Importing raw materials from overseas"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-12",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "written",
+   "prompt": "Explain why thermosetting polymers are more difficult to recycle than thermoplastic polymers.",
+   "model_answer": "Thermosetting polymers have strong covalent cross-links between chains, so they do not soften or melt when heated and cannot be remoulded; they decompose instead. Thermoplastics have only weak intermolecular forces between chains and can be melted and reshaped.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-13",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which of the following ranks the waste hierarchy correctly from most preferred to least preferred?",
+   "options": [
+    "Recycle, reuse, reduce, dispose, recover energy",
+    "Dispose, recover energy, recycle, reuse, reduce",
+    "Reuse, dispose, reduce, recycle, recover energy",
+    "Avoid/reduce, reuse, recycle, recover energy, dispose"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-14",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which term describes the assessment of the environmental impacts of a product from raw material extraction to final disposal?",
+   "options": [
+    "Life cycle assessment",
+    "Atom economy",
+    "Percentage yield",
+    "Chromatography"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-15",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Green hydrogen can be used to make 'green ammonia' for fertilisers. This improves the sustainability of ammonia production mainly because:",
+   "options": [
+    "it increases the atom economy of the Haber reaction above 100%.",
+    "it removes the need to use natural gas as the hydrogen source, eliminating CO₂ released in steam reforming.",
+    "it removes the need for nitrogen.",
+    "it allows ammonia to be produced without a catalyst."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-16",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "written",
+   "prompt": "A Victorian brewery sells the CO₂ released during fermentation to a soft drink manufacturer and sends spent grain to local farmers as cattle feed. Explain how these practices reflect circular economy principles.",
+   "model_answer": "The by-products, which would otherwise be waste, become inputs for other industries. This keeps materials in use, reduces waste going to landfill or the atmosphere, and reduces the need for new raw materials (industrial symbiosis).",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-17",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which example best demonstrates 'design for disassembly' in a circular economy?",
+   "options": [
+    "A phone sealed completely in a single plastic case",
+    "A phone designed to be replaced every year",
+    "A mobile phone designed with screws instead of glue, so its battery and metals can be easily separated for recycling",
+    "A phone made with the smallest possible number of recyclable components"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-18",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Polylactic acid (PLA) is made from corn starch. Which statement about PLA is correct?",
+   "options": [
+    "It is made from crude oil and does not biodegrade.",
+    "It biodegrades rapidly in the ocean in a few days.",
+    "It is a thermosetting polymer with many cross-links.",
+    "It is made from a renewable feedstock and can biodegrade under industrial composting conditions."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-19",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which is a disadvantage of mechanical recycling of plastics?",
+   "options": [
+    "Polymer chains are shortened and contaminants build up each cycle, so quality decreases (downcycling).",
+    "It always requires more energy than making new plastic.",
+    "It changes the plastic into a thermosetting polymer.",
+    "It cannot be used for any type of plastic."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-20",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "written",
+   "prompt": "Describe what a life cycle assessment (LCA) of a product involves and why it is useful.",
+   "model_answer": "An LCA assesses the environmental impacts, such as energy use, raw materials, emissions and waste, at every stage of a product's life: raw material extraction, manufacture, transport, use and end-of-life disposal or recycling. It allows products or processes to be compared and identifies the stages where impacts can be reduced.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-21",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Recovering copper from discarded electronic waste rather than mining new ore is consistent with a circular economy because it:",
+   "options": [
+    "increases the amount of copper ore in the Earth's crust.",
+    "keeps a valuable, finite resource in use and reduces the environmental impacts of mining.",
+    "produces copper with a different chemical composition.",
+    "requires no energy at all."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-22",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which statement best describes 'sustainable development'?",
+   "options": [
+    "Development that maximises current profits regardless of future impacts",
+    "Development that avoids all use of chemicals",
+    "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs",
+    "Development that only uses renewable energy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-23",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which of the following is the most sustainable source of energy for running an electrolytic cell to produce aluminium in Australia?",
+   "options": [
+    "Electricity from brown coal power stations",
+    "Electricity from diesel generators",
+    "Electricity from natural gas power stations",
+    "Electricity from solar and wind farms"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-24",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "written",
+   "prompt": "Explain how producing ammonia using hydrogen from renewable-powered electrolysis would improve the sustainability of fertiliser production.",
+   "model_answer": "Currently hydrogen is mostly produced from natural gas by steam reforming, a non-renewable feedstock that releases CO₂. Electrolysis of water using solar or wind electricity uses renewable energy and water, producing only O₂ as a by-product, so greenhouse gas emissions and fossil-fuel use are greatly reduced.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-25",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "written",
+   "prompt": "Explain why 'reduce' and 'reuse' are placed above 'recycle' in the waste hierarchy.",
+   "model_answer": "Reducing avoids using materials and creating waste in the first place, and reusing keeps a product in use without reprocessing. Recycling still requires energy, collection and processing, and often loses some material quality, so it has a greater environmental impact than reducing or reusing.",
+   "marks": 1
+  },
+  {
+   "id": "chem-8-4-c1",
+   "topic": "Green chemistry & sustainability",
+   "subtopic": "Circular economy and sustainability",
+   "type": "mcq",
+   "prompt": "Which is the best example of a circular economy for PET drink bottles?",
+   "options": [
+    "Burning used bottles to generate electricity",
+    "Chemically breaking used PET into monomers that are made into new bottles",
+    "Burying bottles in a landfill lined to prevent leaks",
+    "Making single-use bottles thinner"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A calorimeter is calibrated: 5.00 V and 2.00 A for 120 s raises its temperature by 1.50 °C. A reaction in the calorimeter then raises the temperature by 2.80 °C. Find the calibration factor and the energy released.",
+   "model_answer": "Calibration factor 800 J/°C; energy released 2240 J (2.24 kJ)",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "For H₂(g) + I₂(g) ⇌ 2HI(g), K = 4.0 at some temperature. A mixture has [H₂] = [I₂] = 0.10 M and [HI] = 0.40 M. The mixture will:",
+   "options": [
+    "React in the forward direction, because Q < K",
+    "Stay the same, because it is at equilibrium",
+    "React in the reverse direction, because Q = 16 is greater than K",
+    "React forward, because [HI] is the largest"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "For Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq), water is added to the equilibrium mixture. The equilibrium:",
+   "options": [
+    "Shifts right, towards fewer particles",
+    "Shifts left, towards more dissolved particles",
+    "Does not shift, because water is not in the expression",
+    "Shifts right, because K increases"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Two electrolytic cells containing Ag⁺(aq) and Cu²⁺(aq) are connected in series. 1.08 g of silver is deposited. What mass of copper is deposited?",
+   "model_answer": "0.318 g",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Which set of reagents converts chloroethane into ethyl ethanoate in three steps (chloroethane → ethanol → ethanoic acid → ester)?",
+   "options": [
+    "H₂O with an H₃PO₄ catalyst; NaOH(aq); methanol with concentrated H₂SO₄",
+    "NaOH(aq); acidified K₂Cr₂O₇; ethanol with a concentrated H₂SO₄ catalyst",
+    "Cl₂ with UV light; acidified KMnO₄; ethanol with concentrated H₂SO₄",
+    "NaOH(aq); H₂ with a nickel catalyst; ethanoic acid with concentrated H₂SO₄"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A compound C₃H₆O shows a strong IR absorption at 1715 cm⁻¹ and no broad band above 3000 cm⁻¹. Its ¹H NMR spectrum shows a single peak. It is:",
+   "options": [
+    "Propanone",
+    "Propanal",
+    "Prop-2-en-1-ol",
+    "Propanoic acid"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Methane (ΔH = −890 kJ/mol, M = 16.0) and octane (ΔH = −5460 kJ/mol, M = 114) are compared. Per gram of fuel:",
+   "options": [
+    "Octane releases more energy, because its ΔH is larger",
+    "They release the same energy",
+    "Octane releases about 6 times more energy",
+    "Methane releases more energy (about 55.6 kJ/g versus 47.9 kJ/g)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A process has 100% atom economy but a percentage yield of only 40%. Explain what each value tells you, and why the process may still be wasteful.",
+   "model_answer": "Atom economy is theoretical: all reactant atoms could end up in the product. The 40% yield means most reactant is not converted in practice, so material and energy are wasted unless it is recycled.",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Molten NaCl and concentrated NaCl(aq) are each electrolysed with inert electrodes. The cathode products are:",
+   "options": [
+    "Sodium metal from both the molten salt and the solution",
+    "Hydrogen gas from the molten salt; sodium metal from the solution",
+    "Chlorine gas from the molten salt; hydrogen gas from the solution",
+    "Sodium metal from the molten salt; hydrogen gas from the solution"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "An enzyme's activity falls sharply above 45 °C and does not recover when it is cooled. Explain this at the molecular level.",
+   "model_answer": "The enzyme is denatured: heat disrupts the hydrogen bonds, ionic interactions and dispersion forces of its tertiary structure, changing the active site so the substrate no longer fits. Peptide bonds (primary structure) are not broken, but the original shape is not restored.",
+   "marks": 1
+  }
+ ]
+}

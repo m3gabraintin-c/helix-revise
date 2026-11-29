@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "mon-3",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "Cystic fibrosis is caused by a recessive allele. Two carrier parents have a child. What is the probability the child has cystic fibrosis?",
+   "options": [
+    "0",
+    "0.25",
+    "0.5",
+    "0.75"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mon-4",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "written",
+   "prompt": "A brown-eyed (dominant) parent has a blue-eyed child with a blue-eyed partner. What is the brown-eyed parent's genotype? Explain.",
+   "model_answer": "Bb (heterozygous). The child is bb so must have received a b allele from each parent.",
+   "marks": 1
+  },
+  {
+   "id": "g06-mono-1",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "Pea plants Tt × Tt produce 200 offspring. How many are expected to be short (tt)?",
+   "options": [
+    "100",
+    "150",
+    "25",
+    "50"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g06-mono-2",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes an organism's phenotype?",
+   "options": [
+    "The combination of its gametes",
+    "The alleles it carries, such as Tt",
+    "The observable characteristic produced by its genotype and environment",
+    "The number of chromosomes in its cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-mono-3",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "A homozygous dominant parent (RR) is crossed with a homozygous recessive parent (rr). What are the offspring?",
+   "options": [
+    "All Rr, showing the dominant trait",
+    "Half Rr and half rr",
+    "All rr",
+    "3 RR : 1 rr"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g06-mono-4",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "A cross gives offspring in a 1:1 ratio of dominant to recessive phenotype. What are the parents' genotypes?",
+   "options": [
+    "AA × aa",
+    "Aa × aa",
+    "AA × Aa",
+    "Aa × Aa"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g06-mono-5",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "mcq",
+   "prompt": "Two parents are both Aa for a recessive condition. What is the probability that their first two children both have the condition (aa)?",
+   "options": [
+    "1/4",
+    "1/2",
+    "1/16",
+    "1/8"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-mono-6",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "written",
+   "prompt": "Black fur (B) is dominant to brown fur (b) in guinea pigs. Show the cross between two heterozygous guinea pigs and state the expected ratio of black to brown offspring. (4 marks)",
+   "model_answer": "Parents Bb × Bb; gametes B or b from each parent; offspring BB, Bb, Bb, bb; ratio 3 black : 1 brown.",
+   "marks": 4
+  },
+  {
+   "id": "g06-mono-7",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "written",
+   "prompt": "A couple have four children and all four show the recessive trait. The parents are both carriers. Explain why this does not disprove the expected 3:1 ratio. (2 marks)",
+   "model_answer": "Fertilisation is random so each child has an independent 25% chance of showing the trait; ratios are only seen reliably in large numbers of offspring, not in a small family.",
+   "marks": 2
+  },
+  {
+   "id": "g06-mono-8",
+   "topic": "Genetics",
+   "subtopic": "Monohybrid crosses",
+   "type": "written",
+   "prompt": "Explain what is meant by a heterozygous genotype and why a heterozygous individual may show the dominant phenotype. (2 marks)",
+   "model_answer": "Heterozygous means two different alleles for a gene, one dominant and one recessive; the dominant allele is expressed so the phenotype is dominant, with the recessive allele masked.",
+   "marks": 2
+  },
+  {
+   "id": "sex-1",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "Which pair of sex chromosomes does a human male have?",
+   "options": [
+    "XX",
+    "XY",
+    "YY",
+    "X only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "sex-2",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "What is the probability that a baby will be female?",
+   "options": [
+    "25%",
+    "50%",
+    "75%",
+    "100%"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "sex-3",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "Which parent's gamete determines the sex of the child?",
+   "options": [
+    "Mother's egg",
+    "Father's sperm",
+    "Both equally",
+    "Neither"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "sex-4",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "written",
+   "prompt": "How many chromosomes are in a human body cell and how many of these are sex chromosomes?",
+   "model_answer": "46 chromosomes (23 pairs); 2 are sex chromosomes.",
+   "marks": 1
+  },
+  {
+   "id": "g06-sexd-1",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "Which gametes can a human mother produce with respect to sex chromosomes?",
+   "options": [
+    "Y only",
+    "Half X and half Y",
+    "XX",
+    "X only"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g06-sexd-2",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "A couple have three girls. What is the probability that their fourth child is a boy?",
+   "options": [
+    "50%",
+    "75%",
+    "0",
+    "25%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g06-sexd-3",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "Which sex chromosome in a sperm cell results in a male child?",
+   "options": [
+    "Neither",
+    "X",
+    "Y",
+    "Both X and Y"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-sexd-4",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "How many chromosomes are in a normal human sperm cell, and how many of these are sex chromosomes?",
+   "options": [
+    "46, with 2",
+    "23, with 1",
+    "23, with 2",
+    "46, with 1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g06-sexd-5",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "mcq",
+   "prompt": "In a Punnett square for XX × XY, what is the ratio of female to male offspring?",
+   "options": [
+    "3:1",
+    "1:3",
+    "2:1",
+    "1:1"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g06-sexd-6",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "written",
+   "prompt": "Use a genetic diagram to show how the sex of a child is determined. (3 marks)",
+   "model_answer": "Mother XX produces eggs carrying X; father XY produces sperm carrying X or Y; offspring XX, XX, XY, XY so 50% female and 50% male.",
+   "marks": 3
+  },
+  {
+   "id": "g06-sexd-7",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "written",
+   "prompt": "Explain why the numbers of boys and girls born are approximately equal. (2 marks)",
+   "model_answer": "Equal numbers of X and Y sperm are produced; either type is equally likely to fertilise the egg, so there is a 50% chance of each sex.",
+   "marks": 2
+  },
+  {
+   "id": "g06-sexd-8",
+   "topic": "Genetics",
+   "subtopic": "Sex determination",
+   "type": "written",
+   "prompt": "A man says his wife is responsible for them having no sons. Explain why he is wrong. (2 marks)",
+   "model_answer": "The mother's eggs all carry an X; the sex of the child depends on whether the father's sperm carries X or Y, so the father's sperm determines sex.",
+   "marks": 2
+  },
+  {
+   "id": "cod-1",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "How many alleles control the ABO blood group?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "cod-2",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "A person with genotype IᴬIᴮ has blood group:",
+   "options": [
+    "A",
+    "B",
+    "AB",
+    "O"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "cod-3",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "Blood group O has genotype:",
+   "options": [
+    "IᴬIᴼ",
+    "IᴼIᴼ",
+    "IᴮIᴼ",
+    "IᴬIᴮ"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "cod-4",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "written",
+   "prompt": "Can parents with blood groups A (IᴬIᴼ) and B (IᴮIᴼ) have a child with group O? Explain.",
+   "model_answer": "Yes. Each parent can pass on Iᴼ, giving IᴼIᴼ, with a probability of 1 in 4.",
+   "marks": 1
+  },
+  {
+   "id": "g06-cod-1",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "What does codominance mean?",
+   "options": [
+    "Both alleles are expressed in the phenotype of a heterozygote",
+    "Neither allele is expressed",
+    "The alleles blend to form an intermediate",
+    "One allele completely hides the other"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g06-cod-2",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "A man with blood group AB and a woman with blood group O have a child. Which blood groups are possible for the child?",
+   "options": [
+    "A, B, AB or O",
+    "O only",
+    "A or B only",
+    "AB or O"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-cod-3",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "A child has blood group O. Their mother is group A and their father is group B. What are the parents' genotypes?",
+   "options": [
+    "IᴬIᴼ and IᴮIᴮ",
+    "IᴬIᴬ and IᴮIᴮ",
+    "IᴬIᴼ and IᴮIᴼ",
+    "IᴬIᴮ and IᴼIᴼ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-cod-4",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "Parents with genotypes IᴬIᴼ and IᴮIᴼ have a child. What is the probability the child has blood group AB?",
+   "options": [
+    "0",
+    "0.25",
+    "0.5",
+    "1"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g06-cod-5",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "mcq",
+   "prompt": "Which genotypes can produce blood group A?",
+   "options": [
+    "IᴬIᴼ only",
+    "IᴬIᴬ or IᴬIᴼ",
+    "IᴬIᴮ or IᴬIᴼ",
+    "IᴬIᴬ only"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g06-cod-6",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "written",
+   "prompt": "Explain why a person with blood group A could have genotype IᴬIᴬ or IᴬIᴼ. (2 marks)",
+   "model_answer": "Iᴬ is dominant to Iᴼ; Iᴼ is recessive so is masked when present with Iᴬ; so both genotypes give the same phenotype of group A.",
+   "marks": 2
+  },
+  {
+   "id": "g06-cod-7",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "written",
+   "prompt": "A woman with blood group AB has a child with a man of blood group AB. State the possible blood groups of the child and explain why none can be group O. (3 marks)",
+   "model_answer": "Child can be A, B or AB; both parents only have Iᴬ and Iᴮ alleles; group O needs two Iᴼ alleles, which neither parent carries.",
+   "marks": 3
+  },
+  {
+   "id": "g06-cod-8",
+   "topic": "Genetics",
+   "subtopic": "Codominance and blood groups",
+   "type": "written",
+   "prompt": "Describe how codominance is shown by the inheritance of blood group AB. (2 marks)",
+   "model_answer": "Alleles Iᴬ and Iᴮ are both present; neither is dominant so both antigens are produced and both are expressed in the phenotype.",
+   "marks": 2
+  },
+  {
+   "id": "slk-1",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "Why are sex-linked disorders like haemophilia more common in males?",
+   "options": [
+    "Males have two X chromosomes",
+    "Males have only one X, so one recessive allele causes the disorder",
+    "The Y chromosome carries the allele",
+    "Females cannot inherit it"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "slk-2",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "A carrier female for colour blindness has genotype:",
+   "options": [
+    "XᴮXᴮ",
+    "XᴮXᵇ",
+    "XᵇXᵇ",
+    "XᵇY"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "slk-3",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "A carrier mother (XᴴXʰ) and unaffected father (XᴴY) have a son. Probability the son has haemophilia?",
+   "options": [
+    "0",
+    "0.25",
+    "0.5",
+    "1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "slk-4",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "written",
+   "prompt": "Explain why a father cannot pass an X-linked disorder to his son.",
+   "model_answer": "The father passes his Y chromosome to his son, not his X. The son's X comes from his mother.",
+   "marks": 1
+  },
+  {
+   "id": "g06-slk-1",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "A colour-blind man (XᵇY) and a woman with normal vision who is not a carrier (XᴮXᴮ) have children. What are the daughters' genotypes?",
+   "options": [
+    "All XᵇXᵇ",
+    "All XᴮXᴮ",
+    "All XᴮXᵇ (carriers)",
+    "Half XᴮXᵇ and half XᵇXᵇ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-slk-2",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "A colour-blind woman (XᵇXᵇ) has children with a man with normal vision (XᴮY). What is expected for their sons?",
+   "options": [
+    "All have normal vision",
+    "Half are colour-blind",
+    "All are colour-blind",
+    "All are carriers"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-slk-3",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "Why are females far less likely than males to have an X-linked recessive disorder?",
+   "options": [
+    "A female needs two copies of the recessive allele, whereas a male needs only one",
+    "Females have a Y chromosome that masks the allele",
+    "The allele only occurs on the Y chromosome",
+    "Females have no X chromosomes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g06-slk-4",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "A boy has haemophilia, but both his parents are unaffected. What must be true of his mother?",
+   "options": [
+    "She has genotype XᴴXᴴ",
+    "She has a Y chromosome",
+    "She is a carrier",
+    "She has haemophilia"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-slk-5",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "mcq",
+   "prompt": "A carrier woman (XᴴXʰ) and an unaffected man (XᴴY) have a child. What is the probability the child is a carrier daughter?",
+   "options": [
+    "0.75",
+    "0",
+    "0.25",
+    "0.5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-slk-6",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "written",
+   "prompt": "Complete a genetic diagram for a carrier mother (XᴴXʰ) and an unaffected father (XᴴY) and state the proportion of sons with haemophilia. (4 marks)",
+   "model_answer": "Mother's gametes Xᴴ and Xʰ; father's gametes Xᴴ and Y; offspring XᴴXᴴ, XᴴXʰ, XᴴY, XʰY; half of the sons have haemophilia.",
+   "marks": 4
+  },
+  {
+   "id": "g06-slk-7",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "written",
+   "prompt": "Explain why a woman with an X-linked recessive disorder must have inherited the allele from both parents. (2 marks)",
+   "model_answer": "She has genotype XʰXʰ so needs two recessive alleles; one X comes from each parent, so her father must be affected and her mother affected or a carrier.",
+   "marks": 2
+  },
+  {
+   "id": "g06-slk-8",
+   "topic": "Genetics",
+   "subtopic": "Sex-linked inheritance",
+   "type": "written",
+   "prompt": "A colour-blind man and a carrier woman have a daughter. Calculate the probability that she is colour-blind and explain your answer. (3 marks)",
+   "model_answer": "50% (0.5); father XᵇY always passes Xᵇ to daughters; mother XᴮXᵇ passes Xᵇ half the time, giving XᵇXᵇ.",
+   "marks": 3
+  },
+  {
+   "id": "var-1",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "Which is an example of continuous variation?",
+   "options": [
+    "Blood group",
+    "Height",
+    "Eye colour",
+    "Tongue rolling"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "var-2",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "Variation caused by the environment is:",
+   "options": [
+    "Genetic variation",
+    "Environmental (acquired) variation",
+    "A mutation",
+    "Inherited"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "var-3",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "Most characteristics, such as body mass, are caused by:",
+   "options": [
+    "Genes only",
+    "Environment only",
+    "A combination of genes and environment",
+    "Mutations only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "var-4",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "written",
+   "prompt": "Identical twins grow up in different countries and have different masses. What does this show?",
+   "model_answer": "Since they have identical genes, differences in mass must be caused by the environment, e.g. diet and exercise.",
+   "marks": 1
+  },
+  {
+   "id": "g06-var-1",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "Which characteristic shows discontinuous variation?",
+   "options": [
+    "Body mass",
+    "Leaf length",
+    "Ability to roll the tongue",
+    "Heart rate"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-var-2",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "What is the original source of new alleles?",
+   "options": [
+    "Random fertilisation",
+    "Mutation",
+    "Mitosis",
+    "Meiosis"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g06-var-3",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "A person has a scar on their knee. This is an example of:",
+   "options": [
+    "A mutation",
+    "Continuous genetic variation",
+    "Genetic variation",
+    "Environmental variation"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g06-var-4",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "Which process in sexual reproduction increases genetic variation?",
+   "options": [
+    "Gametes being diploid",
+    "Gametes fusing at random",
+    "Cells dividing by mitosis",
+    "Replication of DNA"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g06-var-5",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "mcq",
+   "prompt": "A graph of the heights of 500 students gives a bell-shaped curve. This suggests that height is:",
+   "options": [
+    "Controlled by a single gene",
+    "A discontinuous characteristic",
+    "A continuous characteristic influenced by many genes and the environment",
+    "Not affected by genes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g06-var-6",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "written",
+   "prompt": "Explain how sexual reproduction leads to genetic variation between offspring of the same parents. (3 marks)",
+   "model_answer": "Gametes are produced by meiosis, so each has a different mix of alleles; fertilisation is random so any sperm can fuse with any egg; this gives many different combinations of alleles.",
+   "marks": 3
+  },
+  {
+   "id": "g06-var-7",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "written",
+   "prompt": "Plants of the same species with identical genes are grown in different soils and differ in height. Explain what this shows. (2 marks)",
+   "model_answer": "Identical genes mean genetic variation is not the cause; the differences are due to environmental factors such as mineral content or water in the soil.",
+   "marks": 2
+  },
+  {
+   "id": "g06-var-8",
+   "topic": "Genetics",
+   "subtopic": "Variation",
+   "type": "written",
+   "prompt": "Describe the difference between continuous and discontinuous variation, giving one example of each. (4 marks)",
+   "model_answer": "Continuous variation has a range of values with no distinct categories, e.g. height; discontinuous variation has distinct categories with no intermediates, e.g. blood group; continuous is often affected by genes and environment, discontinuous mainly by genes.",
+   "marks": 4
+  },
+  {
+   "id": "hgp-1",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "mcq",
+   "prompt": "The Human Genome Project aimed to:",
+   "options": [
+    "Clone humans",
+    "Map the sequence of bases in human DNA",
+    "Cure all diseases",
+    "Count human cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "hgp-2",
+   "topic": "Genetics",
+   "subtopic": "The Human Genome Project",
+   "type": "mcq",
+   "prompt": "A benefit of the HGP is:",
+   "options": [
+    "Identifying genes linked to diseases",
+    "Making everyone identical",
+    "Removing all mutations",
+    "Eliminating bacteria"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "batch": "difficulty/batches/vce-bio34/r3-003.json",
+ "disputes": [
+  {
+   "id": "vce-bio34-hi-c1",
+   "a": {
+    "id": "vce-bio34-hi-c1",
+    "p": 62,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q3c"
+    ],
+    "basis": "Consequence of helper T loss requires linking to both humoral and cell-mediated arms; cited immune-prior-exposure item is 70%."
+   },
+   "b": {
+    "id": "vce-bio34-hi-c1",
+    "p": 78,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-e1-q3d"
+    ],
+    "basis": "Requires linking loss of helper T cells to both antibody and CTL failure; the distractors are clearly wrong except the last option. Written consequence item scored 70%."
+   }
+  },
+  {
+   "id": "bio34a3-tiv-4",
+   "a": {
+    "id": "bio34a3-tiv-4",
+    "p": 60,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "mRNA vaccine mechanism is modern content with no verified statistic; the correct option is the only one describing antigen translation."
+   },
+   "b": {
+    "id": "bio34a3-tiv-4",
+    "p": 80,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q31"
+    ],
+    "basis": "Recall of mRNA vaccine mechanism; vaccine immunity classification MCQ scored 78%. Option D is clearly the longest and most specific."
+   }
+  },
+  {
+   "id": "vce-bio34-ed-c1",
+   "a": {
+    "id": "vce-bio34-ed-c1",
+    "p": 65,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2023-mc-q27"
+    ],
+    "basis": "PD-1 blocking keeps T cells active; the distractors are clearly wrong, but mechanism reasoning is needed."
+   },
+   "b": {
+    "id": "vce-bio34-ed-c1",
+    "p": 82,
+    "confidence": "medium",
+    "evidence": [
+     "biology-2021-mc-q19"
+    ],
+    "basis": "Same PD-1 blocking concept as bio34a3-edi-4 with clearer distractors; monoclonal antibody benefit MCQ scored 63%."
+   }
+  }
+ ]
+}

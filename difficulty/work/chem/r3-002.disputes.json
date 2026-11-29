@@ -1,0 +1,113 @@
+{
+ "batch": "difficulty/batches/chem/r3-002.json",
+ "disputes": [
+  {
+   "id": "chem-1-4-12",
+   "a": {
+    "id": "chem-1-4-12",
+    "p": 40,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2018-wr-Q9b"
+    ],
+    "basis": "One-mark conceptual explanation of why calibration beats mcΔT."
+   },
+   "b": {
+    "id": "chem-1-4-12",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q1cii",
+     "chem-2021-mc-Q19"
+    ],
+    "basis": "Conceptual explanation of calibration; students know q=mcΔT is incomplete but must name the container."
+   }
+  },
+  {
+   "id": "chem-1-4-24",
+   "a": {
+    "id": "chem-1-4-24",
+    "p": 30,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q3ai",
+     "chem-2020-wr-Q6c"
+    ],
+    "basis": "Mole conversion, 70% efficiency and ΔT in one multi-step item."
+   },
+   "b": {
+    "id": "chem-1-4-24",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2023-wr-Q3ai",
+     "chem-2020-wr-Q6c"
+    ],
+    "basis": "Methane energy from moles, then 70% efficiency, then ΔT; chained steps raise demand."
+   }
+  },
+  {
+   "id": "chem34a1-ecs-3",
+   "a": {
+    "id": "chem34a1-ecs-3",
+    "p": 75,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q30"
+    ],
+    "basis": "Recall that copper lies below hydrogen in the series."
+   },
+   "b": {
+    "id": "chem34a1-ecs-3",
+    "p": 88,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2020-mc-Q30"
+    ],
+    "basis": "Copper is unreactive with dilute HCl; a very familiar fact."
+   }
+  },
+  {
+   "id": "chem34a1-fc-4",
+   "a": {
+    "id": "chem34a1-fc-4",
+    "p": 65,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-wr-Q1fii"
+    ],
+    "basis": "Porous catalysed electrodes raise surface area and reaction rate."
+   },
+   "b": {
+    "id": "chem34a1-fc-4",
+    "p": 78,
+    "confidence": "high",
+    "evidence": [
+     "chem-2023-mc-Q12"
+    ],
+    "basis": "Purpose of porous catalysed electrodes; the catalyst-energy idea is familiar and other options are clearly wrong."
+   }
+  },
+  {
+   "id": "chem34a1-ghs-7",
+   "a": {
+    "id": "chem34a1-ghs-7",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q1a"
+    ],
+    "basis": "Distinguishing energy source from energy carrier with examples."
+   },
+   "b": {
+    "id": "chem34a1-ghs-7",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "chem-2021-wr-Q1a"
+    ],
+    "basis": "Energy source versus energy carrier; conceptual, with the examples given in the prompt."
+   }
+  }
+ ]
+}

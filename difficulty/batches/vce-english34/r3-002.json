@@ -1,0 +1,435 @@
+{
+ "course": "vce-english34",
+ "course_name": "English and EAL (VCE · Units 3 & 4)",
+ "pack": "english",
+ "questions": [
+  {
+   "id": "vce-english34-educated-c2",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "Why does Westover sometimes include footnotes noting that her siblings remember events differently?",
+   "options": [
+    "To acknowledge the unreliability of memory and show honesty",
+    "To give the dates of events",
+    "To explain religious terms",
+    "To criticise her siblings' writing"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-c3",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "The memoir moves from Buck's Peak to university in America and England. What does this structure emphasise?",
+   "options": [
+    "The history of Idaho",
+    "Her father's travels",
+    "The religious calendar",
+    "Tara's journey of transformation away from her family's world"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-c4",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "How does Westover use the landscape of Buck's Peak?",
+   "model_answer": "The mountain is described with beauty and power, and it stands for home, her father's world and the strength of her roots. Its presence across the memoir shows how deeply her identity is tied to the place even as she leaves it.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-c5",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Structure, style and techniques",
+   "type": "written",
+   "prompt": "What is the effect of Westover's calm, reflective tone when describing violent or frightening events?",
+   "model_answer": "The restraint makes the events more disturbing and credible, as she reports rather than dramatises. It also shows the adult narrator's distance and reflection, contrasting with the child who lived through them.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-cc1",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Structure, style and techniques",
+   "type": "mcq",
+   "prompt": "Westover includes footnotes noting where family members remember events differently. The main effect is to:",
+   "options": [
+    "Acknowledge that memory is unreliable, which builds credibility and raises the question of whose version counts",
+    "Prove that her family is lying, so that readers accept only Westover's version of events",
+    "Add humour to serious scenes by showing how differently each family member reacts",
+    "Show that she cannot remember her childhood, so the memoir should be read as fiction"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-educated-e1",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay: education and the courage to question",
+   "stem": "“I call it an education.” In Educated, Westover shows that real education requires the courage to question those we love. Discuss.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Westover presents education as far more than schooling: it is the painful process of questioning her father's version of reality and trusting her own mind, which requires courage because it costs her the love of her family."
+    },
+    {
+     "label": "b",
+     "question": "Write an analytical essay on this topic (about 800–1000 words in the exam).",
+     "marks": 10,
+     "answer": "A full essay with an introduction that sets out the contention, three body paragraphs that each develop one part of the argument with embedded evidence and analysis of the author's choices, and a conclusion."
+    }
+   ],
+   "marks": 13
+  },
+  {
+   "id": "vce-english34-educated-e2",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Practice essays",
+   "type": "multipart",
+   "title": "Essay plan: a story of loss as well as discovery",
+   "stem": "To what extent is Educated a story of loss as well as self-discovery?",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Plan your essay: write a contention and three topic sentences.",
+     "marks": 3,
+     "answer": "Educated is as much a story of loss as of discovery: every step Tara takes towards a new self costs her something, her certainty, her home and finally much of her family, and Westover refuses to present the gain without the grief."
+    }
+   ],
+   "marks": 3
+  },
+  {
+   "id": "vce-english34-educated-ec1",
+   "topic": "Educated (Tara Westover)",
+   "subtopic": "Practice essays",
+   "type": "written",
+   "prompt": "Harder topic: ‘In Educated, the cost of education is too high.’ Discuss. Write a contention and three topic sentences.",
+   "model_answer": "Contention: Westover shows that education costs her family, home and certainty, but she presents that cost as the price of becoming herself, imposed by her family's demand for loyalty rather than by learning. (1) Her education leads to estrangement and grief, so the cost is real. (2) The cost comes from a family that treats independent thought as betrayal. (3) Westover frames education as self-making, and by the end she accepts the loss as part of who she has become.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-t1",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "mcq",
+   "prompt": "“Every one of us has a stake in this decision.” Which technique is this?",
+   "options": [
+    "Expert opinion",
+    "Hyperbole",
+    "Statistics",
+    "Inclusive language"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-t2",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "mcq",
+   "prompt": "“Would any parent accept a playground with broken glass on the ground?” Which technique is this?",
+   "options": [
+    "Rhetorical question",
+    "Anecdote",
+    "Alliteration",
+    "Concession"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-t3",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "mcq",
+   "prompt": "“Last winter, I watched an eight-year-old shiver at a bus stop that had no roof.” Which technique is this, and what is its usual purpose?",
+   "options": [
+    "A statistic, to prove the scale of the problem",
+    "An anecdote, to make the issue personal and arouse sympathy",
+    "An attack, to discredit an opponent",
+    "A pun, to add humour"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-t4",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "mcq",
+   "prompt": "“The council's own report found that 62 per cent of residents support the plan.” Which technique is this?",
+   "options": [
+    "Evidence: a statistic from an authoritative source",
+    "Appeal to fear",
+    "Emotive language",
+    "Generalisation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-t5",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "mcq",
+   "prompt": "“Some will say the cost is too high. But what is the cost of doing nothing?” What is the writer doing?",
+   "options": [
+    "Agreeing with the opposition",
+    "Using expert evidence",
+    "Changing the topic",
+    "Acknowledging and rebutting an opposing view"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-t6",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "mcq",
+   "prompt": "“If we let this happen, our town's heart will be ripped out.” Which techniques are used?",
+   "options": [
+    "Appeal to fear and emotive metaphor",
+    "Statistics and expert opinion",
+    "Humour and understatement",
+    "Concession and compromise"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-t7",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "written",
+   "prompt": "In an analysis, why is it not enough to name a technique?",
+   "model_answer": "Because Section C rewards analysis of how language is intended to persuade a particular audience. You need to explain the effect: what the technique is likely to make readers think or feel, and how that supports the writer's contention.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-t8",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "written",
+   "prompt": "What does a strong introduction to a Section C analysis include?",
+   "model_answer": "The context (the issue and what prompted the piece), the writer and form (for example, a letter to the editor), the intended audience, the writer's contention, and the overall tone. It does not give your own opinion on the issue.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-tc1",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Persuasive techniques",
+   "type": "mcq",
+   "prompt": "“Like a tap left running, every week of delay drains another $2 million from our hospitals.” Which combination of techniques is used, and to what end?",
+   "options": [
+    "Hyperbole and anecdote, creating humour",
+    "Expert opinion and inclusive language, building trust",
+    "Simile and statistics, creating a sense of constant, wasteful loss and urgency",
+    "Rhetorical question and repetition, inviting reflection"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-arg-p1",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Practice analyses",
+   "type": "multipart",
+   "title": "Letter to the editor: “Our library is a lifeline”",
+   "stem": "Background: Riverton Shire Council has proposed cutting the opening hours of the town library from six days a week to three, to fund a new car park in the main street. Margaret Lin, a retired teacher, wrote this letter to the editor of the Riverton Gazette. Our library is a lifeline, not a luxury Every Thursday afternoon for the past forty years, I have watched the same small miracle. Children who have nowhere else to go after school push open the doors of Riverton Library, drop their bags and find a quiet corner, a computer, or a librarian who knows their name. Last week, one of them, a Year 9 boy, proudly showed me the job application he had written there. Where will he go when the doors are locked on Thursdays? The council tells us that cutting the library's hours will save $180 000 a year. What it does not tell us is that library visits have risen by 18 per cent since 2023, or that almost half of our families have no internet at home. For them, the library is not a luxury. It is a lifeline. And what will we receive in exchange? A car park. Forty more spaces for cars, paid for by slamming the door on our children, our job seekers and our elderly neighbours who come for company as much as for books. I do not doubt that councillors mean well, but a town that values parking spaces over people has lost its way. We are not powerless. The council will vote on 14 March. I urge every reader to attend the meeting, sign the petition at the library desk, and tell our councillors in no uncertain terms: keep Riverton Library open.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "What is the writer's main contention?",
+     "marks": 1,
+     "answer": "The council should not cut the library's opening hours, because the library is an essential service for the community, not a luxury."
+    },
+    {
+     "label": "b",
+     "question": "Identify two arguments the writer uses to support her contention.",
+     "marks": 2,
+     "answer": "Any two: the library is a safe place for children after school; demand for the library is growing; many families depend on it for internet access; a car park is a poor exchange for a community service; the library reduces loneliness for elderly people."
+    },
+    {
+     "label": "c",
+     "question": "Explain how the writer uses the opening anecdote to persuade readers.",
+     "marks": 2,
+     "answer": "The story of children finding a quiet corner and the Year 9 boy writing a job application makes the issue personal and touching. It positions readers to sympathise with vulnerable young people and to see the library's value in human terms, and the closing question makes them imagine the boy with nowhere to go."
+    },
+    {
+     "label": "d",
+     "question": "Write an analysis of how the writer uses argument and language to persuade readers to share her point of view.",
+     "marks": 10,
+     "answer": "An analysis that sets out the context, form, audience and contention, then traces how the letter develops (anecdote, evidence, attack on the council's priorities, call to action), explaining how specific language choices are intended to affect readers."
+    }
+   ],
+   "marks": 15
+  },
+  {
+   "id": "vce-english34-arg-p2",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Practice analyses",
+   "type": "multipart",
+   "title": "Speech: “Give our streets back to people”",
+   "stem": "Background: Ella Moretti, Year 12 student leader at Westgate Secondary College, gave this speech at a community forum about a proposal to add protected bike lanes on Station Road, which would remove 30 car parking spaces outside local shops. Give our streets back to people Good evening. My name is Ella, and every morning I ride to school along Station Road. Every morning, I hold my breath at the same corner where a truck once missed me by a hand's width. I'm not here to tell you that cars are evil. Many of you drive to these shops, and I understand why losing thirty parking spaces worries you. But studies of shopping streets around the world show that people who walk and ride visit local shops more often, and spend more over a month, than people who drive. Protected bike lanes don't empty main streets. They fill them. Think about who uses Station Road. Students. Parents with prams. Older people on mobility scooters. Right now, the road belongs to whoever is biggest and fastest. Protected lanes would give it back to the rest of us. This council has a choice. It can keep thirty parking spaces, or it can keep a generation of young people safe. I know which choice I'd want to explain to my parents. Please, vote yes.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "What is the speaker's main contention?",
+     "marks": 1,
+     "answer": "The council should approve protected bike lanes on Station Road, because they would make the street safer and would not harm local shops."
+    },
+    {
+     "label": "b",
+     "question": "How does the speaker try to answer the concerns of drivers and shop owners?",
+     "marks": 2,
+     "answer": "She acknowledges their worry about losing parking ('I understand why…'), then rebuts it with evidence that people who walk and ride spend more at local shops over a month, concluding that bike lanes 'fill' main streets."
+    },
+    {
+     "label": "c",
+     "question": "Plan an analysis of the speech: write an introduction sentence and three topic sentences that follow the speech's development.",
+     "marks": 3,
+     "answer": "Introduction: In a speech to a community forum, student leader Ella Moretti urges the council to approve protected bike lanes, using a personal, measured tone that builds to an urgent appeal."
+    }
+   ],
+   "marks": 6
+  },
+  {
+   "id": "vce-english34-arg-pc1",
+   "topic": "Analysing argument (Section C)",
+   "subtopic": "Practice analyses",
+   "type": "written",
+   "prompt": "Explain the difference between identifying a technique and analysing it. Use the ‘tap left running’ sentence to show an analytical sentence.",
+   "model_answer": "Identifying only names the technique. Analysis explains how specific words work on a particular audience and support the contention. Example: by comparing delay to a ‘tap left running’, the writer makes the cost seem constant and wasteful, positioning taxpayers to see inaction as irresponsible and to support urgent funding.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "In text response, an author's ‘views and values’ are best described as:",
+   "options": [
+    "The main events of the plot, in the order in which they happen in the text",
+    "The opinions that the main character states directly to other characters",
+    "Your own opinion of whether the text is enjoyable and well written",
+    "The ideas about people and society that the text suggests the author holds, endorses or criticises"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Which is the strongest use of evidence in an analytical paragraph?",
+   "options": [
+    "A long quotation that speaks for itself",
+    "A short embedded quotation, followed by analysis of a key word and a link to the contention",
+    "A summary of the chapter where the quotation appears",
+    "A quotation placed at the end of the paragraph with no comment"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Rewrite this weak topic sentence so that it makes an argument: ‘In Chapter 23, Jane and Rochester talk in the orchard.’",
+   "model_answer": "For example: ‘Brontë uses the orchard proposal to show that Jane will accept love only as Rochester's equal, never as his possession.’",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A writer concedes a point before rebutting it. The main persuasive purpose is to:",
+   "options": [
+    "Show that the writer agrees with the other side",
+    "Fill space in the article",
+    "Appear fair and reasonable, which makes the rebuttal more convincing",
+    "Confuse the reader"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "An opinion piece opens with a warm personal anecdote and ends with a stern call to action. A strong analysis would:",
+   "options": [
+    "Explain how the shift in tone moves readers from sympathy to a sense of obligation",
+    "List the two tones used in the piece, then quote one example of each",
+    "Summarise the anecdote in detail, then state the writer's contention",
+    "Set tone aside and identify as many persuasive techniques as possible"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain how an image placed beside an opinion piece can support the written argument. Give an example.",
+   "model_answer": "An image can reinforce the contention emotionally or make an abstract issue concrete. For example, a photo of a fenced-off, empty playground beside an article calling for park funding makes the loss visible and invites parents' sympathy.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain how Brontë uses Helen Burns to develop ideas in Jane Eyre.",
+   "model_answer": "Helen embodies patient endurance and Christian forgiveness, in contrast with young Jane's rebellion against injustice. Her death at Lowood exposes the cruelty of Brocklehurst's regime. Jane learns from her but does not copy her: Brontë suggests faith and self-respect can coexist with resistance.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "For the topic ‘Shakespeare's Illyria is a world where love makes everyone foolish’, the best first step is to:",
+   "options": [
+    "Unpack the key terms and test the absolute word ‘everyone’, for example against Viola's steady love",
+    "Agree fully with the topic, then list every foolish lover in the play in order of appearance",
+    "Explain Shakespeare's life and the Elizabethan views of love that influenced the play",
+    "Set aside ‘love’ and write about disguise instead, as the play's real concern"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain how the Malvolio subplot comments on the main plot of Twelfth Night.",
+   "model_answer": "Malvolio's self-deception about Olivia's love mirrors the self-deception of Orsino and Olivia. The forged letter is another form of disguise and misreading. The subplot exaggerates the main plot's follies, and its harsher ending exposes what the romantic plot glosses over.",
+   "marks": 1
+  },
+  {
+   "id": "vce-english34-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "A Section C article targets two audiences: local parents and the council. Explain how a writer might position each one differently within the same piece.",
+   "model_answer": "The writer might use emotive anecdotes and inclusive language (‘our children’) to stir parents' concern, while using statistics, cost arguments and appeals to responsibility to pressure the council to act.",
+   "marks": 1
+  }
+ ]
+}

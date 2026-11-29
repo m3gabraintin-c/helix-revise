@@ -1,0 +1,540 @@
+{
+ "items": [
+  {
+   "id": "general-3-2-7",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Window-length effect is conceptual; nearest verified item is the moving-mean MCQ."
+  },
+  {
+   "id": "general-3-2-8",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Choosing the even-point centred mean for quarterly data; same area, no close match."
+  },
+  {
+   "id": "general-3-2-9",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Choosing the 12-point centred mean for monthly seasonality; same area, no close match."
+  },
+  {
+   "id": "general-3-2-10",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Median of five ordered values as an MCQ, close match to a verified median item."
+  },
+  {
+   "id": "general-3-2-11",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Two-stage centred 4-point mean by hand; close match to the centred moving mean MCQ."
+  },
+  {
+   "id": "general-3-2-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Recognising the first value has no 3-point smoothed value; conceptual, same area."
+  },
+  {
+   "id": "general-3-2-13",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Values lost at each end for a 7-point mean; same area, no close match."
+  },
+  {
+   "id": "general-3-2-14",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual advantage of median smoothing; no relevant statistic in the pack."
+  },
+  {
+   "id": "general-3-2-15",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-13"
+   ],
+   "basis": "Median of three values in a short series; close match to the median MCQ."
+  },
+  {
+   "id": "general-3-2-16",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Three-value moving mean with decimals; close match to the moving-mean MCQ."
+  },
+  {
+   "id": "general-3-2-17",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Reverse-engineering a missing value from a 5-point mean is multi-step; same area only."
+  },
+  {
+   "id": "general-3-2-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-15"
+   ],
+   "basis": "Counting smoothed values for a 12-point centred mean is a common trap; same area only."
+  },
+  {
+   "id": "general-3-2-19",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-4a"
+   ],
+   "basis": "Three 3-point means by hand; close match to the written smoothed-value item."
+  },
+  {
+   "id": "general-3-2-20",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-1bii"
+   ],
+   "basis": "Median of a subset of five values; close match to the subset-median trap in the report."
+  },
+  {
+   "id": "general-3-2-21",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-4a",
+    "general-2024-e1-15"
+   ],
+   "basis": "Two-stage centred 4-point mean with five values; close match to written smoothed-value item."
+  },
+  {
+   "id": "general-3-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Written explanation of smoothing behaviour; same area, examiners noted vague explanations."
+  },
+  {
+   "id": "general-3-2-23",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why centring is needed for even-point means; no relevant statistic in the pack."
+  },
+  {
+   "id": "general-3-2-24",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4a"
+   ],
+   "basis": "Explaining why a 12-point mean suits seasonal monthly data; same skill area, examiners noted definitions instead of reasons."
+  },
+  {
+   "id": "general-3-2-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4a"
+   ],
+   "basis": "Reverse calculation from a 3-point mean is multi-step; same area, no close match."
+  },
+  {
+   "id": "general-3-2-c1",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-4a"
+   ],
+   "basis": "Two-stage four-point centred mean by hand; close match to written smoothed-value item."
+  },
+  {
+   "id": "general-3-3-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Interpreting a seasonal index above 1; same area, no close match."
+  },
+  {
+   "id": "general-3-3-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Interpreting a seasonal index below 1; same area, no close match."
+  },
+  {
+   "id": "general-3-3-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Seasonal indices total the period count, so Q4 is found by subtraction; close match."
+  },
+  {
+   "id": "general-3-3-4",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Recall that monthly indices total 12; close match to the total-indices item."
+  },
+  {
+   "id": "general-3-3-5",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Deseasonalising by dividing by a given index; close match to the deseasonalise item."
+  },
+  {
+   "id": "general-3-3-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Actual value from a deseasonalised value; students often divide instead of multiply."
+  },
+  {
+   "id": "general-3-3-7",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Seasonal index from one year of quarterly data; close match to the index item."
+  },
+  {
+   "id": "general-3-3-8",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Direction of adjustment to deseasonalise a low-index quarter; close match."
+  },
+  {
+   "id": "general-3-3-9",
+   "p": 42,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Percentage reduction for a high index needs division by 1.3; close match, examiners flagged low scores."
+  },
+  {
+   "id": "general-3-3-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Meaning of an index of 1.00; conceptual, same area."
+  },
+  {
+   "id": "general-3-3-11",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Main purpose of deseasonalising is conceptual; no relevant statistic in the pack."
+  },
+  {
+   "id": "general-3-3-12",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Winter index from the total minus the others, plus interpretation; same area."
+  },
+  {
+   "id": "general-3-3-13",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Indices average to one (total 4 for quarters); close match to the total-indices item."
+  },
+  {
+   "id": "general-3-3-14",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4c",
+    "general-2024-e1-16"
+   ],
+   "basis": "Two-year averaging of ratios to find indices; same skill, written evidence only."
+  },
+  {
+   "id": "general-3-3-15",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Index as actual over deseasonalised; common inversion error, close match."
+  },
+  {
+   "id": "general-3-3-16",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Actual value by multiplying index and deseasonalised value; close match."
+  },
+  {
+   "id": "general-3-3-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Interpreting deseasonalised trend against actual fall; same area, examiners noted weak descriptions."
+  },
+  {
+   "id": "general-3-3-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Identifying the index furthest from average; same area, no close match."
+  },
+  {
+   "id": "general-3-3-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-4c"
+   ],
+   "basis": "Four seasonal indices from means; close match to written seasonal-index item, which averaged 35%."
+  },
+  {
+   "id": "general-3-3-20",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-16"
+   ],
+   "basis": "Deseasonalised sales by division, written format; same skill, no written match."
+  },
+  {
+   "id": "general-3-3-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Missing index from a total of 12; same skill, no written match."
+  },
+  {
+   "id": "general-3-3-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Interpreting an index of 1.35; same area, no written match."
+  },
+  {
+   "id": "general-3-3-23",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-4c"
+   ],
+   "basis": "Deseasonalising plus interpretation in written form; same area, no close match."
+  },
+  {
+   "id": "general-3-3-24",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-16"
+   ],
+   "basis": "Percentage increase needs 1/0.6 rather than 40 percent; common trap, same area."
+  },
+  {
+   "id": "general-3-3-25",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explaining why a deseasonalised value exceeds the actual value; no relevant statistic."
+  },
+  {
+   "id": "general-3-3-c1",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-4c"
+   ],
+   "basis": "Indices from four quarters then deseasonalising a later value; close match to written index item."
+  },
+  {
+   "id": "general-3-4-1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitution into a trend line with t-count to 2030; close match to regression prediction MCQ."
+  },
+  {
+   "id": "general-3-4-2",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Interpreting the slope of a least-squares line; close match."
+  },
+  {
+   "id": "general-3-4-3",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10",
+    "general-2024-e1-16"
+   ],
+   "basis": "Substitution then seasonal adjustment in two steps; same skills, no close match."
+  },
+  {
+   "id": "general-3-4-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f"
+   ],
+   "basis": "Why extrapolation is less reliable; same area, examiners noted weak understanding of extrapolation."
+  },
+  {
+   "id": "general-3-4-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4b"
+   ],
+   "basis": "Why deseasonalise before trend fitting; same area, no close match."
+  },
+  {
+   "id": "general-3-4-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counting months from January 2023 to September 2025 is a trap; no relevant statistic."
+  },
+  {
+   "id": "general-3-4-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Solving a linear inequality for the first year; same skill area, multi-step."
+  },
+  {
+   "id": "general-3-4-8",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10",
+    "general-2024-e1-16"
+   ],
+   "basis": "Trend substitution then seasonal index multiplication; same skills, no close match."
+  },
+  {
+   "id": "general-3-4-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-11"
+   ],
+   "basis": "Interpreting coefficient of determination; same regression area."
+  },
+  {
+   "id": "general-3-4-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3f"
+   ],
+   "basis": "Residual as actual minus predicted; same area, examiners noted residual confusion."
+  },
+  {
+   "id": "general-3-4-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-3f",
+    "general-2024-e2-3h"
+   ],
+   "basis": "Judging prediction for 2050 as extrapolation; same area, examiners noted difficulty."
+  },
+  {
+   "id": "general-3-4-12",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10",
+    "general-2024-e1-16"
+   ],
+   "basis": "Trend substitution over 24 periods then seasonal multiplication; multi-step, same skills."
+  },
+  {
+   "id": "general-3-4-13",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-10"
+   ],
+   "basis": "Substitution into a linear equation with negative intercept; close match."
+  },
+  {
+   "id": "general-3-4-14",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-8"
+   ],
+   "basis": "Interpreting the slope of a deseasonalised trend; close match to slope item."
+  }
+ ]
+}

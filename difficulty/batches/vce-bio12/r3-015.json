@@ -1,0 +1,775 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a3-inter-10",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "A eucalypt releases chemicals from its leaves that stop seeds of other plant species from germinating in the soil beneath it. The eucalypt gains nothing and is not affected by this. The relationship is an example of",
+   "options": [
+    "mutualism",
+    "parasitism",
+    "amensalism",
+    "commensalism"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-11",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Lichens are made of a fungus and an alga living closely together. The fungus supplies water and minerals, and the alga supplies sugars made by photosynthesis. Both partners gain from the relationship. This relationship is best described as",
+   "options": [
+    "parasitism",
+    "commensalism",
+    "competition",
+    "mutualism"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-12",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "A fan-tailed cuckoo lays its eggs in the nest of a thornbill. The cuckoo chick is raised by the thornbill parents, who feed it at the expense of their own young. This relationship is best described as",
+   "options": [
+    "parasitism",
+    "competition",
+    "commensalism",
+    "mutualism"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-13",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "A powerful owl hunts and eats ringtail possums, killing each one it catches. The relationship between the owl and the possum is best described as",
+   "options": [
+    "commensalism",
+    "predation",
+    "mutualism",
+    "parasitism"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-14",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Which statement best distinguishes an indicator species from a keystone species?",
+   "options": [
+    "An indicator species is always rare, while a keystone species is always common",
+    "An indicator species is a predator, while a keystone species is a producer",
+    "The presence or absence of an indicator species reflects environmental conditions, while a keystone species has a large effect on community structure relative to its abundance",
+    "An indicator species can live in only one ecosystem, while a keystone species is found in many"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-15",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Which example best describes an ecosystem engineer?",
+   "options": [
+    "a koala that feeds on eucalypt leaves",
+    "a dingo that hunts kangaroos",
+    "a fig tree that is the most abundant plant in a rainforest",
+    "a wombat whose burrows provide shelter for many other species"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-16",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Which organism is a decomposer?",
+   "options": [
+    "a fungus breaking down a fallen eucalypt log",
+    "a green turtle grazing on seagrass",
+    "a koala feeding on eucalypt leaves",
+    "a dingo hunting a kangaroo"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-17",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "The competitive exclusion principle predicts that two species with identical niches",
+   "options": [
+    "will always evolve to use different niches",
+    "will both increase in population as resources become more available",
+    "cannot coexist indefinitely in the same place, and one is eventually eliminated",
+    "will coexist in equal numbers"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-18",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Two bird species feed on the same insect prey in a eucalypt woodland. Over time they are observed feeding in different parts of the trees, with one feeding on the bark and the other in the canopy. This most likely reflects",
+   "options": [
+    "interspecific competition that has caused one species to become extinct",
+    "mutualism between the two species",
+    "a trophic cascade caused by a predator",
+    "reduced competition through resource partitioning"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-19",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "In a grassland, grass captures 20 000 kJ of energy. Grasshoppers eat the grass, and lizards eat the grasshoppers. Using the 10% energy transfer rule between each trophic level, how much energy is available to the lizards?",
+   "options": [
+    "200 kJ",
+    "2 000 kJ",
+    "20 kJ",
+    "10 000 kJ"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-20",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "A rainbow lorikeet feeds on nectar and pollen from flowering eucalypts. In the food chain eucalypt → rainbow lorikeet, the lorikeet is best classified as a",
+   "options": [
+    "producer",
+    "primary consumer",
+    "secondary consumer",
+    "decomposer"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-21",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "In the notation used for species interactions, a relationship shown as (+/0) means",
+   "options": [
+    "one species benefits and the other is harmed",
+    "both species are harmed",
+    "one species benefits and the other is unaffected",
+    "both species benefit"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-22",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Define the term trophic level. (1 mark)",
+   "model_answer": "The position an organism occupies in a food chain or food web, based on its feeding relationship and source of energy [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-inter-23",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Explain why food chains rarely have more than four or five trophic levels. (2 marks)",
+   "model_answer": "At each trophic level about 90% of the energy is lost, mainly as heat from respiration, and so is not passed on to the next level [1]; by the top level too little energy remains to support a viable population of consumers [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-inter-24",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Describe how mycorrhizal fungi and eucalypts are interdependent. (2 marks)",
+   "model_answer": "The fungal hyphae extend the tree's root system, increasing the absorption of water and mineral nutrients such as phosphorus for the tree [1]; in return the tree supplies the fungus with sugars produced by photosynthesis [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-inter-25",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Explain why a common and widespread species is not necessarily a keystone species. (2 marks)",
+   "model_answer": "A keystone species has a disproportionately large effect on community structure relative to its abundance, so a common species is only a keystone if its removal causes major changes to the community [1]; many abundant species can be replaced by other species, so their loss would have only small effects on other organisms [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-inter-26",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Explain the difference between predation and parasitism. (2 marks)",
+   "model_answer": "In predation, the predator kills and eats its prey, so the prey is harmed immediately [1]; in parasitism, the parasite lives on or in the host and gains nutrients from it while usually not killing it quickly [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-inter-27",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Cane toads have toxic skin secretions. Predict and explain the effect of cane toads on a native predator, the northern quoll, and on a prey species of the quoll. (3 marks)",
+   "model_answer": "Quolls that eat cane toads are poisoned and die, so the quoll population declines [1]; with fewer quolls, predation pressure on the quoll's prey, such as insects and small vertebrates, is reduced, so prey numbers are likely to increase [1]; changes in the prey population may then affect other species that depend on the prey or compete with it [1]",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-inter-28",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Termites build mounds and tunnels in the soil of many Australian ecosystems. Explain how termites can act as ecosystem engineers, and describe one effect this has on other species. (3 marks)",
+   "model_answer": "Termites physically change the environment by moving soil and building mounds and tunnels, which alters soil structure, drainage and the distribution of nutrients [1]; these structures create shelter and habitat for other invertebrates and small animals [1]; if termites were removed, these species would lose their shelter and could decline [1]",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-inter-29",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "Algae in a pond capture 60 000 kJ of energy. Water fleas eat the algae, small fish eat the water fleas, and a kingfisher eats the small fish. Using the 10% energy transfer rule, calculate the energy available to the kingfisher. Show your working. (3 marks)",
+   "model_answer": "Water fleas receive 10% of 60 000 kJ = 6000 kJ [1]; small fish receive 10% of 6000 kJ = 600 kJ [1]; kingfisher receives 10% of 600 kJ = 60 kJ [1]",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-inter-30",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "written",
+   "prompt": "A disease kills most of the seagrass in a meadow that provides food and shelter for dugongs, green turtles, juvenile fish and prawns. Explain the effects of this loss on at least three populations in the meadow, and describe one flow-on effect on the wider ecosystem. (4 marks)",
+   "model_answer": "Dugongs and green turtles lose their main food source, so their survival and reproduction decline [1]; juvenile fish and prawns lose their shelter and nursery habitat, so their numbers fall [1]; larger predators of these fish and prawns lose prey and may also decline [1]; reduced seagrass means less sediment is trapped and stabilised, increasing turbidity and harming other organisms such as filter feeders and corals [1]",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-inter-31",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Fig trees in Australian rainforests depend on fig wasps for pollination. Each wasp species lays its eggs only inside the flowers of one fig species, and the developing wasps are housed in the fig, which also depends on the wasps to carry its pollen. This relationship is best described as",
+   "options": [
+    "parasitism, because the wasp lays its eggs inside the fig flowers",
+    "commensalism, because the wasp benefits and the fig is unaffected",
+    "predation, because the wasp eats the seeds inside the fig",
+    "mutualism, because the wasp and the fig both benefit and depend on each other to reproduce"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-ks-c1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Interdependencies and keystone species",
+   "type": "mcq",
+   "prompt": "Sea otters eat sea urchins, which graze on kelp. If otters are removed from an area, the most likely result is:",
+   "options": [
+    "Kelp forests grow larger",
+    "Urchin numbers fall",
+    "No change, because otters are a small part of the ecosystem",
+    "Urchin numbers rise and kelp forests decline, reducing habitat for many species"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Cultural burning practised by many Aboriginal communities typically involves",
+   "options": [
+    "large, intense fires lit in the hottest, driest part of summer",
+    "small, cool, patchy fires lit at particular times of year, creating a mosaic of burnt and unburnt areas",
+    "burning only after every tree in an area has died",
+    "fires lit only to clear land permanently for agriculture"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-2",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Which is the most likely ecological benefit of a mosaic of patches burnt at different times?",
+   "options": [
+    "It removes all habitat for small mammals",
+    "It reduces fuel loads and provides refuges and a range of habitat ages for different species",
+    "It prevents any plant from flowering",
+    "It increases the likelihood of large, uncontrollable wildfires"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-3",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Seasonal calendars developed by Aboriginal and Torres Strait Islander peoples, such as those of the Gulumoerrgin (Larrakia) people around Darwin, are based on",
+   "options": [
+    "the four European seasons of spring, summer, autumn and winter",
+    "detailed observation of local indicators such as weather, flowering of plants and animal behaviour",
+    "the phases of the moon only",
+    "randomly assigned periods of equal length"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-4",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Fish traps such as those at Budj Bim in south-west Victoria, built by the Gunditjmara people, show that Aboriginal peoples",
+   "options": [
+    "relied only on chance encounters to catch eels",
+    "used detailed knowledge of the short-finned eel's life cycle and seasonal movements to build sustainable aquaculture systems",
+    "introduced eels from overseas",
+    "drained wetlands to farm crops"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-5",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Which statement best describes how Aboriginal and Torres Strait Islander knowledge can contribute to modern ecological management?",
+   "options": [
+    "It is only of historical interest and not relevant today",
+    "It replaces the need for any scientific monitoring",
+    "Working with Traditional Owners combines long-term, place-based knowledge with scientific methods, for example in ranger programs and fire management",
+    "It can be used without consultation once recorded in books"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-6",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Explain how cultural burning can reduce the impact of large bushfires and support biodiversity. (3 marks)",
+   "model_answer": "Cool, low-intensity burns at the right time remove understorey fuel such as dry grass and leaf litter, so later fires have less fuel and are less intense; burning in small patches creates a mosaic of different-aged vegetation that acts as firebreaks and gives animals refuges; regrowth after burning provides fresh food for herbivores and promotes germination of fire-adapted plants, maintaining a diversity of habitats and species.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-ik-7",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Give an example of how Aboriginal or Torres Strait Islander peoples use observations of one species to indicate the timing of a change in another species or in the environment, and explain why such indicators are biologically reliable. (2 marks)",
+   "model_answer": "Example: in parts of south-eastern Australia the flowering of certain wattles signals that fish such as mullet are running or that eels are moving (accept other valid examples, e.g. flowering of a plant indicating turtles or dugong are fat and ready to hunt); such indicators are reliable because both species respond to the same seasonal environmental cues (e.g. temperature, day length, rainfall), so their life cycle events happen at consistent times relative to each other.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-ik-8",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Torres Strait Islander communities manage the harvest of dugong and green turtles. Suggest two ways that traditional knowledge and practices can contribute to the sustainable use of these species. (2 marks)",
+   "model_answer": "Knowledge of breeding seasons, feeding grounds and population changes guides when and where hunting occurs, avoiding times when animals are breeding; community-based management plans and cultural rules limit how many animals are taken and which individuals (e.g. avoiding pregnant females or young), helping keep populations stable.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-ik-9",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Traditional Ecological Knowledge held by Aboriginal and Torres Strait Islander peoples is best described as",
+   "options": [
+    "knowledge built over many generations through close observation of particular places and passed on through language, stories and practice",
+    "a set of general scientific principles developed in universities and then applied to Country",
+    "knowledge limited to spiritual beliefs, with no practical ecological content",
+    "a fixed list of plant and animal names recorded by early European explorers"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-10",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Many savanna Traditional Owners burn early in the dry season rather than late in it, mainly because early, cooler burns",
+   "options": [
+    "produce the hottest fires, which clear the ground most thoroughly",
+    "reduce the fuel that would otherwise feed larger, hotter late-season wildfires and their greenhouse gas emissions",
+    "are the only type of fire that will spread through dry grass",
+    "allow fire to spread into closed forest so that new growth appears"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-11",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Some cycad seeds are toxic if eaten raw. Aboriginal peoples in northern Australia prepared them by soaking or leaching the seeds in water before eating them. The main purpose of this step was to",
+   "options": [
+    "ferment the sugars so the seeds taste sweeter",
+    "soften the seed so it could be cracked more easily",
+    "remove water-soluble toxins before the seed was eaten",
+    "reduce the protein content so the seed would store for longer"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-12",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "An Indigenous Protected Area is best described as",
+   "options": [
+    "land that the federal government leases to Traditional Owners for grazing",
+    "a national park in which all human use, including cultural burning, is banned",
+    "a commercial fishing zone that Aboriginal people may use only for ceremonies",
+    "land or sea country that Traditional Owners have voluntarily dedicated for conservation, managed under their own plans and knowledge"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-13",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "When gathering seed from a native grass or bush food, Traditional Owners often leave some of the seed on the plant. Why does this practice support sustainable use?",
+   "options": [
+    "the remaining seed allows the plant population to regenerate and still feeds wildlife",
+    "plants cannot be harmed by any harvest, so the amount taken does not matter",
+    "seed left on the plant always rots, so harvesting everything prevents waste",
+    "harvested plants produce more seed each year because of the damage"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-14",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "In many Aboriginal kinship systems, particular plants and animals are linked to certain people, which can lead to",
+   "options": [
+    "a rule that every species must be eaten at least once each year",
+    "obligations to care for those species, which can limit when and how much of them is taken",
+    "the belief that species can be bought and sold within families",
+    "the view that people should never intervene, because species always look after themselves"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-15",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Some Aboriginal groups managed food plants such as yams not only by collecting them but by tending the plots. Which practice best illustrates this?",
+   "options": [
+    "digging up every tuber in a patch and leaving no plant material behind",
+    "avoiding a patch entirely so that the plants are never disturbed",
+    "replanting parts of the tuber and returning later, so the patch can supply food in future seasons",
+    "importing non-native crops to replace the native yams"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-16",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Many Australian plants have seeds or buds that respond to fire. How can a patchy, cool burn increase the abundance of such species?",
+   "options": [
+    "fire kills every seed in the soil, so the species must regrow only from roots",
+    "fire makes the soil acidic, which these species require to grow",
+    "fire permanently removes all competing plants, so the species never face competition again",
+    "heat and smoke can trigger germination or resprouting, and reduced competition gives these species room to grow"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-17",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Why do many Traditional Owners keep fire out of rainforest margins during burning?",
+   "options": [
+    "rainforest is fire-resistant and benefits from hot, intense fire",
+    "hot fire can kill fire-sensitive rainforest plants and the animals that depend on them",
+    "rainforest plants produce oils that make fire spread faster into the forest",
+    "rainforest trees need fire to open their seed pods"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-18",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "In arid Australia, people can locate water by observing seed-eating birds such as finches and pigeons. Why is this an effective indicator?",
+   "options": [
+    "the birds store water in their crops and release it near the surface",
+    "these birds must drink daily, so they fly to water in the early morning and late afternoon along predictable paths",
+    "the birds only nest near water, so any nest reveals a nearby spring",
+    "the birds feed only on water plants that grow in standing water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-19",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Traditional Owners can find the nest of a native stingless bee (sugarbag) in a hollow tree by",
+   "options": [
+    "listening for buzzing from inside tree trunks, mainly at night",
+    "searching for the largest flowering eucalypt in the area and cutting into it",
+    "watching the foraging bees and following their flight lines back to the hollow",
+    "assuming the nest is in the closest tree to the nearest flower"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-20",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "A tracker wants to judge how recently an animal passed through sandy ground. Which evidence is most useful?",
+   "options": [
+    "whether the edges of the print are sharp or crumbled, and whether wind, rain or dew has altered it",
+    "the exact length of the animal's stride, which shows its age",
+    "the colour of the soil inside the print",
+    "the total number of tracks in the area, since more tracks always mean a more recent visit"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-21",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "When scientists want to publish Aboriginal or Torres Strait Islander knowledge about a species, why is consent from the knowledge holders important?",
+   "options": [
+    "the knowledge belongs to the people who hold it, and some may be culturally restricted or sacred",
+    "knowledge is only protected when it is written down in a government report",
+    "scientific journals will not publish any knowledge that comes from oral sources",
+    "consent is needed only for knowledge about animals, not plants"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-22",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Coastal Aboriginal communities often plan shellfish gathering around the lowest tides. What is the main ecological reason for this?",
+   "options": [
+    "high tides push shellfish into shallow water where they are easily caught",
+    "the sea is calmer at low tide, so shellfish stop moving and can be collected",
+    "shellfish only breed during high tides, so low tides are the safe time to harvest them",
+    "the lowest tides expose intertidal shellfish that are otherwise underwater and hard to reach"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-23",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Define the term 'Caring for Country' in the context of Aboriginal and Torres Strait Islander land management. (1 mark)",
+   "model_answer": "The ongoing responsibility of Traditional Owners to look after land, sea, plants, animals and cultural places, using their knowledge, law and practices [1].",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-24",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Explain why ecological knowledge built up over many generations in one place can be valuable for managing that place. (2 marks)",
+   "model_answer": "It is based on long-term, direct observation of changes in species, seasons and water that short-term records would miss [1]; it captures local species interactions and environmental cues, so management can be tailored to that specific area [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-ik-25",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "A ranger team plans to reintroduce cultural burning on a property where dense shrubs have built up after decades without fire. Outline three steps the team could take to plan the burns safely and sustainably. (3 marks)",
+   "model_answer": "Consult the Traditional Owners and use their knowledge of timing, weather and seasonal indicators to choose when to burn [1]; assess fuel loads, wind and humidity, prepare firebreaks, then burn cool and in small patches [1]; monitor the results and plan a mosaic of burns of different ages over time to maintain habitat diversity [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a3-ik-26",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Explain why the Sea Country approach involves Torres Strait Islander and Aboriginal people in marine management rather than relying only on scientists. (2 marks)",
+   "model_answer": "Sea Country includes the reefs, waters and animals that are part of people's culture and identity, so people hold detailed local knowledge of changes [1]; involving them gives management a basis in their rights, responsibilities and long-term care, which supports compliance and continuity [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-ik-27",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Discuss how cultural burning can help reduce greenhouse gas emissions from northern Australian savannas. (4 marks)",
+   "model_answer": "Early dry season burns are cooler and patchy, so they reduce the fuel available for later fires [1]; this reduces the area burnt by late-season wildfires, which are hotter and more extensive and release more greenhouse gases in total [1]; savanna burning projects led by Traditional Owners can earn Australian Carbon Credit Units under the Emissions Reduction Fund for emissions avoided [1]; patchy burning also protects large trees and other vegetation that store carbon, so less carbon is lost [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a3-ik-28",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "In arid Australia, people dug soaks in the sand of dry creek beds to reach water. The soaks worked because",
+   "options": [
+    "dew condensing on the sand overnight collected in the hollow",
+    "rain falling on the sand was stored there for several years",
+    "underground water flows beneath the dry creek bed, close enough to the surface to reach by digging",
+    "seasonal floodwater filled the hollow and never drained away"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a3-ik-29",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Explain why cultural burners often light fires so that they move into the wind (backing fire) rather than with it. (2 marks)",
+   "model_answer": "A fire moving into the wind spreads slowly with a low flame height, so it burns at lower intensity and is easier to control [1]; the cooler fire consumes less of the canopy and understorey, leaving unburnt patches and reducing the risk of large, hot wildfires later [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a3-ik-30",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "written",
+   "prompt": "Explain how stone fish traps on the Barwon River at Brewarrina could catch fish while leaving many fish free to continue upstream. (2 marks)",
+   "model_answer": "The stone rows (weirs) funnelled fish into pools and enclosures as water levels fell, so fish could be caught when they were concentrated [1]; openings in the traps let smaller fish and many others pass upstream, which supports continued breeding and a sustainable catch [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-ak-c1",
+   "topic": "Unit 2 AOS 2: Reproduction and adaptation",
+   "subtopic": "Aboriginal and Torres Strait Islander ecological knowledge",
+   "type": "mcq",
+   "prompt": "Which best describes Aboriginal cultural burning practices?",
+   "options": [
+    "Large, hot fires lit across whole regions at the peak of summer to clear all the undergrowth",
+    "Burning the same small area every week of the year to keep the ground completely bare",
+    "Cool, low-intensity, patchy burns timed by seasonal indicators, reducing fuel and promoting new growth",
+    "Fires lit only to clear land for growing crops, with no link to the seasons or Country"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Compare the surface area to volume ratios of cube-shaped cells with sides of 10 µm and 20 µm, and explain what this means for the larger cell.",
+   "model_answer": "10 µm: 600 ÷ 1000 = 0.6 µm⁻¹. 20 µm: 2400 ÷ 8000 = 0.3 µm⁻¹. The larger cell has half the surface per unit of volume, so it exchanges materials (O₂, nutrients, wastes) relatively more slowly.",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Potato cylinders are placed in sucrose solutions of different concentrations. Their mass does not change in 0.3 M sucrose. This suggests that:",
+   "options": [
+    "The solute concentration inside the potato cells is about equal to 0.3 M sucrose",
+    "No water moves into or out of the cells at all in any of the solutions",
+    "Sucrose enters the cells in 0.3 M solution, balancing the water that leaves",
+    "Potato cells are impermeable to water, so their mass never changes"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Give three differences between mitosis and meiosis.",
+   "model_answer": "Mitosis: one division, two daughter cells, diploid, genetically identical, for growth and repair. Meiosis: two divisions, four cells, haploid, genetically different (crossing over and independent assortment), producing gametes.",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Two plants with genotype AaBb (genes unlinked) are crossed. What fraction of the offspring are expected to show both recessive traits?",
+   "options": [
+    "1/16",
+    "1/4",
+    "9/16",
+    "3/16"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Two affected parents have an unaffected child. The condition is most likely:",
+   "options": [
+    "Recessive",
+    "Dominant",
+    "Y-linked",
+    "Caused only by the environment"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio12-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Compare how the nervous and endocrine systems send signals.",
+   "model_answer": "Nervous: electrical impulses along neurons and neurotransmitters at synapses; very fast, short-lived and precisely targeted. Endocrine: hormones carried in the blood to cells with receptors; slower, longer-lasting and often widespread.",
+   "marks": 1
+  }
+ ]
+}

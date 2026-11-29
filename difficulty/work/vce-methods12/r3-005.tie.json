@@ -1,0 +1,95 @@
+{
+ "items": [
+  {
+   "id": "methods12a3-fp-23",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Three-mark first-principles derivative of a quadratic with a constant; expansion and cancellation are short but several steps. Judge a's 70 is high for three steps, judge b's 55 overweights the algebra. Analogous derivative skill only (4bi tests evaluating a derivative), so medium."
+  },
+  {
+   "id": "methods12a3-fp-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-1c"
+   ],
+   "basis": "Derive f(x+h) for x^2-5x then evaluate at x=-2; negative substitution and sign errors are the main risk. 1c is a point-evaluation skill with a noted substitution error, not first principles, so medium. Judge b's sign-error concern is upheld over judge a's 65."
+  },
+  {
+   "id": "methods12a3-fp-26",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Cube binomial expansion with a coefficient 2 is more steps than the quadratic items (fp-23 at 65). Judge a's 65 ignores the cube expansion; judge b's cited 5e is a trig-composite solve with little skill overlap, so the 4bi analogue is kept at medium."
+  },
+  {
+   "id": "methods12a3-fp-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5"
+   ],
+   "basis": "One-mark MCQ, limit of (-1+h)^3+1 over h needs cube expansion with negative base and a sign-error trap at -3. Judge b's cited 11 (product-rule gradient from point data, 22%) is a much harder skill and not a close match; q5 (62%) is the nearer gradient-concept item. Set between the two judges, medium."
+  },
+  {
+   "id": "methods12a3-fp-36",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Four-mark first-principles derivative of x^4 requires the full five-term binomial expansion, then a limit. Judge a's 45 underweights the expansion load; judge b's 30 is close. The 5e item (3 marks, mean 0.9) shows multi-step partial-credit weakness in calculus, so medium."
+  },
+  {
+   "id": "methods12a3-dp-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-5e"
+   ],
+   "basis": "Four-mark first principles of 3x^2-x: the linear term adds a cancellation step beyond fp-23 (65), so a step lower. Judge a cited 4bi, judge b cited 5e; 5e carries the multi-step partial-credit evidence most relevant to a 4-mark derivation, so it is cited and the rating sits at the judge a value."
+  },
+  {
+   "id": "methods12a3-dp-25",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Single-step MCQ simplifying the difference quotient of x^2 to 2x+h. The 2x distractor traps students who recall the derivative rule, and 2xh+h^2 traps those who skip dividing by h. 2024-mc-q2 (81%) tests a different skill, so the MCQ analogue 2022-mc-q3 (73%) is cited; the rating sits between judges at 65."
+  },
+  {
+   "id": "methods12a3-dp-31",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Derivative of a quartic then factorising 4x(x^2-2) to get three exact roots. Same stationary-point skill as 2023 e2-1b (stationary points of a cubic, 80% of marks), but a quartic with surd roots and a different demand, so medium not high. Judge a's high confidence is downgraded under the Units 1&2 rule."
+  },
+  {
+   "id": "methods12a3-dp-36",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-1b",
+    "methods-2022-e2-4bi"
+   ],
+   "basis": "Expand or product rule for x^2(x-3), find intercepts 0 and 3, then two gradient evaluations: several steps. The 4bi note on forgetting to substitute x=0 into the derivative is the direct pitfall here. Judge a's 55 and judge b's 40 averaged towards the cubic stationary-point analogue."
+  },
+  {
+   "id": "methods12a3-ts-3",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q2"
+   ],
+   "basis": "One-mark conceptual MCQ: a gradient changing from negative to positive gives a local minimum. The closest verified analogue reads derivative sign for a cubic (80%). Judge b's 65 is too low for a definitional item; judge a's 85 is slightly high given the local-maximum sign-direction distractor."
+  }
+ ]
+}

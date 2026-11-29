@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "chem12a2-mol-14",
+      "p": 65,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2021-mc-Q12"
+      ],
+      "basis": "Tie-break: judge B (68) is closer. Judge A (50) overstates the load: the answer is clear with rough molar masses (0.50 mol Fe2O3 is about 80 g versus at most 32 g for the others), so the item is several short calculations, not hard reasoning. The pack MCQ on single-step mass to moles scored 70%. Distractors are the 2.0 mol trap (most moles, not most mass). Settled at 65 to allow for four molar-mass calculations."
+    },
+    {
+      "id": "chem12a2-mol-23",
+      "p": 70,
+      "confidence": "medium",
+      "evidence": [
+        "chem-2020-wr-Q6b"
+      ],
+      "basis": "Tie-break: both judges use the same molar-mass skill and cite the same entry (chem-2020-wr-Q6b, 1.5 of 2 marks, 75%). Judge A (60) underweights that the operation is the same, direct m = n x M with a 2-mark split. Judge B (78) underweights the formula counting for (NH4)2SO4, where the subscript and bracket errors are common. Settled at 70."
+    }
+  ]
+}

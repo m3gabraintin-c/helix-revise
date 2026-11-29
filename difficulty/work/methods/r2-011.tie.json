@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "methods-8-1-5",
+      "p": 55,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2017-mc-q19"
+      ],
+      "basis": "Only the first option fails (negative near x=0), and all four integrate to 1, so area checks cannot separate them and students must test non-negativity. Judge A's evidence (2017 Q19, pdf validity, 59%) matches the skill; Judge B's 2023 Q10 is a quantile item, so its match is weak. Sits a little above A's 45 given the 59% anchor on the same skill."
+    },
+    {
+      "id": "methods-8-1-23",
+      "p": 60,
+      "confidence": "low",
+      "evidence": [],
+      "basis": "Recall of two defining conditions for 1 mark; full credit needs both non-negativity and total area 1, and the non-negativity condition is the one often dropped. No pack statistic matches a written recall item of this kind. Judge A's 55 weighs the omission; Judge B's 72 assumes both conditions are routinely recalled. Midpoint leaning to A."
+    },
+    {
+      "id": "methods-8-2-18",
+      "p": 72,
+      "confidence": "medium",
+      "evidence": [
+        "methods-2023-e2-4c"
+      ],
+      "basis": "Same skill (lower-tail normal probability below a threshold) scored 0.8 of 1 mark in the 2023 Exam 2 written item, with a note that it was answered well. The MCQ format adds sign-error distractors (0.8944, 0.3944), which pulls it below that, and it is a routine calculator step. Judge A's evidence and estimate hold up; Judge B's 2019 Q14 tests finding a standard deviation, a different skill."
+    }
+  ]
+}

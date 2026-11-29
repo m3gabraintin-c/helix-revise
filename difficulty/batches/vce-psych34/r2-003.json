@@ -1,0 +1,793 @@
+{
+ "course": "vce-psych34",
+ "course_name": "Psychology (VCE · Units 3 & 4)",
+ "pack": "psychology",
+ "questions": [
+  {
+   "id": "psych34a2-cur-1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "mcq",
+   "prompt": "A circadian rhythm is a biological cycle that",
+   "options": [
+    "lasts about 90 minutes",
+    "lasts longer than 24 hours",
+    "lasts about 24 hours",
+    "occurs several times within a 24-hour period"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cur-2",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "mcq",
+   "prompt": "Which structure acts as the body's main biological clock, coordinating the sleep-wake cycle in response to light?",
+   "options": [
+    "The suprachiasmatic nucleus (SCN)",
+    "The hippocampus",
+    "The amygdala",
+    "The pineal gland"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cur-3",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "mcq",
+   "prompt": "Melatonin is best described as",
+   "options": [
+    "a protein that regulates REM sleep only",
+    "a hormone secreted by the pineal gland that promotes sleepiness, with levels rising in darkness",
+    "a neurotransmitter that keeps the brain awake",
+    "a hormone secreted by the SCN that is highest during daylight"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cur-4",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of an ultradian rhythm?",
+   "options": [
+    "The 90-minute cycle through stages of sleep",
+    "Jet lag",
+    "The sleep-wake cycle across one day",
+    "A monthly hormonal cycle"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cur-5",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "mcq",
+   "prompt": "A shift worker keeps awake during the night and sleeps in the day. Which of the following is the most likely effect on their circadian rhythm?",
+   "options": [
+    "Their SCN stops functioning",
+    "They will produce more melatonin during the day",
+    "Their circadian rhythm will not be affected at all",
+    "Their internal clock is mismatched with external light-dark cues, causing reduced sleep quality and alertness at work"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-cur-6",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "written",
+   "prompt": "Distinguish between circadian and ultradian rhythms, giving one example of each in relation to sleep. (4 marks)",
+   "model_answer": "Circadian rhythm: a cycle of about 24 hours (1); example: the sleep-wake cycle (1); ultradian rhythm: a cycle shorter than 24 hours, occurring more than once a day (1); example: the approximately 90-minute cycle of sleep stages (NREM and REM) (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-cur-7",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "written",
+   "prompt": "Explain how the suprachiasmatic nucleus and the pineal gland work together to regulate the sleep-wake cycle when light levels fall in the evening. (3 marks)",
+   "model_answer": "The retina detects reduced light and sends signals to the SCN (1); the SCN signals the pineal gland to increase melatonin secretion (1); rising melatonin promotes sleepiness and lowers alertness, leading to sleep onset (1).",
+   "marks": 3
+  },
+  {
+   "id": "psych34a2-cur-8",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "written",
+   "prompt": "Hana travels from Melbourne to London and has trouble sleeping at night for several days after arrival. Using your knowledge of circadian rhythms, explain why. (3 marks)",
+   "model_answer": "Her circadian rhythm is aligned to Melbourne time (1); in London, the light-dark cycle and local times are different, so melatonin release and the body clock are out of sync with local time (1); the SCN takes several days to adjust (resynchronise) to the new light cues, so she is sleepy during the day and alert at night (jet lag) (1).",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-cr-c1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian and ultradian rhythms",
+   "type": "mcq",
+   "prompt": "Which statement about rhythms during an 8-hour sleep is correct?",
+   "options": [
+    "Sleep cycles (about 90 minutes) are ultradian; about 5 occur within the circadian sleep–wake cycle",
+    "Each 90-minute sleep cycle is a circadian rhythm; about 5 occur within one ultradian night",
+    "There is only one ultradian cycle per night, lasting for the whole 8 hours of sleep",
+    "The SCN controls each 90-minute cycle by releasing a pulse of cortisol"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-sal-1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "mcq",
+   "prompt": "Compared with adults, newborn babies typically",
+   "options": [
+    "have no REM sleep",
+    "sleep for fewer hours and spend less time in REM sleep",
+    "sleep for more hours and spend a greater proportion of sleep in REM sleep",
+    "sleep for the same number of hours"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-sal-2",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "mcq",
+   "prompt": "Which of the following changes is typical in sleep as a person ages from adulthood into older age?",
+   "options": [
+    "A decrease in NREM stage 3 sleep and more frequent awakenings",
+    "A large increase in total sleep time",
+    "A shift to 50% REM sleep",
+    "An increase in NREM stage 3 sleep"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-sal-3",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "mcq",
+   "prompt": "Adolescents often prefer going to bed late and waking late. Which of the following best explains this?",
+   "options": [
+    "They produce more melatonin than adults in the early evening",
+    "Adolescents need less sleep than adults",
+    "A delay in the release of melatonin shifts their circadian rhythm later",
+    "Adolescents have no circadian rhythm"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-sal-4",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "mcq",
+   "prompt": "Approximately how many hours of sleep do adults typically need per night?",
+   "options": [
+    "4 to 5 hours",
+    "7 to 9 hours",
+    "10 to 12 hours",
+    "14 to 17 hours"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-sal-5",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "mcq",
+   "prompt": "Which statement about REM sleep across the lifespan is correct?",
+   "options": [
+    "REM sleep increases steadily with age",
+    "Children have no REM sleep",
+    "The percentage of sleep in REM remains constant from birth to old age",
+    "The proportion of sleep spent in REM is highest in infancy and declines to about 20 to 25% in adulthood"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a2-sal-6",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "written",
+   "prompt": "Describe two ways in which the sleep patterns of newborns differ from those of adults. (2 marks)",
+   "model_answer": "Any two: newborns sleep more hours per day (about 14 to 17 hours versus 7 to 9 hours) (1); newborns spend a greater proportion of sleep in REM (about 50% versus 20 to 25%) (1); newborns' sleep is polyphasic (several short sleeps across 24 hours, no consolidated night sleep) and has shorter cycles (1).",
+   "marks": 2
+  },
+  {
+   "id": "psych34a2-sal-7",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "written",
+   "prompt": "A school considers starting classes later in the morning for Year 10 students. Using your knowledge of sleep across the lifespan, explain the reasoning behind this suggestion. (4 marks)",
+   "model_answer": "Adolescents experience a delay in melatonin secretion due to a shift in circadian rhythm (1); this results in sleep onset later at night and difficulty waking early (1); adolescents need about 8 to 10 hours of sleep, so early starts reduce total sleep (1); a later start would allow sleep to better match their biological rhythm and improve alertness and learning (1).",
+   "marks": 4
+  },
+  {
+   "id": "psych34a2-sal-8",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "written",
+   "prompt": "Explain two changes in sleep that typically occur in older adults and how these may affect their daytime functioning. (3 marks)",
+   "model_answer": "Any two changes (1 mark each): reduced time in deep NREM stage 3 sleep; more frequent awakenings and lighter sleep; earlier sleep and wake times due to a shift in circadian rhythm; plus 1 mark for an effect: sleep fragmentation can lead to daytime sleepiness, napping and reduced concentration or alertness.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-sl-c1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep across the lifespan",
+   "type": "mcq",
+   "prompt": "Why do many adolescents struggle to fall asleep before about 11 pm?",
+   "options": [
+    "Melatonin is released later in the evening, delaying their sleep–wake cycle",
+    "They need less sleep than adults, so they are not tired until later",
+    "Their REM sleep proportion is higher than infants', keeping them awake",
+    "Their SCN stops responding to light, so their rhythm runs freely"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sd-1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "mcq",
+   "prompt": "Which of the following best describes a microsleep?",
+   "options": [
+    "A sleep episode lasting about 90 minutes that follows a night of partial sleep deprivation",
+    "A brief, involuntary episode of sleep lasting a few seconds, during which the person may appear awake",
+    "A period of REM sleep that occurs during the first hour of the night",
+    "A deliberate short nap taken to reduce sleep debt"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sd-2",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "mcq",
+   "prompt": "Tamsin has been awake for 24 hours straight. Compared with a person who has had normal sleep, her reaction time on a driving simulator is most likely to be",
+   "options": [
+    "slower, similar to the impairment seen with a blood alcohol concentration of about 0.10%",
+    "slower, similar to the impairment seen with a blood alcohol concentration of 0.01%",
+    "faster, because arousal is elevated",
+    "unchanged, because motor skills are unaffected by sleep loss"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sd-3",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of an effect of sleep deprivation on affective functioning?",
+   "options": [
+    "Difficulty holding information in working memory",
+    "Increased irritability and mood swings",
+    "Slowed reaction time",
+    "More frequent microsleeps"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sd-4",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "mcq",
+   "prompt": "A researcher compares 'total sleep deprivation' with 'partial sleep deprivation'. Which statement is correct?",
+   "options": [
+    "Partial sleep deprivation only affects NREM sleep",
+    "Total sleep deprivation involves obtaining less sleep than normal across several nights, while partial involves no sleep at all",
+    "Total sleep deprivation involves no sleep for a period of time, while partial involves reduced sleep or sleep that is restricted or fragmented",
+    "Both involve no sleep, but partial deprivation lasts less than 12 hours"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sd-5",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "mcq",
+   "prompt": "After a week in which Jarrah slept only five hours a night, he finds it hard to concentrate in class and makes more errors in maths problems. This is best classified as an effect on his",
+   "options": [
+    "affective functioning",
+    "behavioural functioning only",
+    "autonomic functioning",
+    "cognitive functioning"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sd-6",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "written",
+   "prompt": "Define total sleep deprivation and distinguish it from partial sleep deprivation, giving one example of a situation for each. (3 marks)",
+   "model_answer": "Total sleep deprivation is no sleep at all for a period of time (e.g. staying awake all night to study / a 24-hour shift); partial sleep deprivation is getting less sleep than needed, through restricted or fragmented sleep over one or more nights (e.g. sleeping five hours a night during exams); the difference is complete absence of sleep versus reduced/disrupted sleep.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-sd-7",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "written",
+   "prompt": "Explain how 24 hours of total sleep deprivation could affect a truck driver's behavioural and cognitive functioning, referring to blood alcohol concentration in your answer. (4 marks)",
+   "model_answer": "Behavioural: slowed reaction time, reduced coordination/motor performance, microsleeps leading to loss of control; Cognitive: reduced attention/concentration, impaired decision-making and judgement; Comparison: about 24 hours awake produces impairment comparable to a BAC of about 0.10%, above the legal driving limit of 0.05%; so the driver is at greater risk of a crash.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a3-sd-8",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "written",
+   "prompt": "A student claims, 'Staying up all night is fine because I can fully make up for it the next day.' Using two effects of sleep deprivation, evaluate this claim. (3 marks)",
+   "model_answer": "Sleep deprivation has immediate effects on functioning, so performance during the day is already impaired (e.g. slowed reaction time, poor concentration, memory difficulty); affective effects such as irritability and mood changes also occur before any recovery sleep; the claim ignores these immediate costs, so it is not supported even if some recovery sleep occurs later.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-sd-c1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep deprivation",
+   "type": "mcq",
+   "prompt": "Research comparing sleep deprivation with alcohol suggests that being awake for about 17 hours affects performance roughly as much as a blood alcohol concentration of:",
+   "options": [
+    "0.05%",
+    "0.10%",
+    "0.01%",
+    "0.20%"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-crsd-1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "mcq",
+   "prompt": "Delayed sleep phase disorder (DSPD) is characterised by",
+   "options": [
+    "falling asleep and waking much earlier than desired",
+    "a persistent inability to fall asleep until very late at night and difficulty waking at socially required times, because the sleep-wake cycle is shifted later",
+    "sleep that is normal in length but frequently interrupted by awakenings",
+    "excessive daytime sleepiness caused by narcotic drugs"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-crsd-2",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "mcq",
+   "prompt": "Which treatment for DSPD aims to shift the sleep-wake cycle earlier by exposing the person to bright light shortly after waking?",
+   "options": [
+    "Systematic desensitisation",
+    "Sleep restriction with caffeine",
+    "Benzodiazepine therapy",
+    "Bright light therapy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-crsd-3",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "mcq",
+   "prompt": "A nurse works rotating night shifts and reports fatigue, poor sleep during the day and difficulty concentrating. Which description best explains this?",
+   "options": [
+    "Her work schedule conflicts with her circadian rhythm, which is synchronised by light and other zeitgebers",
+    "Her homeostatic sleep drive has permanently stopped",
+    "She has developed advanced sleep phase disorder from taking melatonin",
+    "Night shift always causes insomnia as a result of anxiety"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-crsd-4",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "mcq",
+   "prompt": "Melatonin is sometimes used as a treatment for circadian rhythm sleep disorders. The best explanation of how it works is that",
+   "options": [
+    "it increases alertness by suppressing melatonin production",
+    "it increases GABA activity to produce sedation",
+    "it is a hormone secreted by the pineal gland that signals darkness and promotes sleepiness, so timed doses can shift the sleep-wake cycle",
+    "it blocks the release of cortisol at night"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-crsd-5",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "mcq",
+   "prompt": "Eleni flies from Melbourne to London and experiences fatigue and disrupted sleep for several days. Which statement about this is most accurate?",
+   "options": [
+    "It is a permanent circadian rhythm sleep disorder",
+    "It occurs because REM sleep is eliminated by travel",
+    "It is best treated by flooding",
+    "It is caused by a mismatch between her internal body clock and the new local time, so her zeitgebers are out of step with her circadian rhythm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-crsd-6",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "written",
+   "prompt": "Describe delayed sleep phase disorder and explain one possible effect on a teenager's daily functioning. (3 marks)",
+   "model_answer": "DSPD: a circadian rhythm sleep disorder where the sleep-wake cycle is delayed so the person cannot fall asleep until very late and wakes late / has difficulty waking at socially required times; effect: e.g. daytime sleepiness at school due to partial sleep deprivation, reduced concentration or poorer performance, or irritability; the cause is a mismatch between the body clock and school schedule.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-crsd-7",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "written",
+   "prompt": "Outline how bright light therapy and melatonin could each be used to treat delayed sleep phase disorder. (4 marks)",
+   "model_answer": "Bright light therapy: exposure to bright light soon after waking suppresses melatonin and shifts the circadian rhythm earlier; so the person feels sleepy earlier at night; Melatonin: synthetic melatonin taken several hours before the desired bedtime (in the evening) acts like the natural darkness signal; promotes sleepiness and advances the sleep-wake cycle; timing is important as wrongly timed light or melatonin could shift the cycle in the wrong direction.",
+   "marks": 4
+  },
+  {
+   "id": "psych34a3-crsd-8",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "written",
+   "prompt": "A factory worker moves from day shift to a permanent night shift. Explain, with reference to zeitgebers, why she may struggle to sleep during the day. (3 marks)",
+   "model_answer": "Light is the main zeitgeber that entrains the circadian rhythm; daylight exposure signals wakefulness and suppresses melatonin, so during the day her body is cued to be alert; her night work conflicts with her body clock, so she is sleepy at work and has trouble sleeping in daytime (circadian misalignment); noise and social cues (zeitgebers) in daytime may also reduce sleep.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-cd-c1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Circadian rhythm sleep disorders and treatments",
+   "type": "mcq",
+   "prompt": "For delayed sleep phase syndrome, bright light therapy is usually scheduled:",
+   "options": [
+    "Late at night, just before bed, to boost melatonin and make the person sleepy",
+    "In the morning, soon after waking, to suppress melatonin and shift the rhythm earlier",
+    "At any time of day, because only the total amount of light received matters",
+    "In the evening, to suppress melatonin and shift the rhythm earlier"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-shz-1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "mcq",
+   "prompt": "A zeitgeber is best defined as",
+   "options": [
+    "a type of microsleep",
+    "an internal neural structure that generates the circadian rhythm",
+    "an external environmental cue that helps synchronise the body's circadian rhythm",
+    "a hormone released during NREM stage 3 sleep"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-shz-2",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of good sleep hygiene?",
+   "options": [
+    "Keeping a consistent bedtime and wake time, including on weekends",
+    "Drinking a strong coffee at 6 pm to stay alert",
+    "Taking a long nap late in the afternoon every day",
+    "Using a bright tablet in bed until falling asleep"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-shz-3",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "mcq",
+   "prompt": "Which zeitgeber is considered the most powerful for entraining the circadian rhythm in humans?",
+   "options": [
+    "Background noise",
+    "Room temperature",
+    "Light",
+    "Exercise timing"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-shz-4",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "mcq",
+   "prompt": "Mina uses her phone in bed for an hour each night and then has trouble falling asleep. The most appropriate explanation is that the",
+   "options": [
+    "screen emits light, which suppresses melatonin secretion and delays sleep onset",
+    "phone increases GABA activity",
+    "screen light increases the amount of REM sleep",
+    "phone produces melatonin"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-shz-5",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "mcq",
+   "prompt": "A study of sleep hygiene programs for students measured sleep onset latency before and after the program. Which result would best support the effectiveness of the program?",
+   "options": [
+    "No change in mean bedtime",
+    "An increase in daytime naps",
+    "A decrease in the mean sleep onset latency",
+    "An increase in mean caffeine intake"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-shz-6",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "written",
+   "prompt": "Define sleep hygiene and identify two sleep hygiene practices that could be used by an adolescent with difficulty falling asleep. (3 marks)",
+   "model_answer": "Sleep hygiene: habits and practices that promote good quality and sufficient sleep; e.g. avoid screens / bright light for an hour before bed; no caffeine in the afternoon or evening; consistent sleep and wake times; a cool, dark, quiet bedroom.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-shz-7",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "written",
+   "prompt": "Explain how light acts as a zeitgeber to regulate the circadian rhythm. (3 marks)",
+   "model_answer": "Light is detected by the retina and signals the suprachiasmatic nucleus (the body clock) in the hypothalamus; the SCN regulates the pineal gland's secretion of melatonin: darkness increases melatonin and sleepiness, light suppresses it; so regular light exposure keeps the circadian rhythm aligned with the 24-hour day.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-shz-8",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "written",
+   "prompt": "Malik often stays up until 2 am on weekends and sleeps until noon, then struggles to get up for school on Monday. Using the concept of zeitgebers, explain why, and suggest one way he could address this. (4 marks)",
+   "model_answer": "His weekend schedule delays his exposure to morning light and other zeitgebers, shifting the circadian rhythm later; on Monday his body clock is out of sync with the early school start, so he is sleepy and has difficulty waking; solution: keep a consistent wake time and get morning light exposure (or avoid late-night light / screens); this re-entrains the cycle and reduces social jet lag.",
+   "marks": 4
+  },
+  {
+   "id": "vce-psych34-sh-c1",
+   "topic": "Unit 4 AOS 1: Sleep",
+   "subtopic": "Sleep hygiene and zeitgebers",
+   "type": "mcq",
+   "prompt": "Using a bright phone screen in bed can delay sleep mainly because:",
+   "options": [
+    "Phones increase GABA levels in the brain, which keeps the person alert",
+    "Blue light increases melatonin release, which disrupts the sleep cycle",
+    "Blue light acts as a zeitgeber, signalling the SCN to suppress melatonin release",
+    "Screens lower body temperature, which signals the brain to stay awake"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-mw-1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "mcq",
+   "prompt": "Which of the following best describes mental wellbeing?",
+   "options": [
+    "A state in which a person can realise their abilities, cope with normal stressors, work productively and contribute to their community",
+    "A permanent state that does not change over time",
+    "The same thing as happiness",
+    "The absence of any mental disorder"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-mw-2",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "mcq",
+   "prompt": "On the mental health continuum, a person who is functioning well, has good coping and feels able to take part in life is placed",
+   "options": [
+    "in the middle, as a mental health problem",
+    "at the mentally healthy / good mental wellbeing end",
+    "at the mental illness end",
+    "outside the continuum"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-mw-3",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "mcq",
+   "prompt": "Which statement about the difference between a mental health problem and a mental disorder is most accurate?",
+   "options": [
+    "A mental health problem interferes with a person's thoughts, feelings or behaviour but is generally less severe and shorter lasting than a mental disorder, which meets diagnostic criteria and persists over time",
+    "They are identical terms",
+    "A mental disorder never involves a change in functioning",
+    "A mental health problem is a diagnosable condition and a mental disorder is not"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-mw-4",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "mcq",
+   "prompt": "Anh has felt sad and has found it hard to complete her work for two weeks following a relationship break-up, but she still attends classes and her symptoms are easing. This is best described as",
+   "options": [
+    "a severe mental illness",
+    "flourishing at the top of the continuum",
+    "a mental health problem",
+    "a mental disorder"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-mw-5",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "mcq",
+   "prompt": "Which of the following is the best reason for describing mental health as a continuum rather than a dichotomy of 'healthy' versus 'ill'?",
+   "options": [
+    "People's mental health can vary in degree and shift position over time in response to internal and external factors",
+    "Only people with mental illness change position",
+    "Mental health is fixed throughout life",
+    "All people are equally mentally healthy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-mw-6",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "written",
+   "prompt": "Describe the mental health continuum and explain why a person's position on it can change. (3 marks)",
+   "model_answer": "The continuum shows mental health ranging from good mental wellbeing/optimal functioning through mental health problems and mental disorder to severe mental illness; position changes with internal factors (e.g. coping, biological state) and external factors (e.g. stressors, social support, treatment); so someone can move toward either end over time.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-mw-7",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "written",
+   "prompt": "Distinguish between mental wellbeing and mental illness using an example of each. (3 marks)",
+   "model_answer": "Mental wellbeing: a positive state of functioning in which a person can cope, realise abilities and contribute (e.g. a student who copes with exams and maintains friendships); mental illness: a diagnosable condition involving significant distress and impairment (e.g. major depressive disorder); wellbeing is not just the absence of illness, and illness is more severe and persistent.",
+   "marks": 3
+  },
+  {
+   "id": "psych34a3-mw-8",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "written",
+   "prompt": "Rohan's wellbeing was good, but after losing his job and having less contact with friends he often feels anxious and isolated. Use the mental health continuum to explain how his position may have changed, and suggest what it would take for him to move back. (3 marks)",
+   "model_answer": "He has moved from the mentally healthy end toward a mental health problem due to external factors (job loss, reduced social support) which strained his coping; he is not necessarily a mental disorder unless criteria are met; moving back could involve new employment, rebuilding social connections and developing coping strategies/seeking professional help.",
+   "marks": 3
+  },
+  {
+   "id": "vce-psych34-mw-c1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Mental wellbeing and the mental health continuum",
+   "type": "mcq",
+   "prompt": "Which statement about the mental health continuum is correct?",
+   "options": [
+    "Once diagnosed with a disorder, a person stays at that end of the continuum for life",
+    "A person's position can move over time, and someone with a disorder can still have high wellbeing",
+    "Mental health problems and mental disorders are the same thing, with different names",
+    "Feeling stressed before an exam places a person at the mental disorder end of the continuum"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sew-1",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "mcq",
+   "prompt": "Which of the following best describes the Aboriginal and Torres Strait Islander concept of social and emotional wellbeing (SEWB)?",
+   "options": [
+    "A holistic concept that includes connection to body, mind and emotions, family and kinship, community, culture, Country, and spirituality and ancestors",
+    "An approach based only on biological factors",
+    "A measure of a person's income and employment",
+    "A concept focused only on the absence of mental illness in the individual"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sew-2",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of an Aboriginal and Torres Strait Islander person's connection to Country supporting their SEWB?",
+   "options": [
+    "Avoiding contact with elders",
+    "Moving away from their community to focus on career",
+    "Taking part in cultural ceremonies and caring for land that holds ancestral and spiritual significance",
+    "Receiving a diagnosis of a mental disorder"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sew-3",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "mcq",
+   "prompt": "A key difference between a SEWB approach and a purely biomedical approach to mental health is that SEWB",
+   "options": [
+    "views wellbeing as shaped by the person's connections to family, community, culture and Country, as well as individual factors",
+    "focuses solely on medication",
+    "ignores historical and social factors",
+    "treats the individual in isolation"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sew-4",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "mcq",
+   "prompt": "Which of the following social determinants can negatively influence the SEWB of Aboriginal and Torres Strait Islander peoples?",
+   "options": [
+    "Access to culturally safe health services",
+    "Connection to culture",
+    "Racism and discrimination",
+    "Strong family and kinship networks"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sew-5",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of the 'family and kinship' dimension of SEWB?",
+   "options": [
+    "Spending time with extended family and fulfilling kinship obligations",
+    "Taking medication for anxiety",
+    "Learning a new language at school",
+    "Earning a high income"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "psych34a3-sew-6",
+   "topic": "Unit 4 AOS 2: Mental wellbeing",
+   "subtopic": "Social and emotional wellbeing",
+   "type": "written",
+   "prompt": "Describe what is meant by social and emotional wellbeing (SEWB) for Aboriginal and Torres Strait Islander peoples and name two of its interrelated domains. (3 marks)",
+   "model_answer": "SEWB is a holistic, multidimensional concept of health where an individual's wellbeing is linked to their connections to others, culture and land; and not just absence of illness; two domains from: body, mind and emotions; family and kinship; community; culture; Country; spirituality and ancestors.",
+   "marks": 3
+  }
+ ]
+}

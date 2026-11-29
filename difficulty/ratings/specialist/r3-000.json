@@ -1,0 +1,1119 @@
+{
+ "batch": "difficulty/batches/specialist/r3-000.json",
+ "items": [
+  {
+   "id": "specialist-1-1-1",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-2",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-4",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "One-mark recall of converse and contrapositive with truth values. Judge a's 45 is too low for this demand. Judge b's reasoning holds: the only verified logic/proof entry is a 4-mark induction proof (52.5%), which is harder, so this item sits above it.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-1-5",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-6",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-7",
+   "p": 79,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     78,
+     "low"
+    ],
+    "b": [
+     80,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-8",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); a single numeric counterexample is quick once found.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-9",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-10",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-11",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-12",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); a single small counterexample disproves it, but many students attempt a proof.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-14",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counterexample must satisfy the hypothesis x^2 = 9; x = 0 and x = 9 fail it, leaving x = -3. The conceptual trap pulls it below the easy-recall level. No verified evidence matches this MCQ, so estimated from the MCQ base rate (56.8%) and the distractors.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-1-15",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-16",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); negation and truth value are short but quantifier-sensitive.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-17",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-18",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-19",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     58,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); the common misconception that squaring preserves order is likely to trip many students.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-21",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-22",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Counterexample must lie in (0,1), where cubing shrinks the value. Students often test 2 and 3 first, and -0.5 fails the hypothesis. Midpoint of the two judges, anchored on the MCQ base rate. No verified evidence matches this MCQ.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-1-23",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-24",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); the quantifier-order explanation is conceptual and commonly muddled.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-25",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); the counterexample sqrt2 and -sqrt2 is standard but must be spotted.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-1-c1",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-1",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     40,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-4",
+   "p": 79,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); routine one-line algebraic direct proof.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-5",
+   "p": 82,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     80,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-6",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-7",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); needs a parity argument, such as factorising n(n+1), which is familiar.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-9",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-10",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-11",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-12",
+   "p": 69,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); short algebraic direct proof from the divisibility definition.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-13",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-14",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-15",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     50,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-16",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); needs odd substitution and a two-case parity argument, so harder than a one-line proof.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-17",
+   "p": 68,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Divisibility of a linear combination. Substituting a = b = 3 eliminates three of the four options, which keeps it above the MCQ base rate. Judge a's test-based reasoning holds better than judge b's base-rate-only estimate. No verified evidence matches this MCQ.",
+   "judges": {
+    "a": [
+     68,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-2-18",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-19",
+   "p": 38,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     35,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-20",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); standard parity proof with the odd form substituted.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-21",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-22",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-23",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Parity of n^2 + n + 1. Testing n = 0 or n = 1 and 2 removes some distractors, but eliminating 'prime' needs a larger value such as n = 4 (21), so students may guess. Between the two judges. No verified evidence matches this MCQ.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-2-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "One-mark written proof by completing the square, a standard technique that needs a short justification. Verified evidence is only a 4-mark induction proof (52.5%), a weaker match, so the estimate sits above it and below the written mean (58.7%) on the justification step. Midpoint of the two judges.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-1-2-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); multi-step factorisation plus divisibility by 2 and 3 across cases.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-2-c1",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); duplicate wording of specialist-1-2-25 with the same demand.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-1",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-2",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-3",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     70,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-4",
+   "p": 46,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); a standard contradiction proof, but a multi-step one needing the parity argument.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-5",
+   "p": 58,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     55,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-6",
+   "p": 62,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-7",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "No verified evidence matches this MCQ (MCQ topics are unclassified in the pack); estimated from the MCQ base rate of 56.8% and the item steps and distractors.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-1-3-8",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-8"
+   ],
+   "basis": "Same area as a verified proof item (mean 52.5%); contrapositive setup is a standard step, though the parity argument must be written.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+{
+ "items": [
+  {
+   "id": "psych12a2-td-9",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Restoring a missing speech sound from word knowledge; distractors name other mechanisms."
+  },
+  {
+   "id": "psych12a2-td-10",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Expert recognition from stored patterns; the novice option is clearly weaker."
+  },
+  {
+   "id": "psych12a2-td-11",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Context resolves an ambiguous shape; the physical-features option is easy to reject."
+  },
+  {
+   "id": "psych12a2-td-12",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Sensory features as the starting point for an unfamiliar language; direction of processing needs care."
+  },
+  {
+   "id": "psych12a2-td-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Definition of top-down processing; the other options describe different processes."
+  },
+  {
+   "id": "psych12a2-td-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Price expectation shaping taste; the chemical-features option conflicts with the identical wine."
+  },
+  {
+   "id": "psych12a2-td-15",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Expectation of grammatical text hides a repeated word; the mechanism is less intuitive."
+  },
+  {
+   "id": "psych12a2-td-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Prior information shapes a visual judgement; dense wording and a plausible bottom-up distractor."
+  },
+  {
+   "id": "psych12a2-td-17",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Combining feature analysis with context; the combined-approach option is the clear match."
+  },
+  {
+   "id": "psych12a2-td-18",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Negative phrasing (\"least likely\") with a clear stimulus option that limits top-down influence."
+  },
+  {
+   "id": "psych12a2-td-19",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Priming speeds recognition via expectation; the expectation explanation is less familiar."
+  },
+  {
+   "id": "psych12a2-td-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Balanced view of accuracy; the always-accurate distractors are easy to reject."
+  },
+  {
+   "id": "psych12a2-td-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q19"
+   ],
+   "basis": "Sequencing of bottom-up stages from edges to object recognition."
+  },
+  {
+   "id": "psych12a2-td-22",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Cultural expectations shaping interpretation; other options are clearly physiological errors."
+  },
+  {
+   "id": "psych12a2-td-23",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Identifying the context-driven part of a partly hidden recognition; edge and colour options can mislead."
+  },
+  {
+   "id": "psych12a2-td-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Perception as input combined with knowledge; other options are absolute claims."
+  },
+  {
+   "id": "psych12a2-td-25",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Recognising a tune from prior knowledge; other options are bottom-up or transduction examples."
+  },
+  {
+   "id": "psych12a2-td-26",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Familiarity filling in a partly hidden logo; a short two-mark explanation."
+  },
+  {
+   "id": "psych12a2-td-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Expectation of a face making a degraded image visible; requires linking the information to top-down processing."
+  },
+  {
+   "id": "psych12a2-td-28",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Open-ended situation with reasoning; the answer depends on students constructing their own example."
+  },
+  {
+   "id": "psych12a2-td-29",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-4a"
+   ],
+   "basis": "Change in two processes across reading development; four marks need both processes and the change."
+  },
+  {
+   "id": "psych12a2-td-30",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Naming top-down processing is easy; proposing a way to reduce the error is less obvious."
+  },
+  {
+   "id": "psych12a2-td-31",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Attributing an error to expectation when input is accurate; a reasoning step is needed."
+  },
+  {
+   "id": "psych12a2-td-32",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Describing context in top-down processing plus an everyday example."
+  },
+  {
+   "id": "psych12a2-td-33",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Two processes plus an error mechanism in a fog scenario; a multi-part explanation."
+  },
+  {
+   "id": "psych12a2-td-34",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "One-mark definition of a single term."
+  },
+  {
+   "id": "vce-psych12-td-c1",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Context resolving a scrawled word; the top-down option is clear."
+  },
+  {
+   "id": "psych12a3-dcg-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Converging road edges identified as linear perspective; similar depth-cue names."
+  },
+  {
+   "id": "psych12a3-dcg-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Recall of which cue is binocular; retinal disparity is a common term."
+  },
+  {
+   "id": "psych12a3-dcg-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Smaller distant trees judged as further away; relative size scenario."
+  },
+  {
+   "id": "psych12a3-dcg-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Closure from an incomplete circle; less familiar than proximity but the scenario points to it."
+  },
+  {
+   "id": "psych12a3-dcg-5",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Similarity of colour producing perceived stripes."
+  },
+  {
+   "id": "psych12a3-dcg-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2022-e2-3a"
+   ],
+   "basis": "Distinguishing two categories of cue with one example each."
+  },
+  {
+   "id": "psych12a3-dcg-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Explaining figure-ground and applying it to a logo; the design step is open."
+  },
+  {
+   "id": "psych12a3-dcg-8",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Identifying interposition from an overlapping mountain and explaining it briefly."
+  },
+  {
+   "id": "psych12a3-dcg-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Inward eye turning for a near object; convergence is easily confused with accommodation."
+  },
+  {
+   "id": "psych12a3-dcg-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Lens thickening for near focus; convergence and disparity distractors."
+  },
+  {
+   "id": "psych12a3-dcg-11",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Texture gradient versus relative size; the size and packing cues are easily confused."
+  },
+  {
+   "id": "psych12a3-dcg-12",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Grouping by spacing; proximity is the clear match."
+  },
+  {
+   "id": "psych12a3-dcg-13",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Vase image showing figure-ground reversal."
+  },
+  {
+   "id": "psych12a3-dcg-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Interposition statement with the correct reason; other options give wrong reasons."
+  },
+  {
+   "id": "psych12a3-dcg-15",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Shared colour grouping across spread-out fans; proximity is a plausible distractor."
+  },
+  {
+   "id": "psych12a3-dcg-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Classifying a list as monocular only; binocular items must be excluded."
+  },
+  {
+   "id": "psych12a3-dcg-17",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Identifying the non-Gestalt item in a short list; relative size is a depth cue."
+  },
+  {
+   "id": "psych12a3-dcg-18",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "3D glasses sending different images to each eye; retinal disparity scenario."
+  },
+  {
+   "id": "psych12a3-dcg-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Two monocular cues must be identified together in one scene."
+  },
+  {
+   "id": "psych12a3-dcg-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Direction of the disparity-distance relationship; close and distant options are easily swapped."
+  },
+  {
+   "id": "psych12a3-dcg-21",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Definition of Gestalt grouping."
+  },
+  {
+   "id": "psych12a3-dcg-22",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q13"
+   ],
+   "basis": "Contrast between convergence and disparity; the correct pairing requires precise definitions."
+  },
+  {
+   "id": "psych12a3-dcg-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2020-e2-3a"
+   ],
+   "basis": "Defining convergence and classifying it as binocular; two linked parts."
+  },
+  {
+   "id": "psych12a3-dcg-24",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-e2-5b"
+   ],
+   "basis": "Naming the lens process for focus; a single term."
+  },
+  {
+   "id": "psych12a3-dcg-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Explaining binocular disparity from eye separation; a short causal explanation."
+  },
+  {
+   "id": "psych12a3-dcg-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Defining texture gradient and applying it to a grass field."
+  },
+  {
+   "id": "psych12a3-dcg-27",
+   "p": 25,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-7b"
+   ],
+   "basis": "Evaluating a size-based claim requires judging it and citing two cues."
+  },
+  {
+   "id": "psych12a3-dcg-28",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Similarity grouping applied to a bus map; the application step is open."
+  },
+  {
+   "id": "psych12a3-dcg-29",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-1b"
+   ],
+   "basis": "Figure-ground explained through picking out a friend in a crowd."
+  },
+  {
+   "id": "vce-psych12-dc-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q12"
+   ],
+   "basis": "Depth cues available with one eye; the right answer must exclude binocular cues."
+  },
+  {
+   "id": "psych12a3-gp-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q1"
+   ],
+   "basis": "Location of taste receptor cells; recall with clearly wrong alternatives."
+  },
+  {
+   "id": "psych12a3-gp-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2021-mc-q2"
+   ],
+   "basis": "Recall of a basic taste; the other options are not tastes."
+  },
+  {
+   "id": "psych12a3-gp-3",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Smell and taste interaction explaining bland flavour during a cold; no close statistic."
+  }
+ ]
+}

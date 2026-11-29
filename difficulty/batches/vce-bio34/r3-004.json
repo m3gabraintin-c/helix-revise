@@ -1,0 +1,751 @@
+{
+ "course": "vce-bio34",
+ "course_name": "Biology (VCE · Units 3 & 4)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio34a3-nss-7",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "written",
+   "prompt": "Explain why selective breeding can produce large phenotypic changes in a species in far fewer generations than natural selection usually does. (2 marks)",
+   "model_answer": "Humans apply a strong, consistent and deliberate selection pressure, allowing only individuals with the desired trait to breed each generation; in natural selection, pressures vary and individuals without the advantageous trait still often reproduce, so allele frequencies change more slowly.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a3-nss-8",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "written",
+   "prompt": "A farmer breeds sheep for fine wool for 30 generations. Describe the likely effect on the genetic diversity of the flock and explain one consequence. (2 marks)",
+   "model_answer": "Genetic diversity decreases because only a few sheep with particular alleles are used for breeding (and inbreeding increases); consequence: the flock has a reduced ability to adapt to environmental change/disease, or recessive harmful conditions become more common due to increased homozygosity.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-ns-c1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Natural selection and selective breeding",
+   "type": "mcq",
+   "prompt": "Why are crops produced by intensive selective breeding often more vulnerable to new diseases?",
+   "options": [
+    "Selection for a few traits reduces genetic diversity, so fewer individuals may carry resistance alleles",
+    "Selective breeding causes new harmful mutations, so the crops are weaker against pathogens",
+    "Natural selection stops acting on crops, so they cannot evolve resistance to anything",
+    "Bred crops have fewer chromosomes, so they carry fewer genes for fighting disease"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-aar-1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes the development of antibiotic resistance in a bacterial population?",
+   "options": [
+    "Bacteria develop resistance because they are exposed to the antibiotic and need to survive.",
+    "The antibiotic causes the mutation that makes bacteria resistant.",
+    "Resistant bacteria already present survive the antibiotic and reproduce, increasing the frequency of resistance.",
+    "Patients become resistant to the antibiotic after repeated use."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-aar-2",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "mcq",
+   "prompt": "Bacteria can rapidly share resistance genes with other bacteria, including other species, through",
+   "options": [
+    "meiosis.",
+    "transfer of plasmids by conjugation.",
+    "binary fission.",
+    "antigen presentation."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-aar-3",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "mcq",
+   "prompt": "Why does failing to complete a prescribed course of antibiotics contribute to resistance?",
+   "options": [
+    "It allows the more-resistant bacteria that survived early doses to multiply.",
+    "It causes the patient's immune cells to become resistant.",
+    "It converts the antibiotic into a mutagen.",
+    "It increases gene flow between the patient and other people."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-aar-4",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "mcq",
+   "prompt": "Influenza viruses with a mutation in the neuraminidase gene are not inhibited by the antiviral drug oseltamivir (Tamiflu). In a hospital where oseltamivir is widely used, the proportion of resistant viruses would be expected to",
+   "options": [
+    "decrease, as the drug destroys the mutated gene.",
+    "stay the same, as viruses do not evolve.",
+    "decrease, because viruses cannot mutate.",
+    "increase, as the drug selects for viruses with the mutation."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-aar-5",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "mcq",
+   "prompt": "Which practice would be most effective in slowing the evolution of antibiotic resistance in Australia?",
+   "options": [
+    "Prescribing antibiotics for viral colds as a precaution",
+    "Using broad-spectrum antibiotics routinely in livestock feed to promote growth",
+    "Prescribing antibiotics only for bacterial infections, using narrow-spectrum drugs where possible",
+    "Using a single antibiotic for all infections"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-aar-6",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "written",
+   "prompt": "Explain how a population of Staphylococcus aureus in a hospital could become resistant to methicillin (MRSA) over time. (4 marks)",
+   "model_answer": "Variation: some bacteria possess a resistance allele/gene that arose by random mutation or was acquired by plasmid transfer; selection pressure: methicillin use kills susceptible bacteria; resistant bacteria survive and reproduce rapidly by binary fission, passing on the resistance gene (and may share it by conjugation); over many generations the frequency of resistant bacteria increases until most of the population is resistant.",
+   "marks": 4
+  },
+  {
+   "id": "bio34a3-aar-7",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "written",
+   "prompt": "HIV is treated with a combination of three antiviral drugs that act on different targets rather than one drug. Explain why. (2 marks)",
+   "model_answer": "For a virus to survive, it would need resistance mutations to all three drugs at once, which is extremely unlikely; so combination therapy reduces the chance that resistant variants survive and are selected, slowing the evolution of resistance.",
+   "marks": 2
+  },
+  {
+   "id": "bio34a3-aar-8",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "written",
+   "prompt": "Explain why antibiotic resistance can evolve in bacteria within months, whereas changes in human populations take thousands of years. (2 marks)",
+   "model_answer": "Bacteria have very short generation times (can divide every 20–30 minutes) and huge population sizes, so mutations arise frequently and selection acts over many generations quickly; humans have long generation times and fewer offspring, so changes in allele frequency take much longer.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-ar-c1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Antibiotic and antiviral resistance",
+   "type": "written",
+   "prompt": "Explain how resistance to an antibiotic arises in a bacterial population, and why stopping a course early can make it worse.",
+   "model_answer": "Random mutations already give a few bacteria some resistance. The antibiotic kills susceptible bacteria, so resistant ones survive and reproduce, passing on the allele (natural selection). Stopping early leaves the more resistant survivors to multiply.",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-spe-1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "mcq",
+   "prompt": "According to the biological species concept, two organisms belong to the same species if they",
+   "options": [
+    "look very similar.",
+    "live in the same habitat.",
+    "have exactly the same DNA sequence.",
+    "can interbreed under natural conditions to produce viable, fertile offspring."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-spe-2",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "mcq",
+   "prompt": "Which sequence correctly describes allopatric speciation?",
+   "options": [
+    "Geographical isolation → different selection pressures and genetic drift → genetic divergence → reproductive isolation",
+    "Reproductive isolation → geographical isolation → gene flow → new species",
+    "Mutation → gene flow → interbreeding → new species",
+    "Polyploidy → hybridisation → geographical isolation → new species"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-spe-3",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "mcq",
+   "prompt": "A horse and a donkey can mate to produce a mule, which is sterile. This shows that horses and donkeys",
+   "options": [
+    "are the same species, as they can mate.",
+    "are separate species, as their hybrid offspring are not fertile.",
+    "are undergoing sympatric speciation right now.",
+    "have no shared ancestor."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-spe-4",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "mcq",
+   "prompt": "Two populations of frogs live in the same pond, but one breeds in early spring and the other in late summer. This is an example of",
+   "options": [
+    "geographical isolation.",
+    "gene flow.",
+    "temporal (seasonal) reproductive isolation.",
+    "hybrid sterility."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-spe-5",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "mcq",
+   "prompt": "Sympatric speciation in plants often occurs through polyploidy because",
+   "options": [
+    "polyploid plants are geographically separated from the parent population.",
+    "polyploidy increases gene flow with the parent population.",
+    "polyploid plants always have lower fitness and die out.",
+    "a polyploid plant cannot produce fertile offspring with the parent species, so it is instantly reproductively isolated."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-spe-6",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "written",
+   "prompt": "Around 10 000 years ago, rising sea levels separated Kangaroo Island from mainland South Australia. Explain how this could lead to the formation of a new species of wallaby on the island. (4 marks)",
+   "model_answer": "Rising sea level created a geographical barrier, so gene flow between island and mainland populations stopped; the island population faced different selection pressures (e.g. climate, food, predators) and natural selection favoured different alleles; random mutations and genetic drift (small island population) further changed allele frequencies; over many generations the gene pools diverged so much that the populations would be reproductively isolated (unable to produce fertile offspring) if reunited, meaning a new species had formed (allopatric speciation).",
+   "marks": 4
+  },
+  {
+   "id": "bio34a3-spe-7",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "written",
+   "prompt": "Distinguish between allopatric and sympatric speciation. (2 marks)",
+   "model_answer": "Allopatric speciation occurs when populations are separated by a geographical barrier that prevents gene flow; sympatric speciation occurs within the same geographical area, where reproductive isolation arises without a physical barrier (e.g. by polyploidy, behavioural or temporal isolation).",
+   "marks": 2
+  },
+  {
+   "id": "bio34a3-spe-8",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "written",
+   "prompt": "Two populations of birds separated for 50 000 years are reunited. Describe an experiment or observation that would determine whether speciation has occurred. (2 marks)",
+   "model_answer": "Observe (or allow) the two populations to interbreed under natural conditions; if they do not mate or their offspring are not viable/fertile (e.g. test whether hybrid offspring can produce their own offspring), they are reproductively isolated and are separate species; if fertile offspring are produced, speciation has not occurred.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-sp-c1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Speciation",
+   "type": "mcq",
+   "prompt": "Two frog populations can interbreed and produce fertile offspring in a laboratory but never do in the wild, because they breed at different times of year. This is:",
+   "options": [
+    "Postzygotic isolation",
+    "Geographic isolation only",
+    "Evidence that they are one species, because they can interbreed",
+    "Temporal (prezygotic) isolation, and they can be regarded as separate species"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-frd-1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "mcq",
+   "prompt": "Which conditions most favour the formation of a fossil?",
+   "options": [
+    "Exposure to oxygen and scavengers on the ground surface",
+    "Rapid burial in fine sediment with low oxygen",
+    "Slow decomposition in warm, moist soil with many bacteria",
+    "Remains left in a fast-flowing river bed of coarse gravel"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-frd-2",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "mcq",
+   "prompt": "In an undisturbed sequence of sedimentary rock layers, fossil X is found in a lower layer than fossil Y. Which conclusion is valid?",
+   "options": [
+    "Fossil X is younger than fossil Y.",
+    "Fossil X is older than fossil Y.",
+    "Fossil X is exactly twice the age of fossil Y.",
+    "Fossil X and fossil Y must be the same species."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-frd-3",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "mcq",
+   "prompt": "Carbon-14 has a half-life of about 5730 years. A bone sample contains one-eighth of the carbon-14 expected in living tissue. The approximate age of the bone is",
+   "options": [
+    "5730 years.",
+    "11 460 years.",
+    "17 190 years.",
+    "45 840 years."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-frd-4",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "mcq",
+   "prompt": "Carbon-14 dating would NOT be suitable for determining the age of a 65-million-year-old dinosaur fossil because",
+   "options": [
+    "dinosaurs did not contain carbon.",
+    "carbon-14 is only found in volcanic rock.",
+    "the half-life of carbon-14 is too short, so almost no carbon-14 would remain.",
+    "carbon-14 dating only works for plants."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-frd-5",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "mcq",
+   "prompt": "Stromatolites at Shark Bay, Western Australia, are significant in the fossil record because",
+   "options": [
+    "they are formed by cyanobacteria, and fossil stromatolites are among the oldest evidence of life (about 3.5 billion years).",
+    "they are the oldest fossils of multicellular animals.",
+    "they show the transition from fish to amphibians.",
+    "they are index fossils for the Jurassic period."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-frd-6",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "written",
+   "prompt": "Explain why the fossil record is incomplete. Give two reasons. (2 marks)",
+   "model_answer": "Fossilisation requires rare conditions (rapid burial, low oxygen), so most organisms decompose or are scavenged without forming fossils; soft-bodied organisms rarely fossilise; and many fossils are destroyed by erosion or geological activity, or have not yet been discovered. (Any two.)",
+   "marks": 2
+  },
+  {
+   "id": "bio34a3-frd-7",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "written",
+   "prompt": "A fossil is found in a sedimentary layer between two volcanic ash layers. The ash layer above is dated at 3.2 million years and the ash layer below at 3.6 million years. Explain how these dates were obtained and what they tell us about the fossil. (3 marks)",
+   "model_answer": "The volcanic ash layers were dated by absolute (radiometric) dating, e.g. potassium-argon dating, which measures the ratio of a parent isotope to its stable daughter product and uses the known half-life; sedimentary rock itself cannot easily be dated this way; by superposition, the fossil is younger than the lower layer and older than the upper layer, so it is between 3.2 and 3.6 million years old.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a3-frd-8",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "written",
+   "prompt": "Define an index fossil and explain how it can be used to compare the ages of rock layers at two distant sites. (2 marks)",
+   "model_answer": "An index fossil is from a species that was widespread geographically but existed for a relatively short period of time; if the same index fossil is found in rock layers at both sites, the layers can be inferred to be of similar age (relative dating/correlation).",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-fd-c1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Fossil record and dating",
+   "type": "mcq",
+   "prompt": "Carbon-14 has a half-life of 5730 years. A bone has 12.5% of the ¹⁴C expected in living tissue. Its approximate age is:",
+   "options": [
+    "5730 years",
+    "17 190 years",
+    "11 460 years",
+    "45 840 years"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-erp-1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "mcq",
+   "prompt": "The forelimbs of a human, a bat and a whale have the same arrangement of bones but different functions. These are",
+   "options": [
+    "analogous structures, showing convergent evolution.",
+    "vestigial structures, showing loss of function.",
+    "homologous structures, showing divergent evolution from a common ancestor.",
+    "analogous structures, showing a common ancestor."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-erp-2",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "mcq",
+   "prompt": "The wings of a bird and the wings of an insect are best described as",
+   "options": [
+    "homologous structures.",
+    "analogous structures.",
+    "vestigial structures.",
+    "transitional structures."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-erp-3",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "mcq",
+   "prompt": "The table shows the number of amino acid differences in cytochrome c between humans and four other species: rhesus monkey 1, dog 11, kangaroo 10, yeast 44. Which conclusion is best supported?",
+   "options": [
+    "Humans are most closely related to yeast.",
+    "Kangaroos are more closely related to humans than to dogs.",
+    "Humans share a more recent common ancestor with the rhesus monkey than with any of the other species listed.",
+    "Dogs and kangaroos are the same species."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-erp-4",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "mcq",
+   "prompt": "On a phylogenetic tree, a node represents",
+   "options": [
+    "a species that is now extinct with no descendants.",
+    "a common ancestor from which two or more lineages diverged.",
+    "the present-day species being compared.",
+    "the number of mutations in a gene."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-erp-5",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "mcq",
+   "prompt": "Why are comparisons of DNA sequences generally more reliable than comparisons of amino acid sequences for determining relatedness?",
+   "options": [
+    "DNA sequences can be compared only in living species.",
+    "Amino acid sequences never change over time.",
+    "Proteins contain more information than genes.",
+    "DNA comparisons detect all changes, including silent mutations and non-coding regions that do not alter amino acids."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-erp-6",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "written",
+   "prompt": "Explain what vestigial structures are and why they provide evidence for evolution. Use an example. (3 marks)",
+   "model_answer": "Vestigial structures are reduced structures that have little or no function in the organism but were functional in its ancestors; example: the human coccyx (tailbone), or pelvic bones in whales/pythons; they provide evidence that the species shares a common ancestor with organisms in which the structure is functional, having been retained from that ancestor but reduced through evolution as it lost its selective advantage.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a3-erp-7",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "written",
+   "prompt": "A segment of a gene has the following number of base differences between four species: P–Q 2, P–R 8, P–S 9, Q–R 8, Q–S 9, R–S 4. Describe the phylogenetic tree these data support. (3 marks)",
+   "model_answer": "P and Q are most closely related (2 differences) and share the most recent common ancestor; R and S are more closely related to each other (4 differences) than to P or Q, forming a second group; the two groups (P+Q and R+S) diverged from an earlier common ancestor, at the base of the tree.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a3-erp-8",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "written",
+   "prompt": "The molecular clock assumes that mutations accumulate at a constant rate. Explain how this can be used to estimate when two species diverged, and state one limitation. (3 marks)",
+   "model_answer": "The number of DNA (or amino acid) differences between two species is counted; dividing by the known mutation rate (calibrated using fossils of known age) estimates the time since they shared a common ancestor; limitation: mutation rates can vary between genes, species and over time (e.g. due to generation time or selection), so estimates may be inaccurate.",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio34-er-c1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Evidence of relatedness and phylogenetic trees",
+   "type": "mcq",
+   "prompt": "Which pair of structures is evidence of divergent evolution from a common ancestor?",
+   "options": [
+    "A human arm and a whale flipper",
+    "A bird wing and an insect wing",
+    "A shark fin and a dolphin flipper",
+    "An octopus eye and a human eye"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-hev-1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "mcq",
+   "prompt": "Which feature of the skull most clearly indicates that a hominin walked upright (bipedal)?",
+   "options": [
+    "A large brow ridge",
+    "A foramen magnum positioned centrally underneath the skull",
+    "A protruding jaw (prognathism)",
+    "Large canine teeth"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-hev-2",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "mcq",
+   "prompt": "Compared with the pelvis of a chimpanzee, the pelvis of a modern human is",
+   "options": [
+    "long and narrow, to support knuckle-walking.",
+    "identical, as both are bipedal.",
+    "short, broad and bowl-shaped, supporting the internal organs and attachment of walking muscles.",
+    "fused with the femur."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-hev-3",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "mcq",
+   "prompt": "Analysis of DNA shows that many living people outside Africa carry about 1–2% Neanderthal DNA, and some populations (e.g. in Papua New Guinea and among Aboriginal Australians) also carry Denisovan DNA. This indicates that",
+   "options": [
+    "Homo sapiens evolved from Neanderthals in Europe.",
+    "Homo sapiens interbred with Neanderthals and Denisovans after migrating out of Africa.",
+    "Neanderthals are the direct ancestors of Denisovans only.",
+    "Denisovans evolved in Australia."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-hev-4",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "mcq",
+   "prompt": "Archaeological evidence from Madjedbebe rock shelter in Arnhem Land suggests that people have lived in Australia for at least about",
+   "options": [
+    "5000 years.",
+    "10 000 years.",
+    "65 000 years.",
+    "2 million years."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-hev-5",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "mcq",
+   "prompt": "The term 'hominin' refers to",
+   "options": [
+    "all primates, including lemurs and monkeys.",
+    "all great apes, including gorillas and orangutans.",
+    "only the species Homo sapiens.",
+    "modern humans and extinct species more closely related to humans than to chimpanzees."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio34a3-hev-6",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "written",
+   "prompt": "Describe two skeletal features, other than the skull, that indicate a fossil hominin was bipedal, and explain how each is an adaptation for walking upright. (4 marks)",
+   "model_answer": "Valgus angle: the femurs angle inwards towards the knees, placing the feet under the body's centre of gravity for balance when walking; short, broad, bowl-shaped pelvis: supports the internal organs and provides attachment for muscles that stabilise the body on one leg during walking; (also accept S-shaped spine, which positions the centre of gravity over the hips and absorbs shock; or arched foot and non-opposable big toe in line with other toes, which act as a lever and absorb shock).",
+   "marks": 4
+  },
+  {
+   "id": "bio34a3-hev-7",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "written",
+   "prompt": "Explain how mitochondrial DNA (mtDNA) evidence has been used to support the 'Out of Africa' model of human origins. (3 marks)",
+   "model_answer": "mtDNA is inherited only through the maternal line and does not recombine, so changes accumulate only by mutation at a relatively constant rate; African populations show the greatest mtDNA diversity, indicating they are the oldest (more time to accumulate mutations); non-African populations carry a subset of African lineages, and molecular clock estimates trace all modern mtDNA to a common female ancestor in Africa, supporting a recent African origin and later migration.",
+   "marks": 3
+  },
+  {
+   "id": "bio34a3-hev-8",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "written",
+   "prompt": "Explain why new fossil discoveries, such as Homo floresiensis on the island of Flores, can change scientists' understanding of human evolution. (2 marks)",
+   "model_answer": "Scientific models are based on available evidence, and the fossil record is incomplete; a new species with an unexpected combination of features (small brain and body, yet recent age and tool use) shows that several hominin species co-existed and that the human family tree is more branched than previously thought, so models must be revised.",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio34-he-c1",
+   "topic": "Unit 4 AOS 2: Change over time",
+   "subtopic": "Human evolution",
+   "type": "mcq",
+   "prompt": "A fossil skull has its foramen magnum positioned centrally underneath. This suggests that the species:",
+   "options": [
+    "Walked on all fours",
+    "Walked upright (habitually bipedal)",
+    "Had a large brain",
+    "Used stone tools"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-1",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A single-base deletion occurs in a gene. Where would it most likely have the greatest effect on the protein?",
+   "options": [
+    "Near the end of the coding sequence",
+    "In an intron",
+    "Near the start of the coding sequence",
+    "It has the same effect anywhere"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-2",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain how STR profiling and gel electrophoresis can show whether a man could be a child's biological father.",
+   "model_answer": "STR regions are amplified by PCR and separated by size on a gel. A child inherits one allele at each STR locus from each parent, so every band in the child not from the mother must match a band of the biological father. One mismatch at several loci excludes him.",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-3",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "An inhibitor binds to an allosteric site on an enzyme. Increasing the substrate concentration will:",
+   "options": [
+    "Not restore the maximum rate, because the active site's shape has changed",
+    "Fully restore the maximum rate, because substrate outcompetes the inhibitor",
+    "Cause the inhibitor to break down, freeing the allosteric site again",
+    "Lower the activation energy further, partly making up for the inhibitor"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-4",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Light intensity is very low. Increasing the carbon dioxide concentration will most likely:",
+   "options": [
+    "Greatly increase the rate of photosynthesis",
+    "Stop photosynthesis",
+    "Make little difference, because light is the limiting factor",
+    "Speed up the light-dependent stage"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-5",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Mitochondria are isolated from cells and placed in a solution with glucose and oxygen. Almost no ATP is produced because:",
+   "options": [
+    "Mitochondria need light to produce ATP, just as chloroplasts do",
+    "Oxygen inhibits the Krebs cycle whenever glucose is also present",
+    "Glycolysis happens in the cytosol, so mitochondria cannot use glucose directly",
+    "Mitochondria can only respire fatty acids, not carbohydrates"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-6",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "A patient receives monoclonal antibodies against a virus. This gives:",
+   "options": [
+    "Artificial active immunity, which is slower but long-lasting with memory cells",
+    "Artificial passive immunity, which is fast but short-lived with no memory cells",
+    "Natural passive immunity, like the antibodies passed on in breast milk",
+    "Natural active immunity, the same as recovering from the infection itself"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-7",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "An mRNA vaccine cannot change a person's DNA mainly because:",
+   "options": [
+    "mRNA is too short to be read by ribosomes, so no protein is ever made from it in the cell",
+    "The mRNA stays in the cytoplasm, is translated, then broken down, and is never reverse-transcribed into DNA",
+    "The mRNA is made of DNA nucleotides, which cannot pair with the bases in the cell's own genes",
+    "The vaccine is destroyed in the bloodstream before it reaches any of the body's cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-8",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "mcq",
+   "prompt": "Influenza develops resistance to antivirals much faster than mammals evolve new traits. The main reasons are:",
+   "options": [
+    "Viruses choose to change their genes when they detect an antiviral drug",
+    "Antiviral drugs cause the mutations that make the virus resistant",
+    "Viruses reproduce sexually, which mixes their genes every generation",
+    "A very short generation time, huge population sizes and a high mutation rate"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-9",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Explain how one base substitution could have no effect, a small effect, or a large effect on a protein.",
+   "model_answer": "No effect: a silent mutation, because the genetic code is degenerate. Small effect: a missense mutation swaps one amino acid for a similar one or one away from the active site. Large effect: a nonsense mutation creates an early stop codon, or a missense change alters the active site.",
+   "marks": 1
+  },
+  {
+   "id": "vce-bio34-challenge-10",
+   "topic": "Challenge questions",
+   "subtopic": "Challenge set",
+   "type": "written",
+   "prompt": "Design a controlled experiment to test how temperature affects the activity of the enzyme catalase. Identify the independent and dependent variables and two controlled variables.",
+   "model_answer": "IV: temperature (for example 10, 20, 30, 40, 50 °C, using water baths). DV: rate of O₂ production (volume of gas or foam height per minute). Controlled: catalase concentration and volume, H₂O₂ concentration and volume, pH. Repeat each trial at least three times.",
+   "marks": 1
+  }
+ ]
+}

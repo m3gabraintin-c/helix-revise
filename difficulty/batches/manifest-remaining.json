@@ -1,0 +1,1065 @@
+[
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-000.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-001.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-002.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-003.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-004.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-005.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-006.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-007.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-008.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-009.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-010.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-011.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "methods",
+  "pack": "methods",
+  "batch": "difficulty/batches/methods/r2-012.json",
+  "n": 59,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-000.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-001.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-002.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-003.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-004.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-005.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-006.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-007.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-008.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-009.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-010.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-011.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-012.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "physics",
+  "pack": "physics",
+  "batch": "difficulty/batches/physics/r2-013.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-000.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-001.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-002.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-003.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-004.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-005.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-006.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-007.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r2-008.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-000.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-001.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-002.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-003.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-004.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-005.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-006.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-007.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-physics12",
+  "pack": "physics",
+  "batch": "difficulty/batches/vce-physics12/r2-008.json",
+  "n": 23,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-000.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-001.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-002.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-003.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-004.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-005.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-006.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-007.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-008.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-009.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-010.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-011.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-012.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-013.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-014.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych12",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych12/r2-015.json",
+  "n": 55,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych34",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych34/r2-000.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych34",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych34/r2-001.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych34",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych34/r2-002.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych34",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych34/r2-003.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych34",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych34/r2-004.json",
+  "n": 60,
+  "in_progress": true
+ },
+ {
+  "course": "vce-psych34",
+  "pack": "psychology",
+  "batch": "difficulty/batches/vce-psych34/r2-005.json",
+  "n": 7,
+  "in_progress": true
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-000.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-001.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-002.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-003.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-004.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-005.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-006.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-007.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-008.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-009.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-010.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-011.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-012.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-013.json",
+  "n": 60
+ },
+ {
+  "course": "general",
+  "pack": "general",
+  "batch": "difficulty/batches/general/r3-014.json",
+  "n": 2
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-000.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-001.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-002.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-003.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-004.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-005.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-006.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-007.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-008.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-009.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-010.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-011.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-012.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-013.json",
+  "n": 60
+ },
+ {
+  "course": "specialist",
+  "pack": "specialist",
+  "batch": "difficulty/batches/specialist/r3-014.json",
+  "n": 2
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-000.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-001.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-002.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-003.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-004.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-005.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-006.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-007.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-008.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-009.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-010.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-011.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-012.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-013.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-014.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-015.json",
+  "n": 60
+ },
+ {
+  "course": "chem",
+  "pack": "chem",
+  "batch": "difficulty/batches/chem/r3-016.json",
+  "n": 31
+ },
+ {
+  "course": "vce-bio34",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio34/r3-000.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio34",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio34/r3-001.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio34",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio34/r3-002.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio34",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio34/r3-003.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio34",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio34/r3-004.json",
+  "n": 58
+ },
+ {
+  "course": "vce-english34",
+  "pack": "english",
+  "batch": "difficulty/batches/vce-english34/r3-000.json",
+  "n": 60
+ },
+ {
+  "course": "vce-english34",
+  "pack": "english",
+  "batch": "difficulty/batches/vce-english34/r3-001.json",
+  "n": 60
+ },
+ {
+  "course": "vce-english34",
+  "pack": "english",
+  "batch": "difficulty/batches/vce-english34/r3-002.json",
+  "n": 30
+ },
+ {
+  "course": "vce-chinese-sl34",
+  "pack": "chinese-sl",
+  "batch": "difficulty/batches/vce-chinese-sl34/r3-000.json",
+  "n": 46
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-000.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-001.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-002.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-003.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-004.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-005.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-006.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-007.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-008.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-009.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-010.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-011.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-012.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-013.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-014.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-015.json",
+  "n": 60
+ },
+ {
+  "course": "vce-chem12",
+  "pack": "chem",
+  "batch": "difficulty/batches/vce-chem12/r3-016.json",
+  "n": 42
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-000.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-001.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-002.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-003.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-004.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-005.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-006.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-007.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-008.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-009.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-010.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-011.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-012.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-013.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-014.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-015.json",
+  "n": 60
+ },
+ {
+  "course": "vce-bio12",
+  "pack": "biology",
+  "batch": "difficulty/batches/vce-bio12/r3-016.json",
+  "n": 4
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-000.json",
+  "n": 60
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-001.json",
+  "n": 60
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-002.json",
+  "n": 60
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-003.json",
+  "n": 60
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-004.json",
+  "n": 60
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-005.json",
+  "n": 60
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-006.json",
+  "n": 60
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-007.json",
+  "n": 60
+ },
+ {
+  "course": "vce-methods12",
+  "pack": "methods",
+  "batch": "difficulty/batches/vce-methods12/r3-008.json",
+  "n": 4
+ }
+]

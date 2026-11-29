@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "general-7-4-19",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "One matrix recurrence step by hand; matches the 2024 state-rule item (70%)."
+  },
+  {
+   "id": "general-7-4-20",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Same recurrence procedure with a negative constant; matches the state-rule item."
+  },
+  {
+   "id": "general-7-4-21",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-8b"
+   ],
+   "basis": "Checking a state calculation needs a product plus B; close to the 2023 check item (40%) but simpler."
+  },
+  {
+   "id": "general-7-4-22",
+   "p": 35,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-32"
+   ],
+   "basis": "Working back needs the inverse of T; the 2024 inverse-matrix item scored 33%."
+  },
+  {
+   "id": "general-7-4-23",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-3e"
+   ],
+   "basis": "Interpreting a term in context; the 2024 slope-in-context item scored 60%, a different skill."
+  },
+  {
+   "id": "general-7-4-24",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-9c"
+   ],
+   "basis": "Total after one step with a short explanation; the state-rule item scored 70%."
+  },
+  {
+   "id": "general-7-4-25",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-12c"
+   ],
+   "basis": "Multi-step total needs the column-sum insight; the projection item scored 10%, different skill."
+  },
+  {
+   "id": "general-7-4-c1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e1-26",
+    "general-2023-e1-32"
+   ],
+   "basis": "One-step transition and add-B MCQ; matrices MCQ averages high, the state item scored 18%."
+  },
+  {
+   "id": "general-8-1-1",
+   "p": 76,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Degree sum equals twice the edges; matches the degree-sum item (75%)."
+  },
+  {
+   "id": "general-8-1-2",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Euler's formula for faces; matches the planar-face item (52%)."
+  },
+  {
+   "id": "general-8-1-3",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Euler's formula rearranged for edges; same skill as the face item (52%)."
+  },
+  {
+   "id": "general-8-1-4",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Trail condition on odd vertices; matches the Eulerian-trail item (85%)."
+  },
+  {
+   "id": "general-8-1-5",
+   "p": 84,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Euler circuit condition; same Euler-parity knowledge as the trail item (85%)."
+  },
+  {
+   "id": "general-8-1-6",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Count odd-degree vertices in a given sequence and pick the trail type."
+  },
+  {
+   "id": "general-8-1-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Needs pairing odd vertices to find edges to add; more steps than the trail check."
+  },
+  {
+   "id": "general-8-1-8",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-13b",
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Recall of Hamiltonian path definition; naming Hamiltonian paths scored 80%."
+  },
+  {
+   "id": "general-8-1-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Definition recall in networks; no close item, same area."
+  },
+  {
+   "id": "general-8-1-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "K6 edge count via degree sum; same area, requires a formula step."
+  },
+  {
+   "id": "general-8-1-11",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Loop contributes two to degree; common slip, same area evidence."
+  },
+  {
+   "id": "general-8-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Parity argument on degree sums; same area, no close item."
+  },
+  {
+   "id": "general-8-1-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-11aii"
+   ],
+   "basis": "Adjacency matrix symmetry for undirected graphs; matches matrix-from-graph item (60%) in area."
+  },
+  {
+   "id": "general-8-1-14",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Bridge definition recall; same networks area, no close item."
+  },
+  {
+   "id": "general-8-1-15",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Trail versus path terminology; same Euler area, no close item."
+  },
+  {
+   "id": "general-8-1-16",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Planar vertex count from Euler's formula; matches the face item (52%)."
+  },
+  {
+   "id": "general-8-1-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Context identifies an Euler circuit; same Euler area, no close item."
+  },
+  {
+   "id": "general-8-1-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-38"
+   ],
+   "basis": "Euler versus Hamiltonian in a context; the 18% item is not a close match in demand."
+  },
+  {
+   "id": "general-8-1-19",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Degree sum then halve for edges; matches the degree-sum item (75%)."
+  },
+  {
+   "id": "general-8-1-20",
+   "p": 68,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Odd-vertex trail condition with a written reason; matches the trail item (85%)."
+  },
+  {
+   "id": "general-8-1-21",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-13a"
+   ],
+   "basis": "Writing a route on a five-edge graph; matches the route-finding item (90%) with more care needed."
+  },
+  {
+   "id": "general-8-1-22",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Even degrees and connectivity justify an Euler circuit; matches the trail item (85%)."
+  },
+  {
+   "id": "general-8-1-23",
+   "p": 52,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-35"
+   ],
+   "basis": "Planar vertex count from edges and faces; matches the face item (52%)."
+  },
+  {
+   "id": "general-8-1-24",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e2-13b"
+   ],
+   "basis": "Writing a Hamiltonian cycle; identifying one scored 40% in 2023."
+  },
+  {
+   "id": "general-8-1-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-13bii"
+   ],
+   "basis": "Explains two definitions; naming Hamiltonian paths scored 80%, different format."
+  },
+  {
+   "id": "general-8-1-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-34"
+   ],
+   "basis": "Minimum edges to fix two odd vertices; same Euler area, one extra step."
+  },
+  {
+   "id": "general-8-2-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Tree edges equal vertices minus one; same area, direct recall."
+  },
+  {
+   "id": "general-8-2-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Edges to remove to reach a spanning tree; same MST area, two steps."
+  },
+  {
+   "id": "general-8-2-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Negated tree property; same MST area, needs care with NOT."
+  },
+  {
+   "id": "general-8-2-4",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Prim's method definition; matches the MST-by-shortest-links item (83%)."
+  },
+  {
+   "id": "general-8-2-5",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "MST weight on four vertices by shortest links; same method as the 83% item, a little more work."
+  },
+  {
+   "id": "general-8-2-6",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "MST weight on five vertices with cycle checks; same method, more steps."
+  },
+  {
+   "id": "general-8-2-7",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Kruskal definition; same MST area, recall with Prim confusion risk."
+  },
+  {
+   "id": "general-8-2-8",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Shortest path length by checking routes; matches the shortest-route item (40%)."
+  },
+  {
+   "id": "general-8-2-9",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Shortest path where the longest-looking route wins; same skill as the 40% item."
+  },
+  {
+   "id": "general-8-2-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Dijkstra's non-negative weight condition; recall in the same shortest-path area."
+  },
+  {
+   "id": "general-8-2-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Tree identified from vertices and edges; same area, one reasoning step."
+  },
+  {
+   "id": "general-8-2-12",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Context identifies a minimum spanning tree; same area, no close item."
+  },
+  {
+   "id": "general-8-2-13",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Adding one edge to a tree gives one cycle; same area, conceptual."
+  },
+  {
+   "id": "general-8-2-14",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Removing an edge from a tree disconnects it; same area, conceptual."
+  },
+  {
+   "id": "general-8-2-15",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "First Prim edge is the cheapest from A; matches the MST method item (83%)."
+  },
+  {
+   "id": "general-8-2-16",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Identify the edge left out of the MST; same method, requires building the tree."
+  },
+  {
+   "id": "general-8-2-17",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Shortest road distance from a few towns; same skill as the 40% shortest-route item."
+  },
+  {
+   "id": "general-8-2-18",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Spanning tree edge count from vertices; same area, direct recall."
+  },
+  {
+   "id": "general-8-2-19",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Edges to remove for a spanning tree, written; same MST area, different format."
+  },
+  {
+   "id": "general-8-2-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Written Kruskal total on a nine-edge graph; same MST method, longer working."
+  },
+  {
+   "id": "general-8-2-21",
+   "p": 66,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15a"
+   ],
+   "basis": "Written shortest path with length; matches the shortest-path written item (70%)."
+  },
+  {
+   "id": "general-8-2-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-37"
+   ],
+   "basis": "Explains why MST is not a shortest route; conceptual, same area."
+  },
+  {
+   "id": "general-8-2-23",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Tree edges with a reason; same area, direct relation."
+  },
+  {
+   "id": "general-8-2-24",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Tree vertices from edges; same area, direct relation."
+  },
+  {
+   "id": "general-8-2-25",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-15a"
+   ],
+   "basis": "Written shortest path over seven edges; matches the shortest-path written item (70%)."
+  },
+  {
+   "id": "general-8-2-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-36"
+   ],
+   "basis": "Edges to remove for a spanning tree; same MST area, one more calculation."
+  }
+ ]
+}

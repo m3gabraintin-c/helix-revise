@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "id": "general-3-2-21",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-4a",
+    "general-2024-e1-15"
+   ],
+   "basis": "Tie-break: Judge A's reasoning holds. Written 1-mark smoothed-value calculation matches general-2024-e2-4a (mean 0.6), and the centred 4-point mean is the same skill as the MCQ at 70%. The written format and the two-stage centring (three calculations, no answer options to guess from) pull it below the MCQ figure. Judge B's 35 undervalues the close written match; 45 splits the difference."
+  },
+  {
+   "id": "general-3-2-25",
+   "p": 47,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-4a"
+   ],
+   "basis": "Tie-break: neither judge's number is clearly right. The item is not one step: it needs the sum of three values (3 x 24), then two subtractions. The reverse-moving-mean idea is less practised than forward smoothing. Judge A's 42 slightly overweights the difficulty, and Judge B's 62 treats it as a single step. Settled at 47, with medium confidence because no verified entry tests reverse calculation directly."
+  },
+  {
+   "id": "general-3-3-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "general-2023-e1-16",
+    "general-2024-e1-16"
+   ],
+   "basis": "Tie-break: Judge B's citation of the 2023 seasonal-index item (43%) is the closer demand match, since that item also needs the index from raw quarterly data, but it adds a de-seasonalising step this item does not have. Judge A's 58% (general-2024-e1-16) is on the simpler side. The two verified results bracket the answer at about 43 to 58, and the 0.3125 distractor (50/160) is plausible, so 50 is the settled value."
+  },
+  {
+   "id": "general-3-4-3",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10",
+    "general-2023-e1-16"
+   ],
+   "basis": "Tie-break: Judge B's reasoning holds better. The item chains three steps: counting t for Q3 2026 (t = 19, an error-prone quarter count), substituting into the trend, then multiplying by 0.88. The deseasonalised-only distractor (657.5) is strong. Judge A's 40 leans on the one-step regression substitution (73%) and understates the t-coding. Judge B's 25 is slightly low given the item is a straightforward MCQ. Settled at 32, with medium confidence because no verified entry tests this multi-step forecast."
+  },
+  {
+   "id": "general-3-4-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-10",
+    "general-2023-e1-16"
+   ],
+   "basis": "Tie-break: between the two judges. The t-count is easier than in general-3-4-3 (Dec 2025 is t = 24, a simple year-by-year count), so it is not as hard as Judge B's 25 suggests. But it still needs substitution, then multiplying by 1.4, and the distractors 1020 (no seasonal index) and 1456 (off-by-one t) are strong. Judge A's 38 is a little high. Settled at 35, with medium confidence."
+  }
+ ]
+}

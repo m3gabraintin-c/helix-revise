@@ -1,0 +1,443 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-pl-8",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Xylem/phloem structure comparison, 3 marks; no verified plant-transport statistic."
+  },
+  {
+   "id": "bio12a1-pl-9",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "MCQ on osmosis-driven turgor; analogous to a verified membrane-route item, but MCQ format is easier."
+  },
+  {
+   "id": "bio12a1-pl-10",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Guttation mechanism (root pressure at night) is specialised; distractors plausible."
+  },
+  {
+   "id": "bio12a1-pl-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Apoplast pathway recall; same membrane-transport area as a verified item, MCQ format."
+  },
+  {
+   "id": "bio12a1-pl-12",
+   "p": 86,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Fastest transpiration conditions; the answer is clear from the options."
+  },
+  {
+   "id": "bio12a1-pl-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Active loading of sucrose via companion cells; related membrane-transport skill, MCQ."
+  },
+  {
+   "id": "bio12a1-pl-14",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pressure flow hypothesis needs a multi-step explanation; the correct option is long and the rest are clearly wrong."
+  },
+  {
+   "id": "bio12a1-pl-15",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pits in xylem walls allow lateral water movement; specialist detail, distractors easy to eliminate."
+  },
+  {
+   "id": "bio12a1-pl-16",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Water potential direction and flaccidity; common confusion, related verified membrane-transport item."
+  },
+  {
+   "id": "bio12a1-pl-17",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "One-step rate calculation (4.5 mL / 3 h) with common-error distractors."
+  },
+  {
+   "id": "bio12a1-pl-18",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Root hair surface area recall; well-known structure-function link."
+  },
+  {
+   "id": "bio12a1-pl-19",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stomata as main water-loss route on a sunny day; recall."
+  },
+  {
+   "id": "bio12a1-pl-20",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stomatal closure at night needs a mechanism link (K+ uptake and turgor)."
+  },
+  {
+   "id": "bio12a1-pl-21",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sequence of water pathway from soil to air; distractors eliminable."
+  },
+  {
+   "id": "bio12a1-pl-22",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark definition plus location; recall."
+  },
+  {
+   "id": "bio12a1-pl-23",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two linked ideas (dead xylem, continuous water column), 2 marks."
+  },
+  {
+   "id": "bio12a1-pl-24",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q2b"
+   ],
+   "basis": "Three-step causal chain for reduced photosynthesis; analogous to a verified 4-mark photosynthesis explanation (mean 45%)."
+  },
+  {
+   "id": "bio12a1-pl-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Cuticle function and effect of damage, 3 marks; reasoning chain with straightforward content."
+  },
+  {
+   "id": "bio12a1-pl-26",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Name guard cells, 1 mark; recall."
+  },
+  {
+   "id": "bio12a1-pl-27",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q1a"
+   ],
+   "basis": "Energy requirement of active uptake vs osmosis; contrast of concentration and water potential, 3 marks, related verified membrane-transport item."
+  },
+  {
+   "id": "bio12a1-pl-28",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four distinct points (two advantages, two disadvantages) in 4 marks; students often repeat points."
+  },
+  {
+   "id": "bio12a1-pl-29",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two xerophyte adaptations, 2 marks; common recall."
+  },
+  {
+   "id": "bio12a1-pl-30",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q11a"
+   ],
+   "basis": "Potometer rate and identifying an assumption; analogous to a verified practical-design item (mean 65%) but the assumption is harder."
+  },
+  {
+   "id": "vce-bio12-ps-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Phloem ring-barking scenario; distractor that xylem is in the bark is a common misconception."
+  },
+  {
+   "id": "bio12a2-dig-1",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Site of most digestion and absorption; recall."
+  },
+  {
+   "id": "bio12a2-dig-2",
+   "p": 92,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Function of villi and microvilli; recall."
+  },
+  {
+   "id": "bio12a2-dig-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bile production, storage and emulsification after gallbladder removal; requires two linked facts."
+  },
+  {
+   "id": "bio12a2-dig-4",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "pH profile must be linked to pepsin; requires reasoning from the data."
+  },
+  {
+   "id": "bio12a2-dig-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Main role of the large intestine; distractors clearly wrong."
+  },
+  {
+   "id": "bio12a2-dig-6",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Distinguish mechanical from chemical digestion with examples, 2 marks."
+  },
+  {
+   "id": "bio12a2-dig-7",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three structural adaptations of the small intestine, 3 marks; several features are well known."
+  },
+  {
+   "id": "bio12a2-dig-8",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Predict and explain effect of coeliac disease; application with several linked steps."
+  },
+  {
+   "id": "bio12a2-dig-9",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Salivary amylase correct statement; recall with clear distractors."
+  },
+  {
+   "id": "bio12a2-dig-10",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Purpose of pancreatic bicarbonate (neutralise chyme for enzymes); recall."
+  },
+  {
+   "id": "bio12a2-dig-11",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Protective function of stomach mucus; recall."
+  },
+  {
+   "id": "bio12a2-dig-12",
+   "p": 78,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Functions of hydrochloric acid; the correct option is the long one."
+  },
+  {
+   "id": "bio12a2-dig-13",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Lacteal route for fatty acids; hepatic portal vein is a strong common distractor."
+  },
+  {
+   "id": "bio12a2-dig-14",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Role of hepatic portal vein; distractors partly eliminable."
+  },
+  {
+   "id": "bio12a2-dig-15",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q11"
+   ],
+   "basis": "Enzyme active-site specificity explains substrate fit; analogous to a verified enzyme-binding MCQ (66%)."
+  },
+  {
+   "id": "bio12a2-dig-16",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pair enzyme, substrate and products; recall with mismatched distractors."
+  },
+  {
+   "id": "bio12a2-dig-17",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Reason for longer herbivore gut; reasoning with weak distractors."
+  },
+  {
+   "id": "bio12a2-dig-18",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Teeth function matching; reversed-pair distractors add some confusion."
+  },
+  {
+   "id": "bio12a2-dig-19",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pyloric sphincter function; recall with plausible distractors."
+  },
+  {
+   "id": "bio12a2-dig-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q5bii",
+    "biology-2023-mc-q20"
+   ],
+   "basis": "Heat denaturation is irreversible; common misconception that activity recovers. Analogous to verified enzyme-temperature items (50% and 91%)."
+  },
+  {
+   "id": "bio12a2-dig-21",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Glycogen as stored glucose; recall."
+  },
+  {
+   "id": "bio12a2-dig-22",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "End product of protein digestion; recall."
+  },
+  {
+   "id": "bio12a2-dig-23",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Define peristalsis, 1 mark; recall with some vague answers."
+  },
+  {
+   "id": "bio12a2-dig-24",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Pancreatic duct blockage effects on lipid and protein digestion; 2-mark reasoning."
+  },
+  {
+   "id": "bio12a2-dig-25",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Stomach muscle churning and surface area; 2 linked points."
+  },
+  {
+   "id": "bio12a2-dig-26",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Iodine colour change and explanation, 3 marks; practical interpretation."
+  },
+  {
+   "id": "bio12a2-dig-27",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Sequence of swallowing structures, 3 marks; recall of ordered steps."
+  },
+  {
+   "id": "bio12a2-dig-28",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Four-stage trace of protein digestion with enzymes and products; many steps to get right."
+  },
+  {
+   "id": "bio12a2-dig-29",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rate calculation (6.0 g / 4.0 min) plus a valid change; both parts straightforward."
+  },
+  {
+   "id": "bio12a2-dig-30",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Explain why trypsinogen is secreted inactive; requires two linked reasons."
+  },
+  {
+   "id": "vce-bio12-dg-c1",
+   "p": 75,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Bile emulsifies fats to increase surface area for lipase; recall with distractors eliminable."
+  },
+  {
+   "id": "bio12a2-endex-1",
+   "p": 90,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Hormone transport by blood and receptor binding; recall."
+  },
+  {
+   "id": "bio12a2-endex-2",
+   "p": 95,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Nephron as the functional unit of the kidney; recall."
+  },
+  {
+   "id": "bio12a2-endex-3",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Substance absent from filtrate (plasma proteins); other options are filtered and need recall of filtration."
+  },
+  {
+   "id": "bio12a2-endex-4",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Complete reabsorption of glucose in proximal tubule; recall with plausible distractors."
+  },
+  {
+   "id": "bio12a2-endex-5",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Dual endocrine and exocrine role of the pancreas; recall."
+  }
+ ]
+}

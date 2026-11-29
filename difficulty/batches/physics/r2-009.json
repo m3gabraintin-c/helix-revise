@@ -1,0 +1,787 @@
+{
+ "course": "physics",
+ "course_name": "Physics (VCE · Units 3 & 4)",
+ "pack": "physics",
+ "questions": [
+  {
+   "id": "physics-6-1-21",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "written",
+   "prompt": "A 4G mobile phone tower transmits at 2.6 GHz. Calculate the wavelength of the signal.",
+   "model_answer": "λ = c/f = (3.0 × 10^8)/(2.6 × 10^9) ≈ 0.12 m (11.5 cm).",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-22",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "written",
+   "prompt": "Distinguish between transverse and longitudinal waves, giving one example of each.",
+   "model_answer": "In a transverse wave the oscillation is perpendicular to the direction of energy transfer (e.g. light or any EM wave, waves on a string). In a longitudinal wave the oscillation is parallel to the direction of energy transfer (e.g. sound in air).",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-23",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "written",
+   "prompt": "Outline Maxwell's contribution to the understanding of light.",
+   "model_answer": "Maxwell unified electricity and magnetism in a set of equations that predicted self-sustaining electromagnetic waves. The predicted speed, 1/√(μ₀ε₀) ≈ 3.0 × 10^8 m s⁻¹, matched the measured speed of light, so he concluded that light is an electromagnetic wave.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-24",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "written",
+   "prompt": "Describe what happens to the speed, frequency and wavelength of light as it passes from air into glass.",
+   "model_answer": "The speed decreases, the frequency stays the same, and the wavelength decreases (since λ = v/f).",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-25",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "written",
+   "prompt": "How many wavelengths of 500 nm light fit into a distance of 1.0 mm?",
+   "model_answer": "Number = (1.0 × 10^-3)/(500 × 10^-9) = 2.0 × 10^3, i.e. 2000 wavelengths.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-1-c1",
+   "topic": "Light as a wave",
+   "subtopic": "Wave properties and electromagnetic waves",
+   "type": "mcq",
+   "prompt": "Light of wavelength 600 nm in air enters glass, where it slows down. Its frequency in air, and what happens to its frequency in glass, are:",
+   "options": [
+    "5.0 × 10¹⁴ Hz; the frequency decreases",
+    "1.8 × 10² Hz; the frequency is unchanged",
+    "5.0 × 10¹⁴ Hz; the frequency is unchanged",
+    "2.0 × 10⁻¹⁵ Hz; the frequency increases"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-1",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "In a Young's double-slit experiment, a bright fringe occurs at a point where the path difference from the two slits is:",
+   "options": [
+    "an odd number of half wavelengths",
+    "exactly half a wavelength",
+    "a whole number of wavelengths, nλ",
+    "zero only"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-2",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "In a Young's double-slit pattern, a dark fringe occurs where the path difference is:",
+   "options": [
+    "nλ, where n = 1, 2, 3, …",
+    "2nλ, where n = 1, 2, 3, …",
+    "λ/n, where n = 1, 2, 3, …",
+    "(n − ½)λ, where n = 1, 2, 3, …"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-3",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "Light of wavelength 600 nm passes through two slits 0.30 mm apart and falls on a screen 2.0 m away. What is the spacing between adjacent bright fringes?",
+   "options": [
+    "4.0 mm",
+    "0.40 mm",
+    "2.0 mm",
+    "8.0 mm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-4",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "In a Young's double-slit experiment, the slit separation is increased while everything else is unchanged. The fringe spacing will:",
+   "options": [
+    "increase",
+    "decrease",
+    "stay the same",
+    "become zero"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-5",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "A Young's double-slit experiment is repeated with blue light instead of red light. Compared with the red pattern, the blue fringes will be:",
+   "options": [
+    "further apart",
+    "the same distance apart",
+    "closer together",
+    "replaced by a single bright band"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-6",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "The screen in a Young's double-slit experiment is moved further from the slits. The fringe spacing will:",
+   "options": [
+    "decrease",
+    "stay the same",
+    "decrease, then increase",
+    "increase"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-7",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "Light of wavelength 500 nm is used in a double-slit experiment. What is the path difference to the third bright fringe either side of the central maximum?",
+   "options": [
+    "1.5 µm",
+    "1.25 µm",
+    "1.0 µm",
+    "0.75 µm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-8",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "Light of wavelength 600 nm is used in a Young's experiment. What is the path difference at the second dark fringe from the centre?",
+   "options": [
+    "1200 nm",
+    "900 nm",
+    "600 nm",
+    "300 nm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-9",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "In a double-slit experiment using 500 nm light, point P on the screen has a path difference of 1.25 µm. What is observed at P?",
+   "options": [
+    "The second bright fringe",
+    "The third bright fringe",
+    "A dark fringe (the third dark fringe from the centre)",
+    "A bright fringe, because 1.25 µm is greater than λ"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-10",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "In Young's original experiment, light from a single source was passed through a single slit before the double slits. The main purpose was to make the two slits act as:",
+   "options": [
+    "sources of different frequencies",
+    "sources of greater intensity",
+    "polarised sources",
+    "coherent sources with a constant phase relationship"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-11",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "Two identical car headlights shining on a wall do not produce a visible interference pattern because the light from them is:",
+   "options": [
+    "not coherent",
+    "not monochromatic enough to diffract",
+    "travelling too fast",
+    "longitudinal"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-12",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "A double-slit pattern has a fringe spacing of 2.4 mm when the slits are 0.50 mm apart and the screen is 2.0 m away. What is the wavelength of the light?",
+   "options": [
+    "300 nm",
+    "600 nm",
+    "1.2 × 10^3 nm",
+    "6.0 × 10^3 nm"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-13",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "Young's double-slit experiment provided strong evidence that light:",
+   "options": [
+    "consists of particles with momentum",
+    "is a longitudinal wave",
+    "behaves as a wave",
+    "travels faster in glass than in air"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-14",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "A Young's double-slit apparatus is completely immersed in water, where light travels more slowly than in air. The fringe spacing will:",
+   "options": [
+    "increase",
+    "stay the same",
+    "double",
+    "decrease"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-15",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "In a double-slit pattern the fringe spacing is 2.0 mm. What is the distance from the centre of the central bright fringe to the centre of the third dark fringe?",
+   "options": [
+    "5.0 mm",
+    "6.0 mm",
+    "3.0 mm",
+    "7.0 mm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-16",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "Destructive interference between two light waves of equal amplitude occurs when the waves arrive:",
+   "options": [
+    "exactly in phase",
+    "half a cycle out of phase",
+    "a whole cycle out of phase",
+    "with a path difference of zero"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-17",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "In a double-slit interference pattern, what happens to the light energy that does not reach the dark fringes?",
+   "options": [
+    "It is destroyed by destructive interference.",
+    "It is reflected back towards the source.",
+    "It is redistributed to the bright fringes.",
+    "It is converted into heat in the slits."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-18",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "mcq",
+   "prompt": "Light of wavelength 650 nm passes through slits 0.25 mm apart onto a screen 1.5 m away. How far from the centre of the central maximum is the fourth bright fringe?",
+   "options": [
+    "3.9 mm",
+    "13.7 mm",
+    "19.5 mm",
+    "15.6 mm"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-19",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "written",
+   "prompt": "Explain, using the idea of path difference, how bright and dark fringes form in Young's double-slit experiment.",
+   "model_answer": "Light from the two coherent slits travels different distances to each point on the screen. Where the path difference is a whole number of wavelengths (nλ) the waves arrive in phase and interfere constructively, giving a bright fringe. Where the path difference is (n − ½)λ the waves arrive half a cycle out of phase and interfere destructively, giving a dark fringe.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-20",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "written",
+   "prompt": "A 532 nm green laser produces fringes 4.0 mm apart on a screen 3.0 m from a double slit. Calculate the slit separation.",
+   "model_answer": "d = λL/Δx = (532 × 10^-9 × 3.0)/(4.0 × 10^-3) ≈ 4.0 × 10^-4 m = 0.40 mm.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-21",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "written",
+   "prompt": "Light of wavelength 640 nm is used in a double-slit experiment. What is the path difference to the first dark fringe?",
+   "model_answer": "Path difference = ½λ = 320 nm (3.2 × 10^-7 m).",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-22",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "written",
+   "prompt": "During a Young's double-slit experiment, one slit is covered. Describe how the pattern on the screen changes.",
+   "model_answer": "The two-source interference fringes disappear. Only the single-slit diffraction pattern remains: a broad central bright band with much fainter side bands, and the overall intensity is lower.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-23",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "written",
+   "prompt": "A student measures that 10 fringe spacings cover 25 mm on a screen 1.0 m from a double slit with separation 0.20 mm. Calculate the wavelength of the light.",
+   "model_answer": "Δx = 25 mm ÷ 10 = 2.5 mm. λ = Δx d / L = (2.5 × 10^-3 × 0.20 × 10^-3)/1.0 = 5.0 × 10^-7 m = 500 nm.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-24",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "written",
+   "prompt": "Describe the pattern seen when white light is used in a Young's double-slit experiment, and explain it.",
+   "model_answer": "The central fringe is white because all wavelengths have zero path difference there. Either side are coloured fringes, with violet/blue on the inner edge and red on the outer edge, because Δx = λL/d is larger for longer wavelengths. Further out the colours overlap and the pattern washes out.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-25",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "written",
+   "prompt": "Explain why Young's double-slit result was a problem for Newton's particle model of light.",
+   "model_answer": "Newton's particle model predicted just two bright bands behind the two slits. Young observed many alternating bright and dark fringes, including darkness where light from both slits overlapped. Adding light to light to produce darkness can only be explained by wave interference.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-2-c1",
+   "topic": "Light as a wave",
+   "subtopic": "Interference and Young's double slit",
+   "type": "written",
+   "prompt": "In a Young's double-slit experiment, λ = 600 nm, the slit separation is 0.30 mm and the screen is 2.0 m away. Find the fringe spacing, and state what happens to it if blue light is used.",
+   "model_answer": "4.0 mm; it decreases",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-1",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Diffraction of a wave through a gap is most noticeable when:",
+   "options": [
+    "the wavelength is similar to or larger than the gap width",
+    "the gap width is much larger than the wavelength",
+    "the wave has a very high frequency",
+    "the wave has a very large amplitude"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-2",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Light of wavelength 500 nm passes through each of the following slits. Which produces the greatest diffraction?",
+   "options": [
+    "A 5 µm slit",
+    "A 0.5 µm slit",
+    "A 50 µm slit",
+    "A 5 mm slit"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-3",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "A single slit is made narrower while the wavelength of light is unchanged. The central bright band of the diffraction pattern will:",
+   "options": [
+    "become narrower",
+    "stay the same width",
+    "become wider",
+    "split into two bands"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-4",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "You can hear people talking in a corridor around a corner, but cannot see them. The best explanation is that:",
+   "options": [
+    "sound travels faster than light",
+    "light cannot be diffracted",
+    "sound is a transverse wave",
+    "sound wavelengths are comparable to the doorway width, but light wavelengths are far smaller"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-5",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Red light and blue light pass in turn through the same narrow slit. Compared with the blue pattern, the red diffraction pattern is:",
+   "options": [
+    "wider",
+    "narrower",
+    "the same width",
+    "not formed at all"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-6",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "When light diffracts through a narrow slit in air, which statement is correct?",
+   "options": [
+    "Its wavelength increases.",
+    "Its wavelength, frequency and speed are all unchanged.",
+    "Its speed decreases.",
+    "Its frequency decreases."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-7",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "In hilly regions of country Victoria, AM radio (wavelength about 300 m) is often received better than FM radio (wavelength about 3 m). This is mainly because:",
+   "options": [
+    "AM waves travel faster than FM waves",
+    "FM waves cannot be diffracted",
+    "longer-wavelength AM waves diffract more around hills",
+    "AM waves have a higher frequency"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-8",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Microwaves of wavelength 3.0 cm pass through a gap of 6.0 cm. What is the value of λ/w?",
+   "options": [
+    "2.0",
+    "0.18",
+    "18",
+    "0.50"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-9",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Light of wavelength 500 nm passes through a 2.0 mm wide gap. Which best describes the diffraction?",
+   "options": [
+    "Negligible, because λ/w is about 2.5 × 10^-4",
+    "Very significant, because λ/w is about 4 × 10^3",
+    "Very significant, because λ/w is about 1",
+    "None at all, because light cannot diffract"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-10",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Large telescopes such as those at Siding Spring Observatory have wide apertures partly because a larger aperture:",
+   "options": [
+    "increases the wavelength of the incoming light",
+    "reduces diffraction, allowing finer detail to be resolved",
+    "increases diffraction, making images brighter",
+    "polarises the incoming light"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-11",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Ocean waves of wavelength 20 m approach a harbour entrance 20 m wide. Inside the harbour the waves will:",
+   "options": [
+    "continue in a narrow straight beam",
+    "stop completely at the entrance",
+    "spread out significantly into the harbour",
+    "double in wavelength"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-12",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "The wavelength of light and the width of a slit are both doubled. Compared with the original, the amount of diffraction will be:",
+   "options": [
+    "doubled",
+    "halved",
+    "four times greater",
+    "the same"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-13",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Which change will increase the diffraction of light passing through a single slit?",
+   "options": [
+    "Using light of a longer wavelength",
+    "Using light of a higher frequency",
+    "Making the slit wider",
+    "Increasing the brightness of the light"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-14",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "The intensity of a laser beam passing through a single slit is increased. The diffraction pattern will be:",
+   "options": [
+    "wider and brighter",
+    "brighter, but the same width",
+    "narrower and brighter",
+    "unchanged in brightness but wider"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-15",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "For monochromatic light passing through a single slit, the pattern on the screen consists of:",
+   "options": [
+    "equally spaced bright fringes of equal brightness",
+    "a single sharp bright line the same width as the slit",
+    "a broad, bright central band with much fainter, narrower side bands",
+    "a continuous spectrum of colours"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-16",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Laser light passing the sharp edge of a razor blade produces faint bright and dark bands at the edge of the shadow. This is mainly due to:",
+   "options": [
+    "refraction",
+    "polarisation",
+    "dispersion",
+    "diffraction"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-17",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Which wave would diffract MOST when passing through a 1.0 m wide doorway?",
+   "options": [
+    "Sound of frequency 340 Hz (λ = 1.0 m)",
+    "Sound of frequency 3400 Hz (λ = 0.10 m)",
+    "Infrared radiation (λ = 10 µm)",
+    "Visible light (λ = 500 nm)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-18",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Which observation is the strongest evidence from diffraction that light behaves as a wave?",
+   "options": [
+    "Light travels in straight lines through a wide window.",
+    "Light spreads into the region of geometric shadow after passing through a narrow gap.",
+    "Light reflects from a mirror at equal angles.",
+    "Light from the Sun takes about 8 minutes to reach Earth."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-19",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "written",
+   "prompt": "State how the amount of diffraction depends on wavelength and gap width.",
+   "model_answer": "Diffraction depends on the ratio λ/w. It is significant when λ/w is about 1 or greater, and becomes negligible when λ/w is much less than 1. Increasing λ or decreasing w increases diffraction.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-20",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "written",
+   "prompt": "A Wi-Fi router transmits at 2.4 GHz. The signal passes through a 0.125 m gap between two steel shelves. Calculate λ/w and comment on the diffraction.",
+   "model_answer": "λ = c/f = (3.0 × 10^8)/(2.4 × 10^9) = 0.125 m. λ/w = 0.125/0.125 = 1.0, so the signal diffracts significantly and spreads widely beyond the gap.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-21",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "written",
+   "prompt": "Explain why you can hear a radio playing in the next room through an open door, even though you cannot see it.",
+   "model_answer": "Sound waves have wavelengths around 0.1–3 m, comparable to the doorway width, so λ/w is close to 1 and they diffract strongly around the edges. Light has wavelengths around 400–700 nm, so λ/w is tiny and it hardly diffracts, travelling almost in straight lines.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-22",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "written",
+   "prompt": "Describe the single-slit diffraction pattern produced by a red laser, and how it changes as the slit is made narrower.",
+   "model_answer": "The pattern is a wide, bright central band with fainter, narrower bands on either side. As the slit narrows, λ/w increases, so the whole pattern spreads out: the central band becomes wider (and dimmer, because less light passes through).",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-23",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "written",
+   "prompt": "A red laser (650 nm) passing through a 0.10 mm slit produces a certain amount of diffraction. What slit width would give the same diffraction for blue light of 450 nm?",
+   "model_answer": "Keep λ/w constant: w = 0.10 mm × (450/650) ≈ 0.069 mm (about 69 µm).",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-24",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "written",
+   "prompt": "Microchip manufacturers use ultraviolet light rather than visible light to make extremely small circuit features. Explain why, in terms of diffraction.",
+   "model_answer": "UV light has a shorter wavelength than visible light. For tiny features of a given width, λ/w is smaller, so there is less diffraction and spreading of the light, allowing sharper, smaller features to be produced.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-25",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "written",
+   "prompt": "Explain how the diffraction of light supports the wave model rather than Newton's particle model.",
+   "model_answer": "Newton's particle model predicts that light travels in straight lines and casts sharp-edged shadows. When light passes through a narrow gap it spreads into the geometric shadow and forms bright and dark bands, which is characteristic of waves and is explained by Huygens' wavelets interfering.",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-3-c1",
+   "topic": "Light as a wave",
+   "subtopic": "Diffraction and the λ/w ratio",
+   "type": "mcq",
+   "prompt": "Which combination gives the most noticeable diffraction through a gap?",
+   "options": [
+    "Wavelength 500 nm, gap 1.0 µm",
+    "Wavelength 500 nm, gap 1.0 mm",
+    "Wavelength 400 nm, gap 0.10 mm",
+    "Wavelength 700 nm, gap 10 mm"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-1",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "The fact that light can be polarised shows that light is:",
+   "options": [
+    "a longitudinal wave",
+    "a stream of particles",
+    "a transverse wave",
+    "a mechanical wave"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "physics-6-4-2",
+   "topic": "Light as a wave",
+   "subtopic": "Polarisation of light",
+   "type": "mcq",
+   "prompt": "Unpolarised light passes through an ideal polarising filter. The intensity of the transmitted light is:",
+   "options": [
+    "the same as the original intensity",
+    "a quarter of the original intensity",
+    "zero",
+    "half the original intensity"
+   ],
+   "answer": "D",
+   "marks": 1
+  }
+ ]
+}

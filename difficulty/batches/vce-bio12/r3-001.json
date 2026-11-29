@@ -1,0 +1,775 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a1-pe-31",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "Explain why offspring produced by binary fission are genetically identical to the parent cell, yet bacterial populations can still show genetic variation. (2 marks)",
+   "model_answer": "Binary fission replicates the single circular chromosome and the cell divides, so each daughter receives identical DNA [1]; variation arises from mutations and from the transfer of plasmids between bacteria [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pe-32",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "written",
+   "prompt": "Describe how plasmids carrying antibiotic resistance genes can spread through a bacterial population during antibiotic treatment. (3 marks)",
+   "model_answer": "Plasmids carry genes for antibiotic resistance [1]; plasmids can be transferred from resistant to non-resistant bacteria [1]; bacteria that have received the plasmid survive treatment, reproduce and increase the proportion of resistant bacteria in the population [1].",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-pe-c1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Prokaryotic and eukaryotic cells",
+   "type": "mcq",
+   "prompt": "A newly discovered cell has a cell wall, ribosomes and a plasma membrane. Which further observation would show it is prokaryotic?",
+   "options": [
+    "A cell wall made of cellulose surrounding the plasma membrane",
+    "Circular DNA in a nucleoid region and no membrane-bound organelles",
+    "Ribosomes free in the cytoplasm as well as on internal membranes",
+    "A plasma membrane made of a phospholipid bilayer with proteins"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Which organelle is the site of aerobic cellular respiration stages that produce most of the cell's ATP?",
+   "options": [
+    "Chloroplast",
+    "Mitochondrion",
+    "Golgi apparatus",
+    "Lysosome"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-2",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Cells of the pancreas that secrete large amounts of the protein enzyme amylase would be expected to have large amounts of",
+   "options": [
+    "smooth endoplasmic reticulum.",
+    "lysosomes only.",
+    "chloroplasts.",
+    "rough endoplasmic reticulum and Golgi apparatus."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-3",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "The correct order of organelles in the secretory pathway for an exported protein is",
+   "options": [
+    "Golgi apparatus → rough ER → vesicle → plasma membrane",
+    "nucleus → lysosome → Golgi apparatus → plasma membrane",
+    "ribosome on rough ER → transport vesicle → Golgi apparatus → secretory vesicle → plasma membrane",
+    "mitochondrion → rough ER → Golgi apparatus → plasma membrane"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-4",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "A cell treated with a drug that disrupts lysosome membranes would most likely",
+   "options": [
+    "stop producing ATP.",
+    "be unable to synthesise proteins.",
+    "lose its cell wall.",
+    "be damaged by released hydrolytic enzymes digesting its own components."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-5",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Which organelle is correctly matched to its function?",
+   "options": [
+    "Smooth ER: synthesis of lipids and detoxification",
+    "Ribosome: packaging proteins into vesicles",
+    "Vacuole: site of photosynthesis",
+    "Nucleolus: production of ATP"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-6",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "Describe the structure and function of the chloroplast. (3 marks)",
+   "model_answer": "Double membrane-bound organelle; contains stacks of thylakoid membranes (grana) containing chlorophyll, surrounded by fluid stroma; site of photosynthesis, converting light energy into chemical energy in glucose (light-dependent reactions on thylakoids, light-independent reactions in stroma).",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-or-7",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "Muscle cells in the flight muscles of birds contain many more mitochondria than skin cells. Explain this difference. (2 marks)",
+   "model_answer": "Flight muscle contracts repeatedly and has a very high energy demand; mitochondria carry out aerobic respiration producing ATP, so more mitochondria supply the large amounts of ATP needed for contraction, whereas skin cells require far less.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-or-8",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "Explain the role of the nucleus in controlling cell activities. (2 marks)",
+   "model_answer": "The nucleus contains the DNA (chromosomes) holding the genetic instructions; genes are transcribed into mRNA which leaves through nuclear pores to ribosomes, so the nucleus controls which proteins (including enzymes) are made and hence cell activities.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-or-9",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "A plant cell is placed in pure water and becomes firm. What is the main reason?",
+   "options": [
+    "The cell wall absorbs water and swells until it stretches",
+    "The central vacuole takes up water, pressing the cytoplasm against the cell wall",
+    "The chloroplasts absorb water and swell",
+    "The lysosomes release water into the cytosol"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-10",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Which structure is present in plant cells but absent from animal cells?",
+   "options": [
+    "A nucleus",
+    "A cell membrane",
+    "A cell wall made mainly of cellulose",
+    "Ribosomes"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-11",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Centrioles are most directly involved in which process?",
+   "options": [
+    "Photosynthesis",
+    "Storage of starch",
+    "Digestion of bacteria",
+    "Organising spindle fibres during cell division"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-12",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Which function is performed by the Golgi apparatus but not by the rough endoplasmic reticulum?",
+   "options": [
+    "Sorting, modifying and packaging proteins into vesicles",
+    "Synthesising polypeptides on attached ribosomes",
+    "Breaking down hydrogen peroxide",
+    "Producing ATP by aerobic respiration"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-13",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Which structure gives an animal cell its shape and moves organelles through the cytoplasm?",
+   "options": [
+    "Cell wall",
+    "Cytoskeleton",
+    "Nuclear envelope",
+    "Central vacuole"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-14",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "What distinguishes rough endoplasmic reticulum from smooth endoplasmic reticulum?",
+   "options": [
+    "It contains chlorophyll",
+    "It is surrounded by a double membrane",
+    "It has ribosomes attached to its outer surface",
+    "It is the main site of lipid synthesis"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-15",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "A white blood cell engulfs a bacterium and fuses the resulting vesicle with an organelle containing digestive enzymes. Which organelle is this?",
+   "options": [
+    "Ribosome",
+    "Chloroplast",
+    "Nucleolus",
+    "Lysosome"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-16",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "What is the main advantage of the inner mitochondrial membrane being folded into cristae?",
+   "options": [
+    "It increases the surface area for electron transport chain proteins and ATP synthase",
+    "It stores the mitochondrion's genetic material",
+    "It allows glycogen to be stored for later use",
+    "It prevents oxygen from entering the matrix"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-17",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "In which region of the chloroplast do the light-independent reactions of photosynthesis take place?",
+   "options": [
+    "Thylakoid membranes",
+    "Stroma",
+    "Outer membrane",
+    "Cristae"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-18",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "What are the main components of chromosomes in a eukaryotic cell?",
+   "options": [
+    "RNA and lipid",
+    "Glucose polymers and ribosomes",
+    "ATP and phospholipids",
+    "DNA wound around histone proteins"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-19",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Which statement about both mitochondria and chloroplasts is correct?",
+   "options": [
+    "Both contain their own DNA and ribosomes",
+    "Both are surrounded by a single membrane",
+    "Both produce oxygen as a by-product",
+    "Both are found only in animal cells"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-20",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "Lysosomes are formed by vesicles budding off which organelle?",
+   "options": [
+    "Mitochondrion",
+    "Golgi apparatus",
+    "Chloroplast",
+    "Nucleolus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-21",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "State the function of ribosomes. (1 mark)",
+   "model_answer": "Site of protein synthesis (translation of mRNA into a polypeptide) [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-22",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "State the function of the nucleolus. (1 mark)",
+   "model_answer": "Production of ribosomal subunits, including synthesis of ribosomal RNA [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-or-23",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "Mature mammalian red blood cells lack a nucleus and mitochondria. Explain how this is an advantage for their function in transporting oxygen. (2 marks)",
+   "model_answer": "Lack of a nucleus leaves more space for haemoglobin, so more oxygen can be carried per cell [1]; without mitochondria the cell does not use oxygen for its own respiration, so more oxygen is delivered to the tissues [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-or-24",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "Explain how the cell wall prevents a plant cell from bursting when it takes in large amounts of water. (2 marks)",
+   "model_answer": "The cell wall is rigid and strong, made of cellulose [1]; it resists the outward pressure (turgor pressure) generated by the vacuole and cytoplasm, so the cell does not burst [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-or-25",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "Describe the structure and function of lysosomes. (3 marks)",
+   "model_answer": "Membrane-bound sacs (vesicles) containing hydrolytic (digestive) enzymes [1]; the enzymes break down materials taken into the cell, such as food particles [1]; they also digest worn-out organelles so their components can be recycled [1]",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-or-26",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "Describe the structure of a mitochondrion, naming three parts. (3 marks)",
+   "model_answer": "Double membrane: a smooth outer membrane and an inner membrane [1]; the inner membrane is folded into cristae [1]; a fluid matrix containing enzymes, mitochondrial DNA and ribosomes [1]",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-or-27",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "A drug stops the nuclear pores from functioning. Explain the likely effect on protein synthesis in the cytoplasm. (4 marks)",
+   "model_answer": "mRNA is made in the nucleus by transcription of DNA [1]; mRNA cannot pass through the nuclear pores into the cytoplasm [1]; ribosomes in the cytoplasm cannot receive the mRNA template for translation [1]; so fewer proteins (including enzymes) are made, disrupting cell activities [1]",
+   "marks": 4
+  },
+  {
+   "id": "bio12a1-or-28",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "Compare the structure and function of the chloroplast and the mitochondrion. (4 marks)",
+   "model_answer": "Both have a double outer membrane [1]; the chloroplast has thylakoids stacked in grana containing chlorophyll and a stroma, while the mitochondrion has cristae and a matrix [1]; the chloroplast carries out photosynthesis, converting light energy into chemical energy in glucose [1]; the mitochondrion carries out aerobic respiration, releasing energy from glucose to make ATP [1]",
+   "marks": 4
+  },
+  {
+   "id": "bio12a1-or-29",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "written",
+   "prompt": "A student claims that all living cells contain a nucleus. Evaluate this claim using one example. (2 marks)",
+   "model_answer": "The claim is incorrect [1]; prokaryotic cells such as bacteria have no nucleus, and their DNA lies in a nucleoid region in the cytoplasm [1]",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-or-c1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Organelles and their functions",
+   "type": "mcq",
+   "prompt": "A cell type has unusually large amounts of rough endoplasmic reticulum and Golgi apparatus. It most likely:",
+   "options": [
+    "Stores large amounts of fat, such as the cells of adipose tissue",
+    "Carries out photosynthesis, such as the palisade cells of a leaf",
+    "Secretes large amounts of protein, such as digestive enzymes or antibodies",
+    "Divides very rapidly, such as the cells at the tip of a growing root"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-1",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "In the fluid mosaic model, the 'mosaic' refers to",
+   "options": [
+    "the ability of phospholipids to move laterally.",
+    "the scattered pattern of proteins embedded in the phospholipid bilayer.",
+    "the carbohydrate layer inside the cell.",
+    "the two layers of the cell wall."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-2",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Phospholipids form a bilayer in water because",
+   "options": [
+    "their tails are hydrophilic and face the water.",
+    "they are attracted to cholesterol in the cytosol.",
+    "they are held together by covalent bonds between molecules.",
+    "their phosphate heads are hydrophilic and their fatty acid tails are hydrophobic."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-3",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Which component of animal plasma membranes helps maintain fluidity across a range of temperatures?",
+   "options": [
+    "Cholesterol",
+    "Glycoproteins",
+    "Cellulose",
+    "Channel proteins"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-4",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "A cell-surface molecule that allows immune cells to recognise a cell as 'self' is most likely a",
+   "options": [
+    "phospholipid.",
+    "glycoprotein.",
+    "cholesterol molecule.",
+    "fatty acid."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-5",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Researchers found that a membrane from an Antarctic fish has a higher proportion of unsaturated fatty acid tails than that of a tropical fish. The most likely reason is that unsaturated tails",
+   "options": [
+    "pack more tightly, making the membrane more rigid in cold water.",
+    "have kinks that prevent tight packing, keeping the membrane fluid at low temperatures.",
+    "are hydrophilic and attract water.",
+    "act as transport proteins."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-6",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "Describe the fluid mosaic model of the plasma membrane. (3 marks)",
+   "model_answer": "A phospholipid bilayer with hydrophilic heads facing outward and hydrophobic tails inward; proteins (integral/transmembrane and peripheral) are embedded in or attached to the bilayer in a mosaic pattern, with cholesterol and glycoproteins/glycolipids present; components can move laterally, so the membrane is fluid.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pm-7",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "Explain why small non-polar molecules such as O₂ can cross the plasma membrane freely but ions such as Na⁺ cannot. (2 marks)",
+   "model_answer": "O₂ is small and non-polar so it dissolves in and passes through the hydrophobic core of the bilayer; Na⁺ is charged and is repelled by the hydrophobic tails, so it needs channel or carrier proteins to cross.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pm-8",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "State two functions of membrane proteins. (2 marks)",
+   "model_answer": "Any two: transport (channel or carrier proteins); receptors for signalling molecules such as hormones; enzymes; cell recognition (glycoproteins); attachment/adhesion to other cells or the cytoskeleton.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pm-9",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "The part of a transmembrane protein that passes through the hydrophobic core of the bilayer is made mainly of",
+   "options": [
+    "nonpolar amino acids whose side chains interact with the fatty acid tails.",
+    "amino acids with polar or charged side chains.",
+    "phosphate groups.",
+    "sugar residues."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-10",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Which of these is a glycolipid's distinguishing feature compared with a phospholipid?",
+   "options": [
+    "A phosphate group in each fatty acid tail.",
+    "No fatty acid tails at all.",
+    "A carbohydrate head group in place of a phosphate-containing head group.",
+    "A protein chain attached to its head group."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-11",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Phospholipids rarely move from one layer of the bilayer to the other. The main reason is that",
+   "options": [
+    "the two layers are joined by covalent bonds between their heads.",
+    "the phosphate heads would have to pass through the hydrophobic core of the bilayer.",
+    "cholesterol binds each phospholipid in one fixed position.",
+    "the fatty acid tails are too short to reach the other layer."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-12",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Which observation best shows that membrane proteins can move laterally within the bilayer?",
+   "options": [
+    "Proteins are found on both the inner and outer surfaces of the membrane.",
+    "Membrane proteins appear as particles when the membrane is viewed by electron microscopy.",
+    "Fluorescent markers on proteins of two fused cells spread over the whole combined membrane over time.",
+    "The phospholipid tails in one cell are saturated and in another cell they are unsaturated."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-13",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "A channel protein allows Na⁺ ions to cross the membrane. Which feature of the channel is essential for this?",
+   "options": [
+    "A hydrophilic lining that forms a water-filled pathway through the bilayer, so Na⁺ does not contact the hydrophobic core.",
+    "A hydrophobic lining that matches the fatty acid tails, so the ion dissolves in it.",
+    "Covalent bonds that attach the channel to the phospholipid tails.",
+    "A large cytosolic tail that holds the ion outside the membrane."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-14",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Compared with a membrane made of phospholipids with long fatty acid tails, a membrane made of phospholipids with short fatty acid tails (same degree of saturation) would be",
+   "options": [
+    "less fluid, because short tails pack more closely together.",
+    "more fluid, because short tails form stronger hydrogen bonds with water.",
+    "less fluid, because short tails form more hydrogen bonds with each other.",
+    "more fluid, because short tails have fewer contacts between neighbouring tails."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-15",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "How does a carrier protein differ from a channel protein?",
+   "options": [
+    "A carrier protein forms a continuous water-filled pore, while a channel protein changes shape.",
+    "A carrier protein binds a specific substance and changes shape to move it across, while a channel protein forms a pore.",
+    "A carrier protein is always peripheral, while a channel protein is always inside the cytosol.",
+    "A carrier protein always uses ATP, whereas a channel protein never moves substances."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-16",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Which of the following is NOT a component of an animal plasma membrane?",
+   "options": [
+    "Cholesterol",
+    "Cellulose",
+    "Glycoproteins",
+    "Phospholipids"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-17",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Membrane fluidity increases as temperature rises. The best explanation is that",
+   "options": [
+    "cholesterol melts and becomes a liquid between the phospholipids.",
+    "the phosphate heads lose their charge, so they pack more tightly.",
+    "the phospholipids gain kinetic energy, so they move more and the bilayer becomes looser.",
+    "the bilayer absorbs heat and becomes covalently cross-linked."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-18",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "A receptor protein in the membrane responds to one particular hormone and ignores other hormones. The most likely explanation is that its binding site",
+   "options": [
+    "is made of phospholipid, so it attracts only lipid-soluble molecules.",
+    "is located inside the hydrophobic core, away from other molecules.",
+    "is the same as the binding site of every other membrane receptor.",
+    "has a shape and chemical properties complementary to that hormone."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-19",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Where in the plasma membrane are cholesterol molecules located?",
+   "options": [
+    "Dissolved in the cytosol, away from the bilayer.",
+    "Among the phospholipid fatty acid tails, with its small hydroxyl group near the phospholipid heads.",
+    "Attached covalently to the tips of membrane proteins.",
+    "Between the phosphate heads, with its ring structure in the aqueous fluid."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-20",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Why is membrane fluidity important for vesicle transport?",
+   "options": [
+    "It allows membranes to bend, fuse and mix their components during vesicle budding and fusion.",
+    "It keeps the membrane rigid so that vesicles can hold their shape.",
+    "It stops proteins from moving so that receptors stay in place.",
+    "It prevents phospholipids from forming a bilayer."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-21",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Which statement about the asymmetry of the plasma membrane is correct?",
+   "options": [
+    "Carbohydrate chains of glycoproteins and glycolipids are found only on the extracellular (outer) surface.",
+    "Carbohydrate chains of glycoproteins and glycolipids are found only on the cytosolic (inner) surface.",
+    "The inner and outer leaflets of the bilayer have identical lipid and protein composition.",
+    "Cholesterol is found only in the inner leaflet of the bilayer."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-22",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "mcq",
+   "prompt": "Which of these is the main lipid making up the plasma membrane?",
+   "options": [
+    "Triglycerides",
+    "Cholesterol",
+    "Waxes",
+    "Phospholipids"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a1-pm-23",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "Peptide hormones such as insulin cannot pass through the plasma membrane, yet they can still change the activity of a target cell. Explain how. (3 marks)",
+   "model_answer": "Peptide hormones are polar and charged, so they cannot pass through the hydrophobic core of the bilayer [1]; they bind to a specific receptor protein on the outer surface of the membrane [1]; the binding causes a change in the receptor that triggers a response inside the cell, such as a second messenger [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a1-pm-24",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "Several enzymes that catalyse consecutive steps of a metabolic pathway are embedded close together in a membrane. Explain how this arrangement can increase the rate of the pathway. (2 marks)",
+   "model_answer": "The product of one enzyme is passed directly to the next enzyme in the sequence [1]; this reduces the time for intermediates to diffuse away, so the pathway runs faster [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pm-25",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "A small tear forms in a phospholipid bilayer in an aqueous environment. Explain why the bilayer tends to reseal itself. (2 marks)",
+   "model_answer": "Hydrophobic tails exposed at the edges of the tear are unfavourable in water [1]; the phospholipids rearrange so the tails are shielded and the heads face the water, closing the gap [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pm-26",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "A membrane contains 3 200 cholesterol molecules and 12 800 phospholipid molecules. Express the ratio of cholesterol to phospholipid molecules in simplest form. (2 marks)",
+   "model_answer": "3 200 : 12 800 = 1 : 4 [1]; both values are divided by 3 200 (12 800 ÷ 3 200 = 4) [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a1-pm-27",
+   "topic": "Unit 1 AOS 1: How do cells function?",
+   "subtopic": "Plasma membrane structure",
+   "type": "written",
+   "prompt": "A transmembrane α-helix rises about 0.15 nm per amino acid residue. Calculate the length of a 20-residue transmembrane helix, and state whether it could span a hydrophobic core about 3.0 nm thick. (2 marks)",
+   "model_answer": "20 × 0.15 nm = 3.0 nm [1]; this equals the thickness of the hydrophobic core, so the helix can just span the bilayer [1].",
+   "marks": 2
+  }
+ ]
+}

@@ -1,0 +1,825 @@
+{
+ "course": "methods",
+ "course_name": "Mathematical Methods (VCE · Units 3 & 4)",
+ "pack": "methods",
+ "questions": [
+  {
+   "id": "methods-7-2-13",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X takes the values 0, 1, 2 with probabilities p, 0.5 and 0.5 − p respectively. Given E(X) = 1.1, find p.",
+   "options": [
+    "0.3",
+    "0.1",
+    "0.2",
+    "0.25"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-14",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X takes the values 1, 2 and k with probabilities 0.3, 0.3 and 0.4 respectively. Given E(X) = 3, find k.",
+   "options": [
+    "5",
+    "7.5",
+    "4.5",
+    "5.25"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-15",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "Which one of the following statements is always true for a random variable X?",
+   "options": [
+    "Var(X + 5) = Var(X)",
+    "Var(X + 5) = Var(X) + 5",
+    "Var(2X) = 2Var(X)",
+    "E(X²) = [E(X)]²"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-16",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "An insurer charges a $400 premium for a policy. There is a 2% chance of a claim of $15 000 and otherwise no claim. What is the insurer's expected profit per policy?",
+   "options": [
+    "$300",
+    "$100",
+    "$400",
+    "$700"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-17",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "X has standard deviation 3. If Y = 2X + 4, what is the standard deviation of Y?",
+   "options": [
+    "10",
+    "36",
+    "6",
+    "12"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-18",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "E(X) = 2 and E(X²) = 7. Find Var(2X + 1).",
+   "options": [
+    "13",
+    "6",
+    "29",
+    "12"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-19",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "written",
+   "prompt": "X takes the values −2, 0 and 3 with probabilities 0.25, 0.35 and 0.4 respectively. Find E(X) and Var(X).",
+   "model_answer": "E(X) = 0.7; Var(X) = 4.11",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-20",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "written",
+   "prompt": "Explain why Var(aX + b) = a²Var(X) does not depend on b.",
+   "model_answer": "Adding b shifts every value (and the mean) by the same amount, so deviations from the mean are unchanged; multiplying by a scales each deviation by a, and squaring gives a².",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-21",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "written",
+   "prompt": "A school raffle sells 500 tickets at $2 each. There is one $300 prize and two $50 prizes. Find the expected net gain from buying one ticket.",
+   "model_answer": "−$1.20",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-22",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "written",
+   "prompt": "X takes the values 1, 2, 3 with probabilities 0.25, 0.5 and 0.25 respectively. Find E(X) and the standard deviation of X, correct to three decimal places.",
+   "model_answer": "E(X) = 2; sd(X) = √0.5 ≈ 0.707",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-23",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "written",
+   "prompt": "E(X) = 3 and Var(X) = 4. Find E(X²) and E((X − 1)²).",
+   "model_answer": "E(X²) = 13; E((X − 1)²) = 8",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-24",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "written",
+   "prompt": "X has Pr(X = x) = kx for x = 1, 2, 3. Find k and E(X).",
+   "model_answer": "k = 1/6; E(X) = 7/3",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-25",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "written",
+   "prompt": "X takes the values 0, 1, 2 with probabilities a, b and 0.3 respectively. Given E(X) = 1, find a and b.",
+   "model_answer": "a = 0.3 and b = 0.4",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-2-c1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Expected value and variance",
+   "type": "mcq",
+   "prompt": "A random variable has \\(\\text{E}(X) = 3\\) and \\(\\text{Var}(X) = 2\\). The value of \\(\\text{E}(X^2)\\) is:",
+   "options": [
+    "\\(9\\)",
+    "\\(7\\)",
+    "\\(13\\)",
+    "\\(11\\)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(10, 0.3). Find E(X).",
+   "options": [
+    "3",
+    "0.3",
+    "2.1",
+    "7"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-2",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(10, 0.3). Find Var(X).",
+   "options": [
+    "3",
+    "2.1",
+    "0.21",
+    "1.45"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-3",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(5, 0.5). Find Pr(X = 2).",
+   "options": [
+    "1/32",
+    "5/32",
+    "5/16",
+    "1/2"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-4",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(4, 0.2). Find Pr(X = 0).",
+   "options": [
+    "0.2",
+    "0.0016",
+    "0.8",
+    "0.4096"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-5",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(4, 0.2). Find Pr(X ≥ 1).",
+   "options": [
+    "0.5904",
+    "0.4096",
+    "0.2",
+    "0.8"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-6",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(3, 0.4). Find Pr(X = 2).",
+   "options": [
+    "0.096",
+    "0.288",
+    "0.432",
+    "0.16"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-7",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "Which one of the following random variables is best modelled by a binomial distribution?",
+   "options": [
+    "The number of hearts when 5 cards are dealt without replacement from a deck",
+    "The number of rolls of a die needed to obtain the first six",
+    "The number of goals kicked from 10 independent shots, each with probability 0.7 of success",
+    "The time taken to complete 10 laps of a running track"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-8",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(n, p) with E(X) = 6 and Var(X) = 4.2. Find n.",
+   "options": [
+    "10",
+    "14",
+    "25",
+    "20"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-9",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(n, 0.5) and Pr(X = 0) = 1/64. Find n.",
+   "options": [
+    "6",
+    "5",
+    "8",
+    "32"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-10",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "A fair die is rolled 4 times. Correct to three decimal places, what is the probability of rolling at least one six?",
+   "options": [
+    "0.482",
+    "0.518",
+    "0.667",
+    "0.167"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-11",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "Each ticket in a promotion has probability 0.2 of winning, independently. What is the smallest number of tickets needed so that the probability of at least one win exceeds 0.95?",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "15"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-12",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(12, 0.25). Find the standard deviation of X.",
+   "options": [
+    "2.25",
+    "3",
+    "1.73",
+    "1.5"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-13",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(7, 0.6). Which expression gives Pr(X = 3)?",
+   "options": [
+    "7C3 (0.6)³ (0.4)⁴",
+    "7C3 (0.4)³ (0.6)⁴",
+    "(0.6)³ (0.4)⁴",
+    "7C3 (0.6)³ (0.4)³"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-14",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(6, 1/3). Find Pr(X = 6).",
+   "options": [
+    "1/243",
+    "1/729",
+    "2/243",
+    "64/729"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-15",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(3, 0.5). Find Pr(X ≤ 1).",
+   "options": [
+    "3/8",
+    "1/8",
+    "1/2",
+    "7/8"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-16",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "About 15% of commuters in a Melbourne suburb cycle to work. If 20 commuters are chosen at random, what is the expected number who cycle?",
+   "options": [
+    "2.55",
+    "15",
+    "17",
+    "3"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-17",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "For a fixed number of trials n, the variance of X ~ Bi(n, p) is largest when p equals",
+   "options": [
+    "0.5",
+    "1",
+    "0",
+    "0.25"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-18",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "X ~ Bi(5, p) and Pr(X = 0) = 0.32768. Find p.",
+   "options": [
+    "0.8",
+    "0.2",
+    "0.3",
+    "0.25"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-19",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "written",
+   "prompt": "X ~ Bi(5, 0.3). Find Pr(X = 2), correct to four decimal places.",
+   "model_answer": "0.3087",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-20",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "written",
+   "prompt": "State the conditions required for a random variable to follow a binomial distribution.",
+   "model_answer": "A fixed number n of trials; each trial has only two outcomes (success or failure); the probability of success p is the same for every trial; and the trials are independent.",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-21",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "written",
+   "prompt": "A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.",
+   "model_answer": "0.6554",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-22",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "written",
+   "prompt": "X ~ Bi(n, p) has mean 8 and standard deviation 2. Find n and p.",
+   "model_answer": "n = 16 and p = 0.5",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-23",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "written",
+   "prompt": "A factory produces light globes, 5% of which are defective, independently. What is the minimum number of globes that must be tested so that the probability of finding at least one defective globe is at least 0.9?",
+   "model_answer": "45",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-24",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "written",
+   "prompt": "X ~ Bi(4, 0.5). Find Pr(X = 4 | X ≥ 3).",
+   "model_answer": "1/5",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-25",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "written",
+   "prompt": "A student guesses every answer on a 10-question multiple-choice quiz, each question having 4 options. Find the probability that exactly 3 answers are correct, correct to four decimal places.",
+   "model_answer": "0.2503",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-3-m1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "multipart",
+   "title": "Pies at a bakery",
+   "stem": "At a bakery, 20% of customers buy a pie. A random sample of 12 customers is taken, and \\(X\\) is the number of them who buy a pie. Assume that customers decide independently of each other.",
+   "parts": [
+    {
+     "label": "a",
+     "question": "Find \\(\\Pr(X = 3)\\), correct to four decimal places.",
+     "marks": 1,
+     "answer": "\\(0.2362\\)"
+    },
+    {
+     "label": "b",
+     "question": "Find \\(\\Pr(X \\ge 2)\\), correct to four decimal places.",
+     "marks": 2,
+     "answer": "\\(0.7251\\)"
+    },
+    {
+     "label": "c",
+     "question": "Find \\(\\Pr(X \\ge 2 \\mid X \\le 4)\\), correct to four decimal places.",
+     "marks": 2,
+     "answer": "\\(0.7036\\)"
+    },
+    {
+     "label": "d",
+     "question": "Find the smallest number of customers that must be sampled so that the probability that at least one of them buys a pie is greater than 0.99.",
+     "marks": 2,
+     "answer": "\\(21\\) customers"
+    }
+   ],
+   "marks": 7
+  },
+  {
+   "id": "methods-7-3-c1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Binomial distribution",
+   "type": "mcq",
+   "prompt": "\\(X \\sim \\text{Bi}(n, p)\\) with \\(\\text{E}(X) = 6\\) and \\(\\text{Var}(X) = 4.2\\). The values of \\(n\\) and \\(p\\) are:",
+   "options": [
+    "\\(n = 20\\), \\(p = 0.3\\)",
+    "\\(n = 30\\), \\(p = 0.2\\)",
+    "\\(n = 10\\), \\(p = 0.6\\)",
+    "\\(n = 15\\), \\(p = 0.4\\)"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-1",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.5, Pr(B) = 0.4 and Pr(A ∩ B) = 0.2. Find Pr(A | B).",
+   "options": [
+    "0.4",
+    "0.2",
+    "0.5",
+    "0.1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-3",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are independent events with Pr(A) = 0.3 and Pr(B) = 0.6. Find Pr(A ∩ B).",
+   "options": [
+    "0.18",
+    "0.9",
+    "0.3",
+    "0.5"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-5",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are mutually exclusive events with Pr(A) = 0.3 and Pr(B) = 0.5. Find Pr(A ∪ B).",
+   "options": [
+    "0.65",
+    "0.15",
+    "0.8",
+    "0.5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-6",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are mutually exclusive events, each with non-zero probability. Which statement is true?",
+   "options": [
+    "A and B are always independent",
+    "A and B are independent only if Pr(A) = Pr(B)",
+    "A and B are independent if Pr(A) + Pr(B) = 1",
+    "A and B cannot be independent"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-7",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.4 and Pr(B | A) = 0.25. Find Pr(A ∩ B).",
+   "options": [
+    "0.1",
+    "0.65",
+    "0.16",
+    "0.625"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-8",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "For events A and B with Pr(B) > 0, the statement Pr(A | B) = Pr(A) means that",
+   "options": [
+    "A and B are mutually exclusive",
+    "A and B are independent",
+    "B is a subset of A",
+    "A′ and B are mutually exclusive"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-9",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A bag contains 5 red and 3 green balls. Two are drawn without replacement. Find the probability that both are red.",
+   "options": [
+    "25/64",
+    "5/8",
+    "5/14",
+    "3/14"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-10",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A bag contains 5 red and 3 green balls. Two are drawn without replacement. Given the first ball is green, find the probability that the second ball is red.",
+   "options": [
+    "5/8",
+    "3/7",
+    "15/56",
+    "5/7"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-11",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "2% of a population has a condition. A screening test is positive for 95% of people with the condition and for 10% of people without it. Find the probability that a randomly chosen person tests positive.",
+   "options": [
+    "0.117",
+    "0.105",
+    "0.95",
+    "0.019"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-12",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "2% of a population has a condition. A screening test is positive for 95% of people with the condition and for 10% of people without it. Correct to three decimal places, find the probability that a person who tests positive has the condition.",
+   "options": [
+    "0.950",
+    "0.162",
+    "0.019",
+    "0.838"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-13",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.6, Pr(B) = 0.5 and Pr(A ∪ B) = 0.8. Which one of the following is true?",
+   "options": [
+    "A and B are mutually exclusive",
+    "Pr(A | B) = 0.5",
+    "A and B are independent",
+    "Pr(A ∩ B) = 0.1"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-14",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A′) = 0.7, Pr(B) = 0.4 and Pr(A ∩ B) = 0.12. Find Pr(A ∩ B′).",
+   "options": [
+    "0.28",
+    "0.12",
+    "0.42",
+    "0.18"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-15",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.3, Pr(B | A) = 0.6 and Pr(B | A′) = 0.2. Find Pr(B).",
+   "options": [
+    "0.32",
+    "0.8",
+    "0.4",
+    "0.26"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-16",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Pr(A) = 0.3, Pr(B | A) = 0.6 and Pr(B | A′) = 0.2, so Pr(B) = 0.32. Find Pr(A | B).",
+   "options": [
+    "0.6",
+    "9/16",
+    "0.3",
+    "0.18"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-17",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "Two fair dice are rolled. Given that the first die shows a 3, what is the probability that the sum is 8?",
+   "options": [
+    "5/36",
+    "1/36",
+    "1/6",
+    "1/5"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-18",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "mcq",
+   "prompt": "A and B are independent events with Pr(A) = 0.5 and Pr(B) = 0.3. Find Pr(A′ ∩ B′).",
+   "options": [
+    "0.15",
+    "0.2",
+    "0.65",
+    "0.35"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-19",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Pr(A) = 0.4, Pr(B) = 0.25 and Pr(A ∪ B) = 0.55. Show that A and B are independent.",
+   "model_answer": "Pr(A ∩ B) = 0.4 + 0.25 − 0.55 = 0.1, and Pr(A)Pr(B) = 0.4 × 0.25 = 0.1. Since these are equal, A and B are independent.",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-20",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "Explain the difference between mutually exclusive events and independent events.",
+   "model_answer": "Mutually exclusive events cannot occur together, so Pr(A ∩ B) = 0. Independent events do not affect each other's probabilities, so Pr(A ∩ B) = Pr(A)Pr(B). Events with non-zero probabilities cannot be both.",
+   "marks": 1
+  },
+  {
+   "id": "methods-7-4-21",
+   "topic": "Discrete probability & binomial",
+   "subtopic": "Conditional probability and independence",
+   "type": "written",
+   "prompt": "On a given day in Melbourne the probability of rain is 0.3. If it rains, the probability that a student's tram is late is 0.4; otherwise it is 0.1. Find the probability the tram is late, and the probability it rained given the tram was late.",
+   "model_answer": "Pr(late) = 0.19; Pr(rain | late) = 12/19 ≈ 0.632",
+   "marks": 1
+  }
+ ]
+}

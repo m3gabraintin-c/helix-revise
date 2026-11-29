@@ -1,0 +1,67 @@
+{
+ "batch": "difficulty/batches/vce-methods12/r3-003.json",
+ "disputes": [
+  {
+   "id": "methods12a3-cp-19",
+   "a": {
+    "id": "methods12a3-cp-19",
+    "p": 45,
+    "confidence": "high",
+    "evidence": [
+     "methods-2019-mc-q17"
+    ],
+    "basis": "Same skill as the two-marble without-replacement item (43%); must track the reduced pack."
+   },
+   "b": {
+    "id": "methods12a3-cp-19",
+    "p": 60,
+    "confidence": "high",
+    "evidence": [
+     "methods-2019-mc-q17",
+     "methods-2017-mc-q3"
+    ],
+    "basis": "Two draws without replacement with a single-colour target; the dependence is often missed."
+   }
+  },
+  {
+   "id": "methods12a3-cp-27",
+   "a": {
+    "id": "methods12a3-cp-27",
+    "p": 45,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2021-mc-q20"
+    ],
+    "basis": "Needs recognising A is independent of B' before using the product; many students compute the ratio instead."
+   },
+   "b": {
+    "id": "methods12a3-cp-27",
+    "p": 60,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2019-mc-q11"
+    ],
+    "basis": "Independence lets the conditional equal the marginal; recognising this is the key step."
+   }
+  },
+  {
+   "id": "methods12a3-pc-5",
+   "a": {
+    "id": "methods12a3-pc-5",
+    "p": 70,
+    "confidence": "low",
+    "evidence": [],
+    "basis": "Solve n(n-1)/2=45; solvable by trial or quadratic, with clear distractors."
+   },
+   "b": {
+    "id": "methods12a3-pc-5",
+    "p": 55,
+    "confidence": "medium",
+    "evidence": [
+     "methods-2024-mc-q11"
+    ],
+    "basis": "Counting with permutations or combinations; the closest verified item is a combination-based selection at 40 percent."
+   }
+  }
+ ]
+}

@@ -1,0 +1,787 @@
+{
+ "course": "gcse-bio",
+ "course_name": "Biology (GCSE) (GCSE · Edexcel · Triple Higher)",
+ "pack": null,
+ "questions": [
+  {
+   "id": "g03-act-3",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "mcq",
+   "prompt": "Root hair cells contain many mitochondria. What is the advantage of this?",
+   "options": [
+    "They give the cell a larger surface area",
+    "They make the cell wall stronger",
+    "They absorb more water by osmosis",
+    "They release more energy for active uptake of ions"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g03-act-4",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "mcq",
+   "prompt": "A plant is placed in water with no oxygen. What would happen to its uptake of mineral ions, and why?",
+   "options": [
+    "It would increase because the cells make more carrier proteins",
+    "It would increase because diffusion speeds up",
+    "It would stay the same because ions move by osmosis",
+    "It would decrease because aerobic respiration stops, so less energy is released"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g03-act-5",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "mcq",
+   "prompt": "Glucose is absorbed from the small intestine into the blood by active transport in some situations. When is this most needed?",
+   "options": [
+    "When glucose concentration in the gut is higher than in the blood",
+    "When glucose concentration in the gut is lower than in the blood",
+    "When there is no glucose in the blood",
+    "When the gut has too much water"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-act-6",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "written",
+   "prompt": "Explain two differences between active transport and diffusion. (2 marks)",
+   "model_answer": "Active transport needs energy from respiration, diffusion does not; active transport moves substances against (up) the concentration gradient, diffusion moves them down it; active transport uses carrier proteins.",
+   "marks": 2
+  },
+  {
+   "id": "g03-act-7",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "written",
+   "prompt": "A student measures mineral ion uptake by roots at 5 °C and at 25 °C. Uptake is much greater at 25 °C. Explain why. (3 marks)",
+   "model_answer": "Higher temperature increases the rate of respiration (enzyme activity); more energy is released; more energy is available for active transport so more ions are taken up.",
+   "marks": 3
+  },
+  {
+   "id": "g03-act-8",
+   "topic": "Key Concepts in Biology",
+   "subtopic": "Active transport",
+   "type": "written",
+   "prompt": "Explain why active transport is important in the small intestine and in plant roots. (4 marks)",
+   "model_answer": "In the small intestine it absorbs glucose/amino acids into the blood when their concentration in the gut is lower than in the blood; this means all useful nutrients are absorbed; in roots it absorbs mineral ions (e.g. nitrate) from soil where concentration is lower than in the root cell; the ions are needed for healthy growth, e.g. to make proteins.",
+   "marks": 4
+  },
+  {
+   "id": "mit-1",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "How many daughter cells are produced by one round of mitosis?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mit-2",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "In which stage of mitosis do chromosomes line up across the middle of the cell?",
+   "options": [
+    "Prophase",
+    "Metaphase",
+    "Anaphase",
+    "Telophase"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mit-3",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "What happens during interphase?",
+   "options": [
+    "The cytoplasm divides",
+    "DNA is replicated and organelles are copied",
+    "Chromatids are pulled apart",
+    "Nuclear membranes reform"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mit-4",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "Cancer is the result of:",
+   "options": [
+    "Cells dividing too slowly",
+    "Uncontrolled cell division caused by changes in cells",
+    "Meiosis in body cells",
+    "Too many stem cells"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "mit-5",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "written",
+   "prompt": "Give two reasons why organisms use mitosis.",
+   "model_answer": "Growth; repair of damaged tissue; asexual reproduction.",
+   "marks": 1
+  },
+  {
+   "id": "g03-mit-1",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "What is the correct order of the stages of mitosis?",
+   "options": [
+    "Prophase, metaphase, anaphase, telophase",
+    "Telophase, metaphase, prophase, anaphase",
+    "Prophase, anaphase, metaphase, telophase",
+    "Metaphase, prophase, anaphase, telophase"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g03-mit-2",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "What happens during anaphase?",
+   "options": [
+    "DNA is copied",
+    "Chromosomes line up at the equator",
+    "Spindle fibres pull chromatids to opposite poles",
+    "Nuclear membranes reform"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g03-mit-3",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "A human skin cell has 46 chromosomes. How many chromosomes are in each daughter cell after mitosis?",
+   "options": [
+    "23",
+    "46",
+    "92",
+    "12"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-mit-4",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "Why must DNA be replicated before mitosis begins?",
+   "options": [
+    "So the cell can become specialised",
+    "So the cell wall can form",
+    "So the number of chromosomes doubles in each daughter cell",
+    "So each daughter cell receives a full set of genetic information"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g03-mit-5",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "mcq",
+   "prompt": "A cell spends 18 hours in interphase and 2 hours in mitosis. What percentage of the cell cycle is spent in mitosis?",
+   "options": [
+    "11%",
+    "20%",
+    "2%",
+    "10%"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g03-mit-6",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "written",
+   "prompt": "Describe what happens to the chromosomes during prophase and metaphase. (3 marks)",
+   "model_answer": "Prophase: chromosomes condense and become visible, each made of two identical chromatids; nuclear membrane breaks down; Metaphase: chromosomes line up along the equator and attach to spindle fibres.",
+   "marks": 3
+  },
+  {
+   "id": "g03-mit-7",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "written",
+   "prompt": "A tissue sample contains 200 cells. 30 are seen in mitosis. A full cell cycle takes 24 hours. Estimate how long mitosis lasts. (2 marks)",
+   "model_answer": "Fraction in mitosis = 30 ÷ 200 = 0.15 (15%); 0.15 × 24 = 3.6 hours.",
+   "marks": 2
+  },
+  {
+   "id": "g03-mit-8",
+   "topic": "Cells and Control",
+   "subtopic": "Mitosis and the cell cycle",
+   "type": "written",
+   "prompt": "Explain how mutations in genes that control cell division can lead to cancer. (3 marks)",
+   "model_answer": "Mutation changes the genes controlling the cell cycle; cells divide uncontrollably by mitosis; this forms a tumour / mass of abnormal cells, which may spread (malignant).",
+   "marks": 3
+  },
+  {
+   "id": "gpc-1",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "In animals, cell differentiation mostly happens:",
+   "options": [
+    "Throughout life equally",
+    "At an early stage of development",
+    "Only in old age",
+    "Only in the brain"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gpc-2",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "Plants grow mainly by cell division at:",
+   "options": [
+    "Meristems at shoot and root tips",
+    "The leaves only",
+    "The xylem",
+    "The flowers"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "gpc-3",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "A baby's mass is on the 75th percentile. This means:",
+   "options": [
+    "75% of babies are heavier",
+    "75% of babies the same age are lighter",
+    "The baby is 75% of normal mass",
+    "The baby is underweight"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "gpc-4",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "written",
+   "prompt": "Why do doctors track a baby's growth on percentile charts?",
+   "model_answer": "To check the baby is growing at a normal, consistent rate and spot problems early, e.g. if the baby moves across percentile lines or is far above/below others.",
+   "marks": 1
+  },
+  {
+   "id": "g03-gpc-1",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "A baby girl's length is on the 25th percentile at 6 months and the 50th percentile at 12 months. What does this show?",
+   "options": [
+    "She is shrinking",
+    "She has grown faster than the average for her age over this time",
+    "She is unhealthy",
+    "Her measurements were wrong"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-gpc-2",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "Which measurement is NOT usually plotted on a baby's percentile chart?",
+   "options": [
+    "Length or height",
+    "Head circumference",
+    "Blood pressure",
+    "Mass"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g03-gpc-3",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "A baby's mass falls from the 75th percentile to the 10th percentile in a few months. What is the best action?",
+   "options": [
+    "Stop feeding the baby",
+    "Use the average value instead",
+    "Nothing, percentiles do not matter",
+    "Investigate for a possible health or feeding problem"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g03-gpc-4",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "Why is a percentile chart more useful than comparing a baby with the mean mass for its age?",
+   "options": [
+    "It only includes healthy babies",
+    "It shows the range of normal values in the population",
+    "It gives the exact mass the baby should be",
+    "It removes the need to weigh the baby"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-gpc-5",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "mcq",
+   "prompt": "A baby is on the 50th percentile for length. In a group of 200 babies of the same age, about how many are expected to be shorter?",
+   "options": [
+    "50",
+    "100",
+    "150",
+    "25"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-gpc-6",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "written",
+   "prompt": "A baby's head circumference is on the 97th percentile. What does this mean? (1 mark)",
+   "model_answer": "97% of babies of the same age have a smaller head circumference (only 3% have a larger one).",
+   "marks": 1
+  },
+  {
+   "id": "g03-gpc-7",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "written",
+   "prompt": "Explain why a baby on the 5th percentile for mass is not necessarily unhealthy. (2 marks)",
+   "model_answer": "5th percentile is within the normal range for the population; if the baby follows a steady growth curve along that line it is growing consistently/normally.",
+   "marks": 2
+  },
+  {
+   "id": "g03-gpc-8",
+   "topic": "Cells and Control",
+   "subtopic": "Growth and percentile charts",
+   "type": "written",
+   "prompt": "Describe two factors other than genes that can affect a child's growth. (2 marks)",
+   "model_answer": "Diet / nutrition (lack of protein or energy slows growth); illness or disease; hormones such as growth hormone; exercise or environment.",
+   "marks": 2
+  },
+  {
+   "id": "stc-1",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "What is a stem cell?",
+   "options": [
+    "A fully specialised cell",
+    "An undifferentiated cell that can divide and become specialised",
+    "A cell found only in plant stems",
+    "A cell with no nucleus"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "stc-2",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "Where are plant stem cells found?",
+   "options": [
+    "Xylem",
+    "Meristems",
+    "Guard cells",
+    "Phloem"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "stc-3",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "Why are embryonic stem cells more useful than adult stem cells for treatments?",
+   "options": [
+    "They are cheaper",
+    "They can become almost any type of cell",
+    "They never cause rejection",
+    "They divide slower"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "stc-4",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "written",
+   "prompt": "Give one advantage and one risk of using stem cells in medicine.",
+   "model_answer": "Advantage: could replace damaged cells, e.g. to treat paralysis or type 1 diabetes. Risks: rejection by the immune system; cells may divide uncontrollably and form tumours; ethical objections to using embryos.",
+   "marks": 1
+  },
+  {
+   "id": "g03-stc-1",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "What is meant by differentiation?",
+   "options": [
+    "Cell division by mitosis",
+    "A cell changing to become specialised for a particular function",
+    "A cell dying",
+    "Copying of DNA"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-stc-2",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "Bone marrow transplants can treat some blood diseases because bone marrow contains:",
+   "options": [
+    "Adult stem cells that can become blood cells",
+    "Meristem cells",
+    "Nerve cells",
+    "Embryonic stem cells"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g03-stc-3",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "Which is a source of embryonic stem cells?",
+   "options": [
+    "Plant roots",
+    "Red blood cells",
+    "Skin from an adult",
+    "Embryos in the early stage of development"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "g03-stc-4",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "Therapeutic cloning is used to produce stem cells that are genetically identical to the patient. What is the main advantage?",
+   "options": [
+    "The cells never differentiate",
+    "The cells divide faster",
+    "The cells are less likely to be rejected by the patient's immune system",
+    "The cells are cheaper to produce"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g03-stc-5",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "mcq",
+   "prompt": "Why can cloned plants be produced from meristem tissue?",
+   "options": [
+    "Meristem cells are specialised for photosynthesis",
+    "Meristem cells can differentiate into any type of plant cell",
+    "Meristems contain xylem",
+    "Meristem cells have no cell walls"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-stc-6",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "written",
+   "prompt": "Give two reasons why stem cells from meristems are used to clone rare plants. (2 marks)",
+   "model_answer": "To save species from extinction; to produce many identical plants quickly / cheaply; to produce disease-resistant crops with desired features.",
+   "marks": 2
+  },
+  {
+   "id": "g03-stc-7",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "written",
+   "prompt": "Some people object to using embryonic stem cells for research. Give two arguments for and against. (4 marks)",
+   "model_answer": "For: could cure diseases / paralysis; embryos left over from IVF would be destroyed anyway. Against: the embryo is a potential human life; destroying embryos is wrong; risk of tumours or viral infection being transferred.",
+   "marks": 4
+  },
+  {
+   "id": "g03-stc-8",
+   "topic": "Cells and Control",
+   "subtopic": "Stem cells",
+   "type": "written",
+   "prompt": "Explain why stem cells could be used to treat a person with type 1 diabetes. (2 marks)",
+   "model_answer": "Stem cells could be made to differentiate into insulin-producing (pancreas) cells; these would replace damaged cells so the patient makes insulin.",
+   "marks": 2
+  },
+  {
+   "id": "neu-1",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "Which part of a neurone is insulating and speeds up impulses?",
+   "options": [
+    "Dendrite",
+    "Myelin sheath",
+    "Axon terminal",
+    "Cell body"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "neu-2",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "Which neurone carries impulses from receptors to the central nervous system?",
+   "options": [
+    "Motor neurone",
+    "Relay neurone",
+    "Sensory neurone",
+    "Effector neurone"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "neu-3",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "The central nervous system is made up of:",
+   "options": [
+    "The brain and spinal cord",
+    "All neurones",
+    "Receptors and effectors",
+    "Muscles and glands"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "neu-4",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "written",
+   "prompt": "Describe the function of dendrites and of the axon.",
+   "model_answer": "Dendrites receive impulses from other neurones; the axon carries impulses away from the cell body over long distances.",
+   "marks": 1
+  },
+  {
+   "id": "g03-neu-1",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "Which of these is an effector?",
+   "options": [
+    "Eye",
+    "Skin temperature receptor",
+    "Muscle",
+    "Sensory neurone"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g03-neu-2",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "What is the function of a relay neurone?",
+   "options": [
+    "Connect sensory and motor neurones within the CNS",
+    "Carry impulses to muscles",
+    "Detect stimuli",
+    "Carry impulses from receptor to CNS"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "g03-neu-3",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "Why is a motor neurone's axon often very long?",
+   "options": [
+    "To detect stimuli",
+    "To receive signals from many neurones",
+    "To carry impulses over long distances from the CNS to an effector",
+    "To store energy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "g03-neu-4",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "Which sequence shows the path of an impulse in a nervous response?",
+   "options": [
+    "Stimulus, coordinator, receptor, effector, response",
+    "Stimulus, receptor, coordinator, effector, response",
+    "Stimulus, effector, coordinator, receptor, response",
+    "Receptor, stimulus, effector, response"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-neu-5",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "mcq",
+   "prompt": "Which feature of a neurone allows it to carry impulses rapidly along the axon?",
+   "options": [
+    "Many mitochondria in the dendrites",
+    "A myelin sheath",
+    "A large nucleus",
+    "A cell wall"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "g03-neu-6",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "written",
+   "prompt": "Give two differences in the structure or function of sensory and motor neurones. (2 marks)",
+   "model_answer": "Sensory neurones carry impulses from receptors to the CNS, motor neurones carry impulses from the CNS to effectors; sensory neurones have the cell body off to the side of the axon, motor neurones have the cell body at the end.",
+   "marks": 2
+  },
+  {
+   "id": "g03-neu-7",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "written",
+   "prompt": "Explain how the structure of a neurone is adapted to its function. (3 marks)",
+   "model_answer": "Long axon carries impulses over long distances; myelin sheath insulates and speeds up impulses; dendrites branch to connect with many other neurones / receive impulses; many mitochondria provide energy.",
+   "marks": 3
+  },
+  {
+   "id": "g03-neu-8",
+   "topic": "Cells and Control",
+   "subtopic": "Neurones and the nervous system",
+   "type": "written",
+   "prompt": "Describe the pathway taken by a nervous impulse when you touch a hot object and pull your hand away. (4 marks)",
+   "model_answer": "Temperature receptors in the skin detect the stimulus; sensory neurone carries the impulse to the CNS; relay neurone in the spinal cord passes it on; motor neurone carries the impulse to the effector (muscle) which contracts to pull the hand away.",
+   "marks": 4
+  },
+  {
+   "id": "syn-1",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "How is an impulse passed across a synapse?",
+   "options": [
+    "Electrical current jumps the gap",
+    "Neurotransmitter diffuses across the gap",
+    "The axons touch",
+    "Hormones in the blood"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "syn-2",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "What is the correct order of a reflex arc?",
+   "options": [
+    "Stimulus → receptor → sensory neurone → relay neurone → motor neurone → effector → response",
+    "Stimulus → motor neurone → receptor → relay neurone → effector",
+    "Receptor → brain → effector → stimulus",
+    "Stimulus → effector → motor neurone → receptor"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "syn-3",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "Why are reflexes fast?",
+   "options": [
+    "They involve the conscious brain",
+    "They bypass the conscious part of the brain",
+    "They use hormones",
+    "They involve many synapses"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "syn-4",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "written",
+   "prompt": "Explain why reflex actions are important.",
+   "model_answer": "They are rapid and automatic, so they protect the body from harm, e.g. pulling a hand away from a hot object.",
+   "marks": 1
+  },
+  {
+   "id": "g04-syn-1",
+   "topic": "Cells and Control",
+   "subtopic": "Synapses and reflex arcs",
+   "type": "mcq",
+   "prompt": "What is a synapse?",
+   "options": [
+    "A receptor that detects stimuli",
+    "A type of effector that releases hormones",
+    "A junction between two neurones where there is a small gap",
+    "The fatty sheath around an axon"
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

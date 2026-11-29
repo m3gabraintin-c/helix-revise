@@ -1,0 +1,50 @@
+{
+ "items": [
+  {
+   "id": "physics-4-2-c1",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2021-e1-Q10b",
+    "physics-2021-mc-Q20"
+   ],
+   "basis": "Single gamma step in a 4-option MCQ. Judge A cited a 2021 item testing the wrong skill (naming the effect); Q10b (calculating with gamma, 65 percent) is the closer computation. The 2021 MC relativity item at 49 percent pulls the estimate down. Both judges fall in the 3-star band; 58 sits in it without relying on either judge alone."
+  },
+  {
+   "id": "physics-4-3-14",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q11"
+   ],
+   "basis": "Recognition MCQ with one clearly correct option and absurd distractors, so easier than the written explanation. Judge A (70) overreaches given that 2022 Q11 averaged 40 percent and the examiner flagged frame muddling. Judge B (55) underrates the MCQ format. 62 keeps it at 3 stars."
+  },
+  {
+   "id": "physics-4-3-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "One-mark rest-frame explanation with the trap of answering contracted. Judge B (70) ignores that the rest-frame reasoning in 2020 Q11b averaged 45 percent (on 2 marks) and that the question is set up to catch the reflex answer. Judge A (50) is closer but slightly low for a 1-mark item. 55 is in the 3-star band."
+  },
+  {
+   "id": "physics-4-4-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2022-e1-Q9"
+   ],
+   "basis": "Multi-step: 0.7 percent fraction, then E=mc squared, with power-of-ten traps (9.0e16 forgets the fraction, 6.3e11 is a kg-to-g slip). Judge A (50) rests on the 2022 Q9 explanation at 50 percent, but that is an explanation item and the MCQ has a calculation step. Judge B (35) overweights speculative power-of-ten errors. 45 is in the 4-star band."
+  },
+  {
+   "id": "physics-4-4-22",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "physics-2020-e1-Q11b"
+   ],
+   "basis": "Requires the low-speed approximation of gamma to show the classical limit. The skill is an explanation, not a calculation. Judge A cited 2020 Q11b, whose explanatory reasoning is closest in structure. Judge B cited 2022 Q11, which tests frame reasoning and is not an approximation skill. Both judges give 4 stars, so 38 keeps that and avoids the 30 boundary."
+  }
+ ]
+}

@@ -1,0 +1,1223 @@
+{
+ "batch": "difficulty/batches/vce-chem12/r3-006.json",
+ "items": [
+  {
+   "id": "chem12a2-rm-2",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii",
+    "chem-2023-mc-Q29"
+   ],
+   "basis": "Recall that the detected species are positive ions sorted by m/z; mass spectrometry is a Year 11 staple but the ion-charge distinction is easily muddled.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-3",
+   "p": 71,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition recall of the carbon-12 reference scale; the hydrogen-1 distractor is a common slip.",
+   "judges": {
+    "a": [
+     72,
+     "low"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-4",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q17",
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Two-isotope weighted mean from percentages; the simple-mean trap at 70.0 pulls students away from the correct weighting.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bi",
+    "chem-2022-wr-Q5ci"
+   ],
+   "basis": "Conceptual explanation of isotope-driven molecular-ion peaks; the tempting 'most stable molecule' and 'most abundant isotope' distractors are common misconceptions.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     35,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-6",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2020-wr-Q6c",
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Three-isotope weighted mean to four significant figures over two marks; arithmetic load is high for a Year 11 student.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-7",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark distinction plus explanation requiring two linked ideas (weighted mean and isotope mix); typical partial answers are likely.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5ci",
+    "chem-2020-wr-Q5c",
+    "chem-2023-wr-Q8d"
+   ],
+   "basis": "Multi-step weighted mean from two peaks followed by element identification against the data book; two demands in three marks.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-9",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q17",
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Two-isotope weighted mean; the simple-mean distractor at 6.50 is a common trap, same skill as the gallium item.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-10",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q17",
+    "chem-2022-mc-Q27"
+   ],
+   "basis": "Two-isotope weighted mean with a simple-mean trap at 10.5; same skill as the gallium and lithium items.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-11",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual reason why a ratio-based mass has no units; the atomic mass unit distractor is a plausible misconception.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5ci",
+    "chem-2023-mc-Q29"
+   ],
+   "basis": "Qualitative reasoning that heavier ions of the same charge and speed are deflected less; the neutron-count distractor is tempting.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-13",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii"
+   ],
+   "basis": "Recall that the vertical axis shows relative abundance; axis questions are a known weak point for candidates.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-14",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii",
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Back-solving a percentage abundance from a given relative atomic mass with two isotopes; algebra step with the 38% complement trap.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-15",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q3bi",
+    "chem-2022-wr-Q5ci",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Counting distinct molecular-ion peaks from Cl-35 and Cl-37 combinations; the four-peak distractor catches students who double count the mixed species.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Recall that isotopes differ only in neutron number; a basic definitional fact.",
+   "judges": {
+    "a": [
+     85,
+     "low"
+    ],
+    "b": [
+     85,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-17",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-mc-Q17"
+   ],
+   "basis": "Three-isotope weighted mean from percentages; the single-isotope distractor 28.0 is tempting.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-18",
+   "p": 56,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Calculate a two-isotope mean from peak heights and match it to a data-book element; numerical matching is manageable.",
+   "judges": {
+    "a": [
+     55,
+     "low"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-19",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Apply m/z = mass divided by charge for a doubly charged ion; the forgotten-charge distractor (24) is the main error.",
+   "judges": {
+    "a": [
+     65,
+     "low"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-20",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Molecular-ion masses for HCl need the hydrogen contribution; the 35/37 distractor reflects forgetting H.",
+   "judges": {
+    "a": [
+     40,
+     "low"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-21",
+   "p": 48,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Judge the weighted-mean direction from a four-peak spectrum; the tallest-peak trap is common.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-22",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual statement that relative atomic mass lies within the isotopic range; the 'mass number of most abundant isotope' distractor is plausible.",
+   "judges": {
+    "a": [
+     75,
+     "low"
+    ],
+    "b": [
+     65,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-23",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2020-wr-Q6b",
+    "chem-2022-wr-Q2a"
+   ],
+   "basis": "Two-isotope weighted mean to four significant figures over two marks; the set-up is standard but precision matters.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q10a",
+    "chem-2021-wr-Q7cii",
+    "chem-2022-wr-Q9a"
+   ],
+   "basis": "Four-mark description of mass spectrometer stages requires each stage in order; partial responses are common.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-25",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Algebraic solve for isotope abundances from a given relative atomic mass over three marks; the closest analogue shows very low success.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-26",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7cii"
+   ],
+   "basis": "Name the horizontal axis as m/z and state the value for Cu-63; the axis skill is a known weak point and mass-only answers lose marks.",
+   "judges": {
+    "a": [
+     55,
+     "high"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-27",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q5c",
+    "chem-2020-wr-Q6c"
+   ],
+   "basis": "Three-isotope weighted mean to four significant figures over three marks; multi-term arithmetic adds load.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-28",
+   "p": 51,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Three-mark explanation linking neutron number to mass and electron configuration to chemical behaviour; students usually cover one idea well.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-29",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q17"
+   ],
+   "basis": "Two-isotope weighted mean reported to two decimal places; the simple-mean distractor at 86.00 is a trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-30",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Inferring a single isotope from a single peak; the reasoning is short but the distractors invite misreading.",
+   "judges": {
+    "a": [
+     60,
+     "low"
+    ],
+    "b": [
+     60,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-31",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "Algebra to recover percentage abundances from a relative atomic mass over two marks; the closest analogue shows very low success.",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     30,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-rm-32",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-wr-Q7ciii",
+    "chem-2023-mc-Q29"
+   ],
+   "basis": "Two-mark explanation of why ions are needed and why a vacuum is used; both reasons must be given to score fully.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "vce-chem12-rm-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b",
+    "chem-2021-mc-Q12",
+    "chem-2022-wr-Q5cii"
+   ],
+   "basis": "One-mark weighted mean for boron with no options; the method is standard but rounding and set-up cause errors.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     57,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-1",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "One-step mole-to-particle conversion using Avogadro's constant; the NA-itself distractor catches a few students.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     80,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-2",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar mass of a compound with a polyatomic group requires careful use of subscripts; the distractors reflect dropped atoms.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Compare total atom amounts across four samples; each needs mass to mole conversion and atoms per molecule, which is multi-step.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Mole-to-mass conversion using a molar mass for sodium carbonate; the distractors reflect unit and power-of-ten slips.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-5",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Oxygen atoms in aluminium sulfate need the subscript multiplied through the sulfate group; the 4-per-sulfate step is a common error.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-6",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Three-mark mass-to-moles and molecule count with a molar mass calculation; the closest analogue shows a similar success rate.",
+   "judges": {
+    "a": [
+     65,
+     "high"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-7",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Reverse calculation from hydrogen atoms to molecules then mass, over three marks; several chained steps increase error risk.",
+   "judges": {
+    "a": [
+     35,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-8",
+   "p": 52,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Definition of the mole plus an explanation of why molar masses differ; two linked ideas over two marks.",
+   "judges": {
+    "a": [
+     50,
+     "low"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-9",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Standard mass-to-moles conversion for carbon dioxide; routine but the distractors include a power-of-ten slip.",
+   "judges": {
+    "a": [
+     75,
+     "high"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-10",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar mass of ammonium nitrate requires counting all nitrogen and hydrogen atoms; the omitted-atom distractors are the main error.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-11",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Mole-to-atom conversion with a single element; a routine one-step calculation.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Particles to moles to mass for O2 with a molar mass of diatomic oxygen; two steps and a diatomic trap.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-13",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Count hydrogen atoms in ammonia from the subscript; the 1.2e23 distractor (forgetting the subscript) is common.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-14",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Tie-break: judge B (68) is closer. Judge A (50) overstates the load: the answer is clear with rough molar masses (0.50 mol Fe2O3 is about 80 g versus at most 32 g for the others), so the item is several short calculations, not hard reasoning. The pack MCQ on single-step mass to moles scored 70%. Distractors are the 2.0 mol trap (most moles, not most mass). Settled at 65 to allow for four molar-mass calculations.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     68,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a2-mol-15",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Chlorine atoms in magnesium chloride; the subscript-ignoring distractor (0.30 mol) is the main trap.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-16",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Molar mass of a hydrated salt requires including five water molecules; the anhydrous-only distractor is common.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-17",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Amount-to-mass for aluminium hydroxide; routine two-step calculation with a molar mass.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-18",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Total atom amount in a mass of water requires mass-to-mole conversion then multiplying by three atoms per molecule.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-19",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual comparison of equal moles of two elements; equal particle numbers with different masses is a standard idea.",
+   "judges": {
+    "a": [
+     70,
+     "low"
+    ],
+    "b": [
+     75,
+     "low"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-20",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2021-mc-Q12",
+    "chem-2021-mc-Q9"
+   ],
+   "basis": "Ion count in sodium sulfate requires recognising three ions per formula unit; the formula-unit distractor (6.0e22) is a common slip.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-21",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Mass of one molecule from molar mass and Avogadro's constant; the conceptual switch from moles to a single particle is the hurdle.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-22",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-mc-Q23",
+    "chem-2021-mc-Q12"
+   ],
+   "basis": "Nitrogen mass in ammonium sulfate requires the two-nitrogen subscript multiplied by amount; several distractors reflect subscript errors.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-23",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q6b"
+   ],
+   "basis": "Tie-break: both judges use the same molar-mass skill and cite the same entry (chem-2020-wr-Q6b, 1.5 of 2 marks, 75%). Judge A (60) underweights that the operation is the same, direct m = n x M with a 2-mark split. Judge B (78) underweights the formula counting for (NH4)2SO4, where the subscript and bracket errors are common. Settled at 70.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     78,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "chem12a2-mol-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2020-wr-Q7cii",
+    "chem-2023-wr-Q3bi"
+   ],
+   "basis": "Three steps from mass to atoms via molar mass and atoms per molecule; chained arithmetic over three marks.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-25",
+   "p": 46,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Two-mark distinction between a unitless ratio and a molar mass in g mol-1; students often blur the two ideas.",
+   "judges": {
+    "a": [
+     45,
+     "low"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-26",
+   "p": 41,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2020-wr-Q7cii",
+    "chem-2022-wr-Q8b"
+   ],
+   "basis": "Work back from oxygen atoms to formula units then to mass over three marks; the subscript multiplication and molar mass add load.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     42,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-27",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q5ci",
+    "chem-2020-wr-Q5c",
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Four-mark comparison requiring two mass-to-molecule calculations and a conclusion; structured but long.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     50,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "chem12a2-mol-28",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "chem-2018-wr-Q8cii",
+    "chem-2020-wr-Q7cii"
+   ],
+   "basis": "Molar mass from mass and molecule count, then identifying the gas; three marks, and the identification needs the molar masses.",
+   "judges": {
+    "a": [
+     45,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

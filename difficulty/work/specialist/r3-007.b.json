@@ -1,0 +1,561 @@
+{
+ "items": [
+  {
+   "id": "specialist-5-1-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b",
+    "specialist-2018-e1-8b",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Separable growth with initial condition and a two-step evaluation; no matched MCQ evidence."
+  },
+  {
+   "id": "specialist-5-1-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable tan-type integral from y(0)=0; the separable-solve evidence is the closest skill."
+  },
+  {
+   "id": "specialist-5-1-7",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable solve then evaluate a square root at a point; several algebra steps."
+  },
+  {
+   "id": "specialist-5-1-8",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Verification by differentiation and substitution; a simpler check than solving."
+  },
+  {
+   "id": "specialist-5-1-9",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4d"
+   ],
+   "basis": "Exponential model k from a doubling time; needs the log form of k."
+  },
+  {
+   "id": "specialist-5-1-10",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Half-life decay with a 3-half-life evaluation; the 1/8 distractors are common traps."
+  },
+  {
+   "id": "specialist-5-1-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable with exponential in y and a log solve; error-prone sign handling."
+  },
+  {
+   "id": "specialist-5-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable y-squared equation with a reciprocal solution; moderate algebra."
+  },
+  {
+   "id": "specialist-5-1-13",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Maximal interval of validity needs the solution's domain reasoning, which students often skip."
+  },
+  {
+   "id": "specialist-5-1-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable with cosine integral giving exp(sin x); evaluation at pi/2 is one step."
+  },
+  {
+   "id": "specialist-5-1-15",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable linear-in-y equation; constant handling and evaluation at log 2."
+  },
+  {
+   "id": "specialist-5-1-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable circle-type solution through a point; distractors are close."
+  },
+  {
+   "id": "specialist-5-1-17",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Tank drainage from a separable sqrt model; closest match is the 2018 tank question."
+  },
+  {
+   "id": "specialist-5-1-18",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Separable with exponential split of e^(x-y); recognising y=x needs care."
+  },
+  {
+   "id": "specialist-5-1-19",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-8b",
+    "specialist-2018-e1-8b",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Separable power equation with initial condition; one-mark version of the matched exam skill, with a validity interval."
+  },
+  {
+   "id": "specialist-5-1-20",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Verification by substitution is routine; no matched evidence in the pack."
+  },
+  {
+   "id": "specialist-5-1-21",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e1-1",
+    "specialist-2018-e1-8b"
+   ],
+   "basis": "Separable linear-in-y with log integration and initial condition, matched to exam separable items."
+  },
+  {
+   "id": "specialist-5-1-22",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4d"
+   ],
+   "basis": "Exponential growth model from two data points, then a log solve to 2 dp."
+  },
+  {
+   "id": "specialist-5-1-23",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-8b",
+    "specialist-2018-e1-8b",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Separable square-root equation with initial condition; close to the matched exam skill."
+  },
+  {
+   "id": "specialist-5-1-24",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-8b",
+    "specialist-2018-e1-8b",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Separable exponential-in-x^2 solution with initial condition; close to matched exam skill."
+  },
+  {
+   "id": "specialist-5-1-25",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-8b",
+    "specialist-2018-e1-8b",
+    "specialist-2019-e1-1"
+   ],
+   "basis": "Separable exponential-in-y equation with initial condition; close to matched exam skill."
+  },
+  {
+   "id": "specialist-5-1-c1",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e1-1",
+    "specialist-2017-e1-8b"
+   ],
+   "basis": "Simple separable exponential with initial condition; the easiest separable form."
+  },
+  {
+   "id": "specialist-5-2-1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4c"
+   ],
+   "basis": "Carrying capacity read directly from the logistic form; a one-step recognition."
+  },
+  {
+   "id": "specialist-5-2-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4eii"
+   ],
+   "basis": "Fastest growth at K/2 needs the logistic rate concept; 500 is a tempting distractor."
+  },
+  {
+   "id": "specialist-5-2-3",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4eii"
+   ],
+   "basis": "Maximum rate rK/4 needs the value of K/2 substituted; a two-step calculation."
+  },
+  {
+   "id": "specialist-5-2-4",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4a"
+   ],
+   "basis": "Full logistic solution with initial condition; distractors differ only in constants."
+  },
+  {
+   "id": "specialist-5-2-5",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4a",
+    "specialist-2023-e2-4d"
+   ],
+   "basis": "Solve 1000 = 2000/(1+9e^(-0.4t)) for t; a log step with the exponent sign."
+  },
+  {
+   "id": "specialist-5-2-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4c"
+   ],
+   "basis": "Carrying capacity read from the rN(1-N/K) form after a simple scaling."
+  },
+  {
+   "id": "specialist-5-2-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4b"
+   ],
+   "basis": "Matching r to the form needs the factor 0.02 times 500; a common slip."
+  },
+  {
+   "id": "specialist-5-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4f"
+   ],
+   "basis": "Qualitative behaviour from P0 greater than K; reasoning rather than a calculation."
+  },
+  {
+   "id": "specialist-5-2-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4c"
+   ],
+   "basis": "Equilibria are the zero points of the right-hand side; a direct read-off."
+  },
+  {
+   "id": "specialist-5-2-10",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4c"
+   ],
+   "basis": "Long-run limit of a logistic curve is the numerator constant; a quick recognition."
+  },
+  {
+   "id": "specialist-5-2-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4g",
+    "specialist-2023-e2-4d"
+   ],
+   "basis": "Initial value by substituting t=0; one-step evaluation."
+  },
+  {
+   "id": "specialist-5-2-12",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4a"
+   ],
+   "basis": "Reverse-engineering the differential equation from a solution; needs rate structure."
+  },
+  {
+   "id": "specialist-5-2-13",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4a",
+    "specialist-2023-e2-4b"
+   ],
+   "basis": "Set up the rumour model as a logistic product form; a modelling step."
+  },
+  {
+   "id": "specialist-5-2-14",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-3bi"
+   ],
+   "basis": "Partial fraction form of the logistic separation; frequent sign and constant errors."
+  },
+  {
+   "id": "specialist-5-2-15",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4d"
+   ],
+   "basis": "Numerical evaluation of a logistic model at t=5 with a calculator; distractors are plausible."
+  },
+  {
+   "id": "specialist-5-2-16",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4f"
+   ],
+   "basis": "Small-P limit of the logistic model reduces to exponential growth; a concept check."
+  },
+  {
+   "id": "specialist-5-2-17",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4a",
+    "specialist-2023-e2-4b"
+   ],
+   "basis": "Solve for r from two data points with a log; multi-step, exact form needed."
+  },
+  {
+   "id": "specialist-5-2-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4eii"
+   ],
+   "basis": "Substitute P=1500 into the rate form; two arithmetic steps."
+  },
+  {
+   "id": "specialist-5-2-19",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e2-3bii",
+    "specialist-2019-e2-3bi"
+   ],
+   "basis": "Logistic separation with partial fractions and initial condition; matched exam skill."
+  },
+  {
+   "id": "specialist-5-2-20",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4d",
+    "specialist-2023-e2-4g"
+   ],
+   "basis": "Exact time for P=900 needs solving the logistic relation to a log form."
+  },
+  {
+   "id": "specialist-5-2-21",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2019-e2-3biii"
+   ],
+   "basis": "Show a property of the rate by derivatives; matched to the exam skill of deriving a property."
+  },
+  {
+   "id": "specialist-5-2-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-3ai",
+    "specialist-2023-e2-4d"
+   ],
+   "basis": "Model setup with r, K and an initial value, then solve for a half-population time."
+  },
+  {
+   "id": "specialist-5-2-23",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4a",
+    "specialist-2019-e2-3bii"
+   ],
+   "basis": "Rewrite into logistic form, then solve with initial condition; two conversions needed."
+  },
+  {
+   "id": "specialist-5-2-24",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Conceptual explanation of r and K; no matched evidence in the pack."
+  },
+  {
+   "id": "specialist-5-2-25",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4b",
+    "specialist-2023-e2-4a"
+   ],
+   "basis": "Exact r needs a log with 8/3; multi-step, and the exact form is demanding."
+  },
+  {
+   "id": "specialist-5-2-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e2-4eii"
+   ],
+   "basis": "Fastest-growing population for a logistic with K=500; K/2 idea, one-step."
+  },
+  {
+   "id": "specialist-5-3-1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "One Euler step with f=x+y at (0,1); a simple substitution, but Euler evidence is weak."
+  },
+  {
+   "id": "specialist-5-3-2",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Two Euler steps; the 1.21 distractor is the common compounding slip."
+  },
+  {
+   "id": "specialist-5-3-3",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Two steps with h=0.5 on dy/dx=2x; a direct but large-step calculation."
+  },
+  {
+   "id": "specialist-5-3-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Concavity and Euler error direction; conceptual, slope-field reasoning."
+  },
+  {
+   "id": "specialist-5-3-5",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Error behaviour with step size is conceptual; the 'approximately halving' wording is a trap."
+  },
+  {
+   "id": "specialist-5-3-6",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Recognising the Euler iteration form; a recall item."
+  },
+  {
+   "id": "specialist-5-3-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Two Euler steps for exponential growth with h=0.5; the 2.5 and 2.25 distractors are close."
+  },
+  {
+   "id": "specialist-5-3-8",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "Two Euler steps with f=1/x; a non-trivial evaluation at each step."
+  },
+  {
+   "id": "specialist-5-3-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-3e"
+   ],
+   "basis": "One Euler step with f=xy at (1,2); a single substitution."
+  },
+  {
+   "id": "specialist-5-3-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Vertical-line parallelism needs f depending only on x; a slope-field concept."
+  },
+  {
+   "id": "specialist-5-3-11",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Horizontal-line constancy needs f depending only on y; a slope-field concept."
+  },
+  {
+   "id": "specialist-5-3-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-8a"
+   ],
+   "basis": "Single substitution into x^2-3y at (2,-1) gives 7; a direct evaluation."
+  }
+ ]
+}

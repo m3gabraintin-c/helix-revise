@@ -1,0 +1,130 @@
+{
+ "patches": {
+  "chem-2023-wr-Q3aiii": {
+   "skill": "Reading an energy profile to show that the reaction releases energy."
+  },
+  "chem-2023-wr-Q3aiv": {
+   "skill": "Explaining why partly oxidised products must hold more energy than fully oxidised ones.",
+   "examiner_note": "Learners often blame incomplete combustion for the energy gap; the term that matters is incomplete oxidation."
+  },
+  "chem-2023-wr-Q3bi": {
+   "skill": "Converting a given mass of ethanol into an amount in moles using its molar mass."
+  },
+  "chem-2023-wr-Q3bii": {
+   "skill": "Comparing the flashpoints of two fuels and relating the result to their handling hazards."
+  },
+  "chem-2023-wr-Q4c": {
+   "skill": "Drawing an amide linkage correctly within a product structure."
+  },
+  "chem-2023-wr-Q4d": {
+   "skill": "Applying the percentage atom economy formula to a reaction."
+  },
+  "chem-2023-wr-Q5a": {
+   "skill": "Naming a source of methane that comes from decomposing organic material."
+  },
+  "chem-2023-wr-Q5c": {
+   "skill": "Describing how a peak changes in width and height when conditions change."
+  },
+  "chem-2023-wr-Q6b": {
+   "skill": "Identifying a suitable oxidising agent from a given redox system."
+  },
+  "chem-2023-wr-Q6ciii": {
+   "skill": "Explaining that electrode polarity stays fixed during recharging.",
+   "examiner_note": "Many learners claim polarity swaps during recharge; that statement is inaccurate."
+  },
+  "chem-2023-wr-Q7ai": {
+   "skill": "Deriving a molecular formula from given structural or spectral information."
+  },
+  "chem-2023-wr-Q7aii": {
+   "skill": "Explaining the origin of a small peak one mass unit above the molecular ion."
+  },
+  "chem-2023-wr-Q7b": {
+   "skill": "Linking a doublet in a spectrum to neighbouring hydrogen atoms through the n+1 rule."
+  },
+  "chem-2023-wr-Q7c": {
+   "skill": "Drawing an isomer of a given molecular formula that fits the data."
+  },
+  "chem-2023-wr-Q7d": {
+   "skill": "Explaining which bonds or functional groups produce distinct spectral features."
+  },
+  "chem-2023-wr-Q8a": {
+   "skill": "Explaining how increased surface area speeds heat transfer in a combustion experiment."
+  },
+  "chem-2023-wr-Q8b": {
+   "skill": "Naming a measured quantity used to calculate energy released in calorimetry."
+  },
+  "chem-2023-wr-Q8c": {
+   "skill": "Identifying a procedural step and the precaution taken during it."
+  },
+  "chem-2023-wr-Q8d": {
+   "skill": "Calculating a temperature change from initial and final readings."
+  },
+  "chem-2023-wr-Q8ei": {
+   "skill": "Calculating energy content per gram from measured heat and mass data.",
+   "examiner_note": "A common slip is to report a value that ignores that the masses were averages."
+  },
+  "chem-2023-wr-Q8eii": {
+   "skill": "Proposing a realistic experimental error that would inflate a measured energy value.",
+   "examiner_note": "Acceptable answers named a realistic error that would push the measured value above the expected figure."
+  },
+  "chem-2023-wr-Q8f": {
+   "skill": "Proposing a method change that would improve the accuracy of results.",
+   "examiner_note": "Suggestions to seal the can or remove holes were a frequent wrong answer."
+  },
+  "chem-2023-wr-Q8g": {
+   "skill": "Relating the energy content of two fuel samples to a conclusion drawn from the data.",
+   "examiner_note": "Recognising an error in one sample's results could still support a valid conclusion."
+  },
+  "chem-2023-wr-Q9a": {
+   "skill": "Defining electrolysis in terms of an electric current driving a non-spontaneous reaction."
+  },
+  "chem-2023-wr-Q9b": {
+   "skill": "Calculating the charge passed through a cell from current and time."
+  },
+  "chem-2022-mc-Q1": {
+   "skill": "Locating the statement of purpose in an experimental write-up."
+  },
+  "chem-2022-mc-Q2": {
+   "skill": "Recognising that combustion releases energy, judged from the sign of an enthalpy change."
+  },
+  "chem-2022-mc-Q3": {
+   "skill": "Identifying the products when a hydrocarbon burns incompletely."
+  },
+  "chem-2022-mc-Q4": {
+   "skill": "Identifying which species is oxidised and which is reduced in a fuel cell."
+  },
+  "chem-2022-mc-Q5": {
+   "skill": "Recognising sources of bias in an investigation's method or interpretation."
+  },
+  "chem-2022-mc-Q6": {
+   "skill": "Comparing the energy conversions in galvanic cells and fuel cells."
+  },
+  "chem-2022-mc-Q7": {
+   "skill": "Recognising which level of protein structure does not involve hydrogen bonding."
+  },
+  "chem-2022-mc-Q8": {
+   "skill": "Explaining why electrochemical cells must keep their reactants apart."
+  },
+  "chem-2022-mc-Q9": {
+   "skill": "Using a reference data table efficiently to answer an applied question."
+  },
+  "chem-2022-mc-Q10": {
+   "skill": "Identifying the products of triglyceride hydrolysis."
+  },
+  "chem-2022-mc-Q11": {
+   "skill": "Interpreting energy diagrams for an exothermic equilibrium system."
+  },
+  "chem-2022-mc-Q12": {
+   "skill": "Explaining how acidic conditions alter amino acid side groups in enzymes."
+  },
+  "chem-2022-mc-Q13": {
+   "skill": "Predicting the electrode product from the strongest oxidising agent present."
+  },
+  "chem-2022-mc-Q14": {
+   "skill": "Writing the recharging reaction as the reverse of the discharge reaction."
+  },
+  "chem-2022-mc-Q15": {
+   "skill": "Recalling the thermochemical equation for the respiration of glucose."
+  }
+ }
+}

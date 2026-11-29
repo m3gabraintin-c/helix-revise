@@ -1,0 +1,23 @@
+{
+  "items": [
+    {
+      "id": "physics-challenge-9",
+      "p": 45,
+      "confidence": "medium",
+      "evidence": [
+        "physics-2023-e1-Q5b",
+        "physics-2020-e1-Q6b"
+      ],
+      "basis": "Lenz-law eddy current explanation is common ground (about 50% and 43% on related items), but the one-mark answer also needs the energy-to-heat link, which many students omit."
+    },
+    {
+      "id": "physics-challenge-10",
+      "p": 25,
+      "confidence": "high",
+      "evidence": [
+        "physics-2020-e1-Q4d"
+      ],
+      "basis": "Non-uniform gravitational field energy change (mgh invalid) closely matches a 2020 item averaging 30% of marks, with the same g-not-constant trap."
+    }
+  ]
+}

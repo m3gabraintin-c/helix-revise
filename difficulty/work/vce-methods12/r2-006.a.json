@@ -1,0 +1,526 @@
+{
+ "items": [
+  {
+   "id": "methods12a2-idx-9",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Single power-of-power law; main trap is adding or multiplying indices, a common Year 11 slip."
+  },
+  {
+   "id": "methods12a2-idx-10",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Needs 5^0 = 1 and a negative index, two quick steps with a plausible 0 distractor."
+  },
+  {
+   "id": "methods12a2-idx-11",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Fractional index needs root then power; the 4 distractor from 16^(1/2) is a likely error."
+  },
+  {
+   "id": "methods12a2-idx-12",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Two index laws then a negative index; the x^3 distractor drops the sign, a common error."
+  },
+  {
+   "id": "methods12a2-idx-13",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Combine powers then halve the exponent; several plausible distractors on exponent addition."
+  },
+  {
+   "id": "methods12a2-idx-14",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Surd simplification with a square-factor step; no close statistic in the pack."
+  },
+  {
+   "id": "methods12a2-idx-15",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Multiplying surds then simplifying 12 sqrt12 fully; the unsimplified 24 sqrt12 distractor traps many."
+  },
+  {
+   "id": "methods12a2-idx-16",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Writing 1/8 as 2^-3 then solving 2x = -3 with sign care; the -3/2 vs 3/2 sign trap is common."
+  },
+  {
+   "id": "methods12a2-idx-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Express 25 as 5^2 then solve a linear equation; a routine two-step task."
+  },
+  {
+   "id": "methods12a2-idx-18",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Negative index is a reciprocal and the square is positive; sign and inverse distractors are plausible."
+  },
+  {
+   "id": "methods12a2-idx-19",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Add indices to get 5^2 = 25; the 10 distractor from adding bases is the main trap."
+  },
+  {
+   "id": "methods12a2-idx-20",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Convert a cube root to a fractional index; x^(3/2) and x^(1/6) distractors test the reciprocal."
+  },
+  {
+   "id": "methods12a2-idx-21",
+   "p": 65,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Difference of squares with surds; a routine identity but no close pack entry."
+  },
+  {
+   "id": "methods12a2-idx-22",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Needs 2^(x+2) = 4 x 2^x then substitution; the 25 squaring distractor is a plausible error."
+  },
+  {
+   "id": "methods12a2-idx-23",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Dividing powers with negative indices; sign errors on b^-4 versus b^2 are likely."
+  },
+  {
+   "id": "methods12a2-idx-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Expanding a squared sum of fractional powers; the cross term 2 is commonly dropped."
+  },
+  {
+   "id": "methods12a2-idx-25",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Rewrite 4 as 2^2 then combine indices; the 128 and -2 distractors are obvious slips."
+  },
+  {
+   "id": "methods12a2-idx-26",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Three-mark multi-step with negative indices on two powers; partial credit mitigates the mean."
+  },
+  {
+   "id": "methods12a2-idx-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Fractional and negative powers of two bases, combined as 9 - 1/4; moderate multi-step."
+  },
+  {
+   "id": "methods12a2-idx-28",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Needs recognising a quadratic in 2^x, solving, then back-substituting for x; a multi-step 4-mark task."
+  },
+  {
+   "id": "methods12a2-idx-29",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Fractional index and negative index combined to get 2^3; a moderate multi-step simplification."
+  },
+  {
+   "id": "methods12a2-idx-30",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rationalising with a conjugate and reducing to minimal c; several algebra steps and no close entry."
+  },
+  {
+   "id": "methods12a2-idx-31",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Simplify three surds to a common root; routine but multi-step with an easy sign slip."
+  },
+  {
+   "id": "methods12a2-idx-32",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Show-that requiring expansion of two squared surds; routine but needs full working."
+  },
+  {
+   "id": "methods12a2-idx-33",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Rewrite 4^x and 2^(x+1) in terms of a = 2^x; a substitution step students often miss."
+  },
+  {
+   "id": "methods12a2-idx-34",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Express 1/81 as 3^-4 then solve a linear exponent; a standard but two-step task."
+  },
+  {
+   "id": "methods12a2-idx-35",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Fractional powers on a product and a quotient; three marks of index laws with a cube root."
+  },
+  {
+   "id": "methods12a2-idx-36",
+   "p": 45,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rationalise a surd fraction and then match a and b; several steps and no close entry."
+  },
+  {
+   "id": "methods12a2-idx-37",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Write 9 and 27 as powers of 3 and combine; the -2 sign on the exponent is a common trap."
+  },
+  {
+   "id": "methods12a2-idx-38",
+   "p": 50,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Rationalise a single surd denominator and simplify; the 2 sqrt6/3 form is easy to miss."
+  },
+  {
+   "id": "methods12a2-idx-39",
+   "p": 40,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Show-that requiring conjugate rationalisation and squaring a surd; multi-step, no close entry."
+  },
+  {
+   "id": "vce-methods12-il-c1",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q8"
+   ],
+   "basis": "Cube root of a product and a square root of a power; several index steps with a near-miss a^2b distractor."
+  },
+  {
+   "id": "methods12a2-expg-1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Read asymptote and y-intercept from a scaled and shifted exponential; the shift produces -1 not -4 or 3."
+  },
+  {
+   "id": "methods12a2-expg-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Translation of 2^x right then up; the sign for a rightward shift is the main trap."
+  },
+  {
+   "id": "methods12a2-expg-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Decay graph with y-intercept 1 and asymptote 0; the 1/2 intercept distractor is a common confusion."
+  },
+  {
+   "id": "methods12a2-expg-4",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Solve for b from a ratio of two points then find a; two-step simultaneous reasoning."
+  },
+  {
+   "id": "methods12a2-expg-5",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of a reflected and shifted exponential; reflection flips the bound and students often keep the sign."
+  },
+  {
+   "id": "methods12a2-expg-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Four-part exponential question covering asymptote, intercepts and range; the x-intercept needs solving 2^(x+1)=8."
+  },
+  {
+   "id": "methods12a2-expg-7",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Ordered transformation sequence for a reflected, shifted exponential, then asymptote and intercept."
+  },
+  {
+   "id": "methods12a2-expg-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Use the asymptote to find c, the point to find a, then evaluate; three linked steps."
+  },
+  {
+   "id": "methods12a2-expg-9",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Evaluate 5^-1 at a point on the graph; a direct substitution with a plausible sign distractor."
+  },
+  {
+   "id": "methods12a2-expg-10",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Asymptote of a vertically shifted exponential is the constant shift; a direct read-off."
+  },
+  {
+   "id": "methods12a2-expg-11",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Reflection in the y-axis replaces x with -x; the -3^x distractor confuses reflection types."
+  },
+  {
+   "id": "methods12a2-expg-12",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range of a downward-shifted exponential; the open-interval endpoint is the usual error."
+  },
+  {
+   "id": "methods12a2-expg-13",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Count x-intercepts of an exponential above its asymptote; the answer 0 needs the asymptote idea."
+  },
+  {
+   "id": "methods12a2-expg-14",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Substitute x = 0 into 5 - 2^x; a direct evaluation with a minor sign trap."
+  },
+  {
+   "id": "methods12a2-expg-15",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Identify a decreasing base from a negated exponent; students must recognise 2^(-x) as decay."
+  },
+  {
+   "id": "methods12a2-expg-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Use the y-intercept to get a then solve for b from a second point; a two-step fit."
+  },
+  {
+   "id": "methods12a2-expg-17",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Recognise 2^(2x) = 4^x through index laws; the other options are plausible near-misses."
+  },
+  {
+   "id": "methods12a2-expg-18",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Limit of a decaying exponential shifted down; needs the asymptote of 2^(-x) as x grows."
+  },
+  {
+   "id": "methods12a2-expg-19",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Horizontal translation to produce a vertical stretch; the sign and direction are a common error."
+  },
+  {
+   "id": "methods12a2-expg-20",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Intersection of an exponential and its reflection; the point on the y-axis is a standard result."
+  },
+  {
+   "id": "methods12a2-expg-21",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "f(x+2) = 3^2 f(x); index law applied to a function shift, a common confusion with addition."
+  },
+  {
+   "id": "methods12a2-expg-22",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Evaluate (1/3)^-2 at x = -2; the reciprocal step is where students slip."
+  },
+  {
+   "id": "methods12a2-expg-23",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Match an increasing graph's asymptote and intercept to a form with a stretch; needs checking each option."
+  },
+  {
+   "id": "methods12a2-expg-24",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q5"
+   ],
+   "basis": "Range over a restricted domain x >= 0; the closed endpoint at 2 is a common trap."
+  },
+  {
+   "id": "methods12a2-expg-25",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Common property of all b^x graphs is passing through (0,1); a basic definitional fact."
+  },
+  {
+   "id": "methods12a2-expg-26",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Substitute (3,10) into 2^x + k and solve; a direct one-step evaluation."
+  },
+  {
+   "id": "methods12a2-expg-27",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-5a"
+   ],
+   "basis": "Reflection in the x-axis negates the whole function; the 2^(-x) distractor confuses axes."
+  },
+  {
+   "id": "methods12a2-expg-28",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q1"
+   ],
+   "basis": "Asymptote and y-intercept of a stretched and shifted exponential; a short direct read-off."
+  }
+ ]
+}

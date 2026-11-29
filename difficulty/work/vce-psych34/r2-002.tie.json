@@ -1,0 +1,95 @@
+{
+ "items": [
+  {
+   "id": "psych34a2-mne-1",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "A sentence built from initial letters is an acrostic, but 'acronym' is a close distractor. The 2023 acronym-versus-loci item (64%) shows this distinction trips students."
+  },
+  {
+   "id": "psych34a2-mne-3",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Splitting a number into groups is a familiar, recognisable example of chunking. The same-area mnemonic item (64%) sets the distractor difficulty."
+  },
+  {
+   "id": "psych34a2-mne-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-mc-q19"
+   ],
+   "basis": "Two-mark definition plus example. The definition must cover encoding or retrieval support, which many students state loosely, so partial marks are common."
+  },
+  {
+   "id": "psych34a2-cms-2",
+   "p": 86,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q31",
+    "psychology-2023-mc-q27"
+   ],
+   "basis": "Direct identification of EEG as the brain-activity measure. Sleep key-knowledge items score 92%; the 2023 EEG item (53%) concerned sleep quantity, a harder skill, so it is only a partial match."
+  },
+  {
+   "id": "psych34a2-cms-3",
+   "p": 90,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q31"
+   ],
+   "basis": "The stem names the EOG and the answer is eye movement. Basic sleep-measure recall, close to the 92% sleep key-knowledge item."
+  },
+  {
+   "id": "psych34a2-cms-8",
+   "p": 70,
+   "confidence": "high",
+   "evidence": [
+    "psychology-2023-e2-2d"
+   ],
+   "basis": "The limitation half matches the 2023 questionnaire-limitation item (mean 1.5 of 2, about 75%). The extra advantage and sleep/dream context lower it slightly. The 2024 critical-evaluation item (0.7 of 2) is a harder skill, so it is not used."
+  },
+  {
+   "id": "vce-psych34-ms-c1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2023-e2-6c"
+   ],
+   "basis": "The correct option requires all three REM signatures (EEG, EOG, EMG) at once. The 2023 written item on EOG and EMG tracking of REM averaged 0.5 of 2, so this is a same-skill but different-format match."
+  },
+  {
+   "id": "psych34a2-nrs-2",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q29"
+   ],
+   "basis": "Delta waves as the stage 3 feature is a core fact, and the 'slow-wave' cue in the stem helps. The 2024 sleep key-knowledge item scored 87%. The 2021 entry cited by the other judge has no stem in the report, so it does not support a stage 3 claim."
+  },
+  {
+   "id": "psych34a2-nrs-3",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q28"
+   ],
+   "basis": "The stem names spindles and K-complexes, which are the stage 2 markers. Stage 1 and stage 3 are plausible distractors. The 2024 stage 2 item scored 54%, reflecting weaker stage 2 knowledge, though it tested data reading."
+  },
+  {
+   "id": "psych34a2-nrs-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "psychology-2024-mc-q31"
+   ],
+   "basis": "Vivid dream recall on waking from REM is a core fact. 'Unable to move or open their eyes' is a tempting distractor. The 2024 sleep key-knowledge item scored 92%, and the 2023 nap item (60%) is a weaker match."
+  }
+ ]
+}

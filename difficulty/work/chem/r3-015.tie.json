@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "id": "chem-8-1-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["chem-2020-wr-Q6d", "chem-2021-wr-Q1a"],
+   "basis": "1-mark written contrast of fossil vs renewable feedstock. Judge B's 2020 Q6d is the closer topic match (environmental contrast of two fuel sources) and its examiner note says contrasting is often missed, pulling down. Judge A's 2021 Q1a (70%) is a 1-mark comparison of two energy sources, pulling up. Midpoint of the two judges' estimates."
+  },
+  {
+   "id": "chem-8-2-2",
+   "p": 45,
+   "confidence": "high",
+   "evidence": ["chem-2022-mc-Q27"],
+   "basis": "Same skill and format as 2022 Q27 (atom economy MCQ, 46% correct). Judge A's point holds: the 25.6% distractor is the omitted-coefficient trap, so the coefficient of 2 on ethanol is the main hurdle. Judge B's 55 ignores that trap."
+  },
+  {
+   "id": "chem-8-2-3",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": ["chem-2022-mc-Q27"],
+   "basis": "Addition reaction with a single product gives 100% AE, and no molar masses are needed. Judge A's reasoning holds better: the concept is simple and the distractors are not hard traps. Judge B's high confidence overstates the match, since Q27 tests a calculation and this item tests recognition of addition. Downgraded to medium."
+  },
+  {
+   "id": "chem-8-2-6",
+   "p": 38,
+   "confidence": "high",
+   "evidence": ["chem-2022-mc-Q27"],
+   "basis": "Same skill and format as 2022 Q27 (46%), but harder: a stoichiometric factor of 3 on H2, a by-product (CO) to exclude from the numerator, and a 82.4% distractor for including CO. Judge A's 35 is closer to this demand than Judge B's 50, which uses the 17.6% distractor as a common-slip signal without weighing the extra by-product step."
+  },
+  {
+   "id": "chem-8-2-13",
+   "p": 35,
+   "confidence": "high",
+   "evidence": ["chem-2022-mc-Q27"],
+   "basis": "Same skill and format as 2022 Q27 (46%). Harder than the anchor: a two-product numerator (NaOH plus Cl2) over a four-species reactant sum with coefficients. Judge A's 52.3% distractor reasoning holds. Judge B's 45 underweights the extra steps, so the estimate sits below the midpoint."
+  },
+  {
+   "id": "chem-8-2-16",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": ["chem-2023-mc-Q7", "chem-2020-wr-Q6d"],
+   "basis": "1-mark written explanation of effective AE. Neither cited entry tests this skill closely: 2023 Q7 is an MCQ on trade-offs (73%), and 2020 Q6d is an environmental-contrast written item (40% per mark). Both judges' estimates have partial support, so the midpoint is used. The answer must state both 51.1% and 100%, which pulls it down slightly."
+  },
+  {
+   "id": "chem-8-2-22",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": ["chem-2023-mc-Q7"],
+   "basis": "Same format and similar trade-off evaluation as 2023 Q7 (73%), which supports Judge A's direction. Judge B's concern is valid: 100% AE is not the same as green, and the wider-principles reasoning is real. The distractors are fairly recognisable, though, so the estimate sits between the two judges and above the midpoint."
+  },
+  {
+   "id": "chem-8-3-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": ["chem-2021-mc-Q4"],
+   "basis": "Negative-phrased MCQ, four options, answer is the factor that inflates mass (damp product). Judge A gave no evidence and ignored the match in error-identification (2021 Q4, 62%). Judge B's 65 is slightly high given the NOT phrasing; 2021 Q4 is in a different area (systematic vs random error), so confidence is medium, not high."
+  }
+ ]
+}

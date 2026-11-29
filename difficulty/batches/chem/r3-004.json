@@ -1,0 +1,799 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem34a1-mbc-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "When the temperature of a gas sample is increased, its Maxwell–Boltzmann curve",
+   "options": [
+    "becomes taller and narrower, with the peak shifting left.",
+    "flattens and broadens, with the peak shifting to higher energy, while the total area stays the same.",
+    "shifts to the right with the total area increasing.",
+    "stays the same but the activation energy decreases."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-mbc-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "A catalyst increases the rate of a reaction by",
+   "options": [
+    "increasing the average kinetic energy of the reactant particles.",
+    "increasing the enthalpy change of the reaction.",
+    "shifting the Maxwell–Boltzmann curve to higher energies.",
+    "providing an alternative reaction pathway with a lower activation energy."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-mbc-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "Which statement about a catalyst in a reversible reaction is correct?",
+   "options": [
+    "It increases the rate of the forward reaction only.",
+    "It changes ΔH for the reaction.",
+    "It increases the rates of both forward and reverse reactions by lowering the activation energy of each.",
+    "It is consumed during the reaction."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-mbc-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "Platinum and rhodium in a car's catalytic converter speed up the conversion of CO and NO into CO₂ and N₂. These metals are best described as",
+   "options": [
+    "heterogeneous catalysts that provide a surface where gas molecules adsorb and react.",
+    "homogeneous catalysts in the same phase as the gases.",
+    "reactants that are slowly used up.",
+    "enzymes that denature at high temperature."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-mbc-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "Describe (in words) a Maxwell–Boltzmann distribution for a gas at temperature T₁ and the same gas at a higher temperature T₂. Use it to explain why reaction rate increases with temperature. (3 marks)",
+   "model_answer": "Axes: number of particles (vertical) against kinetic energy (horizontal); curve starts at origin, rises to a peak and has a long tail that approaches but never reaches zero; the T₂ curve is lower and broader with its peak shifted to the right, with the same area; with Ea marked, the area to the right of Ea is much larger at T₂, so a greater proportion of collisions are successful and the rate increases.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-mbc-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "On a Maxwell–Boltzmann distribution, show how adding a catalyst changes the proportion of particles able to react. Explain why the curve itself does not change. (2 marks)",
+   "model_answer": "A catalyst lowers the activation energy, so the Ea line moves to the left and the area under the curve beyond Ea increases, meaning more particles can react; the curve depends only on temperature (the energy distribution of the particles), which a catalyst does not change.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-mbc-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "Hydrogen peroxide decomposes slowly: 2H₂O₂(aq) → 2H₂O(l) + O₂(g). Adding manganese(IV) oxide powder causes rapid bubbling, and the MnO₂ can be recovered unchanged in mass. Explain these observations and identify the type of catalyst. (3 marks)",
+   "model_answer": "MnO₂ is a catalyst that provides an alternative pathway with lower activation energy, so more collisions are successful and O₂ is produced rapidly (bubbling); because it is regenerated at the end of the reaction, its mass is unchanged; it is a heterogeneous catalyst (solid catalyst with aqueous reactant).",
+   "marks": 3
+  },
+  {
+   "id": "chem-3-2-c1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "Adding a catalyst to a reaction mixture changes a Maxwell–Boltzmann distribution diagram by:",
+   "options": [
+    "Shifting the peak of the curve to the right, so that more particles have high energy",
+    "Making the curve taller and narrower, while the activation-energy line stays fixed",
+    "Leaving the curve unchanged and moving the activation-energy line to a lower energy",
+    "Leaving the curve unchanged and moving the activation-energy line to a higher energy"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "Which is the correct equilibrium expression for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
+   "options": [
+    "Kc = [N₂][H₂]³ / [NH₃]²",
+    "Kc = [NH₃]² / ([N₂][H₂]³)",
+    "Kc = 2[NH₃] / ([N₂] × 3[H₂])",
+    "Kc = [NH₃] / ([N₂][H₂])"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "What are the units of Kc for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
+   "options": [
+    "M²",
+    "M⁻²",
+    "M⁻¹",
+    "no units"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the equilibrium constant is K. What is the equilibrium constant for 2SO₃(g) ⇌ 2SO₂(g) + O₂(g) at the same temperature?",
+   "options": [
+    "K",
+    "−K",
+    "1/K",
+    "K²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "Write the equilibrium expression, including units, for 2NO(g) + O₂(g) ⇌ 2NO₂(g).",
+   "model_answer": "Kc = [NO₂]² / ([NO]²[O₂]); units M⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), the equilibrium constant is K. What is the equilibrium constant for SO₂(g) + ½O₂(g) ⇌ SO₃(g) at the same temperature?",
+   "options": [
+    "K/2",
+    "2K",
+    "K²",
+    "√K"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "A reaction has Kc = 1 × 10²⁰ at 25 °C. Which statement is correct?",
+   "options": [
+    "The reaction must occur very rapidly",
+    "At equilibrium the mixture consists almost entirely of reactants",
+    "At equilibrium the mixture consists almost entirely of products",
+    "The reaction is endothermic"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "At 450 °C, an equilibrium mixture for H₂(g) + I₂(g) ⇌ 2HI(g) contains [H₂] = 0.100 M, [I₂] = 0.100 M and [HI] = 0.700 M. What is the value of Kc?",
+   "options": [
+    "70.0",
+    "49.0",
+    "7.00",
+    "0.0204"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "0.500 mol of H₂ and 0.500 mol of I₂ are placed in a 5.00 L vessel. Kc for H₂(g) + I₂(g) ⇌ 2HI(g) is 64.0 at this temperature. Calculate the equilibrium concentration of HI.",
+   "model_answer": "Initial [H₂] = [I₂] = 0.100 M. (2x)² ÷ (0.100 − x)² = 64.0, so 2x ÷ (0.100 − x) = 8.00, giving 10x = 0.800 and x = 0.0800. [HI] = 2x = 0.160 M.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-9",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "For a reaction mixture that is not at equilibrium, the reaction quotient Q is found to be less than K. What will happen?",
+   "options": [
+    "The net reaction proceeds in the forward direction until Q = K",
+    "The net reaction proceeds in the reverse direction until Q = K",
+    "The value of K decreases until it equals Q",
+    "No change occurs because the system is already at equilibrium"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-10",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "For N₂O₄(g) ⇌ 2NO₂(g), Kc = 4.6 × 10⁻³ M at 25 °C. A mixture at 25 °C has [N₂O₄] = 0.50 M and [NO₂] = 0.020 M. Which statement is correct?",
+   "options": [
+    "Q = 0.040, so the net reaction proceeds in reverse, producing more N₂O₄",
+    "Q = 8.0 × 10⁻⁴, so the net reaction proceeds in reverse, producing more N₂O₄",
+    "Q = Kc, so the mixture is at equilibrium",
+    "Q = 8.0 × 10⁻⁴, so the net reaction proceeds forward, producing more NO₂"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-11",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "Which change will alter the value of the equilibrium constant for a reaction?",
+   "options": [
+    "Adding a catalyst",
+    "Increasing the concentration of a reactant",
+    "Decreasing the volume of the container",
+    "Changing the temperature"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-12",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "For 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), Kc = 280 M⁻¹ at a certain temperature. A mixture contains [SO₂] = 0.10 M, [O₂] = 0.050 M and [SO₃] = 0.50 M. Determine whether the mixture is at equilibrium and, if not, the direction of net reaction.",
+   "model_answer": "Q = (0.50)² ÷ ((0.10)² × 0.050) = 0.25 ÷ 0.00050 = 500 M⁻¹. Q > Kc, so the mixture is not at equilibrium and the net reaction proceeds in the reverse direction (forming more SO₂ and O₂).",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-13",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "The temperature of an exothermic equilibrium reaction is increased. What happens to the value of Kc?",
+   "options": [
+    "It decreases",
+    "It increases",
+    "It stays the same",
+    "It becomes negative"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-14",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "2.00 mol of PCl₅ is placed in a 1.00 L flask and allowed to reach equilibrium: PCl₅(g) ⇌ PCl₃(g) + Cl₂(g). At equilibrium, 0.40 mol of PCl₃ is present. What is the value of Kc?",
+   "options": [
+    "0.10 M",
+    "0.25 M",
+    "0.080 M",
+    "10 M"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-15",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "1.00 mol of N₂ and 3.00 mol of H₂ are placed in a 2.00 L vessel. At equilibrium, 0.400 mol of NH₃ has formed. What is the value of Kc for N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
+   "options": [
+    "0.0145 M⁻²",
+    "0.417 M⁻²",
+    "17.3 M⁻²",
+    "0.0579 M⁻²"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-16",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "Explain why the value of Kc does not change when extra reactant is added to an equilibrium mixture at constant temperature.",
+   "model_answer": "Adding reactant makes Q smaller than K, so the forward reaction is temporarily favoured. Concentrations then adjust until the ratio of products to reactants again equals K. K depends only on temperature, which has not changed.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-17",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "For the reaction X(g) ⇌ Y(g), Kc = 4.0 at a certain temperature. If 1.00 M of X is initially present with no Y, what is the equilibrium concentration of Y?",
+   "options": [
+    "0.80 M",
+    "0.20 M",
+    "0.25 M",
+    "0.75 M"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-18",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "For 2A(g) ⇌ B(g), Kc = 2.5 × 10⁻³ M⁻¹. What is the value of Kc for 2B(g) ⇌ 4A(g) at the same temperature?",
+   "options": [
+    "400 M",
+    "6.3 × 10⁻⁶ M⁻²",
+    "1.6 × 10⁵ M²",
+    "200 M"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-19",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "What are the units of Kc for CH₃COOH(l) + C₂H₅OH(l) ⇌ CH₃COOC₂H₅(l) + H₂O(l), treating all species as being in the same solution?",
+   "options": [
+    "M",
+    "M⁻¹",
+    "No units",
+    "M²"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-20",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "For A(g) + B(g) ⇌ C(g), Kc = 2.0 M⁻¹. Determine the value and units of Kc for 2C(g) ⇌ 2A(g) + 2B(g) at the same temperature.",
+   "model_answer": "Reversing gives 1/2.0 = 0.50 M; doubling the coefficients squares this: (0.50)² = 0.25 M².",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-21",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "Which statement is true for a chemical system at dynamic equilibrium?",
+   "options": [
+    "The concentrations of reactants and products are equal",
+    "Both the forward and reverse reactions have stopped",
+    "The value of Kc is always equal to 1",
+    "The rates of the forward and reverse reactions are equal and non-zero"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-22",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "At a certain temperature, Kc for N₂O₄(g) ⇌ 2NO₂(g) is 4.6 × 10⁻³ M. What is Kc for 2NO₂(g) ⇌ N₂O₄(g) at the same temperature?",
+   "options": [
+    "4.6 × 10⁻³ M⁻¹",
+    "217 M⁻¹",
+    "0.068 M⁻¹",
+    "2.1 × 10⁻⁵ M⁻¹"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-23",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "For which reaction would the units of Kc be M?",
+   "options": [
+    "H₂(g) + I₂(g) ⇌ 2HI(g)",
+    "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)",
+    "PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)",
+    "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-24",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "Explain what is meant by the term 'dynamic equilibrium'.",
+   "model_answer": "In a closed system, the forward and reverse reactions continue to occur at equal rates, so there is no net change in the concentrations of reactants and products, even though particles are still reacting.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-3-25",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "0.800 mol of NO₂ is placed in a 2.00 L vessel. At equilibrium for 2NO₂(g) ⇌ N₂O₄(g), 0.200 mol of N₂O₄ is present. Calculate Kc.",
+   "model_answer": "NO₂ reacted = 2 × 0.200 = 0.400 mol, so 0.400 mol NO₂ remains. [NO₂] = 0.200 M and [N₂O₄] = 0.100 M. Kc = 0.100 ÷ (0.200)² = 2.50 M⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-eq-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "Which expression is the equilibrium constant, K, for the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g)?",
+   "options": [
+    "[NH₃]/([N₂][H₂])",
+    "[NH₃]²/([N₂][H₂]³)",
+    "([N₂][H₂]³)/[NH₃]²",
+    "2[NH₃]/([N₂] + 3[H₂])"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-eq-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "What are the units of K for the reaction 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)?",
+   "options": [
+    "mol L⁻¹",
+    "mol² L⁻²",
+    "No units",
+    "M⁻¹ (L mol⁻¹)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-eq-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "At a particular temperature, K for the reaction A(g) ⇌ B(g) is 4.0. What is the value of K for 2B(g) ⇌ 2A(g) at the same temperature?",
+   "options": [
+    "0.0625",
+    "0.25",
+    "−8.0",
+    "16"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-eq-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "A reaction mixture in a closed vessel has a reaction quotient Q = 2.5 × 10⁻³, while K at that temperature is 1.8 × 10⁻². Which statement is correct?",
+   "options": [
+    "The system is at equilibrium.",
+    "The net reaction will proceed in the reverse direction until Q decreases to K.",
+    "The net reaction will proceed in the forward direction until Q increases to K.",
+    "K will decrease until it equals Q."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-eq-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "mcq",
+   "prompt": "A reaction has K = 3 × 10¹⁵ at 25 °C. What can be concluded from this value alone?",
+   "options": [
+    "The reaction is very fast at 25 °C.",
+    "At equilibrium, the mixture contains mainly products.",
+    "The reaction is strongly endothermic.",
+    "The reaction goes to completion almost instantly once a catalyst is added."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a2-eq-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "0.500 mol of H₂(g) and 0.500 mol of I₂(g) were placed in a sealed 2.00 L vessel at 450 °C. At equilibrium, 0.780 mol of HI(g) was present. H₂(g) + I₂(g) ⇌ 2HI(g). Calculate K at 450 °C. (3 marks)",
+   "model_answer": "n(H₂) reacted = n(I₂) reacted = 0.780/2 = 0.390 mol, so 0.110 mol of each remains; equilibrium concentrations: [H₂] = [I₂] = 0.110/2.00 = 0.0550 M, [HI] = 0.780/2.00 = 0.390 M; K = [HI]²/([H₂][I₂]) = 0.390²/(0.0550 × 0.0550) = 50.3 (no units, as the mole totals on each side are equal).",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-eq-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "For 2NO₂(g) ⇌ N₂O₄(g), K = 6.0 M⁻¹ at a certain temperature. A mixture at this temperature contains [NO₂] = 0.20 M and [N₂O₄] = 0.50 M. Determine whether the mixture is at equilibrium and, if not, predict how [NO₂] will change. (3 marks)",
+   "model_answer": "Q = [N₂O₄]/[NO₂]² = 0.50/(0.20)² = 12.5 M⁻¹; Q > K (12.5 > 6.0), so the system is not at equilibrium; net reverse reaction occurs, so [NO₂] increases (and [N₂O₄] decreases) until Q = K.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a2-eq-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "Explain what is meant by 'dynamic equilibrium' and state the only factor that changes the value of K for a given reaction. (2 marks)",
+   "model_answer": "In a closed system the forward and reverse reactions continue to occur at equal rates, so the concentrations of reactants and products stay constant (no net change), even though particles are still reacting; only a change in temperature changes the value of K.",
+   "marks": 2
+  },
+  {
+   "id": "chem-3-3-c1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Equilibrium constants and calculations",
+   "type": "written",
+   "prompt": "0.100 mol of N₂O₄ is placed in a sealed 1.00 L flask: N₂O₄(g) ⇌ 2NO₂(g). At equilibrium, [NO₂] = 0.060 M. Calculate K.",
+   "model_answer": "K ≈ 0.051 M",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹, the volume of the vessel is decreased at constant temperature. How does the system respond?",
+   "options": [
+    "The equilibrium shifts to the left, because there are more gas particles on the reactant side",
+    "There is no shift, because pressure does not affect gaseous equilibria",
+    "The equilibrium shifts to the right, because the reaction is exothermic",
+    "The equilibrium shifts to the right, because there are fewer gas particles on the product side"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "The temperature of an equilibrium mixture of N₂, H₂ and NH₃ (ΔH = −92 kJ mol⁻¹) is increased. Which statement is correct?",
+   "options": [
+    "The rate and the equilibrium yield of ammonia both increase",
+    "The rate decreases but the equilibrium yield of ammonia increases",
+    "The rate increases but the equilibrium yield of ammonia decreases",
+    "The rate increases and the yield of ammonia is unchanged"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "The Haber process is typically run at about 400–450 °C, even though lower temperatures give a higher equilibrium yield. This is because:",
+   "options": [
+    "the reaction is endothermic, so high temperatures increase yield",
+    "the iron catalyst only increases the yield at high temperatures",
+    "ammonia decomposes completely below 400 °C",
+    "a moderate temperature gives an acceptable yield at a fast enough rate (a compromise)"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "Using Le Chatelier's principle, explain why increasing pressure increases the equilibrium yield of ammonia in N₂(g) + 3H₂(g) ⇌ 2NH₃(g).",
+   "model_answer": "Increasing pressure (by decreasing volume) increases the concentration of all gases. The system partially opposes this by shifting to the side with fewer gas particles; there are 4 mol of gas on the left and 2 mol on the right, so the equilibrium shifts right, increasing the yield of ammonia.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "A catalyst is added to an equilibrium mixture of N₂, H₂ and NH₃. What happens to the amount of ammonia?",
+   "options": [
+    "It increases",
+    "It decreases",
+    "It does not change",
+    "It increases, then returns to its original amount"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Argon is added to an equilibrium mixture of N₂, H₂ and NH₃ in a rigid sealed vessel at constant temperature. What happens to the equilibrium position?",
+   "options": [
+    "It shifts to the right because the total pressure increases",
+    "It shifts to the left because argon reacts with ammonia",
+    "It shifts to the right because argon acts as a catalyst",
+    "It does not shift"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "In an industrial ammonia plant, ammonia is continuously removed by condensing it. The effect of this is to:",
+   "options": [
+    "shift the equilibrium to the left, regenerating nitrogen and hydrogen",
+    "increase the value of Kc",
+    "lower the activation energy of the reaction",
+    "shift the equilibrium to the right, increasing the overall conversion of reactants"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "The Haber process (ΔH = −92 kJ mol⁻¹) is operated at about 450 °C. Explain this choice in terms of both rate and yield.",
+   "model_answer": "Because the reaction is exothermic, lower temperatures give a higher equilibrium yield. However, at low temperatures the rate is too slow to be economical. About 450 °C (with an iron catalyst) is a compromise that gives an acceptable yield at a fast enough rate.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-9",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) is an equilibrium in which FeSCN²⁺ is deep red. A few crystals of KSCN are dissolved in the mixture. What is observed?",
+   "options": [
+    "The solution becomes a deeper red",
+    "The solution becomes paler red",
+    "The colour does not change",
+    "The solution becomes colourless"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-10",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "For Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq) (deep red), a few drops of AgNO₃ solution are added, precipitating AgSCN. What is observed?",
+   "options": [
+    "The red colour becomes paler",
+    "The red colour deepens",
+    "The colour does not change",
+    "The solution turns blue"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-11",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "2NO₂(g) ⇌ N₂O₄(g), ΔH = −57 kJ mol⁻¹. NO₂ is brown and N₂O₄ is colourless. A sealed flask of the equilibrium mixture is placed in hot water. What is observed?",
+   "options": [
+    "The mixture becomes paler",
+    "The colour does not change",
+    "The mixture becomes darker brown",
+    "The mixture becomes colourless"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-12",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "A syringe contains an equilibrium mixture of 2NO₂(g) (brown) ⇌ N₂O₄(g) (colourless). The plunger is pushed in and held. Describe and explain the colour changes observed.",
+   "model_answer": "The colour immediately becomes darker because [NO₂] increases when the volume decreases. The system then shifts right, towards fewer gas particles, converting some NO₂ to N₂O₄, so the colour lightens. The final colour is still darker than the original because [NO₂] is only partially restored.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-13",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "A gas syringe containing an equilibrium mixture of brown NO₂ and colourless N₂O₄ (2NO₂ ⇌ N₂O₄) is quickly compressed to half its volume. What is observed?",
+   "options": [
+    "The colour lightens immediately and stays lighter than originally",
+    "The colour darkens and stays at that darker shade with no further change",
+    "There is no colour change because the number of molecules is unchanged",
+    "The colour darkens immediately, then lightens somewhat but remains darker than originally"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-14",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "For H₂(g) + I₂(g) ⇌ 2HI(g), the pressure is increased by decreasing the volume. What is the effect on the equilibrium position?",
+   "options": [
+    "It shifts right, because the products have fewer gas particles",
+    "No shift occurs, because there are equal numbers of gas particles on each side",
+    "It shifts left, because the reactants have fewer gas particles",
+    "It shifts right, because the reaction is exothermic"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-15",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "In the contact process, 2SO₂(g) + O₂(g) ⇌ 2SO₃(g), ΔH = −197 kJ mol⁻¹. Which conditions would give the highest equilibrium yield of SO₃?",
+   "options": [
+    "Low temperature and high pressure",
+    "High temperature and high pressure",
+    "Low temperature and low pressure",
+    "High temperature and low pressure"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-16",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "written",
+   "prompt": "For CH₄(g) + H₂O(g) ⇌ CO(g) + 3H₂(g), ΔH = +206 kJ mol⁻¹, predict the effect of increasing the temperature on the value of Kc and on the yield of hydrogen. Explain.",
+   "model_answer": "Kc increases and the yield of hydrogen increases. The forward reaction is endothermic, so increasing temperature favours the forward direction to partially absorb the added heat, increasing the product concentrations relative to reactants.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-17",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "The contact process is usually operated at only slightly above atmospheric pressure, even though high pressure would increase yield. The main reason is that:",
+   "options": [
+    "high pressure would decrease the yield of SO₃",
+    "high pressure would poison the V₂O₅ catalyst",
+    "the conversion to SO₃ is already very high at low pressure, so the extra cost of high pressure is not justified",
+    "the reaction cannot occur above atmospheric pressure"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-4-18",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Le Chatelier's principle and yield optimisation",
+   "type": "mcq",
+   "prompt": "Water is added to dilute an equilibrium mixture of Fe³⁺(aq) + SCN⁻(aq) ⇌ FeSCN²⁺(aq). How does the equilibrium respond?",
+   "options": [
+    "It shifts to the left, the side with more dissolved particles",
+    "It shifts to the right, the side with fewer dissolved particles",
+    "It does not shift, because all species are diluted equally",
+    "It shifts to the right, because water is a product"
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

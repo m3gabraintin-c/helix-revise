@@ -1,0 +1,123 @@
+{
+ "items": [
+  {
+   "id": "bio12a1-ap-18",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A's estimate holds. Radiotherapy killing by DNA damage is the standard mechanism; the distractors are clearly wrong except angiogenesis and mitosis. No matching statistic, so low. Judge B's distractor claim (drug-type mechanisms) is not in the options."
+  },
+  {
+   "id": "bio12a1-ap-20",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": ["biology-2021-mc-q9", "biology-2021-mc-q11"],
+   "basis": "Tie-break: between the two judges. Applying apoptosis to a damaged cell is an easy application; the only option that fits is obvious. Q9 (96%) is the closer recall proxy. Q11 (50%) is a development-context item with a harder distractor, so it sets a lower bound rather than a match."
+  },
+  {
+   "id": "bio12a1-ap-24",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["biology-2020-e1-q10ci"],
+   "basis": "Tie-break: judge A's evidence is the better match. A short written difference calculation from data (0.8 of 1 mark, 80%) has the same skill and format as this two-mark subtraction with a stated conclusion. The MCQ calculation at 77% (judge B) is a different format. Set slightly below the proxy for the extra conclusion mark."
+  },
+  {
+   "id": "vce-bio12-ap-c1",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": ["biology-2021-mc-q9"],
+   "basis": "Tie-break: the reasoning step (losing the damage trigger lets damaged cells survive and divide) adds demand beyond the 96% recall proxy, so the estimate sits between the two judges, nearer judge A. The distractors are clearly wrong. Medium confidence because the only evidence is a recall item in the same area."
+  },
+  {
+   "id": "bio12a1-sc-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": ["biology-2023-mc-q6"],
+   "basis": "Tie-break: judge A holds. The 2023 MCQ on selective gene expression is the same skill and format (75%). Judge B's regulatory-gene item (2021-e1-q2c) is a written justification task with a different demand, so it is a weaker match. The 'contain different genes' distractor is a known misconception, which keeps this below the proxy."
+  },
+  {
+   "id": "bio12a1-sc-5",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A's view holds more closely. Three of four options are plainly wrong, and the correct one states both defining properties (self-renewal and differentiation). Judge B's 'options are close' does not fit the text. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-sc-11",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two. The correct option needs three features together (dead, lignified, no end walls). The other options are clear mismatches, but the end-wall and living-cell features are easy to mix up with phloem. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-sc-12",
+   "p": 88,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A's view holds. The stem names long-distance conduction, and the other options are obviously unrelated to it (short axon, chloroplasts, permeable membrane). Judge B's 70 underweights the cue in the stem. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-sc-13",
+   "p": 70,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: near the midpoint of the two judges. The correct answer follows from the nucleus controlling protein synthesis, and elimination helps because the other three options are unrelated. The 'advantage because' wording adds some demand. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-sc-16",
+   "p": 85,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A holds. Tracheal cilia moving mucus is a standard Unit 1 function. Surfactant is the only option that could confuse students, and it is tied to the alveoli. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-sc-19",
+   "p": 60,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two, leaning to judge A. Active loading needs ATP, so mitochondria follow from that link, but the photosynthesis distractor is plausible for green-tissue thinking. Judge B's point that the link is not stated has some weight. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-sc-22",
+   "p": 42,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two, nearer judge B. Any one correct advantage is accepted (non-invasive collection is the usual one), which makes the item easier than judge A's 30 implies, but it requires the source comparison, which Year 11 may not have covered. No matching statistic, so low."
+  },
+  {
+   "id": "vce-bio12-st-c1",
+   "p": 55,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A's estimate holds more closely. Three potency terms must all be right, and the zygote-as-pluripotent error is a known trap. The matching format keeps it at mid-range. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-pl-2",
+   "p": 72,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: nearer judge A. The tall-tree cue points to transpiration pull, and the correct option is the most detailed. Root pressure is a real misconception, and judge B's listed distractors include capillary action, which is not an option. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-pl-3",
+   "p": 80,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: judge A holds. This is a vocabulary recall item with four distinct terms, and the stem describes the process directly. Judge B's 60 is too low for this format. No matching statistic, so low."
+  },
+  {
+   "id": "bio12a1-pl-4",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": ["biology-2021-mc-q40", "biology-2022-mc-q12"],
+   "basis": "Tie-break: between the two. Explaining a result with the concentration-gradient mechanism is closer to the 2021 experiment-conclusion item (47%) than to the 2022 qualitative-data item (64%), so the estimate sits nearer judge A's 60 and above judge B's 40. The 'lowers temperature' distractor is plausible."
+  },
+  {
+   "id": "bio12a1-pl-5",
+   "p": 66,
+   "confidence": "low",
+   "evidence": [],
+   "basis": "Tie-break: between the two, nearer judge A. The correct option holds the two cues (sieve plates and companion cells), and the other options are clearly wrong. Judge B's 'correct-looking distractors' is overstated. Knowing the cells are living is the main demand. No matching statistic, so low."
+  }
+ ]
+}

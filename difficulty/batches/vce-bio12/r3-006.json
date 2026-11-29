@@ -1,0 +1,769 @@
+{
+ "course": "vce-bio12",
+ "course_name": "Biology (VCE · Units 1 & 2)",
+ "pack": "biology",
+ "questions": [
+  {
+   "id": "bio12a2-endex-6",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Outline the three main processes involved in forming urine in the nephron. (3 marks)",
+   "model_answer": "Filtration: blood pressure forces water and small solutes (glucose, salts, urea) out of the glomerulus into the Bowman's capsule; reabsorption: useful substances such as glucose, amino acids, many ions and much of the water move from the tubule back into the blood; secretion: extra wastes or ions such as H⁺, K⁺ and some drugs are actively moved from the blood into the tubule.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-endex-7",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Hormones circulate throughout the whole body, yet each one affects only certain cells. Explain why. (2 marks)",
+   "model_answer": "A hormone can only act on cells that have receptors complementary in shape to that hormone; only these target cells bind the hormone and start a response, while other cells lack the receptor and are not affected.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-endex-8",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "The anterior pituitary gland is sometimes called the master gland. Explain this description, and explain why the hypothalamus is also important in endocrine control. (3 marks)",
+   "model_answer": "The anterior pituitary secretes tropic hormones such as TSH, ACTH, FSH and LH; these stimulate other endocrine glands (thyroid, adrenal cortex, gonads) to release their own hormones, so it controls many glands; however, the pituitary is itself controlled by releasing hormones from the hypothalamus (e.g. TRH), which links the nervous system to the endocrine system.",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-endex-9",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Which cells of the islets of Langerhans secrete insulin?",
+   "options": [
+    "alpha cells",
+    "acinar cells",
+    "beta cells",
+    "delta cells"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-10",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "A diet lacking iodine would most directly reduce the production of which hormone?",
+   "options": [
+    "thyroxine",
+    "insulin",
+    "adrenaline",
+    "antidiuretic hormone"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-11",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Which sequence correctly describes the negative feedback control of blood glucose after a meal?",
+   "options": [
+    "High blood glucose stimulates glucagon release; glucagon lowers blood glucose, which then stimulates more glucagon release.",
+    "High blood glucose stimulates insulin release; insulin raises blood glucose, which then reduces insulin release.",
+    "High blood glucose stimulates adrenaline release; adrenaline lowers blood glucose, which then stimulates more adrenaline release.",
+    "High blood glucose stimulates insulin release; insulin lowers blood glucose, which then reduces insulin release."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-12",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "A person has lost a large volume of water through sweating. Which response is expected?",
+   "options": [
+    "ADH secretion decreases, so the collecting ducts become less permeable and more dilute urine is produced.",
+    "ADH secretion increases, so the collecting ducts become more permeable to water and more concentrated urine is produced.",
+    "ADH secretion increases, so the collecting ducts become more permeable to water and less concentrated urine is produced.",
+    "ADH secretion decreases, so more water is reabsorbed and urine volume increases."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-13",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Antidiuretic hormone (ADH), produced in the hypothalamus, acts mainly on which part of the nephron?",
+   "options": [
+    "Collecting duct",
+    "Bowman's capsule",
+    "Glomerulus",
+    "Ureter"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-14",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "The loop of Henle is part of the nephron. What is its main function?",
+   "options": [
+    "To filter blood under high pressure at the glomerulus.",
+    "To produce urea from ammonia in the nephron.",
+    "To reabsorb all the remaining glucose before the collecting duct.",
+    "To create a concentration gradient in the medulla so that water can be reabsorbed in the collecting duct."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-15",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Urea, the main nitrogenous waste in humans, is formed in the liver from which substance?",
+   "options": [
+    "glucose",
+    "ammonia produced when excess amino acids are broken down",
+    "cholesterol",
+    "glycogen"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-16",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "In haemodialysis, what is the main purpose of the dialysis fluid?",
+   "options": [
+    "To hold a lower concentration of waste substances than the blood, so wastes diffuse out of the blood.",
+    "To add urea to the blood so that the kidneys can filter it.",
+    "To replace red blood cells that are lost during treatment.",
+    "To pump blood through the kidney to increase filtration pressure."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-17",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Which statement best describes the cause of type 1 diabetes mellitus?",
+   "options": [
+    "The pancreas produces too much glucagon, so liver glycogen is broken down continuously.",
+    "Cells cannot respond to insulin because glucagon blocks their receptors.",
+    "The proximal tubule of the kidney is blocked, so glucose cannot be reabsorbed.",
+    "The beta cells of the islets are destroyed, usually by the immune system, so little or no insulin is made."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-18",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "A sudden fright causes the adrenal medulla to release adrenaline. Which change is a direct effect of adrenaline?",
+   "options": [
+    "Decreased heart rate and constriction of the bronchioles.",
+    "Increased heart rate and dilation of the bronchioles.",
+    "Increased blood flow to the digestive system.",
+    "Decreased breakdown of glycogen in the liver."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-19",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Aldosterone, which increases sodium reabsorption in the kidney, is secreted by the",
+   "options": [
+    "adrenal medulla.",
+    "posterior pituitary.",
+    "adrenal cortex.",
+    "thyroid gland."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-20",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Which of these is an example of excretion rather than egestion?",
+   "options": [
+    "Removal of undigested fibre in the faeces.",
+    "Secretion of digestive enzymes into the duodenum.",
+    "Absorption of glucose across the wall of a villus.",
+    "Release of carbon dioxide from the lungs."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-21",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Where in the nephron is the greatest proportion of the filtered water reabsorbed?",
+   "options": [
+    "Proximal convoluted tubule, where about two-thirds of the filtered water is reabsorbed.",
+    "Bowman's capsule, where most of the filtered water returns to the blood.",
+    "Ureter, where urine is concentrated before it reaches the bladder.",
+    "Urethra, where most of the remaining water is reabsorbed."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-22",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "Which statement correctly describes steroid hormones such as aldosterone?",
+   "options": [
+    "They are made of amino acids and are stored in vesicles until released.",
+    "They are water-soluble and bind only to receptors on the outer cell membrane.",
+    "They are lipid-soluble, cross the cell membrane and bind receptors inside the target cell.",
+    "They travel only through nerves to reach their target cells."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-23",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "The anterior and posterior lobes of the pituitary gland differ in where their hormones come from. Describe this difference. (2 marks)",
+   "model_answer": "The posterior pituitary stores and releases ADH and oxytocin, which are made in the hypothalamus [1]; the anterior pituitary makes and secretes its own tropic hormones, whose release is controlled by releasing hormones from the hypothalamus [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-endex-24",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "When blood thyroxine concentration falls, the hypothalamus and pituitary respond. Describe the sequence of events that restores thyroxine to normal levels. (3 marks)",
+   "model_answer": "Falling thyroxine removes inhibition of the hypothalamus, which releases TRH [1]; TRH stimulates the anterior pituitary to secrete TSH [1]; TSH stimulates the thyroid to secrete more thyroxine, which returns to normal and then inhibits TRH and TSH release [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-endex-25",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Explain why insulin must be injected rather than swallowed as a tablet by a person with type 1 diabetes. (2 marks)",
+   "model_answer": "Insulin is a protein, so it would be digested by enzymes in the stomach and small intestine and lose its function [1]; injection delivers intact insulin directly into the blood [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-endex-26",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Name two organs, other than the kidneys, that excrete wastes, and state one waste each removes. (2 marks)",
+   "model_answer": "Lungs remove carbon dioxide (and water vapour) [1]; skin removes water, salts and urea in sweat [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-endex-27",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Explain why urea accumulates in the blood of a person whose kidneys have failed. (2 marks)",
+   "model_answer": "Urea is normally filtered at the glomerulus and removed from the body in urine [1]; when kidney function fails, urea is not filtered out or excreted, so it builds up in the blood [1].",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-endex-28",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Name the process by which the liver converts excess glucose into glycogen for storage. (1 mark)",
+   "model_answer": "Glycogenesis [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-endex-29",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Explain why a person who drinks a large volume of water produces a large volume of dilute urine. (3 marks)",
+   "model_answer": "Drinking a large volume lowers the solute concentration of the blood [1]; less ADH is released from the posterior pituitary [1]; the collecting ducts become less permeable to water, so less water is reabsorbed and dilute urine is produced [1].",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-endex-30",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Describe how a fall in blood glucose is detected and corrected, naming the cells and hormone involved. (4 marks)",
+   "model_answer": "Alpha cells of the islets of Langerhans respond to the fall by secreting glucagon into the blood [1]; glucagon binds to receptors on liver cells and stimulates the breakdown of glycogen (glycogenolysis) [1]; glucose is released into the blood, raising blood glucose towards normal [1]; the rising glucose reduces glucagon secretion, which is negative feedback [1].",
+   "marks": 4
+  },
+  {
+   "id": "bio12a2-endex-31",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "written",
+   "prompt": "Outline how the structure of the proximal convoluted tubule cells suits their function in reabsorption. (2 marks)",
+   "model_answer": "Microvilli on the cell surface increase surface area for reabsorption of glucose, amino acids and ions [1]; many mitochondria supply the ATP needed for active transport [1].",
+   "marks": 2
+  },
+  {
+   "id": "vce-bio12-en-c1",
+   "topic": "Unit 1 AOS 1–2: Cell division and systems",
+   "subtopic": "Endocrine and excretory systems",
+   "type": "mcq",
+   "prompt": "A hormone travels in the blood to every cell, but it affects only some. This is because:",
+   "options": [
+    "The hormone is destroyed before it reaches most cells",
+    "Only target cells have receptors complementary to that hormone",
+    "Only cells near the gland receive it",
+    "Other cells are too small"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Which sequence correctly shows the stimulus-response model?",
+   "options": [
+    "Stimulus → modulator → receptor → effector → response",
+    "Receptor → stimulus → effector → modulator → response",
+    "Stimulus → receptor → modulator → effector → response",
+    "Stimulus → effector → receptor → modulator → response"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-2",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Negative feedback is best described as a mechanism in which",
+   "options": [
+    "the response increases the size of the original change.",
+    "the response counteracts the original change, returning the variable towards its set point.",
+    "the body stops responding to a stimulus after repeated exposure.",
+    "receptors are switched off so the variable can change freely."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-3",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "When blood pressure rises, stretch receptors in the walls of the aorta send impulses to the medulla oblongata, which then sends impulses to the heart that slow the heart rate. In this pathway, the medulla oblongata acts as the",
+   "options": [
+    "modulator.",
+    "receptor.",
+    "effector.",
+    "stimulus."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-4",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of positive feedback?",
+   "options": [
+    "Sweating when body temperature rises",
+    "Release of insulin when blood glucose rises",
+    "Release of ADH when blood becomes more concentrated",
+    "Release of oxytocin during childbirth, which causes stronger contractions that trigger more oxytocin release"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-5",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "A student's core body temperature was recorded every hour for 24 hours. It varied between 36.4 °C and 37.2 °C. The best conclusion from these data is that",
+   "options": [
+    "the student's thermoregulation was failing.",
+    "homeostasis keeps a variable within a narrow tolerance range rather than at one fixed value.",
+    "body temperature is controlled by positive feedback.",
+    "the student was ill, because temperature should stay at exactly 37.0 °C."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-6",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Distinguish between negative feedback and positive feedback. (2 marks)",
+   "model_answer": "In negative feedback, the response reduces or reverses the original stimulus, returning the variable towards its set point and maintaining homeostasis; in positive feedback, the response increases or amplifies the original stimulus, moving the variable further from its starting value until an end point is reached (e.g. childbirth, blood clotting).",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-srm-7",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "A person touches a hot pan and immediately pulls their hand away. Using the stimulus-response model, identify the stimulus, receptor, modulator, effector and response. (3 marks)",
+   "model_answer": "Stimulus: high temperature of the pan on the skin; receptor: thermoreceptors/pain receptors in the skin of the hand; modulator: the spinal cord (a reflex arc through interneurons); effector: skeletal muscles of the arm (e.g. biceps); response: muscle contraction that moves the hand away from the pan. (3 marks for all five correct, 2 for four, 1 for two or three.)",
+   "marks": 3
+  },
+  {
+   "id": "bio12a2-srm-8",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Explain why keeping body temperature and pH within narrow ranges is important for the functioning of cells. (2 marks)",
+   "model_answer": "Cell metabolism depends on enzymes, which have an optimum temperature and pH; large changes alter the shape of the active site or denature the enzyme (or slow reactions a lot if too cold), so metabolic reactions could not continue at the rates cells need.",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-srm-9",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "The value around which a homeostatic variable is normally maintained is called the",
+   "options": [
+    "stimulus.",
+    "set point.",
+    "effector.",
+    "modulator."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-10",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Which of the following best defines a receptor in the stimulus-response model?",
+   "options": [
+    "a structure that detects a change in the internal or external environment and sends information to the modulator.",
+    "a structure that carries out the response, such as a muscle or gland.",
+    "the change in the environment that starts the pathway.",
+    "the control centre that compares the information with the set point and decides on a response."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-11",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "During sweating on a hot day, the sweat glands in the skin act as the",
+   "options": [
+    "stimulus.",
+    "receptor.",
+    "modulator.",
+    "effector."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-12",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "After a meal, blood glucose rises and insulin is released, causing body cells to take up glucose and the liver to store it. Which statement about this pathway is correct?",
+   "options": [
+    "It is positive feedback, because insulin raises blood glucose further.",
+    "It is negative feedback, because insulin increases the original rise in blood glucose.",
+    "It is negative feedback, because the response lowers blood glucose back towards the set point.",
+    "It is not feedback, because the response does not involve the nervous system."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-13",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Which statement about blood clotting is correct?",
+   "options": [
+    "It is negative feedback, because the clot reverses the cut in the blood vessel.",
+    "It is positive feedback, because each clotting factor activates more clotting factors, amplifying the response until a clot forms.",
+    "It is negative feedback, because platelets stop clotting once bleeding starts.",
+    "It is not a feedback process, because it does not involve a receptor."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-14",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Normal arterial blood pH is 7.35–7.45. Which value lies outside this normal range?",
+   "options": [
+    "7.38",
+    "7.42",
+    "7.31",
+    "7.36"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-15",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "When the blood becomes more concentrated, osmoreceptors in the hypothalamus detect the change and more ADH is released. What is the effect of ADH on the kidney, and on the blood?",
+   "options": [
+    "The collecting ducts reabsorb more water, so the blood becomes more dilute.",
+    "The collecting ducts reabsorb less water, so the blood becomes more dilute.",
+    "The collecting ducts reabsorb more water, so the blood becomes more concentrated.",
+    "The collecting ducts reabsorb more salt, so the blood becomes more concentrated."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-16",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Why do most homeostatic control systems use negative feedback rather than positive feedback?",
+   "options": [
+    "Negative feedback makes the variable change faster, which is needed in emergencies.",
+    "Negative feedback keeps the variable close to its set point, so conditions stay within the limits cells need.",
+    "Negative feedback removes the need for receptors and effectors.",
+    "Negative feedback allows the stimulus to be maintained indefinitely."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-17",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "A person has not eaten for several hours and their blood glucose begins to fall. In the stimulus-response model, the stimulus is the",
+   "options": [
+    "release of glucagon from the pancreas.",
+    "release of glucose from the liver.",
+    "uptake of glucose by body cells.",
+    "fall in blood glucose concentration."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-18",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Which of the following is a response rather than a stimulus?",
+   "options": [
+    "Shivering, the rapid contraction of skeletal muscles that generates heat.",
+    "A fall in environmental temperature.",
+    "A rise in blood pressure detected by stretch receptors.",
+    "An increase in blood carbon dioxide concentration."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-19",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "A homeostatic response reduces a deviation from the set point, but the variable overshoots the set point before settling back. How should this pattern be classified?",
+   "options": [
+    "Positive feedback, because the variable moved past the set point.",
+    "Negative feedback, because the response still acts to reduce the deviation from the set point.",
+    "Positive feedback, because the response needed more than one correction.",
+    "Not feedback, because the variable did not stay at the set point."
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-20",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "What is the main purpose of a positive feedback loop in the body?",
+   "options": [
+    "To keep a variable within a narrow range around its set point.",
+    "To switch off the stimulus once it has been detected.",
+    "To rapidly drive a process to completion, such as childbirth or blood clotting.",
+    "To stop receptors from responding to repeated stimuli."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-21",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "A person is exposed to cold air and their core body temperature begins to fall. Which part of the pathway is the effector?",
+   "options": [
+    "Thermoreceptors in the skin.",
+    "The hypothalamus, which compares the temperature with the set point.",
+    "The fall in core body temperature.",
+    "The skeletal muscles, which contract to shiver and produce heat."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-22",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Define the term stimulus in the stimulus-response model. (1 mark)",
+   "model_answer": "A change in the internal or external environment that is detected by a receptor. [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-23",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "State the role of the modulator in the stimulus-response model. (1 mark)",
+   "model_answer": "The modulator (control centre) receives information from the receptor and coordinates the response by signalling the effector. [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-24",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Define the term tolerance range as it applies to homeostasis. (1 mark)",
+   "model_answer": "The narrow band of values, either side of the set point, within which a homeostatic variable is kept. [1]",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-srm-25",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Explain why sweating is an example of negative feedback. (2 marks)",
+   "model_answer": "The stimulus is a rise in body temperature, which is detected and triggers sweating. [1] Evaporation of sweat cools the body, reversing the original rise and returning temperature towards the set point. [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-srm-26",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Identify the stimulus and describe the response that helps restore blood pH during vigorous exercise. (2 marks)",
+   "model_answer": "Stimulus: a rise in blood carbon dioxide concentration (fall in pH), detected by chemoreceptors. [1] Response: increased rate and depth of breathing, produced by the diaphragm and intercostal muscles, expels carbon dioxide and returns blood pH towards its set point. [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-srm-27",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Explain why it is important that the modulator compares information from receptors with the set point before signalling an effector. (2 marks)",
+   "model_answer": "The modulator determines whether the variable has deviated from the set point. [1] This allows an appropriately sized and directed response to be sent to the effector to reverse the change. [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-srm-28",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Explain why a negative feedback response that is too slow or too weak may fail to keep a variable within its tolerance range. (2 marks)",
+   "model_answer": "The response must reverse the stimulus quickly and strongly enough to counteract it. [1] If it is too slow or too weak, the variable keeps changing and can move outside the tolerance range, which may damage cells or disrupt function. [1]",
+   "marks": 2
+  },
+  {
+   "id": "bio12a2-srm-29",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "written",
+   "prompt": "Describe a negative feedback pathway that increases water reabsorption when the blood becomes more concentrated, identifying the receptor, modulator and effector. (3 marks)",
+   "model_answer": "Receptor: osmoreceptors that detect the increased solute concentration of the blood. [1] Modulator: the hypothalamus, which signals the posterior pituitary to release ADH into the blood. [1] Effector: the kidney collecting ducts, which reabsorb more water, diluting the blood and reversing the change. [1]",
+   "marks": 3
+  },
+  {
+   "id": "vce-bio12-sr-c1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Stimulus-response model and negative feedback",
+   "type": "mcq",
+   "prompt": "Which is an example of positive feedback rather than negative feedback?",
+   "options": [
+    "Sweating when body temperature rises, which lowers body temperature back to normal",
+    "Oxytocin increasing uterine contractions during childbirth, which cause more oxytocin release",
+    "Insulin release when blood glucose rises, which lowers blood glucose back to normal",
+    "ADH release when the blood becomes concentrated, which increases water reabsorption"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-1",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "The thermoregulatory control centre in humans is located in the",
+   "options": [
+    "medulla oblongata.",
+    "cerebellum.",
+    "hypothalamus.",
+    "thyroid gland."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-2",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "On a cold morning, which response would reduce heat loss from the body?",
+   "options": [
+    "Vasodilation of arterioles supplying the skin",
+    "Increased sweating",
+    "Decreased secretion of thyroxine",
+    "Vasoconstriction of arterioles supplying the skin"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "bio12a2-thermo-3",
+   "topic": "Unit 1 AOS 2: Homeostasis",
+   "subtopic": "Thermoregulation",
+   "type": "mcq",
+   "prompt": "During shivering, the effectors that generate heat are",
+   "options": [
+    "skeletal muscles, which contract rapidly and involuntarily.",
+    "sweat glands, which release warm fluid onto the skin.",
+    "smooth muscles in the stomach wall.",
+    "thermoreceptors in the skin."
+   ],
+   "answer": "A",
+   "marks": 1
+  }
+ ]
+}

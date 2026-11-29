@@ -1,0 +1,71 @@
+{
+ "items": [
+  {
+   "id": "general-8-3-13",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-33"
+   ],
+   "basis": "Counting edges in K3,4 is 3 x 4, one multiplication once the complete bipartite definition is known. The 75% degree-sum item is related but not the same skill, so confidence stays medium. Judge A's 72 is a little high for an unfamiliar notation; Judge B's 58 is a little low for a one-step product with four options. Settled at 66."
+  },
+  {
+   "id": "general-8-3-25",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "general-2024-e2-14a"
+   ],
+   "basis": "Same skill and format as the 2024 14a item (finding a cut value, 1 mark, mean 0.8). Only the forward edges count (12+9+4=25). The back-edge trap is real but it is the known rule for cut values, so it does not lower the rate much. Judge A's 75 with high confidence is right; Judge B's 58 undervalues a same-skill match."
+  },
+  {
+   "id": "general-8-4-1",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14a",
+    "general-2024-e2-15d"
+   ],
+   "basis": "Minimum completion time needs a forward pass over six activities with two paths tied at 12, and the sum-of-durations distractor (21) and the 11-week path are traps. The 2023 14a earliest-completion item (0.7) is the closest skill match; the 2024 15d earliest-or-latest item (0.3) is a harder written version of the same pass. Judge A's 60 is slightly high for six activities; Judge B's 42 leans on the 0.3 item alone. Settled at 55, medium."
+  },
+  {
+   "id": "general-8-4-9",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e1-40",
+    "general-2024-e2-15e"
+   ],
+   "basis": "Identifying the critical path needs both path lengths (11 and 12), and two options break precedence, which makes it easier for a student who checks the network. The 2024 MCQ item on reading predecessors scored 32%, the closest format match. The 15e critical-value item (0.1) is a harder written version. Judge A's 40 is near the MCQ evidence; Judge B's 55 gives too much credit to the 2023 14a item, which is about completion time, not critical path. Settled at 45, medium."
+  },
+  {
+   "id": "general-8-4-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14a",
+    "general-2024-e2-15d"
+   ],
+   "basis": "Same network as 8-4-9, asking for minimum completion time (12 via B-D-E, with 11 from A-C-E and 21 from the sum of durations as traps). The 2023 14a earliest-completion item (0.7) is the closest skill match and the 2024 15d item (0.3) is a harder earliest-or-latest version. Judge A's 60 is closer to the skill match; Judge B's 45 relies on 14e, which mixes in float and is a weaker match. Settled at 58, medium."
+  },
+  {
+   "id": "general-8-4-17",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "general-2023-e2-14c",
+    "general-2024-e2-15c"
+   ],
+   "basis": "Recalling that activities are directed edges is a convention fact, and two of the four options (face, loop) are obviously wrong. The vertex distractor is the real trap. The 2023 14c counting item (0.4) and the 2024 15c dummy-activity item (0.1) are related but test counting and construction, not the convention, so confidence is medium. Judge A's 85 is too high given that evidence; Judge B's 60 gives the vertex trap too much weight. Settled at 72."
+  },
+  {
+   "id": "general-8-4-24",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "general-2024-e2-15c"
+   ],
+   "basis": "Written definition and purpose of a dummy activity, 1 mark. The only dummy evidence is the 2024 15c construction item (0.1), which is harder than stating a definition, so the same-format requirement for high confidence is not met. Judge B's high confidence is not earned. Judge A's 45 is a little high for a two-part written answer; Judge B's 30 is a little low for a definition a student is taught. Settled at 38, medium."
+  }
+ ]
+}

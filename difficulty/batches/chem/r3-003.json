@@ -1,0 +1,805 @@
+{
+ "course": "chem",
+ "course_name": "Chemistry (VCE · Units 3 & 4)",
+ "pack": "chem",
+ "questions": [
+  {
+   "id": "chem-3-1-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "According to collision theory, which conditions must be met for a collision between reactant particles to result in a reaction?",
+   "options": [
+    "The particles must collide with the correct orientation, regardless of their energy",
+    "The particles must collide with energy at least equal to the activation energy and with the correct orientation",
+    "The particles must collide with energy exactly equal to the enthalpy change of the reaction",
+    "The particles must collide at least twice before bonds can break"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "A student reacts magnesium ribbon with 0.50 M and then 2.0 M hydrochloric acid at the same temperature. The main reason the 2.0 M acid reacts faster is that:",
+   "options": [
+    "the activation energy of the reaction is lowered at higher concentration",
+    "there are more acid particles per unit volume, so the frequency of collisions increases",
+    "a greater proportion of collisions have energy equal to or greater than the activation energy",
+    "each acid particle has a higher average kinetic energy"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Powdered calcium carbonate reacts faster with dilute hydrochloric acid than the same mass of marble chips because the powder:",
+   "options": [
+    "has a lower activation energy for the reaction",
+    "produces a greater total amount of carbon dioxide",
+    "raises the temperature of the acid before reacting",
+    "has a larger surface area, increasing the frequency of collisions with acid particles"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "Using collision theory, explain why marble chips react faster with 2 M hydrochloric acid than with 1 M hydrochloric acid at the same temperature.",
+   "model_answer": "The 2 M acid has more H⁺ ions per unit volume, so collisions between H⁺ and the CaCO₃ surface occur more frequently. With more collisions per second, there are more successful collisions per second (the proportion of successful collisions is unchanged), so the rate is greater.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "The volume of a sealed vessel containing a gaseous reaction mixture is halved at constant temperature. The rate of reaction increases mainly because:",
+   "options": [
+    "the activation energy of the reaction decreases",
+    "the average kinetic energy of the particles increases",
+    "the orientation of every collision becomes favourable",
+    "the frequency of collisions between reactant particles increases"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "A 10 °C rise in temperature often roughly doubles the rate of a reaction. The main reason for this large increase is that:",
+   "options": [
+    "the frequency of collisions doubles",
+    "the activation energy halves",
+    "a much greater proportion of collisions have energy equal to or greater than the activation energy",
+    "the enthalpy change of the reaction becomes more negative"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Which change would NOT increase the rate of reaction between zinc and dilute sulfuric acid?",
+   "options": [
+    "Using larger lumps of zinc of the same total mass",
+    "Heating the acid to 40 °C",
+    "Using zinc powder instead of granules",
+    "Using a more concentrated sulfuric acid solution"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "Explain why increasing temperature increases reaction rate by much more than the increase in collision frequency alone would predict.",
+   "model_answer": "At higher temperature particles have greater average kinetic energy, so collisions are slightly more frequent. More importantly, a much larger proportion of collisions now have energy equal to or greater than the activation energy, so the number of successful collisions per second increases greatly.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-9",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Calcium carbonate reacts with hydrochloric acid in an open conical flask sitting on an electronic balance. Which measurement is most suitable for following the rate of this reaction?",
+   "options": [
+    "The increase in mass of the flask as carbon dioxide forms",
+    "The decrease in mass of the flask and contents over time",
+    "The melting point of the calcium chloride produced",
+    "The total volume of the conical flask"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-10",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "The activation energy of a reaction is best described as:",
+   "options": [
+    "the energy released when products form",
+    "the minimum energy colliding particles need for the collision to result in a reaction",
+    "the difference in energy between reactants and products",
+    "the average kinetic energy of the reactant particles"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-11",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "An exothermic reaction has a forward activation energy of 50 kJ mol⁻¹ and ΔH = −120 kJ mol⁻¹. What is the activation energy of the reverse reaction?",
+   "options": [
+    "170 kJ mol⁻¹",
+    "70 kJ mol⁻¹",
+    "120 kJ mol⁻¹",
+    "50 kJ mol⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-12",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "The forward activation energy of a reaction is 185 kJ mol⁻¹ and ΔH = −92 kJ mol⁻¹. Calculate the activation energy of the reverse reaction.",
+   "model_answer": "Ea(reverse) = Ea(forward) + |ΔH| = 185 + 92 = 277 kJ mol⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-13",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "An endothermic reaction has ΔH = +40 kJ mol⁻¹ and a forward activation energy of 90 kJ mol⁻¹. What is the activation energy of the reverse reaction?",
+   "options": [
+    "130 kJ mol⁻¹",
+    "40 kJ mol⁻¹",
+    "90 kJ mol⁻¹",
+    "50 kJ mol⁻¹"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-14",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "The rate at which hydrogen gas is produced when magnesium reacts with excess hydrochloric acid slows down as the reaction proceeds. The best explanation is that:",
+   "options": [
+    "the activation energy increases as products form",
+    "the concentration of acid and the surface area of magnesium decrease, so collisions become less frequent",
+    "the catalyst in the mixture is used up",
+    "the reaction becomes endothermic as it proceeds"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-15",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Argon gas is injected into a sealed rigid vessel containing a gaseous reaction mixture at constant temperature. What is the effect on the rate of reaction?",
+   "options": [
+    "The rate increases because the total pressure has increased",
+    "The rate decreases because argon lowers the activation energy",
+    "No change, because the concentrations of the reactant gases are unchanged",
+    "The rate increases because argon reacts with the reactants"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-16",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "A 1.00 g marble chip (CaCO₃) reacts completely with excess hydrochloric acid in 120 s. Calculate the average rate of CO₂ production in mol s⁻¹.",
+   "model_answer": "n(CaCO₃) = 1.00 ÷ 100.1 = 9.99 × 10⁻³ mol = n(CO₂). Average rate = 9.99 × 10⁻³ ÷ 120 = 8.33 × 10⁻⁵ mol s⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-17",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "A 0.0450 g sample of magnesium reacts completely with excess hydrochloric acid at SLC (25 °C, 100 kPa). What volume of hydrogen gas is produced? (Molar volume at SLC = 24.8 L mol⁻¹)",
+   "options": [
+    "41.5 mL",
+    "23.0 mL",
+    "91.9 mL",
+    "45.9 mL"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-18",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "In a reaction producing carbon dioxide, 60.0 mL of gas is collected in the first 30 s and a further 20.0 mL in the next 30 s. What is the average rate of gas production over the first 60 s?",
+   "options": [
+    "2.00 mL s⁻¹",
+    "0.667 mL s⁻¹",
+    "1.33 mL s⁻¹",
+    "1.00 mL s⁻¹"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-19",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Milk stored in a refrigerator at 4 °C spoils more slowly than milk left on a kitchen bench in a Melbourne summer. The best explanation is that at the lower temperature:",
+   "options": [
+    "fewer collisions between reacting particles have energy equal to or greater than the activation energy",
+    "the activation energy of the spoilage reactions is higher",
+    "the spoilage reactions become endothermic",
+    "the reacting particles collide with the correct orientation less often because they are larger"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-20",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "Describe two experimental methods that could be used to measure the rate of reaction between magnesium ribbon and hydrochloric acid.",
+   "model_answer": "1) Collect the hydrogen gas in a gas syringe (or inverted measuring cylinder) and record its volume at regular time intervals. 2) Measure the pH (or conductivity) of the solution over time as H⁺ is consumed, or time how long the magnesium takes to disappear completely.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-21",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Fine flour dust suspended in the air of a grain silo can explode if ignited, while a bag of flour burns slowly. This is mainly because the dust:",
+   "options": [
+    "has an extremely large surface area in contact with oxygen",
+    "has a higher enthalpy of combustion than bagged flour",
+    "contains a catalyst that bagged flour does not",
+    "has a higher activation energy than bagged flour"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-22",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Which change increases BOTH the frequency of collisions and the proportion of collisions that have energy equal to or greater than the activation energy?",
+   "options": [
+    "Increasing the concentration of a reactant",
+    "Adding a catalyst",
+    "Increasing the temperature",
+    "Increasing the surface area of a solid reactant"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-23",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Many collisions between reactant particles that have energy greater than the activation energy still do not produce products. The most likely reason is that:",
+   "options": [
+    "the particles collided with an orientation that did not allow the required bonds to break and form",
+    "the particles had too much energy and bounced apart",
+    "the enthalpy change of the reaction is positive",
+    "the activation energy changes during each collision"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-24",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "A graph of volume of hydrogen collected against time for magnesium reacting with hydrochloric acid is steep at first, then becomes flatter and finally horizontal. Explain this shape.",
+   "model_answer": "Initially reactant concentrations are highest, so collision frequency and rate are greatest (steep slope). As magnesium and acid are used up, collisions become less frequent and the rate falls (flatter slope). The line becomes horizontal when the limiting reactant is fully consumed and no more gas is produced.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-1-25",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "A student writes: 'Heating a reaction mixture increases the rate because it lowers the activation energy.' Correct this statement.",
+   "model_answer": "Heating does not change the activation energy. It increases the average kinetic energy of particles, so collisions are more frequent and a greater proportion of collisions have energy equal to or greater than the (unchanged) activation energy.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ctr-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "According to collision theory, for a reaction to occur, reactant particles must",
+   "options": [
+    "collide with energy equal to or greater than the activation energy and with the correct orientation.",
+    "collide with any energy as long as they are moving.",
+    "be in the same physical state.",
+    "be at a temperature above 100 °C."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ctr-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Marble chips (CaCO₃) react with hydrochloric acid. Which change would NOT increase the initial rate of reaction?",
+   "options": [
+    "Using powdered marble instead of chips",
+    "Using a larger volume of the same concentration of acid",
+    "Increasing the acid concentration",
+    "Warming the acid"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ctr-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Increasing the temperature by 10 °C often roughly doubles the rate of a reaction. The main reason is that",
+   "options": [
+    "the activation energy is halved.",
+    "the number of collisions per second doubles.",
+    "particles become larger and collide more often.",
+    "a much greater proportion of collisions have energy equal to or greater than the activation energy."
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ctr-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "A student measures the mass of a flask as CaCO₃ chips react with excess HCl, and graphs mass lost against time. The gradient of the curve",
+   "options": [
+    "is greatest at the start and decreases to zero as reactants are used up.",
+    "is zero at the start and increases over time.",
+    "remains constant until the reaction stops suddenly.",
+    "increases throughout because products catalyse the reaction."
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ctr-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "Increasing the pressure of a gaseous reaction mixture by reducing its volume increases the rate because",
+   "options": [
+    "the activation energy decreases.",
+    "the temperature of the gases always doubles.",
+    "the concentration of gas particles increases, so collisions occur more frequently.",
+    "the orientation of collisions becomes correct."
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-ctr-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "Coal dust in an underground mine can explode, while a lump of coal burns slowly. Explain this using collision theory. (2 marks)",
+   "model_answer": "Coal dust has a much larger surface area exposed to oxygen than a lump of the same mass; this greatly increases the frequency of collisions between carbon and O₂ molecules, so the reaction rate is so high that energy is released almost instantly, producing an explosion.",
+   "marks": 2
+  },
+  {
+   "id": "chem34a1-ctr-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "Two experiments react 1.0 g magnesium ribbon with excess HCl: Experiment 1 uses 1.0 M HCl, Experiment 2 uses 2.0 M HCl. Describe how a graph of H₂ volume against time for Experiment 2 would compare with Experiment 1, and explain. (3 marks)",
+   "model_answer": "Experiment 2 has a steeper initial gradient (faster rate) because the higher HCl concentration increases collision frequency; it levels off sooner; it reaches the same final volume of H₂ because magnesium is the limiting reactant and the same amount is used in both.",
+   "marks": 3
+  },
+  {
+   "id": "chem34a1-ctr-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "written",
+   "prompt": "Explain why food stored in a refrigerator spoils more slowly than food left on the bench. (2 marks)",
+   "model_answer": "Spoilage involves chemical (enzyme-catalysed and microbial) reactions; at lower temperature particles have less kinetic energy, so fewer collisions have energy ≥ activation energy and collisions are less frequent, so the rate of spoilage reactions decreases.",
+   "marks": 2
+  },
+  {
+   "id": "chem-3-1-c1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Collision theory and reaction rates",
+   "type": "mcq",
+   "prompt": "A 10 °C rise in temperature can double a reaction rate, although collision frequency rises only a few percent. The main reason is that:",
+   "options": [
+    "The activation energy decreases, so collisions with less energy are now successful",
+    "Particles collide far more often, because they move much faster at a higher temperature",
+    "The equilibrium constant increases, so the forward reaction is pushed to go faster",
+    "A much larger proportion of collisions have energy equal to or greater than the activation energy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "In a Maxwell–Boltzmann distribution curve for a gas, the total area under the curve represents:",
+   "options": [
+    "the total energy released by the reaction",
+    "the total number of particles in the sample",
+    "the activation energy of the reaction",
+    "the number of particles with energy greater than the activation energy"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-2",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "When the temperature of a gas sample is increased, its Maxwell–Boltzmann distribution curve:",
+   "options": [
+    "becomes taller and narrower, with the peak moving to lower energy",
+    "shifts to higher energy and the total area increases",
+    "flattens and broadens, with the peak moving to higher energy and the area unchanged",
+    "stays the same, but the activation energy line moves to the left"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-3",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "On a Maxwell–Boltzmann distribution, the area under the curve to the right of the activation energy line represents:",
+   "options": [
+    "the number of particles with enough energy to react on collision",
+    "the number of particles that have already reacted",
+    "the enthalpy change of the reaction",
+    "the number of particles with the most probable energy"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-4",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "Describe how the Maxwell–Boltzmann distribution of a gas changes when the temperature is increased from 25 °C to 50 °C, and explain the effect on reaction rate.",
+   "model_answer": "The curve becomes flatter and broader, the peak shifts to a higher kinetic energy and is lower, and the total area stays the same. A greater area now lies beyond the activation energy, so more particles have energy ≥ Ea; more collisions are successful per second and the rate increases.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-5",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "How is the Maxwell–Boltzmann distribution of a reaction mixture affected when a catalyst is added at constant temperature?",
+   "options": [
+    "The curve shifts to higher energies and the activation energy is unchanged",
+    "The curve becomes taller and the activation energy increases",
+    "The curve is unchanged, but the activation energy is lower, so a larger area lies beyond it",
+    "The curve and the activation energy are both unchanged"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-6",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "A catalyst increases the rate of a reaction by:",
+   "options": [
+    "increasing the kinetic energy of the reactant particles",
+    "increasing the enthalpy change of the reaction",
+    "increasing the concentration of the reactants",
+    "providing an alternative reaction pathway with a lower activation energy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-7",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "What effect does adding a catalyst have on the enthalpy change, ΔH, of a reaction?",
+   "options": [
+    "ΔH becomes more negative",
+    "ΔH becomes less negative",
+    "ΔH is unchanged",
+    "ΔH becomes zero"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-8",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "With reference to a Maxwell–Boltzmann distribution, explain how a catalyst increases the rate of a reaction.",
+   "model_answer": "The catalyst provides an alternative pathway with a lower activation energy. The distribution curve itself is unchanged, but the Ea line moves to lower energy, so a larger proportion of particles have energy ≥ Ea and the frequency of successful collisions increases.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-9",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "A catalyst is added to a reaction mixture that is already at equilibrium. Which statement is correct?",
+   "options": [
+    "The equilibrium shifts to the right, increasing the yield",
+    "The equilibrium shifts to the left, decreasing the yield",
+    "The rates of the forward and reverse reactions increase equally and the equilibrium position does not change",
+    "Only the forward reaction rate increases"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-10",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "The platinum, palladium and rhodium in a car's catalytic converter are best described as:",
+   "options": [
+    "heterogeneous catalysts, because they are solids and the reactants are gases",
+    "homogeneous catalysts, because they are in the same phase as the exhaust gases",
+    "reactants that are consumed as exhaust gases pass over them",
+    "inhibitors that slow the formation of carbon monoxide"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-11",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "The rate of an enzyme-catalysed reaction falls sharply when the temperature is raised well above about 40 °C. The best explanation is that:",
+   "options": [
+    "the activation energy of the reaction increases",
+    "the enzyme denatures, changing the shape of its active site",
+    "the reactant particles have less kinetic energy",
+    "the reaction becomes endothermic at high temperature"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-12",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "Distinguish between a homogeneous and a heterogeneous catalyst, giving an example of each.",
+   "model_answer": "A homogeneous catalyst is in the same phase as the reactants, e.g. concentrated H₂SO₄ in the esterification of ethanoic acid and ethanol. A heterogeneous catalyst is in a different phase from the reactants, e.g. solid iron catalysing the gaseous Haber process (or Pt/Pd/Rh in a catalytic converter).",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-13",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "Which feature of the Maxwell–Boltzmann distribution of a fixed amount of gas does NOT change when the temperature increases?",
+   "options": [
+    "The height of the peak",
+    "The total area under the curve",
+    "The position of the most probable kinetic energy",
+    "The proportion of particles with energy above the activation energy"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-14",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "Compared with the distribution at 50 °C, the Maxwell–Boltzmann distribution of the same gas sample at 10 °C has:",
+   "options": [
+    "a lower peak at a higher kinetic energy",
+    "a taller peak at a higher kinetic energy",
+    "a taller peak at a lower kinetic energy",
+    "a smaller total area under the curve"
+   ],
+   "answer": "C",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-15",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "When a catalyst is added to a reversible reaction, the rate of the reverse reaction:",
+   "options": [
+    "increases, because the catalyst also lowers the activation energy of the reverse reaction",
+    "decreases, because the catalyst favours the forward reaction",
+    "is unchanged, because the catalyst only affects the forward reaction",
+    "becomes zero, because the reaction goes to completion"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-16",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "Explain why adding a catalyst to a reversible reaction does not change the equilibrium yield of product.",
+   "model_answer": "A catalyst lowers the activation energy of both the forward and reverse reactions by the same amount, so both rates increase equally. Equilibrium is reached sooner, but the equilibrium position and the value of K are unchanged, so the yield is the same.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-17",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "Which of the following is an example of a homogeneous catalyst?",
+   "options": [
+    "Iron in the Haber process",
+    "Concentrated sulfuric acid in the liquid-phase reaction between ethanoic acid and ethanol",
+    "Vanadium(V) oxide in the contact process",
+    "Platinum in a car's catalytic converter"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-18",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "Which statement best describes how a heterogeneous catalyst such as iron works in the Haber process?",
+   "options": [
+    "The catalyst reacts permanently with nitrogen to form iron nitride as the product",
+    "The catalyst increases the temperature of the gases by absorbing heat",
+    "The catalyst dissolves in the gases to form a single phase",
+    "Reactant molecules adsorb onto the catalyst surface, weakening their bonds and allowing reaction at lower energy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-19",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "The iron catalyst used in the Haber process is finely divided or porous. This is because:",
+   "options": [
+    "finely divided iron has a higher activation energy",
+    "a larger surface area provides more active sites for reactant molecules to adsorb onto",
+    "finely divided iron shifts the equilibrium towards ammonia",
+    "finely divided iron absorbs heat, making the reaction endothermic"
+   ],
+   "answer": "B",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-20",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "Small amounts of lead or sulfur compounds in exhaust gases can 'poison' a catalytic converter. Explain what this means.",
+   "model_answer": "The poison binds strongly to the active sites on the metal catalyst surface and is not released. This blocks reactant molecules from adsorbing, so the catalyst's effectiveness decreases permanently.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-21",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "On an energy profile diagram, how does the pathway for a catalysed reaction compare with the uncatalysed pathway?",
+   "options": [
+    "It has a higher peak, with the products at a lower energy",
+    "It has the same peak, but the products are at a higher energy",
+    "It has a lower peak, with the products at a lower energy",
+    "It has a lower peak, but the reactants and products are at the same energy levels"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-22",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "A catalyst lowers the forward activation energy of an exothermic reaction from 80 kJ mol⁻¹ to 50 kJ mol⁻¹. ΔH for the reaction is −30 kJ mol⁻¹. What is the activation energy of the catalysed reverse reaction?",
+   "options": [
+    "80 kJ mol⁻¹",
+    "110 kJ mol⁻¹",
+    "20 kJ mol⁻¹",
+    "50 kJ mol⁻¹"
+   ],
+   "answer": "A",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-23",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "Raising the temperature of a gas from 25 °C to 35 °C increases the average kinetic energy of its particles by only about 3%, yet the reaction rate may double. Using the Maxwell–Boltzmann distribution, this is explained by:",
+   "options": [
+    "the activation energy line moving to a lower energy",
+    "the total area under the curve doubling",
+    "the peak of the curve becoming taller",
+    "a large relative increase in the number of particles in the high-energy tail beyond the activation energy"
+   ],
+   "answer": "D",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-24",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "The uncatalysed oxidation of sulfur dioxide has Ea = 240 kJ mol⁻¹; with a V₂O₅ catalyst Ea = 140 kJ mol⁻¹. ΔH for 2SO₂(g) + O₂(g) → 2SO₃(g) is −196 kJ mol⁻¹. Calculate the activation energy of the catalysed reverse reaction.",
+   "model_answer": "Ea(reverse, catalysed) = 140 + 196 = 336 kJ mol⁻¹.",
+   "marks": 1
+  },
+  {
+   "id": "chem-3-2-25",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "written",
+   "prompt": "Explain why a Maxwell–Boltzmann distribution curve starts at the origin and approaches, but never touches, the energy axis at high energies.",
+   "model_answer": "Very few particles have zero (or near-zero) kinetic energy, so the curve begins at the origin. A small number of particles have very high energies, and there is no fixed maximum energy, so the curve tails off towards the axis without reaching it.",
+   "marks": 1
+  },
+  {
+   "id": "chem34a1-mbc-1",
+   "topic": "Rates & equilibrium",
+   "subtopic": "Maxwell–Boltzmann distributions and catalysts",
+   "type": "mcq",
+   "prompt": "On a Maxwell–Boltzmann distribution curve, the area under the curve to the right of the activation energy represents",
+   "options": [
+    "the total number of particles in the sample.",
+    "the activation energy of the reaction.",
+    "the number of particles with energy equal to or greater than the activation energy.",
+    "the average kinetic energy of the particles."
+   ],
+   "answer": "C",
+   "marks": 1
+  }
+ ]
+}

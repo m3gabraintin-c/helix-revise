@@ -1,0 +1,548 @@
+{
+ "items": [
+  {
+   "id": "methods-5-1-7",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Product-rule derivative then factorising x e^x(x+2); two stationary points, distractors plausible."
+  },
+  {
+   "id": "methods-5-1-8",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q5"
+   ],
+   "basis": "Second-derivative test recall with a single-step sign conclusion; common confusion with inflection."
+  },
+  {
+   "id": "methods-5-1-9",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3d"
+   ],
+   "basis": "Recognising a stationary point of inflection for x cubed; local min is a common wrong pick."
+  },
+  {
+   "id": "methods-5-1-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Differentiate a cubic, solve a quadratic and substitute back for the y-value; several steps."
+  },
+  {
+   "id": "methods-5-1-11",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Trig derivative set to zero with tan x = 1 on a domain; by-hand solving over a closed interval."
+  },
+  {
+   "id": "methods-5-1-12",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-mc-q18"
+   ],
+   "basis": "Maximum of sin plus cos needs amplitude or R-form reasoning; weak area in pack."
+  },
+  {
+   "id": "methods-5-1-13",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2018-mc-q5"
+   ],
+   "basis": "Parameter condition for two stationary points of a cubic; k less than 0 needs discriminant-style thinking."
+  },
+  {
+   "id": "methods-5-1-14",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2024-mc-q13"
+   ],
+   "basis": "Expand, differentiate and identify the local maximum; the minimum at x=2 is a tempting distractor."
+  },
+  {
+   "id": "methods-5-1-15",
+   "p": 48,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Exponential derivative set to zero and solved with a logarithm, then a factor of one half to recognise."
+  },
+  {
+   "id": "methods-5-1-16",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Derivative of x plus 4 over x, solve for x positive, then find the y-value; moderate steps."
+  },
+  {
+   "id": "methods-5-1-17",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Double root of f prime means no sign change, a stationary inflection; conceptual and easy to misjudge."
+  },
+  {
+   "id": "methods-5-1-18",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q17"
+   ],
+   "basis": "Sign change of f prime at x=-3 gives a local minimum; requires reading the factored derivative carefully."
+  },
+  {
+   "id": "methods-5-1-c1",
+   "p": 38,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q7"
+   ],
+   "basis": "Two distinct stationary points means a positive discriminant of f prime; parametric condition is often mishandled."
+  },
+  {
+   "id": "methods-5-1-19",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "methods-2023-e2-1b"
+   ],
+   "basis": "Factor f prime, find both x-values, evaluate y and classify; the same skill is 80 percent in the pack."
+  },
+  {
+   "id": "methods-5-1-20",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Two simultaneous conditions from f prime and the point give a and b; standard but two equations."
+  },
+  {
+   "id": "methods-5-1-21",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Show f prime is always positive; short but needs a clear argument on the sign of 3x squared plus 3."
+  },
+  {
+   "id": "methods-5-1-22",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Counterexample to a stationary-point-equals-inflection claim is conceptual and weakly answered in the pack."
+  },
+  {
+   "id": "methods-5-1-23",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Chain-rule trig derivative solved on a bounded interval, then nature found; several steps."
+  },
+  {
+   "id": "methods-5-1-24",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q3"
+   ],
+   "basis": "Reciprocal derivative of ln x minus x gives x = 1 and a maximum; short standard calculation."
+  },
+  {
+   "id": "methods-5-1-25",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q16"
+   ],
+   "basis": "Solve for p from the minimum condition, then evaluate f at 2; two linked steps."
+  },
+  {
+   "id": "methods-5-2-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Two numbers with fixed sum maximise product at equal values; quick and often done without calculus."
+  },
+  {
+   "id": "methods-5-2-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Rectangle with fixed perimeter maximised at a square; one-line reasoning with an easy distractor set."
+  },
+  {
+   "id": "methods-5-2-3",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Fencing constraint with one side unfenced needs setup of area in one variable before maximising."
+  },
+  {
+   "id": "methods-5-2-4",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Open-box volume cubic maximised with a derivative; same skill in pack at 63 and 34 percent."
+  },
+  {
+   "id": "methods-5-2-5",
+   "p": 48,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Same open-box setup, then substitute x=2 into the volume; an extra evaluation step lowers success."
+  },
+  {
+   "id": "methods-5-2-6",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Maximum of a downward quadratic profit model: complete the vertex and evaluate; routine."
+  },
+  {
+   "id": "methods-5-2-7",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Vertex x-coordinate of a quadratic profit model; single step with near-miss distractors."
+  },
+  {
+   "id": "methods-5-2-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Constraint substitution then maximise a product; requires setup from a linear constraint."
+  },
+  {
+   "id": "methods-5-2-9",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Absolute maximum on a closed interval requires checking endpoints as well as the stationary point."
+  },
+  {
+   "id": "methods-5-2-10",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Absolute minimum on a closed interval; endpoint and stationary values must be compared and the -8 distractor is tempting."
+  },
+  {
+   "id": "methods-5-2-11",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6",
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Surface area of a cylinder with a volume constraint needs substitution, then differentiation and a cube-root step."
+  },
+  {
+   "id": "methods-5-2-12",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q9"
+   ],
+   "basis": "Distance from a point to a parabola needs squared-distance setup then minimisation; multi-step and abstract."
+  },
+  {
+   "id": "methods-5-2-13",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Maximum height of a projectile from the vertex of a quadratic; routine but needs a quick derivative or completion."
+  },
+  {
+   "id": "methods-5-2-14",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Cost function with 1/v term minimised; derivative must be solved for a positive speed."
+  },
+  {
+   "id": "methods-5-2-15",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Rectangle under a parabola from a symmetric base needs area setup and maximisation; same skill at 58 percent."
+  },
+  {
+   "id": "methods-5-2-16",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Recall that absolute extrema on closed intervals need stationary points and endpoints; conceptual recall."
+  },
+  {
+   "id": "methods-5-2-17",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Revenue quadratic maximised; the common error of ignoring the squared term leads to a wrong distractor."
+  },
+  {
+   "id": "methods-5-2-18",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q6"
+   ],
+   "basis": "Minimise a sum of squares with fixed sum; equal-values reasoning or derivative needed."
+  },
+  {
+   "id": "methods-5-2-19",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Fencing minimisation with a wall constraint; written setup of length in one variable then minimise."
+  },
+  {
+   "id": "methods-5-2-20",
+   "p": 30,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Open-top square box minimising surface area needs setup in two variables and a cube-root solution."
+  },
+  {
+   "id": "methods-5-2-21",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q4"
+   ],
+   "basis": "Absolute max and min of a cubic on [0,3] needs stationary points and endpoint values; written working."
+  },
+  {
+   "id": "methods-5-2-22",
+   "p": 35,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g",
+    "methods-2022-e2-2e"
+   ],
+   "basis": "Product-rule derivative of an exponential population model and evaluation to the nearest whole number; multi-step."
+  },
+  {
+   "id": "methods-5-2-23",
+   "p": 28,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q19"
+   ],
+   "basis": "Area of a rectangle in a semicircle with a square-root expression to maximise; algebra-heavy."
+  },
+  {
+   "id": "methods-5-2-24",
+   "p": 32,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-e2-2g"
+   ],
+   "basis": "Cubic depth model needs stationary points and endpoints checked over 0 to 8; both maxima must be reported."
+  },
+  {
+   "id": "methods-5-2-25",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3g"
+   ],
+   "basis": "Written explanation of why endpoints must be checked; conceptual and weakly answered in similar items."
+  },
+  {
+   "id": "methods-5-2-c1",
+   "p": 42,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2017-mc-q15"
+   ],
+   "basis": "Same rectangle under a parabola as the MCQ version, but written and needs full working for the maximum area."
+  },
+  {
+   "id": "methods-5-3-1",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Strictly decreasing interval of a quadratic; closed-bracket convention is a common slip."
+  },
+  {
+   "id": "methods-5-3-2",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3e"
+   ],
+   "basis": "Increasing intervals of a cubic found from f prime; distractor with 2 root3 requires checking."
+  },
+  {
+   "id": "methods-5-3-3",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Sign of the derivative of a Gaussian-type exponential; requires a sign check on a chain rule derivative."
+  },
+  {
+   "id": "methods-5-3-4",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Increasing interval of a log minus linear function from its derivative sign; standard but two steps."
+  },
+  {
+   "id": "methods-5-3-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Recall that positive derivative on an interval means strictly increasing; standard definition."
+  },
+  {
+   "id": "methods-5-3-6",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "methods-2019-mc-q16"
+   ],
+   "basis": "Identify the derivative graph from a cubic with two turning points; same skill and format in pack at 63 percent."
+  },
+  {
+   "id": "methods-5-3-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2021-mc-q8"
+   ],
+   "basis": "Relate the sign change of f prime at a local maximum to the x-axis crossing; conceptual link."
+  },
+  {
+   "id": "methods-5-3-8",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3d"
+   ],
+   "basis": "Derivative at a stationary inflection touches the axis without crossing; conceptual and easy to confuse."
+  },
+  {
+   "id": "methods-5-3-9",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Derivative of 1/x is negative everywhere with asymptotes; requires the sign and asymptote reading."
+  },
+  {
+   "id": "methods-5-3-10",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q16"
+   ],
+   "basis": "Derivative of a quadratic with a maximum turning point is a negatively sloped line; graph reasoning needed."
+  },
+  {
+   "id": "methods-5-3-11",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2022-mc-q7"
+   ],
+   "basis": "Zeros of cos x on a closed interval from the sine derivative; standard trig recall."
+  },
+  {
+   "id": "methods-5-3-12",
+   "p": 52,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2019-mc-q16"
+   ],
+   "basis": "Derivative of square root is positive and decreasing; the distractor set is close and needs careful reading."
+  },
+  {
+   "id": "methods-5-3-13",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2023-e2-3d"
+   ],
+   "basis": "Recognise a stationary inflection in a cubic so f is increasing on R; the local minimum distractor misleads."
+  },
+  {
+   "id": "methods-5-3-14",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "methods-2020-mc-q6"
+   ],
+   "basis": "Derivative is a line through two points; reading the sign change gives a local minimum at x=2."
+  }
+ ]
+}

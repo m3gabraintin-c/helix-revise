@@ -1,0 +1,1256 @@
+{
+ "batch": "difficulty/batches/specialist/r3-003.json",
+ "items": [
+  {
+   "id": "specialist-2-3-25",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-3"
+   ],
+   "basis": "Same skill as the cubic-with-given-root entry (70%); check and factor is routine but has three steps.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-3-c1",
+   "p": 58,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e1-3",
+    "specialist-2017-e2-4c"
+   ],
+   "basis": "Needs the conjugate root and sum-of-roots step, which the matched cubic entry only partly covers.",
+   "judges": {
+    "a": [
+     58,
+     "high"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-1",
+   "p": 77,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-2a"
+   ],
+   "basis": "Same skill as centre-and-radius entry (70%) but MCQ options make it easier.",
+   "judges": {
+    "a": [
+     76,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-2",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2bii",
+    "specialist-2020-e2-2c"
+   ],
+   "basis": "Cartesian locus from equal moduli; sign and algebra slips common, y=x distractor.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-3",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-2di",
+    "specialist-2020-e2-2dii"
+   ],
+   "basis": "Ray with open endpoint; same area as ray entries (50% and 20%) with no exact match.",
+   "judges": {
+    "a": [
+     54,
+     "medium"
+    ],
+    "b": [
+     58,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-4",
+   "p": 57,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2bii",
+    "specialist-2020-e2-2c"
+   ],
+   "basis": "Perpendicular bisector written form; same skill as the locus entry (60%).",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-5",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4d",
+    "specialist-2018-e2-2b",
+    "specialist-2019-e2-2bii"
+   ],
+   "basis": "Expanding Re(z^2) to a Cartesian pair; similar to the conversion entry (70%), needs one more step.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     65,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-6",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4g",
+    "specialist-2018-e2-2e"
+   ],
+   "basis": "Half-disc area, simpler than the segment entries (30% and 40%).",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-7",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-2b",
+    "specialist-2020-e2-2e"
+   ],
+   "basis": "Apollonius-type circle needs completing the square; matches the circle-locus entry (40%), MCQ helps.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-8",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2bii",
+    "specialist-2020-e2-2e"
+   ],
+   "basis": "Same circle-locus skill as the 40% entry, and the written answer requires a description too.",
+   "judges": {
+    "a": [
+     46,
+     "medium"
+    ],
+    "b": [
+     42,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-9",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2biii",
+    "specialist-2018-e2-2d"
+   ],
+   "basis": "Recognising a half-plane Im(z) > 2 is a one-step locus item with a 4-option MCQ, so it sits above the 2018 line sketch (65%) and the 2019 locus sketch (70%). Judge A's 68 is slightly low and judge B's 82 is too high given the open/closed boundary trap. No close skill match, so medium.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-2-4-10",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4e",
+    "specialist-2018-e2-2c",
+    "specialist-2020-e2-2e"
+   ],
+   "basis": "Point-in-disc test with boundary distractors; same area as circle entries, no close match.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-11",
+   "p": 51,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-2di",
+    "specialist-2020-e2-2dii"
+   ],
+   "basis": "Vertical ray with direction; matches the ray sketch (50%) and ray-rule entries.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-12",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4g",
+    "specialist-2018-e2-2e"
+   ],
+   "basis": "Annulus area is simple, description easy; same area as the segment-area entries, no exact match.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     65,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-13",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2bii",
+    "specialist-2020-e2-2c"
+   ],
+   "basis": "Equal-modulus locus reduces to a linear equation; same skill as the locus entry (60%).",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-14",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-2c",
+    "specialist-2019-e2-2c",
+    "specialist-2020-e2-2e"
+   ],
+   "basis": "Needs the centre-plus-radius triangle idea; same area as distance and circle entries (40%).",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-15",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4d",
+    "specialist-2018-e2-2a",
+    "specialist-2018-e2-2b"
+   ],
+   "basis": "z times conjugate gives |z| squared, a radius of 3; radius-9 distractor catches slips.",
+   "judges": {
+    "a": [
+     74,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-16",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a",
+    "specialist-2020-e1-3"
+   ],
+   "basis": "Polar-to-Cartesian conversion; same area as polar-form entries (80% and 53%) with reversed direction.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     70,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-17",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2bii",
+    "specialist-2020-e2-2c"
+   ],
+   "basis": "Perpendicular bisector of 0 and 2i; sign slips are the main risk.",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-18",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4a",
+    "specialist-2020-e2-2di"
+   ],
+   "basis": "Argument sector check; same area as polar-form entry (80%), MCQ options are clear.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-19",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e2-2a",
+    "specialist-2018-e2-2b",
+    "specialist-2019-e2-2bii"
+   ],
+   "basis": "Read centre and radius from a modulus equation; radius-squared trap, same skill as 70% entry.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-20",
+   "p": 44,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2c",
+    "specialist-2020-e2-2e"
+   ],
+   "basis": "Minimum modulus on a circle needs the centre distance minus radius; written, few students attempt distance problems.",
+   "judges": {
+    "a": [
+     48,
+     "medium"
+    ],
+    "b": [
+     40,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-21",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4c",
+    "specialist-2017-e2-4f",
+    "specialist-2018-e2-2a"
+   ],
+   "basis": "Count of points on a modulus and argument pair; conceptual, same area as related-root entries (30%, 0%).",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     72,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-22",
+   "p": 40,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-2di",
+    "specialist-2020-e2-2dii"
+   ],
+   "basis": "Shifted ray rule with domain; matches the ray-rule entry (20%) and ray sketch (50%).",
+   "judges": {
+    "a": [
+     42,
+     "medium"
+    ],
+    "b": [
+     38,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-23",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-9b",
+    "specialist-2018-e2-2d",
+    "specialist-2020-e2-2a"
+   ],
+   "basis": "Two intersection points from modulus and real part; MCQ with clear distractors.",
+   "judges": {
+    "a": [
+     75,
+     "medium"
+    ],
+    "b": [
+     75,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-24",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4d",
+    "specialist-2018-e2-2b"
+   ],
+   "basis": "Imaginary part of z squared gives xy=4; matches the derive-Cartesian entries (75% and 70%).",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     68,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-25",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-4c",
+    "specialist-2018-e1-9b",
+    "specialist-2018-e2-2d"
+   ],
+   "basis": "Line-circle intersection with two solutions; the z=0 solution is often missed.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     52,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-2-4-c1",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e2-2bii",
+    "specialist-2020-e2-2c"
+   ],
+   "basis": "Perpendicular bisector MCQ; same skill as the locus entry (60%).",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-1ai",
+    "specialist-2020-e2-3b"
+   ],
+   "basis": "Vertical asymptote is routine; matched asymptote entries (40%, 70%) cover horizontal cases, not vertical.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-2",
+   "p": 45,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2017-e2-1ai",
+    "specialist-2023-e1-1a"
+   ],
+   "basis": "Direct skill match: stating rational-function asymptotes scored 40% in 2017 (same format, 1 mark), and the division step alone scored 90% in 2023. Both asymptotes must be given for the single mark, so the compound estimate is about 45. Judge B's 42 is closer than judge A's 66, which ignores the 40% direct match.",
+   "judges": {
+    "a": [
+     66,
+     "medium"
+    ],
+    "b": [
+     42,
+     "high"
+    ]
+   },
+   "resolved_by": "tiebreak"
+  },
+  {
+   "id": "specialist-3-1-3",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-1ai",
+    "specialist-2020-e2-3b"
+   ],
+   "basis": "Horizontal asymptote from leading coefficients; matches the 70% entry.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     78,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-4",
+   "p": 56,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-5",
+    "specialist-2020-e2-3c"
+   ],
+   "basis": "Quotient-rule stationary points; same area as rational-sketch entries (77% and 53%).",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     52,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-5",
+   "p": 71,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-1a",
+    "specialist-2023-e1-1b"
+   ],
+   "basis": "Oblique asymptote by division; matches the division entry (90%) and oblique sketch (63%).",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-6",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3c",
+    "specialist-2020-e2-3ei"
+   ],
+   "basis": "Derivative set to zero then evaluated; same area as stationary-point entries, no exact match.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-7",
+   "p": 76,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-1ai"
+   ],
+   "basis": "Vertical asymptotes from factorised denominator; the x=2 only distractor is common.",
+   "judges": {
+    "a": [
+     80,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-8",
+   "p": 74,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-1ai",
+    "specialist-2023-e1-1a"
+   ],
+   "basis": "Rewrite in partial form; matches the division entry (90%).",
+   "judges": {
+    "a": [
+     76,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-9",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10b",
+    "specialist-2018-e2-1a"
+   ],
+   "basis": "Range of a reciprocal quadratic with an included endpoint; matches range entries (75% and 55%).",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-10",
+   "p": 58,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-5"
+   ],
+   "basis": "Hole from factorising; same area as rational-function entry (53%) with no exact match.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     55,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-11",
+   "p": 49,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3ei"
+   ],
+   "basis": "Solve a cube-root stationary point; same area as stationary-point entry (90%) but more algebra.",
+   "judges": {
+    "a": [
+     50,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-12",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3ei",
+    "specialist-2020-e2-3eii"
+   ],
+   "basis": "Quotient-rule derivative then substitute to find k; more algebra than the matched stationary-point entry.",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-13",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3a"
+   ],
+   "basis": "Solve x cubed = -1; matches intercept and key-feature entry (95%) but cubic step lowers it.",
+   "judges": {
+    "a": [
+     70,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-14",
+   "p": 53,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-5"
+   ],
+   "basis": "Factorise and spot the removable hole; same area as rational-function entry (53%).",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     48,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-15",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10b",
+    "specialist-2018-e2-1a"
+   ],
+   "basis": "Range with excluded value from the horizontal asymptote; matches range entries.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     50,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-16",
+   "p": 66,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2019-e1-2"
+   ],
+   "basis": "Quadratic from x plus 1/x; the quadratic route was error-prone in the matched entry (77%).",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-17",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-1a"
+   ],
+   "basis": "Polynomial-part asymptote by division; same skill as the division entry but a curve, not a line.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     60,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-18",
+   "p": 61,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-1ai"
+   ],
+   "basis": "Asymptotes from a shifted reciprocal function; matches asymptote entry (40%), MCQ helps.",
+   "judges": {
+    "a": [
+     60,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-19",
+   "p": 63,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3a"
+   ],
+   "basis": "Intercept requires noticing x squared plus 9 has no real roots; matches intercept entry.",
+   "judges": {
+    "a": [
+     68,
+     "medium"
+    ],
+    "b": [
+     58,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-20",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e2-1ai",
+    "specialist-2020-e2-3b"
+   ],
+   "basis": "Three features in one written answer; matches asymptote entries (40% and 70%).",
+   "judges": {
+    "a": [
+     55,
+     "medium"
+    ],
+    "b": [
+     45,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-21",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-1a"
+   ],
+   "basis": "Oblique asymptote y=2x; matches division entry (90%), y=2x+3 distractor catches skipped division.",
+   "judges": {
+    "a": [
+     72,
+     "medium"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-22",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3a"
+   ],
+   "basis": "Substitute x=0; routine, matches intercept entry (95%).",
+   "judges": {
+    "a": [
+     84,
+     "medium"
+    ],
+    "b": [
+     86,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-23",
+   "p": 62,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2020-e2-3c",
+    "specialist-2020-e2-3ei"
+   ],
+   "basis": "Minimum of x plus 1/x for x>0; by AM-GM or calculus, same area as turning-point entry (77%).",
+   "judges": {
+    "a": [
+     62,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-24",
+   "p": 36,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-5",
+    "specialist-2020-e2-3c"
+   ],
+   "basis": "Cube-root stationary point and exact y value with two parts; heavy algebra, same area as sketch entries.",
+   "judges": {
+    "a": [
+     40,
+     "medium"
+    ],
+    "b": [
+     32,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-25",
+   "p": 54,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10b",
+    "specialist-2018-e2-1a"
+   ],
+   "basis": "Range of a shifted squared reciprocal; open-interval and closed-bracket traps, matches range entry.",
+   "judges": {
+    "a": [
+     52,
+     "medium"
+    ],
+    "b": [
+     55,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-1-c1",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-1a",
+    "specialist-2023-e1-1b"
+   ],
+   "basis": "Division then vertical and oblique asymptotes; matches division and oblique-sketch entries.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     62,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-1",
+   "p": 84,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Exact reciprocal value; no direct entry, matched only to trig-identity entry (80%).",
+   "judges": {
+    "a": [
+     84,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-2",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "specialist-2018-e1-9a"
+   ],
+   "basis": "Identity proof with reciprocals; matches identity-substitution entry (80%), written steps add risk.",
+   "judges": {
+    "a": [
+     78,
+     "high"
+    ],
+    "b": [
+     72,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-3",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Exact cosec value; no direct entry, distractor 1 over root 2 is common.",
+   "judges": {
+    "a": [
+     82,
+     "medium"
+    ],
+    "b": [
+     82,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-4",
+   "p": 64,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2018-e1-7"
+   ],
+   "basis": "Reciprocal trig equation over a domain; matches trig-equation entry (80%), but two solutions and reciprocal step.",
+   "judges": {
+    "a": [
+     65,
+     "medium"
+    ],
+    "b": [
+     62,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-5",
+   "p": 81,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2023-e1-10a"
+   ],
+   "basis": "Exact cot value; no direct entry, matched only to trig-identity entry.",
+   "judges": {
+    "a": [
+     78,
+     "medium"
+    ],
+    "b": [
+     84,
+     "medium"
+    ]
+   },
+   "resolved_by": "agree"
+  },
+  {
+   "id": "specialist-3-2-6",
+   "p": 59,
+   "confidence": "medium",
+   "evidence": [
+    "specialist-2017-e1-10b",
+    "specialist-2017-e1-6",
+    "specialist-2018-e2-1a"
+   ],
+   "basis": "Maximal domain of sec with cos zero exclusions; matches domain-statement entries (75% and 55%), R minus kpi distractor.",
+   "judges": {
+    "a": [
+     58,
+     "medium"
+    ],
+    "b": [
+     60,
+     "high"
+    ]
+   },
+   "resolved_by": "agree"
+  }
+ ]
+}

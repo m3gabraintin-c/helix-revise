@@ -1,0 +1,546 @@
+{
+ "items": [
+  {
+   "id": "bio34a2-ap-1",
+   "p": 70,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q22"
+   ],
+   "basis": "Recall of MHC I distribution; MHC presentation MCQ in same area was 53% with distractors drawing many, but this is a simpler recall item."
+  },
+  {
+   "id": "bio34a2-ap-2",
+   "p": 68,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q17"
+   ],
+   "basis": "Dendritic cell migration to lymph node for MHC II presentation; lymphatic-role MCQ 70% in same area, with multi-step reasoning."
+  },
+  {
+   "id": "bio34a2-ap-3",
+   "p": 72,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-mc-q17"
+   ],
+   "basis": "Same skill (role of lymphatic system) as a 70% MCQ; the correct option is clearly the longest and most specific."
+  },
+  {
+   "id": "bio34a2-ap-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bii"
+   ],
+   "basis": "Requires linking swollen nodes to clonal expansion; secondary lymphoid tissue events scored 50% of marks."
+  },
+  {
+   "id": "bio34a2-ap-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q22"
+   ],
+   "basis": "Recall of lymphocyte maturation sites, a standard fact; same area as MHC/lymphocyte MCQ but no close statistic."
+  },
+  {
+   "id": "bio34a2-ap-6",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q22"
+   ],
+   "basis": "3-mark comparison of MHC I and II in carriers and antigen sources; MHC antigen-presentation item scored 53%."
+  },
+  {
+   "id": "bio34a2-ap-7",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Requires linking MHC differences to self/non-self recognition, not just naming it; self/non-self MCQ scored 90% but written demand is higher."
+  },
+  {
+   "id": "bio34a2-ap-8",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q5bi",
+    "biology-2020-e1-q5bii"
+   ],
+   "basis": "3-mark multi-step account of lymphatic initiation of adaptive response; comparable lymphoid-tissue written items scored 50% to 60% of marks."
+  },
+  {
+   "id": "vce-bio34-ap-c1",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q22"
+   ],
+   "basis": "Requires reasoning that mature RBCs lack a nucleus and MHC I, with plausible distractors about MHC II and antibodies; MHC presentation MCQ scored 53%."
+  },
+  {
+   "id": "bio34a2-hum-1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Recall that humoral immunity targets extracellular pathogens; classification MCQ scored 78%, same area."
+  },
+  {
+   "id": "bio34a2-hum-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q22"
+   ],
+   "basis": "Requires T helper cytokine signalling step for B cell activation; plausible macrophage distractor. MHC/T cell interaction MCQ scored 53%."
+  },
+  {
+   "id": "bio34a2-hum-3",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q28"
+   ],
+   "basis": "Same skill (variable region binds antigen) as a 81% MCQ; the correct option is the only one naming variable regions at the tips."
+  },
+  {
+   "id": "bio34a2-hum-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3a"
+   ],
+   "basis": "Requires precise term for antibody blocking viral attachment; antibody role item scored 47% of marks and terms are easily confused (agglutination, opsonisation, lysis)."
+  },
+  {
+   "id": "bio34a2-hum-5",
+   "p": 82,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q3c"
+   ],
+   "basis": "Same skill (primary vs secondary response via memory cells) as a 70% item; MCQ distractors are clearly wrong for B cell memory."
+  },
+  {
+   "id": "bio34a2-hum-6",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "4-mark ordered sequence from naive B cell to antibody; the 5-mark vaccine response item scored 58% of marks with a similar sequence demand."
+  },
+  {
+   "id": "bio34a2-hum-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3a"
+   ],
+   "basis": "2-mark description of two antibody mechanisms; antibody role item scored 47% of marks, and terms need to be described not just named."
+  },
+  {
+   "id": "bio34a2-hum-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q22"
+   ],
+   "basis": "Requires antigen specificity reasoning (variable region, specific memory cells) for a different virus; self/non-self item scored 90% but written demand is higher."
+  },
+  {
+   "id": "vce-bio34-hi-c1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3d"
+   ],
+   "basis": "Requires linking loss of helper T cells to both antibody and CTL failure; the distractors are clearly wrong except the last option. Written consequence item scored 70%."
+  },
+  {
+   "id": "bio34a3-cmi-1",
+   "p": 88,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Same skill (identify immune cell acting on virally infected cells) as a 75% item; cytotoxic T cell is the standard answer."
+  },
+  {
+   "id": "bio34a3-cmi-2",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q22"
+   ],
+   "basis": "Same skill (MHC presenting antigen to specific T cells) as a 53% MCQ; MHC II is a strong distractor for MHC I."
+  },
+  {
+   "id": "bio34a3-cmi-3",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q9"
+   ],
+   "basis": "Recall of perforin/granzyme-triggered apoptosis; programmed cell death MCQ scored 96%."
+  },
+  {
+   "id": "bio34a3-cmi-4",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3d"
+   ],
+   "basis": "Requires identifying that both B cell clonal expansion and CTL activation fail; plausible distractor about CMI alone. Consequence item scored 70%."
+  },
+  {
+   "id": "bio34a3-cmi-5",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q3c"
+   ],
+   "basis": "Recall of memory T cells as persisting cells giving faster responses; memory cell item scored 70% of marks."
+  },
+  {
+   "id": "bio34a3-cmi-6",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4a"
+   ],
+   "basis": "4-mark sequence from dendritic cell antigen presentation to CTL killing; comparable sequence item scored 58% of marks."
+  },
+  {
+   "id": "bio34a3-cmi-7",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Same skill (CTL action against infected cells) as a 75% 2-mark item; the reason antibodies cannot enter cells is recall."
+  },
+  {
+   "id": "bio34a3-cmi-8",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-e1-q4b"
+   ],
+   "basis": "Requires explaining T cell suppression to prevent rejection plus a risk such as infection; second dose written item scored 65% of marks."
+  },
+  {
+   "id": "vce-bio34-cm-c1",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q5a"
+   ],
+   "basis": "Same skill as 75% 2-mark CTL item; the prompt bundles two explanations into a 1-mark item, which lowers the expected score."
+  },
+  {
+   "id": "bio34a3-tiv-1",
+   "p": 75,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q10b"
+   ],
+   "basis": "Same skill (passive immunity from maternal antibodies) as a 65% written item; MCQ distractors confuse natural and artificial and active and passive."
+  },
+  {
+   "id": "bio34a3-tiv-2",
+   "p": 65,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Same skill (classify type of immunity) as a 78% MCQ; antivenom is a common active/passive confusion."
+  },
+  {
+   "id": "bio34a3-tiv-3",
+   "p": 78,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4b"
+   ],
+   "basis": "Same skill (advantage of second dose) as a 65% written item; MCQ is easier than the written version."
+  },
+  {
+   "id": "bio34a3-tiv-4",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q31"
+   ],
+   "basis": "Recall of mRNA vaccine mechanism; vaccine immunity classification MCQ scored 78%. Option D is clearly the longest and most specific."
+  },
+  {
+   "id": "bio34a3-tiv-5",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q32"
+   ],
+   "basis": "Same skill (herd immunity breaks transmission) as an 83% MCQ; distractors are clearly wrong."
+  },
+  {
+   "id": "bio34a3-tiv-6",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4c"
+   ],
+   "basis": "Same skill (compare active and passive immunity) as a 3-mark item scoring 63% of marks, with duration as a key element."
+  },
+  {
+   "id": "bio34a3-tiv-7",
+   "p": 55,
+   "confidence": "high",
+   "evidence": [
+    "biology-2021-e1-q4b"
+   ],
+   "basis": "Graph interpretation of primary vs secondary response plus explanation; second-dose item scored 65% of marks, graph reading adds demand."
+  },
+  {
+   "id": "bio34a3-tiv-8",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q10ciii"
+   ],
+   "basis": "Same skill (herd immunity from vaccination coverage) as a 2-mark item scoring 75% of marks; the threshold and clusters point needs precision."
+  },
+  {
+   "id": "vce-bio34-tv-c1",
+   "p": 75,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q26"
+   ],
+   "basis": "Calculation with formula given (1 - 1/15 = 93%); vaccine-coverage application MCQ scored 65%. Fraction handling and the 15% distractor reduce the score."
+  },
+  {
+   "id": "bio34a3-edi-1",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q33"
+   ],
+   "basis": "Distinguishing re-emerging from emerging disease; epidemic/pandemic classification MCQ scored 89%, but this uses different terms."
+  },
+  {
+   "id": "bio34a3-edi-2",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q33"
+   ],
+   "basis": "Recall that air travel drives international spread; disease spread classification MCQ scored 89%. Other options are clearly unrelated."
+  },
+  {
+   "id": "bio34a3-edi-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-mc-q26"
+   ],
+   "basis": "Same skill (monoclonal antibody production) as a 60% MCQ; hybridoma fusion is the key recall and the distractors are plausible."
+  },
+  {
+   "id": "bio34a3-edi-4",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q19"
+   ],
+   "basis": "Requires applying PD-1 blocking to restore T cell activity; monoclonal antibody benefit MCQ scored 63%. The 'kills directly' distractor is plausible."
+  },
+  {
+   "id": "bio34a3-edi-5",
+   "p": 80,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q31",
+    "biology-2023-mc-q12"
+   ],
+   "basis": "Bioethics item on partnering with Traditional Owners and consent; bioethics MCQs scored 71% and 84%, and the correct option is the only ethical one."
+  },
+  {
+   "id": "bio34a3-edi-6",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q3d"
+   ],
+   "basis": "Same skill (reasons infectious disease spreads) as a 70% 2-mark item; 4 marks for two factors plus explanation increases demand."
+  },
+  {
+   "id": "bio34a3-edi-7",
+   "p": 50,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q27"
+   ],
+   "basis": "3-mark explanation of targeted monoclonal antibody therapy; monoclonal antibody benefit MCQ scored 75%, but written demand is higher."
+  },
+  {
+   "id": "bio34a3-edi-8",
+   "p": 55,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q28"
+   ],
+   "basis": "2-mark explanation of zoonotic emergence; zoonotic spread item scored 71%, but an explanation is harder than a choice."
+  },
+  {
+   "id": "vce-bio34-ed-c1",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2021-mc-q19"
+   ],
+   "basis": "Same PD-1 blocking concept as bio34a3-edi-4 with clearer distractors; monoclonal antibody benefit MCQ scored 63%."
+  },
+  {
+   "id": "bio34a3-mgd-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Recall that mutation is the only source of new alleles; drift item scored 43% but that item is about a different concept."
+  },
+  {
+   "id": "bio34a3-mgd-2",
+   "p": 65,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7a"
+   ],
+   "basis": "Frameshift versus substitution requires reasoning about codon reading; point mutation naming item scored 70%. The 'one amino acid' distractor is plausible."
+  },
+  {
+   "id": "bio34a3-mgd-3",
+   "p": 60,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Same skill (identify mechanism for low diversity, founder effect) as a 64% MCQ; bottleneck and founder effect are common confusions."
+  },
+  {
+   "id": "bio34a3-mgd-4",
+   "p": 78,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Small isolated population and drift; drift item scored 43% of marks, but the MCQ concept is basic population size."
+  },
+  {
+   "id": "bio34a3-mgd-5",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q7"
+   ],
+   "basis": "Gene flow from GM canola into wild population; GM trait MCQ scored 86%, but gene flow is the less familiar mechanism here."
+  },
+  {
+   "id": "bio34a3-mgd-6",
+   "p": 45,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "3-mark distinction between founder and bottleneck effects plus a shared feature; drift item scored 43% of marks."
+  },
+  {
+   "id": "bio34a3-mgd-7",
+   "p": 50,
+   "confidence": "high",
+   "evidence": [
+    "biology-2023-e1-q7a"
+   ],
+   "basis": "Same skill (drift and reduced diversity) as a 43% item; identifying the mechanism and explaining the random loss needs both steps."
+  },
+  {
+   "id": "bio34a3-mgd-8",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q7bii"
+   ],
+   "basis": "Same skill (why a mutation is absent from a population) as a 45% item; somatic vs germline significance for evolution is less commonly rehearsed."
+  },
+  {
+   "id": "vce-bio34-mg-c1",
+   "p": 62,
+   "confidence": "high",
+   "evidence": [
+    "biology-2022-mc-q29"
+   ],
+   "basis": "Same skill (founder effect explains allele frequency difference in small colonising population) as a 64% MCQ; gene flow is a plausible distractor."
+  },
+  {
+   "id": "bio34a3-nss-1",
+   "p": 85,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Recall of evolution requirements; the Lamarckian distractor is easy to eliminate. Predicted vulnerability MCQ scored 90%."
+  },
+  {
+   "id": "bio34a3-nss-2",
+   "p": 60,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2020-e1-q7bi"
+   ],
+   "basis": "Requires selection on dispersal and breeding explanation over Lamarckian and drift distractors; selection-of-allele item scored 40% of marks."
+  },
+  {
+   "id": "bio34a3-nss-3",
+   "p": 80,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q7c"
+   ],
+   "basis": "Same skill (selective breeding of dairy cows) as an 80% item; humans choosing breeders and reduced diversity is the standard point."
+  },
+  {
+   "id": "bio34a3-nss-4",
+   "p": 72,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2023-mc-q30"
+   ],
+   "basis": "Identifying predation as the selection pressure, with 'dark colour' as a plausible distractor; selective allele-frequency MCQ scored 90%."
+  },
+  {
+   "id": "bio34a3-nss-5",
+   "p": 82,
+   "confidence": "medium",
+   "evidence": [
+    "biology-2022-mc-q30"
+   ],
+   "basis": "Recognising genetic similarity increases vulnerability to a single disease; low-diversity vulnerability MCQ scored 90%."
+  },
+  {
+   "id": "bio34a3-nss-6",
+   "p": 40,
+   "confidence": "high",
+   "evidence": [
+    "biology-2020-e1-q7bi"
+   ],
+   "basis": "4-mark multi-step natural selection account; same skill as a 3-mark selection item scoring 40% of marks."
+  }
+ ]
+}
