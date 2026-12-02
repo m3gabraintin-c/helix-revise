@@ -53,125 +53,180 @@ Explanation: Link it to the novel's interest in how people are seen and remember
 
 Explanation: Explain the effect of the order of events, not just what happens.
 
+**A10.** B. They are beheaded with an axe
+<!-- id: vce-english12-burial-rites-p9 -->
+
+Explanation: The execution is public, meant to warn the community. Kent's ending keeps the focus on Agnes's experience rather than the spectacle.
+
+**A11.** B. A poet who had been Natan's lover and who is hostile to Agnes
+<!-- id: vce-english12-burial-rites-p10 -->
+
+Explanation: Rósa's hostility shows how Agnes is judged by those who loved Natan. Her verses add another voice to the stories told about Agnes.
+
+**A12.** She works hard at the household and farm tasks of the seasons alongside the family, and she is skilled and capable. Her work earns the family's grudging respect and makes her part of daily life, so it is through shared labour that Margrét begins to see her as a person rather than a criminal.
+<!-- id: vce-english12-burial-rites-p11 -->
+
+Explanation: Use the work to show how relationships change before any confession.
+
 #### Characters, themes and values
 
-**A10.** B. Steina
+**A13.** B. Steina
 <!-- id: vce-english12-burial-rites-i1 -->
 
 Explanation: Steina is drawn to Agnes, while Lauga is hostile and worries about the family's reputation. The sisters show two ways a community can respond to an outcast.
 
-**A11.** B. Through rumour, gossip and official records that present her as a wicked murderess
+**A14.** B. Through rumour, gossip and official records that present her as a wicked murderess
 <!-- id: vce-english12-burial-rites-i2 -->
 
 Explanation: Agnes knows she is judged by stories told about her. The novel sets these against her own voice.
 
-**A12.** C. She was born illegitimate and poor, and spent much of her life as a servant moving between farms
+**A15.** C. She was born illegitimate and poor, and spent much of her life as a servant moving between farms
 <!-- id: vce-english12-burial-rites-i3 -->
 
 Explanation: Poverty and illegitimacy leave Agnes vulnerable and without protection, which shapes how the authorities and the community treat her.
 
-**A13.** B. As a self-important official more concerned with order and his own reputation than with Agnes as a person
+**A16.** B. As a self-important official more concerned with order and his own reputation than with Agnes as a person
 <!-- id: vce-english12-burial-rites-i4 -->
 
 Explanation: Blöndal represents the cold machinery of the law. Kent contrasts his formal documents with the human relationships at Kornsá.
 
-**A14.** The community knows Agnes through gossip and court records that label her a monster, and Agnes is painfully aware that she will be remembered that way. Kent gives Agnes her own first-person voice, so the reader hears the story behind the label. The contrast between official documents and her inner life suggests that the stories told about a person, especially a poor woman, can erase who she really is.
+**A17.** The community knows Agnes through gossip and court records that label her a monster, and Agnes is painfully aware that she will be remembered that way. Kent gives Agnes her own first-person voice, so the reader hears the story behind the label. The contrast between official documents and her inner life suggests that the stories told about a person, especially a poor woman, can erase who she really is.
 <!-- id: vce-english12-burial-rites-i5 -->
 
 Explanation: This is one of the novel's central ideas. Use the documents and Agnes's narration together.
 
-**A15.** Agnes and Sigga are servants with little money, family protection or power. Their lives depend on the men they work for, such as Natan, and on male officials like Blöndal and the courts. Even Margrét has no say when Agnes is placed in her home. Kent suggests that Agnes's fate is shaped by gender and class as much as by her actions.
+**A18.** Agnes and Sigga are servants with little money, family protection or power. Their lives depend on the men they work for, such as Natan, and on male officials like Blöndal and the courts. Even Margrét has no say when Agnes is placed in her home. Kent suggests that Agnes's fate is shaped by gender and class as much as by her actions.
 <!-- id: vce-english12-burial-rites-i6 -->
 
 Explanation: Avoid making the novel's men all villains. Jón and Tóti are more complex.
 
-**A16.** Tóti is young and unsure of himself. He begins by trying to give Agnes religious instruction, but learns to listen and lets her tell her own story. Through him Kent explores compassion and the limits of one person's power: he can offer understanding, but not rescue.
+**A19.** Tóti is young and unsure of himself. He begins by trying to give Agnes religious instruction, but learns to listen and lets her tell her own story. Through him Kent explores compassion and the limits of one person's power: he can offer understanding, but not rescue.
 <!-- id: vce-english12-burial-rites-i7 -->
 
 Explanation: Consider how his idea of his duty changes.
 
-**A17.** The harsh landscape and long, dark winter mirror Agnes's isolation and the approach of her death, while the farm's seasonal work shows a community that must cooperate to survive. Agnes's close attention to nature, especially birds, reveals her sensitivity and intelligence. The seasons also mark time running out before the execution.
+**A20.** The harsh landscape and long, dark winter mirror Agnes's isolation and the approach of her death, while the farm's seasonal work shows a community that must cooperate to survive. Agnes's close attention to nature, especially birds, reveals her sensitivity and intelligence. The seasons also mark time running out before the execution.
 <!-- id: vce-english12-burial-rites-i8 -->
 
 Explanation: Choose specific moments, such as the farm work or the weather, and link them to Agnes's state of mind.
 
-**A18.** Not entirely. Agnes takes part in the killing of Natan, and Kent does not hide it. But by giving her a voice, showing her abandoned childhood, her love for Natan and his cruelty, and the kindness she shows at Kornsá, Kent makes it impossible to see her only as a murderess. The novel asks the reader to understand and pity her, and to question a system that judges her through rumour, without declaring her blameless.
+**A21.** Not entirely. Agnes takes part in the killing of Natan, and Kent does not hide it. But by giving her a voice, showing her abandoned childhood, her love for Natan and his cruelty, and the kindness she shows at Kornsá, Kent makes it impossible to see her only as a murderess. The novel asks the reader to understand and pity her, and to question a system that judges her through rumour, without declaring her blameless.
 <!-- id: vce-english12-burial-rites-ic1 -->
 
 Explanation: The best answers keep both truths in view: her guilt and her humanity.
 
+**A22.** B. She worries about the family's reputation and her own future while a murderess lives in their home
+<!-- id: vce-english12-burial-rites-i9 -->
+
+Explanation: Lauga reflects the community's fear of shame. Her response contrasts with Steina's curiosity.
+
+**A23.** B. Affectionate at first, then increasingly cold and controlling, as he turns his attention to Sigga
+<!-- id: vce-english12-burial-rites-i10 -->
+
+Explanation: Agnes's love and Natan's changing behaviour make the night of the murders more complicated than the official version allows.
+
+**A24.** Agnes is an outsider because she is poor, illegitimate and a convicted woman, and the community knows her through gossip that turns her into a monster. Fear and the wish to protect reputations harden people against her. Yet the family at Kornsá shows that closeness can break down this fear, so Kent suggests that exclusion grows from distance and rumour.
+<!-- id: vce-english12-burial-rites-i11 -->
+
+Explanation: Use both the hostile neighbours and the changing household.
+
+**A25.** Tóti is sent as Agnes's spiritual adviser, and the authorities expect her to repent before death. Kent shows the church as part of the system that judges her, but Tóti's kindness offers a more human form of comfort than formal scripture. The novel contrasts religion as rule and judgement with faith as compassion.
+<!-- id: vce-english12-burial-rites-i12 -->
+
+Explanation: Show how Tóti's approach changes over the novel.
+
 #### Personal response
 
-**A19.** C. A specific moment or idea from the novel that affected you, with an explanation of why, connected to your own experience or values
+**A26.** C. A specific moment or idea from the novel that affected you, with an explanation of why, connected to your own experience or values
 <!-- id: vce-english12-burial-rites-r1 -->
 
 Explanation: A personal response still needs precise reference to the text. The personal connection should be explained, not just stated.
 
-**A20.** B. When Margrét first lets Agnes wash and eat at her table, I felt my own judgement softening, because I realised I had been reading Agnes through the community's rumours, just as Margrét had.
+**A27.** B. When Margrét first lets Agnes wash and eat at her table, I felt my own judgement softening, because I realised I had been reading Agnes through the community's rumours, just as Margrét had.
 <!-- id: vce-english12-burial-rites-r2 -->
 
 Explanation: It names a specific moment, describes a change in the reader's response and explains why, linking it to the novel's idea of judging through rumour.
 
-**A21.** For example: when Agnes first arrives at Kornsá, filthy and exhausted after harsh confinement, she seems frightening, as the family expects. Her first-person sections, which reveal her fear, intelligence and memories, made me see her as a person rather than a criminal. The change comes from Kent's choice to let Agnes speak directly to the reader while the other characters still see only the rumours.
+**A28.** For example: when Agnes first arrives at Kornsá, filthy and exhausted after harsh confinement, she seems frightening, as the family expects. Her first-person sections, which reveal her fear, intelligence and memories, made me see her as a person rather than a criminal. The change comes from Kent's choice to let Agnes speak directly to the reader while the other characters still see only the rumours.
 <!-- id: vce-english12-burial-rites-r3 -->
 
 Explanation: Any well-chosen moment can work. Explain the writing choice (narration, structure, detail) that shaped your response.
 
-**A22.** For example: Agnes is judged by gossip and official records before anyone knows her, which resembles the way people today can be condemned on social media before the facts are known. Making this connection showed me that Kent's concern is not only historical: the novel asks readers to question how quickly communities decide who someone is.
+**A29.** For example: Agnes is judged by gossip and official records before anyone knows her, which resembles the way people today can be condemned on social media before the facts are known. Making this connection showed me that Kent's concern is not only historical: the novel asks readers to question how quickly communities decide who someone is.
 <!-- id: vce-english12-burial-rites-r4 -->
 
 Explanation: Keep the focus on the novel. The connection should illuminate the text, not replace it.
 
-**A23.** For example: the unfamiliar names and words made the world feel real and specific, and at first a little distant, which helped me feel how isolated and enclosed life on the farm was. Living closely in the baðstofa also showed me why the family could not avoid Agnes, which made their changing relationship more believable.
+**A30.** For example: the unfamiliar names and words made the world feel real and specific, and at first a little distant, which helped me feel how isolated and enclosed life on the farm was. Living closely in the baðstofa also showed me why the family could not avoid Agnes, which made their changing relationship more believable.
 <!-- id: vce-english12-burial-rites-r5 -->
 
 Explanation: Talk about vocabulary as part of how the text creates meaning, as the study design asks.
 
+**A31.** For example: ‘At first I read Agnes the way the Kornsá family did, as someone to fear. As Kent let me hear her voice, I remembered being judged at a new school before anyone knew me, and how slowly that changed as people saw me every day. That memory helped me understand why Margrét's change happens through daily work rather than through Agnes's story alone. Kent made me notice how quickly I accept other people's labels.’
+<!-- id: vce-english12-burial-rites-r6 -->
+
+Explanation: The personal link should deepen your reading of the text, and the novel must stay at the centre.
+
+**A32.** C. Spending most of the response on your own life and very little on the text
+<!-- id: vce-english12-burial-rites-r7 -->
+
+Explanation: A personal response uses 'I', but it is still a response to the text. Keep your experience in service of your reading.
+
 #### Context, structure and style
 
-**A24.** C. Third-person sections that follow characters such as Margrét and Tóti alternate with Agnes's own first-person voice
+**A33.** C. Third-person sections that follow characters such as Margrét and Tóti alternate with Agnes's own first-person voice
 <!-- id: vce-english12-burial-rites-c1 -->
 
 Explanation: The alternation lets the reader see Agnes from outside, as the household does, and from inside, through her own thoughts and memories.
 
-**A25.** B. Historical documents such as letters and official records, alongside poems
+**A34.** B. Historical documents such as letters and official records, alongside poems
 <!-- id: vce-english12-burial-rites-c2 -->
 
 Explanation: The documents give the official version of events. Kent's author's note explains that some are translated, and some adapted or invented.
 
-**A26.** C. 1829
+**A35.** C. 1829
 <!-- id: vce-english12-burial-rites-c3 -->
 
 Explanation: The novel is set in northern Iceland from 1829 to Agnes's execution in January 1830.
 
-**A27.** B. She heard about it as a teenage exchange student in northern Iceland
+**A36.** B. She heard about it as a teenage exchange student in northern Iceland
 <!-- id: vce-english12-burial-rites-c4 -->
 
 Explanation: Kent later researched the case for years before writing the novel, her first, published in 2013.
 
-**A28.** The documents are formal and impersonal, describing Agnes in the language of crime and punishment. Her own sections are intimate, full of memory, fear and feeling. Placing them side by side shows the gap between the official record and the person, and invites the reader to question which version of Agnes is true.
+**A37.** The documents are formal and impersonal, describing Agnes in the language of crime and punishment. Her own sections are intimate, full of memory, fear and feeling. Placing them side by side shows the gap between the official record and the person, and invites the reader to question which version of Agnes is true.
 <!-- id: vce-english12-burial-rites-c5 -->
 
 Explanation: Name a document type and a contrasting moment of Agnes's narration.
 
-**A29.** They give the reader direct access to Agnes's thoughts, memories and fears, which no other character has. Her voice is observant and often poetic, which challenges the idea of her as a brutal criminal. Because the sections are fragmentary and move between present and past, the reader pieces her life together slowly, as the household does.
+**A38.** They give the reader direct access to Agnes's thoughts, memories and fears, which no other character has. Her voice is observant and often poetic, which challenges the idea of her as a brutal criminal. Because the sections are fragmentary and move between present and past, the reader pieces her life together slowly, as the household does.
 <!-- id: vce-english12-burial-rites-c6 -->
 
 Explanation: Consider how her voice differs from the third-person sections.
 
-**A30.** Iceland was ruled from Denmark, so the final appeal for mercy went to the Danish king. There were no suitable prisons, which is why Agnes is lodged with a family. Life was poor and shaped by the Lutheran church and the seasons of farm work, and servants like Agnes moved between farms with little security. These conditions explain both Agnes's vulnerability and how her case is handled.
+**A39.** Iceland was ruled from Denmark, so the final appeal for mercy went to the Danish king. There were no suitable prisons, which is why Agnes is lodged with a family. Life was poor and shaped by the Lutheran church and the seasons of farm work, and servants like Agnes moved between farms with little security. These conditions explain both Agnes's vulnerability and how her case is handled.
 <!-- id: vce-english12-burial-rites-c7 -->
 
 Explanation: Use context to explain characters' choices, not as a separate history lesson.
 
-**A31.** Writing about real people raises questions about truth and fairness: the writer gives voices and thoughts to people who cannot answer back. Kent responds by acknowledging her sources and inventions in her author's note, and by using the gaps in the record to offer a more complex, less one-sided picture of Agnes than the official version. The novel itself questions how records shape memory, so its mixing of fact and fiction is part of its argument.
+**A40.** Writing about real people raises questions about truth and fairness: the writer gives voices and thoughts to people who cannot answer back. Kent responds by acknowledging her sources and inventions in her author's note, and by using the gaps in the record to offer a more complex, less one-sided picture of Agnes than the official version. The novel itself questions how records shape memory, so its mixing of fact and fiction is part of its argument.
 <!-- id: vce-english12-burial-rites-cc1 -->
 
 Explanation: Separate what is documented from what is imagined, and explain why the distinction matters.
 
+**A41.** A. Birds
+<!-- id: vce-english12-burial-rites-c8 -->
+
+Explanation: Agnes notices birds closely and often thinks in their terms, which shows her sensitivity and her longing for freedom.
+
+**A42.** The suspense shifts from what will happen to why it happened and what Agnes really did. Kent withholds Agnes's account of the murders, so the reader keeps questioning her guilt. The growing bonds with Margrét and Tóti make the approaching date more painful, and the seasons mark time running out.
+<!-- id: vce-english12-burial-rites-c9 -->
+
+Explanation: This is about structure. Name at least two techniques.
+
 #### Practice essays
 
-**A32.** Essay: the truth is not in the records
+**A43.** Essay: the truth is not in the records
 <!-- id: vce-english12-burial-rites-e1 -->
 *Multi-part question · 13 marks*
 
@@ -207,7 +262,7 @@ Common mistake: Agreeing that the record is simply false. The record of the kill
 
 Topic: Practice essays (vce-english12-burial-rites-essays)
 
-**A33.** Essay plan: Margrét and compassion
+**A44.** Essay plan: Margrét and compassion
 <!-- id: vce-english12-burial-rites-e2 -->
 *Multi-part question · 8 marks*
 
@@ -234,41 +289,73 @@ Common mistake: Saying Margrét 'starts to like' Agnes without showing how or wh
 
 Topic: Practice essays (vce-english12-burial-rites-essays)
 
-**A34.** Contention: Kent builds deep sympathy for Agnes without denying her part in the killings, so the novel invites pity and understanding but stops short of excusing her. (1) Agnes's voice, her abandoned childhood and Natan's treatment of her draw the reader's pity. (2) Yet Agnes describes her own role in Natan's death, and Kent does not explain it away. (3) The novel's anger is directed less at Agnes than at a system that judges her by rumour and status, so pity becomes a criticism of that system.
+**A45.** Contention: Kent builds deep sympathy for Agnes without denying her part in the killings, so the novel invites pity and understanding but stops short of excusing her. (1) Agnes's voice, her abandoned childhood and Natan's treatment of her draw the reader's pity. (2) Yet Agnes describes her own role in Natan's death, and Kent does not explain it away. (3) The novel's anger is directed less at Agnes than at a system that judges her by rumour and status, so pity becomes a criticism of that system.
 <!-- id: vce-english12-burial-rites-ec1 -->
 
 Explanation: The topic separates two responses. Show where Kent's sympathy ends.
+
+**A46.** Essay plan: the power of storytelling
+<!-- id: vce-english12-burial-rites-e3 -->
+*Multi-part question · 8 marks*
+
+**a.** Kent shows that stories have the power to condemn and to restore: gossip and official records turn Agnes into a monster, but telling her own story allows others to see her as a person. *(3 marks)*
+
+1. A contention that answers the whole topic and takes a clear position, for example: Storytelling in Burial Rites can destroy or redeem, depending on who tells the story. *(1 mark)*
+2. Three topic sentences, each developing a different part of the argument: (1) Rumour and official documents tell a story about Agnes that condemns her before anyone knows her. (2) When Agnes tells her own story to Tóti and Margrét, she changes how they see her. (3) Kent's own novel, retelling a real case, is itself an act of storytelling that challenges the historical record. *(2 marks)*
+
+Common mistake: Writing only about Agnes's past. The question asks about stories and their effects.
+
+Topic: Practice essays (vce-english12-burial-rites-essays)
+
+**b.** A paragraph that argues that Agnes's storytelling transforms Tóti and Margrét, using specific conversations and Kent's alternating narration, and linking to the topic. *(5 marks)*
+
+Sample response:
+
+> When Agnes is finally allowed to tell her own story, it begins to undo the story that has been told about her. Tóti arrives expecting to lead a criminal to repentance, but Kent shows him learning to put scripture aside and listen, and through her account of an abandoned childhood and a life of service he comes to see a woman shaped by hardship rather than a monster. Margrét, too, softens as she hears Agnes's memories in the quiet of the farmhouse. Kent's structure reinforces this change: Agnes's first-person sections let the reader hear her directly, while the third-person sections show her listeners responding. Storytelling in the novel becomes a form of recognition, the only power Agnes still has.
+
+1. A topic sentence that makes a clear claim about the topic, not a statement of plot. *(1 mark)*
+2. Close reference to at least two specific moments in the text, placed accurately. *(2 marks)*
+3. Analysis of how the author's choices (character, structure, language, staging or narration) create meaning, linked back to the topic in a final sentence. *(2 marks)*
+
+Common mistake: Summarising what Agnes says rather than how her telling affects others.
+
+Topic: Practice essays (vce-english12-burial-rites-essays)
+
+**A47.** Contention: Agnes remains the novel's centre, but Kent uses the Kornsá family to show how ordinary people respond to an outcast, so their story is essential to the novel's meaning. (1) The novel follows Margrét, the daughters and Jón closely, and their changing attitudes are among its main developments. (2) Through them, Kent explores fear, reputation and compassion in a community. (3) Yet the family's story matters because of Agnes: her voice and fate give their changes significance.
+<!-- id: vce-english12-burial-rites-ec2 -->
+
+Explanation: Weigh the family's role without losing sight of Agnes.
 
 ### Crafting texts
 
 #### Writing with mentor texts
 
-**A35.** B. A model text whose choices of structure, language and style you study and adapt in your own writing
+**A48.** B. A model text whose choices of structure, language and style you study and adapt in your own writing
 <!-- id: vce-english12-crafting-w1 -->
 
 Explanation: Mentor texts are studied for their techniques, which you then adapt for your own purpose. Copying is not crafting.
 
-**A36.** C. The circumstances in which the text is created and received, such as its time, place and occasion
+**A49.** C. The circumstances in which the text is created and received, such as its time, place and occasion
 <!-- id: vce-english12-crafting-w2 -->
 
 Explanation: Context shapes what a text can assume and how it will be read. A speech at a school assembly and a podcast have different contexts.
 
-**A37.** D. Writing for teenage readers, I told the story through two alternating voices, as Kent does in Burial Rites, so that readers would judge the main character before discovering her side of events.
+**A50.** D. Writing for teenage readers, I told the story through two alternating voices, as Kent does in Burial Rites, so that readers would judge the main character before discovering her side of events.
 <!-- id: vce-english12-crafting-w3 -->
 
 Explanation: It names the audience, the purpose and a specific choice adapted from a mentor text, and explains the intended effect.
 
-**A38.** For example: in a story about a student accused of cheating, I could open each section with a short extract from an official email or report, followed by the student's own thoughts. The contrast would show the gap between how institutions describe people and how they experience events, which is the effect Kent creates with Agnes.
+**A51.** For example: in a story about a student accused of cheating, I could open each section with a short extract from an official email or report, followed by the student's own thoughts. The contrast would show the gap between how institutions describe people and how they experience events, which is the effect Kent creates with Agnes.
 <!-- id: vce-english12-crafting-w4 -->
 
 Explanation: Adapt the technique for a new situation. Do not retell Burial Rites.
 
-**A39.** Sample: ‘The bus shelter had lost two of its glass panels, and the wind came straight through the gaps as if it had been waiting for her. Mira pulled her sleeves over her hands. The timetable promised a bus at 7:42. The clock above the bakery said 7:58. Across the road, a single light burned in the office where her mother used to work, and every other window was dark.’ Explanation: the broken shelter and the lone light suggest Mira's exposure and loss without stating them, so the reader infers her feelings from the setting.
+**A52.** Sample: ‘The bus shelter had lost two of its glass panels, and the wind came straight through the gaps as if it had been waiting for her. Mira pulled her sleeves over her hands. The timetable promised a bus at 7:42. The clock above the bakery said 7:58. Across the road, a single light burned in the office where her mother used to work, and every other window was dark.’ Explanation: the broken shelter and the lone light suggest Mira's exposure and loss without stating them, so the reader infers her feelings from the setting.
 <!-- id: vce-english12-crafting-w5 -->
 
 Explanation: Show, do not tell. The explanation should name a specific choice and its effect.
 
-**A40.** Writing task: a place that holds a memory
+**A53.** Writing task: a place that holds a memory
 <!-- id: vce-english12-crafting-w6 -->
 *Multi-part question · 8 marks*
 
@@ -305,32 +392,32 @@ Topic: Writing with mentor texts (vce-english12-crafting)
 
 #### Persuasive language and point of view
 
-**A41.** B. The writer's overall point of view on the issue
+**A54.** B. The writer's overall point of view on the issue
 <!-- id: vce-english12-argument-a1 -->
 
 Explanation: Every argument and persuasive technique in the text supports the contention.
 
-**A42.** C. Inclusive language
+**A55.** C. Inclusive language
 <!-- id: vce-english12-argument-a2 -->
 
 Explanation: ‘We all’ draws the reader into a shared experience, making them more likely to agree with what follows.
 
-**A43.** A. An anecdote, which makes an issue personal and arouses sympathy
+**A56.** A. An anecdote, which makes an issue personal and arouses sympathy
 <!-- id: vce-english12-argument-a3 -->
 
 Explanation: A single human story can move readers more than numbers, though a careful reader asks whether it is typical.
 
-**A44.** It states the opposing view fairly and briefly, then answers it with evidence or reasoning, so the writer seems reasonable and the audience's doubts are dealt with. A rebuttal that mocks or distorts the other side can make the writer seem unfair.
+**A57.** It states the opposing view fairly and briefly, then answers it with evidence or reasoning, so the writer seems reasonable and the audience's doubts are dealt with. A rebuttal that mocks or distorts the other side can make the writer seem unfair.
 <!-- id: vce-english12-argument-a4 -->
 
 Explanation: In Unit 2 you also craft your own point of view text, so think about rebuttal as a writer as well as a reader.
 
-**A45.** Tone shapes how readers feel about the issue and the writer. For example, a calm, reasonable tone can make the writer seem trustworthy and the opposing side seem emotional, while an outraged tone can make readers share the writer's anger and feel that action is urgent.
+**A58.** Tone shapes how readers feel about the issue and the writer. For example, a calm, reasonable tone can make the writer seem trustworthy and the opposing side seem emotional, while an outraged tone can make readers share the writer's anger and feel that action is urgent.
 <!-- id: vce-english12-argument-a5 -->
 
 Explanation: Name the tone precisely (measured, indignant, sarcastic) and link it to the reader's response.
 
-**A46.** Opinion piece: “Free travel would put students on track”
+**A59.** Opinion piece: “Free travel would put students on track”
 <!-- id: vce-english12-argument-a6 -->
 *Multi-part question · 5 marks*
 
@@ -355,26 +442,114 @@ Common mistake: Listing techniques without explaining their intended effect on r
 
 Topic: Persuasive language and point of view (vce-english12-argument)
 
+**A60.** Real article: “Social media is like sex – young people need education, not unrealistic bans”
+<!-- id: vce-english12-argument-a7 -->
+*Multi-part question · 8 marks*
+
+**a.** Banning children from social media only delays the harms they will face, so young people should instead be taught social media literacy through positive, non-judgemental education. *(1 mark)*
+
+1. States the contention: education in social media literacy, not a ban, is the right response. *(1 mark)*
+
+Common mistake: Stating only that the writer is against the ban. Include what she wants instead.
+
+Topic: Persuasive language and point of view (vce-english12-argument)
+
+**b.** The headline and a central section compare social media with sex education: lessons once focused on what young people must not do, and have shifted towards safe practice and consent. The comparison implies that the same shift worked before and should happen again, so a ban looks old-fashioned and education looks modern and proven. Its provocative headline also grabs attention. However, the analogy is asserted rather than supported with evidence, which a critical reader might notice. *(4 marks)*
+
+Sample response:
+
+> Orlando's boldest technique is the comparison in her headline, which links social media to sex. The surprising pairing grabs attention, but it also carries her argument: she reminds readers that young people were once taught mainly what not to do about sex, and that education has since moved towards safe practice and consent. By implying that this shift has already happened once, she positions a social media ban as a return to an outdated, fearful approach, and her own proposal as the modern and proven alternative. Parents who accept frank sex education are invited to accept frank social media education too. The comparison is asserted more than demonstrated, however, so its force depends on readers already agreeing that the change in sex education was a success.
+
+1. Identifies the analogy and where it appears (headline and the section on empowerment). *(1 mark)*
+2. Explains what it implies: education about safe practice replaced 'don't' messages before, so it should again. *(1 mark)*
+3. Explains the intended effect on readers: a ban seems outdated, education seems sensible and proven. *(1 mark)*
+4. Comments on a limit or on the attention-grabbing effect of the headline. *(1 mark)*
+
+Common mistake: Saying the analogy is 'effective' without explaining what it makes readers think.
+
+Topic: Persuasive language and point of view (vce-english12-argument)
+
+**c.** It is vivid and relatable: her surprise that many students had never heard of algorithms makes the gap in knowledge feel real, and her role as an education researcher adds authority. But it is anecdotal: one audience of university students may not represent younger children, and the article names no studies. A critical reader might find it persuasive emotionally but limited as proof. *(3 marks)*
+
+1. Explains a strength of the evidence (vivid, relatable, supported by the writer's expertise). *(1 mark)*
+2. Explains a limitation (anecdotal, not representative of younger children, no studies named). *(1 mark)*
+3. Reaches a judgement about how convincing it is overall. *(1 mark)*
+
+Common mistake: Only praising or only criticising. Evaluation weighs both.
+
+Topic: Persuasive language and point of view (vce-english12-argument)
+
+**A61.** Real article: “Should the voting age in Australia be lowered to 16?”
+<!-- id: vce-english12-argument-a8 -->
+*Multi-part question · 8 marks*
+
+**a.** A qualified one: lowering the age could help young people's enrolment and representation, and Australia's compulsory voting makes it a good setting for the change, but it should only happen if voting stays compulsory for the new voters and is supported by civics education and easier enrolment. *(2 marks)*
+
+1. Identifies that the writer cautiously supports the change rather than giving a plain yes or no. *(1 mark)*
+2. States the conditions: keeping voting compulsory, plus civics education and reducing enrolment barriers. *(1 mark)*
+
+Common mistake: Reporting the position as a simple yes. The conditions are the heart of the argument.
+
+Topic: Persuasive language and point of view (vce-english12-argument)
+
+**b.** She concedes points on both sides: that 16- and 17-year-olds can think clearly enough to vote, and that voting may make them feel less excluded. She tests the argument that young workers pay tax by showing it would also apply to younger children, tourists and temporary residents, and she rebuts the idea that young people are apathetic by arguing that they engage with issues rather than parties. Weighing both sides makes her seem fair and careful, so readers trust her conditional conclusion. *(3 marks)*
+
+Sample response:
+
+> Chowdhury persuades less by insisting than by weighing. She concedes that 16- and 17-year-olds have the capacity to vote and that the change might reduce their sense of being shut out, which shows she takes the reform's supporters seriously. Yet she also tests their arguments: the claim that young workers who pay tax deserve a vote, she points out, would equally apply to younger children, tourists and temporary residents. She then turns on the opposite side, rejecting the stereotype of apathetic youth by arguing that young people care about issues even when they are not loyal to parties. This even-handed testing positions readers to see her as an impartial researcher, so that her eventual, conditional support seems the product of evidence rather than enthusiasm.
+
+1. Identifies at least one concession (cognitive ability, or feeling less excluded). *(1 mark)*
+2. Identifies at least one rebuttal or test of an argument (the taxation point, or the apathy claim). *(1 mark)*
+3. Explains the effect: a balanced, credible voice that makes the qualified conclusion persuasive. *(1 mark)*
+
+Common mistake: Naming the techniques without explaining why balance persuades this audience.
+
+Topic: Persuasive language and point of view (vce-english12-argument)
+
+**c.** A clear contention for or against, suited to a student audience at an assembly, with a deliberate technique such as concession and rebuttal, evidence or a question heading, named at the end. *(3 marks)*
+
+Sample response:
+
+> Some people say sixteen-year-olds aren't ready to vote. I understand that worry: not everyone our age follows politics closely. But how many adults could pass a test on every policy before they vote? We don't ask them to. At sixteen, many of us work, pay tax and are learning to drive, and the decisions made in Canberra about climate, housing and education will shape our lives for longer than anyone's. If voting stayed compulsory, and schools taught us how our system works, we would arrive at eighteen as practised, informed voters, not first-timers. Let us have that practice. (Technique: concession and rebuttal, as Chowdhury uses when she answers each side before reaching her conclusion.)
+
+1. A clear contention suited to the audience and the spoken form. *(1 mark)*
+2. A technique from the article used deliberately and named. *(1 mark)*
+3. Controlled, persuasive language for listeners. *(1 mark)*
+
+Common mistake: Writing an analysis instead of your own argument. This part asks you to persuade.
+
+Topic: Persuasive language and point of view (vce-english12-argument)
+
+**A62.** B. It guides readers through the debate step by step, so they follow her reasoning as an investigation
+<!-- id: vce-english12-argument-a9 -->
+
+Explanation: Question headings frame the article as an inquiry, which suits a cautious, evidence-based argument.
+
+**A63.** It shows she is being fair to the other side before disagreeing, which makes her more credible. It also lets her use the government's own admission against the ban: if a ban cannot protect every child, then something more, such as education, is needed.
+<!-- id: vce-english12-argument-a10 -->
+
+Explanation: Concession can be turned into the first step of a rebuttal.
+
 ### Challenge questions
 
 #### Challenge set
 
-**A47.** B. An analytical response argues a contention about how the text creates meaning, while a personal response explores your own connections with the text
+**A64.** B. An analytical response argues a contention about how the text creates meaning, while a personal response explores your own connections with the text
 <!-- id: vce-english12-challenge-1 -->
 
 Explanation: Both need close reference to the text. The analytical response argues about the author's choices; the personal response reflects on your experience of reading.
 
-**A48.** For example: ‘By placing Agnes inside an ordinary family home, Kent forces the household, and the reader, to see a convicted murderess as a person.’
+**A65.** For example: ‘By placing Agnes inside an ordinary family home, Kent forces the household, and the reader, to see a convicted murderess as a person.’
 <!-- id: vce-english12-challenge-2 -->
 
 Explanation: A topic sentence makes a claim about the author's purpose, not a statement of plot.
 
-**A49.** B. The contrast between the formal documents that open chapters and Agnes's private first-person voice
+**A66.** B. The contrast between the formal documents that open chapters and Agnes's private first-person voice
 <!-- id: vce-english12-challenge-3 -->
 
 Explanation: The structural contrast between documents and voice is direct evidence of Kent's concern with whose story is told.
 
-**A50.** Analysing an argument means explaining how another writer's language and techniques position readers. Constructing a point of view text means choosing your own contention, arguments and techniques for a specific audience and context, and using them deliberately. Analysis develops the skills you then use as a writer.
+**A67.** Analysing an argument means explaining how another writer's language and techniques position readers. Constructing a point of view text means choosing your own contention, arguments and techniques for a specific audience and context, and using them deliberately. Analysis develops the skills you then use as a writer.
 <!-- id: vce-english12-challenge-4 -->
 
 Explanation: Unit 2, Area of Study 2 asks for both, so link them.
@@ -385,128 +560,128 @@ Explanation: Unit 2, Area of Study 2 asks for both, so link them.
 
 #### Key quotes
 
-**A51.** John Reed says it to Jane in Chapter 1 at Gateshead, before he throws a book at her. It shows that the Reeds treat Jane as a dependent outsider with no rights in the household, and it introduces the novel's concern with class, power and belonging.
+**A68.** John Reed says it to Jane in Chapter 1 at Gateshead, before he throws a book at her. It shows that the Reeds treat Jane as a dependent outsider with no rights in the household, and it introduces the novel's concern with class, power and belonging.
 <!-- id: vce-english34-jane-eyre-q1 -->
 
 Explanation: Use it to show how Brontë establishes Jane as powerless and excluded at the start of her journey. 'Dependent' and 'our books' stress ownership: the Reeds own everything, Jane owns nothing.
 
-**A52.** In Chapter 2, when she is locked in the red-room as punishment after fighting John Reed. It is the first time Jane names the injustice done to her, the beginning of her lifelong refusal to accept unfair treatment.
+**A69.** In Chapter 2, when she is locked in the red-room as punishment after fighting John Reed. It is the first time Jane names the injustice done to her, the beginning of her lifelong refusal to accept unfair treatment.
 <!-- id: vce-english34-jane-eyre-q2 -->
 
 Explanation: Brontë personifies 'reason', so Jane's anger is presented as rational, not wild. The repetition and dash convey intensity. Useful for essays on independence, injustice and Jane's moral sense.
 
-**A53.** In Chapter 12, restless at Thornfield, the narrator Jane argues that women need action, purpose and fields for their talents just as men do, and that it is narrow to confine them to domestic tasks.
+**A70.** In Chapter 12, restless at Thornfield, the narrator Jane argues that women need action, purpose and fields for their talents just as men do, and that it is narrow to confine them to domestic tasks.
 <!-- id: vce-english34-jane-eyre-q3 -->
 
 Explanation: This is Brontë's most direct challenge to Victorian gender roles. The contrast 'supposed to be…but' exposes the gap between social expectation and women's real inner lives.
 
-**A54.** Jane says it to Rochester in the orchard in Chapter 23, when she thinks he is about to marry Blanche Ingram. She insists that, despite her low social position and plainness, she has as much soul and feeling as he does.
+**A71.** Jane says it to Rochester in the orchard in Chapter 23, when she thinks he is about to marry Blanche Ingram. She insists that, despite her low social position and plainness, she has as much soul and feeling as he does.
 <!-- id: vce-english34-jane-eyre-q4 -->
 
 Explanation: The list of four adjectives sums up everything Victorian society uses to rank her, and the rhetorical question rejects that ranking. Pair it with the next sentence of the speech about meeting 'at God's feet, equal'.
 
-**A55.** In the same Chapter 23 scene with Rochester, Jane asserts that she is a free person who chooses for herself and cannot be caught or owned.
+**A72.** In the same Chapter 23 scene with Rochester, Jane asserts that she is a free person who chooses for herself and cannot be caught or owned.
 <!-- id: vce-english34-jane-eyre-q5 -->
 
 Explanation: Bird imagery recurs throughout the novel (Jane reads Bewick's book of birds in Chapter 1, and just before this line Rochester likens her to 'a wild frantic bird'). Here Jane rejects the image of herself as something to be trapped.
 
-**A56.** In Chapter 27, after the wedding is stopped and she learns Rochester already has a wife, Bertha Mason. Rochester begs her to stay as his companion; Jane decides she must leave to keep her self-respect.
+**A73.** In Chapter 27, after the wedding is stopped and she learns Rochester already has a wife, Bertha Mason. Rochester begs her to stay as his companion; Jane decides she must leave to keep her self-respect.
 <!-- id: vce-english34-jane-eyre-q6 -->
 
 Explanation: The repeated 'the more' builds the sense of how much she is giving up. Jane chooses principle over passion, a key moment for essays on morality, love and independence.
 
-**A57.** St John Rivers, in Chapter 34, proposing that Jane marry him and go with him as a missionary to India. Jane refuses because he does not love her; she would have to suppress her nature for a marriage of duty.
+**A74.** St John Rivers, in Chapter 34, proposing that Jane marry him and go with him as a missionary to India. Jane refuses because he does not love her; she would have to suppress her nature for a marriage of duty.
 <!-- id: vce-english34-jane-eyre-q7 -->
 
 Explanation: St John claims divine authority for his own wishes. Brontë contrasts him with Rochester: one offers passion without legitimacy, the other legitimacy without love. Jane needs both.
 
-**A58.** At the start of Chapter 38, the final chapter, when Jane tells the reader she has married Rochester at Ferndean.
+**A75.** At the start of Chapter 38, the final chapter, when Jane tells the reader she has married Rochester at Ferndean.
 <!-- id: vce-english34-jane-eyre-q8 -->
 
 Explanation: Jane is the subject of the sentence: she married him, not 'he married me'. The direct address to the reader reminds us that Jane controls her own story.
 
-**A59.** In Chapter 23, freedom is a declaration: Jane claims an independent will and equality with Rochester while confessing her love. In Chapter 27, freedom becomes a costly choice: she leaves the man she loves rather than become his mistress, because her self-respect and principles matter more than her happiness. Freedom moves from words to sacrifice.
+**A76.** In Chapter 23, freedom is a declaration: Jane claims an independent will and equality with Rochester while confessing her love. In Chapter 27, freedom becomes a costly choice: she leaves the man she loves rather than become his mistress, because her self-respect and principles matter more than her happiness. Freedom moves from words to sacrifice.
 <!-- id: vce-english34-jane-eyre-qc1 -->
 
 Explanation: Strong answers compare the context of each line (a proposal she thinks is cruel; a proposal she knows is wrong) and show development, not repetition.
 
 #### Characters, themes and values
 
-**A60.** D. She fought back when John Reed attacked her
+**A77.** D. She fought back when John Reed attacked her
 <!-- id: vce-english34-jane-eyre-i1 -->
 
 Explanation: After John Reed throws a book at her and she fights back, Mrs Reed has her locked in the red-room, where Jane becomes terrified and faints.
 
-**A61.** D. Helen Burns
+**A78.** D. Helen Burns
 <!-- id: vce-english34-jane-eyre-i2 -->
 
 Explanation: Helen Burns accepts punishment with Christian patience. Jane admires her but cannot share her passive acceptance.
 
-**A62.** D. Rochester is already married to Bertha Mason, and Jane will not become his mistress
+**A79.** D. Rochester is already married to Bertha Mason, and Jane will not become his mistress
 <!-- id: vce-english34-jane-eyre-i3 -->
 
 Explanation: When the wedding is stopped (Chapters 26–27), Jane learns of Bertha. She still loves Rochester but leaves rather than compromise her principles.
 
-**A63.** C. Jane has inherited money of her own and Rochester has been humbled by the fire
+**A80.** C. Jane has inherited money of her own and Rochester has been humbled by the fire
 <!-- id: vce-english34-jane-eyre-i4 -->
 
 Explanation: Her uncle's legacy gives Jane independence, and Rochester's injuries in the fire at Thornfield reduce his power. They meet on equal terms.
 
-**A64.** Bertha is the hidden first wife confined in Thornfield's attic. In plot terms she is the obstacle to Jane's marriage; in Gothic terms she is the source of the mysterious laughter and the fire. Many readers see her as a dark double of Jane, showing what rage and confinement can do to a woman, and as a figure who exposes Rochester's past and the way women could be shut away.
+**A81.** Bertha is the hidden first wife confined in Thornfield's attic. In plot terms she is the obstacle to Jane's marriage; in Gothic terms she is the source of the mysterious laughter and the fire. Many readers see her as a dark double of Jane, showing what rage and confinement can do to a woman, and as a figure who exposes Rochester's past and the way women could be shut away.
 <!-- id: vce-english34-jane-eyre-i5 -->
 
 Explanation: Strong answers move beyond 'the madwoman in the attic' to consider what Bertha represents: confinement, suppressed anger, and the costs of a marriage arranged for money.
 
-**A65.** Mr Brocklehurst preaches humility and self-denial to the girls while his own family live in luxury, so Lowood exposes religious hypocrisy and cruelty towards poor children. Helen Burns and Miss Temple show genuine faith and kindness instead, so Brontë separates true Christianity from the institution's abuse of it.
+**A82.** Mr Brocklehurst preaches humility and self-denial to the girls while his own family live in luxury, so Lowood exposes religious hypocrisy and cruelty towards poor children. Helen Burns and Miss Temple show genuine faith and kindness instead, so Brontë separates true Christianity from the institution's abuse of it.
 <!-- id: vce-english34-jane-eyre-i6 -->
 
 Explanation: Use the contrast between Brocklehurst and Helen/Miss Temple. Brontë criticises how religion is used, not religion itself.
 
-**A66.** Rochester offers passionate love but tries to bind Jane in a marriage that would be illegal and immoral, which would make her his mistress. St John offers a lawful marriage of duty but without love, demanding that Jane suppress her feelings. Jane rejects both because each would require her to give up part of herself.
+**A83.** Rochester offers passionate love but tries to bind Jane in a marriage that would be illegal and immoral, which would make her his mistress. St John offers a lawful marriage of duty but without love, demanding that Jane suppress her feelings. Jane rejects both because each would require her to give up part of herself.
 <!-- id: vce-english34-jane-eyre-i7 -->
 
 Explanation: This contrast is the backbone of many Section A essays: passion versus duty, feeling versus principle.
 
-**A67.** The reading: Bertha embodies the rage and passion Jane learns to contain. Young Jane's fury at John Reed and her imprisonment in the red-room echo Bertha's confinement in the attic, and Bertha tearing Jane's wedding veil acts out Jane's unspoken fears about the marriage. Limitation: it turns Bertha into a symbol of Jane's mind and ignores her as a Creole woman from Jamaica whose own story is never told, a gap postcolonial critics and Jean Rhys's Wide Sargasso Sea address.
+**A84.** The reading: Bertha embodies the rage and passion Jane learns to contain. Young Jane's fury at John Reed and her imprisonment in the red-room echo Bertha's confinement in the attic, and Bertha tearing Jane's wedding veil acts out Jane's unspoken fears about the marriage. Limitation: it turns Bertha into a symbol of Jane's mind and ignores her as a Creole woman from Jamaica whose own story is never told, a gap postcolonial critics and Jean Rhys's Wide Sargasso Sea address.
 <!-- id: vce-english34-jane-eyre-ic1 -->
 
 Explanation: Name the critical reading (associated with Gilbert and Gubar's The Madwoman in the Attic) and give evidence for it before limiting it.
 
 #### Structure, style and techniques
 
-**A68.** C. First person, by an adult Jane looking back on her life
+**A85.** C. First person, by an adult Jane looking back on her life
 <!-- id: vce-english34-jane-eyre-c1 -->
 
 Explanation: The novel is subtitled 'An Autobiography'. The older Jane narrates and sometimes comments on her younger self, which lets Brontë combine intense feeling with reflection.
 
-**A69.** B. Foreshadowing through pathetic fallacy
+**A86.** B. Foreshadowing through pathetic fallacy
 <!-- id: vce-english34-jane-eyre-c2 -->
 
 Explanation: Nature mirrors the coming disaster: the split tree foreshadows the separation of Jane and Rochester when the wedding is stopped.
 
-**A70.** C. A bildungsroman (a novel of growth)
+**A87.** C. A bildungsroman (a novel of growth)
 <!-- id: vce-english34-jane-eyre-c3 -->
 
 Explanation: Each setting marks a stage in Jane's development from abused child to independent woman, the defining feature of a bildungsroman.
 
-**A71.** They create intimacy and make the reader a confidant, so we share Jane's judgements. They also remind us that Jane is the author of her own story, which reinforces her control and independence.
+**A88.** They create intimacy and make the reader a confidant, so we share Jane's judgements. They also remind us that Jane is the author of her own story, which reinforces her control and independence.
 <!-- id: vce-english34-jane-eyre-c4 -->
 
 Explanation: Name the technique (direct address), then its effect on the reader, then its link to the novel's ideas.
 
-**A72.** The red-room, where Mr Reed died, is cold, silent and blood-coloured. Jane's imprisonment there represents her powerlessness and the injustice of her life at Gateshead, and its Gothic terror introduces the novel's pattern of confinement that Jane must escape (later echoed by Bertha's attic).
+**A89.** The red-room, where Mr Reed died, is cold, silent and blood-coloured. Jane's imprisonment there represents her powerlessness and the injustice of her life at Gateshead, and its Gothic terror introduces the novel's pattern of confinement that Jane must escape (later echoed by Bertha's attic).
 <!-- id: vce-english34-jane-eyre-c5 -->
 
 Explanation: Link the room's details (colour, death, locked door) to ideas: confinement, injustice, the threat to Jane's sanity and spirit.
 
-**A73.** The older narrator can judge her younger self, combining intense feeling with reflection, so we trust her account. Direct address makes the reader a confidant, drawing us into her moral choices and on to her side. It also shows Jane controlling her own story, fitting the subtitle ‘An Autobiography’ and the novel's concern with a woman's voice.
+**A90.** The older narrator can judge her younger self, combining intense feeling with reflection, so we trust her account. Direct address makes the reader a confidant, drawing us into her moral choices and on to her side. It also shows Jane controlling her own story, fitting the subtitle ‘An Autobiography’ and the novel's concern with a woman's voice.
 <!-- id: vce-english34-jane-eyre-cc1 -->
 
 Explanation: Link the technique to its effect on the reader and to an idea in the text.
 
 #### Practice essays
 
-**A74.** Essay: Jane refuses to be owned
+**A91.** Essay: Jane refuses to be owned
 <!-- id: vce-english34-jane-eyre-e1 -->
 *Multi-part question · 13 marks*
 
@@ -542,7 +717,7 @@ Common mistake: Agreeing with the topic without testing it. The best essays qual
 
 Topic: Practice essays (vce-english34-jane-eyre-essays)
 
-**A75.** Essay plan: settings and Jane's growth
+**A92.** Essay plan: settings and Jane's growth
 <!-- id: vce-english34-jane-eyre-e2 -->
 *Multi-part question · 3 marks*
 
@@ -555,7 +730,7 @@ Common mistake: Describing each place without linking it to Jane's development. 
 
 Topic: Practice essays (vce-english34-jane-eyre-essays)
 
-**A76.** Contention: Rochester's injuries and Jane's inheritance do rebalance power, but Brontë presents the ending as a union of equals that Jane has earned through her own choices, not a triumph over a weakened man. (1) Rochester's blindness and lost hand reverse their earlier inequality, so the topic has some force. (2) Yet Jane's independence comes first from her inheritance, her new family and her refusal of St John, before she returns. (3) Brontë frames their marriage as mutual dependence and companionship, which complicates any reading of Jane's happiness as a victory.
+**A93.** Contention: Rochester's injuries and Jane's inheritance do rebalance power, but Brontë presents the ending as a union of equals that Jane has earned through her own choices, not a triumph over a weakened man. (1) Rochester's blindness and lost hand reverse their earlier inequality, so the topic has some force. (2) Yet Jane's independence comes first from her inheritance, her new family and her refusal of St John, before she returns. (3) Brontë frames their marriage as mutual dependence and companionship, which complicates any reading of Jane's happiness as a victory.
 <!-- id: vce-english34-jane-eyre-ec1 -->
 
 Explanation: This topic contains an assumption to test. Agreeing completely, or retelling the ending, misses the ‘to what extent’ demand.
@@ -564,128 +739,128 @@ Explanation: This topic contains an assumption to test. Agreeing completely, or 
 
 #### Key quotes
 
-**A77.** Orsino, in the opening line of the play (Act 1, Scene 1). He asks for 'excess' of music so that, 'surfeiting, / The appetite may sicken and so die', which shows that he is in love with the idea of love and enjoys his own melancholy.
+**A94.** Orsino, in the opening line of the play (Act 1, Scene 1). He asks for 'excess' of music so that, 'surfeiting, / The appetite may sicken and so die', which shows that he is in love with the idea of love and enjoys his own melancholy.
 <!-- id: vce-english34-twelfth-night-q1 -->
 
 Explanation: The metaphor of love as appetite and music as food sets up Orsino as self-indulgent and changeable, important for essays on the nature of love.
 
-**A78.** Viola, in Act 1, Scene 2, after the shipwreck. Alone in Illyria and believing her brother drowned, she asks the Captain to help disguise her so that she can serve Orsino.
+**A95.** Viola, in Act 1, Scene 2, after the shipwreck. Alone in Illyria and believing her brother drowned, she asks the Captain to help disguise her so that she can serve Orsino.
 <!-- id: vce-english34-twelfth-night-q2 -->
 
 Explanation: The line launches the disguise plot. Concealment gives Viola safety and freedom of action, but it also traps her: she cannot reveal her love for Orsino.
 
-**A79.** In Act 1, Scene 5, Viola (as Cesario) describes how she would woo Olivia if she were Orsino. The speech is so passionate that Olivia falls in love with Cesario.
+**A96.** In Act 1, Scene 5, Viola (as Cesario) describes how she would woo Olivia if she were Orsino. The speech is so passionate that Olivia falls in love with Cesario.
 <!-- id: vce-english34-twelfth-night-q3 -->
 
 Explanation: The irony: Viola's heartfelt words come from her own love for Orsino, and they win Olivia for 'Cesario' instead of for him. The willow is a traditional symbol of unrequited love.
 
-**A80.** Olivia, in Act 1, Scene 5, after Malvolio sneers at Feste. It identifies Malvolio's flaw, his vanity and self-importance, which Maria later exploits with the forged letter.
+**A97.** Olivia, in Act 1, Scene 5, after Malvolio sneers at Feste. It identifies Malvolio's flaw, his vanity and self-importance, which Maria later exploits with the forged letter.
 <!-- id: vce-english34-twelfth-night-q4 -->
 
 Explanation: Use it to show that Malvolio's downfall comes from his own character, which complicates how much sympathy the audience feels for him later.
 
-**A81.** In Act 2, Scene 2, Viola realises that Olivia loves Cesario, while Viola loves Orsino, who loves Olivia. She cannot fix the love triangle while she is in disguise, so she leaves it to time.
+**A98.** In Act 2, Scene 2, Viola realises that Olivia loves Cesario, while Viola loves Orsino, who loves Olivia. She cannot fix the love triangle while she is in disguise, so she leaves it to time.
 <!-- id: vce-english34-twelfth-night-q5 -->
 
 Explanation: The apostrophe to time and the knot metaphor capture the tangled plot; the rhyming couplet ends the scene neatly even as the problem remains unresolved.
 
-**A82.** Sir Toby Belch says it to Malvolio in Act 2, Scene 3, when Malvolio tries to stop the late-night revelry. It sets festivity and pleasure against Malvolio's puritanical disapproval.
+**A99.** Sir Toby Belch says it to Malvolio in Act 2, Scene 3, when Malvolio tries to stop the late-night revelry. It sets festivity and pleasure against Malvolio's puritanical disapproval.
 <!-- id: vce-english34-twelfth-night-q6 -->
 
 Explanation: This clash gives the revellers their motive to trick Malvolio and expresses the play's festive spirit (the title refers to the last night of Christmas celebrations).
 
-**A83.** It is part of the letter Maria forges in Olivia's handwriting, which Malvolio reads in Act 2, Scene 5 while the others watch from hiding. It flatters his ambition and convinces him that Olivia loves him.
+**A100.** It is part of the letter Maria forges in Olivia's handwriting, which Malvolio reads in Act 2, Scene 5 while the others watch from hiding. It flatters his ambition and convinces him that Olivia loves him.
 <!-- id: vce-english34-twelfth-night-q7 -->
 
 Explanation: The tricolon is persuasive, and the dramatic irony is strong: the audience knows the letter is fake while Malvolio believes he is about to rise above his station.
 
-**A84.** Malvolio, as he storms out in the final scene (Act 5, Scene 1), after learning he was tricked and humiliated. It is a discordant note in the happy ending.
+**A101.** Malvolio, as he storms out in the final scene (Act 5, Scene 1), after learning he was tricked and humiliated. It is a discordant note in the happy ending.
 <!-- id: vce-english34-twelfth-night-q8 -->
 
 Explanation: Malvolio's exit unsettles the comic resolution and invites the audience to question how cruel the joke was. Pair it with Feste's 'whirligig of time brings in his revenges'.
 
-**A85.** In 1.2 the disguise is Viola's choice and gives her safety and freedom to act in Illyria. By 2.2 the same disguise traps her: she loves Orsino, Olivia loves ‘Cesario’, and she cannot reveal herself. She moves from taking control to handing her fate to time, showing how disguise both empowers and constrains.
+**A102.** In 1.2 the disguise is Viola's choice and gives her safety and freedom to act in Illyria. By 2.2 the same disguise traps her: she loves Orsino, Olivia loves ‘Cesario’, and she cannot reveal herself. She moves from taking control to handing her fate to time, showing how disguise both empowers and constrains.
 <!-- id: vce-english34-twelfth-night-qc1 -->
 
 Explanation: Show the change between the scenes and connect it to the play's interest in identity and the limits of control.
 
 #### Characters, themes and values
 
-**A86.** D. She is shipwrecked alone in Illyria and wants protection and a place in Orsino's service
+**A103.** D. She is shipwrecked alone in Illyria and wants protection and a place in Orsino's service
 <!-- id: vce-english34-twelfth-night-i1 -->
 
 Explanation: Viola is alone in a strange country after the shipwreck, and the disguise as Cesario lets her serve Orsino safely.
 
-**A87.** B. Maria
+**A104.** B. Maria
 <!-- id: vce-english34-twelfth-night-i2 -->
 
 Explanation: Maria imitates Olivia's handwriting; Sir Toby, Sir Andrew and Fabian watch Malvolio read it.
 
-**A88.** C. Viola and Sebastian appear together in the final scene
+**A105.** C. Viola and Sebastian appear together in the final scene
 <!-- id: vce-english34-twelfth-night-i3 -->
 
 Explanation: When the twins stand on stage together in Act 5, Scene 1, everyone realises the mistake: Olivia has married Sebastian, and Orsino turns to Viola.
 
-**A89.** B. A wise fool who exposes other characters' folly
+**A106.** B. A wise fool who exposes other characters' folly
 <!-- id: vce-english34-twelfth-night-i4 -->
 
 Explanation: Feste moves between the households, mocks pretension and sings songs about time and love that comment on the action.
 
-**A90.** Almost every lover is deluded: Orsino loves an idea of Olivia, Olivia falls for a woman in disguise, Malvolio believes a forged letter, and Sir Andrew hopes for Olivia with no chance. Love makes characters act against reason, which is both comic and, for Viola, painful.
+**A107.** Almost every lover is deluded: Orsino loves an idea of Olivia, Olivia falls for a woman in disguise, Malvolio believes a forged letter, and Sir Andrew hopes for Olivia with no chance. Love makes characters act against reason, which is both comic and, for Viola, painful.
 <!-- id: vce-english34-twelfth-night-i5 -->
 
 Explanation: A good answer contrasts self-indulgent love (Orsino, early Olivia) with Viola's patient, selfless love, which the play rewards.
 
-**A91.** At first he is a pompous killjoy and his gulling seems deserved and funny. But when he is locked in a dark room and told he is mad (Act 4, Scene 2), the joke becomes cruel, and his final threat of revenge leaves the audience uneasy about how he has been treated.
+**A108.** At first he is a pompous killjoy and his gulling seems deserved and funny. But when he is locked in a dark room and told he is mad (Act 4, Scene 2), the joke becomes cruel, and his final threat of revenge leaves the audience uneasy about how he has been treated.
 <!-- id: vce-english34-twelfth-night-i6 -->
 
 Explanation: Many productions play him for sympathy at the end. Mention how the comedy darkens as the trick goes too far.
 
-**A92.** Both plots are about deception and self-deception. The main plot's disguise is innocent and leads to love; the subplot's trick is deliberate and leads to humiliation. The subplot also brings festivity and disorder, contrasting with the romantic melancholy of Orsino's court.
+**A109.** Both plots are about deception and self-deception. The main plot's disguise is innocent and leads to love; the subplot's trick is deliberate and leads to humiliation. The subplot also brings festivity and disorder, contrasting with the romantic melancholy of Orsino's court.
 <!-- id: vce-english34-twelfth-night-i7 -->
 
 Explanation: Name a parallel (deception, foolish suitors) and a contrast (motive and outcome).
 
-**A93.** The letter scene is comic: Malvolio's vanity and ambition make his gulling feel deserved. The dark-room scene, where Feste as Sir Topas torments him while he insists he is sane, moves towards cruelty. In the final scene Olivia acknowledges he has been badly wronged, and his exit vowing revenge leaves a discordant note, so many audiences end with sympathy as well as laughter.
+**A110.** The letter scene is comic: Malvolio's vanity and ambition make his gulling feel deserved. The dark-room scene, where Feste as Sir Topas torments him while he insists he is sane, moves towards cruelty. In the final scene Olivia acknowledges he has been badly wronged, and his exit vowing revenge leaves a discordant note, so many audiences end with sympathy as well as laughter.
 <!-- id: vce-english34-twelfth-night-ic1 -->
 
 Explanation: A strong answer tracks a change across scenes rather than choosing one label.
 
 #### Structure, style and techniques
 
-**A94.** D. Dramatic irony
+**A111.** D. Dramatic irony
 <!-- id: vce-english34-twelfth-night-c1 -->
 
 Explanation: The audience knows more than the characters, which creates both comedy and tension.
 
-**A95.** D. The nobles in romantic scenes mostly speak verse; the comic characters mostly speak prose
+**A112.** D. The nobles in romantic scenes mostly speak verse; the comic characters mostly speak prose
 <!-- id: vce-english34-twelfth-night-c2 -->
 
 Explanation: Shakespeare shifts between verse and prose to mark status, mood and seriousness; switches between them are worth noticing.
 
-**A96.** B. The last night of the Christmas festivities, a time of revelry and turning order upside down
+**A113.** B. The last night of the Christmas festivities, a time of revelry and turning order upside down
 <!-- id: vce-english34-twelfth-night-c3 -->
 
 Explanation: Twelfth Night festivities involved feasting, disguise and role reversal, the spirit of the play's misrule.
 
-**A97.** Spoken to Olivia, it is literally true (Viola is not a man) and the audience hears both meanings, creating dramatic irony. It also sums up the play's interest in identity: characters are not what they seem, and disguise reveals hidden desires.
+**A114.** Spoken to Olivia, it is literally true (Viola is not a man) and the audience hears both meanings, creating dramatic irony. It also sums up the play's interest in identity: characters are not what they seem, and disguise reveals hidden desires.
 <!-- id: vce-english34-twelfth-night-c4 -->
 
 Explanation: A short, paradoxical line is easy to embed. Explain the double meaning, then link it to the theme of identity.
 
-**A98.** Feste's reference to 'the whirligig of time' bringing 'his revenges' and his closing song bring a note of melancholy and realism after the weddings. They remind the audience that festivity ends and time moves on, which keeps the comedy from feeling simply happy.
+**A115.** Feste's reference to 'the whirligig of time' bringing 'his revenges' and his closing song bring a note of melancholy and realism after the weddings. They remind the audience that festivity ends and time moves on, which keeps the comedy from feeling simply happy.
 <!-- id: vce-english34-twelfth-night-c5 -->
 
 Explanation: Discuss mood and tone: the ending is bittersweet. Link to Malvolio's exit and Antonio, who is left alone.
 
-**A99.** A. Dramatic irony: the audience sees Toby, Andrew and Fabian hiding while Malvolio misreads the letter
+**A116.** A. Dramatic irony: the audience sees Toby, Andrew and Fabian hiding while Malvolio misreads the letter
 <!-- id: vce-english34-twelfth-night-cc1 -->
 
 Explanation: We know what Malvolio does not, and the hidden watchers' interruptions heighten the laughter at his self-deception.
 
 #### Practice essays
 
-**A100.** Essay: disguise reveals as much as it conceals
+**A117.** Essay: disguise reveals as much as it conceals
 <!-- id: vce-english34-twelfth-night-e1 -->
 *Multi-part question · 13 marks*
 
@@ -721,7 +896,7 @@ Common mistake: Treating disguise as only a plot device. Show what it reveals ab
 
 Topic: Practice essays (vce-english34-twelfth-night-essays)
 
-**A101.** Essay plan: Malvolio, fool or victim?
+**A118.** Essay plan: Malvolio, fool or victim?
 <!-- id: vce-english34-twelfth-night-e2 -->
 *Multi-part question · 3 marks*
 
@@ -734,7 +909,7 @@ Common mistake: Choosing one side without considering the other. 'To what extent
 
 Topic: Practice essays (vce-english34-twelfth-night-essays)
 
-**A102.** Contention: the comic ending pairs the lovers, but Shakespeare undercuts its harmony, suggesting that desire is rarely fulfilled cleanly. (1) The marriages rest on mistaken identity and sudden shifts of feeling: Olivia marries Sebastian believing him Cesario, and Orsino turns quickly to Viola. (2) Several characters are left outside the celebration: Malvolio humiliated, Antonio unresolved and Sir Andrew rejected. (3) Feste's melancholy closing song reminds the audience that the festive world gives way to ordinary life.
+**A119.** Contention: the comic ending pairs the lovers, but Shakespeare undercuts its harmony, suggesting that desire is rarely fulfilled cleanly. (1) The marriages rest on mistaken identity and sudden shifts of feeling: Olivia marries Sebastian believing him Cesario, and Orsino turns quickly to Viola. (2) Several characters are left outside the celebration: Malvolio humiliated, Antonio unresolved and Sir Andrew rejected. (3) Feste's melancholy closing song reminds the audience that the festive world gives way to ordinary life.
 <!-- id: vce-english34-twelfth-night-ec1 -->
 
 Explanation: ‘Exactly’ is the key word: test it rather than arguing that everyone is miserable.
@@ -743,128 +918,128 @@ Explanation: ‘Exactly’ is the key word: test it rather than arguing that eve
 
 #### Key quotes
 
-**A103.** In the Introduction, which Sybylla addresses to 'My dear fellow Australians'. She declares that her story is a real 'yarn' about hardship, not a romantic novel.
+**A120.** In the Introduction, which Sybylla addresses to 'My dear fellow Australians'. She declares that her story is a real 'yarn' about hardship, not a romantic novel.
 <!-- id: vce-english34-my-brilliant-career-q1 -->
 
 Explanation: It warns readers not to expect a conventional romance ending, which prepares for Sybylla's refusal of Harold. The musical metaphor ('faced the music…to the tune of hardship') gives her voice its sardonic energy.
 
-**A104.** In Chapter 5, during the drought at Possum Gully, as she faces endless drudgery on the dairy farm at fifteen. 'Brilliant career' is bitterly ironic: her future looks like nothing but weariness.
+**A121.** In Chapter 5, during the drought at Possum Gully, as she faces endless drudgery on the dairy farm at fifteen. 'Brilliant career' is bitterly ironic: her future looks like nothing but weariness.
 <!-- id: vce-english34-my-brilliant-career-q2 -->
 
 Explanation: This is where the novel's title comes from, so the title itself is ironic. The dashes and repetition convey frustration and despair.
 
-**A105.** In Chapter 7, Sybylla explains why her grandmother wants to bring her to Caddagat: to find her a husband. It shows the expectation that marriage is a woman's only destiny.
+**A122.** In Chapter 7, Sybylla explains why her grandmother wants to bring her to Caddagat: to find her a husband. It shows the expectation that marriage is a woman's only destiny.
 <!-- id: vce-english34-my-brilliant-career-q3 -->
 
 Explanation: 'Proper sphere' echoes the idea of 'separate spheres' for men and women. Sybylla's ironic tone ('the good old school') distances her from this view.
 
-**A106.** Sarcastic. In Chapter 7 she notes that, because she is considered plain, she will be given more time to find a husband. She mocks the way women are treated as goods to be traded.
+**A123.** Sarcastic. In Chapter 7 she notes that, because she is considered plain, she will be given more time to find a husband. She mocks the way women are treated as goods to be traded.
 <!-- id: vce-english34-my-brilliant-career-q4 -->
 
 Explanation: The commercial metaphor ('article', 'market') exposes marriage as an economic transaction; 'sweet thought!' is heavy sarcasm.
 
-**A107.** Sybylla states, in Chapter 7, her deep aversion to marriage as a trap that is unfair to women. It explains why, despite her feelings for Harold Beecham, she ultimately refuses to marry him.
+**A124.** Sybylla states, in Chapter 7, her deep aversion to marriage as a trap that is unfair to women. It explains why, despite her feelings for Harold Beecham, she ultimately refuses to marry him.
 <!-- id: vce-english34-my-brilliant-career-q5 -->
 
 Explanation: Link her personal view to Franklin's wider critique of women's limited choices in 1890s rural Australia.
 
-**A108.** In Chapter 25, after Harold has lost his fortune. She agrees to marry him when she turns twenty-one, showing loyalty and compassion: she offers herself when he is poor, not when he was rich.
+**A125.** In Chapter 25, after Harold has lost his fortune. She agrees to marry him when she turns twenty-one, showing loyalty and compassion: she offers herself when he is poor, not when he was rich.
 <!-- id: vce-english34-my-brilliant-career-q6 -->
 
 Explanation: It complicates her later refusal. Her promise is driven by sympathy and a sense of fairness, not romantic desire, and the hesitant dashes show her uncertainty.
 
-**A109.** In Chapter 38, the final chapter. Sybylla celebrates her Australian identity and her bond with the bush and its working people.
+**A126.** In Chapter 38, the final chapter. Sybylla celebrates her Australian identity and her bond with the bush and its working people.
 <!-- id: vce-english34-my-brilliant-career-q7 -->
 
 Explanation: It reflects the nationalism of the 1890s and the period before Federation. Contrast it with her frustration at bush life elsewhere: Franklin shows both love and anger for the bush.
 
-**A110.** In the final chapter, Sybylla identifies with ordinary bush people while protesting her limited place as a woman. The repeated 'I am only' and the dash before 'woman' show both humility and bitterness.
+**A127.** In the final chapter, Sybylla identifies with ordinary bush people while protesting her limited place as a woman. The repeated 'I am only' and the dash before 'woman' show both humility and bitterness.
 <!-- id: vce-english34-my-brilliant-career-q8 -->
 
 Explanation: The dash dramatises the climax: being a woman is presented as the final limitation. Useful for essays on gender and identity.
 
-**A111.** In Chapter 5 ‘brilliant career’ is bitter irony: her ambitions are crushed by drudgery and drought. At the end she still has no career in the usual sense, but she claims a voice and an identity with ordinary bush people. The novel itself, her outspoken account, becomes the ‘career’ that society denied her.
+**A128.** In Chapter 5 ‘brilliant career’ is bitter irony: her ambitions are crushed by drudgery and drought. At the end she still has no career in the usual sense, but she claims a voice and an identity with ordinary bush people. The novel itself, her outspoken account, becomes the ‘career’ that society denied her.
 <!-- id: vce-english34-my-brilliant-career-qc1 -->
 
 Explanation: Recognise the irony in both lines and how the ending reframes it.
 
 #### Characters, themes and values
 
-**A112.** A. Her father's financial ruin pushes them into a hard life on a small dairy farm
+**A129.** A. Her father's financial ruin pushes them into a hard life on a small dairy farm
 <!-- id: vce-english34-my-brilliant-career-i1 -->
 
 Explanation: Dick Melvyn's failed stock dealing and drinking reduce the family to poverty and relentless farm work at Possum Gully.
 
-**A113.** D. At her grandmother's home, Caddagat
+**A130.** D. At her grandmother's home, Caddagat
 <!-- id: vce-english34-my-brilliant-career-i2 -->
 
 Explanation: Caddagat offers culture, music, books and company, everything Possum Gully lacks.
 
-**A114.** C. To pay off a debt her father owes
+**A131.** C. To pay off a debt her father owes
 <!-- id: vce-english34-my-brilliant-career-i3 -->
 
 Explanation: She becomes the M'Swats' governess at Barney's Gap to help with her father's debt, and finds the work miserable.
 
-**A115.** C. Sybylla refuses Harold Beecham and stays at Possum Gully, writing her story
+**A132.** C. Sybylla refuses Harold Beecham and stays at Possum Gully, writing her story
 <!-- id: vce-english34-my-brilliant-career-i4 -->
 
 Explanation: Franklin rejects the expected romantic ending: Sybylla turns Harold down, and the 'brilliant career' remains unfulfilled.
 
-**A116.** She fears marriage would trap her and end her ambitions; she feels she is not suited to be a conventional wife; and she believes she would make Harold unhappy. Her refusal is an assertion of independence, even though it leaves her future uncertain.
+**A133.** She fears marriage would trap her and end her ambitions; she feels she is not suited to be a conventional wife; and she believes she would make Harold unhappy. Her refusal is an assertion of independence, even though it leaves her future uncertain.
 <!-- id: vce-english34-my-brilliant-career-i5 -->
 
 Explanation: Use her views on marriage from Chapter 7. Avoid saying she simply doesn't love him; the novel makes her feelings more complicated.
 
-**A117.** Ambivalently. The bush is a source of beauty, pride and national identity (as in the final chapter), but it is also a place of drought, poverty and endless labour that crushes ambition, especially for women.
+**A134.** Ambivalently. The bush is a source of beauty, pride and national identity (as in the final chapter), but it is also a place of drought, poverty and endless labour that crushes ambition, especially for women.
 <!-- id: vce-english34-my-brilliant-career-i6 -->
 
 Explanation: Contrast Caddagat with Possum Gully and Barney's Gap, and note the 'brilliant career' irony.
 
-**A118.** She believes she is ugly, which makes her insecure and defensive. Her family treat beauty as a woman's main asset in the marriage market, so her plainness makes her feel worthless and fuels her bitterness about women's value being judged by appearance.
+**A135.** She believes she is ugly, which makes her insecure and defensive. Her family treat beauty as a woman's main asset in the marriage market, so her plainness makes her feel worthless and fuels her bitterness about women's value being judged by appearance.
 <!-- id: vce-english34-my-brilliant-career-i7 -->
 
 Explanation: Use 'But I was plain' and 'not a valuable article in the marriage market' (both Chapter 7).
 
-**A119.** She sees marriage as a trap that is unfair to women, doubts she could make him happy, and wants freedom and a life of her own mind. It is both: she keeps her independence and integrity, but she returns to hardship and loneliness, and the novel lets readers feel the cost of that choice in a society that offers women few alternatives.
+**A136.** She sees marriage as a trap that is unfair to women, doubts she could make him happy, and wants freedom and a life of her own mind. It is both: she keeps her independence and integrity, but she returns to hardship and loneliness, and the novel lets readers feel the cost of that choice in a society that offers women few alternatives.
 <!-- id: vce-english34-my-brilliant-career-ic1 -->
 
 Explanation: Balance her reasons with Franklin's presentation of the consequences.
 
 #### Structure, style and techniques
 
-**A120.** D. Sybylla Melvyn, in the first person
+**A137.** D. Sybylla Melvyn, in the first person
 <!-- id: vce-english34-my-brilliant-career-c1 -->
 
 Explanation: Sybylla's confiding, emotional, often sarcastic first-person voice is the novel's defining feature.
 
-**A121.** D. Ironic, because Sybylla's life seems to offer no career at all
+**A138.** D. Ironic, because Sybylla's life seems to offer no career at all
 <!-- id: vce-english34-my-brilliant-career-c2 -->
 
 Explanation: The phrase first appears in Chapter 5 as bitter irony about a life of drudgery.
 
-**A122.** C. It challenges readers' expectations of a conventional romantic ending
+**A139.** C. It challenges readers' expectations of a conventional romantic ending
 <!-- id: vce-english34-my-brilliant-career-c3 -->
 
 Explanation: Franklin sets up a novel that deliberately frustrates the marriage plot.
 
-**A123.** Sybylla's sarcasm ('sweet thought!') and self-mockery make her lively and rebellious, and they expose the absurdity of the expectations placed on her. The humour also hides pain: her jokes about being ugly or unmarriageable reveal insecurity.
+**A140.** Sybylla's sarcasm ('sweet thought!') and self-mockery make her lively and rebellious, and they expose the absurdity of the expectations placed on her. The humour also hides pain: her jokes about being ugly or unmarriageable reveal insecurity.
 <!-- id: vce-english34-my-brilliant-career-c4 -->
 
 Explanation: Pick one or two examples, name the technique and link it to her character and the novel's critique.
 
-**A124.** They create an urgent, spoken voice full of emotion, as if Sybylla is talking directly to us. They convey frustration, despair and passion, and make the novel feel like a confession rather than a polished story.
+**A141.** They create an urgent, spoken voice full of emotion, as if Sybylla is talking directly to us. They convey frustration, despair and passion, and make the novel feel like a confession rather than a polished story.
 <!-- id: vce-english34-my-brilliant-career-c5 -->
 
 Explanation: Connect form to purpose: the 'real yarn' of the Introduction is told in a raw, impulsive voice.
 
-**A125.** A. Present the novel as an anti-romance and align readers with Sybylla's frank, ironic view of women's lives
+**A142.** A. Present the novel as an anti-romance and align readers with Sybylla's frank, ironic view of women's lives
 <!-- id: vce-english34-my-brilliant-career-cc1 -->
 
 Explanation: From the Introduction onwards she tells us this is ‘not a romance’, and her irony invites readers to question marriage and gender roles.
 
 #### Practice essays
 
-**A126.** Essay: Sybylla's independence
+**A143.** Essay: Sybylla's independence
 <!-- id: vce-english34-my-brilliant-career-e1 -->
 *Multi-part question · 13 marks*
 
@@ -900,7 +1075,7 @@ Common mistake: Blaming Sybylla alone. Franklin directs much of the criticism at
 
 Topic: Practice essays (vce-english34-my-brilliant-career-essays)
 
-**A127.** Essay plan: the limits placed on women
+**A144.** Essay plan: the limits placed on women
 <!-- id: vce-english34-my-brilliant-career-e2 -->
 *Multi-part question · 3 marks*
 
@@ -913,7 +1088,7 @@ Common mistake: Discussing only Sybylla. Include other women in the novel, such 
 
 Topic: Practice essays (vce-english34-my-brilliant-career-essays)
 
-**A128.** Contention: Sybylla's self-doubt and restlessness shape her choices, but Franklin shows that her inner conflict grows from the narrow roles her society allows women. (1) Her contempt for her own looks and moods leads her to push away those who care for her. (2) Yet poverty, drought and class trap her at Possum Gully and Barney's Gap, not her personality. (3) Her refusal of marriage is presented as resistance to a social system rather than self-sabotage.
+**A145.** Contention: Sybylla's self-doubt and restlessness shape her choices, but Franklin shows that her inner conflict grows from the narrow roles her society allows women. (1) Her contempt for her own looks and moods leads her to push away those who care for her. (2) Yet poverty, drought and class trap her at Possum Gully and Barney's Gap, not her personality. (3) Her refusal of marriage is presented as resistance to a social system rather than self-sabotage.
 <!-- id: vce-english34-my-brilliant-career-ec1 -->
 
 Explanation: Concede the topic's truth, then shift the blame to context with evidence.
@@ -922,118 +1097,118 @@ Explanation: Concede the topic's truth, then shift the blame to context with evi
 
 #### Key quotes
 
-**A129.** In Chapter 1, as the narrator recalls things that once existed on the island. The plain list of ordinary objects shows how many small things have been lost, and how each loss is treated as simply a fact.
+**A146.** In Chapter 1, as the narrator recalls things that once existed on the island. The plain list of ordinary objects shows how many small things have been lost, and how each loss is treated as simply a fact.
 <!-- id: vce-english34-memory-police-q1 -->
 
 Explanation: Asyndetic listing makes the losses feel cumulative and casual at the same time, which is unsettling. Useful for essays on loss and the normalising of oppression. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A130.** From Chapter 1: as a child, the narrator heard stories from her mother about things that had disappeared. Perfume survives only as a story, and the narrator has to imagine what it was.
+**A147.** From Chapter 1: as a child, the narrator heard stories from her mother about things that had disappeared. Perfume survives only as a story, and the narrator has to imagine what it was.
 <!-- id: vce-english34-memory-police-q2 -->
 
 Explanation: It shows memory being passed on through storytelling, and the mother's quiet resistance to the disappearances. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A131.** That memory is resilient: even when objects are taken away, something of them may survive in people's hearts. It offers hope against the regime's attempt to erase the past.
+**A148.** That memory is resilient: even when objects are taken away, something of them may survive in people's hearts. It offers hope against the regime's attempt to erase the past.
 <!-- id: vce-english34-memory-police-q3 -->
 
 Explanation: Contrast it with the narrator's growing sense of emptiness. The novel tests whether memory really can survive systematic loss. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay. Also check who says it in your edition.
 
-**A132.** The narrator suggests that as the island loses things, the people lose part of themselves: their inner lives become thinner and emptier along with their world.
+**A149.** The narrator suggests that as the island loses things, the people lose part of themselves: their inner lives become thinner and emptier along with their world.
 <!-- id: vce-english34-memory-police-q4 -->
 
 Explanation: The metaphor of hearts 'diluted' and 'full of holes' links physical loss to emotional loss, a central idea for essays on identity. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A133.** The narrator accepts her own emptiness. The disappearances have hollowed out her inner life, and she resigns herself to it rather than resisting.
+**A150.** The narrator accepts her own emptiness. The disappearances have hollowed out her inner life, and she resigns herself to it rather than resisting.
 <!-- id: vce-english34-memory-police-q5 -->
 
 Explanation: The resigned tone shows how oppression works through acceptance. Compare it with characters who still hold on to their memories. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A134.** The narrator's own novel is about a typist who loses her voice. The idea that losing your voice means losing your sense of self mirrors the islanders, who lose words, objects and memories and with them their identities.
+**A151.** The narrator's own novel is about a typist who loses her voice. The idea that losing your voice means losing your sense of self mirrors the islanders, who lose words, objects and memories and with them their identities.
 <!-- id: vce-english34-memory-police-q6 -->
 
 Explanation: The embedded story reflects the main plot. Use it to discuss voice, control and the power of language. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A135.** The first offers hope: memory survives in the heart even when objects vanish. The second shows the narrator's resignation as disappearances empty her. Together they set up the novel's central tension between resilience and erosion, leaving the reader to ask whether memory can survive when the people who hold it give up.
+**A152.** The first offers hope: memory survives in the heart even when objects vanish. The second shows the narrator's resignation as disappearances empty her. Together they set up the novel's central tension between resilience and erosion, leaving the reader to ask whether memory can survive when the people who hold it give up.
 <!-- id: vce-english34-memory-police-qc1 -->
 
 Explanation: Focus on the contrast between hope and resignation, and on what the heart imagery shares.
 
 #### Characters, themes and values
 
-**A136.** C. People lose their memory and feeling for it, and get rid of any remaining examples
+**A153.** C. People lose their memory and feeling for it, and get rid of any remaining examples
 <!-- id: vce-english34-memory-police-i1 -->
 
 Explanation: A disappearance is a loss of meaning and memory: people wake knowing something is gone and dispose of what remains. The Memory Police enforce this.
 
-**A137.** B. He is one of the few people who keep their memories, so the Memory Police would take him
+**A154.** B. He is one of the few people who keep their memories, so the Memory Police would take him
 <!-- id: vce-english34-memory-police-i2 -->
 
 Explanation: R, her editor, can still remember disappeared things, which makes him a target. The narrator and the old man hide him.
 
-**A138.** D. Novelist
+**A155.** D. Novelist
 <!-- id: vce-english34-memory-police-i3 -->
 
 Explanation: She is a novelist; her mother was a sculptor, and her friend the old man once worked on the ferry. Her writing becomes a way of holding on to meaning.
 
-**A139.** C. Dystopian fiction
+**A156.** C. Dystopian fiction
 <!-- id: vce-english34-memory-police-i4 -->
 
 Explanation: It imagines an oppressive society that controls memory, though Ogawa's dreamlike, understated style makes it unlike many dystopias.
 
-**A140.** They enforce the disappearances, searching houses and taking away anyone who remembers. Their power works through fear and through people's willingness to accept losses, so control comes as much from compliance as from force.
+**A157.** They enforce the disappearances, searching houses and taking away anyone who remembers. Their power works through fear and through people's willingness to accept losses, so control comes as much from compliance as from force.
 <!-- id: vce-english34-memory-police-i5 -->
 
 Explanation: Discuss surveillance, raids and the quiet acceptance of the islanders. Ogawa rarely explains the regime, which makes it more frightening.
 
-**A141.** The old man is a steady, gentle companion who helps her hide R. Their friendship shows kindness and care surviving under oppression, and it gives the novel much of its emotional warmth.
+**A158.** The old man is a steady, gentle companion who helps her hide R. Their friendship shows kindness and care surviving under oppression, and it gives the novel much of its emotional warmth.
 <!-- id: vce-english34-memory-police-i6 -->
 
 Explanation: Use him to argue that human connection is a form of resistance, even when memory fails.
 
-**A142.** As the disappearances spread to parts of people's bodies, the narrator gradually fades away completely, while R, who remembers, leaves his hiding place. The ending suggests that without memory a person cannot survive, but that memory itself, held by someone, endures.
+**A159.** As the disappearances spread to parts of people's bodies, the narrator gradually fades away completely, while R, who remembers, leaves his hiding place. The ending suggests that without memory a person cannot survive, but that memory itself, held by someone, endures.
 <!-- id: vce-english34-memory-police-i7 -->
 
 Explanation: Endings are rich for essays. Avoid over-claiming a single 'message'; the ending is ambiguous and haunting.
 
-**A143.** Unlike R, she loses the memories themselves, so she cannot miss what has gone. The regime makes each loss feel normal, and she adapts to survive. Ogawa seems more interested in quiet complicity and adaptation under authoritarian control than in heroic rebellion, yet the narrator's hiding of R and her writing are small, real acts of resistance.
+**A160.** Unlike R, she loses the memories themselves, so she cannot miss what has gone. The regime makes each loss feel normal, and she adapts to survive. Ogawa seems more interested in quiet complicity and adaptation under authoritarian control than in heroic rebellion, yet the narrator's hiding of R and her writing are small, real acts of resistance.
 <!-- id: vce-english34-memory-police-ic1 -->
 
 Explanation: Avoid judging the narrator as simply weak; explain the conditions that shape her.
 
 #### Structure, style and techniques
 
-**A144.** A. An unnamed first-person narrator
+**A161.** A. An unnamed first-person narrator
 <!-- id: vce-english34-memory-police-c1 -->
 
 Explanation: The unnamed narrator's limited perspective keeps the regime mysterious and makes the losses personal.
 
-**A145.** C. A story within a story (embedded narrative)
+**A162.** C. A story within a story (embedded narrative)
 <!-- id: vce-english34-memory-police-c2 -->
 
 Explanation: The narrator's novel runs alongside the main plot and reflects its ideas about control and loss.
 
-**A146.** A. It makes the losses feel normalised, which is more unsettling
+**A163.** A. It makes the losses feel normalised, which is more unsettling
 <!-- id: vce-english34-memory-police-c3 -->
 
 Explanation: The flat tone mirrors the islanders' acceptance, so the reader feels the horror the characters cannot.
 
-**A147.** The island is isolated and unnamed, so it feels both specific and universal. Its isolation means there is no escape and no outside help, which intensifies the sense of control, and its vagueness lets readers apply the story to many societies.
+**A164.** The island is isolated and unnamed, so it feels both specific and universal. Its isolation means there is no escape and no outside help, which intensifies the sense of control, and its vagueness lets readers apply the story to many societies.
 <!-- id: vce-english34-memory-police-c4 -->
 
 Explanation: Link setting to ideas: isolation, surveillance, universality.
 
-**A148.** Leaving the cause unexplained makes the regime feel arbitrary and absolute, like a natural law the characters cannot question. It shifts the focus from politics to the experience of loss, and invites readers to bring their own interpretations.
+**A165.** Leaving the cause unexplained makes the regime feel arbitrary and absolute, like a natural law the characters cannot question. It shifts the focus from politics to the experience of loss, and invites readers to bring their own interpretations.
 <!-- id: vce-english34-memory-police-c5 -->
 
 Explanation: Silence and ambiguity are deliberate authorial choices; discuss their effect on the reader.
 
-**A149.** C. Make the story feel like an allegory of any society under surveillance, and mirror the loss of identity
+**A166.** C. Make the story feel like an allegory of any society under surveillance, and mirror the loss of identity
 <!-- id: vce-english34-memory-police-cc1 -->
 
 Explanation: Namelessness universalises the story and echoes the way the regime strips people of what makes them individual.
 
 #### Practice essays
 
-**A150.** Essay: losing memories means losing oneself
+**A167.** Essay: losing memories means losing oneself
 <!-- id: vce-english34-memory-police-e1 -->
 *Multi-part question · 13 marks*
 
@@ -1069,7 +1244,7 @@ Common mistake: Arguing the novel has a single clear message. Its ambiguity is p
 
 Topic: Practice essays (vce-english34-memory-police-essays)
 
-**A151.** Essay plan: the novel within the novel
+**A168.** Essay plan: the novel within the novel
 <!-- id: vce-english34-memory-police-e2 -->
 *Multi-part question · 3 marks*
 
@@ -1082,7 +1257,7 @@ Common mistake: Summarising the typist's story without linking it to the main pl
 
 Topic: Practice essays (vce-english34-memory-police-essays)
 
-**A152.** Contention: the narrator's fate is bleak, but Ogawa suggests that quiet resistance matters even when it cannot defeat the regime. (1) The disappearances seem unstoppable, and the narrator herself finally vanishes. (2) Yet R survives, and objects and memories hidden in the secret room keep the past alive. (3) The novel-within-the-novel shows writing as a way of preserving a self, so the act of telling is a form of resistance.
+**A169.** Contention: the narrator's fate is bleak, but Ogawa suggests that quiet resistance matters even when it cannot defeat the regime. (1) The disappearances seem unstoppable, and the narrator herself finally vanishes. (2) Yet R survives, and objects and memories hidden in the secret room keep the past alive. (3) The novel-within-the-novel shows writing as a way of preserving a self, so the act of telling is a form of resistance.
 <!-- id: vce-english34-memory-police-ec1 -->
 
 Explanation: ‘Futile’ is absolute; test it with evidence of what survives.
@@ -1091,128 +1266,128 @@ Explanation: ‘Futile’ is absolute; test it with evidence of what survives.
 
 #### Key quotes
 
-**A153.** The family's preparation for the end of the world at the new millennium (Y2K), which her father was certain would bring disaster. When nothing happens, the short, flat sentence deflates his prophecy.
+**A170.** The family's preparation for the end of the world at the new millennium (Y2K), which her father was certain would bring disaster. When nothing happens, the short, flat sentence deflates his prophecy.
 <!-- id: vce-english34-educated-q1 -->
 
 Explanation: The biblical language ('God', 'flood') reflects her father's worldview, while the brevity quietly exposes how wrong he was. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A154.** Tara's father, in Chapter 10, while driving dangerously through the night. He trusts that faith will protect the family, which reveals his reckless certainty and the danger it puts his children in.
+**A171.** Tara's father, in Chapter 10, while driving dangerously through the night. He trusts that faith will protect the family, which reveals his reckless certainty and the danger it puts his children in.
 <!-- id: vce-english34-educated-q2 -->
 
 Explanation: This is one of several near-fatal car accidents. The line shows faith used to justify risk. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A155.** As she teaches herself at home, Tara realises that persevering with difficult texts, even before she understands them, is the key skill behind learning.
+**A172.** As she teaches herself at home, Tara realises that persevering with difficult texts, even before she understands them, is the key skill behind learning.
 <!-- id: vce-english34-educated-q3 -->
 
 Explanation: Useful for essays on education as a process of self-discipline and endurance, not just schooling. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A156.** That poverty limits learning: when you are struggling to survive, you cannot afford to wonder and explore. It reflects her early years at university, when money worries crowded out everything else.
+**A173.** That poverty limits learning: when you are struggling to survive, you cannot afford to wonder and explore. It reflects her early years at university, when money worries crowded out everything else.
 <!-- id: vce-english34-educated-q4 -->
 
 Explanation: Link it to the next quote about money; Westover shows that education depends on material conditions as well as will. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A157.** Once she has some financial support at university, she is no longer consumed by worry about money and can focus on learning.
+**A174.** Once she has some financial support at university, she is no longer consumed by worry about money and can focus on learning.
 <!-- id: vce-english34-educated-q5 -->
 
 Explanation: Pairs with 'Curiosity is a luxury…'. Use both to argue that education requires security as well as courage. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A158.** Tara realises that others, especially her father, had defined her story and her identity, and that she has the right to interpret her own life.
+**A175.** Tara realises that others, especially her father, had defined her story and her identity, and that she has the right to interpret her own life.
 <!-- id: vce-english34-educated-q6 -->
 
 Explanation: The tricolon 'forceful, emphatic, absolute' captures the authority of the voices that shaped her. Central for essays on voice, memory and self-authorship. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A159.** She has changed so much that she is no longer the child her father shaped, yet she cannot deny that he raised that child. It expresses both separation from her family and an inescapable connection to it.
+**A176.** She has changed so much that she is no longer the child her father shaped, yet she cannot deny that he raised that child. It expresses both separation from her family and an inescapable connection to it.
 <!-- id: vce-english34-educated-q7 -->
 
 Explanation: The chiasmus-like reversal (child/father, father/child) holds two truths in balance: transformation and continuity. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A160.** In the memoir's final lines. Tara acknowledges that her family might see her change as betrayal, but she names it education: the making of a new self.
+**A177.** In the memoir's final lines. Tara acknowledges that her family might see her change as betrayal, but she names it education: the making of a new self.
 <!-- id: vce-english34-educated-q8 -->
 
 Explanation: The list moves from positive to negative words, showing the different ways her change can be judged, before she claims the final word. Ideal for conclusions. Checked against published quote collections; confirm the page in your own edition before relying on it in an essay.
 
-**A161.** At first others, especially her father, define her identity with forceful, absolute voices. By the end she names her own transformation, choosing ‘education’ over the family's words such as ‘betrayal’. She moves from being narrated to narrating, and the memoir itself is the proof.
+**A178.** At first others, especially her father, define her identity with forceful, absolute voices. By the end she names her own transformation, choosing ‘education’ over the family's words such as ‘betrayal’. She moves from being narrated to narrating, and the memoir itself is the proof.
 <!-- id: vce-english34-educated-qc1 -->
 
 Explanation: Notice that both lines are about who has the right to tell the story.
 
 #### Characters, themes and values
 
-**A162.** A. Her father distrusted the government and public education
+**A179.** A. Her father distrusted the government and public education
 <!-- id: vce-english34-educated-i1 -->
 
 Explanation: Her father's survivalist beliefs led him to keep his children out of school and away from doctors and government records.
 
-**A163.** A. Her brother Tyler
+**A180.** A. Her brother Tyler
 <!-- id: vce-english34-educated-i2 -->
 
 Explanation: Tyler had left for college himself and urged Tara to study for the ACT so she could leave too.
 
-**A164.** A. Brigham Young University
+**A181.** A. Brigham Young University
 <!-- id: vce-english34-educated-i3 -->
 
 Explanation: She enrolled at BYU, later studied at Cambridge (where she completed a PhD) and spent time at Harvard.
 
-**A165.** D. Her refusal to accept their version of events, especially about her brother Shawn's violence
+**A182.** D. Her refusal to accept their version of events, especially about her brother Shawn's violence
 <!-- id: vce-english34-educated-i4 -->
 
 Explanation: When Tara insists on the truth of Shawn's abuse, her parents side with him, which leads to her estrangement.
 
-**A166.** As a painful conflict. Education teaches Tara to question her father's beliefs and to trust her own memories, but doing so is seen by her family as betrayal. She gains a new self but loses much of her family.
+**A183.** As a painful conflict. Education teaches Tara to question her father's beliefs and to trust her own memories, but doing so is seen by her family as betrayal. She gains a new self but loses much of her family.
 <!-- id: vce-english34-educated-i5 -->
 
 Explanation: Use the final lines ('Falsity. Betrayal. I call it an education.') and her account of the estrangement.
 
-**A167.** Westover repeatedly questions her own memories and compares them with her siblings' accounts, sometimes in footnotes. She shows that memory is unreliable and that owning your memories is part of owning your identity, especially when your family insists on a different story.
+**A184.** Westover repeatedly questions her own memories and compares them with her siblings' accounts, sometimes in footnotes. She shows that memory is unreliable and that owning your memories is part of owning your identity, especially when your family insists on a different story.
 <!-- id: vce-english34-educated-i6 -->
 
 Explanation: Mention her honesty about uncertainty, which makes the memoir more trustworthy.
 
-**A168.** With complexity. He is dangerous, controlling and possibly unwell, putting his children in harm's way through his beliefs; yet he is also charismatic and loving in his way. Westover tries to understand him rather than simply condemn him.
+**A185.** With complexity. He is dangerous, controlling and possibly unwell, putting his children in harm's way through his beliefs; yet he is also charismatic and loving in his way. Westover tries to understand him rather than simply condemn him.
 <!-- id: vce-english34-educated-i7 -->
 
 Explanation: Avoid one-sided readings; the memoir's power comes from her mixed feelings.
 
-**A169.** She shows his fear, his beliefs and his skill, and she comes to consider whether mental illness shaped his behaviour, so he is complex rather than evil. Her line that he is ‘the father who raised her’ keeps the bond alive. This complexity makes her break from her family more painful and more convincing.
+**A186.** She shows his fear, his beliefs and his skill, and she comes to consider whether mental illness shaped his behaviour, so he is complex rather than evil. Her line that he is ‘the father who raised her’ keeps the bond alive. This complexity makes her break from her family more painful and more convincing.
 <!-- id: vce-english34-educated-ic1 -->
 
 Explanation: Use evidence of balance, then explain why it strengthens the memoir.
 
 #### Structure, style and techniques
 
-**A170.** C. A memoir
+**A187.** C. A memoir
 <!-- id: vce-english34-educated-c1 -->
 
 Explanation: It is Westover's own account of her life, which raises questions about memory and truth that she addresses directly.
 
-**A171.** A. To acknowledge the unreliability of memory and show honesty
+**A188.** A. To acknowledge the unreliability of memory and show honesty
 <!-- id: vce-english34-educated-c2 -->
 
 Explanation: The footnotes show she is aware that memory is fallible, which builds the reader's trust.
 
-**A172.** D. Tara's journey of transformation away from her family's world
+**A189.** D. Tara's journey of transformation away from her family's world
 <!-- id: vce-english34-educated-c3 -->
 
 Explanation: Like a bildungsroman, the structure traces her growth, with each move taking her further from home.
 
-**A173.** The mountain is described with beauty and power, and it stands for home, her father's world and the strength of her roots. Its presence across the memoir shows how deeply her identity is tied to the place even as she leaves it.
+**A190.** The mountain is described with beauty and power, and it stands for home, her father's world and the strength of her roots. Its presence across the memoir shows how deeply her identity is tied to the place even as she leaves it.
 <!-- id: vce-english34-educated-c4 -->
 
 Explanation: Discuss how the landscape carries both love and danger, and how she returns to it in memory.
 
-**A174.** The restraint makes the events more disturbing and credible, as she reports rather than dramatises. It also shows the adult narrator's distance and reflection, contrasting with the child who lived through them.
+**A191.** The restraint makes the events more disturbing and credible, as she reports rather than dramatises. It also shows the adult narrator's distance and reflection, contrasting with the child who lived through them.
 <!-- id: vce-english34-educated-c5 -->
 
 Explanation: Compare the older narrator's perspective with the child's experience.
 
-**A175.** A. Acknowledge that memory is unreliable, which builds credibility and raises the question of whose version counts
+**A192.** A. Acknowledge that memory is unreliable, which builds credibility and raises the question of whose version counts
 <!-- id: vce-english34-educated-cc1 -->
 
 Explanation: By admitting other versions, she earns trust and connects her method to the memoir's ideas about authority and truth.
 
 #### Practice essays
 
-**A176.** Essay: education and the courage to question
+**A193.** Essay: education and the courage to question
 <!-- id: vce-english34-educated-e1 -->
 *Multi-part question · 13 marks*
 
@@ -1248,7 +1423,7 @@ Common mistake: Presenting her father as a simple villain. The courage lies in q
 
 Topic: Practice essays (vce-english34-educated-essays)
 
-**A177.** Essay plan: a story of loss as well as discovery
+**A194.** Essay plan: a story of loss as well as discovery
 <!-- id: vce-english34-educated-e2 -->
 *Multi-part question · 3 marks*
 
@@ -1261,7 +1436,7 @@ Common mistake: Arguing only one side. 'To what extent' asks you to weigh loss a
 
 Topic: Practice essays (vce-english34-educated-essays)
 
-**A178.** Contention: Westover shows that education costs her family, home and certainty, but she presents that cost as the price of becoming herself, imposed by her family's demand for loyalty rather than by learning. (1) Her education leads to estrangement and grief, so the cost is real. (2) The cost comes from a family that treats independent thought as betrayal. (3) Westover frames education as self-making, and by the end she accepts the loss as part of who she has become.
+**A195.** Contention: Westover shows that education costs her family, home and certainty, but she presents that cost as the price of becoming herself, imposed by her family's demand for loyalty rather than by learning. (1) Her education leads to estrangement and grief, so the cost is real. (2) The cost comes from a family that treats independent thought as betrayal. (3) Westover frames education as self-making, and by the end she accepts the loss as part of who she has become.
 <!-- id: vce-english34-educated-ec1 -->
 
 Explanation: Weigh the cost honestly before arguing about who imposes it.
@@ -1270,143 +1445,193 @@ Explanation: Weigh the cost honestly before arguing about who imposes it.
 
 #### Plot and key moments
 
-**A179.** C. Siegfried Sassoon's public statement refusing to go on serving in the war
+**A196.** C. Siegfried Sassoon's public statement refusing to go on serving in the war
 <!-- id: vce-english34-regeneration-p1 -->
 
 Explanation: Barker begins with Sassoon's real 1917 declaration against the war. It sets up the novel's central conflict between protest and duty, and it is the reason Sassoon is sent to Craiglockhart.
 
-**A180.** B. Robert Graves helps arrange for a medical board to treat him as suffering from shell shock
+**A197.** B. Robert Graves helps arrange for a medical board to treat him as suffering from shell shock
 <!-- id: vce-english34-regeneration-p2 -->
 
 Explanation: Treating the protest as a breakdown lets the authorities avoid a public trial. It also raises the question at the heart of the novel: is Sassoon ill, or simply sane about the war?
 
-**A181.** A. Cannot speak, and communicates by writing
+**A198.** A. Cannot speak, and communicates by writing
 <!-- id: vce-english34-regeneration-p3 -->
 
 Explanation: Prior is mute at first and writes his replies. His recovery of speech, and his sharp, combative voice once it returns, make him one of Rivers' most challenging patients.
 
-**A182.** D. Painful electric shocks to the throat until the soldier speaks
+**A199.** D. Painful electric shocks to the throat until the soldier speaks
 <!-- id: vce-english34-regeneration-p4 -->
 
 Explanation: Yealland forces speech through pain and authority. Barker sets his method against Rivers' slow listening, and Rivers is disturbed to see that both methods aim to make men fit to serve again.
 
-**A183.** B. He agrees to return to the front, so that he can be with his men
+**A200.** B. He agrees to return to the front, so that he can be with his men
 <!-- id: vce-english34-regeneration-p5 -->
 
 Explanation: The protest has not led to the public trial he wanted, and he feels he has abandoned his men. His return is presented as an act of loyalty, not a change of mind about the war.
 
-**A184.** It shows his anger at the war and his wish to reject the honour it gave him. But the gesture changes nothing, and the war goes on. Barker uses it to show how little power one man's protest has, and that Sassoon is a decorated, brave officer, which makes him hard to dismiss as a coward.
+**A201.** It shows his anger at the war and his wish to reject the honour it gave him. But the gesture changes nothing, and the war goes on. Barker uses it to show how little power one man's protest has, and that Sassoon is a decorated, brave officer, which makes him hard to dismiss as a coward.
 <!-- id: vce-english34-regeneration-p6 -->
 
 Explanation: Use it in essays on protest, courage and masculinity. His bravery is never in doubt, which is why his protest troubles the authorities.
 
-**A185.** After a shell hits his trench he helps clear up, and finds a dead soldier's eye in his hand. The memory shows that his breakdown has a real cause in the horror of the front, not weakness. Recovering it does not cure him at once: Barker shows remembering as painful, and healing as slow and incomplete.
+**A202.** After a shell hits his trench he helps clear up, and finds a dead soldier's eye in his hand. The memory shows that his breakdown has a real cause in the horror of the front, not weakness. Recovering it does not cure him at once: Barker shows remembering as painful, and healing as slow and incomplete.
 <!-- id: vce-english34-regeneration-p7 -->
 
 Explanation: The detail is shocking because it is so small and physical. Link it to the novel's interest in how the body carries what the mind represses.
 
-**A186.** Sassoon passes a medical board and returns to the war. Prior, who wants to go back to France, is given permanent home service instead. The 'cured' man who opposes the war goes back to it, and the man who wants to fight is kept at home, an irony that questions what 'cure' means.
+**A203.** Sassoon passes a medical board and returns to the war. Prior, who wants to go back to France, is given permanent home service instead. The 'cured' man who opposes the war goes back to it, and the man who wants to fight is kept at home, an irony that questions what 'cure' means.
 <!-- id: vce-english34-regeneration-p8 -->
 
 Explanation: Endings are useful in essays. Ask what Rivers has achieved, and at what cost.
 
-**A187.** The ending seems to confirm it: Sassoon, whom Rivers has persuaded, returns to the front, so Rivers' treatment ends in a man going back to danger. But Barker complicates the reading. Rivers has helped men like Prior recover their voices and memories, he has been changed himself and now doubts the war, and Sassoon returns out of loyalty to his men rather than because Rivers broke him. The novel leaves Rivers' achievement deeply uncertain rather than simply condemning it.
+**A204.** The ending seems to confirm it: Sassoon, whom Rivers has persuaded, returns to the front, so Rivers' treatment ends in a man going back to danger. But Barker complicates the reading. Rivers has helped men like Prior recover their voices and memories, he has been changed himself and now doubts the war, and Sassoon returns out of loyalty to his men rather than because Rivers broke him. The novel leaves Rivers' achievement deeply uncertain rather than simply condemning it.
 <!-- id: vce-english34-regeneration-pc1 -->
 
 Explanation: Weigh both sides. 'Success' and 'cure' are the words to test.
 
+**A205.** C. Edinburgh
+<!-- id: vce-english34-regeneration-p9 -->
+
+Explanation: It is in Scotland, far from both the front and London. Its distance from the fighting makes the war present only through the men's memories.
+
+**A206.** B. A fellow officer and poet, Sassoon's friend, who helps steer him towards a medical board
+<!-- id: vce-english34-regeneration-p10 -->
+
+Explanation: Graves acts to protect Sassoon from a court-martial, which keeps the protest from becoming the public trial Sassoon wanted.
+
+**A207.** A. Asthma
+<!-- id: vce-english34-regeneration-p11 -->
+
+Explanation: His asthma is part of why the final board keeps him at home, against his own wish to return to France.
+
 #### Characters, themes and values
 
-**A188.** B. A real psychiatrist and army doctor, also known for his work in neurology and anthropology
+**A208.** B. A real psychiatrist and army doctor, also known for his work in neurology and anthropology
 <!-- id: vce-english34-regeneration-i1 -->
 
 Explanation: Rivers was a real person. Barker gives him an inner life, so the reader sees his doubts about his own work.
 
-**A189.** D. Billy Prior
+**A209.** D. Billy Prior
 <!-- id: vce-english34-regeneration-i2 -->
 
 Explanation: Prior is fictional. Through him, Barker brings working-class experience and sexual frankness into a story otherwise drawn from historical figures.
 
-**A190.** C. That curing his patients means making them fit to be sent back to the fighting
+**A210.** C. That curing his patients means making them fit to be sent back to the fighting
 <!-- id: vce-english34-regeneration-i3 -->
 
 Explanation: His duty as a doctor and his duty as an officer pull against each other. The dilemma deepens as he comes to share some of Sassoon's doubts about the war.
 
-**A191.** A. He is a working-class officer who is alert to the class snobbery around him
+**A211.** A. He is a working-class officer who is alert to the class snobbery around him
 <!-- id: vce-english34-regeneration-i4 -->
 
 Explanation: Prior is sharp and defensive about class. Barker uses him to show that the army, and the treatment of breakdown, were shaped by class.
 
-**A192.** Rivers believes that many breakdowns come from men trying to repress fear and grief, which the war and the ideal of manliness demand. He encourages his patients to remember and express emotion, and he reflects that his care for them is closer to a mother's than a father's. Barker suggests that the ideal of the stoic soldier is itself a cause of suffering.
+**A212.** Rivers believes that many breakdowns come from men trying to repress fear and grief, which the war and the ideal of manliness demand. He encourages his patients to remember and express emotion, and he reflects that his care for them is closer to a mother's than a father's. Barker suggests that the ideal of the stoic soldier is itself a cause of suffering.
 <!-- id: vce-english34-regeneration-i5 -->
 
 Explanation: Use Rivers' gentleness and the patients' shame about tears or fear. The novel questions what it means to be a 'real man'.
 
-**A193.** Rivers notes with Prior that mutism is common among private soldiers while officers more often stammer, linking symptoms to class and to how much each group is allowed to speak. Prior resents the snobbery of the officer class he has joined. Sarah and the munitions workers show working-class women gaining money and independence from the war. Class shapes who suffers, how, and who is listened to.
+**A213.** Rivers notes with Prior that mutism is common among private soldiers while officers more often stammer, linking symptoms to class and to how much each group is allowed to speak. Prior resents the snobbery of the officer class he has joined. Sarah and the munitions workers show working-class women gaining money and independence from the war. Class shapes who suffers, how, and who is listened to.
 <!-- id: vce-english34-regeneration-i6 -->
 
 Explanation: Prior is the key character here. Barker's earlier novels focused on working-class lives in northern England.
 
-**A194.** Owen admires Sassoon, and Sassoon encourages him to write honestly about the war, helping him revise 'Anthem for Doomed Youth'. The friendship shows poetry as a way of bearing witness, and it adds dramatic irony: readers know Owen will die in the war and become one of its best-known poets.
+**A214.** Owen admires Sassoon, and Sassoon encourages him to write honestly about the war, helping him revise 'Anthem for Doomed Youth'. The friendship shows poetry as a way of bearing witness, and it adds dramatic irony: readers know Owen will die in the war and become one of its best-known poets.
 <!-- id: vce-english34-regeneration-i7 -->
 
 Explanation: Barker mixes real literary history into the novel. The scenes also show Sassoon as a mentor, not only a protester.
 
-**A195.** Sarah works in a munitions factory, earns her own money and is frank about men and marriage, as are the women around her. Through her, Barker shows the war changing women's lives at home, and she gives Prior a relationship outside the hospital. When Sarah sees badly wounded soldiers, the novel shows how the public is shielded from the cost of the war.
+**A215.** Sarah works in a munitions factory, earns her own money and is frank about men and marriage, as are the women around her. Through her, Barker shows the war changing women's lives at home, and she gives Prior a relationship outside the hospital. When Sarah sees badly wounded soldiers, the novel shows how the public is shielded from the cost of the war.
 <!-- id: vce-english34-regeneration-i8 -->
 
 Explanation: Women are often left out of war stories. Ask what Barker gains by including them.
 
-**A196.** Rivers begins as a doctor doing his duty, but listening to Sassoon makes him question the war he is sending men back to. Watching Yealland makes him see uncomfortable similarities with his own work. He has his own stammer, and the strain of his work makes him ill. By the end he is less certain of his role and more troubled by what the war does to men, so treatment has worked in both directions.
+**A216.** Rivers begins as a doctor doing his duty, but listening to Sassoon makes him question the war he is sending men back to. Watching Yealland makes him see uncomfortable similarities with his own work. He has his own stammer, and the strain of his work makes him ill. By the end he is less certain of his role and more troubled by what the war does to men, so treatment has worked in both directions.
 <!-- id: vce-english34-regeneration-ic1 -->
 
 Explanation: A strong answer traces change across the novel, not just one moment.
 
+**A217.** B. He encourages them to face and talk about their memories rather than repress them
+<!-- id: vce-english34-regeneration-i9 -->
+
+Explanation: Rivers believes that trying to push memories away makes men worse. His slow, patient listening contrasts with Yealland's force.
+
+**A218.** C. Ashamed, because they see breakdown as a failure to be a man
+<!-- id: vce-english34-regeneration-i10 -->
+
+Explanation: The shame comes from the ideal of the fearless soldier. Rivers tries to show them that fear and grief are human, not unmanly.
+
+**A219.** Sassoon is brave and decorated, and his objection to the prolonging of the war is reasoned, so the reader takes it seriously. But protesting from a hospital in Scotland leaves his men at the front, which troubles him, and the authorities can dismiss him as unwell. Barker lets the reader see both the moral force of the protest and its limits.
+<!-- id: vce-english34-regeneration-i11 -->
+
+Explanation: Avoid treating Sassoon as a simple hero. His own doubts are part of the story.
+
+**A220.** The war is run by older men who send young men to die, and many patients feel betrayed by them. Rivers, a father figure to his patients, is part of that system, which troubles him: he cares for the young men but prepares them to go back. Barker suggests that the older generation's authority, and the values it hands down, carry much of the blame.
+<!-- id: vce-english34-regeneration-i12 -->
+
+Explanation: Link this to Rivers' dilemma and to the idea of duty.
+
 #### Context, structure and style
 
-**A197.** B. Historical fiction that blends real people and documents with invented characters
+**A221.** B. Historical fiction that blends real people and documents with invented characters
 <!-- id: vce-english34-regeneration-c1 -->
 
 Explanation: Barker combines historical figures (Rivers, Sassoon, Owen, Graves, Yealland) with invented ones such as Prior and Sarah, and her author's note sets out what is history and what is fiction.
 
-**A198.** C. 1991
+**A222.** C. 1991
 <!-- id: vce-english34-regeneration-c2 -->
 
 Explanation: Barker wrote it more than seventy years after the events, with a late-twentieth-century understanding of trauma, gender and class. It is the first novel of a trilogy.
 
-**A199.** A. How nerves regenerate after a nerve in Head's arm was cut
+**A223.** A. How nerves regenerate after a nerve in Head's arm was cut
 <!-- id: vce-english34-regeneration-c3 -->
 
 Explanation: The experiment links physical and mental healing. 'Regeneration' suggests slow, painful repair, and also asks what the men are being repaired for.
 
-**A200.** C. Through patients' memories, dreams and conversations
+**A224.** C. Through patients' memories, dreams and conversations
 <!-- id: vce-english34-regeneration-c4 -->
 
 Explanation: The war is present through what it has done to the men. Its horror surfaces in nightmares, symptoms and sessions with Rivers, which keeps the focus on psychological damage.
 
-**A201.** It lets the reader see the same events from the doctor's side and the patients', so neither view is the whole truth. Being close to Rivers' thoughts shows his private doubts, while time with Prior and Sarah shows lives beyond the officer class. The shifting view builds sympathy across class and gender.
+**A225.** It lets the reader see the same events from the doctor's side and the patients', so neither view is the whole truth. Being close to Rivers' thoughts shows his private doubts, while time with Prior and Sarah shows lives beyond the officer class. The shifting view builds sympathy across class and gender.
 <!-- id: vce-english34-regeneration-c5 -->
 
 Explanation: Name a moment when the point of view changes and say what it reveals.
 
-**A202.** By then trauma was widely understood (post-traumatic stress disorder had been recognised in 1980), so Barker can treat 'shell shock' as a real injury rather than cowardice. Feminist ideas about gender let her question the ideal of the stoic soldier, and her interest in working-class lives shapes characters such as Prior and Sarah. The novel looks back at 1917 with modern questions.
+**A226.** By then trauma was widely understood (post-traumatic stress disorder had been recognised in 1980), so Barker can treat 'shell shock' as a real injury rather than cowardice. Feminist ideas about gender let her question the ideal of the stoic soldier, and her interest in working-class lives shapes characters such as Prior and Sarah. The novel looks back at 1917 with modern questions.
 <!-- id: vce-english34-regeneration-c6 -->
 
 Explanation: Separate the novel's setting (1917) from its context of writing (1991). Both matter in essays.
 
-**A203.** Rivers treats dreams as a way into what his patients repress, so the dreams show war experiences returning when the mind cannot keep them down. They let Barker present the front indirectly and vividly. Rivers also studies his own dreams, which reveal his guilt and his growing unease about his work, so the dreams show that the doctor is not untouched either.
+**A227.** Rivers treats dreams as a way into what his patients repress, so the dreams show war experiences returning when the mind cannot keep them down. They let Barker present the front indirectly and vividly. Rivers also studies his own dreams, which reveal his guilt and his growing unease about his work, so the dreams show that the doctor is not untouched either.
 <!-- id: vce-english34-regeneration-c7 -->
 
 Explanation: Link dreams to repression, one of the novel's key ideas.
 
-**A204.** B. It invites a comparison that makes the reader, like Rivers, question whether his gentler method also silences men for the army's purposes
+**A228.** B. It invites a comparison that makes the reader, like Rivers, question whether his gentler method also silences men for the army's purposes
 <!-- id: vce-english34-regeneration-cc1 -->
 
 Explanation: The contrast at first flatters Rivers, but Rivers himself sees that both doctors return men to the war. The structure turns a scene of cruelty into a question about complicity.
 
+**A229.** B. It lets her explore real events while giving a voice to experiences the official record leaves out, such as those of working-class soldiers and women
+<!-- id: vce-english34-regeneration-c8 -->
+
+Explanation: Prior and Sarah bring class and gender into a story otherwise centred on educated officers and doctors.
+
+**A230.** Barker writes plainly and without sentimentality, with frank, often sharp dialogue and moments of dark humour, especially from Prior. Horrific details are stated directly rather than dwelt on. The restraint makes the violence more shocking and lets the characters' voices carry the emotion.
+<!-- id: vce-english34-regeneration-c9 -->
+
+Explanation: Pick one scene and describe how the plain style shapes your response.
+
+**A231.** Prior's mutism and other patients' stammers show trauma blocking speech. Yealland forces a mute soldier to talk, while Rivers waits for his patients to speak. Sassoon's public statement is a refusal to stay silent, which the authorities try to contain, and Owen and Sassoon turn experience into poetry. Speech becomes a form of healing and of protest, and silence both a symptom and something imposed.
+<!-- id: vce-english34-regeneration-c10 -->
+
+Explanation: This motif links several characters, which makes it useful for essays.
+
 #### Practice essays
 
-**A205.** Essay: the sickness is the war
+**A232.** Essay: the sickness is the war
 <!-- id: vce-english34-regeneration-e1 -->
 *Multi-part question · 13 marks*
 
@@ -1442,7 +1667,7 @@ Common mistake: Agreeing completely. The strongest essays also show that Barker 
 
 Topic: Practice essays (vce-english34-regeneration-essays)
 
-**A206.** Essay plan: Rivers, duty and conscience
+**A233.** Essay plan: Rivers, duty and conscience
 <!-- id: vce-english34-regeneration-e2 -->
 *Multi-part question · 8 marks*
 
@@ -1469,152 +1694,239 @@ Common mistake: Describing what Rivers does without explaining how it shows conf
 
 Topic: Practice essays (vce-english34-regeneration-essays)
 
-**A207.** Contention: Barker shows that healing in wartime is always compromised, because recovery means returning to the cause of the damage, yet she allows real, if partial, moments of repair. (1) The purpose of treatment at Craiglockhart is to return men to the war, so every cure is shadowed by the risk of new harm. (2) Yet patients such as Prior recover their voices and memories, and relationships like Sassoon and Owen's offer genuine renewal. (3) The ending, with Sassoon returning to France, suggests that personal healing cannot undo the larger sickness of the war.
+**A234.** Contention: Barker shows that healing in wartime is always compromised, because recovery means returning to the cause of the damage, yet she allows real, if partial, moments of repair. (1) The purpose of treatment at Craiglockhart is to return men to the war, so every cure is shadowed by the risk of new harm. (2) Yet patients such as Prior recover their voices and memories, and relationships like Sassoon and Owen's offer genuine renewal. (3) The ending, with Sassoon returning to France, suggests that personal healing cannot undo the larger sickness of the war.
 <!-- id: vce-english34-regeneration-ec1 -->
 
 Explanation: ‘No one’ and ‘truly’ are strong words. Find evidence of partial healing before deciding how far to agree.
+
+**A235.** Essay plan: silence as symptom and protest
+<!-- id: vce-english34-regeneration-e3 -->
+*Multi-part question · 8 marks*
+
+**a.** Barker presents silence as one of the war's wounds, seen in Prior's mutism, and as something the authorities impose, but she shows that speaking out, not silence, is the real form of resistance. *(3 marks)*
+
+1. A contention that answers the whole topic and takes a clear position, for example: Silence in Regeneration is mostly a wound and a weapon of authority; resistance comes through speech. *(1 mark)*
+2. Three topic sentences, each developing a different part of the argument: (1) Prior's mutism shows silence as a symptom of trauma that has not yet been put into words. (2) The authorities and Yealland use silence and forced speech as tools of control, treating protest as illness. (3) Sassoon's declaration and the poetry of Sassoon and Owen show that breaking silence is the novel's true form of resistance. *(2 marks)*
+
+Common mistake: Agreeing with both halves of the topic without testing them. The topic's second claim is the one to question.
+
+Topic: Practice essays (vce-english34-regeneration-essays)
+
+**b.** A paragraph that argues that authority in the novel works by silencing or forcing speech, using the handling of Sassoon's protest and Yealland's treatment of Callan, and analysing Barker's contrast with Rivers. *(5 marks)*
+
+Sample response:
+
+> Barker shows that those in authority use silence, and forced speech, as instruments of control. Sassoon's public declaration is not answered in a court, where his arguments would be heard, but quietly redirected to a hospital, where his words can be treated as symptoms. Yealland's treatment of the mute soldier Callan is the starkest version of this power: he forces speech through pain, but the words he extracts are the ones the army needs, not the soldier's own. Barker places this scene against Rivers' patient waiting, yet Rivers recognises that both methods return men to the war. Silence in the novel is therefore not simply resistance; it is something authority can impose, and even the 'cure' of speech can be a way of making men obey.
+
+1. A topic sentence that makes a clear claim about the topic, not a statement of plot. *(1 mark)*
+2. Close reference to at least two specific moments in the text, placed accurately. *(2 marks)*
+3. Analysis of how the author's choices (character, structure, language, staging or narration) create meaning, linked back to the topic in a final sentence. *(2 marks)*
+
+Common mistake: Describing Yealland's treatment without linking it to control and resistance.
+
+Topic: Practice essays (vce-english34-regeneration-essays)
+
+**A236.** Contention: the topic is provocative but has force, because Barker shows Rivers suffering from the same conflict he treats in others, although the novel never lets his suffering replace his patients'. (1) Rivers shows signs of strain: his stammer, his illness and his troubled dreams mirror his patients' symptoms. (2) Like his patients, he represses feelings to do his duty, and his conversations with Sassoon force him to confront them. (3) Yet the men he treats have endured horrors he has not, and Barker keeps their suffering at the centre, so Rivers is a patient in a different, quieter sense.
+<!-- id: vce-english34-regeneration-ec2 -->
+
+Explanation: ‘Real’ implies the others are not. Qualify the topic rather than accepting it outright.
 
 ### The Three Theban Plays (Sophocles, trans. Robert Fagles)
 
 #### Plot and key moments
 
-**A208.** B. Polynices led an army against Thebes, so Creon declares him a traitor whose body must be left unburied
+**A237.** B. Polynices led an army against Thebes, so Creon declares him a traitor whose body must be left unburied
 <!-- id: vce-english34-theban-plays-p1 -->
 
 Explanation: Eteocles, who defended Thebes, is buried with honour; Polynices, who attacked it, is left in the open. Creon's decree sets the law of the city against the duty to bury the dead.
 
-**A209.** C. She hangs herself in the tomb where Creon has had her shut up
+**A238.** C. She hangs herself in the tomb where Creon has had her shut up
 <!-- id: vce-english34-theban-plays-p2 -->
 
 Explanation: Creon sentences her to be walled up alive. When he finally relents, he arrives too late: the Messenger reports her death, and Haemon's suicide follows.
 
-**A210.** D. The killer of the former king, Laius, must be driven out or punished
+**A239.** D. The killer of the former king, Laius, must be driven out or punished
 <!-- id: vce-english34-theban-plays-p3 -->
 
 Explanation: Oedipus vows to find the killer, which sets the investigation in motion. He is, without knowing it, hunting himself.
 
-**A211.** A. The blind prophet Tiresias
+**A240.** A. The blind prophet Tiresias
 <!-- id: vce-english34-theban-plays-p4 -->
 
 Explanation: Tiresias is reluctant to speak, then accuses Oedipus, who in anger accuses him of plotting with Creon. The truth is spoken early, but Oedipus cannot yet see it.
 
-**A212.** B. Polybus, the king of Corinth, is dead, and Corinth wants Oedipus as its king
+**A241.** B. Polybus, the king of Corinth, is dead, and Corinth wants Oedipus as its king
 <!-- id: vce-english34-theban-plays-p5 -->
 
 Explanation: The news first seems to free Oedipus from the prophecy, since Polybus died naturally. Then the messenger reveals that Oedipus was not Polybus' son at all, and the truth begins to unravel.
 
-**A213.** B. In a grove sacred to the Furies, where no one may tread
+**A242.** B. In a grove sacred to the Furies, where no one may tread
 <!-- id: vce-english34-theban-plays-p6 -->
 
 Explanation: The locals are horrified by the trespass and then by his name. Oedipus recognises the grove as the place where an old prophecy said he would find his rest.
 
-**A214.** After Tiresias warns him that the gods are angered, Creon relents too late. Antigone has hanged herself in the tomb, and his son Haemon, after attacking his father, kills himself beside her. Creon's wife Eurydice hears the news and kills herself, cursing him. Creon is left alone, admitting that he caused the deaths.
+**A243.** After Tiresias warns him that the gods are angered, Creon relents too late. Antigone has hanged herself in the tomb, and his son Haemon, after attacking his father, kills himself beside her. Creon's wife Eurydice hears the news and kills herself, cursing him. Creon is left alone, admitting that he caused the deaths.
 <!-- id: vce-english34-theban-plays-p7 -->
 
 Explanation: His suffering comes through the deaths of others. Discuss whether he gains wisdom, and what it costs.
 
-**A215.** An oracle says that the land where Oedipus is buried will be protected, so whoever controls him gains an advantage in the coming war between his sons. Creon wants to take him back to the borders of Thebes, and Polynices wants his blessing before attacking the city. Oedipus refuses both and curses his sons.
+**A244.** An oracle says that the land where Oedipus is buried will be protected, so whoever controls him gains an advantage in the coming war between his sons. Creon wants to take him back to the borders of Thebes, and Polynices wants his blessing before attacking the city. Oedipus refuses both and curses his sons.
 <!-- id: vce-english34-theban-plays-p8 -->
 
 Explanation: The once-outcast Oedipus now has power. Note how differently the two men approach him: force and persuasion.
 
-**A216.** Polynices asks his sisters to give him proper burial if he dies in the attack on Thebes. A reader who knows Antigone knows that Antigone will honour this request and die for it. The moment becomes heavy with dramatic irony: her loyalty and the family curse are set up long before her own play begins, so her fate seems both chosen and inherited.
+**A245.** Polynices asks his sisters to give him proper burial if he dies in the attack on Thebes. A reader who knows Antigone knows that Antigone will honour this request and die for it. The moment becomes heavy with dramatic irony: her loyalty and the family curse are set up long before her own play begins, so her fate seems both chosen and inherited.
 <!-- id: vce-english34-theban-plays-pc1 -->
 
 Explanation: Think about how knowledge of the other plays changes the meaning of a scene.
 
+**A246.** B. He freed the city from the Sphinx by solving its riddle, and married the widowed queen, Jocasta
+<!-- id: vce-english34-theban-plays-p9 -->
+
+Explanation: His intelligence saved Thebes once, and it is the same quick mind that drives the investigation that destroys him.
+
+**A247.** C. A sentry from the guard on the body
+<!-- id: vce-english34-theban-plays-p10 -->
+
+Explanation: The sentry's fearful, almost comic reluctance to bring bad news contrasts with the seriousness of what he reports.
+
+**A248.** B. The only survivor of the attack on Laius at the crossroads
+<!-- id: vce-english34-theban-plays-p11 -->
+
+Explanation: Because he is both, his testimony completes the truth from both directions: who Oedipus is, and what he did.
+
+**A249.** Thunder signals that Oedipus' end has come. Though blind, he leads Theseus and his daughters to the place where he will die. A messenger reports his mysterious passing, which only Theseus witnessed. Antigone and Ismene grieve, and Antigone resolves to return to Thebes to try to stop the war between her brothers.
+<!-- id: vce-english34-theban-plays-p12 -->
+
+Explanation: The ending links directly to Antigone. Note how Oedipus, once guided, now leads.
+
 #### Characters, themes and values
 
-**A217.** B. She says that the unwritten laws of the gods stand above any ruler's decree
+**A250.** B. She says that the unwritten laws of the gods stand above any ruler's decree
 <!-- id: vce-english34-theban-plays-i1 -->
 
 Explanation: Antigone sets divine law and family duty against the law of the state. Her argument is at the heart of the play's conflict.
 
-**A218.** C. She believes they are powerless women who cannot defy the ruler, and she fears death
+**A251.** C. She believes they are powerless women who cannot defy the ruler, and she fears death
 <!-- id: vce-english34-theban-plays-i2 -->
 
 Explanation: Ismene represents caution and obedience. Later she tries to share Antigone's guilt, and Antigone refuses her.
 
-**A219.** A. A confident, decisive king determined to save his suffering city
+**A252.** A. A confident, decisive king determined to save his suffering city
 <!-- id: vce-english34-theban-plays-i3 -->
 
 Explanation: His intelligence and determination, the qualities that saved Thebes from the Sphinx, now drive him to uncover the truth that destroys him.
 
-**A220.** C. The city privately sympathises with Antigone, and a wise ruler listens and is willing to change his mind
+**A253.** C. The city privately sympathises with Antigone, and a wise ruler listens and is willing to change his mind
 <!-- id: vce-english34-theban-plays-i4 -->
 
 Explanation: Haemon begins respectfully, warning against rigid pride. The scene collapses into anger as Creon refuses to be taught by a younger man.
 
-**A221.** The prophecy comes true despite every effort to avoid it: Laius' attempt to get rid of his son and Oedipus' flight from Corinth both lead to its fulfilment. Yet Oedipus is not simply a puppet. His anger at the crossroads, his relentless investigation and his decision to blind himself are his own, and he says that while the god brought his suffering, the hand that struck was his. Sophocles keeps fate and responsibility in tension.
+**A254.** The prophecy comes true despite every effort to avoid it: Laius' attempt to get rid of his son and Oedipus' flight from Corinth both lead to its fulfilment. Yet Oedipus is not simply a puppet. His anger at the crossroads, his relentless investigation and his decision to blind himself are his own, and he says that while the god brought his suffering, the hand that struck was his. Sophocles keeps fate and responsibility in tension.
 <!-- id: vce-english34-theban-plays-i5 -->
 
 Explanation: Avoid saying that everything is fated. The play's power lies in Oedipus' choices.
 
-**A222.** In Oedipus the King he is reasonable, insisting he has no wish to rule and cautiously consulting the gods. In Oedipus at Colonus he uses smooth words and then force, seizing Oedipus' daughters. In Antigone he is a rigid ruler who puts obedience above everything. Because the plays were written at different times, Creon is not one consistent character; an essay can show how power changes or reveals him, but should not treat the plays as a single, seamless story.
+**A255.** In Oedipus the King he is reasonable, insisting he has no wish to rule and cautiously consulting the gods. In Oedipus at Colonus he uses smooth words and then force, seizing Oedipus' daughters. In Antigone he is a rigid ruler who puts obedience above everything. Because the plays were written at different times, Creon is not one consistent character; an essay can show how power changes or reveals him, but should not treat the plays as a single, seamless story.
 <!-- id: vce-english34-theban-plays-i6 -->
 
 Explanation: Treat each play on its own terms before comparing them.
 
-**A223.** Creon is especially outraged at being defied by a woman and fears seeming weaker than one. Ismene accepts that women must obey men and the state. Antigone breaks these expectations by acting publicly and defending herself. The play gives a woman the strongest moral argument while showing how dangerous it is for her to make it.
+**A256.** Creon is especially outraged at being defied by a woman and fears seeming weaker than one. Ismene accepts that women must obey men and the state. Antigone breaks these expectations by acting publicly and defending herself. The play gives a woman the strongest moral argument while showing how dangerous it is for her to make it.
 <!-- id: vce-english34-theban-plays-i7 -->
 
 Explanation: Use Ismene as a contrast to Antigone.
 
-**A224.** The blind prophet sees the truth that kings cannot. In Oedipus the King, Oedipus accuses him of plotting with Creon; in Antigone, Creon accuses him of taking bribes. Both times his warning is proved right. Tiresias embodies the gods' authority and the dangers of a ruler who will not listen.
+**A257.** The blind prophet sees the truth that kings cannot. In Oedipus the King, Oedipus accuses him of plotting with Creon; in Antigone, Creon accuses him of taking bribes. Both times his warning is proved right. Tiresias embodies the gods' authority and the dangers of a ruler who will not listen.
 <!-- id: vce-english34-theban-plays-i8 -->
 
 Explanation: Link him to the imagery of sight and blindness.
 
-**A225.** It is partly fair: both are inflexible, both reject advice (Antigone rejects Ismene, Creon rejects Haemon and at first Tiresias), and the Chorus sees Antigone's fierceness as inherited from her father. But the play does not make them equal. The gods, through Tiresias, support the burial, so Antigone's stubbornness serves a higher law, while Creon's serves his pride. Creon also lives to suffer and learn, while Antigone dies certain she is right. The reading is a useful starting point, but it ignores the moral weight the play gives to Antigone's cause.
+**A258.** It is partly fair: both are inflexible, both reject advice (Antigone rejects Ismene, Creon rejects Haemon and at first Tiresias), and the Chorus sees Antigone's fierceness as inherited from her father. But the play does not make them equal. The gods, through Tiresias, support the burial, so Antigone's stubbornness serves a higher law, while Creon's serves his pride. Creon also lives to suffer and learn, while Antigone dies certain she is right. The reading is a useful starting point, but it ignores the moral weight the play gives to Antigone's cause.
 <!-- id: vce-english34-theban-plays-ic1 -->
 
 Explanation: This is a classic topic. Test both sides before judging.
 
+**A259.** B. An ideal ruler of Athens who protects a suppliant and respects the gods
+<!-- id: vce-english34-theban-plays-i9 -->
+
+Explanation: Theseus offers Oedipus protection when others reject him, presenting Athens as just and generous. He contrasts sharply with Creon in the same play.
+
+**A260.** B. Prophecies come true, even when characters mock or try to escape them
+<!-- id: vce-english34-theban-plays-i10 -->
+
+Explanation: Jocasta dismisses prophecy, and Oedipus flees Corinth to avoid one; both are proved wrong. The plays insist on the gods' authority.
+
+**A261.** Oedipus begins as the city's saviour and becomes its pollution, so his fate is bound up with the city's health. In Antigone, Creon puts the city's order above family loyalty, while Haemon reports that the city's people quietly side with Antigone. In Oedipus at Colonus, Athens under Theseus shows a city that welcomes and is blessed by a suffering outsider. The plays ask what a ruler and a citizen owe the city, and what the city owes them.
+<!-- id: vce-english34-theban-plays-i11 -->
+
+Explanation: Use a different play for each part of the answer.
+
+**A262.** In Antigone, Ismene is cautious and refuses at first to defy Creon. In Oedipus at Colonus she is loyal and active: she travels to bring her father news and offers to carry out sacred rites on his behalf. The contrast shows that her caution in Antigone is not a lack of love, and it complicates any simple comparison between the sisters.
+<!-- id: vce-english34-theban-plays-i12 -->
+
+Explanation: Useful for essays on family loyalty and on women's roles.
+
 #### Context, structure and style
 
-**A226.** B. A group, such as the elders of the city, who sing and dance odes between scenes and comment on the action
+**A263.** B. A group, such as the elders of the city, who sing and dance odes between scenes and comment on the action
 <!-- id: vce-english34-theban-plays-c1 -->
 
 Explanation: The Chorus often speaks for the community, offering reflection, warnings and moral judgement, though its views are not always the play's last word.
 
-**A227.** A. Through a messenger's report
+**A264.** A. Through a messenger's report
 <!-- id: vce-english34-theban-plays-c2 -->
 
 Explanation: Greek tragedy usually kept violence offstage. Messenger speeches let the audience imagine the horror through vivid narration.
 
-**A228.** C. Oedipus solemnly curses the unknown killer of Laius, not knowing that he is cursing himself
+**A265.** C. Oedipus solemnly curses the unknown killer of Laius, not knowing that he is cursing himself
 <!-- id: vce-english34-theban-plays-c3 -->
 
 Explanation: The audience knows the story; Oedipus does not. His every confident step towards the truth is painful to watch.
 
-**A229.** B. Antigone, Oedipus the King, Oedipus at Colonus
+**A266.** B. Antigone, Oedipus the King, Oedipus at Colonus
 <!-- id: vce-english34-theban-plays-c4 -->
 
 Explanation: They were written decades apart and were not a trilogy. The order of the story (Oedipus the King, Oedipus at Colonus, Antigone) differs from the order of writing, which partly explains the differences between versions of Creon.
 
-**A230.** C. After Sophocles' death, staged by his grandson
+**A267.** C. After Sophocles' death, staged by his grandson
 <!-- id: vce-english34-theban-plays-c5 -->
 
 Explanation: It was Sophocles' last play. Colonus was his own birthplace, which adds a personal, elegiac note to the play's praise of Athens.
 
-**A231.** Tiresias is blind but sees the truth, while Oedipus, who can see, is ignorant of who he is. When Oedipus learns the truth he blinds himself, as though physical sight is worthless. In Oedipus at Colonus the blind old man has gained insight and a kind of prophetic authority. The imagery suggests that true understanding is inward and often comes through suffering.
+**A268.** Tiresias is blind but sees the truth, while Oedipus, who can see, is ignorant of who he is. When Oedipus learns the truth he blinds himself, as though physical sight is worthless. In Oedipus at Colonus the blind old man has gained insight and a kind of prophetic authority. The imagery suggests that true understanding is inward and often comes through suffering.
 <!-- id: vce-english34-theban-plays-c6 -->
 
 Explanation: Track how the meaning of blindness changes from play to play.
 
-**A232.** The plays were performed at the City Dionysia, a religious festival, before a large citizen audience. Athens was a democracy, so questions about rulers who will not listen, and about law versus conscience, had public weight. Burial of the dead was a sacred duty, which makes Creon's decree shocking. Oedipus at Colonus also honours Athens through Theseus, the just ruler who protects a suppliant.
+**A269.** The plays were performed at the City Dionysia, a religious festival, before a large citizen audience. Athens was a democracy, so questions about rulers who will not listen, and about law versus conscience, had public weight. Burial of the dead was a sacred duty, which makes Creon's decree shocking. Oedipus at Colonus also honours Athens through Theseus, the just ruler who protects a suppliant.
 <!-- id: vce-english34-theban-plays-c7 -->
 
 Explanation: Name a specific idea (democracy, religion or burial) and link it to a scene.
 
-**A233.** The messenger from Corinth comes to free Oedipus from fear, but his news reveals that Oedipus was a foundling, which leads straight to the discovery of who he is. Good fortune turns to disaster (reversal) in the same movement that brings knowledge (recognition). Aristotle's word hamartia means an error or a mistake, not necessarily a moral flaw; Oedipus' downfall comes from acting in ignorance, so calling it a 'flaw' oversimplifies his responsibility.
+**A270.** The messenger from Corinth comes to free Oedipus from fear, but his news reveals that Oedipus was a foundling, which leads straight to the discovery of who he is. Good fortune turns to disaster (reversal) in the same movement that brings knowledge (recognition). Aristotle's word hamartia means an error or a mistake, not necessarily a moral flaw; Oedipus' downfall comes from acting in ignorance, so calling it a 'flaw' oversimplifies his responsibility.
 <!-- id: vce-english34-theban-plays-cc1 -->
 
 Explanation: Use the terms precisely and tie them to the Corinthian messenger's scene.
 
+**A271.** B. Stichomythia
+<!-- id: vce-english34-theban-plays-c8 -->
+
+Explanation: The quick back-and-forth sharpens the conflict and shows tempers rising, as both characters refuse to give ground.
+
+**A272.** B. By a few male actors in masks, each playing several roles, with a chorus
+<!-- id: vce-english34-theban-plays-c9 -->
+
+Explanation: Masks and the doubling of roles shaped how the plays were written: much happens through dialogue and report rather than action.
+
+**A273.** The ode praises human cleverness but notes that death cannot be conquered, and that greatness depends on honouring both the laws of the land and the justice of the gods. Coming just after news of the burial, it raises the question of who is honouring those laws, Creon or Antigone. It frames the play's conflict as a test of human limits.
+<!-- id: vce-english34-theban-plays-c10 -->
+
+Explanation: Connect the ode's warning about limits to both Creon and Antigone.
+
 #### Practice essays
 
-**A234.** Essay: wisdom that comes too late
+**A274.** Essay: wisdom that comes too late
 <!-- id: vce-english34-theban-plays-e1 -->
 *Multi-part question · 13 marks*
 
@@ -1650,7 +1962,7 @@ Common mistake: Agreeing with 'always'. The strongest essays show that Oedipus a
 
 Topic: Practice essays (vce-english34-theban-plays-essays)
 
-**A235.** Essay plan: two kinds of right in Antigone
+**A275.** Essay plan: two kinds of right in Antigone
 <!-- id: vce-english34-theban-plays-e2 -->
 *Multi-part question · 8 marks*
 
@@ -1677,63 +1989,95 @@ Common mistake: Summarising Creon's speech. Explain why an Athenian audience mig
 
 Topic: Practice essays (vce-english34-theban-plays-essays)
 
-**A236.** Contention: Sophocles shows the gods' prophecies shaping the characters' lives, but he places responsibility firmly with human choices, especially pride and refusal to listen. (1) Prophecy frames Oedipus' life, and his attempts to escape it fulfil it, so the gods' power is real. (2) Yet Oedipus' anger and determination, and Creon's refusal to heed Haemon and Tiresias, are their own choices, and these choices bring the catastrophes. (3) In Oedipus at Colonus Oedipus argues that he acted in ignorance, which suggests a complex view: people can be responsible for their acts without being guilty in their hearts.
+**A276.** Contention: Sophocles shows the gods' prophecies shaping the characters' lives, but he places responsibility firmly with human choices, especially pride and refusal to listen. (1) Prophecy frames Oedipus' life, and his attempts to escape it fulfil it, so the gods' power is real. (2) Yet Oedipus' anger and determination, and Creon's refusal to heed Haemon and Tiresias, are their own choices, and these choices bring the catastrophes. (3) In Oedipus at Colonus Oedipus argues that he acted in ignorance, which suggests a complex view: people can be responsible for their acts without being guilty in their hearts.
 <!-- id: vce-english34-theban-plays-ec1 -->
 
 Explanation: Avoid an all-or-nothing answer. Distinguish between fate, responsibility and guilt.
+
+**A277.** Essay plan: Oedipus in greatness and in fall
+<!-- id: vce-english34-theban-plays-e3 -->
+*Multi-part question · 8 marks*
+
+**a.** Sophocles makes Oedipus admirable as a ruler, but his insistence on the truth and his acceptance of responsibility as he falls reveal a deeper greatness, which Oedipus at Colonus confirms. *(3 marks)*
+
+1. A contention that answers the whole topic and takes a clear position, for example: Oedipus' fall reveals his most admirable qualities, though they are the same qualities that made him great. *(1 mark)*
+2. Three topic sentences, each developing a different part of the argument: (1) As king, Oedipus is admirable for his care for Thebes and his decisive intelligence, but also proud and quick to anger. (2) In his fall, he insists on the truth despite every warning and accepts responsibility by blinding himself. (3) In Oedipus at Colonus, suffering has given him wisdom and authority, so his fall becomes a kind of greatness. *(2 marks)*
+
+Common mistake: Assuming 'fall' means only the end of Oedipus the King. Oedipus at Colonus continues the story.
+
+Topic: Practice essays (vce-english34-theban-plays-essays)
+
+**b.** A paragraph that argues that Oedipus is most admirable when he refuses to stop seeking the truth, using his response to Jocasta's pleas and the shepherd's reluctance, and his self-blinding, with analysis of Sophocles' dramatic irony. *(5 marks)*
+
+Sample response:
+
+> Oedipus is never more admirable than when the truth is closing in on him and he refuses to look away. As the evidence gathers, Jocasta begs him to stop asking questions, and the old shepherd tries desperately to stay silent, yet Oedipus presses on, even threatening the shepherd to make him speak. Sophocles builds the scene on dramatic irony: the audience knows what Oedipus is about to learn, so his determination is both terrible and courageous. When the truth arrives he does not blame others or flee; he takes responsibility by blinding himself and asks to be driven out of the city he once saved. The same relentless will that made him a great ruler becomes, in his fall, a rare moral honesty, which is why his ruin commands more respect than his power ever did.
+
+1. A topic sentence that makes a clear claim about the topic, not a statement of plot. *(1 mark)*
+2. Close reference to at least two specific moments in the text, placed accurately. *(2 marks)*
+3. Analysis of how the author's choices (character, structure, language, staging or narration) create meaning, linked back to the topic in a final sentence. *(2 marks)*
+
+Common mistake: Retelling the discovery scene without judging Oedipus.
+
+Topic: Practice essays (vce-english34-theban-plays-essays)
+
+**A278.** Contention: the plays insist that the gods' authority is real and their laws must be honoured, but they present divine justice as mysterious and harsh rather than simply fair. (1) In Antigone the gods support the burial of the dead and punish Creon's pride, which looks like justice. (2) In Oedipus the King, Oedipus suffers terribly for acts he committed in ignorance, which troubles any idea of fairness. (3) In Oedipus at Colonus the gods finally honour Oedipus with a blessed death, suggesting a justice that works beyond human understanding.
+<!-- id: vce-english34-theban-plays-ec2 -->
+
+Explanation: Distinguish between the gods being powerful, being right and being fair.
 
 ### Analysing argument (Section C)
 
 #### Persuasive techniques
 
-**A237.** D. Inclusive language
+**A279.** D. Inclusive language
 <!-- id: vce-english34-arg-t1 -->
 
 Explanation: 'Us' and 'every one of us' position readers as part of a shared group, so they feel the issue is theirs too.
 
-**A238.** A. Rhetorical question
+**A280.** A. Rhetorical question
 <!-- id: vce-english34-arg-t2 -->
 
 Explanation: The question has an obvious answer ('no'), so readers are led to agree with the writer's conclusion.
 
-**A239.** B. An anecdote, to make the issue personal and arouse sympathy
+**A281.** B. An anecdote, to make the issue personal and arouse sympathy
 <!-- id: vce-english34-arg-t3 -->
 
 Explanation: A brief personal story makes an abstract issue concrete and emotional.
 
-**A240.** A. Evidence: a statistic from an authoritative source
+**A282.** A. Evidence: a statistic from an authoritative source
 <!-- id: vce-english34-arg-t4 -->
 
 Explanation: Statistics and authoritative sources make an argument seem objective and credible.
 
-**A241.** D. Acknowledging and rebutting an opposing view
+**A283.** D. Acknowledging and rebutting an opposing view
 <!-- id: vce-english34-arg-t5 -->
 
 Explanation: Raising a counter-argument and answering it makes the writer seem fair while weakening the other side.
 
-**A242.** A. Appeal to fear and emotive metaphor
+**A284.** A. Appeal to fear and emotive metaphor
 <!-- id: vce-english34-arg-t6 -->
 
 Explanation: The violent image ('heart…ripped out') and the warning of consequences aim to alarm readers into action.
 
-**A243.** Because Section C rewards analysis of how language is intended to persuade a particular audience. You need to explain the effect: what the technique is likely to make readers think or feel, and how that supports the writer's contention.
+**A285.** Because Section C rewards analysis of how language is intended to persuade a particular audience. You need to explain the effect: what the technique is likely to make readers think or feel, and how that supports the writer's contention.
 <!-- id: vce-english34-arg-t7 -->
 
 Explanation: A strong sentence follows the pattern: what the writer does → how (language, evidence) → intended effect on readers → link to contention.
 
-**A244.** The context (the issue and what prompted the piece), the writer and form (for example, a letter to the editor), the intended audience, the writer's contention, and the overall tone. It does not give your own opinion on the issue.
+**A286.** The context (the issue and what prompted the piece), the writer and form (for example, a letter to the editor), the intended audience, the writer's contention, and the overall tone. It does not give your own opinion on the issue.
 <!-- id: vce-english34-arg-t8 -->
 
 Explanation: Keep your own view out of the analysis; you are analysing how the writer tries to persuade, not whether they are right.
 
-**A245.** C. Simile and statistics, creating a sense of constant, wasteful loss and urgency
+**A287.** C. Simile and statistics, creating a sense of constant, wasteful loss and urgency
 <!-- id: vce-english34-arg-tc1 -->
 
 Explanation: The tap image makes the cost feel continuous and avoidable; the figure makes it concrete. Both push readers to demand action.
 
 #### Practice analyses
 
-**A246.** Letter to the editor: “Our library is a lifeline”
+**A288.** Letter to the editor: “Our library is a lifeline”
 <!-- id: vce-english34-arg-p1 -->
 *Multi-part question · 15 marks*
 
@@ -1785,7 +2129,7 @@ Common mistake: Listing techniques one by one in separate paragraphs with no sen
 
 Topic: Practice analyses (vce-english34-argument-practice)
 
-**A247.** Speech: “Give our streets back to people”
+**A289.** Speech: “Give our streets back to people”
 <!-- id: vce-english34-arg-p2 -->
 *Multi-part question · 6 marks*
 
@@ -1815,61 +2159,180 @@ Common mistake: Organising the plan by technique (one paragraph on anecdotes, on
 
 Topic: Practice analyses (vce-english34-argument-practice)
 
-**A248.** Identifying only names the technique. Analysis explains how specific words work on a particular audience and support the contention. Example: by comparing delay to a ‘tap left running’, the writer makes the cost seem constant and wasteful, positioning taxpayers to see inaction as irresponsible and to support urgent funding.
+**A290.** Identifying only names the technique. Analysis explains how specific words work on a particular audience and support the contention. Example: by comparing delay to a ‘tap left running’, the writer makes the cost seem constant and wasteful, positioning taxpayers to see inaction as irresponsible and to support urgent funding.
 <!-- id: vce-english34-arg-pc1 -->
 
 Explanation: Name the language, the audience, the intended effect and the link to the writer's contention.
+
+**A291.** Real article: “No, Education Minister, we don't have enough evidence to support banning mobile phones in schools”
+<!-- id: vce-english34-arg-p3 -->
+*Multi-part question · 15 marks*
+
+**a.** The evidence used to justify banning phones in schools does not show that phones cause poorer results, so bans cannot be shown to be good policy and may not be in students' best interests. *(1 mark)*
+
+1. States the contention: the evidence cited for school phone bans is too weak to justify them (and bans may not serve students). *(1 mark)*
+
+Common mistake: Giving a supporting argument, such as 'the effect size was small', instead of the overall contention.
+
+Topic: Practice analyses (vce-english34-argument-practice)
+
+**b.** The article speaks to the general public, educators and policymakers, and its headline addresses the minister directly. The tone opens as a confident challenge, becomes measured and technical as the writers test the evidence, and ends cautiously, with concern for children's interests. *(2 marks)*
+
+1. Identifies the audience, including the minister addressed in the headline and the wider public and educators. *(1 mark)*
+2. Describes a shift in tone from confrontational to analytical to cautious, with reference to where it happens. *(1 mark)*
+
+Common mistake: Naming one tone for the whole article. Look at the headline, the middle sections and the ending separately.
+
+Topic: Practice analyses (vce-english34-argument-practice)
+
+**c.** They set the minister's claims beside what the study actually reported: the reported improvement, presented publicly as about 6 per cent, is recast as an effect size of 0.06, which they compare with standard benchmarks for small, moderate and large effects. They point out that the gains for low-achieving students were tiny, that a figure the minister used does not appear in the study, and that data from English schools in 2001–2011 cannot simply be applied to Australia. The numbered steps make the critique seem methodical, positioning readers to see the policy as built on misread evidence. *(4 marks)*
+
+Sample response:
+
+> Campbell and Third turn the minister's own evidence against him. Rather than disputing that the study found an improvement, they reframe its size: what was publicised as roughly a 6 per cent gain becomes, in their account, an effect size of 0.06, which they measure against accepted benchmarks for even a small effect. Readers who may have accepted the headline figure are positioned to see it as statistically trivial. The writers then add that the gain for low-achieving students was minute, that one of the minister's figures cannot be found in the study at all, and that a decade of data from English schools is a shaky basis for Australian policy. Presented as a numbered sequence, the critique feels careful and impartial, so the minister's confident claims seem, by contrast, careless.
+
+1. Identifies how the writers reinterpret the reported improvement as a very small effect size, using benchmarks. *(1 mark)*
+2. Notes at least one further point: the tiny gain for low achievers, the figure not found in the study, or the limits of English data from 2001–2011. *(1 mark)*
+3. Explains the intended effect on readers: doubt about the minister's reading of the evidence and the policy built on it. *(1 mark)*
+4. Comments on how the method of presentation (numbered, step-by-step reasoning; scare quotes on the minister's words) adds to the effect. *(1 mark)*
+
+Common mistake: Repeating the numbers without explaining how they are meant to change the reader's view.
+
+Topic: Practice analyses (vce-english34-argument-practice)
+
+**d.** An analysis with an introduction (context, writers, form, audience, contention and overall tone) and body paragraphs that follow the article's development: the challenge to the minister, the reinterpretation of the statistics, the point that correlation is not causation (with its humorous comparison), the failure of other studies to replicate the result, and the cautious conclusion about children's interests. *(8 marks)*
+
+Sample response:
+
+> Introduction: Writing in The Conversation in December 2020, researchers Marilyn Campbell and Amanda Third respond to the federal Education Minister's endorsement of a ban on phones in South Australian primary schools. Addressing the minister directly in their headline, but writing for a wider audience of parents, teachers and policymakers, they contend that the evidence cited for such bans does not show that phones harm learning, and that without better evidence, bans cannot be called good policy. Their tone moves from pointed challenge to careful, technical analysis, ending on a sober note of concern for children.
+>
+> Body paragraph (correlation and replication): Having shrunk the study's findings, the writers next question what those findings can prove. They remind readers that the study shows only a correlation, and illustrate the danger of confusing correlation with cause with a deliberately absurd comparison between two unrelated trends, inviting readers to laugh at the kind of reasoning the policy relies on. This humour is balanced by fairness: they concede that the study's design strengthens its case, which makes their criticism appear reasonable rather than partisan. Finally, they note that similar studies in Norway and Sweden found no clear benefit, and that one found a positive effect only in some schools, suggesting that a single national rule ignores differences between schools. By the end, readers are positioned to see the minister's certainty as unearned, and to share the writers' view that children's interests are being turned into a 'political football'.
+
+1. Analysis of how the writers' arguments and language are intended to position readers, with the contention and audience made clear. *(3 marks)*
+2. Close reference to specific sections of the article, explaining the effect of chosen techniques rather than listing them. *(3 marks)*
+3. Controlled, expressive language and a structure that follows the development of the article. *(2 marks)*
+
+Common mistake: Writing about each technique in isolation. Follow the order of the article and link each section to the contention.
+
+Topic: Practice analyses (vce-english34-argument-practice)
+
+**A292.** Real article: “Instead of banning kids from online spaces, here's what we should offer them instead”
+<!-- id: vce-english34-arg-p4 -->
+*Multi-part question · 15 marks*
+
+**a.** Banning children from social media is unlikely to improve their mental health and may make them more vulnerable; instead, government, industry and the community should work with children to make online spaces safer and better. *(1 mark)*
+
+1. States the contention: a ban is the wrong response, and online spaces should be made safer and better for children instead. *(1 mark)*
+
+Common mistake: Giving only half: say what the writer opposes and what she proposes.
+
+Topic: Practice analyses (vce-english34-argument-practice)
+
+**b.** She begins by acknowledging why a ban appeals to tired, worried parents before turning to the evidence against it. Conceding the ban's appeal shows sympathy with parents, so they are more willing to hear her objections, and makes her seem fair rather than dismissive. *(2 marks)*
+
+1. Identifies the opening concession to parents' feelings about the ban. *(1 mark)*
+2. Explains why it works: it builds trust with the parents she most needs to persuade before she challenges the ban. *(1 mark)*
+
+Common mistake: Calling the opening 'emotive' without saying what feeling it addresses and why.
+
+Topic: Practice analyses (vce-english34-argument-practice)
+
+**c.** In the section on safety by design, she presents a list of concrete changes that children want, such as privacy by default, simple reporting tools, transparency about data and the removal of harmful content. Using children's own requests makes them active participants rather than problems to be managed, which supports her argument that children should help shape online spaces. The list makes the alternative to a ban practical and specific, and it implies that adults proposing a ban have not listened to young people. *(4 marks)*
+
+Sample response:
+
+> Third's most distinctive move is to let children speak. In the section on safety by design, she sets out, as a list, the changes that young people themselves have asked for: privacy settings switched on from the start, simple and consistent ways to report problems, honesty about how their data is used, and the removal of violent or sexual content. By presenting these requests, she recasts children from a problem to be fenced off into thoughtful users with clear ideas, which strengthens her argument that they should help shape online spaces. The list's concrete, practical items also answer the unspoken question of what could replace a ban, so her alternative seems achievable rather than idealistic. Readers are left with the implication that a ban is what adults propose when they have not listened.
+
+1. Identifies the list of children's requests in the safety-by-design section, with at least two examples. *(1 mark)*
+2. Explains that it presents children as capable participants, supporting her call to involve them. *(1 mark)*
+3. Explains how the concrete, practical list makes her alternative seem achievable. *(1 mark)*
+4. Links the technique to the contention and to how readers are positioned against the ban. *(1 mark)*
+
+Common mistake: Listing what children asked for without analysing why the writer includes it.
+
+Topic: Practice analyses (vce-english34-argument-practice)
+
+**d.** An analysis that follows the article: the sympathetic opening, the rebuttal of the ban (children go online mainly to socialise; bans push them into worse spaces and away from adult help), the shift to solutions (shared responsibility, safety by design, children's requests), the call for evidence and child-centred research, and the urgent, aspirational ending. *(8 marks)*
+
+Sample response:
+
+> Introduction: Responding to the Australian government's 2024 proposal to ban children under 16 from social media, Amanda Third, a researcher on young people and technology, argues in The Conversation that a ban is unlikely to protect children and may expose them to greater harm. Writing first for worried parents, and also for policymakers and the technology industry, she contends that the better response is to make online spaces safer and more suited to children, working with children themselves. Her tone moves from sympathetic to firmly critical, and finally to constructive and urgent.
+>
+> Body paragraph (the rebuttal): Having acknowledged the ban's appeal, Third dismantles it by changing how readers picture children online. She stresses that children go online mainly to socialise, and that for busy young people these spaces are among the few places they can connect freely, so a ban appears to take away something valuable rather than simply removing a danger. She then warns that children will find ways around a ban, and that, having been told not to be there, they will be less likely to ask adults for help when something goes wrong. This argument is especially aimed at parents: it turns the ban, meant to protect their children, into something that could isolate them at the very moment they need support. Readers who began sympathetic to a ban are positioned to see it as a well-meant mistake.
+
+1. Analysis of how the writers' arguments and language are intended to position readers, with the contention and audience made clear. *(3 marks)*
+2. Close reference to specific sections of the article, explaining the effect of chosen techniques rather than listing them. *(3 marks)*
+3. Controlled, expressive language and a structure that follows the development of the article. *(2 marks)*
+
+Common mistake: Ignoring the shift from criticism to solutions, which is central to how the article persuades.
+
+Topic: Practice analyses (vce-english34-argument-practice)
+
+**A293.** Most readers would accept a '6 per cent' gain as meaningful. By translating it into an effect size and comparing it with standard benchmarks, the writers show it is trivial, which makes the minister's use of the figure look misleading. Their technical knowledge also builds their authority as researchers.
+<!-- id: vce-english34-arg-p5 -->
+
+Explanation: Explain both the effect on the reader's understanding and on the writers' credibility.
+
+**A294.** She relies on her role as a researcher, on links to research and to expert bodies such as the eSafety Commissioner and the United Nations' guidance on children's rights, and on what children themselves have said in research. Her fair-minded opening concession also makes her seem balanced. Credibility comes from expertise and fairness rather than numbers.
+<!-- id: vce-english34-arg-p6 -->
+
+Explanation: Credibility can come from several sources. Name at least two.
+
+**A295.** B. In both, she questions a ban by testing its evidence and focusing on children's real interests, though the 2024 article puts more weight on practical alternatives
+<!-- id: vce-english34-arg-p7 -->
+
+Explanation: Comparing two arguments on related issues helps you see a writer's typical strategies, and how each piece adapts to its moment.
 
 ### Challenge questions
 
 #### Challenge set
 
-**A249.** D. The ideas about people and society that the text suggests the author holds, endorses or criticises
+**A296.** D. The ideas about people and society that the text suggests the author holds, endorses or criticises
 <!-- id: vce-english34-challenge-1 -->
 
 Explanation: Views and values are inferred from how the author constructs the text, not just from what characters say.
 
-**A250.** B. A short embedded quotation, followed by analysis of a key word and a link to the contention
+**A297.** B. A short embedded quotation, followed by analysis of a key word and a link to the contention
 <!-- id: vce-english34-challenge-2 -->
 
 Explanation: Brief, embedded quotations leave room for analysis, which is where marks are earned.
 
-**A251.** For example: ‘Brontë uses the orchard proposal to show that Jane will accept love only as Rochester's equal, never as his possession.’
+**A298.** For example: ‘Brontë uses the orchard proposal to show that Jane will accept love only as Rochester's equal, never as his possession.’
 <!-- id: vce-english34-challenge-3 -->
 
 Explanation: A topic sentence makes a claim about the author's purpose, not a statement of plot.
 
-**A252.** C. Appear fair and reasonable, which makes the rebuttal more convincing
+**A299.** C. Appear fair and reasonable, which makes the rebuttal more convincing
 <!-- id: vce-english34-challenge-4 -->
 
 Explanation: Acknowledging the opposing view builds credibility (ethos) before the writer dismantles it.
 
-**A253.** A. Explain how the shift in tone moves readers from sympathy to a sense of obligation
+**A300.** A. Explain how the shift in tone moves readers from sympathy to a sense of obligation
 <!-- id: vce-english34-challenge-5 -->
 
 Explanation: Analysing the progression of an argument (how it builds) is a mark of higher-level Section C responses.
 
-**A254.** An image can reinforce the contention emotionally or make an abstract issue concrete. For example, a photo of a fenced-off, empty playground beside an article calling for park funding makes the loss visible and invites parents' sympathy.
+**A301.** An image can reinforce the contention emotionally or make an abstract issue concrete. For example, a photo of a fenced-off, empty playground beside an article calling for park funding makes the loss visible and invites parents' sympathy.
 <!-- id: vce-english34-challenge-6 -->
 
 Explanation: Link the visual's details (framing, focus, colour) to the written contention and the audience.
 
-**A255.** Helen embodies patient endurance and Christian forgiveness, in contrast with young Jane's rebellion against injustice. Her death at Lowood exposes the cruelty of Brocklehurst's regime. Jane learns from her but does not copy her: Brontë suggests faith and self-respect can coexist with resistance.
+**A302.** Helen embodies patient endurance and Christian forgiveness, in contrast with young Jane's rebellion against injustice. Her death at Lowood exposes the cruelty of Brocklehurst's regime. Jane learns from her but does not copy her: Brontë suggests faith and self-respect can coexist with resistance.
 <!-- id: vce-english34-challenge-7 -->
 
 Explanation: Minor characters are constructed to test or contrast the protagonist's values.
 
-**A256.** A. Unpack the key terms and test the absolute word ‘everyone’, for example against Viola's steady love
+**A303.** A. Unpack the key terms and test the absolute word ‘everyone’, for example against Viola's steady love
 <!-- id: vce-english34-challenge-8 -->
 
 Explanation: Absolute words in a topic invite a qualified contention.
 
-**A257.** Malvolio's self-deception about Olivia's love mirrors the self-deception of Orsino and Olivia. The forged letter is another form of disguise and misreading. The subplot exaggerates the main plot's follies, and its harsher ending exposes what the romantic plot glosses over.
+**A304.** Malvolio's self-deception about Olivia's love mirrors the self-deception of Orsino and Olivia. The forged letter is another form of disguise and misreading. The subplot exaggerates the main plot's follies, and its harsher ending exposes what the romantic plot glosses over.
 <!-- id: vce-english34-challenge-9 -->
 
 Explanation: Show parallels, then show what the difference in tone adds.
 
-**A258.** The writer might use emotive anecdotes and inclusive language (‘our children’) to stir parents' concern, while using statistics, cost arguments and appeals to responsibility to pressure the council to act.
+**A305.** The writer might use emotive anecdotes and inclusive language (‘our children’) to stir parents' concern, while using statistics, cost arguments and appeals to responsibility to pressure the council to act.
 <!-- id: vce-english34-challenge-10 -->
 
 Explanation: Name each audience, the language aimed at them, and the intended response.
