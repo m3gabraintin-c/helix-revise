@@ -1553,7 +1553,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       }).join("")}</ul>` : "";
       return `<div class="card topic ${isOpen ? "open" : ""}"><button class="topic-head" data-topic="${t.number}" aria-expanded="${isOpen}">
         <span class="num">${t.number}</span>
-        <span class="topic-title"><b>${esc(t.name)}</b><span class="xs muted">${t.subtopics.length} subtopics${tDone ? ` · best scores ${Math.round(tDone / tTot * 100)}%` : ""}${t.subtopics.length ? ` · ${nSolid} of ${t.subtopics.length} ${t.subtopics.length === 1 ? "subtopic" : "subtopics"} Secure or better` : ""}</span></span>
+        <span class="topic-title"><b>${esc(t.name)}</b><span class="xs muted">${t.subtopics.length} ${t.subtopics.length === 1 ? "subtopic" : "subtopics"}${tDone ? ` · best scores ${Math.round(tDone / tTot * 100)}%` : ""}${t.subtopics.length ? ` · ${nSolid} of ${t.subtopics.length} ${t.subtopics.length === 1 ? "subtopic" : "subtopics"} Secure or better` : ""}</span></span>
         <span class="chev" aria-hidden="true">▾</span></button>${subs}</div>`;
     }).join("");
     app.innerHTML = `<div class="wrap w5 view stack-lg">
