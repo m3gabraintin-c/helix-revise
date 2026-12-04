@@ -106,6 +106,7 @@ p { margin: 0; }
 @media (hover: none) { .keys { display: none; } }
 .link { color: var(--accent); font-weight: 500; font-size: 0.875rem; background: none; border: 0; padding: 0; }
 .link:hover { text-decoration: underline; }
+.link.url { font-size: inherit; text-decoration: underline; overflow-wrap: anywhere; }
 
 header.site { position: sticky; top: 0; z-index: 20; border: 0; box-shadow: none; background: var(--bg); }
 .brand span { font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; font-variation-settings: "SOFT" 100, "opsz" 48; letter-spacing: -.02em; }
@@ -609,9 +610,21 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     document.getElementById("app").innerHTML = `<div class="wrap w2 view stack" style="text-align:center;align-items:center;padding-block:4rem" role="alert"><h1 class="page-h1">The questions could not load</h1><p class="muted">${location.protocol === "file:" ? "This site has to be opened through a web server, not as a file: run <code>python3 -m http.server</code> in the folder and visit http://localhost:8000." : "Check your connection and try again."}</p><button class="btn btn-primary" type="button" onclick="location.reload()">Try again</button></div>`;
     return;
   }
+  // Hidden for now: texts not being studied at the moment. Their questions stay in data/ and the database, and links and past
+  // results still work, but subject pages, search, quizzes, counts and progress leave them out. Remove an entry to show it again.
+  // A topic is hidden when every one of its subtopics starts with a prefix here. HIDDEN_Q lists, per subtopic, Challenge-set
+  // questions that test a hidden text (their count is taken off the catalogue's N).
+  const HIDDEN_PREFIXES = ["vce-english34-jane-eyre-", "vce-english34-twelfth-night-", "vce-english34-my-brilliant-career-",
+    "vce-english34-memory-police-", "vce-english34-educated-"];
+  const HIDDEN_Q = { "vce-english34-challenge": ["vce-english34-challenge-3", "vce-english34-challenge-7", "vce-english34-challenge-8", "vce-english34-challenge-9"] };
+  const hiddenQ = new Set(Object.values(HIDDEN_Q).flat());
+  const hiddenSlug = slug => HIDDEN_PREFIXES.some(p => slug.startsWith(p));
   // DATA.S: [[subjectId, name, label, group, [[number, topicName, [[slug, name, tripleOnly]]]]]]
-  const subjects = DATA.S.map(([id, name, label, group, T]) => ({ id, name, label, group,
-    topics: T.map(([number, tname, subs]) => ({ number, name: tname, subtopics: subs.map(([slug, sname, triple]) => ({ slug, name: sname, tripleOnly: !!triple, topic: number, subject: id })) })) }));
+  // Visible topics are numbered 1, 2, 3...; hidden ones get 100 + their number, so they never share a number with a visible one.
+  const subjects = DATA.S.map(([id, name, label, group, T]) => { let k = 0; const all = T.map(([number, tname, subs]) => {
+    const hidden = subs.every(([slug]) => hiddenSlug(slug)), n = hidden ? 100 + number : ++k;
+    return { number: n, name: tname, hidden, subtopics: subs.map(([slug, sname, triple]) => ({ slug, name: sname, tripleOnly: !!triple, topic: n, subject: id })) }; });
+    return { id, name, label, group, allTopics: all, topics: all.filter(t => !t.hidden) }; });
   const subjById = {}; subjects.forEach(s => { subjById[s.id] = s; });
   // "My subjects": the ids the student chose (helix-subjects-v1). None chosen, or only unknown ids, means every subject.
   let mineIds = []; try { const a = JSON.parse(localStorage.getItem("helix-subjects-v1")); if (Array.isArray(a)) mineIds = a; } catch {}
@@ -644,7 +657,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
           : { id: r[0], type: "short", prompt: r[2], answer: r[3], explanation: r[4], higherOnly: !!r[5] };
         qById[q.id] = q; slugOfQ[q.id] = slug;
         return q;
-      });
+      }).filter(q => !hiddenQ.has(q.id)); // hidden questions stay findable by id (history, shared links) but leave the quizzes
     }
     if (f.X) exams[sid] = f.X.map(r => (examById[r.id] = qById[r.id] = { ...multi(r), subject: sid }));
     Object.assign(QT, f.T); Object.assign(DIFF, f.DIFF);
@@ -680,12 +693,12 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   }
   const challenge = new Set(DATA.C || []); // ids of harder questions, shown with a Challenge tag
   const subBySlug = {};
-  subjects.forEach(sj => sj.topics.forEach(t => t.subtopics.forEach(s => { subBySlug[s.slug] = { ...s, topicName: t.name }; })));
+  subjects.forEach(sj => sj.allTopics.forEach(t => t.subtopics.forEach(s => { subBySlug[s.slug] = { ...s, topicName: t.name }; }))); // hidden ones too, for past results
   // Counts and marks come from the catalogue, so lists, progress bars and totals need no question files.
   const examStubs = DATA.X || {}, examSid = {};
   Object.entries(examStubs).forEach(([sid, l]) => l.forEach(x => { examSid[x[0]] = sid; }));
-  const count = slug => (DATA.N[slug] || [0, 0])[0];
-  const slugMarks = slug => (DATA.N[slug] || [0, 0])[1];
+  const count = slug => (DATA.N[slug] || [0, 0])[0] - (HIDDEN_Q[slug] || []).length;
+  const slugMarks = slug => (DATA.N[slug] || [0, 0])[1] - (HIDDEN_Q[slug] || []).length; // hidden ones are single-mark questions
   const subjSlugs = sj => sj.topics.flatMap(t => t.subtopics.map(s => s.slug));
   const subjBankQs = sj => subjSlugs(sj).reduce((a, s) => a + count(s), 0);
   const subjQs = sj => subjBankQs(sj) + (examStubs[sj.id] || []).length;
@@ -759,7 +772,12 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     return out;
   };
   /* </maths-text> */
-  const txt = s => String(s).split(MATH_SPLIT).map((part, k) => k % 2 ? esc(part) : supsub(nobreak(esc(part))).replace(CJK, m => `<span lang="zh-Hans">${m}</span>`)).join("");
+  // A web address in question text (for example the real article an argument task is based on) becomes a link that opens
+  // in a new tab. Trailing punctuation stays outside the link.
+  const URL_SPLIT = /(https:\/\/[^\s<>"]*[^\s<>".,;:!?)])/;
+  const txt = s => String(s).split(URL_SPLIT).map((seg, j) => j % 2
+    ? `<a class="link url" href="${esc(seg)}" target="_blank" rel="noopener noreferrer">${esc(seg)}</a>`
+    : seg.split(MATH_SPLIT).map((part, k) => k % 2 ? esc(part) : supsub(nobreak(esc(part))).replace(CJK, m => `<span lang="zh-Hans">${m}</span>`)).join("")).join("");
   /* <read-aloud> */
   // Spoken maths for the Listen buttons: a formula's TeX (its KaTeX annotation) becomes words. Unlisted commands lose their backslashes and braces.
   function texToSpeech(tex) {
@@ -1529,7 +1547,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       }).join("")}</ul>` : "";
       return `<div class="card topic ${isOpen ? "open" : ""}"><button class="topic-head" data-topic="${t.number}" aria-expanded="${isOpen}">
         <span class="num">${t.number}</span>
-        <span class="topic-title"><b>${esc(t.name)}</b><span class="xs muted">${t.subtopics.length} subtopics${tDone ? ` · best scores ${Math.round(tDone / tTot * 100)}%` : ""}${t.subtopics.length ? ` · ${nSolid} of ${t.subtopics.length} ${t.subtopics.length === 1 ? "subtopic" : "subtopics"} Secure or better` : ""}</span></span>
+        <span class="topic-title"><b>${esc(t.name)}</b><span class="xs muted">${t.subtopics.length} ${t.subtopics.length === 1 ? "subtopic" : "subtopics"}${tDone ? ` · best scores ${Math.round(tDone / tTot * 100)}%` : ""}${t.subtopics.length ? ` · ${nSolid} of ${t.subtopics.length} ${t.subtopics.length === 1 ? "subtopic" : "subtopics"} Secure or better` : ""}</span></span>
         <span class="chev" aria-hidden="true">▾</span></button>${subs}</div>`;
     }).join("");
     app.innerHTML = `<div class="wrap w5 view stack-lg">
@@ -2103,7 +2121,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const dayStart = t => { const d = new Date(t * 1000); d.setHours(0, 0, 0, 0); return Math.floor(d.getTime() / 1000); };
   const weekStart = t => { const d = new Date(t * 1000); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return Math.floor(d.getTime() / 1000); };
   const dateNum = s => { const [y, m, d] = String(s).split("-").map(Number); return Math.floor(new Date(y, m - 1, d).getTime() / 1000); };
-  const isSyllabus = s => !!subBySlug[s] && !s.endsWith("-challenge");
+  const isSyllabus = s => !!subBySlug[s] && !s.endsWith("-challenge") && !hiddenSlug(s); // hidden texts leave mastery and recommendations
   // Below these amounts a figure would mostly be noise, so the dashboard says there is not enough data instead.
   const MIN_ACC = 10, MIN_SUB_MARKS = 6, MIN_SUB_QS = 3, MIN_WEEK = 10, MIN_BAND = 10;
   const subjOfKey = k => k.startsWith("x:") ? examSid[k.slice(2)] : k.startsWith("t:") ? k.slice(2) : subBySlug[k] && subBySlug[k].subject;
