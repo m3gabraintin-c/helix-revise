@@ -121,7 +121,6 @@ nav.top a.pill-btn { padding: 0 16px; }
 @media (max-width: 420px) { nav.top a.pill-btn { padding: 0 8px; } }
 .pill-btn:hover { background: var(--ink); color: var(--accent-ink); }
 nav.top a, .brand span { white-space: nowrap; }
-html { scroll-padding-top: calc(80px + env(safe-area-inset-top, 0px)); } /* keep focused/anchored content clear of the sticky header */
 /* Narrow phones: wordmark goes visually hidden (still the link's name) so the nav fits on one row at 320px. */
 @media (max-width: 420px) {
   header.site .wrap { gap: 4px; padding-block: 8px; }
@@ -149,7 +148,6 @@ footer.site a { color: var(--ink); text-decoration: underline; text-underline-of
 .btn-primary:not(:disabled):hover { background: color-mix(in srgb, var(--ink) 85%, var(--bg)); }
 @media (hover: hover) { .btn:not(:disabled):hover { transform: translateY(-1px); } }
 .btn:not(:disabled):active { transform: translateY(0) scale(.98); }
-.btn-lg { padding: 12px 28px; }
 .btn-primary { background: var(--ink); color: var(--accent-ink); box-shadow: none; }
 .btn-primary:disabled { opacity: .4; cursor: not-allowed; }
 .btn-ghost { background: transparent; border: 1.5px solid var(--ink); color: var(--ink); }
@@ -157,7 +155,6 @@ footer.site a { color: var(--ink); text-decoration: underline; text-underline-of
 .btn-good { background: var(--good); color: var(--accent-ink); } .btn-bad { background: var(--bad); color: var(--accent-ink); }
 .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .tag { display: inline-block; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); border-radius: var(--r-pill); padding: 2px 10px; font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
-.tag-accent, .tag-line { background: transparent; color: var(--ink); border: 1.5px solid var(--ink); }
 .mini { border-radius: var(--r-xs); padding: 2px 6px; font-size: 0.625rem; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; background: var(--surface-2); color: var(--muted); margin-left: 8px; }
 
 .hero-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(16px, 4vw, 48px); align-items: center; position: relative; }
@@ -190,12 +187,11 @@ footer.site a { color: var(--ink); text-decoration: underline; text-underline-of
 
 .topic { overflow: hidden; transition: box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease); }
 .topic.open { box-shadow: none; }
-.topic-head { display: flex; width: 100%; align-items: center; gap: 12px; padding: 12px 16px; text-align: left; background: none; border: 0; }
+.topic-head { display: flex; width: 100%; min-height: 64px; align-items: center; gap: 12px; padding: 12px 16px; text-align: left; background: none; border: 0; }
 .topic-head:hover { background: var(--accent-soft); }
 .num { display: flex; width: 40px; height: 40px; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 50%; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); font-family: var(--font-display); font-weight: 800; font-size: 1rem; font-variant-numeric: tabular-nums lining-nums; }
 .topic-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
 .topic-title b { display: block; font-family: var(--font-display); font-weight: 800; font-variation-settings: "SOFT" 100, "opsz" 48; font-size: 1.3rem; line-height: 1.2; }
-.topic-head { min-height: 64px; }
 .chev { color: var(--muted); transition: transform var(--dur) var(--ease); }
 .open .chev { transform: rotate(180deg); }
 .subs { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-soft); }
@@ -253,8 +249,7 @@ details.qinfo[open] .qi-x { transform: rotate(45deg); }
 .opt.wrong { border-color: var(--bad); background: var(--bad-soft); }
 .opt.right .letter { background: var(--good); color: var(--accent-ink); border-color: var(--good); }
 .opt.wrong .letter { background: var(--bad); color: var(--accent-ink); border-color: var(--bad); }
-textarea.ans { width: 100%; min-height: 96px; border-radius: var(--r-sm); border: 1px solid var(--field); background: var(--bg); padding: 12px; font-size: 0.875rem; outline: none; resize: vertical; }
-textarea.ans { transition: border-color var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease); }
+textarea.ans { width: 100%; min-height: 96px; border-radius: var(--r-sm); border: 1px solid var(--field); background: var(--bg); padding: 12px; font-size: 0.875rem; outline: none; resize: vertical; transition: border-color var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease); }
 input.aval { width: 9rem; min-height: 44px; border-radius: var(--r-sm); border: 1px solid var(--field); background: var(--bg); padding: 8px 12px; font-size: 1rem; outline: none; }
 input.aval:focus { border-color: var(--ink); box-shadow: 0 0 0 3px color-mix(in srgb, var(--grass) 60%, transparent); }
 .autoin { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
@@ -434,7 +429,6 @@ fieldset.conf input:focus-visible + span { outline: 2px solid var(--ink); outlin
 @media (max-width: 640px) { .mdefs { grid-template-columns: minmax(0, 1fr); } .mdefs dd { margin-bottom: 8px; } }
 .mhow p { max-width: 50rem; } .mhow code { font-size: 0.85em; }
 .spark { display: block; overflow: visible; }
-.dstats { grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); }
 /* Mistake analysis: the panel after a lost mark, the page's filters, bars and history. */
 .mpanel { display: flex; flex-direction: column; gap: 10px; align-self: stretch; border: 1px solid var(--line-soft); border-left: 3px solid var(--bad); background: var(--surface-2); border-radius: var(--r-sm); padding: 12px 14px; font-size: 0.875rem; }
 .mslot { align-self: stretch; } .mslot[hidden] { display: none; }
@@ -672,7 +666,6 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const loadSubject = sid => ready[sid] ? Promise.resolve() : pending[sid] || (pending[sid] = fetchJson(`data/${sid}.json`).then(f => { ingest(sid, f); delete pending[sid]; }, e => { delete pending[sid]; throw e; }));
   // ensureSubjects(ids) -> Promise: fetches (once; cached) the subject files not loaded yet. Rejects if any fetch fails; a later call retries.
   const ensureSubjects = ids => Promise.all([...new Set(ids)].filter(id => subjById[id]).map(loadSubject)).then(() => {});
-  const allIds = () => subjects.map(s => s.id);
   // Which subject holds a question id: ids are unique per stem, and the catalogue maps stems to subjects.
   const sidOfId = id => { const i = DATA.P[String(id).replace(/\d+$/, "")]; return i === undefined ? "" : subjects[i].id; };
   // The subjects a student's own records point at (answers, error log, mistake records, best scores on exams), as a list of ids.
@@ -705,7 +698,6 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const examStubs = DATA.X || {}, examSid = {};
   Object.entries(examStubs).forEach(([sid, l]) => l.forEach(x => { examSid[x[0]] = sid; }));
   const count = slug => (DATA.N[slug] || [0, 0])[0] - (HIDDEN_Q[slug] || []).length;
-  const marksOf = q => q.type === "multi" ? q.marks : 1;
   const slugMarks = slug => (DATA.N[slug] || [0, 0])[1] - (HIDDEN_Q[slug] || []).length; // hidden ones are single-mark questions
   const subjSlugs = sj => sj.topics.flatMap(t => t.subtopics.map(s => s.slug));
   const subjBankQs = sj => subjSlugs(sj).reduce((a, s) => a + count(s), 0);
@@ -1011,7 +1003,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const prev = progress[slug];
     if (!tot || !got || (prev && got * prev.total <= prev.best * tot)) return;
     progress = { ...progress, [slug]: { best: got, total: tot, attempts: (prev && prev.attempts) || 1 } };
-    try { localStorage.setItem(KEY, JSON.stringify(progress)); } catch {}
+    try { if (!restoring) localStorage.setItem(KEY, JSON.stringify(progress)); } catch {}
   }
 
   // ---- error log (per-browser) ----
@@ -1024,7 +1016,8 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     if (s && s.items && typeof s.items === "object") elog = { auto: s.auto !== false, items: s.items };
   } catch {}
   const saveLog = () => { try { if (!restoring) localStorage.setItem(EKEY, JSON.stringify(elog)); } catch {} };
-  const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  const ymdLocal = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const today = () => ymdLocal(new Date());
   const ekey = (q, p) => p ? `${q.id}#${p.label}` : q.id;
   const inLog = (q, p) => { const e = elog.items[ekey(q, p)]; return !!e && !e.done; };
   // Called with every marked result. Lost marks add the question (or part) when auto-logging is on, or update its entry;
@@ -1445,7 +1438,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     }
     for (const r of mis.m) if (isSyllabus(r.slug) && mine.has(subBySlug[r.slug].subject)) nMis[r.slug] = (nMis[r.slug] || 0) + 1;
     for (const sl in nMis) if (nMis[sl] >= 2 && !weak.has(sl)) weak.set(sl, 45);
-    const rows = q => (q.type === "multi" ? q.parts.map(p => d.latest.get(q.id + "#" + p.n)) : [d.latest.get(q.id + "#-1")]).filter(Boolean);
+    const rows = d.qRows;
     const lists = [...weak].sort((a, b) => a[1] - b[1]).map(([sl]) => {
       const t = [[], [], []];
       for (const q of bank[sl] || []) { if (skip.has(q.id)) continue; const rs = rows(q);
@@ -1490,6 +1483,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     }
     const draw = () => {
       if (!host.isConnected) return;
+      if (!act.a.length) return todayCard(host); // another tab deleted the history while the plan was loading
       const d = dashData(), { qs, why } = todayPlan(d), st = streakOf(dayCounts(), g, Math.round(dayStart(nowS()) / DAY)), wq = weakSpots(d, 10);
       const last = act.a[act.a.length - 1], slug = slugOfQ[last[1]], s = slug && bank[slug] && subBySlug[slug];
       host.innerHTML = `<section class="card pad stack" style="gap:12px" aria-labelledby="today-h"><div class="row" style="justify-content:space-between;gap:4px 12px"><h2 class="section-h" id="today-h">Today</h2>
@@ -1915,9 +1909,9 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const xs = examStubs[sj.id] || [], marks = xs.reduce((a, x) => a + x[3], 0), tb = progress["t:" + sj.id];
     if (!xs.length) return ""; // subjects without exam-style questions (GCSE) get no section
     return `<section class="stack" style="gap:12px" aria-labelledby="xs-h"><h2 class="section-h" id="xs-h">Exam-style questions</h2>
-      ${xs.length ? `<p class="small muted" style="max-width:42rem">Long questions where one context runs through several topics, like the extended-response section of the exam. Every part has a worked solution showing the marks each step earns. When you finish, you see which subtopics cost you marks.</p>
+      <p class="small muted" style="max-width:42rem">Long questions where one context runs through several topics, like the extended-response section of the exam. Every part has a worked solution showing the marks each step earns. When you finish, you see which subtopics cost you marks.</p>
       <div class="card pad xtest"><div class="stack" style="gap:2px"><b>Full exam-style test</b><span class="xs muted">All ${xs.length} questions on one page · ${marksTxt(marks)}${tb ? ` · Best: ${tb.best} of ${tb.total}` : ""}</span></div><a class="btn btn-primary" href="#test-${esc(sj.id)}">Start the test</a></div>
-      <ul class="xlist">${xs.map(examCard).join("")}</ul>` : `<p class="small muted">No exam-style questions for ${esc(sj.name)} yet.</p>`}</section>`;
+      <ul class="xlist">${xs.map(examCard).join("")}</ul></section>`;
   }
   function examListView() {
     const list = subjects.filter(sj => (examStubs[sj.id] || []).length);
@@ -2204,7 +2198,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   let snapTimer = 0;
   function scheduleMastery() { clearTimeout(snapTimer); snapTimer = setTimeout(saveSnapshot, 1500); }
   // The latest snapshot at least `days` old, for "since" comparisons.
-  const snapBefore = days => { const cut = new Date(); cut.setDate(cut.getDate() - days); const k = `${cut.getFullYear()}-${String(cut.getMonth() + 1).padStart(2, "0")}-${String(cut.getDate()).padStart(2, "0")}`;
+  const snapBefore = days => { const cut = new Date(); cut.setDate(cut.getDate() - days); const k = ymdLocal(cut);
     for (let i = snaps.length - 1; i >= 0; i--) if (snaps[i][0] <= k) return snaps[i]; return null; };
   const snapDay = k => { const [y, m, d] = k.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString("en-AU", { day: "numeric", month: "short" }); };
   const changeTxt = (now, then, day) => { if (then == null || now == null) return ""; const d = Math.round((now - then) / 5) * 5;
@@ -2396,7 +2390,8 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     d.weakest = weak.slice(0, 3);
     d.lastSubj = d.subjects.find(s => d.subj[s]) || d.subjects[0] || "";
     d.rec = [];
-    const qRows = q => q.type === "multi" ? q.parts.map(p => d.latest.get(q.id + "#" + p.n)).filter(Boolean) : [d.latest.get(q.id + "#-1")].filter(Boolean);
+    // The latest answer rows for a question: one per part of a multi-part question.
+    const qRows = d.qRows = q => (q.type === "multi" ? q.parts.map(p => d.latest.get(q.id + "#" + p.n)) : [d.latest.get(q.id + "#-1")]).filter(Boolean);
     if (weak.length) {
       const sid = subBySlug[weak[0].slug].subject, slugs = weak.filter(s => subBySlug[s.slug].subject === sid).slice(0, 3).map(s => s.slug);
       // Questions missed last time first, then ones not tried yet, then the rest.
@@ -2419,6 +2414,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
 
   const dsec = (id, title, intro, inner) => `<section class="stack dsec" aria-labelledby="${id}"><div class="stack" style="gap:4px"><h2 class="section-h" id="${id}">${title}</h2>${intro ? `<p class="small muted dintro">${intro}</p>` : ""}</div>${inner}</section>`;
   const dempty = msg => `<p class="small muted dempty">${msg}</p>`;
+  const tile = (label, value, sub) => `<div class="card pad dtile"><p class="dt-l">${label}</p><p class="dt-v">${value}</p><p class="xs muted">${sub}</p></div>`;
   function dashHtml() {
     const d = dashData(), acts = {};
     const hasAny = act.a.length || Object.keys(progress).length || Object.keys(elog.items).length;
@@ -2446,7 +2442,6 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
 
     // 1. Overall performance
     const accOk = d.of >= MIN_ACC, nSubs = Object.keys(d.subs).length;
-    const tile = (label, value, sub) => `<div class="card pad dtile"><p class="dt-l">${label}</p><p class="dt-v">${value}</p><p class="xs muted">${sub}</p></div>`;
     const tiles = [
       tile("Questions completed", d.n.toLocaleString("en-AU"), d.n ? `${d.ids.size.toLocaleString("en-AU")} different ${d.ids.size === 1 ? "question" : "questions"}` : "None in your history yet"),
       tile("Overall accuracy", accOk ? `${pct(d.got, d.of)}%` : "—", accOk ? `${d.got.toLocaleString("en-AU")} of ${marksTxt(d.of)}, including self-marked answers` : `Shown after ${MIN_ACC} marks of questions (${d.of} so far)`),
@@ -2762,7 +2757,6 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const lastWrong = new Map(); mis.m.forEach(r => lastWrong.set(r.id + "#" + r.part, r.t)); // across all dates, so "corrected" is current
     const status = [...byKey].map(([k, l]) => { const r0 = l[l.length - 1]; const fixed = fixedAt(r0.id, r0.part, lastWrong.get(k)); return { k, l, r: r0, fixed }; });
     const nFixed = status.filter(s => s.fixed).length;
-    const tile = (label, value, sub) => `<div class="card pad dtile"><p class="dt-l">${label}</p><p class="dt-v">${value}</p><p class="xs muted">${sub}</p></div>`;
     const s0 = `<div class="dtiles">${tile("Mistakes", R.length, `On ${byKey.size} ${byKey.size === 1 ? "question or part" : "questions and parts"}`)}
       ${tile("Classified", `${Math.round(classified.length / R.length * 100)}%`, `${classified.length} of ${R.length} have a category`)}
       ${tile("Corrected since", nFixed, `${byKey.size - nFixed} still to get right`)}</div>`;
