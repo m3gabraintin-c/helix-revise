@@ -1,14 +1,19 @@
-# answers.json review sample (40 of 284)
+# answers.json review sample (40 of 290)
+
+## vce-spec12-x4#3
+- Question: How many committees contain at least one woman?
+- Model answer: \(315\)
+- Extracted: `{"v": 315.0, "tol": 0.0}`
 
 ## specialist-x4#0
 - Question: Find the normal reaction force on the crate.
 - Model answer: 146 N
 - Extracted: `{"v": 146.0, "tol": 0.5, "unit": "N", "units": ["N"]}`
 
-## vce-spec12-x2#1
-- Question: Find \(\cos\theta\), where \(\theta = \angle AOC\).
-- Model answer: \(\cos\theta = \dfrac{4}{5}\)
-- Extracted: `{"v": 0.8, "tol": 1e-09}`
+## vce-spec12-pp-35
+- Question: Technology-free. When x³ + kx² − 3x + 1 is divided by x − 2 the remainder is 5. Find k. (2 marks)
+- Model answer: P(2) = 8 + 4k − 6 + 1 = 4k + 3 = 5, so k = 1/2 [2]
+- Extracted: `{"v": 0.5, "tol": 1e-09}`
 
 ## vce-physics12-x2#1
 - Question: Calculate the distance travelled in the 5.0 s.
@@ -85,10 +90,10 @@
 - Model answer: 50 MBq
 - Extracted: `{"v": 50.0, "tol": 0.5, "unit": "MBq", "units": ["MBq"]}`
 
-## vce-spec12-x4#4
-- Question: How many of these integers are divisible by 4, 6 or 10 (at least one of them)?
-- Model answer: \(74\)
-- Extracted: `{"v": 74.0, "tol": 0.0}`
+## vce-spec12-pp-51
+- Question: Technology-free. Find the remainder when P(x) = (2x − 3)⁵ + x is divided by x − 2. (2 marks)
+- Model answer: Remainder = P(2) = (4 − 3)⁵ + 2 = 1 + 2 = 3 [2]
+- Extracted: `{"v": 3.0, "tol": 0.5}`
 
 ## methods-7-3-21
 - Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
@@ -194,8 +199,3 @@
 - Question: Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
 - Model answer: 4 L/min
 - Extracted: `{"v": 4.0, "tol": 0.5, "unit": "L min^-1", "units": ["L min^-1", "L min⁻¹", "L/min"]}`
-
-## physics-7-2-20
-- Question: A neutron (mass 1.67 × 10^-27 kg) has a de Broglie wavelength of 0.10 nm. Calculate its speed. (h = 6.63 × 10^-34 J s)
-- Model answer: v = h/(mλ) = 6.63 × 10^-34/(1.67 × 10^-27 × 1.0 × 10^-10) ≈ 4.0 × 10^3 m s^-1.
-- Extracted: `{"v": 4000.0, "tol": 50.0, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
