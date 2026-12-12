@@ -1973,6 +1973,14 @@
   "tol": 0.5,
   "v": 7.0
  },
+ "vce-spec12-te-m3#2": {
+  "tol": 0.005,
+  "unit": "seconds",
+  "units": [
+   "seconds"
+  ],
+  "v": 9.38
+ },
  "vce-spec12-x2#1": {
   "tol": 1e-09,
   "v": 0.8

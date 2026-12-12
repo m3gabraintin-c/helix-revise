@@ -1,9 +1,9 @@
-# answers.json review sample (40 of 290)
+# answers.json review sample (40 of 291)
 
-## vce-spec12-x4#3
-- Question: How many committees contain at least one woman?
-- Model answer: \(315\)
-- Extracted: `{"v": 315.0, "tol": 0.0}`
+## vce-spec12-x2#1
+- Question: Find \(\cos\theta\), where \(\theta = \angle AOC\).
+- Model answer: \(\cos\theta = \dfrac{4}{5}\)
+- Extracted: `{"v": 0.8, "tol": 1e-09}`
 
 ## specialist-x4#0
 - Question: Find the normal reaction force on the crate.
