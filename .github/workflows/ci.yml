@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Unit tests
+        run: node --test tests/*.test.mjs
+      - name: Verify questions
+        run: python3 scripts/verify.py
+      - name: questions/ is up to date with data/
+        run: |
+          python3 scripts/build_questions.py
+          # porcelain also catches new untracked files the build wrote
+          if [ -n "$(git status --porcelain -- questions/)" ]; then
+            git status --short -- questions/
+            echo "::error::questions/ is out of date. Run python3 scripts/build_questions.py and commit the result."
+            exit 1
+          fi

@@ -1,5 +1,7 @@
 # Helix Revise
 
+[![CI](https://github.com/m3gabraintin-c/helix-revise/actions/workflows/ci.yml/badge.svg)](https://github.com/m3gabraintin-c/helix-revise/actions/workflows/ci.yml)
+
 A free, independent revision site, built as a single self-contained HTML page.
 
 **Live site: https://m3gabraintin-c.github.io/helix-revise/** · Found a wrong answer? [Report it](https://github.com/m3gabraintin-c/helix-revise/issues/new).
