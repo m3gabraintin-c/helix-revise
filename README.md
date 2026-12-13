@@ -27,7 +27,7 @@ Question types:
 - **Auto-marked answers.** Written questions and multi-part parts whose answer is a single number (listed in `content/answers.json`, made by `scripts/extract_answers.py`) show a number box and a Check button instead of a free-text box. Checking accepts decimals, fractions, `3.2×10^-4`, `%` and `$`, and counts an answer correct if it is within the tolerance in that file (set from the decimal places or significant figures of the model answer). A wrong unit only adds a gentle note and never changes the mark. The mark goes through the same path as self-marking, and a small "Mark it myself instead" link on written questions falls back to self-marking in case the answer was misread. For a part, Check shows the solution and fills in the marks (full marks if correct, 0 if not) and you can still change them. Questions with no entry stay self-marked, and so does everything when the page is opened from a file, because the answers file cannot be loaded. On phones and tablets (coarse pointer) a row of keys above the box inserts `−`, `.`, `/`, `×10^`, `^`, `%` (and `$` for money) at the cursor.
 - **Multi-part** (SAC-style, inside a subtopic quiz): a short context followed by parts a, b, c… Each part has a model answer, a worked solution whose steps show the marks they earn, and a common mistake. You give yourself the marks you earned for each part.
 - **Exam-style** (listed at the bottom of each subject page): long multi-part questions where one context runs through several topics, like the extended-response section of a VCE exam. Each opens on its own page (`#x-<id>`), and **Full exam-style test** (`#test-<subject>`) puts all of a subject's exam-style questions on one page. Each page has an optional **Timed mode**: reading time (15 minutes on a full test; on a single question min(15, max(2, ceil(writing minutes ÷ 6)))) with answers and solutions locked, then writing time (the questions' estimated minutes added up, rounded up to the minute), with a sticky countdown that announces 5 minutes left and time's up. Plain practice stays the default, and a part's worked solution can be shown one step at a time. The results show marks by question and which subtopics lost marks. Every VCE maths and science subject, plus Biology and Psychology (Units 1 & 2 and Units 3 & 4), has six, two of them Challenge questions; Units 3 & 4 Mathematical Methods has seven. English and EAL and Chinese Second Language keep their long tasks (essays, argument analysis, reading passages, writing tasks) inside their subtopics instead. GCSE Biology has none, so its page has no exam-style section.
-- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (727 challenge questions in all).
+- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (729 challenge questions in all).
 
 Scores are counted in marks: multiple-choice and written questions are worth 1 mark each, multi-part questions the sum of their parts.
 
@@ -222,6 +222,14 @@ Three AI-written pilots live in `content/` and are fetched only when a page need
 
 ```bash
 python3 scripts/build_questions.py && python3 scripts/verify.py
+```
+
+The data files also have JSON Schemas in `schema/`: `catalogue.schema.json` (`data/index.json`), `subject.schema.json` (`data/<subjectId>.json`) and `answers.schema.json` (`content/answers.json`). `scripts/validate_data.py` checks every file against its schema, then checks the references between them: unique subject ids, subtopic slugs and question ids; every subtopic named in `Q`, `M`, `T` or a multi-part part exists and belongs to the right subject; `C`, `T` and `DIFF` only name real questions; the catalogue's `N`, `X`, `P` and `D` match the subject files; and every `content/answers.json` key points at a written question or at an existing part (`<id>#<n>`, counted from 0) of a multi-part question. CI runs it on every push and pull request. It needs `jsonschema`:
+
+```bash
+python3 -m pip install jsonschema
+python3 scripts/validate_data.py            # validate
+python3 scripts/validate_data.py --selftest # check that deliberately broken copies are caught
 ```
 
 ## Question database and admin page

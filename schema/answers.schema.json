@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://m3gabraintin-c.github.io/helix-revise/schema/answers.schema.json",
+  "title": "Helix Revise auto-marked answers (content/answers.json)",
+  "description": "Keys are a written question id, or <multi-part id>#<n> for its n-th part (counting parts from 0, skipping info pieces).",
+  "type": "object",
+  "propertyNames": { "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*(#(0|[1-9][0-9]*))?$" },
+  "additionalProperties": {
+    "type": "object",
+    "required": ["v", "tol"],
+    "additionalProperties": false,
+    "dependentRequired": { "units": ["unit"] },
+    "properties": {
+      "v": { "type": "number" },
+      "tol": { "type": "number", "minimum": 0 },
+      "unit": { "type": "string", "minLength": 1 },
+      "units": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1, "uniqueItems": true }
+    }
+  }
+}
