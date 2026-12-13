@@ -9,6 +9,7 @@ These files are generated from the data/ files; question and answer text is verb
 - [Economics](Economics/questions.md) — 202 questions ([answers](Economics/answers.md))
 - [English-and-EAL](English-and-EAL/questions.md) — 305 questions (27 multi-part) ([answers](English-and-EAL/answers.md))
 - [General-Mathematics](General-Mathematics/questions.md) — 848 questions (6 multi-part) ([answers](General-Mathematics/answers.md))
+- [Health-and-Human-Development](Health-and-Human-Development/questions.md) — 154 questions ([answers](Health-and-Human-Development/answers.md))
 - [Legal-Studies](Legal-Studies/questions.md) — 186 questions ([answers](Legal-Studies/answers.md))
 - [Mathematical-Methods](Mathematical-Methods/questions.md) — 1876 questions (16 multi-part) ([answers](Mathematical-Methods/answers.md))
 - [Physics](Physics/questions.md) — 1357 questions (12 multi-part) ([answers](Physics/answers.md))
