@@ -14,7 +14,8 @@ import helix_data
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DBDIR = os.path.join(ROOT, "db")
 SCHEMA, DATA_SQL, DBFILE = (os.path.join(DBDIR, f) for f in ("schema.sql", "data.sql", "helix.sqlite"))
-MATHS = {"methods", "specialist", "general", "vce-methods12", "vce-spec12"}
+SETTINGS = helix_data.read_settings()  # per-subject settings, data/index.json F
+MATHS = {sid for sid, v in SETTINGS.items() if v["area"] == "Mathematics"}  # technology-free/active applies to these only
 
 # Tables in dependency order, with the columns to sort the dump by.
 TABLES = [("subject", "position"), ("study_design", "id"), ("area_of_study", "id"), ("topic", "id"), ("subtopic", "id"),
@@ -30,17 +31,8 @@ QTYPES = [("recall", "Recall", "remember a fact, term or definition"), ("concept
           ("text", "Text analysis", "analyse how a text creates meaning"), ("write", "Extended writing", "write an essay, analysis or other text"),
           ("read", "Reading comprehension", "read a text in Chinese and answer questions on it"),
           ("lang", "Language use", "choose or use the right word, grammar or register"), ("speak", "Speaking", "answer aloud, as in a conversation")]
-DISCIPLINE = {"methods": "methods", "vce-methods12": "methods", "vce-spec12": "specialist", "general": "general", "specialist": "specialist", "chem": "chemistry",
-              "vce-chem12": "chemistry", "physics": "physics", "vce-physics12": "physics", "vce-bio34": "biology", "vce-bio12": "biology",
-              "vce-psych34": "psychology", "vce-psych12": "psychology", "vce-english34": "english", "vce-english12": "english", "vce-chinese-sl34": "chinese-sl",
-              "gcse-bio": "gcse-biology"}
-
 def allowed_types(sid):
-    base = {"recall", "concept", "apply", "data", "eval"}
-    if sid in MATHS: return base | {"calc", "proof"}
-    if sid in ("vce-english34", "vce-english12"): return base | {"text", "write"}
-    if sid == "vce-chinese-sl34": return base | {"read", "write", "lang", "speak"}
-    return base | {"calc", "design"}  # sciences, psychology and GCSE Biology
+    return set(SETTINGS[sid]["types"])
 
 now = lambda: datetime.datetime.now().replace(microsecond=0).isoformat()
 
@@ -121,7 +113,7 @@ def sync(con, d):
         u = (int(m.group(1)), int(m.group(2))) if m else (None, None)
         cur.execute("""INSERT INTO subject VALUES(?,?,?,?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET name=excluded.name, label=excluded.label,
                        grp=excluded.grp, position=excluded.position""",
-                    (sid, name, label, grp, "GCSE" if label.startswith("GCSE") else "VCE", u[0], u[1], DISCIPLINE.get(sid, sid), 1000 + pos))
+                    (sid, name, label, grp, "GCSE" if label.startswith("GCSE") else "VCE", u[0], u[1], SETTINGS[sid]["discipline"], 1000 + pos))
         for code in allowed_types(sid): cur.execute("INSERT OR IGNORE INTO subject_question_type VALUES(?,?)", (sid, code))
         row = cur.execute("SELECT id FROM study_design WHERE subject_id=? AND status='current'", (sid,)).fetchone()
         if row: did = row[0]

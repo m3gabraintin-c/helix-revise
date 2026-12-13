@@ -275,12 +275,35 @@ A service worker (`sw.js`, registered from `index.html` only over http(s)) makes
 
 `index.html` is only the app (about 300 KB). The questions live in `data/`, per subject, and are fetched on demand:
 
-- `data/index.json` (about 150 KB, 30 KB compressed) is the catalogue, the only data file fetched at startup. It holds `S` (subjects, topics, subtopics), `E` (how each subject words exam relevance), `C` (challenge-question ids), `M` (each subtopic's exam weight and prerequisites), and what the home page, subject lists, topic pages, search and progress bars need without any question: `N` (per subtopic `[question count, marks]`), `X` (per subject, a stub for each exam-style question: `[id, title, tech, marks, parts, topic slugs]`), `P` (the question-id stem, meaning the id without its trailing digits, mapped to an index into `S`, so the site can tell which subject file holds a question id from a share link or the student's history) and `D` (how many difficulty ratings exist).
+- `data/index.json` (about 150 KB, 30 KB compressed) is the catalogue, the only data file fetched at startup. It holds `S` (subjects, topics, subtopics), `E` (how each subject words exam relevance), `F` (per-subject settings, see [Adding a subject](#adding-a-subject)), `C` (challenge-question ids), `M` (each subtopic's exam weight and prerequisites), and what the home page, subject lists, topic pages, search and progress bars need without any question: `N` (per subtopic `[question count, marks]`), `X` (per subject, a stub for each exam-style question: `[id, title, tech, marks, parts, topic slugs]`), `P` (the question-id stem, meaning the id without its trailing digits, mapped to an index into `S`, so the site can tell which subject file holds a question id from a share link or the student's history) and `D` (how many difficulty ratings exist).
 - `data/<subjectId>.json` (65 KB to 580 KB each, 17 files) holds that subject's `Q` (`{slug: [question]}`), `X` (its exam-style questions, left out when it has none), `T` (`{id: [type, exam marks, minutes, topic?]}`) and `DIFF` (`{id: [stars, % correct, confidence]}`). Every `T` and `DIFF` id belongs to a question in the same file, and `tests/data-split.test.mjs` checks that.
 
 The page loads the subject files a view needs with `ensureSubjects(ids)` (cached; a failed fetch shows a message with **Try again**). A subject, subtopic or exam page loads that one subject. The quiz builder loads the subject being built. Shared links (`#share=`) load the subjects their question ids belong to. The dashboard, error log, mistake analysis, mastery page and the Today card load the subjects the student's history, error log, mistake records and best scores refer to, plus (for the Today card) their chosen My subjects. Home, Subjects, the exam-style list and search use the catalogue alone.
 
 The previous `DATA` and `DIFF` objects are rebuilt exactly by `scripts/helix_data.py` (`read_data()`, `read_diff()`), which is the one place that knows the file layout. `write_data(d)` and `write_diff(diff)` split them back into the files, and every script that used to read the `DATA` line of `index.html` goes through it: `build_questions.py`, `build_difficulty.py` (writes the `DIFF` parts), `difficulty_batches.py`, `extract_answers.py`, `verify.py` and `db.py`. To regenerate: edit via the admin page (`python3 admin/server.py`, then **Publish to files**) or `python3 scripts/db.py export`, then `python3 scripts/build_questions.py && python3 scripts/verify.py`. Run `python3 scripts/helix_data.py` for a round-trip self-check.
+
+## Adding a subject
+
+Nothing in `index.html` or `scripts/` names a subject. Everything that differs between subjects is in `data/index.json`, under `F`:
+
+| Setting | Meaning |
+|---|---|
+| `area` | Learning area (Mathematics, Science, English, Languages, Humanities, Business, ...). When a group such as "VCE · Units 3 & 4" lists more than 8 subjects, the home page, subjects list and My subjects picker split it by area. |
+| `discipline` | Links a course's Units 1 & 2 and Units 3 & 4 (`subject.discipline` in the database). |
+| `exam` | Has an external exam, so it gets exam dates, the weekly plan and exam readiness. |
+| `calc` | Questions can involve calculations, so "calculation or algebra error" is offered after a wrong answer. |
+| `types` | The question types allowed (`subject_question_type` in the database). |
+| `pack` | The evidence pack the difficulty raters use, or `null`. |
+| `cap` | The highest confidence a difficulty rating can have: `low`, `medium` or `high`. |
+
+To add one, write a spec in `subjects/<id>.json` (see `subjects/_example.json` and the top of `scripts/new_subject.py`) with its topics and subtopics taken from the study design, then:
+
+```bash
+python3 scripts/new_subject.py subjects/<id>.json --dry-run   # check it
+python3 scripts/new_subject.py subjects/<id>.json             # adds S, E, F and M entries and an empty data/<id>.json
+```
+
+The subject is not ready until every subtopic has questions: `scripts/validate_data.py` fails on an empty subtopic, so a subject goes live in the same pull request as its questions. Add them (through the admin page or `helix_data.write_data`), then run the usual checks: `python3 scripts/validate_data.py`, `python3 scripts/build_questions.py`, `python3 scripts/extract_answers.py`, `python3 scripts/verify.py`, `node --test tests/*.test.mjs`, and `python3 scripts/db.py sync` (commit `db/data.sql`). Update the subject lists in this README and the page's `<meta>` description by hand. `python3 scripts/new_subject.py --selftest` (run in CI) scaffolds the example in a temporary copy and checks it round-trips and validates.
 
 ## Hosting
 
