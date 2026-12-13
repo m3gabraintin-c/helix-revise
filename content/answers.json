@@ -344,6 +344,108 @@
   ],
   "v": -1.0
  },
+ "found34-cmp-6": {
+  "tol": 0.5,
+  "unit": "$",
+  "units": [
+   "$"
+  ],
+  "v": 2050.0
+ },
+ "found34-err-6": {
+  "tol": 0.05,
+  "unit": "cm",
+  "units": [
+   "cm"
+  ],
+  "v": 0.5
+ },
+ "found34-for-6": {
+  "tol": 0.05,
+  "v": 22.2
+ },
+ "found34-lng-6": {
+  "tol": 0.5,
+  "unit": "%",
+  "units": [
+   "%",
+   "percent"
+  ],
+  "v": 15.0
+ },
+ "found34-lon-6": {
+  "tol": 0.5,
+  "unit": "$",
+  "units": [
+   "$"
+  ],
+  "v": 1120.0
+ },
+ "found34-lon-7": {
+  "tol": 0.5,
+  "unit": "$",
+  "units": [
+   "$"
+  ],
+  "v": 180.0
+ },
+ "found34-rat-6": {
+  "tol": 0.5,
+  "unit": "g",
+  "units": [
+   "g"
+  ],
+  "v": 300.0
+ },
+ "found34-shp-6": {
+  "tol": 0.05,
+  "unit": "km",
+  "units": [
+   "km"
+  ],
+  "v": 1.6
+ },
+ "found34-sum-6": {
+  "tol": 0.5,
+  "unit": "$",
+  "units": [
+   "$"
+  ],
+  "v": 600.0
+ },
+ "found34-tax-6": {
+  "tol": 0.5,
+  "unit": "$",
+  "units": [
+   "$"
+  ],
+  "v": 222.0
+ },
+ "found34-tax-7": {
+  "tol": 0.5,
+  "unit": "$",
+  "units": [
+   "$"
+  ],
+  "v": 8520.0
+ },
+ "found34-uni-6": {
+  "tol": 0.5,
+  "unit": "L",
+  "units": [
+   "L"
+  ],
+  "v": 9048.0
+ },
+ "found34-uni-7": {
+  "tol": 0.5,
+  "unit": "m^2",
+  "units": [
+   "m^2",
+   "m²"
+  ],
+  "v": 30.0
+ },
  "gcse-bio-challenge-1": {
   "tol": 0.5,
   "unit": "µm",
@@ -1727,6 +1829,23 @@
    "g"
   ],
   "v": 0.635
+ },
+ "vce-foundation34-challenge-5": {
+  "tol": 0.5,
+  "unit": "cm^2",
+  "units": [
+   "cm^2",
+   "cm²"
+  ],
+  "v": 5200.0
+ },
+ "vce-foundation34-challenge-9": {
+  "tol": 0.05,
+  "unit": "cm",
+  "units": [
+   "cm"
+  ],
+  "v": 149.4
  },
  "vce-methods12-cx1#5": {
   "tol": 0.5,
