@@ -1,29 +1,29 @@
-# answers.json review sample (40 of 291)
+# answers.json review sample (40 of 294)
 
-## vce-spec12-x2#1
-- Question: Find \(\cos\theta\), where \(\theta = \angle AOC\).
-- Model answer: \(\cos\theta = \dfrac{4}{5}\)
-- Extracted: `{"v": 0.8, "tol": 1e-09}`
+## vce-spec12-pp-m2#1
+- Question: Find \(A\).
+- Model answer: \(A = 2\)
+- Extracted: `{"v": 2.0, "tol": 0.5}`
 
-## specialist-x4#0
-- Question: Find the normal reaction force on the crate.
-- Model answer: 146 N
-- Extracted: `{"v": 146.0, "tol": 0.5, "unit": "N", "units": ["N"]}`
+## specialist-x2#5
+- Question: The drone can safely lift at most 8.5 kg. Find \(\Pr(T > 8.5)\), correct to three decimal places.
+- Model answer: \(0.062\)
+- Extracted: `{"v": 0.062, "tol": 0.0005}`
 
-## vce-spec12-pp-35
-- Question: Technology-free. When x³ + kx² − 3x + 1 is divided by x − 2 the remainder is 5. Find k. (2 marks)
-- Model answer: P(2) = 8 + 4k − 6 + 1 = 4k + 3 = 5, so k = 1/2 [2]
-- Extracted: `{"v": 0.5, "tol": 1e-09}`
+## vce-spec12-cx2#1
+- Question: Find the distance \(PR\), correct to one decimal place.
+- Model answer: \(17.3\) km
+- Extracted: `{"v": 17.3, "tol": 0.05, "unit": "km", "units": ["km"]}`
 
-## vce-physics12-x2#1
-- Question: Calculate the distance travelled in the 5.0 s.
-- Model answer: 25 m
-- Extracted: `{"v": 25.0, "tol": 0.5, "unit": "m", "units": ["m"]}`
+## vce-physics12-x1#2
+- Question: Calculate the minimum time the kettle takes to do this, assuming all the electrical energy heats the water.
+- Model answer: 252 s
+- Extracted: `{"v": 252.0, "tol": 0.5, "unit": "s", "units": ["s"]}`
 
-## vce-methods12-cx2#4
-- Question: Find the probability that at least one friend gets a VIP cabin, correct to three decimal places.
-- Model answer: 0.745
-- Extracted: `{"v": 0.745, "tol": 0.0005}`
+## vce-methods12-cx2#1
+- Question: How long does one full revolution take?
+- Model answer: 20 minutes
+- Extracted: `{"v": 20.0, "tol": 0.5, "unit": "minutes", "units": ["minutes"]}`
 
 ## general-5-1-22
 - Question: Find the total interest earned when $12 000 is invested for 5 years at 3.9% per annum compounding monthly (nearest cent).
@@ -34,6 +34,11 @@
 - Question: Given that a bottle is rejected, find the probability it was underfilled, correct to four decimal places.
 - Model answer: \(0.8228\)
 - Extracted: `{"v": 0.8228, "tol": 5e-05}`
+
+## vce-spec12-x4#3
+- Question: How many committees contain at least one woman?
+- Model answer: \(315\)
+- Extracted: `{"v": 315.0, "tol": 0.0}`
 
 ## methods-8-1-24
 - Question: A continuous random variable X has E(X) = 3 and Var(X) = 2. Find E(X²).
@@ -65,15 +70,15 @@
 - Model answer: c = (4200 ÷ 3000) × 20.0 = 28.0 mg/L
 - Extracted: `{"v": 28.0, "tol": 0.05, "unit": "mg L^-1", "units": ["mg L^-1", "mg L⁻¹", "mg/L"]}`
 
-## vce-bio12-cx2#2
-- Question: What is the probability that David, who is unaffected, is a carrier?
-- Model answer: 2/3
-- Extracted: `{"v": 0.666666666667, "tol": 0.0005}`
+## specialist-x4#1
+- Question: Find the acceleration of the crate, in m/s² correct to two decimal places.
+- Model answer: 2.14 m/s²
+- Extracted: `{"v": 2.14, "tol": 0.005, "unit": "m s^-2", "units": ["m s^-2", "m s⁻²", "m/s^2"]}`
 
-## vce-methods12-x2#0
-- Question: Find the number of bacteria at the start of the experiment.
-- Model answer: 500
-- Extracted: `{"v": 500.0, "tol": 0.0}`
+## vce-methods12-cx2#4
+- Question: Find the probability that at least one friend gets a VIP cabin, correct to three decimal places.
+- Model answer: 0.745
+- Extracted: `{"v": 0.745, "tol": 0.0005}`
 
 ## chem-cx1#4
 - Question: The fuel cell converts 50% of the chemical energy to electrical energy. How much electrical energy can 1.00 kg of methanol supply?
@@ -85,15 +90,15 @@
 - Model answer: M = 4π²r³/(GT²) = 4π² × (1.50×10¹¹)³ / (6.67×10⁻¹¹ × (3.16×10⁷)²) ≈ 2.0×10³⁰ kg.
 - Extracted: `{"v": 2e+30, "tol": 5e+28, "unit": "kg", "units": ["kg"]}`
 
-## vce-physics12-x3#0
-- Question: Calculate the activity remaining after 24 hours.
-- Model answer: 50 MBq
-- Extracted: `{"v": 50.0, "tol": 0.5, "unit": "MBq", "units": ["MBq"]}`
+## vce-physics12-x2#2
+- Question: Friction and air resistance together exert 40 N against the motion. Calculate the driving force the cyclist must provide during this acceleration.
+- Model answer: 200 N
+- Extracted: `{"v": 200.0, "tol": 0.5, "unit": "N", "units": ["N"]}`
 
-## vce-spec12-pp-51
-- Question: Technology-free. Find the remainder when P(x) = (2x − 3)⁵ + x is divided by x − 2. (2 marks)
-- Model answer: Remainder = P(2) = (4 − 3)⁵ + 2 = 1 + 2 = 3 [2]
-- Extracted: `{"v": 3.0, "tol": 0.5}`
+## vce-spec12-pp-32
+- Question: Technology-free. Find the remainder when x⁴ − 3x³ + 2x − 1 is divided by x − 2. (1 mark)
+- Model answer: Remainder = P(2) = 16 − 24 + 4 − 1 = −5 [1]
+- Extracted: `{"v": -5.0, "tol": 0.5}`
 
 ## methods-7-3-21
 - Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
@@ -120,10 +125,10 @@
 - Model answer: 80.0%
 - Extracted: `{"v": 80.0, "tol": 0.05, "unit": "%", "units": ["%", "percent"]}`
 
-## specialist-cx1#2
-- Question: Find the horizontal distance travelled before the ball lands, correct to two decimal places.
-- Model answer: 81.63 m
-- Extracted: `{"v": 81.63, "tol": 0.005, "unit": "m", "units": ["m"]}`
+## specialist-8-1-c1
+- Question: \(X \sim \text{N}(10, 4)\) and \(Y \sim \text{N}(6, 9)\) are independent (variances given). Find \(\Pr(2X - Y > 20)\), correct to four decimal places.
+- Model answer: \(0.1151\)
+- Extracted: `{"v": 0.1151, "tol": 5e-05}`
 
 ## general-cx1#3
 - Question: Find the total interest paid.
@@ -140,10 +145,10 @@
 - Model answer: q = F/E = 2.4 × 10⁻³/8.0 × 10³ = 3.0 × 10⁻⁷ C (0.30 μC).
 - Extracted: `{"v": 3e-07, "tol": 5e-09, "unit": "C", "units": ["C"]}`
 
-## vce-methods12-x2#5
-- Question: Find the probability that exactly one of the dishes is contaminated.
-- Model answer: \(\frac{7}{15}\)
-- Extracted: `{"v": 0.466666666667, "tol": 0.0005}`
+## vce-methods12-x1#5
+- Question: Find the average rate of change of \(f\) between \(x = 0\) and \(x = 4\).
+- Model answer: \(0\)
+- Extracted: `{"v": 0.0, "tol": 0.5}`
 
 ## methods-cx2#3
 - Question: The mean is adjusted (standard deviation unchanged) so that only 2% of bottles hold less than 495 mL. Find the new mean, correct to two decimal places.
@@ -165,37 +170,32 @@
 - Model answer: 394 (0.2×750 + 0.7×320 + 20 = 150 + 224 + 20).
 - Extracted: `{"v": 394.0, "tol": 0.5}`
 
-## vce-methods12-cx2#3
-- Question: For how long in each revolution is the cabin above 32 m?
-- Model answer: 20/3 ≈ 6.67 minutes
-- Extracted: `{"v": 6.67, "tol": 0.005, "unit": "minutes", "units": ["minutes"]}`
+## vce-methods12-cx1#5
+- Question: Find the average rate of change of f between x = −1 and x = 3.
+- Model answer: −8
+- Extracted: `{"v": -8.0, "tol": 0.5}`
 
-## vce-bio34-cx2#4
-- Question: R₀ for the virus is 4. Using 1 − 1/R₀, find the herd immunity threshold.
-- Model answer: 75%
-- Extracted: `{"v": 75.0, "tol": 0.5, "unit": "%", "units": ["%", "percent"]}`
+## trn-5
+- Question: An air bubble in a potometer moves 30 mm in 5 minutes. Calculate the rate of water uptake in mm/min.
+- Model answer: 30 ÷ 5 = 6 mm/min
+- Extracted: `{"v": 6.0, "tol": 0.5, "unit": "mm min^-1", "units": ["mm min^-1", "mm min⁻¹", "mm/min"]}`
 
 ## general-2-4-25
 - Question: A transformed model is y² = 10 + 2.5x, where y > 0. Predict y when x = 6.
 - Model answer: y² = 10 + 2.5 × 6 = 25, so y = √25 = 5.
 - Extracted: `{"v": 5.0, "tol": 0.5}`
 
-## vce-physics12-cx2#3
-- Question: Find their speed just after the collision.
-- Model answer: 6.0 m/s
-- Extracted: `{"v": 6.0, "tol": 0.05, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
+## vce-physics12-ca-c1
+- Question: A driver travelling at 25 m/s reacts after 0.80 s, then brakes at 5.0 m/s². Find the total stopping distance.
+- Model answer: 82.5 m
+- Extracted: `{"v": 82.5, "tol": 0.05, "unit": "m", "units": ["m"]}`
 
-## vce-chem12-ph-c1
-- Question: Calculate the pH of 0.0050 M Ba(OH)₂ solution at 25 °C.
-- Model answer: pH = 12.0
-- Extracted: `{"v": 12.0, "tol": 0.05}`
+## vce-chem12-ga-c1
+- Question: Excess silver nitrate is added to 50.0 mL of a water sample, and 0.287 g of dried AgCl (M = 143.4 g/mol) forms. Find the chloride concentration in g/L.
+- Model answer: 1.42 g/L
+- Extracted: `{"v": 1.42, "tol": 0.005, "unit": "g L^-1", "units": ["g L^-1", "g L⁻¹", "g/L"]}`
 
-## vce-chem12-cx2#1
-- Question: Calculate the mass of carbon dioxide produced when the whole cylinder burns.
-- Model answer: 6.60 kg
-- Extracted: `{"v": 6.6, "tol": 0.005, "unit": "kg", "units": ["kg"]}`
-
-## methods-6-4-23
-- Question: Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
-- Model answer: 4 L/min
-- Extracted: `{"v": 4.0, "tol": 0.5, "unit": "L min^-1", "units": ["L min^-1", "L min⁻¹", "L/min"]}`
+## vce-chem12-challenge-5
+- Question: 50.0 mL of 0.100 M HCl is mixed with 50.0 mL of 0.0800 M NaOH. Find the pH of the mixture.
+- Model answer: pH = 2.00
+- Extracted: `{"v": 2.0, "tol": 0.005}`
