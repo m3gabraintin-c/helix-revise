@@ -18,10 +18,14 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.x"
-      - name: Unit tests
+      - name: Install KaTeX for the LaTeX test
+        run: npm ci
+      - name: Unit tests (including every question's LaTeX through KaTeX)
         run: node --test tests/*.test.mjs
       - name: Verify questions
         run: python3 scripts/verify.py
+      - name: Database matches data/
+        run: python3 scripts/db.py build && python3 scripts/db.py check
       - name: questions/ is up to date with data/
         run: |
           python3 scripts/build_questions.py
