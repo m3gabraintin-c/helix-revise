@@ -225,6 +225,14 @@ Three AI-written pilots live in `content/` and are fetched only when a page need
 python3 scripts/build_questions.py && python3 scripts/verify.py
 ```
 
+The data files also have JSON Schemas in `schema/`: `catalogue.schema.json` (`data/index.json`), `subject.schema.json` (`data/<subjectId>.json`) and `answers.schema.json` (`content/answers.json`). `scripts/validate_data.py` checks every file against its schema, then checks the references between them: unique subject ids, subtopic slugs and question ids; every subtopic named in `Q`, `M`, `T` or a multi-part part exists and belongs to the right subject; `C`, `T` and `DIFF` only name real questions; the catalogue's `N`, `X`, `P` and `D` match the subject files; and every `content/answers.json` key points at a written question or at an existing part (`<id>#<n>`, counted from 0) of a multi-part question. CI runs it on every push and pull request. It needs `jsonschema`:
+
+```bash
+python3 -m pip install jsonschema
+python3 scripts/validate_data.py            # validate
+python3 scripts/validate_data.py --selftest # check that deliberately broken copies are caught
+```
+
 ## Question database and admin page
 
 Questions and their metadata are also kept in a SQLite database. It covers:
