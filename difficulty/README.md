@@ -2,6 +2,17 @@
 
 Every quiz question gets 1–5 stars and an estimated percentage of students who would answer it correctly. Ratings come from VCAA examination-report statistics where they exist and are marked as estimates where they don't.
 
+## Archived files
+
+`difficulty/reports/` (cached VCAA reports, about 80 MB) and `difficulty/work/` (judge and evidence scratch files) are not on `main`, because neither the site nor `build_difficulty.py` reads them. They are kept on the `difficulty-archive` branch and are gitignored here. To work on evidence or judging again, restore them locally:
+
+```bash
+git fetch origin difficulty-archive
+git restore --source=origin/difficulty-archive -- difficulty/reports difficulty/work
+```
+
+`python3 scripts/fetch_reports.py` can also download the reports again.
+
 ## Pipeline
 
 ```bash

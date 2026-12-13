@@ -282,6 +282,8 @@ The page loads the subject files a view needs with `ensureSubjects(ids)` (cached
 
 The previous `DATA` and `DIFF` objects are rebuilt exactly by `scripts/helix_data.py` (`read_data()`, `read_diff()`), which is the one place that knows the file layout. `write_data(d)` and `write_diff(diff)` split them back into the files, and every script that used to read the `DATA` line of `index.html` goes through it: `build_questions.py`, `build_difficulty.py` (writes the `DIFF` parts), `difficulty_batches.py`, `extract_answers.py`, `verify.py` and `db.py`. To regenerate: edit via the admin page (`python3 admin/server.py`, then **Publish to files**) or `python3 scripts/db.py export`, then `python3 scripts/build_questions.py && python3 scripts/verify.py`. Run `python3 scripts/helix_data.py` for a round-trip self-check.
 
+The difficulty pipeline's large scratch folders, `difficulty/reports/` and `difficulty/work/`, live on the `difficulty-archive` branch, not `main` (see `difficulty/README.md`).
+
 ## Adding a subject
 
 Nothing in `index.html` or `scripts/` names a subject. Everything that differs between subjects is in `data/index.json`, under `F`:
