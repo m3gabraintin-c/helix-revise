@@ -1,0 +1,237 @@
+{
+ "subject": "vce-business34",
+ "name": "Business Management",
+ "title": "VCE Business Management Study Design",
+ "accredited_from": 2023,
+ "source": "https://www.vcaa.vic.edu.au/sites/default/files/2025-10/2023BusinessManagementSD.docx",
+ "checked": "2026-12-13",
+ "note": "Key knowledge dot points paraphrased from the study design, one per line item. Ids are stable: append new points, never renumber.",
+ "units": [
+  {
+   "unit": 3,
+   "title": "Managing a business",
+   "areas": [
+    {
+     "code": "U3A1",
+     "title": "Business foundations",
+     "points": [
+      {
+       "id": "U3A1-K1",
+       "text": "types of business: sole traders, partnerships, private and public companies, social enterprises, government business enterprises"
+      },
+      {
+       "id": "U3A1-K2",
+       "text": "business objectives: profit, market share, efficiency, effectiveness, market need, social need, shareholder expectations"
+      },
+      {
+       "id": "U3A1-K3",
+       "text": "stakeholders: owners, managers, employees, customers, suppliers, community"
+      },
+      {
+       "id": "U3A1-K4",
+       "text": "stakeholder interests and conflicts between stakeholders"
+      },
+      {
+       "id": "U3A1-K5",
+       "text": "management styles: autocratic, persuasive, consultative, participative, laissez-faire"
+      },
+      {
+       "id": "U3A1-K6",
+       "text": "choosing a management style: task, time, employee experience, manager preference"
+      },
+      {
+       "id": "U3A1-K7",
+       "text": "management skills: communication, delegation, planning, leadership, decision-making, interpersonal"
+      },
+      {
+       "id": "U3A1-K8",
+       "text": "how management styles relate to management skills"
+      },
+      {
+       "id": "U3A1-K9",
+       "text": "official and real corporate culture"
+      }
+     ]
+    },
+    {
+     "code": "U3A2",
+     "title": "Human resource management",
+     "points": [
+      {
+       "id": "U3A2-K1",
+       "text": "how human resource management relates to business objectives"
+      },
+      {
+       "id": "U3A2-K2",
+       "text": "motivation theories: Maslow, Locke and Latham, Lawrence and Nohria"
+      },
+      {
+       "id": "U3A2-K3",
+       "text": "motivation strategies: performance-related pay, career advancement, training, support, sanctions"
+      },
+      {
+       "id": "U3A2-K4",
+       "text": "advantages, disadvantages and short- and long-term effects of motivation strategies"
+      },
+      {
+       "id": "U3A2-K5",
+       "text": "on-the-job and off-the-job training and their advantages and disadvantages"
+      },
+      {
+       "id": "U3A2-K6",
+       "text": "performance management: management by objectives, appraisals, self-evaluation, observation"
+      },
+      {
+       "id": "U3A2-K7",
+       "text": "termination: retirement, redundancy, resignation, dismissal; entitlements and transition"
+      },
+      {
+       "id": "U3A2-K8",
+       "text": "workplace participants: HR managers, employees, employer associations, unions, Fair Work Commission"
+      },
+      {
+       "id": "U3A2-K9",
+       "text": "awards and agreements for setting wages and conditions"
+      },
+      {
+       "id": "U3A2-K10",
+       "text": "dispute resolution: mediation and arbitration"
+      }
+     ]
+    },
+    {
+     "code": "U3A3",
+     "title": "Operations management",
+     "points": [
+      {
+       "id": "U3A3-K1",
+       "text": "how operations management relates to business objectives"
+      },
+      {
+       "id": "U3A3-K2",
+       "text": "operations systems: inputs, processes, outputs"
+      },
+      {
+       "id": "U3A3-K3",
+       "text": "operations in manufacturing and service businesses"
+      },
+      {
+       "id": "U3A3-K4",
+       "text": "technology strategies: automation, robotics, CAD, CAM, artificial intelligence, online services"
+      },
+      {
+       "id": "U3A3-K5",
+       "text": "materials strategies: forecasting, master production schedule, MRP, Just in Time"
+      },
+      {
+       "id": "U3A3-K6",
+       "text": "quality strategies: quality control, quality assurance, Total Quality Management"
+      },
+      {
+       "id": "U3A3-K7",
+       "text": "waste minimisation: reduce, reuse, recycle"
+      },
+      {
+       "id": "U3A3-K8",
+       "text": "lean management: pull, one-piece flow, takt, zero defects"
+      },
+      {
+       "id": "U3A3-K9",
+       "text": "corporate social responsibility in operations: sustainable inputs and waste"
+      },
+      {
+       "id": "U3A3-K10",
+       "text": "global operations: global sourcing, overseas manufacture, global outsourcing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "title": "Transforming a business",
+   "areas": [
+    {
+     "code": "U4A1",
+     "title": "Reviewing performance - the need for change",
+     "points": [
+      {
+       "id": "U4A1-K1",
+       "text": "the concept of business change"
+      },
+      {
+       "id": "U4A1-K2",
+       "text": "proactive and reactive approaches to change"
+      },
+      {
+       "id": "U4A1-K3",
+       "text": "key performance indicators for analysing business performance"
+      },
+      {
+       "id": "U4A1-K4",
+       "text": "Lewin's Force Field Analysis: weighting, ranking, implementing and evaluating a response"
+      },
+      {
+       "id": "U4A1-K5",
+       "text": "driving forces for change"
+      },
+      {
+       "id": "U4A1-K6",
+       "text": "restraining forces against change"
+      },
+      {
+       "id": "U4A1-K7",
+       "text": "Porter's Generic Strategies: lower cost and differentiation"
+      }
+     ]
+    },
+    {
+     "code": "U4A2",
+     "title": "Implementing change",
+     "points": [
+      {
+       "id": "U4A2-K1",
+       "text": "leadership in change management"
+      },
+      {
+       "id": "U4A2-K2",
+       "text": "management strategies responding to KPIs or new opportunities"
+      },
+      {
+       "id": "U4A2-K3",
+       "text": "corporate culture and strategies to develop it"
+      },
+      {
+       "id": "U4A2-K4",
+       "text": "Senge's Learning Organisation and a positive culture for change"
+      },
+      {
+       "id": "U4A2-K5",
+       "text": "low-risk strategies against resistance: communication, empowerment, support, incentives"
+      },
+      {
+       "id": "U4A2-K6",
+       "text": "high-risk strategies against resistance: manipulation, threat"
+      },
+      {
+       "id": "U4A2-K7",
+       "text": "Lewin's Three-step Change Model"
+      },
+      {
+       "id": "U4A2-K8",
+       "text": "effects of change on stakeholders"
+      },
+      {
+       "id": "U4A2-K9",
+       "text": "corporate social responsibility when implementing change"
+      },
+      {
+       "id": "U4A2-K10",
+       "text": "reviewing KPIs to evaluate business transformation"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

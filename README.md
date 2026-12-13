@@ -305,6 +305,14 @@ python3 scripts/new_subject.py subjects/<id>.json             # adds S, E, F and
 
 The subject is not ready until every subtopic has questions: `scripts/validate_data.py` fails on an empty subtopic, so a subject goes live in the same pull request as its questions. Add them (through the admin page or `helix_data.write_data`), then run the usual checks: `python3 scripts/validate_data.py`, `python3 scripts/build_questions.py`, `python3 scripts/extract_answers.py`, `python3 scripts/verify.py`, `node --test tests/*.test.mjs`, and `python3 scripts/db.py sync` (commit `db/data.sql`). Update the subject lists in this README and the page's `<meta>` description by hand. `python3 scripts/new_subject.py --selftest` (run in CI) scaffolds the example in a temporary copy and checks it round-trips and validates.
 
+### Study designs and coverage
+
+New questions are written from the VCAA study design. `study-designs/<subjectId>.json` holds a subject's Units 3 & 4 key knowledge as dot points with stable ids (`U3A1-K4` is Unit 3, Area of Study 1, point 4; Foundation Mathematics uses `U34A…` because its areas span both units). The text is a short paraphrase; the `source` link is the official document. Each subtopic in `subjects/<subjectId>.json` lists the dot points it teaches under `dot_points`, and its questions are written for those points. Append new points rather than renumbering, so existing tags stay valid.
+
+`python3 scripts/study_designs.py` checks the files and writes `study-designs/COVERAGE.md`: every dot point, the subtopics that cover it and how many questions they hold. CI runs `python3 scripts/study_designs.py check`, which fails if a spec names a dot point that doesn't exist, if a subject on the site leaves a dot point uncovered, or if `COVERAGE.md` is out of date.
+
+Study designs so far (from vcaa.vic.edu.au, checked 13 December 2026): Legal Studies (from 2024), Business Management, Economics, Literature and Foundation Mathematics (from 2023), Health and Human Development (from 2025). The VCAA site is blocked from the cloud build environment, so they were fetched through a browser.
+
 ## Hosting
 
 `index.html` and `data/` sit at the repo root, so GitHub Pages works as is: **Settings → Pages → Deploy from a branch → `main` / root**.

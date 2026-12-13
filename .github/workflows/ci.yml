@@ -26,6 +26,8 @@ jobs:
           python3 scripts/validate_data.py
       - name: New-subject script
         run: python3 scripts/new_subject.py --selftest
+      - name: Study designs and coverage report
+        run: python3 scripts/study_designs.py check
       - name: Unit tests
         run: node --test tests/*.test.mjs
       - name: Verify questions
