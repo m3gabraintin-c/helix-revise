@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://m3gabraintin-c.github.io/helix-revise/schema/subject.schema.json",
+  "title": "Helix Revise subject file (data/<subjectId>.json)",
+  "type": "object",
+  "required": ["Q", "T", "DIFF"],
+  "additionalProperties": false,
+  "properties": {
+    "Q": {
+      "description": "Questions by subtopic slug.",
+      "type": "object",
+      "propertyNames": { "$ref": "#/$defs/slug" },
+      "additionalProperties": { "type": "array", "items": { "$ref": "#/$defs/question" } }
+    },
+    "X": {
+      "description": "Exam-style questions (always multi-part).",
+      "type": "array",
+      "items": { "$ref": "#/$defs/multi" }
+    },
+    "T": {
+      "description": "Per question: [type or [types], exam marks, minutes, challenge-set topic?].",
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "oneOf": [
+              { "$ref": "#/$defs/qtype" },
+              { "type": "array", "items": { "$ref": "#/$defs/qtype" }, "minItems": 1, "uniqueItems": true }
+            ]
+          },
+          { "type": "integer", "minimum": 0 },
+          { "type": "number", "exclusiveMinimum": 0 },
+          { "$ref": "#/$defs/text" }
+        ],
+        "minItems": 3,
+        "maxItems": 4
+      }
+    },
+    "DIFF": {
+      "description": "Difficulty rating per question: [stars 1-5, estimated % correct, confidence h|m|l].",
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "prefixItems": [
+          { "type": "integer", "minimum": 1, "maximum": 5 },
+          { "type": "integer", "minimum": 0, "maximum": 100 },
+          { "enum": ["h", "m", "l"] }
+        ],
+        "minItems": 3,
+        "maxItems": 3
+      }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$" },
+    "flag": { "description": "1 = higher tier only (GCSE).", "enum": [0, 1] },
+    "qtype": { "enum": ["recall", "concept", "calc", "apply", "data", "eval", "proof", "design", "text", "write", "read", "lang", "speak"] },
+    "question": {
+      "oneOf": [{ "$ref": "#/$defs/mcq" }, { "$ref": "#/$defs/written" }, { "$ref": "#/$defs/multi" }]
+    },
+    "mcq": {
+      "description": "[id, 0, prompt, options, answer index, explanation, higher-only flag]",
+      "type": "array",
+      "prefixItems": [
+        { "$ref": "#/$defs/id" },
+        { "const": 0 },
+        { "$ref": "#/$defs/text" },
+        { "type": "array", "items": { "$ref": "#/$defs/text" }, "minItems": 2, "uniqueItems": true },
+        { "type": "integer", "minimum": 0 },
+        { "$ref": "#/$defs/text" },
+        { "$ref": "#/$defs/flag" }
+      ],
+      "minItems": 7,
+      "maxItems": 7
+    },
+    "written": {
+      "description": "[id, 1, prompt, model answer, explanation, higher-only flag]",
+      "type": "array",
+      "prefixItems": [
+        { "$ref": "#/$defs/id" },
+        { "const": 1 },
+        { "$ref": "#/$defs/text" },
+        { "$ref": "#/$defs/text" },
+        { "type": "string" },
+        { "$ref": "#/$defs/flag" }
+      ],
+      "minItems": 6,
+      "maxItems": 6
+    },
+    "multi": {
+      "type": "object",
+      "required": ["id", "type", "title", "source", "pieces"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "type": { "const": "multi" },
+        "title": { "$ref": "#/$defs/text" },
+        "source": { "$ref": "#/$defs/text" },
+        "tech": { "enum": ["free", "active"] },
+        "steps_label": { "$ref": "#/$defs/text" },
+        "pieces": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "oneOf": [{ "$ref": "#/$defs/info" }, { "$ref": "#/$defs/part" }] },
+          "contains": { "$ref": "#/$defs/part" }
+        }
+      }
+    },
+    "info": {
+      "type": "object",
+      "required": ["kind"],
+      "anyOf": [{ "required": ["text"] }, { "required": ["table"] }, { "required": ["diagram"] }],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "const": "info" },
+        "text": { "$ref": "#/$defs/text" },
+        "table": {
+          "type": "object",
+          "required": ["rows"],
+          "additionalProperties": false,
+          "properties": {
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^[^|]*$" } }
+            }
+          }
+        },
+        "diagram": {
+          "type": "object",
+          "required": ["svg", "alt"],
+          "additionalProperties": false,
+          "properties": {
+            "svg": { "type": "string", "pattern": "^<svg[\\s\\S]*</svg>$" },
+            "alt": { "$ref": "#/$defs/text" }
+          }
+        }
+      }
+    },
+    "part": {
+      "type": "object",
+      "required": ["kind", "label", "question", "marks", "answer", "steps", "mistake", "topic"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "const": "part" },
+        "label": { "type": "string", "pattern": "^[a-z](\\.[ivx]+)?$" },
+        "question": { "$ref": "#/$defs/text" },
+        "marks": { "type": "integer", "minimum": 1 },
+        "answer": { "$ref": "#/$defs/text" },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["working", "marks"],
+            "additionalProperties": false,
+            "properties": {
+              "working": { "$ref": "#/$defs/text" },
+              "marks": { "type": "integer", "minimum": 0 }
+            }
+          }
+        },
+        "mistake": { "$ref": "#/$defs/text" },
+        "topic": { "$ref": "#/$defs/slug" },
+        "sample": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/text" } }
+      }
+    }
+  }
+}
