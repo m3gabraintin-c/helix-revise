@@ -18,3 +18,8 @@ node_modules/
 db/helix.sqlite
 db/helix.sqlite-journal
 __pycache__/
+
+# Difficulty pipeline scratch: cached VCAA reports and judge files live on the difficulty-archive branch
+difficulty/reports/*/*
+!difficulty/reports/*/index.json
+difficulty/work/

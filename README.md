@@ -282,6 +282,8 @@ The page loads the subject files a view needs with `ensureSubjects(ids)` (cached
 
 The previous `DATA` and `DIFF` objects are rebuilt exactly by `scripts/helix_data.py` (`read_data()`, `read_diff()`), which is the one place that knows the file layout. `write_data(d)` and `write_diff(diff)` split them back into the files, and every script that used to read the `DATA` line of `index.html` goes through it: `build_questions.py`, `build_difficulty.py` (writes the `DIFF` parts), `difficulty_batches.py`, `extract_answers.py`, `verify.py` and `db.py`. To regenerate: edit via the admin page (`python3 admin/server.py`, then **Publish to files**) or `python3 scripts/db.py export`, then `python3 scripts/build_questions.py && python3 scripts/verify.py`. Run `python3 scripts/helix_data.py` for a round-trip self-check.
 
+Difficulty ratings are built from `difficulty/evidence/` and `difficulty/ratings/` by `scripts/build_difficulty.py` (see `difficulty/README.md`). The cached VCAA reports (`difficulty/reports/<pack>/`, about 82 MB) and the finished judge files (`difficulty/work/`) are kept on the [`difficulty-archive`](https://github.com/m3gabraintin-c/helix-revise/tree/difficulty-archive/difficulty) branch, not on main; only each pack's small `reports/<pack>/index.json` stays here. To re-verify evidence, run `git checkout origin/difficulty-archive -- difficulty/reports difficulty/work` (both paths are in `.gitignore`) or `python3 scripts/fetch_reports.py`.
+
 ## Hosting
 
 `index.html` and `data/` sit at the repo root, so GitHub Pages works as is: **Settings → Pages → Deploy from a branch → `main` / root**.
