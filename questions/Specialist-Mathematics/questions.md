@@ -811,13 +811,501 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Written answer*
 
+#### Circle geometry and geometric proof
+
+*Exam relevance: Medium (core content for school assessments) · Prerequisites: Direct proof and counterexamples; Angle properties of triangles and parallel lines*
+
+**Q101.** Points A, B and C lie on a circle with centre O, and C is on the major arc AB. If ∠AOB = 110°, then ∠ACB is
+<!-- id: vce-spec12-cg-1 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 110°
+- B. 55°
+- C. 125°
+- D. 70°
+
+**Q102.** AB is a diameter of a circle and C is a point on the circle. If ∠CAB = 34°, then ∠CBA is
+<!-- id: vce-spec12-cg-2 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 34°
+- B. 66°
+- C. 56°
+- D. 146°
+
+**Q103.** ABCD is a cyclic quadrilateral with ∠DAB = 72°. The size of ∠BCD is
+<!-- id: vce-spec12-cg-3 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 72°
+- B. 18°
+- C. 144°
+- D. 108°
+
+**Q104.** A tangent from P touches a circle with centre O and radius 5 cm at T. If OP = 13 cm, the length PT is
+<!-- id: vce-spec12-cg-4 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 12 cm
+- B. 8 cm
+- C. √194 cm
+- D. 18 cm
+
+**Q105.** Chords AB and CD of a circle intersect at P. If AP = 4, PB = 6 and CP = 3, then PD is
+<!-- id: vce-spec12-cg-5 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 4.5
+- B. 8
+- C. 2
+- D. 7
+
+**Q106.** A line from an external point P cuts a circle at A and then B, with PA = 4 and AB = 5. PT is a tangent from P to the circle, touching it at T. The length PT is
+<!-- id: vce-spec12-cg-6 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. √20
+- B. 4.5
+- C. 6
+- D. √65
+
+**Q107.** A chord of a circle of radius 10 cm is 6 cm from the centre. The length of the chord is
+<!-- id: vce-spec12-cg-7 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 8 cm
+- B. 12 cm
+- C. 16 cm
+- D. √136 cm
+
+**Q108.** PA and PB are tangents from a point P to a circle with centre O, touching it at A and B. If ∠APB = 50°, then ∠AOB is
+<!-- id: vce-spec12-cg-8 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 50°
+- B. 100°
+- C. 130°
+- D. 65°
+
+**Q109.** The tangent to a circle at A makes an angle of 40° with the chord AB. C is a point on the circle in the alternate segment. The size of ∠ACB is
+<!-- id: vce-spec12-cg-9 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 40°
+- B. 50°
+- C. 80°
+- D. 140°
+
+**Q110.** Points A, B, C and D lie on a circle, with C and D on the same side of AB. If ∠ACB = 38°, then ∠ADB is
+<!-- id: vce-spec12-cg-10 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 76°
+- B. 142°
+- C. 19°
+- D. 38°
+
+**Q111.** A, B and C lie on a circle with centre O, with C on the minor arc AB. If the non-reflex angle AOB is 100°, then ∠ACB is
+<!-- id: vce-spec12-cg-11 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 50°
+- B. 130°
+- C. 100°
+- D. 80°
+
+**Q112.** ABCD is a cyclic quadrilateral, and DC is extended beyond C to a point E. If ∠BCE = 65°, then ∠BAD is
+<!-- id: vce-spec12-cg-12 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 65°
+- B. 115°
+- C. 130°
+- D. 25°
+
+**Q113.** Which of these quadrilaterals is always cyclic?
+<!-- id: vce-spec12-cg-13 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. A rhombus
+- B. A parallelogram
+- C. A rectangle
+- D. A kite
+
+**Q114.** Which statement is the converse of 'If AB is a diameter of a circle and P is a point on the circle, then ∠APB = 90°'?
+<!-- id: vce-spec12-cg-14 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. If ∠APB ≠ 90°, then AB is not a diameter of a circle through P
+- B. If P is not on the circle with diameter AB, then ∠APB ≠ 90°
+- C. If AB is not a diameter, then ∠APB is not a right angle at P
+- D. If ∠APB = 90°, then P lies on the circle with diameter AB
+
+**Q115.** Chords AB and CD intersect at P with AP = x, PB = x + 5, CP = 4 and PD = 9. The value of x is
+<!-- id: vce-spec12-cg-15 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 9
+- B. 3.6
+- C. 6
+- D. 4
+
+**Q116.** The incircle of triangle ABC touches AB at D, BC at E and CA at F. If AD = 3, BE = 5 and CF = 4, the perimeter of the triangle is
+<!-- id: vce-spec12-cg-16 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 12
+- B. 24
+- C. 18
+- D. 36
+
+**Q117.** A chord of a circle of radius 6 subtends an angle of 120° at the centre. The length of the chord is
+<!-- id: vce-spec12-cg-17 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 6
+- B. 6√2
+- C. 12
+- D. 6√3
+
+**Q118.** Two concentric circles have radii 13 cm and 5 cm. A chord of the larger circle is tangent to the smaller circle. The length of the chord is
+<!-- id: vce-spec12-cg-18 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 12 cm
+- B. 24 cm
+- C. 18 cm
+- D. 16 cm
+
+**Q119.** A line through an external point P passes through the centre of a circle of radius 6, meeting the circle first at A with PA = 4. The length of a tangent from P to the circle is
+<!-- id: vce-spec12-cg-19 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 8
+- B. √40
+- C. 10
+- D. √52
+
+**Q120.** A and B lie on a circle with centre O, and ∠OAB = 25°. C is a point on the major arc AB. The size of ∠ACB is
+<!-- id: vce-spec12-cg-20 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 65°
+- B. 130°
+- C. 25°
+- D. 50°
+
+**Q121.** In cyclic quadrilateral ABCD, ∠A = (2x + 10)° and ∠C = (3x − 5)°. The value of x is
+<!-- id: vce-spec12-cg-21 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 35
+- B. 15
+- C. 40
+- D. 70
+
+**Q122.** In a proof that the angle at the centre of a circle is twice the angle at the circumference, the key fact used is that
+<!-- id: vce-spec12-cg-22 -->
+*Info: Proof · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. a tangent to the circle is perpendicular to the radius at the point of contact
+- B. the triangles formed by radii are isosceles, so their base angles are equal
+- C. the opposite angles of a cyclic quadrilateral add to 180 degrees
+- D. the perpendicular from the centre to a chord bisects that chord
+
+**Q123.** AB and CD are chords of equal length in the same circle. Which statement must be true?
+<!-- id: vce-spec12-cg-23 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. AB and CD are parallel to each other
+- B. AB and CD intersect at the centre
+- C. AB and CD are the same distance from the centre
+- D. AB and CD subtend equal angles at every point on the circle
+
+**Q124.** TA is a tangent to a circle with centre O at A, and AB is a chord with ∠TAB = 70°, where the minor arc AB lies inside ∠TAB. The size of ∠AOB is
+<!-- id: vce-spec12-cg-24 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 70°
+- B. 110°
+- C. 35°
+- D. 140°
+
+**Q125.** In triangle ABC, D lies on AB and E lies on AC with DE ∥ BC. If AD = 4, DB = 6 and DE = 5, then BC is
+<!-- id: vce-spec12-cg-25 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 7.5
+- B. 12.5
+- C. 8
+- D. 10
+
+**Q126.** The midpoints of the sides of any quadrilateral are joined in order. The resulting quadrilateral is always a
+<!-- id: vce-spec12-cg-26 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. rectangle
+- B. rhombus
+- C. parallelogram
+- D. square
+
+**Q127.** Which is a counterexample to the claim 'every quadrilateral with perpendicular diagonals is cyclic'?
+<!-- id: vce-spec12-cg-27 -->
+*Info: Proof · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. a rhombus that is not a square
+- B. a square of side length one
+- C. a rectangle that is not a square
+- D. an isosceles trapezium
+
+**Q128.** ABCD is a cyclic quadrilateral with ∠BAC = 30° and ∠CAD = 45°. The size of ∠BCD is
+<!-- id: vce-spec12-cg-28 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 75°
+- B. 135°
+- C. 150°
+- D. 105°
+
+**Q129.** PA and PB are tangents from an external point P to a circle, touching it at A and B. If ∠PAB = 62°, then ∠APB is
+<!-- id: vce-spec12-cg-29 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 62°
+- B. 118°
+- C. 56°
+- D. 31°
+
+**Q130.** From an external point P, one line cuts a circle at A and B, with PA = 3 and AB = 5. A second line from P cuts the circle at C and D, with PC = 4 and C between P and D. The length CD is
+<!-- id: vce-spec12-cg-30 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
+
+- A. 2
+- B. 6
+- C. 10/3
+- D. 3.75
+
+**Q131.** Prove that an angle in a semicircle is a right angle, using isosceles triangles. (3 marks)
+<!-- id: vce-spec12-cg-31 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q132.** A, B and C lie on a circle with centre O, with B on the major arc AC. If ∠ABC = 58°, find ∠OAC. (2 marks)
+<!-- id: vce-spec12-cg-32 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q133.** In cyclic quadrilateral ABCD, ∠ABC is three times ∠ADC. Find ∠ADC and ∠ABC. (2 marks)
+<!-- id: vce-spec12-cg-33 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q134.** Find the length of a tangent from P(7, 1) to the circle x² + y² = 25. (2 marks)
+<!-- id: vce-spec12-cg-34 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q135.** Chords AB and CD intersect at P, with AP = 5, PB = 8 and CD = 14. Find CP and PD, given CP < PD. (3 marks)
+<!-- id: vce-spec12-cg-35 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q136.** A chord of length 24 cm lies in a circle of radius 13 cm. Find the distance of the chord from the centre. (1 mark)
+<!-- id: vce-spec12-cg-36 -->
+*Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q137.** Prove that the two tangents drawn to a circle from an external point P are equal in length. (3 marks)
+<!-- id: vce-spec12-cg-37 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q138.** Prove that the opposite angles of a cyclic quadrilateral are supplementary. (3 marks)
+<!-- id: vce-spec12-cg-38 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q139.** Triangle ABC is inscribed in a circle. The tangent at A makes an angle of 48° with AB, on the opposite side of AB from C, and ∠ABC = 75°. Find ∠ACB and ∠BAC. (2 marks)
+<!-- id: vce-spec12-cg-39 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q140.** From an external point P, a tangent PT has length 12, and a line through P cuts the circle at A and B, with PA = 8. Find AB. (2 marks)
+<!-- id: vce-spec12-cg-40 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q141.** Two circles with radii 9 cm and 4 cm touch externally. Find the length of a common tangent that does not pass between the circles. (2 marks)
+<!-- id: vce-spec12-cg-41 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q142.** Prove that the perpendicular from the centre of a circle to a chord bisects the chord. (2 marks)
+<!-- id: vce-spec12-cg-42 -->
+*Info: Proof · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q143.** State the converse of 'If ABCD is a cyclic quadrilateral, then ∠A + ∠C = 180°', and state whether the converse is true. (2 marks)
+<!-- id: vce-spec12-cg-43 -->
+*Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q144.** Chords AB and CD of a circle intersect at P. Prove that AP × PB = CP × PD. (3 marks)
+<!-- id: vce-spec12-cg-44 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q145.** An equilateral triangle with side length 9 cm is inscribed in a circle. Find the exact radius of the circle. (2 marks)
+<!-- id: vce-spec12-cg-45 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q146.** ABCD is a cyclic quadrilateral with ∠A = (x + 20)°, ∠B = 2x° and ∠C = (3x − 20)°. Find x and ∠D. (2 marks)
+<!-- id: vce-spec12-cg-46 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q147.** ABCDE is a regular pentagon inscribed in a circle. Find ∠ACB. (1 mark)
+<!-- id: vce-spec12-cg-47 -->
+*Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q148.** The incircle of triangle ABC touches BC at D, CA at E and AB at F. If AB = 7, BC = 8 and CA = 9, find AF. (2 marks)
+<!-- id: vce-spec12-cg-48 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q149.** A tangent at A to a circle and a chord AB are drawn, and C is a point in the alternate segment. Prove that the angle between the tangent and AB equals ∠ACB, by drawing the diameter AD. (3 marks)
+<!-- id: vce-spec12-cg-49 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q150.** Prove that a parallelogram inscribed in a circle is a rectangle. (2 marks)
+<!-- id: vce-spec12-cg-50 -->
+*Info: Proof · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q151.** ABDC is a trapezium inscribed in a circle, with AB ∥ CD. Prove that AC = BD. (3 marks)
+<!-- id: vce-spec12-cg-51 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q152.** Find the centre and radius of the circle through A(0, 0), B(8, 0) and C(0, 6). (2 marks)
+<!-- id: vce-spec12-cg-52 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q153.** Tangents from P touch a circle with centre O and radius 6 at A and B. If OP = 10, find the length of the chord AB. (3 marks)
+<!-- id: vce-spec12-cg-53 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q154.** A chord of length 8 cm lies in a circle of radius 8 cm. Find the angle the chord subtends at a point on the major arc and at a point on the minor arc. (2 marks)
+<!-- id: vce-spec12-cg-54 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
+
+*Written answer*
+
+**Q155.** Proving the angle at the centre theorem
+<!-- id: vce-spec12-cg-m1 -->
+*Info: Proof, Calculation · 5 marks · about 7.5 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
+*Multi-part question · 5 marks · Technology-free · Original SAC-style question*
+
+Points \(A\), \(B\) and \(P\) lie on a circle with centre \(O\), and \(O\) lies inside triangle \(APB\). The line \(PO\) is extended to meet the circle again at \(Q\). Let \(\angle APO = x\) and \(\angle BPO = y\).
+
+**a.** Explain why \(\angle OAP = x\). *(1 mark)*
+
+**b.** Show that \(\angle AOQ = 2x\). *(1 mark)*
+
+**c.** Hence prove that \(\angle AOB = 2\angle APB\). *(2 marks)*
+
+**d.** Use the result to find \(\angle APB\) when \(AB\) is a diameter, and name the theorem this gives. *(1 mark)*
+
+**Q156.** Tangents to a circle from an external point
+<!-- id: vce-spec12-cg-m2 -->
+*Info: Calculation, Application · 6 marks · about 9 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
+*Multi-part question · 6 marks · Technology-free · Original SAC-style question*
+
+The circle \(x^2 + y^2 = 25\) has centre \(O\). Tangents from \(P(10, 0)\) touch the circle at \(A\) (above the \(x\)-axis) and \(B\) (below it).
+
+**a.** Find the exact length \(PA\). *(1 mark)*
+
+**b.** Find \(\angle AOP\) and hence \(\angle APB\). *(2 marks)*
+
+**c.** Find the exact coordinates of \(A\). *(2 marks)*
+
+**d.** Find the exact area of the quadrilateral \(OAPB\). *(1 mark)*
+
+**Q157.** Intersecting chords and the power of a point
+<!-- id: vce-spec12-cg-m3 -->
+*Info: Calculation, Application · 5 marks · about 7.5 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
+*Multi-part question · 5 marks · Technology-free · Original SAC-style question*
+
+Chords \(AB\) and \(CD\) of a circle with centre \(O\) and radius \(r\) intersect at \(P\), where \(AP = 6\), \(PB = 4\) and \(CP = 4\). The distance \(OP\) is \(2\).
+
+**a.** Find \(PD\). *(1 mark)*
+
+**b.** The chord through \(P\) that passes through \(O\) meets the circle at \(E\) and \(F\), with \(PE = r - 2\) and \(PF = r + 2\). Use the intersecting chords theorem to find the exact value of \(r\). *(2 marks)*
+
+**c.** Find the exact length of the shortest chord through \(P\), and explain why it is the shortest. *(2 marks)*
+
+**Q158.** Altitudes and a cyclic quadrilateral
+<!-- id: vce-spec12-cg-m4 -->
+*Info: Proof, Calculation · 5 marks · about 7.5 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
+*Multi-part question · 5 marks · Technology-free · Original SAC-style question*
+
+In acute triangle \(ABC\), \(BE\) is the altitude from \(B\) to \(AC\) and \(CF\) is the altitude from \(C\) to \(AB\). \(\angle ABC = 70^\circ\) and \(\angle ACB = 50^\circ\).
+
+**a.** Prove that \(B\), \(C\), \(E\) and \(F\) lie on a circle, and state which segment is a diameter. *(2 marks)*
+
+**b.** Prove that \(\angle AEF = \angle ABC\). *(2 marks)*
+
+**c.** Find \(\angle AEF\) and \(\angle AFE\). *(1 mark)*
+
+**Q159.** From an external point P, a tangent touches a circle at T and a line cuts the circle at A and B, with A between P and B. Prove that PT² = PA × PB. (4 marks)
+<!-- id: vce-spec12-cg-c1 -->
+*Challenge question*
+*Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
+
+*Written answer*
+
+**Q160.** A circle of radius r is inscribed in a triangle with a right angle at C, legs a and b and hypotenuse c. Prove that r = (a + b − c)/2, and use it to find r when the sides are 5, 12 and 13. (4 marks)
+<!-- id: vce-spec12-cg-c2 -->
+*Challenge question*
+*Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
+
+*Written answer*
+
 ### Number, algorithms and sequences
 
 #### Number systems and divisibility
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Factors, multiples and primes*
 
-**Q101.** Which of the following numbers is irrational?
+**Q161.** Which of the following numbers is irrational?
 <!-- id: vce-spec12-nd-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -826,7 +1314,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.363636… (36 recurring)
 - D. −3/7
 
-**Q102.** Express 0.454545… (45 recurring) as a fraction in simplest form.
+**Q162.** Express 0.454545… (45 recurring) as a fraction in simplest form.
 <!-- id: vce-spec12-nd-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -835,7 +1323,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1/2
 - D. 5/11
 
-**Q103.** Simplify √72 + √18.
+**Q163.** Simplify √72 + √18.
 <!-- id: vce-spec12-nd-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -844,7 +1332,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15√2
 - D. 12√2
 
-**Q104.** Rationalise the denominator of 4/(3 − √5).
+**Q164.** Rationalise the denominator of 4/(3 − √5).
 <!-- id: vce-spec12-nd-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -853,7 +1341,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3 + √5
 - D. (3 + √5)/2
 
-**Q105.** Which is the prime factorisation of 360?
+**Q165.** Which is the prime factorisation of 360?
 <!-- id: vce-spec12-nd-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -862,7 +1350,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2³ × 3² × 5
 - D. 2⁴ × 3² × 5
 
-**Q106.** What are the HCF and LCM of 84 and 126?
+**Q166.** What are the HCF and LCM of 84 and 126?
 <!-- id: vce-spec12-nd-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -871,7 +1359,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. HCF = 42, LCM = 10 584
 - D. HCF = 6, LCM = 1764
 
-**Q107.** Use Euclid's algorithm to find the HCF of 252 and 198.
+**Q167.** Use Euclid's algorithm to find the HCF of 252 and 198.
 <!-- id: vce-spec12-nd-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -880,7 +1368,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36
 - D. 18
 
-**Q108.** The five-digit number 37x42, where x is a single digit, is divisible by 9. What is x?
+**Q168.** The five-digit number 37x42, where x is a single digit, is divisible by 9. What is x?
 <!-- id: vce-spec12-nd-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -889,7 +1377,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = 7
 - D. x = 9
 
-**Q109.** What is the remainder when 3⁵⁰ is divided by 8?
+**Q169.** What is the remainder when 3⁵⁰ is divided by 8?
 <!-- id: vce-spec12-nd-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -898,7 +1386,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7
 - D. 1
 
-**Q110.** If a ≡ 4 (mod 7) and b ≡ 5 (mod 7), what is ab (mod 7)?
+**Q170.** If a ≡ 4 (mod 7) and b ≡ 5 (mod 7), what is ab (mod 7)?
 <!-- id: vce-spec12-nd-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -907,7 +1395,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3
 - D. 1
 
-**Q111.** Which of the following statements is true?
+**Q171.** Which of the following statements is true?
 <!-- id: vce-spec12-nd-11 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -916,7 +1404,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3/4 ∈ Z
 - D. √5 ∈ Q
 
-**Q112.** How many positive divisors does 360 have?
+**Q172.** How many positive divisors does 360 have?
 <!-- id: vce-spec12-nd-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -925,49 +1413,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24
 - D. 30
 
-**Q113.** Express 0.3111… (the digit 1 recurring) as a fraction in simplest form. (3 marks)
+**Q173.** Express 0.3111… (the digit 1 recurring) as a fraction in simplest form. (3 marks)
 <!-- id: vce-spec12-nd-13 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q114.** Write (2 + √3)/(2 − √3) in the form a + b√3, where a and b are integers. (2 marks)
+**Q174.** Write (2 + √3)/(2 − √3) in the form a + b√3, where a and b are integers. (2 marks)
 <!-- id: vce-spec12-nd-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q115.** Prove that the square of any odd integer leaves a remainder of 1 when divided by 8. (3 marks)
+**Q175.** Prove that the square of any odd integer leaves a remainder of 1 when divided by 8. (3 marks)
 <!-- id: vce-spec12-nd-15 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q116.** Use Euclid's algorithm to find the HCF of 1071 and 462. (3 marks)
+**Q176.** Use Euclid's algorithm to find the HCF of 1071 and 462. (3 marks)
 <!-- id: vce-spec12-nd-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q117.** Find the remainder when 5⁷⁷ is divided by 13. (3 marks)
+**Q177.** Find the remainder when 5⁷⁷ is divided by 13. (3 marks)
 <!-- id: vce-spec12-nd-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q118.** Show that (√6 + √2)² − (√6 − √2)² = 8√3. (2 marks)
+**Q178.** Show that (√6 + √2)² − (√6 − √2)² = 8√3. (2 marks)
 <!-- id: vce-spec12-nd-18 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q119.** Solve 3x ≡ 4 (mod 7) for x with 0 ≤ x < 7. (2 marks)
+**Q179.** Solve 3x ≡ 4 (mod 7) for x with 0 ≤ x < 7. (2 marks)
 <!-- id: vce-spec12-nd-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q120.** Prove that n⁵ − n is divisible by 5 for every integer n. (4 marks)
+**Q180.** Prove that n⁵ − n is divisible by 5 for every integer n. (4 marks)
 <!-- id: vce-spec12-nd-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -978,7 +1466,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Number systems and divisibility; Following a sequence of instructions*
 
-**Q121.** What is printed?  x ← 1 | for i from 1 to 4 | x ← 2x + i | end for | print x
+**Q181.** What is printed?  x ← 1 | for i from 1 to 4 | x ← 2x + i | end for | print x
 <!-- id: vce-spec12-ap-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -987,7 +1475,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 23
 - D. 34
 
-**Q122.** What is printed?  s ← 0 | for i from 1 to 5 | s ← s + i² | end for | print s
+**Q182.** What is printed?  s ← 0 | for i from 1 to 5 | s ← s + i² | end for | print s
 <!-- id: vce-spec12-ap-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -996,7 +1484,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 55
 - D. 225
 
-**Q123.** What is printed?  n ← 100 | count ← 0 | while n > 5 | n ← n/2 | count ← count + 1 | end while | print count
+**Q183.** What is printed?  n ← 100 | count ← 0 | while n > 5 | n ← n/2 | count ← count + 1 | end while | print count
 <!-- id: vce-spec12-ap-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1005,7 +1493,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6
 - D. 3
 
-**Q124.** What is printed?  a ← 48 | b ← 18 | while b ≠ 0 | t ← b | b ← a mod b | a ← t | end while | print a
+**Q184.** What is printed?  a ← 48 | b ← 18 | while b ≠ 0 | t ← b | b ← a mod b | a ← t | end while | print a
 <!-- id: vce-spec12-ap-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1014,7 +1502,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0
 - D. 6
 
-**Q125.** A function is defined by f(n): if n > 10 then return n − 7 else return 2n + 1. What is f(f(f(4)))?
+**Q185.** A function is defined by f(n): if n > 10 then return n − 7 else return 2n + 1. What is f(f(f(4)))?
 <!-- id: vce-spec12-ap-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1023,7 +1511,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5
 - D. 12
 
-**Q126.** A primality test for n = 97 checks whether n is divisible by each integer d from 2 up to ⌊√n⌋. How many values of d are checked?
+**Q186.** A primality test for n = 97 checks whether n is divisible by each integer d from 2 up to ⌊√n⌋. How many values of d are checked?
 <!-- id: vce-spec12-ap-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1032,7 +1520,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7
 - D. 48
 
-**Q127.** The bisection method is applied to f(x) = x² − 5 on the interval [2, 3]. After two steps, what is the interval containing the root?
+**Q187.** The bisection method is applied to f(x) = x² − 5 on the interval [2, 3]. After two steps, what is the interval containing the root?
 <!-- id: vce-spec12-ap-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1041,7 +1529,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [2.25, 3]
 - D. [2.5, 3]
 
-**Q128.** This algorithm is meant to output 1 + 2 + … + n:  s ← 0 | i ← 1 | while i < n | s ← s + i | i ← i + 1 | end while | print s. It gives the wrong value. Which change fixes it?
+**Q188.** This algorithm is meant to output 1 + 2 + … + n:  s ← 0 | i ← 1 | while i < n | s ← s + i | i ← i + 1 | end while | print s. It gives the wrong value. Which change fixes it?
 <!-- id: vce-spec12-ap-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1050,7 +1538,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Change i < n to i ≤ n
 - D. Change s ← s + i to s ← s + i + 1
 
-**Q129.** What is printed?  x ← 3 | y ← 5 | if x > y then z ← x − y else z ← y − x | end if | z ← z × x | print z
+**Q189.** What is printed?  x ← 3 | y ← 5 | if x > y then z ← x − y else z ← y − x | end if | z ← z × x | print z
 <!-- id: vce-spec12-ap-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1059,7 +1547,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2
 - D. 15
 
-**Q130.** How many times does this loop run?  for i from 3 to 17 step 2 | … | end for
+**Q190.** How many times does this loop run?  for i from 3 to 17 step 2 | … | end for
 <!-- id: vce-spec12-ap-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1068,7 +1556,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8
 - D. 15
 
-**Q131.** What is printed?  a ← 1 | b ← 1 | for i from 1 to 5 | c ← a + b | a ← b | b ← c | end for | print b
+**Q191.** What is printed?  a ← 1 | b ← 1 | for i from 1 to 5 | c ← a + b | a ← b | b ← c | end for | print b
 <!-- id: vce-spec12-ap-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1077,7 +1565,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 21
 - D. 5
 
-**Q132.** What is printed?  n ← 1 | while n² < 200 | n ← n + 1 | end while | print n
+**Q192.** What is printed?  n ← 1 | while n² < 200 | n ← n + 1 | end while | print n
 <!-- id: vce-spec12-ap-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1086,49 +1574,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 13
 - D. 15
 
-**Q133.** Trace the algorithm and state the output.  x ← 2 | y ← 1 | for i from 1 to 3 | y ← y × x + i | end for | print y (2 marks)
+**Q193.** Trace the algorithm and state the output.  x ← 2 | y ← 1 | for i from 1 to 3 | y ← y × x + i | end for | print y (2 marks)
 <!-- id: vce-spec12-ap-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q134.** Write pseudocode that takes a positive integer n and prints the sum 1 + 3 + 5 + … + (2n − 1). (3 marks)
+**Q194.** Write pseudocode that takes a positive integer n and prints the sum 1 + 3 + 5 + … + (2n − 1). (3 marks)
 <!-- id: vce-spec12-ap-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q135.** The following algorithm is run.  a ← 91 | b ← 35 | while b ≠ 0 | t ← b | b ← a mod b | a ← t | end while | print a.  Show the values of a and b after each pass and state the output. (3 marks)
+**Q195.** The following algorithm is run.  a ← 91 | b ← 35 | while b ≠ 0 | t ← b | b ← a mod b | a ← t | end while | print a.  Show the values of a and b after each pass and state the output. (3 marks)
 <!-- id: vce-spec12-ap-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q136.** Apply three steps of the bisection method to f(x) = x³ − x − 1 on [1, 2], showing the sign of f at each midpoint, and state the final interval. (4 marks)
+**Q196.** Apply three steps of the bisection method to f(x) = x³ − x − 1 on [1, 2], showing the sign of f at each midpoint, and state the final interval. (4 marks)
 <!-- id: vce-spec12-ap-16 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q137.** An algorithm to find the largest of three numbers is:  m ← a | if b > m then m ← b | if c > b then m ← c | print m.  Show by a counterexample that it is wrong, and correct it. (3 marks)
+**Q197.** An algorithm to find the largest of three numbers is:  m ← a | if b > m then m ← b | if c > b then m ← c | print m.  Show by a counterexample that it is wrong, and correct it. (3 marks)
 <!-- id: vce-spec12-ap-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q138.** Trace the algorithm and state the output.  n ← 91 | isPrime ← true | d ← 2 | while d × d ≤ n and isPrime | if n mod d = 0 then isPrime ← false | d ← d + 1 | end while | print isPrime (3 marks)
+**Q198.** Trace the algorithm and state the output.  n ← 91 | isPrime ← true | d ← 2 | while d × d ≤ n and isPrime | if n mod d = 0 then isPrime ← false | d ← d + 1 | end while | print isPrime (3 marks)
 <!-- id: vce-spec12-ap-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q139.** Trace the algorithm, then state what value s approaches if the loop were to run for ever.  s ← 0 | t ← 1 | for k from 1 to 4 | t ← t/2 | s ← s + t | end for | print s (3 marks)
+**Q199.** Trace the algorithm, then state what value s approaches if the loop were to run for ever.  s ← 0 | t ← 1 | for k from 1 to 4 | t ← t/2 | s ← s + t | end for | print s (3 marks)
 <!-- id: vce-spec12-ap-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q140.** Run the algorithm for n = 6.  steps ← 0 | m ← n | while n ≠ 1 | if n mod 2 = 0 then n ← n/2 else n ← 3n + 1 | end if | steps ← steps + 1 | if n > m then m ← n | end while | print steps, m.  List the values taken by n and state both printed values. (4 marks)
+**Q200.** Run the algorithm for n = 6.  steps ← 0 | m ← n | while n ≠ 1 | if n mod 2 = 0 then n ← n/2 else n ← 3n + 1 | end if | steps ← steps + 1 | if n > m then m ← n | end while | print steps, m.  List the values taken by n and state both printed values. (4 marks)
 <!-- id: vce-spec12-ap-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -1139,7 +1627,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Arithmetic and geometric patterns*
 
-**Q141.** An arithmetic sequence has u₅ = 17 and u₉ = 33. What is u₂₀?
+**Q201.** An arithmetic sequence has u₅ = 17 and u₉ = 33. What is u₂₀?
 <!-- id: vce-spec12-ss-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1148,7 +1636,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 77
 - D. 80
 
-**Q142.** What is the sum of the first 8 terms of the geometric sequence 3, 6, 12, …?
+**Q202.** What is the sum of the first 8 terms of the geometric sequence 3, 6, 12, …?
 <!-- id: vce-spec12-ss-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1157,7 +1645,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 381
 - D. 1530
 
-**Q143.** What is the sum to infinity of 12 + 4 + 4/3 + …?
+**Q203.** What is the sum to infinity of 12 + 4 + 4/3 + …?
 <!-- id: vce-spec12-ss-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1166,7 +1654,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36
 - D. 18
 
-**Q144.** For which values of x does 1 + 2x + (2x)² + (2x)³ + … have a sum to infinity?
+**Q204.** For which values of x does 1 + 2x + (2x)² + (2x)³ + … have a sum to infinity?
 <!-- id: vce-spec12-ss-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1175,7 +1663,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0 < x < 1/2
 - D. x < 1/2
 
-**Q145.** Evaluate Σ (k = 1 to 6) (3k − 2).
+**Q205.** Evaluate Σ (k = 1 to 6) (3k − 2).
 <!-- id: vce-spec12-ss-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1184,7 +1672,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 57
 - D. 63
 
-**Q146.** A sequence is defined by u₁ = 4 and uₙ₊₁ = 2uₙ − 3. What is u₄?
+**Q206.** A sequence is defined by u₁ = 4 and uₙ₊₁ = 2uₙ − 3. What is u₄?
 <!-- id: vce-spec12-ss-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1193,7 +1681,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7
 - D. 11
 
-**Q147.** A sequence satisfies uₙ₊₂ = uₙ₊₁ + uₙ with u₁ = 2 and u₂ = 3. What is u₆?
+**Q207.** A sequence satisfies uₙ₊₂ = uₙ₊₁ + uₙ with u₁ = 2 and u₂ = 3. What is u₆?
 <!-- id: vce-spec12-ss-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1202,7 +1690,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 34
 - D. 18
 
-**Q148.** Sam saves $20 in week 1 and $5 more each week than the week before. How much has Sam saved in total after 12 weeks?
+**Q208.** Sam saves $20 in week 1 and $5 more each week than the week before. How much has Sam saved in total after 12 weeks?
 <!-- id: vce-spec12-ss-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1211,7 +1699,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. $570
 - D. $600
 
-**Q149.** A ball is dropped from 10 m and after each bounce rises to 60% of its previous height. What total distance does it travel before coming to rest?
+**Q209.** A ball is dropped from 10 m and after each bounce rises to 60% of its previous height. What total distance does it travel before coming to rest?
 <!-- id: vce-spec12-ss-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1220,7 +1708,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 40 m
 - D. 15 m
 
-**Q150.** A geometric sequence has u₃ = 18 and u₆ = 486. What is u₁?
+**Q210.** A geometric sequence has u₃ = 18 and u₆ = 486. What is u₁?
 <!-- id: vce-spec12-ss-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1229,7 +1717,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 54
 
-**Q151.** How many terms are in the arithmetic sequence 7, 11, 15, …, 99?
+**Q211.** How many terms are in the arithmetic sequence 7, 11, 15, …, 99?
 <!-- id: vce-spec12-ss-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1238,7 +1726,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 92
 - D. 24
 
-**Q152.** A sequence has u₁ = 100 and uₙ₊₁ = 0.5uₙ + 6. What value do the terms approach?
+**Q212.** A sequence has u₁ = 100 and uₙ₊₁ = 0.5uₙ + 6. What value do the terms approach?
 <!-- id: vce-spec12-ss-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1247,49 +1735,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24
 - D. 0
 
-**Q153.** The sum of the first n terms of an arithmetic sequence is Sₙ = n(3n + 1)/2. Find u₁ and u₅. (3 marks)
+**Q213.** The sum of the first n terms of an arithmetic sequence is Sₙ = n(3n + 1)/2. Find u₁ and u₅. (3 marks)
 <!-- id: vce-spec12-ss-13 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q154.** An infinite geometric series has second term 6 and sum to infinity 27. Find the possible values of the first term and common ratio. (4 marks)
+**Q214.** An infinite geometric series has second term 6 and sum to infinity 27. Find the possible values of the first term and common ratio. (4 marks)
 <!-- id: vce-spec12-ss-14 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q155.** A loan of $10 000 attracts interest of 1% per month, and $300 is repaid at the end of each month. Let uₙ be the balance after n months, with u₀ = 10 000. Write a recurrence relation for uₙ₊₁ and find u₂. (3 marks)
+**Q215.** A loan of $10 000 attracts interest of 1% per month, and $300 is repaid at the end of each month. Let uₙ be the balance after n months, with u₀ = 10 000. Write a recurrence relation for uₙ₊₁ and find u₂. (3 marks)
 <!-- id: vce-spec12-ss-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q156.** Show that the sequence tₙ = 5 − 3n is arithmetic, and find the sum of its first 20 terms. (3 marks)
+**Q216.** Show that the sequence tₙ = 5 − 3n is arithmetic, and find the sum of its first 20 terms. (3 marks)
 <!-- id: vce-spec12-ss-16 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q157.** Find the sum to infinity of Σ (k = 1 to ∞) 3(2/5)ᵏ. (2 marks)
+**Q217.** Find the sum to infinity of Σ (k = 1 to ∞) 3(2/5)ᵏ. (2 marks)
 <!-- id: vce-spec12-ss-17 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q158.** The numbers x − 2, x + 1 and 3x + 3 are consecutive terms of a geometric sequence. Find x. (3 marks)
+**Q218.** The numbers x − 2, x + 1 and 3x + 3 are consecutive terms of a geometric sequence. Find x. (3 marks)
 <!-- id: vce-spec12-ss-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q159.** A student saves $200 in January and each month saves 50% more than in the previous month. How much does she save in total over the first four months? (2 marks)
+**Q219.** A student saves $200 in January and each month saves 50% more than in the previous month. How much does she save in total over the first four months? (2 marks)
 <!-- id: vce-spec12-ss-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q160.** A sequence is defined by u₁ = 5 and uₙ₊₁ = 3uₙ − 4. Let vₙ = uₙ − 2. Show that vₙ₊₁ = 3vₙ, and hence find a formula for uₙ and the value of u₆. (4 marks)
+**Q220.** A sequence is defined by u₁ = 5 and uₙ₊₁ = 3uₙ − 4. Let vₙ = uₙ − 2. Show that vₙ₊₁ = 3vₙ, and hence find a formula for uₙ and the value of u₆. (4 marks)
 <!-- id: vce-spec12-ss-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -1302,7 +1790,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Basic probability and counting*
 
-**Q161.** A diner chooses one of 3 soups, one of 5 mains and one of 4 desserts. How many different meals are possible?
+**Q221.** A diner chooses one of 3 soups, one of 5 mains and one of 4 desserts. How many different meals are possible?
 <!-- id: vce-spec12-cp-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1311,7 +1799,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36
 - D. 15
 
-**Q162.** Simplify (n + 1)!/(n − 1)!.
+**Q222.** Simplify (n + 1)!/(n − 1)!.
 <!-- id: vce-spec12-cp-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1320,7 +1808,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. n(n + 1)
 - D. 2
 
-**Q163.** What is the value of ⁸P₃?
+**Q223.** What is the value of ⁸P₃?
 <!-- id: vce-spec12-cp-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1329,7 +1817,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24
 - D. 336
 
-**Q164.** How many distinct arrangements are there of the letters of STATISTICS?
+**Q224.** How many distinct arrangements are there of the letters of STATISTICS?
 <!-- id: vce-spec12-cp-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1338,7 +1826,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 302 400
 - D. 3 628 800
 
-**Q165.** Five people stand in a row. Two of them, A and B, must stand next to each other. How many arrangements are possible?
+**Q225.** Five people stand in a row. Two of them, A and B, must stand next to each other. How many arrangements are possible?
 <!-- id: vce-spec12-cp-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1347,7 +1835,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 120
 - D. 12
 
-**Q166.** In how many ways can 6 people be seated around a circular table, if only relative positions matter?
+**Q226.** In how many ways can 6 people be seated around a circular table, if only relative positions matter?
 <!-- id: vce-spec12-cp-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1356,7 +1844,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 60
 - D. 120
 
-**Q167.** How many 4-digit PINs can be made from the digits 0–9 if no digit may be repeated?
+**Q227.** How many 4-digit PINs can be made from the digits 0–9 if no digit may be repeated?
 <!-- id: vce-spec12-cp-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1365,7 +1853,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 210
 - D. 9000
 
-**Q168.** A number plate has three letters (repeats allowed) followed by three digits (no repeats). Which expression gives the number of plates?
+**Q228.** A number plate has three letters (repeats allowed) followed by three digits (no repeats). Which expression gives the number of plates?
 <!-- id: vce-spec12-cp-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1374,7 +1862,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 26³ × 10 × 9 × 8
 - D. 26 × 25 × 24 × 10 × 9 × 8
 
-**Q169.** How many 3-digit even numbers can be formed from the digits 1, 2, 3, 4, 5, 6 if no digit is repeated?
+**Q229.** How many 3-digit even numbers can be formed from the digits 1, 2, 3, 4, 5, 6 if no digit is repeated?
 <!-- id: vce-spec12-cp-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1383,7 +1871,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 90
 - D. 60
 
-**Q170.** In how many ways can 6 people stand in a row so that A and B are not next to each other?
+**Q230.** In how many ways can 6 people stand in a row so that A and B are not next to each other?
 <!-- id: vce-spec12-cp-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1392,7 +1880,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 720
 - D. 600
 
-**Q171.** Given that ⁿP₂ = 56, what is n?
+**Q231.** Given that ⁿP₂ = 56, what is n?
 <!-- id: vce-spec12-cp-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1401,7 +1889,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 28
 
-**Q172.** How many arrangements of the letters of BANANA begin with B?
+**Q232.** How many arrangements of the letters of BANANA begin with B?
 <!-- id: vce-spec12-cp-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1410,49 +1898,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 10
 - D. 5
 
-**Q173.** Simplify (n + 2)!/n! − n!/(n − 1)!. (2 marks)
+**Q233.** Simplify (n + 2)!/n! − n!/(n − 1)!. (2 marks)
 <!-- id: vce-spec12-cp-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q174.** Seven books (3 maths and 4 novels, all different) are placed on a shelf. (a) How many arrangements have the 3 maths books together? (b) How many have all books of the same type together? (3 marks)
+**Q234.** Seven books (3 maths and 4 novels, all different) are placed on a shelf. (a) How many arrangements have the 3 maths books together? (b) How many have all books of the same type together? (3 marks)
 <!-- id: vce-spec12-cp-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q175.** How many 4-digit numbers greater than 5000 can be made from the digits 1–9 if no digit may be repeated? (2 marks)
+**Q235.** How many 4-digit numbers greater than 5000 can be made from the digits 1–9 if no digit may be repeated? (2 marks)
 <!-- id: vce-spec12-cp-15 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q176.** Eight people are seated at a round table. Two of them, A and B, must sit next to each other. How many seating arrangements are there? (2 marks)
+**Q236.** Eight people are seated at a round table. Two of them, A and B, must sit next to each other. How many seating arrangements are there? (2 marks)
 <!-- id: vce-spec12-cp-16 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q177.** (a) How many distinct arrangements are there of the letters of PARALLEL? (b) How many of these have the two As next to each other? (4 marks)
+**Q237.** (a) How many distinct arrangements are there of the letters of PARALLEL? (b) How many of these have the two As next to each other? (4 marks)
 <!-- id: vce-spec12-cp-17 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q178.** A code has two letters (any of the 26, repeats allowed) followed by three digits (0–9) that are all different. (a) How many codes are there? (b) How many codes are there if the two letters must also be different? (3 marks)
+**Q238.** A code has two letters (any of the 26, repeats allowed) followed by three digits (0–9) that are all different. (a) How many codes are there? (b) How many codes are there if the two letters must also be different? (3 marks)
 <!-- id: vce-spec12-cp-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q179.** Three boys and three girls line up for a photograph so that boys and girls alternate. How many arrangements are there? (2 marks)
+**Q239.** Three boys and three girls line up for a photograph so that boys and girls alternate. How many arrangements are there? (2 marks)
 <!-- id: vce-spec12-cp-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q180.** How many arrangements of the letters of ARRANGE have no two Rs next to each other? (4 marks)
+**Q240.** How many arrangements of the letters of ARRANGE have no two Rs next to each other? (4 marks)
 <!-- id: vce-spec12-cp-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -1463,7 +1951,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Counting principles and permutations; Expanding binomial expressions*
 
-**Q181.** What is the value of ⁷C₃?
+**Q241.** What is the value of ⁷C₃?
 <!-- id: vce-spec12-cb-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1472,7 +1960,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 42
 - D. 35
 
-**Q182.** What is the value of ¹²C₁₀?
+**Q242.** What is the value of ¹²C₁₀?
 <!-- id: vce-spec12-cb-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1481,7 +1969,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 120
 - D. 12
 
-**Q183.** In how many ways can a committee of 4 be chosen from 9 people?
+**Q243.** In how many ways can a committee of 4 be chosen from 9 people?
 <!-- id: vce-spec12-cb-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1490,7 +1978,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36
 - D. 63
 
-**Q184.** A group of 3 is chosen from 5 men and 4 women. How many groups contain at least one woman?
+**Q244.** A group of 3 is chosen from 5 men and 4 women. How many groups contain at least one woman?
 <!-- id: vce-spec12-cb-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1499,7 +1987,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 74
 - D. 70
 
-**Q185.** It is given that ⁹C₄ = 126 and ⁹C₅ = 126. What is ¹⁰C₅?
+**Q245.** It is given that ⁹C₄ = 126 and ⁹C₅ = 126. What is ¹⁰C₅?
 <!-- id: vce-spec12-cb-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1508,7 +1996,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 252
 - D. 1260
 
-**Q186.** Given that ⁿC₀ + ⁿC₁ + … + ⁿCₙ = 1024, what is n?
+**Q246.** Given that ⁿC₀ + ⁿC₁ + … + ⁿCₙ = 1024, what is n?
 <!-- id: vce-spec12-cb-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1517,7 +2005,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 11
 
-**Q187.** What is the coefficient of x³ in the expansion of (1 + 2x)⁵?
+**Q247.** What is the coefficient of x³ in the expansion of (1 + 2x)⁵?
 <!-- id: vce-spec12-cb-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1526,7 +2014,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 160
 - D. 80
 
-**Q188.** What is the term in x⁴ in the expansion of (x + 2)⁶?
+**Q248.** What is the term in x⁴ in the expansion of (x + 2)⁶?
 <!-- id: vce-spec12-cb-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1535,7 +2023,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30x⁴
 - D. 120x⁴
 
-**Q189.** Given that ⁿC₂ = 45, what is n?
+**Q249.** Given that ⁿC₂ = 45, what is n?
 <!-- id: vce-spec12-cb-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1544,7 +2032,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 11
 - D. 45
 
-**Q190.** A team of 5 is chosen from 6 boys and 4 girls. How many teams contain exactly 2 girls?
+**Q250.** A team of 5 is chosen from 6 boys and 4 girls. How many teams contain exactly 2 girls?
 <!-- id: vce-spec12-cb-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1553,7 +2041,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 60
 - D. 120
 
-**Q191.** What is the sum of the coefficients in the expansion of (2x − 1)⁶?
+**Q251.** What is the sum of the coefficients in the expansion of (2x − 1)⁶?
 <!-- id: vce-spec12-cb-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1562,7 +2050,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 0
 
-**Q192.** What is the coefficient of x² in the expansion of (x − 3)⁴?
+**Q252.** What is the coefficient of x² in the expansion of (x − 3)⁴?
 <!-- id: vce-spec12-cb-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -1571,49 +2059,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36
 - D. 6
 
-**Q193.** Expand (2x − 1)⁴. (3 marks)
+**Q253.** Expand (2x − 1)⁴. (3 marks)
 <!-- id: vce-spec12-cb-13 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q194.** Find the term independent of x in the expansion of (x² + 1/x)⁹. (3 marks)
+**Q254.** Find the term independent of x in the expansion of (x² + 1/x)⁹. (3 marks)
 <!-- id: vce-spec12-cb-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q195.** Prove Pascal's identity: ⁿCᵣ + ⁿCᵣ₊₁ = ⁿ⁺¹Cᵣ₊₁. (3 marks)
+**Q255.** Prove Pascal's identity: ⁿCᵣ + ⁿCᵣ₊₁ = ⁿ⁺¹Cᵣ₊₁. (3 marks)
 <!-- id: vce-spec12-cb-15 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q196.** A group has 4 girls and 3 boys. How many ways can a team of 4 be chosen with at least 2 girls? (3 marks)
+**Q256.** A group has 4 girls and 3 boys. How many ways can a team of 4 be chosen with at least 2 girls? (3 marks)
 <!-- id: vce-spec12-cb-16 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q197.** Find the coefficient of x⁶ in the expansion of (x + 2/x)⁸. (2 marks)
+**Q257.** Find the coefficient of x⁶ in the expansion of (x + 2/x)⁸. (2 marks)
 <!-- id: vce-spec12-cb-17 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q198.** How many diagonals does a convex decagon (10 sides) have? (2 marks)
+**Q258.** How many diagonals does a convex decagon (10 sides) have? (2 marks)
 <!-- id: vce-spec12-cb-18 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q199.** Use the binomial theorem to evaluate 1.02⁴ correct to four decimal places. (3 marks)
+**Q259.** Use the binomial theorem to evaluate 1.02⁴ correct to four decimal places. (3 marks)
 <!-- id: vce-spec12-cb-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q200.** In the expansion of (1 + 2x)ⁿ, where n is a positive integer, the coefficient of x³ is four times the coefficient of x². Find n and the coefficient of x². (4 marks)
+**Q260.** In the expansion of (1 + 2x)ⁿ, where n is a positive integer, the coefficient of x³ is four times the coefficient of x². Find n and the coefficient of x². (4 marks)
 <!-- id: vce-spec12-cb-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -1624,7 +2112,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Low (less central; assessed less often) · Prerequisites: Counting principles and permutations; Venn diagrams and set notation*
 
-**Q201.** What is the least number of people needed to guarantee that at least two were born in the same month of the year?
+**Q261.** What is the least number of people needed to guarantee that at least two were born in the same month of the year?
 <!-- id: vce-spec12-pi-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1633,7 +2121,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 24
 - D. 25
 
-**Q202.** Among 50 students, what is the largest number that can be guaranteed to share the same day of the week of birth?
+**Q262.** Among 50 students, what is the largest number that can be guaranteed to share the same day of the week of birth?
 <!-- id: vce-spec12-pi-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1642,7 +2130,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6
 - D. 8
 
-**Q203.** A drawer holds 10 red, 10 blue and 10 black socks. What is the least number of socks that must be taken, without looking, to guarantee a matching pair?
+**Q263.** A drawer holds 10 red, 10 blue and 10 black socks. What is the least number of socks that must be taken, without looking, to guarantee a matching pair?
 <!-- id: vce-spec12-pi-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1651,7 +2139,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 11
 - D. 31
 
-**Q204.** Socks of 4 colours are in a drawer, with plenty of each. What is the least number taken to guarantee three of the same colour?
+**Q264.** Socks of 4 colours are in a drawer, with plenty of each. What is the least number taken to guarantee three of the same colour?
 <!-- id: vce-spec12-pi-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1660,7 +2148,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 13
 
-**Q205.** Five points are placed inside a square of side 2 cm. Which statement must be true?
+**Q265.** Five points are placed inside a square of side 2 cm. Which statement must be true?
 <!-- id: vce-spec12-pi-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1669,7 +2157,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Two of the points are within √2 cm of each other
 - D. Two of the points are exactly 1 cm apart
 
-**Q206.** |A| = 20, |B| = 15 and |A ∩ B| = 6. What is |A ∪ B|?
+**Q266.** |A| = 20, |B| = 15 and |A ∩ B| = 6. What is |A ∪ B|?
 <!-- id: vce-spec12-pi-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1678,7 +2166,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 41
 - D. 9
 
-**Q207.** How many integers from 1 to 100 are divisible by 4 or by 6?
+**Q267.** How many integers from 1 to 100 are divisible by 4 or by 6?
 <!-- id: vce-spec12-pi-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1687,7 +2175,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 31
 - D. 33
 
-**Q208.** How many integers from 1 to 60 are divisible by none of 2, 3 or 5?
+**Q268.** How many integers from 1 to 60 are divisible by none of 2, 3 or 5?
 <!-- id: vce-spec12-pi-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1696,7 +2184,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 20
 - D. 12
 
-**Q209.** Of 40 students, 25 study French, 18 study Spanish and 8 study both. How many study neither?
+**Q269.** Of 40 students, 25 study French, 18 study Spanish and 8 study both. How many study neither?
 <!-- id: vce-spec12-pi-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1705,7 +2193,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 8
 - D. 5
 
-**Q210.** |A| = 10, |B| = 12, |C| = 8, |A ∩ B| = 4, |A ∩ C| = 3, |B ∩ C| = 2 and |A ∩ B ∩ C| = 1. What is |A ∪ B ∪ C|?
+**Q270.** |A| = 10, |B| = 12, |C| = 8, |A ∩ B| = 4, |A ∩ C| = 3, |B ∩ C| = 2 and |A ∩ B ∩ C| = 1. What is |A ∪ B ∪ C|?
 <!-- id: vce-spec12-pi-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1714,7 +2202,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30
 - D. 24
 
-**Q211.** What is the least n such that any n integers must contain two whose difference is divisible by 7?
+**Q271.** What is the least n such that any n integers must contain two whose difference is divisible by 7?
 <!-- id: vce-spec12-pi-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1723,7 +2211,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 14
 - D. 49
 
-**Q212.** What is the least number of integers that must be chosen from {1, 2, …, 10} to guarantee that two of them add to 11?
+**Q272.** What is the least number of integers that must be chosen from {1, 2, …, 10} to guarantee that two of them add to 11?
 <!-- id: vce-spec12-pi-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -1732,49 +2220,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 6
 - D. 10
 
-**Q213.** How many integers from 1 to 200 are divisible by 3 or by 7? (3 marks)
+**Q273.** How many integers from 1 to 200 are divisible by 3 or by 7? (3 marks)
 <!-- id: vce-spec12-pi-13 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q214.** Use inclusion–exclusion to find how many integers from 1 to 1000 are divisible by at least one of 6, 10 and 15. (4 marks)
+**Q274.** Use inclusion–exclusion to find how many integers from 1 to 1000 are divisible by at least one of 6, 10 and 15. (4 marks)
 <!-- id: vce-spec12-pi-14 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q215.** Prove that among any five integers there are two whose difference is divisible by 4. (2 marks)
+**Q275.** Prove that among any five integers there are two whose difference is divisible by 4. (2 marks)
 <!-- id: vce-spec12-pi-15 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q216.** There are 30 people in a room. Show that at least 3 of them have a birthday in the same month. (2 marks)
+**Q276.** There are 30 people in a room. Show that at least 3 of them have a birthday in the same month. (2 marks)
 <!-- id: vce-spec12-pi-16 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q217.** In a survey of 60 people, 35 like tea, 28 like coffee and 20 like juice. 12 like tea and coffee, 9 like tea and juice, 7 like coffee and juice, and 3 like all three. How many like none of the three? (3 marks)
+**Q277.** In a survey of 60 people, 35 like tea, 28 like coffee and 20 like juice. 12 like tea and coffee, 9 like tea and juice, 7 like coffee and juice, and 3 like all three. How many like none of the three? (3 marks)
 <!-- id: vce-spec12-pi-17 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q218.** Five points are placed inside or on an equilateral triangle of side 2 cm. Prove that two of the points are at most 1 cm apart. (3 marks)
+**Q278.** Five points are placed inside or on an equilateral triangle of side 2 cm. Prove that two of the points are at most 1 cm apart. (3 marks)
 <!-- id: vce-spec12-pi-18 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q219.** A drawer contains 8 black, 6 white and 4 grey socks. What is the least number of socks that must be taken, without looking, to guarantee (a) a matching pair, (b) two black socks? (2 marks)
+**Q279.** A drawer contains 8 black, 6 white and 4 grey socks. What is the least number of socks that must be taken, without looking, to guarantee (a) a matching pair, (b) two black socks? (2 marks)
 <!-- id: vce-spec12-pi-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q220.** Show that if 11 integers are chosen from {1, 2, …, 20}, then one of them divides another. (4 marks)
+**Q280.** Show that if 11 integers are chosen from {1, 2, …, 20}, then one of them divides another. (4 marks)
 <!-- id: vce-spec12-pi-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs; harder than most exam questions*
@@ -1787,7 +2275,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Solving simultaneous linear equations*
 
-**Q221.** A is a 2×3 matrix and B is a 3×2 matrix. The order of the product AB is
+**Q281.** A is a 2×3 matrix and B is a 3×2 matrix. The order of the product AB is
 <!-- id: vce-spec12-ma-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1796,7 +2284,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2×3
 - D. 3×2
 
-**Q222.** If A = [2 −1; 3 4] and B = [1 0; −2 5], then A + 2B equals
+**Q282.** If A = [2 −1; 3 4] and B = [1 0; −2 5], then A + 2B equals
 <!-- id: vce-spec12-ma-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1805,7 +2293,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [4 −1; 7 14]
 - D. [4 −2; −1 14]
 
-**Q223.** [1 2; 3 4] × [5; 6] equals
+**Q283.** [1 2; 3 4] × [5; 6] equals
 <!-- id: vce-spec12-ma-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1814,7 +2302,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [17; 39]
 - D. [23; 34]
 
-**Q224.** The inverse of A = [3 2; 5 4] is
+**Q284.** The inverse of A = [3 2; 5 4] is
 <!-- id: vce-spec12-ma-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1823,7 +2311,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [4 −2; −5 3]
 - D. [2 −1; −5/2 3/2]
 
-**Q225.** The matrix [k 6; 2 3] is singular when k equals
+**Q285.** The matrix [k 6; 2 3] is singular when k equals
 <!-- id: vce-spec12-ma-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1832,7 +2320,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. 12
 
-**Q226.** A is 2×3, B is 3×1 and C is 2×2. Which of the following products is defined?
+**Q286.** A is 2×3, B is 3×1 and C is 2×2. Which of the following products is defined?
 <!-- id: vce-spec12-ma-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1841,7 +2329,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. CB
 - D. AC
 
-**Q227.** The system 3x + 2y = 8, 4x + 3y = 11 is written as [3 2; 4 3][x; y] = [8; 11]. The solution (x, y) is
+**Q287.** The system 3x + 2y = 8, 4x + 3y = 11 is written as [3 2; 4 3][x; y] = [8; 11]. The solution (x, y) is
 <!-- id: vce-spec12-ma-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1850,7 +2338,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. (2, 1)
 - D. (−2, 1)
 
-**Q228.** If A = [1 2; 0 1] and B = [1 0; 3 1], then AB equals
+**Q288.** If A = [1 2; 0 1] and B = [1 0; 3 1], then AB equals
 <!-- id: vce-spec12-ma-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1859,7 +2347,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [7 2; 0 1]
 - D. [7 2; 3 1]
 
-**Q229.** A, B and X are 2×2 matrices with A invertible and XA = B. Then X equals
+**Q289.** A, B and X are 2×2 matrices with A invertible and XA = B. Then X equals
 <!-- id: vce-spec12-ma-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1868,7 +2356,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. BA
 - D. AB⁻¹
 
-**Q230.** If A = [1 2; 3 4], then A² − 5A equals
+**Q290.** If A = [1 2; 3 4], then A² − 5A equals
 <!-- id: vce-spec12-ma-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1877,7 +2365,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [7 0; 0 22]
 - D. [2 10; 15 2]
 
-**Q231.** A is a 2×2 matrix with det A = 4. Then det(3A) equals
+**Q291.** A is a 2×2 matrix with det A = 4. Then det(3A) equals
 <!-- id: vce-spec12-ma-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1886,7 +2374,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 36
 - D. 7
 
-**Q232.** If A = [1 0 2; −1 3 1] and B = [2 1; 0 −1; 1 4], then AB equals
+**Q292.** If A = [1 0 2; −1 3 1] and B = [2 1; 0 −1; 1 4], then AB equals
 <!-- id: vce-spec12-ma-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1895,49 +2383,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [4 9; 1 0]
 - D. [4 9; −1 0]
 
-**Q233.** Find the inverse of the matrix A = [4 3; 1 1]. (2 marks)
+**Q293.** Find the inverse of the matrix A = [4 3; 1 1]. (2 marks)
 <!-- id: vce-spec12-ma-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q234.** Use an inverse matrix to solve the simultaneous equations 5x + 2y = 1 and 3x + y = 0. (3 marks)
+**Q294.** Use an inverse matrix to solve the simultaneous equations 5x + 2y = 1 and 3x + y = 0. (3 marks)
 <!-- id: vce-spec12-ma-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q235.** Find all values of k for which the matrix [k 2; 8 k] has no inverse. (2 marks)
+**Q295.** Find all values of k for which the matrix [k 2; 8 k] has no inverse. (2 marks)
 <!-- id: vce-spec12-ma-15 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q236.** Let A = [2 1; 0 3] and B = [1 −1; 2 0]. Find AB and BA, and hence show that AB ≠ BA. (3 marks)
+**Q296.** Let A = [2 1; 0 3] and B = [1 −1; 2 0]. Find AB and BA, and hence show that AB ≠ BA. (3 marks)
 <!-- id: vce-spec12-ma-16 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q237.** Given A = [1 2; 1 3] and B = [3 4], find the matrix X such that XA = B. (3 marks)
+**Q297.** Given A = [1 2; 1 3] and B = [3 4], find the matrix X such that XA = B. (3 marks)
 <!-- id: vce-spec12-ma-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q238.** The simultaneous equations 2x + ky = 5 and x + 3y = 4 are written in matrix form. Find the value of k for which there is not a unique solution, and determine whether there are no solutions or infinitely many for this value of k. (4 marks)
+**Q298.** The simultaneous equations 2x + ky = 5 and x + 3y = 4 are written in matrix form. Find the value of k for which there is not a unique solution, and determine whether there are no solutions or infinitely many for this value of k. (4 marks)
 <!-- id: vce-spec12-ma-18 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q239.** At a cafe, two coffees and one muffin cost $9.50, while one coffee and three muffins cost $11.50. Use matrices to find the price of one coffee and the price of one muffin. (3 marks)
+**Q299.** At a cafe, two coffees and one muffin cost $9.50, while one coffee and three muffins cost $11.50. Use matrices to find the price of one coffee and the price of one muffin. (3 marks)
 <!-- id: vce-spec12-ma-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q240.** Let A = [2 −1; 3 −1] and let I be the 2×2 identity matrix. Show that A² = A − I, hence show that A³ = −I, and hence find A⁻¹ as a matrix. (4 marks)
+**Q300.** Let A = [2 −1; 3 −1] and let I be the 2×2 identity matrix. Show that A² = A − I, hence show that A³ = −I, and hence find A⁻¹ as a matrix. (4 marks)
 <!-- id: vce-spec12-ma-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -1948,7 +2436,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Matrix arithmetic and inverses; Function transformations*
 
-**Q241.** The matrix of the dilation by a factor of 3 from the x-axis (so that y-coordinates are tripled) is
+**Q301.** The matrix of the dilation by a factor of 3 from the x-axis (so that y-coordinates are tripled) is
 <!-- id: vce-spec12-lt-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1957,7 +2445,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [3 0; 0 3]
 - D. [0 3; 1 0]
 
-**Q242.** The point (2, −5) is reflected in the line y = x. Its image is
+**Q302.** The point (2, −5) is reflected in the line y = x. Its image is
 <!-- id: vce-spec12-lt-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1966,7 +2454,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. (5, −2)
 - D. (2, 5)
 
-**Q243.** The point (3, 1) is rotated 90° anticlockwise about the origin. Its image is
+**Q303.** The point (3, 1) is rotated 90° anticlockwise about the origin. Its image is
 <!-- id: vce-spec12-lt-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1975,7 +2463,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. (−1, 3)
 - D. (1, 3)
 
-**Q244.** A rotation of 90° anticlockwise about the origin, matrix R = [0 −1; 1 0], is followed by a reflection in the x-axis, matrix F = [1 0; 0 −1]. The matrix of the combined transformation is
+**Q304.** A rotation of 90° anticlockwise about the origin, matrix R = [0 −1; 1 0], is followed by a reflection in the x-axis, matrix F = [1 0; 0 −1]. The matrix of the combined transformation is
 <!-- id: vce-spec12-lt-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1984,7 +2472,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [0 1; −1 0]
 - D. [0 −1; −1 0]
 
-**Q245.** A region of area 5 square units is transformed by the matrix [3 1; 2 4]. The area of the image is
+**Q305.** A region of area 5 square units is transformed by the matrix [3 1; 2 4]. The area of the image is
 <!-- id: vce-spec12-lt-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -1993,7 +2481,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 15
 - D. 60
 
-**Q246.** The curve y = x² is dilated by a factor of 2 from the x-axis. The equation of the image is
+**Q306.** The curve y = x² is dilated by a factor of 2 from the x-axis. The equation of the image is
 <!-- id: vce-spec12-lt-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2002,7 +2490,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. y = x²/4
 - D. y = 4x²
 
-**Q247.** The point (1, 4) is translated by the vector [3; −2] and the result is then reflected in the x-axis. The final image is
+**Q307.** The point (1, 4) is translated by the vector [3; −2] and the result is then reflected in the x-axis. The final image is
 <!-- id: vce-spec12-lt-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2011,7 +2499,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. (4, −2)
 - D. (−4, 2)
 
-**Q248.** T is a dilation by a factor of 4 from the y-axis. The matrix of the inverse transformation T⁻¹ is
+**Q308.** T is a dilation by a factor of 4 from the y-axis. The matrix of the inverse transformation T⁻¹ is
 <!-- id: vce-spec12-lt-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2020,7 +2508,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [−4 0; 0 1]
 - D. [1/4 0; 0 1]
 
-**Q249.** The matrix of a rotation of 60° anticlockwise about the origin is
+**Q309.** The matrix of a rotation of 60° anticlockwise about the origin is
 <!-- id: vce-spec12-lt-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2029,7 +2517,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [√3/2 −1/2; 1/2 √3/2]
 - D. [√3/2 1/2; −1/2 √3/2]
 
-**Q250.** The line y = 3x − 2 is reflected in the y-axis. The equation of the image is
+**Q310.** The line y = 3x − 2 is reflected in the y-axis. The equation of the image is
 <!-- id: vce-spec12-lt-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2038,7 +2526,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. y = 3x + 2
 - D. y = 3x − 2
 
-**Q251.** A linear transformation T maps (1, 0) to (2, 3) and (0, 1) to (−1, 4). The matrix of T is
+**Q311.** A linear transformation T maps (1, 0) to (2, 3) and (0, 1) to (−1, 4). The matrix of T is
 <!-- id: vce-spec12-lt-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2047,7 +2535,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. [2 −1; 3 4]
 - D. [3 4; 2 −1]
 
-**Q252.** The matrix [2 4; 1 2] has determinant 0. Every point (x, y) is mapped by it onto the line
+**Q312.** The matrix [2 4; 1 2] has determinant 0. Every point (x, y) is mapped by it onto the line
 <!-- id: vce-spec12-lt-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2056,49 +2544,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. y = −½x
 - D. y = ½x
 
-**Q253.** Find the matrix of the transformation that is a dilation by a factor of 2 from the y-axis followed by a rotation of 90° anticlockwise about the origin. (2 marks)
+**Q313.** Find the matrix of the transformation that is a dilation by a factor of 2 from the y-axis followed by a rotation of 90° anticlockwise about the origin. (2 marks)
 <!-- id: vce-spec12-lt-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q254.** The circle x² + y² = 1 is dilated by a factor of 2 from the y-axis and by a factor of 3 from the x-axis. Find the equation of the image. (3 marks)
+**Q314.** The circle x² + y² = 1 is dilated by a factor of 2 from the y-axis and by a factor of 3 from the x-axis. Find the equation of the image. (3 marks)
 <!-- id: vce-spec12-lt-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q255.** The transformation T has matrix M = [2 1; −1 3]. The triangle with vertices (0, 0), (1, 0) and (0, 2) is mapped by T. Find the images of the vertices and the area of the image triangle. (3 marks)
+**Q315.** The transformation T has matrix M = [2 1; −1 3]. The triangle with vertices (0, 0), (1, 0) and (0, 2) is mapped by T. Find the images of the vertices and the area of the image triangle. (3 marks)
 <!-- id: vce-spec12-lt-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q256.** A transformation has matrix M = [3 1; 5 2]. Find M⁻¹ and hence find the point that is mapped to (4, 7). (3 marks)
+**Q316.** A transformation has matrix M = [3 1; 5 2]. Find M⁻¹ and hence find the point that is mapped to (4, 7). (3 marks)
 <!-- id: vce-spec12-lt-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q257.** The point (4, −3) is translated by the vector [−1; 5] and then reflected in the line y = x. Find its final image. (2 marks)
+**Q317.** The point (4, −3) is translated by the vector [−1; 5] and then reflected in the line y = x. Find its final image. (2 marks)
 <!-- id: vce-spec12-lt-17 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q258.** The curve y = x² is rotated 90° anticlockwise about the origin and the result is then dilated by a factor of 3 from the x-axis. Find the equation of the final image. (4 marks)
+**Q318.** The curve y = x² is rotated 90° anticlockwise about the origin and the result is then dilated by a factor of 3 from the x-axis. Find the equation of the final image. (4 marks)
 <!-- id: vce-spec12-lt-18 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q259.** The matrix [k 1; 2 k], where k > 0, transforms a region of area 4 square units into a region of area 20 square units. Find the exact value of k. (3 marks)
+**Q319.** The matrix [k 1; 2 k], where k > 0, transforms a region of area 4 square units into a region of area 20 square units. Find the exact value of k. (3 marks)
 <!-- id: vce-spec12-lt-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q260.** Let R(θ) = [cos θ −sin θ; sin θ cos θ] be the matrix of a rotation about the origin by θ anticlockwise. Use matrix multiplication to show that R(φ)R(θ) = R(θ + φ), and state what this means geometrically. (4 marks)
+**Q320.** Let R(θ) = [cos θ −sin θ; sin θ cos θ] be the matrix of a rotation about the origin by θ anticlockwise. Use matrix multiplication to show that R(φ)R(θ) = R(θ + φ), and state what this means geometrically. (4 marks)
 <!-- id: vce-spec12-lt-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -2111,7 +2599,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Trigonometric ratios in right-angled triangles*
 
-**Q261.** In triangle ABC, a = 7, angle A = 30° and angle B = 45°. The length of side b is
+**Q321.** In triangle ABC, a = 7, angle A = 30° and angle B = 45°. The length of side b is
 <!-- id: vce-spec12-sc-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2120,7 +2608,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 14
 - D. 7/2
 
-**Q262.** In triangle ABC, AB = 5, AC = 8 and angle A = 60°. The length of BC is
+**Q322.** In triangle ABC, AB = 5, AC = 8 and angle A = 60°. The length of BC is
 <!-- id: vce-spec12-sc-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2129,7 +2617,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 9
 - D. √129
 
-**Q263.** A triangle has sides a = 7, b = 5 and c = 3. The size of the largest angle A is
+**Q323.** A triangle has sides a = 7, b = 5 and c = 3. The size of the largest angle A is
 <!-- id: vce-spec12-sc-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2138,7 +2626,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 120°
 - D. 30°
 
-**Q264.** A triangle has two sides of length 8 cm and 5 cm enclosing an angle of 30°. Its area is
+**Q324.** A triangle has two sides of length 8 cm and 5 cm enclosing an angle of 30°. Its area is
 <!-- id: vce-spec12-sc-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2147,7 +2635,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5 cm²
 - D. 10 cm²
 
-**Q265.** In triangle ABC, angle A = 30°, a = 4 and b = 10. How many triangles are possible?
+**Q325.** In triangle ABC, angle A = 30°, a = 4 and b = 10. How many triangles are possible?
 <!-- id: vce-spec12-sc-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2156,7 +2644,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. Two triangles
 - D. Infinitely many
 
-**Q266.** The bearing of B from A is 070°. The bearing of A from B is
+**Q326.** The bearing of B from A is 070°. The bearing of A from B is
 <!-- id: vce-spec12-sc-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2165,7 +2653,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 290°
 - D. 070°
 
-**Q267.** In triangle ABC, angle A = 40°, a = 7 and b = 9. The number of different triangles that can be formed is
+**Q327.** In triangle ABC, angle A = 40°, a = 7 and b = 9. The number of different triangles that can be formed is
 <!-- id: vce-spec12-sc-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2174,7 +2662,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2
 - D. Cannot be determined
 
-**Q268.** In triangle ABC, angle A = 45°, angle B = 60° and a = √2. The exact length of b is
+**Q328.** In triangle ABC, angle A = 45°, angle B = 60° and a = √2. The exact length of b is
 <!-- id: vce-spec12-sc-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2183,7 +2671,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2/√3
 - D. √3
 
-**Q269.** In triangle ABC, angle A = 45°, a = 8 and b = 4√2. The size of angle B is
+**Q329.** In triangle ABC, angle A = 45°, a = 8 and b = 4√2. The size of angle B is
 <!-- id: vce-spec12-sc-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2192,7 +2680,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 60°
 - D. 45°
 
-**Q270.** A triangle has sides 4, 5 and 7. The cosine of its largest angle is
+**Q330.** A triangle has sides 4, 5 and 7. The cosine of its largest angle is
 <!-- id: vce-spec12-sc-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2201,7 +2689,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −2/5
 - D. 2/5
 
-**Q271.** In triangle ABC, AB = 12, angle A = 40° and angle B = 65°. An expression for the length of BC is
+**Q331.** In triangle ABC, AB = 12, angle A = 40° and angle B = 65°. An expression for the length of BC is
 <!-- id: vce-spec12-sc-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2210,7 +2698,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 12 sin 40° / sin 75°
 - D. 12 sin 65° / sin 40°
 
-**Q272.** A triangle has two sides of length 6 and 8 and an area of 12√3. The angle between those sides could be
+**Q332.** A triangle has two sides of length 6 and 8 and an area of 12√3. The angle between those sides could be
 <!-- id: vce-spec12-sc-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2219,49 +2707,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 30° or 150°
 - D. 60° or 120°
 
-**Q273.** In triangle ABC, AB = 9 cm, AC = 6 cm and angle A = 120°. Find the exact length of BC. (2 marks)
+**Q333.** In triangle ABC, AB = 9 cm, AC = 6 cm and angle A = 120°. Find the exact length of BC. (2 marks)
 <!-- id: vce-spec12-sc-13 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q274.** In triangle ABC, angle A = 30°, a = 5 and b = 5√3. Find all possible values of angle B and, for each, the length c. (4 marks)
+**Q334.** In triangle ABC, angle A = 30°, a = 5 and b = 5√3. Find all possible values of angle B and, for each, the length c. (4 marks)
 <!-- id: vce-spec12-sc-14 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q275.** A ship sails 15 km from P to Q on a bearing of 030°, then 8 km from Q to R on a bearing of 150°. Find the distance PR. (3 marks)
+**Q335.** A ship sails 15 km from P to Q on a bearing of 030°, then 8 km from Q to R on a bearing of 150°. Find the distance PR. (3 marks)
 <!-- id: vce-spec12-sc-15 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q276.** A vertical tower stands on level ground. From a point A the angle of elevation of the top is 30°. From a point B, 20 m closer to the base and in line with A, the angle of elevation is 45°. Find the exact height of the tower. (3 marks)
+**Q336.** A vertical tower stands on level ground. From a point A the angle of elevation of the top is 30°. From a point B, 20 m closer to the base and in line with A, the angle of elevation is 45°. Find the exact height of the tower. (3 marks)
 <!-- id: vce-spec12-sc-16 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q277.** A triangle has two sides of length 10 cm and 14 cm enclosing an acute angle. Its area is 35 cm². Find the size of the angle. (2 marks)
+**Q337.** A triangle has two sides of length 10 cm and 14 cm enclosing an acute angle. Its area is 35 cm². Find the size of the angle. (2 marks)
 <!-- id: vce-spec12-sc-17 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q278.** A triangle has sides 13 cm, 14 cm and 15 cm. Find the exact area of the triangle by first finding the cosine and sine of the largest angle. (4 marks)
+**Q338.** A triangle has sides 13 cm, 14 cm and 15 cm. Find the exact area of the triangle by first finding the cosine and sine of the largest angle. (4 marks)
 <!-- id: vce-spec12-sc-18 -->
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q279.** Points A and B are 6 km apart, with B due east of A. A boat at C is on a bearing of 050° from A and on a bearing of 320° from B. Find the distance AC to one decimal place. (3 marks)
+**Q339.** Points A and B are 6 km apart, with B due east of A. A boat at C is on a bearing of 050° from A and on a bearing of 320° from B. Find the distance AC to one decimal place. (3 marks)
 <!-- id: vce-spec12-sc-19 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q280.** In triangle ABC, angle A = 30° and b = 10. Find the set of values of a for which exactly two different triangles exist. (4 marks)
+**Q340.** In triangle ABC, angle A = 30° and b = 10. Find the set of values of a for which exactly two different triangles exist. (4 marks)
 <!-- id: vce-spec12-sc-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -2272,7 +2760,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Sine and cosine rules; Trigonometric ratios and graphs*
 
-**Q281.** 330° expressed in radians is
+**Q341.** 330° expressed in radians is
 <!-- id: vce-spec12-ci-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2281,7 +2769,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7π/4
 - D. 5π/6
 
-**Q282.** A sector has radius 6 cm and angle 2π/3. The arc length is
+**Q342.** A sector has radius 6 cm and angle 2π/3. The arc length is
 <!-- id: vce-spec12-ci-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2290,7 +2778,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2π cm
 - D. 8π cm
 
-**Q283.** A sector has radius 4 cm and angle π/4. The area of the sector is
+**Q343.** A sector has radius 4 cm and angle π/4. The area of the sector is
 <!-- id: vce-spec12-ci-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2299,7 +2787,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 2π cm²
 - D. 8π cm²
 
-**Q284.** The exact value of sin(7π/6) is
+**Q344.** The exact value of sin(7π/6) is
 <!-- id: vce-spec12-ci-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2308,7 +2796,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −√3/2
 - D. −1/2
 
-**Q285.** If cot θ = 5/12 and θ is acute, then cosec θ equals
+**Q345.** If cot θ = 5/12 and θ is acute, then cosec θ equals
 <!-- id: vce-spec12-ci-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2317,7 +2805,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 169/144
 - D. 12/13
 
-**Q286.** The expression (1 + cot²θ) sin²θ simplifies to
+**Q346.** The expression (1 + cot²θ) sin²θ simplifies to
 <!-- id: vce-spec12-ci-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2326,7 +2814,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. sin²θ
 - D. tan²θ
 
-**Q287.** The exact value of cos 15° is
+**Q347.** The exact value of cos 15° is
 <!-- id: vce-spec12-ci-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2335,7 +2823,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. (√6 + √2)/4
 - D. (√3 − 1)/4
 
-**Q288.** If sin θ = 8/17 and θ is acute, then sin 2θ equals
+**Q348.** If sin θ = 8/17 and θ is acute, then sin 2θ equals
 <!-- id: vce-spec12-ci-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2344,7 +2832,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 120/289
 - D. 240/289
 
-**Q289.** If cos θ = −1/3, then cos 2θ equals
+**Q349.** If cos θ = −1/3, then cos 2θ equals
 <!-- id: vce-spec12-ci-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2353,7 +2841,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −2/9
 - D. 2/9
 
-**Q290.** In the interval 0 ≤ x ≤ 2π, the vertical asymptotes of y = sec x occur at
+**Q350.** In the interval 0 ≤ x ≤ 2π, the vertical asymptotes of y = sec x occur at
 <!-- id: vce-spec12-ci-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2362,7 +2850,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = π/4, 3π/4
 - D. x = π
 
-**Q291.** If tan A = 2 and tan B = 1/3, then tan(A − B) equals
+**Q351.** If tan A = 2 and tan B = 1/3, then tan(A − B) equals
 <!-- id: vce-spec12-ci-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2371,7 +2859,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 7/3
 
-**Q292.** The exact value of cos²(π/8) − sin²(π/8) is
+**Q352.** The exact value of cos²(π/8) − sin²(π/8) is
 <!-- id: vce-spec12-ci-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2380,49 +2868,49 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. √3/2
 - D. √2/2
 
-**Q293.** A sector of a circle has radius 10 cm and angle 72°. Find the arc length in terms of π. (2 marks)
+**Q353.** A sector of a circle has radius 10 cm and angle 72°. Find the arc length in terms of π. (2 marks)
 <!-- id: vce-spec12-ci-13 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q294.** Prove that sin θ/(1 + cos θ) + (1 + cos θ)/sin θ = 2 cosec θ. (3 marks)
+**Q354.** Prove that sin θ/(1 + cos θ) + (1 + cos θ)/sin θ = 2 cosec θ. (3 marks)
 <!-- id: vce-spec12-ci-14 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q295.** Use the compound angle formula for tan(45° − 30°) to find the exact value of tan 15°, giving your answer in the form a − √b. (3 marks)
+**Q355.** Use the compound angle formula for tan(45° − 30°) to find the exact value of tan 15°, giving your answer in the form a − √b. (3 marks)
 <!-- id: vce-spec12-ci-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q296.** Solve cos 2x = cos x for 0 ≤ x ≤ 2π. (4 marks)
+**Q356.** Solve cos 2x = cos x for 0 ≤ x ≤ 2π. (4 marks)
 <!-- id: vce-spec12-ci-16 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q297.** Given tan θ = −5/12 and θ is in the second quadrant, find the exact value of sin 2θ. (3 marks)
+**Q357.** Given tan θ = −5/12 and θ is in the second quadrant, find the exact value of sin 2θ. (3 marks)
 <!-- id: vce-spec12-ci-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q298.** For the function y = 2 cosec(3x), state the period, the range, and the equation of the vertical asymptote in the interval 0 < x < 2π/3. (3 marks)
+**Q358.** For the function y = 2 cosec(3x), state the period, the range, and the equation of the vertical asymptote in the interval 0 < x < 2π/3. (3 marks)
 <!-- id: vce-spec12-ci-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q299.** A circular sector has a perimeter of 20 cm and an area of 16 cm². Find the radius and the angle at the centre (in radians). (4 marks)
+**Q359.** A circular sector has a perimeter of 20 cm and an area of 16 cm². Find the radius and the angle at the centre (in radians). (4 marks)
 <!-- id: vce-spec12-ci-19 -->
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q300.** Prove that cos 3θ = 4cos³θ − 3cos θ. (4 marks)
+**Q360.** Prove that cos 3θ = 4cos³θ − 3cos θ. (4 marks)
 <!-- id: vce-spec12-ci-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -2433,7 +2921,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Circular functions and identities; Exact values and the unit circle*
 
-**Q301.** Technology-free. The solutions of sin x = 1/2 for 0 ≤ x ≤ 2π are
+**Q361.** Technology-free. The solutions of sin x = 1/2 for 0 ≤ x ≤ 2π are
 <!-- id: vce-spec12-te-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2442,7 +2930,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/3 and 2π/3
 - D. π/6 and 11π/6
 
-**Q302.** Technology-free. The number of solutions of cos x = −0.4 for 0 ≤ x ≤ 4π is
+**Q362.** Technology-free. The number of solutions of cos x = −0.4 for 0 ≤ x ≤ 4π is
 <!-- id: vce-spec12-te-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2451,7 +2939,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4
 - D. 8
 
-**Q303.** Technology-free. The general solution of tan x = √3 is
+**Q363.** Technology-free. The general solution of tan x = √3 is
 <!-- id: vce-spec12-te-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2460,7 +2948,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = ±π/3 + 2nπ, n ∈ Z
 - D. x = π/6 + nπ, n ∈ Z
 
-**Q304.** Technology-free. The general solution of cos x = 1/√2 is
+**Q364.** Technology-free. The general solution of cos x = 1/√2 is
 <!-- id: vce-spec12-te-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2469,7 +2957,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = ±π/4 + 2nπ, n ∈ Z
 - D. x = π/4 + 2nπ, n ∈ Z
 
-**Q305.** Technology-free. The general solution of sin x = −√3/2 is
+**Q365.** Technology-free. The general solution of sin x = −√3/2 is
 <!-- id: vce-spec12-te-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2478,7 +2966,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = −π/3 + nπ, n ∈ Z
 - D. x = ±π/3 + 2nπ, n ∈ Z
 
-**Q306.** Technology-free. The solutions of sin 2x = 1 for 0 ≤ x ≤ 2π are
+**Q366.** Technology-free. The solutions of sin 2x = 1 for 0 ≤ x ≤ 2π are
 <!-- id: vce-spec12-te-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2487,7 +2975,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/4 and 5π/4
 - D. π/4 and 3π/4
 
-**Q307.** Technology-free. The number of solutions of sin 3x = 0.5 for 0 ≤ x ≤ 2π is
+**Q367.** Technology-free. The number of solutions of sin 3x = 0.5 for 0 ≤ x ≤ 2π is
 <!-- id: vce-spec12-te-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2496,7 +2984,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3
 - D. 9
 
-**Q308.** Technology-free. The solutions of tan x = −1 for 0 ≤ x ≤ 2π are
+**Q368.** Technology-free. The solutions of tan x = −1 for 0 ≤ x ≤ 2π are
 <!-- id: vce-spec12-te-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2505,7 +2993,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 5π/4 and 7π/4
 - D. 3π/4 and 7π/4
 
-**Q309.** Technology-free. The number of solutions of 2cos²x − cos x − 1 = 0 for 0 ≤ x < 2π is
+**Q369.** Technology-free. The number of solutions of 2cos²x − cos x − 1 = 0 for 0 ≤ x < 2π is
 <!-- id: vce-spec12-te-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2514,7 +3002,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4
 - D. 5
 
-**Q310.** Technology-free. With R > 0 and 0 < α < π/2, √3 sin x + cos x written in the form R sin(x + α) is
+**Q370.** Technology-free. With R > 0 and 0 < α < π/2, √3 sin x + cos x written in the form R sin(x + α) is
 <!-- id: vce-spec12-te-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2523,7 +3011,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4 sin(x + π/6)
 - D. √3 sin(x + π/6)
 
-**Q311.** Technology-free. The maximum value of 3 sin x − 4 cos x is
+**Q371.** Technology-free. The maximum value of 3 sin x − 4 cos x is
 <!-- id: vce-spec12-te-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2532,7 +3020,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −1
 - D. 5
 
-**Q312.** Technology-free. The solutions of sin x = cos x for 0 ≤ x ≤ 2π are
+**Q372.** Technology-free. The solutions of sin x = cos x for 0 ≤ x ≤ 2π are
 <!-- id: vce-spec12-te-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2541,7 +3029,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/4 and 5π/4
 - D. π/4 and 7π/4
 
-**Q313.** Technology-free. The general solution of tan 2x = 1 is
+**Q373.** Technology-free. The general solution of tan 2x = 1 is
 <!-- id: vce-spec12-te-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2550,7 +3038,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = π/4 + nπ/2, n ∈ Z
 - D. x = π/8 + 2nπ, n ∈ Z
 
-**Q314.** Technology-free. The solutions of sec x = 2 for 0 ≤ x ≤ 2π are
+**Q374.** Technology-free. The solutions of sec x = 2 for 0 ≤ x ≤ 2π are
 <!-- id: vce-spec12-te-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2559,7 +3047,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/3 and 2π/3
 - D. 2π/3 and 4π/3
 
-**Q315.** Technology-free. The solutions of cos(x − π/6) = 0 for 0 ≤ x ≤ 2π are
+**Q375.** Technology-free. The solutions of cos(x − π/6) = 0 for 0 ≤ x ≤ 2π are
 <!-- id: vce-spec12-te-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2568,7 +3056,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/2 and 3π/2
 - D. 2π/3 and 4π/3
 
-**Q316.** Technology-free. The number of solutions of sin²x = 1/4 for 0 ≤ x ≤ 2π is
+**Q376.** Technology-free. The number of solutions of sin²x = 1/4 for 0 ≤ x ≤ 2π is
 <!-- id: vce-spec12-te-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2577,7 +3065,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 8
 
-**Q317.** Technology-free. The sum of the solutions of cos x = 0.3 for 0 ≤ x ≤ 2π is
+**Q377.** Technology-free. The sum of the solutions of cos x = 0.3 for 0 ≤ x ≤ 2π is
 <!-- id: vce-spec12-te-17 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2586,7 +3074,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 4π
 - D. 2π
 
-**Q318.** Technology-active (CAS). The solutions of sin x = 0.35 for 0 ≤ x ≤ 2π, correct to two decimal places, are
+**Q378.** Technology-active (CAS). The solutions of sin x = 0.35 for 0 ≤ x ≤ 2π, correct to two decimal places, are
 <!-- id: vce-spec12-te-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2595,7 +3083,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 0.36 and 5.93
 - D. 0.20 and 2.94
 
-**Q319.** Technology-active (CAS). The number of real solutions of cos x = x/4 is
+**Q379.** Technology-active (CAS). The number of real solutions of cos x = x/4 is
 <!-- id: vce-spec12-te-19 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2604,7 +3092,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3
 - D. 4
 
-**Q320.** Technology-free. Solving sin 2x = sin x on 0 ≤ x ≤ π by first dividing both sides by sin x loses
+**Q380.** Technology-free. Solving sin 2x = sin x on 0 ≤ x ≤ π by first dividing both sides by sin x loses
 <!-- id: vce-spec12-te-20 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2613,7 +3101,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. the solution x = π/2
 - D. no solutions
 
-**Q321.** Technology-free. The general solution of sin 2x = 0 is
+**Q381.** Technology-free. The general solution of sin 2x = 0 is
 <!-- id: vce-spec12-te-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2622,7 +3110,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = nπ/2, n ∈ Z
 - D. x = nπ/4, n ∈ Z
 
-**Q322.** Technology-free. The solutions of 2 sin x + 1 = 0 for −π ≤ x ≤ π are
+**Q382.** Technology-free. The solutions of 2 sin x + 1 = 0 for −π ≤ x ≤ π are
 <!-- id: vce-spec12-te-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2631,7 +3119,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −π/6 and 7π/6
 - D. −π/3 and −2π/3
 
-**Q323.** Technology-free. The solutions of tan²x = 3 for 0 ≤ x ≤ π are
+**Q383.** Technology-free. The solutions of tan²x = 3 for 0 ≤ x ≤ π are
 <!-- id: vce-spec12-te-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2640,7 +3128,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/3 and 4π/3
 - D. π/6 and 5π/6
 
-**Q324.** Technology-free. The equation sin x = k has exactly one solution for 0 ≤ x < 2π when
+**Q384.** Technology-free. The equation sin x = k has exactly one solution for 0 ≤ x < 2π when
 <!-- id: vce-spec12-te-24 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2649,7 +3137,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. −1 < k < 1
 - D. k = ±1
 
-**Q325.** Technology-free. The number of solutions of cos x + √3 sin x = 1 for 0 ≤ x ≤ 2π is
+**Q385.** Technology-free. The number of solutions of cos x + √3 sin x = 1 for 0 ≤ x ≤ 2π is
 <!-- id: vce-spec12-te-25 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2658,7 +3146,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1
 - D. 4
 
-**Q326.** Technology-free. The solutions of cosec x = −2 for 0 ≤ x ≤ 2π are
+**Q386.** Technology-free. The solutions of cosec x = −2 for 0 ≤ x ≤ 2π are
 <!-- id: vce-spec12-te-26 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2667,7 +3155,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 7π/6 and 11π/6
 - D. 5π/6 and 7π/6
 
-**Q327.** Technology-free. Which of these equations has no real solutions?
+**Q387.** Technology-free. Which of these equations has no real solutions?
 <!-- id: vce-spec12-te-27 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2676,7 +3164,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 3 sin x + 4 cos x = 6
 - D. 2 cos x = −1
 
-**Q328.** Technology-active (CAS). The solutions of sin x + 2 cos x = 1.5 for 0 ≤ x ≤ 2π, correct to two decimal places, are
+**Q388.** Technology-active (CAS). The solutions of sin x + 2 cos x = 1.5 for 0 ≤ x ≤ 2π, correct to two decimal places, are
 <!-- id: vce-spec12-te-28 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2685,7 +3173,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. 1.30 and 4.44
 - D. 0.27 and 5.91
 
-**Q329.** Technology-free. The general solution of cos 2x = 1/2 is
+**Q389.** Technology-free. The general solution of cos 2x = 1/2 is
 <!-- id: vce-spec12-te-29 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2694,7 +3182,7 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. x = ±π/6 + nπ, n ∈ Z
 - D. x = π/6 + nπ/2, n ∈ Z
 
-**Q330.** Technology-free. The solutions of tan(x/2) = 1 for 0 ≤ x ≤ 2π are
+**Q390.** Technology-free. The solutions of tan(x/2) = 1 for 0 ≤ x ≤ 2π are
 <!-- id: vce-spec12-te-30 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -2703,151 +3191,151 @@ Answers: [answers.md](answers.md). Question numbers match answer numbers.
 - C. π/2 and 5π/2
 - D. π/2 and 3π/2
 
-**Q331.** Technology-free. Solve 2 cos x + √3 = 0 for 0 ≤ x ≤ 2π. (2 marks)
+**Q391.** Technology-free. Solve 2 cos x + √3 = 0 for 0 ≤ x ≤ 2π. (2 marks)
 <!-- id: vce-spec12-te-31 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q332.** Technology-free. Find the general solution of 2 sin x = √2. (2 marks)
+**Q392.** Technology-free. Find the general solution of 2 sin x = √2. (2 marks)
 <!-- id: vce-spec12-te-32 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q333.** Technology-free. Solve sin(2x − π/3) = √3/2 for 0 ≤ x ≤ π. (3 marks)
+**Q393.** Technology-free. Solve sin(2x − π/3) = √3/2 for 0 ≤ x ≤ π. (3 marks)
 <!-- id: vce-spec12-te-33 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q334.** Technology-free. Solve 2sin²x − sin x − 1 = 0 for 0 ≤ x ≤ 2π. (3 marks)
+**Q394.** Technology-free. Solve 2sin²x − sin x − 1 = 0 for 0 ≤ x ≤ 2π. (3 marks)
 <!-- id: vce-spec12-te-34 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q335.** Technology-free. Solve 2cos²x + 3 sin x − 3 = 0 for 0 ≤ x ≤ 2π. (3 marks)
+**Q395.** Technology-free. Solve 2cos²x + 3 sin x − 3 = 0 for 0 ≤ x ≤ 2π. (3 marks)
 <!-- id: vce-spec12-te-35 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q336.** Technology-free. Solve tan x = 2 sin x for 0 ≤ x ≤ 2π. (3 marks)
+**Q396.** Technology-free. Solve tan x = 2 sin x for 0 ≤ x ≤ 2π. (3 marks)
 <!-- id: vce-spec12-te-36 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q337.** Technology-free. Write sin x − cos x in the form R sin(x − α), where R > 0 and 0 < α < π/2, and hence solve sin x − cos x = 1 for 0 ≤ x ≤ 2π. (4 marks)
+**Q397.** Technology-free. Write sin x − cos x in the form R sin(x − α), where R > 0 and 0 < α < π/2, and hence solve sin x − cos x = 1 for 0 ≤ x ≤ 2π. (4 marks)
 <!-- id: vce-spec12-te-37 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q338.** Technology-free. Find the general solution of cos 3x = −1/2. (2 marks)
+**Q398.** Technology-free. Find the general solution of cos 3x = −1/2. (2 marks)
 <!-- id: vce-spec12-te-38 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q339.** Technology-free. Solve sec²x = 4 for 0 ≤ x ≤ 2π. (2 marks)
+**Q399.** Technology-free. Solve sec²x = 4 for 0 ≤ x ≤ 2π. (2 marks)
 <!-- id: vce-spec12-te-39 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q340.** Technology-free. Find the general solution of sin x = sin(π/5). (2 marks)
+**Q400.** Technology-free. Find the general solution of sin x = sin(π/5). (2 marks)
 <!-- id: vce-spec12-te-40 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q341.** Technology-free. Solve 3tan²x − 1 = 0 for −π ≤ x ≤ π. (2 marks)
+**Q401.** Technology-free. Solve 3tan²x − 1 = 0 for −π ≤ x ≤ π. (2 marks)
 <!-- id: vce-spec12-te-41 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q342.** Technology-free. Solve 2 sin(x + π/4) = −√2 for 0 ≤ x ≤ 2π. (3 marks)
+**Q402.** Technology-free. Solve 2 sin(x + π/4) = −√2 for 0 ≤ x ≤ 2π. (3 marks)
 <!-- id: vce-spec12-te-42 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q343.** Technology-free. Find the maximum and minimum values of 5 sin x + 12 cos x + 2. (2 marks)
+**Q403.** Technology-free. Find the maximum and minimum values of 5 sin x + 12 cos x + 2. (2 marks)
 <!-- id: vce-spec12-te-43 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q344.** Technology-free. Solve √3 tan 2x = 1 for 0 ≤ x ≤ π. (2 marks)
+**Q404.** Technology-free. Solve √3 tan 2x = 1 for 0 ≤ x ≤ π. (2 marks)
 <!-- id: vce-spec12-te-44 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q345.** Technology-free. Solve cos(x/2) = 1/2 for 0 ≤ x ≤ 4π. (2 marks)
+**Q405.** Technology-free. Solve cos(x/2) = 1/2 for 0 ≤ x ≤ 4π. (2 marks)
 <!-- id: vce-spec12-te-45 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q346.** Technology-active (CAS). Solve 3 sin 2x = 2 for 0 ≤ x ≤ π, giving the solutions correct to two decimal places. (2 marks)
+**Q406.** Technology-active (CAS). Solve 3 sin 2x = 2 for 0 ≤ x ≤ π, giving the solutions correct to two decimal places. (2 marks)
 <!-- id: vce-spec12-te-46 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q347.** Technology-active (CAS). Solve 2 sin x + cos x = 1 for 0 ≤ x ≤ 2π, giving non-exact solutions correct to two decimal places. (3 marks)
+**Q407.** Technology-active (CAS). Solve 2 sin x + cos x = 1 for 0 ≤ x ≤ 2π, giving non-exact solutions correct to two decimal places. (3 marks)
 <!-- id: vce-spec12-te-47 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q348.** Technology-active (CAS). The depth of water in a harbour is h(t) = 3 + 2 sin(πt/6) metres, t hours after midnight. Find the times in 0 ≤ t ≤ 12 when the depth is 4.5 m, correct to two decimal places. (2 marks)
+**Q408.** Technology-active (CAS). The depth of water in a harbour is h(t) = 3 + 2 sin(πt/6) metres, t hours after midnight. Find the times in 0 ≤ t ≤ 12 when the depth is 4.5 m, correct to two decimal places. (2 marks)
 <!-- id: vce-spec12-te-48 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q349.** Technology-free. Show that sin⁴x − cos⁴x = −cos 2x, and hence solve sin⁴x − cos⁴x = 1/2 for 0 ≤ x ≤ π. (4 marks)
+**Q409.** Technology-free. Show that sin⁴x − cos⁴x = −cos 2x, and hence solve sin⁴x − cos⁴x = 1/2 for 0 ≤ x ≤ π. (4 marks)
 <!-- id: vce-spec12-te-49 -->
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q350.** Technology-free. Solve 4 sin x cos x = √3 for 0 ≤ x ≤ π. (2 marks)
+**Q410.** Technology-free. Solve 4 sin x cos x = √3 for 0 ≤ x ≤ π. (2 marks)
 <!-- id: vce-spec12-te-50 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q351.** Technology-free. Find the smallest positive solution of tan 3x = −1. (1 mark)
+**Q411.** Technology-free. Find the smallest positive solution of tan 3x = −1. (1 mark)
 <!-- id: vce-spec12-te-51 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q352.** Technology-free. Find the sum of all the solutions of sin x = 1/3 for 0 ≤ x ≤ 4π. (2 marks)
+**Q412.** Technology-free. Find the sum of all the solutions of sin x = 1/3 for 0 ≤ x ≤ 4π. (2 marks)
 <!-- id: vce-spec12-te-52 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q353.** Technology-free. Find the values of k for which 2 cos x = k has exactly two solutions for 0 ≤ x < 2π. (2 marks)
+**Q413.** Technology-free. Find the values of k for which 2 cos x = k has exactly two solutions for 0 ≤ x < 2π. (2 marks)
 <!-- id: vce-spec12-te-53 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q354.** Technology-free. Find the general solution of sin x + cos x = 0. (2 marks)
+**Q414.** Technology-free. Find the general solution of sin x + cos x = 0. (2 marks)
 <!-- id: vce-spec12-te-54 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q355.** Writing a sin x + b cos x as a single sine
+**Q415.** Writing a sin x + b cos x as a single sine
 <!-- id: vce-spec12-te-m1 -->
 *Info: Calculation, Conceptual · 6 marks · about 9 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
 *Multi-part question · 6 marks · Technology-free · Original SAC-style question*
@@ -2860,7 +3348,7 @@ Let \(f(x) = \sin x + \sqrt{3}\cos x\) for \(0 \le x \le 2\pi\).
 
 **c.** Solve \(f(x) = 1\). *(2 marks)*
 
-**Q356.** A quadratic equation in tan x
+**Q416.** A quadratic equation in tan x
 <!-- id: vce-spec12-te-m2 -->
 *Info: Calculation, Conceptual · 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
 *Multi-part question · 4 marks · Technology-free · Original SAC-style question*
@@ -2873,7 +3361,7 @@ Consider the equation \(\tan^2 x - (1 + \sqrt{3})\tan x + \sqrt{3} = 0\).
 
 **c.** Hence list the solutions in \(0 \le x \le 2\pi\). *(1 mark)*
 
-**Q357.** Height on a Ferris wheel
+**Q417.** Height on a Ferris wheel
 <!-- id: vce-spec12-te-m3 -->
 *Info: Calculation, Application · 5 marks · about 7.5 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
 *Multi-part question · 5 marks · Technology-active (CAS) · Original SAC-style question*
@@ -2888,7 +3376,7 @@ The height of a seat on a Ferris wheel is \(h(t) = 20 - 18\cos\left(\dfrac{\pi t
 
 **d.** Find the exact first time \(t > 0\) when the seat is 11 m high. *(1 mark)*
 
-**Q358.** A double angle equation
+**Q418.** A double angle equation
 <!-- id: vce-spec12-te-m4 -->
 *Info: Calculation, Conceptual · 5 marks · about 7.5 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
 *Multi-part question · 5 marks · Technology-free · Original SAC-style question*
@@ -2903,14 +3391,14 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 
 **d.** Write down the general solution. *(1 mark)*
 
-**Q359.** Technology-free. Using cos 3x = 4cos³x − 3cos x, solve cos x + cos 3x = 0 for 0 ≤ x ≤ π. (4 marks)
+**Q419.** Technology-free. Using cos 3x = 4cos³x − 3cos x, solve cos x + cos 3x = 0 for 0 ≤ x ≤ π. (4 marks)
 <!-- id: vce-spec12-te-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
 
 *Written answer*
 
-**Q360.** Technology-free. Find all values of k for which sin²x + sin x = k has at least one real solution. (4 marks)
+**Q420.** Technology-free. Find all values of k for which sin²x + sin x = k has at least one real solution. (4 marks)
 <!-- id: vce-spec12-te-c2 -->
 *Challenge question*
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -2923,7 +3411,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Pythagoras theorem and trigonometry*
 
-**Q361.** The magnitude of the vector a = 3i − 4j is
+**Q421.** The magnitude of the vector a = 3i − 4j is
 <!-- id: vce-spec12-vo-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -2932,7 +3420,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 1
 - D. 25
 
-**Q362.** A unit vector in the direction of 6i − 8j is
+**Q422.** A unit vector in the direction of 6i − 8j is
 <!-- id: vce-spec12-vo-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -2941,7 +3429,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (3/7)i − (4/7)j
 - D. 6i − 8j
 
-**Q363.** If a = 2i + j and b = −i + 3j, then 2a − b equals
+**Q423.** If a = 2i + j and b = −i + 3j, then 2a − b equals
 <!-- id: vce-spec12-vo-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -2950,7 +3438,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 5i − j
 - D. 5i + 5j
 
-**Q364.** The vectors p = 2i + kj and q = 6i − 9j are parallel. The value of k is
+**Q424.** The vectors p = 2i + kj and q = 6i − 9j are parallel. The value of k is
 <!-- id: vce-spec12-vo-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -2959,7 +3447,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −9
 - D. −3
 
-**Q365.** The points A and B have coordinates (1, −2) and (4, 2). The vector AB is
+**Q425.** The points A and B have coordinates (1, −2) and (4, 2). The vector AB is
 <!-- id: vce-spec12-vo-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -2968,7 +3456,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 5i + 0j
 - D. 3i + 0j
 
-**Q366.** The angle that the vector −√3 i + j makes with the positive x-axis, measured anticlockwise, is
+**Q426.** The angle that the vector −√3 i + j makes with the positive x-axis, measured anticlockwise, is
 <!-- id: vce-spec12-vo-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -2977,7 +3465,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 120°
 - D. 330°
 
-**Q367.** A force of 10 N acts at an angle of 30° above the horizontal. The magnitude of its horizontal component is
+**Q427.** A force of 10 N acts at an angle of 30° above the horizontal. The magnitude of its horizontal component is
 <!-- id: vce-spec12-vo-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -2986,7 +3474,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 5√3 N
 - D. 10√3 N
 
-**Q368.** OABC is a parallelogram with OA = a and OC = c. The vector AC is
+**Q428.** OABC is a parallelogram with OA = a and OC = c. The vector AC is
 <!-- id: vce-spec12-vo-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -2995,7 +3483,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −a − c
 - D. c − a
 
-**Q369.** The points A and B have coordinates (2, −1) and (6, 5). The position vector of the midpoint of AB is
+**Q429.** The points A and B have coordinates (2, −1) and (6, 5). The position vector of the midpoint of AB is
 <!-- id: vce-spec12-vo-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3004,7 +3492,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 4i + 3j
 - D. 2i + 3j
 
-**Q370.** Which of the following quantities is a vector?
+**Q430.** Which of the following quantities is a vector?
 <!-- id: vce-spec12-vo-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3013,7 +3501,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. Distance
 - D. Mass
 
-**Q371.** Let a = 2i − 3j. For k > 0, |ka| = 26 when k equals
+**Q431.** Let a = 2i − 3j. For k > 0, |ka| = 26 when k equals
 <!-- id: vce-spec12-vo-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3022,7 +3510,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2√13
 - D. 26
 
-**Q372.** A boat travels at 5 m/s due east relative to the water in a current flowing 2 m/s due north. Its speed relative to the ground is
+**Q432.** A boat travels at 5 m/s due east relative to the water in a current flowing 2 m/s due north. Its speed relative to the ground is
 <!-- id: vce-spec12-vo-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3031,49 +3519,49 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. √21 m/s
 - D. √29 m/s
 
-**Q373.** Given a = 2i − 5j and b = −3i + j, find 3a + 2b. (2 marks)
+**Q433.** Given a = 2i − 5j and b = −3i + j, find 3a + 2b. (2 marks)
 <!-- id: vce-spec12-vo-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q374.** Find a vector in the same direction as p = −5i + 12j that has a magnitude of 26. (3 marks)
+**Q434.** Find a vector in the same direction as p = −5i + 12j that has a magnitude of 26. (3 marks)
 <!-- id: vce-spec12-vo-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q375.** The points A, B and C have coordinates (−1, 2), (3, 5) and (7, 8) respectively. Show that A, B and C are collinear. (3 marks)
+**Q435.** The points A, B and C have coordinates (−1, 2), (3, 5) and (7, 8) respectively. Show that A, B and C are collinear. (3 marks)
 <!-- id: vce-spec12-vo-15 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q376.** Find the magnitude of the vector v = −2i + 2√3 j and the angle it makes with the positive x-axis, measured anticlockwise. (3 marks)
+**Q436.** Find the magnitude of the vector v = −2i + 2√3 j and the angle it makes with the positive x-axis, measured anticlockwise. (3 marks)
 <!-- id: vce-spec12-vo-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q377.** A force of 50 N acts at 40° above the positive x-axis. A second force of 20i N also acts on the object. Find the resultant force and its magnitude, correct to one decimal place. (3 marks)
+**Q437.** A force of 50 N acts at 40° above the positive x-axis. A second force of 20i N also acts on the object. Find the resultant force and its magnitude, correct to one decimal place. (3 marks)
 <!-- id: vce-spec12-vo-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q378.** Let a = 2i + 3j and b = i − 2j. Find the value of λ for which a + λb is parallel to 3i + j. (3 marks)
+**Q438.** Let a = 2i + 3j and b = i − 2j. Find the value of λ for which a + λb is parallel to 3i + j. (3 marks)
 <!-- id: vce-spec12-vo-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q379.** A boat can travel at 6 m/s in still water. It heads due north across a river in which the current flows at 2.5 m/s due east. Find the boat's speed relative to the ground and its direction as a bearing, correct to the nearest degree. (4 marks)
+**Q439.** A boat can travel at 6 m/s in still water. It heads due north across a river in which the current flows at 2.5 m/s due east. Find the boat's speed relative to the ground and its direction as a bearing, correct to the nearest degree. (4 marks)
 <!-- id: vce-spec12-vo-19 -->
 *Info: Application · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q380.** OABC is a parallelogram with OA = a and OC = c. M is the midpoint of AB and N is the midpoint of BC. Use vectors to show that MN is parallel to AC and half its length. (4 marks)
+**Q440.** OABC is a parallelogram with OA = a and OC = c. M is the midpoint of AB and N is the midpoint of BC. Use vectors to show that MN is parallel to AC and half its length. (4 marks)
 <!-- id: vce-spec12-vo-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -3084,7 +3572,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Vector operations; Cosine rule*
 
-**Q381.** If a = 2i + 3j and b = 4i − j, then a · b equals
+**Q441.** If a = 2i + 3j and b = 4i − j, then a · b equals
 <!-- id: vce-spec12-sp-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3093,7 +3581,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −5
 - D. 7
 
-**Q382.** Vectors a and b have |a| = 3 and |b| = 4, and the angle between them is 60°. Then a · b equals
+**Q442.** Vectors a and b have |a| = 3 and |b| = 4, and the angle between them is 60°. Then a · b equals
 <!-- id: vce-spec12-sp-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3102,7 +3590,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 6√3
 - D. 0
 
-**Q383.** The vectors a = 3i + kj and b = 4i − 6j are perpendicular. The value of k is
+**Q443.** The vectors a = 3i + kj and b = 4i − 6j are perpendicular. The value of k is
 <!-- id: vce-spec12-sp-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3111,7 +3599,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2
 - D. 1/2
 
-**Q384.** The vectors a = 2i + 5j and b = 6i + mj are parallel. The value of m is
+**Q444.** The vectors a = 2i + 5j and b = 6i + mj are parallel. The value of m is
 <!-- id: vce-spec12-sp-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3120,7 +3608,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 6
 - D. 15
 
-**Q385.** The angle between a = 3i + j and b = i + 2j is
+**Q445.** The angle between a = 3i + j and b = i + 2j is
 <!-- id: vce-spec12-sp-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3129,7 +3617,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 60°
 - D. 135°
 
-**Q386.** If a = 2i − 5j, then a · a equals
+**Q446.** If a = 2i − 5j, then a · a equals
 <!-- id: vce-spec12-sp-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3138,7 +3626,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 29
 - D. 9
 
-**Q387.** The scalar resolute of a = 5i + 2j in the direction of b = 3i + 4j is
+**Q447.** The scalar resolute of a = 5i + 2j in the direction of b = 3i + 4j is
 <!-- id: vce-spec12-sp-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3147,7 +3635,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 23/√29
 - D. 23/5
 
-**Q388.** The vector resolute of a = 2i + 4j in the direction of b = i + j is
+**Q448.** The vector resolute of a = 2i + 4j in the direction of b = i + j is
 <!-- id: vce-spec12-sp-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3156,7 +3644,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 3√2 i + 3√2 j
 - D. 2i + 4j
 
-**Q389.** Let a = 3i + 4j and b = 2i + j. The component of a perpendicular to b is
+**Q449.** Let a = 3i + 4j and b = 2i + j. The component of a perpendicular to b is
 <!-- id: vce-spec12-sp-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3165,7 +3653,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −i + 2j
 - D. −i − 2j
 
-**Q390.** Which pair of vectors is perpendicular?
+**Q450.** Which pair of vectors is perpendicular?
 <!-- id: vce-spec12-sp-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3174,7 +3662,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2i + 3j and 2i − 3j
 - D. 2i + 3j and 3i − 2j
 
-**Q391.** Vectors a and b satisfy |a| = 3, |b| = 4 and a · b = 0. Then |a + b| equals
+**Q451.** Vectors a and b satisfy |a| = 3, |b| = 4 and a · b = 0. Then |a + b| equals
 <!-- id: vce-spec12-sp-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3183,7 +3671,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 1
 - D. √7
 
-**Q392.** The cosine of the angle between a = 4i − 3j and b = 12i + 5j is
+**Q452.** The cosine of the angle between a = 4i − 3j and b = 12i + 5j is
 <!-- id: vce-spec12-sp-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3192,49 +3680,49 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 63/65
 - D. −33/65
 
-**Q393.** Find a · b if a = 5i − 2j and b = 3i + 4j. (1 mark)
+**Q453.** Find a · b if a = 5i − 2j and b = 3i + 4j. (1 mark)
 <!-- id: vce-spec12-sp-13 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q394.** Find the angle between a = 3i − j and b = 2i + 4j, correct to the nearest 0.1°. (2 marks)
+**Q454.** Find the angle between a = 3i − j and b = 2i + 4j, correct to the nearest 0.1°. (2 marks)
 <!-- id: vce-spec12-sp-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q395.** The vectors a = (k + 1)i + 3j and b = 4i − kj are perpendicular. Find k. (2 marks)
+**Q455.** The vectors a = (k + 1)i + 3j and b = 4i − kj are perpendicular. Find k. (2 marks)
 <!-- id: vce-spec12-sp-15 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q396.** Let a = 7i + j and b = 3i + 4j. Find (i) the scalar resolute of a in the direction of b, (ii) the vector resolute of a in the direction of b, (iii) the component of a perpendicular to b. (3 marks)
+**Q456.** Let a = 7i + j and b = 3i + 4j. Find (i) the scalar resolute of a in the direction of b, (ii) the vector resolute of a in the direction of b, (iii) the component of a perpendicular to b. (3 marks)
 <!-- id: vce-spec12-sp-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q397.** A triangle has vertices A(1, 2), B(4, 6) and C(8, 3). Use vectors to show that the angle at B is a right angle. (3 marks)
+**Q457.** A triangle has vertices A(1, 2), B(4, 6) and C(8, 3). Use vectors to show that the angle at B is a right angle. (3 marks)
 <!-- id: vce-spec12-sp-17 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q398.** Let a = 2i + j and b = i + 3j. Find the value of λ such that a + λb is perpendicular to b. (3 marks)
+**Q458.** Let a = 2i + j and b = i + 3j. Find the value of λ such that a + λb is perpendicular to b. (3 marks)
 <!-- id: vce-spec12-sp-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q399.** Vectors a and b have |a| = 2, |b| = 3 and the angle between them is 60°. Expand |a + b|² and hence find |a + b|. (4 marks)
+**Q459.** Vectors a and b have |a| = 2, |b| = 3 and the angle between them is 60°. Expand |a + b|² and hence find |a + b|. (4 marks)
 <!-- id: vce-spec12-sp-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q400.** O is the origin, A = (4, 1) and B = (2, 5). Using the component of OB perpendicular to OA, the perpendicular distance from B to the line OA is
+**Q460.** O is the origin, A = (4, 1) and B = (2, 5). Using the component of OB perpendicular to OA, the perpendicular distance from B to the line OA is
 <!-- id: vce-spec12-sp-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions*
@@ -3248,7 +3736,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Vector operations; Scalar product and projections; Geometric properties of triangles and quadrilaterals*
 
-**Q401.** The midpoint of A(2, −3) and B(6, 5) is
+**Q461.** The midpoint of A(2, −3) and B(6, 5) is
 <!-- id: vce-spec12-vg-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3257,7 +3745,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (8, 2)
 - D. (4, 4)
 
-**Q402.** Point P lies on AB with AP : PB = 2 : 3. If A and B have position vectors a and b, the position vector of P is
+**Q462.** Point P lies on AB with AP : PB = 2 : 3. If A and B have position vectors a and b, the position vector of P is
 <!-- id: vce-spec12-vg-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3266,7 +3754,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (3b − 2a)/5
 - D. (3a + 2b)/5
 
-**Q403.** The points A(1, 2), B(3, 8) and C(5, k) are collinear. The value of k is
+**Q463.** The points A(1, 2), B(3, 8) and C(5, k) are collinear. The value of k is
 <!-- id: vce-spec12-vg-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3275,7 +3763,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 11
 - D. 10
 
-**Q404.** ABCD is a parallelogram with A(0, 0), B(4, 1) and D(1, 3). The coordinates of C are
+**Q464.** ABCD is a parallelogram with A(0, 0), B(4, 1) and D(1, 3). The coordinates of C are
 <!-- id: vce-spec12-vg-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3284,7 +3772,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (5, 4)
 - D. (5, −2)
 
-**Q405.** Which condition, on its own, shows that the quadrilateral ABCD is a parallelogram?
+**Q465.** Which condition, on its own, shows that the quadrilateral ABCD is a parallelogram?
 <!-- id: vce-spec12-vg-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3293,7 +3781,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. |AB| = |CD|
 - D. AB · BC = 0
 
-**Q406.** A parallelogram has adjacent sides given by vectors p and q. It is a rhombus if and only if
+**Q466.** A parallelogram has adjacent sides given by vectors p and q. It is a rhombus if and only if
 <!-- id: vce-spec12-vg-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3302,7 +3790,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. p = q
 - D. p + q = 0
 
-**Q407.** Point P lies on AB with AP : PB = 1 : 2, where A = (−3, 4) and B = (6, −2). The coordinates of P are
+**Q467.** Point P lies on AB with AP : PB = 1 : 2, where A = (−3, 4) and B = (6, −2). The coordinates of P are
 <!-- id: vce-spec12-vg-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3311,7 +3799,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (0, 2)
 - D. (1, 0)
 
-**Q408.** The points A(1, 2), B(4, 3) and C(10, 5) satisfy
+**Q468.** The points A(1, 2), B(4, 3) and C(10, 5) satisfy
 <!-- id: vce-spec12-vg-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3320,7 +3808,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. C is the midpoint of AB
 - D. A, B, C are collinear with AB : BC = 1 : 2
 
-**Q409.** In triangle OAB, M is the midpoint of OA and N is the midpoint of OB, with OA = a and OB = b. The vector MN is
+**Q469.** In triangle OAB, M is the midpoint of OA and N is the midpoint of OB, with OA = a and OB = b. The vector MN is
 <!-- id: vce-spec12-vg-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3329,7 +3817,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (a + b)/2
 - D. b − a
 
-**Q410.** The quadrilateral ABCD has A(1, 1), B(5, 2), C(6, 6) and D(2, 5). It is best described as
+**Q470.** The quadrilateral ABCD has A(1, 1), B(5, 2), C(6, 6) and D(2, 5). It is best described as
 <!-- id: vce-spec12-vg-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3338,7 +3826,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. a square
 - D. a trapezium only
 
-**Q411.** Relative to a lighthouse, a boat P is at 3i + 4j km and a boat Q is at 9i − 4j km. The distance between the boats is
+**Q471.** Relative to a lighthouse, a boat P is at 3i + 4j km and a boat Q is at 9i − 4j km. The distance between the boats is
 <!-- id: vce-spec12-vg-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3347,7 +3835,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 14 km
 - D. 10 km
 
-**Q412.** In triangle ABC, A = (1, 2), B = (5, 0) and C = (3, 7). The point G on the median from A to the midpoint of BC, with AG : GM = 2 : 1, is
+**Q472.** In triangle ABC, A = (1, 2), B = (5, 0) and C = (3, 7). The point G on the median from A to the midpoint of BC, with AG : GM = 2 : 1, is
 <!-- id: vce-spec12-vg-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3356,49 +3844,49 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (3, 3)
 - D. (9, 9)
 
-**Q413.** Find the midpoint of P(−2, 7) and Q(8, −1). (1 mark)
+**Q473.** Find the midpoint of P(−2, 7) and Q(8, −1). (1 mark)
 <!-- id: vce-spec12-vg-13 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q414.** A = (2, 5) and B = (−8, 0). Find the coordinates of the point P on AB such that AP : PB = 3 : 2. (2 marks)
+**Q474.** A = (2, 5) and B = (−8, 0). Find the coordinates of the point P on AB such that AP : PB = 3 : 2. (2 marks)
 <!-- id: vce-spec12-vg-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q415.** Show that the points A(1, 1), B(4, 2) and C(10, 4) are collinear. (2 marks)
+**Q475.** Show that the points A(1, 1), B(4, 2) and C(10, 4) are collinear. (2 marks)
 <!-- id: vce-spec12-vg-15 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q416.** Show that P(0, 0), Q(4, 1), R(7, 5) and S(3, 4) form a parallelogram that is not a rectangle. (3 marks)
+**Q476.** Show that P(0, 0), Q(4, 1), R(7, 5) and S(3, 4) form a parallelogram that is not a rectangle. (3 marks)
 <!-- id: vce-spec12-vg-16 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q417.** Triangle ABC has M the midpoint of AB and N the midpoint of AC. Prove that MN is parallel to BC and MN = (1/2)BC. (3 marks)
+**Q477.** Triangle ABC has M the midpoint of AB and N the midpoint of AC. Prove that MN is parallel to BC and MN = (1/2)BC. (3 marks)
 <!-- id: vce-spec12-vg-17 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q418.** Prove that the diagonals of a parallelogram bisect each other. (3 marks)
+**Q478.** Prove that the diagonals of a parallelogram bisect each other. (3 marks)
 <!-- id: vce-spec12-vg-18 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q419.** Prove that an angle in a semicircle is a right angle. (4 marks)
+**Q479.** Prove that an angle in a semicircle is a right angle. (4 marks)
 <!-- id: vce-spec12-vg-19 -->
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q420.** In triangle OAB, OA = a and OB = b. M is the midpoint of AB, N is the midpoint of OB, and G is the point on OM with OG = (2/3)OM. Show that A, G and N are collinear. (4 marks)
+**Q480.** In triangle OAB, OA = a and OB = b. M is the midpoint of AB, N is the midpoint of OB, and G is the point on OM with OG = (2/3)OM. Show that A, G and N are collinear. (4 marks)
 <!-- id: vce-spec12-vg-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -3411,7 +3899,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Solving quadratic equations*
 
-**Q421.** The value of i²³ is
+**Q481.** The value of i²³ is
 <!-- id: vce-spec12-ca-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3420,7 +3908,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −i
 - D. −1
 
-**Q422.** (3 − 2i)(1 + 4i) equals
+**Q482.** (3 − 2i)(1 + 4i) equals
 <!-- id: vce-spec12-ca-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3429,7 +3917,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 11 + 14i
 - D. −5 + 14i
 
-**Q423.** (2 + 5i)/(1 − 2i) in the form a + bi is
+**Q483.** (2 + 5i)/(1 − 2i) in the form a + bi is
 <!-- id: vce-spec12-ca-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3438,7 +3926,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (−8 − 9i)/5
 - D. (−8 + 9i)/5
 
-**Q424.** If z = 4 − 3i, then z · z̄ equals
+**Q484.** If z = 4 − 3i, then z · z̄ equals
 <!-- id: vce-spec12-ca-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3447,7 +3935,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 5
 - D. −7
 
-**Q425.** If z = (2 + i)², then Im(z) is
+**Q485.** If z = (2 + i)², then Im(z) is
 <!-- id: vce-spec12-ca-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3456,7 +3944,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 1
 - D. 4
 
-**Q426.** Real numbers x and y satisfy (x + yi) + 2(x − yi) = 9 − 6i. Then
+**Q486.** Real numbers x and y satisfy (x + yi) + 2(x − yi) = 9 − 6i. Then
 <!-- id: vce-spec12-ca-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3465,7 +3953,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. x = 9, y = 6
 - D. x = 3, y = 2
 
-**Q427.** √(−18) written in terms of i is
+**Q487.** √(−18) written in terms of i is
 <!-- id: vce-spec12-ca-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3474,7 +3962,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −3√2
 - D. 9i
 
-**Q428.** (1 + i)⁴ equals
+**Q488.** (1 + i)⁴ equals
 <!-- id: vce-spec12-ca-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3483,7 +3971,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −4
 - D. −4i
 
-**Q429.** If z = 2 + 3i and w = 1 − i, then 3z̄ − 2w equals
+**Q489.** If z = 2 + 3i and w = 1 − i, then 3z̄ − 2w equals
 <!-- id: vce-spec12-ca-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3492,7 +3980,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 8 − 7i
 - D. 4 + 7i
 
-**Q430.** Which of the following is a square root of 8 − 6i?
+**Q490.** Which of the following is a square root of 8 − 6i?
 <!-- id: vce-spec12-ca-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3501,7 +3989,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 4 − 3i
 - D. 3 − i
 
-**Q431.** Real numbers x and y satisfy (x + yi)(1 + 2i) = 5i. Then
+**Q491.** Real numbers x and y satisfy (x + yi)(1 + 2i) = 5i. Then
 <!-- id: vce-spec12-ca-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3510,7 +3998,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. x = 2, y = 1
 - D. x = −2, y = 1
 
-**Q432.** The complex number z satisfies z + 2z̄ = 3 − 4i. Then z equals
+**Q492.** The complex number z satisfies z + 2z̄ = 3 − 4i. Then z equals
 <!-- id: vce-spec12-ca-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3519,49 +4007,49 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 3 + 4i
 - D. 3 − 4i
 
-**Q433.** Evaluate i⁴⁵ + i⁴⁶. (1 mark)
+**Q493.** Evaluate i⁴⁵ + i⁴⁶. (1 mark)
 <!-- id: vce-spec12-ca-13 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q434.** Express (4 + 3i)/(2 − i) in the form a + bi. (2 marks)
+**Q494.** Express (4 + 3i)/(2 − i) in the form a + bi. (2 marks)
 <!-- id: vce-spec12-ca-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q435.** Find real x and y such that 3(x + yi) + i(x − yi) = 7 + 5i. (2 marks)
+**Q495.** Find real x and y such that 3(x + yi) + i(x − yi) = 7 + 5i. (2 marks)
 <!-- id: vce-spec12-ca-15 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q436.** Find the square roots of 5 + 12i. (3 marks)
+**Q496.** Find the square roots of 5 + 12i. (3 marks)
 <!-- id: vce-spec12-ca-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q437.** Given z = 2 + i, find z² and z³ in the form a + bi. (3 marks)
+**Q497.** Given z = 2 + i, find z² and z³ in the form a + bi. (3 marks)
 <!-- id: vce-spec12-ca-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q438.** Let z = x + yi, where x and y are real. Show that z · z̄ = x² + y², and hence write 1/(3 − 4i) in the form a + bi. (3 marks)
+**Q498.** Let z = x + yi, where x and y are real. Show that z · z̄ = x² + y², and hence write 1/(3 − 4i) in the form a + bi. (3 marks)
 <!-- id: vce-spec12-ca-18 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q439.** Let z = 1 + 2i and w = 3 − i. Find (z + w̄)/(zw) in the form a + bi. (4 marks)
+**Q499.** Let z = 1 + 2i and w = 3 − i. Find (z + w̄)/(zw) in the form a + bi. (4 marks)
 <!-- id: vce-spec12-ca-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q440.** Find all complex numbers z such that z² = z̄. (4 marks)
+**Q500.** Find all complex numbers z such that z² = z̄. (4 marks)
 <!-- id: vce-spec12-ca-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -3572,7 +4060,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Complex arithmetic; Unit circle and trigonometric ratios*
 
-**Q441.** The principal argument of −1 + i is
+**Q501.** The principal argument of −1 + i is
 <!-- id: vce-spec12-pf-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3581,7 +4069,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −3π/4
 - D. 3π/4
 
-**Q442.** The principal argument of −√3 − i is
+**Q502.** The principal argument of −√3 − i is
 <!-- id: vce-spec12-pf-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3590,7 +4078,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. π/6
 - D. −π/6
 
-**Q443.** 2 cis(π/3) in Cartesian form is
+**Q503.** 2 cis(π/3) in Cartesian form is
 <!-- id: vce-spec12-pf-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3599,7 +4087,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2 + 2√3 i
 - D. 1/2 + (√3/2)i
 
-**Q444.** If z = 4 cis(π/6) and w = 3 cis(π/3), then zw equals
+**Q504.** If z = 4 cis(π/6) and w = 3 cis(π/3), then zw equals
 <!-- id: vce-spec12-pf-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3608,7 +4096,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 12 cis(π/2)
 - D. 12 cis(π/6)
 
-**Q445.** If z = 8 cis(2π/3) and w = 2 cis(π/2), then z/w equals
+**Q505.** If z = 8 cis(2π/3) and w = 2 cis(π/2), then z/w equals
 <!-- id: vce-spec12-pf-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3617,7 +4105,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 16 cis(π/6)
 - D. 4 cis(π/3)
 
-**Q446.** (1 + i)⁸ equals
+**Q506.** (1 + i)⁸ equals
 <!-- id: vce-spec12-pf-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3626,7 +4114,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −16
 - D. 16
 
-**Q447.** The complex number z = 3 + 2i is multiplied by i. The result is
+**Q507.** The complex number z = 3 + 2i is multiplied by i. The result is
 <!-- id: vce-spec12-pf-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3635,7 +4123,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −3 − 2i
 - D. 2 + 3i
 
-**Q448.** If Arg(z) = 2π/3, then Arg(z̄) is
+**Q508.** If Arg(z) = 2π/3, then Arg(z̄) is
 <!-- id: vce-spec12-pf-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3644,7 +4132,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −2π/3
 - D. −π/3
 
-**Q449.** The set of points satisfying |z − (1 − 2i)| = 3 in the complex plane is
+**Q509.** The set of points satisfying |z − (1 − 2i)| = 3 in the complex plane is
 <!-- id: vce-spec12-pf-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3653,7 +4141,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. a circle with centre (1, −2) and radius 9
 - D. a circle with centre (1, −2) and radius 3
 
-**Q450.** −2 + 2√3 i in polar form is
+**Q510.** −2 + 2√3 i in polar form is
 <!-- id: vce-spec12-pf-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3662,7 +4150,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2 cis(2π/3)
 - D. 4 cis(−π/3)
 
-**Q451.** 6 cis(−π/6) in Cartesian form is
+**Q511.** 6 cis(−π/6) in Cartesian form is
 <!-- id: vce-spec12-pf-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3671,7 +4159,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 3√3 − 3i
 - D. −3√3 − 3i
 
-**Q452.** (√3 − i)⁶ equals
+**Q512.** (√3 − i)⁶ equals
 <!-- id: vce-spec12-pf-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3680,49 +4168,49 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −64i
 - D. 64i
 
-**Q453.** Find |−5 + 12i|. (1 mark)
+**Q513.** Find |−5 + 12i|. (1 mark)
 <!-- id: vce-spec12-pf-13 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q454.** Express −3 + 3i in polar form r cis θ with θ the principal argument. (2 marks)
+**Q514.** Express −3 + 3i in polar form r cis θ with θ the principal argument. (2 marks)
 <!-- id: vce-spec12-pf-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q455.** Express 2√3 cis(−π/3) in the form a + bi. (2 marks)
+**Q515.** Express 2√3 cis(−π/3) in the form a + bi. (2 marks)
 <!-- id: vce-spec12-pf-15 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q456.** Let z = 2 cis(π/4) and w = √2 cis(−π/2). Find zw and z/w in polar form, and write zw in the form a + bi. (3 marks)
+**Q516.** Let z = 2 cis(π/4) and w = √2 cis(−π/2). Find zw and z/w in polar form, and write zw in the form a + bi. (3 marks)
 <!-- id: vce-spec12-pf-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q457.** Use De Moivre's theorem to find (1 − √3 i)⁴ in the form a + bi. (3 marks)
+**Q517.** Use De Moivre's theorem to find (1 − √3 i)⁴ in the form a + bi. (3 marks)
 <!-- id: vce-spec12-pf-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q458.** Let z = 4 + 2i. Find iz and z̄, and describe the geometric transformation of z that each represents. (3 marks)
+**Q518.** Let z = 4 + 2i. Find iz and z̄, and describe the geometric transformation of z that each represents. (3 marks)
 <!-- id: vce-spec12-pf-18 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q459.** Let z = −1 + √3 i. (a) Write z in polar form. (b) Find z³. (c) Hence find z⁹⁹. (4 marks)
+**Q519.** Let z = −1 + √3 i. (a) Write z in polar form. (b) Find z³. (c) Hence find z⁹⁹. (4 marks)
 <!-- id: vce-spec12-pf-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q460.** Let z = 1 + cis θ, where −π < θ < π. Show that z = 2cos(θ/2) cis(θ/2), and hence state |z| and Arg(z). (4 marks)
+**Q520.** Let z = 1 + cis θ, where −π < θ < π. Show that z = 2cos(θ/2) cis(θ/2), and hence state |z| and Arg(z). (4 marks)
 <!-- id: vce-spec12-pf-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -3733,7 +4221,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Complex arithmetic; Solving quadratic equations*
 
-**Q461.** The solutions of z² − 6z + 34 = 0 are
+**Q521.** The solutions of z² − 6z + 34 = 0 are
 <!-- id: vce-spec12-sq-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3742,7 +4230,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 3 ± 10i
 - D. 6 ± 5i
 
-**Q462.** Over the complex numbers, z² + 25 factorises as
+**Q522.** Over the complex numbers, z² + 25 factorises as
 <!-- id: vce-spec12-sq-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3751,7 +4239,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (z − 5i)(z + 5i)
 - D. (z − 5i)²
 
-**Q463.** A quadratic with real coefficients has 3 − 2i as one root. Its equation could be
+**Q523.** A quadratic with real coefficients has 3 − 2i as one root. Its equation could be
 <!-- id: vce-spec12-sq-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3760,7 +4248,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. z² − 6z + 5 = 0
 - D. z² − 6z − 13 = 0
 
-**Q464.** The cubic z³ − 5z² + 17z − 13 = 0 has a root 2 + 3i. Its real root is
+**Q524.** The cubic z³ − 5z² + 17z − 13 = 0 has a root 2 + 3i. Its real root is
 <!-- id: vce-spec12-sq-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3769,7 +4257,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2
 - D. 1
 
-**Q465.** z² + az + b = 0 has real coefficients and a root −1 + 2i. The values of a and b are
+**Q525.** z² + az + b = 0 has real coefficients and a root −1 + 2i. The values of a and b are
 <!-- id: vce-spec12-sq-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3778,7 +4266,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. a = 2, b = 3
 - D. a = 1, b = 5
 
-**Q466.** The solutions of 2z² + 2z + 5 = 0 are
+**Q526.** The solutions of 2z² + 2z + 5 = 0 are
 <!-- id: vce-spec12-sq-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3787,7 +4275,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (−1 ± 3i)/2
 - D. (−1 ± 6i)/4
 
-**Q467.** The polynomial P(z) = z² + k has (z − 3i) as a factor. The value of k is
+**Q527.** The polynomial P(z) = z² + k has (z − 3i) as a factor. The value of k is
 <!-- id: vce-spec12-sq-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3796,7 +4284,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −3
 - D. 9
 
-**Q468.** The solutions of z³ − z² + 4z − 4 = 0 are
+**Q528.** The solutions of z³ − z² + 4z − 4 = 0 are
 <!-- id: vce-spec12-sq-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3805,7 +4293,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −1, ±2i
 - D. 1, 2i
 
-**Q469.** The solutions of z² − 4z + 7 = 0 are
+**Q529.** The solutions of z² − 4z + 7 = 0 are
 <!-- id: vce-spec12-sq-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3814,7 +4302,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 4 ± i√3
 - D. −2 ± i√3
 
-**Q470.** Over the complex numbers, 4z² + 49 factorises as
+**Q530.** Over the complex numbers, 4z² + 49 factorises as
 <!-- id: vce-spec12-sq-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3823,7 +4311,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (2z − 7i)(2z + 7i)
 - D. (4z − 7i)(z + 7i)
 
-**Q471.** A polynomial with real coefficients has roots 2i and 3 − i. The smallest possible degree of the polynomial is
+**Q531.** A polynomial with real coefficients has roots 2i and 3 − i. The smallest possible degree of the polynomial is
 <!-- id: vce-spec12-sq-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3832,7 +4320,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 3
 - D. 5
 
-**Q472.** The polynomial z³ + az + b has real coefficients a and b and a root 1 + i. The values of a and b are
+**Q532.** The polynomial z³ + az + b has real coefficients a and b and a root 1 + i. The values of a and b are
 <!-- id: vce-spec12-sq-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -3841,49 +4329,49 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. a = 2, b = −4
 - D. a = −2, b = 4
 
-**Q473.** Solve z² + 49 = 0 over the complex numbers. (1 mark)
+**Q533.** Solve z² + 49 = 0 over the complex numbers. (1 mark)
 <!-- id: vce-spec12-sq-13 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q474.** Solve z² − 2z + 10 = 0 over the complex numbers. (2 marks)
+**Q534.** Solve z² − 2z + 10 = 0 over the complex numbers. (2 marks)
 <!-- id: vce-spec12-sq-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q475.** Find a quadratic equation with real coefficients that has 1 + 4i as a root. (2 marks)
+**Q535.** Find a quadratic equation with real coefficients that has 1 + 4i as a root. (2 marks)
 <!-- id: vce-spec12-sq-15 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q476.** Show that 2i is a root of z³ − 3z² + 4z − 12 = 0 and find the other roots. (3 marks)
+**Q536.** Show that 2i is a root of z³ − 3z² + 4z − 12 = 0 and find the other roots. (3 marks)
 <!-- id: vce-spec12-sq-16 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q477.** Given that z = 2 is a root of P(z) = z³ − 4z² + 6z − 4, solve P(z) = 0 over the complex numbers. (3 marks)
+**Q537.** Given that z = 2 is a root of P(z) = z³ − 4z² + 6z − 4, solve P(z) = 0 over the complex numbers. (3 marks)
 <!-- id: vce-spec12-sq-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q478.** The polynomial P(z) = z³ − 3z² + az + b has real coefficients a and b and a root 1 + 2i. Find a and b. (3 marks)
+**Q538.** The polynomial P(z) = z³ − 3z² + az + b has real coefficients a and b and a root 1 + 2i. Find a and b. (3 marks)
 <!-- id: vce-spec12-sq-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q479.** Factorise z⁴ − 16 completely over the complex numbers and hence solve z⁴ = 16. (4 marks)
+**Q539.** Factorise z⁴ − 16 completely over the complex numbers and hence solve z⁴ = 16. (4 marks)
 <!-- id: vce-spec12-sq-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q480.** The polynomial P(z) = z⁴ − 6z³ + 18z² − 30z + 25 has real coefficients and a root 1 + 2i. Solve P(z) = 0 over the complex numbers. (4 marks)
+**Q540.** The polynomial P(z) = z⁴ − 6z³ + 18z² − 30z + 25 has real coefficients and a root 1 + 2i. Solve P(z) = 0 over the complex numbers. (4 marks)
 <!-- id: vce-spec12-sq-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -3896,7 +4384,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Factorising quadratics and algebraic fractions*
 
-**Q481.** Technology-free. The remainder when P(x) = x³ − 4x² + 2x + 7 is divided by x − 3 is
+**Q541.** Technology-free. The remainder when P(x) = x³ − 4x² + 2x + 7 is divided by x − 3 is
 <!-- id: vce-spec12-pp-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3905,7 +4393,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 10
 - D. −4
 
-**Q482.** Technology-free. If x + 2 is a factor of x³ + kx² − x − 2, then k equals
+**Q542.** Technology-free. If x + 2 is a factor of x³ + kx² − x − 2, then k equals
 <!-- id: vce-spec12-pp-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3914,7 +4402,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2
 - D. 4
 
-**Q483.** Technology-free. The remainder when 2x³ − x + 5 is divided by 2x − 1 is
+**Q543.** Technology-free. The remainder when 2x³ − x + 5 is divided by 2x − 1 is
 <!-- id: vce-spec12-pp-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3923,7 +4411,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 19
 - D. 21/4
 
-**Q484.** Technology-free. When x³ − 2x² − 5x + 6 is divided by x − 1, the quotient is
+**Q544.** Technology-free. When x³ − 2x² − 5x + 6 is divided by x − 1, the quotient is
 <!-- id: vce-spec12-pp-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3932,7 +4420,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. x² + x − 6
 - D. x² − x − 4
 
-**Q485.** Technology-free. The number of distinct real solutions of (x − 2)²(x² + 4)(x + 1) = 0 is
+**Q545.** Technology-free. The number of distinct real solutions of (x − 2)²(x² + 4)(x + 1) = 0 is
 <!-- id: vce-spec12-pp-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3941,7 +4429,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 4
 - D. 5
 
-**Q486.** Technology-free. The cubic with roots −1, 2 and 3 and leading coefficient 2 is expanded. Its constant term is
+**Q546.** Technology-free. The cubic with roots −1, 2 and 3 and leading coefficient 2 is expanded. Its constant term is
 <!-- id: vce-spec12-pp-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3950,7 +4438,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 12
 - D. −6
 
-**Q487.** Technology-free. The sum of the roots of 2x³ − 5x² + 3x − 7 = 0 is
+**Q547.** Technology-free. The sum of the roots of 2x³ − 5x² + 3x − 7 = 0 is
 <!-- id: vce-spec12-pp-7 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3959,7 +4447,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 7/2
 - D. 3/2
 
-**Q488.** Technology-free. The product of the roots of 2x³ + 3x² − 8x + 12 = 0 is
+**Q548.** Technology-free. The product of the roots of 2x³ + 3x² − 8x + 12 = 0 is
 <!-- id: vce-spec12-pp-8 -->
 *Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3968,7 +4456,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −4
 - D. 4
 
-**Q489.** Technology-free. The correct form for the partial fraction decomposition of (3x + 1)/((x − 1)(x + 2)²) is
+**Q549.** Technology-free. The correct form for the partial fraction decomposition of (3x + 1)/((x − 1)(x + 2)²) is
 <!-- id: vce-spec12-pp-9 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3977,7 +4465,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. (Ax + B)/(x − 1) + C/(x + 2)²
 - D. A/(x − 1) + B/(x + 2) + C/(x + 2)²
 
-**Q490.** Technology-free. The correct form for the partial fraction decomposition of (x² + 2)/((x − 3)(x² + 1)) is
+**Q550.** Technology-free. The correct form for the partial fraction decomposition of (x² + 2)/((x − 3)(x² + 1)) is
 <!-- id: vce-spec12-pp-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3986,7 +4474,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. A/(x − 3) + B/(x + 1) + C/(x − 1)
 - D. (Ax + B)/(x − 3) + C/(x² + 1)
 
-**Q491.** Technology-free. If 5/((x − 1)(x + 4)) = A/(x − 1) + B/(x + 4), then A equals
+**Q551.** Technology-free. If 5/((x − 1)(x + 4)) = A/(x − 1) + B/(x + 4), then A equals
 <!-- id: vce-spec12-pp-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -3995,7 +4483,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 1
 - D. 1/5
 
-**Q492.** Technology-free. If (x + 7)/((x − 1)(x + 3)) = 2/(x − 1) + B/(x + 3), then B equals
+**Q552.** Technology-free. If (x + 7)/((x − 1)(x + 3)) = 2/(x − 1) + B/(x + 3), then B equals
 <!-- id: vce-spec12-pp-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4004,7 +4492,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2
 - D. −2
 
-**Q493.** Technology-free. When (2x² + 3)/((x + 1)(x − 2)) is written as q + (partial fractions), with q a polynomial, q equals
+**Q553.** Technology-free. When (2x² + 3)/((x + 1)(x − 2)) is written as q + (partial fractions), with q a polynomial, q equals
 <!-- id: vce-spec12-pp-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4013,7 +4501,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 1
 - D. 2x + 2
 
-**Q494.** Technology-free. Which of the following is a factor of P(x) = x³ − 7x + 6?
+**Q554.** Technology-free. Which of the following is a factor of P(x) = x³ − 7x + 6?
 <!-- id: vce-spec12-pp-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4022,7 +4510,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. x + 2
 - D. x − 2
 
-**Q495.** Technology-free. The polynomial 2x³ − x² + 4x − 3 has integer coefficients. By the rational root theorem, which of these cannot be a root?
+**Q555.** Technology-free. The polynomial 2x³ − x² + 4x − 3 has integer coefficients. By the rational root theorem, which of these cannot be a root?
 <!-- id: vce-spec12-pp-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4031,7 +4519,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2/3
 - D. −3
 
-**Q496.** Technology-free. When P(x) is divided by x² − 4 the remainder is 3x − 1. The remainder when P(x) is divided by x − 2 is
+**Q556.** Technology-free. When P(x) is divided by x² − 4 the remainder is 3x − 1. The remainder when P(x) is divided by x − 2 is
 <!-- id: vce-spec12-pp-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4040,7 +4528,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 3
 - D. −1
 
-**Q497.** Technology-free. If (x − 1)(x² + bx + c) = x³ − 4x² + 7x − 4 for all x, then
+**Q557.** Technology-free. If (x − 1)(x² + bx + c) = x³ − 4x² + 7x − 4 for all x, then
 <!-- id: vce-spec12-pp-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4049,7 +4537,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. b = −3, c = −4
 - D. b = 3, c = 4
 
-**Q498.** Technology-free. The graph of y = (x − 1)²(x + 2)³ at x = −2
+**Q558.** Technology-free. The graph of y = (x − 1)²(x + 2)³ at x = −2
 <!-- id: vce-spec12-pp-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4058,7 +4546,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. has a stationary point of inflection on the x-axis
 - D. has a vertical asymptote
 
-**Q499.** Technology-free. A polynomial P(x) of degree 5 is divided by x² + 1. The degrees of the quotient and the remainder are
+**Q559.** Technology-free. A polynomial P(x) of degree 5 is divided by x² + 1. The degrees of the quotient and the remainder are
 <!-- id: vce-spec12-pp-19 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4067,7 +4555,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2 and at most 1
 - D. 7 and 0
 
-**Q500.** Technology-free. Using 1/(k(k + 1)) = 1/k − 1/(k + 1), the sum 1/(1 × 2) + 1/(2 × 3) + … + 1/(99 × 100) equals
+**Q560.** Technology-free. Using 1/(k(k + 1)) = 1/k − 1/(k + 1), the sum 1/(1 × 2) + 1/(2 × 3) + … + 1/(99 × 100) equals
 <!-- id: vce-spec12-pp-20 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4076,7 +4564,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 100/101
 - D. 98/99
 
-**Q501.** Technology-free. In partial fractions, 3x/((x − 2)(x + 1)) equals
+**Q561.** Technology-free. In partial fractions, 3x/((x − 2)(x + 1)) equals
 <!-- id: vce-spec12-pp-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4085,7 +4573,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 3/(x − 2) − 1/(x + 1)
 - D. 2/(x − 2) + 1/(x + 1)
 
-**Q502.** Technology-free. If (x + 5)/(x + 2)² = A/(x + 2) + B/(x + 2)², then B equals
+**Q562.** Technology-free. If (x + 5)/(x + 2)² = A/(x + 2) + B/(x + 2)², then B equals
 <!-- id: vce-spec12-pp-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4094,7 +4582,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 5
 - D. −3
 
-**Q503.** Technology-free. In partial fractions, (2x² + x + 3)/((x + 1)(x² + 1)) equals
+**Q563.** Technology-free. In partial fractions, (2x² + x + 3)/((x + 1)(x² + 1)) equals
 <!-- id: vce-spec12-pp-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4103,7 +4591,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2/(x + 1) + 1/(x² + 1)
 - D. 4/(x + 1) − (2x − 1)/(x² + 1)
 
-**Q504.** Technology-free. When x⁴ − 1 is divided by x − 1, the quotient is
+**Q564.** Technology-free. When x⁴ − 1 is divided by x − 1, the quotient is
 <!-- id: vce-spec12-pp-24 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4112,7 +4600,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. x³ + x² + x
 - D. x³ + x² + x + 1
 
-**Q505.** Technology-free. The remainder when x⁵⁰ + 3 is divided by x + 1 is
+**Q565.** Technology-free. The remainder when x⁵⁰ + 3 is divided by x + 1 is
 <!-- id: vce-spec12-pp-25 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4121,7 +4609,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 4
 - D. −2
 
-**Q506.** Technology-free. If x² + 5x + 1 = (x + 2)² + a(x + 2) + b for all x, then
+**Q566.** Technology-free. If x² + 5x + 1 = (x + 2)² + a(x + 2) + b for all x, then
 <!-- id: vce-spec12-pp-26 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4130,7 +4618,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. a = −1, b = 5
 - D. a = 1, b = −5
 
-**Q507.** Technology-free. The roots of x³ − 3x² + 4x − 1 = 0 are α, β and γ. The value of α² + β² + γ² is
+**Q567.** Technology-free. The roots of x³ − 3x² + 4x − 1 = 0 are α, β and γ. The value of α² + β² + γ² is
 <!-- id: vce-spec12-pp-27 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4139,7 +4627,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. −1
 - D. 1
 
-**Q508.** Technology-active (CAS). The real solution of x³ − 2x − 5 = 0, correct to three decimal places, is
+**Q568.** Technology-active (CAS). The real solution of x³ − 2x − 5 = 0, correct to three decimal places, is
 <!-- id: vce-spec12-pp-28 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4148,7 +4636,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 2.096
 - D. 2.100
 
-**Q509.** Technology-active (CAS). The number of real solutions of 2x⁵ − 6x³ + 2x − 1 = 0 is
+**Q569.** Technology-active (CAS). The number of real solutions of 2x⁵ − 6x³ + 2x − 1 = 0 is
 <!-- id: vce-spec12-pp-29 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4157,7 +4645,7 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 5
 - D. 2
 
-**Q510.** Technology-free. In partial fractions, x³/(x² − 1) equals
+**Q570.** Technology-free. In partial fractions, x³/(x² − 1) equals
 <!-- id: vce-spec12-pp-30 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4166,151 +4654,151 @@ Consider the equation \(\cos 2x = 3\sin x - 1\).
 - C. 1/(2(x − 1)) + 1/(2(x + 1))
 - D. x − 1/(2(x − 1)) + 1/(2(x + 1))
 
-**Q511.** Technology-free. Find the quotient and remainder when 2x³ + 3x² − 4x + 5 is divided by x + 2. (2 marks)
+**Q571.** Technology-free. Find the quotient and remainder when 2x³ + 3x² − 4x + 5 is divided by x + 2. (2 marks)
 <!-- id: vce-spec12-pp-31 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q512.** Technology-free. Find the remainder when x⁴ − 3x³ + 2x − 1 is divided by x − 2. (1 mark)
+**Q572.** Technology-free. Find the remainder when x⁴ − 3x³ + 2x − 1 is divided by x − 2. (1 mark)
 <!-- id: vce-spec12-pp-32 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q513.** Technology-free. Factorise x³ + 2x² − 5x − 6 fully. (3 marks)
+**Q573.** Technology-free. Factorise x³ + 2x² − 5x − 6 fully. (3 marks)
 <!-- id: vce-spec12-pp-33 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q514.** Technology-free. P(x) = x³ + ax² + bx − 6 has factors x − 1 and x + 2. Find a and b, and the third linear factor. (3 marks)
+**Q574.** Technology-free. P(x) = x³ + ax² + bx − 6 has factors x − 1 and x + 2. Find a and b, and the third linear factor. (3 marks)
 <!-- id: vce-spec12-pp-34 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q515.** Technology-free. When x³ + kx² − 3x + 1 is divided by x − 2 the remainder is 5. Find k. (2 marks)
+**Q575.** Technology-free. When x³ + kx² − 3x + 1 is divided by x − 2 the remainder is 5. Find k. (2 marks)
 <!-- id: vce-spec12-pp-35 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q516.** Technology-free. Solve 2x³ − 3x² − 11x + 6 = 0. (3 marks)
+**Q576.** Technology-free. Solve 2x³ − 3x² − 11x + 6 = 0. (3 marks)
 <!-- id: vce-spec12-pp-36 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q517.** Technology-free. Express (4x + 5)/((x + 2)(x − 1)) in partial fractions. (2 marks)
+**Q577.** Technology-free. Express (4x + 5)/((x + 2)(x − 1)) in partial fractions. (2 marks)
 <!-- id: vce-spec12-pp-37 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q518.** Technology-free. Express (x² + 1)/(x(x − 1)²) in partial fractions. (3 marks)
+**Q578.** Technology-free. Express (x² + 1)/(x(x − 1)²) in partial fractions. (3 marks)
 <!-- id: vce-spec12-pp-38 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q519.** Technology-free. Express (3x² − x + 2)/((x − 1)(x² + 1)) in partial fractions. (3 marks)
+**Q579.** Technology-free. Express (3x² − x + 2)/((x − 1)(x² + 1)) in partial fractions. (3 marks)
 <!-- id: vce-spec12-pp-39 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q520.** Technology-free. Express (2x² − x + 3)/(x² − 1) as a polynomial plus partial fractions. (3 marks)
+**Q580.** Technology-free. Express (2x² − x + 3)/(x² − 1) as a polynomial plus partial fractions. (3 marks)
 <!-- id: vce-spec12-pp-40 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q521.** Technology-free. The roots of x³ − 4x² + x + 6 = 0 are α, β and γ. Find the value of 1/α + 1/β + 1/γ. (2 marks)
+**Q581.** Technology-free. The roots of x³ − 4x² + x + 6 = 0 are α, β and γ. Find the value of 1/α + 1/β + 1/γ. (2 marks)
 <!-- id: vce-spec12-pp-41 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q522.** Technology-free. Find the cubic with integer coefficients, leading coefficient 2, whose roots are 1/2, −1 and 3. Give it in expanded form. (2 marks)
+**Q582.** Technology-free. Find the cubic with integer coefficients, leading coefficient 2, whose roots are 1/2, −1 and 3. Give it in expanded form. (2 marks)
 <!-- id: vce-spec12-pp-42 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q523.** Technology-free. When P(x) is divided by x − 1 the remainder is 4, and when it is divided by x + 3 the remainder is −8. Find the remainder when P(x) is divided by (x − 1)(x + 3). (3 marks)
+**Q583.** Technology-free. When P(x) is divided by x − 1 the remainder is 4, and when it is divided by x + 3 the remainder is −8. Find the remainder when P(x) is divided by (x − 1)(x + 3). (3 marks)
 <!-- id: vce-spec12-pp-43 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q524.** Technology-free. Show that x − a is a factor of xⁿ − aⁿ for every positive integer n. (2 marks)
+**Q584.** Technology-free. Show that x − a is a factor of xⁿ − aⁿ for every positive integer n. (2 marks)
 <!-- id: vce-spec12-pp-44 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q525.** Technology-free. x² + x − 2 is a factor of x⁴ + ax³ + bx² − 5x + 2. Find a and b. (3 marks)
+**Q585.** Technology-free. x² + x − 2 is a factor of x⁴ + ax³ + bx² − 5x + 2. Find a and b. (3 marks)
 <!-- id: vce-spec12-pp-45 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q526.** Technology-free. Find the quotient and remainder when x⁴ + 2x² − 3x + 1 is divided by x² + x − 1. (3 marks)
+**Q586.** Technology-free. Find the quotient and remainder when x⁴ + 2x² − 3x + 1 is divided by x² + x − 1. (3 marks)
 <!-- id: vce-spec12-pp-46 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q527.** Technology-free. Express (x² + 2x + 3)/(x(x − 1)(x + 1)) in partial fractions. (3 marks)
+**Q587.** Technology-free. Express (x² + 2x + 3)/(x(x − 1)(x + 1)) in partial fractions. (3 marks)
 <!-- id: vce-spec12-pp-47 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q528.** Technology-free. Show that 2/(k(k + 2)) = 1/k − 1/(k + 2), and hence find the sum of 2/(k(k + 2)) for k = 1 to n. State the limit of this sum as n → ∞. (4 marks)
+**Q588.** Technology-free. Show that 2/(k(k + 2)) = 1/k − 1/(k + 2), and hence find the sum of 2/(k(k + 2)) for k = 1 to n. State the limit of this sum as n → ∞. (4 marks)
 <!-- id: vce-spec12-pp-48 -->
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q529.** Technology-active (CAS). Solve x³ − 4x² − 2x + 7 = 0, giving the solutions correct to two decimal places. (2 marks)
+**Q589.** Technology-active (CAS). Solve x³ − 4x² − 2x + 7 = 0, giving the solutions correct to two decimal places. (2 marks)
 <!-- id: vce-spec12-pp-49 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q530.** Technology-active (CAS). P(x) = x⁴ + ax³ + bx² + cx + 12 has factors x − 1, x − 2 and x + 3. Find the fourth linear factor and the values of a, b and c. (3 marks)
+**Q590.** Technology-active (CAS). P(x) = x⁴ + ax³ + bx² + cx + 12 has factors x − 1, x − 2 and x + 3. Find the fourth linear factor and the values of a, b and c. (3 marks)
 <!-- id: vce-spec12-pp-50 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q531.** Technology-free. Find the remainder when P(x) = (2x − 3)⁵ + x is divided by x − 2. (2 marks)
+**Q591.** Technology-free. Find the remainder when P(x) = (2x − 3)⁵ + x is divided by x − 2. (2 marks)
 <!-- id: vce-spec12-pp-51 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q532.** Technology-free. Use the rational root theorem to find all rational roots of 3x³ − x² − 12x + 4 = 0. (3 marks)
+**Q592.** Technology-free. Use the rational root theorem to find all rational roots of 3x³ − x² − 12x + 4 = 0. (3 marks)
 <!-- id: vce-spec12-pp-52 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q533.** Technology-free. P(x) = x³ + ax² + bx + 3 leaves a remainder of 5 when divided by x − 1 and a remainder of −13 when divided by x + 2. Find a and b. (3 marks)
+**Q593.** Technology-free. P(x) = x³ + ax² + bx + 3 leaves a remainder of 5 when divided by x − 1 and a remainder of −13 when divided by x + 2. Find a and b. (3 marks)
 <!-- id: vce-spec12-pp-53 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q534.** Technology-free. Express (2x² − 3x + 7)/((x + 1)²(x − 2)) in partial fractions. (4 marks)
+**Q594.** Technology-free. Express (2x² − 3x + 7)/((x + 1)²(x − 2)) in partial fractions. (4 marks)
 <!-- id: vce-spec12-pp-54 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q535.** Factorising a cubic with the factor theorem
+**Q595.** Factorising a cubic with the factor theorem
 <!-- id: vce-spec12-pp-m1 -->
 *Info: Calculation, Conceptual · 5 marks · about 7.5 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
 *Multi-part question · 5 marks · Technology-free · Original SAC-style question*
@@ -4325,7 +4813,7 @@ Let \(P(x) = x^3 - 3x^2 - 6x + 8\).
 
 **d.** Find the remainder when \(P(x)\) is divided by \(x + 1\). *(1 mark)*
 
-**Q536.** Partial fractions with an irreducible quadratic
+**Q596.** Partial fractions with an irreducible quadratic
 <!-- id: vce-spec12-pp-m2 -->
 *Info: Calculation, Conceptual · 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
 *Multi-part question · 4 marks · Technology-free · Original SAC-style question*
@@ -4338,7 +4826,7 @@ Let \(f(x) = \dfrac{x^2 + 7x - 2}{(x - 1)(x^2 + 2)}\).
 
 **c.** Find \(B\) and \(C\), and hence write \(f(x)\) in partial fractions. *(2 marks)*
 
-**Q537.** A box modelled by a cubic
+**Q597.** A box modelled by a cubic
 <!-- id: vce-spec12-pp-m3 -->
 *Info: Calculation, Application · 5 marks · about 7.5 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
 *Multi-part question · 5 marks · Technology-active (CAS) · Original SAC-style question*
@@ -4353,7 +4841,7 @@ An open box is made from a 20 cm by 12 cm sheet of card by cutting a square of s
 
 **d.** Use CAS to find the maximum volume, correct to two decimal places, and the value of \(x\) where it occurs. *(1 mark)*
 
-**Q538.** Remainders, factors and partial fractions
+**Q598.** Remainders, factors and partial fractions
 <!-- id: vce-spec12-pp-m4 -->
 *Info: Calculation, Conceptual · 8 marks · about 12 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs*
 *Multi-part question · 8 marks · Technology-free · Original SAC-style question*
@@ -4366,14 +4854,14 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 **c.** Hence express \(\dfrac{9x^2 + 8x - 6}{P(x)}\) in partial fractions. *(3 marks)*
 
-**Q539.** Technology-free. When P(x) is divided by x − 1, x − 2 and x − 3 the remainders are 2, 3 and 6 respectively. Find the remainder when P(x) is divided by (x − 1)(x − 2)(x − 3). (4 marks)
+**Q599.** Technology-free. When P(x) is divided by x − 1, x − 2 and x − 3 the remainders are 2, 3 and 6 respectively. Find the remainder when P(x) is divided by (x − 1)(x − 2)(x − 3). (4 marks)
 <!-- id: vce-spec12-pp-c1 -->
 *Challenge question*
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
 
 *Written answer*
 
-**Q540.** Technology-free. The equation x³ − 9x² + bx − 15 = 0 has three real roots that form an arithmetic sequence. Find the roots and the value of b. (4 marks)
+**Q600.** Technology-free. The equation x³ − 9x² + bx − 15 = 0 has three real roots that form an arithmetic sequence. Find the roots and the value of b. (4 marks)
 <!-- id: vce-spec12-pp-c2 -->
 *Challenge question*
 *Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -4384,7 +4872,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Algebraic fractions and factorising*
 
-**Q541.** The graph of y = f(x) crosses the x-axis at x = 3. What happens to the graph of y = 1/f(x) at x = 3?
+**Q601.** The graph of y = f(x) crosses the x-axis at x = 3. What happens to the graph of y = 1/f(x) at x = 3?
 <!-- id: vce-spec12-rf-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4393,7 +4881,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. It has a horizontal asymptote at y = 3
 - D. It also crosses the x-axis at x = 3
 
-**Q542.** The graph of y = f(x) has a local maximum at (2, 5), with f(x) > 0 near x = 2. The graph of y = 1/f(x) has a
+**Q602.** The graph of y = f(x) has a local maximum at (2, 5), with f(x) > 0 near x = 2. The graph of y = 1/f(x) has a
 <!-- id: vce-spec12-rf-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4402,7 +4890,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. local minimum at (2, 1/5)
 - D. local maximum at (2, 5)
 
-**Q543.** The vertical asymptote of y = (2x + 1)/(3x − 6) is
+**Q603.** The vertical asymptote of y = (2x + 1)/(3x − 6) is
 <!-- id: vce-spec12-rf-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4411,7 +4899,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. x = −2
 - D. x = 2
 
-**Q544.** The horizontal asymptote of y = (4x − 3)/(2x + 5) is
+**Q604.** The horizontal asymptote of y = (4x − 3)/(2x + 5) is
 <!-- id: vce-spec12-rf-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4420,7 +4908,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y = 4
 - D. y = −3/5
 
-**Q545.** The range of y = 3/(x − 1) + 2 is
+**Q605.** The range of y = 3/(x − 1) + 2 is
 <!-- id: vce-spec12-rf-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4429,7 +4917,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y ≠ 3
 - D. y ≠ −2
 
-**Q546.** The y-intercept of y = 1/(x² − 4) is
+**Q606.** The y-intercept of y = 1/(x² − 4) is
 <!-- id: vce-spec12-rf-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4438,7 +4926,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. −1/4
 - D. undefined
 
-**Q547.** Which point lies on both the graph of y = x − 2 and the graph of y = 1/(x − 2)?
+**Q607.** Which point lies on both the graph of y = x − 2 and the graph of y = 1/(x − 2)?
 <!-- id: vce-spec12-rf-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4447,7 +4935,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (0, −2)
 - D. (3, 1)
 
-**Q548.** For x > 0, the minimum value of y = 4x + 9/x is
+**Q608.** For x > 0, the minimum value of y = 4x + 9/x is
 <!-- id: vce-spec12-rf-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4456,7 +4944,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 13
 - D. There is no minimum
 
-**Q549.** The asymptotes of y = x + 1/x are
+**Q609.** The asymptotes of y = x + 1/x are
 <!-- id: vce-spec12-rf-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4465,7 +4953,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. x = 0 and y = x
 - D. y = x and y = −x
 
-**Q550.** The range of y = 2/(x + 3)² − 1 is
+**Q610.** The range of y = 2/(x + 3)² − 1 is
 <!-- id: vce-spec12-rf-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4474,7 +4962,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y ≥ −1
 - D. y > −1
 
-**Q551.** The x-intercept of y = (x + 2)/(x − 1) is
+**Q611.** The x-intercept of y = (x + 2)/(x − 1) is
 <!-- id: vce-spec12-rf-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4483,7 +4971,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (1, 0)
 - D. (0, −2)
 
-**Q552.** The function f(x) = x² + 1 has minimum value 1 at x = 0. The range of y = 1/(x² + 1) is
+**Q612.** The function f(x) = x² + 1 has minimum value 1 at x = 0. The range of y = 1/(x² + 1) is
 <!-- id: vce-spec12-rf-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4492,49 +4980,49 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y > 0
 - D. −1 ≤ y ≤ 1
 
-**Q553.** Find the equations of the asymptotes of y = (3x − 1)/(x + 2). (2 marks)
+**Q613.** Find the equations of the asymptotes of y = (3x − 1)/(x + 2). (2 marks)
 <!-- id: vce-spec12-rf-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q554.** For y = (2x + 3)/(x − 1), find the axis intercepts and the equations of the asymptotes. (3 marks)
+**Q614.** For y = (2x + 3)/(x − 1), find the axis intercepts and the equations of the asymptotes. (3 marks)
 <!-- id: vce-spec12-rf-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q555.** The function f(x) = x² − 9. State the equations of the vertical asymptotes of y = 1/f(x) and the coordinates and nature of its turning point. (2 marks)
+**Q615.** The function f(x) = x² − 9. State the equations of the vertical asymptotes of y = 1/f(x) and the coordinates and nature of its turning point. (2 marks)
 <!-- id: vce-spec12-rf-15 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q556.** For y = 2/(x − 1)² + 3, state the equations of the asymptotes, the range, and the y-intercept. (3 marks)
+**Q616.** For y = 2/(x − 1)² + 3, state the equations of the asymptotes, the range, and the y-intercept. (3 marks)
 <!-- id: vce-spec12-rf-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q557.** (a) Show that x + 1/x ≥ 2 for x > 0 by expanding (√x − 1/√x)². (b) State the value of x for which equality holds. (3 marks)
+**Q617.** (a) Show that x + 1/x ≥ 2 for x > 0 by expanding (√x − 1/√x)². (b) State the value of x for which equality holds. (3 marks)
 <!-- id: vce-spec12-rf-17 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q558.** The graph of y = (ax + b)/(x + c) has vertical asymptote x = 2, horizontal asymptote y = 3 and y-intercept (0, 1). Find a, b and c, and the x-intercept. (4 marks)
+**Q618.** The graph of y = (ax + b)/(x + c) has vertical asymptote x = 2, horizontal asymptote y = 3 and y-intercept (0, 1). Find a, b and c, and the x-intercept. (4 marks)
 <!-- id: vce-spec12-rf-18 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q559.** State the maximal domain and the range of y = (x − 4)/(2x + 1). (2 marks)
+**Q619.** State the maximal domain and the range of y = (x − 4)/(2x + 1). (2 marks)
 <!-- id: vce-spec12-rf-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q560.** Find all values of k for which the line y = k meets the graph of y = x + 4/x exactly twice, and justify using a quadratic equation. (4 marks)
+**Q620.** Find all values of k for which the line y = k meets the graph of y = x + 4/x exactly twice, and justify using a quadratic equation. (4 marks)
 <!-- id: vce-spec12-rf-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -4545,7 +5033,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Completing the square*
 
-**Q561.** The circle x² + y² − 6x + 4y − 3 = 0 has centre and radius
+**Q621.** The circle x² + y² − 6x + 4y − 3 = 0 has centre and radius
 <!-- id: vce-spec12-cn-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4554,7 +5042,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. centre (3, −2), radius 4
 - D. centre (3, −2), radius 2
 
-**Q562.** The range of the ellipse (x − 1)²/9 + (y + 2)²/4 = 1 is
+**Q622.** The range of the ellipse (x − 1)²/9 + (y + 2)²/4 = 1 is
 <!-- id: vce-spec12-cn-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4563,7 +5051,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. −2 ≤ y ≤ 2
 - D. −4 ≤ y ≤ 4
 
-**Q563.** The asymptotes of the hyperbola x²/16 − y²/9 = 1 are
+**Q623.** The asymptotes of the hyperbola x²/16 − y²/9 = 1 are
 <!-- id: vce-spec12-cn-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4572,7 +5060,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y = ±(16/9)x
 - D. y = ±(3/4)x
 
-**Q564.** Which equation represents an ellipse?
+**Q624.** Which equation represents an ellipse?
 <!-- id: vce-spec12-cn-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4581,7 +5069,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 4x² + 4y² = 36
 - D. xy = 4
 
-**Q565.** The vertices of the hyperbola (y − 1)²/4 − (x + 3)²/25 = 1 are
+**Q625.** The vertices of the hyperbola (y − 1)²/4 − (x + 3)²/25 = 1 are
 <!-- id: vce-spec12-cn-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4590,7 +5078,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (−3, 3) and (−3, −1)
 - D. (−3, 6) and (−3, −4)
 
-**Q566.** The line y = x meets the circle x² + y² = 18 at the points
+**Q626.** The line y = x meets the circle x² + y² = 18 at the points
 <!-- id: vce-spec12-cn-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4599,7 +5087,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (√3, √3) and (−√3, −√3)
 - D. (3, 3) and (−3, −3)
 
-**Q567.** A circle has a diameter with endpoints (1, 2) and (5, −4). Its equation is
+**Q627.** A circle has a diameter with endpoints (1, 2) and (5, −4). Its equation is
 <!-- id: vce-spec12-cn-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4608,7 +5096,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (x + 3)² + (y − 1)² = 13
 - D. (x − 3)² + (y + 1)² = 26
 
-**Q568.** The length of the major axis of the ellipse 4x² + y² = 16 is
+**Q628.** The length of the major axis of the ellipse 4x² + y² = 16 is
 <!-- id: vce-spec12-cn-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4617,7 +5105,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 16
 - D. 2
 
-**Q569.** The curve x² + 4y² − 2x + 16y + 13 = 0 has centre
+**Q629.** The curve x² + 4y² − 2x + 16y + 13 = 0 has centre
 <!-- id: vce-spec12-cn-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4626,7 +5114,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (1, −2)
 - D. (1, −4)
 
-**Q570.** The number of points of intersection of the line y = x + 6 and the circle x² + y² = 16 is
+**Q630.** The number of points of intersection of the line y = x + 6 and the circle x² + y² = 16 is
 <!-- id: vce-spec12-cn-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4635,7 +5123,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. infinitely many
 - D. 0
 
-**Q571.** The asymptotes of the hyperbola y²/9 − x²/4 = 1 are
+**Q631.** The asymptotes of the hyperbola y²/9 − x²/4 = 1 are
 <!-- id: vce-spec12-cn-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4644,7 +5132,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y = ±(9/4)x
 - D. y = ±(4/9)x
 
-**Q572.** The domain of the hyperbola x²/9 − y²/16 = 1 is
+**Q632.** The domain of the hyperbola x²/9 − y²/16 = 1 is
 <!-- id: vce-spec12-cn-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4653,49 +5141,49 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. all real x
 - D. x ≥ 3
 
-**Q573.** Find the centre and radius of the circle x² + y² + 8x − 2y + 8 = 0. (2 marks)
+**Q633.** Find the centre and radius of the circle x² + y² + 8x − 2y + 8 = 0. (2 marks)
 <!-- id: vce-spec12-cn-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q574.** Find the equation of the circle with centre (2, −3) that passes through (5, 1). (2 marks)
+**Q634.** Find the equation of the circle with centre (2, −3) that passes through (5, 1). (2 marks)
 <!-- id: vce-spec12-cn-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q575.** Find the points where the line y = x + 1 meets the circle x² + y² = 5. (3 marks)
+**Q635.** Find the points where the line y = x + 1 meets the circle x² + y² = 5. (3 marks)
 <!-- id: vce-spec12-cn-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q576.** Sketch features of 9x² + 4y² = 36: write it in standard form, then state its axis intercepts, domain and range. (3 marks)
+**Q636.** Sketch features of 9x² + 4y² = 36: write it in standard form, then state its axis intercepts, domain and range. (3 marks)
 <!-- id: vce-spec12-cn-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q577.** For the hyperbola (x − 2)²/9 − (y + 1)²/16 = 1, state the centre, the vertices and the equations of the asymptotes. (3 marks)
+**Q637.** For the hyperbola (x − 2)²/9 − (y + 1)²/16 = 1, state the centre, the vertices and the equations of the asymptotes. (3 marks)
 <!-- id: vce-spec12-cn-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q578.** Show that 4x² − y² + 8x + 4y − 4 = 0 is a hyperbola, and state its centre and the equations of its asymptotes. (3 marks)
+**Q638.** Show that 4x² − y² + 8x + 4y − 4 = 0 is a hyperbola, and state its centre and the equations of its asymptotes. (3 marks)
 <!-- id: vce-spec12-cn-18 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q579.** Find the values of k for which the line y = x + k is tangent to the circle x² + y² = 25. (4 marks)
+**Q639.** Find the values of k for which the line y = x + k is tangent to the circle x² + y² = 25. (4 marks)
 <!-- id: vce-spec12-cn-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q580.** A hyperbola has centre (1, 2), a vertex at (5, 2) and asymptotes with gradients ±3/4. Find its equation and the y-values of the points where the line x = 9 meets it. (4 marks)
+**Q640.** A hyperbola has centre (1, 2), a vertex at (5, 2) and asymptotes with gradients ±3/4. Find its equation and the y-values of the points where the line x = 9 meets it. (4 marks)
 <!-- id: vce-spec12-cn-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -4706,7 +5194,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Circles, ellipses and hyperbolas; Function notation and substitution*
 
-**Q581.** A curve has parametric equations x = 2t + 1, y = t − 3. Its Cartesian equation is
+**Q641.** A curve has parametric equations x = 2t + 1, y = t − 3. Its Cartesian equation is
 <!-- id: vce-spec12-pe-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4715,7 +5203,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y = (x + 7)/2
 - D. y = 2x + 7
 
-**Q582.** The curve x = t², y = 2t has Cartesian equation
+**Q642.** The curve x = t², y = 2t has Cartesian equation
 <!-- id: vce-spec12-pe-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4724,7 +5212,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y² = 4x
 - D. y = 4x²
 
-**Q583.** The parametric equations x = 3 cos t, y = 3 sin t describe the curve
+**Q643.** The parametric equations x = 3 cos t, y = 3 sin t describe the curve
 <!-- id: vce-spec12-pe-3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4733,7 +5221,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. x²/3 + y²/3 = 1
 - D. x² − y² = 9
 
-**Q584.** The curve x = 2 cos t, y = 5 sin t has Cartesian equation
+**Q644.** The curve x = 2 cos t, y = 5 sin t has Cartesian equation
 <!-- id: vce-spec12-pe-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4742,7 +5230,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. x² + y² = 29
 - D. x²/4 + y²/25 = 1
 
-**Q585.** For x = t + 1, y = t² − 2t with 0 ≤ t ≤ 3, the range of y is
+**Q645.** For x = t + 1, y = t² − 2t with 0 ≤ t ≤ 3, the range of y is
 <!-- id: vce-spec12-pe-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4751,7 +5239,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. −1 ≤ y ≤ 0
 - D. 1 ≤ y ≤ 4
 
-**Q586.** The graph of x = 2 cos t, y = 2 sin t for 0 ≤ t ≤ π/2 is
+**Q646.** The graph of x = 2 cos t, y = 2 sin t for 0 ≤ t ≤ π/2 is
 <!-- id: vce-spec12-pe-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4760,7 +5248,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. a quarter circle of radius 2 in the first quadrant
 - D. a quarter circle of radius 2 in the second quadrant
 
-**Q587.** A particle moves with x = 3 cos t, y = −3 sin t as t increases from 0. It moves
+**Q647.** A particle moves with x = 3 cos t, y = −3 sin t as t increases from 0. It moves
 <!-- id: vce-spec12-pe-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4769,7 +5257,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. clockwise starting at (0, 3)
 - D. clockwise starting at (3, 0)
 
-**Q588.** The point (7, 5) lies on the curve x = t + 4, y = t² − 4. The value of t is
+**Q648.** The point (7, 5) lies on the curve x = t + 4, y = t² − 4. The value of t is
 <!-- id: vce-spec12-pe-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4778,7 +5266,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. −3
 - D. 11
 
-**Q589.** Which pair of parametric equations describes the line y = 3x − 2?
+**Q649.** Which pair of parametric equations describes the line y = 3x − 2?
 <!-- id: vce-spec12-pe-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4787,7 +5275,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. x = t + 1, y = 3t + 1
 - D. x = t, y = 3t + 2
 
-**Q590.** The parametric equations x = 1 + 2 cos t, y = −3 + 2 sin t describe a circle with
+**Q650.** The parametric equations x = 1 + 2 cos t, y = −3 + 2 sin t describe a circle with
 <!-- id: vce-spec12-pe-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4796,7 +5284,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. centre (1, 3), radius 2
 - D. centre (1, −3), radius 2
 
-**Q591.** A particle has position x = 3t, y = 4 − t² for t ≥ 0. At what time are its x- and y-coordinates equal?
+**Q651.** A particle has position x = 3t, y = 4 − t² for t ≥ 0. At what time are its x- and y-coordinates equal?
 <!-- id: vce-spec12-pe-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4805,7 +5293,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. t = −4
 - D. t = 3
 
-**Q592.** The curve x = 1/t, y = t² (t ≠ 0) has Cartesian equation
+**Q652.** The curve x = 1/t, y = t² (t ≠ 0) has Cartesian equation
 <!-- id: vce-spec12-pe-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -4814,49 +5302,49 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y = 1/x
 - D. y = x/2
 
-**Q593.** Find the Cartesian equation of the curve x = 4 − t, y = t² + 1. (2 marks)
+**Q653.** Find the Cartesian equation of the curve x = 4 − t, y = t² + 1. (2 marks)
 <!-- id: vce-spec12-pe-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q594.** A curve has parametric equations x = 3 cos t, y = 1 + 2 sin t for 0 ≤ t ≤ π. Find its Cartesian equation and state the range of y. (3 marks)
+**Q654.** A curve has parametric equations x = 3 cos t, y = 1 + 2 sin t for 0 ≤ t ≤ π. Find its Cartesian equation and state the range of y. (3 marks)
 <!-- id: vce-spec12-pe-14 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q595.** Write parametric equations for the circle with centre (2, −1) and radius 5, traversed once anticlockwise starting at (7, −1), including the interval for t. (2 marks)
+**Q655.** Write parametric equations for the circle with centre (2, −1) and radius 5, traversed once anticlockwise starting at (7, −1), including the interval for t. (2 marks)
 <!-- id: vce-spec12-pe-15 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q596.** A ball's position at time t seconds is x = 2t, y = 8t − t² metres, t ≥ 0. (a) Find the Cartesian equation of its path. (b) Find when and where it returns to the ground (y = 0). (3 marks)
+**Q656.** A ball's position at time t seconds is x = 2t, y = 8t − t² metres, t ≥ 0. (a) Find the Cartesian equation of its path. (b) Find when and where it returns to the ground (y = 0). (3 marks)
 <!-- id: vce-spec12-pe-16 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q597.** Show that the curve x = t + 1/t, y = t − 1/t satisfies x² − y² = 4, and name the type of curve. (3 marks)
+**Q657.** Show that the curve x = t + 1/t, y = t − 1/t satisfies x² − y² = 4, and name the type of curve. (3 marks)
 <!-- id: vce-spec12-pe-17 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q598.** A line segment has parametric equations x = 1 + 2t, y = 3 − t for 0 ≤ t ≤ 3. Find its endpoints and write its Cartesian equation with the domain. (3 marks)
+**Q658.** A line segment has parametric equations x = 1 + 2t, y = 3 − t for 0 ≤ t ≤ 3. Find its endpoints and write its Cartesian equation with the domain. (3 marks)
 <!-- id: vce-spec12-pe-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q599.** Particle A has position x = 2t, y = t² and particle B has position x = 8 − 2t, y = 2t at time t ≥ 0. (a) Find the Cartesian equation of A's path. (b) Show the particles collide and find where. (4 marks)
+**Q659.** Particle A has position x = 2t, y = t² and particle B has position x = 8 − 2t, y = 2t at time t ≥ 0. (a) Find the Cartesian equation of A's path. (b) Show the particles collide and find where. (4 marks)
 <!-- id: vce-spec12-pe-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q600.** A curve has parametric equations x = sin t, y = cos 2t, t ∈ R. Find its Cartesian equation, and state its domain and range. (4 marks)
+**Q660.** A curve has parametric equations x = sin t, y = cos 2t, t ∈ R. Find its Cartesian equation, and state its domain and range. (4 marks)
 <!-- id: vce-spec12-pe-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -4867,7 +5355,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 *Exam relevance: Low (less central; assessed less often) · Prerequisites: Parametric equations; Argand diagram and polar form; Unit circle and trigonometric ratios*
 
-**Q601.** The point with polar coordinates (4, π/3) has Cartesian coordinates
+**Q661.** The point with polar coordinates (4, π/3) has Cartesian coordinates
 <!-- id: vce-spec12-po-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4876,7 +5364,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (−2, 2√3)
 - D. (2√2, 2√2)
 
-**Q602.** The point (−1, 1) in Cartesian form has polar coordinates (r, θ), with r > 0 and 0 ≤ θ < 2π, equal to
+**Q662.** The point (−1, 1) in Cartesian form has polar coordinates (r, θ), with r > 0 and 0 ≤ θ < 2π, equal to
 <!-- id: vce-spec12-po-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4885,7 +5373,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (√2, 5π/4)
 - D. (√2, 3π/4)
 
-**Q603.** Which polar coordinates represent the same point as (3, π/6)?
+**Q663.** Which polar coordinates represent the same point as (3, π/6)?
 <!-- id: vce-spec12-po-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4894,7 +5382,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (3, 7π/6)
 - D. (−3, π/6)
 
-**Q604.** The curve r = 4 has Cartesian equation
+**Q664.** The curve r = 4 has Cartesian equation
 <!-- id: vce-spec12-po-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4903,7 +5391,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. x² + y² = 16
 - D. x² + y² = 4
 
-**Q605.** The graph of θ = 2π/3 is part of the line with Cartesian equation
+**Q665.** The graph of θ = 2π/3 is part of the line with Cartesian equation
 <!-- id: vce-spec12-po-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4912,7 +5400,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. y = −x/√3
 - D. y = x/√3
 
-**Q606.** The curve r = 6 cos θ has Cartesian equation
+**Q666.** The curve r = 6 cos θ has Cartesian equation
 <!-- id: vce-spec12-po-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4921,7 +5409,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. x² + (y − 3)² = 9
 - D. (x − 3)² + y² = 9
 
-**Q607.** The graph of r = 4 sin θ is a circle with
+**Q667.** The graph of r = 4 sin θ is a circle with
 <!-- id: vce-spec12-po-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4930,7 +5418,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. centre (0, 4) and radius 4
 - D. centre (0, 2) and radius 4
 
-**Q608.** The maximum value of r on the cardioid r = 3(1 + cos θ) is
+**Q668.** The maximum value of r on the cardioid r = 3(1 + cos θ) is
 <!-- id: vce-spec12-po-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4939,7 +5427,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 6
 - D. 9
 
-**Q609.** On r = 2(1 + cos θ), 0 ≤ θ < 2π, the value of θ for which r = 0 is
+**Q669.** On r = 2(1 + cos θ), 0 ≤ θ < 2π, the value of θ for which r = 0 is
 <!-- id: vce-spec12-po-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4948,7 +5436,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 2π
 - D. π
 
-**Q610.** On the spiral r = 2θ (θ ≥ 0), the point where θ = π has Cartesian coordinates
+**Q670.** On the spiral r = 2θ (θ ≥ 0), the point where θ = π has Cartesian coordinates
 <!-- id: vce-spec12-po-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4957,7 +5445,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (0, 2π)
 - D. (−2, 0)
 
-**Q611.** The Cartesian equation x² + y² = 2y, converted to polar form (r ≠ 0), is
+**Q671.** The Cartesian equation x² + y² = 2y, converted to polar form (r ≠ 0), is
 <!-- id: vce-spec12-po-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4966,7 +5454,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. r = 2
 - D. r² = 2 sin θ
 
-**Q612.** The line y = 3 has polar equation
+**Q672.** The line y = 3 has polar equation
 <!-- id: vce-spec12-po-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Low (less central; assessed less often); multiple choice, as in school exams*
 
@@ -4975,49 +5463,49 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. r = 3/sin θ
 - D. r = 3/cos θ
 
-**Q613.** Convert the point (−2√3, 2) to polar coordinates (r, θ) with r > 0 and −π < θ ≤ π. (2 marks)
+**Q673.** Convert the point (−2√3, 2) to polar coordinates (r, θ) with r > 0 and −π < θ ≤ π. (2 marks)
 <!-- id: vce-spec12-po-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q614.** Convert the polar point (6, 2π/3) to Cartesian coordinates. (2 marks)
+**Q674.** Convert the polar point (6, 2π/3) to Cartesian coordinates. (2 marks)
 <!-- id: vce-spec12-po-14 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q615.** Show that r = −4 cos θ is a circle and state its centre and radius. (3 marks)
+**Q675.** Show that r = −4 cos θ is a circle and state its centre and radius. (3 marks)
 <!-- id: vce-spec12-po-15 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q616.** Convert x² + (y + 3)² = 9 to polar form, and hence state the greatest value of r for r ≥ 0. (3 marks)
+**Q676.** Convert x² + (y + 3)² = 9 to polar form, and hence state the greatest value of r for r ≥ 0. (3 marks)
 <!-- id: vce-spec12-po-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q617.** For the cardioid r = 3(1 + cos θ), 0 ≤ θ < 2π, find (a) the maximum value of r, (b) the value of θ where r = 0, and (c) the Cartesian coordinates of the point where θ = π/2. (3 marks)
+**Q677.** For the cardioid r = 3(1 + cos θ), 0 ≤ θ < 2π, find (a) the maximum value of r, (b) the value of θ where r = 0, and (c) the Cartesian coordinates of the point where θ = π/2. (3 marks)
 <!-- id: vce-spec12-po-17 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q618.** The spiral r = aθ (θ ≥ 0) passes through the point with polar coordinates (6, 3π). Find a, the value of r when θ = π, and the Cartesian coordinates of that point. (3 marks)
+**Q678.** The spiral r = aθ (θ ≥ 0) passes through the point with polar coordinates (6, 3π). Find a, the value of r when θ = π, and the Cartesian coordinates of that point. (3 marks)
 <!-- id: vce-spec12-po-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q619.** Find the polar and Cartesian coordinates of the points of intersection of the curves r = 2 and r = 4 cos θ. (4 marks)
+**Q679.** Find the polar and Cartesian coordinates of the points of intersection of the curves r = 2 and r = 4 cos θ. (4 marks)
 <!-- id: vce-spec12-po-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q620.** Show that r = 6 cos θ + 8 sin θ is a circle and find its centre and radius in Cartesian form. (4 marks)
+**Q680.** Show that r = 6 cos θ + 8 sin θ is a circle and find its centre and radius in Cartesian form. (4 marks)
 <!-- id: vce-spec12-po-c1 -->
 *Challenge question*
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Low (less central; assessed less often); short answer, as in school exams and SACs; harder than most exam questions*
@@ -5030,7 +5518,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 *Exam relevance: Medium (core content for school assessments) · Prerequisites: Basic probability and relative frequency*
 
-**Q621.** A school has 1200 students. The mean sleep time of 100 randomly chosen students is 7.4 hours. This value is a
+**Q681.** A school has 1200 students. The mean sleep time of 100 randomly chosen students is 7.4 hours. This value is a
 <!-- id: vce-spec12-sr-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5039,7 +5527,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. sample statistic
 - D. census
 
-**Q622.** A researcher chooses a random starting name on a list and then selects every 15th name after it. This method is
+**Q682.** A researcher chooses a random starting name on a list and then selects every 15th name after it. This method is
 <!-- id: vce-spec12-sr-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5048,7 +5536,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. simple random sampling
 - D. convenience sampling
 
-**Q623.** A school has 400 Year 11 and 600 Year 12 students. A stratified sample of 50 students is taken. How many should be Year 12?
+**Q683.** A school has 400 Year 11 and 600 Year 12 students. A stratified sample of 50 students is taken. How many should be Year 12?
 <!-- id: vce-spec12-sr-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5057,7 +5545,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 50
 - D. 30
 
-**Q624.** To find out how often people in a city exercise, a researcher surveys people leaving a gym. The main source of bias is
+**Q684.** To find out how often people in a city exercise, a researcher surveys people leaving a gym. The main source of bias is
 <!-- id: vce-spec12-sr-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5066,7 +5554,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. people did not respond
 - D. the questions were leading
 
-**Q625.** A fair six-sided die is used to simulate an event with probability 1/3. Which assignment is correct?
+**Q685.** A fair six-sided die is used to simulate an event with probability 1/3. Which assignment is correct?
 <!-- id: vce-spec12-sr-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5075,7 +5563,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 1, 2 = event occurs
 - D. 1, 2, 3, 4 = event occurs
 
-**Q626.** Random digits 0 to 9 are used to simulate a basketballer who scores 70% of free throws. Which assignment is correct?
+**Q686.** Random digits 0 to 9 are used to simulate a basketballer who scores 70% of free throws. Which assignment is correct?
 <!-- id: vce-spec12-sr-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5084,7 +5572,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 7 only = scores
 - D. 3 to 9 = scores
 
-**Q627.** In a simulation, as the number of trials increases, the relative frequency of an event generally
+**Q687.** In a simulation, as the number of trials increases, the relative frequency of an event generally
 <!-- id: vce-spec12-sr-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5093,7 +5581,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. moves away from the true probability
 - D. changes the true probability
 
-**Q628.** In a simulation of 200 trials an event occurred 54 times. The estimated probability of the event is
+**Q688.** In a simulation of 200 trials an event occurred 54 times. The estimated probability of the event is
 <!-- id: vce-spec12-sr-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5102,7 +5590,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 0.37
 - D. 3.7
 
-**Q629.** A school has exactly 600 students. Which of the following is a population parameter?
+**Q689.** A school has exactly 600 students. Which of the following is a population parameter?
 <!-- id: vce-spec12-sr-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5111,7 +5599,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. The mean height of all 600 students
 - D. The standard deviation of the heights of the 40 students
 
-**Q630.** Five simulation runs, each of 20 trials, gave 6, 9, 7, 8 and 5 successes. The best overall estimate of the probability of success is
+**Q690.** Five simulation runs, each of 20 trials, gave 6, 9, 7, 8 and 5 successes. The best overall estimate of the probability of success is
 <!-- id: vce-spec12-sr-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5120,7 +5608,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 0.30
 - D. 0.35
 
-**Q631.** Which procedure produces a simple random sample of 5 students from a class list of 80?
+**Q691.** Which procedure produces a simple random sample of 5 students from a class list of 80?
 <!-- id: vce-spec12-sr-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5129,7 +5617,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. Select every 16th student starting from the first
 - D. Ask for 5 volunteers
 
-**Q632.** A coin gives 7 heads in 10 tosses and 508 heads in 1000 tosses. The better estimate of P(head) is
+**Q692.** A coin gives 7 heads in 10 tosses and 508 heads in 1000 tosses. The better estimate of P(head) is
 <!-- id: vce-spec12-sr-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams*
 
@@ -5138,49 +5626,49 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 0.604, the average of the two proportions
 - D. neither can be used as an estimate
 
-**Q633.** A council wants the mean commute time of all 8000 residents. It surveys 150 residents and finds a mean of 34 minutes. State which value is a parameter and which is a statistic, and the relationship between them. (2 marks)
+**Q693.** A council wants the mean commute time of all 8000 residents. It surveys 150 residents and finds a mean of 34 minutes. State which value is a parameter and which is a statistic, and the relationship between them. (2 marks)
 <!-- id: vce-spec12-sr-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q634.** A school has 240 Year 10, 180 Year 11 and 180 Year 12 students. A stratified sample of 60 students is required. How many students come from each year level? (2 marks)
+**Q694.** A school has 240 Year 10, 180 Year 11 and 180 Year 12 students. A stratified sample of 60 students is required. How many students come from each year level? (2 marks)
 <!-- id: vce-spec12-sr-14 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q635.** A seed germinates with probability 0.8. Describe how random digits 0 to 9 can be used to estimate the probability that exactly 4 of 5 seeds germinate. (2 marks)
+**Q695.** A seed germinates with probability 0.8. Describe how random digits 0 to 9 can be used to estimate the probability that exactly 4 of 5 seeds germinate. (2 marks)
 <!-- id: vce-spec12-sr-15 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q636.** One box in four contains a free toy. A simulation of 10 runs recorded the number of boxes bought until a toy was found: 2, 5, 1, 3, 8, 1, 4, 2, 1, 3. (a) Estimate the mean number of boxes bought. (b) Estimate the probability of finding a toy within the first 2 boxes. (3 marks)
+**Q696.** One box in four contains a free toy. A simulation of 10 runs recorded the number of boxes bought until a toy was found: 2, 5, 1, 3, 8, 1, 4, 2, 1, 3. (a) Estimate the mean number of boxes bought. (b) Estimate the probability of finding a toy within the first 2 boxes. (3 marks)
 <!-- id: vce-spec12-sr-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q637.** A radio station asks listeners to phone in to vote on whether the council should build a new stadium. 82% of callers vote yes. Identify the type of bias, explain why the result is unreliable, and suggest a better method. (3 marks)
+**Q697.** A radio station asks listeners to phone in to vote on whether the council should build a new stadium. 82% of callers vote yes. Identify the type of bias, explain why the result is unreliable, and suggest a better method. (3 marks)
 <!-- id: vce-spec12-sr-17 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q638.** The true probability of an event is 1/3. One simulation with 50 trials gave an estimate of 0.36 and another with 2000 trials gave 0.317. Compare the two estimates. (3 marks)
+**Q698.** The true probability of an event is 1/3. One simulation with 50 trials gave an estimate of 0.36 and another with 2000 trials gave 0.317. Compare the two estimates. (3 marks)
 <!-- id: vce-spec12-sr-18 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q639.** A student guesses all 5 questions of a multiple-choice quiz, each with 4 options. Describe a simulation using random digits 1 to 4, then estimate P(at least 2 correct) from these results of 10 trials (number correct): 1, 0, 2, 1, 3, 1, 0, 1, 2, 1. (4 marks)
+**Q699.** A student guesses all 5 questions of a multiple-choice quiz, each with 4 options. Describe a simulation using random digits 1 to 4, then estimate P(at least 2 correct) from these results of 10 trials (number correct): 1, 0, 2, 1, 3, 1, 0, 1, 2, 1. (4 marks)
 <!-- id: vce-spec12-sr-19 -->
 *Info: Conceptual · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q640.** Each cereal box contains one of 3 toys, equally likely. A fair die simulates a purchase (1 or 2 = toy A, 3 or 4 = toy B, 5 or 6 = toy C). Eight simulations of the number of boxes needed to collect all three toys gave: 4, 3, 5, 7, 3, 4, 6, 4. Estimate the mean number of boxes needed and the probability that more than 4 boxes are needed, and state how the estimates could be improved. (4 marks)
+**Q700.** Each cereal box contains one of 3 toys, equally likely. A fair die simulates a purchase (1 or 2 = toy A, 3 or 4 = toy B, 5 or 6 = toy C). Eight simulations of the number of boxes needed to collect all three toys gave: 4, 3, 5, 7, 3, 4, 6, 4. Estimate the mean number of boxes needed and the probability that more than 4 boxes are needed, and state how the estimates could be improved. (4 marks)
 <!-- id: vce-spec12-sr-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions*
@@ -5191,7 +5679,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 *Exam relevance: High (core content that Units 3 & 4 build on) · Prerequisites: Simulation and random sampling; Mean and standard deviation*
 
-**Q641.** A population has mean 50 and standard deviation 12. For random samples of size 36, the standard deviation of the sample mean is
+**Q701.** A population has mean 50 and standard deviation 12. For random samples of size 36, the standard deviation of the sample mean is
 <!-- id: vce-spec12-sm-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5200,7 +5688,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 12
 - D. 1/3
 
-**Q642.** A population has mean 80 and standard deviation 15. For samples of size 25, E(x̄) is
+**Q702.** A population has mean 80 and standard deviation 15. For samples of size 25, E(x̄) is
 <!-- id: vce-spec12-sm-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5209,7 +5697,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 3
 - D. 15
 
-**Q643.** If the sample size is quadrupled, the standard deviation of the sample mean
+**Q703.** If the sample size is quadrupled, the standard deviation of the sample mean
 <!-- id: vce-spec12-sm-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5218,7 +5706,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. is halved
 - D. stays the same
 
-**Q644.** The standard deviation of the sample mean is 3 when n = 25. When n = 100 it is
+**Q704.** The standard deviation of the sample mean is 3 when n = 25. When n = 100 it is
 <!-- id: vce-spec12-sm-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5227,7 +5715,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 0.3
 - D. 1.5
 
-**Q645.** A population has mean 100 and standard deviation 20. For samples of size 100, the probability that x̄ lies between 96 and 104 is approximately
+**Q705.** A population has mean 100 and standard deviation 20. For samples of size 100, the probability that x̄ lies between 96 and 104 is approximately
 <!-- id: vce-spec12-sm-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5236,7 +5724,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 0.997
 - D. 0.50
 
-**Q646.** A population has mean 50 and standard deviation 10. For samples of size 25, P(x̄ > 54) is approximately
+**Q706.** A population has mean 50 and standard deviation 10. For samples of size 25, P(x̄ > 54) is approximately
 <!-- id: vce-spec12-sm-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5245,7 +5733,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 0.025
 - D. 0.0015
 
-**Q647.** For a large sample size n, the distribution of x̄ is approximately
+**Q707.** For a large sample size n, the distribution of x̄ is approximately
 <!-- id: vce-spec12-sm-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5254,7 +5742,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. skewed in the same way as the population
 - D. normal with mean μ and standard deviation σ/√n
 
-**Q648.** Samples of size 9 are taken from a normal population with mean 60 and standard deviation 6. The sample mean has a normal distribution with
+**Q708.** Samples of size 9 are taken from a normal population with mean 60 and standard deviation 6. The sample mean has a normal distribution with
 <!-- id: vce-spec12-sm-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5263,7 +5751,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. mean 60 and standard deviation 18
 - D. mean 6.67 and standard deviation 6
 
-**Q649.** A population has mean 120 and standard deviation 30. For samples of size 100, P(x̄ ≥ 117) is approximately
+**Q709.** A population has mean 120 and standard deviation 30. For samples of size 100, P(x̄ ≥ 117) is approximately
 <!-- id: vce-spec12-sm-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5272,7 +5760,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 0.84
 - D. 0.975
 
-**Q650.** A teacher simulates 1000 samples of size 40 from a population with mean 12 and standard deviation 5, and records each sample mean. The standard deviation of these 1000 sample means should be close to
+**Q710.** A teacher simulates 1000 samples of size 40 from a population with mean 12 and standard deviation 5, and records each sample mean. The standard deviation of these 1000 sample means should be close to
 <!-- id: vce-spec12-sm-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5281,7 +5769,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 2
 - D. 0.79
 
-**Q651.** A population has standard deviation 24. The sample size needed for sd(x̄) = 2 is
+**Q711.** A population has standard deviation 24. The sample size needed for sd(x̄) = 2 is
 <!-- id: vce-spec12-sm-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5290,7 +5778,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 576
 - D. 48
 
-**Q652.** Bags have mass with mean 500 g and standard deviation 8 g. For samples of 4 bags from a normal population, P(x̄ < 496) is approximately
+**Q712.** Bags have mass with mean 500 g and standard deviation 8 g. For samples of 4 bags from a normal population, P(x̄ < 496) is approximately
 <!-- id: vce-spec12-sm-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams*
 
@@ -5299,49 +5787,49 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. 0.025
 - D. 0.34
 
-**Q653.** A population has mean 45 and standard deviation 16. For random samples of size 64, state E(x̄) and sd(x̄). (2 marks)
+**Q713.** A population has mean 45 and standard deviation 16. For random samples of size 64, state E(x̄) and sd(x̄). (2 marks)
 <!-- id: vce-spec12-sm-13 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q654.** A population has standard deviation 30. Find sd(x̄) for samples of size 16 and of size 64, and describe the effect of quadrupling the sample size. (2 marks)
+**Q714.** A population has standard deviation 30. Find sd(x̄) for samples of size 16 and of size 64, and describe the effect of quadrupling the sample size. (2 marks)
 <!-- id: vce-spec12-sm-14 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q655.** A population has mean 75 and standard deviation 12. For samples of size 36, find sd(x̄) and the approximate probability that x̄ lies between 71 and 79. (3 marks)
+**Q715.** A population has mean 75 and standard deviation 12. For samples of size 36, find sd(x̄) and the approximate probability that x̄ lies between 71 and 79. (3 marks)
 <!-- id: vce-spec12-sm-15 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q656.** Lengths of a part are normally distributed with mean 30 mm and standard deviation 6 mm. Samples of size 9 are taken. State the distribution of x̄ and find the approximate probability that x̄ > 34. (3 marks)
+**Q716.** Lengths of a part are normally distributed with mean 30 mm and standard deviation 6 mm. Samples of size 9 are taken. State the distribution of x̄ and find the approximate probability that x̄ > 34. (3 marks)
 <!-- id: vce-spec12-sm-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q657.** Weekly time online has mean 3.2 hours and standard deviation 1.5 hours, with a right-skewed distribution. A sample of 100 people is taken. Find sd(x̄), the approximate P(x̄ > 3.5), and explain why a normal approximation is reasonable. (3 marks)
+**Q717.** Weekly time online has mean 3.2 hours and standard deviation 1.5 hours, with a right-skewed distribution. A sample of 100 people is taken. Find sd(x̄), the approximate P(x̄ > 3.5), and explain why a normal approximation is reasonable. (3 marks)
 <!-- id: vce-spec12-sm-17 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q658.** A teacher simulates 500 samples of size 25 from a population with standard deviation 20 and finds the sample means have standard deviation about 4. Show this is consistent with theory, predict the standard deviation for samples of size 100, and describe the centre of both distributions. (3 marks)
+**Q718.** A teacher simulates 500 samples of size 25 from a population with standard deviation 20 and finds the sample means have standard deviation about 4. Show this is consistent with theory, predict the standard deviation for samples of size 100, and describe the centre of both distributions. (3 marks)
 <!-- id: vce-spec12-sm-18 -->
 *Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q659.** A population has standard deviation 10. How large must the sample size be so that the probability that x̄ lies within 1 unit of the population mean is approximately 0.95? (4 marks)
+**Q719.** A population has standard deviation 10. How large must the sample size be so that the probability that x̄ lies within 1 unit of the population mean is approximately 0.95? (4 marks)
 <!-- id: vce-spec12-sm-19 -->
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs*
 
 *Written answer*
 
-**Q660.** A population has mean 10 and standard deviation 6. For samples of size 36, use the 68–95–99.7% rule to find the approximate probability that x̄ lies between 9 and 13. (4 marks)
+**Q720.** A population has mean 10 and standard deviation 6. For samples of size 36, use the 68–95–99.7% rule to find the approximate probability that x̄ lies between 9 and 13. (4 marks)
 <!-- id: vce-spec12-sm-c1 -->
 *Challenge question*
 *Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions*
@@ -5352,7 +5840,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 #### Challenge set
 
-**Q661.** Which statement is logically equivalent to ¬(p ⇒ q)?
+**Q721.** Which statement is logically equivalent to ¬(p ⇒ q)?
 <!-- id: vce-spec12-challenge-1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions · Topic: Propositional logic and truth tables*
@@ -5362,7 +5850,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. ¬p ∧ q
 - D. ¬p ⇒ ¬q
 
-**Q662.** To prove "if x + y is irrational, then at least one of x and y is irrational" by contrapositive, which statement must be proved?
+**Q722.** To prove "if x + y is irrational, then at least one of x and y is irrational" by contrapositive, which statement must be proved?
 <!-- id: vce-spec12-challenge-2 -->
 *Challenge question*
 *Info: Proof · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Proof by contrapositive and contradiction*
@@ -5372,14 +5860,14 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. If x and y are both irrational, then x + y is irrational.
 - D. If x and y are both rational, then x + y is rational.
 
-**Q663.** The first, third and seventh terms of an arithmetic sequence with first term 6 and non-zero common difference d are consecutive terms of a geometric sequence. Find d and the common ratio of the geometric sequence. (3 marks)
+**Q723.** The first, third and seventh terms of an arithmetic sequence with first term 6 and non-zero common difference d are consecutive terms of a geometric sequence. Find d and the common ratio of the geometric sequence. (3 marks)
 <!-- id: vce-spec12-challenge-3 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (core content that Units 3 & 4 build on); short answer, as in school exams and SACs; harder than most exam questions · Topic: Sequences, series and recurrence relations*
 
 *Written answer*
 
-**Q664.** The coefficient of x³ in the expansion of (2x − 1/x)⁹ is:
+**Q724.** The coefficient of x³ in the expansion of (2x − 1/x)⁹ is:
 <!-- id: vce-spec12-challenge-4 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Combinations and the binomial theorem*
@@ -5389,14 +5877,14 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. −2688
 - D. −10752
 
-**Q665.** Let A = [k 2; 3 k + 1]. Find the values of k for which A has no inverse, and find A⁻¹ when k = 1. (3 marks)
+**Q725.** Let A = [k 2; 3 k + 1]. Find the values of k for which A has no inverse, and find A⁻¹ when k = 1. (3 marks)
 <!-- id: vce-spec12-challenge-5 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (core content for school assessments); short answer, as in school exams and SACs; harder than most exam questions · Topic: Matrix arithmetic and inverses*
 
 *Written answer*
 
-**Q666.** If sin θ = 3/5 and π/2 < θ < π, the exact value of sin 2θ is:
+**Q726.** If sin θ = 3/5 and π/2 < θ < π, the exact value of sin 2θ is:
 <!-- id: vce-spec12-challenge-6 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions · Topic: Circular functions and identities*
@@ -5406,7 +5894,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. −24/25
 - D. 7/25
 
-**Q667.** The vector resolute of a = 3i + 4j in the direction of b = 2i − 2j is:
+**Q727.** The vector resolute of a = 3i + 4j in the direction of b = 2i − 2j is:
 <!-- id: vce-spec12-challenge-7 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Scalar product and projections*
@@ -5416,7 +5904,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. −i + j
 - D. −¼i + ¼j
 
-**Q668.** If z = 1 − √3 i, then z⁵ equals:
+**Q728.** If z = 1 − √3 i, then z⁵ equals:
 <!-- id: vce-spec12-challenge-8 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Argand diagram and polar form*
@@ -5426,7 +5914,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. −16 − 16√3 i
 - D. 16 + 16√3 i
 
-**Q669.** The graph of 4x² − 9y² − 16x + 18y − 29 = 0 is a hyperbola. Its vertices are:
+**Q729.** The graph of 4x² − 9y² − 16x + 18y − 29 = 0 is a hyperbola. Its vertices are:
 <!-- id: vce-spec12-challenge-9 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (core content for school assessments); multiple choice, as in school exams; harder than most exam questions · Topic: Circles, ellipses and hyperbolas*
@@ -5436,7 +5924,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 - C. (−1, 1) and (5, 1)
 - D. (−1, −1) and (5, 3)
 
-**Q670.** A population has standard deviation 12. What is the smallest sample size n for which the standard deviation of the sample mean is at most 1.5?
+**Q730.** A population has standard deviation 12. What is the smallest sample size n for which the standard deviation of the sample mean is at most 1.5?
 <!-- id: vce-spec12-challenge-10 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (core content that Units 3 & 4 build on); multiple choice, as in school exams; harder than most exam questions · Topic: Distribution of sample means*
@@ -5448,7 +5936,7 @@ Let \(P(x) = 2x^3 + ax^2 + bx - 6\). When \(P(x)\) is divided by \(x - 1\) the r
 
 ### Exam-style questions (mixed topics)
 
-**Q671.** Complex numbers: arithmetic, polar form and a cubic
+**Q731.** Complex numbers: arithmetic, polar form and a cubic
 <!-- id: vce-spec12-x1 -->
 *Info: Calculation · 10 marks · about 15 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs · Topics: Complex arithmetic, Argand diagram and polar form, Solving equations over C*
 *Multi-part question · 10 marks · Technology-free · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -5465,7 +5953,7 @@ Let \(z = 1 + \sqrt{3}\,i\) and \(w = 2 - 2i\).
 
 **e.** Hence solve \(z^3 + 8 = 0\) over \(\mathbb{C}\). *(2 marks)*
 
-**Q672.** A rhombus and its diagonals
+**Q732.** A rhombus and its diagonals
 <!-- id: vce-spec12-x2 -->
 *Info: Calculation · 10 marks · about 15 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs · Topics: Vector operations, Scalar product and projections, Vector geometry and proof*
 *Multi-part question · 10 marks · Technology-free · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -5482,7 +5970,7 @@ Let \(z = 1 + \sqrt{3}\,i\) and \(w = 2 - 2i\).
 
 **e.** Use the diagonals to find the area of the rhombus. *(2 marks)*
 
-**Q673.** Logic, contrapositive and induction
+**Q733.** Logic, contrapositive and induction
 <!-- id: vce-spec12-x3 -->
 *Info: Calculation · 10 marks · about 15 min · Exam relevance: High (core content that Units 3 & 4 build on); extended response, as in school exams and SACs · Topics: Propositional logic and truth tables, Proof by contrapositive and contradiction, Mathematical induction*
 *Multi-part question · 10 marks · Technology-free · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -5497,7 +5985,7 @@ Let \(z = 1 + \sqrt{3}\,i\) and \(w = 2 - 2i\).
 
 **e.** Complete the inductive step and state the conclusion. *(3 marks)*
 
-**Q674.** A fish farm, a committee and divisibility
+**Q734.** A fish farm, a committee and divisibility
 <!-- id: vce-spec12-x4 -->
 *Info: Calculation, Application · 10 marks · about 15 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs · Topics: Sequences, series and recurrence relations, Combinations and the binomial theorem, Pigeonhole principle and inclusion–exclusion*
 *Multi-part question · 10 marks · Technology-active (CAS) · Original question in the style of a Units 1 & 2 end-of-semester exam*
@@ -5518,7 +6006,7 @@ Consider the integers from 1 to 200.
 
 **e.** How many of these integers are divisible by 4, 6 or 10 (at least one of them)? *(3 marks)*
 
-**Q675.** Challenge: a composite transformation and an ellipse
+**Q735.** Challenge: a composite transformation and an ellipse
 <!-- id: vce-spec12-cx1 -->
 *Challenge question*
 *Info: Calculation · 11 marks · about 16.5 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs; harder than most exam questions · Topics: Linear transformations of the plane, Matrix arithmetic and inverses*
@@ -5536,7 +6024,7 @@ Let \(A = \begin{bmatrix} 2 & 0 \\ 0 & 3 \end{bmatrix}\) be the matrix of a dila
 
 **e.** State, with a reason, whether \(T\) is orientation-preserving. *(1 mark)*
 
-**Q676.** Challenge: a ship's voyage, bearings and a radar circle
+**Q736.** Challenge: a ship's voyage, bearings and a radar circle
 <!-- id: vce-spec12-cx2 -->
 *Challenge question*
 *Info: Calculation, Application · 10 marks · about 15 min · Exam relevance: Medium (core content for school assessments); extended response, as in school exams and SACs; harder than most exam questions · Topics: Sine and cosine rules, Parametric equations, Polar coordinates and curves*
@@ -5564,7 +6052,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Integers, rational numbers and primes*
 
-**Q677.** What is the converse of the statement 'If n is even, then n² is even'?
+**Q737.** What is the converse of the statement 'If n is even, then n² is even'?
 <!-- id: specialist-1-1-1 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5573,7 +6061,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. If n² is not even, then n is not even.
 - D. n is even and n² is not even.
 
-**Q678.** What is the contrapositive of 'If x > 2, then x² > 4'?
+**Q738.** What is the contrapositive of 'If x > 2, then x² > 4'?
 <!-- id: specialist-1-1-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5582,7 +6070,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. If x ≤ 2, then x² ≤ 4.
 - D. If x² < 4, then x < 2.
 
-**Q679.** Which statement is the negation of 'If it rains, then the cricket match at the MCG is cancelled'?
+**Q739.** Which statement is the negation of 'If it rains, then the cricket match at the MCG is cancelled'?
 <!-- id: specialist-1-1-3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5591,13 +6079,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It rains and the match is not cancelled.
 - D. If it rains, then the match is not cancelled.
 
-**Q680.** State the converse and the contrapositive of 'If a triangle is equilateral, then it is isosceles', and give the truth value of each.
+**Q740.** State the converse and the contrapositive of 'If a triangle is equilateral, then it is isosceles', and give the truth value of each.
 <!-- id: specialist-1-1-4 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q681.** Which is the negation of '∀x ∈ R, x² ≥ 0'?
+**Q741.** Which is the negation of '∀x ∈ R, x² ≥ 0'?
 <!-- id: specialist-1-1-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5606,7 +6094,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ∃x ∈ R such that x² ≥ 0
 - D. ∃x ∈ R such that x² < 0
 
-**Q682.** Which is the negation of '∃n ∈ N such that n² = 2n'?
+**Q742.** Which is the negation of '∃n ∈ N such that n² = 2n'?
 <!-- id: specialist-1-1-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5615,7 +6103,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ∀n ∈ N, n² = 2n
 - D. ∃n ∈ N such that n² > 2n
 
-**Q683.** Which value of p is a counterexample to the claim 'Every prime number p is odd'?
+**Q743.** Which value of p is a counterexample to the claim 'Every prime number p is odd'?
 <!-- id: specialist-1-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5624,13 +6112,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. p = 3
 - D. p = 1
 
-**Q684.** Give a counterexample to the claim 'For all real numbers a and b, √(a² + b²) = a + b'.
+**Q744.** Give a counterexample to the claim 'For all real numbers a and b, √(a² + b²) = a + b'.
 <!-- id: specialist-1-1-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q685.** Euler noticed that n² + n + 41 gives primes for many natural numbers n. Which value of n is a counterexample to the claim that it is always prime?
+**Q745.** Euler noticed that n² + n + 41 gives primes for many natural numbers n. Which value of n is a counterexample to the claim that it is always prime?
 <!-- id: specialist-1-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5639,7 +6127,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n = 40
 - D. n = 20
 
-**Q686.** Which of the following statements is true?
+**Q746.** Which of the following statements is true?
 <!-- id: specialist-1-1-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5648,7 +6136,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ∃x ∈ R such that x² = −1
 - D. ∀x ∈ R ∃y ∈ R such that y > x
 
-**Q687.** The implication P ⇒ Q is evaluated when P is false and Q is true. What is its truth value?
+**Q747.** The implication P ⇒ Q is evaluated when P is false and Q is true. What is its truth value?
 <!-- id: specialist-1-1-11 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5657,13 +6145,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. True only if Q ⇒ P is also true
 - D. It cannot be determined
 
-**Q688.** Disprove the statement 'For all n ∈ N, 2ⁿ > n²'.
+**Q748.** Disprove the statement 'For all n ∈ N, 2ⁿ > n²'.
 <!-- id: specialist-1-1-12 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q689.** Which pair of statements is logically equivalent?
+**Q749.** Which pair of statements is logically equivalent?
 <!-- id: specialist-1-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5672,7 +6160,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. P ⇒ Q and ¬P ⇒ ¬Q
 - D. P ⇒ Q and P ∧ ¬Q
 
-**Q690.** For real x, consider the claim 'If x² = 9, then x = 3'. Which is correct?
+**Q750.** For real x, consider the claim 'If x² = 9, then x = 3'. Which is correct?
 <!-- id: specialist-1-1-14 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5681,7 +6169,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It is false; x = −3 is a counterexample.
 - D. It is false; x = 9 is a counterexample.
 
-**Q691.** Consider 'If a quadrilateral is a square, then it is a rectangle'. Which is correct?
+**Q751.** Consider 'If a quadrilateral is a square, then it is a rectangle'. Which is correct?
 <!-- id: specialist-1-1-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5690,13 +6178,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Only the converse is true.
 - D. The statement and its contrapositive are true; the converse is false.
 
-**Q692.** Write the negation of '∃x ∈ R such that x² + 1 = 0'. Which is true, the statement or its negation?
+**Q752.** Write the negation of '∃x ∈ R such that x² + 1 = 0'. Which is true, the statement or its negation?
 <!-- id: specialist-1-1-16 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q693.** 'Being even is a necessary condition for an integer n to be divisible by 6.' Which statement does this mean?
+**Q753.** 'Being even is a necessary condition for an integer n to be divisible by 6.' Which statement does this mean?
 <!-- id: specialist-1-1-17 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5705,7 +6193,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n is even if and only if n is divisible by 6.
 - D. If n is not divisible by 6, then n is odd.
 
-**Q694.** For integers n, which biconditional is true?
+**Q754.** For integers n, which biconditional is true?
 <!-- id: specialist-1-1-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5714,7 +6202,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n is divisible by 4 ⇔ n is even
 - D. n² is divisible by 4 ⇔ n is divisible by 4
 
-**Q695.** A teacher claims, 'All the students in my class passed the Specialist Maths SAC.' Which statement is the negation?
+**Q755.** A teacher claims, 'All the students in my class passed the Specialist Maths SAC.' Which statement is the negation?
 <!-- id: specialist-1-1-19 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5723,13 +6211,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. At least one student in the class did not pass the SAC.
 - D. At least one student in the class passed the SAC.
 
-**Q696.** Is the statement 'For all real a and b, if a < b then a² < b²' true? Justify your answer.
+**Q756.** Is the statement 'For all real a and b, if a < b then a² < b²' true? Justify your answer.
 <!-- id: specialist-1-1-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q697.** Which is the negation of '∀x ∈ Z ∃y ∈ Z such that x + y = 0'?
+**Q757.** Which is the negation of '∀x ∈ Z ∃y ∈ Z such that x + y = 0'?
 <!-- id: specialist-1-1-21 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5738,7 +6226,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ∃y ∈ Z such that ∀x ∈ Z, x + y ≠ 0
 - D. ∃x ∈ Z such that ∀y ∈ Z, x + y ≠ 0
 
-**Q698.** Which value of x is a counterexample to 'For all real x, if x > 0 then x³ > x'?
+**Q758.** Which value of x is a counterexample to 'For all real x, if x > 0 then x³ > x'?
 <!-- id: specialist-1-1-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5747,7 +6235,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = −0.5
 - D. x = 3
 
-**Q699.** Let n be an integer. Which of the following statements is false?
+**Q759.** Let n be an integer. Which of the following statements is false?
 <!-- id: specialist-1-1-23 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5756,19 +6244,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. If n is not a multiple of 2, then n is not a multiple of 4.
 - D. If n is a multiple of 8, then n is a multiple of 2.
 
-**Q700.** Over the real numbers, explain the difference in truth value between '∀x ∃y such that x < y' and '∃y such that ∀x, x < y'.
+**Q760.** Over the real numbers, explain the difference in truth value between '∀x ∃y such that x < y' and '∃y such that ∀x, x < y'.
 <!-- id: specialist-1-1-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q701.** Show that the statement 'The sum of two irrational numbers is always irrational' is false.
+**Q761.** Show that the statement 'The sum of two irrational numbers is always irrational' is false.
 <!-- id: specialist-1-1-25 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q702.** The negation of 'for every integer \(n\), there exists an integer \(m\) with \(m > n\)' is:
+**Q762.** The negation of 'for every integer \(n\), there exists an integer \(m\) with \(m > n\)' is:
 <!-- id: specialist-1-1-c1 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -5782,7 +6270,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Statements, quantifiers and counterexamples; Expanding and factorising*
 
-**Q703.** In a direct proof that the square of an odd integer is odd, let n = 2k + 1 for an integer k. Which form of n² shows that it is odd?
+**Q763.** In a direct proof that the square of an odd integer is odd, let n = 2k + 1 for an integer k. Which form of n² shows that it is odd?
 <!-- id: specialist-1-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5791,7 +6279,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n² = 4k² + 1
 - D. n² = 2(2k² + 2k + 1)
 
-**Q704.** Which number must divide n(n + 1) for every integer n?
+**Q764.** Which number must divide n(n + 1) for every integer n?
 <!-- id: specialist-1-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5800,7 +6288,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2
 - D. 5
 
-**Q705.** What is the largest of these numbers that divides n(n + 1)(n + 2) for every integer n?
+**Q765.** What is the largest of these numbers that divides n(n + 1)(n + 2) for every integer n?
 <!-- id: specialist-1-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5809,13 +6297,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 9
 - D. 6
 
-**Q706.** Prove that the sum of any two even integers is even.
+**Q766.** Prove that the sum of any two even integers is even.
 <!-- id: specialist-1-2-4 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q707.** For integers a, b and c, if a | b and b | c, which must be true?
+**Q767.** For integers a, b and c, if a | b and b | c, which must be true?
 <!-- id: specialist-1-2-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5824,7 +6312,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. b | a
 - D. a = c
 
-**Q708.** The sum of any three consecutive integers is always divisible by which of these numbers?
+**Q768.** The sum of any three consecutive integers is always divisible by which of these numbers?
 <!-- id: specialist-1-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5833,7 +6321,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6
 - D. 9
 
-**Q709.** Let a = 2m + 1 and b = 2n + 1 be odd integers. Which expression for a + b proves that the sum is even?
+**Q769.** Let a = 2m + 1 and b = 2n + 1 be odd integers. Which expression for a + b proves that the sum is even?
 <!-- id: specialist-1-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5842,13 +6330,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2(m + n + 1)
 - D. (m + n + 1)²
 
-**Q710.** Prove that n² + n is even for every integer n.
+**Q770.** Prove that n² + n is even for every integer n.
 <!-- id: specialist-1-2-8 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q711.** In a proof that n³ − n is divisible by 6 for every integer n, which factorisation is the key step?
+**Q771.** In a proof that n³ − n is divisible by 6 for every integer n, which factorisation is the key step?
 <!-- id: specialist-1-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5857,7 +6345,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (n − 1)(n + 1)²
 - D. (n − 1)n(n + 1)
 
-**Q712.** Which statement is true for every integer n?
+**Q772.** Which statement is true for every integer n?
 <!-- id: specialist-1-2-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5866,7 +6354,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n² + 1 is even.
 - D. n³ + 1 is even.
 
-**Q713.** If n = 3k + 2 for some integer k, what is the remainder when n² is divided by 3?
+**Q773.** If n = 3k + 2 for some integer k, what is the remainder when n² is divided by 3?
 <!-- id: specialist-1-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5875,13 +6363,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. It depends on the value of k
 
-**Q714.** Prove that if a | b and a | c, then a | (b + c), where a, b and c are integers.
+**Q774.** Prove that if a | b and a | c, then a | (b + c), where a, b and c are integers.
 <!-- id: specialist-1-2-12 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q715.** When the square of any integer is divided by 4, which remainders are possible?
+**Q775.** When the square of any integer is divided by 4, which remainders are possible?
 <!-- id: specialist-1-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5890,7 +6378,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0 or 1 only
 - D. 0, 1, 2 or 3
 
-**Q716.** Which number divides 5ⁿ − 1 for every n ∈ N?
+**Q776.** Which number divides 5ⁿ − 1 for every n ∈ N?
 <!-- id: specialist-1-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5899,7 +6387,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8
 - D. 4
 
-**Q717.** The product of two consecutive even integers, 2k(2k + 2), is always divisible by which of these numbers?
+**Q777.** The product of two consecutive even integers, 2k(2k + 2), is always divisible by which of these numbers?
 <!-- id: specialist-1-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5908,13 +6396,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6
 - D. 12
 
-**Q718.** Prove that 8 divides n² − 1 for every odd integer n.
+**Q778.** Prove that 8 divides n² − 1 for every odd integer n.
 <!-- id: specialist-1-2-16 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q719.** Suppose 3 | a and 3 | b for integers a and b. Which expression must be divisible by 3?
+**Q779.** Suppose 3 | a and 3 | b for integers a and b. Which expression must be divisible by 3?
 <!-- id: specialist-1-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5923,7 +6411,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ab + 2
 - D. a² + 1
 
-**Q720.** In a direct proof that the product of two rational numbers x = a/b and y = c/d (a, b, c, d integers) is rational, which condition is essential?
+**Q780.** In a direct proof that the product of two rational numbers x = a/b and y = c/d (a, b, c, d integers) is rational, which condition is essential?
 <!-- id: specialist-1-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5932,7 +6420,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. b ≠ 0 and d ≠ 0, so that bd ≠ 0
 - D. b = d
 
-**Q721.** Which fact explains why a whole number is divisible by 9 exactly when the sum of its digits is divisible by 9?
+**Q781.** Which fact explains why a whole number is divisible by 9 exactly when the sum of its digits is divisible by 9?
 <!-- id: specialist-1-2-19 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5941,13 +6429,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Every digit of a multiple of 9 is divisible by 9
 - D. 10ᵏ − 1 is divisible by 9 for every integer k ≥ 0
 
-**Q722.** Prove that the product of two odd integers is odd.
+**Q782.** Prove that the product of two odd integers is odd.
 <!-- id: specialist-1-2-20 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q723.** What is the correct opening line of a direct proof of 'If n is a multiple of 4, then n² is a multiple of 16'?
+**Q783.** What is the correct opening line of a direct proof of 'If n is a multiple of 4, then n² is a multiple of 16'?
 <!-- id: specialist-1-2-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5956,7 +6444,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Let n = 4k + 1 for some integer k.
 - D. Assume n is not a multiple of 4.
 
-**Q724.** For positive real numbers a and b, which inequality expands to give a direct proof that a + b ≥ 2√(ab)?
+**Q784.** For positive real numbers a and b, which inequality expands to give a direct proof that a + b ≥ 2√(ab)?
 <!-- id: specialist-1-2-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5965,7 +6453,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (√a + √b)² ≥ 0
 - D. a² + b² ≥ 0
 
-**Q725.** For every integer n, the number n² + n + 1 is always:
+**Q785.** For every integer n, the number n² + n + 1 is always:
 <!-- id: specialist-1-2-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -5974,19 +6462,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. odd
 - D. divisible by 3
 
-**Q726.** Prove that x² − 6x + 10 > 0 for all real x.
+**Q786.** Prove that x² − 6x + 10 > 0 for all real x.
 <!-- id: specialist-1-2-24 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q727.** Prove that n³ − n is divisible by 6 for every integer n.
+**Q787.** Prove that n³ − n is divisible by 6 for every integer n.
 <!-- id: specialist-1-2-25 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q728.** Prove that \(n^3 - n\) is divisible by 6 for every integer \(n\).
+**Q788.** Prove that \(n^3 - n\) is divisible by 6 for every integer \(n\).
 <!-- id: specialist-1-2-c1 -->
 *Challenge question*
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -5997,7 +6485,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Statements, quantifiers and counterexamples; Direct proof and divisibility*
 
-**Q729.** To prove that √2 is irrational by contradiction, what is the initial assumption?
+**Q789.** To prove that √2 is irrational by contradiction, what is the initial assumption?
 <!-- id: specialist-1-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6006,7 +6494,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √2 = p/q, where p and q are integers with q ≠ 0 and no common factors
 - D. (√2)² = 2 is rational
 
-**Q730.** In the proof that √2 is irrational, the equation p² = 2q² is reached. What follows immediately?
+**Q790.** In the proof that √2 is irrational, the equation p² = 2q² is reached. What follows immediately?
 <!-- id: specialist-1-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6015,7 +6503,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. p and q are both odd.
 - D. p² is even, so p is even.
 
-**Q731.** In the proof that √2 is irrational, where does the contradiction come from?
+**Q791.** In the proof that √2 is irrational, where does the contradiction come from?
 <!-- id: specialist-1-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6024,13 +6512,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. q turns out to equal zero.
 - D. √2 turns out to be greater than 2.
 
-**Q732.** Prove by contradiction that √3 is irrational.
+**Q792.** Prove by contradiction that √3 is irrational.
 <!-- id: specialist-1-3-4 -->
 *Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q733.** To prove 'If n² is even, then n is even' by the contrapositive, what do we prove?
+**Q793.** To prove 'If n² is even, then n is even' by the contrapositive, what do we prove?
 <!-- id: specialist-1-3-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6039,7 +6527,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. If n² is odd, then n is odd.
 - D. n² is even and n is odd.
 
-**Q734.** In Euclid's proof by contradiction that there are infinitely many primes, assume p₁, p₂, …, pₖ are all the primes. Which number is then considered?
+**Q794.** In Euclid's proof by contradiction that there are infinitely many primes, assume p₁, p₂, …, pₖ are all the primes. Which number is then considered?
 <!-- id: specialist-1-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6048,7 +6536,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. N = p₁p₂…pₖ + 1
 - D. N = p₁ + p₂ + … + pₖ
 
-**Q735.** In Euclid's proof, N = p₁p₂…pₖ + 1 leaves remainder 1 when divided by each pᵢ. What can we validly conclude?
+**Q795.** In Euclid's proof, N = p₁p₂…pₖ + 1 leaves remainder 1 when divided by each pᵢ. What can we validly conclude?
 <!-- id: specialist-1-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6057,13 +6545,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. N is divisible by pₖ.
 - D. None of p₁, …, pₖ divides N, so N has a prime factor not in the list.
 
-**Q736.** Prove by contrapositive: for integers n, if n² is odd then n is odd.
+**Q796.** Prove by contrapositive: for integers n, if n² is odd then n is odd.
 <!-- id: specialist-1-3-8 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q737.** Which product shows that p₁p₂…pₖ + 1 (the product of the first k primes, plus 1) need not be prime?
+**Q797.** Which product shows that p₁p₂…pₖ + 1 (the product of the first k primes, plus 1) need not be prime?
 <!-- id: specialist-1-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6072,7 +6560,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2 × 3 × 5 + 1
 - D. 2 × 3 × 5 × 7 + 1
 
-**Q738.** To prove 'If 3n + 2 is odd, then n is odd' for integers n, which contrapositive is proved?
+**Q798.** To prove 'If 3n + 2 is odd, then n is odd' for integers n, which contrapositive is proved?
 <!-- id: specialist-1-3-10 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6081,7 +6569,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. If 3n + 2 is even, then n is even.
 - D. If n is even, then 3n + 2 is odd.
 
-**Q739.** To prove log₂(3) is irrational, assume log₂(3) = p/q for positive integers p and q. This gives 2ᵖ = 3^q. Why is this a contradiction?
+**Q799.** To prove log₂(3) is irrational, assume log₂(3) = p/q for positive integers p and q. This gives 2ᵖ = 3^q. Why is this a contradiction?
 <!-- id: specialist-1-3-11 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6090,13 +6578,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2ᵖ is even but 3^q is odd.
 - D. Both sides are prime numbers.
 
-**Q740.** Prove by contradiction that there is no smallest positive rational number.
+**Q800.** Prove by contradiction that there is no smallest positive rational number.
 <!-- id: specialist-1-3-12 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q741.** Prove by contradiction that there is no largest even integer. Assume N is the largest even integer. What is the next step?
+**Q801.** Prove by contradiction that there is no largest even integer. Assume N is the largest even integer. What is the next step?
 <!-- id: specialist-1-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6105,7 +6593,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. N² is even, a contradiction.
 - D. N + 2 is even and greater than N, a contradiction.
 
-**Q742.** Which statement is a good way to prove 'If xy is irrational, then x is irrational or y is irrational'?
+**Q802.** Which statement is a good way to prove 'If xy is irrational, then x is irrational or y is irrational'?
 <!-- id: specialist-1-3-14 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6114,7 +6602,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. If xy is rational, then x and y are both rational.
 - D. If x and y are both irrational, then xy is irrational.
 
-**Q743.** To prove 'If n² is divisible by 3, then n is divisible by 3' by contrapositive, which cases must be considered?
+**Q803.** To prove 'If n² is divisible by 3, then n is divisible by 3' by contrapositive, which cases must be considered?
 <!-- id: specialist-1-3-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6123,13 +6611,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n = 3k only
 - D. n = 3k and n = 3k + 1
 
-**Q744.** Prove that if x is a non-zero irrational number, then 1/x is irrational.
+**Q804.** Prove that if x is a non-zero irrational number, then 1/x is irrational.
 <!-- id: specialist-1-3-16 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q745.** To prove that no integers a and b satisfy 4a + 6b = 1, which observation produces the contradiction?
+**Q805.** To prove that no integers a and b satisfy 4a + 6b = 1, which observation produces the contradiction?
 <!-- id: specialist-1-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6138,7 +6626,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. The left side equals 2(2a + 3b), which is even, but 1 is odd.
 - D. The left side is divisible by 4.
 
-**Q746.** In proving √3 is irrational, assume √3 = p/q in lowest terms, so p² = 3q². Why must 3 divide p?
+**Q806.** In proving √3 is irrational, assume √3 = p/q in lowest terms, so p² = 3q². Why must 3 divide p?
 <!-- id: specialist-1-3-18 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6147,7 +6635,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. q is divisible by 3.
 - D. 3 is prime and 3 | p², so 3 | p.
 
-**Q747.** To prove 'If a + b ≥ 20, then a ≥ 10 or b ≥ 10' by contradiction, what should be assumed?
+**Q807.** To prove 'If a + b ≥ 20, then a ≥ 10 or b ≥ 10' by contradiction, what should be assumed?
 <!-- id: specialist-1-3-19 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6156,13 +6644,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. a + b ≥ 20 and (a < 10 or b < 10)
 - D. a + b < 20 or a ≥ 10
 
-**Q748.** Prove that log₂(5) is irrational.
+**Q808.** Prove that log₂(5) is irrational.
 <!-- id: specialist-1-3-20 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q749.** To prove 2 + √3 is irrational, assume 2 + √3 = r with r rational. Which facts complete the proof?
+**Q809.** To prove 2 + √3 is irrational, assume 2 + √3 = r with r rational. Which facts complete the proof?
 <!-- id: specialist-1-3-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6171,7 +6659,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. r must be an integer, a contradiction.
 - D. (2 + √3)² is rational, a contradiction.
 
-**Q750.** Which of the following is NOT a valid way to prove P ⇒ Q?
+**Q810.** Which of the following is NOT a valid way to prove P ⇒ Q?
 <!-- id: specialist-1-3-22 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6180,7 +6668,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Prove Q ⇒ P.
 - D. Assume P and deduce Q.
 
-**Q751.** A Year 12 class has 13 students. To prove by contradiction that two of them were born in the same month, what is the reasoning?
+**Q811.** A Year 12 class has 13 students. To prove by contradiction that two of them were born in the same month, what is the reasoning?
 <!-- id: specialist-1-3-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -6189,19 +6677,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Assume 13 students were born in 13 different months, which is possible.
 - D. Assume no two share a birth month; then there are at most 12 students, a contradiction.
 
-**Q752.** Prove by contrapositive: for integers a and b, if ab is even then a is even or b is even.
+**Q812.** Prove by contrapositive: for integers a and b, if ab is even then a is even or b is even.
 <!-- id: specialist-1-3-24 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q753.** Prove that there are no positive integers x and y such that x² − y² = 1.
+**Q813.** Prove that there are no positive integers x and y such that x² − y² = 1.
 <!-- id: specialist-1-3-25 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q754.** Prove by contradiction that \(\log_2 3\) is irrational.
+**Q814.** Prove by contradiction that \(\log_2 3\) is irrational.
 <!-- id: specialist-1-3-c1 -->
 *Challenge question*
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -6212,7 +6700,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Direct proof and divisibility; Algebraic manipulation*
 
-**Q755.** To prove 2ⁿ ≥ n + 1 for all n ∈ N by induction, what is the base step?
+**Q815.** To prove 2ⁿ ≥ n + 1 for all n ∈ N by induction, what is the base step?
 <!-- id: specialist-1-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6221,7 +6709,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Assume 2ᵏ ≥ k + 1.
 - D. Check n = 1: 2¹ = 2 and 1 + 1 = 2, so 2 ≥ 2 holds.
 
-**Q756.** In the inductive step of a proof by mathematical induction, what must be shown?
+**Q816.** In the inductive step of a proof by mathematical induction, what must be shown?
 <!-- id: specialist-1-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6230,7 +6718,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. P(1) ⇒ P(k)
 - D. P(k) is true for every k
 
-**Q757.** To prove 1² + 2² + … + n² = n(n + 1)(2n + 1)/6, assume the result for n = k. Which expression must simplify to (k + 1)(k + 2)(2k + 3)/6?
+**Q817.** To prove 1² + 2² + … + n² = n(n + 1)(2n + 1)/6, assume the result for n = k. Which expression must simplify to (k + 1)(k + 2)(2k + 3)/6?
 <!-- id: specialist-1-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6239,13 +6727,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. k(k + 1)(2k + 1)/6 + (k + 1)
 - D. (k + 1)(k + 2)(2k + 3)/6 + (k + 1)²
 
-**Q758.** Prove by mathematical induction that 1 + 2 + … + n = n(n + 1)/2 for all n ∈ N.
+**Q818.** Prove by mathematical induction that 1 + 2 + … + n = n(n + 1)/2 for all n ∈ N.
 <!-- id: specialist-1-4-4 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q759.** To prove 1 + 3 + 5 + … + (2n − 1) = n² by induction, which term is added to k² in the inductive step?
+**Q819.** To prove 1 + 3 + 5 + … + (2n − 1) = n² by induction, which term is added to k² in the inductive step?
 <!-- id: specialist-1-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6254,7 +6742,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2k + 1
 - D. k + 1
 
-**Q760.** To prove 3ⁿ − 1 is even by induction, which rewriting of 3^(k+1) − 1 is most useful?
+**Q820.** To prove 3ⁿ − 1 is even by induction, which rewriting of 3^(k+1) − 1 is most useful?
 <!-- id: specialist-1-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6263,7 +6751,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3(3ᵏ + 1) − 2
 - D. 3(3ᵏ − 1) + 2
 
-**Q761.** Assume 7ᵏ − 1 = 6m for an integer m. Which expression equals 7^(k+1) − 1 and shows it is divisible by 6?
+**Q821.** Assume 7ᵏ − 1 = 6m for an integer m. Which expression equals 7^(k+1) − 1 and shows it is divisible by 6?
 <!-- id: specialist-1-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6272,13 +6760,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7(6m + 1)
 - D. 6m + 7
 
-**Q762.** Prove by induction that 5ⁿ − 1 is divisible by 4 for all n ∈ N.
+**Q822.** Prove by induction that 5ⁿ − 1 is divisible by 4 for all n ∈ N.
 <!-- id: specialist-1-4-8 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q763.** What is the smallest integer n₀ such that 2ⁿ > n² for all integers n ≥ n₀?
+**Q823.** What is the smallest integer n₀ such that 2ⁿ > n² for all integers n ≥ n₀?
 <!-- id: specialist-1-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6287,7 +6775,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 1
 
-**Q764.** What is the smallest natural number n for which n! > 2ⁿ?
+**Q824.** What is the smallest natural number n for which n! > 2ⁿ?
 <!-- id: specialist-1-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6296,7 +6784,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4
 - D. 2
 
-**Q765.** A sequence has a₁ = 2 and a_{n+1} = 2aₙ − 1, and a_{n} = 2^(n−1) + 1 can be proved by induction. What is a₅?
+**Q825.** A sequence has a₁ = 2 and a_{n+1} = 2aₙ − 1, and a_{n} = 2^(n−1) + 1 can be proved by induction. What is a₅?
 <!-- id: specialist-1-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6305,13 +6793,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 9
 - D. 17
 
-**Q766.** Prove by induction that 1³ + 2³ + … + n³ = (n(n + 1)/2)² for all n ∈ N.
+**Q826.** Prove by induction that 1³ + 2³ + … + n³ = (n(n + 1)/2)² for all n ∈ N.
 <!-- id: specialist-1-4-12 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q767.** Which formula for 1×2 + 2×3 + … + n(n + 1) can be proved by induction for all n ∈ N?
+**Q827.** Which formula for 1×2 + 2×3 + … + n(n + 1) can be proved by induction for all n ∈ N?
 <!-- id: specialist-1-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6320,7 +6808,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n(n + 1)(2n + 1)/3
 - D. n²(n + 1)/2
 
-**Q768.** Which closed form for 1/(1×2) + 1/(2×3) + … + 1/(n(n + 1)) can be proved by induction?
+**Q828.** Which closed form for 1/(1×2) + 1/(2×3) + … + 1/(n(n + 1)) can be proved by induction?
 <!-- id: specialist-1-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6329,7 +6817,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (n + 1)/n
 - D. n/(2n + 1)
 
-**Q769.** A flawed 'proof' by induction claims that all horses are the same colour. At which step does the inductive argument fail?
+**Q829.** A flawed 'proof' by induction claims that all horses are the same colour. At which step does the inductive argument fail?
 <!-- id: specialist-1-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6338,13 +6826,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Going from n = 1 to n = 2, because the two overlapping groups of k horses have no horse in common
 - D. The base case n = 0, because there are no horses
 
-**Q770.** Prove by induction that 3ⁿ > 2n + 1 for all integers n ≥ 2.
+**Q830.** Prove by induction that 3ⁿ > 2n + 1 for all integers n ≥ 2.
 <!-- id: specialist-1-4-16 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q771.** Suppose P(3) is true and P(k) ⇒ P(k + 1) has been proved for all k ≥ 3. For which n is P(n) guaranteed to be true?
+**Q831.** Suppose P(3) is true and P(k) ⇒ P(k + 1) has been proved for all k ≥ 3. For which n is P(n) guaranteed to be true?
 <!-- id: specialist-1-4-17 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6353,7 +6841,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. All integers n ≤ 3
 - D. All integers n ≥ 3
 
-**Q772.** To prove 4ⁿ + 5 is divisible by 3, which rewriting of 4^(k+1) + 5 is useful?
+**Q832.** To prove 4ⁿ + 5 is divisible by 3, which rewriting of 4^(k+1) + 5 is useful?
 <!-- id: specialist-1-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6362,7 +6850,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4(4ᵏ + 5) + 15
 - D. 4(4ᵏ + 5) − 20
 
-**Q773.** Using 1 + 2 + 4 + … + 2^(n−1) = 2ⁿ − 1 (provable by induction), evaluate 1 + 2 + 4 + … + 2⁹.
+**Q833.** Using 1 + 2 + 4 + … + 2^(n−1) = 2ⁿ − 1 (provable by induction), evaluate 1 + 2 + 4 + … + 2⁹.
 <!-- id: specialist-1-4-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6371,13 +6859,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2047
 - D. 511
 
-**Q774.** Prove by induction that 6ⁿ + 4 is divisible by 5 for all n ∈ N.
+**Q834.** Prove by induction that 6ⁿ + 4 is divisible by 5 for all n ∈ N.
 <!-- id: specialist-1-4-20 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q775.** Which number divides 11ⁿ − 6 for every n ∈ N?
+**Q835.** Which number divides 11ⁿ − 6 for every n ∈ N?
 <!-- id: specialist-1-4-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6386,7 +6874,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5
 - D. 10
 
-**Q776.** In the inductive proof of de Moivre's theorem, (cos θ + i sin θ)ⁿ = cos(nθ) + i sin(nθ), which identities are needed?
+**Q836.** In the inductive proof of de Moivre's theorem, (cos θ + i sin θ)ⁿ = cos(nθ) + i sin(nθ), which identities are needed?
 <!-- id: specialist-1-4-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6395,7 +6883,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. tan(A + B) = (tan A + tan B)/(1 − tan A tan B)
 - D. cos A cos B − sin A sin B = cos(A + B) and sin A cos B + cos A sin B = sin(A + B)
 
-**Q777.** To prove Bernoulli's inequality (1 + x)ⁿ ≥ 1 + nx by induction, both sides of (1 + x)ᵏ ≥ 1 + kx are multiplied by (1 + x). Which condition keeps the inequality valid?
+**Q837.** To prove Bernoulli's inequality (1 + x)ⁿ ≥ 1 + nx by induction, both sides of (1 + x)ᵏ ≥ 1 + kx are multiplied by (1 + x). Which condition keeps the inequality valid?
 <!-- id: specialist-1-4-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6404,19 +6892,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x is an integer
 - D. k is even
 
-**Q778.** A sequence has a₁ = 1 and a_{n+1} = 3aₙ + 2. Prove by induction that aₙ = 2·3^(n−1) − 1.
+**Q838.** A sequence has a₁ = 1 and a_{n+1} = 3aₙ + 2. Prove by induction that aₙ = 2·3^(n−1) − 1.
 <!-- id: specialist-1-4-24 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q779.** Prove by induction that n³ + 2n is divisible by 3 for all n ∈ N.
+**Q839.** Prove by induction that n³ + 2n is divisible by 3 for all n ∈ N.
 <!-- id: specialist-1-4-25 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q780.** Prove by induction that \(5^n - 1\) is divisible by 4 for all \(n \in \mathbb{N}\).
+**Q840.** Prove by induction that \(5^n - 1\) is divisible by 4 for all \(n \in \mathbb{N}\).
 <!-- id: specialist-1-4-c1 -->
 *Challenge question*
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -6429,7 +6917,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Unit circle and exact values (Mathematical Methods, Units 1 & 2)*
 
-**Q781.** If z = 3 − 4i, what is |z|?
+**Q841.** If z = 3 − 4i, what is |z|?
 <!-- id: specialist-2-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6438,7 +6926,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25
 - D. √7
 
-**Q782.** What is Arg(−1 + i)?
+**Q842.** What is Arg(−1 + i)?
 <!-- id: specialist-2-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6447,7 +6935,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/4
 - D. −3π/4
 
-**Q783.** What is Arg(−√3 − i)?
+**Q843.** What is Arg(−√3 − i)?
 <!-- id: specialist-2-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6456,13 +6944,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −5π/6
 - D. π/6
 
-**Q784.** Express z = −3 + 3i in polar form using the principal argument.
+**Q844.** Express z = −3 + 3i in polar form using the principal argument.
 <!-- id: specialist-2-1-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q785.** Express 2cis(π/3) in Cartesian form.
+**Q845.** Express 2cis(π/3) in Cartesian form.
 <!-- id: specialist-2-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6471,7 +6959,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 − √3 i
 - D. 1 + √3 i
 
-**Q786.** Simplify (2 + 3i)(1 − i).
+**Q846.** Simplify (2 + 3i)(1 − i).
 <!-- id: specialist-2-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6480,7 +6968,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 − i
 - D. 2 − 3i
 
-**Q787.** Simplify (3 + i)/(1 + i).
+**Q847.** Simplify (3 + i)/(1 + i).
 <!-- id: specialist-2-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6489,13 +6977,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 − 2i
 - D. 4 − 2i
 
-**Q788.** Find real numbers a and b such that (a + bi)(2 − i) = 5 + 5i.
+**Q848.** Find real numbers a and b such that (a + bi)(2 − i) = 5 + 5i.
 <!-- id: specialist-2-1-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q789.** If z = 4cis(−π/5), then z̄ equals
+**Q849.** If z = 4cis(−π/5), then z̄ equals
 <!-- id: specialist-2-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6504,7 +6992,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4cis(π/5)
 - D. (1/4)cis(π/5)
 
-**Q790.** If z₁ = 2cis(π/4) and z₂ = 3cis(π/6), then z₁z₂ equals
+**Q850.** If z₁ = 2cis(π/4) and z₂ = 3cis(π/6), then z₁z₂ equals
 <!-- id: specialist-2-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6513,7 +7001,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6cis(π/12)
 - D. 6cis(5π/12)
 
-**Q791.** If z₁ = 6cis(2π/3) and z₂ = 2cis(−π/2), then z₁/z₂ in polar form with principal argument is
+**Q851.** If z₁ = 6cis(2π/3) and z₂ = 2cis(−π/2), then z₁/z₂ in polar form with principal argument is
 <!-- id: specialist-2-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6522,13 +7010,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4cis(−5π/6)
 - D. 12cis(π/6)
 
-**Q792.** Given z = 1 + 2i, express z/z̄ in Cartesian form.
+**Q852.** Given z = 1 + 2i, express z/z̄ in Cartesian form.
 <!-- id: specialist-2-1-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q793.** If z = 2cis(π/3), then 1/z equals
+**Q853.** If z = 2cis(π/3), then 1/z equals
 <!-- id: specialist-2-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6537,7 +7025,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (1/2)cis(π/3)
 - D. −2cis(π/3)
 
-**Q794.** Simplify i²⁰²⁷.
+**Q854.** Simplify i²⁰²⁷.
 <!-- id: specialist-2-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6546,7 +7034,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −i
 - D. −1
 
-**Q795.** If z = a + bi where a, b ∈ R, then z z̄ equals
+**Q855.** If z = a + bi where a, b ∈ R, then z z̄ equals
 <!-- id: specialist-2-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6555,13 +7043,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. a² − b² + 2abi
 - D. a² + b²
 
-**Q796.** Find the square roots of 5 − 12i in Cartesian form.
+**Q856.** Find the square roots of 5 − 12i in Cartesian form.
 <!-- id: specialist-2-1-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q797.** For any complex number z, z + z̄ equals
+**Q857.** For any complex number z, z + z̄ equals
 <!-- id: specialist-2-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6570,7 +7058,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2i Im(z)
 - D. |z|²
 
-**Q798.** The complex number z satisfying z + 2z̄ = 6 − i is
+**Q858.** The complex number z satisfying z + 2z̄ = 6 − i is
 <!-- id: specialist-2-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6579,7 +7067,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6 − i
 - D. 3 + i
 
-**Q799.** The polar form of −2i is
+**Q859.** The polar form of −2i is
 <!-- id: specialist-2-1-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6588,13 +7076,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2cis(−π/2)
 - D. 4cis(−π/2)
 
-**Q800.** Express 4cis(−5π/6) in Cartesian form.
+**Q860.** Express 4cis(−5π/6) in Cartesian form.
 <!-- id: specialist-2-1-20 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q801.** What is Re(1/(1 + i))?
+**Q861.** What is Re(1/(1 + i))?
 <!-- id: specialist-2-1-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6603,7 +7091,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/√2
 - D. 1/2
 
-**Q802.** If Arg(z) = π/3, then Arg(−z) is
+**Q862.** If Arg(z) = π/3, then Arg(−z) is
 <!-- id: specialist-2-1-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6612,7 +7100,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −π/3
 - D. π
 
-**Q803.** If z₁ = 1 + i and z₂ = √3 − i, then |z₁z₂| equals
+**Q863.** If z₁ = 1 + i and z₂ = √3 − i, then |z₁z₂| equals
 <!-- id: specialist-2-1-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6621,19 +7109,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √2 + 2
 - D. 2
 
-**Q804.** Given z = 2cis(π/6) and w = cis(π/4), express z²w in polar form.
+**Q864.** Given z = 2cis(π/6) and w = cis(π/4), express z²w in polar form.
 <!-- id: specialist-2-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q805.** Express z = (1 + i)⁴/(1 − i)² in Cartesian form.
+**Q865.** Express z = (1 + i)⁴/(1 − i)² in Cartesian form.
 <!-- id: specialist-2-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q806.** \(\text{Arg}\left(\dfrac{1 - i}{\sqrt{3} + i}\right)\) equals:
+**Q866.** \(\text{Arg}\left(\dfrac{1 - i}{\sqrt{3} + i}\right)\) equals:
 <!-- id: specialist-2-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -6647,7 +7135,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Cartesian and polar forms*
 
-**Q807.** Simplify (1 + i)⁸.
+**Q867.** Simplify (1 + i)⁸.
 <!-- id: specialist-2-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6656,7 +7144,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 16
 - D. 256
 
-**Q808.** Simplify (√3 + i)⁶.
+**Q868.** Simplify (√3 + i)⁶.
 <!-- id: specialist-2-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6665,7 +7153,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −64i
 - D. −64
 
-**Q809.** Using De Moivre's theorem, (cis(π/12))⁴ equals
+**Q869.** Using De Moivre's theorem, (cis(π/12))⁴ equals
 <!-- id: specialist-2-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6674,13 +7162,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1/2 + (√3/2)i
 - D. 1/2 − (√3/2)i
 
-**Q810.** Solve z³ = −8 over C, giving answers in Cartesian form.
+**Q870.** Solve z³ = −8 over C, giving answers in Cartesian form.
 <!-- id: specialist-2-2-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q811.** The smallest positive integer n for which (1 + i)ⁿ is real is
+**Q871.** The smallest positive integer n for which (1 + i)ⁿ is real is
 <!-- id: specialist-2-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6689,7 +7177,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8
 - D. 3
 
-**Q812.** The smallest positive integer n for which (√3 + i)ⁿ is purely imaginary is
+**Q872.** The smallest positive integer n for which (√3 + i)ⁿ is purely imaginary is
 <!-- id: specialist-2-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6698,7 +7186,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 12
 
-**Q813.** How many distinct solutions does z⁵ = 1 + i have over C?
+**Q873.** How many distinct solutions does z⁵ = 1 + i have over C?
 <!-- id: specialist-2-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6707,13 +7195,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4
 - D. 5
 
-**Q814.** Solve z⁴ = −8 − 8√3 i, giving answers in Cartesian form.
+**Q874.** Solve z⁴ = −8 − 8√3 i, giving answers in Cartesian form.
 <!-- id: specialist-2-2-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q815.** Which of the following is a cube root of 8i?
+**Q875.** Which of the following is a cube root of 8i?
 <!-- id: specialist-2-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6722,7 +7210,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2cis(π/3)
 - D. 8cis(π/6)
 
-**Q816.** For n ≥ 2, the sum of the n distinct nth roots of unity is
+**Q876.** For n ≥ 2, the sum of the n distinct nth roots of unity is
 <!-- id: specialist-2-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6731,7 +7219,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n
 - D. −1
 
-**Q817.** The angle between adjacent roots of z⁸ = 256 on an Argand diagram is
+**Q877.** The angle between adjacent roots of z⁸ = 256 on an Argand diagram is
 <!-- id: specialist-2-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6740,13 +7228,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/4
 - D. π/3
 
-**Q818.** Express (1 − √3 i)¹⁰ in Cartesian form.
+**Q878.** Express (1 − √3 i)¹⁰ in Cartesian form.
 <!-- id: specialist-2-2-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q819.** Which of the following is a fourth root of −16?
+**Q879.** Which of the following is a fourth root of −16?
 <!-- id: specialist-2-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6755,7 +7243,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2
 - D. √2 + √2 i
 
-**Q820.** If z = cis θ and n is a positive integer, then zⁿ + z⁻ⁿ equals
+**Q880.** If z = cis θ and n is a positive integer, then zⁿ + z⁻ⁿ equals
 <!-- id: specialist-2-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6764,7 +7252,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2cosⁿθ
 - D. 2n cos θ
 
-**Q821.** Using De Moivre's theorem, cos(3θ) can be written as
+**Q881.** Using De Moivre's theorem, cos(3θ) can be written as
 <!-- id: specialist-2-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6773,13 +7261,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4cos³θ + 3cos θ
 - D. 3cos³θ − 4cos θ
 
-**Q822.** Use De Moivre's theorem to express cos(4θ) in terms of cos θ only.
+**Q882.** Use De Moivre's theorem to express cos(4θ) in terms of cos θ only.
 <!-- id: specialist-2-2-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q823.** Simplify (2cis(π/8))⁴.
+**Q883.** Simplify (2cis(π/8))⁴.
 <!-- id: specialist-2-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6788,7 +7276,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 16i
 - D. −16i
 
-**Q824.** If z = 1 − i, then z⁻⁴ equals
+**Q884.** If z = 1 − i, then z⁻⁴ equals
 <!-- id: specialist-2-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6797,7 +7285,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. i/4
 - D. −1/4
 
-**Q825.** Simplify (−1 + √3 i)³.
+**Q885.** Simplify (−1 + √3 i)³.
 <!-- id: specialist-2-2-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6806,13 +7294,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8i
 - D. −8i
 
-**Q826.** Solve z² = −2 + 2√3 i, giving answers in Cartesian form.
+**Q886.** Solve z² = −2 + 2√3 i, giving answers in Cartesian form.
 <!-- id: specialist-2-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q827.** Which of the following is NOT a solution of z⁴ = 81?
+**Q887.** Which of the following is NOT a solution of z⁴ = 81?
 <!-- id: specialist-2-2-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6821,7 +7309,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −3
 - D. −3i
 
-**Q828.** If ω is a non-real cube root of unity, then 1 + ω + ω² equals
+**Q888.** If ω is a non-real cube root of unity, then 1 + ω + ω² equals
 <!-- id: specialist-2-2-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6830,7 +7318,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. −1
 
-**Q829.** Which of the following is NOT an argument of a solution of z⁵ = 32cis(π/2)?
+**Q889.** Which of the following is NOT an argument of a solution of z⁵ = 32cis(π/2)?
 <!-- id: specialist-2-2-23 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6839,19 +7327,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −3π/10
 - D. −π/10
 
-**Q830.** If z = cis(π/5), find the exact value of z⁵ + z⁻⁵.
+**Q890.** If z = cis(π/5), find the exact value of z⁵ + z⁻⁵.
 <!-- id: specialist-2-2-24 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q831.** Find the smallest positive integer n such that (1 − i)ⁿ is a positive real number, and state its value.
+**Q891.** Find the smallest positive integer n such that (1 − i)ⁿ is a positive real number, and state its value.
 <!-- id: specialist-2-2-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q832.** Solve \(z^4 = -16\), giving the solutions in Cartesian form.
+**Q892.** Solve \(z^4 = -16\), giving the solutions in Cartesian form.
 <!-- id: specialist-2-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -6862,7 +7350,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Cartesian and polar forms; Factor and remainder theorems (Mathematical Methods, Units 3 & 4)*
 
-**Q833.** A polynomial P(z) with real coefficients has 3 + 2i as a root. Which of the following must also be a root?
+**Q893.** A polynomial P(z) with real coefficients has 3 + 2i as a root. Which of the following must also be a root?
 <!-- id: specialist-2-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6871,7 +7359,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −3 − 2i
 - D. 2 + 3i
 
-**Q834.** Which monic quadratic with real coefficients has roots 1 ± 2i?
+**Q894.** Which monic quadratic with real coefficients has roots 1 ± 2i?
 <!-- id: specialist-2-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6880,7 +7368,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. z² − 2z − 3
 - D. z² − 2z + 3
 
-**Q835.** The solutions of z² + 4z + 13 = 0 are
+**Q895.** The solutions of z² + 4z + 13 = 0 are
 <!-- id: specialist-2-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6889,13 +7377,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2 ± 3i
 - D. −2 ± √13 i
 
-**Q836.** Solve z² + 2z + 5 = 0 over C.
+**Q896.** Solve z² + 2z + 5 = 0 over C.
 <!-- id: specialist-2-3-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q837.** Over C, z² + 9 factorises as
+**Q897.** Over C, z² + 9 factorises as
 <!-- id: specialist-2-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6904,7 +7392,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (z − 3i)(z + 3)
 - D. (z + 3i)(z − 3i)
 
-**Q838.** The remainder when P(z) = z³ + 2z² − z + 1 is divided by (z − i) is
+**Q898.** The remainder when P(z) = z³ + 2z² − z + 1 is divided by (z − i) is
 <!-- id: specialist-2-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6913,7 +7401,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 − 2i
 - D. −3 − 2i
 
-**Q839.** A cubic polynomial with real coefficients must have
+**Q899.** A cubic polynomial with real coefficients must have
 <!-- id: specialist-2-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6922,13 +7410,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. three real roots
 - D. at most one real root
 
-**Q840.** Given 1 − 2i is a root of z³ − z² + 3z + 5 = 0, find the other roots.
+**Q900.** Given 1 − 2i is a root of z³ − z² + 3z + 5 = 0, find the other roots.
 <!-- id: specialist-2-3-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q841.** The roots of z³ − z² + 4z − 4 = 0 are
+**Q901.** The roots of z³ − z² + 4z − 4 = 0 are
 <!-- id: specialist-2-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6937,7 +7425,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1, 2i, −2i
 - D. 1, 2, −2
 
-**Q842.** Given 2i is a root of z³ + az² + 4z + 8 = 0 where a ∈ R, the value of a is
+**Q902.** Given 2i is a root of z³ + az² + 4z + 8 = 0 where a ∈ R, the value of a is
 <!-- id: specialist-2-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6946,7 +7434,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −4
 - D. 2
 
-**Q843.** Given z = 1 is a root of z³ − 5z² + 9z − 5 = 0, the other roots are
+**Q903.** Given z = 1 is a root of z³ − 5z² + 9z − 5 = 0, the other roots are
 <!-- id: specialist-2-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6955,13 +7443,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 ± 2i
 - D. 2 ± 2i
 
-**Q844.** Solve z² − 4iz − 5 = 0 over C.
+**Q904.** Solve z² − 4iz − 5 = 0 over C.
 <!-- id: specialist-2-3-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q845.** The solution(s) of z² − 2iz − 1 = 0 are
+**Q905.** The solution(s) of z² − 2iz − 1 = 0 are
 <!-- id: specialist-2-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6970,7 +7458,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. z = ±i
 - D. z = 1 + i
 
-**Q846.** If 1 + i is a root of z² + bz + c = 0 where b, c ∈ R, then (b, c) equals
+**Q906.** If 1 + i is a root of z² + bz + c = 0 where b, c ∈ R, then (b, c) equals
 <!-- id: specialist-2-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6979,7 +7467,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−2, 2)
 - D. (2, −2)
 
-**Q847.** Over C, a polynomial of degree 4 has
+**Q907.** Over C, a polynomial of degree 4 has
 <!-- id: specialist-2-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -6988,13 +7476,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. between 1 and 4 roots depending on its coefficients
 - D. exactly 4 roots, counted with multiplicity
 
-**Q848.** Factorise z⁴ − 16 into linear factors over C.
+**Q908.** Factorise z⁴ − 16 into linear factors over C.
 <!-- id: specialist-2-3-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q849.** The solutions of z² = −16 are
+**Q909.** The solutions of z² = −16 are
 <!-- id: specialist-2-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7003,7 +7491,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4i only
 - D. ±16i
 
-**Q850.** The solutions of z² − (3 + i)z + (2 + i) = 0 are
+**Q910.** The solutions of z² − (3 + i)z + (2 + i) = 0 are
 <!-- id: specialist-2-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7012,7 +7500,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 and 2 − i
 - D. 1 + i and 2
 
-**Q851.** Which is the factorisation of z³ + 8 into a real linear factor and a real quadratic factor?
+**Q911.** Which is the factorisation of z³ + 8 into a real linear factor and a real quadratic factor?
 <!-- id: specialist-2-3-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7021,13 +7509,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (z + 2)(z² − 2z + 4)
 - D. (z + 2)(z² − 4z + 4)
 
-**Q852.** P(z) = z³ + az² + bz + 10 has real coefficients and 1 + 2i is a root. Find a, b and the third root.
+**Q912.** P(z) = z³ + az² + bz + 10 has real coefficients and 1 + 2i is a root. Find a, b and the third root.
 <!-- id: specialist-2-3-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q853.** If z − (1 − i) is a factor of a polynomial with real coefficients, which quadratic must also be a factor?
+**Q913.** If z − (1 − i) is a factor of a polynomial with real coefficients, which quadratic must also be a factor?
 <!-- id: specialist-2-3-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7036,7 +7524,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. z² + 2
 - D. z² − 2z + 2
 
-**Q854.** A monic quartic with real coefficients has roots i and 1 + i. The quartic is
+**Q914.** A monic quartic with real coefficients has roots i and 1 + i. The quartic is
 <!-- id: specialist-2-3-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7045,7 +7533,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. z⁴ + 2z³ + 3z² + 2z + 2
 - D. z⁴ − 2z³ + z² − 2z + 2
 
-**Q855.** A degree-5 polynomial with real coefficients has 2i and 3 − i as roots. The minimum number of real roots it has is
+**Q915.** A degree-5 polynomial with real coefficients has 2i and 3 − i as roots. The minimum number of real roots it has is
 <!-- id: specialist-2-3-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7054,19 +7542,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2
 - D. 3
 
-**Q856.** Solve z² + 2iz + 3 = 0 over C.
+**Q916.** Solve z² + 2iz + 3 = 0 over C.
 <!-- id: specialist-2-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q857.** Show that z = 2 is a root of z³ − 2z² + 9z − 18 = 0 and hence solve the equation over C.
+**Q917.** Show that z = 2 is a root of z³ − 2z² + 9z − 18 = 0 and hence solve the equation over C.
 <!-- id: specialist-2-3-25 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q858.** \(1 + i\) is a root of \(z^3 + az + b = 0\), where \(a, b \in \mathbb{R}\). Find \(a\), \(b\) and the other roots.
+**Q918.** \(1 + i\) is a root of \(z^3 + az + b = 0\), where \(a, b \in \mathbb{R}\). Find \(a\), \(b\) and the other roots.
 <!-- id: specialist-2-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -7077,7 +7565,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Cartesian and polar forms; Equations of circles and lines*
 
-**Q859.** The set {z : |z − 2 + i| = 3} is a circle with centre
+**Q919.** The set {z : |z − 2 + i| = 3} is a circle with centre
 <!-- id: specialist-2-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7086,7 +7574,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2 − i
 - D. −2 − i
 
-**Q860.** The Cartesian equation of {z : |z − 1| = |z + i|} is
+**Q920.** The Cartesian equation of {z : |z − 1| = |z + i|} is
 <!-- id: specialist-2-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7095,7 +7583,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x + y = 1
 - D. y = −x
 
-**Q861.** The set {z : Arg(z) = π/4} is
+**Q921.** The set {z : Arg(z) = π/4} is
 <!-- id: specialist-2-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7104,13 +7592,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the ray y = x, x < 0
 - D. the ray y = x, x ≥ 0 including the origin
 
-**Q862.** Find the Cartesian equation of {z : |z − 1 − i| = |z + 1 + i|}.
+**Q922.** Find the Cartesian equation of {z : |z − 1 − i| = |z + 1 + i|}.
 <!-- id: specialist-2-4-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q863.** The set {z : Re(z²) = 0} is
+**Q923.** The set {z : Re(z²) = 0} is
 <!-- id: specialist-2-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7119,7 +7607,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the hyperbola x² − y² = 1
 - D. the line y = x only
 
-**Q864.** The area of the region {z : |z| ≤ 2, Re(z) ≥ 0} is
+**Q924.** The area of the region {z : |z| ≤ 2, Re(z) ≥ 0} is
 <!-- id: specialist-2-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7128,7 +7616,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2π
 - D. 8π
 
-**Q865.** The set {z : |z − 3| = 2|z|} is a circle with
+**Q925.** The set {z : |z − 3| = 2|z|} is a circle with
 <!-- id: specialist-2-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7137,13 +7625,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. centre 3 and radius 2
 - D. centre −1 and radius 2
 
-**Q866.** Find the Cartesian equation of {z : |z − 2| = 2|z + 1|} and describe the locus.
+**Q926.** Find the Cartesian equation of {z : |z − 2| = 2|z + 1|} and describe the locus.
 <!-- id: specialist-2-4-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q867.** The set {z : Im(z) > 2} is
+**Q927.** The set {z : Im(z) > 2} is
 <!-- id: specialist-2-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7152,7 +7640,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the half-plane to the right of x = 2
 - D. the half-plane below y = 2
 
-**Q868.** Which of the following lies in the region {z : |z − i| < 1}?
+**Q928.** Which of the following lies in the region {z : |z − i| < 1}?
 <!-- id: specialist-2-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7161,7 +7649,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −i
 - D. 2i
 
-**Q869.** The set {z : Arg(z − 1) = π/2} is
+**Q929.** The set {z : Arg(z − 1) = π/2} is
 <!-- id: specialist-2-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7170,13 +7658,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the vertical ray x = 1, y > 0
 - D. the horizontal ray y = 1, x > 0
 
-**Q870.** Describe the region {z : 1 ≤ |z| ≤ 3} and find its area.
+**Q930.** Describe the region {z : 1 ≤ |z| ≤ 3} and find its area.
 <!-- id: specialist-2-4-12 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q871.** The set {z : |z + 2| = |z − 4|} is the line
+**Q931.** The set {z : |z + 2| = |z − 4|} is the line
 <!-- id: specialist-2-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7185,7 +7673,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Im(z) = 1
 - D. Re(z) = 1
 
-**Q872.** For z on the circle |z − 3 − 4i| = 2, the maximum value of |z| is
+**Q932.** For z on the circle |z − 3 − 4i| = 2, the maximum value of |z| is
 <!-- id: specialist-2-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7194,7 +7682,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 9
 
-**Q873.** The equation z z̄ = 9 represents
+**Q933.** The equation z z̄ = 9 represents
 <!-- id: specialist-2-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7203,13 +7691,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the line Re(z) = 3
 - D. the point z = 3
 
-**Q874.** Find the point of intersection of |z| = 2 and Arg(z) = 2π/3 in Cartesian form.
+**Q934.** Find the point of intersection of |z| = 2 and Arg(z) = 2π/3 in Cartesian form.
 <!-- id: specialist-2-4-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q875.** The Cartesian equation of {z : |z − 2i| = |z|} is
+**Q935.** The Cartesian equation of {z : |z − 2i| = |z|} is
 <!-- id: specialist-2-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7218,7 +7706,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = 1
 - D. y = −1
 
-**Q876.** Which point lies in the region {z : −π/4 < Arg(z) < π/4}?
+**Q936.** Which point lies in the region {z : −π/4 < Arg(z) < π/4}?
 <!-- id: specialist-2-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7227,7 +7715,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 − 2i
 - D. 3 + i
 
-**Q877.** The Cartesian equation of {z : |z + 1 − 2i| = √5} is
+**Q937.** The Cartesian equation of {z : |z + 1 − 2i| = √5} is
 <!-- id: specialist-2-4-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7236,13 +7724,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (x + 1)² + (y − 2)² = 25
 - D. (x + 1)² + (y + 2)² = 5
 
-**Q878.** Find the minimum value of |z| for z on the circle |z − 6 − 8i| = 4.
+**Q938.** Find the minimum value of |z| for z on the circle |z − 6 − 8i| = 4.
 <!-- id: specialist-2-4-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q879.** How many complex numbers satisfy both |z| = 2 and Arg(z) = π/3?
+**Q939.** How many complex numbers satisfy both |z| = 2 and Arg(z) = π/3?
 <!-- id: specialist-2-4-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7251,7 +7739,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2
 - D. infinitely many
 
-**Q880.** The set {z : Arg(z + i) = −π/4} is
+**Q940.** The set {z : Arg(z + i) = −π/4} is
 <!-- id: specialist-2-4-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7260,7 +7748,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the ray y = −x − 1, x > 0
 - D. the ray y = x − 1, x > 0
 
-**Q881.** The points of intersection of |z| = 5 and Re(z) = 3 are
+**Q941.** The points of intersection of |z| = 5 and Re(z) = 3 are
 <!-- id: specialist-2-4-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7269,19 +7757,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ±3 + 4i
 - D. 3 ± 4i
 
-**Q882.** Find the Cartesian equation of {z : Im(z²) = 8}.
+**Q942.** Find the Cartesian equation of {z : Im(z²) = 8}.
 <!-- id: specialist-2-4-24 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q883.** Find all z satisfying both |z − 2| = 2 and Re(z) = Im(z).
+**Q943.** Find all z satisfying both |z − 2| = 2 and Re(z) = Im(z).
 <!-- id: specialist-2-4-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q884.** The set \(\{z : |z - 2| = |z + 2i|\}\) is the line:
+**Q944.** The set \(\{z : |z - 2| = |z + 2i|\}\) is the line:
 <!-- id: specialist-2-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -7297,7 +7785,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Polynomial graphs and key features (Mathematical Methods, Units 3 & 4); Power functions and hyperbolas (Mathematical Methods, Units 1 & 2)*
 
-**Q885.** What is the equation of the vertical asymptote of y = (2x + 1)/(x − 3)?
+**Q945.** What is the equation of the vertical asymptote of y = (2x + 1)/(x − 3)?
 <!-- id: specialist-3-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7306,13 +7794,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = −1/2
 - D. y = 2
 
-**Q886.** Find the equations of all asymptotes of y = (x² − 4x + 7)/(x − 2).
+**Q946.** Find the equations of all asymptotes of y = (x² − 4x + 7)/(x − 2).
 <!-- id: specialist-3-1-2 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q887.** What is the equation of the horizontal asymptote of y = (2x + 1)/(x − 3)?
+**Q947.** What is the equation of the horizontal asymptote of y = (2x + 1)/(x − 3)?
 <!-- id: specialist-3-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7321,13 +7809,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = 0
 - D. y = −1/3
 
-**Q888.** Find the coordinates and nature of the stationary points of y = x/(x² + 1).
+**Q948.** Find the coordinates and nature of the stationary points of y = x/(x² + 1).
 <!-- id: specialist-3-1-4 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q889.** The graph of y = (x² + 3x + 5)/(x + 1) has an oblique asymptote with equation
+**Q949.** The graph of y = (x² + 3x + 5)/(x + 1) has an oblique asymptote with equation
 <!-- id: specialist-3-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7336,7 +7824,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = x + 2
 - D. y = x − 2
 
-**Q890.** The stationary points of y = x + 4/x are
+**Q950.** The stationary points of y = x + 4/x are
 <!-- id: specialist-3-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7345,7 +7833,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (4, 5) and (−4, −5)
 - D. (2, 4) and (−2, −4)
 
-**Q891.** The vertical asymptote(s) of y = 1/(x² − 4) are
+**Q951.** The vertical asymptote(s) of y = 1/(x² − 4) are
 <!-- id: specialist-3-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7354,13 +7842,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = 4
 - D. x = 4 and x = −4
 
-**Q892.** Express y = (3x + 5)/(x + 1) in the form y = a + b/(x + 1) and state its asymptotes.
+**Q952.** Express y = (3x + 5)/(x + 1) in the form y = a + b/(x + 1) and state its asymptotes.
 <!-- id: specialist-3-1-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q893.** The range of y = 1/(x² + 1) is
+**Q953.** The range of y = 1/(x² + 1) is
 <!-- id: specialist-3-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7369,7 +7857,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. [0, 1]
 - D. (0, ∞)
 
-**Q894.** Which best describes the graph of y = (x² − 1)/(x − 1)?
+**Q954.** Which best describes the graph of y = (x² − 1)/(x − 1)?
 <!-- id: specialist-3-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7378,7 +7866,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. The line y = x + 1 with a hole at (1, 2)
 - D. The line y = x − 1 with a hole at (1, 0)
 
-**Q895.** The x-coordinate of the stationary point of y = x² + 1/x is
+**Q955.** The x-coordinate of the stationary point of y = x² + 1/x is
 <!-- id: specialist-3-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7387,13 +7875,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ∛2
 - D. 1/∛2
 
-**Q896.** The graph of y = (x² + k)/(x − 1) has a stationary point at x = 3. Find k.
+**Q956.** The graph of y = (x² + k)/(x − 1) has a stationary point at x = 3. Find k.
 <!-- id: specialist-3-1-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q897.** The graph of y = x² + 1/x crosses the x-axis at
+**Q957.** The graph of y = x² + 1/x crosses the x-axis at
 <!-- id: specialist-3-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7402,7 +7890,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = 0
 - D. It does not cross the x-axis
 
-**Q898.** The graph of y = (x + 2)/(x² − x − 6) has vertical asymptote(s)
+**Q958.** The graph of y = (x + 2)/(x² − x − 6) has vertical asymptote(s)
 <!-- id: specialist-3-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7411,7 +7899,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = −3 and x = 2
 - D. x = −2 only
 
-**Q899.** The range of y = 3 − 2/(x + 1) is
+**Q959.** The range of y = 3 − 2/(x + 1) is
 <!-- id: specialist-3-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7420,13 +7908,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. R \ {3}
 - D. (3, ∞)
 
-**Q900.** Find the x-values where the graph of y = x + 1/x meets the line y = 5/2.
+**Q960.** Find the x-values where the graph of y = x + 1/x meets the line y = 5/2.
 <!-- id: specialist-3-1-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q901.** As x → ±∞, the graph of y = (x³ + 1)/x approaches the curve
+**Q961.** As x → ±∞, the graph of y = (x³ + 1)/x approaches the curve
 <!-- id: specialist-3-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7435,7 +7923,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = x³
 - D. y = x²
 
-**Q902.** Which equation has a graph with asymptotes x = −2 and y = 1?
+**Q962.** Which equation has a graph with asymptotes x = −2 and y = 1?
 <!-- id: specialist-3-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7444,7 +7932,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = 1/(x + 1) − 2
 - D. y = 1/(x + 2) − 1
 
-**Q903.** How many x-intercepts does the graph of y = x + 9/x have?
+**Q963.** How many x-intercepts does the graph of y = x + 9/x have?
 <!-- id: specialist-3-1-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7453,13 +7941,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2
 - D. 3
 
-**Q904.** State the equations of the asymptotes and the y-intercept of y = (x² + 1)/(x² − 1).
+**Q964.** State the equations of the asymptotes and the y-intercept of y = (x² + 1)/(x² − 1).
 <!-- id: specialist-3-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q905.** The oblique asymptote of y = (2x² + 3)/x is
+**Q965.** The oblique asymptote of y = (2x² + 3)/x is
 <!-- id: specialist-3-1-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7468,7 +7956,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = 2x
 - D. y = 2
 
-**Q906.** The y-intercept of y = (x − 1)/(x + 2) is
+**Q966.** The y-intercept of y = (x − 1)/(x + 2) is
 <!-- id: specialist-3-1-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7477,7 +7965,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. −1/2
 
-**Q907.** For x > 0, the minimum value of y = x + 1/x is
+**Q967.** For x > 0, the minimum value of y = x + 1/x is
 <!-- id: specialist-3-1-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7486,13 +7974,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. √2
 
-**Q908.** Find the exact coordinates of the stationary point and the x-intercept of y = x² − 8/x.
+**Q968.** Find the exact coordinates of the stationary point and the x-intercept of y = x² − 8/x.
 <!-- id: specialist-3-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q909.** The range of y = 1/(x − 1)² + 2 is
+**Q969.** The range of y = 1/(x − 1)² + 2 is
 <!-- id: specialist-3-1-25 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7501,7 +7989,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. R \ {2}
 - D. (1, ∞)
 
-**Q910.** The asymptotes of the graph of \(y = \dfrac{2x^2 + 3x}{x + 1}\) are:
+**Q970.** The asymptotes of the graph of \(y = \dfrac{2x^2 + 3x}{x + 1}\) are:
 <!-- id: specialist-3-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -7515,7 +8003,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Circular function graphs and transformations (Mathematical Methods, Units 3 & 4)*
 
-**Q911.** The exact value of sec(π/3) is
+**Q971.** The exact value of sec(π/3) is
 <!-- id: specialist-3-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7524,13 +8012,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2/√3
 - D. √3
 
-**Q912.** Prove that sec²x + cosec²x = sec²x cosec²x.
+**Q972.** Prove that sec²x + cosec²x = sec²x cosec²x.
 <!-- id: specialist-3-2-2 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q913.** The exact value of cosec(π/4) is
+**Q973.** The exact value of cosec(π/4) is
 <!-- id: specialist-3-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7539,13 +8027,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. 2
 
-**Q914.** Solve cosec x = −2 for 0 ≤ x ≤ 2π.
+**Q974.** Solve cosec x = −2 for 0 ≤ x ≤ 2π.
 <!-- id: specialist-3-2-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q915.** The exact value of cot(π/6) is
+**Q975.** The exact value of cot(π/6) is
 <!-- id: specialist-3-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7554,7 +8042,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √3
 - D. √3/2
 
-**Q916.** The maximal domain of y = sec(x) is
+**Q976.** The maximal domain of y = sec(x) is
 <!-- id: specialist-3-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7563,7 +8051,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. R \ {2kπ, k ∈ Z}
 - D. R \ {(2k + 1)π/2, k ∈ Z}
 
-**Q917.** The range of y = cosec(x) is
+**Q977.** The range of y = cosec(x) is
 <!-- id: specialist-3-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7572,13 +8060,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. R \ {0}
 - D. (−∞, −1) ∪ (1, ∞)
 
-**Q918.** Given cot x = −2 and π/2 < x < π, find the exact values of sec x and cosec x.
+**Q978.** Given cot x = −2 and π/2 < x < π, find the exact values of sec x and cosec x.
 <!-- id: specialist-3-2-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q919.** The vertical asymptotes of y = cot(x) occur at
+**Q979.** The vertical asymptotes of y = cot(x) occur at
 <!-- id: specialist-3-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7587,7 +8075,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = 2kπ, k ∈ Z
 - D. x = kπ/2, k ∈ Z
 
-**Q920.** The period of y = sec(2x) is
+**Q980.** The period of y = sec(2x) is
 <!-- id: specialist-3-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7596,7 +8084,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π
 - D. 4π
 
-**Q921.** The expression 1 + tan²θ is equal to
+**Q981.** The expression 1 + tan²θ is equal to
 <!-- id: specialist-3-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7605,13 +8093,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. cot²θ
 - D. sec²θ
 
-**Q922.** Solve tan²x = 3 sec x − 3 for 0 ≤ x ≤ 2π.
+**Q982.** Solve tan²x = 3 sec x − 3 for 0 ≤ x ≤ 2π.
 <!-- id: specialist-3-2-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q923.** If tan x = 3/4 and π < x < 3π/2, then sec x equals
+**Q983.** If tan x = 3/4 and π < x < 3π/2, then sec x equals
 <!-- id: specialist-3-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7620,7 +8108,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −4/5
 - D. 5/3
 
-**Q924.** If sin x = −5/13 and 3π/2 < x < 2π, then cot x equals
+**Q984.** If sin x = −5/13 and 3π/2 < x < 2π, then cot x equals
 <!-- id: specialist-3-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7629,7 +8117,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −5/12
 - D. −13/12
 
-**Q925.** cosec²x − cot²x simplifies to
+**Q985.** cosec²x − cot²x simplifies to
 <!-- id: specialist-3-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7638,13 +8126,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. sec²x
 
-**Q926.** For −π/2 < x < 3π/2, state the turning points of y = sec x and the equation of the asymptote in this interval.
+**Q986.** For −π/2 < x < 3π/2, state the turning points of y = sec x and the equation of the asymptote in this interval.
 <!-- id: specialist-3-2-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q927.** The period of y = 3 cosec(x/2) is
+**Q987.** The period of y = 3 cosec(x/2) is
 <!-- id: specialist-3-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7653,7 +8141,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π
 - D. 4π
 
-**Q928.** The solutions of sec x = 2 for 0 ≤ x ≤ 2π are
+**Q988.** The solutions of sec x = 2 for 0 ≤ x ≤ 2π are
 <!-- id: specialist-3-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7662,7 +8150,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = π/3, 2π/3
 - D. x = 2π/3, 4π/3
 
-**Q929.** The range of y = 2 sec(x) + 1 is
+**Q989.** The range of y = 2 sec(x) + 1 is
 <!-- id: specialist-3-2-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7671,13 +8159,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−∞, −3] ∪ [1, ∞)
 - D. [−1, 3]
 
-**Q930.** Simplify (sec x − cos x)/sin x.
+**Q990.** Simplify (sec x − cos x)/sin x.
 <!-- id: specialist-3-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q931.** The exact value of cot(3π/4) is
+**Q991.** The exact value of cot(3π/4) is
 <!-- id: specialist-3-2-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7686,7 +8174,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1
 - D. 0
 
-**Q932.** The exact value of sec(7π/6) is
+**Q992.** The exact value of sec(7π/6) is
 <!-- id: specialist-3-2-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7695,7 +8183,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2
 - D. −2/√3
 
-**Q933.** sin x · sec x simplifies to
+**Q993.** sin x · sec x simplifies to
 <!-- id: specialist-3-2-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7704,13 +8192,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. cosec x
 
-**Q934.** The graph of y = a sec(bx), with a, b > 0, has period π and passes through (0, 3). Find a and b.
+**Q994.** The graph of y = a sec(bx), with a, b > 0, has period π and passes through (0, 3). Find a and b.
 <!-- id: specialist-3-2-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q935.** How many solutions does cot x = 1 have for 0 ≤ x ≤ 2π?
+**Q995.** How many solutions does cot x = 1 have for 0 ≤ x ≤ 2π?
 <!-- id: specialist-3-2-25 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -7719,7 +8207,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 4
 
-**Q936.** Solve \(\sec^2 x - \tan x - 1 = 0\) for \(x \in [0, \pi)\).
+**Q996.** Solve \(\sec^2 x - \tan x - 1 = 0\) for \(x \in [0, \pi)\).
 <!-- id: specialist-3-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -7730,7 +8218,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Inverse functions (Mathematical Methods, Units 3 & 4); Reciprocal circular functions*
 
-**Q937.** The exact value of sin⁻¹(1/2) is
+**Q997.** The exact value of sin⁻¹(1/2) is
 <!-- id: specialist-3-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7739,13 +8227,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/3
 - D. 30
 
-**Q938.** Find the exact value of cos(2 sin⁻¹(1/3)).
+**Q998.** Find the exact value of cos(2 sin⁻¹(1/3)).
 <!-- id: specialist-3-3-2 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q939.** The exact value of cos⁻¹(−1/2) is
+**Q999.** The exact value of cos⁻¹(−1/2) is
 <!-- id: specialist-3-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7754,13 +8242,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/3
 - D. 4π/3
 
-**Q940.** State the maximal domain and range of f(x) = 2 cos⁻¹(1 − x).
+**Q1000.** State the maximal domain and range of f(x) = 2 cos⁻¹(1 − x).
 <!-- id: specialist-3-3-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q941.** The exact value of tan⁻¹(−1) is
+**Q1001.** The exact value of tan⁻¹(−1) is
 <!-- id: specialist-3-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7769,7 +8257,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −π/4
 - D. 7π/4
 
-**Q942.** The range of y = cos⁻¹(x) is
+**Q1002.** The range of y = cos⁻¹(x) is
 <!-- id: specialist-3-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7778,7 +8266,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−π/2, π/2)
 - D. [0, π]
 
-**Q943.** The maximal domain of y = sin⁻¹(2x − 1) is
+**Q1003.** The maximal domain of y = sin⁻¹(2x − 1) is
 <!-- id: specialist-3-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7787,13 +8275,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. [−1/2, 1/2]
 - D. [0, 2]
 
-**Q944.** Solve tan⁻¹(2x) = π/6.
+**Q1004.** Solve tan⁻¹(2x) = π/6.
 <!-- id: specialist-3-3-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q945.** The range of y = 3 tan⁻¹(x) + π/2 is
+**Q1005.** The range of y = 3 tan⁻¹(x) + π/2 is
 <!-- id: specialist-3-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7802,7 +8290,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−3π/2, 3π/2)
 - D. (0, π)
 
-**Q946.** The exact value of cos(sin⁻¹(3/5)) is
+**Q1006.** The exact value of cos(sin⁻¹(3/5)) is
 <!-- id: specialist-3-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7811,7 +8299,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4/5
 - D. 3/4
 
-**Q947.** The exact value of sin(cos⁻¹(−5/13)) is
+**Q1007.** The exact value of sin(cos⁻¹(−5/13)) is
 <!-- id: specialist-3-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7820,13 +8308,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5/13
 - D. 12/13
 
-**Q948.** Show that sin(tan⁻¹(x)) = x/√(1 + x²) for all real x.
+**Q1008.** Show that sin(tan⁻¹(x)) = x/√(1 + x²) for all real x.
 <!-- id: specialist-3-3-12 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q949.** The exact value of sin⁻¹(sin(5π/6)) is
+**Q1009.** The exact value of sin⁻¹(sin(5π/6)) is
 <!-- id: specialist-3-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7835,7 +8323,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −π/6
 - D. −5π/6
 
-**Q950.** The exact value of cos⁻¹(cos(−π/3)) is
+**Q1010.** The exact value of cos⁻¹(cos(−π/3)) is
 <!-- id: specialist-3-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7844,7 +8332,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2π/3
 - D. 5π/3
 
-**Q951.** For 0 < x ≤ 1, tan(cos⁻¹(x)) is equal to
+**Q1011.** For 0 < x ≤ 1, tan(cos⁻¹(x)) is equal to
 <!-- id: specialist-3-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7853,13 +8341,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √(1 − x²)/x
 - D. 1/x
 
-**Q952.** Find tan(tan⁻¹(2) + tan⁻¹(3)) and hence find the exact value of tan⁻¹(2) + tan⁻¹(3).
+**Q1012.** Find tan(tan⁻¹(2) + tan⁻¹(3)) and hence find the exact value of tan⁻¹(2) + tan⁻¹(3).
 <!-- id: specialist-3-3-16 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q953.** The maximal domain of y = cos⁻¹(x/3) is
+**Q1013.** The maximal domain of y = cos⁻¹(x/3) is
 <!-- id: specialist-3-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7868,7 +8356,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. [−1, 1]
 - D. [−3, 3]
 
-**Q954.** The range of y = 2 sin⁻¹(x) is
+**Q1014.** The range of y = 2 sin⁻¹(x) is
 <!-- id: specialist-3-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7877,7 +8365,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. [−2, 2]
 - D. [0, 2π]
 
-**Q955.** The exact value of tan⁻¹(√3) − tan⁻¹(1) is
+**Q1015.** The exact value of tan⁻¹(√3) − tan⁻¹(1) is
 <!-- id: specialist-3-3-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7886,13 +8374,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5π/12
 - D. π/4
 
-**Q956.** Evaluate sin⁻¹(sin(2π/3)) and explain why it is not 2π/3.
+**Q1016.** Evaluate sin⁻¹(sin(2π/3)) and explain why it is not 2π/3.
 <!-- id: specialist-3-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q957.** For −1 ≤ x ≤ 1, sin⁻¹(x) + cos⁻¹(x) is equal to
+**Q1017.** For −1 ≤ x ≤ 1, sin⁻¹(x) + cos⁻¹(x) is equal to
 <!-- id: specialist-3-3-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7901,7 +8389,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/2
 - D. π/4
 
-**Q958.** The exact value of sec(tan⁻¹(2)) is
+**Q1018.** The exact value of sec(tan⁻¹(2)) is
 <!-- id: specialist-3-3-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7910,7 +8398,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2/√5
 - D. √5
 
-**Q959.** If sin⁻¹(x) = π/3, then x equals
+**Q1019.** If sin⁻¹(x) = π/3, then x equals
 <!-- id: specialist-3-3-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7919,13 +8407,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/√3
 - D. √3
 
-**Q960.** Find the maximal domain and range of y = sin⁻¹(x² − 1).
+**Q1020.** Find the maximal domain and range of y = sin⁻¹(x² − 1).
 <!-- id: specialist-3-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q961.** The horizontal asymptotes of y = tan⁻¹(x) are
+**Q1021.** The horizontal asymptotes of y = tan⁻¹(x) are
 <!-- id: specialist-3-3-25 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7934,7 +8422,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = π and y = −π
 - D. y = 0 and y = π
 
-**Q962.** The maximal domain of \(f(x) = \sin^{-1}(2x - 1)\) is:
+**Q1022.** The maximal domain of \(f(x) = \sin^{-1}(2x - 1)\) is:
 <!-- id: specialist-3-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -7948,7 +8436,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Exact values and general solutions (Mathematical Methods, Units 3 & 4)*
 
-**Q963.** The exact value of sin(75°) is
+**Q1023.** The exact value of sin(75°) is
 <!-- id: specialist-3-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7957,13 +8445,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (√3 + 1)/2
 - D. √3/2 + √2/2
 
-**Q964.** Prove that sin(A + B) + sin(A − B) = 2 sin A cos B.
+**Q1024.** Prove that sin(A + B) + sin(A − B) = 2 sin A cos B.
 <!-- id: specialist-3-4-2 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q965.** The exact value of cos(105°) is
+**Q1025.** The exact value of cos(105°) is
 <!-- id: specialist-3-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7972,13 +8460,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (√2 + √6)/4
 - D. −(√2 + √6)/4
 
-**Q966.** Solve cos(2x) = cos x for 0 ≤ x ≤ 2π.
+**Q1026.** Solve cos(2x) = cos x for 0 ≤ x ≤ 2π.
 <!-- id: specialist-3-4-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q967.** The exact value of tan(π/12) is
+**Q1027.** The exact value of tan(π/12) is
 <!-- id: specialist-3-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7987,7 +8475,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2 − √3
 - D. (√3 − 1)/2
 
-**Q968.** sin(2x) is equal to
+**Q1028.** sin(2x) is equal to
 <!-- id: specialist-3-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -7996,7 +8484,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. sin²x − cos²x
 - D. 2 sin x cos x
 
-**Q969.** Which of the following is NOT equal to cos(2x)?
+**Q1029.** Which of the following is NOT equal to cos(2x)?
 <!-- id: specialist-3-4-7 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8005,13 +8493,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 − 2sin²x
 - D. 2cos²x − 1
 
-**Q970.** Solve sin(2x) = sin x for 0 ≤ x ≤ 2π.
+**Q1030.** Solve sin(2x) = sin x for 0 ≤ x ≤ 2π.
 <!-- id: specialist-3-4-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q971.** If sin x = 3/5 and π/2 < x < π, then sin(2x) equals
+**Q1031.** If sin x = 3/5 and π/2 < x < π, then sin(2x) equals
 <!-- id: specialist-3-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8020,7 +8508,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −12/25
 - D. 6/5
 
-**Q972.** If sin x = 3/5 and π/2 < x < π, then cos(2x) equals
+**Q1032.** If sin x = 3/5 and π/2 < x < π, then cos(2x) equals
 <!-- id: specialist-3-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8029,7 +8517,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7/25
 - D. 16/25
 
-**Q973.** If tan x = 2, then tan(2x) equals
+**Q1033.** If tan x = 2, then tan(2x) equals
 <!-- id: specialist-3-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8038,13 +8526,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4
 - D. −4/3
 
-**Q974.** Use a double angle formula to find the exact value of cos(π/8).
+**Q1034.** Use a double angle formula to find the exact value of cos(π/8).
 <!-- id: specialist-3-4-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q975.** cos²(3x) − sin²(3x) simplifies to
+**Q1035.** cos²(3x) − sin²(3x) simplifies to
 <!-- id: specialist-3-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8053,7 +8541,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. sin(6x)
 - D. 1
 
-**Q976.** sin(x + π/2) is equal to
+**Q1036.** sin(x + π/2) is equal to
 <!-- id: specialist-3-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8062,7 +8550,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. sin x
 - D. −sin x
 
-**Q977.** cos(x − y) is equal to
+**Q1037.** cos(x − y) is equal to
 <!-- id: specialist-3-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8071,13 +8559,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. cos x cos y + sin x sin y
 - D. cos x sin y + sin x cos y
 
-**Q978.** Given sin A = 4/5 and cos B = 5/13, where A and B are acute, find the exact value of sin(A + B).
+**Q1038.** Given sin A = 4/5 and cos B = 5/13, where A and B are acute, find the exact value of sin(A + B).
 <!-- id: specialist-3-4-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q979.** The exact value of 2 sin(π/8) cos(π/8) is
+**Q1039.** The exact value of 2 sin(π/8) cos(π/8) is
 <!-- id: specialist-3-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8086,7 +8574,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √3/2
 - D. 1/√2
 
-**Q980.** The maximum value of sin x cos x is
+**Q1040.** The maximum value of sin x cos x is
 <!-- id: specialist-3-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8095,7 +8583,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2
 - D. √2/2
 
-**Q981.** sin x + cos x can be written as
+**Q1041.** sin x + cos x can be written as
 <!-- id: specialist-3-4-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8104,13 +8592,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2 sin(x + π/4)
 - D. sin(x + π/4)
 
-**Q982.** Prove that sin(2x)/(1 + cos(2x)) = tan x.
+**Q1042.** Prove that sin(2x)/(1 + cos(2x)) = tan x.
 <!-- id: specialist-3-4-20 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q983.** (1 − cos 2x)/(1 + cos 2x) simplifies to
+**Q1043.** (1 − cos 2x)/(1 + cos 2x) simplifies to
 <!-- id: specialist-3-4-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8119,7 +8607,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. tan²x
 - D. sin²x
 
-**Q984.** If cos(2x) = 1/3, then cos²x equals
+**Q1044.** If cos(2x) = 1/3, then cos²x equals
 <!-- id: specialist-3-4-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8128,7 +8616,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/6
 - D. 2/3
 
-**Q985.** If tan A = 1/2 and tan B = 1/3, then tan(A + B) equals
+**Q1045.** If tan A = 1/2 and tan B = 1/3, then tan(A + B) equals
 <!-- id: specialist-3-4-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8137,13 +8625,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5/7
 - D. 1/5
 
-**Q986.** Show that cos(3x) = 4cos³x − 3cos x.
+**Q1046.** Show that cos(3x) = 4cos³x − 3cos x.
 <!-- id: specialist-3-4-24 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q987.** sin(3x) expressed in terms of sin x is
+**Q1047.** sin(3x) expressed in terms of sin x is
 <!-- id: specialist-3-4-25 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8152,7 +8640,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 sin³x − 3 sin x
 - D. 3 sin x − sin³x
 
-**Q988.** The exact value of \(\cos\left(\frac{\pi}{12}\right)\) is:
+**Q1048.** The exact value of \(\cos\left(\frac{\pi}{12}\right)\) is:
 <!-- id: specialist-3-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -8168,7 +8656,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Antiderivatives and integration rules (Mathematical Methods, Units 3 & 4); Chain, product and quotient rules (Mathematical Methods, Units 3 & 4)*
 
-**Q989.** An antiderivative of 2x(x² + 1)⁴ is
+**Q1049.** An antiderivative of 2x(x² + 1)⁴ is
 <!-- id: specialist-4-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8177,7 +8665,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (x² + 1)⁵ + c
 - D. 2x(x² + 1)⁵/5 + c
 
-**Q990.** ∫ x e^(x²) dx equals
+**Q1050.** ∫ x e^(x²) dx equals
 <!-- id: specialist-4-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8186,7 +8674,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2e^(x²) + c
 - D. ½x²e^(x²) + c
 
-**Q991.** ∫ cos(x) sin³(x) dx equals
+**Q1051.** ∫ cos(x) sin³(x) dx equals
 <!-- id: specialist-4-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8195,13 +8683,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ¼sin⁴(x) + c
 - D. sin⁴(x) + c
 
-**Q992.** Find ∫ x²√(x³ − 1) dx.
+**Q1052.** Find ∫ x²√(x³ − 1) dx.
 <!-- id: specialist-4-1-4 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q993.** ∫ tan(x) dx equals
+**Q1053.** ∫ tan(x) dx equals
 <!-- id: specialist-4-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8210,7 +8698,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −log_{e}|sin(x)| + c
 - D. −log_{e}|cos(x)| + c
 
-**Q994.** The value of ∫₀¹ x(1 − x²)³ dx is
+**Q1054.** The value of ∫₀¹ x(1 − x²)³ dx is
 <!-- id: specialist-4-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8219,7 +8707,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/2
 - D. 1/16
 
-**Q995.** Using the substitution u = 2x + 1, ∫ x√(2x + 1) dx can be written as
+**Q1055.** Using the substitution u = 2x + 1, ∫ x√(2x + 1) dx can be written as
 <!-- id: specialist-4-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8228,13 +8716,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ¼∫(u^(3/2) + u^(1/2)) du
 - D. ∫(u − 1)√u du
 
-**Q996.** Evaluate ∫₀¹ x/(x² + 1) dx exactly.
+**Q1056.** Evaluate ∫₀¹ x/(x² + 1) dx exactly.
 <!-- id: specialist-4-1-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q997.** The value of ∫₀^(π/2) sin(x) cos²(x) dx is
+**Q1057.** The value of ∫₀^(π/2) sin(x) cos²(x) dx is
 <!-- id: specialist-4-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8243,7 +8731,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/3
 - D. 1/2
 
-**Q998.** ∫ (log_{e}(x))/x dx, x > 0, equals
+**Q1058.** ∫ (log_{e}(x))/x dx, x > 0, equals
 <!-- id: specialist-4-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8252,7 +8740,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (log_{e}(x))² + c
 - D. ½(log_{e}(x))² + c
 
-**Q999.** ∫ 3x²/(x³ + 4) dx equals
+**Q1059.** ∫ 3x²/(x³ + 4) dx equals
 <!-- id: specialist-4-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8261,13 +8749,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1/(x³ + 4)² + c
 - D. x³log_{e}|x³ + 4| + c
 
-**Q1000.** Using the substitution u = x + 1, find ∫ x√(x + 1) dx.
+**Q1060.** Using the substitution u = x + 1, find ∫ x√(x + 1) dx.
 <!-- id: specialist-4-1-12 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1001.** Using u = x² + 1, the definite integral ∫₀² x/(x² + 1)² dx is equivalent to
+**Q1061.** Using u = x² + 1, the definite integral ∫₀² x/(x² + 1)² dx is equivalent to
 <!-- id: specialist-4-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8276,7 +8764,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2∫₁⁵ u⁻² du
 - D. ∫₁⁵ u⁻² du
 
-**Q1002.** An antiderivative of sec²(x) tan(x) is
+**Q1062.** An antiderivative of sec²(x) tan(x) is
 <!-- id: specialist-4-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8285,7 +8773,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ½tan²(x)
 - D. −½tan²(x)
 
-**Q1003.** ∫ eˣ/(1 + eˣ) dx equals
+**Q1063.** ∫ eˣ/(1 + eˣ) dx equals
 <!-- id: specialist-4-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8294,13 +8782,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/(1 + eˣ) + c
 - D. log_{e}(1 + eˣ) + c
 
-**Q1004.** Evaluate ∫₀^(π/2) cos(x) e^(sin(x)) dx.
+**Q1064.** Evaluate ∫₀^(π/2) cos(x) e^(sin(x)) dx.
 <!-- id: specialist-4-1-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1005.** The value of ∫₁^e (log_{e}(x))²/x dx is
+**Q1065.** The value of ∫₁^e (log_{e}(x))²/x dx is
 <!-- id: specialist-4-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8309,7 +8797,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. e/3
 - D. 1
 
-**Q1006.** ∫ sin(x)/cos³(x) dx equals
+**Q1066.** ∫ sin(x)/cos³(x) dx equals
 <!-- id: specialist-4-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8318,7 +8806,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1/(4cos⁴(x)) + c
 - D. 1/(2sin²(x)) + c
 
-**Q1007.** The most appropriate substitution for finding ∫ x²√(x³ − 1) dx is
+**Q1067.** The most appropriate substitution for finding ∫ x²√(x³ − 1) dx is
 <!-- id: specialist-4-1-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8327,13 +8815,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. u = x³ − 1
 - D. u = x − 1
 
-**Q1008.** Find ∫ sin³(x) dx by writing sin³(x) = sin(x)(1 − cos²(x)).
+**Q1068.** Find ∫ sin³(x) dx by writing sin³(x) = sin(x)(1 − cos²(x)).
 <!-- id: specialist-4-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1009.** The value of ∫₀^(π/3) sin(x)/cos²(x) dx is
+**Q1069.** The value of ∫₀^(π/3) sin(x)/cos²(x) dx is
 <!-- id: specialist-4-1-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8342,7 +8830,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2
 - D. 1
 
-**Q1010.** For ∫₁³ x(x² − 1)⁵ dx, the substitution u = x² − 1 gives new terminals of
+**Q1070.** For ∫₁³ x(x² − 1)⁵ dx, the substitution u = x² − 1 gives new terminals of
 <!-- id: specialist-4-1-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8351,7 +8839,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. u = 0 and u = 2
 - D. u = 1 and u = 8
 
-**Q1011.** ∫ cos(x)/(1 + sin(x))² dx equals
+**Q1071.** ∫ cos(x)/(1 + sin(x))² dx equals
 <!-- id: specialist-4-1-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8360,19 +8848,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2/(1 + sin(x))³ + c
 - D. log_{e}|1 + sin(x)| + c
 
-**Q1012.** Find ∫ cos²(x) dx.
+**Q1072.** Find ∫ cos²(x) dx.
 <!-- id: specialist-4-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1013.** Use the substitution u = 1 + √x to evaluate ∫₁⁴ 1/(√x(1 + √x)) dx.
+**Q1073.** Use the substitution u = 1 + √x to evaluate ∫₁⁴ 1/(√x(1 + √x)) dx.
 <!-- id: specialist-4-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1014.** Use the substitution \(u = x - 1\) to find \(\displaystyle\int x\sqrt{x - 1}\,dx\).
+**Q1074.** Use the substitution \(u = x - 1\) to find \(\displaystyle\int x\sqrt{x - 1}\,dx\).
 <!-- id: specialist-4-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -8383,7 +8871,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Rational functions and asymptotes; Antiderivatives and integration rules (Mathematical Methods, Units 3 & 4)*
 
-**Q1015.** If 1/((x − 1)(x + 2)) = A/(x − 1) + B/(x + 2), then A equals
+**Q1075.** If 1/((x − 1)(x + 2)) = A/(x − 1) + B/(x + 2), then A equals
 <!-- id: specialist-4-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8392,7 +8880,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. 3
 
-**Q1016.** ∫ 1/(x² − 1) dx equals
+**Q1076.** ∫ 1/(x² − 1) dx equals
 <!-- id: specialist-4-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8401,7 +8889,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}|x² − 1| + c
 - D. tan⁻¹(x) + c
 
-**Q1017.** The correct partial fraction form for (2x + 3)/((x − 1)²(x + 4)) is
+**Q1077.** The correct partial fraction form for (2x + 3)/((x − 1)²(x + 4)) is
 <!-- id: specialist-4-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8410,13 +8898,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. A/(x − 1) + B/(x − 1)² + C/(x + 4)
 - D. A/(x − 1) + B/(x + 4) + C/(x + 4)²
 
-**Q1018.** Express (x + 5)/((x + 1)(x² + 4)) in partial fractions.
+**Q1078.** Express (x + 5)/((x + 1)(x² + 4)) in partial fractions.
 <!-- id: specialist-4-2-4 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1019.** The correct partial fraction form for (x + 5)/((x + 1)(x² + 4)) is
+**Q1079.** The correct partial fraction form for (x + 5)/((x + 1)(x² + 4)) is
 <!-- id: specialist-4-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8425,7 +8913,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. A/(x + 1) + B/x + C/(x² + 4)
 - D. A/(x + 1) + (Bx + C)/(x² + 4)
 
-**Q1020.** The value of ∫₂³ 1/(x(x − 1)) dx is
+**Q1080.** The value of ∫₂³ 1/(x(x − 1)) dx is
 <!-- id: specialist-4-2-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8434,7 +8922,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}(3/2)
 - D. log_{e}(2)
 
-**Q1021.** (3x + 1)/((x + 1)(x − 1)) expressed in partial fractions is
+**Q1081.** (3x + 1)/((x + 1)(x − 1)) expressed in partial fractions is
 <!-- id: specialist-4-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8443,13 +8931,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1/(x + 1) + 2/(x − 1)
 - D. 1/(x + 1) − 2/(x − 1)
 
-**Q1022.** Hence, or otherwise, find ∫ (x + 5)/((x + 1)(x² + 4)) dx.
+**Q1082.** Hence, or otherwise, find ∫ (x + 5)/((x + 1)(x² + 4)) dx.
 <!-- id: specialist-4-2-8 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1023.** ∫ (x² + 1)/(x − 1) dx equals
+**Q1083.** ∫ (x² + 1)/(x − 1) dx equals
 <!-- id: specialist-4-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8458,7 +8946,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x²/2 + x + 2log_{e}|x − 1| + c
 - D. x + 2log_{e}|x − 1| + c
 
-**Q1024.** ∫ 5/((x + 2)(x − 3)) dx equals
+**Q1084.** ∫ 5/((x + 2)(x − 3)) dx equals
 <!-- id: specialist-4-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8467,7 +8955,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}|(x + 2)(x − 3)| + c
 - D. log_{e}|(x − 3)/(x + 2)| + c
 
-**Q1025.** If 1/(x(x + 1)²) = A/x + B/(x + 1) + C/(x + 1)², then
+**Q1085.** If 1/(x(x + 1)²) = A/x + B/(x + 1) + C/(x + 1)², then
 <!-- id: specialist-4-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8476,13 +8964,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. A = 1, B = −1, C = 1
 - D. A = −1, B = 1, C = −1
 
-**Q1026.** Evaluate ∫₂⁴ (x + 1)/(x(x − 1)) dx, giving your answer in the form log_{e}(k).
+**Q1086.** Evaluate ∫₂⁴ (x + 1)/(x(x − 1)) dx, giving your answer in the form log_{e}(k).
 <!-- id: specialist-4-2-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1027.** ∫ 1/(x(x + 1)²) dx equals
+**Q1087.** ∫ 1/(x(x + 1)²) dx equals
 <!-- id: specialist-4-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8491,7 +8979,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}|x| + log_{e}|x + 1| + 1/(x + 1) + c
 - D. log_{e}|x| − log_{e}|x + 1| − log_{e}(x + 1)² + c
 
-**Q1028.** The value of ∫₀¹ 2/(x² + 3x + 2) dx is
+**Q1088.** The value of ∫₀¹ 2/(x² + 3x + 2) dx is
 <!-- id: specialist-4-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8500,7 +8988,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2log_{e}(4/3)
 - D. 2log_{e}(3/2)
 
-**Q1029.** To find ∫ x³/(x² − 4) dx using partial fractions, the first step should be to
+**Q1089.** To find ∫ x³/(x² − 4) dx using partial fractions, the first step should be to
 <!-- id: specialist-4-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8509,13 +8997,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. complete the square in the denominator
 - D. divide, since the numerator's degree is not less than the denominator's
 
-**Q1030.** Find ∫ x²/(x² − 1) dx.
+**Q1090.** Find ∫ x²/(x² − 1) dx.
 <!-- id: specialist-4-2-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1031.** ∫ (2x + 3)/(x² + 3x + 5) dx equals
+**Q1091.** ∫ (2x + 3)/(x² + 3x + 5) dx equals
 <!-- id: specialist-4-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8524,7 +9012,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. tan⁻¹(x² + 3x + 5) + c
 - D. (2x + 3)log_{e}(x² + 3x + 5) + c
 
-**Q1032.** x/((x + 1)(x + 2)) expressed in partial fractions is
+**Q1092.** x/((x + 1)(x + 2)) expressed in partial fractions is
 <!-- id: specialist-4-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8533,7 +9021,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1/(x + 1) − 2/(x + 2)
 - D. 2/(x + 1) − 1/(x + 2)
 
-**Q1033.** ∫ x/((x + 1)(x + 2)) dx equals
+**Q1093.** ∫ x/((x + 1)(x + 2)) dx equals
 <!-- id: specialist-4-2-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8542,13 +9030,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2log_{e}|x + 2| − log_{e}|x + 1| + c
 - D. 2log_{e}|x + 2| + log_{e}|x + 1| + c
 
-**Q1034.** Evaluate ∫₀¹ 4/((x + 1)(x + 3)) dx exactly.
+**Q1094.** Evaluate ∫₀¹ 4/((x + 1)(x + 3)) dx exactly.
 <!-- id: specialist-4-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1035.** If (x + 5)/((x + 1)(x² + 4)) = A/(x + 1) + (Bx + C)/(x² + 4), then A equals
+**Q1095.** If (x + 5)/((x + 1)(x² + 4)) = A/(x + 1) + (Bx + C)/(x² + 4), then A equals
 <!-- id: specialist-4-2-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8557,7 +9045,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −4/5
 - D. 4/5
 
-**Q1036.** The value of ∫₃⁴ 1/(x² − 4) dx is
+**Q1096.** The value of ∫₃⁴ 1/(x² − 4) dx is
 <!-- id: specialist-4-2-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8566,7 +9054,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ¼log_{e}(3/5)
 - D. log_{e}(5/3)
 
-**Q1037.** A kangaroo population on a reserve is modelled by a logistic equation, requiring ∫ 1/(P(100 − P)) dP for 0 < P < 100. This integral equals
+**Q1097.** A kangaroo population on a reserve is modelled by a logistic equation, requiring ∫ 1/(P(100 − P)) dP for 0 < P < 100. This integral equals
 <!-- id: specialist-4-2-23 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8575,19 +9063,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}(P(100 − P)) + c
 - D. 100log_{e}(P/(100 − P)) + c
 
-**Q1038.** Find ∫ (3x − 1)/(x − 1)² dx.
+**Q1098.** Find ∫ (3x − 1)/(x − 1)² dx.
 <!-- id: specialist-4-2-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1039.** Show that 1/(N(1 − N)) = 1/N + 1/(1 − N) and hence find ∫ 1/(N(1 − N)) dN for 0 < N < 1.
+**Q1099.** Show that 1/(N(1 − N)) = 1/N + 1/(1 − N) and hence find ∫ 1/(N(1 − N)) dN for 0 < N < 1.
 <!-- id: specialist-4-2-25 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1040.** \(\displaystyle\int \frac{1}{x^2 - 1}\,dx\) equals:
+**Q1100.** \(\displaystyle\int \frac{1}{x^2 - 1}\,dx\) equals:
 <!-- id: specialist-4-2-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -8601,7 +9089,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Inverse circular functions; Integration by substitution*
 
-**Q1041.** ∫ 1/√(4 − x²) dx equals
+**Q1101.** ∫ 1/√(4 − x²) dx equals
 <!-- id: specialist-4-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8610,7 +9098,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2sin⁻¹(x/2) + c
 - D. ½tan⁻¹(x/2) + c
 
-**Q1042.** ∫ 1/(9 + x²) dx equals
+**Q1102.** ∫ 1/(9 + x²) dx equals
 <!-- id: specialist-4-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8619,7 +9107,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3tan⁻¹(x/3) + c
 - D. (1/9)tan⁻¹(x/9) + c
 
-**Q1043.** The value of ∫₀¹ 1/(1 + x²) dx is
+**Q1103.** The value of ∫₀¹ 1/(1 + x²) dx is
 <!-- id: specialist-4-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8628,13 +9116,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/4
 - D. π/3
 
-**Q1044.** Evaluate ∫₀^(√3) 1/(3 + x²) dx exactly.
+**Q1104.** Evaluate ∫₀^(√3) 1/(3 + x²) dx exactly.
 <!-- id: specialist-4-3-4 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1045.** The value of ∫₀^(3/2) 1/√(9 − x²) dx is
+**Q1105.** The value of ∫₀^(3/2) 1/√(9 − x²) dx is
 <!-- id: specialist-4-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8643,7 +9131,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/6
 - D. π/6
 
-**Q1046.** ∫ −1/√(1 − x²) dx, for −1 < x < 1, equals
+**Q1106.** ∫ −1/√(1 − x²) dx, for −1 < x < 1, equals
 <!-- id: specialist-4-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8652,7 +9140,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −cos⁻¹(x) + c
 - D. −tan⁻¹(x) + c
 
-**Q1047.** ∫ 1/√(1 − 9x²) dx equals
+**Q1107.** ∫ 1/√(1 − 9x²) dx equals
 <!-- id: specialist-4-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8661,13 +9149,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3sin⁻¹(3x) + c
 - D. ⅓sin⁻¹(x/3) + c
 
-**Q1048.** Find ∫ (2x + 3)/(x² + 1) dx.
+**Q1108.** Find ∫ (2x + 3)/(x² + 1) dx.
 <!-- id: specialist-4-3-8 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1049.** ∫ 1/(x² + 2x + 5) dx equals
+**Q1109.** ∫ 1/(x² + 2x + 5) dx equals
 <!-- id: specialist-4-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8676,7 +9164,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ½tan⁻¹((x + 1)/2) + c
 - D. ¼tan⁻¹((x + 1)/4) + c
 
-**Q1050.** The value of ∫₀² 4/(4 + x²) dx is
+**Q1110.** The value of ∫₀² 4/(4 + x²) dx is
 <!-- id: specialist-4-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8685,7 +9173,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/8
 - D. π/2
 
-**Q1051.** ∫ 1/√(5 − 4x − x²) dx equals
+**Q1111.** ∫ 1/√(5 − 4x − x²) dx equals
 <!-- id: specialist-4-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8694,13 +9182,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ⅓sin⁻¹((x + 2)/3) + c
 - D. sin⁻¹((x + 2)/9) + c
 
-**Q1052.** Find ∫ 1/(x² − 6x + 13) dx.
+**Q1112.** Find ∫ 1/(x² − 6x + 13) dx.
 <!-- id: specialist-4-3-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1053.** ∫ 1/(1 + 4x²) dx equals
+**Q1113.** ∫ 1/(1 + 4x²) dx equals
 <!-- id: specialist-4-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8709,7 +9197,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. tan⁻¹(2x) + c
 - D. ¼tan⁻¹(x/2) + c
 
-**Q1054.** Which integrand has antiderivative ½log_{e}(1 + x²)?
+**Q1114.** Which integrand has antiderivative ½log_{e}(1 + x²)?
 <!-- id: specialist-4-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8718,7 +9206,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x/(1 + x²)
 - D. x²/(1 + x²)
 
-**Q1055.** ∫ (x + 1)/(x² + 1) dx equals
+**Q1115.** ∫ (x + 1)/(x² + 1) dx equals
 <!-- id: specialist-4-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8727,13 +9215,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. tan⁻¹(x) + c
 - D. ½log_{e}(x² + 1) + tan⁻¹(x) + c
 
-**Q1056.** Evaluate ∫₀¹ 1/√(2 − x²) dx.
+**Q1116.** Evaluate ∫₀¹ 1/√(2 − x²) dx.
 <!-- id: specialist-4-3-16 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1057.** The area enclosed by y = 6/(9 + x²), the x-axis, x = 0 and x = 3√3 is
+**Q1117.** The area enclosed by y = 6/(9 + x²), the x-axis, x = 0 and x = 3√3 is
 <!-- id: specialist-4-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8742,7 +9230,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/2
 - D. 2π
 
-**Q1058.** The maximal domain of f(x) = 1/√(25 − x²) is
+**Q1118.** The maximal domain of f(x) = 1/√(25 − x²) is
 <!-- id: specialist-4-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8751,7 +9239,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−25, 25)
 - D. R
 
-**Q1059.** ∫ 3/(1 + (x − 2)²) dx equals
+**Q1119.** ∫ 3/(1 + (x − 2)²) dx equals
 <!-- id: specialist-4-3-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8760,13 +9248,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3tan⁻¹(x − 2) + c
 - D. 3tan⁻¹(x + 2) + c
 
-**Q1060.** Find ∫ (x + 2)/√(1 − x²) dx.
+**Q1120.** Find ∫ (x + 2)/√(1 − x²) dx.
 <!-- id: specialist-4-3-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1061.** The value of ∫₋₁¹ 1/√(4 − x²) dx is
+**Q1121.** The value of ∫₋₁¹ 1/√(4 − x²) dx is
 <!-- id: specialist-4-3-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8775,7 +9263,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π
 - D. π/3
 
-**Q1062.** ∫ 1/(2x² + 8) dx equals
+**Q1122.** ∫ 1/(2x² + 8) dx equals
 <!-- id: specialist-4-3-22 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8784,7 +9272,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (1/8)tan⁻¹(x/2) + c
 - D. ¼tan⁻¹(x/4) + c
 
-**Q1063.** ∫ 1/√(9 − 4x²) dx equals
+**Q1123.** ∫ 1/√(9 − 4x²) dx equals
 <!-- id: specialist-4-3-23 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -8793,19 +9281,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ½sin⁻¹(3x/2) + c
 - D. sin⁻¹(2x/3) + c
 
-**Q1064.** Show that d/dx[x sin⁻¹(x) + √(1 − x²)] = sin⁻¹(x), and hence evaluate ∫₀¹ sin⁻¹(x) dx.
+**Q1124.** Show that d/dx[x sin⁻¹(x) + √(1 − x²)] = sin⁻¹(x), and hence evaluate ∫₀¹ sin⁻¹(x) dx.
 <!-- id: specialist-4-3-24 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1065.** Use the substitution u = x² to evaluate ∫₀¹ x/(1 + x⁴) dx.
+**Q1125.** Use the substitution u = x² to evaluate ∫₀¹ x/(1 + x⁴) dx.
 <!-- id: specialist-4-3-25 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1066.** \(\displaystyle\int_0^2 \frac{1}{4 + x^2}\,dx\) equals:
+**Q1126.** \(\displaystyle\int_0^2 \frac{1}{4 + x^2}\,dx\) equals:
 <!-- id: specialist-4-3-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -8819,7 +9307,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Integration by substitution; Area under and between curves (Mathematical Methods, Units 3 & 4)*
 
-**Q1067.** The region under y = √x for 0 ≤ x ≤ 4 is rotated about the x-axis. The volume of the solid is
+**Q1127.** The region under y = √x for 0 ≤ x ≤ 4 is rotated about the x-axis. The volume of the solid is
 <!-- id: specialist-4-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8828,7 +9316,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4π
 - D. 64π/3
 
-**Q1068.** The region under y = x² for 0 ≤ x ≤ 1 is rotated about the x-axis. The volume is
+**Q1128.** The region under y = x² for 0 ≤ x ≤ 1 is rotated about the x-axis. The volume is
 <!-- id: specialist-4-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8837,7 +9325,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/2
 - D. 2π/5
 
-**Q1069.** The region bounded by y = x², the y-axis and the line y = 4 (with x ≥ 0) is rotated about the y-axis. The volume is given by
+**Q1129.** The region bounded by y = x², the y-axis and the line y = 4 (with x ≥ 0) is rotated about the y-axis. The volume is given by
 <!-- id: specialist-4-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8846,13 +9334,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π∫₀⁴ y dy
 - D. 2π∫₀⁴ y dy
 
-**Q1070.** Find the exact volume of the solid formed when the region under y = sin(x), 0 ≤ x ≤ π, is rotated about the x-axis.
+**Q1130.** Find the exact volume of the solid formed when the region under y = sin(x), 0 ≤ x ≤ π, is rotated about the x-axis.
 <!-- id: specialist-4-4-4 -->
 *Info: Calculation · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1071.** A sphere of radius r is generated by rotating y = √(r² − x²) about the x-axis. Its volume is given by
+**Q1131.** A sphere of radius r is generated by rotating y = √(r² − x²) about the x-axis. Its volume is given by
 <!-- id: specialist-4-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8861,7 +9349,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π∫₋ᵣʳ (r − x)² dx
 - D. π∫₋ᵣʳ (r² − x²) dx
 
-**Q1072.** The arc length of y = x^(3/2) from x = 0 to x = 4 is
+**Q1132.** The arc length of y = x^(3/2) from x = 0 to x = 4 is
 <!-- id: specialist-4-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8870,7 +9358,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (4/27)(10√10 − 1)
 - D. (2/3)(10√10 − 1)
 
-**Q1073.** The surface area of the solid formed by rotating y = f(x), a ≤ x ≤ b, about the x-axis (with f(x) ≥ 0) is
+**Q1133.** The surface area of the solid formed by rotating y = f(x), a ≤ x ≤ b, about the x-axis (with f(x) ≥ 0) is
 <!-- id: specialist-4-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8879,13 +9367,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2π∫ₐᵇ √(1 + (dy/dx)²) dx
 - D. 2π∫ₐᵇ y(1 + (dy/dx)²) dx
 
-**Q1074.** Find the arc length of y = (2/3)x^(3/2) from x = 0 to x = 3.
+**Q1134.** Find the arc length of y = (2/3)x^(3/2) from x = 0 to x = 3.
 <!-- id: specialist-4-4-8 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1075.** The region under y = 2x for 0 ≤ x ≤ 3 is rotated about the x-axis to form a cone. Its volume is
+**Q1135.** The region under y = 2x for 0 ≤ x ≤ 3 is rotated about the x-axis to form a cone. Its volume is
 <!-- id: specialist-4-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8894,7 +9382,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 36π
 - D. 18π
 
-**Q1076.** The length of the line segment y = 2x + 1 from x = 0 to x = 2 is
+**Q1136.** The length of the line segment y = 2x + 1 from x = 0 to x = 2 is
 <!-- id: specialist-4-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8903,7 +9391,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6
 - D. 2√5
 
-**Q1077.** The region enclosed between y = x and y = x² is rotated about the x-axis. The volume is
+**Q1137.** The region enclosed between y = x and y = x² is rotated about the x-axis. The volume is
 <!-- id: specialist-4-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8912,13 +9400,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/15
 - D. 8π/15
 
-**Q1078.** Find the exact surface area when y = √x, 0 ≤ x ≤ 2, is rotated about the x-axis.
+**Q1138.** Find the exact surface area when y = √x, 0 ≤ x ≤ 2, is rotated about the x-axis.
 <!-- id: specialist-4-4-12 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1079.** Rotating y = √(9 − x²), −3 ≤ x ≤ 3, about the x-axis, the surface area obtained is
+**Q1139.** Rotating y = √(9 − x²), −3 ≤ x ≤ 3, about the x-axis, the surface area obtained is
 <!-- id: specialist-4-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8927,7 +9415,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12π
 - D. 108π
 
-**Q1080.** The region under y = eˣ for 0 ≤ x ≤ 1 is rotated about the x-axis. The volume is
+**Q1140.** The region under y = eˣ for 0 ≤ x ≤ 1 is rotated about the x-axis. The volume is
 <!-- id: specialist-4-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8936,7 +9424,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π(e² − 1)/2
 - D. πe²/2
 
-**Q1081.** The region under y = sec(x) for 0 ≤ x ≤ π/4 is rotated about the x-axis. The volume is
+**Q1141.** The region under y = sec(x) for 0 ≤ x ≤ π/4 is rotated about the x-axis. The volume is
 <!-- id: specialist-4-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8945,13 +9433,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2π
 - D. π
 
-**Q1082.** The region enclosed by y = x² and y = 2x is rotated about the x-axis. Find the exact volume.
+**Q1142.** The region enclosed by y = x² and y = 2x is rotated about the x-axis. Find the exact volume.
 <!-- id: specialist-4-4-16 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1083.** The region bounded by y = log_{e}(x), the y-axis, y = 0 and y = 2 is rotated about the y-axis. The volume is
+**Q1143.** The region bounded by y = log_{e}(x), the y-axis, y = 0 and y = 2 is rotated about the y-axis. The volume is
 <!-- id: specialist-4-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8960,7 +9448,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π(e⁴ − 1)
 - D. πe⁴/2
 
-**Q1084.** The arc length of y = ⅓(x² + 2)^(3/2) from x = 0 to x = 1 is
+**Q1144.** The arc length of y = ⅓(x² + 2)^(3/2) from x = 0 to x = 1 is
 <!-- id: specialist-4-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8969,7 +9457,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2
 - D. 5/3
 
-**Q1085.** The line y = 2x, 0 ≤ x ≤ 1, is rotated about the x-axis. The curved surface area is
+**Q1145.** The line y = 2x, 0 ≤ x ≤ 1, is rotated about the x-axis. The curved surface area is
 <!-- id: specialist-4-4-19 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8978,13 +9466,13 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2√5π
 - D. 4π/3
 
-**Q1086.** A ceramic bowl made in a Melbourne studio is formed by rotating y = x²/4 about the y-axis for 0 ≤ y ≤ 9, where units are cm. Find the capacity of the bowl in cm³, exactly and correct to one decimal place.
+**Q1146.** A ceramic bowl made in a Melbourne studio is formed by rotating y = x²/4 about the y-axis for 0 ≤ y ≤ 9, where units are cm. Find the capacity of the bowl in cm³, exactly and correct to one decimal place.
 <!-- id: specialist-4-4-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1087.** The region under y = 1/x for 1 ≤ x ≤ 3 is rotated about the x-axis. The volume is
+**Q1147.** The region under y = 1/x for 1 ≤ x ≤ 3 is rotated about the x-axis. The volume is
 <!-- id: specialist-4-4-21 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -8993,7 +9481,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/3
 - D. 2π/3
 
-**Q1088.** The arc length of y = sin(x) from x = 0 to x = π is given by
+**Q1148.** The arc length of y = sin(x) from x = 0 to x = π is given by
 <!-- id: specialist-4-4-22 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9002,7 +9490,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. ∫₀^π (1 + cos²(x)) dx
 - D. ∫₀^π √(1 − cos²(x)) dx
 
-**Q1089.** A garden water feature is modelled by rotating the curve y = 4 − x², x ≥ 0, about the y-axis for 0 ≤ y ≤ 3 (units in metres). Its volume is
+**Q1149.** A garden water feature is modelled by rotating the curve y = 4 − x², x ≥ 0, about the y-axis for 0 ≤ y ≤ 3 (units in metres). Its volume is
 <!-- id: specialist-4-4-23 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9011,19 +9499,19 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8π m³
 - D. 9π/2 m³
 
-**Q1090.** Given ∫sec(x) dx = log_{e}|sec(x) + tan(x)| + c, find the arc length of y = log_{e}(cos(x)) from x = 0 to x = π/4.
+**Q1150.** Given ∫sec(x) dx = log_{e}|sec(x) + tan(x)| + c, find the arc length of y = log_{e}(cos(x)) from x = 0 to x = π/4.
 <!-- id: specialist-4-4-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1091.** Find the exact surface area generated when y = x³, 0 ≤ x ≤ 1, is rotated about the x-axis.
+**Q1151.** Find the exact surface area generated when y = x³, 0 ≤ x ≤ 1, is rotated about the x-axis.
 <!-- id: specialist-4-4-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1092.** Find the exact length of the curve \(y = \frac{2}{3}x^{3/2}\) from \(x = 0\) to \(x = 3\).
+**Q1152.** Find the exact length of the curve \(y = \frac{2}{3}x^{3/2}\) from \(x = 0\) to \(x = 3\).
 <!-- id: specialist-4-4-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -9036,7 +9524,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Integration by substitution; Partial fractions integration*
 
-**Q1093.** The general solution of dy/dx = 3x²y is:
+**Q1153.** The general solution of dy/dx = 3x²y is:
 <!-- id: specialist-5-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9045,7 +9533,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = Ae^(6x)
 - D. y = e^(x³) + A
 
-**Q1094.** Given dy/dx = y/x with y(1) = 3, the value of y(2) is:
+**Q1154.** Given dy/dx = y/x with y(1) = 3, the value of y(2) is:
 <!-- id: specialist-5-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9054,7 +9542,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12
 - D. 3 + log_{e}(2)
 
-**Q1095.** The solution of dy/dx = e^(−y) with y(0) = 0 is:
+**Q1155.** The solution of dy/dx = e^(−y) with y(0) = 0 is:
 <!-- id: specialist-5-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9063,7 +9551,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = log_{e}(x + 1)
 - D. y = log_{e}(1 − x)
 
-**Q1096.** Which of the following differential equations is separable?
+**Q1156.** Which of the following differential equations is separable?
 <!-- id: specialist-5-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9072,7 +9560,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dy/dx = x² + y²
 - D. dy/dx = xy + x
 
-**Q1097.** If dy/dx = 2y and y(0) = 5, then y(log_{e} 3) equals:
+**Q1157.** If dy/dx = 2y and y(0) = 5, then y(log_{e} 3) equals:
 <!-- id: specialist-5-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9081,7 +9569,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 30
 - D. 10
 
-**Q1098.** The solution of dy/dx = 1 + y² with y(0) = 0 is:
+**Q1158.** The solution of dy/dx = 1 + y² with y(0) = 0 is:
 <!-- id: specialist-5-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9090,7 +9578,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = x + x³/3
 - D. y = tan⁻¹(x)
 
-**Q1099.** Given dy/dx = x/y with y(0) = 2 and y > 0, the value of y when x = √5 is:
+**Q1159.** Given dy/dx = x/y with y(0) = 2 and y > 0, the value of y when x = √5 is:
 <!-- id: specialist-5-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9099,7 +9587,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. √5 + 2
 
-**Q1100.** Which function satisfies dy/dx = −2xy?
+**Q1160.** Which function satisfies dy/dx = −2xy?
 <!-- id: specialist-5-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9108,7 +9596,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = −x²e^(x)
 - D. y = e^(−x²)
 
-**Q1101.** A population of possums modelled by dP/dt = kP doubles every 5 years. The value of k is:
+**Q1161.** A population of possums modelled by dP/dt = kP doubles every 5 years. The value of k is:
 <!-- id: specialist-5-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9117,7 +9605,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2/5
 - D. log_{e}(5)/2
 
-**Q1102.** A radioactive isotope decays according to dN/dt = −kN and has a half-life of 30 years. The fraction remaining after 90 years is:
+**Q1162.** A radioactive isotope decays according to dN/dt = −kN and has a half-life of 30 years. The fraction remaining after 90 years is:
 <!-- id: specialist-5-1-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9126,7 +9614,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/6
 - D. 1/9
 
-**Q1103.** The solution of dy/dx = x e^y with y(0) = 0 is:
+**Q1163.** The solution of dy/dx = x e^y with y(0) = 0 is:
 <!-- id: specialist-5-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9135,7 +9623,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = −log_{e}(1 − x²/2)
 - D. y = log_{e}(1 + x²/2)
 
-**Q1104.** The solution of dy/dx = y² with y(0) = 1 is:
+**Q1164.** The solution of dy/dx = y² with y(0) = 1 is:
 <!-- id: specialist-5-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9144,7 +9632,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = 1 − 1/x
 - D. y = 1/(1 − x)
 
-**Q1105.** The solution of dy/dx = y², y(0) = 1, is y = 1/(1 − x). The largest interval containing x = 0 on which this solution is valid is:
+**Q1165.** The solution of dy/dx = y², y(0) = 1, is y = 1/(1 − x). The largest interval containing x = 0 on which this solution is valid is:
 <!-- id: specialist-5-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9153,7 +9641,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. all real x except x = 1
 - D. x > −1
 
-**Q1106.** Given dy/dx = y cos(x) and y(0) = 2, the value of y(π/2) is:
+**Q1166.** Given dy/dx = y cos(x) and y(0) = 2, the value of y(π/2) is:
 <!-- id: specialist-5-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9162,7 +9650,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. e²
 - D. 2e^(π/2)
 
-**Q1107.** Given dy/dx = y − 3 and y(0) = 5, the value of y(log_{e} 2) is:
+**Q1167.** Given dy/dx = y − 3 and y(0) = 5, the value of y(log_{e} 2) is:
 <!-- id: specialist-5-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9171,7 +9659,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7
 - D. 3 + 2 log_{e}(2)
 
-**Q1108.** The solution curve of dy/dx = −x/y passing through (0, 3) has equation:
+**Q1168.** The solution curve of dy/dx = −x/y passing through (0, 3) has equation:
 <!-- id: specialist-5-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9180,7 +9668,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = 3 − x²
 - D. x² + y² = 9
 
-**Q1109.** Water leaks from a tank so that dV/dt = −2√V, where V is in litres and t in minutes. If V(0) = 100, the tank is empty when t equals:
+**Q1169.** Water leaks from a tank so that dV/dt = −2√V, where V is in litres and t in minutes. If V(0) = 100, the tank is empty when t equals:
 <!-- id: specialist-5-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9189,7 +9677,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 50
 - D. 20
 
-**Q1110.** The solution of dy/dx = e^(x − y) with y(0) = 0 is:
+**Q1170.** The solution of dy/dx = e^(x − y) with y(0) = 0 is:
 <!-- id: specialist-5-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9198,49 +9686,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = −x
 - D. y = log_{e}(2e^x − 1)
 
-**Q1111.** Solve dy/dx = xy² given y(0) = 1, stating y as a function of x.
+**Q1171.** Solve dy/dx = xy² given y(0) = 1, stating y as a function of x.
 <!-- id: specialist-5-1-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1112.** Verify that y = 3e^(2x) − 1 is a solution of dy/dx = 2y + 2.
+**Q1172.** Verify that y = 3e^(2x) − 1 is a solution of dy/dx = 2y + 2.
 <!-- id: specialist-5-1-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1113.** Solve dy/dx = (1 + y)/x for x > 0, given y(1) = 1.
+**Q1173.** Solve dy/dx = (1 + y)/x for x > 0, given y(1) = 1.
 <!-- id: specialist-5-1-21 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1114.** A bacteria culture grows at a rate proportional to its size. There are 500 bacteria initially and 1500 after 2 hours. Find N(t) and the time (to two decimal places) for the culture to reach 10 000.
+**Q1174.** A bacteria culture grows at a rate proportional to its size. There are 500 bacteria initially and 1500 after 2 hours. Find N(t) and the time (to two decimal places) for the culture to reach 10 000.
 <!-- id: specialist-5-1-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1115.** Solve dy/dx = 4x√y given y(0) = 1, y ≥ 0.
+**Q1175.** Solve dy/dx = 4x√y given y(0) = 1, y ≥ 0.
 <!-- id: specialist-5-1-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1116.** Solve dy/dx = 2x(y − 1) given y(0) = 4.
+**Q1176.** Solve dy/dx = 2x(y − 1) given y(0) = 4.
 <!-- id: specialist-5-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1117.** Solve dy/dx = x e^(−y) given y(0) = 0.
+**Q1177.** Solve dy/dx = x e^(−y) given y(0) = 0.
 <!-- id: specialist-5-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1118.** Solve \(\dfrac{dy}{dx} = xy\), given \(y = 2\) when \(x = 0\).
+**Q1178.** Solve \(\dfrac{dy}{dx} = xy\), given \(y = 2\) when \(x = 0\).
 <!-- id: specialist-5-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -9251,7 +9739,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Separable first-order differential equations; Partial fractions integration*
 
-**Q1119.** For the logistic model dP/dt = 0.4P(1 − P/2000), the carrying capacity is:
+**Q1179.** For the logistic model dP/dt = 0.4P(1 − P/2000), the carrying capacity is:
 <!-- id: specialist-5-2-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9260,7 +9748,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 800
 - D. 1000
 
-**Q1120.** For dP/dt = 0.4P(1 − P/2000), the population is growing fastest when P equals:
+**Q1180.** For dP/dt = 0.4P(1 − P/2000), the population is growing fastest when P equals:
 <!-- id: specialist-5-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9269,7 +9757,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1000
 - D. 800
 
-**Q1121.** For dP/dt = 0.4P(1 − P/2000), the maximum rate of growth is:
+**Q1181.** For dP/dt = 0.4P(1 − P/2000), the maximum rate of growth is:
 <!-- id: specialist-5-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9278,7 +9766,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 100 per unit time
 - D. 200 per unit time
 
-**Q1122.** The solution of dP/dt = 0.4P(1 − P/2000) with P(0) = 200 is:
+**Q1182.** The solution of dP/dt = 0.4P(1 − P/2000) with P(0) = 200 is:
 <!-- id: specialist-5-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9287,7 +9775,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. P = 2000/(1 + 10e^(−0.4t))
 - D. P = 200/(1 + 9e^(−0.4t))
 
-**Q1123.** For P = 2000/(1 + 9e^(−0.4t)), the time when P = 1000 is:
+**Q1183.** For P = 2000/(1 + 9e^(−0.4t)), the time when P = 1000 is:
 <!-- id: specialist-5-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9296,7 +9784,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.5 log_{e}(10)
 - D. log_{e}(9)
 
-**Q1124.** The model dN/dt = 0.02N(500 − N) has carrying capacity:
+**Q1184.** The model dN/dt = 0.02N(500 − N) has carrying capacity:
 <!-- id: specialist-5-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9305,7 +9793,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 500
 - D. 10
 
-**Q1125.** Writing dN/dt = 0.02N(500 − N) in the form dN/dt = rN(1 − N/K), the value of r is:
+**Q1185.** Writing dN/dt = 0.02N(500 − N) in the form dN/dt = rN(1 − N/K), the value of r is:
 <!-- id: specialist-5-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9314,7 +9802,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25
 - D. 10
 
-**Q1126.** In a logistic model dP/dt = rP(1 − P/K) with r > 0, if the initial population P₀ is greater than K, then the population:
+**Q1186.** In a logistic model dP/dt = rP(1 − P/K) with r > 0, if the initial population P₀ is greater than K, then the population:
 <!-- id: specialist-5-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9323,7 +9811,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. oscillates about K
 - D. decreases to 0
 
-**Q1127.** The equilibrium solutions of dP/dt = 0.3P(1 − P/600) are:
+**Q1187.** The equilibrium solutions of dP/dt = 0.3P(1 − P/600) are:
 <!-- id: specialist-5-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9332,7 +9820,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. P = 0 and P = 300
 - D. P = 600 only
 
-**Q1128.** The long-term value of P = 800/(1 + 7e^(−0.5t)) is:
+**Q1188.** The long-term value of P = 800/(1 + 7e^(−0.5t)) is:
 <!-- id: specialist-5-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9341,7 +9829,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 800
 - D. 800/7
 
-**Q1129.** For the logistic model P = 1200/(1 + 3e^(−0.2t)), the initial population is:
+**Q1189.** For the logistic model P = 1200/(1 + 3e^(−0.2t)), the initial population is:
 <!-- id: specialist-5-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9350,7 +9838,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3600
 - D. 300
 
-**Q1130.** Which differential equation has solution P = 1000/(1 + 4e^(−0.5t))?
+**Q1190.** Which differential equation has solution P = 1000/(1 + 4e^(−0.5t))?
 <!-- id: specialist-5-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9359,7 +9847,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dP/dt = 4P(1 − P/1000)
 - D. dP/dt = 0.5P(1000 − P)
 
-**Q1131.** A rumour spreads through a school of 1200 students at a rate proportional to both the number N who have heard it and the number who have not. The model is:
+**Q1191.** A rumour spreads through a school of 1200 students at a rate proportional to both the number N who have heard it and the number who have not. The model is:
 <!-- id: specialist-5-2-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9368,7 +9856,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dN/dt = k(1200 − N)
 - D. dN/dt = kN/(1200 − N)
 
-**Q1132.** When solving the logistic equation by separation, 1/(P(K − P)) is written in partial fractions as:
+**Q1192.** When solving the logistic equation by separation, 1/(P(K − P)) is written in partial fractions as:
 <!-- id: specialist-5-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9377,7 +9865,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (1/K)(1/P + 1/(K − P))
 - D. K(1/P + 1/(K − P))
 
-**Q1133.** Trout in a lake follow a logistic model with K = 5000, r = 0.6 per year and P(0) = 500. Correct to the nearest whole number, the population after 5 years is:
+**Q1193.** Trout in a lake follow a logistic model with K = 5000, r = 0.6 per year and P(0) = 500. Correct to the nearest whole number, the population after 5 years is:
 <!-- id: specialist-5-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9386,7 +9874,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4549
 - D. 3453
 
-**Q1134.** When P is very small compared with K, the logistic model dP/dt = rP(1 − P/K) is approximately:
+**Q1194.** When P is very small compared with K, the logistic model dP/dt = rP(1 − P/K) is approximately:
 <!-- id: specialist-5-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9395,7 +9883,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dP/dt = 0 (no growth)
 - D. dP/dt = −rP (exponential decay)
 
-**Q1135.** A koala population follows a logistic model with K = 400, P(0) = 50 and P(2) = 100. The value of r is:
+**Q1195.** A koala population follows a logistic model with K = 400, P(0) = 50 and P(2) = 100. The value of r is:
 <!-- id: specialist-5-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9404,7 +9892,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}(7/3)
 - D. (1/2)log_{e}(3/7)
 
-**Q1136.** For dP/dt = 0.4P(1 − P/2000), the rate of change when P = 1500 is:
+**Q1196.** For dP/dt = 0.4P(1 − P/2000), the rate of change when P = 1500 is:
 <!-- id: specialist-5-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9413,49 +9901,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 150
 - D. 200
 
-**Q1137.** Solve dP/dt = 0.5P(1 − P/1000) given P(0) = 100.
+**Q1197.** Solve dP/dt = 0.5P(1 − P/1000) given P(0) = 100.
 <!-- id: specialist-5-2-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1138.** For P = 1000/(1 + 9e^(−0.5t)), find the exact time at which P = 900.
+**Q1198.** For P = 1000/(1 + 9e^(−0.5t)), find the exact time at which P = 900.
 <!-- id: specialist-5-2-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1139.** Show that, for dP/dt = rP(1 − P/K) with r, K > 0, the growth rate is greatest when P = K/2.
+**Q1199.** Show that, for dP/dt = rP(1 − P/K) with r, K > 0, the growth rate is greatest when P = K/2.
 <!-- id: specialist-5-2-21 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1140.** Flu spreads through a town of 10 000 people according to dN/dt = 0.0001N(10 000 − N), t in days, with N(0) = 10. Find N(t) and the time when half the town is infected.
+**Q1200.** Flu spreads through a town of 10 000 people according to dN/dt = 0.0001N(10 000 − N), t in days, with N(0) = 10. Find N(t) and the time when half the town is infected.
 <!-- id: specialist-5-2-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1141.** Find P(t) for dP/dt = 2P − 0.01P² given P(0) = 50.
+**Q1201.** Find P(t) for dP/dt = 2P − 0.01P² given P(0) = 50.
 <!-- id: specialist-5-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1142.** In the logistic model dP/dt = rP(1 − P/K), explain the meaning of r and K in the context of an animal population.
+**Q1202.** In the logistic model dP/dt = rP(1 − P/K), explain the meaning of r and K in the context of an animal population.
 <!-- id: specialist-5-2-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1143.** A logistic population has P(0) = 200, K = 1000 and P(3) = 400. Find the exact value of r.
+**Q1203.** A logistic population has P(0) = 200, K = 1000 and P(3) = 400. Find the exact value of r.
 <!-- id: specialist-5-2-25 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1144.** A population satisfies \(\dfrac{dP}{dt} = 0.2P\left(1 - \dfrac{P}{500}\right)\). At what population is it growing fastest?
+**Q1204.** A population satisfies \(\dfrac{dP}{dt} = 0.2P\left(1 - \dfrac{P}{500}\right)\). At what population is it growing fastest?
 <!-- id: specialist-5-2-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -9469,7 +9957,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Separable first-order differential equations*
 
-**Q1145.** Euler's method with step size 0.1 is applied to dy/dx = x + y, y(0) = 1. The first approximation y₁ is:
+**Q1205.** Euler's method with step size 0.1 is applied to dy/dx = x + y, y(0) = 1. The first approximation y₁ is:
 <!-- id: specialist-5-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9478,7 +9966,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.1
 - D. 1.0
 
-**Q1146.** Euler's method with h = 0.1 is applied to dy/dx = x + y, y(0) = 1. The approximation to y(0.2) is:
+**Q1206.** Euler's method with h = 0.1 is applied to dy/dx = x + y, y(0) = 1. The approximation to y(0.2) is:
 <!-- id: specialist-5-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9487,7 +9975,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.243
 - D. 1.22
 
-**Q1147.** Using Euler's method with h = 0.5 for dy/dx = 2x, y(1) = 3, the estimate of y(2) is:
+**Q1207.** Using Euler's method with h = 0.5 for dy/dx = 2x, y(1) = 3, the estimate of y(2) is:
 <!-- id: specialist-5-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9496,7 +9984,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5
 - D. 6.5
 
-**Q1148.** Euler's method will underestimate the true value of a solution over an interval where the solution curve is:
+**Q1208.** Euler's method will underestimate the true value of a solution over an interval where the solution curve is:
 <!-- id: specialist-5-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9505,7 +9993,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. decreasing
 - D. linear
 
-**Q1149.** When the step size in Euler's method is halved (over the same interval), the error in the final approximation typically:
+**Q1209.** When the step size in Euler's method is halved (over the same interval), the error in the final approximation typically:
 <!-- id: specialist-5-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9514,7 +10002,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. decreases, approximately halving
 - D. becomes exactly zero
 
-**Q1150.** For dy/dx = f(x, y), Euler's method uses the iteration:
+**Q1210.** For dy/dx = f(x, y), Euler's method uses the iteration:
 <!-- id: specialist-5-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9523,7 +10011,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. yₙ₊₁ = yₙ − h f(xₙ, yₙ)
 - D. yₙ₊₁ = yₙ + h f(xₙ, yₙ)
 
-**Q1151.** Euler's method with h = 0.5 is used for dy/dx = y, y(0) = 1. The estimate of y(1) is:
+**Q1211.** Euler's method with h = 0.5 is used for dy/dx = y, y(0) = 1. The estimate of y(1) is:
 <!-- id: specialist-5-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9532,7 +10020,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.718
 - D. 2
 
-**Q1152.** Euler's method with h = 0.5 is used for dy/dx = 1/x, y(1) = 0. The estimate of y(2) is:
+**Q1212.** Euler's method with h = 0.5 is used for dy/dx = 1/x, y(1) = 0. The estimate of y(2) is:
 <!-- id: specialist-5-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9541,7 +10029,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.75
 - D. 0.5
 
-**Q1153.** Euler's method with h = 0.2 is applied to dy/dx = xy, y(1) = 2. The value of y₁ is:
+**Q1213.** Euler's method with h = 0.2 is applied to dy/dx = xy, y(1) = 2. The value of y₁ is:
 <!-- id: specialist-5-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9550,7 +10038,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.4
 - D. 2.04
 
-**Q1154.** In which slope field are all line segments along any vertical line x = a parallel to each other?
+**Q1214.** In which slope field are all line segments along any vertical line x = a parallel to each other?
 <!-- id: specialist-5-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9559,7 +10047,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dy/dx = xy
 - D. dy/dx = x² − 1
 
-**Q1155.** In which slope field do all line segments along any horizontal line y = b have the same gradient?
+**Q1215.** In which slope field do all line segments along any horizontal line y = b have the same gradient?
 <!-- id: specialist-5-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9568,7 +10056,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dy/dx = x − y
 - D. dy/dx = x/y
 
-**Q1156.** In the slope field of dy/dx = x² − 3y, the gradient of the segment at (2, −1) is:
+**Q1216.** In the slope field of dy/dx = x² − 3y, the gradient of the segment at (2, −1) is:
 <!-- id: specialist-5-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9577,7 +10065,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −7
 - D. 13
 
-**Q1157.** In the slope field of dy/dx = x − 2y, the segments are horizontal along the line:
+**Q1217.** In the slope field of dy/dx = x − 2y, the segments are horizontal along the line:
 <!-- id: specialist-5-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9586,7 +10074,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = x/2
 - D. y = −x/2
 
-**Q1158.** In the slope field of dy/dx = y − 1, the line y = 1:
+**Q1218.** In the slope field of dy/dx = y − 1, the line y = 1:
 <!-- id: specialist-5-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9595,7 +10083,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. is never reached or touched by any segment
 - D. is an equilibrium solution with horizontal segments
 
-**Q1159.** The solution curves of the slope field for dy/dx = −x/y are:
+**Q1219.** The solution curves of the slope field for dy/dx = −x/y are:
 <!-- id: specialist-5-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9604,7 +10092,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. rectangular hyperbolas
 - D. parabolas
 
-**Q1160.** For dy/dx = 0.5y(4 − y), the solution with y(0) = 1:
+**Q1220.** For dy/dx = 0.5y(4 − y), the solution with y(0) = 1:
 <!-- id: specialist-5-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9613,7 +10101,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. increases without bound
 - D. remains constant at 1
 
-**Q1161.** In the slope field of dy/dx = y − x, every segment along the line y = x + 1 has gradient:
+**Q1221.** In the slope field of dy/dx = y − x, every segment along the line y = x + 1 has gradient:
 <!-- id: specialist-5-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9622,7 +10110,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. x
 
-**Q1162.** Euler's method with h = 1 is applied to dy/dt = 0.2(30 − y), y(0) = 10. The estimate of y(2) is:
+**Q1222.** Euler's method with h = 1 is applied to dy/dt = 0.2(30 − y), y(0) = 10. The estimate of y(2) is:
 <!-- id: specialist-5-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9631,49 +10119,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 16.8
 - D. 17.2
 
-**Q1163.** Use Euler's method with h = 0.1 to estimate y(0.3) for dy/dx = x² + y, y(0) = 1.
+**Q1223.** Use Euler's method with h = 0.1 to estimate y(0.3) for dy/dx = x² + y, y(0) = 1.
 <!-- id: specialist-5-3-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1164.** Euler's method is applied to dy/dx = e^x with y(0) = 1. Will the approximation over- or underestimate y(1)? Justify.
+**Q1224.** Euler's method is applied to dy/dx = e^x with y(0) = 1. Will the approximation over- or underestimate y(1)? Justify.
 <!-- id: specialist-5-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1165.** Describe the main features of the slope field for dy/dx = y(3 − y).
+**Q1225.** Describe the main features of the slope field for dy/dx = y(3 − y).
 <!-- id: specialist-5-3-21 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1166.** Use Euler's method with h = 0.5 for dy/dx = 1/(1 + x²), y(0) = 0 to estimate y(1). Compare with the exact value.
+**Q1226.** Use Euler's method with h = 0.5 for dy/dx = 1/(1 + x²), y(0) = 0 to estimate y(1). Compare with the exact value.
 <!-- id: specialist-5-3-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1167.** For dy/dx = x/y, find the gradients of the slope field at (3, 2) and (−3, 2), and describe the symmetry of the slope field.
+**Q1227.** For dy/dx = x/y, find the gradients of the slope field at (3, 2) and (−3, 2), and describe the symmetry of the slope field.
 <!-- id: specialist-5-3-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1168.** Use Euler's method with h = 0.25 to estimate y(1) for dy/dx = 2y, y(0) = 1. Find the percentage error compared with the exact value.
+**Q1228.** Use Euler's method with h = 0.25 to estimate y(1) for dy/dx = 2y, y(0) = 1. Find the percentage error compared with the exact value.
 <!-- id: specialist-5-3-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1169.** Use Euler's method with step size 0.5 to estimate y(2) for dy/dx = log_{e}(x), y(1) = 2. Give your answer to two decimal places.
+**Q1229.** Use Euler's method with step size 0.5 to estimate y(2) for dy/dx = log_{e}(x), y(1) = 2. Give your answer to two decimal places.
 <!-- id: specialist-5-3-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1170.** Use Euler's method with step size 0.1 to estimate \(y(0.2)\) for \(\dfrac{dy}{dx} = x + y\), \(y(0) = 1\).
+**Q1230.** Use Euler's method with step size 0.1 to estimate \(y(0.2)\) for \(\dfrac{dy}{dx} = x + y\), \(y(0) = 1\).
 <!-- id: specialist-5-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -9684,7 +10172,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Separable first-order differential equations*
 
-**Q1171.** A tank holds 100 L of pure water. Brine with 0.5 kg/L of salt enters at 4 L/min and the well-mixed solution leaves at 4 L/min. If Q kg is the salt at time t minutes, then:
+**Q1231.** A tank holds 100 L of pure water. Brine with 0.5 kg/L of salt enters at 4 L/min and the well-mixed solution leaves at 4 L/min. If Q kg is the salt at time t minutes, then:
 <!-- id: specialist-5-4-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9693,7 +10181,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dQ/dt = 2 − Q/100
 - D. dQ/dt = 2 − Q/25
 
-**Q1172.** For the tank modelled by dQ/dt = 2 − Q/25 with Q(0) = 0, the long-term amount of salt is:
+**Q1232.** For the tank modelled by dQ/dt = 2 − Q/25 with Q(0) = 0, the long-term amount of salt is:
 <!-- id: specialist-5-4-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9702,7 +10190,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2 kg
 - D. 25 kg
 
-**Q1173.** The solution of dQ/dt = 2 − Q/25 with Q(0) = 0 is:
+**Q1233.** The solution of dQ/dt = 2 − Q/25 with Q(0) = 0 is:
 <!-- id: specialist-5-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9711,7 +10199,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Q = 50(1 − e^(−25t))
 - D. Q = 2(1 − e^(−t/25))
 
-**Q1174.** A tank initially contains 200 L of solution. Liquid flows in at 5 L/min and out at 3 L/min. The volume after t minutes is:
+**Q1234.** A tank initially contains 200 L of solution. Liquid flows in at 5 L/min and out at 3 L/min. The volume after t minutes is:
 <!-- id: specialist-5-4-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9720,7 +10208,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. V = 200 + 2t
 - D. V = 200 + 8t
 
-**Q1175.** A tank initially contains 200 L. Brine of 0.2 kg/L enters at 5 L/min and the mixture leaves at 3 L/min. The differential equation for the salt Q kg is:
+**Q1235.** A tank initially contains 200 L. Brine of 0.2 kg/L enters at 5 L/min and the mixture leaves at 3 L/min. The differential equation for the salt Q kg is:
 <!-- id: specialist-5-4-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9729,7 +10217,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dQ/dt = 0.2 − 3Q/(200 + 2t)
 - D. dQ/dt = 1 − 3Q/(200 + 2t)
 
-**Q1176.** A 500 L tank contains 50 kg of dissolved salt. Pure water enters at 20 L/min and the mixture leaves at 20 L/min. The amount of salt after t minutes is:
+**Q1236.** A 500 L tank contains 50 kg of dissolved salt. Pure water enters at 20 L/min and the mixture leaves at 20 L/min. The amount of salt after t minutes is:
 <!-- id: specialist-5-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9738,7 +10226,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Q = 50 − 0.04t
 - D. Q = 50e^(−t/500)
 
-**Q1177.** For Q = 50e^(−t/25), the time for the amount of salt to halve is closest to:
+**Q1237.** For Q = 50e^(−t/25), the time for the amount of salt to halve is closest to:
 <!-- id: specialist-5-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9747,7 +10235,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 34.7 minutes
 - D. 25 minutes
 
-**Q1178.** For the tank modelled by dQ/dt = 2 − Q/25 in a 100 L tank, the concentration of salt approaches:
+**Q1238.** For the tank modelled by dQ/dt = 2 − Q/25 in a 100 L tank, the concentration of salt approaches:
 <!-- id: specialist-5-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9756,7 +10244,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.5 kg/L
 - D. 50 kg/L
 
-**Q1179.** In the model dQ/dt = 3 − Q/20, with Q in grams and t in minutes, the term Q/20 represents:
+**Q1239.** In the model dQ/dt = 3 − Q/20, with Q in grams and t in minutes, the term Q/20 represents:
 <!-- id: specialist-5-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9765,7 +10253,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the volume of the tank, in litres
 - D. the rate at which salt leaves the tank, in g/min
 
-**Q1180.** A tank holds 100 L. Liquid enters at 2 L/min and leaves at 4 L/min. The tank is empty after:
+**Q1240.** A tank holds 100 L. Liquid enters at 2 L/min and leaves at 4 L/min. The tank is empty after:
 <!-- id: specialist-5-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9774,7 +10262,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 100 minutes
 - D. 33.3 minutes
 
-**Q1181.** A pie cools according to dT/dt = −0.1(T − 25), where T is in °C. In the long term, T approaches:
+**Q1241.** A pie cools according to dT/dt = −0.1(T − 25), where T is in °C. In the long term, T approaches:
 <!-- id: specialist-5-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9783,7 +10271,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.1°C
 - D. −25°C
 
-**Q1182.** A drug is infused at 5 mg/h and eliminated at a rate of 0.2A mg/h, where A mg is the amount in the body. The long-term amount is:
+**Q1242.** A drug is infused at 5 mg/h and eliminated at a rate of 0.2A mg/h, where A mg is the amount in the body. The long-term amount is:
 <!-- id: specialist-5-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9792,7 +10280,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25 mg
 - D. 0.04 mg
 
-**Q1183.** For dA/dt = 5 − 0.2A with A(0) = 0, the time for A to reach 20 mg is:
+**Q1243.** For dA/dt = 5 − 0.2A with A(0) = 0, the time for A to reach 20 mg is:
 <!-- id: specialist-5-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9801,7 +10289,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 log_{e}(5/4) hours
 - D. 5 log_{e}(5) hours
 
-**Q1184.** Water drains from a tank so that dh/dt = −0.5√h, where h is in metres and t in minutes. If h(0) = 16, the tank empties at t equal to:
+**Q1244.** Water drains from a tank so that dh/dt = −0.5√h, where h is in metres and t in minutes. If h(0) = 16, the tank empties at t equal to:
 <!-- id: specialist-5-4-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9810,7 +10298,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 32 minutes
 - D. 4 minutes
 
-**Q1185.** For Q = 50(1 − e^(−t/25)), correct to one decimal place, the amount of salt after 25 minutes is:
+**Q1245.** For Q = 50(1 − e^(−t/25)), correct to one decimal place, the amount of salt after 25 minutes is:
 <!-- id: specialist-5-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9819,7 +10307,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 50.0 kg
 - D. 25.0 kg
 
-**Q1186.** A 100 L tank initially contains 60 L of water. Water enters at 3 L/min and leaves at 2 L/min. The tank starts to overflow after:
+**Q1246.** A 100 L tank initially contains 60 L of water. Water enters at 3 L/min and leaves at 2 L/min. The tank starts to overflow after:
 <!-- id: specialist-5-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9828,7 +10316,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 40 minutes
 - D. 100 minutes
 
-**Q1187.** A 1000 L tank contains 20 kg of salt. Brine of 0.1 kg/L enters at 10 L/min and the mixture leaves at 10 L/min. The amount of salt at time t is:
+**Q1247.** A 1000 L tank contains 20 kg of salt. Brine of 0.1 kg/L enters at 10 L/min and the mixture leaves at 10 L/min. The amount of salt at time t is:
 <!-- id: specialist-5-4-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9837,7 +10325,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Q = 100 + 80e^(−t/100)
 - D. Q = 100 − 80e^(−t/100)
 
-**Q1188.** In a mixing model, writing the outflow rate of salt as (Q/V) × (outflow rate) assumes that:
+**Q1248.** In a mixing model, writing the outflow rate of salt as (Q/V) × (outflow rate) assumes that:
 <!-- id: specialist-5-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -9846,49 +10334,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. no salt enters the tank
 - D. the inflow and outflow rates are equal
 
-**Q1189.** A 400 L tank initially contains pure water. Brine of 0.25 kg/L enters at 8 L/min and the mixture leaves at 8 L/min. Find Q(t), the salt in kg, and the amount after 50 minutes.
+**Q1249.** A 400 L tank initially contains pure water. Brine of 0.25 kg/L enters at 8 L/min and the mixture leaves at 8 L/min. Find Q(t), the salt in kg, and the amount after 50 minutes.
 <!-- id: specialist-5-4-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1190.** A 100 L tank contains 10 kg of salt. Pure water enters at 3 L/min and the mixture leaves at 5 L/min. Write and solve the differential equation for Q kg of salt for 0 ≤ t < 50.
+**Q1250.** A 100 L tank contains 10 kg of salt. Pure water enters at 3 L/min and the mixture leaves at 5 L/min. Write and solve the differential equation for Q kg of salt for 0 ≤ t < 50.
 <!-- id: specialist-5-4-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1191.** For the tank with Q = 100(1 − e^(−t/50)), find the exact time at which there is 75 kg of salt in the tank.
+**Q1251.** For the tank with Q = 100(1 − e^(−t/50)), find the exact time at which there is 75 kg of salt in the tank.
 <!-- id: specialist-5-4-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1192.** A drug is given by drip at 10 mg/h and is removed from the body at a rate of 0.25A mg/h. If A(0) = 0, find A(t) and the steady-state amount.
+**Q1252.** A drug is given by drip at 10 mg/h and is removed from the body at a rate of 0.25A mg/h. If A(0) = 0, find A(t) and the steady-state amount.
 <!-- id: specialist-5-4-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1193.** State two assumptions commonly made when modelling salt in a tank with dQ/dt = (rate in) − (rate out).
+**Q1253.** State two assumptions commonly made when modelling salt in a tank with dQ/dt = (rate in) − (rate out).
 <!-- id: specialist-5-4-23 -->
 *Info: Recall · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1194.** A cake at 180°C is placed in a 20°C room and cools according to dT/dt = −k(T − 20). After 10 minutes it is 100°C. Find k exactly and the time when the cake reaches 30°C.
+**Q1254.** A cake at 180°C is placed in a 20°C room and cools according to dT/dt = −k(T − 20). After 10 minutes it is 100°C. Find k exactly and the time when the cake reaches 30°C.
 <!-- id: specialist-5-4-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1195.** A retiree's superannuation balance $A changes according to dA/dt = 0.04A − 20 000 (t in years), with A(0) = 400 000. Find A(t) and when the balance runs out.
+**Q1255.** A retiree's superannuation balance $A changes according to dA/dt = 0.04A − 20 000 (t in years), with A(0) = 400 000. Find A(t) and when the balance runs out.
 <!-- id: specialist-5-4-25 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1196.** A tank holds 100 L of water containing 10 kg of salt. Brine with 0.2 kg/L flows in at 5 L/min and the mixture flows out at 5 L/min. Find \(Q\), the salt in kg after \(t\) minutes.
+**Q1256.** A tank holds 100 L of water containing 10 kg of salt. Brine with 0.2 kg/L flows in at 5 L/min and the mixture flows out at 5 L/min. Find \(Q\), the salt in kg after \(t\) minutes.
 <!-- id: specialist-5-4-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -9901,7 +10389,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Integration by substitution; Displacement, velocity and acceleration*
 
-**Q1197.** A particle moves in a straight line with velocity v = 2x + 1 m/s, where x is its displacement in metres. Find its acceleration when x = 1.
+**Q1257.** A particle moves in a straight line with velocity v = 2x + 1 m/s, where x is its displacement in metres. Find its acceleration when x = 1.
 <!-- id: specialist-6-1-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9910,7 +10398,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3 m/s²
 - D. 12 m/s²
 
-**Q1198.** Which of the following is NOT a correct expression for the acceleration of a particle moving in a straight line?
+**Q1258.** Which of the following is NOT a correct expression for the acceleration of a particle moving in a straight line?
 <!-- id: specialist-6-1-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9919,7 +10407,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dv/dt
 - D. d²x/dt²
 
-**Q1199.** A particle has acceleration a = 6t − 4 m/s² and velocity 2 m/s at t = 0. Find its velocity at t = 2.
+**Q1259.** A particle has acceleration a = 6t − 4 m/s² and velocity 2 m/s at t = 0. Find its velocity at t = 2.
 <!-- id: specialist-6-1-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9928,7 +10416,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6 m/s
 - D. 10 m/s
 
-**Q1200.** A particle has acceleration a = −4x m/s² and is momentarily at rest when x = 3 m. Find its speed when it passes through x = 0.
+**Q1260.** A particle has acceleration a = −4x m/s² and is momentarily at rest when x = 3 m. Find its speed when it passes through x = 0.
 <!-- id: specialist-6-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9937,7 +10425,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 36 m/s
 - D. 6 m/s
 
-**Q1201.** A particle moves so that a = 2v, with v = 1 m/s when t = 0. Which expression gives v in terms of t?
+**Q1261.** A particle moves so that a = 2v, with v = 1 m/s when t = 0. Which expression gives v in terms of t?
 <!-- id: specialist-6-1-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9946,7 +10434,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. v = e^(t/2)
 - D. v = 2e^(2t)
 
-**Q1202.** A particle moves with acceleration a = −v² m/s², and v = 4 m/s when x = 0. Which expression gives v in terms of x?
+**Q1262.** A particle moves with acceleration a = −v² m/s², and v = 4 m/s when x = 0. Which expression gives v in terms of x?
 <!-- id: specialist-6-1-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9955,7 +10443,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. v = 4/(1 + 4x)
 - D. v = 4 − x
 
-**Q1203.** The velocity of a particle satisfies v² = 9 − x². Find its acceleration in terms of x.
+**Q1263.** The velocity of a particle satisfies v² = 9 − x². Find its acceleration in terms of x.
 <!-- id: specialist-6-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9964,7 +10452,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. a = −x
 - D. a = 9 − x
 
-**Q1204.** A particle starts at the origin and has velocity v = 3t² − 12t m/s for t ≥ 0. Find the distance it travels in the first 5 seconds.
+**Q1264.** A particle starts at the origin and has velocity v = 3t² − 12t m/s for t ≥ 0. Find the distance it travels in the first 5 seconds.
 <!-- id: specialist-6-1-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9973,7 +10461,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 57 m
 - D. 39 m
 
-**Q1205.** The displacement of a particle is x = 4 sin(2t) metres. What is the maximum magnitude of its acceleration?
+**Q1265.** The displacement of a particle is x = 4 sin(2t) metres. What is the maximum magnitude of its acceleration?
 <!-- id: specialist-6-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9982,7 +10470,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8 m/s²
 - D. 32 m/s²
 
-**Q1206.** A car travelling at 72 km/h on the Monash Freeway brakes with constant deceleration 5 m/s². How far does it travel before stopping?
+**Q1266.** A car travelling at 72 km/h on the Monash Freeway brakes with constant deceleration 5 m/s². How far does it travel before stopping?
 <!-- id: specialist-6-1-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -9991,7 +10479,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 80 m
 - D. 518.4 m
 
-**Q1207.** Take g = 9.8 m/s². A ball is thrown vertically upwards from ground level at 14.7 m/s. Find its maximum height, ignoring air resistance.
+**Q1267.** Take g = 9.8 m/s². A ball is thrown vertically upwards from ground level at 14.7 m/s. Find its maximum height, ignoring air resistance.
 <!-- id: specialist-6-1-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10000,7 +10488,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 11.025 m
 - D. 22.05 m
 
-**Q1208.** A particle has acceleration a = x + 1 m/s² and starts from rest at x = 0. Find its speed when x = 2.
+**Q1268.** A particle has acceleration a = x + 1 m/s² and starts from rest at x = 0. Find its speed when x = 2.
 <!-- id: specialist-6-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10009,7 +10497,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8 m/s
 - D. 2√2 m/s
 
-**Q1209.** A particle moves with velocity v = 1/(x + 2) m/s, starting at x = 0 when t = 0. How long does it take to reach x = 2?
+**Q1269.** A particle moves with velocity v = 1/(x + 2) m/s, starting at x = 0 when t = 0. How long does it take to reach x = 2?
 <!-- id: specialist-6-1-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10018,7 +10506,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 s
 - D. 8 s
 
-**Q1210.** A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How long does it take for the speed to halve?
+**Q1270.** A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How long does it take for the speed to halve?
 <!-- id: specialist-6-1-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10027,7 +10515,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10 s
 - D. log_{e}(2)/10 ≈ 0.069 s
 
-**Q1211.** A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How far does it travel while slowing to 10 m/s?
+**Q1271.** A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How far does it travel while slowing to 10 m/s?
 <!-- id: specialist-6-1-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10036,7 +10524,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 100 m
 - D. 200 m
 
-**Q1212.** A particle has displacement x = t² − 4t metres. Find its average speed over 0 ≤ t ≤ 4.
+**Q1272.** A particle has displacement x = t² − 4t metres. Find its average speed over 0 ≤ t ≤ 4.
 <!-- id: specialist-6-1-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10045,7 +10533,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 m/s
 - D. 2 m/s
 
-**Q1213.** A tram accelerates uniformly from rest at 3 m/s² for 4 s, then decelerates uniformly to rest over the next 6 s. Find the total distance travelled.
+**Q1273.** A tram accelerates uniformly from rest at 3 m/s² for 4 s, then decelerates uniformly to rest over the next 6 s. Find the total distance travelled.
 <!-- id: specialist-6-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10054,7 +10542,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 36 m
 - D. 120 m
 
-**Q1214.** A particle has acceleration a = cos(t), with v = 0 and x = 0 at t = 0. Find its position at t = π.
+**Q1274.** A particle has acceleration a = cos(t), with v = 0 and x = 0 at t = 0. Find its position at t = π.
 <!-- id: specialist-6-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10063,49 +10551,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 m
 - D. π m
 
-**Q1215.** A particle moves with velocity v = e^(−x) m/s. Find its acceleration in terms of x.
+**Q1275.** A particle moves with velocity v = e^(−x) m/s. Find its acceleration in terms of x.
 <!-- id: specialist-6-1-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1216.** A particle has acceleration a = 3x² m/s² and velocity 2 m/s at x = 0, moving in the positive direction. Find its velocity at x = 2.
+**Q1276.** A particle has acceleration a = 3x² m/s² and velocity 2 m/s at x = 0, moving in the positive direction. Find its velocity at x = 2.
 <!-- id: specialist-6-1-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1217.** Take g = 9.8 m/s². A stone is dropped from rest off a 44.1 m cliff at the Twelve Apostles. Find the time it takes to reach the water and its speed on impact, ignoring air resistance.
+**Q1277.** Take g = 9.8 m/s². A stone is dropped from rest off a 44.1 m cliff at the Twelve Apostles. Find the time it takes to reach the water and its speed on impact, ignoring air resistance.
 <!-- id: specialist-6-1-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1218.** A particle starts at x = 0 with velocity 6 m/s and has acceleration a = −2v. Find x in terms of t, and the limiting position of the particle.
+**Q1278.** A particle starts at x = 0 with velocity 6 m/s and has acceleration a = −2v. Find x in terms of t, and the limiting position of the particle.
 <!-- id: specialist-6-1-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1219.** A particle starts at the origin with velocity v = 4 − t² m/s. Find the distance travelled in the first 3 seconds.
+**Q1279.** A particle starts at the origin with velocity v = 4 − t² m/s. Find the distance travelled in the first 3 seconds.
 <!-- id: specialist-6-1-23 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1220.** A V/Line train accelerates uniformly from 10 m/s to 30 m/s over a distance of 400 m. Find its acceleration and the time taken.
+**Q1280.** A V/Line train accelerates uniformly from 10 m/s to 30 m/s over a distance of 400 m. Find its acceleration and the time taken.
 <!-- id: specialist-6-1-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1221.** A particle has displacement x = t³ − 3t² + 2 m. Find the time when its acceleration is zero and its velocity at that time.
+**Q1281.** A particle has displacement x = t³ − 3t² + 2 m. Find the time when its acceleration is zero and its velocity at that time.
 <!-- id: specialist-6-1-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1222.** A particle moves in a straight line with acceleration \(a = -4x\) and velocity 6 m/s at \(x = 0\). Find its velocity in terms of \(x\) and its greatest distance from the origin.
+**Q1282.** A particle moves in a straight line with acceleration \(a = -4x\) and velocity 6 m/s at \(x = 0\). Find its velocity in terms of \(x\) and its greatest distance from the origin.
 <!-- id: specialist-6-1-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -10116,7 +10604,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Vector algebra and scalar product; Resolving forces into components*
 
-**Q1223.** A 1200 kg car accelerates at 2.5 m/s². What is the resultant force acting on it?
+**Q1283.** A 1200 kg car accelerates at 2.5 m/s². What is the resultant force acting on it?
 <!-- id: specialist-6-2-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10125,7 +10613,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1200 N
 - D. 29 400 N
 
-**Q1224.** Take g = 9.8 m/s². A 70 kg person stands in a lift that is accelerating upwards at 1.2 m/s². Find the normal reaction force from the floor.
+**Q1284.** Take g = 9.8 m/s². A 70 kg person stands in a lift that is accelerating upwards at 1.2 m/s². Find the normal reaction force from the floor.
 <!-- id: specialist-6-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10134,7 +10622,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 602 N
 - D. 686 N
 
-**Q1225.** Take g = 9.8 m/s². A 60 kg person stands in a lift that is accelerating downwards at 2 m/s². Find the normal reaction force from the floor.
+**Q1285.** Take g = 9.8 m/s². A 60 kg person stands in a lift that is accelerating downwards at 2 m/s². Find the normal reaction force from the floor.
 <!-- id: specialist-6-2-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10143,7 +10631,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 468 N
 - D. 708 N
 
-**Q1226.** A book rests on a table. By Newton's third law, which force forms an action–reaction pair with the weight of the book?
+**Q1286.** A book rests on a table. By Newton's third law, which force forms an action–reaction pair with the weight of the book?
 <!-- id: specialist-6-2-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10152,7 +10640,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. The friction force of the table on the book
 - D. The gravitational force of the book on the Earth
 
-**Q1227.** Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the magnitude of their acceleration.
+**Q1287.** Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the magnitude of their acceleration.
 <!-- id: specialist-6-2-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10161,7 +10649,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4.9 m/s²
 - D. 9.8 m/s²
 
-**Q1228.** Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the tension in the string.
+**Q1288.** Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the tension in the string.
 <!-- id: specialist-6-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10170,7 +10658,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 39.2 N
 - D. 49 N
 
-**Q1229.** Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the acceleration of the system.
+**Q1289.** Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the acceleration of the system.
 <!-- id: specialist-6-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10179,7 +10667,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.96 m/s²
 - D. 9.8 m/s²
 
-**Q1230.** Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the tension in the string.
+**Q1290.** Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the tension in the string.
 <!-- id: specialist-6-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10188,7 +10676,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 39.2 N
 - D. 7.84 N
 
-**Q1231.** A 2000 kg truck tows a 500 kg trailer along a level road. The driving force is 5000 N and resistances are negligible. Find the tension in the tow bar.
+**Q1291.** A 2000 kg truck tows a 500 kg trailer along a level road. The driving force is 5000 N and resistances are negligible. Find the tension in the tow bar.
 <!-- id: specialist-6-2-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10197,7 +10685,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4000 N
 - D. 5000 N
 
-**Q1232.** A resultant force F = (6i + 8j) N acts on a 2 kg particle. Find the magnitude of its acceleration.
+**Q1292.** A resultant force F = (6i + 8j) N acts on a 2 kg particle. Find the magnitude of its acceleration.
 <!-- id: specialist-6-2-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10206,7 +10694,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10 m/s²
 - D. 14 m/s²
 
-**Q1233.** A 0.5 kg particle starts from rest and is acted on by a resultant force F = 3t i newtons. Find its speed at t = 2 s.
+**Q1293.** A 0.5 kg particle starts from rest and is acted on by a resultant force F = 3t i newtons. Find its speed at t = 2 s.
 <!-- id: specialist-6-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10215,7 +10703,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12 m/s
 - D. 24 m/s
 
-**Q1234.** A 1500 kg car travelling at 25 m/s brakes uniformly to rest over 50 m. Find the magnitude of the braking force.
+**Q1294.** A 1500 kg car travelling at 25 m/s brakes uniformly to rest over 50 m. Find the magnitude of the braking force.
 <!-- id: specialist-6-2-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10224,7 +10712,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 18 750 N
 - D. 9375 N
 
-**Q1235.** Which statement best describes Newton's first law of motion?
+**Q1295.** Which statement best describes Newton's first law of motion?
 <!-- id: specialist-6-2-13 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10233,7 +10721,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Every force has an equal and opposite force acting on the same body
 - D. A moving body always slows down unless a force keeps it moving
 
-**Q1236.** Take g = 9.8 m/s². A 2 kg object falls from rest with air resistance 0.4v N, where v m/s is its speed. Find its terminal velocity.
+**Q1296.** Take g = 9.8 m/s². A 2 kg object falls from rest with air resistance 0.4v N, where v m/s is its speed. Find its terminal velocity.
 <!-- id: specialist-6-2-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10242,7 +10730,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7.84 m/s
 - D. 98 m/s
 
-**Q1237.** Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.5v² N, where v m/s is its speed. Find its terminal velocity, correct to two decimal places.
+**Q1297.** Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.5v² N, where v m/s is its speed. Find its terminal velocity, correct to two decimal places.
 <!-- id: specialist-6-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10251,7 +10739,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6.26 m/s
 - D. 39.20 m/s
 
-**Q1238.** Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.4v N, where v m/s is its downward speed. Which equation of motion is correct?
+**Q1298.** Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.4v N, where v m/s is its downward speed. Which equation of motion is correct?
 <!-- id: specialist-6-2-16 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10260,7 +10748,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dv/dt = 19.6 − 0.4v
 - D. dv/dt = 9.8 − 0.2v
 
-**Q1239.** The acceleration due to gravity on the Moon is about 1.6 m/s². What is the weight of a 10 kg mass on the Moon?
+**Q1299.** The acceleration due to gravity on the Moon is about 1.6 m/s². What is the weight of a 10 kg mass on the Moon?
 <!-- id: specialist-6-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10269,7 +10757,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10 N
 - D. 98 N
 
-**Q1240.** Blocks of 3 kg and 2 kg sit side by side and in contact on a smooth floor. A horizontal force of 15 N pushes the 3 kg block, which in turn pushes the 2 kg block. Find the contact force between the blocks.
+**Q1300.** Blocks of 3 kg and 2 kg sit side by side and in contact on a smooth floor. A horizontal force of 15 N pushes the 3 kg block, which in turn pushes the 2 kg block. Find the contact force between the blocks.
 <!-- id: specialist-6-2-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10278,49 +10766,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 9 N
 - D. 15 N
 
-**Q1241.** A 400 kg jet boat on Port Phillip Bay has a constant engine thrust of 800 N and experiences resistance 40v N. Find its terminal velocity and its acceleration when v = 10 m/s.
+**Q1301.** A 400 kg jet boat on Port Phillip Bay has a constant engine thrust of 800 N and experiences resistance 40v N. Find its terminal velocity and its acceleration when v = 10 m/s.
 <!-- id: specialist-6-2-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1242.** Take g = 9.8 m/s². Masses of 2 kg and 6 kg hang over a smooth pulley and are released from rest. Find their speed after 1.5 s.
+**Q1302.** Take g = 9.8 m/s². Masses of 2 kg and 6 kg hang over a smooth pulley and are released from rest. Find their speed after 1.5 s.
 <!-- id: specialist-6-2-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1243.** Take g = 9.8 m/s². An 800 kg lift is supported by a cable with tension 9000 N. Find the acceleration of the lift.
+**Q1303.** Take g = 9.8 m/s². An 800 kg lift is supported by a cable with tension 9000 N. Find the acceleration of the lift.
 <!-- id: specialist-6-2-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1244.** A 2 kg particle starts from rest and is acted on by a resultant force (4 − 2v) N. Find v in terms of t and its limiting speed.
+**Q1304.** A 2 kg particle starts from rest and is acted on by a resultant force (4 − 2v) N. Find v in terms of t and its limiting speed.
 <!-- id: specialist-6-2-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1245.** Forces F₁ = (3i + 4j) N and F₂ = (−i + 2j) N act on a 2 kg particle. Find its acceleration vector and the magnitude of the acceleration.
+**Q1305.** Forces F₁ = (3i + 4j) N and F₂ = (−i + 2j) N act on a 2 kg particle. Find its acceleration vector and the magnitude of the acceleration.
 <!-- id: specialist-6-2-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1246.** A 1200 kg car accelerates uniformly from rest to 27 m/s in 9 s on a level road against a constant resistance of 600 N. Find the driving force.
+**Q1306.** A 1200 kg car accelerates uniformly from rest to 27 m/s in 9 s on a level road against a constant resistance of 600 N. Find the driving force.
 <!-- id: specialist-6-2-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1247.** Explain, using Newton's second law, why a person in a lift whose cable has snapped (falling freely) would feel weightless.
+**Q1307.** Explain, using Newton's second law, why a person in a lift whose cable has snapped (falling freely) would feel weightless.
 <!-- id: specialist-6-2-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1248.** Masses of 3 kg and 2 kg hang on either side of a smooth, light pulley. Find the acceleration of the system and the tension in the string (\(g = 9.8\) m/s²).
+**Q1308.** Masses of 3 kg and 2 kg hang on either side of a smooth, light pulley. Find the acceleration of the system and the tension in the string (\(g = 9.8\) m/s²).
 <!-- id: specialist-6-2-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -10331,7 +10819,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Newton's laws and connected particles; Right-angled triangle trigonometry*
 
-**Q1249.** Take g = 9.8 m/s². A 5 kg block slides down a smooth plane inclined at 30° to the horizontal. Find its acceleration.
+**Q1309.** Take g = 9.8 m/s². A 5 kg block slides down a smooth plane inclined at 30° to the horizontal. Find its acceleration.
 <!-- id: specialist-6-3-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10340,7 +10828,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 9.8 m/s²
 - D. 24.5 m/s²
 
-**Q1250.** Take g = 9.8 m/s². A 5 kg block rests on a smooth plane inclined at 30° to the horizontal. Find the normal reaction force, correct to two decimal places.
+**Q1310.** Take g = 9.8 m/s². A 5 kg block rests on a smooth plane inclined at 30° to the horizontal. Find the normal reaction force, correct to two decimal places.
 <!-- id: specialist-6-3-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10349,7 +10837,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 49.00 N
 - D. 56.58 N
 
-**Q1251.** A block on a rough plane is on the point of sliding when the angle of inclination is θ. The coefficient of friction μ equals
+**Q1311.** A block on a rough plane is on the point of sliding when the angle of inclination is θ. The coefficient of friction μ equals
 <!-- id: specialist-6-3-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10358,7 +10846,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. tan θ
 - D. 1/tan θ
 
-**Q1252.** Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 50 N is applied. Find its acceleration.
+**Q1312.** Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 50 N is applied. Find its acceleration.
 <!-- id: specialist-6-3-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10367,7 +10855,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7.94 m/s²
 - D. 2.06 m/s²
 
-**Q1253.** Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 20 N is applied. What is the friction force on the box?
+**Q1313.** Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 20 N is applied. What is the friction force on the box?
 <!-- id: specialist-6-3-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10376,7 +10864,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 9.4 N
 - D. 29.4 N
 
-**Q1254.** Take g = 9.8 m/s². A 4 kg block slides down a rough plane inclined at 30° with μ = 0.2. Find its acceleration, correct to two decimal places.
+**Q1314.** Take g = 9.8 m/s². A 4 kg block slides down a rough plane inclined at 30° with μ = 0.2. Find its acceleration, correct to two decimal places.
 <!-- id: specialist-6-3-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10385,7 +10873,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4.90 m/s²
 - D. 6.60 m/s²
 
-**Q1255.** Take g = 9.8 m/s². A 6 kg lamp hangs in equilibrium from two light strings, each making an angle of 30° with the horizontal. Find the tension in each string.
+**Q1315.** Take g = 9.8 m/s². A 6 kg lamp hangs in equilibrium from two light strings, each making an angle of 30° with the horizontal. Find the tension in each string.
 <!-- id: specialist-6-3-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10394,7 +10882,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 58.8 N
 - D. 117.6 N
 
-**Q1256.** A particle is in equilibrium under three forces. Two of them have magnitudes 5 N and 12 N and act at right angles to each other. Find the magnitude of the third force.
+**Q1316.** A particle is in equilibrium under three forces. Two of them have magnitudes 5 N and 12 N and act at right angles to each other. Find the magnitude of the third force.
 <!-- id: specialist-6-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10403,7 +10891,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 17 N
 - D. 13 N
 
-**Q1257.** A particle is in equilibrium under forces F₁ = (2i − 3j) N, F₂ = (−5i + j) N and F₃. Find F₃.
+**Q1317.** A particle is in equilibrium under forces F₁ = (2i − 3j) N, F₂ = (−5i + j) N and F₃. Find F₃.
 <!-- id: specialist-6-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10412,7 +10900,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−3i + 2j) N
 - D. (3i − 2j) N
 
-**Q1258.** Take g = 9.8 m/s². An 8 kg trolley is pulled up a smooth ramp inclined at 20° at constant velocity by a force parallel to the ramp. Find the force, correct to two decimal places.
+**Q1318.** Take g = 9.8 m/s². An 8 kg trolley is pulled up a smooth ramp inclined at 20° at constant velocity by a force parallel to the ramp. Find the force, correct to two decimal places.
 <!-- id: specialist-6-3-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10421,7 +10909,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 73.67 N
 - D. 78.40 N
 
-**Q1259.** Take g = 9.8 m/s². A 3 kg block is held at rest on a smooth plane inclined at 40° by a horizontal force P. Find P, correct to two decimal places.
+**Q1319.** Take g = 9.8 m/s². A 3 kg block is held at rest on a smooth plane inclined at 40° by a horizontal force P. Find P, correct to two decimal places.
 <!-- id: specialist-6-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10430,7 +10918,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 24.67 N
 - D. 38.38 N
 
-**Q1260.** Take g = 9.8 m/s². A 2 kg puck on a rough horizontal surface slows uniformly from 6 m/s to rest over 4.5 m. Find μ, correct to three decimal places.
+**Q1320.** Take g = 9.8 m/s². A 2 kg puck on a rough horizontal surface slows uniformly from 6 m/s to rest over 4.5 m. Find μ, correct to three decimal places.
 <!-- id: specialist-6-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10439,7 +10927,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4.000
 - D. 0.408
 
-**Q1261.** Which statement about the friction force on a stationary block on a rough plane is correct?
+**Q1321.** Which statement about the friction force on a stationary block on a rough plane is correct?
 <!-- id: specialist-6-3-13 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10448,7 +10936,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It always acts down the plane
 - D. It depends on the area of contact
 
-**Q1262.** Take g = 9.8 m/s². A 20 kg crate is pulled along a rough horizontal floor (μ = 0.4) by a rope inclined at 30° above the horizontal with tension 100 N. Find its acceleration, correct to two decimal places.
+**Q1322.** Take g = 9.8 m/s². A 20 kg crate is pulled along a rough horizontal floor (μ = 0.4) by a rope inclined at 30° above the horizontal with tension 100 N. Find its acceleration, correct to two decimal places.
 <!-- id: specialist-6-3-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10457,7 +10945,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.08 m/s²
 - D. 4.33 m/s²
 
-**Q1263.** A block is placed at rest on a rough plane inclined at 35°, with μ = 0.8. What happens?
+**Q1323.** A block is placed at rest on a rough plane inclined at 35°, with μ = 0.8. What happens?
 <!-- id: specialist-6-3-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10466,7 +10954,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It stays at rest, because tan 35° ≈ 0.70 < 0.8
 - D. It stays at rest, because cos 35° > 0.8
 
-**Q1264.** Take g = 9.8 m/s². A 5 kg block rests in equilibrium on a rough plane inclined at 20°, with μ = 0.5. Find the friction force, correct to two decimal places.
+**Q1324.** Take g = 9.8 m/s². A 5 kg block rests in equilibrium on a rough plane inclined at 20°, with μ = 0.5. Find the friction force, correct to two decimal places.
 <!-- id: specialist-6-3-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10475,7 +10963,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 46.04 N
 - D. 16.76 N
 
-**Q1265.** A body is said to be in 'limiting equilibrium' when
+**Q1325.** A body is said to be in 'limiting equilibrium' when
 <!-- id: specialist-6-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10484,7 +10972,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the normal reaction is zero
 - D. the resultant force is at its maximum
 
-**Q1266.** Take g = 9.8 m/s². A 10 kg mass hangs in equilibrium from two strings inclined at 30° and 60° to the horizontal. Find the tension in the string inclined at 60°, correct to two decimal places.
+**Q1326.** Take g = 9.8 m/s². A 10 kg mass hangs in equilibrium from two strings inclined at 30° and 60° to the horizontal. Find the tension in the string inclined at 60°, correct to two decimal places.
 <!-- id: specialist-6-3-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10493,49 +10981,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 56.58 N
 - D. 98.00 N
 
-**Q1267.** Take g = 9.8 m/s². A 6 kg block is projected up a rough plane inclined at 30° (μ = 0.25) at 8 m/s. How far up the plane does it travel before stopping?
+**Q1327.** Take g = 9.8 m/s². A 6 kg block is projected up a rough plane inclined at 30° (μ = 0.25) at 8 m/s. How far up the plane does it travel before stopping?
 <!-- id: specialist-6-3-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1268.** Take g = 9.8 m/s². A 10 kg block on a rough plane inclined at 30° (μ = 0.3) would slide down if left alone. Find the minimum force parallel to the plane needed to keep it at rest.
+**Q1328.** Take g = 9.8 m/s². A 10 kg block on a rough plane inclined at 30° (μ = 0.3) would slide down if left alone. Find the minimum force parallel to the plane needed to keep it at rest.
 <!-- id: specialist-6-3-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1269.** Show that a block on a rough plane is on the point of slipping when tan θ = μ, where θ is the angle of inclination.
+**Q1329.** Show that a block on a rough plane is on the point of slipping when tan θ = μ, where θ is the angle of inclination.
 <!-- id: specialist-6-3-21 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1270.** Take g = 9.8 m/s². A 12 kg sign hangs in equilibrium from two cables, each making an angle of 45° with the vertical. Find the tension in each cable.
+**Q1330.** Take g = 9.8 m/s². A 12 kg sign hangs in equilibrium from two cables, each making an angle of 45° with the vertical. Find the tension in each cable.
 <!-- id: specialist-6-3-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1271.** Take g = 9.8 m/s². A 15 kg sled is pushed at constant speed across a horizontal surface with μ = 0.12. Find the horizontal pushing force.
+**Q1331.** Take g = 9.8 m/s². A 15 kg sled is pushed at constant speed across a horizontal surface with μ = 0.12. Find the horizontal pushing force.
 <!-- id: specialist-6-3-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1272.** Take g = 9.8 m/s². A 2 kg block on a rough horizontal table (μ = 0.25) is connected over a smooth pulley to a hanging 3 kg mass. Find the acceleration and the tension in the string.
+**Q1332.** Take g = 9.8 m/s². A 2 kg block on a rough horizontal table (μ = 0.25) is connected over a smooth pulley to a hanging 3 kg mass. Find the acceleration and the tension in the string.
 <!-- id: specialist-6-3-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1273.** Forces of 6 N due east and 8 N due north act on a particle. Find the magnitude and true bearing of a third force that keeps the particle in equilibrium.
+**Q1333.** Forces of 6 N due east and 8 N due north act on a particle. Find the magnitude and true bearing of a third force that keeps the particle in equilibrium.
 <!-- id: specialist-6-3-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1274.** A block rests on a rough plane inclined at 30° and is on the point of sliding down. The coefficient of friction is:
+**Q1334.** A block rests on a rough plane inclined at 30° and is on the point of sliding down. The coefficient of friction is:
 <!-- id: specialist-6-3-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -10549,7 +11037,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Newton's laws and connected particles*
 
-**Q1275.** Find the momentum of a 0.16 kg cricket ball bowled at 35 m/s.
+**Q1335.** Find the momentum of a 0.16 kg cricket ball bowled at 35 m/s.
 <!-- id: specialist-6-4-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10558,7 +11046,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 98 kg m/s
 - D. 218.75 kg m/s
 
-**Q1276.** A 0.4 kg ball hits a wall at 10 m/s and rebounds in the opposite direction at 6 m/s. Find the magnitude of the impulse on the ball.
+**Q1336.** A 0.4 kg ball hits a wall at 10 m/s and rebounds in the opposite direction at 6 m/s. Find the magnitude of the impulse on the ball.
 <!-- id: specialist-6-4-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10567,7 +11055,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 N s
 - D. 16 N s
 
-**Q1277.** A constant resultant force of 20 N acts for 0.3 s on a 2 kg particle that is initially at rest. Find its final speed.
+**Q1337.** A constant resultant force of 20 N acts for 0.3 s on a 2 kg particle that is initially at rest. Find its final speed.
 <!-- id: specialist-6-4-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10576,7 +11064,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3 m/s
 - D. 30 m/s
 
-**Q1278.** A 2 kg trolley moving at 3 m/s collides and couples with a stationary 1 kg trolley. Find their common speed.
+**Q1338.** A 2 kg trolley moving at 3 m/s collides and couples with a stationary 1 kg trolley. Find their common speed.
 <!-- id: specialist-6-4-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10585,7 +11073,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3 m/s
 - D. 2 m/s
 
-**Q1279.** A 3 kg object at rest explodes into two pieces. A 1 kg piece moves off at 12 m/s. Find the speed of the 2 kg piece.
+**Q1339.** A 3 kg object at rest explodes into two pieces. A 1 kg piece moves off at 12 m/s. Find the speed of the 2 kg piece.
 <!-- id: specialist-6-4-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10594,7 +11082,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12 m/s
 - D. 24 m/s
 
-**Q1280.** A 0.01 kg bullet is fired at 400 m/s from a 4 kg rifle that is initially at rest. Find the recoil speed of the rifle.
+**Q1340.** A 0.01 kg bullet is fired at 400 m/s from a 4 kg rifle that is initially at rest. Find the recoil speed of the rifle.
 <!-- id: specialist-6-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10603,7 +11091,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10 m/s
 - D. 160 m/s
 
-**Q1281.** A force F = 6t² N acts on a 3 kg particle for 0 ≤ t ≤ 2 s. Find the magnitude of the impulse.
+**Q1341.** A force F = 6t² N acts on a 3 kg particle for 0 ≤ t ≤ 2 s. Find the magnitude of the impulse.
 <!-- id: specialist-6-4-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10612,7 +11100,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 16 N s
 - D. 48 N s
 
-**Q1282.** Which of the following is equivalent to the SI unit of momentum, kg m s⁻¹?
+**Q1342.** Which of the following is equivalent to the SI unit of momentum, kg m s⁻¹?
 <!-- id: specialist-6-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10621,7 +11109,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. kg m s⁻²
 - D. N s
 
-**Q1283.** A 2 kg particle has velocity (3i − 4j) m/s. Find the magnitude of its momentum.
+**Q1343.** A 2 kg particle has velocity (3i − 4j) m/s. Find the magnitude of its momentum.
 <!-- id: specialist-6-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10630,7 +11118,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 kg m/s
 - D. 14 kg m/s
 
-**Q1284.** A 4 kg body moving at 5 m/s collides head-on with a 6 kg body moving at 2 m/s in the opposite direction, and they stick together. Find their common velocity.
+**Q1344.** A 4 kg body moving at 5 m/s collides head-on with a 6 kg body moving at 2 m/s in the opposite direction, and they stick together. Find their common velocity.
 <!-- id: specialist-6-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10639,7 +11127,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3.2 m/s in the original direction of the 4 kg body
 - D. 0.8 m/s in the original direction of the 6 kg body
 
-**Q1285.** A 60 kg gymnast hits the mat at 7 m/s and is brought to rest in 0.5 s. Find the average force exerted by the mat, ignoring gravity during the impact.
+**Q1345.** A 60 kg gymnast hits the mat at 7 m/s and is brought to rest in 0.5 s. Find the average force exerted by the mat, ignoring gravity during the impact.
 <!-- id: specialist-6-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10648,7 +11136,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 840 N
 - D. 8400 N
 
-**Q1286.** Car airbags reduce injuries mainly because they
+**Q1346.** Car airbags reduce injuries mainly because they
 <!-- id: specialist-6-4-12 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10657,7 +11145,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. convert momentum into heat
 - D. increase the stopping time, reducing the average force for the same change in momentum
 
-**Q1287.** Take g = 9.8 m/s². A 0.2 kg ball is dropped from rest. Find the magnitude of its momentum after falling for 2 s, ignoring air resistance.
+**Q1347.** Take g = 9.8 m/s². A 0.2 kg ball is dropped from rest. Find the magnitude of its momentum after falling for 2 s, ignoring air resistance.
 <!-- id: specialist-6-4-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10666,7 +11154,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.96 kg m/s
 - D. 19.6 kg m/s
 
-**Q1288.** The total momentum of a system of particles is conserved when
+**Q1348.** The total momentum of a system of particles is conserved when
 <!-- id: specialist-6-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10675,7 +11163,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. there are no internal forces
 - D. all particles have equal mass
 
-**Q1289.** A 2 kg particle moving with velocity 4i m/s receives an impulse of 6j N s. Find its new speed.
+**Q1349.** A 2 kg particle moving with velocity 4i m/s receives an impulse of 6j N s. Find its new speed.
 <!-- id: specialist-6-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10684,7 +11172,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 m/s
 - D. 7.21 m/s
 
-**Q1290.** A 5 kg body moving east at 2 m/s receives an impulse of 15 N s directed west. Find its new velocity.
+**Q1350.** A 5 kg body moving east at 2 m/s receives an impulse of 15 N s directed west. Find its new velocity.
 <!-- id: specialist-6-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10693,7 +11181,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 m/s east
 - D. 1 m/s west
 
-**Q1291.** A 0.5 kg particle has displacement x = t³ − 2t metres. Find its momentum at t = 2 s.
+**Q1351.** A 0.5 kg particle has displacement x = t³ − 2t metres. Find its momentum at t = 2 s.
 <!-- id: specialist-6-4-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10702,7 +11190,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6 kg m/s
 - D. 10 kg m/s
 
-**Q1292.** A 1 kg particle moving at 3 m/s strikes a stationary 2 kg particle. Afterwards the 1 kg particle moves at 1 m/s in the opposite direction. Find the velocity of the 2 kg particle.
+**Q1352.** A 1 kg particle moving at 3 m/s strikes a stationary 2 kg particle. Afterwards the 1 kg particle moves at 1 m/s in the opposite direction. Find the velocity of the 2 kg particle.
 <!-- id: specialist-6-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10711,49 +11199,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.5 m/s in the original direction of the 1 kg particle
 - D. 2 m/s opposite to the original direction of the 1 kg particle
 
-**Q1293.** A 1500 kg car travelling at 20 m/s on the Hume Highway runs into the back of a stationary 1000 kg car, and the cars lock together. Find their common speed just after the collision.
+**Q1353.** A 1500 kg car travelling at 20 m/s on the Hume Highway runs into the back of a stationary 1000 kg car, and the cars lock together. Find their common speed just after the collision.
 <!-- id: specialist-6-4-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1294.** A 0.058 kg tennis ball arrives at 30 m/s and is returned in the opposite direction at 40 m/s. The racquet is in contact for 0.005 s. Find the average force on the ball.
+**Q1354.** A 0.058 kg tennis ball arrives at 30 m/s and is returned in the opposite direction at 40 m/s. The racquet is in contact for 0.005 s. Find the average force on the ball.
 <!-- id: specialist-6-4-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1295.** A 2 kg particle starts from rest and is acted on by a resultant force F = (4 + 2t) N for 3 s. Find its speed at t = 3.
+**Q1355.** A 2 kg particle starts from rest and is acted on by a resultant force F = (4 + 2t) N for 3 s. Find its speed at t = 3.
 <!-- id: specialist-6-4-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1296.** An 80 kg astronaut at rest in space throws a 2 kg tool away at 5 m/s. Find the astronaut's recoil speed.
+**Q1356.** An 80 kg astronaut at rest in space throws a 2 kg tool away at 5 m/s. Find the astronaut's recoil speed.
 <!-- id: specialist-6-4-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1297.** The velocity of a 3 kg particle changes from (2i + j) m/s to (5i − 3j) m/s. Find the impulse and its magnitude.
+**Q1357.** The velocity of a 3 kg particle changes from (2i + j) m/s to (5i − 3j) m/s. Find the impulse and its magnitude.
 <!-- id: specialist-6-4-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1298.** Take g = 9.8 m/s². A 0.5 kg ball is dropped from a height of 5 m and rebounds to a height of 1.8 m. Find the magnitude of the impulse from the ground.
+**Q1358.** Take g = 9.8 m/s². A 0.5 kg ball is dropped from a height of 5 m and rebounds to a height of 1.8 m. Find the magnitude of the impulse from the ground.
 <!-- id: specialist-6-4-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1299.** Define impulse and state its relationship to momentum.
+**Q1359.** Define impulse and state its relationship to momentum.
 <!-- id: specialist-6-4-25 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1300.** A 0.5 kg ball travelling at 8 m/s hits a wall and rebounds at 6 m/s. The magnitude of the impulse on the ball is:
+**Q1360.** A 0.5 kg ball travelling at 8 m/s hits a wall and rebounds at 6 m/s. The magnitude of the impulse on the ball is:
 <!-- id: specialist-6-4-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -10769,7 +11257,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Pythagoras' theorem and trigonometry*
 
-**Q1301.** Find the magnitude of the vector 2i − 3j + 6k.
+**Q1361.** Find the magnitude of the vector 2i − 3j + 6k.
 <!-- id: specialist-7-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10778,7 +11266,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √11
 - D. 49
 
-**Q1302.** Which of the following is the unit vector in the direction of 3i + 4k?
+**Q1362.** Which of the following is the unit vector in the direction of 3i + 4k?
 <!-- id: specialist-7-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10787,7 +11275,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (1/25)(3i + 4k)
 - D. (1/√7)(3i + 4k)
 
-**Q1303.** If a = i + 2j − k and b = 3i − j + 2k, then a·b equals
+**Q1363.** If a = i + 2j − k and b = 3i − j + 2k, then a·b equals
 <!-- id: specialist-7-1-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10796,7 +11284,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1
 - D. −3
 
-**Q1304.** The angle between the vectors i + j and j + k is
+**Q1364.** The angle between the vectors i + j and j + k is
 <!-- id: specialist-7-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10805,7 +11293,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/2
 - D. π/3
 
-**Q1305.** The vectors 2i + mj − k and mi + 3j + 4k are perpendicular when m equals
+**Q1365.** The vectors 2i + mj − k and mi + 3j + 4k are perpendicular when m equals
 <!-- id: specialist-7-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10814,7 +11302,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5/4
 - D. 4
 
-**Q1306.** The scalar resolute of a = 2i + j − 2k in the direction of b = 3i + 4k is
+**Q1366.** The scalar resolute of a = 2i + j − 2k in the direction of b = 3i + 4k is
 <!-- id: specialist-7-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10823,7 +11311,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2/3
 - D. −2/25
 
-**Q1307.** The vector resolute of a = 4i + 2j in the direction of b = i + j is
+**Q1367.** The vector resolute of a = 4i + 2j in the direction of b = i + j is
 <!-- id: specialist-7-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10832,7 +11320,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3i + 3j
 - D. i − j
 
-**Q1308.** The vector resolute of a = 4i + 2j perpendicular to b = i + j is
+**Q1368.** The vector resolute of a = 4i + 2j perpendicular to b = i + j is
 <!-- id: specialist-7-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10841,7 +11329,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2i − 2j
 - D. i − j
 
-**Q1309.** The vectors i + j + k, 2i − j + 3k and 4i + j + pk are linearly dependent when p equals
+**Q1369.** The vectors i + j + k, 2i − j + 3k and 4i + j + pk are linearly dependent when p equals
 <!-- id: specialist-7-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10850,7 +11338,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −5
 - D. 7
 
-**Q1310.** The cosine of the angle that a = 2i − 2j + k makes with the positive x-axis is
+**Q1370.** The cosine of the angle that a = 2i − 2j + k makes with the positive x-axis is
 <!-- id: specialist-7-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10859,7 +11347,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2/3
 - D. 2
 
-**Q1311.** The points A(1, 2, 3), B(3, 5, 4) and C(7, 11, p) are collinear when p equals
+**Q1371.** The points A(1, 2, 3), B(3, 5, 4) and C(7, 11, p) are collinear when p equals
 <!-- id: specialist-7-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10868,7 +11356,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6
 - D. 3
 
-**Q1312.** Point P divides the line segment AB internally in the ratio 2 : 1 (AP : PB = 2 : 1). If A and B have position vectors a and b, then the position vector of P is
+**Q1372.** Point P divides the line segment AB internally in the ratio 2 : 1 (AP : PB = 2 : 1). If A and B have position vectors a and b, then the position vector of P is
 <!-- id: specialist-7-1-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10877,7 +11365,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2b − a
 - D. (a + 2b)/3
 
-**Q1313.** The vectors 3i − 6j + 2k and αi + 4j + βk are parallel. The values of α and β are
+**Q1373.** The vectors 3i − 6j + 2k and αi + 4j + βk are parallel. The values of α and β are
 <!-- id: specialist-7-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10886,7 +11374,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. α = −2, β = 4/3
 - D. α = −3/2, β = −3
 
-**Q1314.** If |a| = 3, |b| = 4 and a·b = 6, then |a + b| equals
+**Q1374.** If |a| = 3, |b| = 4 and a·b = 6, then |a + b| equals
 <!-- id: specialist-7-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10895,7 +11383,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √13
 - D. 37
 
-**Q1315.** If a and b are non-zero, non-parallel vectors with |a| = |b|, then the vectors a + b and a − b are
+**Q1375.** If a and b are non-zero, non-parallel vectors with |a| = |b|, then the vectors a + b and a − b are
 <!-- id: specialist-7-1-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10904,7 +11392,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. perpendicular
 - D. in the same direction
 
-**Q1316.** Correct to one decimal place, the angle between i + j + k and the positive x-axis is
+**Q1376.** Correct to one decimal place, the angle between i + j + k and the positive x-axis is
 <!-- id: specialist-7-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10913,7 +11401,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 60.0°
 - D. 54.7°
 
-**Q1317.** Given OA = 2i + j and OB = 5i + 5j, the distance AB is
+**Q1377.** Given OA = 2i + j and OB = 5i + 5j, the distance AB is
 <!-- id: specialist-7-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10922,7 +11410,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7
 - D. √13
 
-**Q1318.** The angle between a = i − 2j + 2k and b = 2i + j + 2k is
+**Q1378.** The angle between a = i − 2j + 2k and b = 2i + j + 2k is
 <!-- id: specialist-7-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -10931,49 +11419,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. cos⁻¹(2/9)
 - D. cos⁻¹(−4/9)
 
-**Q1319.** The points A(3, 2, −1), B(2, 1, −1) and C(3, 0, 1) form a triangle. Use a scalar product to show that the triangle has a right angle at B.
+**Q1379.** The points A(3, 2, −1), B(2, 1, −1) and C(3, 0, 1) form a triangle. Use a scalar product to show that the triangle has a right angle at B.
 <!-- id: specialist-7-1-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1320.** Find the vector resolute of a = 3i − j + 2k in the direction of b = i + 2j + 2k.
+**Q1380.** Find the vector resolute of a = 3i − j + 2k in the direction of b = i + 2j + 2k.
 <!-- id: specialist-7-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1321.** Find all real values of m for which |mi + 2j − 2k| = 3√2.
+**Q1381.** Find all real values of m for which |mi + 2j − 2k| = 3√2.
 <!-- id: specialist-7-1-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1322.** Find the angle between a = 2i − j + k and b = i + j + 2k.
+**Q1382.** Find the angle between a = 2i − j + k and b = i + j + 2k.
 <!-- id: specialist-7-1-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1323.** Use vectors to prove that the diagonals of a rhombus are perpendicular.
+**Q1383.** Use vectors to prove that the diagonals of a rhombus are perpendicular.
 <!-- id: specialist-7-1-23 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1324.** Determine whether a = i + 2j − k, b = 3i − j + 2k and c = 5i + 3j are linearly dependent.
+**Q1384.** Determine whether a = i + 2j − k, b = 3i − j + 2k and c = 5i + 3j are linearly dependent.
 <!-- id: specialist-7-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1325.** Point P divides AB internally in the ratio 3 : 2, where A is (1, −2, 4) and B is (6, 3, −1). Find the coordinates of P.
+**Q1385.** Point P divides AB internally in the ratio 3 : 2, where A is (1, −2, 4) and B is (6, 3, −1). Find the coordinates of P.
 <!-- id: specialist-7-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1326.** For which value of \(m\) are \(2\mathbf{i} + m\mathbf{j} - \mathbf{k}\) and \(\mathbf{i} - 3\mathbf{j} + 4\mathbf{k}\) perpendicular?
+**Q1386.** For which value of \(m\) are \(2\mathbf{i} + m\mathbf{j} - \mathbf{k}\) and \(\mathbf{i} - 3\mathbf{j} + 4\mathbf{k}\) perpendicular?
 <!-- id: specialist-7-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -10987,7 +11475,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Vector algebra and scalar product; 2 × 2 and 3 × 3 determinants*
 
-**Q1327.** i × j equals
+**Q1387.** i × j equals
 <!-- id: specialist-7-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -10996,7 +11484,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. k
 - D. 1
 
-**Q1328.** (i + 2j) × (3i − j) equals
+**Q1388.** (i + 2j) × (3i − j) equals
 <!-- id: specialist-7-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11005,7 +11493,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −5k
 - D. −7k
 
-**Q1329.** If a = i − j + 2k and b = 2i + j − k, then a × b equals
+**Q1389.** If a = i − j + 2k and b = 2i + j − k, then a × b equals
 <!-- id: specialist-7-2-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11014,7 +11502,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −i − 3j + 3k
 - D. 3i + 5j − k
 
-**Q1330.** The area of the parallelogram with adjacent sides a = i − j + 2k and b = 2i + j − k is
+**Q1390.** The area of the parallelogram with adjacent sides a = i − j + 2k and b = 2i + j − k is
 <!-- id: specialist-7-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11023,7 +11511,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 35
 - D. 6
 
-**Q1331.** The area of the triangle with vertices A(1, 0, 1), B(2, 1, 0) and C(0, 2, 3) is
+**Q1391.** The area of the triangle with vertices A(1, 0, 1), B(2, 1, 0) and C(0, 2, 3) is
 <!-- id: specialist-7-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11032,7 +11520,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √26/2
 - D. √26/4
 
-**Q1332.** Which one of the following is true for all vectors a, b and c?
+**Q1392.** Which one of the following is true for all vectors a, b and c?
 <!-- id: specialist-7-2-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11041,7 +11529,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. |a × b| = |a||b|cos θ
 - D. a × b = −(b × a)
 
-**Q1333.** If |a| = 4, |b| = 5 and the angle between a and b is 30°, then |a × b| equals
+**Q1393.** If |a| = 4, |b| = 5 and the angle between a and b is 30°, then |a × b| equals
 <!-- id: specialist-7-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11050,7 +11538,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 20
 - D. 5
 
-**Q1334.** If a and b are non-zero vectors and a × b = 0, then
+**Q1394.** If a and b are non-zero vectors and a × b = 0, then
 <!-- id: specialist-7-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11059,7 +11547,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. a·b = 0
 - D. |a| = |b|
 
-**Q1335.** For any vectors a and b, a·(a × b) equals
+**Q1395.** For any vectors a and b, a·(a × b) equals
 <!-- id: specialist-7-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11068,7 +11556,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. 1
 
-**Q1336.** A unit vector perpendicular to both i + j and j + k is
+**Q1396.** A unit vector perpendicular to both i + j and j + k is
 <!-- id: specialist-7-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11077,7 +11565,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (1/√2)(i − k)
 - D. (1/√3)(i − j + k)
 
-**Q1337.** A vector normal to the plane through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3) is
+**Q1397.** A vector normal to the plane through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3) is
 <!-- id: specialist-7-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11086,7 +11574,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3i + 2j + 6k
 - D. −6i + 3j + 2k
 
-**Q1338.** k × j equals
+**Q1398.** k × j equals
 <!-- id: specialist-7-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11095,7 +11583,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. j
 
-**Q1339.** (2i) × (3i) equals
+**Q1399.** (2i) × (3i) equals
 <!-- id: specialist-7-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11104,7 +11592,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the zero vector
 - D. 6k
 
-**Q1340.** If a = 2i + k and b = i + 3j, then a × b equals
+**Q1400.** If a = 2i + k and b = i + 3j, then a × b equals
 <!-- id: specialist-7-2-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11113,7 +11601,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3i + j + 6k
 - D. −3i + j + 6k
 
-**Q1341.** Non-zero vectors a and b satisfy |a × b| = a·b. The angle between a and b is
+**Q1401.** Non-zero vectors a and b satisfy |a × b| = a·b. The angle between a and b is
 <!-- id: specialist-7-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11122,7 +11610,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/3
 - D. 0
 
-**Q1342.** For any vectors a and b, (a + b) × (a − b) equals
+**Q1402.** For any vectors a and b, (a + b) × (a − b) equals
 <!-- id: specialist-7-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11131,7 +11619,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. |a|² − |b|²
 
-**Q1343.** The area of the triangle with vertices A(1, 1, 1), B(3, 1, 1) and C(1, 4, 1) is
+**Q1403.** The area of the triangle with vertices A(1, 1, 1), B(3, 1, 1) and C(1, 4, 1) is
 <!-- id: specialist-7-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11140,7 +11628,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 3/2
 
-**Q1344.** If |a| = 3, |b| = 2 and a·b = 3, then |a × b| equals
+**Q1404.** If |a| = 3, |b| = 2 and a·b = 3, then |a × b| equals
 <!-- id: specialist-7-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11149,49 +11637,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 27
 - D. 3√3
 
-**Q1345.** Find (3i − j + 2k) × (i + 2j − k) and check that your answer is perpendicular to both vectors.
+**Q1405.** Find (3i − j + 2k) × (i + 2j − k) and check that your answer is perpendicular to both vectors.
 <!-- id: specialist-7-2-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1346.** Find the area of the triangle with vertices P(2, −1, 0), Q(3, 1, 2) and R(0, 1, 1).
+**Q1406.** Find the area of the triangle with vertices P(2, −1, 0), Q(3, 1, 2) and R(0, 1, 1).
 <!-- id: specialist-7-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1347.** Find the unit vectors that are perpendicular to both a = i + 2j + 2k and b = 2i + j − 2k.
+**Q1407.** Find the unit vectors that are perpendicular to both a = i + 2j + 2k and b = 2i + j − 2k.
 <!-- id: specialist-7-2-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1348.** Given a = i + 5j + ck and a × b = 2i − j + 3k, find c.
+**Q1408.** Given a = i + 5j + ck and a × b = 2i − j + 3k, find c.
 <!-- id: specialist-7-2-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1349.** Use the cross product to find the angle between a = i + j and b = i + k.
+**Q1409.** Use the cross product to find the angle between a = i + j and b = i + k.
 <!-- id: specialist-7-2-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1350.** Parallelogram ABCD has AB = 2i + j and AD = i + 3k. Find its area.
+**Q1410.** Parallelogram ABCD has AB = 2i + j and AD = i + 3k. Find its area.
 <!-- id: specialist-7-2-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1351.** Explain why a × b = a × c (with a ≠ 0) does not imply that b = c. Give an example.
+**Q1411.** Explain why a × b = a × c (with a ≠ 0) does not imply that b = c. Give an example.
 <!-- id: specialist-7-2-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1352.** Find the area of the triangle with vertices \(A(1, 0, 0)\), \(B(0, 2, 0)\) and \(C(0, 0, 3)\).
+**Q1412.** Find the area of the triangle with vertices \(A(1, 0, 0)\), \(B(0, 2, 0)\) and \(C(0, 0, 3)\).
 <!-- id: specialist-7-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -11202,7 +11690,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Vector algebra and scalar product; Cross product and applications*
 
-**Q1353.** A vector equation of the line through (1, −2, 3) parallel to 2i + j − k is
+**Q1413.** A vector equation of the line through (1, −2, 3) parallel to 2i + j − k is
 <!-- id: specialist-7-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11211,7 +11699,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. r = i − 2j + 3k + t(2i − j + k), t ∈ R
 - D. r = t(i − 2j + 3k)·(2i + j − k), t ∈ R
 
-**Q1354.** Parametric equations of the line through A(2, 0, 1) and B(4, 3, −1) are
+**Q1414.** Parametric equations of the line through A(2, 0, 1) and B(4, 3, −1) are
 <!-- id: specialist-7-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11220,7 +11708,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = 4 + 2t, y = 3 + 3t, z = −1 + 2t
 - D. x = 2 + 2t, y = 3t, z = 1 + 2t
 
-**Q1355.** Which one of the following points lies on the line r = (i − j + 2k) + t(2i + j − k)?
+**Q1415.** Which one of the following points lies on the line r = (i − j + 2k) + t(2i + j − k)?
 <!-- id: specialist-7-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11229,7 +11717,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (5, 1, 0)
 - D. (−1, −2, 1)
 
-**Q1356.** The Cartesian equation of the plane through (1, 2, 3) with normal vector 2i − j + 4k is
+**Q1416.** The Cartesian equation of the plane through (1, 2, 3) with normal vector 2i − j + 4k is
 <!-- id: specialist-7-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11238,7 +11726,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2x − y + 4z = −12
 - D. 2x − y + 4z = 12
 
-**Q1357.** A normal vector to the plane 3x − 2y + z = 7 is
+**Q1417.** A normal vector to the plane 3x − 2y + z = 7 is
 <!-- id: specialist-7-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11247,7 +11735,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. i + j + k
 - D. −3i − 2j + k
 
-**Q1358.** The line r = (i + 2k) + t(i + j − k) meets the plane x + 2y + z = 9 at the point
+**Q1418.** The line r = (i + 2k) + t(i + j − k) meets the plane x + 2y + z = 9 at the point
 <!-- id: specialist-7-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11256,7 +11744,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (2, 1, 1)
 - D. (7, 6, −4)
 
-**Q1359.** The plane through the origin parallel to 2x + y − 2z = 5 has equation
+**Q1419.** The plane through the origin parallel to 2x + y − 2z = 5 has equation
 <!-- id: specialist-7-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11265,7 +11753,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2x + y − 2z = 0
 - D. 2x + y − 2z = −5
 
-**Q1360.** Which line is parallel to r = i + t(2i − 4j + 6k)?
+**Q1420.** Which line is parallel to r = i + t(2i − 4j + 6k)?
 <!-- id: specialist-7-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11274,7 +11762,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. r = 3j + s(i − 2j − 3k)
 - D. r = 3j + s(−i + 2j − 3k)
 
-**Q1361.** Lines with direction vectors i + 2j + pk and 3i − j + 2k are perpendicular when p equals
+**Q1421.** Lines with direction vectors i + 2j + pk and 3i − j + 2k are perpendicular when p equals
 <!-- id: specialist-7-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11283,7 +11771,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2
 - D. 2
 
-**Q1362.** The Cartesian equation of the plane through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3) is
+**Q1422.** The Cartesian equation of the plane through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3) is
 <!-- id: specialist-7-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11292,7 +11780,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x + y + z = 1
 - D. 6x + 3y + 2z = 1
 
-**Q1363.** The perpendicular distance from the origin to the plane 2x − y + 2z = 9 is
+**Q1423.** The perpendicular distance from the origin to the plane 2x − y + 2z = 9 is
 <!-- id: specialist-7-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11301,7 +11789,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 9/√5
 
-**Q1364.** The line with parametric equations x = 1 + 2t, y = 3 − t, z = 4t has direction vector
+**Q1424.** The line with parametric equations x = 1 + 2t, y = 3 − t, z = 4t has direction vector
 <!-- id: specialist-7-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11310,7 +11798,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2i + j + 4k
 - D. 2i − j + 4k
 
-**Q1365.** The line r = (2i − j + 3k) + t(i + 4j − 2k) has Cartesian form
+**Q1425.** The line r = (2i − j + 3k) + t(i + 4j − 2k) has Cartesian form
 <!-- id: specialist-7-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11319,7 +11807,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (x − 1)/2 = (y − 4)/(−1) = (z + 2)/3
 - D. (x − 2)/1 = (y + 1)/4 = (z − 3)/2
 
-**Q1366.** Consider the line r = 5k + t(i + 2j − k) and the plane 3x − y + z = 1. Which statement is true?
+**Q1426.** Consider the line r = 5k + t(i + 2j − k) and the plane 3x − y + z = 1. Which statement is true?
 <!-- id: specialist-7-3-14 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11328,7 +11816,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. The line meets the plane at exactly one point
 - D. The line is perpendicular to the plane
 
-**Q1367.** The lines r = (i + 2j) + s(i − j + 2k) and r = (−j + 4k) + t(i + j − k) intersect at
+**Q1427.** The lines r = (i + 2j) + s(i − j + 2k) and r = (−j + 4k) + t(i + j − k) intersect at
 <!-- id: specialist-7-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11337,7 +11825,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (2, 1, 2)
 - D. (0, −1, 4)
 
-**Q1368.** Two lines in three-dimensional space are skew if they
+**Q1428.** Two lines in three-dimensional space are skew if they
 <!-- id: specialist-7-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11346,7 +11834,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. lie in the same plane
 - D. are neither parallel nor intersecting
 
-**Q1369.** The plane through the point with position vector 2i + j − k and with normal i + j + k has vector equation r·(i + j + k) = d, where d equals
+**Q1429.** The plane through the point with position vector 2i + j − k and with normal i + j + k has vector equation r·(i + j + k) = d, where d equals
 <!-- id: specialist-7-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11355,7 +11843,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2
 - D. 4
 
-**Q1370.** The point (k, 2, 1) lies in the plane 3x − y + 4z = 11 when k equals
+**Q1430.** The point (k, 2, 1) lies in the plane 3x − y + 4z = 11 when k equals
 <!-- id: specialist-7-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11364,49 +11852,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 17/3
 - D. 9
 
-**Q1371.** Find a vector equation of the line through A(3, −1, 2) and B(1, 4, 0).
+**Q1431.** Find a vector equation of the line through A(3, −1, 2) and B(1, 4, 0).
 <!-- id: specialist-7-3-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1372.** Find the Cartesian equation of the plane through P(1, 1, 1), Q(2, 0, 3) and R(0, 2, 2).
+**Q1432.** Find the Cartesian equation of the plane through P(1, 1, 1), Q(2, 0, 3) and R(0, 2, 2).
 <!-- id: specialist-7-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1373.** Find the point where the line x = 2 + t, y = −1 + 2t, z = 3 − t meets the plane 2x + y + z = 12.
+**Q1433.** Find the point where the line x = 2 + t, y = −1 + 2t, z = 3 − t meets the plane 2x + y + z = 12.
 <!-- id: specialist-7-3-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1374.** Show that the lines r = i + s(i + j) and r = (j + 2k) + t(i + k) are skew.
+**Q1434.** Show that the lines r = i + s(i + j) and r = (j + 2k) + t(i + k) are skew.
 <!-- id: specialist-7-3-22 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1375.** Find the acute angle between lines with direction vectors i + 2j + 2k and 2i − j + 2k, correct to one decimal place.
+**Q1435.** Find the acute angle between lines with direction vectors i + 2j + 2k and 2i − j + 2k, correct to one decimal place.
 <!-- id: specialist-7-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1376.** Find the perpendicular distance from P(3, 1, −2) to the plane x + 2y + 2z = 5.
+**Q1436.** Find the perpendicular distance from P(3, 1, −2) to the plane x + 2y + 2z = 5.
 <!-- id: specialist-7-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1377.** Find the value of a for which the plane ax + 2y − z = 4 is perpendicular to the plane x − y + 3z = 0.
+**Q1437.** Find the value of a for which the plane ax + 2y − z = 4 is perpendicular to the plane x − y + 3z = 0.
 <!-- id: specialist-7-3-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1378.** Find the Cartesian equation of the plane through \((1, 2, 3)\) with normal \(2\mathbf{i} - \mathbf{j} + \mathbf{k}\), and its distance from the origin.
+**Q1438.** Find the Cartesian equation of the plane through \((1, 2, 3)\) with normal \(2\mathbf{i} - \mathbf{j} + \mathbf{k}\), and its distance from the origin.
 <!-- id: specialist-7-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -11417,7 +11905,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Vector algebra and scalar product; Exponential, logarithmic and circular derivatives (Mathematical Methods, Units 3 & 4); Variable acceleration and v dv/dx*
 
-**Q1379.** A particle has position r(t) = t² i + (3t − 1) j. Its velocity at t = 2 is
+**Q1439.** A particle has position r(t) = t² i + (3t − 1) j. Its velocity at t = 2 is
 <!-- id: specialist-7-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11426,7 +11914,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4i + 3j
 - D. 2i
 
-**Q1380.** A particle has position r(t) = t² i + (3t − 1) j. Its speed at t = 2 is
+**Q1440.** A particle has position r(t) = t² i + (3t − 1) j. Its speed at t = 2 is
 <!-- id: specialist-7-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11435,7 +11923,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √13
 - D. 5
 
-**Q1381.** If r(t) = 3 sin(2t) i + 3 cos(2t) j, then the acceleration is
+**Q1441.** If r(t) = 3 sin(2t) i + 3 cos(2t) j, then the acceleration is
 <!-- id: specialist-7-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11444,7 +11932,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12 sin(2t) i + 12 cos(2t) j
 - D. 6 cos(2t) i − 6 sin(2t) j
 
-**Q1382.** The Cartesian equation of the path given by r(t) = 2 cos(t) i + 3 sin(t) j is
+**Q1442.** The Cartesian equation of the path given by r(t) = 2 cos(t) i + 3 sin(t) j is
 <!-- id: specialist-7-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11453,7 +11941,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x² + y² = 13
 - D. x²/2 + y²/3 = 1
 
-**Q1383.** The Cartesian equation of the path given by r(t) = (t − 1) i + t² j is
+**Q1443.** The Cartesian equation of the path given by r(t) = (t − 1) i + t² j is
 <!-- id: specialist-7-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11462,7 +11950,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = (x + 1)²
 - D. y = √(x + 1)
 
-**Q1384.** A particle has velocity v(t) = 2i + 6t j and starts at r(0) = i − j. Its position vector is
+**Q1444.** A particle has velocity v(t) = 2i + 6t j and starts at r(0) = i − j. Its position vector is
 <!-- id: specialist-7-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11471,7 +11959,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. r(t) = (2t − 1) i + (3t² + 1) j
 - D. r(t) = (2t + 1) i + (3t² − 1) j
 
-**Q1385.** A ball is projected from the origin with v(0) = 20i + 15j m/s and a = −10j m/s² (taking g = 10). It reaches its maximum height at t =
+**Q1445.** A ball is projected from the origin with v(0) = 20i + 15j m/s and a = −10j m/s² (taking g = 10). It reaches its maximum height at t =
 <!-- id: specialist-7-4-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11480,7 +11968,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2 s
 - D. 0.75 s
 
-**Q1386.** A ball is projected from the origin with v(0) = 20i + 15j m/s and a = −10j m/s² (taking g = 10), over horizontal ground. Its horizontal range is
+**Q1446.** A ball is projected from the origin with v(0) = 20i + 15j m/s and a = −10j m/s² (taking g = 10), over horizontal ground. Its horizontal range is
 <!-- id: specialist-7-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11489,7 +11977,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 45 m
 - D. 22.5 m
 
-**Q1387.** A particle moves with r(t) = (t³ − 3t) i + (t² − 2t) j, t ≥ 0. The particle is at rest when t equals
+**Q1447.** A particle moves with r(t) = (t³ − 3t) i + (t² − 2t) j, t ≥ 0. The particle is at rest when t equals
 <!-- id: specialist-7-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11498,7 +11986,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. 2
 
-**Q1388.** A particle moves with r(t) = 5 cos(2t) i + 5 sin(2t) j. Its speed is
+**Q1448.** A particle moves with r(t) = 5 cos(2t) i + 5 sin(2t) j. Its speed is
 <!-- id: specialist-7-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11507,7 +11995,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25
 - D. 10
 
-**Q1389.** For r(t) = 4 cos(t) i + 4 sin(t) j, the value of r(t)·ṙ(t) is
+**Q1449.** For r(t) = 4 cos(t) i + 4 sin(t) j, the value of r(t)·ṙ(t) is
 <!-- id: specialist-7-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11516,7 +12004,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4
 - D. 16 cos(2t)
 
-**Q1390.** A particle has position r(t) = 2t i + (t² + 2) j + (t − 3) k. At t = 1 its distance from the origin is
+**Q1450.** A particle has position r(t) = 2t i + (t² + 2) j + (t − 3) k. At t = 1 its distance from the origin is
 <!-- id: specialist-7-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11525,7 +12013,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √13
 - D. 3
 
-**Q1391.** Two particles have positions r_{A} = (2t + 1) i + (t + 3) j and r_{B} = (t + 3) i + (3t − 1) j for t ≥ 0. Which statement is true?
+**Q1451.** Two particles have positions r_{A} = (2t + 1) i + (t + 3) j and r_{B} = (t + 3) i + (3t − 1) j for t ≥ 0. Which statement is true?
 <!-- id: specialist-7-4-13 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11534,7 +12022,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. They collide at t = 2 at 5i + 5j
 - D. They never collide
 
-**Q1392.** d/dt (e^(2t) i + log_{e}(t) j), t > 0, equals
+**Q1452.** d/dt (e^(2t) i + log_{e}(t) j), t > 0, equals
 <!-- id: specialist-7-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11543,7 +12031,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2te^(2t) i − (1/t²) j
 - D. 2e^(2t) i + (1/t) j
 
-**Q1393.** A particle starts from rest with acceleration a(t) = 6t i + 2j. Its velocity at t = 2 is
+**Q1453.** A particle starts from rest with acceleration a(t) = 6t i + 2j. Its velocity at t = 2 is
 <!-- id: specialist-7-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11552,7 +12040,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6i + 4j
 - D. 8i + 4j
 
-**Q1394.** A particle moves with r(t) = t² i + 2√3 t j. At t = 1 its direction of motion makes an angle with the positive x-axis of
+**Q1454.** A particle moves with r(t) = t² i + 2√3 t j. At t = 1 its direction of motion makes an angle with the positive x-axis of
 <!-- id: specialist-7-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11561,7 +12049,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 45°
 - D. 120°
 
-**Q1395.** The distance travelled from t = 0 to t = 2 by a particle with r(t) = 3t i + 4t j is
+**Q1455.** The distance travelled from t = 0 to t = 2 by a particle with r(t) = 3t i + 4t j is
 <!-- id: specialist-7-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11570,7 +12058,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10
 - D. 20
 
-**Q1396.** The path given by r(t) = sec(t) i + tan(t) j, for −π/2 < t < π/2, lies on the curve
+**Q1456.** The path given by r(t) = sec(t) i + tan(t) j, for −π/2 < t < π/2, lies on the curve
 <!-- id: specialist-7-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11579,49 +12067,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x − y = 1
 - D. x² − y² = 1
 
-**Q1397.** A particle has position r(t) = (2t − 1) i + (t² + 1) j. Find its velocity and speed at t = 3.
+**Q1457.** A particle has position r(t) = (2t − 1) i + (t² + 1) j. Find its velocity and speed at t = 3.
 <!-- id: specialist-7-4-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1398.** A particle moves on a helix with r(t) = 3 cos(t) i + 3 sin(t) j + 4t k. Find its speed and the distance it travels from t = 0 to t = 2π.
+**Q1458.** A particle moves on a helix with r(t) = 3 cos(t) i + 3 sin(t) j + 4t k. Find its speed and the distance it travels from t = 0 to t = 2π.
 <!-- id: specialist-7-4-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1399.** A projectile is launched from ground level with v(0) = 15i + 19.6j m/s and a = −9.8j m/s². Find its maximum height.
+**Q1459.** A projectile is launched from ground level with v(0) = 15i + 19.6j m/s and a = −9.8j m/s². Find its maximum height.
 <!-- id: specialist-7-4-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1400.** A particle has a(t) = −4 cos(2t) i − 4 sin(2t) j, v(0) = 2j and r(0) = i. Find r(t) and describe the path.
+**Q1460.** A particle has a(t) = −4 cos(2t) i − 4 sin(2t) j, v(0) = 2j and r(0) = i. Find r(t) and describe the path.
 <!-- id: specialist-7-4-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1401.** A particle has position r(t) = (t − 2) i + (t² − 4t) j, t ≥ 0. Find the Cartesian equation of its path and state the domain.
+**Q1461.** A particle has position r(t) = (t − 2) i + (t² − 4t) j, t ≥ 0. Find the Cartesian equation of its path and state the domain.
 <!-- id: specialist-7-4-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1402.** A particle has position r(t) = (t² − 6t) i + 4t j. Find when its velocity is perpendicular to its acceleration.
+**Q1462.** A particle has position r(t) = (t² − 6t) i + 4t j. Find when its velocity is perpendicular to its acceleration.
 <!-- id: specialist-7-4-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1403.** Ship A has position r_{A} = t i + 2t j and ship B has r_{B} = (6 − t) i + (t + 1) j (in km, t in hours). Show that the ships do not collide, and find the distance between them at t = 2.
+**Q1463.** Ship A has position r_{A} = t i + 2t j and ship B has r_{B} = (6 − t) i + (t + 1) j (in km, t in hours). Show that the ships do not collide, and find the distance between them at t = 2.
 <!-- id: specialist-7-4-25 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1404.** A particle has position \(\mathbf{r}(t) = \cos(2t)\,\mathbf{i} + \sin(2t)\,\mathbf{j}\). The magnitude of its acceleration is:
+**Q1464.** A particle has position \(\mathbf{r}(t) = \cos(2t)\,\mathbf{i} + \sin(2t)\,\mathbf{j}\). The magnitude of its acceleration is:
 <!-- id: specialist-7-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -11637,7 +12125,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Expected value and variance (Mathematical Methods, Units 3 & 4); Normal distribution and standardisation (Mathematical Methods, Units 3 & 4)*
 
-**Q1405.** A random variable X has E(X) = 5 and Var(X) = 4. Find E(3X − 2).
+**Q1465.** A random variable X has E(X) = 5 and Var(X) = 4. Find E(3X − 2).
 <!-- id: specialist-8-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11646,7 +12134,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 11
 - D. 3
 
-**Q1406.** A random variable X has E(X) = 5 and Var(X) = 4. Find Var(3X − 2).
+**Q1466.** A random variable X has E(X) = 5 and Var(X) = 4. Find Var(3X − 2).
 <!-- id: specialist-8-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11655,7 +12143,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12
 - D. 10
 
-**Q1407.** A random variable X has standard deviation 3. What is the standard deviation of −2X + 7?
+**Q1467.** A random variable X has standard deviation 3. What is the standard deviation of −2X + 7?
 <!-- id: specialist-8-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11664,7 +12152,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6
 - D. 13
 
-**Q1408.** X and Y are independent with Var(X) = 9 and Var(Y) = 16. What is the standard deviation of X − Y?
+**Q1468.** X and Y are independent with Var(X) = 9 and Var(Y) = 16. What is the standard deviation of X − Y?
 <!-- id: specialist-8-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11673,7 +12161,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25
 - D. 5
 
-**Q1409.** E(X) = 10 and E(Y) = 4. Find E(2X − 3Y).
+**Q1469.** E(X) = 10 and E(Y) = 4. Find E(2X − 3Y).
 <!-- id: specialist-8-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11682,7 +12170,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 16
 - D. 2
 
-**Q1410.** X and Y are independent with Var(X) = 2 and Var(Y) = 5. Find Var(4X − Y).
+**Q1470.** X and Y are independent with Var(X) = 2 and Var(Y) = 5. Find Var(4X − Y).
 <!-- id: specialist-8-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11691,7 +12179,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 13
 - D. 3
 
-**Q1411.** X₁, X₂, …, X₅ are independent, each with standard deviation 2. What is the standard deviation of X₁ + X₂ + … + X₅?
+**Q1471.** X₁, X₂, …, X₅ are independent, each with standard deviation 2. What is the standard deviation of X₁ + X₂ + … + X₅?
 <!-- id: specialist-8-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11700,7 +12188,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2√5
 - D. √10
 
-**Q1412.** X₁ and X₂ are independent, each with the same distribution as X, where Var(X) = σ². Which statement is true?
+**Q1472.** X₁ and X₂ are independent, each with the same distribution as X, where Var(X) = σ². Which statement is true?
 <!-- id: specialist-8-1-8 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11709,7 +12197,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Var(X₁ + X₂) = 4σ² and Var(2X₁) = 2σ²
 - D. Var(X₁ + X₂) = 2σ² and Var(2X₁) = 4σ²
 
-**Q1413.** The mass of a Pink Lady apple grown in the Goulburn Valley is normally distributed with mean 150 g and standard deviation 10 g. A bag contains 6 randomly selected apples. What is the standard deviation of the total mass of the bag?
+**Q1473.** The mass of a Pink Lady apple grown in the Goulburn Valley is normally distributed with mean 150 g and standard deviation 10 g. A bag contains 6 randomly selected apples. What is the standard deviation of the total mass of the bag?
 <!-- id: specialist-8-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11718,7 +12206,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 600 g
 - D. 10 g
 
-**Q1414.** The mass of coffee in a jar is N(500, 4²) grams and the mass of an empty jar is N(200, 3²) grams, independently. What is the distribution of the total mass of a filled jar?
+**Q1474.** The mass of coffee in a jar is N(500, 4²) grams and the mass of an empty jar is N(200, 3²) grams, independently. What is the distribution of the total mass of a filled jar?
 <!-- id: specialist-8-1-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11727,7 +12215,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. N(700, 1²)
 - D. N(300, 5²)
 
-**Q1415.** X ~ N(20, 9) and Y ~ N(15, 16) are independent. Find Pr(X > Y), correct to four decimal places.
+**Q1475.** X ~ N(20, 9) and Y ~ N(15, 16) are independent. Find Pr(X > Y), correct to four decimal places.
 <!-- id: specialist-8-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11736,7 +12224,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.8413
 - D. 0.9772
 
-**Q1416.** X and Y are independent normal random variables. Which describes the distribution of 2X − 3Y?
+**Q1476.** X and Y are independent normal random variables. Which describes the distribution of 2X − 3Y?
 <!-- id: specialist-8-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11745,7 +12233,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Not necessarily normal, mean 2μ_X − 3μ_Y
 - D. Normal, mean 2μ_X − 3μ_Y, variance 4σ_X² + 9σ_Y²
 
-**Q1417.** Var(X) = 5 and Var(aX + 3) = 45, where a < 0. Find a.
+**Q1477.** Var(X) = 5 and Var(aX + 3) = 45, where a < 0. Find a.
 <!-- id: specialist-8-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11754,7 +12242,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −9
 - D. 9
 
-**Q1418.** Cars boarding the Queenscliff–Sorrento ferry have masses with mean 1500 kg and standard deviation 200 kg, independently. For 40 cars, the standard deviation of the total mass is closest to
+**Q1478.** Cars boarding the Queenscliff–Sorrento ferry have masses with mean 1500 kg and standard deviation 200 kg, independently. For 40 cars, the standard deviation of the total mass is closest to
 <!-- id: specialist-8-1-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11763,7 +12251,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 200 kg
 - D. 31.6 kg
 
-**Q1419.** A fair six-sided die has E(X) = 3.5 and Var(X) = 35/12. Two such dice are rolled independently. What is the variance of the sum of the two numbers?
+**Q1479.** A fair six-sided die has E(X) = 3.5 and Var(X) = 35/12. Two such dice are rolled independently. What is the variance of the sum of the two numbers?
 <!-- id: specialist-8-1-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11772,7 +12260,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 35/6
 - D. 7
 
-**Q1420.** A student's bus trip takes B ~ N(25, 4²) minutes and the walk to school takes W ~ N(10, 3²) minutes, independently. Find the probability the total trip takes more than 40 minutes.
+**Q1480.** A student's bus trip takes B ~ N(25, 4²) minutes and the walk to school takes W ~ N(10, 3²) minutes, independently. Find the probability the total trip takes more than 40 minutes.
 <!-- id: specialist-8-1-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11781,7 +12269,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.3085
 - D. 0.1587
 
-**Q1421.** A lid's diameter is L ~ N(8.0, 0.03²) cm and a jar opening's diameter is J ~ N(7.9, 0.04²) cm, independently. A lid fits if L > J. Find the probability that a randomly chosen lid fits a randomly chosen jar.
+**Q1481.** A lid's diameter is L ~ N(8.0, 0.03²) cm and a jar opening's diameter is J ~ N(7.9, 0.04²) cm, independently. A lid fits if L > J. Find the probability that a randomly chosen lid fits a randomly chosen jar.
 <!-- id: specialist-8-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11790,7 +12278,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.8413
 - D. 0.9938
 
-**Q1422.** Which of the following results requires X and Y to be independent?
+**Q1482.** Which of the following results requires X and Y to be independent?
 <!-- id: specialist-8-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11799,49 +12287,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. E(3X) = 3E(X)
 - D. Var(X + 5) = Var(X)
 
-**Q1423.** X has mean 12 and standard deviation 3. Find the mean and standard deviation of Y = 5 − 2X.
+**Q1483.** X has mean 12 and standard deviation 3. Find the mean and standard deviation of Y = 5 − 2X.
 <!-- id: specialist-8-1-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1424.** X ~ N(40, 9) and Y ~ N(30, 16) are independent. Find Pr(X + Y < 75), correct to four decimal places.
+**Q1484.** X ~ N(40, 9) and Y ~ N(30, 16) are independent. Find Pr(X + Y < 75), correct to four decimal places.
 <!-- id: specialist-8-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1425.** Explain why Var(X − Y) = Var(X) + Var(Y), rather than Var(X) − Var(Y), when X and Y are independent.
+**Q1485.** Explain why Var(X − Y) = Var(X) + Var(Y), rather than Var(X) − Var(Y), when X and Y are independent.
 <!-- id: specialist-8-1-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1426.** Muesli bar masses are N(45, 1.5²) g and an empty box has mass N(30, 2²) g, all independent. A box holds 8 bars. Find the mean and standard deviation of the total mass of a packed box.
+**Q1486.** Muesli bar masses are N(45, 1.5²) g and an empty box has mass N(30, 2²) g, all independent. A box holds 8 bars. Find the mean and standard deviation of the total mass of a packed box.
 <!-- id: specialist-8-1-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1427.** A ~ N(60, 8²) and B ~ N(25, 3²) are independent. Find Pr(A > 2B), correct to four decimal places.
+**Q1487.** A ~ N(60, 8²) and B ~ N(25, 3²) are independent. Find Pr(A > 2B), correct to four decimal places.
 <!-- id: specialist-8-1-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1428.** A random variable X has E(X) = 4 and E(X²) = 20. Find Var(3X + 1).
+**Q1488.** A random variable X has E(X) = 4 and E(X²) = 20. Find Var(3X + 1).
 <!-- id: specialist-8-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1429.** In a 4 × 100 m freestyle relay, each swimmer's time is independent with mean 60 s and standard deviation 1.5 s. Find the probability that the total time is less than 237 s, assuming normality.
+**Q1489.** In a 4 × 100 m freestyle relay, each swimmer's time is independent with mean 60 s and standard deviation 1.5 s. Find the probability that the total time is less than 237 s, assuming normality.
 <!-- id: specialist-8-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1430.** \(X \sim \text{N}(10, 4)\) and \(Y \sim \text{N}(6, 9)\) are independent (variances given). Find \(\Pr(2X - Y > 20)\), correct to four decimal places.
+**Q1490.** \(X \sim \text{N}(10, 4)\) and \(Y \sim \text{N}(6, 9)\) are independent (variances given). Find \(\Pr(2X - Y > 20)\), correct to four decimal places.
 <!-- id: specialist-8-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -11852,7 +12340,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Linear combinations of random variables*
 
-**Q1431.** A population has mean 50 and standard deviation 12. Random samples of size 36 are taken. What is the standard deviation of the sample mean X̄?
+**Q1491.** A population has mean 50 and standard deviation 12. Random samples of size 36 are taken. What is the standard deviation of the sample mean X̄?
 <!-- id: specialist-8-2-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11861,7 +12349,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.33
 - D. 4
 
-**Q1432.** A population has mean 50 and standard deviation 12. For random samples of size 36, what is E(X̄)?
+**Q1492.** A population has mean 50 and standard deviation 12. For random samples of size 36, what is E(X̄)?
 <!-- id: specialist-8-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11870,7 +12358,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 50/6
 - D. 1800
 
-**Q1433.** Which statement best describes the central limit theorem?
+**Q1493.** Which statement best describes the central limit theorem?
 <!-- id: specialist-8-2-3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11879,7 +12367,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. For large n, the distribution of X̄ is approximately normal, whatever the shape of the population
 - D. As n increases, the sample standard deviation approaches zero
 
-**Q1434.** By what factor must the sample size be multiplied to halve the standard deviation of X̄?
+**Q1494.** By what factor must the sample size be multiplied to halve the standard deviation of X̄?
 <!-- id: specialist-8-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11888,7 +12376,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8
 - D. 4
 
-**Q1435.** Heights in a population are normally distributed. A random sample of size 4 is taken. Which statement about X̄ is correct?
+**Q1495.** Heights in a population are normally distributed. A random sample of size 4 is taken. Which statement about X̄ is correct?
 <!-- id: specialist-8-2-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11897,7 +12385,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. X̄ cannot be treated as normal because n < 30
 - D. X̄ is uniformly distributed
 
-**Q1436.** Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ > 20.5), correct to four decimal places.
+**Q1496.** Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ > 20.5), correct to four decimal places.
 <!-- id: specialist-8-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11906,7 +12394,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.8413
 - D. 0.0228
 
-**Q1437.** Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ < 19), correct to four decimal places.
+**Q1497.** Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ < 19), correct to four decimal places.
 <!-- id: specialist-8-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11915,7 +12403,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.0228
 - D. 0.1587
 
-**Q1438.** A population has σ = 6. What is the smallest sample size for which sd(X̄) ≤ 0.5?
+**Q1498.** A population has σ = 6. What is the smallest sample size for which sd(X̄) ≤ 0.5?
 <!-- id: specialist-8-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11924,7 +12412,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 24
 - D. 144
 
-**Q1439.** Which of the following is a population parameter rather than a sample statistic?
+**Q1499.** Which of the following is a population parameter rather than a sample statistic?
 <!-- id: specialist-8-2-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11933,7 +12421,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. The standard deviation of a sample of heights
 - D. The median height of a sample of 30 students
 
-**Q1440.** A population has mean μ and variance σ². What is Var(X̄) for random samples of size n?
+**Q1500.** A population has mean μ and variance σ². What is Var(X̄) for random samples of size n?
 <!-- id: specialist-8-2-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11942,7 +12430,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. σ/n
 - D. nσ²
 
-**Q1441.** Adult heights in a population are N(170, 8²) cm. What is the distribution of the mean height of a random sample of 16 adults?
+**Q1501.** Adult heights in a population are N(170, 8²) cm. What is the distribution of the mean height of a random sample of 16 adults?
 <!-- id: specialist-8-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11951,7 +12439,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. N(170, 2²)
 - D. N(170, 4²)
 
-**Q1442.** Adult heights in a population are N(170, 8²) cm. For a random sample of 16 adults, find Pr(X̄ > 173), correct to four decimal places.
+**Q1502.** Adult heights in a population are N(170, 8²) cm. For a random sample of 16 adults, find Pr(X̄ > 173), correct to four decimal places.
 <!-- id: specialist-8-2-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11960,7 +12448,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.0013
 - D. 0.0668
 
-**Q1443.** Household electricity bills in Melbourne are strongly right skewed. For which sample size is it most reasonable to model X̄ as approximately normal?
+**Q1503.** Household electricity bills in Melbourne are strongly right skewed. For which sample size is it most reasonable to model X̄ as approximately normal?
 <!-- id: specialist-8-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11969,7 +12457,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n = 5
 - D. n = 10
 
-**Q1444.** As the sample size n increases, what happens to the sampling distribution of X̄?
+**Q1504.** As the sample size n increases, what happens to the sampling distribution of X̄?
 <!-- id: specialist-8-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11978,7 +12466,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Its mean stays at μ and its standard deviation increases
 - D. Both its mean and standard deviation decrease
 
-**Q1445.** A random sample of 50 values is taken from a population with mean 8 and standard deviation 2. Which best describes the sampling distribution of the sample sum?
+**Q1505.** A random sample of 50 values is taken from a population with mean 8 and standard deviation 2. Which best describes the sampling distribution of the sample sum?
 <!-- id: specialist-8-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11987,7 +12475,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Approximately normal, mean 400, standard deviation ≈ 14.1
 - D. Approximately normal, mean 400, standard deviation 2
 
-**Q1446.** Waiting times at a Myki top-up machine have mean 5 minutes and standard deviation 5 minutes (not normal). For a random sample of 100 waiting times, find approximately Pr(X̄ > 6).
+**Q1506.** Waiting times at a Myki top-up machine have mean 5 minutes and standard deviation 5 minutes (not normal). For a random sample of 100 waiting times, find approximately Pr(X̄ > 6).
 <!-- id: specialist-8-2-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11996,7 +12484,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.1587
 - D. 0.0228
 
-**Q1447.** A fair die has mean 3.5 and variance 35/12. It is rolled 105 times. What is the standard deviation of the mean score?
+**Q1507.** A fair die has mean 3.5 and variance 35/12. It is rolled 105 times. What is the standard deviation of the mean score?
 <!-- id: specialist-8-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12005,7 +12493,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 35/12
 - D. √(35/12)
 
-**Q1448.** IQ scores have mean 100 and standard deviation 15. For random samples of 25 people, the interval containing the middle 95% of sample means is closest to
+**Q1508.** IQ scores have mean 100 and standard deviation 15. For random samples of 25 people, the interval containing the middle 95% of sample means is closest to
 <!-- id: specialist-8-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12014,49 +12502,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (97.00, 103.00)
 - D. (98.82, 101.18)
 
-**Q1449.** What is meant by the sampling distribution of the sample mean?
+**Q1509.** What is meant by the sampling distribution of the sample mean?
 <!-- id: specialist-8-2-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1450.** A population has mean 72 and standard deviation 9. For a random sample of 81, find Pr(70 < X̄ < 73), correct to four decimal places.
+**Q1510.** A population has mean 72 and standard deviation 9. For a random sample of 81, find Pr(70 < X̄ < 73), correct to four decimal places.
 <!-- id: specialist-8-2-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1451.** Explain why the central limit theorem lets us use a normal model for X̄ even when the population is not normal.
+**Q1511.** Explain why the central limit theorem lets us use a normal model for X̄ even when the population is not normal.
 <!-- id: specialist-8-2-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1452.** A population has σ = 1.8. Find the smallest sample size for which the standard deviation of X̄ is less than 0.2.
+**Q1512.** A population has σ = 1.8. Find the smallest sample size for which the standard deviation of X̄ is less than 0.2.
 <!-- id: specialist-8-2-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1453.** Packets of chips have mean mass 175 g and standard deviation 6 g. A carton holds 36 randomly selected packets. Find the probability the mean packet mass in the carton is less than 174 g.
+**Q1513.** Packets of chips have mean mass 175 g and standard deviation 6 g. A carton holds 36 randomly selected packets. Find the probability the mean packet mass in the carton is less than 174 g.
 <!-- id: specialist-8-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1454.** Distinguish between σ, σ/√n and s.
+**Q1514.** Distinguish between σ, σ/√n and s.
 <!-- id: specialist-8-2-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1455.** Sample means for samples of size 25 have standard deviation 3. Find the population standard deviation.
+**Q1515.** Sample means for samples of size 25 have standard deviation 3. Find the population standard deviation.
 <!-- id: specialist-8-2-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1456.** A population has mean 50 and standard deviation 10. For random samples of 25, \(\Pr(\bar{X} > 53)\) is closest to:
+**Q1516.** A population has mean 50 and standard deviation 10. For random samples of 25, \(\Pr(\bar{X} > 53)\) is closest to:
 <!-- id: specialist-8-2-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -12070,7 +12558,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Sample means and the CLT; Approximate confidence intervals for p (Mathematical Methods, Units 3 & 4)*
 
-**Q1457.** A sample of 100 has mean 52. Given σ = 10, an approximate 95% confidence interval for μ is
+**Q1517.** A sample of 100 has mean 52. Given σ = 10, an approximate 95% confidence interval for μ is
 <!-- id: specialist-8-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12079,7 +12567,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (50.36, 53.64)
 - D. (49.42, 54.58)
 
-**Q1458.** Which z-value is used to construct a 99% confidence interval for μ?
+**Q1518.** Which z-value is used to construct a 99% confidence interval for μ?
 <!-- id: specialist-8-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12088,7 +12576,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.326
 - D. 1.645
 
-**Q1459.** Which is the correct interpretation of a 95% confidence interval for μ?
+**Q1519.** Which is the correct interpretation of a 95% confidence interval for μ?
 <!-- id: specialist-8-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12097,7 +12585,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. If many such intervals were constructed from repeated samples, about 95% of them would contain μ
 - D. 95% of the population values lie inside the interval
 
-**Q1460.** If the sample size is multiplied by 4 (all else unchanged), the width of a confidence interval for μ is
+**Q1520.** If the sample size is multiplied by 4 (all else unchanged), the width of a confidence interval for μ is
 <!-- id: specialist-8-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12106,7 +12594,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. unchanged
 - D. halved
 
-**Q1461.** Using the same sample, changing the confidence level from 95% to 99% makes the interval
+**Q1521.** Using the same sample, changing the confidence level from 95% to 99% makes the interval
 <!-- id: specialist-8-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12115,7 +12603,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. unchanged in width
 - D. shift to the right
 
-**Q1462.** A 95% confidence interval for mean commute time is (24.2, 27.8) minutes. What was the sample mean?
+**Q1522.** A 95% confidence interval for mean commute time is (24.2, 27.8) minutes. What was the sample mean?
 <!-- id: specialist-8-3-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12124,7 +12612,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3.6 minutes
 - D. 25 minutes
 
-**Q1463.** A 95% confidence interval (24.2, 27.8) was based on a sample of 36 with known σ. Find σ, correct to two decimal places.
+**Q1523.** A 95% confidence interval (24.2, 27.8) was based on a sample of 36 with known σ. Find σ, correct to two decimal places.
 <!-- id: specialist-8-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12133,7 +12621,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5.51
 - D. 10.80
 
-**Q1464.** With σ = 12, what is the minimum sample size so that a 95% confidence interval has margin of error at most 2?
+**Q1524.** With σ = 12, what is the minimum sample size so that a 95% confidence interval has margin of error at most 2?
 <!-- id: specialist-8-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12142,7 +12630,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 70
 - D. 139
 
-**Q1465.** A manufacturer claims μ = 50. A 95% confidence interval from a sample is (51.2, 54.8). What is the most appropriate conclusion?
+**Q1525.** A manufacturer claims μ = 50. A 95% confidence interval from a sample is (51.2, 54.8). What is the most appropriate conclusion?
 <!-- id: specialist-8-3-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12151,7 +12639,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It is certain that μ is not 50
 - D. No conclusion can be drawn about the claim
 
-**Q1466.** Which z-value is used to construct a 90% confidence interval for μ?
+**Q1526.** Which z-value is used to construct a 90% confidence interval for μ?
 <!-- id: specialist-8-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12160,7 +12648,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.96
 - D. 0.90
 
-**Q1467.** A random sample of 225 bags of Victorian potatoes has x̄ = 8.4 kg and s = 1.5 kg. An approximate 95% confidence interval for the mean mass is
+**Q1527.** A random sample of 225 bags of Victorian potatoes has x̄ = 8.4 kg and s = 1.5 kg. An approximate 95% confidence interval for the mean mass is
 <!-- id: specialist-8-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12169,7 +12657,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (8.204, 8.596)
 - D. (8.142, 8.658)
 
-**Q1468.** Which change narrows a confidence interval for μ, with all other factors unchanged?
+**Q1528.** Which change narrows a confidence interval for μ, with all other factors unchanged?
 <!-- id: specialist-8-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12178,7 +12666,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Decreasing the sample size
 - D. Increasing the sample size
 
-**Q1469.** Twenty independent 95% confidence intervals for the same μ are calculated. How many are expected to contain μ?
+**Q1529.** Twenty independent 95% confidence intervals for the same μ are calculated. How many are expected to contain μ?
 <!-- id: specialist-8-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12187,7 +12675,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. 18
 
-**Q1470.** With σ = 8 and n = 64, what is the total width of a 95% confidence interval for μ?
+**Q1530.** With σ = 8 and n = 64, what is the total width of a 95% confidence interval for μ?
 <!-- id: specialist-8-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12196,7 +12684,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7.84
 - D. 31.36
 
-**Q1471.** When σ is unknown and n is large, an approximate 95% confidence interval for μ is
+**Q1531.** When σ is unknown and n is large, an approximate 95% confidence interval for μ is
 <!-- id: specialist-8-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12205,7 +12693,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x̄ ± 1.96 s/√n
 - D. x̄ ± 1.96 √(s/n)
 
-**Q1472.** A 95% confidence interval for μ is (40.08, 43.92), based on n = 64 with known σ. Using the same data, the 99% confidence interval is closest to
+**Q1532.** A 95% confidence interval for μ is (40.08, 43.92), based on n = 64 with known σ. Using the same data, the 99% confidence interval is closest to
 <!-- id: specialist-8-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12214,7 +12702,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (40.08, 43.92)
 - D. (39.48, 44.52)
 
-**Q1473.** A 95% confidence interval for mean café waiting time is (3.1, 4.5) minutes. What is the margin of error?
+**Q1533.** A 95% confidence interval for mean café waiting time is (3.1, 4.5) minutes. What is the margin of error?
 <!-- id: specialist-8-3-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12223,7 +12711,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3.8 minutes
 - D. 0.35 minutes
 
-**Q1474.** A 95% confidence interval for μ is calculated. Compared with it, the 90% interval from the same data is
+**Q1534.** A 95% confidence interval for μ is calculated. Compared with it, the 90% interval from the same data is
 <!-- id: specialist-8-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12232,49 +12720,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. centred at a different value and the same width
 - D. centred at the same value and the same width
 
-**Q1475.** A random sample of 50 Victorian Year 12 students had mean nightly sleep 7.2 hours and standard deviation 1.1 hours. Find an approximate 95% confidence interval for the mean sleep time, correct to two decimal places.
+**Q1535.** A random sample of 50 Victorian Year 12 students had mean nightly sleep 7.2 hours and standard deviation 1.1 hours. Find an approximate 95% confidence interval for the mean sleep time, correct to two decimal places.
 <!-- id: specialist-8-3-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1476.** Interpret the statement 'a 95% confidence interval for the mean is (12.4, 15.6)'.
+**Q1536.** Interpret the statement 'a 95% confidence interval for the mean is (12.4, 15.6)'.
 <!-- id: specialist-8-3-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1477.** With σ = 4, find the minimum sample size for a 99% confidence interval for μ to have margin of error at most 0.5.
+**Q1537.** With σ = 4, find the minimum sample size for a 99% confidence interval for μ to have margin of error at most 0.5.
 <!-- id: specialist-8-3-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1478.** Why is it incorrect to say 'there is a 95% probability that μ lies in the interval (12.4, 15.6)'?
+**Q1538.** Why is it incorrect to say 'there is a 95% probability that μ lies in the interval (12.4, 15.6)'?
 <!-- id: specialist-8-3-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1479.** A 95% confidence interval for μ is (12.4, 15.6), based on a sample of 100 with known σ. Find x̄ and σ.
+**Q1539.** A 95% confidence interval for μ is (12.4, 15.6), based on a sample of 100 with known σ. Find x̄ and σ.
 <!-- id: specialist-8-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1480.** A Geelong factory claims the mean mass of its packets is 500 g. A 99% confidence interval for the mean, from a sample, is (496.1, 499.3) g. Comment on the claim.
+**Q1540.** A Geelong factory claims the mean mass of its packets is 500 g. A 99% confidence interval for the mean, from a sample, is (496.1, 499.3) g. Comment on the claim.
 <!-- id: specialist-8-3-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1481.** State three factors that affect the width of a confidence interval for μ, and say what happens to the width when n increases from 100 to 400.
+**Q1541.** State three factors that affect the width of a confidence interval for μ, and say what happens to the width when n increases from 100 to 400.
 <!-- id: specialist-8-3-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1482.** The population standard deviation is 12. What is the smallest sample size for which an approximate 95% confidence interval for the mean has a margin of error of at most 2?
+**Q1542.** The population standard deviation is 12. What is the smallest sample size for which an approximate 95% confidence interval for the mean has a margin of error of at most 2?
 <!-- id: specialist-8-3-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -12285,7 +12773,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Sample means and the CLT*
 
-**Q1483.** A soft-drink company claims its bottles hold a mean of 250 mL. A consumer group suspects underfilling. Which hypotheses are appropriate?
+**Q1543.** A soft-drink company claims its bottles hold a mean of 250 mL. A consumer group suspects underfilling. Which hypotheses are appropriate?
 <!-- id: specialist-8-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12294,7 +12782,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. H₀: x̄ = 250, H₁: x̄ < 250
 - D. H₀: μ = 250, H₁: μ ≠ 250
 
-**Q1484.** A Type I error occurs when
+**Q1544.** A Type I error occurs when
 <!-- id: specialist-8-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12303,7 +12791,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. H₀ is rejected when H₀ is false
 - D. H₀ is not rejected when H₀ is true
 
-**Q1485.** A Type II error occurs when
+**Q1545.** A Type II error occurs when
 <!-- id: specialist-8-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12312,7 +12800,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. H₀ is not rejected when H₀ is false
 - D. H₀ is not rejected when H₀ is true
 
-**Q1486.** The p-value of a test is
+**Q1546.** The p-value of a test is
 <!-- id: specialist-8-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12321,7 +12809,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the probability of making a Type II error
 - D. the probability, assuming H₀ is true, of obtaining a sample mean at least as extreme as the one observed
 
-**Q1487.** A test gives a p-value of 0.03 and uses a 5% significance level. What is the correct decision?
+**Q1547.** A test gives a p-value of 0.03 and uses a 5% significance level. What is the correct decision?
 <!-- id: specialist-8-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12330,7 +12818,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Accept H₀ as true
 - D. Conclude H₀ has been proven false
 
-**Q1488.** A test gives p = 0.03. At which significance level would H₀ be rejected?
+**Q1548.** A test gives p = 0.03. At which significance level would H₀ be rejected?
 <!-- id: specialist-8-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12339,7 +12827,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. α = 0.025
 - D. α = 0.001
 
-**Q1489.** H₀: μ = 80 with σ = 12. A sample of 36 has x̄ = 83. Find the test statistic z.
+**Q1549.** H₀: μ = 80 with σ = 12. A sample of 36 has x̄ = 83. Find the test statistic z.
 <!-- id: specialist-8-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12348,7 +12836,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.5
 - D. 3
 
-**Q1490.** For an upper-tailed test with test statistic z = 1.5, the p-value is closest to
+**Q1550.** For an upper-tailed test with test statistic z = 1.5, the p-value is closest to
 <!-- id: specialist-8-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12357,7 +12845,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.0334
 - D. 0.0668
 
-**Q1491.** For a two-tailed test with test statistic z = −2, the p-value is closest to
+**Q1551.** For a two-tailed test with test statistic z = −2, the p-value is closest to
 <!-- id: specialist-8-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12366,7 +12854,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.9545
 - D. 0.9772
 
-**Q1492.** A test is carried out at the 5% level of significance. What is the probability of a Type I error?
+**Q1552.** A test is carried out at the 5% level of significance. What is the probability of a Type I error?
 <!-- id: specialist-8-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12375,7 +12863,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It depends on the true value of μ
 - D. 0.025
 
-**Q1493.** The significance level of a test is changed from 5% to 1%, with the same sample size. What is the effect on the probabilities of errors?
+**Q1553.** The significance level of a test is changed from 5% to 1%, with the same sample size. What is the effect on the probabilities of errors?
 <!-- id: specialist-8-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12384,7 +12872,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Pr(Type I error) decreases and Pr(Type II error) increases
 - D. Pr(Type I error) decreases and Pr(Type II error) is unchanged
 
-**Q1494.** For an upper-tailed z-test at the 5% level, H₀ is rejected when the test statistic exceeds
+**Q1554.** For an upper-tailed z-test at the 5% level, H₀ is rejected when the test statistic exceeds
 <!-- id: specialist-8-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12393,7 +12881,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.05
 - D. 1.645
 
-**Q1495.** H₀: μ = 40 vs H₁: μ > 40 with σ = 6, n = 36 and α = 0.05. H₀ is rejected when x̄ exceeds approximately
+**Q1555.** H₀: μ = 40 vs H₁: μ > 40 with σ = 6, n = 36 and α = 0.05. H₀ is rejected when x̄ exceeds approximately
 <!-- id: specialist-8-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12402,7 +12890,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 49.87
 - D. 40.27
 
-**Q1496.** A researcher wants to know whether the mean reaction time of Victorian drivers differs from 0.25 s. The appropriate alternative hypothesis is
+**Q1556.** A researcher wants to know whether the mean reaction time of Victorian drivers differs from 0.25 s. The appropriate alternative hypothesis is
 <!-- id: specialist-8-4-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12411,7 +12899,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. H₁: μ < 0.25
 - D. H₁: x̄ ≠ 0.25
 
-**Q1497.** A test does not reject H₀ at the 5% level. Which conclusion is correct?
+**Q1557.** A test does not reject H₀ at the 5% level. Which conclusion is correct?
 <!-- id: specialist-8-4-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12420,7 +12908,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. There is insufficient evidence to support H₁
 - D. The sample mean equals the hypothesised mean
 
-**Q1498.** A company claims bottles hold 250 mL; the test is H₀: μ = 250 vs H₁: μ < 250. In context, a Type II error is
+**Q1558.** A company claims bottles hold 250 mL; the test is H₀: μ = 250 vs H₁: μ < 250. In context, a Type II error is
 <!-- id: specialist-8-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12429,7 +12917,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. concluding bottles are underfilled when they actually are
 - D. concluding the mean is 250 mL when bottles are actually underfilled
 
-**Q1499.** H₀: μ = 500 vs H₁: μ < 500, with σ = 10. A sample of 25 has x̄ = 496. The p-value is closest to
+**Q1559.** H₀: μ = 500 vs H₁: μ < 500, with σ = 10. A sample of 25 has x̄ = 496. The p-value is closest to
 <!-- id: specialist-8-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12438,7 +12926,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.3446
 - D. 0.9772
 
-**Q1500.** For a fixed significance level, what is the effect of increasing the sample size on a hypothesis test?
+**Q1560.** For a fixed significance level, what is the effect of increasing the sample size on a hypothesis test?
 <!-- id: specialist-8-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12447,49 +12935,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Pr(Type II error) increases
 - D. There is no effect on either error
 
-**Q1501.** A Melbourne café claims its coffee is served at a mean of 65 °C with σ = 3 °C. A sample of 36 cups has mean 64 °C. Test at the 5% level whether the mean is less than 65 °C.
+**Q1561.** A Melbourne café claims its coffee is served at a mean of 65 °C with σ = 3 °C. A sample of 36 cups has mean 64 °C. Test at the 5% level whether the mean is less than 65 °C.
 <!-- id: specialist-8-4-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1502.** H₀: μ = 100 vs H₁: μ ≠ 100, with σ = 15 and n = 100. The sample mean is 103. Find the p-value and state the conclusion at the 5% and 1% levels.
+**Q1562.** H₀: μ = 100 vs H₁: μ ≠ 100, with σ = 15 and n = 100. The sample mean is 103. Find the p-value and state the conclusion at the 5% and 1% levels.
 <!-- id: specialist-8-4-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1503.** Define the p-value of a hypothesis test.
+**Q1563.** Define the p-value of a hypothesis test.
 <!-- id: specialist-8-4-21 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1504.** A battery manufacturer claims a mean life of 30 hours. A consumer group tests H₀: μ = 30 vs H₁: μ < 30. Describe a Type I error and a Type II error in this context.
+**Q1564.** A battery manufacturer claims a mean life of 30 hours. A consumer group tests H₀: μ = 30 vs H₁: μ < 30. Describe a Type I error and a Type II error in this context.
 <!-- id: specialist-8-4-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1505.** H₀: μ = 60 vs H₁: μ < 60 with σ = 8, n = 64 and α = 0.05. Find the values of x̄ for which H₀ is rejected.
+**Q1565.** H₀: μ = 60 vs H₁: μ < 60 with σ = 8, n = 64 and α = 0.05. Find the values of x̄ for which H₀ is rejected.
 <!-- id: specialist-8-4-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1506.** Explain the connection between a 95% confidence interval for μ and a two-tailed hypothesis test at the 5% level.
+**Q1566.** Explain the connection between a 95% confidence interval for μ and a two-tailed hypothesis test at the 5% level.
 <!-- id: specialist-8-4-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1507.** H₀: μ = 50 vs H₁: μ > 50 with σ = 10, n = 25 and α = 0.05. If the true mean is actually 55, find the probability of a Type II error, correct to two decimal places.
+**Q1567.** H₀: μ = 50 vs H₁: μ > 50 with σ = 10, n = 25 and α = 0.05. If the true mean is actually 55, find the probability of a Type II error, correct to two decimal places.
 <!-- id: specialist-8-4-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1508.** A type II error occurs when:
+**Q1568.** A type II error occurs when:
 <!-- id: specialist-8-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -12503,14 +12991,14 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 #### Challenge set
 
-**Q1509.** Find all complex numbers \(z\) such that \(\bar{z} = z^2\).
+**Q1569.** Find all complex numbers \(z\) such that \(\bar{z} = z^2\).
 <!-- id: specialist-challenge-1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Cartesian and polar forms*
 
 *Written answer*
 
-**Q1510.** \(\displaystyle\int_0^{\pi/2} \sin^3 x\,dx\) equals:
+**Q1570.** \(\displaystyle\int_0^{\pi/2} \sin^3 x\,dx\) equals:
 <!-- id: specialist-challenge-2 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Integration by substitution*
@@ -12520,7 +13008,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. \(\frac{2}{3}\)
 - D. \(1\)
 
-**Q1511.** A particle has velocity \(v = 3t^2 - 12t + 9\) m/s. The distance it travels from \(t = 0\) to \(t = 3\) is:
+**Q1571.** A particle has velocity \(v = 3t^2 - 12t + 9\) m/s. The distance it travels from \(t = 0\) to \(t = 3\) is:
 <!-- id: specialist-challenge-3 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Variable acceleration and v dv/dx*
@@ -12530,14 +13018,14 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 m
 - D. 12 m
 
-**Q1512.** Determine whether the lines \(\mathbf{r} = (1, 2, 3) + s(1, -1, 2)\) and \(\mathbf{r} = (2, 1, 0) + t(2, 1, 1)\) intersect, are parallel or are skew.
+**Q1572.** Determine whether the lines \(\mathbf{r} = (1, 2, 3) + s(1, -1, 2)\) and \(\mathbf{r} = (2, 1, 0) + t(2, 1, 1)\) intersect, are parallel or are skew.
 <!-- id: specialist-challenge-4 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Vector equations of lines and planes*
 
 *Written answer*
 
-**Q1513.** How many solutions of \(z^6 = 1\) lie strictly inside the first quadrant?
+**Q1573.** How many solutions of \(z^6 = 1\) lie strictly inside the first quadrant?
 <!-- id: specialist-challenge-5 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: De Moivre's theorem and roots*
@@ -12547,14 +13035,14 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 1
 
-**Q1514.** Solve \(\dfrac{dy}{dx} = y^2\) with \(y(0) = 1\), and state the largest interval containing \(x = 0\) on which the solution is defined.
+**Q1574.** Solve \(\dfrac{dy}{dx} = y^2\) with \(y(0) = 1\), and state the largest interval containing \(x = 0\) on which the solution is defined.
 <!-- id: specialist-challenge-6 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Separable first-order differential equations*
 
 *Written answer*
 
-**Q1515.** A test of \(H_0: \mu = 50\) against \(H_1: \mu \ne 50\) gives \(z = 1.8\). The p-value is closest to:
+**Q1575.** A test of \(H_0: \mu = 50\) against \(H_1: \mu \ne 50\) gives \(z = 1.8\). The p-value is closest to:
 <!-- id: specialist-challenge-7 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Hypothesis testing, p-values and errors*
@@ -12564,7 +13052,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.018
 - D. 0.072
 
-**Q1516.** \(\displaystyle\int_0^{\pi/4} \tan^2 x\,dx\) equals:
+**Q1576.** \(\displaystyle\int_0^{\pi/4} \tan^2 x\,dx\) equals:
 <!-- id: specialist-challenge-8 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Integration by substitution*
@@ -12574,14 +13062,14 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. \(\frac{1}{3}\)
 - D. \(1 - \frac{\pi}{4}\)
 
-**Q1517.** Prove that if \(n^2 + 2n\) is odd then \(n\) is odd, for integers \(n\).
+**Q1577.** Prove that if \(n^2 + 2n\) is odd then \(n\) is odd, for integers \(n\).
 <!-- id: specialist-challenge-9 -->
 *Challenge question*
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Contradiction and contrapositive proofs*
 
 *Written answer*
 
-**Q1518.** \(X_1\) and \(X_2\) are independent, each \(\text{N}(5, 4)\) (variance 4). Which statement is true?
+**Q1578.** \(X_1\) and \(X_2\) are independent, each \(\text{N}(5, 4)\) (variance 4). Which statement is true?
 <!-- id: specialist-challenge-10 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Linear combinations of random variables*
@@ -12593,7 +13081,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 ### Exam-style questions (mixed topics)
 
-**Q1519.** A rational function, an integral and a solid
+**Q1579.** A rational function, an integral and a solid
 <!-- id: specialist-x1 -->
 *Info: Calculation, Proof, Recall · 11 marks · about 17 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1 · Topics: Partial fractions integration, Rational functions and asymptotes, Volumes, arc length and surface area, Direct proof and divisibility*
 *Multi-part question · 11 marks · Technology-free · Original question in the style of VCAA Exam 1*
@@ -12610,7 +13098,7 @@ Let \(f(x) = \dfrac{x + 5}{(x - 1)(x + 2)}\).
 
 **e.** Show that \(f'(x) < 0\) for all \(x > 1\). *(2 marks)*
 
-**Q1520.** A parcel dropped from a drone
+**Q1580.** A parcel dropped from a drone
 <!-- id: specialist-x2 -->
 *Info: Application, Proof, Calculation, Recall · 13 marks · about 20 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B · Topics: Separable first-order differential equations, Variable acceleration and v dv/dx, Linear combinations of random variables, Hypothesis testing, p-values and errors*
 *Multi-part question · 13 marks · Technology-active (CAS) · Original question in the style of VCAA Exam 2, Section B*
@@ -12635,7 +13123,7 @@ The company says its deliveries take a mean of 25 minutes, with a standard devia
 
 **f.** Test at the 5% level of significance whether the mean delivery time is greater than 25 minutes. State the hypotheses, the p-value correct to four decimal places, and your conclusion. *(3 marks)*
 
-**Q1521.** Complex numbers, induction and vectors
+**Q1581.** Complex numbers, induction and vectors
 <!-- id: specialist-x3 -->
 *Info: Calculation, Proof · 10 marks · about 15 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1 · Topics: Cartesian and polar forms, De Moivre's theorem and roots, Mathematical induction, Vector algebra and scalar product*
 *Multi-part question · 10 marks · Technology-free · Original question in the style of VCAA Exam 1*
@@ -12654,7 +13142,7 @@ Let \(\mathbf{a} = 2\mathbf{i} - \mathbf{j} + 2\mathbf{k}\) and \(\mathbf{b} = \
 
 **e.** Find the cosine of the angle between \(\mathbf{a}\) and \(\mathbf{b}\). *(2 marks)*
 
-**Q1522.** A crate, a particle and a sample of crates
+**Q1582.** A crate, a particle and a sample of crates
 <!-- id: specialist-x4 -->
 *Info: Calculation, Conceptual · 10 marks · about 16 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B · Topics: Friction, inclined planes and equilibrium, Newton's laws and connected particles, Vector calculus and particle motion, Confidence intervals for the mean*
 *Multi-part question · 10 marks · Technology-active (CAS) · Original question in the style of VCAA Exam 2, Section B*
@@ -12677,7 +13165,7 @@ The supplier says its crates have a mean mass of 20 kg. In a random sample of 40
 
 **f.** Does this interval support the supplier's claim? Explain. *(1 mark)*
 
-**Q1523.** Challenge: a ball kicked across a field
+**Q1583.** Challenge: a ball kicked across a field
 <!-- id: specialist-cx1 -->
 *Challenge question*
 *Info: Calculation, Application · 9 marks · about 14 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B; harder than most exam questions · Topics: Vector calculus and particle motion, Variable acceleration and v dv/dx, Vector equations of lines and planes, Vector algebra and scalar product*
@@ -12695,7 +13183,7 @@ A ball is kicked from ground level. Its position vector after \(t\) seconds is \
 
 **e.** Find the angle the velocity makes with the horizontal at \(t = 1\), correct to one decimal place. *(1 mark)*
 
-**Q1524.** Challenge: a cooling drink and a hypothesis test
+**Q1584.** Challenge: a cooling drink and a hypothesis test
 <!-- id: specialist-cx2 -->
 *Challenge question*
 *Info: Application, Proof, Calculation · 10 marks · about 15 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B; harder than most exam questions · Topics: Separable first-order differential equations, Euler's method and slope fields, Hypothesis testing, p-values and errors*

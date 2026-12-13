@@ -1,19 +1,19 @@
-# answers.json review sample (40 of 291)
+# answers.json review sample (40 of 293)
 
-## vce-spec12-x2#1
-- Question: Find \(\cos\theta\), where \(\theta = \angle AOC\).
-- Model answer: \(\cos\theta = \dfrac{4}{5}\)
-- Extracted: `{"v": 0.8, "tol": 1e-09}`
+## vce-spec12-sp-13
+- Question: Find a · b if a = 5i − 2j and b = 3i + 4j. (1 mark)
+- Model answer: a · b = 5×3 + (−2)×4 = 15 − 8 = 7 [1]
+- Extracted: `{"v": 7.0, "tol": 0.5}`
 
 ## specialist-x4#0
 - Question: Find the normal reaction force on the crate.
 - Model answer: 146 N
 - Extracted: `{"v": 146.0, "tol": 0.5, "unit": "N", "units": ["N"]}`
 
-## vce-spec12-pp-35
-- Question: Technology-free. When x³ + kx² − 3x + 1 is divided by x − 2 the remainder is 5. Find k. (2 marks)
-- Model answer: P(2) = 8 + 4k − 6 + 1 = 4k + 3 = 5, so k = 1/2 [2]
-- Extracted: `{"v": 0.5, "tol": 1e-09}`
+## vce-spec12-pf-13
+- Question: Find |−5 + 12i|. (1 mark)
+- Model answer: |z| = √(25 + 144) = 13 [1]
+- Extracted: `{"v": 13.0, "tol": 0.5}`
 
 ## vce-physics12-x2#1
 - Question: Calculate the distance travelled in the 5.0 s.
@@ -34,6 +34,11 @@
 - Question: Given that a bottle is rejected, find the probability it was underfilled, correct to four decimal places.
 - Model answer: \(0.8228\)
 - Extracted: `{"v": 0.8228, "tol": 5e-05}`
+
+## vce-spec12-x4#4
+- Question: How many of these integers are divisible by 4, 6 or 10 (at least one of them)?
+- Model answer: \(74\)
+- Extracted: `{"v": 74.0, "tol": 0.0}`
 
 ## methods-8-1-24
 - Question: A continuous random variable X has E(X) = 3 and Var(X) = 2. Find E(X²).
@@ -90,10 +95,10 @@
 - Model answer: 50 MBq
 - Extracted: `{"v": 50.0, "tol": 0.5, "unit": "MBq", "units": ["MBq"]}`
 
-## vce-spec12-pp-51
-- Question: Technology-free. Find the remainder when P(x) = (2x − 3)⁵ + x is divided by x − 2. (2 marks)
-- Model answer: Remainder = P(2) = (4 − 3)⁵ + 2 = 1 + 2 = 3 [2]
-- Extracted: `{"v": 3.0, "tol": 0.5}`
+## vce-spec12-pp-35
+- Question: Technology-free. When x³ + kx² − 3x + 1 is divided by x − 2 the remainder is 5. Find k. (2 marks)
+- Model answer: P(2) = 8 + 4k − 6 + 1 = 4k + 3 = 5, so k = 1/2 [2]
+- Extracted: `{"v": 0.5, "tol": 1e-09}`
 
 ## methods-7-3-21
 - Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
@@ -194,8 +199,3 @@
 - Question: Calculate the mass of carbon dioxide produced when the whole cylinder burns.
 - Model answer: 6.60 kg
 - Extracted: `{"v": 6.6, "tol": 0.005, "unit": "kg", "units": ["kg"]}`
-
-## methods-6-4-23
-- Question: Water flows from a rainwater tank at r(t) = 6 − t litres per minute for 0 ≤ t ≤ 4. Find the average flow rate over this time.
-- Model answer: 4 L/min
-- Extracted: `{"v": 4.0, "tol": 0.5, "unit": "L min^-1", "units": ["L min^-1", "L min⁻¹", "L/min"]}`

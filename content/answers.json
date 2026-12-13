@@ -1933,6 +1933,18 @@
   ],
   "v": 3.0
  },
+ "vce-spec12-cg-36": {
+  "tol": 0.5,
+  "unit": "cm",
+  "units": [
+   "cm"
+  ],
+  "v": 5.0
+ },
+ "vce-spec12-cg-m3#0": {
+  "tol": 0.5,
+  "v": 6.0
+ },
  "vce-spec12-cx2#1": {
   "tol": 0.05,
   "unit": "km",
