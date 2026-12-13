@@ -12,6 +12,7 @@ These files are generated from the data/ files; question and answer text is verb
 - [General-Mathematics](General-Mathematics/questions.md) — 848 questions (6 multi-part) ([answers](General-Mathematics/answers.md))
 - [Health-and-Human-Development](Health-and-Human-Development/questions.md) — 154 questions ([answers](Health-and-Human-Development/answers.md))
 - [Legal-Studies](Legal-Studies/questions.md) — 186 questions ([answers](Legal-Studies/answers.md))
+- [Literature](Literature/questions.md) — 98 questions ([answers](Literature/answers.md))
 - [Mathematical-Methods](Mathematical-Methods/questions.md) — 1876 questions (16 multi-part) ([answers](Mathematical-Methods/answers.md))
 - [Physics](Physics/questions.md) — 1357 questions (12 multi-part) ([answers](Physics/answers.md))
 - [Psychology](Psychology/questions.md) — 1274 questions (12 multi-part) ([answers](Psychology/answers.md))
