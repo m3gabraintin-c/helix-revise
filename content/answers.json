@@ -317,6 +317,33 @@
   ],
   "v": 80.0
  },
+ "econ34-gro-6": {
+  "tol": 0.5,
+  "unit": "%",
+  "units": [
+   "%",
+   "percent"
+  ],
+  "v": 3.0
+ },
+ "econ34-inf-6": {
+  "tol": 0.05,
+  "unit": "%",
+  "units": [
+   "%",
+   "percent"
+  ],
+  "v": 3.5
+ },
+ "econ34-rev-7": {
+  "tol": 0.5,
+  "unit": "%",
+  "units": [
+   "%",
+   "percent"
+  ],
+  "v": -1.0
+ },
  "gcse-bio-challenge-1": {
   "tol": 0.5,
   "unit": "µm",
