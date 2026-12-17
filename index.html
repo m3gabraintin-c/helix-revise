@@ -10,17 +10,19 @@
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#e3ddd0">
 <link rel="manifest" href="manifest.webmanifest">
+<!-- The catalogue is the only data the first page needs: start it while the page itself is still downloading (fetchJson reuses it). -->
+<link rel="preload" href="data/index.json" as="fetch" type="application/json" crossorigin>
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>try{var t=localStorage.getItem("helix-theme");if(t==="light"||t==="dark"){document.documentElement.dataset.theme=t;document.querySelector('meta[name=theme-color]').content=t==="dark"?"#1b1c19":"#e3ddd0"}else if(matchMedia("(prefers-color-scheme: dark)").matches)document.querySelector('meta[name=theme-color]').content="#1b1c19"}catch(e){}try{var rd=JSON.parse(localStorage.getItem("helix-reading-v1"))||{},ds=document.documentElement.dataset;if(rd.size)ds.text=rd.size;if(rd.spacing)ds.spacing=rd.spacing;if(rd.font)ds.font=rd.font;if(rd.width)ds.width=rd.width;if(rd.font==="easy")document.head.appendChild(Object.assign(document.createElement("link"),{rel:"stylesheet",href:"https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"}))}catch(e){}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Figtree:wght@400;500;600;700&display=swap">
-<!-- KaTeX typesets maths written between \( \) or \[ \]. Pinned version with subresource integrity; bump all three together. -->
+<!-- Font and KaTeX styles load without blocking the first paint (media="print" until loaded): the fonts swap in anyway
+     (display=swap), and KaTeX styles are only needed once auto-render has typeset some maths, which waits for its deferred script. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Figtree:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+<!-- KaTeX typesets maths written between \( \) or \[ \]. It loads on demand (KATEX in the script below) the first time a page
+     shows maths, so pages without maths never download it. Pinned version with subresource integrity; bump all three together. -->
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js" integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous" onload="window.helixTypeset &amp;&amp; window.helixTypeset()"></script>
 </head><body>
 <style>
 /* Warm vintage poster: greige paper, ink-black type and rules, one soft mint for fills.
@@ -889,10 +891,31 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       <dl><dt>Topic</dt><dd>${i.topic}</dd><dt>Marks</dt><dd>${i.marks}</dd><dt>Estimated time</dt><dd>${i.time}</dd><dt>Exam relevance</dt><dd>${i.rel}</dd><dt>Prerequisites</dt><dd>${i.pre}</dd><dt>Question type</dt><dd>${i.type}</dd></dl></details>`; };
 
   // ---- maths (KaTeX) ----
-  // KaTeX loads with `defer`, so it runs after this script; its onload calls helixTypeset for the first page.
-  // Every view replaces innerHTML, so call typeset on whatever was just rendered.
+  // Every view replaces innerHTML, so call typeset on whatever was just rendered. KaTeX (about 300 KB) loads the first time
+  // something to typeset contains \( or \[; until it arrives those elements wait in katexWaiting, then are typeset if still shown.
+  // If the CDN can't be reached the maths stays as plain LaTeX, which is readable.
   const MATH = [{ left: "\\[", right: "\\]", display: true }, { left: "\\(", right: "\\)", display: false }];
-  const typeset = el => { if (el && window.renderMathInElement) try { window.renderMathInElement(el, { delimiters: MATH, throwOnError: false }); } catch {} };
+  const KATEX = "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/";
+  const KATEX_FILES = [ // [file, integrity]; the CSS is a <link>, the scripts run in order
+    ["katex.min.css", "sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG"],
+    ["katex.min.js", "sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE"],
+    ["contrib/auto-render.min.js", "sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz"]];
+  const katexWaiting = new Set(); let katexLoading = false;
+  const loadKatex = () => {
+    if (katexLoading) return; katexLoading = true;
+    const add = (tag, attrs) => new Promise((ok, fail) => document.head.appendChild(Object.assign(document.createElement(tag), { crossOrigin: "anonymous", onload: ok, onerror: fail }, attrs)));
+    const [[css, cssHash], [js, jsHash], [ar, arHash]] = KATEX_FILES;
+    add("link", { rel: "stylesheet", href: KATEX + css, integrity: cssHash }).catch(() => {});
+    add("script", { src: KATEX + js, integrity: jsHash, async: false })
+      .then(() => add("script", { src: KATEX + ar, integrity: arHash, async: false }))
+      .then(() => { for (const el of katexWaiting) if (el.isConnected) typeset(el); katexWaiting.clear(); }, () => katexWaiting.clear());
+  };
+  const typeset = el => {
+    if (!el) return;
+    if (window.renderMathInElement) { try { window.renderMathInElement(el, { delimiters: MATH, throwOnError: false }); } catch {} return; }
+    if (!/\\[(\[]/.test(el.textContent)) return;
+    katexWaiting.add(el); loadKatex();
+  };
   // ---- study content: 60-second refreshers, hints and glossary (AI-written pilots in content/<kind>/<subjectId>.json) ----
   // Each file is fetched once, on demand. A missing file, or opening the site from file://, resolves to null and the feature stays hidden.
   const contentCache = {};
@@ -966,7 +989,6 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       ${n.watch ? `<p><b>Watch out:</b> ${txt(n.watch)}</p>` : ""}
       <p class="xs muted">AI-written summary. Check it against your notes; ${issueLink("60-second refresher: " + subBySlug[slug].name)}.</p>`; };
   const getNote = async slug => { const d = await loadContent("notes", subBySlug[slug].subject); return d && d[slug] && d[slug].points ? d[slug] : null; };
-  window.helixTypeset = () => typeset(app);
 
   // Set while a backup is being restored: no page write may run until the page reloads, or it would merge stale data back in.
   let restoring = false;

@@ -257,7 +257,9 @@ python3 -m http.server 8000
 
 Then visit http://localhost:8000. (Opened as a file, the page says so and shows how to fix it.) Web fonts load from Google Fonts. Without a connection the page falls back to system fonts.
 
-The one third-party script is [KaTeX](https://katex.org/) 0.19.1 (MIT licence), which typesets maths. It loads from the jsDelivr CDN at a pinned version with subresource integrity hashes; to upgrade, change the version and the three `integrity` values together. Without a connection the quizzes still work, but maths shows as raw LaTeX.
+The one third-party script is [KaTeX](https://katex.org/) 0.19.1 (MIT licence), which typesets maths. It loads from the jsDelivr CDN at a pinned version with subresource integrity hashes (`KATEX` and `KATEX_FILES` in `index.html`, and `KATEX` in `sw.js`); to upgrade, change the version and the three `integrity` values together. It loads on demand: `typeset` adds the stylesheet and both scripts the first time a page shows `\(` or `\[`, so pages without maths never download it (about 80 KB compressed). Without a connection the quizzes still work, but maths shows as raw LaTeX.
+
+**First load.** A first visit to the home page downloads `index.html` (about 100 KB compressed) and `data/index.json` (about 35 KB), plus web fonts. The catalogue is preloaded from the `<head>` so it downloads alongside the page, and the font stylesheet doesn't block the first paint. Lighthouse mobile, local server with compression, median of 3: first contentful paint 1.8 s → 1.2 s, largest contentful paint 2.2 s → 2.1 s (Dec 2026, PR for tracker prompt H29).
 
 ## Offline use
 
