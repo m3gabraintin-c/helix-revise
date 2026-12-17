@@ -28,7 +28,9 @@ function strategyFor(url, method, mode, origin) {
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all([
     c.addAll(PRECACHE),
-    ...PRECACHE_CORS.map(u => c.add(new Request(u, { mode: "cors" }))),
+    // KaTeX is best-effort: if the CDN is down or blocked the worker still installs, so the page and data work offline
+    // (maths then shows as plain LaTeX until the files are fetched and cached on a later online visit).
+    ...PRECACHE_CORS.map(u => c.add(new Request(u, { mode: "cors" })).catch(() => {})),
   ])).then(() => self.skipWaiting()));
 });
 

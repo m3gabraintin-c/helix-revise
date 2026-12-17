@@ -266,8 +266,10 @@ A service worker (`sw.js`, registered from `index.html` only over http(s)) makes
 - The page (`index.html`, navigations): network first, cached copy if offline, so updates arrive as soon as you are online.
 - `data/` and `content/` JSON: stale-while-revalidate. The cached copy is served at once and refreshed in the background. A 404 (most `content/` files are optional) is never cached.
 - Fonts (Google Fonts, KaTeX) and the icons and manifest: cache first.
-- Precached on install: the page, `data/index.json`, the manifest, the icons and the KaTeX files. Subject files are cached when first opened, or all at once with **Settings > Offline use > Download all subjects**.
+- Precached on install: the page, `data/index.json`, the manifest and the icons. The KaTeX files are precached too when the CDN answers; if it doesn't, the worker still installs and they are cached on a later visit. Subject files are cached when first opened, or all at once with **Settings > Offline use > Download all subjects**. On a first visit the subject opened before the worker took control is fetched again through it, so it works offline without a reload.
 - Nothing else is cached: no non-GET requests and no other hosts.
+
+While the browser reports no connection, a small **Offline** tab shows at the top of the screen (also during a quiz, when the header is hidden). `tests/sw-offline.test.mjs` runs `sw.js` against a fake cache and network, and `tests/e2e/offline.test.mjs` checks the real worker in Chromium: open a subject, go offline, reload and start a set.
 
 **Bump `CACHE` in `sw.js` (`helix-v1`, `helix-v2`, ...) whenever the precached shell assets change** (icons, manifest, KaTeX version). The page and data refresh on their own without a bump. A new worker activates immediately and deletes older caches. `file://` still does not work, and service workers do not run there. The PNG icons come from `python3 scripts/make-icons.py`.
 
