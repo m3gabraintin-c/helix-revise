@@ -16,3 +16,15 @@ File: `vce12-unreviewed.json` (one object per question, with its subtopic `slug`
 Next step: have Opus review each draft (accuracy, answer key, format, subtopic fit, no duplicates against index.html),
 merge the passes into `DATA.Q` in `index.html` without exceeding 1000 per subject, then run
 `python3 scripts/build_questions.py && python3 scripts/verify.py` and delete this folder.
+
+## English Units 1 & 2 drafts
+
+File: `vce-english12-drafts.json`, 100 drafts in the same `{slug, q, t}` shape as the Chinese drafts. None are on the site yet.
+
+| Subtopic | Drafts | Ids |
+|---|---|---|
+| argument (language analysis and persuasive techniques) | 35 MCQ, 10 written | vce-english12-argument-a11–a55 |
+| crafting | 15 MCQ, 10 written | vce-english12-crafting-w7–w31 |
+| burial-rites-essays (text response skills) | 15 MCQ, 15 written | vce-english12-burial-rites-e4–e33 |
+
+Every passage and excerpt is original and short. The Burial Rites items test essay skills (contentions, topic sentences, unpacking prompts) and refer to the novel without quoting it. MCQ options are shuffled with `random.Random(id)`. No prompt is more than 75% similar to an existing one. Still to review: accuracy of the Burial Rites details, and mark values (written items are 2 or 3 marks).
