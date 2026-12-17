@@ -35,10 +35,13 @@ for (const sid of files("content/notes")) {
 }
 
 for (const sid of files("content/hints")) {
-  test(`hints/${sid}.json: keys are real question parts and hints are short`, () => {
-    const keys = partKeys(read(`data/${sid}.json`)), hints = read(`content/hints/${sid}.json`);
+  test(`hints/${sid}.json: keys are real questions or question parts and hints are short`, () => {
+    const d = read(`data/${sid}.json`), keys = partKeys(d), hints = read(`content/hints/${sid}.json`);
+    // A key without "#" is a single (MCQ or written) question, shown before the answer is revealed.
+    const singles = new Set(Object.values(d.Q).flat().filter(Array.isArray).map(q => q[0]));
     for (const [k, h] of Object.entries(hints)) {
-      assert.ok(keys.has(k), `${k} is not a part of a multi-part question in ${sid}`);
+      if (k.includes("#")) assert.ok(keys.has(k), `${k} is not a part of a multi-part question in ${sid}`);
+      else assert.ok(singles.has(k), `${k} is not a single question in ${sid}`);
       assert.ok(isText(h), `${k}: empty hint`);
       assert.ok(h.split(/\s+/).length <= 35, `${k}: hint is over 35 words`);
       assert.ok(!h.includes("$"), `${k}: use \\( \\) for maths, not $`);
