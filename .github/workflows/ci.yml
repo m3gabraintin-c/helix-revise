@@ -24,6 +24,8 @@ jobs:
         run: |
           python3 scripts/validate_data.py --selftest
           python3 scripts/validate_data.py
+      - name: Database round trip (JSON -> db -> JSON, data.sql -> db -> data.sql)
+        run: python3 scripts/roundtrip_check.py --selftest
       - name: Unit tests
         run: node --test tests/*.test.mjs
       - name: Verify questions
