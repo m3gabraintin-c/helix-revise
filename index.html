@@ -3078,7 +3078,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         <fieldset class="pick"><legend class="sr-only">Questions a day</legend><div style="display:flex;flex-wrap:wrap;gap:12px 24px">${[5, 10, 20].map(n => `<label><input type="radio" name="goal" value="${n}"${n === getGoal() ? " checked" : ""}> ${n} questions</label>`).join("")}</div></fieldset>
         <p class="small muted" id="goalmsg" role="status"></p></section>
       <section class="stack" aria-labelledby="bk-h"><h2 id="bk-h" class="h2s">Back up your progress</h2>
-        <p class="small muted">The backup holds your quiz scores, error log, mistake analysis, activity history and settings. It contains no personal details. To move your progress to another device, download a backup here and restore it there.</p>
+        <p class="small muted">The backup holds your quiz scores, error log, mistake analysis, activity history and settings. It contains no personal details. To move your progress to another device, download a backup here and restore it there. Restoring adds the backup to what is already on the device, so nothing here is lost.</p>
         <button class="btn btn-primary" id="bkDown" type="button">Download backup</button>
         <div class="stack" style="gap:8px"><label for="bkFile">Restore from a backup</label><input type="file" id="bkFile" accept=".json,application/json"></div>
         <p class="small" id="bkMsg" role="alert"></p></section>
@@ -3131,15 +3131,59 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   }
   /* <backup-check> */
   // Checks a backup file's text before anything changes: { data, exported } if usable, otherwise { error }.
-  const BK_MAX = 5 * 1024 * 1024;
+  const BK_MAX = 5 * 1024 * 1024, BK_VERSION = 1; // BK_VERSION: the backup format this copy of the site writes and understands
   const backupCheck = (size, text) => {
     if (size >= BK_MAX) return { error: "That file is too big to be a Helix Revise backup, so nothing was changed." };
     let o = null; try { o = JSON.parse(text); } catch {}
     if (!o || typeof o !== "object" || o.app !== "helix-revise" || !o.data || typeof o.data !== "object" || Array.isArray(o.data))
       return { error: "That file is not a Helix Revise backup, so nothing was changed." };
+    if (Number.isFinite(o.version) && o.version > BK_VERSION)
+      return { error: "That backup was made by a newer version of Helix Revise. Reload this page to update the site, then try again. Nothing was changed." };
     if (!Object.entries(o.data).every(([k, v]) => k.startsWith("helix-") && typeof v === "string"))
       return { error: "That backup holds data Helix Revise does not recognise, so nothing was changed." };
     return { data: o.data, exported: typeof o.exported === "string" ? o.exported : "" };
+  };
+  // Merges a backup into what this device already holds, both as { "helix-…": string }. Nothing on the device is lost:
+  // histories are combined without duplicates, the better score wins, and for single settings the device's own value is kept.
+  const bkJSON = v => { try { return JSON.parse(v); } catch { return undefined; } };
+  const bkUnion = (a, b, key) => { const seen = new Set(), out = [];
+    for (const r of [...a, ...b]) { const k = key(r); if (!seen.has(k)) { seen.add(k); out.push(r); } } return out; };
+  const BK_MERGE = {
+    "helix-activity-v1": (c, i) => {
+      if (!Array.isArray(c.a) || !Array.isArray(i.a)) return null;
+      const a = bkUnion(c.a, i.a, JSON.stringify).sort((x, y) => x[0] - y[0]).slice(-20000);
+      const s = bkUnion(c.s || [], i.s || [], JSON.stringify).slice(-2000);
+      return { since: Math.min(...[c.since, i.since].filter(Number.isFinite)), legacy: !!(c.legacy || i.legacy), trimmed: !!(c.trimmed || i.trimmed), a, s };
+    },
+    "helix-progress-v2": (c, i) => {
+      const out = { ...i };
+      for (const [k, v] of Object.entries(c)) { const w = i[k];
+        if (!w || !(w.best * v.total > v.best * w.total)) out[k] = { ...v, attempts: Math.max(v.attempts || 0, (w && w.attempts) || 0) };
+        else out[k] = { ...w, attempts: Math.max(v.attempts || 0, w.attempts || 0) }; }
+      return out;
+    },
+    "helix-errors-v1": (c, i) => c.items && i.items ? { auto: c.auto !== false, items: { ...i.items, ...c.items } } : null,
+    "helix-mistakes-v1": (c, i) => {
+      if (!Array.isArray(c.m) || !Array.isArray(i.m)) return null;
+      const by = new Map(); for (const r of [...i.m, ...c.m]) { const o = by.get(r.k); if (!o || r.t >= o.t) by.set(r.k, r); }
+      return { imported: !!(c.imported || i.imported), m: [...by.values()].sort((x, y) => x.t - y.t).slice(-3000) };
+    },
+    "helix-mastery-v1": (c, i) => Array.isArray(c.snaps) && Array.isArray(i.snaps)
+      ? { ...c, snaps: bkUnion(c.snaps, i.snaps, x => x[0]).sort((x, y) => (x[0] < y[0] ? -1 : 1)).slice(-180) } : null,
+    "helix-exams-v1": (c, i) => ({ ...i, ...c }),
+    "helix-subjects-v1": (c, i) => Array.isArray(c) && Array.isArray(i) ? [...new Set([...c, ...i])] : null,
+  };
+  const backupMerge = (cur, inc) => {
+    const out = { ...cur };
+    for (const [k, v] of Object.entries(inc)) {
+      if (!(k in cur)) { out[k] = v; continue; }
+      const f = BK_MERGE[k]; if (!f) continue; // a single setting: keep this device's choice
+      const c = bkJSON(cur[k]), i = bkJSON(v);
+      if (!c || typeof c !== "object") { if (i && typeof i === "object") out[k] = v; continue; } // this device's copy is unreadable
+      if (!i || typeof i !== "object") continue;
+      const m = f(c, i); if (m) out[k] = JSON.stringify(m);
+    }
+    return out;
   };
   /* </backup-check> */
   function backupMsg(text) { app.querySelector("#bkMsg").textContent = text; }
@@ -3150,7 +3194,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     let data;
     try { data = Object.fromEntries(helixKeys().map(k => [k, localStorage.getItem(k)])); }
     catch { backupMsg("Your browser is not letting this site read its saved progress, so there is no backup to download."); return; }
-    const url = URL.createObjectURL(new Blob([JSON.stringify({ app: "helix-revise", version: 1, exported: new Date().toISOString(), data }, null, 2)], { type: "application/json" }));
+    const url = URL.createObjectURL(new Blob([JSON.stringify({ app: "helix-revise", version: BK_VERSION, exported: new Date().toISOString(), data }, null, 2)], { type: "application/json" }));
     const a = Object.assign(document.createElement("a"), { href: url, download: `helix-revise-backup-${today()}.json` });
     document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
@@ -3160,13 +3204,13 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const r = backupCheck(file.size, await file.text().catch(() => ""));
     if (r.error) return backupMsg(r.error);
     const when = new Date(r.exported || ""), from = isNaN(when) ? "an unknown date" : when.toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" });
-    if (!confirm(`Replace the progress on this device with the backup from ${from}? This can't be undone.`)) return;
+    if (!confirm(`Add the backup from ${from} to the progress on this device? Your history and scores from both are kept.`)) return;
+    flushAct(); flushMis(); // so answers still in memory are part of the merge
     restoring = true; // stops every page write now, including the ones on pagehide, until the reload below
     let old = null;
     try {
       old = Object.fromEntries(helixKeys().map(k => [k, localStorage.getItem(k)]));
-      helixKeys().forEach(k => localStorage.removeItem(k));
-      for (const [k, v] of Object.entries(r.data)) localStorage.setItem(k, v);
+      for (const [k, v] of Object.entries(backupMerge(old, r.data))) if (v !== old[k]) localStorage.setItem(k, v);
     } catch { // storage refused part of the backup: put back what was there
       restoring = false;
       if (old) try { helixKeys().forEach(k => localStorage.removeItem(k)); for (const [k, v] of Object.entries(old)) localStorage.setItem(k, v); } catch {}
