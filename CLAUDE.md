@@ -70,6 +70,8 @@ New pure logic should go in a new marked block with its own test file. Logic tan
 3. A 5-question sprint on `methods-1-1` only draws from that subtopic, scores 5/5, and raises `helix-progress-v2` to 5 of the subtopic's marks.
 4. Every route renders with an `h1` and no uncaught error: every subject page, every subtopic quiz, every exam-style test, and the record and settings pages. The failure lists each broken `#route` and its error.
 
+`tests/e2e/flows.test.mjs` drives one student journey through clicks only: Home → Subjects → Specialist Mathematics 1&2 → `vce-spec12-mathematical-induction`, five answers (three right, two wrong), the subtopic's score badge and mastery level change and survive a reload, and the error log's **Practise** button redoes exactly the two misses.
+
 A smoke failure with "uncaught errors" usually means a view threw while rendering. Open that route locally and check the console.
 
 ## Changing questions

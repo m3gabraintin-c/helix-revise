@@ -1,0 +1,118 @@
+// End-to-end student journey, driven through the UI the way a student would click it (tests/e2e/smoke.test.mjs mostly jumps
+// straight to a hash). Open the site, pick Specialist Mathematics 1&2, answer five questions (three right, two wrong), see the
+// subtopic score and mastery level change, reload and see them kept, then redo the two misses from the error log.
+//
+// Run (needs Playwright and its Chromium; CI installs both in the smoke job):
+//   npm install --no-save playwright && npx playwright install chromium
+//   node --test tests/e2e/*.test.mjs
+import { test, before, after } from "node:test";
+import assert from "node:assert/strict";
+import { createServer } from "node:http";
+import { readFile } from "node:fs/promises";
+import { readFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import { extname, join, normalize } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = fileURLToPath(new URL("../../", import.meta.url));
+const { chromium } = createRequire(import.meta.url)("playwright"); // require() so a global install found via NODE_PATH works too
+
+const SID = "vce-spec12", SLUG = "vce-spec12-mathematical-induction"; // 20 questions, one mark each, no multi-part questions
+const DATA = JSON.parse(readFileSync(join(ROOT, `data/${SID}.json`), "utf8"));
+const BANK = new Map(DATA.Q[SLUG].map(q => [q[0], q]));
+const [COUNT, MARKS] = JSON.parse(readFileSync(join(ROOT, "data/index.json"), "utf8")).N[SLUG];
+
+const TYPES = { ".html": "text/html", ".json": "application/json", ".js": "text/javascript", ".webmanifest": "application/manifest+json", ".png": "image/png", ".svg": "image/svg+xml" };
+let server, base, browser;
+before(async () => {
+  assert.ok(BANK.size && [...BANK.values()].every(q => Array.isArray(q)), `${SLUG} should hold only single questions`);
+  assert.equal(MARKS, COUNT, `${SLUG} should be one mark per question`);
+  server = createServer(async (req, res) => {
+    const path = normalize(decodeURIComponent(new URL(req.url, "http://x").pathname)).replace(/^(\.\.[/\\])+/, "");
+    const file = path.endsWith("/") ? path + "index.html" : path;
+    try {
+      const body = await readFile(join(ROOT, file));
+      res.writeHead(200, { "content-type": TYPES[extname(file)] || "application/octet-stream" }); res.end(body);
+    } catch { res.writeHead(404); res.end(); }
+  });
+  await new Promise(r => server.listen(0, "127.0.0.1", r));
+  base = `http://127.0.0.1:${server.address().port}/`;
+  browser = await chromium.launch();
+});
+after(async () => { await browser?.close(); server?.close(); });
+
+// The subtopic's row on the subject page: its score badge and mastery level pill.
+const row = async page => {
+  const a = page.locator(`#app a[href="#${SLUG}"]`);
+  await a.waitFor();
+  return { score: (await a.locator(".score").innerText()).trim(), level: (await a.locator(".lv").innerText()).trim() };
+};
+const store = (page, key) => page.evaluate(k => JSON.parse(localStorage.getItem(k) || "null"), key);
+
+test("pick a subject, answer five, keep progress across a reload, redo the misses", async () => {
+  const ctx = await browser.newContext({ serviceWorkers: "block" });
+  await ctx.addInitScript(() => { let a = 7; Math.random = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; });
+  await ctx.route("**/*", r => new URL(r.request().url()).hostname === "127.0.0.1" ? r.continue() : r.abort());
+  const page = await ctx.newPage(), errors = [];
+  page.on("pageerror", e => errors.push(e.message));
+
+  // Home → Subjects → Specialist Mathematics Units 1 & 2 → the subtopic.
+  await page.goto(base);
+  await page.waitForSelector("#app h1");
+  await page.click('nav.top a[href="#topics"]');
+  await page.click(`#app a[href="#s-${SID}"]`);
+  assert.deepEqual(await row(page), { score: "—", level: "Not started" }, "a new student has no score or level");
+  await page.click(`#app a[href="#${SLUG}"]`);
+
+  // Five questions: the first three right, the last two wrong.
+  await page.waitForSelector(".qcard");
+  await page.check('input[name="sp-len"][value="5"]');
+  const right = [], wrong = [];
+  for (let n = 0; n < 5; n++) {
+    await page.waitForSelector(".qcard");
+    const id = (await page.locator('.qcard input[name^="conf-"]').first().getAttribute("name")).slice(5);
+    const q = BANK.get(id);
+    assert.ok(q, `the sprint showed ${id}, which is not in ${SLUG}`);
+    const ok = n < 3;
+    (ok ? right : wrong).push(id);
+    if (q[1] === 0) await page.locator(`.qcard .opts .opt[data-k="${ok ? q[4] : (q[4] + 1) % q[3].length}"]`).click();
+    else { await page.keyboard.press("r"); await page.keyboard.press(ok ? "g" : "m"); } // written: reveal, then Got it / Missed it
+    await page.keyboard.press("Enter");
+  }
+  await page.waitForSelector(".result");
+  assert.match(await page.locator(".result").innerText(), /\b3\b[^\n]*\b5\b/, "results card should show 3 out of 5");
+
+  // Progress: best 3 of the subtopic's marks, shown as a percentage and a mastery level on the subject page.
+  const pct = `${Math.round(3 / MARKS * 100)}%`;
+  assert.equal((await store(page, "helix-progress-v2"))?.[SLUG]?.best, 3);
+  await page.evaluate(sid => { location.hash = "s-" + sid; }, SID);
+  const after1 = await row(page);
+  assert.equal(after1.score, pct, "subtopic score badge");
+  assert.notEqual(after1.level, "Not started", "mastery level should move once the subtopic is practised");
+
+  // Everything is kept on the device: a reload shows the same score and level.
+  await page.reload();
+  assert.deepEqual(await row(page), after1, "score and level after a reload");
+
+  // The two misses are in the error log (auto-logging is on by default); Practise starts a set of exactly those.
+  const elog = await store(page, "helix-errors-v1");
+  assert.deepEqual(Object.keys(elog?.items || {}).sort(), [...wrong].sort(), "error log holds the missed questions only");
+  await page.evaluate(() => { location.hash = "errors"; });
+  await page.click("#elpractise");
+  const seen = [];
+  for (let n = 0; n < wrong.length; n++) {
+    await page.waitForSelector(".qcard");
+    const id = (await page.locator('.qcard input[name^="conf-"]').first().getAttribute("name")).slice(5);
+    seen.push(id);
+    const q = BANK.get(id);
+    if (q[1] === 0) await page.locator(`.qcard .opts .opt[data-k="${q[4]}"]`).click();
+    else { await page.keyboard.press("r"); await page.keyboard.press("g"); }
+    await page.keyboard.press("Enter");
+  }
+  assert.deepEqual(seen.sort(), [...wrong].sort(), "the error-log set is the two missed questions");
+  await page.waitForSelector(".result");
+  assert.match(await page.locator(".result").innerText(), /\b2\b[^\n]*\b2\b/, "redo results should show 2 out of 2");
+
+  assert.deepEqual(errors, [], "uncaught errors");
+  await ctx.close();
+});
