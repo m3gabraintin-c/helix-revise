@@ -35,11 +35,11 @@ python3 scripts/verify.py                  # questions/ matches data/; multi-par
 python3 scripts/build_questions.py && git status --porcelain -- questions/   # must print nothing
 
 # Browser smoke tests (CI job "smoke"); needs Playwright + Chromium
-npm install --no-save playwright@1.63.0 && npx playwright install chromium
+npm install --no-save playwright@1.63.0 axe-core@4.14.1 && npx playwright install chromium
 node --test tests/e2e/*.test.mjs
 ```
 
-In a Claude Code cloud container Playwright and Chromium are preinstalled globally: run the smoke tests with `NODE_PATH=$(npm root -g) node --test tests/e2e/*.test.mjs` and don't reinstall.
+In a Claude Code cloud container Playwright and Chromium are preinstalled globally: run the smoke tests with `NODE_PATH=$(npm root -g) node --test tests/e2e/*.test.mjs` and don't reinstall them. axe-core isn't preinstalled: `npm i axe-core@4.14.1` into a scratch folder and add its `node_modules` to `NODE_PATH`.
 
 To run the site: `python3 -m http.server 8000`, then open http://localhost:8000. Opening `index.html` as a `file://` URL doesn't work because the page uses `fetch()`. The cloud container can't reach `cdn.jsdelivr.net`, so KaTeX and fonts don't load there; the site still works and maths shows as raw LaTeX.
 
@@ -71,6 +71,8 @@ New pure logic should go in a new marked block with its own test file. Logic tan
 4. Every route renders with an `h1` and no uncaught error: every subject page, every subtopic quiz, every exam-style test, and the record and settings pages. The failure lists each broken `#route` and its error.
 
 `tests/e2e/flows.test.mjs` drives one student journey through clicks only: Home → Subjects → Specialist Mathematics 1&2 → `vce-spec12-mathematical-induction`, five answers (three right, two wrong), the subtopic's score badge and mastery level change and survive a reload, and the error log's **Practise** button redoes exactly the two misses.
+
+`tests/e2e/a11y.test.mjs` runs axe-core on the home, subject, practice, answered-question, results, exam-style test, record and settings pages in light and dark mode, and on the admin page (it starts `admin/server.py` on a free port). Any serious or critical violation fails it; moderate and minor ones are printed only.
 
 A smoke failure with "uncaught errors" usually means a view threw while rendering. Open that route locally and check the console.
 
