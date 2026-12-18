@@ -17,6 +17,8 @@ const partKeys = d => {
   return keys;
 };
 const isText = s => typeof s === "string" && s.trim().length > 0;
+// $ as a maths delimiter is not allowed; money is fine as \$ (inside maths) or $ before a digit.
+const mathDollar = s => /(?<!\\)\$(?!\d)/.test(s);
 
 for (const sid of files("content/notes")) {
   test(`notes/${sid}.json: keys are real subtopics and every note is well formed`, () => {
@@ -29,7 +31,7 @@ for (const sid of files("content/notes")) {
         assert.ok(Array.isArray(n.example.steps) && n.example.steps.length > 0 && n.example.steps.every(isText), `${slug}: example steps`);
       }
       if ("watch" in n) assert.ok(isText(n.watch), `${slug}: watch`);
-      assert.ok(!JSON.stringify(n).includes("$"), `${slug}: use \\( \\) for maths, not $`);
+      assert.ok(!mathDollar(JSON.stringify(n)), `${slug}: use \\( \\) for maths, not $`);
     }
   });
 }
@@ -44,7 +46,7 @@ for (const sid of files("content/hints")) {
       else assert.ok(singles.has(k), `${k} is not a single question in ${sid}`);
       assert.ok(isText(h), `${k}: empty hint`);
       assert.ok(h.split(/\s+/).length <= 35, `${k}: hint is over 35 words`);
-      assert.ok(!h.includes("$"), `${k}: use \\( \\) for maths, not $`);
+      assert.ok(!mathDollar(h), `${k}: use \\( \\) for maths, not $`);
     }
   });
 }
