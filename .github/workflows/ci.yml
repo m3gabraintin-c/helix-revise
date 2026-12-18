@@ -18,6 +18,12 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.x"
+      - name: Install jsonschema
+        run: python3 -m pip install jsonschema
+      - name: Validate data against schema/
+        run: |
+          python3 scripts/validate_data.py --selftest
+          python3 scripts/validate_data.py
       - name: Unit tests
         run: node --test tests/*.test.mjs
       - name: Verify questions

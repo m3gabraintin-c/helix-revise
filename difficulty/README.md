@@ -2,6 +2,17 @@
 
 Every quiz question gets 1–5 stars and an estimated percentage of students who would answer it correctly. Ratings come from VCAA examination-report statistics where they exist and are marked as estimates where they don't.
 
+## Archived files
+
+`difficulty/reports/` (cached VCAA reports, about 80 MB) and `difficulty/work/` (judge and evidence scratch files) are not on `main`, because neither the site nor `build_difficulty.py` reads them. They are kept on the `difficulty-archive` branch and are gitignored here. To work on evidence or judging again, restore them locally:
+
+```bash
+git fetch origin difficulty-archive
+git restore --source=origin/difficulty-archive -- difficulty/reports difficulty/work
+```
+
+`python3 scripts/fetch_reports.py` can also download the reports again.
+
 ## Pipeline
 
 ```bash
@@ -52,7 +63,6 @@ The models never output stars. Stars come from `p` in code, so the bands are app
 |---|---|---|
 | VCE Units 3&4 | That subject's VCAA exam reports | high |
 | VCE Units 1&2 | No VCAA exam, so no statistics. The Units 3&4 pack is used for similar skills, rated for a Year 11 student. | medium |
-| GCSE Biology | VCAA data does not apply | low |
 
 ## Confidence
 
