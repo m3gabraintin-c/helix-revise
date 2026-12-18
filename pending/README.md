@@ -26,3 +26,7 @@ File: `vce-spec12-partial-fractions-drafts.json`, 5 drafts for `vce-spec12-polyn
 - pp-57 (MCQ): find C with an irreducible quadratic factor. Distractors: B's value or a sign slip on the constant terms (−2), A (3), the numerator's constant (1).
 - pp-58 (written, 3 marks): improper fraction, divide first, then decompose.
 - pp-59 (written, 2 marks): reverse direction, recombine to find the numerator. A first idea (a telescoping sum of 2/(n(n + 2))) was dropped as a repeat of pp-48.
+
+## FreeCode round 1 drafts (added 18 Dec 2026)
+
+Also unreviewed and not on the site, one object per question in the same format: `vce-bio34-drafts.json`, `vce-psych34-drafts.json` and `vce-physics12-drafts.json` (300 each). Their ids end `-dN` and don't follow the live id scheme, so give each one a live id with the subject's existing prefix when it moves into `data/`.
