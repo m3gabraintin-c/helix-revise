@@ -18,3 +18,7 @@ node_modules/
 db/helix.sqlite
 db/helix.sqlite-journal
 __pycache__/
+
+# Difficulty pipeline scratch, kept on the difficulty-archive branch (not read by the site or build_difficulty.py)
+difficulty/reports/
+difficulty/work/
