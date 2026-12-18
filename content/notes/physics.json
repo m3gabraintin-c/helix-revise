@@ -1,0 +1,672 @@
+{
+  "physics-1-1": {
+    "points": [
+      "Newton's law of gravitation: two point masses attract each other with \\(F = G m_1 m_2 / r^2\\), where \\(r\\) is the distance between their centres.",
+      "The constant is \\(G = 6.67 × 10^{-11}\\) N m² kg⁻²; the force is always attractive and acts along the line joining the centres.",
+      "The force obeys an inverse square law: doubling \\(r\\) divides \\(F\\) by 4, and tripling \\(r\\) divides it by 9.",
+      "Each mass feels the same size of force (Newton's third law), but the lighter mass has the larger acceleration.",
+      "Every mass attracts every other mass, so gravity is never zero anywhere; it is only very small far from large masses."
+    ],
+    "example": {
+      "question": "Two identical planets, each of mass 6.0 × 10²⁴ kg, have their centres 3.0 × 10⁸ m apart. Calculate the gravitational force between them. (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+      "steps": [
+        "\\(F = G m_1 m_2 / r^2\\)",
+        "\\(F = (6.67 × 10^{-11}) × (6.0 × 10^{24})^2 / (3.0 × 10^8)^2\\)",
+        "Top: \\(6.67 × 10^{-11} × 36 × 10^{48} = 2.40 × 10^{39}\\); bottom: \\((3.0 × 10^8)^2 = 9.0 × 10^{16}\\)",
+        "\\(F = 2.40 × 10^{39} / 9.0 × 10^{16} = 2.7 × 10^{22}\\) N"
+      ],
+      "answer": "\\(F ≈ 2.7 × 10^{22}\\) N, attractive: each planet pulls the other towards its own centre."
+    },
+    "watch": "Using a planet's radius instead of the centre-to-centre distance, or forgetting to square \\(r\\) in the denominator."
+  },
+  "physics-1-2": {
+    "points": [
+      "Gravitational field strength \\(g\\) at a point is the force per unit mass on a small test mass there: \\(g = F/m\\), measured in N kg⁻¹.",
+      "Outside a spherical mass, \\(g = GM/r^2\\), where \\(r\\) is measured from the centre of the mass.",
+      "Field strength is a vector pointing towards the mass; field lines closer together mean a stronger field.",
+      "At Earth's surface \\(g\\) is about 9.8 N kg⁻¹; at altitude \\(h\\) above the surface use \\(r = R + h\\).",
+      "Weightlessness in orbit is free fall, not zero gravity: astronauts and the station accelerate towards Earth together, so the normal force on them is zero."
+    ],
+    "example": {
+      "question": "Planet X has 3.0 times Earth's mass and 1.5 times Earth's radius. Calculate the gravitational field strength at its surface, given that g at Earth's surface is 9.8 N kg⁻¹.",
+      "steps": [
+        "\\(g = GM/R^2\\), so the ratio is \\(g_X/g_{Earth} = (M_X/M_{Earth}) / (R_X/R_{Earth})^2\\)",
+        "ratio = \\(3.0 / 1.5^2 = 3.0/2.25 = 1.33\\)",
+        "\\(g_X = 1.33 × 9.8 = 13.1\\) N kg⁻¹"
+      ],
+      "answer": "The field strength at the surface of planet X is about 13 N kg⁻¹."
+    },
+    "watch": "Forgetting to square the radius ratio (which would give 20 N kg⁻¹, too big), and saying astronauts float because there is no gravity at their altitude."
+  },
+  "physics-1-3": {
+    "points": [
+      "Gravity supplies the centripetal force for a circular orbit: \\(GMm/r^2 = mv^2/r\\), so \\(v = \\sqrt{GM/r}\\).",
+      "The orbital period is \\(T = 2\\pi r/v = 2\\pi\\sqrt{r^3/(GM)}\\); this is Kepler's third law, \\(T^2 \\propto r^3\\).",
+      "A satellite in a circular orbit has constant speed but changing velocity, so the net force is not zero; it points to the centre of the orbit.",
+      "A lower orbit means a faster speed and a shorter period; a geostationary orbit needs \\(T\\) = 24 h and lies above the equator.",
+      "The satellite's own mass cancels from \\(v\\) and \\(T\\), so heavy and light satellites at the same radius orbit at the same speed."
+    ],
+    "example": {
+      "question": "A communications satellite orbits at a radius of 4.2 × 10⁷ m from Earth's centre. Show that its period is about 24 hours. (GM = 3.98 × 10¹⁴ m³ s⁻² for Earth)",
+      "steps": [
+        "\\(T = 2\\pi\\sqrt{r^3/(GM)}\\)",
+        "\\(r^3 = (4.2 × 10^7)^3 = 7.41 × 10^{22}\\) m³, so \\(r^3/(GM) = 7.41 × 10^{22} / 3.98 × 10^{14} = 1.86 × 10^8\\) s²",
+        "\\(T = 2\\pi\\sqrt{1.86 × 10^8} = 2\\pi × 1.36 × 10^4 = 8.6 × 10^4\\) s",
+        "In hours: \\(8.6 × 10^4 ÷ 3600 ≈ 23.8\\) h, which is about 24 hours."
+      ],
+      "answer": "\\(T ≈ 8.6 × 10^4\\) s ≈ 23.8 h, so the orbit is very nearly geostationary."
+    },
+    "watch": "Putting the satellite's mass into the formula, using the altitude instead of the radius from Earth's centre, and mixing up the orbital radius \\(r\\) with the period \\(T\\)."
+  },
+  "physics-1-4": {
+    "points": [
+      "The area under a gravitational force–distance graph is the work done, so it equals the change in gravitational potential energy: \\(W = \\int F\\,dr\\).",
+      "The area under a field strength–distance (\\(g\\)–\\(r\\)) graph is the change in gravitational potential energy per kilogram, \\(\\Delta U/m\\).",
+      "\\(\\Delta U = mg\\Delta h\\) only works for a uniform field; over large distances \\(g\\) changes with \\(r\\), so use the graph or \\(\\Delta U = GMm(1/r_1 - 1/r_2)\\).",
+      "The total area under Earth's \\(g\\)–\\(r\\) graph from the surface to infinity is \\(GM/R ≈ 6.25 × 10^7\\) J kg⁻¹; this gives the escape speed \\(v = \\sqrt{2GM/R} ≈ 1.1 × 10^4\\) m s⁻¹.",
+      "For an object falling from rest far away, the energy gained per kilogram equals the area under the graph, so \\(\\tfrac{1}{2}v^2 = \\text{area}\\) and \\(v = \\sqrt{2 × \\text{area}}\\)."
+    ],
+    "example": {
+      "question": "A 2.0 kg meteoroid starts from rest far from Earth. The area under the g–r graph from its starting point to the ground is 6.0 × 10⁷ J kg⁻¹. Ignoring air resistance, find its speed at the ground.",
+      "steps": [
+        "Energy gained per kilogram = area = 6.0 × 10⁷ J kg⁻¹ (for 2.0 kg the total energy gained is \\(2.0 × 6.0 × 10^7 = 1.2 × 10^8\\) J).",
+        "All of this becomes kinetic energy: \\(\\tfrac{1}{2}v^2 = 6.0 × 10^7\\)",
+        "\\(v = \\sqrt{2 × 6.0 × 10^7} = \\sqrt{1.2 × 10^8}\\)",
+        "\\(v = 1.1 × 10^4\\) m s⁻¹; the meteoroid's mass cancels, so the same area gives the same speed for any mass."
+      ],
+      "answer": "\\(v ≈ 1.1 × 10^4\\) m s⁻¹ (about 11 km s⁻¹)."
+    },
+    "watch": "Forgetting the factor of 2 when turning energy per kilogram into speed, or using \\(mgh\\) with \\(g\\) = 9.8 over thousands of kilometres."
+  },
+  "physics-2-1": {
+    "points": [
+      "Coulomb's law: \\(F = k q_1 q_2 / r^2\\), with \\(k = 8.99 × 10^9\\) N m² C⁻²; like charges repel and opposite charges attract.",
+      "Electric field strength \\(E = F/q\\), in N C⁻¹ or V m⁻¹, is the force per unit positive charge; it points the way a positive charge would be pushed.",
+      "Around a point charge, \\(E = kq/r^2\\); the field points away from a positive charge and towards a negative charge.",
+      "Between charged parallel plates the field is uniform: \\(E = V/d\\), and a negative charge such as an electron accelerates towards the positive plate.",
+      "Convert μC to 10⁻⁶ C and nC to 10⁻⁹ C before calculating, and state the direction as well as the size of a force."
+    ],
+    "example": {
+      "question": "A point charge of +4.0 nC is fixed in place. Calculate the electric field strength at a point 0.20 m away, and the force on an electron placed at that point. (\\(k = 8.99 × 10^9\\) N m² C⁻², \\(e = 1.6 × 10^{-19}\\) C)",
+      "steps": [
+        "\\(E = kq/r^2 = (8.99 × 10^9 × 4.0 × 10^{-9}) / (0.20)^2\\)",
+        "\\(E = 35.96 / 0.040 = 8.99 × 10^2\\) N C⁻¹, directed away from the positive charge",
+        "\\(F = qE = 1.6 × 10^{-19} × 8.99 × 10^2 = 1.44 × 10^{-16}\\) N",
+        "The electron is negative, so the force is opposite to the field: towards the +4.0 nC charge."
+      ],
+      "answer": "\\(E ≈ 9.0 × 10^2\\) N C⁻¹ away from the charge; \\(F ≈ 1.4 × 10^{-16}\\) N towards the charge."
+    },
+    "watch": "Forgetting to square \\(r\\), mixing up μC (10⁻⁶ C) and nC (10⁻⁹ C), and saying an electron accelerates along the field instead of against it."
+  },
+  "physics-2-2": {
+    "points": [
+      "A long straight wire carrying a current makes a circular magnetic field around itself; the field is strongest close to the wire and weakens with distance.",
+      "Right-hand grip rule for a wire: point the right thumb along the current, and the curled fingers give the direction of the field.",
+      "For a current loop or solenoid the rule is the same: curl the right fingers with the current, and the thumb points to the north pole (the end where field lines leave).",
+      "Magnetic field lines are closed loops that never cross or end: outside a magnet they run from north to south, and inside from south to north.",
+      "Closely spaced field lines mean a stronger field, so the field is strongest near the poles of a bar magnet."
+    ],
+    "example": {
+      "question": "A long straight wire runs north–south and carries a current of 5.0 A towards the north. Calculate the magnetic field strength at a point 0.10 m from the wire, and state its direction at a point on the bench directly east of the wire.",
+      "steps": [
+        "\\(B = \\mu_0 I/(2\\pi r)\\), with \\(\\mu_0 = 4\\pi × 10^{-7}\\) T m A⁻¹",
+        "\\(B = (4\\pi × 10^{-7} × 5.0)/(2\\pi × 0.10) = (2 × 10^{-7} × 5.0)/0.10\\)",
+        "\\(B = 1.0 × 10^{-5}\\) T",
+        "Grip rule: the thumb points north; at a point east of the wire the fingers curl vertically downwards."
+      ],
+      "answer": "\\(B = 1.0 × 10^{-5}\\) T (10 μT), directed vertically downwards at the point east of the wire."
+    },
+    "watch": "Using the left hand or pointing the thumb along the field instead of the current, and expecting magnetic field lines to start and stop instead of forming closed loops."
+  },
+  "physics-2-3": {
+    "points": [
+      "A current-carrying wire in a magnetic field feels a force \\(F = IlB\\sin\\theta\\), where \\(\\theta\\) is the angle between the wire and the field; the force is zero when the wire is parallel to the field.",
+      "A moving charge feels \\(F = qvB\\sin\\theta\\); use the right-hand palm rule (thumb = conventional current, fingers = field, palm = force).",
+      "The magnetic force is always at right angles to the velocity, so it does no work: it changes direction only, never speed.",
+      "A charge moving perpendicular to a uniform field travels in a circle: \\(qvB = mv^2/r\\), so \\(r = mv/(qB)\\).",
+      "A DC motor uses a split-ring commutator to reverse the current in the coil every half turn, so the torque keeps acting in the same direction."
+    ],
+    "example": {
+      "question": "A proton (\\(q = 1.6 × 10^{-19}\\) C, \\(m = 1.67 × 10^{-27}\\) kg) moves at 2.0 × 10⁵ m s⁻¹ at right angles to a uniform magnetic field of 0.50 T. Calculate the magnetic force on it and the radius of its circular path.",
+      "steps": [
+        "\\(F = qvB = 1.6 × 10^{-19} × 2.0 × 10^5 × 0.50 = 1.6 × 10^{-14}\\) N",
+        "The force is perpendicular to the velocity, so it is the centripetal force: \\(qvB = mv^2/r\\)",
+        "\\(r = mv/(qB) = (1.67 × 10^{-27} × 2.0 × 10^5)/(1.6 × 10^{-19} × 0.50)\\)",
+        "\\(r = 3.34 × 10^{-22} / 8.0 × 10^{-20} = 4.2 × 10^{-3}\\) m"
+      ],
+      "answer": "\\(F = 1.6 × 10^{-14}\\) N; radius \\(r ≈ 4.2\\) mm."
+    },
+    "watch": "Using the electron mass for a proton, rearranging \\(qvB = mv^2/r\\) as \\(r = qB/(mv)\\), and expecting the magnetic force to speed the proton up."
+  },
+  "physics-2-4": {
+    "points": [
+      "A synchrotron accelerates charged particles such as electrons with electric fields (in the linac, the booster ring and the radio-frequency cavities of the storage ring).",
+      "Magnets bend and focus the beam; the magnetic force is perpendicular to the velocity, so it changes direction but does no work and cannot increase kinetic energy.",
+      "The Australian Synchrotron is at Clayton, Victoria: an electron gun produces electrons, the linac and booster ring accelerate them, and they circulate at about 3 GeV in the storage ring.",
+      "Beamlines carry off the synchrotron light (intense X-rays and other wavelengths) for research such as protein crystallography, medical imaging and materials science.",
+      "Faster particles are harder to bend, so a high-energy storage ring needs strong bending magnets and a large radius."
+    ],
+    "example": {
+      "question": "Describe the job of the electron gun, linac, booster ring, storage ring and beamlines in the Australian Synchrotron.",
+      "steps": [
+        "Electron gun: produces electrons (by thermionic emission) and gives them their first acceleration through an electric field.",
+        "Linac: a straight tube of electric fields that accelerates the electrons to near light speed; booster ring: a small ring that accelerates them further.",
+        "Storage ring: a large ring of bending magnets that steers the electrons in a circle while radio-frequency cavities top up their energy, so the electrons give off synchrotron light.",
+        "Beamlines: channels that guide that light to experimental stations for X-ray diffraction and other research."
+      ],
+      "answer": "The electron gun makes the electrons, the linac and booster ring accelerate them with electric fields, the storage ring bends them with magnets so they emit synchrotron light, and the beamlines use that light for research."
+    },
+    "watch": "Saying magnets accelerate the particles (they only steer them, because the magnetic force does no work), and placing the Australian Synchrotron in Sydney or at Lucas Heights (that is the OPAL reactor)."
+  },
+  "physics-3-1": {
+    "points": [
+      "Newton's first law: an object stays at rest or moves at constant velocity unless a net external force acts on it.",
+      "Newton's second law: \\(F_{net} = ma\\); the acceleration is in the same direction as the net force.",
+      "Newton's third law: if A pushes B, then B pushes A with an equal force in the opposite direction; the two forces act on different objects, so they never cancel.",
+      "Draw a free-body diagram and resolve the forces along and perpendicular to the motion before applying \\(F_{net} = ma\\).",
+      "For a connected system such as a trolley and a hanging mass, the net driving force acts on the total mass: \\(a = F_{net}/(m_1 + m_2)\\).",
+      "At terminal velocity the drag force equals the weight, so the net force and acceleration are zero."
+    ],
+    "example": {
+      "question": "A 1500 kg lift is pulled upwards by a cable. Find the tension in the cable when the lift accelerates upwards at 2.0 m s⁻². Take \\(g = 9.8\\) m s⁻².",
+      "steps": [
+        "Free-body diagram: tension \\(T\\) up, weight \\(mg\\) down.",
+        "\\(F_{net} = ma\\) upwards: \\(T - mg = ma\\)",
+        "\\(T = m(g + a) = 1500 × (9.8 + 2.0) = 1500 × 11.8\\)",
+        "\\(T = 1.77 × 10^4\\) N"
+      ],
+      "answer": "The tension is about \\(1.8 × 10^4\\) N upwards."
+    },
+    "watch": "Using \\(T = mg\\) for an accelerating lift (or \\(m(g - a)\\) when it speeds up), and thinking the lift's pull on the cable and the cable's pull on the lift cancel out."
+  },
+  "physics-3-2": {
+    "points": [
+      "Treat projectile motion as two independent motions: constant velocity horizontally and constant acceleration \\(g\\) vertically.",
+      "Horizontal: \\(v_x = u\\cos\\theta\\) stays constant and \\(x = u\\cos\\theta × t\\). Vertical: \\(v_y = u\\sin\\theta - gt\\) and \\(y = u\\sin\\theta × t - \\tfrac{1}{2}gt^2\\).",
+      "For a launch from level ground back to the same height, the time of flight is \\(t = 2u\\sin\\theta/g\\), the range is \\(R = u^2\\sin 2\\theta/g\\), and the maximum range occurs at 45°.",
+      "At the highest point the vertical velocity is zero but the horizontal velocity is not, so the speed there is \\(u\\cos\\theta\\).",
+      "For a horizontal launch the initial vertical velocity is zero, so \\(t = \\sqrt{2h/g}\\) and the drop does not depend on the horizontal speed."
+    ],
+    "example": {
+      "question": "A ball is kicked from level ground at 20 m s⁻¹ at 30° above the horizontal. Ignoring air resistance, find its time of flight, maximum height and horizontal range. Take \\(g = 9.8\\) m s⁻².",
+      "steps": [
+        "Components: \\(u_x = 20\\cos 30° = 17.3\\) m s⁻¹ and \\(u_y = 20\\sin 30° = 10\\) m s⁻¹",
+        "Time of flight: \\(t = 2u_y/g = 2 × 10/9.8 = 2.04\\) s",
+        "Maximum height: \\(h = u_y^2/(2g) = 100/19.6 = 5.1\\) m",
+        "Range: \\(R = u_x t = 17.3 × 2.04 = 35\\) m (check: \\(u^2\\sin 60°/g = 400 × 0.866/9.8 = 35\\) m)"
+      ],
+      "answer": "Time of flight ≈ 2.0 s, maximum height ≈ 5.1 m, range ≈ 35 m."
+    },
+    "watch": "Mixing up sine and cosine for the components, and setting the speed to zero at the top when only the vertical component of the velocity is zero."
+  },
+  "physics-3-3": {
+    "points": [
+      "Uniform circular motion means constant speed but changing velocity direction, so the acceleration is centripetal (towards the centre) and has size \\(a = v^2/r\\).",
+      "The net force needed is \\(F = mv^2/r = 4\\pi^2mr/T^2\\), directed towards the centre; there is no real outward 'centrifugal' force.",
+      "On a flat curve, sideways friction supplies the centripetal force; the maximum safe speed is reached when \\(\\mu mg = mv^2/r\\).",
+      "On a frictionless banked curve, \\(N\\sin\\theta = mv^2/r\\) and \\(N\\cos\\theta = mg\\), so \\(\\tan\\theta = v^2/(rg)\\).",
+      "At the top of a vertical loop, gravity alone can supply the centripetal force at minimum speed: \\(mg = mv^2/r\\), so \\(v = \\sqrt{gr}\\)."
+    ],
+    "example": {
+      "question": "A curve of radius 80 m is to be banked so that a car travelling at 20 m s⁻¹ can get around it with no friction. Calculate the banking angle. Take \\(g = 9.8\\) m s⁻².",
+      "steps": [
+        "With no friction the normal force supplies the centripetal force: \\(N\\sin\\theta = mv^2/r\\)",
+        "Vertically the forces balance: \\(N\\cos\\theta = mg\\)",
+        "Divide the two equations: \\(\\tan\\theta = v^2/(rg) = (20)^2/(80 × 9.8) = 400/784 = 0.510\\)",
+        "\\(\\theta = \\tan^{-1}(0.510) = 27°\\)"
+      ],
+      "answer": "The curve should be banked at about 27° to the horizontal."
+    },
+    "watch": "Writing \\(N\\sin\\theta\\) as the vertical force or \\(N\\cos\\theta\\) as the horizontal one, and adding an outward 'centrifugal force' that does not exist in the ground frame."
+  },
+  "physics-3-4": {
+    "points": [
+      "Momentum is \\(p = mv\\), a vector; in an isolated collision or explosion, total momentum before equals total momentum after.",
+      "Impulse is the change in momentum: \\(J = F\\Delta t = \\Delta p\\); a longer contact time gives a smaller force for the same change in momentum (the reason for airbags and crumple zones).",
+      "When an object bounces back, its change in momentum uses the reversal of direction: \\(\\Delta p = m(v_{final} - v_{initial})\\) with one direction taken as positive.",
+      "Work is \\(W = Fs\\cos\\theta\\), the component of force along the displacement times the distance; only that component transfers energy.",
+      "Kinetic energy is \\(E_k = \\tfrac{1}{2}mv^2\\), gravitational potential energy near Earth is \\(mg\\Delta h\\), and work done against friction becomes heat.",
+      "A collision is elastic if total kinetic energy is conserved, and inelastic if some kinetic energy is converted to other forms; momentum is conserved in both."
+    ],
+    "example": {
+      "question": "A 0.20 kg ball moving east at 6.0 m s⁻¹ is struck by a bat and moves west at 8.0 m s⁻¹. The contact lasts 0.040 s. Find the magnitude of the impulse and the average force on the ball.",
+      "steps": [
+        "Take east as positive: \\(u = +6.0\\) m s⁻¹ and \\(v = -8.0\\) m s⁻¹",
+        "\\(\\Delta p = m(v - u) = 0.20 × (-8.0 - 6.0) = -2.8\\) N s",
+        "Impulse magnitude = 2.8 N s; the minus sign means it points west.",
+        "\\(F = \\Delta p/\\Delta t = 2.8/0.040 = 70\\) N west"
+      ],
+      "answer": "Impulse = 2.8 N s directed west; average force ≈ 70 N west."
+    },
+    "watch": "Subtracting the speeds when the ball reverses direction (the change in momentum is larger than \\(m\\Delta v\\) of the speeds), and using \\(W = Fs\\) without the cosine when the force is at an angle to the motion."
+  },
+  "physics-4-1": {
+    "points": [
+      "An inertial frame of reference is one that is not accelerating (at rest or moving at constant velocity relative to another inertial frame).",
+      "First postulate: the laws of physics have the same form in all inertial frames, so no inertial frame is a special 'rest' frame.",
+      "Second postulate: the speed of light in a vacuum is \\(c = 3.0 × 10^8\\) m s⁻¹ for all inertial observers, whatever the motion of the source or the observer.",
+      "The Michelson–Morley experiment looked for a change in the interference pattern as Earth moved through the supposed aether and found none, giving no evidence for an aether.",
+      "Consequences: simultaneity is relative, moving clocks run slow (time dilation) and moving lengths contract; time intervals, lengths and kinetic energy are not the same for all observers."
+    ],
+    "example": {
+      "question": "State what an inertial frame of reference is, and explain why the speed of light is described as invariant. Refer to the Michelson–Morley experiment.",
+      "steps": [
+        "An inertial frame is a non-accelerating frame: one that is at rest or moving at constant velocity relative to another inertial frame.",
+        "The Michelson–Morley experiment split a light beam, sent it in two perpendicular directions and recombined it; as Earth moved through the supposed aether, a shift in the interference fringes was expected.",
+        "No fringe shift was detected at any time of year (a 'null result'), so there was no evidence of an aether or of a preferred frame.",
+        "Einstein took the speed of light in a vacuum to be the same for every inertial observer, independent of the motion of the source or observer; this is the second postulate."
+      ],
+      "answer": "An inertial frame is a non-accelerating frame; the speed of light in a vacuum is the same for all inertial observers, as the null result of Michelson–Morley supported and Einstein's second postulate states."
+    },
+    "watch": "Saying the speed of light depends on the motion of the source or observer, or adding the observer's speed to \\(c\\); the whole point is that \\(c\\) is the same for everyone."
+  },
+  "physics-4-2": {
+    "points": [
+      "The Lorentz factor is \\(\\gamma = 1/\\sqrt{1 - v^2/c^2}\\); it is always at least 1 and is close to 1 for everyday speeds.",
+      "A moving clock runs slow as measured in the observer's frame: \\(\\Delta t = \\gamma\\Delta t_0\\), where \\(\\Delta t_0\\) is the proper time measured by a clock at rest with the events.",
+      "Proper time is the shortest time between two events and is measured in the frame where the two events happen at the same place.",
+      "Rearranging gives \\(v = c\\sqrt{1 - 1/\\gamma^2}\\): a Lorentz factor of 5 gives \\(v = 0.98c\\).",
+      "The effect is unnoticeable at everyday speeds (γ = 1.0000000001 at 10 m s⁻¹) but large for particles and spacecraft near \\(c\\)."
+    ],
+    "example": {
+      "question": "A particle with a proper lifetime of 0.50 μs travels through the laboratory at 0.80c. Calculate the Lorentz factor, the lifetime measured in the laboratory, and the distance the particle travels before it decays.",
+      "steps": [
+        "\\(\\gamma = 1/\\sqrt{1 - 0.80^2} = 1/\\sqrt{0.36} = 1.67\\) (exactly 5/3)",
+        "\\(\\Delta t = \\gamma\\Delta t_0 = 1.667 × 0.50 = 0.83\\) μs",
+        "\\(d = v\\Delta t = (0.80 × 3.0 × 10^8) × (0.83 × 10^{-6})\\)",
+        "\\(d = 2.4 × 10^8 × 8.3 × 10^{-7} = 2.0 × 10^2\\) m"
+      ],
+      "answer": "\\(\\gamma = 1.67\\); laboratory lifetime ≈ 0.83 μs; distance travelled ≈ 200 m."
+    },
+    "watch": "Swapping proper time and dilated time (the moving clock's reading is the smaller, proper time), and forgetting to take the square root when finding \\(v\\) from \\(\\gamma\\)."
+  },
+  "physics-4-3": {
+    "points": [
+      "Length contraction: an object moving relative to an observer is shortened along its direction of motion: \\(L = L_0/\\gamma\\), where \\(L_0\\) is its proper length.",
+      "Proper length is measured in the frame in which the object is at rest; it is the longest length any observer measures.",
+      "There is no contraction in directions perpendicular to the motion.",
+      "Muon evidence: cosmic-ray muons reach sea level in far greater numbers than their short lab-frame half-life allows, because in the Earth frame their lifetime is dilated and in the muon frame the atmosphere is contracted.",
+      "Time dilation and length contraction are two views of the same physics; observers in relative motion disagree on lengths and times but agree on the speed of light."
+    ],
+    "example": {
+      "question": "A rod has a proper length of 2.0 m and moves at 0.80c along its length relative to a laboratory. Calculate its length as measured in the laboratory frame.",
+      "steps": [
+        "\\(\\gamma = 1/\\sqrt{1 - 0.80^2} = 1/\\sqrt{0.36} = 1.67\\)",
+        "\\(L = L_0/\\gamma\\)",
+        "\\(L = 2.0/1.667 = 1.2\\) m"
+      ],
+      "answer": "The moving rod is measured to be 1.2 m long, contracted along its direction of motion."
+    },
+    "watch": "Multiplying by \\(\\gamma\\) instead of dividing (contracted length must be smaller than proper length), and applying the contraction to the height or width instead of the direction of motion."
+  },
+  "physics-4-4": {
+    "points": [
+      "Mass is a form of energy: rest energy is \\(E_0 = mc^2\\), with \\(c^2 = 9.0 × 10^{16}\\) m² s⁻², so a tiny mass represents a huge energy.",
+      "Total energy of a moving object is \\(E = \\gamma mc^2\\), and kinetic energy is \\(E_k = (\\gamma - 1)mc^2\\); at low speeds this is close to \\(\\tfrac{1}{2}mv^2\\).",
+      "In nuclear reactions the total mass after is slightly less than before; the mass defect \\(\\Delta m\\) is released as energy \\(E = \\Delta mc^2\\) (and \\(1\\) u = 931.5 MeV).",
+      "Mass–energy is conserved together: mass can vanish only if an equivalent amount of energy appears, and energy can become mass (as in particle–antiparticle creation).",
+      "In the Sun, hydrogen fusion converts about 0.7% of the mass involved into energy, which is why the Sun can shine for billions of years."
+    ],
+    "example": {
+      "question": "The Sun radiates energy at a rate of 3.8 × 10²⁶ W. Calculate the mass the Sun loses each second because of this radiation. (\\(c = 3.0 × 10^8\\) m s⁻¹)",
+      "steps": [
+        "Energy radiated each second: \\(E = Pt = 3.8 × 10^{26} × 1 = 3.8 × 10^{26}\\) J",
+        "\\(E = mc^2\\), so \\(m = E/c^2\\)",
+        "\\(m = 3.8 × 10^{26} / (3.0 × 10^8)^2 = 3.8 × 10^{26} / 9.0 × 10^{16}\\)",
+        "\\(m = 4.2 × 10^9\\) kg"
+      ],
+      "answer": "The Sun loses about \\(4.2 × 10^9\\) kg of mass every second (about 4 million tonnes)."
+    },
+    "watch": "Forgetting to square \\(c\\), and using \\(E = \\tfrac{1}{2}mc^2\\) or \\(mc^2/2\\) (there is no factor of one half in \\(E = mc^2\\))."
+  },
+  "physics-5-1": {
+    "points": [
+      "Magnetic flux is \\(\\Phi = B A_\\perp = BA\\cos\\theta\\), where \\(A_\\perp\\) is the area perpendicular to the field; the unit is the weber (Wb), and Wb = T m².",
+      "Flux is maximum when the field is perpendicular to the coil's plane and zero when the field lies in the plane of the coil.",
+      "Faraday's law: the size of the induced emf is the rate of change of flux linkage: \\(\\varepsilon = -N\\Delta\\Phi/\\Delta t\\), where \\(N\\) is the number of turns.",
+      "An emf is induced only while the flux is changing; steady flux, however large, gives zero emf.",
+      "When a field reverses direction, the flux change is the sum of the initial and final sizes (\\(2BA\\)), not their difference."
+    ],
+    "example": {
+      "question": "A 200-turn coil of area 0.020 m² lies perpendicular to a 0.50 T magnetic field. The field is reversed to −0.50 T in 0.10 s. Calculate the magnitude of the average induced emf.",
+      "steps": [
+        "Initial flux per turn: \\(\\Phi_i = BA = 0.50 × 0.020 = 0.010\\) Wb",
+        "Final flux per turn: \\(\\Phi_f = -0.50 × 0.020 = -0.010\\) Wb",
+        "Change in flux: \\(|\\Delta\\Phi| = 0.010 - (-0.010) = 0.020\\) Wb per turn",
+        "\\(\\varepsilon = N|\\Delta\\Phi|/\\Delta t = 200 × 0.020/0.10 = 40\\) V"
+      ],
+      "answer": "The average induced emf is 40 V."
+    },
+    "watch": "Forgetting the number of turns \\(N\\), not squaring the area correctly if it is given in cm², and taking the flux change as 0.010 Wb when the field is reversed."
+  },
+  "physics-5-2": {
+    "points": [
+      "Lenz's law: the induced current (and its magnetic field) always opposes the change in flux that caused it; this is a consequence of conservation of energy.",
+      "To find the direction: work out whether the flux is increasing or decreasing, decide which field the induced current must add to oppose that change, then use the right-hand grip rule.",
+      "For a closed loop where the flux into the page is decreasing, the induced current flows clockwise (viewed from the front) so it adds field into the page.",
+      "A magnet pushed into a coil repels the coil's induced pole; pulling it out attracts it, so work must always be done against the opposing effect.",
+      "Eddy currents are induced in solid conductors for the same reason; they oppose the motion (useful in brakes) and cause energy loss as heat.",
+      "An emf can exist without a current (open circuit); there is an opposing force only when a current can actually flow."
+    ],
+    "example": {
+      "question": "A flat loop of wire lies in the plane of the page in a magnetic field directed into the page. The field strength is decreasing. State the direction of the induced current viewed from the front, and explain your reasoning.",
+      "steps": [
+        "The flux into the page through the loop is decreasing.",
+        "By Lenz's law the induced current must try to maintain that flux, so it must produce a magnetic field into the page.",
+        "Using the right-hand grip rule, a field into the page needs a clockwise current (viewed from the front).",
+        "The induced current therefore flows clockwise; it opposes the decrease rather than causing it."
+      ],
+      "answer": "The induced current is clockwise when viewed from the front."
+    },
+    "watch": "Choosing the current that produces more of the original change instead of opposing it, and mixing up clockwise and anticlockwise for 'into the page' when viewed from the front."
+  },
+  "physics-5-3": {
+    "points": [
+      "An AC generator (alternator) uses slip rings, so each end of the coil is always connected to the same terminal and the output alternates (a sine wave for a coil rotating in a uniform field).",
+      "A DC generator uses a split-ring commutator, which swaps the connections every half turn; the output is a series of half-sine pulses all of the same polarity.",
+      "For a sine wave, \\(V_{peak} = \\sqrt{2}\\,V_{rms}\\) and \\(I_{peak} = \\sqrt{2}\\,I_{rms}\\); also \\(V_{peak-to-peak} = 2V_{peak}\\).",
+      "RMS values are the steady DC values that would deliver the same average power to a resistor; for a sine wave they equal \\(V_{peak}/\\sqrt{2}\\).",
+      "The peak output of a generator rises with more turns, a stronger field, a larger coil area and a faster rotation (\\(\\varepsilon = NBA\\omega\\) for a coil rotating at angular frequency \\(\\omega\\)).",
+      "Australian mains is about 230 V RMS at 50 Hz, giving a peak of about 325 V and a period of 0.020 s."
+    ],
+    "example": {
+      "question": "An AC generator produces a sinusoidal output with a peak voltage of 340 V at 50 Hz. Calculate the RMS voltage, the peak-to-peak voltage and the period.",
+      "steps": [
+        "\\(V_{rms} = V_{peak}/\\sqrt{2} = 340/1.414 = 240\\) V",
+        "\\(V_{peak-to-peak} = 2V_{peak} = 2 × 340 = 680\\) V",
+        "\\(T = 1/f = 1/50 = 0.020\\) s",
+        "So the output is 240 V RMS, swinging between +340 V and −340 V every 0.020 s."
+      ],
+      "answer": "\\(V_{rms} ≈ 240\\) V; peak-to-peak = 680 V; \\(T = 0.020\\) s."
+    },
+    "watch": "Multiplying by \\(\\sqrt{2}\\) when converting from peak to RMS (RMS is the smaller value), and thinking RMS is the average of a sine wave (the average is zero)."
+  },
+  "physics-5-4": {
+    "points": [
+      "A transformer changes AC voltages using mutual induction between two coils on a soft-iron core; it works only with AC, because steady DC gives no changing flux.",
+      "Ideal transformer voltage ratio: \\(V_s/V_p = N_s/N_p\\); a step-up transformer has more turns on the secondary, a step-down transformer fewer.",
+      "For an ideal transformer the input and output power are equal: \\(V_p I_p = V_s I_s\\), so stepping voltage up steps current down.",
+      "Transmission losses are \\(P_{loss} = I^2 R\\) in the lines; for a fixed power \\(P = VI\\), raising the transmission voltage lowers \\(I\\) and cuts losses.",
+      "If the transmission voltage is raised by a factor \\(k\\), the line current falls by \\(k\\) and the power lost falls by \\(k^2\\)."
+    ],
+    "example": {
+      "question": "A power station transmits 5.0 MW to a town through lines of total resistance 4.0 Ω. Calculate the power lost in the lines when the transmission voltage is 25 kV, and again when it is 250 kV.",
+      "steps": [
+        "At 25 kV: \\(I = P/V = 5.0 × 10^6/2.5 × 10^4 = 200\\) A",
+        "\\(P_{loss} = I^2R = (200)^2 × 4.0 = 1.6 × 10^5\\) W = 160 kW",
+        "At 250 kV: \\(I = 5.0 × 10^6/2.5 × 10^5 = 20\\) A",
+        "\\(P_{loss} = (20)^2 × 4.0 = 1600\\) W = 1.6 kW"
+      ],
+      "answer": "Losses are 160 kW at 25 kV and 1.6 kW at 250 kV: raising the voltage 10 times cuts the loss to 1/100."
+    },
+    "watch": "Using \\(P_{loss} = V^2/R\\) with the transmission voltage (you must use \\(I^2R\\) with the line current), and thinking a transformer can step up power as well as voltage."
+  },
+  "physics-6-1": {
+    "points": [
+      "A wave is a transfer of energy by travelling oscillations; the wave equation is \\(v = f\\lambda\\), where \\(f\\) is frequency in hertz and \\(\\lambda\\) is wavelength in metres.",
+      "Frequency is set by the source and does not change when a wave enters a new medium; the speed and wavelength do change.",
+      "Electromagnetic waves are transverse oscillations of electric and magnetic fields at right angles to each other and to the direction of travel; they need no medium.",
+      "All EM waves travel at \\(c = 3.0 × 10^8\\) m s⁻¹ in a vacuum; in a medium such as water or glass they slow down, which is why light bends on entering glass.",
+      "The EM spectrum runs from radio waves (long wavelength, low frequency) through microwaves, infrared, visible, ultraviolet, X-rays to gamma rays (short wavelength, high frequency); visible light is roughly 400–700 nm, with violet at the short-wavelength end.",
+      "Foucault's result that light travels more slowly in water than in air supported the wave model (which predicts slowing in a denser medium) over Newton's particle model."
+    ],
+    "example": {
+      "question": "An FM radio station broadcasts at a frequency of 101.5 MHz. Calculate the wavelength of the signal in air, taking \\(c = 3.0 × 10^8\\) m s⁻¹. Does the signal need a medium to travel through?",
+      "steps": [
+        "\\(v = f\\lambda\\), so \\(\\lambda = c/f\\)",
+        "\\(\\lambda = 3.0 × 10^8 / 101.5 × 10^6\\)",
+        "\\(\\lambda = 2.96\\) m",
+        "Radio waves are electromagnetic, so they travel through the vacuum of space without a medium."
+      ],
+      "answer": "\\(\\lambda ≈ 3.0\\) m; no medium is needed, because radio waves are oscillating electric and magnetic fields."
+    },
+    "watch": "Forgetting to convert MHz to 10⁶ Hz (or nm to 10⁻⁹ m), and writing \\(f = v\\lambda\\) or \\(\\lambda = f/c\\) instead of \\(v = f\\lambda\\)."
+  },
+  "physics-6-2": {
+    "points": [
+      "In Young's double-slit experiment, light from two slits acts as two coherent sources (same frequency and constant phase difference), and the overlapping waves superpose.",
+      "Path difference is the extra distance one wave travels to reach a point on the screen: \\(\\Delta = |d_2 - d_1|\\) (for a distant screen, \\(d\\sin\\theta\\)).",
+      "Bright fringes (constructive interference) occur where the path difference is a whole number of wavelengths, \\(n\\lambda\\), with \\(n = 0, 1, 2, ...\\) for the central, first, second ... bright fringes.",
+      "Dark fringes (destructive interference) occur where the path difference is an odd number of half wavelengths, \\((n - \\tfrac{1}{2})\\lambda\\).",
+      "Fringe spacing on a screen a distance \\(L\\) away with slit separation \\(d\\) is \\(\\Delta x = \\lambda L/d\\); wider spacing comes from longer wavelength, closer slits or a further screen.",
+      "The pattern of alternating bright and dark fringes was strong evidence that light behaves as a wave, which a simple particle model could not explain."
+    ],
+    "example": {
+      "question": "In a double-slit experiment, light of wavelength 600 nm passes through slits 0.25 mm apart and falls on a screen 1.5 m away. Calculate the spacing between neighbouring bright fringes.",
+      "steps": [
+        "\\(\\Delta x = \\lambda L/d\\)",
+        "\\(\\lambda = 600 × 10^{-9}\\) m, \\(d = 0.25 × 10^{-3}\\) m, \\(L = 1.5\\) m",
+        "\\(\\Delta x = (600 × 10^{-9} × 1.5)/(0.25 × 10^{-3})\\)",
+        "\\(\\Delta x = 9.0 × 10^{-7}/2.5 × 10^{-4} = 3.6 × 10^{-3}\\) m"
+      ],
+      "answer": "The bright fringes are about 3.6 mm apart."
+    },
+    "watch": "Mixing up the slit separation \\(d\\) and the screen distance \\(L\\), and using \\(n\\lambda\\) as the fringe spacing instead of the path difference to the nth bright fringe."
+  },
+  "physics-6-3": {
+    "points": [
+      "Diffraction is the spreading of a wave as it passes through a gap or around an obstacle.",
+      "The amount of diffraction depends on the ratio \\(\\lambda/w\\), where \\(w\\) is the gap or obstacle width: it is significant when \\(\\lambda/w\\) is about 1 or more, and negligible when \\(\\lambda/w\\) is much less than 1.",
+      "To increase diffraction, use a longer wavelength (lower frequency) or a narrower gap; to reduce it, use a shorter wavelength or a wider gap.",
+      "Diffraction explains why AM radio (wavelength hundreds of metres) bends around hills and buildings better than FM radio (wavelength a few metres).",
+      "For light through a single slit, the central bright band becomes wider when the slit is narrowed or the wavelength is increased."
+    ],
+    "example": {
+      "question": "Light of wavelength 600 nm passes through a single slit 6.0 μm wide. Calculate \\(\\lambda/w\\) and state whether the spreading is significant. What slit width would make diffraction clearly noticeable?",
+      "steps": [
+        "\\(\\lambda/w = 600 × 10^{-9} / 6.0 × 10^{-6} = 0.10\\)",
+        "Since \\(\\lambda/w\\) is much less than 1, the light spreads only a little and most of the beam goes straight through.",
+        "Diffraction becomes clearly noticeable when \\(\\lambda/w ≈ 1\\), so \\(w ≈ \\lambda = 600\\) nm.",
+        "\\(w ≈ 6.0 × 10^{-7}\\) m (0.60 μm) is needed."
+      ],
+      "answer": "\\(\\lambda/w = 0.10\\), so spreading is small; a slit of about 0.60 μm would give strong diffraction."
+    },
+    "watch": "Dividing \\(w\\) by \\(\\lambda\\) instead of \\(\\lambda\\) by \\(w\\), and thinking higher frequency means more diffraction (higher frequency means shorter wavelength and less diffraction)."
+  },
+  "physics-6-4": {
+    "points": [
+      "Polarisation is the restriction of a transverse wave's oscillations to a single plane; light from most sources is unpolarised, with oscillations in all directions at right angles to the travel direction.",
+      "Only transverse waves can be polarised: this is direct evidence that light is a transverse wave, not a longitudinal one.",
+      "A polarising filter transmits only the component of the electric field along its transmission axis, so an ideal filter halves the intensity of unpolarised light.",
+      "Two crossed filters (axes at 90°) block the light completely; rotating one filter in front of polarised light gives maximum transmission twice per full turn and zero twice.",
+      "Polarisation has practical uses: polarised sunglasses cut glare (reflected light is partly polarised), and LCD screens emit polarised light."
+    ],
+    "example": {
+      "question": "Unpolarised light of intensity 80 W m⁻² falls on an ideal polarising filter. State the intensity transmitted. A second ideal filter is then placed with its transmission axis at 90° to the first. Calculate the intensity now transmitted.",
+      "steps": [
+        "Unpolarised light has equal oscillations in all directions, so an ideal polarising filter transmits half: \\(80/2 = 40\\) W m⁻²",
+        "The light between the filters is now polarised along the first filter's axis.",
+        "The second filter's axis is at 90°, so it transmits none of this polarised light: intensity = 0 W m⁻²."
+      ],
+      "answer": "40 W m⁻² after the first filter, and 0 W m⁻² after the crossed second filter."
+    },
+    "watch": "Saying polarisation shows light is a longitudinal wave (it is the opposite), and thinking crossed filters let half the light through instead of none."
+  },
+  "physics-7-1": {
+    "points": [
+      "Light comes in photons of energy \\(E = hf = hc/\\lambda\\), where \\(h = 6.63 × 10^{-34}\\) J s; a useful shortcut is \\(E = hc/\\lambda\\) with \\(hc = 1.24 × 10^{-6}\\) eV m for \\(\\lambda\\) in metres.",
+      "The photoelectric effect: a photon is absorbed by one electron, and that electron escapes only if the photon energy is at least the metal's work function \\(W\\).",
+      "The work function is the minimum energy needed to remove an electron from the surface; the fastest electrons have \\(E_{k,max} = hf - W\\) (Einstein's photoelectric equation).",
+      "The threshold frequency \\(f_0 = W/h\\) is the lowest frequency that can eject electrons; below it, no electrons are emitted at any intensity.",
+      "Increasing the intensity (more photons per second) increases the number of photoelectrons and the current, but not their maximum kinetic energy; increasing the frequency increases \\(E_{k,max}\\).",
+      "The stopping voltage \\(V_0\\) is the reverse voltage that stops the fastest electrons: \\(eV_0 = E_{k,max} = hf - W\\)."
+    ],
+    "example": {
+      "question": "Light of wavelength 400 nm shines on a metal whose work function is 2.30 eV. Calculate the photon energy, the maximum kinetic energy of the emitted electrons and the stopping voltage. Use \\(hc = 1.24 × 10^{-6}\\) eV m.",
+      "steps": [
+        "\\(E_{photon} = hc/\\lambda = (1.24 × 10^{-6})/(400 × 10^{-9}) = 3.10\\) eV",
+        "\\(E_{k,max} = hf - W = 3.10 - 2.30 = 0.80\\) eV",
+        "\\(eV_0 = E_{k,max}\\), so \\(V_0 = 0.80\\) eV/\\(e = 0.80\\) V",
+        "The photon energy (3.10 eV) is greater than the work function, so electrons are emitted."
+      ],
+      "answer": "\\(E_{photon} = 3.10\\) eV; \\(E_{k,max} = 0.80\\) eV; stopping voltage \\(V_0 = 0.80\\) V."
+    },
+    "watch": "Using a wavelength in nanometres directly with \\(hc = 1.24 × 10^{-6}\\) eV m (convert to metres), and saying brighter light gives faster electrons instead of more electrons."
+  },
+  "physics-7-2": {
+    "points": [
+      "Matter waves (de Broglie): every particle has a wavelength \\(\\lambda = h/p = h/(mv)\\), where \\(p\\) is momentum.",
+      "For a charged particle accelerated from rest through a voltage \\(V\\), \\(E_k = qV\\), so \\(v = \\sqrt{2qV/m}\\) and \\(\\lambda = h/\\sqrt{2mqV}\\).",
+      "A higher accelerating voltage gives more momentum and a shorter de Broglie wavelength: \\(\\lambda \\propto 1/\\sqrt{V}\\).",
+      "Electrons show diffraction when their wavelength is similar to the spacing between atoms (about 10⁻¹⁰ m), which is evidence for the wave nature of matter.",
+      "Macroscopic objects have such tiny wavelengths (around 10⁻³⁴ m) that their wave behaviour is never observed."
+    ],
+    "example": {
+      "question": "An electron is accelerated from rest through a potential difference of 100 V. Calculate its de Broglie wavelength. (\\(h = 6.63 × 10^{-34}\\) J s, \\(m_e = 9.11 × 10^{-31}\\) kg, \\(e = 1.6 × 10^{-19}\\) C)",
+      "steps": [
+        "Kinetic energy: \\(E_k = qV = 1.6 × 10^{-19} × 100 = 1.6 × 10^{-17}\\) J",
+        "Speed: \\(v = \\sqrt{2E_k/m} = \\sqrt{(3.2 × 10^{-17})/(9.11 × 10^{-31})} = 5.9 × 10^6\\) m s⁻¹",
+        "Momentum: \\(p = mv = 9.11 × 10^{-31} × 5.9 × 10^6 = 5.4 × 10^{-24}\\) kg m s⁻¹",
+        "\\(\\lambda = h/p = 6.63 × 10^{-34}/5.4 × 10^{-24} = 1.2 × 10^{-10}\\) m"
+      ],
+      "answer": "\\(\\lambda ≈ 1.2 × 10^{-10}\\) m, about the size of an atom, so the electron can diffract from a crystal."
+    },
+    "watch": "Using \\(E_k = \\tfrac{1}{2}mv^2\\) without first converting the voltage into energy in joules, and forgetting that \\(\\lambda\\) depends on \\(1/\\sqrt{V}\\), so four times the voltage halves the wavelength."
+  },
+  "physics-7-3": {
+    "points": [
+      "Electrons in an atom can occupy only discrete energy levels; a bound atom has negative energy, with zero taken as just free of the nucleus.",
+      "A photon is emitted when an electron drops to a lower level and absorbed when it jumps to a higher one: the photon energy is \\(\\Delta E = E_{higher} - E_{lower}\\).",
+      "Photon frequency and wavelength follow \\(\\Delta E = hf = hc/\\lambda\\), so \\(\\lambda = hc/\\Delta E\\); with \\(\\Delta E\\) in eV, use \\(hc = 1.24 × 10^{-6}\\) eV m.",
+      "A hot, low-density gas (such as hydrogen in a discharge tube) gives a bright-line emission spectrum, with lines at wavelengths matching the energy gaps.",
+      "White light passing through a cool gas gives an absorption spectrum: a continuous spectrum with dark lines at those same wavelengths, because the gas absorbs photons of exactly those energies.",
+      "Only photon energies equal to a gap between levels can be absorbed or emitted, so most frequencies pass straight through a gas."
+    ],
+    "example": {
+      "question": "For hydrogen, \\(E_1 = -13.6\\) eV, \\(E_2 = -3.40\\) eV and \\(E_3 = -1.51\\) eV. Calculate the energy and wavelength of the photon emitted when an electron falls from \\(n = 3\\) to \\(n = 1\\).",
+      "steps": [
+        "\\(\\Delta E = E_3 - E_1 = -1.51 - (-13.6) = 12.09\\) eV",
+        "\\(\\lambda = hc/\\Delta E\\), using \\(hc = 1.24 × 10^{-6}\\) eV m",
+        "\\(\\lambda = (1.24 × 10^{-6})/12.09 = 1.03 × 10^{-7}\\) m",
+        "\\(\\lambda ≈ 103\\) nm, which is in the ultraviolet part of the spectrum."
+      ],
+      "answer": "The photon has energy 12.09 eV and wavelength ≈ 103 nm (ultraviolet)."
+    },
+    "watch": "Subtracting the sizes of the levels instead of the signed energies, and forgetting to convert nanometres to metres when using \\(hc\\) in eV m."
+  },
+  "physics-7-4": {
+    "points": [
+      "Wave–particle duality: light and matter both show wave behaviour and particle behaviour, depending on the experiment.",
+      "Wave behaviour of light: interference (double slit), diffraction (single slit, gratings) and polarisation, all described by \\(v = f\\lambda\\).",
+      "Particle behaviour of light: the photoelectric effect, line spectra and Compton scattering, described by photons of energy \\(E = hf\\) and momentum \\(p = h/\\lambda\\).",
+      "Wave behaviour of matter: electron diffraction through a crystal or thin foil, with \\(\\lambda = h/p\\).",
+      "Particle behaviour of matter: electrons are emitted or absorbed one at a time, and in a dim interference experiment they arrive as individual dots while the pattern builds up statistically.",
+      "The two models do not contradict each other: wave and particle descriptions are complementary, and the experiment decides which behaviour is seen."
+    ],
+    "example": {
+      "question": "A student says: 'Light must be a wave because it diffracts, and it must be a particle because it ejects electrons from a metal.' Explain whether this is consistent with wave–particle duality.",
+      "steps": [
+        "Diffraction through a narrow gap or a pair of slits is explained by light as a wave, with the pattern set by \\(\\lambda\\) and the gap width.",
+        "The photoelectric effect is explained by light as photons of energy \\(hf\\); one photon is absorbed by one electron, and the threshold frequency cannot be explained by a wave model.",
+        "Both sets of evidence are correct: light shows wave behaviour in interference and diffraction experiments, and particle behaviour in its interaction with matter at the photon level.",
+        "So the statement is consistent with wave–particle duality: light is neither 'only a wave' nor 'only a particle', and the experiment determines which model applies."
+      ],
+      "answer": "Yes, it is consistent with duality: light behaves as a wave in diffraction and interference, and as photons in the photoelectric effect."
+    },
+    "watch": "Saying light 'switches' between wave and particle at random, or claiming the photoelectric effect alone proves light is only a particle (interference still needs the wave model)."
+  },
+  "physics-8-1": {
+    "points": [
+      "The independent variable is the one deliberately changed by the experimenter; it goes on the x-axis.",
+      "The dependent variable is the one measured as a result; it goes on the y-axis.",
+      "Controlled variables are kept constant so that any change in the dependent variable is due only to the independent variable.",
+      "A good design varies the independent variable over a wide range with at least five values, and repeats each measurement (or takes many readings) to improve reliability.",
+      "Repeatability is agreement between repeat measurements under the same conditions (same person, method and equipment); reproducibility is agreement when conditions, people or equipment change.",
+      "A hypothesis is a testable prediction about the relationship between the independent and dependent variables, and a fair test controls everything else."
+    ],
+    "example": {
+      "question": "A student investigates how the length of a pendulum affects its period. Identify the independent variable, the dependent variable and two controlled variables, and state one improvement to the design.",
+      "steps": [
+        "Independent variable: the length of the pendulum (measured from the pivot to the centre of the bob), because it is deliberately changed.",
+        "Dependent variable: the period of the pendulum, because it is measured for each length.",
+        "Controlled variables (any two): mass of the bob, amplitude of the swing (small), the same stopwatch and the same release method.",
+        "Improvement: use at least five or six lengths spread over a wide range, and time several swings to find each period, then repeat the readings."
+      ],
+      "answer": "Independent = pendulum length; dependent = period; controlled = bob mass and amplitude (and the same timing method); improve by using more lengths over a wider range with repeats."
+    },
+    "watch": "Swapping the independent and dependent variables, and confusing repeatability (same conditions) with reproducibility (changed conditions)."
+  },
+  "physics-8-2": {
+    "points": [
+      "Accuracy is how close a measurement is to the true (accepted) value; precision is how close repeated measurements are to each other.",
+      "The absolute uncertainty of a reading is the smallest scale division (analogue) or the resolution (digital); for repeated readings it is half the range (or the standard deviation for many readings).",
+      "Percentage uncertainty = (absolute uncertainty ÷ measured value) × 100%.",
+      "When multiplying or dividing quantities, add the percentage uncertainties; when raising a quantity to a power, multiply its percentage uncertainty by the power (so \\(v^2\\) doubles it).",
+      "When adding or subtracting quantities, add the absolute uncertainties.",
+      "Quote a final answer with the same number of decimal places as its absolute uncertainty, and use an appropriate number of significant figures."
+    ],
+    "example": {
+      "question": "A ball of mass 0.500 ± 0.005 kg moves at 6.0 ± 0.3 m s⁻¹. Calculate its momentum and state the absolute and percentage uncertainty.",
+      "steps": [
+        "\\(p = mv = 0.500 × 6.0 = 3.0\\) kg m s⁻¹",
+        "Percentage uncertainty in mass: \\(0.005/0.500 × 100\\% = 1.0\\%\\); in speed: \\(0.3/6.0 × 100\\% = 5.0\\%\\)",
+        "Momentum is a product, so add the percentages: 1.0% + 5.0% = 6.0%",
+        "Absolute uncertainty: \\(6.0\\% × 3.0 = 0.18\\) kg m s⁻¹"
+      ],
+      "answer": "\\(p = 3.0 ± 0.2\\) kg m s⁻¹, that is, 3.0 kg m s⁻¹ ± 6%."
+    },
+    "watch": "Adding absolute uncertainties when quantities are multiplied (add percentages instead), and forgetting to double the percentage uncertainty for a squared quantity."
+  },
+  "physics-8-3": {
+    "points": [
+      "Random errors are unpredictable variations that scatter readings either side of the true value (e.g. reaction time, electrical noise, estimating between scale marks); they are reduced by repeating and averaging.",
+      "Systematic errors shift every reading by a consistent amount in the same direction (e.g. a zero error, a miscalibrated instrument, parallax from always viewing from the same angle); averaging does not remove them.",
+      "A zero error is a systematic error where an instrument reads a non-zero value when it should read zero; correct it by subtracting the zero reading.",
+      "Parallax error comes from viewing a scale at an angle; it is systematic if the viewing angle is always the same and random if it varies.",
+      "Outliers are readings that are clearly not part of the pattern; they should be checked, and excluded only with a stated reason (not simply to improve the result).",
+      "Random errors affect precision; systematic errors affect accuracy."
+    ],
+    "example": {
+      "question": "A micrometer screw gauge reads 0.03 mm when its jaws are closed. It reads 2.58 mm when measuring a wire. Calculate the true diameter, name the type of error and state how it should be dealt with.",
+      "steps": [
+        "With the jaws closed the reading should be zero, so the micrometer has a zero error of +0.03 mm.",
+        "This is a systematic error, because every reading is shifted by the same amount in the same direction.",
+        "True diameter = reading − zero reading = 2.58 − 0.03 = 2.55 mm",
+        "To deal with it, subtract the zero reading from every measurement (or reset the instrument) rather than averaging repeats."
+      ],
+      "answer": "True diameter = 2.55 mm; it is a systematic zero error, removed by subtracting 0.03 mm from each reading."
+    },
+    "watch": "Averaging repeated readings to remove a systematic error (it does not help), and forgetting to check for a zero reading when the instrument should read zero."
+  },
+  "physics-8-4": {
+    "points": [
+      "Plot the independent variable on the x-axis and the dependent variable on the y-axis, label both axes with quantity, symbol and unit, and add a title.",
+      "Draw a line of best fit that represents the overall trend: a straight line with points scattered roughly evenly on either side, not forced through every point or the origin.",
+      "The gradient of a straight-line graph is \\(\\Delta y/\\Delta x\\) using two widely spaced points on the line (not data points); the y-intercept is where the line crosses the y-axis.",
+      "Error bars show the uncertainty in each plotted value; a good line of best fit passes through most error bars.",
+      "To linearise a relationship, rearrange it into the form \\(y = mx + c\\): e.g. \\(T = 2\\pi\\sqrt{m/k}\\) becomes \\(T^2 = (4\\pi^2/k)m\\), so plotting \\(T^2\\) against \\(m\\) gives a straight line with gradient \\(4\\pi^2/k\\).",
+      "A relationship is supported if the linearised graph is straight (through the origin if theory says it should be); curvature shows the model is wrong or the range is unsuitable."
+    ],
+    "example": {
+      "question": "For a mass on a spring, the period is \\(T = 2\\pi\\sqrt{m/k}\\). A student plots \\(T^2\\) (in s²) against \\(m\\) (in kg) and finds a straight line through the origin with gradient 4.05 s² kg⁻¹. Show how the graph linearises the equation and calculate \\(k\\).",
+      "steps": [
+        "Square both sides: \\(T^2 = 4\\pi^2 m/k = (4\\pi^2/k)\\,m\\)",
+        "This has the form \\(y = mx\\) with \\(y = T^2\\), \\(x = m\\) and gradient = \\(4\\pi^2/k\\)",
+        "Rearrange: \\(k = 4\\pi^2/\\text{gradient}\\)",
+        "\\(k = 4\\pi^2/4.05 = 39.5/4.05 = 9.75\\) N m⁻¹"
+      ],
+      "answer": "Plotting \\(T^2\\) against \\(m\\) gives a straight line with gradient \\(4\\pi^2/k\\), so \\(k = 4\\pi^2/4.05 ≈ 9.7\\) N m⁻¹."
+    },
+    "watch": "Calculating the gradient from two data points instead of the line of best fit, and forcing the line of best fit through the origin even when the data do not support it."
+  },
+  "physics-challenge": {
+    "points": [
+      "Challenge questions combine ideas: read the whole problem, list the known quantities in SI units, then choose the equation that links them.",
+      "For speeds above about 0.1c use relativistic energy: \\(E_{total} = \\gamma mc^2\\) and \\(E_k = (\\gamma - 1)mc^2\\); \\(\\tfrac{1}{2}mv^2\\) underestimates the kinetic energy badly at high speed.",
+      "Link mechanics and fields: the centripetal force for a circular orbit or curve is supplied by gravity, friction, a normal force or a magnetic force, depending on the situation.",
+      "For charged particles, electric fields accelerate (\\(E_k = qV\\)) and magnetic fields steer (\\(r = mv/(qB)\\)); for electrons with wavelengths near atomic spacing, diffraction is significant.",
+      "Check that the answer is sensible (units, size, direction) and that the approximation you used is valid for the numbers given."
+    ],
+    "example": {
+      "question": "An electron has a rest energy of 8.19 × 10⁻¹⁴ J and travels at 0.80c. Calculate its Lorentz factor, total energy and kinetic energy, and compare the kinetic energy with the classical value \\(\\tfrac{1}{2}mv^2\\) (\\(m_e = 9.11 × 10^{-31}\\) kg).",
+      "steps": [
+        "\\(\\gamma = 1/\\sqrt{1 - 0.80^2} = 1/\\sqrt{0.36} = 1.67\\)",
+        "Total energy: \\(E = \\gamma mc^2 = 1.667 × 8.19 × 10^{-14} = 1.37 × 10^{-13}\\) J",
+        "Kinetic energy: \\(E_k = (\\gamma - 1)mc^2 = 0.667 × 8.19 × 10^{-14} = 5.46 × 10^{-14}\\) J",
+        "Classical: \\(\\tfrac{1}{2}m_e v^2 = 0.5 × 9.11 × 10^{-31} × (0.80 × 3.0 × 10^8)^2 = 2.6 × 10^{-14}\\) J, about half the true value."
+      ],
+      "answer": "\\(\\gamma = 1.67\\); total energy ≈ \\(1.4 × 10^{-13}\\) J; kinetic energy ≈ \\(5.5 × 10^{-14}\\) J, while \\(\\tfrac{1}{2}mv^2\\) gives only \\(2.6 × 10^{-14}\\) J."
+    },
+    "watch": "Using \\(\\tfrac{1}{2}mv^2\\) at 0.80c (it gives less than half the correct kinetic energy), and treating \\((\\gamma - 1)mc^2\\) as the total energy instead of the kinetic energy."
+  }
+}

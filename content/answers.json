@@ -308,41 +308,6 @@
   ],
   "v": 30.0
  },
- "co-3": {
-  "tol": 0.5,
-  "unit": "cm^3",
-  "units": [
-   "cm^3",
-   "cm³"
-  ],
-  "v": 80.0
- },
- "gcse-bio-challenge-1": {
-  "tol": 0.5,
-  "unit": "µm",
-  "units": [
-   "µm"
-  ],
-  "v": 30.0
- },
- "gcse-bio-sampling-with-quadrats-c1": {
-  "tol": 0.0,
-  "unit": "daisies",
-  "units": [
-   "daisies"
-  ],
-  "v": 2800.0
- },
- "gcse-bio-transpiration-c1": {
-  "tol": 0.05,
-  "unit": "mm^3 min^-1",
-  "units": [
-   "mm^3 min^-1",
-   "mm³ min⁻¹",
-   "mm^3/min"
-  ],
-  "v": 2.4
- },
  "general-1-1-21": {
   "tol": 0.005,
   "v": 4.7
@@ -1000,10 +965,6 @@
  "methods12a3-ts-27": {
   "expr": "x − 1"
  },
- "ncd-4": {
-  "tol": 0.05,
-  "v": 22.2
- },
  "physics-1-1-25": {
   "tol": 0.05,
   "unit": "m",
@@ -1582,16 +1543,6 @@
    "m/s"
   ],
   "v": 3.61
- },
- "trn-5": {
-  "tol": 0.5,
-  "unit": "mm min^-1",
-  "units": [
-   "mm min^-1",
-   "mm min⁻¹",
-   "mm/min"
-  ],
-  "v": 6.0
  },
  "vce-bio12-cx2#2": {
   "tol": 0.0005,
