@@ -36,3 +36,7 @@ characters (OpenCC t2s leaves every character unchanged). Still to review: Chine
 part, and that the writing tasks suit Units 3 & 4. To publish, insert each `q` before its subtopic's `-cN` challenge
 item, add `t` to `T`, then run `python3 scripts/db.py sync`, `python3 scripts/build_questions.py`, `python3 scripts/verify.py`
 and `python3 scripts/validate_data.py`.
+
+## FreeCode round 1 drafts (added 18 Dec 2026)
+
+Also unreviewed and not on the site, one object per question in the same format: `vce-bio34-drafts.json`, `vce-psych34-drafts.json` and `vce-physics12-drafts.json` (300 each). Their ids end `-dN` and don't follow the live id scheme, so give each one a live id with the subject's existing prefix when it moves into `data/`.
