@@ -1,0 +1,606 @@
+{
+ "vce-chem12-atomic-structure-and-isotopes": {
+  "points": [
+   "An atom has protons and neutrons in the nucleus, with electrons in shells around it. The atomic number \\(Z\\) is the number of protons; the mass number \\(A\\) is protons plus neutrons, so neutrons = \\(A - Z\\).",
+   "In neutral atoms, electrons = protons. In an ion, electrons = protons − charge (for example, 17 protons and 18 electrons gives a charge of 1−).",
+   "Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons. They have the same chemistry but different masses.",
+   "Relative atomic mass \\(A_r\\) is the weighted average of the isotopic masses: \\(A_r = \\frac{\\sum (\\text{isotopic mass} \\times \\% \\text{abundance})}{100}\\)."
+  ],
+  "example": {
+   "question": "A naturally occurring sample of neon is 90.5% ²⁰Ne, 0.3% ²¹Ne and 9.2% ²²Ne. Taking the isotopic masses as 20.0, 21.0 and 22.0, calculate the relative atomic mass of neon. Then identify a species with 17 protons, 18 neutrons and 18 electrons.",
+   "steps": [
+    "Multiply each isotopic mass by its percentage abundance: 20.0 × 90.5 = 1810; 21.0 × 0.3 = 6.3; 22.0 × 9.2 = 202.4.",
+    "Add these and divide by 100: \\(A_r = \\frac{1810 + 6.3 + 202.4}{100} = \\frac{2018.7}{100} = 20.187\\).",
+    "For the species: 17 protons identifies chlorine (Z = 17). Mass number = 17 + 18 = 35, so it is chlorine-35.",
+    "Electrons (18) − protons (17) = 1 extra electron, so the charge is 1−: the ion is ³⁵Cl⁻."
+   ],
+   "answer": "\\(A_r(\\text{Ne}) = 20.2\\) (3 s.f.); the species is the chloride ion ³⁵Cl⁻."
+  },
+  "watch": "Dividing by 100 only once (or forgetting it), and taking a plain average of the isotope masses. Also, do not confuse the mass number (protons + neutrons) with the atomic number (protons only)."
+ },
+ "vce-chem12-electron-configuration-and-subshells": {
+  "points": [
+   "Electrons fill subshells in the order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, because 4s is lower in energy than 3d. An s subshell holds 2 electrons, a p subshell 6 (3 orbitals) and a d subshell 10 (5 orbitals).",
+   "The full electron configuration lists each subshell with its number of electrons as a superscript, for example Na: 1s² 2s² 2p⁶ 3s¹.",
+   "An ion forms by losing or gaining electrons so the outer shell is full. Metal atoms lose electrons to form cations; non-metal atoms gain electrons to form anions.",
+   "Ions with the same electron configuration as a noble gas are isoelectronic with it: Na⁺, Mg²⁺, Al³⁺, O²⁻ and F⁻ all have the configuration of neon (10 electrons), and Ca²⁺ and Cl⁻ have that of argon (18 electrons)."
+  ],
+  "example": {
+   "question": "Write full subshell electron configurations for an aluminium atom and the Al³⁺ ion, and state which noble gas the ion has the same configuration as. Also give the configuration of Ca²⁺.",
+   "steps": [
+    "Al has 13 electrons, filling subshells in order: 1s² 2s² 2p⁶ 3s² 3p¹.",
+    "Al³⁺ has lost its three valence electrons (two from 3s and one from 3p): 1s² 2s² 2p⁶, which is 10 electrons.",
+    "Ten electrons is the configuration of neon, so Al³⁺ is isoelectronic with neon.",
+    "Ca has 20 electrons (1s² 2s² 2p⁶ 3s² 3p⁶ 4s²), so Ca²⁺ loses the two 4s electrons and is 1s² 2s² 2p⁶ 3s² 3p⁶ — 18 electrons, the same as argon."
+   ],
+   "answer": "Al: 1s² 2s² 2p⁶ 3s² 3p¹; Al³⁺: 1s² 2s² 2p⁶ (same as neon); Ca²⁺: 1s² 2s² 2p⁶ 3s² 3p⁶ (same as argon)."
+  },
+  "watch": "Putting the 19th electron of potassium or calcium into 3d instead of 4s. Also, a p subshell has 3 orbitals holding 6 electrons, so 3p⁷ or 3p⁵ after 3s² is impossible."
+ },
+ "vce-chem12-periodic-table-trends": {
+  "points": [
+   "Core charge = number of protons − number of inner-shell electrons. It is the effective positive charge felt by the valence electrons; across a period it rises from +1 to +7, and down a group it stays the same.",
+   "Atomic radius decreases across a period (core charge rises while the number of occupied shells stays the same) and increases down a group (more occupied shells).",
+   "Cations are smaller than their atoms because they lose their outer shell; anions are larger because added electrons increase repulsion in the same shell.",
+   "Reactivity increases down Group 1 (the valence electron is further from the nucleus and lost more easily) and decreases down Group 17 (a smaller atom attracts an incoming electron more strongly)."
+  ],
+  "example": {
+   "question": "Calcium reacts more vigorously with water than magnesium. Explain this in terms of atomic structure. Also state the core charge of magnesium and chlorine.",
+   "steps": [
+    "Both magnesium and calcium are in Group 2, so each has 2 valence electrons and a core charge of +2: Mg has 12 − 10 = +2, and Ca has 20 − 18 = +2.",
+    "Calcium has four occupied shells while magnesium has three, so calcium's valence electrons are further from the nucleus.",
+    "The valence electrons of calcium are more shielded and less strongly attracted to the nucleus, so they are lost more easily.",
+    "Chlorine is in Group 17: 17 protons − 10 inner-shell electrons = +7 core charge, which is why its radius is small and its electronegativity is high."
+   ],
+   "answer": "Both have a core charge of +2, but Ca has four occupied shells (Mg has three), so Ca's valence electrons are further from the nucleus and lost more easily. Core charge: Mg +2, Cl +7."
+  },
+  "watch": "Using the full nuclear charge (for example +12 for magnesium) as the core charge, or saying calcium is more reactive because it has a higher core charge. Down a group the core charge is unchanged; the extra shell is the reason."
+ },
+ "vce-chem12-metallic-bonding-and-properties-of-metals": {
+  "points": [
+   "In the metallic bonding model, a metal is a lattice of cations surrounded by a sea of delocalised valence electrons. The electrostatic attraction between them is the metallic bond.",
+   "Delocalised electrons can move, so metals conduct electricity and heat. They also absorb and re-emit light, which makes metals lustrous.",
+   "Metals are malleable and ductile because layers of cations can slide over each other while the electron sea keeps holding them together.",
+   "Alloys contain atoms of different sizes, which disrupt the regular layers and make the lattice harder and less conductive than the pure metal. The number of delocalised electrons comes from the group number: 1 per atom for Group 1, 2 for Group 2 and 3 for Group 13."
+  ],
+  "example": {
+   "question": "Calculate the number of delocalised electrons in 2.30 g of sodium. (M(Na) = 23.0 g mol⁻¹; N_A = 6.02 × 10²³ mol⁻¹)",
+   "steps": [
+    "Amount of sodium: \\(n(\\text{Na}) = \\frac{m}{M} = \\frac{2.30}{23.0} = 0.100\\ \\text{mol}\\).",
+    "Sodium is in Group 1, so each atom contributes 1 delocalised electron: \\(n(e^-) = 0.100\\ \\text{mol}\\).",
+    "Number of electrons = \\(n \\times N_A = 0.100 \\times 6.02 \\times 10^{23} = 6.02 \\times 10^{22}\\)."
+   ],
+   "answer": "\\(6.02 \\times 10^{22}\\) delocalised electrons."
+  },
+  "watch": "Using the group number wrongly (aluminium contributes 3 electrons per atom, sodium only 1), or forgetting to multiply the amount in mol by Avogadro's number to get a count. Alloys are harder but less conductive than pure metals, not more conductive."
+ },
+ "vce-chem12-ionic-bonding-and-ionic-compounds": {
+  "points": [
+   "An ionic bond is the electrostatic attraction between oppositely charged ions formed when a metal atom transfers electrons to a non-metal atom.",
+   "Formulas show the simplest whole-number ratio of ions that gives zero overall charge: aluminium sulfate is Al₂(SO₄)₃ because 2(+3) + 3(−2) = 0. Use brackets around a polyatomic ion when more than one is needed.",
+   "Ionic compounds form a three-dimensional lattice, so they have high melting points, are hard and brittle, and conduct electricity only when molten or dissolved (when the ions are free to move).",
+   "Melting point depends on the strength of the ionic bonding: for ions of the same charge, smaller ions attract each other more strongly and have higher melting points (NaCl higher than KCl)."
+  ],
+  "example": {
+   "question": "Write the formula of aluminium sulfate and check that the charges balance. Calculate its molar mass. (Al = 27.0, S = 32.1, O = 16.0)",
+   "steps": [
+    "The ions are Al³⁺ and SO₄²⁻. Find the smallest whole-number ratio with a total charge of zero: 2(+3) + 3(−2) = +6 − 6 = 0.",
+    "So the formula is Al₂(SO₄)₃, with brackets around the sulfate ion because three of them are needed.",
+    "Molar mass: \\(M = 2(27.0) + 3(32.1 + 4 \\times 16.0) = 54.0 + 3(96.1) = 54.0 + 288.3 = 342.3\\ \\text{g mol}^{-1}\\).",
+    "Check: 2 aluminium ions and 3 sulfate ions per formula unit, giving 2 Al, 3 S and 12 O atoms."
+   ],
+   "answer": "Al₂(SO₄)₃, \\(M = 342.3\\ \\text{g mol}^{-1}\\)."
+  },
+  "watch": "Swapping the subscripts (for example Ca₂(PO₄)₃ for calcium phosphate), forgetting brackets around polyatomic ions, or saying ionic compounds conduct electricity as solids. The ions are fixed in the lattice until it melts or dissolves."
+ },
+ "vce-chem12-nanomaterials-and-reactivity-of-metals": {
+  "points": [
+   "Nanoparticles have at least one dimension between about 1 and 100 nm. They have a very large surface area to volume ratio, so a high proportion of atoms are on the surface.",
+   "Greater surface area means more contact with reactants, so finer powders and nanoparticles react faster than the same mass of bulk metal (the intrinsic reactivity of the element does not change).",
+   "Metal reactivity increases down Group 1 and up Group 2, and is summarised in the reactivity series: potassium and sodium are most reactive; gold is least reactive.",
+   "Dilute acids react with metals above hydrogen in the reactivity series to give a salt and hydrogen gas, which burns with a pop when a lit splint is applied. Metal carbonates give carbon dioxide, which turns limewater milky."
+  ],
+  "example": {
+   "question": "A cube of silver 1.0 cm on each side is broken into 1000 smaller cubes, each 0.10 cm on each side. Show that the total surface area increases 10-fold, and explain why silver nanoparticles work better in wound dressings.",
+   "steps": [
+    "Big cube: surface area = \\(6 \\times 1.0^2 = 6.0\\ \\text{cm}^2\\).",
+    "Small cube: surface area = \\(6 \\times 0.10^2 = 0.060\\ \\text{cm}^2\\). There are 10 × 10 × 10 = 1000 small cubes (volume is unchanged: \\(1.0^3 = 0.10^3 \\times 1000\\)).",
+    "Total surface area = \\(1000 \\times 0.060 = 60\\ \\text{cm}^2\\), which is 10 times the original 6.0 cm².",
+    "Nanoparticles go much further: a far greater proportion of silver atoms is exposed, so more silver ions can be released and contact bacteria, making a small mass of nanoparticles more effective."
+   ],
+   "answer": "Total surface area rises from 6.0 cm² to 60 cm² (10 times); nanoparticles have an even larger surface area to volume ratio, so they release ions and contact bacteria more effectively."
+  },
+  "watch": "Saying the powder is 'more reactive' as an element or has 'more energetic atoms'. The atoms are the same; only the exposed surface area changes. Also, check whether the question asks for surface area or surface area to volume ratio."
+ },
+ "vce-chem12-lewis-structures-and-covalent-bonding": {
+  "points": [
+   "A covalent bond is a shared pair of electrons. A bonding pair is shared between two atoms; a lone pair belongs to one atom only and is not involved in bonding.",
+   "To draw a Lewis structure: count the valence electrons, join atoms with single bonds, add lone pairs so each atom has an octet (H needs two), and form multiple bonds if electrons are short.",
+   "Total valence electrons = (group number of each atom) − charge (for a negative ion, add the charge; for a positive ion, subtract it). Each bond or lone pair uses 2 electrons.",
+   "Atoms in period 2 can form double bonds (O₂, CO₂) or a triple bond (N₂); a coordinate (dative) covalent bond is one where both shared electrons come from the same atom, as in the N→O bond in nitrogen dioxide or NH₄⁺."
+  ],
+  "example": {
+   "question": "Work out the total number of valence electrons shown in the Lewis structure of CO₂, and state the number of bonding pairs and lone pairs.",
+   "steps": [
+    "Valence electrons: C has 4 and each O has 6, so total = 4 + 2 × 6 = 16 electrons.",
+    "That is 16 ÷ 2 = 8 electron pairs in total.",
+    "Put C in the middle with a double bond to each O: O=C=O uses 2 double bonds = 4 bonding pairs.",
+    "Each O needs two lone pairs to complete its octet: 2 × 2 = 4 lone pairs. Check: 4 bonding + 4 lone = 8 pairs = 16 electrons."
+   ],
+   "answer": "16 valence electrons in total: 4 bonding pairs (two C=O double bonds) and 4 lone pairs (two on each oxygen)."
+  },
+  "watch": "Forgetting that a double bond is two pairs of electrons, or counting only the outer atoms' electrons (for SO₂ the total is 6 + 2 × 6 = 18, not 12). Each atom should end with a full octet, with H having two electrons."
+ },
+ "vce-chem12-vsepr-and-molecular-shape": {
+  "points": [
+   "VSEPR theory: electron pairs around a central atom repel each other and stay as far apart as possible. Count each bond (single, double or triple) as one region and each lone pair as one region.",
+   "Two regions give a linear shape (180°); three regions give trigonal planar (120°); four regions give tetrahedral (109.5°).",
+   "Molecular shape is named from the positions of the atoms only, ignoring lone pairs: 4 regions with 1 lone pair is trigonal pyramidal (NH₃), with 2 lone pairs it is bent or V-shaped (H₂O).",
+   "Lone pair–lone pair repulsion > lone pair–bonding pair > bonding pair–bonding pair, so lone pairs squeeze bond angles below the ideal value (for example H₂O is 104.5°)."
+  ],
+  "example": {
+   "question": "State the shape of ammonia, NH₃, and of boron trifluoride, BF₃, giving the number of electron regions around each central atom. Explain why the H–O–H angle in water (104.5°) is smaller than the H–N–H angle in ammonia (about 107°).",
+   "steps": [
+    "NH₃: nitrogen has 3 bonding pairs and 1 lone pair, so 4 regions arranged tetrahedrally. Ignoring the lone pair, the shape is trigonal pyramidal and the angle is squeezed below 109.5° to about 107°.",
+    "BF₃: boron has 3 bonding pairs and no lone pairs, so 3 regions spreading out in one plane at 120°: trigonal planar.",
+    "Water also has 4 regions, but oxygen has 2 bonding pairs and 2 lone pairs; ammonia has only 1 lone pair.",
+    "Each lone pair repels the bonding pairs more strongly than a bonding pair does, so the second lone pair in water squeezes the H–O–H angle further below the tetrahedral angle, to 104.5°."
+   ],
+   "answer": "NH₃: trigonal pyramidal (4 electron regions); BF₃: trigonal planar (3 regions). Water has two lone pairs against ammonia's one, so extra lone pair repulsion reduces the angle from about 107° to 104.5°."
+  },
+  "watch": "Naming the electron-region arrangement (tetrahedral) instead of the molecular shape (trigonal pyramidal) for NH₃, or calling water 'tetrahedral'. Shape is named from atom positions only, so two regions means linear even if one is a triple bond (as in ethyne)."
+ },
+ "vce-chem12-electronegativity-and-polarity": {
+  "points": [
+   "Electronegativity is the ability of an atom to attract a shared pair of electrons. It increases across a period (nuclear charge rises in the same shell) and decreases down a group (the valence shell is further from the nucleus).",
+   "The difference in electronegativity between two bonded atoms decides the bond type: small difference (below about 0.5) is non-polar covalent, moderate (about 0.5 to 1.7) is polar covalent, and large (above about 1.7) is ionic.",
+   "In a polar bond, the more electronegative atom carries a partial negative charge (δ−) and the other a partial positive charge (δ+).",
+   "A molecule is polar only if it has polar bonds AND an unsymmetrical shape, so the bond dipoles do not cancel. CO₂ is linear (non-polar); H₂O is bent (polar)."
+  ],
+  "example": {
+   "question": "Electronegativity values are Na 0.9, H 2.2, Cl 3.2 and F 4.0. Calculate the electronegativity difference for Na–Cl, H–Cl, Cl–Cl and H–F, and classify each bond as non-polar covalent, polar covalent or ionic.",
+   "steps": [
+    "Na–Cl: 3.2 − 0.9 = 2.3. This is large, so the bond is ionic.",
+    "H–Cl: 3.2 − 2.2 = 1.0. This is moderate, so the bond is polar covalent (Cl is δ−, H is δ+).",
+    "Cl–Cl: 3.2 − 3.2 = 0. The atoms are identical, so the bond is non-polar covalent.",
+    "H–F: 4.0 − 2.2 = 1.8. This is the largest difference here, so H–F is the most polar bond (it is usually classed as highly polar covalent)."
+   ],
+   "answer": "Na–Cl 2.3 (ionic); H–Cl 1.0 (polar covalent); Cl–Cl 0 (non-polar covalent); H–F 1.8 (most polar, strongly polar covalent)."
+  },
+  "watch": "Assuming a molecule with polar bonds is always polar (CO₂ and CCl₄ are non-polar because their dipoles cancel by symmetry), or forgetting that F is the most electronegative element, not O or Cl."
+ },
+ "vce-chem12-intermolecular-forces": {
+  "points": [
+   "Intermolecular forces hold molecules together. In order of strength: dispersion forces, dipole–dipole attractions, then hydrogen bonding. Covalent bonds are not intermolecular forces.",
+   "Dispersion forces exist between all molecules and get stronger as the number of electrons (size and molar mass) increases. They are the only force between non-polar molecules such as CH₄ and the noble gases.",
+   "Dipole–dipole attractions occur between polar molecules, where the δ+ end of one attracts the δ− end of another.",
+   "Hydrogen bonding occurs when H is bonded directly to N, O or F and is attracted to a lone pair on N, O or F of another molecule. H₂O can form up to four hydrogen bonds per molecule (two H atoms, two lone pairs); HF and NH₃ can form fewer."
+  ],
+  "example": {
+   "question": "Ethanol, C₂H₅OH, boils at 78 °C, while propane, C₃H₈, boils at −42 °C, even though both have 26 electrons. Explain the difference in terms of intermolecular forces.",
+   "steps": [
+    "Both molecules have 26 electrons (ethanol: 2 × 6 + 6 + 8 = 26; propane: 3 × 6 + 8 = 26), so their dispersion forces are of similar strength.",
+    "Ethanol has an –OH group: an H atom bonded directly to an electronegative O atom, so ethanol molecules form hydrogen bonds with each other.",
+    "Propane is non-polar and has only dispersion forces; it cannot form hydrogen bonds.",
+    "Hydrogen bonds are much stronger than dispersion forces, so much more energy is needed to separate ethanol molecules, giving ethanol the much higher boiling point."
+   ],
+   "answer": "Similar dispersion forces, but ethanol forms hydrogen bonds (H bonded to O) while propane has only dispersion forces, so ethanol boils at 78 °C and propane at −42 °C."
+  },
+  "watch": "Saying hydrogen bonds form whenever H is in a molecule. The H must be bonded directly to N, O or F. Also, stronger intermolecular forces raise boiling points but do not break covalent bonds."
+ },
+ "vce-chem12-covalent-lattices-and-carbon-allotropes": {
+  "points": [
+   "A covalent network lattice is a continuous three-dimensional array of atoms joined by strong covalent bonds, for example diamond, silicon dioxide and silicon carbide. Melting it means breaking many covalent bonds, so it is very hard with a very high melting point.",
+   "A covalent molecular substance has separate molecules held by weak intermolecular forces, so it is soft and has a low melting point.",
+   "Carbon allotropes: diamond has each C bonded tetrahedrally to four others (hard, insulating); graphite has layers of C bonded to three others in hexagons, with delocalised electrons (soft, conducts); graphene is a single sheet of graphite; C₆₀ is a molecular fullerene.",
+   "In graphite and graphene, each carbon uses three of its four valence electrons in bonds, leaving one delocalised electron per atom that can move along the layer and carry charge."
+  ],
+  "example": {
+   "question": "Explain why diamond is very hard and does not conduct electricity, while graphite is soft and conducts electricity when moved between layers.",
+   "steps": [
+    "Diamond is a three-dimensional network in which each carbon atom is covalently bonded to four others in a tetrahedral arrangement.",
+    "Every valence electron is used in a bond, so there are no delocalised electrons and no free-moving charge carriers: diamond does not conduct.",
+    "Graphite has layers in which each carbon is bonded to three others, with the layers held together by weak dispersion forces; the layers slide over each other, so graphite is soft and slippery.",
+    "Each carbon in graphite has one valence electron left over, which is delocalised within the layer and free to move, so graphite conducts electricity."
+   ],
+   "answer": "Diamond: rigid 3D network with four bonds per C and no delocalised electrons (hard, insulating). Graphite: layers of three-bonded C held by weak dispersion forces, with delocalised electrons in each layer (soft, conducting)."
+  },
+  "watch": "Saying graphite is soft because its covalent bonds are weak. The bonds within the layers are strong; it is the weak dispersion forces between layers that let them slide. Also, do not call C₆₀ or ice a covalent network lattice."
+ },
+ "vce-chem12-relative-masses-and-mass-spectrometry": {
+  "points": [
+   "A mass spectrum shows the mass-to-charge ratio (m/z) of ions. For a singly charged ion, m/z is the isotope mass, and the height or area of each peak gives the relative abundance of that isotope.",
+   "Relative atomic mass is the weighted average: \\(A_r = \\frac{\\sum (m/z \\times \\% \\text{abundance})}{100}\\), so it lies closer to the most abundant isotope.",
+   "When the percentages are unknown, let the abundance of one isotope be \\(x\\) (fraction or percentage) and the other \\(100 - x\\), write the weighted-average equation and solve for \\(x\\).",
+   "Relative molecular mass is found by adding the relative atomic masses of the atoms in the formula; the mass spectrum of a compound also shows the molecular ion peak, which gives its relative molecular mass."
+  ],
+  "example": {
+   "question": "Chlorine consists of ³⁵Cl and ³⁷Cl and has a relative atomic mass of 35.45. Taking the relative isotopic masses as 35 and 37, calculate the percentage abundance of each isotope.",
+   "steps": [
+    "Let \\(x\\) be the percentage of ³⁵Cl; then the percentage of ³⁷Cl is \\(100 - x\\).",
+    "Weighted average: \\(\\frac{35x + 37(100 - x)}{100} = 35.45\\), so \\(35x + 3700 - 37x = 3545\\).",
+    "Simplify: \\(-2x = -155\\), so \\(x = 77.5\\).",
+    "Therefore ³⁵Cl is 77.5% and ³⁷Cl is \\(100 - 77.5 = 22.5\\%\\). Check: \\((35 \\times 77.5 + 37 \\times 22.5) \\div 100 = 35.45\\)."
+   ],
+   "answer": "³⁵Cl 77.5%, ³⁷Cl 22.5%"
+  },
+  "watch": "Giving the abundance of the other isotope (since the lighter isotope is more abundant), or taking a plain average of 35 and 37 (= 36). The weighted average must lie closer to the isotope that is more abundant."
+ },
+ "vce-chem12-the-mole-and-molar-mass": {
+  "points": [
+   "One mole contains 6.02 × 10²³ particles (Avogadro's number). Amount in mol: \\(n = \\frac{N}{N_A} = \\frac{m}{M} = \\frac{V}{V_m}\\).",
+   "Molar mass \\(M\\) is the mass of one mole in g mol⁻¹; it is numerically equal to relative molecular mass.",
+   "To find molar mass, add the atomic masses of every atom in the formula; for a hydrate, include the water of crystallisation.",
+   "Relative molecular mass is a ratio with no units; molar mass has units of g mol⁻¹."
+  ],
+  "example": {
+   "question": "Calculate the mass of 0.250 mol of hydrated copper(II) sulfate, CuSO₄·5H₂O, and the number of formula units present. (Cu = 63.5, S = 32.0, O = 16.0, H = 1.0; N_A = 6.02 × 10²³ mol⁻¹)",
+   "steps": [
+    "\\(M(\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}) = 63.5 + 32.0 + 4(16.0) + 5(2(1.0) + 16.0)\\)",
+    "= \\(63.5 + 32.0 + 64.0 + 90.0 = 249.5\\ \\text{g mol}^{-1}\\).",
+    "\\(m = n \\times M = 0.250 \\times 249.5 = 62.4\\ \\text{g}\\).",
+    "\\(N = n \\times N_A = 0.250 \\times 6.02 \\times 10^{23} = 1.51 \\times 10^{23}\\) formula units."
+   ],
+   "answer": "m = 62.4 g; N = 1.51 × 10²³ formula units"
+  },
+  "watch": "Leaving out the five water molecules in the molar mass of a hydrate, or dividing by M when the question asks for mass. Use \\(m = n \\times M\\)."
+ },
+ "vce-chem12-percentage-composition-and-empirical-formulas": {
+  "points": [
+   "Percentage by mass of an element = \\(\\frac{\\text{mass of that element in one mole}}{\\text{molar mass}} \\times 100\\).",
+   "Empirical formula is the simplest whole-number ratio of atoms. Convert masses to moles, divide by the smallest amount, then multiply up if the ratio is not whole numbers.",
+   "In a combustion analysis, all C ends up as CO₂ and all H ends up as H₂O: \\(n(\\text{C}) = n(\\text{CO}_2)\\) and \\(n(\\text{H}) = 2n(\\text{H}_2\\text{O})\\).",
+   "Oxygen is often found by subtraction: mass of O = mass of compound − mass of C − mass of H. To get the molecular formula, divide the molar mass by the empirical formula mass."
+  ],
+  "example": {
+   "question": "Complete combustion of 2.30 g of a compound containing only C, H and O gave 4.40 g of CO₂ and 2.70 g of H₂O. Find the empirical formula. (C = 12.0, H = 1.0, O = 16.0, CO₂ = 44.0, H₂O = 18.0)",
+   "steps": [
+    "\\(n(\\text{CO}_2) = 4.40 \\div 44.0 = 0.100\\ \\text{mol}\\), so \\(n(\\text{C}) = 0.100\\ \\text{mol}\\) and \\(m(\\text{C}) = 1.20\\ \\text{g}\\).",
+    "\\(n(\\text{H}_2\\text{O}) = 2.70 \\div 18.0 = 0.150\\ \\text{mol}\\), so \\(n(\\text{H}) = 0.300\\ \\text{mol}\\) and \\(m(\\text{H}) = 0.300\\ \\text{g}\\).",
+    "\\(m(\\text{O}) = 2.30 - 1.20 - 0.300 = 0.800\\ \\text{g}\\), so \\(n(\\text{O}) = 0.800 \\div 16.0 = 0.0500\\ \\text{mol}\\).",
+    "Divide by the smallest (0.0500): C : H : O = 2 : 6 : 1, so the empirical formula is C₂H₆O."
+   ],
+   "answer": "Empirical formula C₂H₆O (and the 2.30 g sample is 0.0500 mol, which matches M = 46.0 g mol⁻¹)."
+  },
+  "watch": "Forgetting the factor of 2 for hydrogen (each H₂O contains two H atoms), or forgetting to find oxygen by subtraction. Divide all amounts by the smallest, not by the mass."
+ },
+ "vce-chem12-hydrocarbons-and-iupac-naming": {
+  "points": [
+   "Alkanes have only single bonds, CₙH₂ₙ₊₂; alkenes have one C=C, CₙH₂ₙ; alkynes have one C≡C, CₙH₂ₙ₋₂. Cycloalkanes are CₙH₂ₙ.",
+   "To name: find the longest carbon chain containing the multiple bond, number it so the multiple bond (then substituents) gets the lowest locant, and name branches as methyl, ethyl and so on.",
+   "A multiple bond takes the ending -ene or -yne with its locant before the ending: but-1-ene, pent-2-yne.",
+   "Structural isomers have the same molecular formula but different arrangements of atoms; for example cyclohexane and hex-1-ene are both C₆H₁₂."
+  ],
+  "example": {
+   "question": "Name CH₃CH(CH₃)CH₂CH₂CH₃ and write the molecular formula of the cycloalkane with six carbon atoms.",
+   "steps": [
+    "Find the longest chain: five carbons in a row, so the parent is pentane.",
+    "Number from the end nearest the branch: the methyl group is on carbon 2, not carbon 4.",
+    "The name is 2-methylpentane. Its formula is C₆H₁₄, which fits CₙH₂ₙ₊₂ with n = 6 (6 × 12 + 14 = 86).",
+    "A cycloalkane has one ring, so its formula is CₙH₂ₙ: with n = 6 it is C₆H₁₂ (cyclohexane, 6 × 12 + 12 = 84)."
+   ],
+   "answer": "2-methylpentane; the six-carbon cycloalkane is C₆H₁₂."
+  },
+  "watch": "Numbering the chain from the wrong end (giving 4-methylpentane), or using the alkene formula for a cycloalkane. Cycloalkanes share the CₙH₂ₙ formula with alkenes."
+ },
+ "vce-chem12-functional-groups-and-homologous-series": {
+  "points": [
+   "A functional group is the reactive group of atoms that gives a family of compounds its properties: hydroxyl –OH (alcohols), carboxyl –COOH (carboxylic acids), ester –COO–, amine –NH₂, halo –X.",
+   "A homologous series is a family with the same general formula and functional group, differing by CH₂ units; members show a gradual trend in physical properties.",
+   "Carboxylic acids: CₙH₂ₙO₂ (for example ethanoic acid CH₃COOH). Alcohols: CₙH₂ₙ₊₁OH. Esters have the linkage –COO– between two carbon groups.",
+   "Molar mass and percentage composition of a functional-group compound follow the same rules as any other formula: add atomic masses, then divide the relevant mass by the total."
+  ],
+  "example": {
+   "question": "Identify the functional group in CH₃COOCH₃, and calculate the molar mass and percentage by mass of bromine in 1-bromobutane, C₄H₉Br. (C = 12.0, H = 1.0, Br = 79.9)",
+   "steps": [
+    "CH₃COOCH₃ has a C=O bonded to an O that is bonded to a carbon group, the ester linkage –COO–, so it is an ester (methyl ethanoate).",
+    "\\(M(\\text{C}_4\\text{H}_9\\text{Br}) = 4(12.0) + 9(1.0) + 79.9 = 136.9\\ \\text{g mol}^{-1}\\).",
+    "\\(\\%\\text{Br} = \\frac{79.9}{136.9} \\times 100 = 58.4\\%\\).",
+    "Check the formula: butane is C₄H₁₀ and one H has been replaced by Br, giving C₄H₉Br."
+   ],
+   "answer": "Ester group, –COO–; M = 136.9 g mol⁻¹ and %Br = 58.4%."
+  },
+  "watch": "Calling CH₃COOCH₃ a carboxylic acid because it contains C=O and O. In an ester the O is bonded to two carbon groups, not to H."
+ },
+ "vce-chem12-addition-polymers": {
+  "points": [
+   "Addition polymerisation needs monomers with a C=C bond. The double bond opens and monomers join into a long chain with no other product.",
+   "The repeating unit has the same atoms as the monomer, with a backbone of two carbons: ethene gives –[CH₂–CH₂]ₙ–, propene gives –[CH₂–CH(CH₃)]ₙ–.",
+   "No atoms are lost, so the mass of polymer equals the mass of monomer used.",
+   "Amount of monomer is \\(n = m \\div M\\); the amount of polymer chains is the amount of monomer divided by the number of monomer units in each chain."
+  ],
+  "example": {
+   "question": "8.40 kg of ethene is completely polymerised into polyethene. Calculate (a) the mass of polyethene and (b) the amount, in mol, of polymer chains if each chain contains 2.00 × 10³ ethene units. (M(C₂H₄) = 28.0 g mol⁻¹)",
+   "steps": [
+    "No atoms are lost, so the mass of polyethene = mass of ethene = 8.40 kg.",
+    "\\(n(\\text{C}_2\\text{H}_4) = 8400 \\div 28.0 = 300\\ \\text{mol}\\).",
+    "Each chain uses 2.00 × 10³ monomer units, so \\(n(\\text{chains}) = 300 \\div (2.00 \\times 10^3) = 0.150\\ \\text{mol}\\)."
+   ],
+   "answer": "(a) 8.40 kg; (b) 0.150 mol of chains"
+  },
+  "watch": "Adding or removing hydrogen in the equation (addition polymerisation has no by-product), or forgetting to convert kg to g before dividing by the molar mass."
+ },
+ "vce-chem12-thermoplastics-thermosets-and-the-circular-economy": {
+  "points": [
+   "Thermoplastics have separate chains held by intermolecular forces. Heating lets the chains slide, so they soften and can be remoulded (polyethene, PVC, polystyrene).",
+   "Thermosets have covalent cross-links between chains, so they do not soften on heating and will char instead (Bakelite, melamine resin, vulcanised rubber).",
+   "The waste hierarchy ranks options from most to least preferred: reduce, reuse, recycle, recover energy, then landfill.",
+   "Recycling saves raw materials and energy but may need sorting and can downgrade the material; biodegradable polymers break down but need suitable conditions."
+  ],
+  "example": {
+   "question": "Classify polyethene and Bakelite as thermoplastic or thermoset, and justify the order most to least preferred for the waste hierarchy: reducing consumption, recycling, landfill.",
+   "steps": [
+    "Polyethene chains are held only by dispersion forces, so it softens on heating and can be remoulded: a thermoplastic.",
+    "Bakelite has covalent cross-links between its chains, which stop them sliding, so it does not soften on heating: a thermoset.",
+    "Reducing consumption is most preferred because no material or energy is used and no waste is produced.",
+    "Recycling keeps material in use and saves raw materials and energy; landfill is least preferred because it wastes the material and may pollute."
+   ],
+   "answer": "Polyethene is a thermoplastic; Bakelite is a thermoset. Waste hierarchy, most to least preferred: reduce, recycle, landfill."
+  },
+  "watch": "Saying thermosets are 'stronger because they melt at a higher temperature'. They do not melt at all; the cross-links stop the chains sliding and the material chars on strong heating."
+ },
+ "vce-chem12-properties-of-water-and-hydrogen-bonding": {
+  "points": [
+   "Hydrogen bonds form between an H atom bonded to N, O or F and a lone pair on a neighbouring N, O or F atom.",
+   "Each water molecule has two O–H bonds and two lone pairs, so it can form up to four hydrogen bonds, giving water a high boiling point, high surface tension and high specific heat capacity.",
+   "Specific heat capacity: \\(q = mc\\Delta T\\), with \\(c = 4.18\\ \\text{J g}^{-1}\\ {}^\\circ\\text{C}^{-1}\\) for water.",
+   "Energy to vaporise a liquid = \\(n \\times \\Delta H_{\\text{vap}}\\), in kJ mol⁻¹; add the heating and vaporising energies for a two-step calculation."
+  ],
+  "example": {
+   "question": "Calculate the total energy needed to heat 250 g of water from 20.0 °C to 100 °C and then vaporise all of it at 100 °C. (c = 4.18 J g⁻¹ °C⁻¹; ΔH_vap = 40.7 kJ mol⁻¹; M(H₂O) = 18.0 g mol⁻¹)",
+   "steps": [
+    "Heating: \\(q = mc\\Delta T = 250 \\times 4.18 \\times 80.0 = 8.36 \\times 10^4\\ \\text{J} = 83.6\\ \\text{kJ}\\).",
+    "\\(n(\\text{H}_2\\text{O}) = 250 \\div 18.0 = 13.9\\ \\text{mol}\\).",
+    "Vaporising: \\(E = n\\Delta H_{\\text{vap}} = 13.9 \\times 40.7 = 565\\ \\text{kJ}\\).",
+    "Total = \\(83.6 + 565 = 649\\ \\text{kJ}\\)."
+   ],
+   "answer": "6.49 × 10² kJ (about 649 kJ)"
+  },
+  "watch": "Forgetting to convert J to kJ before adding, or leaving out the heating step before vaporising. A temperature difference in kelvin is the same size as in °C, so ΔT = 80.0 either way."
+ },
+ "vce-chem12-solubility-and-precipitation-reactions": {
+  "points": [
+   "A solution is saturated when no more solute dissolves at that temperature; extra solute stays undissolved. Solubility is often given in g per 100 g of water.",
+   "Soluble: all sodium, potassium, ammonium and nitrate salts; most chlorides except AgCl and PbCl₂; most sulfates except BaSO₄, PbSO₄ and CaSO₄.",
+   "A precipitation reaction occurs when two soluble ions combine to form an insoluble salt. The ionic equation shows only the ions that form the solid.",
+   "Spectator ions do not change and appear on both sides of the full ionic equation, so they are left out of the net ionic equation."
+  ],
+  "example": {
+   "question": "40.0 g of KNO₃ is stirred into 100 g of water at 20 °C, where its solubility is 31.6 g per 100 g of water. State what is observed. Then solutions of barium chloride and sodium sulfate are mixed: write the ionic equation and name the spectator ions.",
+   "steps": [
+    "Only 31.6 g of KNO₃ can dissolve in 100 g of water at 20 °C.",
+    "\\(40.0 - 31.6 = 8.4\\ \\text{g}\\) stays undissolved, so the mixture is a saturated solution in equilibrium with solid KNO₃.",
+    "Barium sulfate is insoluble: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s), a white precipitate.",
+    "The spectator ions are Na⁺ and Cl⁻, because they stay in solution as ions on both sides."
+   ],
+   "answer": "8.4 g of KNO₃ remains undissolved (saturated solution); Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s), a white precipitate, with spectator ions Na⁺ and Cl⁻."
+  },
+  "watch": "Including spectator ions in the ionic equation, or forgetting to balance the charge in the ionic equation. Check both atoms and charge on each side."
+ },
+ "vce-chem12-bronsted-lowry-acids-and-bases": {
+  "points": [
+   "A Brønsted–Lowry acid is a proton (H⁺) donor and a base is a proton acceptor.",
+   "In a conjugate pair, the acid and base differ by one H⁺: CH₃COOH and CH₃COO⁻, NH₄⁺ and NH₃, H₃O⁺ and H₂O.",
+   "Strong acids ionise completely in water (HCl, HNO₃, H₂SO₄); weak acids ionise only slightly, so their equations use a reversible arrow ⇌.",
+   "Acids react with carbonates to give a salt, water and CO₂, and with reactive metals to give a salt and H₂; both gases can be identified by their tests."
+  ],
+  "example": {
+   "question": "Ethanoic acid is a weak acid. Write its equation with water, label the conjugate acid–base pairs, and explain why a reversible arrow is used.",
+   "steps": [
+    "Ethanoic acid donates a proton to water: CH₃COOH(aq) + H₂O(l) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq).",
+    "Pairs: CH₃COOH / CH₃COO⁻ (acid / conjugate base) and H₃O⁺ / H₂O (acid / conjugate base).",
+    "Ethanoic acid is weak, so only a small fraction of its molecules donate a proton; most stay as CH₃COOH.",
+    "An equilibrium is set up in which the forward and reverse reactions occur at equal rates, which is why the reversible arrow ⇌ is used."
+   ],
+   "answer": "CH₃COOH(aq) + H₂O(l) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq); CH₃COOH/CH₃COO⁻ and H₃O⁺/H₂O are conjugate pairs; the reaction does not go to completion."
+  },
+  "watch": "Writing an equal sign or a one-way arrow for a weak acid, or pairing CH₃COOH with H₃O⁺. Each conjugate pair differs by exactly one H⁺."
+ },
+ "vce-chem12-ph-and-strong-vs-weak-acids": {
+  "points": [
+   "\\(\\text{pH} = -\\log_{10}[\\text{H}_3\\text{O}^+]\\) and \\(\\text{pOH} = -\\log_{10}[\\text{OH}^-]\\); at 25 °C, \\(\\text{pH} + \\text{pOH} = 14\\) and \\([\\text{H}_3\\text{O}^+][\\text{OH}^-] = 1.0 \\times 10^{-14}\\).",
+   "Strong acids ionise completely, so [H₃O⁺] equals the acid concentration. Weak acids ionise only slightly, so [H₃O⁺] is much less than the acid concentration and most acid stays as molecules.",
+   "For a strong base such as Ca(OH)₂, multiply the concentration by the number of OH⁻ ions per formula unit to get [OH⁻], then use pH = 14 − pOH.",
+   "A change of 1 pH unit is a 10-fold change in [H₃O⁺]; a lower pH means a more acidic solution."
+  ],
+  "example": {
+   "question": "Calculate the pH of 0.0040 mol L⁻¹ calcium hydroxide, Ca(OH)₂, at 25 °C. (Kw = 1.0 × 10⁻¹⁴)",
+   "steps": [
+    "Ca(OH)₂ is a strong base and gives two OH⁻ per formula unit: \\([\\text{OH}^-] = 2 \\times 0.0040 = 0.0080\\ \\text{mol L}^{-1}\\).",
+    "\\(\\text{pOH} = -\\log_{10}(0.0080) = 2.10\\).",
+    "\\(\\text{pH} = 14.00 - 2.10 = 11.90\\). (Equivalently, \\([\\text{H}_3\\text{O}^+] = 1.0 \\times 10^{-14} \\div 0.0080 = 1.25 \\times 10^{-12}\\), pH = 11.90.)"
+   ],
+   "answer": "pH = 11.9 (11.90)"
+  },
+  "watch": "Forgetting the factor of 2 for Ca(OH)₂ or Ba(OH)₂, or using pH = −log₁₀[OH⁻]. Convert pOH to pH with pH = 14 − pOH."
+ },
+ "vce-chem12-redox-reactions-and-half-equations": {
+  "points": [
+   "Oxidation is loss of electrons (oxidation number increases); reduction is gain of electrons (oxidation number decreases). OIL RIG.",
+   "An oxidising agent (oxidant) is reduced; a reducing agent (reductant) is oxidised.",
+   "Oxidation numbers: elements 0, monatomic ions = charge, O usually −2, H usually +1; the sum in a neutral compound is 0 and in an ion equals the charge.",
+   "Balance half-equations by mass (add H₂O and H⁺ in acidic solution) and by charge (add e⁻); then multiply so the electrons cancel and add the half-equations."
+  ],
+  "example": {
+   "question": "Acidified permanganate oxidises iron(II) ions to iron(III) ions. Write the two half-equations and the overall equation.",
+   "steps": [
+    "Reduction: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l). Check charge: \\(-1 + 8 - 5 = +2\\) on the left, \\(+2\\) on the right.",
+    "Oxidation: Fe²⁺(aq) → Fe³⁺(aq) + e⁻. Charge: \\(+2 = +3 - 1\\).",
+    "Multiply the oxidation half-equation by 5 so the 5 electrons cancel: 5Fe²⁺(aq) → 5Fe³⁺(aq) + 5e⁻.",
+    "Add: MnO₄⁻(aq) + 8H⁺(aq) + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l). Check charge: \\(-1 + 8 + 10 = +17\\) on the left and \\(2 + 15 = +17\\) on the right."
+   ],
+   "answer": "MnO₄⁻(aq) + 8H⁺(aq) + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l)"
+  },
+  "watch": "Not multiplying both half-equations so the electrons cancel, or forgetting to add H⁺ and H₂O in acidic solution. Check that atoms and total charge balance."
+ },
+ "vce-chem12-reactivity-series-and-metal-displacement": {
+  "points": [
+   "A metal higher in the reactivity series is a stronger reducing agent and displaces a less reactive metal from its salt solution.",
+   "In a displacement reaction the more reactive metal loses electrons (is oxidised) and the ion of the less reactive metal gains them (is reduced).",
+   "Metals above hydrogen react with dilute acids to give hydrogen; metals below hydrogen (copper, silver, gold) do not.",
+   "If metal M displaces Cu²⁺ but not Zn²⁺, M is more reactive than copper but less reactive than zinc."
+  ],
+  "example": {
+   "question": "Zinc is added to excess copper(II) sulfate solution. Write the overall ionic equation and calculate the mass of copper displaced from 1.00 g of zinc. (M(Zn) = 65.4 g mol⁻¹, M(Cu) = 63.5 g mol⁻¹)",
+   "steps": [
+    "Zinc is more reactive than copper, so Zn is oxidised and Cu²⁺ is reduced: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).",
+    "\\(n(\\text{Zn}) = 1.00 \\div 65.4 = 0.0153\\ \\text{mol}\\).",
+    "The equation shows 1 mol Zn displaces 1 mol Cu, so \\(n(\\text{Cu}) = 0.0153\\ \\text{mol}\\).",
+    "\\(m(\\text{Cu}) = 0.0153 \\times 63.5 = 0.971\\ \\text{g}\\)."
+   ],
+   "answer": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s); 0.971 g of copper"
+  },
+  "watch": "Writing the equation the wrong way round (Cu displacing Zn), or forgetting that the more reactive metal is the one that is oxidised. Balance the electrons: 2 electrons are transferred per Zn."
+ },
+ "vce-chem12-concentration-units-and-dilution": {
+  "points": [
+   "Concentration \\(c = n \\div V\\), in mol L⁻¹, with volume in litres; \\(n = m \\div M\\).",
+   "Mass concentration in g L⁻¹ = c (mol L⁻¹) × M (g mol⁻¹). For dilute aqueous solutions, 1 mg L⁻¹ = 1 ppm and 1 µg L⁻¹ = 1 ppb.",
+   "Dilution: moles of solute do not change, so \\(c_1V_1 = c_2V_2\\). Dilution factor = \\(V_2 \\div V_1\\).",
+   "When making a standard solution: calculate the mass needed, dissolve it in a beaker, transfer to a volumetric flask with rinsings, then make up to the mark with the meniscus on the line."
+  ],
+  "example": {
+   "question": "25.0 mL of a 0.400 mol L⁻¹ sodium chloride solution is diluted with water to a final volume of 500.0 mL. Calculate the dilution factor and the new concentration. Then express a chloride concentration of 2.50 × 10⁻⁴ mol L⁻¹ in ppm. (M(Cl) = 35.5 g mol⁻¹)",
+   "steps": [
+    "Dilution factor = \\(V_2 \\div V_1 = 500.0 \\div 25.0 = 20.0\\).",
+    "\\(c_2 = c_1V_1 \\div V_2 = 0.400 \\times 25.0 \\div 500.0 = 0.0200\\ \\text{mol L}^{-1}\\).",
+    "Mass concentration of chloride = \\(2.50 \\times 10^{-4} \\times 35.5 = 8.88 \\times 10^{-3}\\ \\text{g L}^{-1}\\).",
+    "Convert to mg L⁻¹: \\(8.88 \\times 10^{-3}\\ \\text{g L}^{-1} = 8.88\\ \\text{mg L}^{-1}\\), which is 8.88 ppm (density 1.00 g mL⁻¹)."
+   ],
+   "answer": "Dilution factor 20.0; new concentration 0.0200 mol L⁻¹; chloride concentration 8.88 ppm."
+  },
+  "watch": "Using mL instead of L in \\(c = n \\div V\\), or dividing the volume by the concentration in a dilution. In \\(c_1V_1 = c_2V_2\\) either both volumes can be in mL or both in L."
+ },
+ "vce-chem12-stoichiometry-and-limiting-reactants": {
+  "points": [
+   "Use the balanced equation's mole ratio to convert the amount of one substance into the amount of another: \\(n_B = n_A \\times \\frac{\\text{coefficient of B}}{\\text{coefficient of A}}\\).",
+   "The limiting reactant is used up first and determines the maximum product; the excess reactant is left over.",
+   "To find the limiting reactant, calculate the amount of product each reactant would give and take the smaller value.",
+   "Percentage yield = \\(\\frac{\\text{actual mass}}{\\text{theoretical mass}} \\times 100\\), where the theoretical mass comes from the limiting reactant."
+  ],
+  "example": {
+   "question": "20.0 mL of 0.400 mol L⁻¹ CuSO₄ is mixed with excess NaOH solution: CuSO₄(aq) + 2NaOH(aq) → Cu(OH)₂(s) + Na₂SO₄(aq). After filtering and drying, 0.680 g of Cu(OH)₂ is collected. Calculate the percentage yield. (M(Cu(OH)₂) = 97.5 g mol⁻¹)",
+   "steps": [
+    "\\(n(\\text{CuSO}_4) = cV = 0.400 \\times 0.0200 = 0.00800\\ \\text{mol}\\).",
+    "The ratio CuSO₄ : Cu(OH)₂ is 1 : 1, so \\(n(\\text{Cu(OH)}_2) = 0.00800\\ \\text{mol}\\).",
+    "Theoretical mass = \\(0.00800 \\times 97.5 = 0.780\\ \\text{g}\\).",
+    "Percentage yield = \\(0.680 \\div 0.780 \\times 100 = 87.2\\%\\)."
+   ],
+   "answer": "Percentage yield = 87.2%"
+  },
+  "watch": "Using the mass of the excess reactant instead of the limiting reactant for the theoretical yield, or missing the mole ratio from the balanced equation."
+ },
+ "vce-chem12-gas-laws-and-molar-volume": {
+  "points": [
+   "At SLC (25 °C, 100 kPa), 1 mol of any gas occupies 24.8 L; at STP (0 °C, 100 kPa), 1 mol occupies 22.4 L.",
+   "\\(n = V \\div V_m\\) and \\(V = n \\times V_m\\).",
+   "Boyle's law: at constant temperature, \\(P_1V_1 = P_2V_2\\). Charles's law: at constant pressure, \\(V_1 \\div T_1 = V_2 \\div T_2\\).",
+   "The combined gas law is \\(\\frac{P_1V_1}{T_1} = \\frac{P_2V_2}{T_2}\\), with temperature in kelvin (K = °C + 273)."
+  ],
+  "example": {
+   "question": "A gas occupies 3.00 L at 27 °C and 120 kPa. Calculate its volume at 227 °C and 100 kPa.",
+   "steps": [
+    "Convert to kelvin: \\(T_1 = 27 + 273 = 300\\ \\text{K}\\), \\(T_2 = 227 + 273 = 500\\ \\text{K}\\).",
+    "Use the combined gas law: \\(\\frac{P_1V_1}{T_1} = \\frac{P_2V_2}{T_2}\\), so \\(V_2 = \\frac{P_1V_1T_2}{P_2T_1}\\).",
+    "\\(V_2 = 3.00 \\times (120 \\div 100) \\times (500 \\div 300) = 3.00 \\times 1.20 \\times 1.667 = 6.00\\ \\text{L}\\)."
+   ],
+   "answer": "V₂ = 6.00 L"
+  },
+  "watch": "Using °C in the gas law instead of kelvin, or using 22.4 L mol⁻¹ at SLC. At SLC (25 °C) the molar volume is 24.8 L mol⁻¹."
+ },
+ "vce-chem12-volumetric-analysis-and-titration": {
+  "points": [
+   "A pipette delivers an accurate fixed volume (aliquot) into the conical flask; a burette delivers the titrant and measures the titre; a volumetric flask makes a solution to an exact total volume.",
+   "A primary standard must be pure, stable, not absorb water from the air, have a high molar mass and dissolve readily. NaOH is not suitable because it absorbs water and CO₂ from the air.",
+   "At the equivalence point the amount of titrant is in the mole ratio of the equation with the analyte. Average the concordant titres (within about 0.05 mL).",
+   "Calculate: \\(n(\\text{titrant}) = cV\\); use the mole ratio; then \\(c(\\text{analyte}) = n \\div V(\\text{analyte})\\)."
+  ],
+  "example": {
+   "question": "25.0 mL of a sodium hydroxide solution is titrated with 0.120 mol L⁻¹ hydrochloric acid. The average concordant titre is 18.60 mL. Calculate the concentration of the NaOH solution.",
+   "steps": [
+    "Equation: NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l), so the ratio NaOH : HCl is 1 : 1.",
+    "\\(n(\\text{HCl}) = cV = 0.120 \\times 0.01860 = 2.23 \\times 10^{-3}\\ \\text{mol}\\).",
+    "So \\(n(\\text{NaOH}) = 2.23 \\times 10^{-3}\\ \\text{mol}\\) in 25.0 mL.",
+    "\\(c(\\text{NaOH}) = n \\div V = 2.23 \\times 10^{-3} \\div 0.0250 = 0.0893\\ \\text{mol L}^{-1}\\)."
+   ],
+   "answer": "\\(c(\\text{NaOH}) = 0.0893\\ \\text{mol L}^{-1}\\)"
+  },
+  "watch": "Forgetting to convert mL to L (18.60 mL = 0.01860 L), or using the mole ratio upside down. Check the ratio from the balanced equation."
+ },
+ "vce-chem12-gravimetric-analysis": {
+  "points": [
+   "Gravimetric analysis converts the analyte into a pure, stable solid of known formula, then finds its amount from the measured mass.",
+   "The precipitate is filtered, washed, dried and heated to constant mass so that all water is removed and the mass is of dry precipitate only.",
+   "Steps: mass of precipitate → \\(n = m \\div M\\) → mole ratio → amount of analyte → mass or concentration asked for.",
+   "Percentage by mass = \\(\\frac{\\text{mass of analyte}}{\\text{mass of sample}} \\times 100\\)."
+  ],
+  "example": {
+   "question": "Excess barium chloride solution is added to a 0.500 g sample containing sodium sulfate. The dried BaSO₄ precipitate has a mass of 0.350 g. Calculate the percentage by mass of Na₂SO₄ in the sample. (M(BaSO₄) = 233.4 g mol⁻¹, M(Na₂SO₄) = 142.0 g mol⁻¹)",
+   "steps": [
+    "\\(n(\\text{BaSO}_4) = 0.350 \\div 233.4 = 1.50 \\times 10^{-3}\\ \\text{mol}\\).",
+    "BaSO₄ and Na₂SO₄ both contain one sulfate group, so the ratio is 1 : 1: \\(n(\\text{Na}_2\\text{SO}_4) = 1.50 \\times 10^{-3}\\ \\text{mol}\\).",
+    "\\(m(\\text{Na}_2\\text{SO}_4) = 1.50 \\times 10^{-3} \\times 142.0 = 0.213\\ \\text{g}\\).",
+    "\\(\\%\\text{Na}_2\\text{SO}_4 = 0.213 \\div 0.500 \\times 100 = 42.6\\%\\)."
+   ],
+   "answer": "42.6% Na₂SO₄ by mass"
+  },
+  "watch": "Using the molar mass of the analyte instead of the precipitate (or the reverse) when converting mass to moles, or forgetting the 1 : 1 ratio from the sulfate in each formula."
+ },
+ "vce-chem12-colorimetry-and-uv-visible-spectroscopy": {
+  "points": [
+   "A coloured solution absorbs some wavelengths of visible light and transmits others; the colour seen is the complement of the colour absorbed (blue copper(II) solutions absorb orange light).",
+   "Use the wavelength of maximum absorbance, because the measurement is most sensitive there.",
+   "The Beer–Lambert law says absorbance is proportional to concentration at a fixed path length: \\(A = \\varepsilon l c\\). A calibration curve of absorbance against concentration is used to find unknown concentrations.",
+   "Standard solutions are made by dilution: \\(c_1V_1 = c_2V_2\\). Sample absorbance should lie within the range of the standards for a reliable reading."
+  ],
+  "example": {
+   "question": "A student has a 100 mg L⁻¹ stock solution and needs 100.0 mL of a 20 mg L⁻¹ standard. Calculate the volume of stock needed and describe how the standard is made. A sample of the same coloured ion gives an absorbance of 0.450; standards show \\(A = 2.00c\\) (c in mol L⁻¹). Find the sample concentration.",
+   "steps": [
+    "\\(c_1V_1 = c_2V_2\\), so \\(V_1 = c_2V_2 \\div c_1 = 20 \\times 100.0 \\div 100 = 20.0\\ \\text{mL}\\).",
+    "Measure 20.0 mL of stock accurately with a pipette, transfer it to a 100.0 mL volumetric flask, and add deionised water to the mark with the meniscus on the line; stopper and invert to mix.",
+    "From the calibration: \\(A = 2.00c\\), so \\(c = A \\div 2.00 = 0.450 \\div 2.00 = 0.225\\ \\text{mol L}^{-1}\\)."
+   ],
+   "answer": "V₁ = 20.0 mL of stock; sample concentration = 0.225 mol L⁻¹"
+  },
+  "watch": "Choosing the colour of light the solution appears (blue) instead of the complementary colour it absorbs (orange), or making the standard up to the mark before adding the pipetted stock."
+ },
+ "vce-chem12-greenhouse-gases-and-ocean-acidification": {
+  "points": [
+   "Greenhouse gases absorb infrared radiation emitted by Earth and re-emit some of it back, warming the surface. They include CO₂, CH₄, N₂O and water vapour; N₂ and O₂ are not greenhouse gases.",
+   "The natural greenhouse effect keeps Earth about 33 °C warmer than it would be without an atmosphere; the enhanced greenhouse effect is the extra warming from added greenhouse gases.",
+   "Methane is a much stronger absorber per molecule than CO₂, although its concentration is much lower, so it is a significant contributor.",
+   "More CO₂ dissolves in the ocean: CO₂(g) ⇌ CO₂(aq), then CO₂(aq) + H₂O(l) ⇌ H₂CO₃(aq) ⇌ H⁺(aq) + HCO₃⁻(aq), so [H₃O⁺] rises and the ocean becomes more acidic (pH falls)."
+  ],
+  "example": {
+   "question": "The pH of surface seawater is predicted to fall from 8.1 to 7.7. By what factor does [H₃O⁺] change, and does the seawater become more acidic or less acidic?",
+   "steps": [
+    "\\([\\text{H}_3\\text{O}^+] = 10^{-\\text{pH}}\\), so initially \\([\\text{H}_3\\text{O}^+] = 10^{-8.1} = 7.9 \\times 10^{-9}\\ \\text{mol L}^{-1}\\).",
+    "Finally \\([\\text{H}_3\\text{O}^+] = 10^{-7.7} = 2.0 \\times 10^{-8}\\ \\text{mol L}^{-1}\\).",
+    "Ratio = \\(10^{-7.7} \\div 10^{-8.1} = 10^{0.4} = 2.5\\).",
+    "A higher [H₃O⁺] and lower pH mean the seawater is more acidic."
+   ],
+   "answer": "[H₃O⁺] increases by a factor of 2.5, so the seawater becomes more acidic."
+  },
+  "watch": "Thinking a lower pH means less acidic, or subtracting the pH values to get the factor. [H₃O⁺] is 10^(−pH), so a pH change of 0.4 is a factor of 10^0.4 ≈ 2.5."
+ },
+ "vce-chem12-challenge": {
+  "points": [
+   "This set mixes ideas from the whole course: isotopic abundance, polarity from shape, redox agents, and acid–base calculations.",
+   "Decide first what type of problem it is, then choose the formula: \\(A_r\\) weighted average, \\(n = cV\\), \\(n = m \\div M\\), pH = −log₁₀[H₃O⁺].",
+   "When two solutions react, find the limiting reagent and the moles left in excess, then divide by the total volume to get the concentration.",
+   "A molecule is polar only when it has polar bonds AND an unsymmetrical shape, so the dipoles do not cancel."
+  ],
+  "example": {
+   "question": "50.0 mL of 0.100 mol L⁻¹ HCl is mixed with 40.0 mL of 0.100 mol L⁻¹ NaOH. Find the pH of the mixture.",
+   "steps": [
+    "\\(n(\\text{HCl}) = cV = 0.100 \\times 0.0500 = 5.00 \\times 10^{-3}\\ \\text{mol}\\).",
+    "\\(n(\\text{NaOH}) = 0.100 \\times 0.0400 = 4.00 \\times 10^{-3}\\ \\text{mol}\\).",
+    "HCl and NaOH react 1 : 1, so \\(\\text{H}^+\\) left over = \\(5.00 \\times 10^{-3} - 4.00 \\times 10^{-3} = 1.00 \\times 10^{-3}\\ \\text{mol}\\).",
+    "Total volume = \\(50.0 + 40.0 = 90.0\\ \\text{mL} = 0.0900\\ \\text{L}\\), so \\([\\text{H}^+] = 1.00 \\times 10^{-3} \\div 0.0900 = 0.0111\\ \\text{mol L}^{-1}\\).",
+    "\\(\\text{pH} = -\\log_{10}(0.0111) = 1.95\\)."
+   ],
+   "answer": "pH = 1.95"
+  },
+  "watch": "Averaging the two concentrations, or forgetting to add the volumes to get the total volume. Work out which reactant is in excess first."
+ }
+}

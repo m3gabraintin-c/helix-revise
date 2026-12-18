@@ -20,7 +20,7 @@ rating = lambda f: f.replace(os.sep + "batches" + os.sep, os.sep + "ratings" + o
 import helix_data
 d = helix_data.read_data()
 
-# course id -> VCAA evidence pack, from data/index.json F[sid]["pack"] (Units 1&2 borrow the 3&4 pack; GCSE has none).
+# course id -> VCAA evidence pack, from data/index.json F[sid]["pack"] (Units 1&2 borrow the 3&4 pack).
 PACK = {sid: v["pack"] for sid, v in helix_data.read_settings().items()}
 MARKS = re.compile(r"\((\d+) marks?\)\s*$")
 
@@ -38,7 +38,7 @@ held -= rated
 for sid, name, label, group, T in d["S"]:
     qs = []
     for num, tname, subs in T:
-        for slug, sname, _ in subs:
+        for slug, sname in subs:
             for r in d["Q"].get(slug, []):
                 if isinstance(r, dict):  # multi-part question: {id, title, pieces: [{kind: info|part, ...}]}
                     parts = [p for p in r["pieces"] if p["kind"] == "part"]

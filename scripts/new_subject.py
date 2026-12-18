@@ -43,7 +43,7 @@ def kebab(s):
 
 def default_settings(spec):
     units34 = "Units 3" in spec["label"]
-    return {"area": "Other", "discipline": re.sub(r"(12|34)$", "", spec["id"].removeprefix("vce-")), "exam": units34 or spec["group"].startswith("GCSE"),
+    return {"area": "Other", "discipline": re.sub(r"(12|34)$", "", spec["id"].removeprefix("vce-")), "exam": units34,
             "calc": False, "types": ["recall", "concept", "apply", "data", "eval"], "pack": None, "cap": "high" if units34 else "medium"}
 
 
@@ -80,13 +80,13 @@ def build(spec, cat):
             seen.add(slug)
             w = st.get("weight", 2)
             if w not in (1, 2, 3): probs.append(f"{slug}: weight must be 1, 2 or 3")
-            subs.append([slug, st["name"], 1 if st.get("flag") else 0])
+            subs.append([slug, st["name"]])
             M[slug] = [w, list(st.get("prereqs", [])), st.get("prior", "")]
         topics.append([n, t["name"], subs])
     for slug, m in M.items():
         for p in m[1]:
             if p not in known and p not in seen: probs.append(f"{slug}: unknown prerequisite {p}")
-    topics.append([len(topics) + 1, "Challenge questions", [[f"{sid}-challenge", "Challenge set", 0]]])
+    topics.append([len(topics) + 1, "Challenge questions", [[f"{sid}-challenge", "Challenge set"]]])
     entry = [sid, spec["name"], spec["label"], spec["group"], topics]
     return {"S": entry, "E": spec.get("exam_wording") or default_wording(spec), "F": settings, "M": M}, probs
 

@@ -17,4 +17,3 @@ These files are generated from the data/ files; question and answer text is verb
 - [Physics](Physics/questions.md) — 1357 questions (12 multi-part) ([answers](Physics/answers.md))
 - [Psychology](Psychology/questions.md) — 1274 questions (12 multi-part) ([answers](Psychology/answers.md))
 - [Specialist-Mathematics](Specialist-Mathematics/questions.md) — 1584 questions (24 multi-part) ([answers](Specialist-Mathematics/answers.md))
-- [_unsorted](_unsorted/questions.md) — 1260 questions ([answers](_unsorted/answers.md))

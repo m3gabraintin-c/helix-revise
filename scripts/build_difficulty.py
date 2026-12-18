@@ -13,8 +13,8 @@ def stars(p): return next(s for lo, s in BANDS if p >= lo)
 RANK = {"low": 0, "medium": 1, "high": 2}
 
 rid = lambda r: r["id"] if isinstance(r, dict) else r[0]  # multi-part rows are dicts
-course_of = {rid(r): sid for sid, *_, T in d["S"] for _, _, subs in T for slug, _, _ in subs for r in d["Q"].get(slug, [])}
-# Units 1&2 are school-assessed (no VCAA exam stats) and GCSE is not VCAA at all, so their confidence is capped (F[sid]["cap"]).
+course_of = {rid(r): sid for sid, *_, T in d["S"] for _, _, subs in T for slug, _ in subs for r in d["Q"].get(slug, [])}
+# Units 1&2 are school-assessed (no VCAA exam stats), so their confidence is capped (F[sid]["cap"]).
 CAP = {sid: v["cap"] for sid, v in helix_data.read_settings().items()}
 
 evidence = {}
