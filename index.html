@@ -1,10 +1,10 @@
 <!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Helix Revise: free VCE revision quizzes</title>
-<meta name="description" content="Free self-marking revision quizzes for VCE Units 1–4 (Methods, General, Specialist, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language) and GCSE Biology. No sign-up; progress stays on your device.">
+<meta name="description" content="Free self-marking revision quizzes for VCE Units 1–4 (Methods, General, Specialist, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language). No sign-up; progress stays on your device.">
 <link rel="canonical" href="https://m3gabraintin-c.github.io/helix-revise/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Helix Revise">
 <meta property="og:title" content="Helix Revise: free VCE revision quizzes">
-<meta property="og:description" content="Free self-marking revision quizzes for VCE Units 1–4 (Methods, General, Specialist, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language) and GCSE Biology. No sign-up; progress stays on your device.">
+<meta property="og:description" content="Free self-marking revision quizzes for VCE Units 1–4 (Methods, General, Specialist, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language). No sign-up; progress stays on your device.">
 <meta property="og:url" content="https://m3gabraintin-c.github.io/helix-revise/">
 <meta property="og:locale" content="en_AU">
 <meta name="twitter:card" content="summary">
@@ -155,7 +155,6 @@ footer.site a { color: var(--ink); text-decoration: underline; text-underline-of
 .btn-good { background: var(--good); color: var(--accent-ink); } .btn-bad { background: var(--bad); color: var(--accent-ink); }
 .row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .tag { display: inline-block; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); border-radius: var(--r-pill); padding: 2px 10px; font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
-.mini { border-radius: var(--r-xs); padding: 2px 6px; font-size: 0.625rem; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; background: var(--surface-2); color: var(--muted); margin-left: 8px; }
 
 .hero-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(16px, 4vw, 48px); align-items: center; position: relative; }
 .hero { display: flex; flex-direction: column; gap: 20px; align-items: flex-start; text-align: left; padding-block: clamp(2rem, 6vw, 5rem); }
@@ -218,7 +217,6 @@ details.faq p { margin-top: 8px; font-size: 0.875rem; color: var(--muted); }
 .qcard { border: 1.5px solid var(--ink); background: var(--surface); border-radius: var(--r-lg); padding: clamp(22px, 4.5vw, 32px); box-shadow: none; }
 .qmeta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 0.8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
 .qmeta .chip { border: 1.5px solid var(--ink); border-radius: var(--r-pill); padding: 2px 10px; background: transparent; color: var(--ink); }
-.qmeta .chip-h { background: var(--accent-soft); color: var(--ink); }
 .qmeta .chip-c { background: var(--ink); color: var(--bg); font-weight: 600; }
 .qmeta .chip-diff { letter-spacing: .08em; text-transform: none; }
 @media (max-width: 420px) { .qmeta .chip-diff .dc-word { display: none; } }
@@ -576,7 +574,7 @@ kbd { display: inline-block; min-width: 1.6em; padding: 2px 6px; border: 1.5px s
 <main id="app" tabindex="-1"></main>
 <footer class="site">
   <div class="wrap w5">
-    <p>Helix Revise is a free, independent revision tool. Not affiliated with or endorsed by the VCAA, Pearson Edexcel or any other exam board or revision provider. Questions are original practice questions written for this site, some drafted with AI help and then reviewed.</p>
+    <p>Helix Revise is a free, independent revision tool. Not affiliated with or endorsed by the VCAA or any other exam board or revision provider. Questions are original practice questions written for this site, some drafted with AI help and then reviewed.</p>
     <p><a href="#about">About</a> · <a href="#errors">Error log</a> · <a href="#settings">Settings</a> · <a href="#privacy">Privacy</a> · <a href="https://github.com/m3gabraintin-c/helix-revise">Source on GitHub</a> · <a href="https://github.com/m3gabraintin-c/helix-revise/issues/new">Report a problem</a></p>
     <p>Code: <a href="https://github.com/m3gabraintin-c/helix-revise/blob/main/LICENSE">MIT licence</a>. Questions: <a href="https://github.com/m3gabraintin-c/helix-revise/blob/main/LICENSE-QUESTIONS.md">CC BY-NC 4.0</a>. Progress is stored only in your browser.</p>
   </div>
@@ -619,11 +617,11 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const HIDDEN_Q = { "vce-english34-challenge": ["vce-english34-challenge-3", "vce-english34-challenge-7", "vce-english34-challenge-8", "vce-english34-challenge-9"] };
   const hiddenQ = new Set(Object.values(HIDDEN_Q).flat());
   const hiddenSlug = slug => HIDDEN_PREFIXES.some(p => slug.startsWith(p));
-  // DATA.S: [[subjectId, name, label, group, [[number, topicName, [[slug, name, tripleOnly]]]]]]
+  // DATA.S: [[subjectId, name, label, group, [[number, topicName, [[slug, name]]]]]]
   // Visible topics are numbered 1, 2, 3...; hidden ones get 100 + their number, so they never share a number with a visible one.
   const subjects = DATA.S.map(([id, name, label, group, T]) => { let k = 0; const all = T.map(([number, tname, subs]) => {
     const hidden = subs.every(([slug]) => hiddenSlug(slug)), n = hidden ? 100 + number : ++k;
-    return { number: n, name: tname, hidden, subtopics: subs.map(([slug, sname, triple]) => ({ slug, name: sname, tripleOnly: !!triple, topic: n, subject: id })) }; });
+    return { number: n, name: tname, hidden, subtopics: subs.map(([slug, sname]) => ({ slug, name: sname, topic: n, subject: id })) }; });
     return { id, name, label, group, allTopics: all, topics: all.filter(t => !t.hidden) }; });
   const subjById = {}; subjects.forEach(s => { subjById[s.id] = s; });
   // "My subjects": the ids the student chose (helix-subjects-v1). None chosen, or only unknown ids, means every subject.
@@ -633,7 +631,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const myIds = () => new Set(mySubjects().map(s => s.id));
   const saveMine = ids => { mineIds = ids; try { ids.length ? localStorage.setItem("helix-subjects-v1", JSON.stringify(ids)) : localStorage.removeItem("helix-subjects-v1"); } catch {} };
   // DATA.Q: { slug: [question] }. MCQ and written questions are positional arrays:
-  //   MCQ [id, 0, prompt, options, answerIndex, explanation, higherOnly]; written [id, 1, prompt, answer, explanation, higherOnly].
+  //   MCQ [id, 0, prompt, options, answerIndex, explanation]; written [id, 1, prompt, answer, explanation].
   // Multi-part questions are objects with named fields (also used for DATA.X, the exam-style questions):
   //   { id, type: "multi", title, source, tech: "free" | "active", pieces: [
   //     { kind: "info", text, table?: { rows: [[cell]] }, diagram?: { svg, alt } },
@@ -653,8 +651,8 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     for (const [slug, list] of Object.entries(f.Q)) {
       bank[slug] = list.map(r => {
         const q = !Array.isArray(r) ? multi(r) : r[1] === 0
-          ? { id: r[0], type: "mcq", prompt: r[2], options: r[3], answer: r[4], explanation: r[5], higherOnly: !!r[6] }
-          : { id: r[0], type: "short", prompt: r[2], answer: r[3], explanation: r[4], higherOnly: !!r[5] };
+          ? { id: r[0], type: "mcq", prompt: r[2], options: r[3], answer: r[4], explanation: r[5] }
+          : { id: r[0], type: "short", prompt: r[2], answer: r[3], explanation: r[4] };
         qById[q.id] = q; slugOfQ[q.id] = slug;
         return q;
       }).filter(q => !hiddenQ.has(q.id)); // hidden questions stay findable by id (history, shared links) but leave the quizzes
@@ -1392,9 +1390,9 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const groupedGrids = (list, h = "h2") => groups(list).map(g => `<section class="stack" style="gap:12px"><${h} class="section-h">${esc(g)}</${h}>${subjGrid(g, list)}</section>`).join("");
   function home() {
     app.innerHTML = `<div class="wrap w5 view stack-lg"><div id="cont"></div><div class="hero-wrap"><div class="hero">
-      <span class="call">VCE Units 1–4 · GCSE Biology</span>
+      <span class="call">VCE Units 1–4</span>
       <h1>Revise one quiz at a time.</h1>
-      <p class="lead">Self-marking quizzes for ${subjects.length} subjects, from VCE Methods, Chemistry and Psychology to GCSE Biology, organised by topic, with your progress saved on your device.</p>
+      <p class="lead">Self-marking quizzes for ${subjects.length} subjects across VCE Units 1–4, organised by topic, with your progress saved on your device.</p>
       <div class="row"><a class="btn btn-primary btn-lg" href="#topics">Choose a subject</a><a class="btn btn-ghost btn-lg" href="#custom">Build a quiz</a></div>
       <p class="small muted">Free · No sign-up · ${subCount} subtopics · ${totalQs.toLocaleString("en-AU")} questions</p>
     </div><div class="shore">${shoreSvg()}</div></div>
@@ -1519,8 +1517,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     ["How do the quizzes work?", "Multiple-choice questions are marked instantly. For written questions you see a model answer and mark yourself, just like checking against a marking guide. Multi-part questions show a worked solution for each part, with the marks each step earns, and you give yourself the marks you earned."],
     ["Is it free?", "Yes. Every quiz is free and there is no account to create."],
     ["Where is my progress saved?", "In your browser's local storage on this device. Clearing site data resets it."],
-    ...(sj.id === "gcse-bio" ? [["What do 'Triple' and 'Higher' tags mean?", "Triple-only subtopics are only examined in GCSE Biology (separate science), not Combined Science. Higher-only questions are for the Higher tier paper."]]
-      : [["Do these match the VCE exam?", "Questions follow the VCAA study design areas of study for each unit. They are original practice questions, not past exam questions, so use them alongside VCAA past papers."]]),
+    ["Do these match the VCE exam?", "Questions follow the VCAA study design areas of study for each unit. They are original practice questions, not past exam questions, so use them alongside VCAA past papers."],
   ];
   function subjectView(id) {
     const sj = subjById[id]; const topics = sj.topics;
@@ -1542,7 +1539,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         const n = count(s.slug); const sc = progress[s.slug];
         const pct = sc && sc.total ? Math.round(sc.best / sc.total * 100) : null;
         const badge = pct === null ? `<span class="score s-none">—</span>` : `<span class="score ${pct >= 80 ? "s-good" : pct >= 50 ? "s-mid" : "s-bad"}">${pct}%</span>`;
-        const label = `<span class="name">${esc(s.name)}${s.tripleOnly ? '<span class="mini">Triple</span>' : ""}${n ? levelPill(mm.subs[s.slug]) : ""}</span>`;
+        const label = `<span class="name">${esc(s.name)}${n ? levelPill(mm.subs[s.slug]) : ""}</span>`;
         return n ? `<li><a href="#${s.slug}">${label}<span class="xs muted">${n} Qs</span>${badge}</a></li>` : `<li><a class="muted" aria-disabled="true">${label}<span class="xs">Coming soon</span></a></li>`;
       }).join("")}</ul>` : "";
       return `<div class="card topic ${isOpen ? "open" : ""}"><button class="topic-head" data-topic="${t.number}" aria-expanded="${isOpen}">
@@ -1844,7 +1841,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       const bar = `<div class="qbar">${opts.onBack ? `<button class="link qleave" id="qleave">Leave quiz</button>` : `<a class="link qleave" href="${opts.backHref}">Leave quiz</a>`}<span class="small" style="font-weight:600">Question ${i + 1} of ${order.length}</span>
         <div class="qtrack" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="${order.length}" aria-valuenow="${i + 1}" aria-valuetext="Question ${i + 1} of ${order.length}"><span style="width:${(i + 1) / order.length * 100}%"></span></div></div>`;
       host.innerHTML = `${bar}<div class="stack" style="gap:20px">${lenHtml}<div class="dots" aria-hidden="true">${dots}</div>
-        <div class="qcard"><div class="qmeta">${challenge.has(q.id) ? '<span class="chip chip-c">Challenge</span>' : ""}${q.higherOnly ? '<span class="chip chip-h">Higher</span>' : ""}<span class="chip">${kind}</span>${q.tech ? `<span class="chip">${esc(TECH[q.tech] || q.tech)}</span>` : ""}${diffChip(diffOf(q.id))}</div>
+        <div class="qcard"><div class="qmeta">${challenge.has(q.id) ? '<span class="chip chip-c">Challenge</span>' : ""}<span class="chip">${kind}</span>${q.tech ? `<span class="chip">${esc(TECH[q.tech] || q.tech)}</span>` : ""}${diffChip(diffOf(q.id))}</div>
         <h2 class="qprompt" data-focus="prompt">${txt(q.type === "multi" ? q.title : q.prompt)}</h2>${q.type === "multi" ? "" : listenBtn()}${q.type === "multi" ? "" : qinfoHtml(q)}${q.type === "multi" ? "" : `<div id="qhint">${qhintHtml(q, answered || revealed)}</div>`}${confHtml}${body}${after}</div>
         ${results.length && results.length < order.length && order.length > 5 ? `<button class="link qend" id="endq">Finish now and see results for the ${results.length} ${results.length === 1 ? "question" : "questions"} answered</button>` : ""}
         <p class="xs muted keys">Keys: ${q.type === "mcq" ? "1–9 or A–I choose · " : q.type === "short" ? (autoOf(q.id) && !selfMark && !revealed ? "Enter checks your answer · " : "R show answer (Ctrl/⌘+Enter while typing) · G got it · M missed it · ") : ""}Enter next</p></div>`;
@@ -1925,7 +1922,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   // The section at the bottom of every subject page.
   function examSection(sj) {
     const xs = examStubs[sj.id] || [], marks = xs.reduce((a, x) => a + x[3], 0), tb = progress["t:" + sj.id];
-    if (!xs.length) return ""; // subjects without exam-style questions (GCSE) get no section
+    if (!xs.length) return ""; // a subject with no exam-style questions gets no section
     return `<section class="stack" style="gap:12px" aria-labelledby="xs-h"><h2 class="section-h" id="xs-h">Exam-style questions</h2>
       <p class="small muted" style="max-width:42rem">Long questions where one context runs through several topics, like the extended-response section of the exam. Every part has a worked solution showing the marks each step earns. When you finish, you see which subtopics cost you marks.</p>
       <div class="card pad xtest"><div class="stack" style="gap:2px"><b>Full exam-style test</b><span class="xs muted">All ${xs.length} questions on one page · ${marksTxt(marks)}${tb ? ` · Best: ${tb.best} of ${tb.total}` : ""}</span></div><a class="btn btn-primary" href="#test-${esc(sj.id)}">Start the test</a></div>
@@ -2143,7 +2140,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   // Below these amounts a figure would mostly be noise, so the dashboard says there is not enough data instead.
   const MIN_ACC = 10, MIN_SUB_MARKS = 6, MIN_SUB_QS = 3, MIN_WEEK = 10, MIN_BAND = 10;
   const subjOfKey = k => k.startsWith("x:") ? examSid[k.slice(2)] : k.startsWith("t:") ? k.slice(2) : subBySlug[k] && subBySlug[k].subject;
-  const subjShort = sid => { const sj = subjById[sid]; if (!sj) return ""; const u = sj.label.split(" · ")[1]; return sj.group.startsWith("GCSE") || !u ? sj.name : `${sj.name} ${u}`; };
+  const subjShort = sid => { const sj = subjById[sid]; if (!sj) return ""; const u = sj.label.split(" · ")[1]; return !u ? sj.name : `${sj.name} ${u}`; };
   const fmtDur = s => { s = Math.round(s); if (s < 60) return s ? "Under 1 min" : "0 min"; const m = Math.round(s / 60); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ""}`; };
   const fmtDay = t => new Date(t * 1000).toLocaleDateString("en-AU", { day: "numeric", month: "short" });
   const whenTxt = t => { const n = Math.round((dayStart(nowS()) - dayStart(t)) / DAY); return n <= 0 ? "Today" : n === 1 ? "Yesterday" : n < 7 ? `${n} days ago` : fmtDay(t); };
@@ -2168,7 +2165,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const MASTERY_CONFIG = {};
   const MCFG = MasteryEngine.config(MASTERY_CONFIG);
   const typeOf = id => { const t = QT[id]; return t ? [].concat(t[0])[0] || "" : ""; };
-  const hasExam = sj => sj.group.startsWith("GCSE") || /Units 3/.test(sj.label);
+  const hasExam = sj => /Units 3/.test(sj.label);
   // Every attempt in the history, normalised for the engine and grouped by the subtopic it tested.
   function masteryInputs() {
     const by = {};
@@ -3050,7 +3047,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const rows = groups().map(g => `<li><b>${esc(g)}:</b> ${subjects.filter(s => s.group === g).map(s => `${esc(s.name)} (${subjQs(s).toLocaleString("en-AU")})`).join(", ")}</li>`).join("");
     app.innerHTML = `<div class="wrap w2 view stack-lg prose">
       <div class="stack" style="gap:12px"><h1 class="page-h1">About Helix Revise</h1>
-        <p class="lead muted">Helix Revise is a free website for practising for VCE and GCSE exams in maths, science, English and Chinese. You answer short quizzes, check your answers straight away, and see which topics you have mastered.</p></div>
+        <p class="lead muted">Helix Revise is a free website for practising for VCE exams in maths, science, English and Chinese. You answer short quizzes, check your answers straight away, and see which topics you have mastered.</p></div>
       <section class="stack" aria-labelledby="a-how"><h2 id="a-how">How it works</h2>
         <ol><li><b>Pick a subject</b> from <a href="#topics">Subjects</a>, then a topic and a subtopic.</li>
           <li><b>Answer the questions.</b> Multiple-choice questions are marked instantly, with an explanation. For written questions, write your answer, show the model answer, then mark yourself.</li>
@@ -3066,14 +3063,14 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         <p>${totalQs.toLocaleString("en-AU")} questions across ${subjects.length} subjects and ${subCount} subtopics (question counts in brackets${examCount ? `, including ${examCount} exam-style questions` : ""}):</p><ul>${rows}</ul>
         <p>VCE questions follow the VCAA study design areas of study. They are original practice questions, not past exam questions, so use them alongside official past papers.</p></section>
       <section class="stack" aria-labelledby="a-diff"><h2 id="a-diff">Difficulty ratings</h2>
-        <p>Each question shows a difficulty from 1 star (easiest) to 5 stars (hardest), with the estimated percentage of students who answer it fully correctly. Stars follow that percentage: ★ 85% or more, ★★ 70–84%, ★★★ 50–69%, ★★★★ 30–49%, ★★★★★ under 30%. Estimates are based on statistics in VCAA examination reports where a close match exists. When there is no close VCAA statistic, the percentage is a reasoned estimate and is marked “est.”. Units 1 &amp; 2 courses have no VCAA exam, so their ratings are estimates based on similar Units 3 &amp; 4 questions, and GCSE ratings are estimates.</p></section>
+        <p>Each question shows a difficulty from 1 star (easiest) to 5 stars (hardest), with the estimated percentage of students who answer it fully correctly. Stars follow that percentage: ★ 85% or more, ★★ 70–84%, ★★★ 50–69%, ★★★★ 30–49%, ★★★★★ under 30%. Estimates are based on statistics in VCAA examination reports where a close match exists. When there is no close VCAA statistic, the percentage is a reasoned estimate and is marked “est.”. Units 1 &amp; 2 courses have no VCAA exam, so their ratings are estimates based on similar Units 3 &amp; 4 questions.</p></section>
       <section class="stack" aria-labelledby="a-acc"><h2 id="a-acc">Accuracy and reporting mistakes</h2>
         <p>Questions are written for this site. Some were drafted with AI help and then checked by a reviewer for correct answers, level and duplicates. Mistakes can still slip through. If you spot one, please <a href="${REPO}/issues/new">report it on GitHub</a> with the subject, the question text and what you think is wrong.</p></section>
       <section class="stack" aria-labelledby="a-contrib"><h2 id="a-contrib">Contributing</h2>
         <p>The whole site is one HTML file, open source on <a href="${REPO}">GitHub</a>. Every question is also listed as plain text in the <a href="${REPO}/tree/main/questions">questions folder</a>, one folder per subject, which is the easiest place to review them. Suggestions and corrections are welcome as GitHub issues or pull requests.</p></section>
       <section class="stack" aria-labelledby="a-lic"><h2 id="a-lic">Licence</h2>
         <p>The website code is available under the <a href="${REPO}/blob/main/LICENSE">MIT licence</a>. The questions and answers are available under <a href="${REPO}/blob/main/LICENSE-QUESTIONS.md">Creative Commons Attribution-NonCommercial 4.0</a>: you may share and adapt them for non-commercial use if you credit Helix Revise.</p>
-        <p class="small muted">Helix Revise is independent and not affiliated with or endorsed by the VCAA, Pearson Edexcel or any other exam board.</p></section>
+        <p class="small muted">Helix Revise is independent and not affiliated with or endorsed by the VCAA or any other exam board.</p></section>
     </div>`;
   }
   function settingsView() {
