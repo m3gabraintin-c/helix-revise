@@ -1,0 +1,629 @@
+{
+ "general-1-1": {
+  "points": [
+   "Numerical variables are counts (discrete) or measurements (continuous). Categorical variables name groups, and are nominal or ordered (ordinal).",
+   "Bar charts show categorical data with gaps between bars; histograms show numerical data grouped into classes with no gaps.",
+   "Dot plots and stem plots suit small numerical data sets; boxplots compare distributions; segmented or side-by-side bar charts compare categories.",
+   "The vertical axis of a histogram is frequency or percentage; the area of the bars is what matters when class widths differ."
+  ],
+  "example": {
+   "question": "A frequency table shows the number of students travelling to school by four methods: walk 12, bus 8, tram 15, car 5. Which display suits this data, and how many students are in total?",
+   "steps": [
+    "The variable (method of travel) is categorical with named categories, so a bar chart or a segmented bar chart is suitable, not a histogram.",
+    "Add the frequencies: 12 + 8 + 15 + 5.",
+    "12 + 8 = 20, 20 + 15 = 35, 35 + 5 = 40.",
+    "So 40 students were surveyed; the tallest bar is 'tram' with frequency 15."
+   ],
+   "answer": "A bar chart; 40 students in total."
+  },
+  "watch": "Drawing a histogram for categories, or leaving no gaps between the bars of a bar chart. Gaps belong between categories; histograms have touching bars because the classes are numerical."
+ },
+ "general-1-2": {
+  "points": [
+   "The five-number summary is minimum, Q1, median, Q3 and maximum, found from data in order.",
+   "The median splits the ordered data in half. Q1 is the median of the lower half and Q3 is the median of the upper half; if \\(n\\) is odd, leave the median out of both halves.",
+   "\\(\\text{IQR} = Q_3 - Q_1\\) measures spread. Outliers are below \\(Q_1 - 1.5\\,\\text{IQR}\\) or above \\(Q_3 + 1.5\\,\\text{IQR}\\).",
+   "A boxplot shows the five numbers; compare groups by centre (median), spread (IQR and range) and outliers."
+  ],
+  "example": {
+   "question": "Find the five-number summary and any outliers for 3, 5, 7, 8, 10, 12, 15, 16, 20.",
+   "steps": [
+    "The data are already ordered, \\(n = 9\\); the median is the 5th value, 10.",
+    "Lower half: 3, 5, 7, 8, so \\(Q_1 = \\dfrac{5+7}{2} = 6\\). Upper half: 12, 15, 16, 20, so \\(Q_3 = \\dfrac{15+16}{2} = 15.5\\).",
+    "\\(\\text{IQR} = 15.5 - 6 = 9.5\\). Fences: \\(Q_1 - 1.5(9.5) = 6 - 14.25 = -8.25\\); \\(Q_3 + 1.5(9.5) = 15.5 + 14.25 = 29.75\\).",
+    "Every value lies between the fences, so there are no outliers."
+   ],
+   "answer": "Minimum 3, \\(Q_1 = 6\\), median 10, \\(Q_3 = 15.5\\), maximum 20; no outliers."
+  },
+  "watch": "Including the median in both halves when \\(n\\) is odd. With 9 values, each half has 4 values, not 5."
+ },
+ "general-1-3": {
+  "points": [
+   "The mean is \\(\\bar x = \\dfrac{\\sum x}{n}\\). The mean is pulled towards outliers; the median is resistant.",
+   "Standard deviation measures typical distance of values from the mean: \\(s_d = \\sqrt{\\dfrac{\\sum (x - \\bar x)^2}{n}}\\) for this course.",
+   "Standard deviation is in the same units as the data, and the variance is its square.",
+   "A larger standard deviation means more spread. If \\(s_d = 0\\), all values are equal."
+  ],
+  "example": {
+   "question": "Find the mean and standard deviation of 2, 4, 4, 5, 10.",
+   "steps": [
+    "Mean: \\(\\bar x = \\dfrac{2+4+4+5+10}{5} = \\dfrac{25}{5} = 5\\).",
+    "Deviations from the mean: \\(-3, -1, -1, 0, 5\\).",
+    "Squares: 9, 1, 1, 0, 25, which add to 36.",
+    "Variance \\(= \\dfrac{36}{5} = 7.2\\), so the standard deviation \\(= \\sqrt{7.2} \\approx 2.68\\)."
+   ],
+   "answer": "Mean 5, standard deviation \\(\\sqrt{7.2} \\approx 2.68\\)."
+  },
+  "watch": "Forgetting to square root at the end, or dividing by \\(n\\) when the question asks for a sample standard deviation (which divides by \\(n-1\\)). Read which one is wanted."
+ },
+ "general-1-4": {
+  "points": [
+   "The standard score \\(z = \\dfrac{x - \\mu}{\\sigma}\\) says how many standard deviations a value lies from the mean.",
+   "For a normal distribution, about 68% of values lie within one standard deviation of the mean, 95% within two and 99.7% within three.",
+   "A normal distribution is symmetric and bell-shaped about its mean; \\(z \\) scores let you compare values from different distributions.",
+   "Probabilities come from the area under the curve: standard normal tables or a CAS give \\(\\Pr(Z \\lt z)\\)."
+  ],
+  "example": {
+   "question": "Exam scores are normally distributed with mean 60 and standard deviation 8. Find the z-score for 72, and the percentage of scores between 52 and 72.",
+   "steps": [
+    "\\(z = \\dfrac{72 - 60}{8} = \\dfrac{12}{8} = 1.5\\), so 72 is 1.5 standard deviations above the mean.",
+    "For 52: \\(z = \\dfrac{52 - 60}{8} = -1\\). We need \\(\\Pr(-1 \\lt Z \\lt 1.5)\\).",
+    "\\(\\Pr(Z \\lt 1.5) \\approx 0.9332\\) and \\(\\Pr(Z \\lt -1) \\approx 0.1587\\).",
+    "Difference: \\(0.9332 - 0.1587 = 0.7745\\), so about 77.5%."
+   ],
+   "answer": "\\(z = 1.5\\); about 77.5% of scores lie between 52 and 72."
+  },
+  "watch": "Finding the area between two values as the difference of the table values in the wrong order, or writing a negative probability. The area is always between 0 and 1: \\(\\Pr(a \\lt Z \\lt b) = \\Pr(Z \\lt b) - \\Pr(Z \\lt a)\\)."
+ },
+ "general-2-1": {
+  "points": [
+   "Describe an association by direction (positive or negative), form (linear or not) and strength (strong, moderate, weak).",
+   "The correlation coefficient \\(r\\) lies between -1 and 1. Values near \\(\\pm 1\\) mean a strong linear association; near 0 means little linear association.",
+   "\\(r\\) measures only the strength of a linear relationship and is not changed by swapping the variables or changing units.",
+   "Correlation does not imply causation: a lurking variable may explain both."
+  ],
+  "example": {
+   "question": "A study finds a correlation of \\(r = -0.9\\) between hours of exercise per week and resting heart rate. Describe the association and find \\(r^2\\).",
+   "steps": [
+    "The sign is negative, so as exercise increases, resting heart rate tends to decrease.",
+    "The magnitude 0.9 is close to 1, so the association is strong.",
+    "It is a linear association on the scatterplot (check the plot to confirm the form).",
+    "\\(r^2 = (-0.9)^2 = 0.81\\), so about 81% of the variation in resting heart rate is explained by the linear relationship with exercise."
+   ],
+   "answer": "Strong negative linear association; \\(r^2 = 0.81\\)."
+  },
+  "watch": "Saying that \\(r = -0.9\\) means a weak association because the number is negative. The sign gives direction; the size gives strength."
+ },
+ "general-2-2": {
+  "points": [
+   "The least squares regression line is \\(y = a + bx\\) with slope \\(b = r\\dfrac{s_y}{s_x}\\) and intercept \\(a = \\bar y - b\\bar x\\).",
+   "The line always passes through the point \\((\\bar x, \\bar y)\\).",
+   "The slope says how much \\(y\\) changes, on average, for each one unit increase in \\(x\\).",
+   "Use the line to predict \\(y\\) only within the range of the explanatory data; extrapolation is unreliable."
+  ],
+  "example": {
+   "question": "For a set of data, \\(x\\) has mean 10 and standard deviation 3, \\(y\\) has mean 20 and standard deviation 4, and \\(r = 0.8\\). Find the regression line and predict \\(y\\) when \\(x = 13\\).",
+   "steps": [
+    "Slope \\(b = r\\dfrac{s_y}{s_x} = 0.8 \\times \\dfrac{4}{3} \\approx 1.0667\\).",
+    "Intercept \\(a = \\bar y - b\\bar x = 20 - 1.0667 \\times 10 \\approx 9.3333\\).",
+    "So \\(y \\approx 9.3333 + 1.0667x\\). Check: at \\(x = 10\\), \\(y = 9.3333 + 10.667 = 20\\), the mean of \\(y\\).",
+    "At \\(x = 13\\): \\(y \\approx 9.3333 + 1.0667 \\times 13 = 9.3333 + 13.8667 = 23.2\\)."
+   ],
+   "answer": "\\(y \\approx 9.33 + 1.07x\\) (exact: \\(9\\tfrac13 + 1\\tfrac1{15}x\\)); when \\(x = 13\\), predicted \\(y = 23.2\\)."
+  },
+  "watch": "Swapping \\(s_x\\) and \\(s_y\\) in the slope. The slope is \\(r\\) times the standard deviation of \\(y\\) divided by the standard deviation of \\(x\\)."
+ },
+ "general-2-3": {
+  "points": [
+   "A residual is the vertical gap: residual = actual \\(y\\) minus predicted \\(y\\). Positive means the point is above the line.",
+   "A residual plot (residuals against \\(x\\)) should show random scatter about zero. A clear pattern means a straight line is not a good model.",
+   "The coefficient of determination \\(r^2\\) is the proportion of the variation in \\(y\\) explained by the linear relationship with \\(x\\).",
+   "\\(r^2\\) is always between 0 and 1 and takes the same value whether \\(r\\) is positive or negative."
+  ],
+  "example": {
+   "question": "A regression line predicts \\(y = 2 + 3x\\). At \\(x = 4\\) the actual value is 15. Find the residual. Another regression gave \\(r = -0.85\\); what percentage of the variation is explained?",
+   "steps": [
+    "Predicted value: \\(y = 2 + 3(4) = 14\\).",
+    "Residual \\(= \\text{actual} - \\text{predicted} = 15 - 14 = +1\\). The point is 1 unit above the line.",
+    "For the second regression: \\(r^2 = (-0.85)^2 = 0.7225\\).",
+    "As a percentage, 72.25% of the variation in the response variable is explained."
+   ],
+   "answer": "Residual \\(+1\\), so the point lies just above the line; 72.25% of the variation is explained."
+  },
+  "watch": "Working out the residual as predicted minus actual. It is actual minus predicted, so a point above the line has a positive residual."
+ },
+ "general-2-4": {
+  "points": [
+   "If a scatterplot is not linear, transform the data so the transformed plot is linear, then fit a least squares line to the transformed data.",
+   "For \\(y = ka^x\\), plot \\(\\log_{10} y\\) against \\(x\\): the line has gradient \\(\\log_{10} k\\) and y-intercept \\(\\log_{10} a\\).",
+   "For a power relationship \\(y = kx^n\\), plot \\(\\log_{10} y\\) against \\(\\log_{10} x\\): gradient \\(n\\), intercept \\(\\log_{10} k\\).",
+   "For a quadratic with its turning point at \\(x = h\\), plotting \\(y\\) against \\(x^2\\) (or \\((x-h)^2\\)) can linearise it. Always check the transformed plot is linear."
+  ],
+  "example": {
+   "question": "The data follow \\(y = 2 \\times 3^x\\). Show that plotting \\(\\log_{10} y\\) against \\(x\\) gives a straight line, and state its gradient and intercept. Check with \\(x = 2\\).",
+   "steps": [
+    "Take logs: \\(\\log_{10} y = \\log_{10} 2 + x\\log_{10} 3\\).",
+    "So \\(\\log_{10} y\\) is linear in \\(x\\) with gradient \\(\\log_{10} 3 \\approx 0.4771\\) and intercept \\(\\log_{10} 2 \\approx 0.3010\\).",
+    "At \\(x = 2\\): \\(y = 2 \\times 9 = 18\\) and \\(\\log_{10} 18 \\approx 1.2553\\).",
+    "From the line: \\(0.3010 + 2(0.4771) = 1.2552\\), matching."
+   ],
+   "answer": "Straight line with gradient \\(\\log_{10} 3 \\approx 0.477\\) and intercept \\(\\log_{10} 2 \\approx 0.301\\); the check matches."
+  },
+  "watch": "Mixing up which variable is logged. For exponential growth \\(y = ka^x\\), log only \\(y\\); for power relationships, log both variables."
+ },
+ "general-3-1": {
+  "points": [
+   "A time series is a set of values recorded at regular time intervals, plotted with time on the horizontal axis and the values joined.",
+   "Four features to look for: trend (long-term rise or fall), seasonality (regular repeating pattern), cyclic behaviour and irregular fluctuations or outliers.",
+   "Seasonality repeats over a fixed period (for example, each quarter or each week); the period is part of the season.",
+   "Describe a time series by its features in plain words before doing any calculations."
+  ],
+  "example": {
+   "question": "A store's monthly sales (in $1000) are 20, 24, 28, 32, 26, 30, 34, 38 over eight consecutive months. Describe the trend.",
+   "steps": [
+    "Compare month to month: mostly increasing, and in the same months of each half the second is higher.",
+    "Month 1 to month 5: 20 to 26, a rise of 6. Month 2 to 6: 24 to 30, a rise of 6.",
+    "Month 3 to 7: 28 to 34, a rise of 6. Month 4 to 8: 32 to 38, a rise of 6.",
+    "So the long-term movement is an upward trend of about 6 ($1000) every four months."
+   ],
+   "answer": "An increasing trend of about $6000 every four months."
+  },
+  "watch": "Calling the dip from 32 to 26 a downward trend. One drop between two points is not a trend; a trend is the long-term movement across the whole series."
+ },
+ "general-3-2": {
+  "points": [
+   "A moving mean of \\(k\\) points replaces each group of \\(k\\) consecutive values by their average, placed at the centre of the group.",
+   "For odd \\(k\\), the first and last \\((k-1)/2\\) values are lost; for even \\(k\\), the smoothed values fall between the original time points.",
+   "A moving median works the same way but is not pulled by outliers.",
+   "Smoothing makes the trend easier to see by removing short-term fluctuations, so it works best when the period of the data matches \\(k\\)."
+  ],
+  "example": {
+   "question": "Find the 3-point moving means for 5, 7, 6, 9, 10, 8, 11.",
+   "steps": [
+    "Group the first three: \\((5+7+6)/3 = 18/3 = 6\\), placed at the 2nd point.",
+    "Next group: \\((7+6+9)/3 = 22/3 \\approx 7.33\\), at the 3rd point.",
+    "Then \\((6+9+10)/3 = 25/3 \\approx 8.33\\), at the 4th; \\((9+10+8)/3 = 27/3 = 9\\), at the 5th; \\((10+8+11)/3 = 29/3 \\approx 9.67\\), at the 6th.",
+    "The first and last values have no smoothed value, so there are 5 smoothed values from 7 data points."
+   ],
+   "answer": "At points 2 to 6: 6, 7.33, 8.33, 9, 9.67; the first and last points are not smoothed."
+  },
+  "watch": "Putting the first average at the first time point. The average of points 1 to 3 belongs to the middle point, point 2."
+ },
+ "general-3-3": {
+  "points": [
+   "A seasonal index compares the average for that season with the overall average: index \\(= \\dfrac{\\text{season average}}{\\text{grand mean}}\\). It is often written as a percentage.",
+   "The seasonal indices must average 1 (or 100%), so adjust them slightly if rounding stops this.",
+   "Deseasonalise by dividing the actual value by its seasonal index: \\(\\text{deseasonalised} = \\dfrac{\\text{actual}}{\\text{index}}\\).",
+   "Reseasonalise a trend value for a forecast by multiplying by the seasonal index."
+  ],
+  "example": {
+   "question": "For quarterly sales, quarter 1 has seasonal index 0.80 and the actual quarter 1 sales were $1200. Find the deseasonalised value. Explain what an index of 0.80 means.",
+   "steps": [
+    "\\(\\text{deseasonalised} = \\dfrac{\\text{actual}}{\\text{index}} = \\dfrac{1200}{0.80}\\).",
+    "\\(1200 \\div 0.80 = 1500\\).",
+    "An index of 0.80 means quarter 1 sales are typically 80% of the average quarter, so they are below average for the year.",
+    "Dividing by 0.80 raises the value to what it would be without the seasonal dip: $1500."
+   ],
+   "answer": "Deseasonalised value $1500; an index of 0.80 means the season runs at 80% of the overall average."
+  },
+  "watch": "Multiplying by the index when deseasonalising. Divide to remove a seasonal effect; multiply only to put a seasonal effect back into a forecast."
+ },
+ "general-3-4": {
+   "points": [
+   "Fit a least squares trend line to the deseasonalised data, then reseasonalise for the season you are forecasting.",
+   "Forecast for the season = trend value (times the seasonal index) for that season.",
+   "Keep the time variable \\(t\\) consistent: usually \\(t = 1\\) for the first period of the data.",
+   "Forecasts assume the past pattern continues; only forecast a short way beyond the data, and say so if the trend may change."
+  ],
+  "example": {
+   "question": "Deseasonalised sales follow the trend line \\(S = 200 + 5t\\), where \\(t = 1\\) is the first quarter. The seasonal index for quarter 3 is 1.10. Forecast sales for quarter 3 of year 3, which is \\(t = 11\\).",
+   "steps": [
+    "Substitute \\(t = 11\\) into the trend line: \\(200 + 5(11) = 255\\).",
+    "This is the deseasonalised forecast. Quarter 3 is above average, so multiply by its seasonal index: 1.10.",
+    "\\(255 \\times 1.10 = 280.5\\).",
+    "So the forecast is about 280.5 (in the same units as the data)."
+   ],
+   "answer": "About 280.5."
+  },
+  "watch": "Forgetting the last step: a trend line built on deseasonalised data gives a deseasonalised forecast. Multiply by the seasonal index to put the season back in."
+ },
+ "general-4-1": {
+  "points": [
+   "A first-order linear recurrence has the form \\(V_{n+1} = rV_n + d\\) with starting value \\(V_0\\).",
+   "Its fixed point (steady state) \\(L\\) satisfies \\(L = rL + d\\), so \\(L = \\dfrac{d}{1-r}\\) when \\(r \\ne 1\\).",
+   "The solution is \\(V_n = L + (V_0 - L)r^n\\): the value moves towards \\(L\\) when \\(|r| \\lt 1\\), and away from it when \\(|r| \\gt 1\\).",
+   "If \\(r \\gt 1\\) with no \\(d\\), the sequence grows exponentially; if \\(0 \\lt r \\lt 1\\) with no \\(d\\), it decays towards zero."
+  ],
+  "example": {
+   "question": "For \\(V_0 = 5\\) and \\(V_{n+1} = 0.8V_n + 12\\), find \\(V_1\\), \\(V_2\\) and the long-term value of \\(V_n\\).",
+   "steps": [
+    "\\(V_1 = 0.8(5) + 12 = 4 + 12 = 16\\).",
+    "\\(V_2 = 0.8(16) + 12 = 12.8 + 12 = 24.8\\).",
+    "Fixed point: \\(L = 0.8L + 12\\), so \\(0.2L = 12\\) and \\(L = 60\\).",
+    "Solution: \\(V_n = 60 + (5 - 60)(0.8)^n = 60 - 55(0.8)^n\\). Check \\(n=2\\): \\(60 - 55(0.64) = 60 - 35.2 = 24.8\\). Since \\(0.8 \\lt 1\\), \\(V_n\\) approaches 60."
+   ],
+   "answer": "\\(V_1 = 16\\), \\(V_2 = 24.8\\), and \\(V_n\\) approaches 60 as \\(n\\) grows."
+  },
+  "watch": "Finding the fixed point by setting \\(V_n = 0\\). The fixed point solves \\(L = rL + d\\); for this example it is 60, not 0."
+ },
+ "general-4-2": {
+  "points": [
+   "Simple interest: \\(I = Prn\\) where \\(r\\) is the annual rate as a decimal, and the total is \\(P + I\\). Interest is worked out on the original amount every time.",
+   "Compound interest adds interest to the balance, so later interest is earned on earlier interest: \\(A = P(1+r)^n\\) for annual compounding.",
+   "For compounding \\(m\\) times a year, use interest rate per period \\(\\dfrac{r}{m}\\) and number of periods \\(m \\times\\) years.",
+   "Recurrence form: \\(V_{n+1} = V_n(1 + \\text{rate per period})\\)."
+  ],
+  "example": {
+   "question": "Find the value of $4000 invested at 5% per annum for 3 years under (a) simple interest and (b) compound interest compounded annually.",
+   "steps": [
+    "(a) \\(I = 4000 \\times 0.05 \\times 3 = 600\\), so the total is \\(4000 + 600 = \\$4600\\).",
+    "(b) \\(A = 4000(1.05)^3\\).",
+    "\\((1.05)^3 = 1.157625\\), so \\(A = 4000 \\times 1.157625 = \\$4630.50\\).",
+    "Compound interest gives $30.50 more over the three years."
+   ],
+   "answer": "(a) $4600; (b) $4630.50."
+  },
+  "watch": "Using the simple interest formula for money that compounds. If interest is added to the balance each period, use \\(A = P(1+r)^n\\)."
+ },
+ "general-4-3": {
+  "points": [
+   "Flat-rate (straight-line) depreciation subtracts the same amount every year: \\(V_n = V_0 - nD\\) with \\(D = V_0 \\times \\text{rate}\\).",
+   "Unit-cost depreciation subtracts an amount per unit used: depreciation per unit \\(= \\dfrac{\\text{cost} - \\text{residual value}}{\\text{total units}}\\).",
+   "Then \\(V = V_0 - (\\text{units used}) \\times (\\text{rate per unit})\\).",
+   "Both give a straight-line graph of value against time or units used."
+  ],
+  "example": {
+   "question": "A machine costs $30,000 and depreciates at a flat rate of 12% of cost per year for 4 years. Another vehicle costs $24,000 with a residual value of $4,000 after 200,000 km. Find the machine's value after 4 years and the vehicle's value after 150,000 km.",
+   "steps": [
+    "Machine: yearly depreciation \\(= 30{,}000 \\times 0.12 = \\$3600\\).",
+    "After 4 years: \\(30{,}000 - 4 \\times 3600 = 30{,}000 - 14{,}400 = \\$15{,}600\\).",
+    "Vehicle: rate per km \\(= \\dfrac{24{,}000 - 4000}{200{,}000} = \\dfrac{20{,}000}{200{,}000} = \\$0.10\\) per km.",
+    "After 150,000 km: \\(24{,}000 - 150{,}000 \\times 0.10 = 24{,}000 - 15{,}000 = \\$9000\\)."
+   ],
+   "answer": "Machine: $15,600; vehicle: $9000."
+  },
+  "watch": "Taking 12% off the value left each year for flat-rate depreciation. That is reducing balance. Flat rate is 12% of the original cost each year."
+ },
+ "general-4-4": {
+  "points": [
+   "Reducing-balance depreciation takes a fixed percentage of the current value each period: \\(V_{n+1} = V_n(1 - r)\\).",
+   "So \\(V_n = V_0(1 - r)^n\\), which is the same as compound interest with a negative rate.",
+   "The depreciation is largest in the first year and gets smaller each year, because the value falls.",
+   "Like compound interest, it has a recurrence form \\(V_{n+1} = RV_n\\) with \\(R = 1 - r\\)."
+  ],
+  "example": {
+   "question": "A car worth $20,000 depreciates at 15% per annum on the reducing balance. Find its value after 3 years.",
+   "steps": [
+    "Each year the value keeps \\(1 - 0.15 = 0.85\\) of the previous year's value.",
+    "\\(V_n = 20{,}000 \\times 0.85^n\\).",
+    "For \\(n = 3\\): \\(0.85^3 = 0.614125\\).",
+    "\\(V_3 = 20{,}000 \\times 0.614125 = \\$12{,}282.50\\)."
+   ],
+   "answer": "$12,282.50 after 3 years."
+  },
+  "watch": "Subtracting 15% of the original $20,000 (which is $3000) each year. That is flat-rate depreciation; on the reducing balance the amount falls each year."
+ },
+ "general-5-1": {
+  "points": [
+   "A nominal rate is quoted per year; the rate per compounding period is \\(\\dfrac{\\text{nominal rate}}{\\text{number of periods per year}}\\).",
+   "The effective annual rate is the equivalent yearly rate: \\(\\text{effective} = \\left(1 + \\dfrac{r}{m}\\right)^m - 1\\), with \\(r\\) the nominal annual rate and \\(m\\) periods per year.",
+   "For the same nominal rate, more frequent compounding gives a higher effective rate and more interest.",
+   "Use effective rates to compare investments or loans that compound at different frequencies."
+  ],
+  "example": {
+   "question": "An account pays 12% per annum compounding monthly. Find the interest rate per month and the effective annual rate.",
+   "steps": [
+    "Monthly rate \\(= \\dfrac{0.12}{12} = 0.01 = 1\\%\\) per month.",
+    "In one year the balance is multiplied by \\((1.01)^{12}\\).",
+    "\\((1.01)^{12} = 1.126825\\), so the effective annual rate is \\(1.126825 - 1 = 0.126825\\).",
+    "That is about 12.68% per annum, higher than the nominal 12% because of monthly compounding."
+   ],
+   "answer": "1% per month; effective annual rate about 12.68%."
+  },
+  "watch": "Using \\(12 \\times 1\\% = 12\\%\\) as the yearly growth. Compounding makes the yearly growth factor \\((1.01)^{12}\\), not \\(1 + 12 \\times 0.01\\)."
+ },
+ "general-5-2": {
+  "points": [
+   "For a reducing (amortising) loan, interest is charged on the balance still owing, then the repayment is subtracted: \\(B_{n+1} = (1+i)B_n - R\\).",
+   "\\(i\\) is the interest rate per period and \\(R\\) the repayment per period; both must match the compounding period.",
+   "In an amortisation table: interest charged = \\(i \\times\\) opening balance; principal reduced = repayment minus interest charged.",
+   "Early repayments mostly pay interest; later ones pay off more principal."
+  ],
+  "example": {
+   "question": "A $20,000 loan is charged 0.5% interest per month, with repayments of $600 at the end of each month. Find the balance after two repayments and the interest charged in the first month.",
+   "steps": [
+    "First month: interest \\(= 0.005 \\times 20{,}000 = \\$100\\). Principal reduced \\(= 600 - 100 = \\$500\\). Balance \\(= \\$19{,}500\\).",
+    "Second month: interest \\(= 0.005 \\times 19{,}500 = \\$97.50\\).",
+    "Balance \\(= 19{,}500 + 97.50 - 600 = \\$18{,}997.50\\). Recurrence check: \\(1.005 \\times 20{,}000 - 600 = 20{,}100 - 600 = 19{,}500\\).",
+    "So after two repayments the balance is $18,997.50."
+   ],
+   "answer": "Balance after two repayments: $18,997.50; first-month interest: $100."
+  },
+  "watch": "Calculating interest on the original $20,000 every month. Interest each month is charged on the balance still owing, which is falling."
+ },
+ "general-5-3": {
+  "points": [
+   "An annuity is a sequence of equal payments at regular intervals. An ordinary annuity pays at the end of each period.",
+   "Future value of an ordinary annuity: \\(FV = R\\dfrac{(1+i)^n - 1}{i}\\), for payment \\(R\\), rate \\(i\\) per period and \\(n\\) payments.",
+   "Present value: \\(PV = R\\dfrac{1 - (1+i)^{-n}}{i}\\), the amount needed now to pay \\(R\\) each period.",
+   "A perpetuity pays forever; its present value is \\(PV = \\dfrac{R}{i}\\)."
+  ],
+  "example": {
+   "question": "$1500 is deposited at the end of each year for 3 years at 6% per annum compounding annually. Find the total at the end of 3 years. A perpetuity pays $80 at the end of each year at 5% per annum: what is it worth now?",
+   "steps": [
+    "Annuity: \\(FV = 1500 \\times \\dfrac{1.06^3 - 1}{0.06}\\).",
+    "\\(1.06^3 = 1.191016\\), so \\(FV = 1500 \\times \\dfrac{0.191016}{0.06} = 1500 \\times 3.1836 = \\$4775.40\\).",
+    "Check by listing: \\(1500(1.06)^2 + 1500(1.06) + 1500 = 1685.40 + 1590 + 1500 = \\$4775.40\\).",
+    "Perpetuity: \\(PV = \\dfrac{R}{i} = \\dfrac{80}{0.05} = \\$1600\\)."
+   ],
+   "answer": "Annuity total: $4775.40; perpetuity present value: $1600."
+  },
+  "watch": "Using \\(n = 3\\) compounding periods for each deposit. The first deposit earns interest for 2 years, the second for 1 year, and the last for none: this is the ordinary annuity formula."
+ },
+ "general-5-4": {
+  "points": [
+   "With regular additions, the balance grows by interest and then increases by the deposit: \\(V_{n+1} = (1+i)V_n + D\\).",
+   "If the addition is made at the start of each period it earns interest in that period too: \\(V_{n+1} = (1+i)(V_n + D)\\).",
+   "Read the question to see when the deposit is made: the two recurrences give different answers.",
+   "These are first-order linear recurrences, so the same fixed-point and closed-form tools apply."
+  ],
+  "example": {
+   "question": "$2000 is invested at 0.5% interest per month. $300 is added at the end of each month. Find the balance after 2 months.",
+   "steps": [
+    "After interest in month 1: \\(2000 \\times 1.005 = 2010\\). Add the deposit: \\(2010 + 300 = 2310\\).",
+    "After interest in month 2: \\(2310 \\times 1.005 = 2321.55\\). Add the deposit: \\(2321.55 + 300 = 2621.55\\).",
+    "Recurrence check: \\(V_{n+1} = 1.005V_n + 300\\), \\(V_0 = 2000\\).",
+    "The $300 added at the end of month 1 earns interest in month 2, and the last $300 earns none yet."
+   ],
+   "answer": "$2621.55 after 2 months."
+  },
+  "watch": "Adding the deposit before interest when the deposit is made at the end of the month. End-of-period deposits do not earn interest until the next period."
+ },
+ "general-6-1": {
+  "points": [
+   "A matrix of order \\(m \\times n\\) has \\(m\\) rows and \\(n\\) columns; \\(a_{ij}\\) is the entry in row \\(i\\), column \\(j\\).",
+   "Two matrices can be multiplied only when the number of columns of the first equals the number of rows of the second; the product is \\(m \\times p\\).",
+   "Each entry of \\(AB\\) is a row of \\(A\\) times a column of \\(B\\). Matrix multiplication is not commutative: usually \\(AB \\ne BA\\).",
+   "The identity matrix \\(I\\) has 1s on the main diagonal and 0s elsewhere, and \\(AI = IA = A\\)."
+  ],
+  "example": {
+   "question": "Let \\(A = \\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & -1 & 4 \\end{bmatrix}\\) and \\(B = \\begin{bmatrix} 2 & 0 \\\\ 1 & -1 \\\\ 3 & 2 \\end{bmatrix}\\). Find \\(AB\\) and state its order.",
+   "steps": [
+    "\\(A\\) is \\(2 \\times 3\\) and \\(B\\) is \\(3 \\times 2\\), so \\(AB\\) is defined and is \\(2 \\times 2\\).",
+    "Row 1 of \\(A\\) times column 1 of \\(B\\): \\(1(2) + 2(1) + 3(3) = 2 + 2 + 9 = 13\\).",
+    "Row 1, column 2: \\(1(0) + 2(-1) + 3(2) = 0 - 2 + 6 = 4\\). Row 2, column 1: \\(0(2) + (-1)(1) + 4(3) = 11\\).",
+    "Row 2, column 2: \\(0(0) + (-1)(-1) + 4(2) = 0 + 1 + 8 = 9\\)."
+   ],
+   "answer": "\\(AB = \\begin{bmatrix} 13 & 4 \\\\ 11 & 9 \\end{bmatrix}\\), order \\(2 \\times 2\\)."
+  },
+  "watch": "Multiplying matching positions instead of rows times columns. Matrix product entries are sums of products from a row and a column."
+ },
+ "general-6-2": {
+  "points": [
+   "For a \\(2 \\times 2\\) matrix \\(A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}\\), the determinant is \\(\\det A = ad - bc\\).",
+   "If \\(\\det A \\ne 0\\), \\(A^{-1} = \\dfrac{1}{\\det A}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}\\). Swap the main diagonal, change the sign of the other two entries.",
+   "\\(A\\) is singular (has no inverse) when \\(\\det A = 0\\).",
+   "Check: \\(AA^{-1} = A^{-1}A = I\\)."
+  ],
+  "example": {
+   "question": "Find the determinant and the inverse of \\(A = \\begin{bmatrix} 4 & 3 \\\\ 2 & 5 \\end{bmatrix}\\).",
+   "steps": [
+    "\\(\\det A = 4 \\times 5 - 3 \\times 2 = 20 - 6 = 14\\). Since 14 is not zero, the inverse exists.",
+    "Swap the main diagonal: 5 and 4; change signs off the diagonal: \\(-3\\) and \\(-2\\).",
+    "\\(A^{-1} = \\dfrac{1}{14}\\begin{bmatrix} 5 & -3 \\\\ -2 & 4 \\end{bmatrix}\\).",
+    "Check: \\(A A^{-1} = \\dfrac{1}{14}\\begin{bmatrix} 4(5)+3(-2) & 4(-3)+3(4) \\\\ 2(5)+5(-2) & 2(-3)+5(4) \\end{bmatrix} = \\dfrac{1}{14}\\begin{bmatrix} 14 & 0 \\\\ 0 & 14 \\end{bmatrix} = I\\)."
+   ],
+   "answer": "\\(\\det A = 14\\), \\(A^{-1} = \\dfrac{1}{14}\\begin{bmatrix} 5 & -3 \\\\ -2 & 4 \\end{bmatrix}\\)."
+  },
+  "watch": "Forgetting to divide every entry by the determinant, or writing the determinant as \\(ad + bc\\)."
+ },
+ "general-6-3": {
+  "points": [
+   "Write simultaneous equations as a matrix equation \\(AX = B\\), where \\(A\\) holds the coefficients and \\(X\\) the unknowns.",
+   "If \\(\\det A \\ne 0\\), multiply by the inverse: \\(X = A^{-1}B\\), giving the unique solution.",
+   "If \\(\\det A = 0\\), there is no unique solution: the equations are either inconsistent (parallel lines) or dependent (the same line, infinitely many solutions).",
+   "Always check the solution in the original equations."
+  ],
+  "example": {
+   "question": "Solve \\(2x + 3y = 12\\) and \\(x - y = 1\\) using matrix methods.",
+   "steps": [
+    "Write \\(A = \\begin{bmatrix} 2 & 3 \\\\ 1 & -1 \\end{bmatrix}\\), \\(X = \\begin{bmatrix} x \\\\ y \\end{bmatrix}\\), \\(B = \\begin{bmatrix} 12 \\\\ 1 \\end{bmatrix}\\).",
+    "\\(\\det A = 2(-1) - 3(1) = -5\\), so \\(A^{-1} = \\dfrac{1}{-5}\\begin{bmatrix} -1 & -3 \\\\ -1 & 2 \\end{bmatrix}\\).",
+    "\\(X = A^{-1}B = \\dfrac{1}{-5}\\begin{bmatrix} -1(12) + (-3)(1) \\\\ -1(12) + 2(1) \\end{bmatrix} = \\dfrac{1}{-5}\\begin{bmatrix} -15 \\\\ -10 \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ 2 \\end{bmatrix}\\).",
+    "Check: \\(2(3) + 3(2) = 12\\) and \\(3 - 2 = 1\\)."
+   ],
+   "answer": "\\(x = 3\\), \\(y = 2\\)."
+  },
+  "watch": "Writing \\(X = BA^{-1}\\). The inverse multiplies on the left: \\(A^{-1}AX = A^{-1}B\\) gives \\(X = A^{-1}B\\)."
+ },
+ "general-6-4": {
+  "points": [
+   "A binary matrix has only 0s and 1s. In a dominance matrix a 1 in row \\(i\\), column \\(j\\) means player \\(i\\) defeated player \\(j\\).",
+   "Powers of a binary matrix count routes: the \\((i,j)\\) entry of \\(T^2\\) is the number of two-stage ways to get from \\(i\\) to \\(j\\).",
+   "A permutation matrix has exactly one 1 in every row and every column; multiplying by it rearranges the rows or columns.",
+   "Row sums can rank players, and transition (communication) matrices record the proportion or number moving between states."
+  ],
+  "example": {
+   "question": "A two-stage process has count matrix \\(T = \\begin{bmatrix} 2 & 1 \\\\ 1 & 3 \\end{bmatrix}\\), where \\(t_{ij}\\) counts ways to go from stage \\(i\\) to \\(j\\). Find \\(T^2\\) and explain what its entries count.",
+   "steps": [
+    "\\(T^2 = \\begin{bmatrix} 2 & 1 \\\\ 1 & 3 \\end{bmatrix}\\begin{bmatrix} 2 & 1 \\\\ 1 & 3 \\end{bmatrix}\\).",
+    "Row 1, column 1: \\(2(2) + 1(1) = 5\\). Row 1, column 2: \\(2(1) + 1(3) = 5\\).",
+    "Row 2, column 1: \\(1(2) + 3(1) = 5\\). Row 2, column 2: \\(1(1) + 3(3) = 10\\).",
+    "So \\(T^2 = \\begin{bmatrix} 5 & 5 \\\\ 5 & 10 \\end{bmatrix}\\), counting the two-stage ways from each starting point to each finish."
+   ],
+   "answer": "\\(T^2 = \\begin{bmatrix} 5 & 5 \\\\ 5 & 10 \\end{bmatrix}\\)."
+  },
+  "watch": "Adding entries of \\(T\\) to get two-stage counts. The count of two-stage paths is a matrix product, not a sum."
+ },
+ "general-7-1": {
+  "points": [
+   "A transition matrix \\(T\\) has each column summing to 1; entry \\(t_{ij}\\) is the proportion moving from state \\(j\\) to state \\(i\\) in one step.",
+   "The state matrix \\(S_n\\) gives the number or proportion in each state after \\(n\\) steps, and \\(S_{n+1} = T S_n\\).",
+   "Multiply a transition matrix by a state column matrix as usual: rows of \\(T\\) times the column \\(S_n\\).",
+   "The total number (or proportion) in the system stays the same after each step."
+  ],
+  "example": {
+   "question": "A town's commuters can move between car and bus each year with transition matrix \\(T = \\begin{bmatrix} 0.9 & 0.2 \\\\ 0.1 & 0.8 \\end{bmatrix}\\) (columns are from, rows are to; first state car). If 200 people drive and 0 take the bus this year, find the numbers next year and the year after.",
+   "steps": [
+    "Write \\(S_0 = \\begin{bmatrix} 200 \\\\ 0 \\end{bmatrix}\\). Then \\(S_1 = TS_0 = \\begin{bmatrix} 0.9(200) + 0.2(0) \\\\ 0.1(200) + 0.8(0) \\end{bmatrix} = \\begin{bmatrix} 180 \\\\ 20 \\end{bmatrix}\\).",
+    "\\(S_2 = TS_1 = \\begin{bmatrix} 0.9(180) + 0.2(20) \\\\ 0.1(180) + 0.8(20) \\end{bmatrix} = \\begin{bmatrix} 162 + 4 \\\\ 18 + 16 \\end{bmatrix} = \\begin{bmatrix} 166 \\\\ 34 \\end{bmatrix}\\).",
+    "Check the total: \\(166 + 34 = 200\\), the same as before. Each column of \\(T\\) adds to 1: \\(0.9+0.1=1\\) and \\(0.2+0.8=1\\).",
+    "So after one year 180 drive and 20 take the bus; after two years 166 drive and 34 take the bus."
+   ],
+   "answer": "\\(S_1 = (180, 20)\\), \\(S_2 = (166, 34)\\)."
+  },
+  "watch": "Using rows instead of columns for the 'from' states. Check each column adds to 1, and that \\(TS_0\\) uses the columns of \\(T\\) with the entries of \\(S_0\\)."
+ },
+ "general-7-2": {
+  "points": [
+   "A steady state \\(S\\) satisfies \\(TS = S\\): one more step does not change it.",
+   "Find it by writing \\(TS\\) as expressions, setting each equal to the matching entry of \\(S\\), and using the fixed total as an extra equation.",
+   "If the transition matrix is regular (some power has all entries above zero), the system approaches the same steady state whatever the starting state.",
+   "The long-term proportion in each state comes from the steady-state vector divided by the total."
+  ],
+  "example": {
+   "question": "For \\(T = \\begin{bmatrix} 0.9 & 0.2 \\\\ 0.1 & 0.8 \\end{bmatrix}\\) with 200 people in total, find the steady-state numbers driving and taking the bus.",
+   "steps": [
+    "Let the steady state be \\(\\begin{bmatrix} x \\\\ y \\end{bmatrix}\\). Then \\(\\begin{bmatrix} 0.9x + 0.2y \\\\ 0.1x + 0.8y \\end{bmatrix} = \\begin{bmatrix} x \\\\ y \\end{bmatrix}\\).",
+    "First equation: \\(0.9x + 0.2y = x\\), so \\(0.2y = 0.1x\\), giving \\(x = 2y\\).",
+    "Total: \\(x + y = 200\\), so \\(2y + y = 200\\), \\(y = 66\\tfrac23 \\approx 66.7\\) and \\(x = 133\\tfrac13 \\approx 133.3\\).",
+    "Check the second equation: \\(0.1(133.33) + 0.8(66.67) = 13.33 + 53.33 = 66.67 = y\\). In the long run about two thirds drive and one third take the bus."
+   ],
+   "answer": "\\(x = 133\\tfrac13\\) driving and \\(y = 66\\tfrac23\\) taking the bus (about 66.7% and 33.3%)."
+  },
+  "watch": "Trying to set \\(S\\) to zero, or forgetting the fixed total. The steady state needs \\(TS = S\\) plus the equation \\(x + y =\\) total."
+ },
+ "general-7-3": {
+  "points": [
+   "A Leslie matrix models age-structured populations. The top row holds birth rates (average offspring per individual in each age class).",
+   "The entries just below the main diagonal are survival rates from one age class to the next; other entries are zero.",
+   "The state matrix \\(N_n\\) lists the number in each age class, and \\(N_{n+1} = L N_n\\).",
+   "Multiply in the usual way: rows of \\(L\\) times the column \\(N_n\\)."
+  ],
+  "example": {
+   "question": "A species has juveniles and adults with Leslie matrix \\(L = \\begin{bmatrix} 0 & 3 \\\\ 0.5 & 0.4 \\end{bmatrix}\\). If there are currently 20 juveniles and 40 adults, find the population next year and the year after.",
+   "steps": [
+    "\\(N_0 = \\begin{bmatrix} 20 \\\\ 40 \\end{bmatrix}\\). Juveniles next year: \\(0(20) + 3(40) = 120\\).",
+    "Adults next year: \\(0.5(20) + 0.4(40) = 10 + 16 = 26\\). So \\(N_1 = \\begin{bmatrix} 120 \\\\ 26 \\end{bmatrix}\\).",
+    "Year after: juveniles \\(= 0(120) + 3(26) = 78\\); adults \\(= 0.5(120) + 0.4(26) = 60 + 10.4 = 70.4\\).",
+    "The total goes from 60 to 146 to 148.4."
+   ],
+   "answer": "\\(N_1 = (120, 26)\\); next year juveniles 78 and adults 70.4."
+  },
+  "watch": "Reading the Leslie matrix row by row instead of column by column. The top row gives births, and the entries below the diagonal give survival into the next class."
+ },
+ "general-7-4": {
+  "points": [
+   "With a transition matrix and regular additions \\(B\\), the state updates as \\(S_{n+1} = TS_n + B\\).",
+   "The steady state \\(S\\) satisfies \\(S = TS + B\\), which rearranges to \\((I - T)S = B\\).",
+   "When \\(T\\) is a regular transition matrix the system converges to this steady state.",
+   "The same idea works in one dimension as \\(S_{n+1} = rS_n + B\\), with steady state \\(S = \\dfrac{B}{1-r}\\)."
+  ],
+  "example": {
+   "question": "A membership grows by \\(S_{n+1} = 0.9S_n + 10\\) each year, starting from \\(S_0 = 50\\). Find the first three values and the steady state.",
+   "steps": [
+    "\\(S_1 = 0.9(50) + 10 = 45 + 10 = 55\\).",
+    "\\(S_2 = 0.9(55) + 10 = 49.5 + 10 = 59.5\\).",
+    "\\(S_3 = 0.9(59.5) + 10 = 53.55 + 10 = 63.55\\).",
+    "Steady state: \\(S = 0.9S + 10\\), so \\(0.1S = 10\\) and \\(S = 100\\)."
+   ],
+   "answer": "\\(S_1 = 55\\), \\(S_2 = 59.5\\), \\(S_3 = 63.55\\); steady state 100."
+  },
+  "watch": "Forgetting to add the constant \\(B\\) after multiplying by the transition factor, or finding the steady state as 10 instead of 100."
+ },
+ "general-8-1": {
+  "points": [
+   "A graph has vertices joined by edges. The degree of a vertex is the number of edges at it, and the sum of all degrees is twice the number of edges.",
+   "An Eulerian circuit is a closed trail that uses every edge once: every vertex must have even degree, and the graph must be connected.",
+   "An Eulerian trail (not closed) uses every edge once and exists when exactly two vertices have odd degree; it starts and ends at those vertices.",
+   "A Hamiltonian path visits every vertex once; a Hamiltonian cycle returns to the start."
+  ],
+  "example": {
+   "question": "A connected graph has five vertices with degrees 4, 4, 2, 2, 2. How many edges has it, and does it have an Eulerian circuit?",
+   "steps": [
+    "Sum of degrees \\(= 4 + 4 + 2 + 2 + 2 = 14\\).",
+    "Each edge contributes 2 to the degree sum, so the number of edges is \\(14 \\div 2 = 7\\).",
+    "Every degree is even (4 or 2), and the graph is connected.",
+    "So by Euler's condition, an Eulerian circuit exists."
+   ],
+   "answer": "7 edges; yes, it has an Eulerian circuit."
+  },
+  "watch": "Checking only that every degree is even without checking connectivity. Even degrees alone are not enough if the graph falls into separate pieces."
+ },
+ "general-8-2": {
+  "points": [
+   "A tree is a connected graph with no cycles. A tree on \\(n\\) vertices has exactly \\(n - 1\\) edges.",
+   "A spanning tree uses all the vertices with no cycles; a minimum spanning tree has the smallest total weight (found by Prim's or Kruskal's algorithm).",
+   "A shortest path between two vertices has the smallest total weight (Dijkstra's algorithm for weighted graphs).",
+   "Kruskal's: take the cheapest edge that does not make a cycle, and repeat until all vertices are joined."
+  ],
+  "example": {
+   "question": "In a network, the roads between towns are: A–C 1 km, A–B 4 km, C–B 2 km, B–D 5 km, C–D 9 km. Find the shortest distance from A to D.",
+   "steps": [
+    "List the routes from A to D and add the edge weights.",
+    "A–B–D: \\(4 + 5 = 9\\).",
+    "A–C–B–D: \\(1 + 2 + 5 = 8\\). A–C–D: \\(1 + 9 = 10\\). A–B–C–D: \\(4 + 2 + 9 = 15\\).",
+    "The smallest total is 8, from A–C–B–D."
+   ],
+   "answer": "8 km, along A–C–B–D."
+  },
+  "watch": "Taking the direct-looking route A–B–D because it has fewer edges. Count the total weight, not the number of edges."
+ },
+ "general-8-3": {
+  "points": [
+   "A flow network has directed edges with capacities. Flow into a junction equals flow out of it (conservation), except at the source and sink.",
+   "The maximum flow from source to sink equals the minimum cut: the smallest total capacity of edges whose removal separates source from sink.",
+   "Find the maximum flow by pushing flow along paths, recording the amount, and checking the total leaving the source.",
+   "Allocation problems (assigning people or machines to tasks) can be modelled as networks or as Hungarian-style assignment problems."
+  ],
+  "example": {
+   "question": "A network has source S, sink T and junctions A and B: S–A capacity 5, S–B capacity 3, A–T capacity 4, B–T capacity 4, A–B capacity 2. Find the maximum flow from S to T.",
+   "steps": [
+    "One possible flow: 4 along S–A–T, 3 along S–B–T and 1 along S–A–B–T. Total \\(= 4 + 3 + 1 = 8\\).",
+    "Check capacities: S–A carries 5 of 5; S–B carries 3 of 3; A–T 4 of 4; B–T 4 of 4; A–B 1 of 2. Flow is conserved at A (5 in, 5 out) and B (4 in, 4 out).",
+    "A cut that separates S from T: cut the edges leaving S, with total capacity \\(5 + 3 = 8\\).",
+    "The flow of 8 equals this cut, so the maximum flow is 8."
+   ],
+   "answer": "Maximum flow 8 units."
+  },
+  "watch": "Adding the capacities of all edges inside the network. The maximum flow cannot exceed the capacity of any cut, especially the edges leaving the source."
+ },
+ "general-8-4": {
+  "points": [
+   "A critical path analysis (precedence) network shows activities as edges with durations, and the order in which they can happen.",
+   "Earliest start time (EST) of an activity is the largest earliest finish time of the activities that must come before it.",
+   "The critical path is the longest path from start to finish: its length is the minimum project time, and activities on it have zero float.",
+   "Float (slack) \\(= \\text{LST} - \\text{EST}\\), the amount an activity can be delayed without delaying the project."
+  ],
+  "example": {
+   "question": "Activities: A (3 hours) must come before B (4) and C (5); both B and C must finish before D (2). Find the project time, the critical path and the float of B.",
+   "steps": [
+    "A starts at 0 and finishes at 3. B can start at 3 and finish at 7; C can start at 3 and finish at 8.",
+    "D needs both B and C finished, so D starts at the larger of 7 and 8, which is 8, and finishes at \\(8 + 2 = 10\\).",
+    "Project time is 10 hours. The path A–C–D lasts \\(3 + 5 + 2 = 10\\), the longest, so it is the critical path.",
+    "B has earliest start 3 and can finish as late as 8 without delaying D, so its latest finish is 8. Float of B \\(= 8 - (3 + 4) = 1\\) hour."
+   ],
+   "answer": "Project time 10 hours; critical path A–C–D; float of B is 1 hour."
+  },
+  "watch": "Choosing the shortest route through the network as the critical path. The critical path is the longest path and sets the minimum project time."
+ },
+ "general-challenge": {
+  "points": [
+   "Challenge questions join topics: for example, a recurrence, then a financial model, then a graph or matrix interpretation.",
+   "Write down which model fits each part before calculating: is the change additive, multiplicative, or both?",
+   "Carry exact values or enough decimal places through intermediate steps, then round for the final answer in context.",
+   "Interpret the numbers in the setting: totals, units, and what the result means in the question's words."
+  ],
+  "example": {
+   "question": "Mr Nguyen deposits $500 at the end of each month into an account paying 6% per annum compounding monthly. How much is in the account at the end of 2 years?",
+   "steps": [
+    "Monthly rate \\(i = \\dfrac{0.06}{12} = 0.005\\), number of deposits \\(n = 24\\).",
+    "This is an ordinary annuity: \\(FV = R\\dfrac{(1+i)^n - 1}{i}\\).",
+    "\\(FV = 500 \\times \\dfrac{1.005^{24} - 1}{0.005}\\). \\(1.005^{24} = 1.1271598\\), so the numerator is \\(0.1271598\\).",
+    "\\(FV = 500 \\times 25.43196 = \\$12{,}715.98\\)."
+   ],
+   "answer": "$12,715.98 (to the nearest cent)."
+  },
+  "watch": "Using 6% per month or 24 months with a yearly rate. Match the rate to the period: 0.5% per month for 24 months."
+ }
+}
