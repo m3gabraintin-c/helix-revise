@@ -19,6 +19,8 @@ Each subject is split into topics and subtopics. Each subtopic shows its mastery
 
 **Shared quizzes:** after building a quiz, choose **Share this quiz** to get a link (up to 30 questions). The question ids are stored in the link itself (`#share=…`), so anyone can open the same quiz with no account and nothing sent to a server. Exam-style questions are not included, and questions that have since been removed are skipped with a note. When a shared quiz ends, **Share your score** lets a friend try to beat it.
 
+**Printable worksheets:** on the first question of any quiz, **Print this set as a worksheet** opens `#print=…` (up to 50 question ids in the link). It shows the questions numbered with their marks, answer lines for written parts and a Name/Date line, then the answers and explanations on a separate A4 page. The site header, footer and buttons are hidden when printing. The layout is `worksheetHtml` in `index.html`, between `/* <worksheet> */` and `/* </worksheet> */`, and `tests/worksheet.test.mjs` covers it.
+
 Question types:
 
 - **Multiple choice**, marked instantly, with an explanation.
