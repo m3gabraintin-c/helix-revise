@@ -258,6 +258,31 @@ Then visit http://localhost:8000. (Opened as a file, the page says so and shows 
 
 The one third-party script is [KaTeX](https://katex.org/) 0.19.1 (MIT licence), which typesets maths. It loads from the jsDelivr CDN at a pinned version with subresource integrity hashes; to upgrade, change the version and the three `integrity` values together. Without a connection the quizzes still work, but maths shows as raw LaTeX.
 
+## Links that open a practice set
+
+Add `?subject=…&subtopic=…&n=…` to the site's address to open a practice set straight away, for example from a study planner:
+
+| Parameter | Meaning |
+|---|---|
+| `subject` | Subject id, e.g. `vce-spec12`, `methods`, `vce-methods12` (required) |
+| `subtopic` | Subtopic slug, with or without the subject prefix. Leave it out for a mixed set from the whole subject. |
+| `n` | Number of questions, 1–50 (default 10) |
+
+Chapter 4 of Specialist 1&2, partial fractions (10 questions):
+
+```
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=polynomials-and-partial-fractions&n=10
+```
+
+The same, with the full slug, and a 5-question version:
+
+```
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=vce-spec12-polynomials-and-partial-fractions&n=10
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=polynomials-and-partial-fractions&n=5
+```
+
+A 10-question Methods 3&4 mix: `?subject=methods`. The parameters are removed from the address once the set opens, so reloading or going back shows the subtopic page, not a new set. A subject, subtopic or count the site doesn't have opens Home with a short note. Subtopic slugs are the part after `#` on a subtopic's page.
+
 ## Offline use
 
 A service worker (`sw.js`, registered from `index.html` only over http(s)) makes the site work without internet after the first visit. Request by request:
