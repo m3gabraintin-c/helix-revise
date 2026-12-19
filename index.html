@@ -1654,7 +1654,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     return `${pre}${hh}${s.shown ? `<div class="model sol"><b class="sub">${q.stepsLabel}</b><ol class="steps">${p.steps.slice(0, s.shown).map(x => stepLi(x, false)).join("")}</ol></div>${listenBtn()}` : ""}
       <div class="row" style="gap:8px">${hb}<button class="btn btn-ghost" data-step="${p.n}">${s.shown ? "Show next step" : "Show first step"}<span class="sr-only"> for part ${esc(p.label)}</span></button>${full}</div>`;
   };
-  const partHtml = (q, p, s, hl) => { const id = `${esc(q.id)}-${p.n}`; return `<section class="part" data-part="${p.n}" aria-labelledby="ph-${id}">
+  const partHtml = (q, p, s, hl) => { const id = `${esc(q.id)}-${p.n}`; return `<section class="part" role="group" data-part="${p.n}" aria-labelledby="ph-${id}">
       <h${hl} class="phead" id="ph-${id}"><span aria-hidden="true">${esc(p.label)}.</span><span class="sr-only">Part ${esc(p.label)}</span></h${hl}>
       <div class="pbody"><p class="pq">${txt(p.question)} <span class="pmarks">${marksTxt(p.marks)}</span></p>${listenBtn()}
         <label class="sr" for="w-${id}">Your working for part ${esc(p.label)}</label>
@@ -1765,7 +1765,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         return `<li><span>${esc(subBySlug[sl].name)}</span> <span class="small muted">${b ? `${a ? `about ${a.value}` : "not rated before"} → about ${b.value}` : "Not enough answers yet"}</span>${b ? `<div class="mbar" aria-hidden="true"><span data-to="${b.value}" style="width:${a ? a.value : 0}%"></span></div>` : ""}</li>`; };
       return `<p class="small">Time taken: ${fmtDur(sess.secs)}</p>
         <p class="small">${weak ? `Weakest this sprint: ${esc(subBySlug[weak].name)} (${by[weak].of - by[weak].got} ${by[weak].of - by[weak].got === 1 ? "mark" : "marks"} lost).` : "You lost no marks this sprint."}</p>
-        ${slugs.length ? `<div class="stack" style="width:100%;text-align:left;gap:8px"><h3 class="h2s">Mastery change</h3><ul class="mlist">${slugs.map(row).join("")}</ul></div>` : ""}`;
+        ${slugs.length ? `<div class="stack" style="width:100%;text-align:left;gap:8px"><h2 class="h2s">Mastery change</h2><ul class="mlist">${slugs.map(row).join("")}</ul></div>` : ""}`;
     }
     function render() {
       if (!order.length) { host.innerHTML = `<p class="muted">No questions yet for this subtopic.</p>`; return; }

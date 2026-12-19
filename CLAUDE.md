@@ -1,0 +1,114 @@
+# CLAUDE.md
+
+Helix Revise is a free VCE (and GCSE Biology) revision site: one static page, `index.html`, that fetches its questions from `data/`. No framework, no bundler, no server, no build step. Student progress lives only in the browser's `localStorage`. It is hosted on GitHub Pages from `main`.
+
+`README.md` is the full reference for how every feature behaves. Read the section for the feature you're changing before you change it, and update that section in the same PR when behaviour changes.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `index.html` | The whole app: HTML, CSS and one inline script (~300 KB). |
+| `data/index.json` | Catalogue fetched at startup: `S` subjects/topics/subtopics, `E`, `C` challenge ids, `M` subtopic weights and prerequisites, and the derived `N`, `X`, `P`, `D`. |
+| `data/<subjectId>.json` | One subject's `Q` (questions by subtopic slug), `X` (exam-style), `T` (type, marks, minutes), `DIFF` (difficulty). Fetched on demand. |
+| `content/` | Optional AI-written refreshers (`notes/`), hints (`hints/`), glossary, and `answers.json` (auto-marked numeric answers). |
+| `questions/` | Markdown copy of every question. Generated from `data/`; never edit by hand. |
+| `db/` | SQLite question database. `data.sql` is tracked; `helix.sqlite` is built locally. See `db/README.md`. |
+| `admin/` | Local admin page (`python3 admin/server.py`) for editing question metadata. |
+| `schema/` | JSON Schemas for the data files. |
+| `scripts/` | Python tooling. `helix_data.py` is the only code that knows the data file layout; every other script goes through it. |
+| `pending/` | Drafted questions not yet reviewed. Not on the site. |
+| `difficulty/` | Difficulty-rating pipeline. Its big scratch folders live on the `difficulty-archive` branch, not `main`. |
+| `sw.js` | Service worker for offline use. |
+| `tests/*.test.mjs` | Node unit tests. `tests/e2e/` holds browser smoke tests. |
+
+## Commands
+
+Run from the repo root. These are exactly what CI runs (`.github/workflows/ci.yml`); run them all before pushing.
+
+```bash
+python3 -m pip install jsonschema          # once
+python3 scripts/validate_data.py --selftest && python3 scripts/validate_data.py   # schemas + cross-file references
+python3 scripts/helix_data.py              # data/ round-trips through the reader/writer
+node --test tests/*.test.mjs               # unit tests (no npm install needed)
+python3 scripts/verify.py                  # questions/ matches data/; multi-part questions are well formed
+python3 scripts/build_questions.py && git status --porcelain -- questions/   # must print nothing
+
+# Browser smoke tests (CI job "smoke"); needs Playwright + Chromium
+npm install --no-save playwright@1.63.0 axe-core@4.14.1 && npx playwright install chromium
+node --test tests/e2e/*.test.mjs
+```
+
+In a Claude Code cloud container Playwright and Chromium are preinstalled globally: run the smoke tests with `NODE_PATH=$(npm root -g) node --test tests/e2e/*.test.mjs` and don't reinstall them. axe-core isn't preinstalled: `npm i axe-core@4.14.1` into a scratch folder and add its `node_modules` to `NODE_PATH`.
+
+To run the site: `python3 -m http.server 8000`, then open http://localhost:8000. Opening `index.html` as a `file://` URL doesn't work because the page uses `fetch()`. The cloud container can't reach `cdn.jsdelivr.net`, so KaTeX and fonts don't load there; the site still works and maths shows as raw LaTeX.
+
+The question database: `python3 scripts/db.py build` (build `db/helix.sqlite` from `data.sql`), then `python3 scripts/db.py check` (database reproduces `data/` exactly). `check` fails on `main` until PR 21 brings `db/data.sql` up to date.
+
+## How the tests work, and what a failure means
+
+The pure logic in `index.html` sits in marked blocks such as `/* <mastery-engine> */ … /* </mastery-engine> */`. Each unit test slices its block out of `index.html` and evaluates it alone with `new Function`, so a block must stay self-contained: no DOM, no `localStorage`, no references to variables outside it. Keep the markers when you edit a block. If a test says "markers not found", a marker was renamed or deleted.
+
+| Block | Test |
+|---|---|
+| `maths-text` (caret powers, `_{}` subscripts) | `maths-text.test.mjs` |
+| `read-aloud` | `speech.test.mjs` |
+| `content-helpers` | `content.test.mjs` |
+| `mastery-engine` | `mastery.test.mjs` |
+| `streak` | `streak.test.mjs` |
+| `automark` (numeric answer parsing and tolerance) | `automark.test.mjs` |
+| `exam-plan`, `ics` | `plan.test.mjs`, `ics.test.mjs` |
+| `share-codec` | `share.test.mjs` |
+| `backup-check` | `backup.test.mjs` |
+
+`data-split.test.mjs` checks the catalogue agrees with the subject files and `sw.test.mjs` checks the service worker.
+
+New pure logic should go in a new marked block with its own test file. Logic tangled with the DOM or storage is covered by `tests/e2e/smoke.test.mjs`, which serves the repo, loads the real page in Chromium with all other hosts blocked and `Math.random` seeded, and checks:
+
+1. The home page's question count matches the catalogue (catalogue load or home view broken).
+2. A shared quiz of four multiple-choice questions marks each answer against `data/` (prints the question id, the option chosen and the answer index when it doesn't), and writes the activity history, error log and mistake records. The dashboard, error log, mistakes and mastery pages then render.
+3. A 5-question sprint on `methods-1-1` only draws from that subtopic, scores 5/5, and raises `helix-progress-v2` to 5 of the subtopic's marks.
+4. Every route renders with an `h1` and no uncaught error: every subject page, every subtopic quiz, every exam-style test, and the record and settings pages. The failure lists each broken `#route` and its error.
+
+`tests/e2e/flows.test.mjs` drives one student journey through clicks only: Home → Subjects → Specialist Mathematics 1&2 → `vce-spec12-mathematical-induction`, five answers (three right, two wrong), the subtopic's score badge and mastery level change and survive a reload, and the error log's **Practise** button redoes exactly the two misses.
+
+`tests/e2e/a11y.test.mjs` runs axe-core on the home, subject, practice, answered-question, results, exam-style test, record and settings pages in light and dark mode, and on the admin page (it starts `admin/server.py` on a free port). Any serious or critical violation fails it; moderate and minor ones are printed only.
+
+A smoke failure with "uncaught errors" usually means a view threw while rendering. Open that route locally and check the console.
+
+## Changing questions
+
+1. Edit through the admin page (`python3 admin/server.py`, then **Publish to files**), or edit `data/<subjectId>.json` directly.
+2. After editing `data/` directly, run `python3 scripts/db.py sync` and commit `db/data.sql` with the data. Skipping this is how the database drifted before.
+3. Regenerate and check: `python3 scripts/build_questions.py && python3 scripts/verify.py && python3 scripts/validate_data.py`.
+4. If a written answer is a single number, `python3 scripts/extract_answers.py` refreshes `content/answers.json`.
+
+Rules for the data, enforced by `verify.py` and `validate_data.py` where they can be:
+
+- MCQ is `[id, 0, prompt, options, answerIndex, explanation, higherOnly]`; written is `[id, 1, prompt, answer, explanation, higherOnly]`; multi-part is an object (format in README, "Contributing").
+- Every new question needs a `T` entry in its subject file; every new subtopic needs an `M` entry in the catalogue. `N`, `X`, `P` and `D` are derived by `helix_data.write_data`; don't hand-edit them.
+- A part's step marks add up to its `marks`. Challenge question ids go in `C`. New questions go before a subtopic's `-cN` challenge item.
+- LaTeX goes in `\( \)` or `\[ \]`, with every backslash doubled in JSON. `$` is money, never a maths delimiter.
+- Vary the correct option's position and keep distractors about as long as the answer.
+- Write original questions. A source label must never claim a question is a VCAA question.
+- Tag every new question with the study-design dot point it tests (study designs as dot points live in `study-designs/` once PR 26 merges).
+- Literature uses public-domain passages only. English quotations must be exact; in-copyright texts get short, few quotes or none.
+- Questions that come in as drafts go to `pending/` until reviewed.
+
+Optional content (`content/notes`, `content/hints`, glossary) isn't in the database, so it needs no `db.py sync`.
+
+## Code conventions
+
+- Keep it one dependency-free page. KaTeX 0.19.1 from jsDelivr is the only third-party script; upgrading it means changing the version and all three `integrity` hashes together.
+- `localStorage` keys are `helix-<name>-v<n>`. Bump the version when the stored shape changes incompatibly, and add an import from the old key. Writes merge with what is stored so two open tabs never undo each other; keep that when touching the activity, mistakes or error-log code.
+- Bump `CACHE` in `sw.js` (`helix-v1` → `helix-v2`) whenever precached shell assets change (icons, manifest, KaTeX version). Page and data updates don't need a bump.
+- Hard-coded per-subject lists exist (for example `NO_CALC`, `HIDDEN_PREFIXES` in `index.html`). Check them when adding a subject.
+- Accessibility target is WCAG 2.1 AA: labelled controls, visible focus, text as well as colour for right and wrong, focus moved to the new `h1` on each page change, no motion under `prefers-reduced-motion`.
+- UI text and docs use Australian English (practise as a verb, colour) and plain, short sentences.
+- Python scripts use the standard library (plus `jsonschema` for validation) and run from any directory.
+
+## Workflow
+
+- Work on a branch and open a PR against `main`. CI must be green; once it is, the PR is merged without further review, so CI is the gate. Don't weaken or skip a check to get green.
+- Many PRs are often open at once and most touch `index.html` or `data/`. Keep diffs tight, and avoid reformatting or reordering code you aren't changing.
+- If `orchestrator/` exists, tasks are queued through it: read `orchestrator/README.md` first.
