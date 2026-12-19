@@ -1,0 +1,343 @@
+{
+ "terms": [
+  {
+   "term": "absolute zero",
+   "def": "The lowest possible temperature, 0 K (−273 °C), where particles have the least possible kinetic energy."
+  },
+  {
+   "term": "absorbed dose",
+   "def": "The energy of radiation absorbed per kilogram of tissue, measured in grays (Gy)."
+  },
+  {
+   "term": "acceleration",
+   "def": "The rate of change of velocity."
+  },
+  {
+   "term": "activity",
+   "def": "The number of nuclei in a sample that decay each second, measured in becquerels (Bq)."
+  },
+  {
+   "term": "albedo",
+   "def": "The fraction of incoming radiation that a surface reflects."
+  },
+  {
+   "term": "alpha particle",
+   "aliases": [
+    "alpha particles",
+    "alpha radiation"
+   ],
+   "def": "A helium-4 nucleus (2 protons and 2 neutrons) given off in alpha decay."
+  },
+  {
+   "term": "beta particle",
+   "aliases": [
+    "beta particles",
+    "beta radiation",
+    "beta-minus"
+   ],
+   "def": "A fast electron (β⁻) or positron (β⁺) given off from a nucleus in beta decay."
+  },
+  {
+   "term": "blackbody",
+   "aliases": [
+    "black body"
+   ],
+   "def": "An ideal object that absorbs all radiation falling on it and is the best possible emitter at its temperature."
+  },
+  {
+   "term": "centre of mass",
+   "def": "The point where the whole weight of an object can be taken to act."
+  },
+  {
+   "term": "chain reaction",
+   "def": "A series of fissions where neutrons from each fission cause more fissions."
+  },
+  {
+   "term": "circuit breaker",
+   "aliases": [
+    "circuit breakers"
+   ],
+   "def": "A switch that opens automatically when the current is too large, and can be reset."
+  },
+  {
+   "term": "conduction",
+   "def": "Transfer of heat through a material as particles pass energy to neighbouring particles."
+  },
+  {
+   "term": "convection",
+   "aliases": [
+    "convection current",
+    "convection currents"
+   ],
+   "def": "Transfer of heat by a moving fluid: warm fluid becomes less dense and rises, and cooler fluid sinks."
+  },
+  {
+   "term": "critical angle",
+   "def": "The angle of incidence above which light going into a medium of lower refractive index is totally internally reflected."
+  },
+  {
+   "term": "current",
+   "aliases": [
+    "electric current"
+   ],
+   "def": "The rate of flow of electric charge, measured in amperes (A): I = Q/t."
+  },
+  {
+   "term": "diffraction",
+   "def": "The spreading of a wave as it passes through a gap or around an edge."
+  },
+  {
+   "term": "displacement",
+   "def": "The change in position of an object, including its direction."
+  },
+  {
+   "term": "earth wire",
+   "def": "A safety wire that connects an appliance's metal case to the ground."
+  },
+  {
+   "term": "efficiency",
+   "def": "Useful energy output divided by total energy input, often given as a percentage."
+  },
+  {
+   "term": "elastic collision",
+   "aliases": [
+    "elastic"
+   ],
+   "def": "A collision in which total kinetic energy is conserved."
+  },
+  {
+   "term": "electromagnetic spectrum",
+   "def": "The full range of electromagnetic waves, from radio waves to gamma rays."
+  },
+  {
+   "term": "enhanced greenhouse effect",
+   "def": "Extra warming caused by human activities adding greenhouse gases to the atmosphere."
+  },
+  {
+   "term": "equilibrium",
+   "def": "When the net force and the net torque on an object are both zero."
+  },
+  {
+   "term": "equivalent dose",
+   "def": "The absorbed dose multiplied by a weighting factor for the type of radiation, measured in sieverts (Sv)."
+  },
+  {
+   "term": "fission",
+   "aliases": [
+    "nuclear fission"
+   ],
+   "def": "Splitting a large nucleus into smaller ones, which releases energy and neutrons."
+  },
+  {
+   "term": "frequency",
+   "def": "The number of complete waves passing a point each second, measured in hertz (Hz)."
+  },
+  {
+   "term": "fuse",
+   "aliases": [
+    "fuses"
+   ],
+   "def": "A thin wire that melts and breaks the circuit when the current is too large."
+  },
+  {
+   "term": "fusion",
+   "aliases": [
+    "nuclear fusion"
+   ],
+   "def": "Joining small nuclei to make a larger one, which releases energy."
+  },
+  {
+   "term": "gamma ray",
+   "aliases": [
+    "gamma rays",
+    "gamma radiation"
+   ],
+   "def": "A high-energy photon given off by a nucleus, with no charge and no mass."
+  },
+  {
+   "term": "gravitational potential energy",
+   "def": "The energy stored by an object because of its height: mgh."
+  },
+  {
+   "term": "greenhouse effect",
+   "def": "Warming of the Earth's surface because gases in the atmosphere absorb infrared radiation and re-emit some of it back down."
+  },
+  {
+   "term": "half-life",
+   "aliases": [
+    "half-lives"
+   ],
+   "def": "The time it takes for half the radioactive nuclei in a sample to decay."
+  },
+  {
+   "term": "impulse",
+   "def": "Force times the time it acts for, equal to the change in momentum."
+  },
+  {
+   "term": "interference",
+   "def": "When two waves overlap and their displacements add, making bright and dark (or loud and quiet) regions."
+  },
+  {
+   "term": "internal energy",
+   "def": "The total kinetic and potential energy of all the particles in a substance."
+  },
+  {
+   "term": "ionising radiation",
+   "aliases": [
+    "ionising"
+   ],
+   "def": "Radiation with enough energy to knock electrons off atoms and form ions."
+  },
+  {
+   "term": "isotope",
+   "aliases": [
+    "isotopes"
+   ],
+   "def": "Atoms of the same element (same number of protons) with different numbers of neutrons."
+  },
+  {
+   "term": "kilowatt-hour",
+   "aliases": [
+    "kWh",
+    "kilowatt hours"
+   ],
+   "def": "The energy used by a 1 kW appliance in 1 hour, equal to 3.6 × 10⁶ J."
+  },
+  {
+   "term": "kinetic energy",
+   "def": "The energy an object or particle has because it is moving: ½mv²."
+  },
+  {
+   "term": "latent heat",
+   "aliases": [
+    "specific latent heat"
+   ],
+   "def": "The energy needed to change the state of 1 kg of a substance without changing its temperature."
+  },
+  {
+   "term": "mass defect",
+   "def": "The difference between the mass of a nucleus and the total mass of its separate nucleons, released as energy."
+  },
+  {
+   "term": "momentum",
+   "def": "Mass times velocity: p = mv, a vector measured in kg m s⁻¹."
+  },
+  {
+   "term": "net force",
+   "def": "The total of all the forces acting on an object, taking their directions into account."
+  },
+  {
+   "term": "normal force",
+   "aliases": [
+    "normal reaction"
+   ],
+   "def": "The force a surface exerts on an object, at right angles to the surface."
+  },
+  {
+   "term": "nucleon",
+   "aliases": [
+    "nucleons"
+   ],
+   "def": "A proton or a neutron in an atomic nucleus."
+  },
+  {
+   "term": "ohmic",
+   "aliases": [
+    "non-ohmic"
+   ],
+   "def": "A conductor is ohmic if its current is directly proportional to the voltage across it, at constant temperature."
+  },
+  {
+   "term": "parallel",
+   "aliases": [
+    "in parallel"
+   ],
+   "def": "Components connected on separate branches, so each has the same voltage across it."
+  },
+  {
+   "term": "polarisation",
+   "aliases": [
+    "polarised",
+    "polarising"
+   ],
+   "def": "Restricting a transverse wave's vibrations to one plane."
+  },
+  {
+   "term": "potential difference",
+   "aliases": [
+    "voltage"
+   ],
+   "def": "The energy transferred per unit of charge between two points, measured in volts (V)."
+  },
+  {
+   "term": "power",
+   "def": "The rate of transferring energy, measured in watts (W)."
+  },
+  {
+   "term": "refraction",
+   "aliases": [
+    "refracts",
+    "refracted"
+   ],
+   "def": "The change in direction of a wave as it enters a medium where its speed is different."
+  },
+  {
+   "term": "refractive index",
+   "def": "The ratio of the speed of light in a vacuum to its speed in a medium: n = c/v."
+  },
+  {
+   "term": "residual current device",
+   "aliases": [
+    "RCD",
+    "RCDs"
+   ],
+   "def": "A safety switch that cuts the supply when the currents in the active and neutral wires differ, as when current leaks through a person."
+  },
+  {
+   "term": "resistance",
+   "def": "How much a component opposes current, measured in ohms (Ω): R = V/I."
+  },
+  {
+   "term": "series",
+   "aliases": [
+    "in series"
+   ],
+   "def": "Components connected one after another, so the same current flows through each."
+  },
+  {
+   "term": "specific heat capacity",
+   "def": "The energy needed to raise the temperature of 1 kg of a substance by 1 K."
+  },
+  {
+   "term": "thermal equilibrium",
+   "def": "When objects in contact are at the same temperature, so there is no net transfer of heat between them."
+  },
+  {
+   "term": "thermal radiation",
+   "def": "Electromagnetic radiation, mostly infrared, given off by every object because of its temperature."
+  },
+  {
+   "term": "torque",
+   "def": "The turning effect of a force: force times perpendicular distance from the pivot."
+  },
+  {
+   "term": "total internal reflection",
+   "def": "When all light is reflected back at a boundary, because it hits a lower-index medium at more than the critical angle."
+  },
+  {
+   "term": "velocity",
+   "def": "The rate of change of displacement: speed in a given direction."
+  },
+  {
+   "term": "wavelength",
+   "def": "The distance between two matching points on a wave, such as crest to crest."
+  },
+  {
+   "term": "Wien's law",
+   "aliases": [
+    "Wien’s law"
+   ],
+   "def": "The peak wavelength of a blackbody's radiation is inversely proportional to its kelvin temperature: λmax T = 2.898 × 10⁻³ m K."
+  }
+ ]
+}
