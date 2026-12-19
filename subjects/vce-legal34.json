@@ -1,0 +1,239 @@
+{
+ "id": "vce-legal34",
+ "name": "Legal Studies",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Business and Economics",
+  "discipline": "legal",
+  "calc": false,
+  "types": [
+   "recall",
+   "concept",
+   "apply",
+   "eval"
+  ],
+  "pack": null,
+  "cap": "medium"
+ },
+ "exam_wording": {
+  "w": [
+   "Comes up less often in exams",
+   "Comes up regularly in exams",
+   "Comes up in most exams"
+  ],
+  "mcq": "Multiple choice, for revision (the exam has no multiple choice)",
+  "short": "Short answer, as in the exam",
+  "multi": "Extended response, as in the exam"
+ },
+ "topics": [
+  {
+   "name": "Criminal justice: principles and rights",
+   "subtopics": [
+    {
+     "name": "Offences, burden and standard of proof",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K1",
+      "U3A1-K2"
+     ]
+    },
+    {
+     "name": "Rights of the accused and of victims",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K3",
+      "U3A1-K4"
+     ]
+    },
+    {
+     "name": "The principles of justice in criminal cases",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K5",
+      "U3A1-K11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Criminal cases and sentencing",
+   "subtopics": [
+    {
+     "name": "Legal assistance and plea negotiations",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K6",
+      "U3A1-K7"
+     ]
+    },
+    {
+     "name": "Criminal courts and key personnel",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K8",
+      "U3A1-K9",
+      "U3A1-K10"
+     ]
+    },
+    {
+     "name": "Sanctions and their purposes",
+     "weight": 3,
+     "dot_points": [
+      "U3A1-K12",
+      "U3A1-K13"
+     ]
+    },
+    {
+     "name": "Sentencing factors",
+     "weight": 2,
+     "dot_points": [
+      "U3A1-K14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Civil justice",
+   "subtopics": [
+    {
+     "name": "Starting a civil claim",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K1",
+      "U3A2-K2"
+     ]
+    },
+    {
+     "name": "Mediation, conciliation and arbitration",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K4"
+     ]
+    },
+    {
+     "name": "Civil courts, personnel and class actions",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K5",
+      "U3A2-K6",
+      "U3A2-K7",
+      "U3A2-K8"
+     ]
+    },
+    {
+     "name": "CAV, VCAT and the courts",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K9"
+     ]
+    },
+    {
+     "name": "Justice in civil disputes",
+     "weight": 3,
+     "dot_points": [
+      "U3A2-K3",
+      "U3A2-K10"
+     ]
+    },
+    {
+     "name": "Remedies",
+     "weight": 2,
+     "dot_points": [
+      "U3A2-K11"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Parliament and the Constitution",
+   "subtopics": [
+    {
+     "name": "Parliament's law-making role and powers",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K1",
+      "U4A1-K2",
+      "U4A1-K3",
+      "U4A1-K4"
+     ]
+    },
+    {
+     "name": "Factors affecting parliament's law-making",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K5"
+     ]
+    },
+    {
+     "name": "Constitutional checks on parliament",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Courts in law-making",
+   "subtopics": [
+    {
+     "name": "Statutory interpretation and precedent",
+     "weight": 3,
+     "dot_points": [
+      "U4A1-K7",
+      "U4A1-K8"
+     ]
+    },
+    {
+     "name": "Factors affecting courts' law-making",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K9"
+     ]
+    },
+    {
+     "name": "Courts and parliament",
+     "weight": 2,
+     "dot_points": [
+      "U4A1-K10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Law reform",
+   "subtopics": [
+    {
+     "name": "Reasons for law reform and individual influence",
+     "weight": 2,
+     "dot_points": [
+      "U4A2-K1",
+      "U4A2-K2",
+      "U4A2-K3"
+     ]
+    },
+    {
+     "name": "Law reform bodies and inquiries",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K4",
+      "U4A2-K5",
+      "U4A2-K6",
+      "U4A2-K7"
+     ]
+    },
+    {
+     "name": "Constitutional reform and referendums",
+     "weight": 3,
+     "dot_points": [
+      "U4A2-K8",
+      "U4A2-K9",
+      "U4A2-K10",
+      "U4A2-K11"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "id": "vce-foundation34",
+ "name": "Foundation Mathematics",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Mathematics",
+  "discipline": "foundation",
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data"
+  ],
+  "pack": null,
+  "cap": "medium"
+ },
+ "exam_wording": {
+  "w": [
+   "Comes up less often in exams",
+   "Comes up regularly in exams",
+   "Comes up in most exams"
+  ],
+  "mcq": "Multiple choice, for revision (the exam is short and extended answer)",
+  "short": "Short answer, as in the exam",
+  "multi": "Extended response, as in the exam"
+ },
+ "topics": [
+  {
+   "name": "Algebra, number and structure",
+   "subtopics": [
+    {
+     "name": "Number, notation and estimation",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K1",
+      "U34A1-K2",
+      "U34A1-K6",
+      "U34A1-K7"
+     ]
+    },
+    {
+     "name": "Ratios, rates and variation",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K3"
+     ]
+    },
+    {
+     "name": "Formulas and simultaneous equations",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K4",
+      "U34A1-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Data analysis, probability and statistics",
+   "subtopics": [
+    {
+     "name": "Collecting and representing data",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K1",
+      "U34A2-K2",
+      "U34A2-K3"
+     ]
+    },
+    {
+     "name": "Summary statistics",
+     "weight": 3,
+     "dot_points": [
+      "U34A2-K4"
+     ]
+    },
+    {
+     "name": "Long-term data and inference",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K5",
+      "U34A2-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Financial and consumer mathematics",
+   "subtopics": [
+    {
+     "name": "Loans, investments and mortgages",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K1"
+     ]
+    },
+    {
+     "name": "Tax, super and business transactions",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K2",
+      "U34A3-K3"
+     ]
+    },
+    {
+     "name": "Comparing products, risk and indicators",
+     "weight": 2,
+     "dot_points": [
+      "U34A3-K4",
+      "U34A3-K5",
+      "U34A3-K6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Space and measurement",
+   "subtopics": [
+    {
+     "name": "Shapes, transformations and scale",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K1",
+      "U34A4-K2",
+      "U34A4-K3"
+     ]
+    },
+    {
+     "name": "Units, area and volume",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K4",
+      "U34A4-K5"
+     ]
+    },
+    {
+     "name": "Measurement error",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K6"
+     ]
+    }
+   ]
+  }
+ ]
+}

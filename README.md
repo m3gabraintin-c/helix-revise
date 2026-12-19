@@ -10,7 +10,7 @@ A free, independent revision site, built as a single self-contained HTML page.
 
 Topic-by-topic practice quizzes for:
 
-- **VCE Units 3 & 4:** Mathematical Methods, General Mathematics, Specialist Mathematics, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language
+- **VCE Units 3 & 4:** Mathematical Methods, General Mathematics, Specialist Mathematics, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language, Legal Studies, Business Management, Economics, Health and Human Development, Foundation Mathematics, Literature
 - **VCE Units 1 & 2:** Chemistry, Biology, Psychology, Mathematical Methods, Specialist Mathematics, Physics, English and EAL
 
 Each subject is split into topics and subtopics. Each subtopic shows its mastery level (Not started, Not enough data yet, Beginning, Developing, Secure or Mastered), and each topic shows how many of its subtopics are Secure or better, out of all the subtopics in the topic header. You can quiz one subtopic at a time or use **Build a quiz** to mix several. Progress is stored only in your browser (`localStorage`). Nothing is sent to a server.
@@ -26,7 +26,7 @@ Question types:
 - **Auto-marked answers.** Written questions and multi-part parts whose answer is a single number (listed in `content/answers.json`, made by `scripts/extract_answers.py`) show a number box and a Check button instead of a free-text box. Checking accepts decimals, fractions, `3.2×10^-4`, `%` and `$`, and counts an answer correct if it is within the tolerance in that file (set from the decimal places or significant figures of the model answer). A wrong unit only adds a gentle note and never changes the mark. The mark goes through the same path as self-marking, and a small "Mark it myself instead" link on written questions falls back to self-marking in case the answer was misread. For a part, Check shows the solution and fills in the marks (full marks if correct, 0 if not) and you can still change them. Questions with no entry stay self-marked, and so does everything when the page is opened from a file, because the answers file cannot be loaded. On phones and tablets (coarse pointer) a row of keys above the box inserts `−`, `.`, `/`, `×10^`, `^`, `%` (and `$` for money) at the cursor.
 - **Multi-part** (SAC-style, inside a subtopic quiz): a short context followed by parts a, b, c… Each part has a model answer, a worked solution whose steps show the marks they earn, and a common mistake. You give yourself the marks you earned for each part.
 - **Exam-style** (listed at the bottom of each subject page): long multi-part questions where one context runs through several topics, like the extended-response section of a VCE exam. Each opens on its own page (`#x-<id>`), and **Full exam-style test** (`#test-<subject>`) puts all of a subject's exam-style questions on one page. Each page has an optional **Timed mode**: reading time (15 minutes on a full test; on a single question min(15, max(2, ceil(writing minutes ÷ 6)))) with answers and solutions locked, then writing time (the questions' estimated minutes added up, rounded up to the minute), with a sticky countdown that announces 5 minutes left and time's up. Plain practice stays the default, and a part's worked solution can be shown one step at a time. The results show marks by question and which subtopics lost marks. Every VCE maths and science subject, plus Biology and Psychology (Units 1 & 2 and Units 3 & 4), has six, two of them Challenge questions; Units 3 & 4 Mathematical Methods has seven. English and EAL and Chinese Second Language keep their long tasks (essays, argument analysis, reading passages, writing tasks) inside their subtopics instead.
-- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (624 challenge questions in all).
+- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (790 challenge questions in all).
 
 Scores are counted in marks: multiple-choice and written questions are worth 1 mark each, multi-part questions the sum of their parts.
 
@@ -274,14 +274,45 @@ A service worker (`sw.js`, registered from `index.html` only over http(s)) makes
 
 `index.html` is only the app (about 300 KB). The questions live in `data/`, per subject, and are fetched on demand:
 
-- `data/index.json` (about 150 KB, 30 KB compressed) is the catalogue, the only data file fetched at startup. It holds `S` (subjects, topics, subtopics), `E` (how each subject words exam relevance), `C` (challenge-question ids), `M` (each subtopic's exam weight and prerequisites), and what the home page, subject lists, topic pages, search and progress bars need without any question: `N` (per subtopic `[question count, marks]`), `X` (per subject, a stub for each exam-style question: `[id, title, tech, marks, parts, topic slugs]`), `P` (the question-id stem, meaning the id without its trailing digits, mapped to an index into `S`, so the site can tell which subject file holds a question id from a share link or the student's history) and `D` (how many difficulty ratings exist).
-- `data/<subjectId>.json` (65 KB to 580 KB each, 16 files) holds that subject's `Q` (`{slug: [question]}`), `X` (its exam-style questions, left out when it has none), `T` (`{id: [type, exam marks, minutes, topic?]}`) and `DIFF` (`{id: [stars, % correct, confidence]}`). Every `T` and `DIFF` id belongs to a question in the same file, and `tests/data-split.test.mjs` checks that.
+- `data/index.json` (about 150 KB, 30 KB compressed) is the catalogue, the only data file fetched at startup. It holds `S` (subjects, topics, subtopics), `E` (how each subject words exam relevance), `F` (per-subject settings, see [Adding a subject](#adding-a-subject)), `C` (challenge-question ids), `M` (each subtopic's exam weight and prerequisites), and what the home page, subject lists, topic pages, search and progress bars need without any question: `N` (per subtopic `[question count, marks]`), `X` (per subject, a stub for each exam-style question: `[id, title, tech, marks, parts, topic slugs]`), `P` (the question-id stem, meaning the id without its trailing digits, mapped to an index into `S`, so the site can tell which subject file holds a question id from a share link or the student's history) and `D` (how many difficulty ratings exist).
+- `data/<subjectId>.json` (65 KB to 580 KB each, 22 files) holds that subject's `Q` (`{slug: [question]}`), `X` (its exam-style questions, left out when it has none), `T` (`{id: [type, exam marks, minutes, topic?]}`) and `DIFF` (`{id: [stars, % correct, confidence]}`). Every `T` and `DIFF` id belongs to a question in the same file, and `tests/data-split.test.mjs` checks that.
 
 The page loads the subject files a view needs with `ensureSubjects(ids)` (cached; a failed fetch shows a message with **Try again**). A subject, subtopic or exam page loads that one subject. The quiz builder loads the subject being built. Shared links (`#share=`) load the subjects their question ids belong to. The dashboard, error log, mistake analysis, mastery page and the Today card load the subjects the student's history, error log, mistake records and best scores refer to, plus (for the Today card) their chosen My subjects. Home, Subjects, the exam-style list and search use the catalogue alone.
 
 The previous `DATA` and `DIFF` objects are rebuilt exactly by `scripts/helix_data.py` (`read_data()`, `read_diff()`), which is the one place that knows the file layout. `write_data(d)` and `write_diff(diff)` split them back into the files, and every script that used to read the `DATA` line of `index.html` goes through it: `build_questions.py`, `build_difficulty.py` (writes the `DIFF` parts), `difficulty_batches.py`, `extract_answers.py`, `verify.py` and `db.py`. To regenerate: edit via the admin page (`python3 admin/server.py`, then **Publish to files**) or `python3 scripts/db.py export`, then `python3 scripts/build_questions.py && python3 scripts/verify.py`. Run `python3 scripts/helix_data.py` for a round-trip self-check.
 
 The difficulty pipeline's large scratch folders, `difficulty/reports/` and `difficulty/work/`, live on the `difficulty-archive` branch, not `main` (see `difficulty/README.md`).
+
+## Adding a subject
+
+Nothing in `index.html` or `scripts/` names a subject. Everything that differs between subjects is in `data/index.json`, under `F`:
+
+| Setting | Meaning |
+|---|---|
+| `area` | Learning area (Mathematics, Science, English, Languages, Humanities, Business, ...). When a group such as "VCE · Units 3 & 4" lists more than 8 subjects, the home page, subjects list and My subjects picker split it by area. |
+| `discipline` | Links a course's Units 1 & 2 and Units 3 & 4 (`subject.discipline` in the database). |
+| `exam` | Has an external exam, so it gets exam dates, the weekly plan and exam readiness. |
+| `calc` | Questions can involve calculations, so "calculation or algebra error" is offered after a wrong answer. |
+| `types` | The question types allowed (`subject_question_type` in the database). |
+| `pack` | The evidence pack the difficulty raters use, or `null`. |
+| `cap` | The highest confidence a difficulty rating can have: `low`, `medium` or `high`. |
+
+To add one, write a spec in `subjects/<id>.json` (see `subjects/_example.json` and the top of `scripts/new_subject.py`) with its topics and subtopics taken from the study design, then:
+
+```bash
+python3 scripts/new_subject.py subjects/<id>.json --dry-run   # check it
+python3 scripts/new_subject.py subjects/<id>.json             # adds S, E, F and M entries and an empty data/<id>.json
+```
+
+The subject is not ready until every subtopic has questions: `scripts/validate_data.py` fails on an empty subtopic, so a subject goes live in the same pull request as its questions. Add them (through the admin page or `helix_data.write_data`), then run the usual checks: `python3 scripts/validate_data.py`, `python3 scripts/build_questions.py`, `python3 scripts/extract_answers.py`, `python3 scripts/verify.py`, `node --test tests/*.test.mjs`, and `python3 scripts/db.py sync` (commit `db/data.sql`). Update the subject lists in this README and the page's `<meta>` description by hand. `python3 scripts/new_subject.py --selftest` (run in CI) scaffolds the example in a temporary copy and checks it round-trips and validates.
+
+### Study designs and coverage
+
+New questions are written from the VCAA study design. `study-designs/<subjectId>.json` holds a subject's Units 3 & 4 key knowledge as dot points with stable ids (`U3A1-K4` is Unit 3, Area of Study 1, point 4; Foundation Mathematics uses `U34A…` because its areas span both units). The text is a short paraphrase; the `source` link is the official document. Each subtopic in `subjects/<subjectId>.json` lists the dot points it teaches under `dot_points`, and its questions are written for those points. Append new points rather than renumbering, so existing tags stay valid.
+
+`python3 scripts/study_designs.py` checks the files and writes `study-designs/COVERAGE.md`: every dot point, the subtopics that cover it and how many questions they hold. CI runs `python3 scripts/study_designs.py check`, which fails if a spec names a dot point that doesn't exist, if a subject on the site leaves a dot point uncovered, or if `COVERAGE.md` is out of date.
+
+Study designs so far (from vcaa.vic.edu.au, checked 13 December 2026): Legal Studies (from 2024), Business Management, Economics, Literature and Foundation Mathematics (from 2023), Health and Human Development (from 2025). The VCAA site is blocked from the cloud build environment, so they were fetched through a browser.
 
 ## Hosting
 

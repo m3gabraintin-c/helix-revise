@@ -1,10 +1,10 @@
 <!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Helix Revise: free VCE revision quizzes</title>
-<meta name="description" content="Free self-marking revision quizzes for VCE Units 1–4 (Methods, General, Specialist, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language). No sign-up; progress stays on your device.">
+<meta name="description" content="Free self-marking revision quizzes for VCE Units 1–4 (Methods, General, Specialist, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language, Legal Studies, Business Management, Economics, Health and Human Development, Foundation Mathematics, Literature). No sign-up; progress stays on your device.">
 <link rel="canonical" href="https://m3gabraintin-c.github.io/helix-revise/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Helix Revise">
 <meta property="og:title" content="Helix Revise: free VCE revision quizzes">
-<meta property="og:description" content="Free self-marking revision quizzes for VCE Units 1–4 (Methods, General, Specialist, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language). No sign-up; progress stays on your device.">
+<meta property="og:description" content="Free self-marking revision quizzes for VCE Units 1–4 (Methods, General, Specialist, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language, Legal Studies, Business Management, Economics, Health and Human Development, Foundation Mathematics, Literature). No sign-up; progress stays on your device.">
 <meta property="og:url" content="https://m3gabraintin-c.github.io/helix-revise/">
 <meta property="og:locale" content="en_AU">
 <meta name="twitter:card" content="summary">
@@ -270,6 +270,8 @@ input[type=checkbox] { accent-color: var(--accent); margin-top: 4px; width: 16px
 .dock { position: sticky; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 10; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; border: 1.5px solid var(--ink); background: var(--surface); border-radius: var(--r-lg); padding: 16px; box-shadow: var(--shadow-md); }
 .dock select { border-radius: var(--r-xs); border: 1px solid var(--field); background: var(--bg); padding: 4px 8px; }
 .dock .go { margin-left: auto; }
+.area-h { font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 12px 0 0; }
+fieldset.pick .area-l { margin: 14px 0 0; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
 .subj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0 28px; }
 .subj { display: flex; flex-direction: column; gap: 6px; padding: 18px 12px 22px; min-height: 44px; background: transparent; border: 0; border-top: 1.5px solid var(--ink); border-radius: 0; box-shadow: none; transition: background-color var(--dur) var(--ease); }
 .subj:hover { background-color: var(--accent-soft); }
@@ -622,7 +624,8 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const subjects = DATA.S.map(([id, name, label, group, T]) => { let k = 0; const all = T.map(([number, tname, subs]) => {
     const hidden = subs.every(([slug]) => hiddenSlug(slug)), n = hidden ? 100 + number : ++k;
     return { number: n, name: tname, hidden, subtopics: subs.map(([slug, sname]) => ({ slug, name: sname, topic: n, subject: id })) }; });
-    return { id, name, label, group, allTopics: all, topics: all.filter(t => !t.hidden) }; });
+    const f = (DATA.F || {})[id] || {}; // per-subject settings; see README, "Adding a subject"
+    return { id, name, label, group, area: f.area || "Other", exam: f.exam ?? /Units 3/.test(label), calc: f.calc !== false, allTopics: all, topics: all.filter(t => !t.hidden) }; });
   const subjById = {}; subjects.forEach(s => { subjById[s.id] = s; });
   // "My subjects": the ids the student chose (helix-subjects-v1). None chosen, or only unknown ids, means every subject.
   let mineIds = []; try { const a = JSON.parse(localStorage.getItem("helix-subjects-v1")); if (Array.isArray(a)) mineIds = a; } catch {}
@@ -1276,7 +1279,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     ["time", "Time management", "I rushed, ran out of time or guessed"],
     ["incomplete", "Incomplete answer", "I left out a step, a detail or part of the answer"]];
   const MCAT = Object.fromEntries(MCATS.map(c => [c[0], c]));
-  const NO_CALC = new Set(["vce-english34", "vce-english12", "vce-chinese-sl34"]); // no calculations in these subjects
+  const NO_CALC = new Set(subjects.filter(sj => !sj.calc).map(sj => sj.id)); // no calculations in these subjects (DATA.F[id].calc)
   // The error log's earlier single reasons, carried over as categories when existing entries are imported.
   const OLD_REASON = { concept: "concept", method: "apply", calc: "calc", misread: "interp", working: "incomplete", time: "time" };
   const MKEY = "helix-mistakes-v1", M_MAX = 3000, M_DRAFTS = 300, TXT_MAX = 500, DRAFT_MAX = 1500;
@@ -1380,11 +1383,16 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       ${g}
     </svg>`;
   }
+  // Long lists of subjects are split by learning area (DATA.F[id].area), in the order the areas first appear.
+  const AREA_SPLIT = 8;
+  const byArea = list => { const m = new Map(); list.forEach(s => { if (!m.has(s.area)) m.set(s.area, []); m.get(s.area).push(s); }); return [...m]; };
+  const areaSplit = list => list.length > AREA_SPLIT && byArea(list).length > 1;
   function subjGrid(group, list = subjects) {
-    return `<div class="subj-grid">${list.filter(s => !group || s.group === group).map(sj => {
-      const n = subjQs(sj), m = subjMarks(sj), done = subjSlugs(sj).reduce((a, s) => a + ratio(s) * slugMarks(s), 0);
-      return `<a class="card subj" href="#s-${sj.id}"><span class="call">${esc(sj.label)}</span><b>${esc(sj.name)}</b><span class="xs muted">${sj.topics.length} topics · ${n} questions${done ? ` · best scores ${Math.round(done / m * 100)}%` : ""}</span></a>`;
-    }).join("")}</div>`;
+    const card = sj => { const n = subjQs(sj), m = subjMarks(sj), done = subjSlugs(sj).reduce((a, s) => a + ratio(s) * slugMarks(s), 0);
+      return `<a class="card subj" href="#s-${sj.id}"><span class="call">${esc(sj.label)}</span><b>${esc(sj.name)}</b><span class="xs muted">${sj.topics.length} topics · ${n} questions${done ? ` · best scores ${Math.round(done / m * 100)}%` : ""}</span></a>`; };
+    const these = list.filter(s => !group || s.group === group);
+    if (!areaSplit(these)) return `<div class="subj-grid">${these.map(card).join("")}</div>`;
+    return byArea(these).map(([a, ss]) => `<div class="stack" style="gap:4px"><h3 class="area-h">${esc(a)}</h3><div class="subj-grid">${ss.map(card).join("")}</div></div>`).join("");
   }
   const groups = (list = subjects) => [...new Set(list.map(s => s.group))];
   const groupedGrids = (list, h = "h2") => groups(list).map(g => `<section class="stack" style="gap:12px"><${h} class="section-h">${esc(g)}</${h}>${subjGrid(g, list)}</section>`).join("");
@@ -2147,7 +2155,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const MASTERY_CONFIG = {};
   const MCFG = MasteryEngine.config(MASTERY_CONFIG);
   const typeOf = id => { const t = QT[id]; return t ? [].concat(t[0])[0] || "" : ""; };
-  const hasExam = sj => /Units 3/.test(sj.label);
+  const hasExam = sj => sj.exam; // has an external exam (DATA.F[id].exam)
   // Every attempt in the history, normalised for the engine and grouped by the subtopic it tested.
   function masteryInputs() {
     const by = {};
@@ -3065,7 +3073,8 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       <section class="stack" aria-labelledby="s-reading"><h2 id="s-reading" class="h2s">Reading</h2>
       ${reading.map(([k, t, opts]) => `<fieldset class="pick" data-rd="${k}"><legend class="small" style="font-weight:500">${t}</legend><div style="display:flex;flex-wrap:wrap;gap:12px 24px">${opts.map(([v, n]) => `<label><input type="radio" name="rd-${k}" value="${v}" ${(rd[k] || "") === v ? "checked" : ""}>${n}</label>`).join("")}</div></fieldset>`).join("")}</section>
       <section class="stack" style="gap:12px" aria-labelledby="my-h"><h2 class="h2s" id="my-h">My subjects</h2><p class="small muted">Tick the subjects you study and the site shows only those on the home page, subjects list, search, dashboard and quiz builder. Tick none to see every subject. Changes save straight away.</p>
-        <div class="stack" id="mysubj" style="gap:12px">${groups().map(g => `<fieldset class="pick"><legend class="small" style="font-weight:500">${esc(g)}</legend><div class="grid">${subjects.filter(s => s.group === g).map(s => `<label><input type="checkbox" value="${s.id}" ${mineIds.includes(s.id) ? "checked" : ""}>${esc(s.name)}</label>`).join("")}</div></fieldset>`).join("")}</div>
+        <div class="stack" id="mysubj" style="gap:12px">${groups().map(g => `<fieldset class="pick"><legend class="small" style="font-weight:500">${esc(g)}</legend>${(gs => { const box = s => `<label><input type="checkbox" value="${s.id}" ${mineIds.includes(s.id) ? "checked" : ""}>${esc(s.name)}</label>`;
+          return areaSplit(gs) ? byArea(gs).map(([a, ss]) => `<p class="xs muted area-l">${esc(a)}</p><div class="grid" style="margin-top:4px">${ss.map(box).join("")}</div>`).join("") : `<div class="grid">${gs.map(box).join("")}</div>`; })(subjects.filter(s => s.group === g))}</fieldset>`).join("")}</div>
         <p class="small muted" id="mymsg" role="status"></p></section>
       <section class="stack" style="gap:12px" aria-labelledby="ex-h"><h2 class="h2s" id="ex-h">Exam dates</h2><p class="small muted">Add the date of each exam and the dashboard shows a countdown and a weekly plan. Dates are saved on this device only.</p>
         <div class="stack" id="exams" style="gap:12px">${mySubjects().filter(hasExam).map(sj => { const v = examDates()[sj.id] || "", old = DATE_RE.test(v) && daysTo(v) < 0;
