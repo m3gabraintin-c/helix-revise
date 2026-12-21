@@ -2625,17 +2625,17 @@ Explanation: Arc length = rθ = 6 × 2π/3 = 4π cm.
 **A517.** 11π/6 is in quadrant 4 with reference angle π/6; sin = −1/2; cos = √3/2; tan = (−1/2)/(√3/2) = −1/√3 = −√3/3.
 <!-- id: methods12a2-uc-6 -->
 
-Explanation:
+Explanation: One mark per value, each needing the quadrant 4 sign. Giving sin(11π/6) = +1/2 ignores that sine is negative in quadrant 4.
 
 **A518.** Quadrant 3 so sin θ < 0; sin²θ = 1 − 25/169 = 144/169, sin θ = −12/13; tan θ = sin θ / cos θ = (−12/13)/(−5/13) = 12/5.
 <!-- id: methods12a2-uc-7 -->
 
-Explanation:
+Explanation: One mark for sin²θ = 144/169, one for the negative sign in quadrant 3, one for tan θ = 12/5. A negative tan is wrong here; both sin and cos are negative, so their ratio is positive.
 
 **A519.** sin(6π/5) = sin(π + π/5) = −sin(π/5) = −a; sin(4π/5) = sin(π − π/5) = a; cos(3π/10) = cos(π/2 − π/5) = sin(π/5) = a.
 <!-- id: methods12a2-uc-8 -->
 
-Explanation:
+Explanation: One mark per expression, each from a symmetry of the unit circle. Writing sin(6π/5) = a forgets that π + θ lands in quadrant 3, where sine is negative.
 
 **A520.** A. √3/2
 <!-- id: methods12a2-uc-9 -->
@@ -2725,47 +2725,47 @@ Explanation: Adding π rotates the point to the opposite side of the circle, neg
 **A537.** 210° × π/180 = 7π/6 [1]. 5π/12 × 180/π = 75° [1].
 <!-- id: methods12a2-uc-26 -->
 
-Explanation:
+Explanation: One mark per conversion: multiply by π/180 to get radians, by 180/π to get degrees. Using the wrong factor for either direction is the usual mix-up.
 
 **A538.** cos is negative in quadrants 2 and 3, reference angle π/4 [1]. θ = 3π/4 and θ = 5π/4 [1].
 <!-- id: methods12a2-uc-27 -->
 
-Explanation:
+Explanation: One mark for identifying quadrants 2 and 3 with reference angle π/4, one for both angles. Giving π/4 and 7π/4 uses the quadrants where cosine is positive.
 
 **A539.** Quadrant 2: sin > 0, cos < 0; the hypotenuse is √(25 + 144) = 13, so sin θ = 5/13 [1]; cos θ = −12/13 [1].
 <!-- id: methods12a2-uc-28 -->
 
-Explanation:
+Explanation: One mark per value, with signs from quadrant 2. Making both negative ignores that sine is positive in quadrant 2.
 
 **A540.** Arc length = rθ = 8 × 3π/4 = 6π cm [1]. Area = ½r²θ = ½ × 64 × 3π/4 = 24π cm² [1].
 <!-- id: methods12a2-uc-29 -->
 
-Explanation:
+Explanation: One mark for the arc length 6π cm, one for the area 24π cm². Using degrees in rθ gives a nonsense answer; θ must be in radians.
 
 **A541.** sin(π/6) = 1/2, cos(π/3) = 1/2, tan(π/4) = 1 [1]. (1/2)(1/2) + 1 = 5/4 [1].
 <!-- id: methods12a2-uc-30 -->
 
-Explanation:
+Explanation: One mark for the three exact values, one for 5/4. Using sin(π/6) = √3/2 is the classic mix-up between π/6 and π/3.
 
 **A542.** sin θ = √3/2 [1]. θ = π/3 and θ = 2π/3 [1].
 <!-- id: methods12a2-uc-31 -->
 
-Explanation:
+Explanation: One mark for sin θ = √3/2, one for both solutions. Giving π/3 and 5π/3 uses quadrant 4, where sine is negative.
 
 **A543.** x² + y² = 1 so y² = 1 − 9/25 = 16/25 [1]. Quadrant 4 so y = −4/5 and sin θ = −4/5 [1]. tan θ = y/x = (−4/5)/(3/5) = −4/3 [1].
 <!-- id: methods12a2-uc-32 -->
 
-Explanation:
+Explanation: One mark for y² = 16/25, one for choosing the negative root in quadrant 4, one for tan θ = −4/3. Taking y = +4/5 ignores the quadrant.
 
 **A544.** θ = l/r = 6π/9 = 2π/3 radians [1]. In degrees 2π/3 × 180/π = 120° [1]. Area = ½r²θ = ½ × 81 × 2π/3 = 27π cm² [1].
 <!-- id: methods12a2-uc-33 -->
 
-Explanation:
+Explanation: One mark for θ = 2π/3, one for 120°, one for the area 27π cm². Dividing the radius by the arc length (9/6π) inverts the formula.
 
 **A545.** cos(5π/3): quadrant 4, reference angle π/3, cos positive so 1/2 [1]. sin(5π/6): quadrant 2, reference angle π/6, so 1/2 [1]. tan(5π/4): quadrant 3, reference angle π/4, tan positive so 1 [1]. Total = 1/2 + 1/2 − 1 = 0 [1].
 <!-- id: methods12a2-uc-34 -->
 
-Explanation:
+Explanation: One mark per term with its quadrant and sign, one for the total 0. Taking tan(5π/4) as negative forgets that tangent is positive in quadrant 3.
 
 **A546.** B. −√2/2
 <!-- id: methods12a2-uc-35 -->
@@ -2780,12 +2780,12 @@ Explanation: Cosine is even, so cos(−2π/3) = cos(2π/3), which has reference 
 **A548.** −7π/6 is coterminal with 5π/6 (add 2π), which is in quadrant 2 with reference angle π/6. [1] sin(−7π/6) = 1/2 and cos(−7π/6) = −√3/2. [1]
 <!-- id: methods12a2-uc-37 -->
 
-Explanation:
+Explanation: One mark for finding the coterminal angle 5π/6, one for both values. Treating −7π/6 as quadrant 3 because 7π/6 is in quadrant 3 ignores the direction of rotation.
 
 **A549.** Area = ½r²θ gives 54π = 72θ, so θ = 3π/4. [1] Arc length = rθ = 12 × 3π/4 = 9π cm. [1]
 <!-- id: methods12a2-uc-38 -->
 
-Explanation:
+Explanation: One mark for θ = 3π/4 from the area formula, one for the arc length 9π cm. Using r instead of r² in the area formula gives the wrong angle.
 
 **A550.** D. (√3 + 1)/2
 <!-- id: vce-methods12-uc-c1 -->
@@ -2822,17 +2822,17 @@ Explanation: cos(2x) = 0 when 2x = π/2, 3π/2, 5π/2, 7π/2 (2x ∈ [0, 4π]), 
 **A556.** Write as 2 sin(3(x − π/3)) + 1; amplitude 2; period 2π/3; range [−1, 3]; translated π/3 to the right; y-intercept: 2 sin(−π) + 1 = 1.
 <!-- id: methods12a2-sc-6 -->
 
-Explanation:
+Explanation: One mark for factorising inside the bracket, one for amplitude and period, one for range and translation, one for the y-intercept. Reading the translation as π (not π/3) skips factoring out the 3.
 
 **A557.** (0, −1), (π/4, 0), (π/2, 1), (3π/4, 0), (π, −1); one full period (period π), starting at a minimum, rising to a maximum at π/2 then returning; amplitude 1.
 <!-- id: methods12a2-sc-7 -->
 
-Explanation:
+Explanation: One mark for the five points, one for the period π, one for describing the shape starting at a minimum. Starting at a maximum ignores the negative sign.
 
 **A558.** Period 12 so b = 2π/12 = π/6; a = (6 − 2)/2 = 2; c = 4; h = 2cos(πt/6) + 4; h ≥ 5 means cos(πt/6) ≥ 1/2, so πt/6 ∈ [0, π/3] or [5π/3, 2π]; t ∈ [0, 2] and [10, 12].
 <!-- id: methods12a2-sc-8 -->
 
-Explanation:
+Explanation: One mark each for a, b and c, and one for the intervals [0, 2] and [10, 12]. Finding only t = 2 misses the second interval after low tide.
 
 **A559.** A. 6π
 <!-- id: methods12a2-sc-9 -->
@@ -2917,42 +2917,42 @@ Explanation: Period = 2π/π = 2 for y = sin(πx). sin(2πx) has period 1, sin(2
 **A575.** Period = 2π ÷ (1/2) = 4π, so one full cycle is drawn [1]; amplitude 3 gives maximum 3 and minimum −3 [1]; key points (0, 0), (π, 3), (2π, 0), (3π, −3), (4π, 0) [1].
 <!-- id: methods12a2-sc-25 -->
 
-Explanation:
+Explanation: One mark for the period 4π, one for the amplitude, one for the five key points. Using period π (multiplying by 1/2) inverts the period formula.
 
 **A576.** Amplitude a = (7 − 1)/2 = 3 [1]; c = (7 + 1)/2 = 4 [1]; b = 2π/4π = 1/2, so y = 3cos(x/2) + 4 [1].
 <!-- id: methods12a2-sc-26 -->
 
-Explanation:
+Explanation: One mark each for a = 3, c = 4 and b = 1/2. Using b = 2 confuses the period 4π with the factor in the rule.
 
 **A577.** Period = 2π ÷ (π/12) = 24 hours [1]; minimum 15 − 6 = 9 °C at t = 0 and t = 24 (midnight) [1]; maximum 15 + 6 = 21 °C at t = 12 (noon) [1]; at t = 6, cos(π/2) = 0 so T = 15 °C [1].
 <!-- id: methods12a2-sc-27 -->
 
-Explanation:
+Explanation: One mark each for the period, the minimum with its time, the maximum with its time, and 15 °C at 6 am. Putting the maximum at midnight ignores the minus sign before the cosine.
 
 **A578.** Dilation of factor 2 from the x-axis [1] and reflection in the x-axis [1]; dilation of factor 3 from the y-axis [1]; period 6π and range [−2, 2] [1].
 <!-- id: methods12a2-sc-28 -->
 
-Explanation:
+Explanation: One mark for each transformation, one for period 6π and range [−2, 2]. Describing the factor 1/3 as a dilation by 1/3 from the y-axis gets the factor upside down.
 
 **A579.** y = cos(2(x + π/6)) − 2, so h = −π/6, k = −2 [1]; translated π/6 units to the left and 2 units down [1]; period 2π/2 = π [1]; range [−3, −1] [1].
 <!-- id: methods12a2-sc-29 -->
 
-Explanation:
+Explanation: One mark for the factored form, one for the translation, one for the period, one for the range. Translating π/3 left (not π/6) skips factoring out the 2.
 
 **A580.** a = 3 [1]; b = 2π ÷ (2π/3) = 3, so y = 3 sin(3x) [1]; y = 3 sin(π/4) = 3√2/2 [1].
 <!-- id: methods12a2-sc-30 -->
 
-Explanation:
+Explanation: One mark for a = 3, one for b = 3, one for 3√2/2. Using b = 2π/3 confuses the period with b.
 
 **A581.** Maximum when x − π/3 = 0: (π/3, 2) [1]; minimum when x − π/3 = π: (4π/3, −2) [1]; y-intercept: 2cos(−π/3) = 1, so (0, 1) [1].
 <!-- id: methods12a2-sc-31 -->
 
-Explanation:
+Explanation: One mark each for the maximum, minimum and y-intercept. Placing the maximum at x = −π/3 translates the wrong way.
 
 **A582.** sin(2x) ∈ [−1, 1], so −3 sin(2x) ∈ [−3, 3] and the range is [1, 7] [1].
 <!-- id: methods12a2-sc-32 -->
 
-Explanation:
+Explanation: One mark for [1, 7]. Writing [−3, 3] + 4 incorrectly as [1, 4] or forgetting the vertical shift are the usual slips.
 
 **A583.** A. 3 and 8
 <!-- id: methods12a2-sc-33 -->
@@ -2972,12 +2972,12 @@ Explanation: The centre is (4 + (−2))/2 = 1, the amplitude is 3 and b = 2π/π
 **A586.** Period = 2π ÷ (π/20) = 40 seconds. [1] Maximum height = 12 + 10 = 22 m. [1] Minimum height = 12 − 10 = 2 m. [1] H(10) = 12 − 10cos(π/2) = 12 m. [1]
 <!-- id: methods12a2-sc-36 -->
 
-Explanation:
+Explanation: One mark each for the period, maximum, minimum, and H(10) = 12 m. A period of 20 s comes from forgetting to divide 2π by π/20 properly.
 
 **A587.** Period π gives b = 2π/π = 2. [1] Substituting, a sin(π/3) = 2, so a(√3/2) = 2. [1] a = 4/√3 = 4√3/3. [1]
 <!-- id: methods12a2-sc-37 -->
 
-Explanation:
+Explanation: One mark for b = 2, one for the equation a sin(π/3) = 2, one for a = 4√3/3. Using sin(π/6) instead of sin(2 × π/6) forgets to apply b.
 
 **A588.** C. 3, π, [−2, 4]
 <!-- id: vce-methods12-gs-c1 -->
@@ -3014,17 +3014,17 @@ Explanation: tan x = √3 gives reference angle π/3, and tan is positive in qua
 **A594.** Period π/2; asymptotes where 2x − π/2 = π/2 + kπ, i.e. x = π/2 + kπ/2, so x = 0, π/2, π; x-intercepts where 2x − π/2 = kπ, i.e. x = π/4 + kπ/2, so x = π/4 and 3π/4.
 <!-- id: methods12a2-tan-6 -->
 
-Explanation:
+Explanation: One mark for the period π/2, one for the asymptote equation, one for the asymptotes in the interval, one for the x-intercepts. Using period π ignores the factor 2.
 
 **A595.** 2x ∈ [0, 2π]; tan = 1 at π/4 and π/4 + π = 5π/4; so 2x = π/4 or 5π/4; x = π/8 or 5π/8.
 <!-- id: methods12a2-tan-7 -->
 
-Explanation:
+Explanation: One mark for widening the interval to 2x ∈ [0, 2π], one for both values of 2x, one for both x-values. Solving only for x in [0, π] without adjusting the interval misses 5π/8.
 
 **A596.** tan x = sin x / cos x, where the point on the unit circle is (cos x, sin x); at x = π/2 the point is (0, 1) so cos x = 0 and the quotient is undefined; as x approaches π/2 from below cos x → 0⁺ and tan x → +∞, from above cos x → 0⁻ and tan x → −∞, so the graph has a vertical asymptote.
 <!-- id: methods12a2-tan-8 -->
 
-Explanation:
+Explanation: One mark for tan = sin/cos on the unit circle, one for cos = 0 at π/2, one for the behaviour either side. Saying tan "equals infinity" at π/2 is not an explanation.
 
 **A597.** A. 3π
 <!-- id: methods12a2-tan-9 -->
@@ -3114,57 +3114,57 @@ Explanation: At x = 0, y = tan(π/4) + 1 = 1 + 1 = 2. Giving 1 forgets the verti
 **A614.** Period = π/4 [1]. Asymptotes where 4x = π/2 + kπ, so x = π/8 + kπ/4 [1]. In the interval these are x = π/8 and x = 3π/8 [1].
 <!-- id: methods12a2-tan-26 -->
 
-Explanation:
+Explanation: One mark for the period π/4, one for the general asymptote, one for the two asymptotes in the interval. Using π/2 as the period confuses tan with sin and cos.
 
 **A615.** Reference angle is π/3, and tan is negative in quadrants 2 and 4 [1]. x = π − π/3 = 2π/3 and x = 2π − π/3 = 5π/3 [1].
 <!-- id: methods12a2-tan-27 -->
 
-Explanation:
+Explanation: One mark for the reference angle and quadrants 2 and 4, one for both solutions. Giving π/3 and 4π/3 uses the quadrants where tan is positive.
 
 **A616.** Let u = x − π/6, so −π/6 ≤ u ≤ 11π/6 [1]. tan u = 1 gives u = π/4 or u = 5π/4 [1]. x = u + π/6, so x = 5π/12 or x = 17π/12 [1].
 <!-- id: methods12a2-tan-28 -->
 
-Explanation:
+Explanation: One mark for the adjusted interval, one for both u-values, one for both x-values. Subtracting π/6 instead of adding it when converting back is the common slip.
 
 **A617.** tan(−x) = sin(−x) / cos(−x) [1] = −sin x / cos x = −tan x, so tan is an odd function [1].
 <!-- id: methods12a2-tan-29 -->
 
-Explanation:
+Explanation: One mark for writing tan(−x) as a quotient, one for substituting and simplifying. Testing one value does not prove the identity.
 
 **A618.** Period π [1]. Asymptotes where x + π/4 = π/2 + kπ, so x = π/4 + kπ: x = −3π/4 and x = π/4 [1]. x-intercepts where x + π/4 = kπ, so x = −π/4 + kπ: x = −π/4 and x = 3π/4 [1]. y-intercept f(0) = tan(π/4) = 1 [1].
 <!-- id: methods12a2-tan-30 -->
 
-Explanation:
+Explanation: One mark each for the period, asymptotes, x-intercepts and y-intercept. Shifting the asymptotes right instead of left is the usual sign error.
 
 **A619.** Period π/b = π/2, so b = 2 [1]. Substitute: 3 = a tan(2 × π/8) = a tan(π/4) = a [1]. So a = 3 and b = 2 [1].
 <!-- id: methods12a2-tan-31 -->
 
-Explanation:
+Explanation: One mark for b = 2, one for substituting to get a, one for a = 3. Using 2π/b for the period of tan gives b = 4.
 
 **A620.** In the third quadrant cos x is negative, so cos x = −√(1 − 25/169) = −12/13 [1]. tan x = sin x / cos x = (−5/13) ÷ (−12/13) = 5/12 [1].
 <!-- id: methods12a2-tan-32 -->
 
-Explanation:
+Explanation: One mark for cos x = −12/13 in quadrant 3, one for tan x = 5/12. Giving a negative tan forgets that both sine and cosine are negative in quadrant 3.
 
 **A621.** tan x = sin x / cos x, where (cos x, sin x) is the point on the unit circle at angle x [1]. Adding π moves to the diametrically opposite point (−cos x, −sin x), so sine and cosine both change sign [1]. The ratio is unchanged, so tan(x + π) = tan x, and π is the smallest such shift [1].
 <!-- id: methods12a2-tan-33 -->
 
-Explanation:
+Explanation: One mark for tan as sin/cos on the unit circle, one for adding π giving the opposite point, one for the ratio being unchanged. Saying "the graph repeats every π" restates the claim without explaining.
 
 **A622.** Let u = 3x, so 0 ≤ u ≤ 3π [1]. tan u = −1 gives u = 3π/4, 7π/4, 11π/4 [1]. x = u/3, so x = π/4, 7π/12, 11π/12 [1].
 <!-- id: methods12a2-tan-34 -->
 
-Explanation:
+Explanation: One mark for the interval [0, 3π], one for three u-values, one for the three x-values. Stopping at two solutions misses the third period.
 
 **A623.** tan x = −1/√3 [1]. Reference angle π/6, with tan negative in quadrants 2 and 4 [1]. x = 5π/6 and x = −π/6 [1].
 <!-- id: methods12a2-tan-35 -->
 
-Explanation:
+Explanation: One mark for tan x = −1/√3, one for the reference angle and quadrants, one for 5π/6 and −π/6. Giving 11π/6 instead of −π/6 ignores the interval [−π, π].
 
 **A624.** Dilation by factor 2 from the x-axis [1]. Dilation by factor 3 from the y-axis [1]. Translation 1 unit down [1]. Period = π ÷ (1/3) = 3π [1].
 <!-- id: methods12a2-tan-36 -->
 
-Explanation:
+Explanation: One mark per transformation, one for the period 3π. Describing the dilation as factor 1/3 from the y-axis inverts the factor.
 
 **A625.** A. 2
 <!-- id: methods12a2-tan-37 -->
@@ -3174,7 +3174,7 @@ Explanation: tan(3π/4) = −1, so y = −2 × (−1) = 2. Giving −2 ignores t
 **A626.** The calculator gives the reference solution x = tan⁻¹(2) ≈ 1.11. [1] Tangent has period π, so the second solution is x = 1.11 + π ≈ 4.25. [1]
 <!-- id: methods12a2-tan-38 -->
 
-Explanation:
+Explanation: One mark for 1.11, one for adding π to get 4.25. Adding 2π uses the period of sine and cosine, not tangent.
 
 **A627.** B. Period π/2; asymptotes at x = π/4 + kπ/2
 <!-- id: vce-methods12-tf-c1 -->
@@ -3211,17 +3211,17 @@ Explanation: Factorise: cos x (2cos x − 1) = 0. cos x = 0 gives π/2, 3π/2; c
 **A633.** Factorise: (2 sin x − 1)(sin x + 1) = 0; sin x = 1/2 gives x = π/6, 5π/6; sin x = −1 gives x = 3π/2; solutions x = π/6, 5π/6, 3π/2.
 <!-- id: methods12a2-sol-6 -->
 
-Explanation:
+Explanation: One mark for factorising, one each for the two values from sin x = 1/2, one for 3π/2. Dropping the sin x = −1 case loses a mark.
 
 **A634.** cos(2x − π/3) = 1/√2 = √2/2; let θ = 2x − π/3 ∈ [−π/3, 5π/3]; θ = −π/4 or π/4 (7π/4 is outside the interval); x = (θ + π/3)/2, so x = π/24 or x = 7π/24.
 <!-- id: methods12a2-sol-7 -->
 
-Explanation:
+Explanation: One mark for cos = √2/2, one for the adjusted interval for θ, one for the valid θ-values, one for both x-values. Missing θ = −π/4 because it is negative is the classic error.
 
 **A635.** T = 23: −6cos(πt/12) = 3, cos(πt/12) = −1/2; πt/12 = 2π/3 or 4π/3 so t = 8 or t = 16; T > 23 when cos is less than −1/2, i.e. 8 < t < 16: for 8 hours.
 <!-- id: methods12a2-sol-8 -->
 
-Explanation:
+Explanation: One mark for cos(πt/12) = −1/2, one for both angles, one for t = 8 and 16, one for 8 hours. Finding the times but not the duration misses the final mark.
 
 **A636.** A. π/6 and 5π/6
 <!-- id: methods12a2-sol-9 -->
@@ -3311,47 +3311,47 @@ Explanation: The range of sin x is [−1, 1], and −3/2 lies outside it, so the
 **A653.** cos x = −1/2 [1]; cosine is negative in quadrants 2 and 3 with reference angle π/3, so x = 2π/3 and 4π/3 [1].
 <!-- id: methods12a2-sol-26 -->
 
-Explanation:
+Explanation: One mark for cos x = −1/2, one for both solutions. Using quadrants 1 and 4 gives angles where cosine is positive.
 
 **A654.** sin(2x) = −√2/2 with 2x ∈ [0, 2π] [1]; 2x = 5π/4 or 7π/4 [1]; x = 5π/8 or 7π/8 [1].
 <!-- id: methods12a2-sol-27 -->
 
-Explanation:
+Explanation: One mark for the adjusted interval, one for the values of 2x, one for both x-values. Forgetting to halve the angles gives answers outside [0, π].
 
 **A655.** Factorise: (2cos x − 1)(cos x − 1) = 0 [1]; cos x = 1/2 gives x = π/3 [1] and x = 5π/3 [1]; cos x = 1 gives x = 0 and x = 2π [1].
 <!-- id: methods12a2-sol-28 -->
 
-Explanation:
+Explanation: One mark for factorising, one each for the two cos x = 1/2 solutions, one for x = 0 and 2π. Leaving out x = 2π ignores that the interval is closed.
 
 **A656.** Divide by cos x (cos x = 0 is not a solution since it would force sin x = 0, which is impossible) to give tan x = √3 [1]; x = π/3 [1]; x = π + π/3 = 4π/3 [1].
 <!-- id: methods12a2-sol-29 -->
 
-Explanation:
+Explanation: One mark for dividing to get tan x = √3, one each for the two solutions. Squaring both sides can introduce extra solutions that must be checked.
 
 **A657.** Use cos²x = 1 − sin²x: 2 − 2sin²x + sin x = 1, so 2sin²x − sin x − 1 = 0 [1]; factorise: (2sin x + 1)(sin x − 1) = 0 [1]; sin x = −1/2 gives x = 7π/6 and 11π/6 [1]; sin x = 1 gives x = π/2 [1].
 <!-- id: methods12a2-sol-30 -->
 
-Explanation:
+Explanation: One mark for the identity substitution, one for factorising, one for the two sin x = −1/2 solutions, one for π/2. Using cos²x = 1 + sin²x is a sign error.
 
 **A658.** sin(x + π/4) = √3/2 [1]; let θ = x + π/4 ∈ [−3π/4, 5π/4], so θ = π/3 or 2π/3 [1]; x = θ − π/4 = π/12 or 5π/12 [1].
 <!-- id: methods12a2-sol-31 -->
 
-Explanation:
+Explanation: One mark for sin = √3/2, one for the valid θ-values, one for both x-values. Not shifting the interval for θ can add or lose solutions.
 
 **A659.** h = 2.75: 1.5 sin(πt/6) = 0.75, so sin(πt/6) = 1/2 [1]; πt/6 ∈ [0, 2π] so πt/6 = π/6 or 5π/6 [1]; t = 1 or t = 5 [1]; h > 2.75 when 1 < t < 5, which is 4 hours [1].
 <!-- id: methods12a2-sol-32 -->
 
-Explanation:
+Explanation: One mark each for sin(πt/6) = 1/2, both angles, t = 1 and 5, and 4 hours. Giving the times as 7 am and 11 am is fine if stated clearly.
 
 **A660.** The equation is tan x = 5/3, and tan x has period π and takes each real value once per period [1]; 4π/π = 4 periods, so there are 4 solutions [1].
 <!-- id: methods12a2-sol-33 -->
 
-Explanation:
+Explanation: One mark for tan taking each value once per period π, one for 4 solutions. Using 2π as the period gives 2 solutions.
 
 **A661.** 3x ∈ [0, 3π] [1]; 3x = 5π/6, 7π/6 or 17π/6 [1]; x = 5π/18, 7π/18 or 17π/18 [1].
 <!-- id: methods12a2-sol-34 -->
 
-Explanation:
+Explanation: One mark for the interval [0, 3π], one for the three angles, one for the three x-values. Stopping at two angles misses the solution in the second revolution.
 
 **A662.** C. x = −π/6, π/6
 <!-- id: methods12a2-sol-35 -->
@@ -3366,12 +3366,12 @@ Explanation: sin(2x) = 0 when 2x = 0, π, 2π, 3π, 4π, so x = 0, π/2, π, 3π
 **A664.** Use sin²x = 1 − cos²x to get 2cos²x + 3cos x − 2 = 0. [1] Factorise: (2cos x − 1)(cos x + 2) = 0. [1] cos x = −2 has no solution, so cos x = 1/2. [1] x = π/3 or 5π/3. [1]
 <!-- id: methods12a2-sol-37 -->
 
-Explanation:
+Explanation: One mark for the identity, one for factorising, one for rejecting cos x = −2, one for both solutions. Forgetting to reject −2 does not add solutions but shows the reasoning was incomplete.
 
 **A665.** sin(x/2) = −1/2 with 0 ≤ x/2 ≤ 2π. [1] x/2 = 7π/6 or 11π/6. [1] x = 7π/3 or 11π/3. [1]
 <!-- id: methods12a2-sol-38 -->
 
-Explanation:
+Explanation: One mark for the interval for x/2, one for the two angles, one for doubling them. Halving instead of doubling at the end is the common slip.
 
 **A666.** x = π/12, 5π/12, 13π/12, 17π/12
 <!-- id: vce-methods12-st-c1 -->
@@ -3410,17 +3410,17 @@ Explanation: Not art: 60 − 25 = 35 students. Music but not art: 35 − 10 = 25
 **A672.** (a) Union = 22 + 18 − 8 = 32, so 8 own neither; (b) cat only = 18 − 8 = 10, P = 10/40 = 1/4; (c) P(dog | cat) = 8/18 = 4/9; (d) P(dog) × P(cat) = 22/40 × 18/40 = 0.2475 but P(dog ∩ cat) = 8/40 = 0.2; not equal, so not independent.
 <!-- id: methods12a2-prob-6 -->
 
-Explanation:
+Explanation: One mark per part, with (d) needing both probabilities compared. Adding 22 and 18 without subtracting the 8 who own both counts them twice.
 
 **A673.** (a) P(A ∩ B) = 0.4 + 0.25 − 0.55 = 0.10; (b) P(A) × P(B) = 0.4 × 0.25 = 0.10 = P(A ∩ B), so independent; (c) independent events have independent complements, so P(A | B′) = P(A) = 0.4.
 <!-- id: methods12a2-prob-7 -->
 
-Explanation:
+Explanation: One mark per part. Part (b) needs P(A) × P(B) compared with P(A ∩ B); part (c) follows from independence of complements.
 
 **A674.** (a) P(late) = 0.3 × 0.6 + 0.7 × 0.1 = 0.18 + 0.07 = 0.25; (b) P(rain | late) = P(rain ∩ late)/P(late) = 0.18/0.25 = 0.72.
 <!-- id: methods12a2-prob-8 -->
 
-Explanation:
+Explanation: Two marks per part. In (b), dividing by 0.3 (P(rain)) instead of 0.25 (P(late)) finds P(late | rain), which is the wrong conditional.
 
 **A675.** A. 0.3
 <!-- id: methods12a2-prob-9 -->
@@ -3520,57 +3520,57 @@ Explanation: P(A ∩ B) = 0.3 + 0.5 − 0.65 = 0.15, so P(B | A) = 0.15/0.3 = 0.
 **A694.** (a) P(A ∪ B) = 0.5 + 0.3 − 0.12 = 0.68 [1]; (b) P(A) × P(B) = 0.15 ≠ 0.12 = P(A ∩ B), so not independent [1]; (c) P(A | B) = 0.12/0.3 = 0.4 [1].
 <!-- id: methods12a2-prob-28 -->
 
-Explanation:
+Explanation: One mark per part. Saying independent because the product is "close" to 0.12 is not accepted; they must be equal.
 
 **A695.** (a) P(A ∪ B) = 0.2 + 0.45 = 0.65 [1]; (b) P(A′ ∩ B′) = 1 − 0.65 = 0.35 [1]; (c) P(A | B) = P(A ∩ B)/P(B) = 0/0.45 = 0 [1].
 <!-- id: methods12a2-prob-29 -->
 
-Explanation:
+Explanation: One mark per part. For mutually exclusive events P(A ∩ B) = 0, so P(A | B) = 0; multiplying the probabilities confuses this with independence.
 
 **A696.** (a) Union = 70 + 50 − 30 = 90, so 120 − 90 = 30 play neither [1]; (b) netball only = 70 − 30 = 40 and tennis only = 50 − 30 = 20 [1]; (c) P(tennis | netball) = 30/70 = 3/7 [1]; (d) not tennis = 120 − 50 = 70, of whom 40 play netball, so 40/70 = 4/7 [1].
 <!-- id: methods12a2-prob-30 -->
 
-Explanation:
+Explanation: One mark per part. In (d), the denominator is the 70 who do not play tennis, not all 120 students.
 
 **A697.** (a) P(A ∩ B) = 0.6 × 0.25 = 0.15 [1]; (b) P(A ∪ B) = 0.6 + 0.25 − 0.15 = 0.70 [1]; (c) A′ and B are independent, so P(A′ ∩ B) = 0.4 × 0.25 = 0.10 [1].
 <!-- id: methods12a2-prob-31 -->
 
-Explanation:
+Explanation: One mark per part. In (a), independence means multiplying; in (c), A′ and B are also independent, so use P(A′) = 0.4. Reusing 0.6 ignores the complement.
 
 **A698.** (a) P(A ∩ B) = 0.5 × 0.4 = 0.20 [1]; (b) P(B) = 0.20 + 0.5 × 0.2 = 0.30 [1]; (c) P(A | B) = 0.20/0.30 = 2/3 [1]; (d) not independent, since P(B | A) = 0.4 ≠ 0.3 = P(B) [1].
 <!-- id: methods12a2-prob-32 -->
 
-Explanation:
+Explanation: One mark per part. In (b), P(B) needs both branches, P(A ∩ B) + P(A′) × P(B | A′); leaving out the second branch gives only 0.20.
 
 **A699.** P(A ∩ B) = P(A) − P(A ∩ B′) = 0.8 − 0.32 = 0.48 [1]; P(A) × P(B) = 0.8 × 0.6 = 0.48 = P(A ∩ B), so A and B are independent [1].
 <!-- id: methods12a2-prob-33 -->
 
-Explanation:
+Explanation: One mark for finding P(A ∩ B) = 0.48 from P(A) − P(A ∩ B′), one for comparing with P(A) × P(B). Multiplying 0.32 by something misreads the given information.
 
 **A700.** (a) P(choir ∩ drama) = 0.4 × 0.75 = 0.30 [1]; (b) P(drama) = 0.30 + 0.6 × 0.25 = 0.45 [1]; (c) P(choir | drama) = 0.30/0.45 = 2/3 [1].
 <!-- id: methods12a2-prob-34 -->
 
-Explanation:
+Explanation: One mark per part. In (b), leaving out the "not in choir" branch gives 0.30, which is only part of the drama probability; in (c), divide by P(drama).
 
 **A701.** P(A ∩ B) = 0.4 + 0.5 − 0.7 = 0.2 [1]; A′ ∪ B′ = (A ∩ B)′, so P(A′ ∪ B′) = 1 − 0.2 = 0.8 [1].
 <!-- id: methods12a2-prob-35 -->
 
-Explanation:
+Explanation: One mark for P(A ∩ B) = 0.2, one for using A′ ∪ B′ = (A ∩ B)′ to get 0.8. Calculating 1 − 0.7 finds P(A′ ∩ B′), a different event.
 
 **A702.** (a) Union = 28 + 20 − 9 = 39, so 50 − 39 = 11 study neither [1]; (b) French only = 19 and Japanese only = 11, so P = 30/50 = 3/5 [1]; (c) P(French | Japanese) = 9/20 [1]; (d) P(F) × P(J) = 0.56 × 0.4 = 0.224 but P(F ∩ J) = 9/50 = 0.18; not equal, so not independent [1].
 <!-- id: methods12a2-prob-36 -->
 
-Explanation:
+Explanation: One mark per part. In (b), "exactly one" excludes the 9 who study both, so it is 19 + 11, not 28 + 20.
 
 **A703.** Mutually exclusive events have P(A ∩ B) = 0 [1]; independence requires P(A ∩ B) = P(A) × P(B), which is non-zero when both probabilities are non-zero, so the two conditions contradict [1].
 <!-- id: methods12a2-prob-37 -->
 
-Explanation:
+Explanation: One mark for mutually exclusive meaning P(A ∩ B) = 0, one for independence needing a non-zero product. Treating the two terms as meaning the same thing is the misconception this tests.
 
 **A704.** (a) P(B) = P(A ∩ B)/P(A | B) = 0.2/0.5 = 0.4 [1]; (b) P(A) = P(A ∩ B)/P(B | A) = 0.2/0.4 = 0.5 [1]; (c) P(A ∪ B) = 0.5 + 0.4 − 0.2 = 0.7 [1].
 <!-- id: methods12a2-prob-38 -->
 
-Explanation:
+Explanation: One mark per part. Rearranging the conditional formula wrongly (multiplying instead of dividing) gives values above 1, which should flag an error.
 
 **A705.** D. 0.3
 <!-- id: vce-methods12-pv-c1 -->
@@ -3607,17 +3607,17 @@ Explanation: Independence gives Pr(A ∩ B) = 0.3 × 0.8 = 0.24. Then Pr(A ∪ B
 **A711.** (a) Pr(C | Y) = 36/60 = 0.6 (1 mark); (b) Pr(C) = 90/150 = 0.6 (1 mark); Pr(C | Y) = Pr(C), so C and Y are independent (1 mark). Equivalent check: Pr(C ∩ Y) = 36/150 = 0.24 = 0.6 × 0.4.
 <!-- id: methods12a3-cp-6 -->
 
-Explanation:
+Explanation: One mark for Pr(C | Y) = 0.6, one for Pr(C) = 0.6, one for concluding independence. Using 36/90 finds Pr(Y | C), which is the wrong conditional for (a).
 
 **A712.** Let Pr(B) = p. Independence: Pr(A ∩ B) = 0.4p (1 mark); Pr(A ∪ B) = 0.4 + p − 0.4p = 0.7 (1 mark); 0.6p = 0.3 so Pr(B) = 0.5 (1 mark). Check: 0.4 + 0.5 − 0.2 = 0.7.
 <!-- id: methods12a3-cp-7 -->
 
-Explanation:
+Explanation: One mark for Pr(A ∩ B) = 0.4p, one for the addition rule equation, one for Pr(B) = 0.5. Leaving out the intersection term (0.4 + p = 0.7) ignores the overlap.
 
 **A713.** (a) Pr(D) = 0.6 × 0.03 + 0.4 × 0.05 = 0.018 + 0.020 = 0.038 (2 marks); (b) Pr(X | D) = 0.018/0.038 (1 mark) = 9/19 ≈ 0.474 (1 mark).
 <!-- id: methods12a3-cp-8 -->
 
-Explanation:
+Explanation: Two marks for 0.038, one for setting up Pr(X ∩ D)/Pr(D), one for about 0.474. Dividing by 0.6 instead of 0.038 finds Pr(D | X).
 
 **A714.** A. Pr(A ∩ B)/Pr(B)
 <!-- id: methods12a3-cp-9 -->
@@ -3717,52 +3717,52 @@ Explanation: A and B′ are independent, so Pr(A | B′) = Pr(A) = 0.4. The valu
 **A733.** (a) Pr(GG) = 6/10 × 5/9 = 1/3 [1] (b) Pr(GY) = 6/10 × 4/9 = 4/15 and Pr(YG) = 4/10 × 6/9 = 4/15 [1] Pr(different) = 8/15 [1]
 <!-- id: methods12a3-cp-28 -->
 
-Explanation:
+Explanation: One mark for 1/3, one for each order of different colours, one for 8/15. Forgetting the second order (YG) halves the answer.
 
 **A734.** Pr(A ∩ B) = Pr(A) × Pr(B | A) = 0.7 × 0.2 = 0.14 [1] Pr(A | B) = Pr(A ∩ B)/Pr(B) = 0.14/0.3 [1] = 7/15 ≈ 0.467 [1]
 <!-- id: methods12a3-cp-29 -->
 
-Explanation:
+Explanation: One mark for Pr(A ∩ B) = 0.14, one for dividing by Pr(B), one for 7/15. Dividing by Pr(A) instead gives back Pr(B | A).
 
 **A735.** (a) Pr(positive) = 0.02 × 0.95 + 0.98 × 0.04 [1] = 0.019 + 0.0392 = 0.0582 [1] (b) Pr(condition | positive) = 0.019/0.0582 [1] ≈ 0.326 [1]
 <!-- id: methods12a3-cp-30 -->
 
-Explanation:
+Explanation: Two marks for 0.0582 (both branches), one for the conditional setup, one for about 0.326. Answering 0.95 confuses Pr(positive | condition) with Pr(condition | positive).
 
 **A736.** Pr(A ∩ B) = Pr(A) − Pr(A ∩ B′) = 0.5 − 0.2 = 0.3 [1] Independence: 0.3 = 0.5 × Pr(B) [1] Pr(B) = 0.6 [1]
 <!-- id: methods12a3-cp-31 -->
 
-Explanation:
+Explanation: One mark for Pr(A ∩ B) = 0.3, one for the independence equation, one for Pr(B) = 0.6. Multiplying 0.5 × 0.2 misreads what the given probability means.
 
 **A737.** Pr(A′ ∩ B) = Pr(B) − Pr(A ∩ B) [1] = Pr(B) − Pr(A)Pr(B) by independence [1] = Pr(B)(1 − Pr(A)) = Pr(A′)Pr(B), so A′ and B are independent [1]
 <!-- id: methods12a3-cp-32 -->
 
-Explanation:
+Explanation: One mark for Pr(A′ ∩ B) = Pr(B) − Pr(A ∩ B), one for using independence, one for factorising to Pr(A′)Pr(B). Numerical examples do not prove the general result.
 
 **A738.** (a) 30/70 = 3/7 [1] (b) 30/45 = 2/3 [1] (c) Pr(Physics) = 45/120 = 3/8 [1] Pr(Physics | girl) = 3/7 ≠ 3/8, so the events are not independent [1]
 <!-- id: methods12a3-cp-33 -->
 
-Explanation:
+Explanation: One mark per part, with (c) needing a comparison of Pr(Physics | girl) and Pr(Physics). Dividing 30 by 120 in (a) finds Pr(girl ∩ Physics), not the conditional.
 
 **A739.** (a) Pr(A ∩ B) = 0.6 + 0.5 − 0.9 = 0.2 [1] (b) Pr(A | B) = 0.2/0.5 = 0.4 [1] Pr(A | B) ≠ Pr(A) = 0.6 (or 0.6 × 0.5 = 0.3 ≠ 0.2), so A and B are not independent [1]
 <!-- id: methods12a3-cp-34 -->
 
-Explanation:
+Explanation: One mark for Pr(A ∩ B) = 0.2, one for Pr(A | B) = 0.4, one for the comparison and conclusion. Stating "not independent" without a comparison earns no mark.
 
 **A740.** Pr(sum is 8) = 5/36, from (2,6), (3,5), (4,4), (5,3), (6,2) [1] Pr(sum is 8 and both even) = 3/36, from (2,6), (4,4), (6,2) [1] Pr(both even | sum 8) = 3/36 ÷ 5/36 = 3/5 [1]
 <!-- id: methods12a3-cp-35 -->
 
-Explanation:
+Explanation: One mark for the five outcomes summing to 8, one for the three with both even, one for 3/5. Counting (4, 4) twice gives six outcomes and the wrong denominator.
 
 **A741.** Pr(A ∩ B′) = 0.3 × 0.4 = 0.12 [1] Pr(A′ ∩ B) = 0.7 × 0.6 = 0.42 [1] Pr(exactly one) = 0.12 + 0.42 = 0.54 [1]
 <!-- id: methods12a3-cp-36 -->
 
-Explanation:
+Explanation: One mark per one-only probability, one for the sum 0.54. Using 0.3 + 0.6 − 2(0.18) also works if set up correctly.
 
 **A742.** (a) 0.4 = 0.5 × Pr(B | A) + 0.5 × 0.2 [1] so Pr(B | A) = 0.6 [1] (b) Pr(A | B) = 0.5 × 0.6/0.4 = 0.75 [1] (c) Pr(B | A) = 0.6 ≠ Pr(B) = 0.4, so A and B are not independent [1]
 <!-- id: methods12a3-cp-37 -->
 
-Explanation:
+Explanation: One mark each for the total probability equation, Pr(B | A) = 0.6, Pr(A | B) = 0.75, and the independence check. Forgetting the A′ branch in (a) gives 0.8.
 
 **A743.** B. 0.4
 <!-- id: methods12a3-cp-38 -->
@@ -3804,17 +3804,17 @@ Explanation: n(n − 1)/2 = 45 gives n(n − 1) = 90, so n = 10 (⁹C₂ = 36 an
 **A750.** (a) Treat Alice and Ben as one block: 4! arrangements of 4 objects × 2! orders within the block = 48 (2 marks); (b) total 5! = 120, so 120 − 48 = 72 (1 mark).
 <!-- id: methods12a3-pc-6 -->
 
-Explanation:
+Explanation: Two marks for 4! × 2! = 48 (the block method), one for 120 − 48 = 72. Forgetting the 2! for Alice and Ben swapping gives 24.
 
 **A751.** Cases: 2 girls, 2 boys = ⁵C₂ × ⁶C₂ = 10 × 15 = 150; 3 girls, 1 boy = ⁵C₃ × ⁶C₁ = 10 × 6 = 60; 4 girls = ⁵C₄ = 5 (2 marks for correct cases). Total = 150 + 60 + 5 = 215 (1 mark). Check: ¹¹C₄ = 330, minus 0 girls (15) and 1 girl (100) = 215.
 <!-- id: methods12a3-pc-7 -->
 
-Explanation:
+Explanation: Two marks for the three cases, one for the total 215. Choosing 2 girls then "any 2 others" from the remaining 9 double counts teams.
 
 **A752.** The last digit must be even: 3 choices (2, 4 or 6) (1 mark); the other three places are filled from the remaining 5 digits in order: 5 × 4 × 3 = 60 (1 mark); total 3 × 60 = 180 (1 mark).
 <!-- id: methods12a3-pc-8 -->
 
-Explanation:
+Explanation: One mark for 3 choices for the last digit, one for 5 × 4 × 3, one for 180. Filling the first digit first and then the last makes the count harder and invites errors.
 
 **A753.** C. 42
 <!-- id: methods12a3-pc-9 -->
@@ -3909,52 +3909,52 @@ Explanation: The last digit is odd (1, 3 or 5): 3 choices. The first two digits 
 **A771.** ⁷C₃ = 7!/(3! × 4!) = (7 × 6 × 5)/6 = 35 [1]; ⁷P₃ = 7 × 6 × 5 = 210 [1].
 <!-- id: methods12a3-pc-27 -->
 
-Explanation:
+Explanation: One mark per value: ⁷C₃ = 35 and ⁷P₃ = 210. Swapping them confuses selecting a group (order ignored) with arranging items in order.
 
 **A772.** The first digit must be 3, 4 or 5, so there are 3 choices [1]; each of the other three digits has 5 choices, so 3 × 5 × 5 × 5 = 375 [1].
 <!-- id: methods12a3-pc-28 -->
 
-Explanation:
+Explanation: One mark for 3 choices for the first digit, one for 375. Using permutations without repetition ignores that digits can repeat.
 
 **A773.** n(n − 1) = 12, so n² − n − 12 = 0, giving (n − 4)(n + 3) = 0 [1]; n must be positive, so n = 4 [1].
 <!-- id: methods12a3-pc-29 -->
 
-Explanation:
+Explanation: One mark for writing n(n − 1) = 12 as a quadratic, one for n = 4. Keeping n = −3 ignores that n counts objects, so it must be positive.
 
 **A774.** (a) ¹²C₅ = 792 [1]; (b) ⁵C₃ × ⁷C₂ = 10 × 21 = 210 [1] [1]; (c) subtract the all-women committees: 792 − ⁵C₅ = 792 − 1 = 791 [1].
 <!-- id: methods12a3-pc-30 -->
 
-Explanation:
+Explanation: One mark for 792, two for 210, one for 791. Using ⁷C₅ for "at least one man" counts only all-men committees.
 
 **A775.** ⁸C₃ = 56 [1]; ⁸C₄ = 70, so the sum is 126 [1]; ⁹C₄ = (9 × 8 × 7 × 6)/24 = 126, so the two are equal [1].
 <!-- id: methods12a3-pc-31 -->
 
-Explanation:
+Explanation: One mark for 56, one for 70 and the sum 126, one for ⁹C₄ = 126. Computing ⁹C₄ as 9 × 8 × 7 × 6 without dividing by 4! gives 3024.
 
 **A776.** Runner A can take any one of the 3 medals: 3 ways [1]; the other two medals go to 2 of the remaining 7 runners in order: ⁷P₂ = 42 ways [1]; total 3 × 42 = 126 [1].
 <!-- id: methods12a3-pc-32 -->
 
-Explanation:
+Explanation: One mark for 3 ways for A's medal, one for ⁷P₂ = 42, one for 126. Using ⁷C₂ ignores that the remaining medals are different.
 
 **A777.** (a) 9 × 9 × 8 × 7 = 4536 [1]; (b) ends in 0: 9 × 8 × 7 = 504 [1]; ends in 5: first digit has 8 choices (not 0 or 5), then 8 × 7 for the middle digits, giving 8 × 8 × 7 = 448 [1]; total 504 + 448 = 952 [1].
 <!-- id: methods12a3-pc-33 -->
 
-Explanation:
+Explanation: One mark for 4536, one for numbers ending in 0, one for those ending in 5 with the first digit restriction, one for 952. Treating the two endings the same misses that 0 cannot lead.
 
 **A778.** Choosing 2 toppings: ⁶C₂ = 15, and choosing 3 toppings: ⁶C₃ = 20 [1]; the cases are exclusive, so total 15 + 20 = 35 [1].
 <!-- id: methods12a3-pc-34 -->
 
-Explanation:
+Explanation: One mark for both combinations, one for adding them. Multiplying 15 by 20 treats "2 or 3" as "2 and 3".
 
 **A779.** Treat each couple as a block; the 3 blocks can be arranged in 3! = 6 ways [1]; within each block the two people can swap, giving 2³ = 8 ways [1]; total 6 × 8 = 48 [1].
 <!-- id: methods12a3-pc-35 -->
 
-Explanation:
+Explanation: One mark for 3! block orders, one for 2³ internal swaps, one for 48. Using 2 × 3 instead of 2³ for the swaps is the usual slip.
 
 **A780.** Choose the 2 hearts from 13: ¹³C₂ = 78 [1]; choose the other 3 cards from the 39 non-hearts: ³⁹C₃ = 9139 [1]; total 78 × 9139 = 712 842 [1].
 <!-- id: methods12a3-pc-36 -->
 
-Explanation:
+Explanation: One mark for ¹³C₂, one for ³⁹C₃, one for the product. Using ⁵²C₃ for the other cards could include more hearts.
 
 **A781.** C. 180
 <!-- id: methods12a3-pc-37 -->
@@ -3964,7 +3964,7 @@ Explanation: There are 6 letters with T repeated twice and E repeated twice, so 
 **A782.** Chen can take any of the 5 middle positions. [1] The other 6 people can be arranged in 6! = 720 ways, so the total is 5 × 720 = 3600. [1]
 <!-- id: methods12a3-pc-38 -->
 
-Explanation:
+Explanation: One mark for 5 positions for Chen, one for 5 × 6! = 3600. Subtracting only one end case from 7! undercounts the restriction.
 
 **A783.** C. 74
 <!-- id: vce-methods12-pc-c1 -->
@@ -4003,17 +4003,17 @@ Explanation: ((1 + h)² − 1)/h = (2h + h²)/h = 2 + h. As h → 0 this approac
 **A789.** (a) f(3) = 27 − 6 = 21 and f(1) = 1 − 2 = −1 (1 mark); average rate = (21 − (−1))/(3 − 1) = 22/2 = 11 (1 mark); (b) it is the gradient of the secant (chord) joining (1, −1) and (3, 21) (1 mark).
 <!-- id: methods12a3-rc-6 -->
 
-Explanation:
+Explanation: One mark for both function values, one for 11, one for the secant gradient. Calling it the gradient of the tangent confuses average with instantaneous rate.
 
 **A790.** (a) P(3) = 860, P(0) = 500, so (860 − 500)/3 = 120 bacteria per hour (1 mark); (b) P(4) = 1140, so (1140 − 860)/1 = 280 bacteria per hour (1 mark); (c) the growth rate is increasing over time, as expected for a quadratic with positive coefficient (1 mark).
 <!-- id: methods12a3-rc-7 -->
 
-Explanation:
+Explanation: One mark per rate with units, one for the comment that growth is speeding up. Giving the rates without units may lose marks.
 
 **A791.** 0 to 5 min: (60 − 90)/5 = −6 °C per minute (1 mark); 5 to 10 min: (45 − 60)/5 = −3 °C per minute (1 mark); the tea is cooling in both intervals (negative rates) but the rate of cooling slows down as it approaches room temperature (1 mark).
 <!-- id: methods12a3-rc-8 -->
 
-Explanation:
+Explanation: One mark per rate with units and sign, one for the interpretation. Writing the rates as positive hides that the temperature is falling.
 
 **A792.** B. 4
 <!-- id: methods12a3-rc-9 -->
@@ -4098,52 +4098,52 @@ Explanation: f(4) = 1/4 and f(1) = 1, so the rate is (1/4 − 1)/(4 − 1) = (�
 **A808.** f(5) = 25 + 15 = 40 and f(1) = 1 + 3 = 4 [1]; average rate = (40 − 4)/(5 − 1) = 36/4 = 9 [1].
 <!-- id: methods12a3-rc-25 -->
 
-Explanation:
+Explanation: One mark for f(5) and f(1), one for 9. Dividing by 5 instead of 4 uses the endpoint rather than the interval width.
 
 **A809.** (a) s(2 + h) − s(2) = (4 + 4h + h²) − 4 = 4h + h² [1]; gradient = (4h + h²)/h = 4 + h [1]; (b) as h → 0, 4 + h → 4, so the instantaneous velocity is 4 m s⁻¹ [1].
 <!-- id: methods12a3-rc-26 -->
 
-Explanation:
+Explanation: One mark for the numerator, one for 4 + h, one for the limit 4 m s⁻¹. Substituting h = 0 before dividing gives 0/0.
 
 **A810.** (a) 50/2 = 25 km h⁻¹ and (b) (140 − 50)/3 = 30 km h⁻¹ [1]; (c) 140/5 = 28 km h⁻¹ [1]; the mean of 25 and 30 is 27.5, which differs because the two intervals have different lengths (2 h and 3 h), so the average must be weighted by time [1].
 <!-- id: methods12a3-rc-27 -->
 
-Explanation:
+Explanation: One mark for (a) and (b), one for 28 km h⁻¹, one for explaining the weighting by time. Averaging 25 and 30 is the trap this question tests.
 
 **A811.** (a) f(3) = −3 and f(1) = −3, so the average rate is 0/2 = 0 [1]; (b) f(3 + h) − f(3) = (9 + 6h + h² − 12 − 4h) − (−3) = 2h + h² [1]; dividing by h gives 2 + h, which approaches 2 as h → 0, so the instantaneous rate is 2 [1]; (c) f′(x) = 2x − 4 = 0 gives x = 2 [1].
 <!-- id: methods12a3-rc-28 -->
 
-Explanation:
+Explanation: One mark for the average rate 0, two for the first-principles working to 2, one for x = 2. An average rate of 0 does not mean the function is constant.
 
 **A812.** Change in population = 15 600 − 12 000 = 3600 over 10 years [1]; average rate = 3600/10 = 360 people per year [1].
 <!-- id: methods12a3-rc-29 -->
 
-Explanation:
+Explanation: One mark for the change of 3600 over 10 years, one for 360 people per year. Dividing by 2020 − 2010 + 1 counts years incorrectly.
 
 **A813.** (a) s(3) = 51 and s(1) = 1 [1]; average velocity = (51 − 1)/(3 − 1) = 25 m s⁻¹ [1]; (b) s′(t) = 6t² − 1, so s′(2) = 23 m s⁻¹ [1]; (c) the velocity is not constant, so the average over an interval need not equal the instantaneous value at its midpoint [1].
 <!-- id: methods12a3-rc-30 -->
 
-Explanation:
+Explanation: One mark each for the displacements, the average velocity, the instantaneous velocity, and the explanation. Averaging velocities at t = 1 and t = 3 does not give the average velocity.
 
 **A814.** The average rate is the change in position divided by the change in time over an interval, shown as the gradient of a secant (chord) [1]; the instantaneous rate is the rate at a single moment, like a speedometer reading, found as the limit as the interval shrinks to zero and shown as the gradient of the tangent [1].
 <!-- id: methods12a3-rc-31 -->
 
-Explanation:
+Explanation: One mark for the average rate as a secant gradient, one for the instantaneous rate as a tangent gradient. Using "speed" for both without the graph features loses marks.
 
 **A815.** (a) C(20) = 2100 and C(10) = 900 [1]; average rate = 1200/10 = $120 per item [1]; (b) C′(10) = 8 × 10 = $80 per item [1].
 <!-- id: methods12a3-rc-32 -->
 
-Explanation:
+Explanation: One mark for both costs, one for the average rate, one for C′(10) = 80. Answers need units (dollars per item) to be complete.
 
 **A816.** (30 − 12)/(8 − 2) = 18/6 = 3 cm per week [1].
 <!-- id: methods12a3-rc-33 -->
 
-Explanation:
+Explanation: One mark for (30 − 12) ÷ (8 − 2) = 3 cm per week. Dividing 30 by 8 uses the whole time from week 0 rather than the interval asked for.
 
 **A817.** f(4) = 16 − 24 + 1 = −7 and f(0) = 1 [1]; average rate = (−7 − 1)/4 = −2 [1]; f′(x) = 2x − 6 [1]; setting 2x − 6 = −2 gives x = 2 [1].
 <!-- id: methods12a3-rc-34 -->
 
-Explanation:
+Explanation: One mark each for the function values, the average rate −2, the derivative, and x = 2. Setting f′(x) = 0 instead of −2 answers a different question.
 
 **A818.** D. 7
 <!-- id: methods12a3-rc-35 -->
@@ -4153,12 +4153,12 @@ Explanation: f(1) = 1 and f(3) = 15, so the average rate of change is (15 − 1)
 **A819.** f(1) = 1 and f(1 + h) = 3(1 + h)² − 2(1 + h) = 1 + 4h + 3h². [1] Secant gradient = (4h + 3h²)/h = 4 + 3h. [1] As h → 0, the instantaneous rate of change at x = 1 is 4. [1]
 <!-- id: methods12a3-rc-36 -->
 
-Explanation:
+Explanation: One mark for expanding f(1 + h), one for 4 + 3h, one for 4. Forgetting to subtract f(1) before dividing leaves a 1/h term.
 
 **A820.** (a) h(0) = 0 and h(2) = 60, so the average velocity is 60/2 = 30 m/s. [1] (b) h(4) = 80, so the average velocity is (80 − 60)/2 = 10 m/s. [1] (c) The average velocity is smaller later, so the rocket is slowing down. [1]
 <!-- id: methods12a3-rc-37 -->
 
-Explanation:
+Explanation: One mark per average velocity, one for interpreting the drop as slowing down. Saying the rocket is falling misreads a positive velocity.
 
 **A821.** C. 2
 <!-- id: vce-methods12-rc-c1 -->
@@ -4195,17 +4195,17 @@ Explanation: The graph of |x| has a sharp corner at the origin: the gradient is 
 **A827.** [f(x + h) − f(x)]/h = [(x + h)² + 3(x + h) − x² − 3x]/h (1 mark) = (2xh + h² + 3h)/h = 2x + 3 + h (1 mark); as h → 0, f′(x) = 2x + 3 (1 mark).
 <!-- id: methods12a3-fp-6 -->
 
-Explanation:
+Explanation: One mark for the difference quotient, one for simplifying to 2x + 3 + h, one for the limit. Writing f′(x) = 2x + 3 without the limit step loses the method marks.
 
 **A828.** f(3) = 18 − 3 = 15 (1 mark); f(3 + h) = 2(9 + 6h + h²) − 3 − h = 15 + 11h + 2h² (1 mark); [f(3 + h) − f(3)]/h = 11 + 2h → 11 as h → 0, so f′(3) = 11 (1 mark). Check: f′(x) = 4x − 1 gives 11.
 <!-- id: methods12a3-fp-7 -->
 
-Explanation:
+Explanation: One mark for f(3), one for expanding f(3 + h), one for the limit 11. Expanding (3 + h)² as 9 + h² is the classic error.
 
 **A829.** f(x + h) − f(x) = (x + h)³ − (x + h) − x³ + x = 3x²h + 3xh² + h³ − h (1 mark); dividing by h: 3x² + 3xh + h² − 1 (1 mark); as h → 0 this tends to 3x² − 1 (1 mark).
 <!-- id: methods12a3-fp-8 -->
 
-Explanation:
+Explanation: One mark for expanding (x + h)³, one for dividing by h, one for the limit. In a "show that", using the power rule instead of first principles earns no marks.
 
 **A830.** B. 1
 <!-- id: methods12a3-fp-9 -->
@@ -4280,42 +4280,42 @@ Explanation: [(1 + h)² − 1]/h = 2 + h, which tends to 2 m/s. The expression 2
 **A844.** [f(x + h) − f(x)]/h = [4(x + h)² + 5 − 4x² − 5]/h [1] = (8xh + 4h²)/h = 8x + 4h [1]; as h → 0, f′(x) = 8x [1].
 <!-- id: methods12a3-fp-23 -->
 
-Explanation:
+Explanation: One mark for the quotient, one for 8x + 4h, one for 8x. The constant 5 cancels; keeping it in the derivative is a sign the subtraction was skipped.
 
 **A845.** [f(x + h) − f(x)]/h = [1/(x + h) − 1/x]/h [1]; combine over a common denominator: [x − (x + h)]/[x(x + h)] = −h/[x(x + h)] [1]; dividing by h gives −1/[x(x + h)] [1]; as h → 0, f′(x) = −1/x² [1].
 <!-- id: methods12a3-fp-24 -->
 
-Explanation:
+Explanation: One mark per step: setting up, combining fractions, dividing by h, and taking the limit. Combining the fractions incorrectly is where most marks are lost.
 
 **A846.** f(−2) = 4 + 10 = 14 and f(−2 + h) = 4 − 4h + h² + 10 − 5h = 14 − 9h + h² [1]; [f(−2 + h) − f(−2)]/h = (−9h + h²)/h = −9 + h [1]; as h → 0, f′(−2) = −9 [1].
 <!-- id: methods12a3-fp-25 -->
 
-Explanation:
+Explanation: One mark for both function values, one for −9 + h, one for −9. Sign errors when expanding (−2 + h)² are the usual slip.
 
 **A847.** [2(x + h)³ − 2x³]/h = 2(3x²h + 3xh² + h³)/h [1] = 6x² + 6xh + 2h² [1]; as h → 0, f′(x) = 6x² [1].
 <!-- id: methods12a3-fp-26 -->
 
-Explanation:
+Explanation: One mark for expanding (x + h)³, one for simplifying, one for 6x². Forgetting to multiply every term by 2 gives 3x².
 
 **A848.** The quotient at x = 0 is [f(h) − f(0)]/h = |h|/h [1]; for h > 0 this equals 1, so the limit from the right is 1 [1]; for h < 0 it equals −1, so the limit from the left is −1; the two limits differ, so f′(0) does not exist [1].
 <!-- id: methods12a3-fp-27 -->
 
-Explanation:
+Explanation: One mark for |h|/h, one for each one-sided limit, with the conclusion. Saying the graph has a sharp corner is true but is not the limit argument asked for.
 
 **A849.** f(2) = 2 and f(2 + h) = 4 + 4h + h² − 2 − h = 2 + 3h + h² [1]; [f(2 + h) − f(2)]/h = 3 + h [1]; as h → 0 the gradient is 3 [1]; tangent: y − 2 = 3(x − 2), so y = 3x − 4 [1].
 <!-- id: methods12a3-fp-28 -->
 
-Explanation:
+Explanation: One mark each for expanding, simplifying, the gradient 3, and the tangent y = 3x − 4. Using the point (2, 4) instead of (2, 2) forgets the −x term.
 
 **A850.** [(x + h)² − x²]/h = 2x + h [1]; as h → 0, f′(x) = 2x [1]; 2x = 6 gives x = 3, so the point is (3, 9) [1].
 <!-- id: methods12a3-fp-29 -->
 
-Explanation:
+Explanation: One mark for the quotient, one for 2x, one for (3, 9). Giving only x = 3 does not state the point.
 
 **A851.** 2x + h is the gradient of the secant for a particular value of h; the derivative requires taking the limit as h → 0 [1]; this gives the correct derivative f′(x) = 2x [1].
 <!-- id: methods12a3-fp-30 -->
 
-Explanation:
+Explanation: One mark for explaining 2x + h is a secant gradient and the limit is missing, one for 2x. Saying the student should set h = 1 misses the point.
 
 **A852.** B. 2x + h + 1
 <!-- id: methods12a3-fp-31 -->
@@ -4340,17 +4340,17 @@ Explanation: The quotient is (−2xh − h²)/h = −2x − h, and as h → 0 th
 **A856.** f(x + h) − f(x) = 3(2xh + h²) − 2h = 6xh + 3h² − 2h. [1] [f(x + h) − f(x)]/h = 6x + 3h − 2. [1] As h → 0, f′(x) = 6x − 2. [1]
 <!-- id: methods12a3-fp-35 -->
 
-Explanation:
+Explanation: One mark for the difference, one for dividing by h, one for 6x − 2. The constant 1 cancels; including it in the answer shows the subtraction was not done.
 
 **A857.** (x + h)⁴ = x⁴ + 4x³h + 6x²h² + 4xh³ + h⁴. [1] f(x + h) − f(x) = 4x³h + 6x²h² + 4xh³ + h⁴. [1] Dividing by h gives 4x³ + 6x²h + 4xh² + h³. [1] As h → 0, f′(x) = 4x³. [1]
 <!-- id: methods12a3-fp-36 -->
 
-Explanation:
+Explanation: One mark per step: the expansion, the difference, dividing by h, and the limit. Missing terms in the binomial expansion is the common error.
 
 **A858.** f(−1 + h) = (−1 + h)² + 2(−1 + h) = −1 + h², and f(−1) = −1, so the quotient is h²/h = h. [1] As h → 0 the gradient is 0. [1] The tangent passes through (−1, −1), so its equation is y = −1. [1]
 <!-- id: methods12a3-fp-37 -->
 
-Explanation:
+Explanation: One mark for the quotient h, one for gradient 0, one for y = −1. A horizontal tangent has equation y = constant, not x = constant.
 
 **A859.** f′(x) = 2x + 3
 <!-- id: vce-methods12-dp-c1 -->
@@ -4387,67 +4387,67 @@ Explanation: Expand: f(x) = x⁴ + 2x² + 1, so f′(x) = 4x³ + 4x. Option A fo
 **A865.** f′(x) = 6x² − 18x + 12 (1 mark); = 6(x − 1)(x − 2) (1 mark); so f′(x) = 0 when x = 1 or x = 2 (1 mark).
 <!-- id: methods12a3-dp-6 -->
 
-Explanation:
+Explanation: One mark for f′(x), one for factorising, one for x = 1 or 2. Forgetting to differentiate the constant to 0 can leave an extra term.
 
 **A866.** dy/dx = 2x + b (1 mark); at x = 1: 2 + b = 2, so b = 0 (1 mark); y(0) = c = 3 (1 mark). The curve is y = x² + 3.
 <!-- id: methods12a3-dp-7 -->
 
-Explanation:
+Explanation: One mark for dy/dx, one for b = 0, one for c = 3. Setting y(1) = 2 confuses the gradient condition with a point.
 
 **A867.** (a) h′(t) = 20 − 10t (1 mark); (b) 20 − 10t = 0 gives t = 2 s (1 mark); h(2) = 40 − 20 = 20 m, the maximum height (1 mark).
 <!-- id: methods12a3-dp-8 -->
 
-Explanation:
+Explanation: One mark for h′(t), one for t = 2, one for 20 m. Giving t = 2 as the height confuses time with height.
 
 **A868.** dy/dx = 3x² − 8x + 1 [1]; at x = 3: 27 − 24 + 1 = 4 [1].
 <!-- id: methods12a3-dp-9 -->
 
-Explanation:
+Explanation: One mark for the derivative, one for 4. Substituting x = 3 into y instead of dy/dx gives the y-value, not the gradient.
 
 **A869.** dy/dx = 2x − 3, so the gradient at x = 4 is 5 [1]; y(4) = 16 − 12 + 2 = 6, so the point is (4, 6) [1]; y − 6 = 5(x − 4), so y = 5x − 14 [1].
 <!-- id: methods12a3-dp-10 -->
 
-Explanation:
+Explanation: One mark for the gradient 5, one for the point (4, 6), one for y = 5x − 14. Using the gradient at the wrong x-value, or forgetting to find y, are the usual slips.
 
 **A870.** dy/dx = 3x² − 12 [1]; 3x² − 12 = 0 gives x = 2 or x = −2 [1]; the points are (2, −16) and (−2, 16) [1].
 <!-- id: methods12a3-dp-11 -->
 
-Explanation:
+Explanation: One mark for the derivative, one for x = ±2, one for both points with y-values. Forgetting the negative root gives only one point.
 
 **A871.** f(x + h) = 3(x² + 2xh + h²) − x − h [1]; f(x + h) − f(x) = 6xh + 3h² − h [1]; dividing by h gives 6x + 3h − 1 [1]; as h → 0, f′(x) = 6x − 1 [1].
 <!-- id: methods12a3-dp-12 -->
 
-Explanation:
+Explanation: One mark per step: expanding f(x + h), the difference, dividing by h, and the limit. Using the power rule earns nothing when first principles is asked for.
 
 **A872.** Average rate = (f(3) − f(1))/2 = (21 − (−1))/2 = 11 [1]; f′(x) = 3x² − 2, so f′(2) = 10 [1].
 <!-- id: methods12a3-dp-13 -->
 
-Explanation:
+Explanation: One mark for the average rate 11, one for f′(2) = 10. Using f′(2) for both parts confuses the two kinds of rate.
 
 **A873.** dy/dx = 2x + b [1]; stationary at x = 2: 4 + b = 0, so b = −4 [1]; y(2) = 4 − 8 + c = −1, so c = 3 [1].
 <!-- id: methods12a3-dp-14 -->
 
-Explanation:
+Explanation: One mark for dy/dx, one for b = −4, one for c = 3. Substituting (2, −1) into dy/dx instead of y mixes up the two conditions.
 
 **A874.** The required gradient is 9 [1]; dy/dx = 3x² − 6x [1]; 3x² − 6x = 9 gives (x − 3)(x + 1) = 0, so x = 3 or x = −1 [1]; the points are (3, 2) and (−1, −2) [1].
 <!-- id: methods12a3-dp-15 -->
 
-Explanation:
+Explanation: One mark for the gradient 9, one for the derivative, one for the x-values, one for both points. Setting dy/dx = 5 uses the intercept instead of the gradient.
 
 **A875.** v(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4) [1]; v = 0 when t = 2 s and t = 4 s [1]; s(2) = 20 m and s(4) = 16 m [1].
 <!-- id: methods12a3-dp-16 -->
 
-Explanation:
+Explanation: One mark for the factorised velocity, one for t = 2 and 4, one for both positions. Giving velocities instead of positions at those times answers the wrong part.
 
 **A876.** f′(x) = 2x − 6 [1]; f is decreasing when f′(x) < 0, that is x < 3 [1].
 <!-- id: methods12a3-dp-17 -->
 
-Explanation:
+Explanation: One mark for f′(x) = 2x − 6, one for solving f′(x) < 0 to get x < 3. Giving x > 3 reverses the sign condition and describes where f is increasing.
 
 **A877.** From the point: a + b = 5 [1]; dy/dx = 3ax² + b, so 3a + b = 7 [1]; subtracting gives 2a = 2, so a = 1 and b = 4 [1].
 <!-- id: methods12a3-dp-18 -->
 
-Explanation:
+Explanation: One mark for each equation, one for a = 1 and b = 4. Using the gradient condition on y itself is the usual mix-up.
 
 **A878.** A. 15
 <!-- id: methods12a3-dp-19 -->
@@ -4512,37 +4512,37 @@ Explanation: dy/dx = 2x − 6 = −2 gives x = 2, and y = 4 − 12 + 5 = −3. T
 **A890.** f′(x) = 4x³ − 8x [1]; = 4x(x² − 2) [1]; so f′(x) = 0 when x = 0, x = √2 or x = −√2 [1].
 <!-- id: methods12a3-dp-31 -->
 
-Explanation:
+Explanation: One mark for f′(x), one for factorising, one for all three x-values. Dividing by x loses the solution x = 0.
 
 **A891.** dy/dx = 2ax − 3 [1]; at x = 2: 4a − 3 = 9, so a = 3 [1].
 <!-- id: methods12a3-dp-32 -->
 
-Explanation:
+Explanation: One mark for dy/dx, one for a = 3. Forgetting to differentiate the a coefficient (writing 2x − 3) loses both marks.
 
 **A892.** f(x) = x³ − x² − 6x [1]; f′(x) = 3x² − 2x − 6 [1]; f′(1) = 3 − 2 − 6 = −5 [1].
 <!-- id: methods12a3-dp-33 -->
 
-Explanation:
+Explanation: One mark for the expansion, one for f′(x), one for −5. Differentiating each bracket and multiplying is not a valid rule.
 
 **A893.** V′(t) = 12 − 2t [1]; the volume stops increasing when V′(t) = 0 [1]; 12 − 2t = 0, so t = 6 minutes [1].
 <!-- id: methods12a3-dp-34 -->
 
-Explanation:
+Explanation: One mark for V′(t), one for setting it to zero, one for t = 6 minutes. Finding the maximum volume instead of the time answers a different question.
 
 **A894.** f′(x) = 3x² − 6x − 9 = 3(x − 3)(x + 1) [1]; f is increasing when f′(x) > 0 [1]; so x < −1 or x > 3 [1].
 <!-- id: methods12a3-dp-35 -->
 
-Explanation:
+Explanation: One mark for the factorised derivative, one for the sign condition, one for x < −1 or x > 3. Giving −1 < x < 3 finds where f is decreasing.
 
 **A895.** y = x³ − 3x², so x-intercepts are x = 0 and x = 3 [1]; dy/dx = 3x² − 6x [1]; gradient is 0 at x = 0 and 27 − 18 = 9 at x = 3 [1].
 <!-- id: methods12a3-dp-36 -->
 
-Explanation:
+Explanation: One mark for the intercepts, one for dy/dx, one for both gradients. Forgetting x = 0 as an intercept misses half the answer.
 
 **A896.** Average rate = (f(4) − f(1))/3 = (0 − (−3))/3 = 1 [1]; f′(x) = 2x − 4 [1]; 2c − 4 = 1 gives c = 2.5 [1].
 <!-- id: methods12a3-dp-37 -->
 
-Explanation:
+Explanation: One mark for the average rate 1, one for f′(x), one for c = 2.5. Setting f′(c) = 0 finds the stationary point instead.
 
 **A897.** A. 6x² − 2x + 6
 <!-- id: vce-methods12-dv-c1 -->
@@ -4579,17 +4579,17 @@ Explanation: dy/dx = 2x − 6 = 0 gives x = 3. For y = 0 at x = 3: 9 − 18 + k 
 **A903.** y(2) = 8 − 4 + 1 = 5 (1 mark); dy/dx = 3x² − 2 = 10 at x = 2 (1 mark); tangent: y − 5 = 10(x − 2), so y = 10x − 15 (1 mark); normal gradient −1/10: y − 5 = −(1/10)(x − 2), so x + 10y = 52 (1 mark).
 <!-- id: methods12a3-ts-6 -->
 
-Explanation:
+Explanation: One mark each for the point, the gradient, the tangent and the normal. Using the tangent gradient for the normal is the usual error; the normal's gradient is −1/10.
 
 **A904.** f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) = 0 gives x = 1 or x = 3 (1 mark); f(1) = 4 and f(3) = 0, so points (1, 4) and (3, 0) (1 mark); sign of f′: positive for x < 1, negative for 1 < x < 3, positive for x > 3 (1 mark); so (1, 4) is a local maximum and (3, 0) is a local minimum (1 mark).
 <!-- id: methods12a3-ts-7 -->
 
-Explanation:
+Explanation: One mark each for the x-values, the coordinates, the sign test, and the nature of each point. Stating the nature without a sign test or second derivative check may lose a mark.
 
 **A905.** dy/dx = 2x + a; at x = 1 this equals the line's gradient 4, so 2 + a = 4 and a = 2 (1 mark); y(1) = 1 + 2 = 3, so the point is (1, 3) (1 mark); tangent: y − 3 = 4(x − 1), so y = 4x − 1 (1 mark).
 <!-- id: methods12a3-ts-8 -->
 
-Explanation:
+Explanation: One mark for a = 2, one for the point (1, 3), one for y = 4x − 1. Using the line's y-intercept 3 in the tangent confuses the two lines.
 
 **A906.** A. 12
 <!-- id: methods12a3-ts-9 -->
@@ -4684,57 +4684,57 @@ Explanation: The tangent is y = 3x − 2. Solving x³ = 3x − 2 gives x³ − 3
 **A924.** y(−1) = 1 − 3 = −2 [1]; dy/dx = 2x + 3 = 1 at x = −1 [1]; tangent: y + 2 = 1(x + 1), so y = x − 1 [1].
 <!-- id: methods12a3-ts-27 -->
 
-Explanation:
+Explanation: One mark for the point (−1, −2), one for the gradient 1, one for y = x − 1. Sign errors when substituting x = −1 are the common slip.
 
 **A925.** dy/dx = 2x − 8 = 0 gives x = 4 [1]; y(4) = 16 − 32 + 5 = −11, so the point is (4, −11) [1]; the gradient changes from negative to positive (or the parabola opens upwards), so it is a local minimum [1].
 <!-- id: methods12a3-ts-28 -->
 
-Explanation:
+Explanation: One mark for x = 4, one for (4, −11), one for the nature with a reason. Saying "minimum" without any justification may lose the last mark.
 
 **A926.** f′(x) = 3x² + 6x − 9 = 3(x + 3)(x − 1) = 0 gives x = −3 or x = 1 [1]; f(−3) = −27 + 27 + 27 = 27 and f(1) = 1 + 3 − 9 = −5 [1]; f′ is positive for x < −3, negative for −3 < x < 1 and positive for x > 1 [1]; so (−3, 27) is a local maximum and (1, −5) is a local minimum [1].
 <!-- id: methods12a3-ts-29 -->
 
-Explanation:
+Explanation: One mark each for the x-values, the y-values, the sign test, and the nature of each point. Computing f(−3) carefully matters; sign errors give the wrong y-value.
 
 **A927.** dy/dx = 2x − 4 = 2 gives x = 3 [1]; y(3) = 9 − 12 + 3 = 0, so the point is (3, 0) [1]; tangent: y − 0 = 2(x − 3), so y = 2x − 6 [1].
 <!-- id: methods12a3-ts-30 -->
 
-Explanation:
+Explanation: One mark for x = 3, one for the point (3, 0), one for y = 2x − 6. Using the line's intercept −5 in the tangent is a common mix-up.
 
 **A928.** y(2) = 3 and dy/dx = 2x − 2 = 2 at x = 2 [1]; tangent: y − 3 = 2(x − 2), so y = 2x − 1 [1]; it meets the y-axis at A(0, −1) and the x-axis at B(1/2, 0) [1].
 <!-- id: methods12a3-ts-31 -->
 
-Explanation:
+Explanation: One mark for the point and gradient, one for the tangent, one for both intercepts. Finding where the curve meets the axes instead of the tangent answers a different question.
 
 **A929.** dy/dx = 3x² + 1 [1]; since 3x² ≥ 0, dy/dx ≥ 1 > 0 for all x, so dy/dx is never zero and there are no stationary points [1].
 <!-- id: methods12a3-ts-32 -->
 
-Explanation:
+Explanation: One mark for dy/dx = 3x² + 1, one for showing it is always positive. Saying "it has no solutions" without the reason that 3x² ≥ 0 is incomplete.
 
 **A930.** y(−1) = 1 + 1 = 2 [1]; dy/dx = 2x − 1 = −3 at x = −1 [1]; normal gradient = 1/3 [1]; y − 2 = (1/3)(x + 1), so x − 3y + 7 = 0 [1].
 <!-- id: methods12a3-ts-33 -->
 
-Explanation:
+Explanation: One mark each for the point, the tangent gradient −3, the normal gradient 1/3, and the equation. Using −1/3 forgets that the negative reciprocal of −3 is positive.
 
 **A931.** dy/dx = 3x² − 12 = 0 gives x = 2 or x = −2 [1]; the gradient changes from negative to positive at x = 2, so the local minimum is at x = 2 [1]; y(2) = 8 − 24 + c = 0, so c = 16 [1].
 <!-- id: methods12a3-ts-34 -->
 
-Explanation:
+Explanation: One mark for the stationary x-values, one for identifying x = 2 as the minimum, one for c = 16. Using x = −2 gives c = −16, which is the local maximum condition.
 
 **A932.** Point (1, 3): a + b = 3 [1]; dy/dx = 2ax + b [1]; gradient 5 at x = 1: 2a + b = 5 [1]; subtracting gives a = 2 and b = 1 [1].
 <!-- id: methods12a3-ts-35 -->
 
-Explanation:
+Explanation: One mark for each equation and one for each value. Differentiating a as if it were a variable leads to the wrong gradient equation.
 
 **A933.** dy/dx = 3x² − 3 = 0 [1]; x = 1 or x = −1, giving y(1) = −2 and y(−1) = 2 so the points are (1, −2) and (−1, 2) [1]; the tangents are y = −2 and y = 2 [1].
 <!-- id: methods12a3-ts-36 -->
 
-Explanation:
+Explanation: One mark for dy/dx = 0, one for both points, one for both tangents. Writing the tangents as x = 1 and x = −1 gives vertical lines, not horizontal ones.
 
 **A934.** dy/dx = 3x² = 0 at x = 0, so (0, 0) is stationary [1]; dy/dx > 0 for x < 0 and dy/dx > 0 for x > 0 [1]; the gradient does not change sign, so it is a stationary point of inflection, not a local maximum or minimum [1].
 <!-- id: methods12a3-ts-37 -->
 
-Explanation:
+Explanation: One mark for showing (0, 0) is stationary, one for the gradient being positive on both sides, one for the conclusion. Saying "the graph flattens" without the sign argument is not enough.
 
 **A935.** D. (−1, 6)
 <!-- id: methods12a3-ts-38 -->
@@ -4776,17 +4776,17 @@ Explanation: f′(x) = 2x − 4 = 0 at x = 2, where f(2) = −4 (the minimum). E
 **A942.** Let the two sides perpendicular to the wall be x m, so the side parallel to the wall is 100 − 2x (1 mark); A = x(100 − 2x) = 100x − 2x² (1 mark); A′ = 100 − 4x = 0 gives x = 25 (1 mark); dimensions 25 m by 50 m, maximum area 1250 m² (1 mark).
 <!-- id: methods12a3-ad-6 -->
 
-Explanation:
+Explanation: One mark each for the side expressions, the area function, x = 25, and the dimensions with 1250 m². Fencing all four sides gives a different (smaller) answer.
 
 **A943.** P′(q) = −4q + 80 (1 mark); P′(q) = 0 gives q = 20, a maximum since the parabola opens downward (1 mark); P(20) = −800 + 1600 − 200 = $600 (1 mark).
 <!-- id: methods12a3-ad-7 -->
 
-Explanation:
+Explanation: One mark for P′(q), one for q = 20 with a reason it is a maximum, one for the profit of 600 dollars. Giving q = 20 as the profit confuses units sold with dollars.
 
 **A944.** (a) v(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4) (1 mark); (b) at rest at t = 2 s and t = 4 s (1 mark); x(2) = 8 − 36 + 48 = 20 cm and x(4) = 64 − 144 + 96 = 16 cm (1 mark); (c) v > 0 for 0 < t < 2 (moving in the positive direction), v < 0 for 2 < t < 4 (moving in the negative direction), v > 0 for t > 4 (positive direction again) (1 mark).
 <!-- id: methods12a3-ad-8 -->
 
-Explanation:
+Explanation: One mark per part, with (b) worth two. In (c), the sign of v decides the direction; describing speed instead of direction misses the point.
 
 **A945.** A. x = −1 and x = 1
 <!-- id: methods12a3-ad-9 -->
@@ -4876,47 +4876,47 @@ Explanation: The tangent gradient is 2x = 2, so the normal gradient is the negat
 **A962.** dy/dx = 3x² − 2, so the gradient at x = 2 is 10 [1]. When x = 2, y = 8 − 4 = 4, so the point is (2, 4) [1]. y − 4 = 10(x − 2), so y = 10x − 16 [1].
 <!-- id: methods12a3-ad-26 -->
 
-Explanation:
+Explanation: One mark for the gradient 10, one for the point (2, 4), one for the equation. Using y = 8 at x = 2 forgets the −2x term.
 
 **A963.** f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) [1]. Stationary at x = 1 and x = 3, with f(1) = 4 and f(3) = 0 [1]. f′ > 0 for x < 1, f′ < 0 for 1 < x < 3 and f′ > 0 for x > 3 [1]. So (1, 4) is a local maximum and (3, 0) is a local minimum [1].
 <!-- id: methods12a3-ad-27 -->
 
-Explanation:
+Explanation: One mark each for factorising f′, the stationary points, the sign test, and the nature. Labelling (3, 0) as a maximum reverses the sign pattern.
 
 **A964.** f′(x) = 6x² − 6x − 12 = 6(x − 2)(x + 1), so x = −1 and x = 2 are stationary points in the interval [1]. f(−1) = 7 and f(2) = −20 [1]. Endpoints: f(−2) = −4 and f(3) = −9 [1]. Greatest value is 7 (at x = −1) and least value is −20 (at x = 2) [1].
 <!-- id: methods12a3-ad-28 -->
 
-Explanation:
+Explanation: One mark for the stationary points, one for their values, one for the endpoint values, one for the greatest and least. Ignoring the endpoints can miss the true maximum or minimum.
 
 **A965.** Height h = 32/x², so S = x² + 4xh = x² + 128/x [1]. S′ = 2x − 128/x² = 0 gives x³ = 64, so x = 4 [1]. S′ is negative for x < 4 and positive for x > 4, so this is a minimum [1]. S(4) = 16 + 32 = 48 cm² [1].
 <!-- id: methods12a3-ad-29 -->
 
-Explanation:
+Explanation: One mark for the surface area function, one for x = 4, one for showing it is a minimum, one for 48 cm². Counting the top in the surface area ignores that the box is open.
 
 **A966.** When x = 1, y = 1 − 3 = −2, so the point is (1, −2) [1]. dy/dx = 2x − 3 = −1 at x = 1, so the normal gradient is 1 [1]. y + 2 = 1(x − 1), so y = x − 3 [1].
 <!-- id: methods12a3-ad-30 -->
 
-Explanation:
+Explanation: One mark for the point, one for the normal gradient 1, one for y = x − 3. Using the tangent gradient −1 in the line gives the tangent, not the normal.
 
 **A967.** (a) v(t) = 6t² − 18t + 12 [1] and a(t) = 12t − 18 [1]. (b) v = 6(t − 1)(t − 2) = 0, so at rest when t = 1 s and t = 2 s [1]. a(1) = −6 m s⁻² and a(2) = 6 m s⁻² [1].
 <!-- id: methods12a3-ad-31 -->
 
-Explanation:
+Explanation: One mark each for v(t) and a(t), one for t = 1 and 2, one for the accelerations. Giving positions at those times answers a different question.
 
 **A968.** Revenue R = q(50 − 2q), so profit P = 50q − 2q² − 10q − 100 = 40q − 2q² − 100 [1]. P′ = 40 − 4q = 0 gives q = 10, a maximum as the parabola opens downward [1]. P(10) = 400 − 200 − 100 = $100 [1].
 <!-- id: methods12a3-ad-32 -->
 
-Explanation:
+Explanation: One mark for the profit function, one for q = 10, one for 100 dollars. Maximising revenue instead of profit ignores the cost function.
 
 **A969.** f′(x) = 3x² + 3 ≥ 3 > 0 for all x, so f′(x) = 0 has no solution [1]. Hence the function is strictly increasing for all x [1].
 <!-- id: methods12a3-ad-33 -->
 
-Explanation:
+Explanation: One mark for f′(x) > 0 for all x, one for concluding f is strictly increasing. Saying "no turning points" alone does not state what this means for f.
 
 **A970.** f′(x) = 3x² − 6x + 3 = 3(x − 1)², which is zero only at x = 1 [1]. f′(x) ≥ 0 on both sides of x = 1, so the gradient does not change sign and the point is a stationary point of inflection, not a maximum or minimum [1]. f(1) = 1 − 3 + 3 = 1, so the point is (1, 1) [1].
 <!-- id: methods12a3-ad-34 -->
 
-Explanation:
+Explanation: One mark for f′(x) = 3(x − 1)², one for no sign change, one for (1, 1). Calling it a minimum because f′ = 0 skips the sign test.
 
 **A971.** A. 45 m
 <!-- id: methods12a3-ad-35 -->
@@ -4931,12 +4931,12 @@ Explanation: dV/ds = 3s², so at s = 3 the rate is 3 × 9 = 27 cm³ per cm. The 
 **A973.** P = 2(x + 36/x) = 2x + 72/x [1]; P′ = 2 − 72/x² = 0 gives x² = 36, so x = 6 m [1]; minimum perimeter P = 12 + 12 = 24 m [1].
 <!-- id: methods12a3-ad-37 -->
 
-Explanation:
+Explanation: One mark for the perimeter function, one for x = 6, one for 24 m. Taking x = −6 from x² = 36 ignores that lengths are positive.
 
 **A974.** T′(t) = −2t + 8 = 0 gives t = 4 [1]; T(4) = −16 + 32 + 5 = 21 [1]; endpoints T(0) = T(8) = 5, so the maximum is 21 °C at 10 am [1].
 <!-- id: methods12a3-ad-38 -->
 
-Explanation:
+Explanation: One mark for t = 4, one for 21 °C, one for checking endpoints and stating 10 am. Giving t = 4 as the time without converting to the clock time may lose the last mark.
 
 **A975.** 128 cm³, when x = 2
 <!-- id: vce-methods12-ad-c1 -->
@@ -4973,17 +4973,17 @@ Explanation: Antiderivatives of 2x have the form x² + c. The derivative of 2x²
 **A981.** f(x) = x³ − 2x² + 2x + c (1 mark); f(2) = 8 − 8 + 4 + c = 9 (1 mark); c = 5, so f(x) = x³ − 2x² + 2x + 5 (1 mark).
 <!-- id: methods12a3-an-6 -->
 
-Explanation:
+Explanation: One mark for the antiderivative with c, one for substituting f(2) = 9, one for c = 5. Forgetting the constant makes the condition impossible to use.
 
 **A982.** x(t) = 3t² − 12t + c (1 mark); x(0) = 5 gives c = 5, so x(t) = 3t² − 12t + 5 (1 mark); x(3) = 27 − 36 + 5 = −4 m (1 mark).
 <!-- id: methods12a3-an-7 -->
 
-Explanation:
+Explanation: One mark for x(t) with c, one for c = 5, one for −4 m. A negative position is fine; it means the particle is on the other side of the origin.
 
 **A983.** Stationary at x = 2: 4 + a = 0, so a = −4 (1 mark); dy/dx = 2x − 4, so y = x² − 4x + c (1 mark); at (2, −1): 4 − 8 + c = −1, so c = 3 (1 mark); y = x² − 4x + 3 (1 mark).
 <!-- id: methods12a3-an-8 -->
 
-Explanation:
+Explanation: One mark for a = −4, one for integrating, one for c = 3, one for the equation. Substituting (2, −1) into dy/dx instead of y mixes up the conditions.
 
 **A984.** A. 7x + c
 <!-- id: methods12a3-an-9 -->
@@ -5063,52 +5063,52 @@ Explanation: v(t) = 6t + c and v(0) = −4 gives v(t) = 6t − 4, so v(3) = 18 �
 **A999.** Integrate term by term: x⁴ − 3x² + 5x [1]; add the constant of integration, so the answer is x⁴ − 3x² + 5x + c [1].
 <!-- id: methods12a3-an-24 -->
 
-Explanation:
+Explanation: One mark for the terms, one for + c. Leaving out the constant of integration is the most common lost mark in indefinite integrals.
 
 **A1000.** f(x) = x³/3 − 3x² + 5x + c [1]; f(0) = 2 gives c = 2, so f(x) = x³/3 − 3x² + 5x + 2 [1]; f(3) = 9 − 27 + 15 + 2 = −1 [1].
 <!-- id: methods12a3-an-25 -->
 
-Explanation:
+Explanation: One mark for f(x) with c, one for c = 2, one for f(3) = −1. Forgetting to divide x³ by 3 when integrating x² is the usual slip.
 
 **A1001.** y = x³ − 12x + c [1]; at (2, −10): 8 − 24 + c = −10, so c = 6 and y = x³ − 12x + 6 [1]; the y-intercept is 6 [1].
 <!-- id: methods12a3-an-26 -->
 
-Explanation:
+Explanation: One mark for y with c, one for c = 6, one for the y-intercept 6. Using the gradient at x = 2 instead of the point condition gives the wrong c.
 
 **A1002.** h(t) = 10t − 5t² + c [1]; h(0) = 2 gives h(t) = 10t − 5t² + 2 [1]; greatest height when v = 0, so t = 1 s [1]; h(1) = 10 − 5 + 2 = 7 m [1].
 <!-- id: methods12a3-an-27 -->
 
-Explanation:
+Explanation: One mark each for h(t) with c, using h(0) = 2, t = 1 s, and 7 m. Forgetting the initial height gives a greatest height of 5 m.
 
 **A1003.** For example 2x² and 2x² + 5 (any two functions of the form 2x² + c) [1]; the derivative of a constant is zero, so any constant can be added to an antiderivative without changing its derivative [1].
 <!-- id: methods12a3-an-28 -->
 
-Explanation:
+Explanation: One mark for two valid antiderivatives, one for the reason. Giving 2x² twice, or a function whose derivative is not 4x, earns nothing.
 
 **A1004.** Write 2/x² as 2x⁻², so y = −2x⁻¹ + 3x + c [1]; at (1, 4): −2 + 3 + c = 4, so c = 3 [1]; y = 3x − 2/x + 3 [1].
 <!-- id: methods12a3-an-29 -->
 
-Explanation:
+Explanation: One mark for integrating 2x⁻² to −2x⁻¹, one for c = 3, one for the equation. Writing 2x⁻³/−3 applies the rule in the wrong direction.
 
 **A1005.** Factorise the numerator: x² − 4 = (x − 2)(x + 2) [1]; cancel to get x − 2 [1]; integrate to get x²/2 − 2x + c [1].
 <!-- id: methods12a3-an-30 -->
 
-Explanation:
+Explanation: One mark for factorising, one for cancelling to x − 2, one for the antiderivative with c. Integrating numerator and denominator separately is not valid.
 
 **A1006.** y = kx²/2 + c [1]; the point (0, 1) gives c = 1 [1]; the point (2, 9) gives 2k + 1 = 9, so k = 4 [1]; y = 2x² + 1 [1].
 <!-- id: methods12a3-an-31 -->
 
-Explanation:
+Explanation: One mark each for y with c, c = 1, k = 4, and the equation. Forgetting to halve when integrating kx gives k = 2 and the wrong curve.
 
 **A1007.** v(t) = 3t² − 2t + c and v(0) = 1 gives v(t) = 3t² − 2t + 1 [1]; x(t) = t³ − t² + t + c with x(0) = 0 giving x(t) = t³ − t² + t [1]; x(2) = 8 − 4 + 2 = 6 m [1].
 <!-- id: methods12a3-an-32 -->
 
-Explanation:
+Explanation: One mark for v(t), one for x(t), one for 6 m. Forgetting the initial velocity when finding v(t) throws off the position.
 
 **A1008.** Differentiate F: F′(x) = 2x³ − 6x + 7 [1]; since F′(x) = f(x), F is an antiderivative of f [1].
 <!-- id: methods12a3-an-33 -->
 
-Explanation:
+Explanation: One mark for differentiating F, one for concluding F′ = f. Antidifferentiating f again instead of differentiating F does not check the claim.
 
 **A1009.** C. x⁴/2 − 3x²/2 + c
 <!-- id: methods12a3-an-34 -->
@@ -5128,12 +5128,12 @@ Explanation: x(t) = 2t² − t, so x(3) = 18 − 3 = 15 m. Evaluating v(3) = 11 
 **A1012.** f(x) = 3x³ − 2x² + x + c [1]; f(−1) = −3 − 2 − 1 + c = 2 [1]; c = 8, so f(x) = 3x³ − 2x² + x + 8 [1].
 <!-- id: methods12a3-an-37 -->
 
-Explanation:
+Explanation: One mark for the antiderivative, one for substituting x = −1, one for c = 8. Sign errors with (−1)³ and (−1)² are the usual slip.
 
 **A1013.** V(t) = 3t² − 0.1t³ + c [1]; V(0) = 50 gives c = 50, so V(t) = 3t² − 0.1t³ + 50 [1]; V(10) = 300 − 100 + 50 = 250 litres [1].
 <!-- id: methods12a3-an-38 -->
 
-Explanation:
+Explanation: One mark for V(t) with c, one for c = 50, one for 250 litres. Forgetting to divide by 3 when integrating t² gives the wrong cubic term.
 
 **A1014.** f(x) = x³ − 2x² + x + 5
 <!-- id: vce-methods12-an-c1 -->
