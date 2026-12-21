@@ -36,17 +36,17 @@ Explanation: Folding the membrane into microvilli or flattening the cell increas
 **A6.** Cells exchange materials (nutrients, O₂, wastes) across their plasma membrane; small cells have a high SA:V ratio so the membrane area can supply the volume quickly enough / diffusion distances to the centre stay short; large cells would have too little membrane relative to volume and could not meet metabolic demands.
 <!-- id: bio12a1-ct-6 -->
 
-Explanation:
+Explanation: One mark for linking exchange across the membrane to SA:V, one for explaining why a large cell would fail (too little membrane per volume or long diffusion distance). Saying "small cells are faster" without mentioning SA:V earns no mark.
 
 **A7.** X: SA = 6 × 16 = 96 µm², V = 64 µm³, SA:V = 1.5:1; Y: SA = 6 × 64 = 384 µm², V = 512 µm³, SA:V = 0.75:1; cell X is more efficient because it has the higher SA:V ratio (twice that of Y).
 <!-- id: bio12a1-ct-7 -->
 
-Explanation:
+Explanation: One mark for each correct ratio with working (SA = 6s², V = s³), one for choosing X because its ratio is higher. Students often drop marks by mixing up µm² and µm³ or forgetting to give the reason.
 
 **A8.** Microscopes allowed cells to be observed for the first time (e.g. Hooke's cork cells, van Leeuwenhoek's microorganisms); repeated observation of cells in all plant and animal tissues, and of cells dividing, provided the evidence that all organisms are made of cells and that cells come from pre-existing cells.
 <!-- id: bio12a1-ct-8 -->
 
-Explanation:
+Explanation: One mark for microscopes making cells visible (a named scientist helps), one for linking repeated observations to a principle of cell theory. Listing scientists without saying what their observations showed loses the second mark.
 
 **A9.** C. Microorganisms in the broth came from pre-existing microorganisms carried into it from the air.
 <!-- id: bio12a1-ct-9 -->
@@ -126,32 +126,32 @@ Explanation: Cell Q has a surface area of 28 µm² against 24 µm² for cell P, 
 **A24.** Surface area = 2(2 × 3 + 3 × 5 + 2 × 5) = 2(6 + 15 + 10) = 62 µm² [1]; volume = 2 × 3 × 5 = 30 µm³ [1]; SA:V = 62 ÷ 30 ≈ 2.1:1 [1]
 <!-- id: bio12a1-ct-24 -->
 
-Explanation:
+Explanation: One mark each for surface area, volume and ratio. Surface area needs all three pairs of faces doubled; the usual slip is adding only three faces and getting 31 µm². Units µm² and µm³ should be shown.
 
 **A25.** The claim is incorrect [1]; the large cell has more total membrane but a lower SA:V, so less membrane is available per unit of cytoplasm to exchange materials [1]
 <!-- id: bio12a1-ct-25 -->
 
-Explanation:
+Explanation: One mark for rejecting the claim, one for explaining that SA:V, not total membrane, sets exchange efficiency. Agreeing with the claim, or just stating "the small cell is better" without the ratio idea, earns at most one mark.
 
 **A26.** Magnification is how many times larger the image appears than the specimen [1]; resolution is the smallest distance between two points that can still be seen as separate points [1]
 <!-- id: bio12a1-ct-26 -->
 
-Explanation:
+Explanation: One mark for each correct definition. Resolution must mention telling two close points apart as separate. A common mistake is describing resolution as image clarity or sharpness, which is too vague to earn the mark.
 
 **A27.** Actual length = 60 mm ÷ 1500 = 0.04 mm [1]; 0.04 mm × 1000 = 40 µm [1]
 <!-- id: bio12a1-ct-27 -->
 
-Explanation:
+Explanation: One mark for dividing image size by magnification, one for converting mm to µm. Students often forget the unit conversion and leave the answer as 0.04, or multiply by 1500 instead of dividing.
 
 **A28.** Stated that all cells arise only from pre-existing cells, by cell division [1]; this completed cell theory by explaining how new cells, and therefore growth and repair, are produced [1]
 <!-- id: bio12a1-ct-28 -->
 
-Explanation:
+Explanation: One mark for Virchow's idea that cells come only from existing cells by division, one for explaining how it completed cell theory. Crediting him with discovering cells (that was Hooke) earns nothing.
 
 **A29.** As side length increases, the SA:V ratio decreases, so the two are inversely proportional [1]; for a cube, SA:V = 6 ÷ side length [1]; surface area increases with the square of the side length while volume increases with the cube, so volume increases faster [1]
 <!-- id: bio12a1-ct-29 -->
 
-Explanation:
+Explanation: One mark for the trend (ratio falls as size rises), one for SA:V = 6 ÷ side, one for surface area growing with the square and volume with the cube. Describing the trend without the square versus cube reasoning misses the explanation mark.
 
 **A30.** D. Halves
 <!-- id: vce-bio12-cs-c1 -->
@@ -188,17 +188,17 @@ Explanation: Prokaryotes have one main circular chromosome in the nucleoid (not 
 **A36.** Any two: eukaryotes have a membrane-bound nucleus while prokaryotes have a nucleoid region; eukaryotes have membrane-bound organelles (e.g. mitochondria, ER) while prokaryotes do not; prokaryotic DNA is circular while eukaryotic DNA is linear; prokaryotes have smaller (70S) ribosomes; prokaryotes are generally much smaller.
 <!-- id: bio12a1-pe-6 -->
 
-Explanation:
+Explanation: One mark per valid difference, but each must compare both cell types. Writing "prokaryotes have no nucleus" alone is weaker than stating the eukaryotic contrast; two versions of the same difference only count once.
 
 **A37.** A plant (eukaryotic, photosynthetic) cell; the nucleus and mitochondria show it is eukaryotic, and the chloroplasts and cell wall together indicate a plant cell (animal cells lack both; fungi lack chloroplasts).
 <!-- id: bio12a1-pe-7 -->
 
-Explanation:
+Explanation: One mark for identifying a plant cell, one for justifying it with chloroplasts and cell wall (plus nucleus or mitochondria showing it is eukaryotic). Naming the cell without any justification earns only the first mark.
 
 **A38.** Organelles separate incompatible reactions and keep enzymes and substrates concentrated in specific compartments (e.g. hydrolytic enzymes in lysosomes); this increases the efficiency of metabolism and allows eukaryotic cells to be larger and more complex than prokaryotes.
 <!-- id: bio12a1-pe-8 -->
 
-Explanation:
+Explanation: One mark for separating reactions or concentrating enzymes in compartments, one for linking this to efficiency or larger, more complex cells. Just stating "organelles have different jobs" is too general for either mark.
 
 **A39.** C. peptidoglycan.
 <!-- id: bio12a1-pe-9 -->
@@ -278,47 +278,47 @@ Explanation: For a cube, surface area to volume ratio = 6 ÷ side length, so dou
 **A54.** Site of protein synthesis (translation) [1]
 <!-- id: bio12a1-pe-24 -->
 
-Explanation:
+Explanation: One mark for protein synthesis or translation. Answers saying ribosomes "make DNA" or "make RNA" are wrong and get no mark.
 
 **A55.** The vacuole takes up water, creating turgor (internal) pressure [1]; this pushes the plasma membrane against the cellulose cell wall, which resists expansion and keeps the cell firm [1].
 <!-- id: bio12a1-pe-25 -->
 
-Explanation:
+Explanation: One mark for water entering the vacuole and building turgor pressure, one for the membrane pushing against a wall that resists it. Forgetting to mention the cell wall loses the second mark.
 
 **A56.** Image size = 10 mm = 10 000 µm [1]; magnification = image size ÷ actual size = 10 000 ÷ 2 = ×5000 [1].
 <!-- id: bio12a1-pe-26 -->
 
-Explanation:
+Explanation: One mark for converting both sizes to the same unit, one for M = image ÷ actual = ×5000. The common error is dividing 10 by 2 without converting, giving ×5.
 
 **A57.** Controls the movement of substances into and out of the cell (selectively permeable) [1]; separates the cell's contents from its external environment [1].
 <!-- id: bio12a1-pe-27 -->
 
-Explanation:
+Explanation: One mark for controlling what enters and leaves (selective permeability), one for separating the cell's contents from its surroundings. Describing structure (phospholipid bilayer) without a function does not earn marks here.
 
 **A58.** Surface area = 6 × 3² = 54 µm² and volume = 3³ = 27 µm³ [1]; ratio = 54 ÷ 27 = 2:1 [1]; a larger ratio gives more membrane per unit volume, so exchange of substances with the environment is more efficient [1].
 <!-- id: bio12a1-pe-28 -->
 
-Explanation:
+Explanation: One mark for correct SA (54 µm²) and V (27 µm³), one for the 2:1 ratio, one for linking a larger ratio to more membrane per volume and faster exchange. Using 6 × 3 instead of 6 × 3² is the usual slip.
 
 **A59.** Total magnification = 10 × 40 = ×400 [1]; image size = 8 mm = 8000 µm [1]; actual size = 8000 ÷ 400 = 20 µm [1].
 <!-- id: bio12a1-pe-29 -->
 
-Explanation:
+Explanation: One mark for total magnification ×400, one for converting 8 mm to 8000 µm, one for 20 µm. Adding the lens powers (×50) instead of multiplying is a frequent mistake that loses the first and last marks.
 
 **A60.** DNA: bacterium in a nucleoid (not membrane-bound), liver cell in a membrane-bound nucleus [1]; ribosomes: bacterium 70S, liver cell 80S [1]; membrane-bound organelles: absent in the bacterium, present in the liver cell (e.g. mitochondria, endoplasmic reticulum, Golgi apparatus) [1]; size: bacterium typically 0.1–5 µm, liver cell typically 10–100 µm [1].
 <!-- id: bio12a1-pe-30 -->
 
-Explanation:
+Explanation: One mark for each feature, and each must state both cells. Answers that describe only the bacterium, or give sizes with no units, lose the mark for that feature.
 
 **A61.** Binary fission replicates the single circular chromosome and the cell divides, so each daughter receives identical DNA [1]; variation arises from mutations and from the transfer of plasmids between bacteria [1].
 <!-- id: bio12a1-pe-31 -->
 
-Explanation:
+Explanation: One mark for binary fission copying one chromosome so daughters are identical, one for naming a source of variation (mutation or plasmid transfer). Saying variation comes from meiosis or fertilisation is wrong for bacteria.
 
 **A62.** Plasmids carry genes for antibiotic resistance [1]; plasmids can be transferred from resistant to non-resistant bacteria [1]; bacteria that have received the plasmid survive treatment, reproduce and increase the proportion of resistant bacteria in the population [1].
 <!-- id: bio12a1-pe-32 -->
 
-Explanation:
+Explanation: One mark each for plasmids carrying resistance genes, plasmid transfer between bacteria, and resistant bacteria surviving and multiplying under antibiotic pressure. Saying the antibiotic causes resistance genes to appear loses the selection mark.
 
 **A63.** B. Circular DNA in a nucleoid region and no membrane-bound organelles
 <!-- id: vce-bio12-pe-c1 -->
@@ -355,17 +355,17 @@ Explanation: Smooth ER makes lipids (including steroids) and detoxifies drugs, e
 **A69.** Double membrane-bound organelle; contains stacks of thylakoid membranes (grana) containing chlorophyll, surrounded by fluid stroma; site of photosynthesis, converting light energy into chemical energy in glucose (light-dependent reactions on thylakoids, light-independent reactions in stroma).
 <!-- id: bio12a1-or-6 -->
 
-Explanation:
+Explanation: One mark for the double membrane, one for thylakoids/grana with chlorophyll and stroma, one for photosynthesis turning light energy into chemical energy. Listing parts without stating the function loses the third mark.
 
 **A70.** Flight muscle contracts repeatedly and has a very high energy demand; mitochondria carry out aerobic respiration producing ATP, so more mitochondria supply the large amounts of ATP needed for contraction, whereas skin cells require far less.
 <!-- id: bio12a1-or-7 -->
 
-Explanation:
+Explanation: One mark for the high energy (ATP) demand of flight muscle, one for mitochondria being the site of aerobic respiration that makes ATP. Saying mitochondria "make energy" rather than ATP is often marked down.
 
 **A71.** The nucleus contains the DNA (chromosomes) holding the genetic instructions; genes are transcribed into mRNA which leaves through nuclear pores to ribosomes, so the nucleus controls which proteins (including enzymes) are made and hence cell activities.
 <!-- id: bio12a1-or-8 -->
 
-Explanation:
+Explanation: One mark for the nucleus holding DNA with the genetic instructions, one for linking this to controlling which proteins are made (via mRNA). Saying "the nucleus is the brain of the cell" earns nothing.
 
 **A72.** B. The central vacuole takes up water, pressing the cytoplasm against the cell wall
 <!-- id: bio12a1-or-9 -->
@@ -430,47 +430,47 @@ Explanation: Lysosomes form from vesicles that bud off the Golgi apparatus. Mito
 **A84.** Site of protein synthesis (translation of mRNA into a polypeptide) [1]
 <!-- id: bio12a1-or-21 -->
 
-Explanation:
+Explanation: One mark for protein synthesis or translation of mRNA. Confusing ribosomes with the nucleolus or saying they store proteins gets no mark.
 
 **A85.** Production of ribosomal subunits, including synthesis of ribosomal RNA [1]
 <!-- id: bio12a1-or-22 -->
 
-Explanation:
+Explanation: One mark for producing ribosomal subunits or ribosomal RNA. Saying the nucleolus "controls the cell" or "holds DNA" confuses it with the nucleus and earns no mark.
 
 **A86.** Lack of a nucleus leaves more space for haemoglobin, so more oxygen can be carried per cell [1]; without mitochondria the cell does not use oxygen for its own respiration, so more oxygen is delivered to the tissues [1]
 <!-- id: bio12a1-or-23 -->
 
-Explanation:
+Explanation: One mark for no nucleus giving more room for haemoglobin, one for no mitochondria meaning the cell does not use the oxygen it carries. Students often explain only one of the two missing structures.
 
 **A87.** The cell wall is rigid and strong, made of cellulose [1]; it resists the outward pressure (turgor pressure) generated by the vacuole and cytoplasm, so the cell does not burst [1]
 <!-- id: bio12a1-or-24 -->
 
-Explanation:
+Explanation: One mark for the rigid cellulose wall, one for it resisting turgor pressure so the cell does not burst. Saying the wall stops water entering is wrong: water still enters, the wall resists the pressure.
 
 **A88.** Membrane-bound sacs (vesicles) containing hydrolytic (digestive) enzymes [1]; the enzymes break down materials taken into the cell, such as food particles [1]; they also digest worn-out organelles so their components can be recycled [1]
 <!-- id: bio12a1-or-25 -->
 
-Explanation:
+Explanation: One mark for membrane-bound vesicles holding hydrolytic enzymes, one for digesting material taken in, one for breaking down worn-out organelles. Leaving out the membrane or the enzymes loses the structure mark.
 
 **A89.** Double membrane: a smooth outer membrane and an inner membrane [1]; the inner membrane is folded into cristae [1]; a fluid matrix containing enzymes, mitochondrial DNA and ribosomes [1]
 <!-- id: bio12a1-or-26 -->
 
-Explanation:
+Explanation: One mark for each part correctly described: double membrane, cristae on the inner membrane, matrix. Naming parts without saying where they are (for example, cristae without "inner membrane") may lose a mark.
 
 **A90.** mRNA is made in the nucleus by transcription of DNA [1]; mRNA cannot pass through the nuclear pores into the cytoplasm [1]; ribosomes in the cytoplasm cannot receive the mRNA template for translation [1]; so fewer proteins (including enzymes) are made, disrupting cell activities [1]
 <!-- id: bio12a1-or-27 -->
 
-Explanation:
+Explanation: Four linked steps, one mark each: transcription in the nucleus, mRNA blocked at the pores, ribosomes lack a template, fewer proteins made. Skipping the middle steps and jumping to "no proteins" earns at most two marks.
 
 **A91.** Both have a double outer membrane [1]; the chloroplast has thylakoids stacked in grana containing chlorophyll and a stroma, while the mitochondrion has cristae and a matrix [1]; the chloroplast carries out photosynthesis, converting light energy into chemical energy in glucose [1]; the mitochondrion carries out aerobic respiration, releasing energy from glucose to make ATP [1]
 <!-- id: bio12a1-or-28 -->
 
-Explanation:
+Explanation: Marks for a shared feature (double membrane), the internal structures of each, and the function of each. A comparison needs both organelles in each point; describing them in two separate paragraphs often loses marks.
 
 **A92.** The claim is incorrect [1]; prokaryotic cells such as bacteria have no nucleus, and their DNA lies in a nucleoid region in the cytoplasm [1]
 <!-- id: bio12a1-or-29 -->
 
-Explanation:
+Explanation: One mark for rejecting the claim, one for a correct example with reason (prokaryotes have a nucleoid, or mature red blood cells). Giving an example without saying the claim is wrong may lose the first mark.
 
 **A93.** C. Secretes large amounts of protein, such as digestive enzymes or antibodies
 <!-- id: vce-bio12-or-c1 -->
@@ -507,17 +507,17 @@ Explanation: Double bonds create kinks in unsaturated tails, so phospholipids ca
 **A99.** A phospholipid bilayer with hydrophilic heads facing outward and hydrophobic tails inward; proteins (integral/transmembrane and peripheral) are embedded in or attached to the bilayer in a mosaic pattern, with cholesterol and glycoproteins/glycolipids present; components can move laterally, so the membrane is fluid.
 <!-- id: bio12a1-pm-6 -->
 
-Explanation:
+Explanation: One mark for the phospholipid bilayer with heads out and tails in, one for proteins scattered through it (the mosaic), one for lateral movement (fluid). Many students describe the parts but never explain why it is called fluid or mosaic.
 
 **A100.** O₂ is small and non-polar so it dissolves in and passes through the hydrophobic core of the bilayer; Na⁺ is charged and is repelled by the hydrophobic tails, so it needs channel or carrier proteins to cross.
 <!-- id: bio12a1-pm-7 -->
 
-Explanation:
+Explanation: One mark for O₂ being small and non-polar so it passes through the hydrophobic core, one for Na⁺ being charged and needing a protein channel or carrier. Saying Na⁺ is "too big" is incorrect.
 
 **A101.** Any two: transport (channel or carrier proteins); receptors for signalling molecules such as hormones; enzymes; cell recognition (glycoproteins); attachment/adhesion to other cells or the cytoskeleton.
 <!-- id: bio12a1-pm-8 -->
 
-Explanation:
+Explanation: One mark per correct function from the list; each must say what the protein does, not just name it. Two kinds of transport protein (channel and carrier) count as only one function.
 
 **A102.** A. nonpolar amino acids whose side chains interact with the fatty acid tails.
 <!-- id: bio12a1-pm-9 -->
@@ -592,32 +592,32 @@ Explanation: Phospholipids form the bilayer and are the most abundant lipid in t
 **A116.** Peptide hormones are polar and charged, so they cannot pass through the hydrophobic core of the bilayer [1]; they bind to a specific receptor protein on the outer surface of the membrane [1]; the binding causes a change in the receptor that triggers a response inside the cell, such as a second messenger [1].
 <!-- id: bio12a1-pm-23 -->
 
-Explanation:
+Explanation: One mark for the hormone being polar so it cannot cross the bilayer, one for binding a specific receptor on the surface, one for the binding triggering a response inside. Saying the hormone enters by diffusion loses the first mark.
 
 **A117.** The product of one enzyme is passed directly to the next enzyme in the sequence [1]; this reduces the time for intermediates to diffuse away, so the pathway runs faster [1].
 <!-- id: bio12a1-pm-24 -->
 
-Explanation:
+Explanation: One mark for the product passing directly to the next enzyme, one for less diffusion time so the pathway is faster. Simply restating that the enzymes are close together does not explain why it helps.
 
 **A118.** Hydrophobic tails exposed at the edges of the tear are unfavourable in water [1]; the phospholipids rearrange so the tails are shielded and the heads face the water, closing the gap [1].
 <!-- id: bio12a1-pm-25 -->
 
-Explanation:
+Explanation: One mark for exposed hydrophobic tails being unfavourable in water, one for the phospholipids rearranging to shield the tails. Saying the membrane is "fluid" without the hydrophobic reasoning earns at most one mark.
 
 **A119.** 3 200 : 12 800 = 1 : 4 [1]; both values are divided by 3 200 (12 800 ÷ 3 200 = 4) [1].
 <!-- id: bio12a1-pm-26 -->
 
-Explanation:
+Explanation: One mark for the correct 1 : 4 ratio, one for showing the division by 3 200. Writing the ratio upside down (4 : 1) loses the mark, since the question asks cholesterol to phospholipid.
 
 **A120.** 20 × 0.15 nm = 3.0 nm [1]; this equals the thickness of the hydrophobic core, so the helix can just span the bilayer [1].
 <!-- id: bio12a1-pm-27 -->
 
-Explanation:
+Explanation: One mark for 20 × 0.15 = 3.0 nm, one for concluding the helix just spans the 3.0 nm core. Students sometimes give the length but forget to answer whether it spans the membrane.
 
 **A121.** The high temperature damages the membranes, disrupting their structure and denaturing their proteins [1]; the membranes lose their selective permeability [1]; the red betalain pigment stored in the cells diffuses out into the water [1].
 <!-- id: bio12a1-pm-28 -->
 
-Explanation:
+Explanation: One mark for heat disrupting membrane structure and proteins, one for loss of selective permeability, one for pigment diffusing out. The colourless 20 °C result must be linked to intact membranes; ignoring it weakens the answer.
 
 **A122.** C. Large and polar, so it cannot pass between the hydrophobic tails; it needs a carrier protein
 <!-- id: vce-bio12-pm-c1 -->
@@ -654,17 +654,17 @@ Explanation: Higher temperature increases the kinetic energy of particles, so th
 **A128.** The net movement of water molecules across a selectively (partially) permeable membrane; from a region of lower solute concentration (higher free water concentration) to a region of higher solute concentration.
 <!-- id: bio12a1-pt-6 -->
 
-Explanation:
+Explanation: One mark for net movement of water across a selectively permeable membrane, one for direction (low solute to high solute concentration). Describing it as movement of solute, or leaving out the membrane, loses a mark.
 
 **A129.** Cl⁻ ions normally diffuse out through CFTR channels into the mucus (facilitated diffusion); without this, solute concentration outside the cell stays low; so less water follows by osmosis into the mucus, leaving it dehydrated, thick and sticky.
 <!-- id: bio12a1-pt-7 -->
 
-Explanation:
+Explanation: One mark each for chloride failing to leave through CFTR, less water following by osmosis, and the mucus becoming dehydrated and sticky. Answers that skip the osmosis link lose the middle mark.
 
 **A130.** Glucose is a relatively large, polar molecule that cannot pass through the hydrophobic core of the phospholipid bilayer; it needs specific carrier (GLUT) proteins to move down its concentration gradient.
 <!-- id: bio12a1-pt-8 -->
 
-Explanation:
+Explanation: One mark for glucose being large and polar so it cannot pass through the hydrophobic core, one for needing carrier proteins to move down its gradient. Saying glucose needs ATP to enter confuses this with active transport.
 
 **A131.** A. oxygen (O₂)
 <!-- id: bio12a1-pt-9 -->
@@ -739,37 +739,37 @@ Explanation: The rate of diffusion is inversely proportional to the diffusion di
 **A145.** The net movement of particles from a region of higher concentration to a region of lower concentration [1]; down a concentration gradient, without the input of energy (ATP) [1].
 <!-- id: bio12a1-pt-23 -->
 
-Explanation:
+Explanation: One mark for net movement from high to low concentration, one for being passive (no ATP needed). Leaving out "net" or the direction of the gradient is the usual reason for losing a mark.
 
 **A146.** Heat denatures the membrane proteins and disrupts the phospholipid bilayer, making the membrane more permeable [1]; so the pigment molecules can diffuse out of the cell down their concentration gradient [1].
 <!-- id: bio12a1-pt-24 -->
 
-Explanation:
+Explanation: One mark for heat denaturing proteins and disrupting the bilayer, one for pigment diffusing out down its concentration gradient. "Heat kills the cell" alone is too vague to earn a mark.
 
 **A147.** Similarity: both are passive and require no ATP [1]; both move substances down a concentration gradient [1]. Difference: simple diffusion needs no membrane protein, whereas facilitated diffusion requires channel or carrier proteins [1]; facilitated diffusion can become saturated when all carriers are occupied, whereas the rate of simple diffusion rises in proportion to the gradient [1].
 <!-- id: bio12a1-pt-25 -->
 
-Explanation:
+Explanation: One mark per similarity and one per difference. Each difference must contrast both processes. Saying facilitated diffusion uses energy is wrong and loses that mark.
 
 **A148.** Iodine molecules are small enough to pass through the pores of the dialysis tubing, moving down their concentration gradient into the bag [1]; the iodine reacts with starch to form a blue-black colour [1]; starch molecules are too large to pass through the pores and remain in the bag [1].
 <!-- id: bio12a1-pt-26 -->
 
-Explanation:
+Explanation: One mark for small iodine molecules diffusing into the bag, one for the starch–iodine colour, one for starch being too large to leave. Students often explain the colour change but forget why no starch appears outside.
 
 **A149.** Aquaporins are channel proteins embedded in the membrane [1]; they allow water molecules to cross the membrane rapidly by facilitated diffusion, down the water concentration gradient [1].
 <!-- id: bio12a1-pt-27 -->
 
-Explanation:
+Explanation: One mark for aquaporins being channel proteins in the membrane, one for allowing rapid water movement by facilitated diffusion (osmosis). Saying aquaporins pump water using ATP is incorrect.
 
 **A150.** Saline is isotonic to the cytoplasm of the red blood cells [1]; so water moves in and out at equal rates, with no net water movement [1]. Distilled water is hypotonic to the cytoplasm (lower solute concentration) [1]; so water moves into the cells by osmosis, causing them to swell and lyse (burst) [1].
 <!-- id: bio12a1-pt-28 -->
 
-Explanation:
+Explanation: Two marks per patient: identify the tonicity (isotonic, hypotonic) and explain the water movement. Using "hypotonic" with the wrong reference point (the solution versus the cell) is the most common lost mark.
 
 **A151.** The concentration gradient becomes smaller as particles spread out [1]; so there is a smaller difference between the rates of particles moving in each direction, reducing the net movement [1]; at equilibrium particles move in both directions at equal rates, so the net rate is zero [1].
 <!-- id: bio12a1-pt-29 -->
 
-Explanation:
+Explanation: One mark for the gradient shrinking, one for the opposing movements becoming more equal so net movement falls, one for net rate zero at equilibrium. Saying particles stop moving at equilibrium is wrong.
 
 **A152.** D. Water leaves by osmosis and the cytoplasm pulls away from the cell wall (plasmolysis)
 <!-- id: vce-bio12-pt-c1 -->
@@ -806,17 +806,17 @@ Explanation: Carrier-mediated transport plateaus when all carrier proteins are o
 **A158.** Similarity: both use specific membrane proteins; difference: active transport moves substances against their concentration gradient whereas facilitated diffusion moves them down the gradient; active transport requires energy from ATP whereas facilitated diffusion is passive.
 <!-- id: bio12a1-at-6 -->
 
-Explanation:
+Explanation: One mark for a similarity (membrane proteins), one for direction (against versus down the gradient), one for energy (ATP versus none). Each difference must mention both processes to earn its mark.
 
 **A159.** The plasma membrane folds inward (invaginates) around the material outside the cell; the membrane pinches off to form a vesicle that carries the material into the cytoplasm; it requires energy (ATP) and is a form of bulk transport.
 <!-- id: bio12a1-at-7 -->
 
-Explanation:
+Explanation: One mark for the membrane folding in around the material, one for pinching off to form a vesicle. Mentioning that ATP is needed strengthens the answer. Confusing it with exocytosis (vesicle fusing with the membrane) earns nothing.
 
 **A160.** Active transport requires ATP to power protein pumps; mitochondria produce most ATP through aerobic respiration, so many mitochondria supply the energy needed for continuous active transport.
 <!-- id: bio12a1-at-8 -->
 
-Explanation:
+Explanation: One mark for active transport needing ATP, one for mitochondria producing ATP by aerobic respiration. Writing that mitochondria "produce energy" may lose the second mark; name ATP.
 
 **A161.** D. ATP
 <!-- id: bio12a1-at-9 -->
@@ -876,32 +876,32 @@ Explanation: Endocytosis is bulk transport of material within membrane-bound ves
 **A172.** Golgi apparatus [1].
 <!-- id: bio12a1-at-20 -->
 
-Explanation:
+Explanation: One mark for the Golgi apparatus (Golgi body). Rough endoplasmic reticulum is a common wrong answer: it makes and moves the protein but does not package it into secretory vesicles.
 
 **A173.** Endocytosis requires energy from ATP, whereas simple diffusion is passive [1]; endocytosis moves material in bulk inside a membrane-bound vesicle, whereas diffusion moves individual small molecules directly across the membrane [1].
 <!-- id: bio12a1-at-21 -->
 
-Explanation:
+Explanation: One mark per feature, each contrasting both processes: energy use (ATP versus passive) and bulk transport in vesicles versus single molecules crossing the bilayer. One-sided statements about endocytosis alone are weaker.
 
 **A174.** The membrane must extend outwards to surround the bacterium [1]; the flexible phospholipid bilayer and cytoskeleton allow the membrane to deform and enclose the bacterium in a vesicle [1].
 <!-- id: bio12a1-at-22 -->
 
-Explanation:
+Explanation: One mark for the membrane extending to surround the bacterium, one for the flexible bilayer and cytoskeleton allowing it to form a vesicle. Answers that just say "phagocytosis" without describing the shape change earn little.
 
 **A175.** Three Na⁺ bind to the pump protein on the inside of the cell [1]; ATP is hydrolysed, the phosphate attaches to the pump and it changes shape, releasing the Na⁺ outside [1]; two K⁺ bind from outside, the phosphate is released and the pump returns to its original shape, releasing the K⁺ inside [1].
 <!-- id: bio12a1-at-23 -->
 
-Explanation:
+Explanation: Three steps, one mark each: Na⁺ binding inside, ATP hydrolysis and shape change releasing Na⁺ outside, K⁺ binding and release inside. Getting the ion directions reversed loses marks.
 
 **A176.** The enzyme is synthesised on ribosomes attached to the rough endoplasmic reticulum [1]; it is transported to the Golgi apparatus, where it is packaged into vesicles [1]; the vesicles move to the plasma membrane, fuse with it and release the enzyme outside the cell by exocytosis [1].
 <!-- id: bio12a1-at-24 -->
 
-Explanation:
+Explanation: One mark each for synthesis on ribosomes of the rough ER, packaging in the Golgi apparatus, and exocytosis at the membrane. The order matters; putting the Golgi before the ER loses a mark.
 
 **A177.** In endocytosis the membrane folds inwards around material outside the cell and pinches off a vesicle that carries it into the cytoplasm [1]; in exocytosis a vesicle fuses with the plasma membrane and releases its contents outside [1]; both processes require energy from ATP [1]; the fluid phospholipid bilayer allows the membrane to deform and fuse with vesicle membranes [1].
 <!-- id: bio12a1-at-25 -->
 
-Explanation:
+Explanation: One mark each for endocytosis (membrane folds in, vesicle forms), exocytosis (vesicle fuses, contents released), ATP use, and membrane fluidity allowing it to deform and fuse. The membrane property mark needs a reason, not just the word "fluid".
 
 **A178.** A. Stop, because active transport needs energy from ATP
 <!-- id: vce-bio12-at-c1 -->
@@ -940,17 +940,17 @@ Explanation: Prokaryotes lack spindle fibres made from microtubules. Both proces
 **A184.** The circular chromosome (and any plasmids) is replicated; the cell elongates and the two chromosome copies move to opposite ends; the plasma membrane pinches inward and a new cell wall (septum) forms, splitting the cell into two genetically identical daughter cells.
 <!-- id: bio12a1-bf-6 -->
 
-Explanation:
+Explanation: One mark each for replicating the circular chromosome, the copies moving apart as the cell elongates, and the membrane and new wall dividing the cell. Mentioning spindle fibres or chromatids confuses this with mitosis and loses marks.
 
 **A185.** 4 h = 8 generations; 10 × 2⁸ = 10 × 256 = 2560 cells; growth slows because nutrients run out / wastes accumulate / space becomes limited.
 <!-- id: bio12a1-bf-7 -->
 
-Explanation:
+Explanation: One mark for 8 generations, one for 10 × 2⁸ = 2560, one for a limiting factor. Using 4 generations (one per hour) or multiplying 10 × 8 × 2 are common errors.
 
 **A186.** Binary fission is a simple, rapid process with short generation times (e.g. ~20 min); the number of cells doubles each generation, so the population grows exponentially and can reach very large numbers quickly.
 <!-- id: bio12a1-bf-8 -->
 
-Explanation:
+Explanation: One mark for short generation times, one for numbers doubling each generation so growth is exponential. Saying bacteria "multiply quickly" restates the question and earns no mark.
 
 **A187.** B. small, circular DNA molecules separate from the main chromosome that can replicate independently
 <!-- id: bio12a1-bf-9 -->
@@ -1020,27 +1020,27 @@ Explanation: One chromosome plus two plasmids gives three separate circular DNA 
 **A200.** The chromosome is replicated before division, so the parent has two copies of its DNA [1]; each daughter receives one complete copy, the same amount of DNA as the original parent cell [1].
 <!-- id: bio12a1-bf-22 -->
 
-Explanation:
+Explanation: One mark for the chromosome being replicated before division, one for each daughter receiving a full copy equal to the parent's original DNA. Just saying "the DNA is copied" without linking it to each daughter loses the second mark.
 
 **A201.** 8000 ÷ 250 = 32 = 2⁵, so 5 generations occurred [1]; 3 hours = 180 minutes [1]; generation time = 180 ÷ 5 = 36 minutes [1].
 <!-- id: bio12a1-bf-23 -->
 
-Explanation:
+Explanation: One mark for finding 5 generations (8000 ÷ 250 = 32 = 2⁵), one for converting 3 h to 180 min, one for 36 min. Dividing 180 by 32 instead of by the number of generations is the usual error.
 
 **A202.** Some bacteria carry plasmids with genes for antibiotic resistance [1]; the plasmid can be transferred to other bacteria, spreading the resistance genes [1]; the surviving resistant cells divide by binary fission, so the resistant population grows rapidly [1].
 <!-- id: bio12a1-bf-24 -->
 
-Explanation:
+Explanation: One mark each for plasmids carrying resistance genes, transfer of plasmids between bacteria, and resistant cells surviving and multiplying by binary fission. Saying the antibiotic makes bacteria mutate loses the selection mark.
 
 **A203.** Similarity: the DNA is replicated before the cell divides [1]; similarity: both produce two genetically identical daughter cells [1]; difference: binary fission does not use a spindle of microtubules, whereas mitosis does [1]; difference: a prokaryote has one circular chromosome not enclosed in a nucleus, whereas a eukaryote has multiple linear chromosomes enclosed in a nucleus [1].
 <!-- id: bio12a1-bf-25 -->
 
-Explanation:
+Explanation: One mark per similarity and per difference. Differences must contrast both processes (spindle, chromosome number and form, nucleus). Claiming binary fission produces different daughter cells is wrong.
 
 **A204.** Each daughter cell must receive one complete copy of the chromosome [1]; separating before replication is complete would leave a cell with incomplete genetic information [1].
 <!-- id: bio12a1-bf-26 -->
 
-Explanation:
+Explanation: One mark for each daughter needing a complete copy, one for incomplete replication leaving a cell missing genetic information. Restating that replication comes first, without saying why, earns no mark.
 
 **A205.** B. 512
 <!-- id: vce-bio12-bf-c1 -->
@@ -1077,17 +1077,17 @@ Explanation: Plant cells have rigid walls, so vesicles from the Golgi form a cel
 **A211.** Prophase: chromosomes condense and become visible as two sister chromatids joined at a centromere; the nuclear envelope breaks down and spindle fibres begin to form from the centrosomes; metaphase: chromosomes line up along the equator (metaphase plate) with spindle fibres attached to each centromere.
 <!-- id: bio12a1-cc-6 -->
 
-Explanation:
+Explanation: Marks split across prophase (condensing chromosomes as sister chromatids, nuclear envelope breaking down, spindle forming) and metaphase (chromosomes lined up at the equator on spindle fibres). Swapping events between the two phases loses marks.
 
 **A212.** Checkpoints are control points where the cell checks conditions before proceeding; G1 checks cell size, nutrients and DNA damage before replication, and G2 checks that DNA has been replicated completely and correctly before mitosis; if problems are detected the cycle is halted for repair or apoptosis.
 <!-- id: bio12a1-cc-7 -->
 
-Explanation:
+Explanation: One mark for the general idea that checkpoints stop the cycle if conditions are not right, one for what G1 and G2 specifically check. Mixing up which checkpoint comes before and after DNA replication is the common slip.
 
 **A213.** Mitosis produces genetically identical daughter cells; this allows growth, repair/replacement of damaged or worn-out cells, and asexual reproduction, while keeping the chromosome number constant.
 <!-- id: bio12a1-cc-8 -->
 
-Explanation:
+Explanation: One mark for identical daughter cells (same chromosome number), one for a use such as growth, repair or asexual reproduction. Answers about producing gametes confuse mitosis with meiosis.
 
 **A214.** A. G1, S, G2, M
 <!-- id: bio12a1-cc-9 -->
@@ -1157,42 +1157,42 @@ Explanation: Each round of mitosis doubles the number of cells, so 2 × 2 × 2 =
 **A227.** Cleavage furrow (formed by a contractile ring of actin filaments) [1]
 <!-- id: bio12a1-cc-22 -->
 
-Explanation:
+Explanation: One mark for cleavage furrow (contractile ring is also accepted). "Cell plate" is wrong because it forms in plant cells, not animal cells.
 
 **A228.** The period of the cell cycle between divisions in which the cell grows, replicates its DNA and prepares for mitosis [1]
 <!-- id: bio12a1-cc-23 -->
 
-Explanation:
+Explanation: One mark for the phase between divisions in which the cell grows and copies its DNA. Calling interphase a "resting phase" earns no mark, since the cell is highly active.
 
 **A229.** A chromosome consists of two sister chromatids joined at the centromere after S phase [1]; a chromatid is one of the two identical copies of DNA that make up a replicated chromosome [1]
 <!-- id: bio12a1-cc-24 -->
 
-Explanation:
+Explanation: One mark for a replicated chromosome being two sister chromatids joined at a centromere, one for a chromatid being one of those copies. Treating the two words as the same thing loses both marks.
 
 **A230.** Telophase: the chromosomes reach the poles and decondense [1]; a nuclear envelope reforms around each set of chromosomes [1]; cytokinesis: a cleavage furrow forms and pinches the cytoplasm into two separate daughter cells [1]
 <!-- id: bio12a1-cc-25 -->
 
-Explanation:
+Explanation: One mark each for chromosomes reaching the poles and decondensing, nuclear envelopes reforming, and the cleavage furrow dividing the cytoplasm. Describing cytokinesis as part of telophase without the furrow loses the last mark.
 
 **A231.** G1: the cell grows and makes proteins and organelles [1]; S: DNA is replicated so that each chromosome has two sister chromatids [1]; G2: the cell continues to grow, checks the replicated DNA and makes proteins needed for division, such as tubulin for spindle fibres [1]
 <!-- id: bio12a1-cc-26 -->
 
-Explanation:
+Explanation: One mark per stage: growth in G1, DNA replication in S, further growth and preparation for division in G2. Saying DNA is replicated in G2 or during mitosis is a common error.
 
 **A232.** Mitosis produces two daughter cells, not four [1]; each daughter cell has the same (diploid) chromosome number as the parent, not half [1]
 <!-- id: bio12a1-cc-27 -->
 
-Explanation:
+Explanation: One mark for each error identified and corrected: two cells, not four; same chromosome number, not half. Naming the errors without giving the correct version earns only partial credit.
 
 **A233.** Embryonic cells divide rapidly to produce the cells needed for growth [1]; so a greater proportion of cells are in mitosis at any one time [1]; cells in mature liver tissue divide only rarely, so few are in mitosis [1]; the mitotic index is the proportion of cells in mitosis, so it is higher in the embryo [1]
 <!-- id: bio12a1-cc-28 -->
 
-Explanation:
+Explanation: Four links, one mark each: embryonic cells dividing rapidly, more cells in mitosis at once, mature liver cells rarely dividing, and the definition of mitotic index. Skipping the definition is the most common lost mark.
 
 **A234.** Time in mitosis = 18 − (8 + 7 + 2) = 1 hour [1]; time in interphase = 8 + 7 + 2 = 17 hours [1]; 17 ÷ 18 × 100 = 94.4% (about 94%) of the cycle [1]
 <!-- id: bio12a1-cc-29 -->
 
-Explanation:
+Explanation: One mark for mitosis = 1 hour, one for interphase = 17 hours, one for about 94%. Students sometimes calculate the percentage for mitosis instead of interphase, which answers a different question.
 
 **A235.** B. 92
 <!-- id: vce-bio12-mi-c1 -->
@@ -1229,17 +1229,17 @@ Explanation: Webbing between digits is removed by apoptosis during embryonic dev
 **A241.** The intrinsic pathway is triggered by signals from within the cell (e.g. DNA damage) causing mitochondria to release cytochrome c, which activates caspases; the extrinsic pathway is triggered by external signal molecules (e.g. from immune cells) binding to death receptors on the plasma membrane, which activates caspases.
 <!-- id: bio12a1-ap-6 -->
 
-Explanation:
+Explanation: One mark for the intrinsic pathway (internal signal, mitochondria release cytochrome c), one for the extrinsic pathway (external signal binding death receptors). Both pathways end in caspases, so that alone cannot distinguish them.
 
 **A242.** Proto-oncogenes code for proteins that promote normal cell division; a mutation can convert it into an oncogene that is permanently 'switched on' / overactive; cells divide uncontrollably regardless of signals, forming a mass of cells (tumour).
 <!-- id: bio12a1-ap-7 -->
 
-Explanation:
+Explanation: One mark each for proto-oncogenes promoting normal division, the mutation making an always-on oncogene, and uncontrolled division forming a tumour. Confusing proto-oncogenes with tumour suppressor genes loses the first mark.
 
 **A243.** Mitosis replaces cells while apoptosis removes old, damaged or unneeded cells; if apoptosis is too low, cells accumulate (e.g. cancer); if too high, tissue is lost (e.g. degenerative disease), so balance maintains a constant, healthy cell number.
 <!-- id: bio12a1-ap-8 -->
 
-Explanation:
+Explanation: One mark for the roles of mitosis (replacing cells) and apoptosis (removing damaged or unneeded cells), one for an effect of imbalance. Describing only one process cannot show why balance matters.
 
 **A244.** B. inhibit cell division or trigger apoptosis when a cell is damaged.
 <!-- id: bio12a1-ap-9 -->
@@ -1309,47 +1309,47 @@ Explanation: A tumour is an abnormal growth of cells, which may be benign or mal
 **A257.** A benign tumour stays in one place and does not invade surrounding tissue [1]; a malignant tumour invades nearby tissue and can spread to other parts of the body, disrupting organ function [1].
 <!-- id: bio12a1-ap-22 -->
 
-Explanation:
+Explanation: One mark for a benign tumour staying localised, one for malignant tumours invading tissue and spreading (metastasis). Saying benign tumours "are not cancer so are harmless" misses that the comparison is about spread.
 
 **A258.** The drugs damage DNA or block mitosis, killing cells that divide rapidly [1]; hair follicle cells and the cells lining the digestive tract also divide rapidly [1]; so these healthy cells are damaged too, causing side effects [1].
 <!-- id: bio12a1-ap-23 -->
 
-Explanation:
+Explanation: One mark each for the drug targeting dividing cells, hair follicle and gut lining cells also dividing rapidly, and those healthy cells being damaged. Students often name the side effects but skip why those particular cells are affected.
 
 **A259.** 12 000 − 9 500 = 2 500 cells gained per day [1]; the tissue is growing, as its cell number is increasing [1].
 <!-- id: bio12a1-ap-24 -->
 
-Explanation:
+Explanation: One mark for 12 000 − 9 500 = 2 500, one for concluding the tissue is growing. Giving the number without saying growing or shrinking loses the second mark.
 
 **A260.** Mitotic index = 21 ÷ 350 × 100 [1] = 6% [1].
 <!-- id: bio12a1-ap-25 -->
 
-Explanation:
+Explanation: One mark for setting up 21 ÷ 350 × 100, one for 6%. Dividing 350 by 21 or forgetting to convert to a percentage are the common errors.
 
 **A261.** UV radiation is absorbed by DNA, forming thymine dimers that distort the DNA [1]; if these are not repaired correctly, the DNA base sequence is changed (a mutation) [1]; mutations in genes controlling the cell cycle or apoptosis can cause cells to divide uncontrollably and form a tumour [1].
 <!-- id: bio12a1-ap-26 -->
 
-Explanation:
+Explanation: One mark each for UV damaging DNA (thymine dimers), unrepaired damage becoming a mutation, and mutations in cell cycle genes causing uncontrolled division. Saying UV "burns" or "kills" cells misses the mutation step.
 
 **A262.** Cells in a tumour continue to acquire mutations as they divide [1]; cells with mutations that increase division or help them escape apoptosis have a growth advantage and out-compete other cells [1]; this produces a more aggressive population that may spread to other tissues [1].
 <!-- id: bio12a1-ap-27 -->
 
-Explanation:
+Explanation: One mark for continued mutation as cells divide, one for cells with growth advantages out-competing others (selection), one for a more aggressive or invasive population. Leaving out the selection idea loses the middle mark.
 
 **A263.** Normal cells receive a signal from neighbouring cells that halts division [1]; cancer cells do not respond to this signal, so they keep dividing and form a mass [1].
 <!-- id: bio12a1-ap-28 -->
 
-Explanation:
+Explanation: One mark for normal cells stopping division on contact with neighbours, one for cancer cells ignoring that signal. Saying cancer cells "don't touch other cells" misreads the question.
 
 **A264.** Without a working enzyme, DNA errors and damage are not corrected [1]; mutations then accumulate in genes controlling cell division, increasing the likelihood of cancer [1].
 <!-- id: bio12a1-ap-29 -->
 
-Explanation:
+Explanation: One mark for unrepaired DNA damage, one for mutations accumulating in genes that control division. Saying the faulty enzyme directly causes cancer, without the build-up of mutations, earns at most one mark.
 
 **A265.** Cancer cells detach from the primary tumour and invade the surrounding tissue [1]; they enter the blood or lymphatic system [1]; they travel to a distant site, where they settle and divide to form a secondary tumour [1].
 <!-- id: bio12a1-ap-30 -->
 
-Explanation:
+Explanation: One mark each for cells detaching and invading, entering blood or lymph, and settling elsewhere to form a secondary tumour. Answers that use "metastasis" without describing the steps earn at most one mark.
 
 **A266.** C. Cells with damaged DNA survive and keep dividing, which can lead to a tumour
 <!-- id: vce-bio12-ap-c1 -->
@@ -1386,17 +1386,17 @@ Explanation: Stem cells are unspecialised cells that can divide repeatedly (self
 **A272.** Advantage: they are pluripotent, so can potentially form any body cell type to treat many diseases (e.g. replace damaged nerve or heart cells); concern: obtaining them destroys an embryo, which some people believe has the moral status of a person.
 <!-- id: bio12a1-sc-6 -->
 
-Explanation:
+Explanation: One mark for an advantage linked to pluripotency, one for an ethical concern about destroying an embryo. Practical issues such as cost are not ethical concerns and do not earn the second mark.
 
 **A273.** Function is to transport oxygen; it lacks a nucleus and most organelles so there is more room for haemoglobin, and its biconcave disc shape gives a high SA:V for rapid diffusion of O₂ (and flexibility to pass through capillaries).
 <!-- id: bio12a1-sc-7 -->
 
-Explanation:
+Explanation: One mark for no nucleus leaving room for haemoglobin, one for the biconcave shape giving a high SA:V or flexibility. Features must be linked to oxygen transport; listing them alone is incomplete.
 
 **A274.** Specialised cells of a similar type form tissues (e.g. cardiac muscle cells form cardiac muscle tissue); different tissues work together to form an organ (e.g. the heart contains muscle, nervous and connective tissue); organs work together in an organ system (e.g. heart and blood vessels form the circulatory system).
 <!-- id: bio12a1-sc-8 -->
 
-Explanation:
+Explanation: One mark per level link: cells to tissue, tissues to organ, organs to organ system, each with an example. Listing the levels in order with no example earns only partial credit.
 
 **A275.** A. stem cells that keep dividing and can differentiate into specialised plant cells.
 <!-- id: bio12a1-sc-9 -->
@@ -1461,32 +1461,32 @@ Explanation: Palisade cells sit near the leaf surface and contain many chloropla
 **A287.** Differentiation [1]
 <!-- id: bio12a1-sc-21 -->
 
-Explanation:
+Explanation: One mark for differentiation. "Specialisation" alone restates the question; "mitosis" is wrong because division does not make a cell specialised.
 
 **A288.** Collection is non-invasive, so the donor does not need surgery or experience pain [1].
 <!-- id: bio12a1-sc-22 -->
 
-Explanation:
+Explanation: One mark for a valid advantage such as non-invasive collection or no pain or risk to the donor. Saying cord blood cells are pluripotent is incorrect.
 
 **A289.** Division of labour means each cell type can be structurally and functionally adapted to carry out one role efficiently [1]; cells can be grouped into tissues and organs that perform complex tasks no single cell could carry out [1].
 <!-- id: bio12a1-sc-23 -->
 
-Explanation:
+Explanation: One mark for division of labour letting each cell type be adapted for one role, one for cells forming tissues and organs that do complex tasks. "It is more efficient" with no reason earns nothing.
 
 **A290.** Embryonic stem cells come from the early embryo, before cells have committed to a lineage, so they can form all body cell types (pluripotent) [1]; adult stem cells are found in mature tissues and have become restricted to forming the cell types of that tissue (multipotent) [1]; as development proceeds, the genes for other cell types are progressively switched off [1].
 <!-- id: bio12a1-sc-24 -->
 
-Explanation:
+Explanation: One mark for embryonic cells being uncommitted and pluripotent, one for adult cells being restricted (multipotent), one for genes being switched off during development. Mixing up pluripotent and multipotent loses marks.
 
 **A291.** Stem cells at the base of intestinal crypts divide by mitosis to produce new daughter cells [1]; some daughter cells differentiate into specialised cells, such as absorptive cells, by switching on particular genes [1]; older cells move up to the tip of the villus, where they are shed, so the lining is replaced about every few days [1].
 <!-- id: bio12a1-sc-25 -->
 
-Explanation:
+Explanation: One mark each for stem cells dividing by mitosis, daughter cells differentiating into specialised cells, and old cells being shed and replaced. Both required terms must be used correctly to earn full marks.
 
 **A292.** Cells in the tissue are undifferentiated, stem-like cells that can still divide and form new tissues [1]; hormones in the growth medium stimulate them to divide, forming an undifferentiated mass called a callus [1]; cells in the callus then differentiate into roots and shoots, producing genetically identical plants (clones) [1].
 <!-- id: bio12a1-sc-26 -->
 
-Explanation:
+Explanation: One mark each for undifferentiated cells that can still divide, hormones producing a callus, and differentiation into roots and shoots giving clones. Saying the new plants are genetically varied is wrong.
 
 **A293.** B. Zygote: totipotent; embryonic stem cell: pluripotent; bone marrow stem cell: multipotent
 <!-- id: vce-bio12-st-c1 -->
@@ -1523,17 +1523,17 @@ Explanation: Sieve tube elements are living but lack a nucleus; companion cells 
 **A299.** Water enters root hair cells by osmosis because the cell sap has a lower water potential / higher solute concentration than the soil (minerals are actively transported in); water moves across the cortex via the cell walls and cytoplasm; at the endodermis the Casparian strip forces water through the cytoplasm before it enters the xylem.
 <!-- id: bio12a1-pl-6 -->
 
-Explanation:
+Explanation: One mark for osmosis into root hairs with the reason (higher solute concentration inside), one for movement across the cortex, one for the Casparian strip at the endodermis. Saying water is actively pumped in is wrong.
 
 **A300.** When water loss exceeds uptake, the plant closes its stomata (guard cells lose turgor) to conserve water; less water vapour can diffuse out of the leaf, so transpiration rate decreases.
 <!-- id: bio12a1-pl-7 -->
 
-Explanation:
+Explanation: One mark for stomata closing when water loss exceeds uptake, one for less water vapour diffusing out. Saying transpiration falls because the plant "runs out of water" misses the stomatal mechanism.
 
 **A301.** Xylem consists of dead, hollow, lignified vessels while phloem consists of living sieve tube elements and companion cells; xylem transports water and minerals while phloem transports sugars (sucrose) and other organic compounds; xylem flow is upward only (from roots) while phloem transports sugars in both directions from sources to sinks.
 <!-- id: bio12a1-pl-8 -->
 
-Explanation:
+Explanation: One mark each for cell structure (dead lignified vessels versus living sieve tubes and companion cells), what is carried, and direction of flow. Each point must cover both tissues.
 
 **A302.** A. water to enter the guard cells by osmosis, increasing turgor and bowing the cells apart.
 <!-- id: bio12a1-pl-9 -->
@@ -1603,47 +1603,47 @@ Explanation: Water enters root hairs, crosses the cortex and endodermis into the
 **A315.** Transpiration is the loss of water vapour from the aerial parts of a plant [1]; most of it occurs through the stomata in the leaves [1].
 <!-- id: bio12a1-pl-22 -->
 
-Explanation:
+Explanation: One mark for loss of water vapour from the aerial parts of the plant, one for stomata in leaves. Defining it as water moving up the xylem describes the transpiration stream, not transpiration.
 
 **A316.** Xylem vessels lose their cytoplasm and nucleus at maturity, leaving hollow, lignified tubes [1]; with no living contents to obstruct flow, water moves continuously through the vessels as a column [1].
 <!-- id: bio12a1-pl-23 -->
 
-Explanation:
+Explanation: One mark for losing cell contents to form hollow lignified tubes, one for unobstructed continuous flow. Saying dead cells "can't use energy" does not answer the consequence for transport.
 
 **A317.** Dry soil reduces the water available for uptake by the roots, so less water reaches the leaves [1]; stomata close to conserve water, reducing the entry of CO₂ into the leaf [1]; the lower CO₂ concentration in the leaf reduces the rate of photosynthesis [1].
 <!-- id: bio12a1-pl-24 -->
 
-Explanation:
+Explanation: One mark each for less water reaching the leaves, stomata closing to save water, and less CO₂ entering so photosynthesis slows. Many students only say "water is a reactant", which misses the stomatal link.
 
 **A318.** The waxy cuticle is waterproof, so it reduces evaporation from the leaf epidermis [1]; most water loss therefore occurs through the stomata [1]; if the cuticle is damaged, water loss through the epidermis increases and the rate of transpiration rises [1].
 <!-- id: bio12a1-pl-25 -->
 
-Explanation:
+Explanation: One mark for the waxy cuticle being waterproof, one for most loss then occurring through stomata, one for damage increasing transpiration. Saying damage would decrease transpiration is a common misreading.
 
 **A319.** Guard cells [1].
 <!-- id: bio12a1-pl-26 -->
 
-Explanation:
+Explanation: One mark for guard cells. Epidermal cells, or naming the stoma itself, are not accepted, because the question asks for the paired cells whose turgor changes open and close the pore.
 
 **A320.** Mineral ions are often at a lower concentration in the soil than in root cells, so they must be moved against a concentration gradient [1]; this requires ATP from cellular respiration, as the process is active transport [1]; water moves down its water potential gradient by osmosis, which requires no energy input [1].
 <!-- id: bio12a1-pl-27 -->
 
-Explanation:
+Explanation: One mark for ions moving against a concentration gradient, one for active transport needing ATP, one for water moving passively by osmosis. Saying water uptake needs no energy because water is small misses the osmosis reasoning.
 
 **A321.** Advantage: the transpiration pull moves water and dissolved minerals up the xylem [1]; advantage: evaporation of water from the leaf cools the leaf [1]; disadvantage: water loss can cause wilting if uptake cannot keep pace [1]; disadvantage: stomata must be open for CO₂ uptake, so water is lost at the same time [1].
 <!-- id: bio12a1-pl-28 -->
 
-Explanation:
+Explanation: One mark per advantage and per disadvantage. Advantages must explain the benefit (water and mineral transport, cooling). Listing "water loss" twice as two disadvantages only earns one mark.
 
 **A322.** Small or needle-shaped leaves reduce the surface area available for transpiration [1]; sunken stomata in pits trap humid air around the pores, reducing water loss [1].
 <!-- id: bio12a1-pl-29 -->
 
-Explanation:
+Explanation: One mark per adaptation, each with how it reduces water loss. Naming a feature (for example, "thick cuticle") without the reason may earn only half the credit for that point.
 
 **A323.** The cut shoot takes up water, so the movement of an air bubble along the capillary tube measures water uptake [1]; the distance moved by the bubble per unit time gives the rate [1]; assumption: water taken up equals water lost by transpiration, so water used in photosynthesis or growth is negligible [1].
 <!-- id: bio12a1-pl-30 -->
 
-Explanation:
+Explanation: One mark for the bubble movement measuring water uptake, one for distance per unit time giving a rate, one for the assumption that uptake equals transpiration. Leaving out the assumption is the most common lost mark.
 
 **A324.** C. Sugars build up above the ring and the roots starve, although water still moves up the xylem
 <!-- id: vce-bio12-ps-c1 -->
@@ -1680,17 +1680,17 @@ Explanation: Undigested material entering the large intestine is mostly water an
 **A330.** Mechanical digestion physically breaks food into smaller pieces without changing its chemical make-up, e.g. chewing by teeth or churning in the stomach; chemical digestion uses enzymes to break the bonds in large molecules to form smaller molecules, e.g. amylase hydrolysing starch to maltose or pepsin breaking proteins into polypeptides.
 <!-- id: bio12a2-dig-6 -->
 
-Explanation:
+Explanation: One mark for each definition with a correct example. Mechanical digestion must not change the molecules; giving stomach acid as mechanical digestion, or chewing as chemical, loses that mark.
 
 **A331.** It is very long and folded, with villi and microvilli, giving a very large surface area for absorption; the epithelium of each villus is only one cell thick, so the diffusion distance into the blood is short; each villus has a dense capillary network (and a lacteal for lipids) that carries absorbed nutrients away, keeping a steep concentration gradient.
 <!-- id: bio12a2-dig-7 -->
 
-Explanation:
+Explanation: One mark per feature, each linked to absorption: large surface area, thin epithelium (short diffusion distance), and rich blood supply or lacteals keeping a steep gradient. Naming features without explaining how they help earns half credit at most.
 
 **A332.** Flattened villi greatly reduce the surface area of the small intestine; so the rate of absorption of nutrients such as glucose, amino acids, iron and vitamins decreases; the person may show malnutrition, weight loss, fatigue or anaemia even though they eat enough (undigested or unabsorbed material may also cause diarrhoea).
 <!-- id: bio12a2-dig-8 -->
 
-Explanation:
+Explanation: One mark each for reduced surface area, slower absorption of nutrients, and a named symptom such as weight loss or anaemia. Saying digestion stops completely overstates the effect.
 
 **A333.** C. It begins starch digestion in the mouth, breaking starch into smaller sugars such as maltose.
 <!-- id: bio12a2-dig-9 -->
@@ -1765,42 +1765,42 @@ Explanation: Pepsin, trypsin and peptidases hydrolyse proteins into amino acids,
 **A347.** Rhythmic, wave-like contractions of the smooth muscle in the wall of the alimentary canal that push food along the gut. [1]
 <!-- id: bio12a2-dig-23 -->
 
-Explanation:
+Explanation: One mark for wave-like muscle contractions in the gut wall that push food along. Describing it as food moving by gravity, or naming the oesophagus only, does not earn the mark.
 
 **A348.** Pancreatic lipase, trypsin and other pancreatic enzymes cannot reach the duodenum, so lipids and proteins are not hydrolysed into smaller molecules that can be absorbed [1]; undigested fats and proteins pass into the large intestine, causing malabsorption and possibly fatty faeces [1].
 <!-- id: bio12a2-dig-24 -->
 
-Explanation:
+Explanation: One mark for pancreatic enzymes (lipase, trypsin) not reaching the duodenum so fats and proteins are not hydrolysed, one for the consequence of malabsorption. Blaming bile alone misses the pancreatic enzymes.
 
 **A349.** Contraction of the stomach's smooth muscle in several directions churns the food and mixes it with gastric juice [1]; this breaks the food into smaller pieces, increasing the surface area available for enzymes such as pepsin to act on [1].
 <!-- id: bio12a2-dig-25 -->
 
-Explanation:
+Explanation: One mark for muscle contractions churning food with gastric juice, one for the increased surface area helping enzymes act. Saying the muscle digests the food chemically is wrong.
 
 **A350.** Early samples turn blue-black, showing that starch is still present [1]; later samples stay brown-orange, the colour of iodine alone, showing that no starch remains [1]; amylase has hydrolysed the starch into smaller sugars such as maltose, which do not give a blue-black colour with iodine [1].
 <!-- id: bio12a2-dig-26 -->
 
-Explanation:
+Explanation: One mark for blue-black at first (starch present), one for staying orange-brown later (no starch), one for amylase hydrolysing starch to maltose. Saying iodine turns blue when sugar appears reverses the test.
 
 **A351.** The tongue pushes the bolus back into the pharynx and the swallowing reflex begins [1]; the epiglottis closes over the trachea so the bolus enters the oesophagus [1]; peristalsis moves the bolus down the oesophagus and the lower oesophageal sphincter relaxes to let it into the stomach [1].
 <!-- id: bio12a2-dig-27 -->
 
-Explanation:
+Explanation: One mark each for the tongue pushing the bolus to the pharynx, the epiglottis closing the trachea, and peristalsis plus the sphincter relaxing. Leaving out the epiglottis, or saying the bolus falls by gravity, are the usual lost marks.
 
 **A352.** Stomach: hydrochloric acid activates pepsinogen to pepsin [1]; pepsin hydrolyses proteins into polypeptides [1]; small intestine: trypsin from the pancreas hydrolyses polypeptides into smaller peptides [1]; peptidases on the microvilli hydrolyse these into amino acids, which are absorbed [1].
 <!-- id: bio12a2-dig-28 -->
 
-Explanation:
+Explanation: One mark each for pepsinogen activated by acid, pepsin making polypeptides, trypsin in the small intestine, and peptidases making amino acids. Naming enzymes without the product at each stage loses marks.
 
 **A353.** Rate = 6.0 g ÷ 4.0 min = 1.5 g min⁻¹ [1]; increase the concentration of amylase in the mixture [1].
 <!-- id: bio12a2-dig-29 -->
 
-Explanation:
+Explanation: One mark for 6.0 ÷ 4.0 = 1.5 g min⁻¹ with units, one for a valid change such as more amylase or a better pH. Answers that change the temperature break the question's condition and get no mark.
 
 **A354.** Active trypsin would digest the pancreas's own tissue, causing self-digestion [1]; trypsinogen is converted to active trypsin only in the duodenum, by the enzyme enterokinase, so proteins are digested in the correct place [1].
 <!-- id: bio12a2-dig-30 -->
 
-Explanation:
+Explanation: One mark for active trypsin digesting the pancreas itself, one for activation only in the duodenum (by enterokinase). Saying trypsinogen is "safer" without explaining self-digestion earns nothing.
 
 **A355.** D. Emulsifies fats into small droplets, increasing the surface area for lipase to act on
 <!-- id: vce-bio12-dg-c1 -->
@@ -1837,17 +1837,17 @@ Explanation: The islets of Langerhans secrete insulin and glucagon into the bloo
 **A361.** Filtration: blood pressure forces water and small solutes (glucose, salts, urea) out of the glomerulus into the Bowman's capsule; reabsorption: useful substances such as glucose, amino acids, many ions and much of the water move from the tubule back into the blood; secretion: extra wastes or ions such as H⁺, K⁺ and some drugs are actively moved from the blood into the tubule.
 <!-- id: bio12a2-endex-6 -->
 
-Explanation:
+Explanation: One mark each for filtration, reabsorption and secretion, with what moves and in which direction. Describing reabsorption as moving substances into the tubule reverses the direction and loses the mark.
 
 **A362.** A hormone can only act on cells that have receptors complementary in shape to that hormone; only these target cells bind the hormone and start a response, while other cells lack the receptor and are not affected.
 <!-- id: bio12a2-endex-7 -->
 
-Explanation:
+Explanation: One mark for target cells having complementary receptors, one for other cells lacking the receptor so they do not respond. Saying the hormone "knows" where to go, or is carried only to target cells, is wrong.
 
 **A363.** The anterior pituitary secretes tropic hormones such as TSH, ACTH, FSH and LH; these stimulate other endocrine glands (thyroid, adrenal cortex, gonads) to release their own hormones, so it controls many glands; however, the pituitary is itself controlled by releasing hormones from the hypothalamus (e.g. TRH), which links the nervous system to the endocrine system.
 <!-- id: bio12a2-endex-8 -->
 
-Explanation:
+Explanation: One mark for tropic hormones, one for these controlling other glands (so "master"), one for the hypothalamus controlling the pituitary through releasing hormones. Leaving out the hypothalamus part loses the third mark.
 
 **A364.** C. beta cells
 <!-- id: bio12a2-endex-9 -->
@@ -1922,47 +1922,47 @@ Explanation: Steroid hormones are derived from cholesterol, which makes them lip
 **A378.** The posterior pituitary stores and releases ADH and oxytocin, which are made in the hypothalamus [1]; the anterior pituitary makes and secretes its own tropic hormones, whose release is controlled by releasing hormones from the hypothalamus [1].
 <!-- id: bio12a2-endex-23 -->
 
-Explanation:
+Explanation: One mark for the posterior lobe storing and releasing hypothalamic hormones (ADH, oxytocin), one for the anterior lobe making its own hormones under hypothalamic control. Saying both lobes make their own hormones loses the first mark.
 
 **A379.** Falling thyroxine removes inhibition of the hypothalamus, which releases TRH [1]; TRH stimulates the anterior pituitary to secrete TSH [1]; TSH stimulates the thyroid to secrete more thyroxine, which returns to normal and then inhibits TRH and TSH release [1].
 <!-- id: bio12a2-endex-24 -->
 
-Explanation:
+Explanation: One mark each for TRH from the hypothalamus, TSH from the anterior pituitary, and thyroxine rising then feeding back to switch off release. Getting the order of TRH and TSH wrong is the common mistake.
 
 **A380.** Insulin is a protein, so it would be digested by enzymes in the stomach and small intestine and lose its function [1]; injection delivers intact insulin directly into the blood [1].
 <!-- id: bio12a2-endex-25 -->
 
-Explanation:
+Explanation: One mark for insulin being a protein that is digested in the gut, one for injection delivering it intact to the blood. Saying stomach acid "kills" insulin is too vague; name digestion by enzymes.
 
 **A381.** Lungs remove carbon dioxide (and water vapour) [1]; skin removes water, salts and urea in sweat [1].
 <!-- id: bio12a2-endex-26 -->
 
-Explanation:
+Explanation: One mark per organ with a correct waste. The liver makes urea but does not excrete it from the body, so "liver: urea" is not accepted. Faeces mostly contain undigested food, which is egestion, not excretion.
 
 **A382.** Urea is normally filtered at the glomerulus and removed from the body in urine [1]; when kidney function fails, urea is not filtered out or excreted, so it builds up in the blood [1].
 <!-- id: bio12a2-endex-27 -->
 
-Explanation:
+Explanation: One mark for urea normally being filtered and passed in urine, one for failed kidneys not removing it so it builds up. Saying the kidneys "make" urea is incorrect; the liver makes it.
 
 **A383.** Glycogenesis [1]
 <!-- id: bio12a2-endex-28 -->
 
-Explanation:
+Explanation: One mark for glycogenesis. Glycogenolysis (breaking glycogen down) and gluconeogenesis (making new glucose from non-carbohydrates) are the common wrong answers, so check the spelling distinguishes them.
 
 **A384.** Drinking a large volume lowers the solute concentration of the blood [1]; less ADH is released from the posterior pituitary [1]; the collecting ducts become less permeable to water, so less water is reabsorbed and dilute urine is produced [1].
 <!-- id: bio12a2-endex-29 -->
 
-Explanation:
+Explanation: One mark each for blood becoming dilute, less ADH released, and less water reabsorbed in the collecting ducts. Saying more ADH is released reverses the mechanism and loses two marks.
 
 **A385.** Alpha cells of the islets of Langerhans respond to the fall by secreting glucagon into the blood [1]; glucagon binds to receptors on liver cells and stimulates the breakdown of glycogen (glycogenolysis) [1]; glucose is released into the blood, raising blood glucose towards normal [1]; the rising glucose reduces glucagon secretion, which is negative feedback [1].
 <!-- id: bio12a2-endex-30 -->
 
-Explanation:
+Explanation: One mark each for alpha cells secreting glucagon, glucagon acting on liver cells to break down glycogen, glucose released into the blood, and the negative feedback switch-off. Naming insulin as the response loses most marks.
 
 **A386.** Microvilli on the cell surface increase surface area for reabsorption of glucose, amino acids and ions [1]; many mitochondria supply the ATP needed for active transport [1].
 <!-- id: bio12a2-endex-31 -->
 
-Explanation:
+Explanation: One mark for microvilli increasing surface area, one for mitochondria supplying ATP for active transport. Features must be linked to reabsorption to earn their marks.
 
 **A387.** B. Only target cells have receptors complementary to that hormone
 <!-- id: vce-bio12-en-c1 -->
@@ -2001,17 +2001,17 @@ Explanation: Homeostatic variables fluctuate around a set point. Small changes a
 **A393.** In negative feedback, the response reduces or reverses the original stimulus, returning the variable towards its set point and maintaining homeostasis; in positive feedback, the response increases or amplifies the original stimulus, moving the variable further from its starting value until an end point is reached (e.g. childbirth, blood clotting).
 <!-- id: bio12a2-srm-6 -->
 
-Explanation:
+Explanation: One mark for negative feedback reversing the change, one for positive feedback amplifying it. An example for each helps, but examples without the definitions do not earn the marks.
 
 **A394.** Stimulus: high temperature of the pan on the skin; receptor: thermoreceptors/pain receptors in the skin of the hand; modulator: the spinal cord (a reflex arc through interneurons); effector: skeletal muscles of the arm (e.g. biceps); response: muscle contraction that moves the hand away from the pan. (3 marks for all five correct, 2 for four, 1 for two or three.)
 <!-- id: bio12a2-srm-7 -->
 
-Explanation:
+Explanation: Marks scale with how many of the five parts are correct. The modulator here is the spinal cord because it is a reflex; naming the brain is the usual lost mark.
 
 **A395.** Cell metabolism depends on enzymes, which have an optimum temperature and pH; large changes alter the shape of the active site or denature the enzyme (or slow reactions a lot if too cold), so metabolic reactions could not continue at the rates cells need.
 <!-- id: bio12a2-srm-8 -->
 
-Explanation:
+Explanation: One mark for enzymes having an optimum temperature and pH, one for large changes denaturing enzymes or slowing reactions so metabolism fails. Saying "cells die" without the enzyme link earns at most one mark.
 
 **A396.** B. set point.
 <!-- id: bio12a2-srm-9 -->
@@ -2081,42 +2081,42 @@ Explanation: Skeletal muscles carry out the response by contracting and producin
 **A409.** A change in the internal or external environment that is detected by a receptor. [1]
 <!-- id: bio12a2-srm-22 -->
 
-Explanation:
+Explanation: One mark for a change in the internal or external environment detected by a receptor. Defining it as the response, or as the receptor itself, earns no mark.
 
 **A410.** The modulator (control centre) receives information from the receptor and coordinates the response by signalling the effector. [1]
 <!-- id: bio12a2-srm-23 -->
 
-Explanation:
+Explanation: One mark for receiving information from the receptor and sending a signal to the effector. Saying the modulator "carries out the response" describes the effector.
 
 **A411.** The narrow band of values, either side of the set point, within which a homeostatic variable is kept. [1]
 <!-- id: bio12a2-srm-24 -->
 
-Explanation:
+Explanation: One mark for the range of values around the set point within which a variable is kept. Giving only the set point, a single value, does not earn the mark.
 
 **A412.** The stimulus is a rise in body temperature, which is detected and triggers sweating. [1] Evaporation of sweat cools the body, reversing the original rise and returning temperature towards the set point. [1]
 <!-- id: bio12a2-srm-25 -->
 
-Explanation:
+Explanation: One mark for the stimulus (rise in temperature) triggering sweating, one for evaporation cooling the body and reversing the change. The key word is reversing; just describing sweating does not show negative feedback.
 
 **A413.** Stimulus: a rise in blood carbon dioxide concentration (fall in pH), detected by chemoreceptors. [1] Response: increased rate and depth of breathing, produced by the diaphragm and intercostal muscles, expels carbon dioxide and returns blood pH towards its set point. [1]
 <!-- id: bio12a2-srm-26 -->
 
-Explanation:
+Explanation: One mark for rising CO₂ (falling pH) detected by chemoreceptors, one for faster, deeper breathing removing CO₂. Saying the stimulus is lack of oxygen is the common error.
 
 **A414.** The modulator determines whether the variable has deviated from the set point. [1] This allows an appropriately sized and directed response to be sent to the effector to reverse the change. [1]
 <!-- id: bio12a2-srm-27 -->
 
-Explanation:
+Explanation: One mark for detecting whether and how far the variable has moved from the set point, one for sending a response of the right direction and size. Answers that only restate the stimulus-response order earn nothing.
 
 **A415.** The response must reverse the stimulus quickly and strongly enough to counteract it. [1] If it is too slow or too weak, the variable keeps changing and can move outside the tolerance range, which may damage cells or disrupt function. [1]
 <!-- id: bio12a2-srm-28 -->
 
-Explanation:
+Explanation: One mark for the response needing to counteract the change quickly enough, one for the variable moving outside the tolerance range and harming cells. Saying the response "does not work" is too vague.
 
 **A416.** Receptor: osmoreceptors that detect the increased solute concentration of the blood. [1] Modulator: the hypothalamus, which signals the posterior pituitary to release ADH into the blood. [1] Effector: the kidney collecting ducts, which reabsorb more water, diluting the blood and reversing the change. [1]
 <!-- id: bio12a2-srm-29 -->
 
-Explanation:
+Explanation: One mark each for osmoreceptors as receptor, the hypothalamus (with ADH from the posterior pituitary) as modulator, and the collecting ducts reabsorbing more water as effector. Naming ADH as the effector loses that mark.
 
 **A417.** B. Oxytocin increasing uterine contractions during childbirth, which cause more oxytocin release
 <!-- id: vce-bio12-sr-c1 -->
@@ -2153,17 +2153,17 @@ Explanation: Bearded dragons are ectotherms; they get most body heat from the en
 **A423.** The hypothalamus releases TRH, which stimulates the anterior pituitary to release TSH; TSH stimulates the thyroid to secrete thyroxine, which increases the metabolic (cellular respiration) rate of body cells, releasing more heat.
 <!-- id: bio12a2-thermo-6 -->
 
-Explanation:
+Explanation: One mark for the TRH and TSH chain, one for thyroxine raising metabolic rate and releasing heat. Leaving out the pituitary step, or saying thyroxine directly heats the blood, loses a mark.
 
 **A424.** Exercise raises core temperature, which is detected and leads to vasodilation of arterioles supplying the skin; more warm blood flows close to the skin surface, making it look red and increasing heat loss by radiation.
 <!-- id: bio12a2-thermo-7 -->
 
-Explanation:
+Explanation: One mark for raised temperature triggering vasodilation of skin arterioles, one for more blood near the surface (red and losing heat). Saying blood vessels "move closer to the skin" is a well-known error and is not accepted.
 
 **A425.** Stimulus: fall in skin and core temperature, detected by thermoreceptors in the skin and in the hypothalamus; the hypothalamus acts as modulator and sends nerve impulses to effectors; e.g. skeletal muscles shiver to produce heat, and smooth muscle in skin arterioles contracts (vasoconstriction) to reduce heat loss (also accept piloerection or a behavioural response such as putting on clothing or seeking shelter); this is negative feedback because the responses counteract the fall in temperature.
 <!-- id: bio12a2-thermo-8 -->
 
-Explanation:
+Explanation: One mark for stimulus and receptors, one for the hypothalamus as modulator, one for two effector responses that reduce heat loss or increase heat production. Vasoconstriction described as vessels moving away from the skin loses its credit.
 
 **A426.** A. They are located in the skin and detect changes in external temperature.
 <!-- id: bio12a2-thermo-9 -->
@@ -2228,32 +2228,32 @@ Explanation: Still air trapped among the fur is a poor conductor, so it slows he
 **A438.** As the lizard's body temperature falls, enzyme-controlled reactions, including cellular respiration, slow down [1]; less energy is released and nerve impulses and muscle contraction slow, so the lizard moves sluggishly [1].
 <!-- id: bio12a2-thermo-21 -->
 
-Explanation:
+Explanation: One mark for low body temperature slowing enzyme-controlled reactions such as respiration, one for less energy so muscles and nerves work slowly. Saying cold denatures enzymes is wrong; they slow, not denature.
 
 **A439.** High temperature denatures enzymes and other proteins, so their shape and function are lost [1]; metabolic reactions, including cellular respiration, cannot proceed normally, damaging cells and organs [1].
 <!-- id: bio12a2-thermo-22 -->
 
-Explanation:
+Explanation: One mark for high temperature denaturing enzymes and other proteins, one for metabolism failing and cells being damaged. "Cells overheat" without the protein link earns nothing.
 
 **A440.** Fat has a low thermal conductivity, so heat conducts slowly from the warm core through the fat towards the surrounding water [1]; fat tissue has relatively few blood vessels, so less blood flows to the outer layer and less heat is carried to the skin surface [1].
 <!-- id: bio12a2-thermo-23 -->
 
-Explanation:
+Explanation: One mark for fat being a poor conductor of heat, one for few blood vessels in the fat layer so less heat is carried outwards. Saying fat "produces heat" is incorrect.
 
 **A441.** Surface area = 6 × 2² = 24 cm² [1]; volume = 2³ = 8 cm³, so the ratio is 24 : 8 = 3 : 1 (3 cm⁻¹) [1].
 <!-- id: bio12a2-thermo-24 -->
 
-Explanation:
+Explanation: One mark for SA = 24 cm², one for V = 8 cm³ and the ratio 3 : 1. Using 6 × 2 for surface area is the common slip.
 
 **A442.** Water evaporates from the moist surfaces of the tongue and respiratory tract [1]; the evaporation removes heat energy from the blood and body, cooling the dog [1].
 <!-- id: bio12a2-thermo-25 -->
 
-Explanation:
+Explanation: One mark for water evaporating from the tongue and airways, one for evaporation removing heat. Saying panting cools by breathing in cold air misses evaporation.
 
 **A443.** Light-coloured fur or skin reflects solar radiation [1]; nocturnal activity avoids the hottest part of the day [1]; burrowing into cooler soil or shade reduces heat gained from the environment [1].
 <!-- id: bio12a2-thermo-26 -->
 
-Explanation:
+Explanation: One mark per adaptation, each explaining how it reduces heat gain. Adaptations that increase heat loss (such as large ears) are relevant to cooling but do not reduce heat gain, so check the wording.
 
 **A444.** A. Vasodilation of arterioles supplying the skin
 <!-- id: vce-bio12-th-c1 -->
@@ -2290,17 +2290,17 @@ Explanation: Proteases such as pepsin and trypsin would digest the insulin into 
 **A450.** The fall in blood glucose is detected by alpha cells (and beta cells) in the islets of Langerhans; alpha cells secrete more glucagon and beta cells secrete less insulin; glucagon causes liver cells to break glycogen down into glucose (glycogenolysis), which is released into the blood, so blood glucose rises back towards the set point and the stimulus is removed.
 <!-- id: bio12a2-bgr-6 -->
 
-Explanation:
+Explanation: One mark for detection by islet cells, one for more glucagon (and less insulin), one for glycogenolysis in the liver raising blood glucose back to normal. Naming insulin as the hormone that raises glucose is the classic error.
 
 **A451.** When blood glucose is high, insulin causes liver cells to take up glucose and store it as glycogen (glycogenesis); when blood glucose is low, glucagon causes liver cells to break glycogen down and release glucose into the blood (glycogenolysis), so the liver acts as a glucose store that buffers changes.
 <!-- id: bio12a2-bgr-7 -->
 
-Explanation:
+Explanation: One mark for storing excess glucose as glycogen under insulin, one for releasing glucose from glycogen under glucagon. Answers that describe only one direction miss half the role.
 
 **A452.** Adrenaline stimulates the breakdown of glycogen in the liver (and muscles), releasing glucose; the extra glucose supplies muscle and brain cells with more fuel for cellular respiration, giving more ATP for a fight-or-flight response.
 <!-- id: bio12a2-bgr-8 -->
 
-Explanation:
+Explanation: One mark for adrenaline triggering glycogen breakdown, one for extra glucose fuelling respiration in muscles and brain for fight or flight. Saying adrenaline "gives energy" directly earns at most one mark.
 
 **A453.** A. A narrow range, around 4–6 mmol L⁻¹ when fasting, that the body works to keep blood glucose within
 <!-- id: bio12a2-bgr-9 -->
@@ -2370,47 +2370,47 @@ Explanation: Blood from the small intestine drains into the hepatic portal vein,
 **A466.** Glycogenesis is the conversion of glucose into glycogen for storage [1]; glycogenolysis is the breakdown of glycogen into glucose [1].
 <!-- id: bio12a2-bgr-22 -->
 
-Explanation:
+Explanation: One mark per correct definition. Mixing the two up loses both marks; remember that "genesis" means glycogen is made and "lysis" means glycogen is split into glucose.
 
 **A467.** Contracting muscle cells take up glucose from the blood, lowering blood glucose [1]; this improves the response of body cells to insulin and reduces the amount of insulin needed [1].
 <!-- id: bio12a2-bgr-23 -->
 
-Explanation:
+Explanation: One mark for working muscles taking up glucose, one for improved insulin sensitivity. Saying exercise makes the pancreas produce more insulin is incorrect for this context.
 
 **A468.** Increase = 0.40 × 5.5 = 2.2 mmol L⁻¹ [1]; new concentration = 5.5 + 2.2 = 7.7 mmol L⁻¹ [1].
 <!-- id: bio12a2-bgr-24 -->
 
-Explanation:
+Explanation: One mark for the increase 0.40 × 5.5 = 2.2, one for the final 7.7 mmol L⁻¹. Giving 2.2 as the answer forgets to add it to the starting value.
 
 **A469.** Without insulin, body cells cannot take up glucose, so they break down stored fats and proteins for energy [1]; blood glucose rises above the renal threshold, so glucose is excreted in the urine [1]; the glucose draws water into the urine by osmosis, increasing urine output [1].
 <!-- id: bio12a2-bgr-25 -->
 
-Explanation:
+Explanation: One mark each for cells breaking down fat and protein for energy (weight loss), glucose spilling into urine, and glucose drawing water into urine by osmosis. Saying the person drinks more so urinates more misses the mechanism.
 
 **A470.** Insulin is secreted by beta cells when blood glucose is high [1]; glucagon is secreted by alpha cells when blood glucose is low [1]; insulin promotes glucose uptake by cells and the conversion of glucose into glycogen [1]; glucagon promotes the breakdown of liver glycogen into glucose, which is released into the blood [1].
 <!-- id: bio12a2-bgr-26 -->
 
-Explanation:
+Explanation: One mark each for insulin's trigger and source, glucagon's trigger and source, insulin's action, and glucagon's action. Swapping alpha and beta cells is a common slip that costs two marks.
 
 **A471.** The islets of Langerhans secrete hormones directly into the blood, which is an endocrine function [1]; acinar cells secrete digestive enzymes into ducts that carry them to the small intestine, which is an exocrine function [1].
 <!-- id: bio12a2-bgr-27 -->
 
-Explanation:
+Explanation: One mark for islets secreting hormones into the blood (endocrine), one for enzymes released through ducts (exocrine). Defining the terms without the pancreas examples earns at most one mark.
 
 **A472.** Cells, especially brain cells, need a constant supply of glucose for cellular respiration [1].
 <!-- id: bio12a2-bgr-28 -->
 
-Explanation:
+Explanation: One mark for a valid reason, such as the brain needing a steady glucose supply, or high glucose drawing water out of cells by osmosis. "To stay healthy" is too vague.
 
 **A473.** Blood glucose can fall well below the set point [1]; the brain depends on glucose for cellular respiration, so it is deprived of fuel, causing confusion and, in severe cases, unconsciousness [1]; the body's glucagon and adrenaline responses may not restore blood glucose quickly enough to prevent this [1].
 <!-- id: bio12a2-bgr-29 -->
 
-Explanation:
+Explanation: One mark for blood glucose dropping too low, one for the brain being starved of fuel (confusion, unconsciousness), one for counter-regulation being too slow. Saying insulin is toxic misses the point.
 
 **A474.** Glycogen is a large, insoluble molecule, so storing glucose as glycogen does not raise the solute concentration of the cytoplasm and does not draw water into the cell by osmosis [1]; glycogen can be quickly broken down into glucose when the cell needs it [1].
 <!-- id: bio12a2-bgr-30 -->
 
-Explanation:
+Explanation: One mark for glycogen being insoluble so it does not affect osmosis in the cell, one for being quickly broken down when needed. Saying glycogen "holds more energy" is not the reason asked for.
 
 **A475.** C. In type 2, body cells respond poorly to insulin; in type 1, the immune system destroys beta cells
 <!-- id: vce-bio12-bg-c1 -->
@@ -2447,17 +2447,17 @@ Explanation: With less ADH, less water is reabsorbed from the collecting ducts. 
 **A481.** Water loss in sweat raises the solute concentration of the blood, which is detected by osmoreceptors in the hypothalamus; the hypothalamus causes more ADH to be released from the posterior pituitary (and thirst is stimulated); ADH increases the permeability of the distal tubules and collecting ducts to water, so more water is reabsorbed into the blood and a small volume of concentrated urine is produced.
 <!-- id: bio12a2-wb-6 -->
 
-Explanation:
+Explanation: One mark for osmoreceptors in the hypothalamus detecting the rise in solute concentration, one for more ADH, one for more water reabsorbed in the collecting ducts. Getting ADH backwards loses two marks.
 
 **A482.** Very long loops of Henle (relative to kidney size); these build a very high solute concentration in the medulla, so a large amount of water moves by osmosis out of the collecting ducts and is reabsorbed, leaving a very small volume of highly concentrated urine. (Also accept high ADH levels or highly permeable collecting ducts with matching explanation.)
 <!-- id: bio12a2-wb-7 -->
 
-Explanation:
+Explanation: One mark for a valid kidney feature, one for explaining how it leads to more water reabsorption. Long loops of Henle must be linked to a highly concentrated medulla for the second mark.
 
 **A483.** Water lost by sweating raises blood solute concentration, so more ADH is released and more water is reabsorbed from the collecting ducts; the same amount of urea and pigment is dissolved in a smaller volume of water, so the urine is more concentrated and darker.
 <!-- id: bio12a2-wb-8 -->
 
-Explanation:
+Explanation: One mark for more ADH and more water reabsorbed, one for the same wastes in less water making darker urine. Saying more urea is produced on hot days is wrong.
 
 **A484.** C. glomerulus and Bowman's capsule.
 <!-- id: bio12a2-wb-9 -->
@@ -2522,37 +2522,37 @@ Explanation: Sweat has a lower solute concentration than plasma, so the body los
 **A496.** Proximal convoluted tubule [1].
 <!-- id: bio12a2-wb-21 -->
 
-Explanation:
+Explanation: One mark for the proximal convoluted tubule. The loop of Henle and collecting duct also reabsorb water but not most of it.
 
 **A497.** Blood pressure forces water and small solutes (such as glucose, urea and ions) out of the glomerular capillaries and into Bowman's capsule [1]; blood cells and large molecules are too big to pass through the filtration membrane, so they remain in the blood [1].
 <!-- id: bio12a2-wb-22 -->
 
-Explanation:
+Explanation: One mark for blood pressure forcing water and small solutes into Bowman's capsule, one for large molecules and cells staying in the blood. Describing filtration as active transport is incorrect.
 
 **A498.** The descending limb is permeable to water [1]; water moves out of the filtrate by osmosis into the more concentrated medulla, so the filtrate becomes more concentrated as it descends [1].
 <!-- id: bio12a2-wb-23 -->
 
-Explanation:
+Explanation: One mark for the descending limb being permeable to water, one for water leaving by osmosis into the salty medulla. Saying salts are pumped out of the descending limb confuses it with the ascending limb.
 
 **A499.** Blood flows past a semi-permeable (dialysis) membrane [1]; urea diffuses across the membrane from the blood, where its concentration is higher, into the dialysis fluid, where it is lower [1]; small waste molecules pass through the membrane while blood cells and large proteins are retained in the blood [1].
 <!-- id: bio12a2-wb-24 -->
 
-Explanation:
+Explanation: One mark each for the semi-permeable membrane, urea diffusing down its gradient into the fluid, and cells and proteins being kept in the blood. Leaving out the direction of the gradient is the usual lost mark.
 
 **A500.** Sweat from the skin [1]; water vapour in exhaled air [1] (water lost in faeces is also accepted).
 <!-- id: bio12a2-wb-25 -->
 
-Explanation:
+Explanation: One mark per valid route: sweat from the skin, water vapour in exhaled air, or water in faeces. Listing "sweat" and "perspiration" counts as only one route.
 
 **A501.** The total concentration of dissolved solute particles in a solution, measured in osmol L⁻¹ [1].
 <!-- id: bio12a2-wb-26 -->
 
-Explanation:
+Explanation: One mark for the total concentration of dissolved solute particles in a solution. Defining it as the concentration of water reverses the meaning and earns no mark.
 
 **A502.** Osmoreceptors in the hypothalamus detect the rise in blood osmolarity and stimulate the sensation of thirst [1]; the person drinks water, which dilutes the blood back towards normal [1].
 <!-- id: bio12a2-wb-27 -->
 
-Explanation:
+Explanation: One mark for osmoreceptors in the hypothalamus triggering thirst, one for drinking diluting the blood. Answers that only describe ADH answer a different question.
 
 **A503.** C. Release more ADH, so the collecting ducts reabsorb more water and urine becomes concentrated
 <!-- id: vce-bio12-wb-c1 -->
