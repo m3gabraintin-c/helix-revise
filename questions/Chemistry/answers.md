@@ -2839,17 +2839,17 @@ Explanation: Melting requires chains to move past each other, which cross-links 
 **A559.** In a linear economy, fossil fuels are extracted to make PET, bottles are used once and then sent to landfill or become litter (take–make–dispose); in a circular economy, bottles are designed for recovery, collected (e.g. through container deposit schemes) and mechanically or chemically recycled into new bottles; this reduces demand for new raw materials, energy use and waste, keeping the material in use for longer.
 <!-- id: chem12a2-tt-6 -->
 
-Explanation:
+Explanation: One mark for the linear model (extract, use once, dispose), one for the circular model (collect and recycle into new bottles), one for a benefit of the circular approach. Describing recycling alone without contrasting the two models earns at most two marks.
 
 **A560.** The resin chains are joined by covalent cross-links forming a rigid three-dimensional network; heating gives the chains energy, but the strong covalent cross-links prevent them from sliding past one another, so the material does not soften or melt; only at very high temperatures do covalent bonds break, causing decomposition (charring) rather than melting.
 <!-- id: chem12a2-tt-7 -->
 
-Explanation:
+Explanation: One mark for covalent cross-links forming a rigid network, one for these stopping chains sliding when heated, one for strong heating causing decomposition rather than melting. Saying thermosets have strong dispersion forces misses the cross-links.
 
 **A561.** Bio-based means the carbon comes from a renewable biological feedstock (sugarcane); however, bio-PE is chemically identical to fossil-derived polyethene, so microorganisms cannot readily break it down and it is not biodegradable; an advantage is that it reduces use of finite fossil fuels, and the CO₂ absorbed by the sugarcane during growth can offset some of the emissions (and it can be recycled with ordinary PE).
 <!-- id: chem12a2-tt-8 -->
 
-Explanation:
+Explanation: One mark for bio-based meaning a renewable carbon source, one for bio-PE being chemically identical to ordinary PE so microbes cannot break it down, one for a valid advantage. Treating bio-based and biodegradable as the same thing loses the second mark.
 
 **A562.** B. Polyethene
 <!-- id: chem12a2-tt-9 -->
@@ -2924,42 +2924,42 @@ Explanation: Combustion recovers some energy but the material is lost and CO₂ 
 **A576.** Polyethene is a thermoplastic whose chains are held together only by weak dispersion forces [1]; heating overcomes these forces so the chains can slide and the material can be melted and remoulded [1]; vulcanised rubber has covalent sulfur cross-links between chains, which hold the chains in place, so it cannot melt and decomposes when heated strongly [1].
 <!-- id: chem12a2-tt-23 -->
 
-Explanation:
+Explanation: One mark for polyethene's chains being held by weak dispersion forces, one for heating letting them slide so it can be remoulded, one for rubber's covalent sulfur cross-links preventing melting. Saying rubber's chains are just longer is wrong.
 
 **A577.** Mechanical recycling involves sorting, cleaning, shredding and melting the PET so that it can be reshaped into new products without changing the polymer chemically [1]; chemical recycling breaks the polymer into monomers or small molecules (e.g. by hydrolysis) which are purified and repolymerised [1]; chemical recycling can give material equal in quality to new PET, whereas mechanical recycling often gives a lower-quality product because chains shorten and contaminants build up [1].
 <!-- id: chem12a2-tt-24 -->
 
-Explanation:
+Explanation: One mark for mechanical recycling melting and reshaping without chemical change, one for chemical recycling breaking PET into monomers to repolymerise, one for the quality difference. Swapping the two descriptions loses both definition marks.
 
 **A578.** Order: reducing consumption, then recycling, then landfill [1]; reducing consumption is best because less material and energy is used and no waste is created [1]; recycling keeps materials in use and saves raw materials, whereas landfill loses the material permanently and uses land [1].
 <!-- id: chem12a2-tt-25 -->
 
-Explanation:
+Explanation: One mark for the correct order, one for why reduction is best, one for why recycling beats landfill. Ranking recycling above reducing consumption is the common error.
 
 **A579.** Mass of PET in waste = 0.65 × 12.0 [1] = 7.80 t [1]; mass recovered = 0.70 × 7.80 = 5.46 t [1].
 <!-- id: chem12a2-tt-26 -->
 
-Explanation:
+Explanation: One mark for setting up 0.65 × 12.0, one for 7.80 t of PET, one for 5.46 t recovered. Applying 70% to the whole 12.0 t, or adding the percentages, are the usual slips.
 
 **A580.** Make the tubs from a thermoplastic such as polypropene or PET instead [1]; a thermoplastic can be melted and remoulded because it has no covalent cross-links, so it can be mechanically recycled [1].
 <!-- id: chem12a2-tt-27 -->
 
-Explanation:
+Explanation: One mark for switching to a thermoplastic, one for explaining that without cross-links it can be melted and remoulded. Suggesting the tubs be made thicker or reused does not answer the recyclability question.
 
 **A581.** Landfill is cool and has little oxygen and moisture, so conditions are unsuitable for the microorganisms that degrade PLA, which needs the high temperatures and moisture of industrial composting [1]; composting allows PLA to break down into carbon dioxide, water and biomass, which can be returned to soil rather than being buried [1].
 <!-- id: chem12a2-tt-28 -->
 
-Explanation:
+Explanation: One mark for landfill lacking the heat, moisture and microbes PLA needs, one for composting turning it into CO₂, water and biomass. Saying PLA is not really biodegradable contradicts the question.
 
 **A582.** Downcycling is recycling a material into a product of lower quality or value than the original [1]; during melting and reprocessing, polymer chains can shorten and impurities or mixed polymers contaminate the plastic [1]; this reduces strength and clarity, so the material is used for less demanding products such as park benches rather than new food-grade bottles [1].
 <!-- id: chem12a2-tt-29 -->
 
-Explanation:
+Explanation: One mark for the definition of downcycling, one for chain shortening and contamination during reprocessing, one for the result being a lower-grade product. Defining it as recycling into "something else" misses the drop in quality.
 
 **A583.** Benefit: the refund encourages people to return bottles, increasing collection rates and reducing litter and landfill [1]; benefit: returned bottles form a clean, single-type stream that is easier to recycle into food-grade material, reducing demand for new fossil-fuel-based PET [1]; limitation: it covers only certain containers and relies on consumer participation, and collection and transport cost energy and money [1]; overall it keeps materials in use for longer but should be combined with reduction and reuse strategies [1].
 <!-- id: chem12a2-tt-30 -->
 
-Explanation:
+Explanation: One mark per benefit, one for a limitation, one for an overall judgement. An evaluation needs the final judgement; listing points without one loses the last mark.
 
 **A584.** C. Sorting, shredding, melting and remoulding the plastic into new items
 <!-- id: chem12a2-tt-31 -->
@@ -3003,17 +3003,17 @@ Explanation: n(H₂O) = 9.00 ÷ 18.0 = 0.500 mol; energy = 0.500 × 40.7 = 20.4 
 **A591.** Water has a high specific heat capacity; this is because energy is used to disrupt the extensive hydrogen bonding between water molecules, so a large amount of energy is needed to change its temperature; large bodies of water such as Port Phillip Bay therefore absorb heat during the day and release it at night with only small temperature changes, moderating the air temperature of nearby land.
 <!-- id: chem12a2-wat-6 -->
 
-Explanation:
+Explanation: One mark for water's high specific heat capacity, one for hydrogen bonding as its cause, one for linking this to smaller temperature swings near the coast. Saying the sea breeze cools the coast misses the property asked for.
 
 **A592.** A hydrogen bond is an attraction between a hydrogen atom bonded to a highly electronegative atom (O) in one molecule and a lone pair on an O atom of a neighbouring molecule; the large electronegativity difference makes H strongly δ+ and O strongly δ−; each water molecule has two H atoms (each can bond to another molecule) and two lone pairs on O (each can accept a hydrogen bond), giving up to four hydrogen bonds.
 <!-- id: chem12a2-wat-7 -->
 
-Explanation:
+Explanation: One mark for the definition of a hydrogen bond, one for the strong δ+ H and δ− O, one for two H atoms and two lone pairs giving four bonds. Calling the O–H covalent bond a hydrogen bond is the classic error.
 
 **A593.** ΔT = q ÷ (mc) = 15 000 ÷ (200 × 4.18) = 17.9 °C; final temperature = 18.0 + 17.9 = 35.9 °C.
 <!-- id: chem12a2-wat-8 -->
 
-Explanation:
+Explanation: One mark for ΔT = 15 000 ÷ (200 × 4.18) = 17.9 °C, one for adding it to 18.0 to get 35.9 °C. Forgetting to convert kJ to J, or giving 17.9 °C as the final temperature, costs a mark.
 
 **A594.** C. NH₃ and H₂O
 <!-- id: chem12a2-wat-9 -->
@@ -3088,47 +3088,47 @@ Explanation: Hydrogen bonds are an intermolecular force, much weaker than covale
 **A608.** Water molecules at the surface are attracted inwards and sideways by hydrogen bonds to neighbouring molecules, producing high surface tension [1]; this forms a skin that can support the small mass of the insect without the surface breaking [1].
 <!-- id: chem12a2-wat-23 -->
 
-Explanation:
+Explanation: One mark for hydrogen bonds pulling surface molecules inwards and sideways (surface tension), one for the surface supporting the insect's small mass. Saying the insect floats because it is less dense misses surface tension.
 
 **A609.** Nitrogen is small and highly electronegative, so the N–H bonds are very polar and NH₃ molecules form hydrogen bonds between them [1]; phosphorus is larger and less electronegative, so PH₃ cannot form hydrogen bonds and is held only by weaker dispersion forces and weak dipole–dipole attractions [1]; hydrogen bonds are stronger, so more energy is needed to separate NH₃ molecules, giving ammonia the higher boiling point despite its smaller molar mass [1].
 <!-- id: chem12a2-wat-24 -->
 
-Explanation:
+Explanation: One mark for NH₃ hydrogen bonding because N is small and very electronegative, one for PH₃ having only weaker forces, one for stronger forces raising the boiling point. Arguing from molar mass alone would predict the opposite result.
 
 **A610.** Heating: q = mcΔT = 500 × 4.18 × 85.0 = 1.78 × 10⁵ J [1]; = 178 kJ [1]; n(H₂O) = 500 ÷ 18.0 = 27.8 mol, vaporisation energy = 27.8 × 40.7 = 1.13 × 10³ kJ [1]; total = 178 + 1130 = 1.31 × 10³ kJ [1].
 <!-- id: chem12a2-wat-25 -->
 
-Explanation:
+Explanation: One mark each for q = mcΔT in J, conversion to 178 kJ, the vaporisation energy using moles, and the total. Using ΔT = 100 instead of 85.0, or using mass instead of moles for vaporisation, are the common slips.
 
 **A611.** q = mcΔT = 1500 × 4.18 × 78.0 [1] = 4.89 × 10⁵ J [1]; time = 4.89 × 10⁵ ÷ 2000 = 245 s (about 4.1 minutes) [1].
 <!-- id: chem12a2-wat-26 -->
 
-Explanation:
+Explanation: One mark for setting up mcΔT with mass in grams, one for 4.89 × 10⁵ J, one for 245 s. Using 1.50 for the mass (kg) gives an answer 1000 times too small.
 
 **A612.** In ice, hydrogen bonds hold the molecules in a rigid, open lattice with more space between molecules than in liquid water [1]; so ice has a lower density than liquid water and floats at the surface [1]; the floating layer of ice insulates the water below, so it remains liquid and aquatic life can survive [1].
 <!-- id: chem12a2-wat-27 -->
 
-Explanation:
+Explanation: One mark for hydrogen bonds holding ice in an open lattice, one for ice being less dense so it floats, one for the ice layer insulating the water below. Saying ice floats because it contains air is wrong.
 
 **A613.** Oxygen is much more electronegative than hydrogen, so each O–H bond is polar with O partially negative (δ−) and H partially positive (δ+) [1]; the molecule is bent (about 104.5°) because of the two lone pairs on oxygen [1]; because of the bent shape, the bond dipoles do not cancel, so the molecule has a net dipole [1].
 <!-- id: chem12a2-wat-28 -->
 
-Explanation:
+Explanation: One mark for polar O–H bonds with correct partial charges, one for the bent shape from two lone pairs, one for dipoles not cancelling. Leaving out the shape is the most common lost mark.
 
 **A614.** Covalent O–H bonds are strong bonds within a molecule formed by sharing of electrons, whereas hydrogen bonds are much weaker intermolecular attractions between δ+ H and a lone pair on O of a neighbouring molecule [1]; when water evaporates only the hydrogen bonds between molecules are broken, and the covalent bonds remain intact [1].
 <!-- id: chem12a2-wat-29 -->
 
-Explanation:
+Explanation: One mark for contrasting strong intramolecular covalent bonds with weaker intermolecular hydrogen bonds, one for only hydrogen bonds breaking on evaporation. Saying evaporation splits water into H₂ and O₂ is wrong.
 
 **A615.** Energy lost by the hot water equals energy gained by the cold water [1]; 100 × 4.18 × (80.0 − T) = 200 × 4.18 × (T − 20.0) [1]; 8000 − 100T = 200T − 4000, so T = 40.0 °C [1].
 <!-- id: chem12a2-wat-30 -->
 
-Explanation:
+Explanation: One mark for heat lost equals heat gained, one for the equation with both masses, one for 40.0 °C. Averaging the two temperatures (50 °C) ignores the different masses.
 
 **A616.** Methanol has a polar O–H group that can form hydrogen bonds with water molecules [1]; the new methanol–water hydrogen bonds are comparable in strength to those broken in water and in methanol, so the two mix [1]; pentane is non-polar and can form only weak dispersion forces with water, which cannot compensate for the hydrogen bonds that would be broken between water molecules, so it does not mix [1].
 <!-- id: chem12a2-wat-31 -->
 
-Explanation:
+Explanation: One mark for methanol's O–H hydrogen bonding with water, one for the new bonds compensating for those broken, one for pentane forming only weak dispersion forces. Saying pentane is too large to dissolve misses the forces argument.
 
 **A617.** C. Hydrogen bonds hold the molecules in an open lattice, so they are further apart than in the liquid
 <!-- id: vce-chem12-pw-c1 -->
@@ -3165,17 +3165,17 @@ Explanation: Pb²⁺ and I⁻ form insoluble yellow PbI₂(s). In the other pair
 **A623.** Water molecules are polar; the δ− oxygen ends are attracted to Na⁺ ions and the δ+ hydrogen ends to Cl⁻ ions at the surface of the lattice (ion–dipole attractions); these attractions are strong enough to overcome the ionic bonding, so ions are pulled from the lattice and become surrounded by water molecules (hydrated), dispersing through the solution as Na⁺(aq) and Cl⁻(aq).
 <!-- id: chem12a2-sol-6 -->
 
-Explanation:
+Explanation: One mark for water's polarity and correct orientation to each ion, one for ion–dipole attractions overcoming the lattice, one for hydrated ions spreading through the solution. Saying NaCl molecules dissolve treats an ionic solid as molecular.
 
 **A624.** Cu²⁺(aq) + 2OH⁻(aq) → Cu(OH)₂(s); a pale blue precipitate forms (and the blue colour of the solution fades); the spectator ions are Na⁺ and SO₄²⁻.
 <!-- id: chem12a2-sol-7 -->
 
-Explanation:
+Explanation: One mark for the ionic equation with states, one for the pale blue precipitate, one for Na⁺ and SO₄²⁻ as spectators. Including spectator ions in the ionic equation, or giving the precipitate as white, loses marks.
 
 **A625.** The ion is Ba²⁺; barium sulfate is insoluble, so Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) explains the white precipitate; if Ag⁺ were present, adding chloride would have formed a white precipitate of AgCl, but none formed (BaCl₂ is soluble).
 <!-- id: chem12a2-sol-8 -->
 
-Explanation:
+Explanation: One mark for Ba²⁺, one for the BaSO₄ equation, one for explaining why no AgCl formed rules out Ag⁺. Naming the ion without reasoning from both tests earns only the first mark.
 
 **A626.** A. PbCl₂
 <!-- id: chem12a2-sol-9 -->
@@ -3245,42 +3245,42 @@ Explanation: The positive Na⁺ ion is attracted to the partially negative oxyge
 **A639.** Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s) [1] A white precipitate forms [1] The spectator ions are Na⁺ and Cl⁻ [1]
 <!-- id: chem12a2-sol-22 -->
 
-Explanation:
+Explanation: One mark for the ionic equation with states, one for a white precipitate, one for Na⁺ and Cl⁻ as spectators. Writing sodium chloride as the precipitate is the common error.
 
 **A640.** n(AgNO₃) = 0.0250 × 0.200 = 0.00500 mol [1] Ag⁺ : AgCl = 1 : 1, so n(AgCl) = 0.00500 mol [1] m(AgCl) = 0.00500 × 143.4 = 0.717 g [1]
 <!-- id: chem12a2-sol-23 -->
 
-Explanation:
+Explanation: One mark for n(AgNO₃) using litres, one for the 1 : 1 ratio, one for 0.717 g. Using 25.0 instead of 0.0250 L gives an answer 1000 times too big.
 
 **A641.** Add barium nitrate solution to a sample of each solution [1] The one that forms a white precipitate is sodium sulfate, because Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) [1] Add silver nitrate solution to samples of the other two solutions [1] The one that forms a white precipitate (AgCl) is sodium chloride and the one with no precipitate is sodium nitrate [1]
 <!-- id: chem12a2-sol-24 -->
 
-Explanation:
+Explanation: One mark for adding barium nitrate first, one for identifying sulfate by its white precipitate, one for testing the other two with silver nitrate, one for identifying chloride and nitrate. Adding silver nitrate first can confuse sulfate and chloride.
 
 **A642.** For an ionic compound to dissolve, the energy released by ion–dipole attractions between the ions and water molecules must be enough to overcome the attractions between ions in the lattice [1] In AgCl the attractions between the Ag⁺ and Cl⁻ ions in the lattice are stronger than the ion–dipole attractions with water, so it stays solid, whereas for NaCl the ion–dipole attractions are sufficient so it dissolves [1]
 <!-- id: chem12a2-sol-25 -->
 
-Explanation:
+Explanation: One mark for dissolving needing ion–dipole attractions to outweigh lattice attractions, one for applying this to both AgCl and NaCl. Saying AgCl is insoluble because silver is heavy is not a reason.
 
 **A643.** Mass dissolved at 60 °C = 46 × 2.5 = 115 g [1] Mass that can stay dissolved at 20 °C = 34 × 2.5 = 85 g [1] Mass crystallising = 115 − 85 = 30 g [1]
 <!-- id: chem12a2-sol-26 -->
 
-Explanation:
+Explanation: One mark for 115 g dissolved at 60 °C, one for 85 g at 20 °C, one for 30 g crystallising. Forgetting to scale by 2.5 for 250 g of water gives 12 g and loses two marks.
 
 **A644.** Add sodium carbonate solution so that carbonate ions react with lead(II) ions: Pb²⁺(aq) + CO₃²⁻(aq) → PbCO₃(s) [1] Lead(II) carbonate is insoluble so the lead is removed from solution as a precipitate, while the Na⁺ ions remain in solution as spectator ions [1] The precipitate is separated from the water by filtration [1]
 <!-- id: chem12a2-sol-27 -->
 
-Explanation:
+Explanation: One mark for the ionic equation with states, one for lead carbonate being insoluble so lead leaves the solution, one for filtration. Writing the full equation with sodium ions but no ionic form may lose the equation mark.
 
 **A645.** Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s) [1] Ba²⁺ and SO₄²⁻ are each 0.00500 mol, so they react completely with none in excess [1] n(Na⁺) = 2 × 0.00500 = 0.0100 mol and n(Cl⁻) = 2 × 0.00500 = 0.0100 mol, in a total volume of 0.100 L [1] [Na⁺] = [Cl⁻] = 0.0100 ÷ 0.100 = 0.100 mol L⁻¹ [1]
 <!-- id: chem12a2-sol-28 -->
 
-Explanation:
+Explanation: One mark for the ionic equation, one for neither reactant being in excess, one for moles of Na⁺ and Cl⁻, one for 0.100 mol L⁻¹ using the combined 100 mL. Using 50 mL as the final volume doubles the concentrations.
 
 **A646.** Al(NO₃)₃(aq) + 3KOH(aq) → Al(OH)₃(s) + 3KNO₃(aq) [1] Ionic form: Al³⁺(aq) + 3NO₃⁻(aq) + 3K⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s) + 3K⁺(aq) + 3NO₃⁻(aq) [1] Cancelling spectator ions K⁺ and NO₃⁻ gives Al³⁺(aq) + 3OH⁻(aq) → Al(OH)₃(s) [1]
 <!-- id: chem12a2-sol-29 -->
 
-Explanation:
+Explanation: One mark for the balanced full equation with states, one for the complete ionic form, one for the net ionic equation. Writing Al(OH)₃ as aqueous, or forgetting the coefficient 3, are the usual slips.
 
 **A647.** B. 2.78 g
 <!-- id: chem12a2-sol-30 -->
@@ -3322,17 +3322,17 @@ Explanation: Sulfuric acid can donate two protons per molecule. Ethanoic acid ha
 **A654.** (a) HCO₃⁻(aq) + OH⁻(aq) → CO₃²⁻(aq) + H₂O(l); (b) HCO₃⁻(aq) + H₃O⁺(aq) → H₂CO₃(aq) + H₂O(l) (or → CO₂(g) + 2H₂O(l)); an amphiprotic species can act as either a proton donor (acid) or a proton acceptor (base) depending on what it reacts with.
 <!-- id: chem12a2-bl-6 -->
 
-Explanation:
+Explanation: One mark per equation with states, one for defining amphiprotic. Writing H₂CO₃ as the product in (a) reverses which role hydrogen carbonate plays.
 
 **A655.** CH₃COOH / CH₃COO⁻ (acid / conjugate base); H₃O⁺ / H₂O (conjugate acid / base).
 <!-- id: chem12a2-bl-7 -->
 
-Explanation:
+Explanation: One mark per correct pair, each written as acid then its conjugate base. Pairing CH₃COOH with H₃O⁺ (two acids) or CH₃COO⁻ with H₂O (two bases) is the common error.
 
 **A656.** (a) MgCO₃(s) + 2HCl(aq) → MgCl₂(aq) + H₂O(l) + CO₂(g); (b) Zn(s) + 2HCl(aq) → ZnCl₂(aq) + H₂(g); in both, bubbles of gas (effervescence) are seen and the solid dissolves.
 <!-- id: chem12a2-bl-8 -->
 
-Explanation:
+Explanation: One mark per balanced equation with states, one for a shared observation such as effervescence. Forgetting water and CO₂ in (a), or writing H instead of H₂ in (b), loses marks.
 
 **A657.** A. NH₄⁺
 <!-- id: chem12a2-bl-9 -->
@@ -3407,47 +3407,47 @@ Explanation: n(CaCO₃) = 2.50 ÷ 100.1 = 0.0250 mol, and the equation gives a 1
 **A671.** A Brønsted–Lowry base is a proton (H⁺) acceptor [1]. CO₃²⁻(aq) + H₂O(l) ⇌ HCO₃⁻(aq) + OH⁻(aq) [1]. The conjugate acid formed is HCO₃⁻ [1].
 <!-- id: chem12a2-bl-23 -->
 
-Explanation:
+Explanation: One mark for the definition (proton acceptor), one for the equation with states and the reversible arrow, one for HCO₃⁻. Writing H₂CO₃ as the conjugate acid skips a step.
 
 **A672.** HNO₃(aq) + H₂O(l) → H₃O⁺(aq) + NO₃⁻(aq) [1]. It is a strong acid because it ionises (donates protons to water) essentially completely, so the equation has a single arrow [1].
 <!-- id: chem12a2-bl-24 -->
 
-Explanation:
+Explanation: One mark for the ionisation equation with a single arrow, one for complete ionisation as the reason. Saying it is strong because it is concentrated confuses strength with concentration.
 
 **A673.** CH₃COOH(aq) + H₂O(l) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq) [1]. Only a small fraction of molecules ionise, so the reaction does not go to completion and an equilibrium with mostly unionised CH₃COOH is established [1].
 <!-- id: chem12a2-bl-25 -->
 
-Explanation:
+Explanation: One mark for the equation with a reversible arrow, one for only a small fraction ionising so equilibrium lies to the left. Saying weak acids do not react with water is wrong.
 
 **A674.** (a) H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l) [1]; (b) H₂SO₄(aq) + CuO(s) → CuSO₄(aq) + H₂O(l) [1]; the black solid dissolves and the solution turns blue [1].
 <!-- id: chem12a2-bl-26 -->
 
-Explanation:
+Explanation: One mark per balanced equation, one for the observation for (b). Forgetting the 2 in front of NaOH is the common balancing slip; for (b), the black solid dissolving to a blue solution is expected.
 
 **A675.** 2CH₃COOH(aq) + CO₃²⁻(aq) → 2CH₃COO⁻(aq) + H₂O(l) + CO₂(g) [1]; CH₃COOH is the proton donor (acid) and CO₃²⁻ is the proton acceptor (base) [1].
 <!-- id: chem12a2-bl-27 -->
 
-Explanation:
+Explanation: One mark for the net ionic equation, one for identifying the donor and acceptor. Writing ethanoic acid as ions (CH₃COO⁻ + H⁺) on the left treats it as a strong acid.
 
 **A676.** H₂SO₄(aq) + H₂O(l) → HSO₄⁻(aq) + H₃O⁺(aq) [1]; HSO₄⁻(aq) + H₂O(l) ⇌ SO₄²⁻(aq) + H₃O⁺(aq) [1].
 <!-- id: chem12a2-bl-28 -->
 
-Explanation:
+Explanation: One mark per stage. The first stage is complete (single arrow), the second partial (reversible arrow); using the same arrow for both may lose a mark.
 
 **A677.** HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l) [1]; n(NaOH) = 0.100 × 0.0185 = 1.85 × 10⁻³ mol [1]; n(HCl) = 1.85 × 10⁻³ mol (1:1 ratio) [1]; c(HCl) = 1.85 × 10⁻³ ÷ 0.0250 = 0.0740 M [1].
 <!-- id: chem12a2-bl-29 -->
 
-Explanation:
+Explanation: One mark each for the balanced equation, n(NaOH) in mol, the 1 : 1 ratio, and 0.0740 M. Leaving volumes in mL produces answers 1000 times off.
 
 **A678.** 2H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq) [1]; one water molecule donates a proton (acts as an acid) while the other accepts it (acts as a base) [1].
 <!-- id: chem12a2-bl-30 -->
 
-Explanation:
+Explanation: One mark for the self-ionisation equation, one for one molecule donating and the other accepting a proton. Writing H₂O → H⁺ + OH⁻ alone does not show both roles.
 
 **A679.** HCl is a strong acid and ionises completely, giving a high concentration of ions [1]; ethanoic acid is weak and only partly ionises, so fewer mobile ions are present to carry charge [1].
 <!-- id: chem12a2-bl-31 -->
 
-Explanation:
+Explanation: One mark for HCl ionising completely to give many ions, one for ethanoic acid ionising only partly. Saying HCl has "stronger" ions is not the reason; it is the number of ions.
 
 **A680.** B. HCO₃⁻ acts as a base and H₂CO₃ is its conjugate acid
 <!-- id: chem12a2-bl-32 -->
@@ -3489,17 +3489,17 @@ Explanation: Each Ba(OH)₂ releases 2 OH⁻, so [OH⁻] = 0.010 mol L⁻¹; [H�
 **A687.** Strength describes the extent to which an acid ionises (donates protons) in water: a strong acid such as HCl ionises completely, while a weak acid such as CH₃COOH ionises only partially; concentration describes the amount of acid dissolved per litre of solution (mol L⁻¹); so an acid can be strong but dilute (e.g. 0.001 mol L⁻¹ HCl) or weak but concentrated (e.g. 10 mol L⁻¹ CH₃COOH).
 <!-- id: chem12a2-ph-6 -->
 
-Explanation:
+Explanation: One mark for strength meaning extent of ionisation, one for concentration meaning amount per litre, one for an example showing they are independent. Using "strong" and "concentrated" interchangeably loses the first two marks.
 
 **A688.** n(HCl) = 0.100 × 0.0200 = 2.00 × 10⁻³ mol and n(NaOH) = 0.100 × 0.0150 = 1.50 × 10⁻³ mol, so H₃O⁺ is in excess by 5.0 × 10⁻⁴ mol; total volume = 35.0 mL, so [H₃O⁺] = 5.0 × 10⁻⁴ ÷ 0.0350 = 1.43 × 10⁻² mol L⁻¹; pH = −log₁₀(1.43 × 10⁻²) = 1.85.
 <!-- id: chem12a2-ph-7 -->
 
-Explanation:
+Explanation: One mark for moles of each reactant and the excess, one for [H₃O⁺] using the total 35.0 mL, one for pH 1.85. Using only the acid volume (20.0 mL) is the classic slip.
 
 **A689.** [OH⁻] = 0.025 mol L⁻¹, so [H₃O⁺] = 1.0 × 10⁻¹⁴ ÷ 0.025 = 4.0 × 10⁻¹³ mol L⁻¹; pH = −log₁₀(4.0 × 10⁻¹³) = 12.40 (12.4).
 <!-- id: chem12a2-ph-8 -->
 
-Explanation:
+Explanation: One mark for [H₃O⁺] from Kw, one for pH 12.40. Taking −log of the OH⁻ concentration gives pOH (1.60), not pH.
 
 **A690.** C. An acid that ionises completely (donates its protons almost entirely) in water
 <!-- id: chem12a2-ph-9 -->
@@ -3574,37 +3574,37 @@ Explanation: A weak acid is only slightly ionised, so most of the acid remains a
 **A704.** A strong acid is one that ionises (donates protons to water) completely in aqueous solution [1]; HNO₃ + H₂O → H₃O⁺ + NO₃⁻ (single forward arrow) [1].
 <!-- id: chem12a2-ph-23 -->
 
-Explanation:
+Explanation: One mark for complete ionisation in water, one for the equation with a single arrow. A definition based on low pH alone confuses strength with concentration.
 
 **A705.** n(HCl) = 0.50 × 0.0100 = 5.0 × 10⁻³ mol [1]; c = 5.0 × 10⁻³ ÷ 0.250 = 0.020 mol L⁻¹, so [H₃O⁺] = 0.020 mol L⁻¹ as HCl is strong [1]; pH = −log₁₀(0.020) = 1.70 [1].
 <!-- id: chem12a2-ph-24 -->
 
-Explanation:
+Explanation: One mark for moles of HCl, one for the diluted concentration 0.020 mol L⁻¹, one for pH 1.70. Calculating the pH of the original 0.50 mol L⁻¹ acid ignores the dilution.
 
 **A706.** [H₃O⁺] = 10⁻ᵖᴴ = 10⁻³·⁴⁰ [1]; = 4.0 × 10⁻⁴ mol L⁻¹ [1].
 <!-- id: chem12a2-ph-25 -->
 
-Explanation:
+Explanation: One mark for using 10⁻ᵖᴴ, one for 4.0 × 10⁻⁴ mol L⁻¹. Writing 10⁻³·⁴ as 3.4 × 10⁻⁴ is a common calculator-free slip.
 
 **A707.** CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺ [1]; the reversible arrow shows ionisation is incomplete, with the equilibrium lying well to the left [1]; so most ethanoic acid remains as molecules and [H₃O⁺] is much lower than the acid concentration [1].
 <!-- id: chem12a2-ph-26 -->
 
-Explanation:
+Explanation: One mark for the equation with a reversible arrow, one for incomplete ionisation, one for [H₃O⁺] being much lower than the acid concentration. Saying it is weak because 0.10 mol L⁻¹ is dilute confuses the two ideas.
 
 **A708.** n(NaOH) = 2.50 × 10⁻³ mol and n(HCl) = 2.00 × 10⁻³ mol [1]; OH⁻ is in excess by 5.0 × 10⁻⁴ mol [1]; total volume = 45.0 mL, so [OH⁻] = 5.0 × 10⁻⁴ ÷ 0.0450 = 1.11 × 10⁻² mol L⁻¹ [1]; [H₃O⁺] = 1.0 × 10⁻¹⁴ ÷ 1.11 × 10⁻² = 9.0 × 10⁻¹³ mol L⁻¹, pH = 12.05 [1].
 <!-- id: chem12a2-ph-27 -->
 
-Explanation:
+Explanation: One mark each for moles of both, the OH⁻ excess, [OH⁻] using 45.0 mL, and pH 12.05 via Kw. Treating the excess as H₃O⁺ gives an acidic pH and loses the last two marks.
 
 **A709.** [H₃O⁺] = 10⁻²·⁷⁸ = 1.66 × 10⁻³ mol L⁻¹ [1]; fraction ionised = 1.66 × 10⁻³ ÷ 0.15 = 0.0111 [1]; so about 1.1% ionised, confirming it is a weak acid [1].
 <!-- id: chem12a2-ph-28 -->
 
-Explanation:
+Explanation: One mark for [H₃O⁺] = 1.66 × 10⁻³, one for dividing by 0.15, one for about 1.1%. Forgetting to multiply by 100 leaves a fraction, not a percentage.
 
 **A710.** n(HNO₃) = 1.26 ÷ 63.0 = 0.0200 mol [1]; c = 0.0200 ÷ 0.250 = 0.0800 mol L⁻¹, so [H₃O⁺] = 0.0800 mol L⁻¹ as HNO₃ is strong [1]; pH = −log₁₀(0.0800) = 1.10 [1].
 <!-- id: chem12a2-ph-29 -->
 
-Explanation:
+Explanation: One mark for n(HNO₃) = 0.0200 mol, one for 0.0800 mol L⁻¹ using 0.250 L, one for pH 1.10. Using 250 instead of 0.250 L, or forgetting HNO₃ is strong, are the usual errors.
 
 **A711.** pH = 12.0
 <!-- id: vce-chem12-ph-c1 -->
@@ -3641,17 +3641,17 @@ Explanation: In SO₂, S = +4; in SO₄²⁻, S + 4(−2) = −2 so S = +6. An i
 **A717.** Oxidation: Al(s) → Al³⁺(aq) + 3e⁻; Reduction: Cu²⁺(aq) + 2e⁻ → Cu(s); Overall (electrons balanced at 6): 2Al(s) + 3Cu²⁺(aq) → 2Al³⁺(aq) + 3Cu(s).
 <!-- id: chem12a3-rr-6 -->
 
-Explanation:
+Explanation: One mark per half-equation with states, one for the overall equation with electrons balanced at six. Adding the half-equations without multiplying (Al + Cu²⁺ → Al³⁺ + Cu) leaves the charge unbalanced.
 
 **A718.** Reduction: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l); Oxidation: Fe²⁺(aq) → Fe³⁺(aq) + e⁻; Multiply the oxidation by 5 so electrons cancel; Overall: MnO₄⁻(aq) + 8H⁺(aq) + 5Fe²⁺(aq) → Mn²⁺(aq) + 5Fe³⁺(aq) + 4H₂O(l).
 <!-- id: chem12a3-rr-7 -->
 
-Explanation:
+Explanation: One mark per half-equation, one for multiplying the iron half-equation by 5, one for the overall equation with states. Leaving H⁺ or water out of the permanganate half-equation is the common slip.
 
 **A719.** Cl in Cl₂ has oxidation number 0; in Cl⁻ it is −1, so some chlorine is reduced; in OCl⁻ it is +1, so some chlorine is oxidised; the same species is both oxidised and reduced (disproportionation), and H, O and Na oxidation numbers do not change.
 <!-- id: chem12a3-rr-8 -->
 
-Explanation:
+Explanation: One mark for Cl going from 0 to −1 (reduced), one for 0 to +1 (oxidised), one for naming this disproportionation. Giving only one of the two changes cannot show the reaction is redox.
 
 **A720.** B. loss of electrons
 <!-- id: chem12a3-rr-9 -->
@@ -3731,42 +3731,42 @@ Explanation: Left side charge is −1 + 4 = +3 and the right side is 0, so 3 ele
 **A735.** H₂S: S = −2 as each H is +1 [1]. S₈: S = 0 as it is an uncombined element [1]. SO₂: S = +4 as each O is −2 [1]. SO₄²⁻: S = +6 since S + 4(−2) = −2 [1].
 <!-- id: chem12a3-rr-24 -->
 
-Explanation:
+Explanation: One mark per oxidation number, using H = +1 and O = −2. Forgetting the 2− charge on sulfate gives +8, which is impossible for sulfur and should prompt a recheck.
 
 **A736.** Oxidation: SO₂(g) + 2H₂O(l) → SO₄²⁻(aq) + 4H⁺(aq) + 2e⁻ [1]. Reduction: MnO₄⁻(aq) + 8H⁺(aq) + 5e⁻ → Mn²⁺(aq) + 4H₂O(l) [1]. Multiply oxidation by 5 and reduction by 2 so 10 electrons cancel [1]. Overall: 5SO₂(g) + 2MnO₄⁻(aq) + 2H₂O(l) → 5SO₄²⁻(aq) + 2Mn²⁺(aq) + 4H⁺(aq) [1].
 <!-- id: chem12a3-rr-25 -->
 
-Explanation:
+Explanation: One mark per half-equation, one for the multipliers so 10 electrons cancel, one for the overall equation with cancelled H⁺ and water. Not cancelling species on both sides may lose the last mark.
 
 **A737.** Oxidation: Mg(s) → Mg²⁺(aq) + 2e⁻ [1]. Reduction: 2H⁺(aq) + 2e⁻ → H₂(g) [1]. Overall: Mg(s) + 2H⁺(aq) → Mg²⁺(aq) + H₂(g) [1]. Mg is the species oxidised (0 to +2) [1].
 <!-- id: chem12a3-rr-26 -->
 
-Explanation:
+Explanation: One mark each for the oxidation half-equation, the reduction half-equation, the overall ionic equation, and naming Mg as oxidised. Including chloride ions in the ionic equation loses that mark.
 
 **A738.** Fe changes from +3 to 0, so it is reduced [1]. Al changes from 0 to +3, so it is oxidised [1]. Oxidising agent is Fe₂O₃ [1]. Reducing agent is Al [1].
 <!-- id: chem12a3-rr-27 -->
 
-Explanation:
+Explanation: One mark per oxidation number change, one each for the oxidising and reducing agents. Naming Fe (rather than Fe₂O₃) as the oxidising agent is commonly marked down.
 
 **A739.** In the zinc reaction Zn changes from 0 to +2 and H changes from +1 to 0, so oxidation numbers change and it is redox [1]. In the NaOH and HCl reaction every element keeps its oxidation number (Na +1, O −2, H +1, Cl −1), so it is not redox [1].
 <!-- id: chem12a3-rr-28 -->
 
-Explanation:
+Explanation: One mark for showing Zn and H change oxidation number, one for showing none change in the neutralisation. Saying the second reaction is not redox because it makes water is not a reason.
 
 **A740.** n(Mg) = 0.486 ÷ 24.3 = 0.0200 mol [1]. The mole ratio Mg : Cu is 1 : 1, so n(Cu) = 0.0200 mol [1]. m(Cu) = 0.0200 × 63.5 = 1.27 g [1].
 <!-- id: chem12a3-rr-29 -->
 
-Explanation:
+Explanation: One mark for n(Mg) = 0.0200 mol, one for the 1 : 1 ratio, one for 1.27 g. Using copper's molar mass for magnesium is a common slip.
 
 **A741.** Electrons lost in oxidation cannot exist freely in solution, so they must be gained by another species in reduction [1]. The number of electrons lost by the reducing agent equals the number gained by the oxidising agent [1].
 <!-- id: chem12a3-rr-30 -->
 
-Explanation:
+Explanation: One mark for electrons lost needing to be gained by another species, one for equal numbers lost and gained. Saying the two "cancel each other out" is too vague.
 
 **A742.** Reduction: H₂O₂(aq) + 2H⁺(aq) + 2e⁻ → 2H₂O(l) [1]; oxidation: Fe²⁺(aq) → Fe³⁺(aq) + e⁻ [1]; overall (oxidation half-equation × 2): H₂O₂(aq) + 2Fe²⁺(aq) + 2H⁺(aq) → 2Fe³⁺(aq) + 2H₂O(l) [1].
 <!-- id: chem12a3-rr-31 -->
 
-Explanation:
+Explanation: One mark per half-equation, one for the overall equation with the iron half-equation doubled. Writing H₂O₂ as being oxidised reverses its role.
 
 **A743.** B. 5, on the left side
 <!-- id: vce-chem12-rx-c1 -->
@@ -3803,17 +3803,17 @@ Explanation: Potassium is such a strong reductant that it reduces water (2K + 2H
 **A749.** A reaction occurs; Pb²⁺(aq) (E° = −0.13 V) is a stronger oxidising agent than Zn²⁺(aq) (E° = −0.76 V), so Zn(s) is a stronger reductant than Pb(s) and can reduce Pb²⁺; Zn(s) + Pb²⁺(aq) → Zn²⁺(aq) + Pb(s) (grey crystals of lead form as zinc dissolves).
 <!-- id: chem12a3-rs-6 -->
 
-Explanation:
+Explanation: One mark for predicting a reaction, one for the electrochemical series reasoning (Pb²⁺ is a stronger oxidant than Zn²⁺), one for the ionic equation. Writing nitrate ions into the ionic equation loses that mark.
 
 **A750.** Iron is a stronger reducing agent than copper (Fe²⁺/Fe is below Cu²⁺/Cu in the electrochemical series), so iron is oxidised and the container corrodes while copper metal deposits; Fe(s) + Cu²⁺(aq) → Fe²⁺(aq) + Cu(s).
 <!-- id: chem12a3-rs-7 -->
 
-Explanation:
+Explanation: One mark for iron being a stronger reducing agent so it is oxidised and the container corrodes, one for the equation. Saying copper sulfate is acidic and dissolves iron misses the displacement.
 
 **A751.** (a) A > C > B > D, since each metal displaces only those below it; (b) D²⁺ is the strongest oxidising agent; because D is the weakest reductant, its ion most readily gains electrons (every other metal can reduce D²⁺).
 <!-- id: chem12a3-rs-8 -->
 
-Explanation:
+Explanation: Two marks for the order A > C > B > D from the reactions, one for D²⁺ as the strongest oxidant with a reason. Naming A²⁺ confuses the most reactive metal with the strongest oxidising ion.
 
 **A752.** A. Sodium
 <!-- id: chem12a3-rs-9 -->
@@ -3873,37 +3873,37 @@ Explanation: The more reactive metal is the stronger reductant, so it transfers 
 **A763.** A reddish-brown solid (copper) deposits on the magnesium [1]; the blue colour of the solution fades [1]; Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s) [1].
 <!-- id: chem12a3-rs-20 -->
 
-Explanation:
+Explanation: One mark per observation (copper deposit, fading blue), one for the ionic equation with states. Saying the solution turns green describes iron, not magnesium.
 
 **A764.** Place a strip of each metal into a solution of each of the other metals' nitrates (or a systematic set of pairs) and observe for deposits of metal [1]; a reaction (metal deposit on the strip) shows the strip is more reactive than the metal in solution [1]; zinc displaces all three others, silver displaces none [1]; order from most to least reactive: Zn > Pb > Cu > Ag [1].
 <!-- id: chem12a3-rs-21 -->
 
-Explanation:
+Explanation: One mark for the method (each metal in each other metal's nitrate), one for what a deposit shows, one for key results, one for Zn > Pb > Cu > Ag. Testing a metal in its own nitrate gives no information.
 
 **A765.** Oxidation: Al(s) → Al³⁺(aq) + 3e⁻ [1]; reduction: Cu²⁺(aq) + 2e⁻ → Cu(s) [1]; overall: 2Al(s) + 3Cu²⁺(aq) → 2Al³⁺(aq) + 3Cu(s) [1].
 <!-- id: chem12a3-rs-22 -->
 
-Explanation:
+Explanation: One mark per half-equation, one for the balanced overall equation. The overall equation needs 2Al and 3Cu²⁺ so electrons balance at six; 1 : 1 coefficients leave charges unequal.
 
 **A766.** n(Zn) = 3.27 ÷ 65.4 = 0.0500 mol [1]; Zn + Cu²⁺ → Zn²⁺ + Cu, so n(Cu) = n(Zn) = 0.0500 mol [1]; m(Cu) = 0.0500 × 63.5 = 3.18 g [1].
 <!-- id: chem12a3-rs-23 -->
 
-Explanation:
+Explanation: One mark for n(Zn) = 0.0500 mol, one for the 1 : 1 ratio, one for 3.18 g. Giving 3.27 g (the zinc mass) assumes equal masses rather than equal moles.
 
 **A767.** Zinc lies below hydrogen in the reactivity series, so Zn is a stronger reducing agent than H₂ and can reduce H⁺ to H₂ [1]; copper lies above hydrogen, so it is a weaker reducing agent than H₂ and cannot reduce H⁺ [1].
 <!-- id: chem12a3-rs-24 -->
 
-Explanation:
+Explanation: One mark for zinc being a stronger reducing agent than H₂ so it reduces H⁺, one for copper being weaker so it cannot. Use the electrochemical series positions; saying copper is "less reactive" without the reductant comparison earns less.
 
 **A768.** Iron is a weaker reducing agent than magnesium (Fe²⁺/Fe lies above Mg²⁺/Mg in the electrochemical series) [1]; so Fe(s) cannot transfer electrons to Mg²⁺ and no displacement occurs [1].
 <!-- id: chem12a3-rs-25 -->
 
-Explanation:
+Explanation: One mark for iron being a weaker reducing agent than magnesium, one for it being unable to reduce Mg²⁺. Saying iron is too big, or that MgSO₄ is unreactive, misses the electron-transfer reasoning.
 
 **A769.** A reaction in which a more reactive metal transfers electrons to the ion of a less reactive metal, so the more reactive metal is oxidised and the ion is reduced to the metal [1]; e.g. Mg(s) + 2Ag⁺(aq) → Mg²⁺(aq) + 2Ag(s) [1].
 <!-- id: chem12a3-rs-26 -->
 
-Explanation:
+Explanation: One mark for the definition in terms of electron transfer, one for a correct balanced example. An example with unbalanced charge (Mg + Ag⁺ → Mg²⁺ + Ag) loses the second mark.
 
 **A770.** D. Fe
 <!-- id: chem12a3-rs-27 -->
@@ -3952,17 +3952,17 @@ Explanation: % (m/v) = grams of solute per 100 mL: 12.0 g ÷ 300 mL × 100 = 4.0
 **A778.** V₁ = c₂V₂ ÷ c₁ = 0.250 × 2.00 ÷ 10.0 = 0.0500 L = 50.0 mL of stock; measure 50.0 mL accurately (pipette/burette), transfer to a 2.00 L volumetric flask and make up to the mark with deionised water, then mix.
 <!-- id: chem12a3-cd-6 -->
 
-Explanation:
+Explanation: One mark for V₁ = 50.0 mL from c₁V₁ = c₂V₂, one for the method using a volumetric flask made up to the mark. Adding 2.00 L of water to 50.0 mL of stock overshoots the final volume.
 
 **A779.** (a) 0.48 mg ÷ 0.200 L = 2.4 mg L⁻¹ = 2.4 ppm; (b) M(NO₃⁻) = 14.0 + 3 × 16.0 = 62.0 g mol⁻¹; c = 2.4 × 10⁻³ g L⁻¹ ÷ 62.0 g mol⁻¹ = 3.9 × 10⁻⁵ mol L⁻¹ (2 significant figures).
 <!-- id: chem12a3-cd-7 -->
 
-Explanation:
+Explanation: One mark for 2.4 ppm, one for the molar mass of nitrate, one for 3.9 × 10⁻⁵ mol L⁻¹. Forgetting to convert mg to g in part (b) gives an answer 1000 times too big.
 
 **A780.** First dilution: 0.500 × 10.0 ÷ 100.0 = 0.0500 mol L⁻¹; second dilution: 0.0500 × 5.00 ÷ 50.0 = 0.00500 mol L⁻¹ (5.00 × 10⁻³ mol L⁻¹); n(Cu²⁺) = 0.00500 × 0.0500 L = 2.50 × 10⁻⁴ mol (equal to the moles in the 5.00 mL aliquot).
 <!-- id: chem12a3-cd-8 -->
 
-Explanation:
+Explanation: One mark per dilution step, one for 2.50 × 10⁻⁴ mol. Using the original 10.0 mL in the second step forgets the first dilution.
 
 **A781.** A. 25 ppb
 <!-- id: chem12a3-cd-9 -->
@@ -4042,37 +4042,37 @@ Explanation: V₁ = c₂V₂ ÷ c₁ = 0.600 × 500.0 ÷ 12.0 = 25.0 mL. 250 mL 
 **A796.** n(KCl) = c × V = 0.100 × 0.5000 = 0.0500 mol [1]; m = n × M = 0.0500 × 74.6 = 3.73 g [1].
 <!-- id: chem12a3-cd-24 -->
 
-Explanation:
+Explanation: One mark for n = 0.0500 mol using 0.5000 L, one for 3.73 g. Using 500.0 instead of 0.5000 L is the usual slip.
 
 **A797.** Mass concentration = 2.50 × 10⁻⁴ mol L⁻¹ × 35.5 g mol⁻¹ = 8.875 × 10⁻³ g L⁻¹ [1]; = 8.88 mg L⁻¹ = 8.88 ppm (assuming density 1.00 g mL⁻¹) [1].
 <!-- id: chem12a3-cd-25 -->
 
-Explanation:
+Explanation: One mark for multiplying by molar mass to get g L⁻¹, one for converting to 8.88 mg L⁻¹ (ppm). Leaving the answer in g L⁻¹ loses the conversion mark.
 
 **A798.** Na₃PO₄(s) → 3Na⁺(aq) + PO₄³⁻(aq) [1]; [Na⁺] = 3 × 0.250 = 0.750 mol L⁻¹ [1]; [PO₄³⁻] = 0.250 mol L⁻¹ [1].
 <!-- id: chem12a3-cd-26 -->
 
-Explanation:
+Explanation: One mark for the dissociation equation, one each for [Na⁺] = 0.750 and [PO₄³⁻] = 0.250 mol L⁻¹. Forgetting the factor of three for sodium is the classic error.
 
 **A799.** n(HNO₃) = 0.600 × 0.0200 = 0.0120 mol [1]; final volume = 20.0 + 30.0 = 50.0 mL [1]; c = 0.0120 ÷ 0.0500 = 0.240 mol L⁻¹ [1].
 <!-- id: chem12a3-cd-27 -->
 
-Explanation:
+Explanation: One mark for n(HNO₃) = 0.0120 mol, one for the final volume of 50.0 mL, one for 0.240 mol L⁻¹. Using 30.0 mL as the final volume ignores the acid's own volume.
 
 **A800.** A volumetric flask is calibrated to hold one precise volume when filled to its mark, whereas a beaker's graduations are only approximate [1]; the solute is first dissolved in less water and then made up to the mark so that the total final volume of solution (not the volume of water added) is accurately known, giving an accurate concentration [1].
 <!-- id: chem12a3-cd-28 -->
 
-Explanation:
+Explanation: One mark for the flask's single accurate calibrated volume, one for dissolving first so the final total volume, not the water added, is known. Saying beakers are less clean is not the reason.
 
 **A801.** Use c₁V₁ = c₂V₂ (concentration in ppm is directly proportional to the amount of solute per volume) [1]; V₁ = 25.0 × 100.0 ÷ 1000 = 2.50 mL [1]; pipette 2.50 mL of stock into a 100.0 mL volumetric flask, then add deionised water to the mark and mix by inverting [1].
 <!-- id: chem12a3-cd-29 -->
 
-Explanation:
+Explanation: One mark for applying c₁V₁ = c₂V₂, one for 2.50 mL, one for the pipette and volumetric flask method. Adding 100.0 mL of water to the 2.50 mL overshoots the volume.
 
 **A802.** c(MgCl₂) = 0.400 × 50.0 ÷ 200.0 = 0.100 mol L⁻¹ [1]; [Mg²⁺] = 0.100 mol L⁻¹ [1]; [Cl⁻] = 2 × 0.100 = 0.200 mol L⁻¹ [1].
 <!-- id: chem12a3-cd-30 -->
 
-Explanation:
+Explanation: One mark for the diluted MgCl₂ concentration, one for [Mg²⁺], one for [Cl⁻] = 0.200 mol L⁻¹. Forgetting to dilute before doubling for chloride gives 0.800 mol L⁻¹.
 
 **A803.** C. 2.0 ppm
 <!-- id: chem12a3-cd-31 -->
@@ -4114,17 +4114,17 @@ Explanation: n(CO) = 3/2 × n(Fe) = 1.5 × 0.60 = 0.90 mol. 0.40 mol uses the ra
 **A810.** n(Ag⁺) = 0.200 × 0.0500 = 0.0100 mol; n(Cl⁻) = 0.150 × 0.0300 = 0.00450 mol; the ratio is 1:1, so Cl⁻ (NaCl) is limiting; m(AgCl) = 0.00450 × 143.4 = 0.645 g; excess Ag⁺ = 0.0100 − 0.00450 = 0.00550 mol.
 <!-- id: chem12a3-sl-6 -->
 
-Explanation:
+Explanation: One mark for both mole amounts, one for NaCl being limiting, one for 0.645 g AgCl, one for 0.00550 mol excess Ag⁺. Choosing the limiting reactant by volume or concentration alone is the common error.
 
 **A811.** n(CaCO₃) = 2.50 ÷ 100.1 = 0.0250 mol; n(HCl) = 1.00 × 0.0400 = 0.0400 mol; 0.0250 mol CaCO₃ would need 0.0500 mol HCl, so HCl is limiting; n(CO₂) = ½ × 0.0400 = 0.0200 mol, m = 0.0200 × 44.0 = 0.880 g.
 <!-- id: chem12a3-sl-7 -->
 
-Explanation:
+Explanation: One mark for both mole amounts, one for showing HCl is limiting using the 1 : 2 ratio, one for n(CO₂) = 0.0200 mol, one for 0.880 g. Ignoring the 2 in front of HCl wrongly makes CaCO₃ limiting.
 
 **A812.** Any two of: the reaction may not go to completion (e.g. it is reversible or too slow); side reactions form other products; product is lost during transfer, filtration or washing; reactants are impure, so fewer moles are present than assumed.
 <!-- id: chem12a3-sl-8 -->
 
-Explanation:
+Explanation: One mark per valid reason. Two versions of "product lost" (spilt and left on filter paper) only earn one mark; "human error" alone is too vague.
 
 **A813.** A. 1.0 mol
 <!-- id: chem12a3-sl-9 -->
@@ -4194,52 +4194,52 @@ Explanation: n(Mg) = 0.0500 mol; the Mg:H₂ ratio is 1:1, so V = 0.0500 × 24.8
 **A826.** The limiting reactant is the reactant that is completely consumed first [1]; once it is used up the reaction stops, so no more product can form regardless of how much of the other reactants (in excess) remains [1].
 <!-- id: chem12a3-sl-22 -->
 
-Explanation:
+Explanation: One mark for the limiting reactant being used up first, one for no more product forming after that. Defining it as the reactant with the smallest mass is incorrect.
 
 **A827.** n(Al) = 5.40 ÷ 27.0 = 0.200 mol [1]; n(Al₂O₃) = 2/4 × 0.200 = 0.100 mol [1]; m(Al₂O₃) = 0.100 × 102.0 = 10.2 g [1].
 <!-- id: chem12a3-sl-23 -->
 
-Explanation:
+Explanation: One mark for n(Al) = 0.200 mol, one for the 4 : 2 ratio giving 0.100 mol, one for 10.2 g. Using a 1 : 1 ratio doubles the answer.
 
 **A828.** n(Al) = 0.540 ÷ 27.0 = 0.0200 mol [1]; n(HCl) = 1.00 × 0.0500 = 0.0500 mol [1]; 0.0200 mol Al needs 0.0600 mol HCl, so HCl is limiting [1]; n(H₂) = 3/6 × 0.0500 = 0.0250 mol, V = 0.0250 × 24.8 = 0.620 L [1].
 <!-- id: chem12a3-sl-24 -->
 
-Explanation:
+Explanation: One mark per mole amount, one for HCl being limiting from the 2 : 6 ratio, one for 0.620 L H₂. Basing the hydrogen on aluminium gives 0.744 L, which is too much.
 
 **A829.** n(CuSO₄) = 0.500 × 0.0200 = 0.0100 mol, so n(Cu(OH)₂) = 0.0100 mol (1:1) [1]; theoretical mass = 0.0100 × 97.5 = 0.975 g [1]; percentage yield = 0.850 ÷ 0.975 × 100 = 87.2 % [1].
 <!-- id: chem12a3-sl-25 -->
 
-Explanation:
+Explanation: One mark for n(Cu(OH)₂) = 0.0100 mol, one for theoretical mass 0.975 g, one for 87.2%. Dividing theoretical by actual gives a yield above 100%, which should flag an error.
 
 **A830.** The limiting reactant depends on the amounts in mol available compared with the mole ratio in the balanced equation, not on mass [1]; substances have different molar masses and coefficients, so each mass must be converted to moles and compared with the stoichiometric ratio [1].
 <!-- id: chem12a3-sl-26 -->
 
-Explanation:
+Explanation: One mark for limiting reactant depending on moles and the equation's ratio, not mass, one for needing to convert each mass to moles. Agreeing with the student earns nothing.
 
 **A831.** n(C₂H₅OH) = 2.30 ÷ 46.0 = 0.0500 mol [1]; n(O₂) = 3 × 0.0500 = 0.150 mol [1]; V(O₂) = 0.150 × 24.8 = 3.72 L [1].
 <!-- id: chem12a3-sl-27 -->
 
-Explanation:
+Explanation: One mark for n(ethanol) = 0.0500 mol, one for 1 : 3 ratio giving 0.150 mol O₂, one for 3.72 L. Using 22.4 L mol⁻¹ instead of the SLC value loses the last mark.
 
 **A832.** n(Pb²⁺) = 0.400 × 0.0250 = 0.0100 mol; n(I⁻) = 0.600 × 0.0250 = 0.0150 mol; 0.0100 mol Pb²⁺ needs 0.0200 mol I⁻, so I⁻ (KI) is limiting [1]; n(PbI₂) = ½ × 0.0150 = 0.00750 mol [1]; m = 0.00750 × 461.0 = 3.46 g [1]; Pb²⁺ remaining = 0.0100 − 0.00750 = 0.00250 mol in 0.0500 L, so c = 0.0500 mol L⁻¹ [1].
 <!-- id: chem12a3-sl-28 -->
 
-Explanation:
+Explanation: One mark for I⁻ being limiting, one for n(PbI₂) = 0.00750 mol, one for 3.46 g, one for 0.0500 mol L⁻¹ Pb²⁺ in 50.0 mL. Forgetting the 1 : 2 ratio makes Pb²⁺ look limiting.
 
 **A833.** Theoretical mass of CaO = 5.61 ÷ 0.800 = 7.01 g, so n(CaO) = 7.01 ÷ 56.1 = 0.125 mol [1]; n(CaCO₃) = 0.125 mol (1:1) [1]; m(CaCO₃) = 0.125 × 100.1 = 12.5 g [1].
 <!-- id: chem12a3-sl-29 -->
 
-Explanation:
+Explanation: One mark for scaling up to the theoretical 7.01 g CaO, one for the 1 : 1 ratio, one for 12.5 g CaCO₃. Multiplying by 0.800 instead of dividing gives too little limestone.
 
 **A834.** n(Na) = 4.60 ÷ 23.0 = 0.200 mol, which needs only 0.100 mol Cl₂ [1]; Cl₂ (0.150 mol) is in excess, so Na is the limiting reactant [1]; n(NaCl) = 0.200 mol, m = 0.200 × 58.5 = 11.7 g [1].
 <!-- id: chem12a3-sl-30 -->
 
-Explanation:
+Explanation: One mark for showing sodium needs only 0.100 mol Cl₂, one for sodium being limiting, one for 11.7 g NaCl. Basing the product on chlorine gives 17.6 g, which is too much.
 
 **A835.** CaCO₃(s) → CaO(s) + CO₂(g) [1]; n(CaCO₃) = 5.00 ÷ 100.1 = 0.04995 mol, so theoretical m(CaO) = 0.04995 × 56.1 = 2.80 g [1]; percentage yield = 2.05 ÷ 2.80 × 100 = 73.2% [1].
 <!-- id: chem12a3-sl-31 -->
 
-Explanation:
+Explanation: One mark for the balanced equation, one for the theoretical yield of 2.80 g CaO, one for 73.2%. Using the CaCO₃ mass as the theoretical yield is a common mistake.
 
 **A836.** Oxygen is limiting; 72.0 g of water
 <!-- id: vce-chem12-sl-c1 -->
@@ -4276,17 +4276,17 @@ Explanation: Avogadro's hypothesis: equal volumes of gases at the same T and P c
 **A842.** n(CO₂) = V ÷ Vm = 3.10 ÷ 24.8 = 0.125 mol; m = 0.125 × 44.0 = 5.50 g.
 <!-- id: chem12a3-gl-6 -->
 
-Explanation:
+Explanation: One mark for n = 3.10 ÷ 24.8 = 0.125 mol, one for 5.50 g. Using 22.4 L mol⁻¹ gives the wrong amount for SLC.
 
 **A843.** T = 298 K; n(N₂) = PV ÷ RT = (120 × 60.0) ÷ (8.31 × 298) = 2.91 mol; n(NaN₃) = 2/3 × 2.91 = 1.94 mol; M(NaN₃) = 23.0 + 3 × 14.0 = 65.0 g mol⁻¹, so m = 1.94 × 65.0 = 126 g.
 <!-- id: chem12a3-gl-7 -->
 
-Explanation:
+Explanation: One mark for converting to kelvin, one for n(N₂) = 2.91 mol using PV = nRT, one for the 2 : 3 ratio, one for 126 g. Using °C in the gas equation is the most common error.
 
 **A844.** Heating increases the average kinetic energy of the gas particles, so they move faster; they collide with the container walls more often and with greater force; because the volume is fixed, the force per unit area of wall (pressure) increases.
 <!-- id: chem12a3-gl-8 -->
 
-Explanation:
+Explanation: One mark for faster particles, one for more frequent, harder collisions with the walls, one for fixed volume so pressure rises. Saying the particles get bigger when heated is wrong.
 
 **A845.** A. 0.500 mol
 <!-- id: chem12a3-gl-9 -->
@@ -4356,52 +4356,52 @@ Explanation: At constant volume P ∝ T (in kelvin), so doubling P gives T = 600
 **A858.** n(CH₄) = m ÷ M = 8.00 ÷ 16.0 = 0.500 mol [1]; V = n × Vm = 0.500 × 24.8 = 12.4 L [1].
 <!-- id: chem12a3-gl-22 -->
 
-Explanation:
+Explanation: One mark for n = 0.500 mol, one for 12.4 L. Multiplying mass by molar volume without converting to moles is the usual slip.
 
 **A859.** Boyle's law: P₁V₁ = P₂V₂ [1]; P₂ = 150 × 3.0 ÷ 1.2 = 375 kPa [1].
 <!-- id: chem12a3-gl-23 -->
 
-Explanation:
+Explanation: One mark for applying P₁V₁ = P₂V₂, one for 375 kPa. A pressure lower than 150 kPa after compression should signal the ratio was inverted.
 
 **A860.** Temperatures in kelvin: T₁ = 288 K and T₂ = 318 K [1]; V₂ = 250 × 318 ÷ 288 = 276 mL [1].
 <!-- id: chem12a3-gl-24 -->
 
-Explanation:
+Explanation: One mark for converting to kelvin, one for 276 mL. Using Celsius gives 750 mL, which is far too large.
 
 **A861.** Convert to kelvin: T₁ = 300 K, T₂ = 400 K [1]; combined gas law: P₁V₁ ÷ T₁ = P₂V₂ ÷ T₂ [1]; V₂ = 2.50 × (200 ÷ 100) × (400 ÷ 300) = 6.67 L [1].
 <!-- id: chem12a3-gl-25 -->
 
-Explanation:
+Explanation: One mark for kelvin temperatures, one for the combined gas law, one for 6.67 L. Using Celsius, or inverting the pressure ratio, are the common errors.
 
 **A862.** n(H₂) = 2.48 ÷ 24.8 = 0.100 mol [1]; n(Mg) = n(H₂) = 0.100 mol, from the 1 : 1 ratio [1]; m(Mg) = 0.100 × 24.3 = 2.43 g [1].
 <!-- id: chem12a3-gl-26 -->
 
-Explanation:
+Explanation: One mark for n(H₂) = 0.100 mol, one for the 1 : 1 ratio, one for 2.43 g. Using 2 g mol⁻¹ (H₂) as the metal's molar mass gives a wrong answer.
 
 **A863.** T = 300 K; n = PV ÷ RT = (100 × 1.00) ÷ (8.31 × 300) = 0.0401 mol [1]; M = m ÷ n [1]; M = 1.50 ÷ 0.0401 = 37.4 g mol⁻¹ [1].
 <!-- id: chem12a3-gl-27 -->
 
-Explanation:
+Explanation: One mark for n from PV = nRT with T in kelvin, one for M = m ÷ n, one for 37.4 g mol⁻¹. Using 1.00 L as 1000 mL with kPa breaks the units.
 
 **A864.** With a smaller volume, the gas particles strike the container walls more frequently, as they have less distance to travel between collisions [1]; the average kinetic energy is unchanged (constant temperature), so the greater collision rate per unit area increases the pressure [1].
 <!-- id: chem12a3-gl-28 -->
 
-Explanation:
+Explanation: One mark for more frequent collisions with the walls in a smaller volume, one for unchanged average kinetic energy so pressure rises from collision rate alone. Saying particles move faster is wrong at constant temperature.
 
 **A865.** Gas particles are very far apart, so the volume of the gas is mostly empty space and the size of individual particles is negligible [1]; the volume of a gas therefore depends only on the number of particles (at fixed T and P), not on their identity (Avogadro's hypothesis) [1].
 <!-- id: chem12a3-gl-29 -->
 
-Explanation:
+Explanation: One mark for gas particles being far apart so their own size is negligible, one for volume depending only on the number of particles at fixed T and P. Saying heavier molecules take up more space is the misconception to avoid.
 
 **A866.** At the same T and P, gas volumes are in the same ratio as the coefficients, so C₃H₈ : O₂ : CO₂ = 1 : 5 : 3 [1]; V(O₂) = 5 × 4.0 = 20 L [1]; V(CO₂) = 3 × 4.0 = 12 L [1].
 <!-- id: chem12a3-gl-30 -->
 
-Explanation:
+Explanation: One mark for volumes being in the same ratio as coefficients, one each for 20 L O₂ and 12 L CO₂. Converting to moles first is not wrong, but forgetting the coefficients is.
 
 **A867.** T = 27 + 273 = 300 K [1]; P = nRT ÷ V = (0.0500 × 8.31 × 300) ÷ 1.50 = 83.1 kPa [1].
 <!-- id: chem12a3-gl-31 -->
 
-Explanation:
+Explanation: One mark for T = 300 K, one for 83.1 kPa. Using 27 °C directly, or 1500 mL for the volume with R = 8.31, gives a wrong pressure.
 
 **A868.** 0.120 mol
 <!-- id: vce-chem12-gl-c1 -->
@@ -4438,17 +4438,17 @@ Explanation: The range of 21.30 to 21.40 mL is 0.10 mL, so these three are conco
 **A874.** n(NaOH) = 0.1050 × 0.01685 = 1.769 × 10⁻³ mol = n(CH₃COOH) in the aliquot (1:1); c(diluted) = 1.769 × 10⁻³ ÷ 0.02000 = 0.08846 mol L⁻¹; c(original) = 0.08846 × 10 (dilution factor 250.0/25.00) = 0.885 mol L⁻¹; 0.885 × 60.0 = 53.1 g L⁻¹ = 5.31 % (m/v).
 <!-- id: chem12a3-vt-6 -->
 
-Explanation:
+Explanation: One mark each for moles of NaOH (equal to acid), the diluted concentration, multiplying by the dilution factor of 10, and 5.31% (m/v). Forgetting the dilution factor gives a tenth of the true answer.
 
 **A875.** Phenolphthalein; at equivalence the solution contains ethanoate ions, a weak base, so the equivalence point pH is above 7 (about 8–9); the indicator must change colour within the steep pH change at equivalence, which phenolphthalein does, whereas methyl orange would change colour well before equivalence, giving a titre that is too small.
 <!-- id: chem12a3-vt-7 -->
 
-Explanation:
+Explanation: One mark for choosing phenolphthalein, one for ethanoate making the equivalence point basic, one for the indicator needing to change in the steep region. Choosing an indicator because it "works with bases" is not a reason.
 
 **A876.** Any three: high purity; known, stable chemical formula; does not absorb water or react with air (not hygroscopic or deliquescent); high molar mass to reduce weighing error; readily soluble; NaOH is unsuitable because it absorbs water from the air and reacts with atmospheric CO₂ (forming Na₂CO₃), so its mass does not reliably match the amount of NaOH.
 <!-- id: chem12a3-vt-8 -->
 
-Explanation:
+Explanation: One mark per valid property (any three listed), with the NaOH explanation needed for full marks. "Pure" and "high purity" count as one property; NaOH must be linked to absorbing water or CO₂.
 
 **A877.** A. A solution whose concentration is accurately known
 <!-- id: chem12a3-vt-9 -->
@@ -4523,37 +4523,37 @@ Explanation: Most indicators are themselves weak acids or bases, so excess indic
 **A891.** Burette is rinsed with a small amount of the titrant (standard solution) [1]; pipette is rinsed with a small amount of the analyte solution it will measure [1]; conical flask is rinsed with deionised water only, because the water does not change the moles of analyte in the aliquot, whereas rinsing with analyte would add extra moles and make the titre too large [1].
 <!-- id: chem12a3-vt-23 -->
 
-Explanation:
+Explanation: One mark each for the burette (titrant), the pipette (analyte), and the flask (water) with the reason. Saying the flask should be rinsed with analyte is the classic error.
 
 **A892.** The rough titre gives an approximate end point so that later titrations can add titrant dropwise near the end point for accuracy [1]; concordant titres (within 0.10 mL) show that the results are reproducible and that random errors are small, so the mean is reliable [1].
 <!-- id: chem12a3-vt-24 -->
 
-Explanation:
+Explanation: One mark for the rough titre showing roughly where the end point is, one for concordant titres showing reproducibility. Saying concordant titres prove accuracy confuses precision with accuracy.
 
 **A893.** Accuracy is how close the result is to the true value [1]; precision is how close repeated measurements (titres) are to each other [1]; a systematic error, such as a burette not rinsed with titrant or a consistently misread meniscus, shifts all titres the same way so they are concordant (precise) but the result is wrong (inaccurate) [1].
 <!-- id: chem12a3-vt-25 -->
 
-Explanation:
+Explanation: One mark per definition, one for a systematic error giving precise but inaccurate results. Using a random error as the example does not explain precise but inaccurate results.
 
 **A894.** n(HCl) = 0.0950 × 0.02130 = 2.0235 × 10⁻³ mol = n(NH₃) in the aliquot (1:1) [1]; c(diluted) = 2.0235 × 10⁻³ ÷ 0.02500 = 0.0809 mol L⁻¹ [1]; c(original) = 0.08094 × 50 (dilution factor 500.0/10.00) = 4.05 mol L⁻¹ [1]; 4.047 × 17.0 = 68.8 g L⁻¹ [1].
 <!-- id: chem12a3-vt-26 -->
 
-Explanation:
+Explanation: One mark each for n(HCl) = n(NH₃), the diluted concentration, the dilution factor of 50, and 68.8 g L⁻¹. Using 20 as the dilution factor (500 ÷ 25) mixes up the aliquot and the original sample.
 
 **A895.** The equivalence point of a strong acid with a strong base is at pH 7, which lies within the range of bromothymol blue [1]; the pH changes very steeply (from about 3 to 11) near equivalence, so a drop of titrant moves the pH through the whole range of the indicator [1]; therefore several indicators (such as phenolphthalein or methyl orange) give a nearly identical titre, whereas a weak acid has a smaller, higher-pH steep region so only some indicators are suitable [1].
 <!-- id: chem12a3-vt-27 -->
 
-Explanation:
+Explanation: One mark for pH 7 at equivalence being in the indicator's range, one for the large steep pH jump, one for the weak acid's narrower, higher jump. Saying bromothymol blue works because it is blue misses the pH range idea.
 
 **A896.** n(H₂C₂O₄·2H₂O) = 0.6300 ÷ 126.0 = 5.000 × 10⁻³ mol, so c = 5.000 × 10⁻³ ÷ 0.1000 = 0.0500 mol L⁻¹ [1]; n(H₂C₂O₄) in aliquot = 0.0500 × 0.02000 = 1.000 × 10⁻³ mol [1]; n(NaOH) = 2 × 1.000 × 10⁻³ = 2.000 × 10⁻³ mol [1]; c(NaOH) = 2.000 × 10⁻³ ÷ 0.01940 = 0.103 mol L⁻¹ [1].
 <!-- id: chem12a3-vt-28 -->
 
-Explanation:
+Explanation: One mark each for the standard's concentration, moles in the aliquot, the 1 : 2 ratio giving moles of NaOH, and 0.103 mol L⁻¹. Ignoring the 2 in the equation halves the NaOH concentration.
 
 **A897.** Accurately weigh the required mass of the primary standard (for example by difference) [1]; dissolve it in a beaker with deionised water, then transfer the solution to the volumetric flask, rinsing the beaker and funnel into the flask [1]; add deionised water until the bottom of the meniscus sits on the calibration mark at eye level [1]; stopper and invert the flask several times to mix thoroughly [1].
 <!-- id: chem12a3-vt-29 -->
 
-Explanation:
+Explanation: One mark per step: accurate weighing, dissolving and transferring with rinsings, making up to the mark at eye level, and mixing by inversion. Dissolving the solid directly to the mark in the flask without rinsing the beaker loses solute.
 
 **A898.** 0.0460 M
 <!-- id: vce-chem12-va-c1 -->
@@ -4590,17 +4590,17 @@ Explanation: n(BaSO₄) = 0.466 ÷ 233.4 = 2.00 × 10⁻³ mol = n(SO₄²⁻); 
 **A904.** m(H₂O) = 2.50 − 1.60 = 0.90 g, n(H₂O) = 0.90 ÷ 18.0 = 0.050 mol; n(CuSO₄) = 1.60 ÷ 159.6 = 0.0100 mol; ratio H₂O : CuSO₄ = 0.050 ÷ 0.0100 ≈ 5, so x = 5 (CuSO₄·5H₂O).
 <!-- id: chem12a3-ga-6 -->
 
-Explanation:
+Explanation: One mark for moles of water, one for moles of CuSO₄, one for x = 5. Using the hydrated mass (2.50 g) to find moles of CuSO₄ is the common error.
 
 **A905.** n(BaSO₄) = 0.0583 ÷ 233.4 = 2.50 × 10⁻⁴ mol; n(SO₄²⁻) = 2.50 × 10⁻⁴ mol (1:1); m(SO₄²⁻) = 2.50 × 10⁻⁴ × 96.1 = 0.0240 g = 24.0 mg; concentration = 24.0 mg ÷ 0.2000 L = 1.20 × 10² mg L⁻¹ = 120 ppm.
 <!-- id: chem12a3-ga-7 -->
 
-Explanation:
+Explanation: One mark each for n(BaSO₄), the 1 : 1 ratio, mass of sulfate in mg, and 120 mg L⁻¹. Dividing by 200.0 instead of 0.2000 L gives a concentration 1000 times too small.
 
 **A906.** Any two with effect: the precipitate is not dried to constant mass, so the mass is too high and the result is overestimated; fine precipitate passes through the filter paper, or some precipitate stays dissolved, so the mass is too low and the result is underestimated; soluble impurities are not washed off or are co-precipitated, so the result is too high; not enough precipitating agent is added, so precipitation is incomplete and the result is too low.
 <!-- id: chem12a3-ga-8 -->
 
-Explanation:
+Explanation: One mark per error with its direction of effect, plus a mark for clearly linking each to the mass of precipitate. Naming an error without saying whether it raises or lowers the result earns only part credit.
 
 **A907.** B. converting it to a pure solid of known formula and measuring its mass
 <!-- id: chem12a3-ga-9 -->
@@ -4670,47 +4670,47 @@ Explanation: Mass of water lost = 5.00 − 4.10 = 0.90 g; % = 0.90 ÷ 5.00 × 10
 **A920.** Washing removes soluble impurities (such as excess precipitating reagent or spectator ions) that are stuck to the surface of the precipitate [1]; if left, these would dry onto the precipitate, adding mass and making the calculated amount of analyte too high [1].
 <!-- id: chem12a3-ga-22 -->
 
-Explanation:
+Explanation: One mark for removing soluble impurities from the precipitate surface, one for these otherwise adding mass and raising the result. Saying washing removes the precipitate's water confuses washing with drying.
 
 **A921.** Accurately weigh the sample and dissolve it in distilled water [1]; add excess silver nitrate solution so that all chloride ions precipitate as AgCl [1]; filter the mixture and wash the precipitate with distilled water [1]; dry the precipitate to constant mass, weigh it and use the mole ratio n(Cl⁻) = n(AgCl) to calculate the percentage of chloride [1].
 <!-- id: chem12a3-ga-23 -->
 
-Explanation:
+Explanation: One mark per step: weighing and dissolving, adding excess AgNO₃, filtering and washing, drying to constant mass and calculating. Leaving out "excess" or "constant mass" are the usual lost marks.
 
 **A922.** n(AgCl) = 2.868 ÷ 143.4 = 0.02000 mol [1]; n(NaCl) = n(AgCl) = 0.02000 mol (1:1 ratio) [1]; m(NaCl) = 0.02000 × 58.5 = 1.170 g [1]; % NaCl = 1.170 ÷ 1.250 × 100 = 93.6 % [1].
 <!-- id: chem12a3-ga-24 -->
 
-Explanation:
+Explanation: One mark each for n(AgCl), the 1 : 1 ratio, m(NaCl) = 1.170 g, and 93.6%. Dividing the AgCl mass by the sample mass skips the mole conversion.
 
 **A923.** n(CaCO₃) = 0.350 ÷ 100.1 = 3.50 × 10⁻³ mol [1]; n(Ca²⁺) = n(CaCO₃) = 3.50 × 10⁻³ mol (1:1) [1]; c(Ca²⁺) = 3.50 × 10⁻³ ÷ 0.0250 = 0.140 mol L⁻¹ [1].
 <!-- id: chem12a3-ga-25 -->
 
-Explanation:
+Explanation: One mark for n(CaCO₃), one for the 1 : 1 ratio, one for 0.140 mol L⁻¹ using 0.0250 L. Using 25.0 L as the volume is the usual slip.
 
 **A924.** m(H₂O) = 4.92 − 2.40 = 2.52 g, so n(H₂O) = 2.52 ÷ 18.0 = 0.140 mol [1]; n(MgSO₄) = 2.40 ÷ 120.4 = 0.0199 mol [1]; ratio H₂O : MgSO₄ = 0.140 ÷ 0.0199 ≈ 7, so x = 7 (MgSO₄·7H₂O) [1].
 <!-- id: chem12a3-ga-26 -->
 
-Explanation:
+Explanation: One mark for moles of water, one for moles of MgSO₄, one for x = 7. Rounding 7.02 down to 6, or dividing masses instead of moles, gives the wrong formula.
 
 **A925.** Not all of the analyte ions are precipitated, because the precipitating agent is the limiting reactant [1]; the mass of precipitate is lower than it should be, so the calculated mass of analyte is too low [1].
 <!-- id: chem12a3-ga-27 -->
 
-Explanation:
+Explanation: One mark for not all analyte precipitating because the agent is limiting, one for the result being too low. Saying the result is too high reverses the effect.
 
 **A926.** The mass is still decreasing, so the precipitate has not reached constant mass and still contains water [1]; the student should reheat the precipitate and cool it in a desiccator to prevent water being reabsorbed [1]; then reweigh, repeating until two successive masses agree [1].
 <!-- id: chem12a3-ga-28 -->
 
-Explanation:
+Explanation: One mark for recognising the mass is still falling (water remains), one for reheating and cooling in a desiccator, one for repeating until two masses agree. Taking the last mass as the answer loses all marks.
 
 **A927.** It must be very insoluble, so that almost none is lost in the filtrate or during washing [1]; it must have a known formula (composition), so that the amount of analyte can be calculated from its mass [1].
 <!-- id: chem12a3-ga-29 -->
 
-Explanation:
+Explanation: One mark for very low solubility (little lost), one for a known formula (so analyte can be calculated). Saying the precipitate should be brightly coloured is not a requirement.
 
 **A928.** n(AgCl) = 0.0287 ÷ 143.4 = 2.00 × 10⁻⁴ mol [1]; n(Cl⁻) = n(AgCl) = 2.00 × 10⁻⁴ mol (1:1) [1]; m(Cl⁻) = 2.00 × 10⁻⁴ × 35.5 = 7.10 × 10⁻³ g = 7.10 mg [1]; concentration = 7.10 mg ÷ 0.2500 L = 28.4 mg L⁻¹ [1].
 <!-- id: chem12a3-ga-30 -->
 
-Explanation:
+Explanation: One mark each for n(AgCl), the 1 : 1 ratio, mass of chloride in mg, and 28.4 mg L⁻¹. Using 143.4 instead of 35.5 for the chloride mass gives the mass of AgCl, not chloride.
 
 **A929.** D. 11.7 g
 <!-- id: chem12a3-ga-31 -->
@@ -4752,17 +4752,17 @@ Explanation: UV and visible photons have the right energy to promote electrons t
 **A936.** The calibration is linear with slope 0.11 ÷ 2.0 = 0.055 per mg L⁻¹; diluted sample c = 0.15 ÷ 0.055 = 2.7 mg L⁻¹; dilution factor 50.0 ÷ 5.0 = 10, so original = 27 mg L⁻¹.
 <!-- id: chem12a3-cu-6 -->
 
-Explanation:
+Explanation: One mark for the calibration slope, one for the diluted concentration of about 2.7 mg L⁻¹, one for multiplying by 10 to get 27 mg L⁻¹. Forgetting the dilution factor is the most common lost mark.
 
 **A937.** At λmax the absorbance changes most for a given change in concentration, giving the greatest sensitivity and the lowest detection limit; the absorption peak is flattest there, so small shifts in wavelength have little effect on readings, which improves precision (it may also reduce interference from other species).
 <!-- id: chem12a3-cu-7 -->
 
-Explanation:
+Explanation: One mark for greatest sensitivity (largest absorbance change per concentration), one for the flat peak reducing the effect of small wavelength shifts. Saying λmax is chosen because the colour is brightest is too vague.
 
 **A938.** Absorbance depends on the instrument, wavelength, cuvette path length and the analyte, so the relationship between absorbance and concentration must be found under the same conditions; the curve converts sample absorbance into concentration; the relationship is only known to be linear over the range measured, and at high concentrations it may stop being linear, so extrapolating beyond the standards is unreliable.
 <!-- id: chem12a3-cu-8 -->
 
-Explanation:
+Explanation: One mark for absorbance depending on the instrument and conditions, one for the curve converting absorbance to concentration, one for linearity only being known within the standards. Saying standards are needed "to check the machine" is too vague.
 
 **A939.** B. 400–700 nm
 <!-- id: chem12a3-cu-9 -->
@@ -4832,47 +4832,47 @@ Explanation: UV radiation has wavelengths below about 400 nm, and energy is inve
 **A952.** Use c₁V₁ = c₂V₂: V₁ = 20 × 100.0 ÷ 100 = 20 mL of stock required [1]. Measure 20.0 mL of the stock accurately using a pipette (or burette) and transfer it to a 100.0 mL volumetric flask [1]. Add deionised water up to the mark, stopper and invert several times to mix thoroughly [1].
 <!-- id: chem12a3-cu-22 -->
 
-Explanation:
+Explanation: One mark for V₁ = 20 mL from c₁V₁ = c₂V₂, one for accurate transfer to a volumetric flask, one for making up to the mark and mixing. Adding 80 mL of water by measuring cylinder is less accurate and may lose the method mark.
 
 **A953.** The calibration is linear through the origin with a slope of 0.24 per mmol L⁻¹ (0.12 ÷ 0.50) [1]. c = 0.30 ÷ 0.24 = 1.25 mmol L⁻¹ [1]. n = 1.25 × 10⁻³ mol L⁻¹ × 0.0250 L = 3.1 × 10⁻⁵ mol [1].
 <!-- id: chem12a3-cu-23 -->
 
-Explanation:
+Explanation: One mark for the slope (0.24 per mmol L⁻¹), one for 1.25 mmol L⁻¹, one for 3.1 × 10⁻⁵ mol. Forgetting to convert mmol to mol or mL to L leaves the answer off by 1000.
 
 **A954.** The reagent reacts with the analyte to form a coloured species that absorbs in the visible region, so absorbance can be measured [1]. The reagent is added in excess/fixed amounts so that all the analyte reacts and the colour intensity (absorbance) is proportional to the analyte concentration [1].
 <!-- id: chem12a3-cu-24 -->
 
-Explanation:
+Explanation: One mark for forming a coloured species that absorbs visible light, one for adding reagent in excess or fixed amounts so absorbance is proportional to analyte. Saying the reagent "makes the analyte visible" without absorbance is weaker.
 
 **A955.** The absorbance is no longer proportional to concentration at high concentrations, so the calibration is unreliable beyond the linear range and concentrations cannot be read accurately [1]. The sample should be diluted by a known factor so that its absorbance falls within the linear range, then the dilution factor is applied to the result [1].
 <!-- id: chem12a3-cu-25 -->
 
-Explanation:
+Explanation: One mark for absorbance no longer being proportional to concentration, one for diluting the sample into the linear range and applying the factor. Extrapolating the curve is the wrong fix.
 
 **A956.** Concentration of diluted solution = 0.48 ÷ 0.040 = 12 mg L⁻¹ [1]. Dilution factor = 100.0 ÷ 1.00 = 100, so the 250.0 mL solution is 1200 mg L⁻¹ [1]. Mass of Cu = 1200 mg L⁻¹ × 0.2500 L = 300 mg [1]. % Cu = 300 ÷ 500 × 100 = 60% [1].
 <!-- id: chem12a3-cu-26 -->
 
-Explanation:
+Explanation: One mark each for 12 mg L⁻¹, scaling by 100 to 1200 mg L⁻¹, mass of copper 300 mg, and 60%. Leaving out either dilution step, or mixing mg and g, are the common errors.
 
 **A957.** Rinse the cuvette with a small amount of the solution to be measured, and avoid air bubbles in the light path [1]. Wipe the clear faces clean and handle only by the frosted sides; place the cuvette in the same orientation each time [1].
 <!-- id: chem12a3-cu-27 -->
 
-Explanation:
+Explanation: One mark per precaution. Fingerprints, bubbles, orientation and rinsing with the sample are all accepted; "be careful" is not a precaution.
 
 **A958.** White light contains all visible wavelengths, and the solution absorbs light of some wavelengths (mainly green, around 530 nm) as electrons are promoted to higher energy levels [1]. The remaining wavelengths (red and blue/violet) are transmitted [1]. The transmitted light combines to give the complementary colour, so the solution appears purple [1].
 <!-- id: chem12a3-cu-28 -->
 
-Explanation:
+Explanation: One mark for absorbing some wavelengths (mainly green), one for the rest being transmitted, one for the transmitted light giving the purple colour. Saying the solution absorbs purple light reverses the idea.
 
 **A959.** Absorbance is directly proportional to the concentration of the absorbing species [1]. Absorbance is also directly proportional to the path length of the cuvette [1].
 <!-- id: chem12a3-cu-29 -->
 
-Explanation:
+Explanation: One mark for absorbance being directly proportional to concentration, one for being directly proportional to path length. Saying absorbance falls with path length is wrong.
 
 **A960.** Prepare standard solutions of known Cu²⁺ concentration and measure their absorbance at the wavelength of maximum absorbance [1]; plot absorbance against concentration to give a straight-line calibration curve [1]; measure the absorbance of the sample (diluting if it is out of range) and read its concentration from the curve, allowing for any dilution [1].
 <!-- id: chem12a3-cu-30 -->
 
-Explanation:
+Explanation: One mark for preparing and measuring standards at λmax, one for plotting the calibration curve, one for reading the sample and allowing for dilution. Leaving out the standards misses the point of a calibration curve.
 
 **A961.** 45 mg/L
 <!-- id: vce-chem12-uv-c1 -->
@@ -4909,17 +4909,17 @@ Explanation: [H₃O⁺] = 10⁻ᵖᴴ, so the ratio is 10⁻⁸·¹ ÷ 10⁻⁸�
 **A967.** CO₂(g) ⇌ CO₂(aq); CO₂(aq) + H₂O(l) ⇌ H₂CO₃(aq); H₂CO₃(aq) + H₂O(l) ⇌ HCO₃⁻(aq) + H₃O⁺(aq), and the rise in [H₃O⁺] lowers the pH (some HCO₃⁻ also ionises further to CO₃²⁻ and H₃O⁺).
 <!-- id: chem12a3-go-6 -->
 
-Explanation:
+Explanation: One mark for CO₂ dissolving, one for forming carbonic acid, one for ionisation producing H₃O⁺ and lowering pH. Leaving out states, or using single arrows for these reversible steps, may lose marks.
 
 **A968.** Shells form by Ca²⁺(aq) + CO₃²⁻(aq) → CaCO₃(s), which needs a good supply of carbonate ions; extra H₃O⁺ from dissolved CO₂ converts carbonate to hydrogencarbonate (H₃O⁺(aq) + CO₃²⁻(aq) → HCO₃⁻(aq) + H₂O(l)), so less CO₃²⁻ is available and shell building costs organisms more energy; at lower pH existing shells can dissolve: CaCO₃(s) + H₃O⁺(aq) → Ca²⁺(aq) + HCO₃⁻(aq) + H₂O(l).
 <!-- id: chem12a3-go-7 -->
 
-Explanation:
+Explanation: One mark for the shell-forming equation needing carbonate, one for H₃O⁺ converting carbonate to hydrogencarbonate, one for existing shells dissolving. Saying acid directly destroys calcium is too vague.
 
 **A969.** The natural greenhouse effect is warming from naturally occurring greenhouse gases that keeps Earth's average temperature about 33 °C warmer than it would be otherwise; the enhanced greenhouse effect is the additional warming caused by human activities (fossil fuel combustion, land clearing, agriculture) raising greenhouse gas concentrations; methane absorbs infrared radiation far more effectively per molecule than CO₂ (a global warming potential of roughly 25–30 times CO₂ over 100 years), so emissions from livestock, landfill and gas leaks have a large effect.
 <!-- id: chem12a3-go-8 -->
 
-Explanation:
+Explanation: One mark for the natural effect, one for the enhanced effect being human-caused, one for methane absorbing infrared radiation much more strongly per molecule. Saying methane has a higher concentration than CO₂ is wrong.
 
 **A970.** A. −18 °C
 <!-- id: chem12a3-go-9 -->
@@ -4989,17 +4989,17 @@ Explanation: CO₂-e = 2.0 × 28 = 56 t. Dividing by 28 reverses the relationshi
 **A983.** [H₃O⁺] = 10⁻ᵖᴴ, so initial [H₃O⁺] = 10⁻⁸·² = 6.3 × 10⁻⁹ M [1]; final [H₃O⁺] = 10⁻⁷·⁹ = 1.3 × 10⁻⁸ M [1]; the ratio is 10⁰·³ ≈ 2.0, so [H₃O⁺] doubles [1].
 <!-- id: chem12a3-go-22 -->
 
-Explanation:
+Explanation: One mark for each [H₃O⁺] value from 10⁻ᵖᴴ, one for a factor of about 2. Saying [H₃O⁺] falls because pH falls reverses the relationship.
 
 **A984.** CO₂: burning fossil fuels (or land clearing) [1]; CH₄: livestock digestion, landfill or rice paddies (or gas leaks) [1]; N₂O: use of nitrogen-based fertilisers (or some industrial processes) [1].
 <!-- id: chem12a3-go-23 -->
 
-Explanation:
+Explanation: One mark per gas with a matching activity. Giving "pollution" or "cars" for every gas is too vague to earn marks for CH₄ and N₂O.
 
 **A985.** C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l) [1]; n(C₃H₈) = 5.00 ÷ 44.0 = 0.114 mol [1]; n(CO₂) = 3 × 0.1136 = 0.341 mol [1]; V(CO₂) = 0.341 × 24.8 = 8.45 L [1].
 <!-- id: chem12a3-go-24 -->
 
-Explanation:
+Explanation: One mark each for the balanced equation, n(C₃H₈), the 1 : 3 ratio, and 8.45 L. Forgetting the factor of three gives a volume a third too small.
 
 **A986.** C. 44.0 g
 <!-- id: chem12a3-go-25 -->
@@ -5019,17 +5019,17 @@ Explanation: H₃O⁺ reacts with CO₃²⁻ to form HCO₃⁻, lowering [CO₃�
 **A989.** The dissolving of CO₂ is exothermic: CO₂(g) ⇌ CO₂(aq), ΔH < 0 [1]; a rise in temperature favours the endothermic (reverse) reaction, so the equilibrium shifts left and less CO₂ stays dissolved [1]; less CO₂ is absorbed by the oceans, so more remains in the atmosphere, strengthening the enhanced greenhouse effect [1].
 <!-- id: chem12a3-go-28 -->
 
-Explanation:
+Explanation: One mark for dissolving being exothermic, one for higher temperature shifting the equilibrium left, one for more CO₂ staying in the atmosphere. Saying warm water "boils off" CO₂ is not a Le Chatelier explanation.
 
 **A990.** CO₂-e from methane = 150 × 28 = 4200 t [1]; CO₂-e from nitrous oxide = 4.0 × 265 = 1060 t [1]; total = 4200 + 1060 = 5260 t (5.3 × 10³ t) CO₂-equivalent [1].
 <!-- id: chem12a3-go-29 -->
 
-Explanation:
+Explanation: One mark for methane's CO₂-e, one for nitrous oxide's CO₂-e, one for the total of 5260 t. Adding the masses before multiplying by the GWPs gives a meaningless number.
 
 **A991.** C(s) + O₂(g) → CO₂(g) [1]; n(C) = 1.00 × 10⁶ ÷ 12.0 = 8.33 × 10⁴ mol = n(CO₂) [1]; m(CO₂) = 8.33 × 10⁴ × 44.0 = 3.67 × 10⁶ g (3.67 × 10³ kg) [1]; V(CO₂) = 8.33 × 10⁴ × 24.8 = 2.07 × 10⁶ L [1].
 <!-- id: chem12a3-go-30 -->
 
-Explanation:
+Explanation: One mark each for the equation, n(C) in mol from kg converted to g, the mass of CO₂, and the volume at SLC. Forgetting to convert kg to g makes every later value 1000 times too small.
 
 **A992.** A. CO₂ dissolves to form carbonic acid; the extra H⁺ reacts with carbonate ions, lowering [CO₃²⁻]
 <!-- id: vce-chem12-gg-c1 -->
