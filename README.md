@@ -201,6 +201,8 @@ This runs the 21 mastery tests below, the maths-formatting tests, and `tests/kat
 - **Groups and readiness:** group mastery and exam readiness are calculated correctly.
 - **Snapshots:** saved and replaced as described.
 
+Browser smoke tests in `tests/e2e/` load the real site in Chromium (a shared quiz, a subtopic sprint and every page). They need Playwright: `npm install --no-save playwright && npx playwright install chromium`, then `node --test tests/e2e/*.test.mjs`. CI runs them as a separate job.
+
 ## Writing maths in questions
 
 - **Unicode:** most maths is plain Unicode (x², √, ×, −, ≤), which needs nothing special.
