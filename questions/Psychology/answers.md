@@ -36,17 +36,17 @@ Explanation: Each injury differs in location, extent and the person's prior hist
 **A6.** Similarity: both are non-invasive (do not require surgery) and can be used with healthy participants to study brain activity during tasks (1); Difference: fMRI has high spatial resolution because it detects blood oxygen changes in specific regions, whereas EEG has poor spatial resolution (1); EEG has high temporal resolution (milliseconds) whereas fMRI has lower temporal resolution because blood flow changes are slower (1).
 <!-- id: psych12a1-appr-6 -->
 
-Explanation:
+Explanation: One mark for a genuine similarity such as both being non-invasive, then one mark for each side of the comparison: fMRI wins on spatial resolution, EEG on temporal resolution. Students often state only one technique's property, which is a description rather than a difference.
 
 **A7.** (a) The participant would say they saw 'key' (1); (b) The right visual field is processed by the left hemisphere, which controls speech, so the word 'key' can be named (1); the left visual field is processed by the right hemisphere, which lacks language production, and the corpus callosum cannot transfer the information so 'ring' cannot be verbalised (1).
 <!-- id: psych12a1-appr-7 -->
 
-Explanation:
+Explanation: Part (a) needs the word 'key'. Part (b) earns one mark for linking the right visual field to the speech-dominant left hemisphere and one for explaining that 'ring' stays in the right hemisphere because the corpus callosum is cut. Mixing up which field goes to which hemisphere loses both explanation marks.
 
 **A8.** Technique: fMRI (or PET) (1); Strength: shows which specific regions have increased blood flow/oxygen use during the task, with good spatial resolution (1); Limitation: expensive, participant must lie still in a scanner, and poor temporal resolution so it cannot show rapid changes (1). Accept a justified alternative such as EEG if its strength and limitation are correct.
 <!-- id: psych12a1-appr-8 -->
 
-Explanation:
+Explanation: Name a functional technique for the first mark. The strength must connect to the aim of locating active regions, and the limitation must be specific to that technique. Naming a structural scan such as CT loses the first mark and usually the justification too.
 
 **A9.** A. the left frontal lobe
 <!-- id: psych12a1-appr-9 -->
@@ -131,52 +131,52 @@ Explanation: The corpus callosum is a large bundle of nerve fibres connecting th
 **A25.** Case study: an in-depth investigation of one person or a small group with naturally occurring brain damage or a condition, in which the researcher does not manipulate variables [1]; Experiment: the researcher manipulates an independent variable under controlled conditions, usually with a control group, to establish cause and effect [1].
 <!-- id: psych12a1-appr-25 -->
 
-Explanation:
+Explanation: One mark for each approach, and each must include its defining feature: the case study studies naturally occurring conditions without manipulation, while the experiment manipulates an independent variable under control. Saying only that case studies use fewer people misses the key distinction.
 
 **A26.** Informed consent: participants, or a legally recognised substitute if their capacity is impaired, must understand and agree to take part [1]; this is important because people with brain injuries may have reduced ability to make decisions, so their rights must be protected [1].
 <!-- id: psych12a1-appr-26 -->
 
-Explanation:
+Explanation: Name the consideration for the first mark, then explain why it matters for this particular group of participants for the second. A generic definition of informed consent without linking it to impaired decision-making capacity usually earns only one mark.
 
 **A27.** (a) fMRI [1], as it detects changes in blood oxygenation that indicate which regions are active during the task, with good spatial resolution [1]; (b) MRI (or CT) [1], as it shows the brain's structure in detail so abnormalities can be identified, and MRI does not use ionising radiation [1].
 <!-- id: psych12a1-appr-27 -->
 
-Explanation:
+Explanation: Four marks: a technique and a reason for each purpose. Part (a) needs a functional method because the aim is activity; part (b) needs a structural method because the aim is anatomy. Recommending fMRI for both, or giving reasons that don't fit the purpose, loses marks.
 
 **A28.** Computed tomography (CT) [1].
 <!-- id: psych12a1-appr-28 -->
 
-Explanation:
+Explanation: The full name or the abbreviation CT earns the mark. Don't confuse it with PET, which uses a radioactive tracer, or MRI, which uses magnetic fields and radio waves rather than X-rays.
 
 **A29.** Stimulating a specific area and recording the movement or sensation the patient reported links that area to a function [1]; limitation: it is only possible in the small number of patients undergoing surgery, so the sample is limited and may not be representative [1].
 <!-- id: psych12a1-appr-29 -->
 
-Explanation:
+Explanation: First mark: stimulate a point on the cortex and record the patient's reported response, linking that region to a function. Second mark: a valid limitation, such as the small, unrepresentative surgical sample. Describing surgery without explaining how function was identified misses the first mark.
 
 **A30.** The finding is correlational: it shows an association between activity and the task, not cause and effect [1]; the activity could be incidental or a consequence of the task, so evidence such as lesions or stimulation is needed to show necessity [1].
 <!-- id: psych12a1-appr-30 -->
 
-Explanation:
+Explanation: First mark for identifying the evidence as correlational. Second mark for explaining that activity could be incidental, so lesion or stimulation evidence is needed to show the region is necessary. Simply restating that correlation is not causation without applying it earns one mark at most.
 
 **A31.** fMRI does not use a radioactive tracer, so the participant is not exposed to radiation and can be scanned repeatedly [1].
 <!-- id: psych12a1-appr-31 -->
 
-Explanation:
+Explanation: The mark comes from linking the absence of a radioactive tracer to safe repeated scanning. Answers that only mention better spatial resolution or cost don't address scanning the same person several times.
 
 **A32.** After removal of the hippocampus, H.M. could not form new long-term (declarative) memories, suggesting the hippocampus is needed for memory formation [1]; limitation: this is a single case, and the surgical damage extended beyond the hippocampus, so the conclusion may not generalise [1].
 <!-- id: psych12a1-appr-32 -->
 
-Explanation:
+Explanation: One mark for what H.M. could no longer do (form new declarative long-term memories) and its implication for the hippocampus. One for a limitation such as single-case generalisation or damage extending beyond the hippocampus. Saying he lost all memory is inaccurate and loses the first mark.
 
 **A33.** Structural techniques show the anatomy of the brain, such as CT or MRI [1]; functional techniques show activity or processes in the brain, such as fMRI or PET [1]; functional techniques are used to link regions to tasks, whereas structural techniques are used to identify damage or abnormalities [1].
 <!-- id: psych12a1-appr-33 -->
 
-Explanation:
+Explanation: Award a mark for structural with a correct example, a mark for functional with a correct example, and a mark for contrasting what each is used for. Listing PET as structural or CT as functional is the most common way to drop a mark.
 
 **A34.** Strength: case studies provide detailed, in-depth information about the effects of specific injuries, which may be rare and cannot be deliberately produced in humans [1]; they can suggest hypotheses about the role of particular regions [1]; limitation: each injury differs in location, extent and the person's prior functioning, so findings may not generalise [1]; the researcher cannot control the damage, so cause and effect cannot be firmly established [1].
 <!-- id: psych12a1-appr-34 -->
 
-Explanation:
+Explanation: Two marks for a strength developed with explanation, two for a limitation developed with explanation. Evaluation means weighing, so each point needs its consequence, not just a label. A list of four short points without reasoning will cap at about two marks.
 
 **A35.** B. It has poor spatial resolution, so the source of activity is hard to locate precisely
 <!-- id: psych12a1-appr-35 -->
@@ -196,12 +196,12 @@ Explanation: Replication with a larger, independent sample tests whether a resul
 **A38.** CT has good spatial resolution and shows the brain's structure in detail [1]; CT produces a static image and has poor temporal resolution, so it cannot track changes over time [1]; EEG has good temporal resolution, recording changes within milliseconds, but poor spatial resolution [1]
 <!-- id: psych12a1-appr-38 -->
 
-Explanation:
+Explanation: Three marks: CT's strong spatial resolution, CT's weak temporal resolution because the image is static, and EEG's opposite profile. Answers that discuss only one technique, or confuse spatial with temporal, lose marks.
 
 **A39.** The control group receives no lesion (or a sham operation) and shows normal performance, providing a baseline for comparison [1]; any difference between the groups can then be attributed to the lesion rather than to other factors [1]
 <!-- id: psych12a1-appr-39 -->
 
-Explanation:
+Explanation: First mark for saying what the control group receives (no lesion or a sham operation) and that it gives a baseline. Second mark for explaining that differences can then be attributed to the lesion. Saying only 'for comparison' is too vague for full marks.
 
 **A40.** C. fMRI, because it detects changes in blood oxygen linked to neural activity
 <!-- id: vce-psych12-ab-c1 -->
@@ -238,17 +238,17 @@ Explanation: The corpus callosum allows communication between the hemispheres. E
 **A46.** Accept two well-justified structures, e.g. temporal lobe (involved in recognising faces/auditory and object recognition) (1+1); amygdala (processes fear and emotional responses, so reduced fear suggests damage) (1+1). Each structure named (1) and linked to its function (1).
 <!-- id: psych12a1-stru-6 -->
 
-Explanation:
+Explanation: Each structure earns one mark for being named and one for the matching function linked to the symptom. Other well-justified pairings can be accepted. A common error is naming the occipital lobe for face recognition when vision is intact, which ignores the scenario.
 
 **A47.** Frontal lobe: involved in voluntary movement (motor cortex), planning, decision-making, reasoning, judgement and personality (1-2); Example: damage to the prefrontal cortex may lead to impulsive behaviour, poor judgement or changes in personality/emotional regulation (1).
 <!-- id: psych12a1-stru-7 -->
 
-Explanation:
+Explanation: Up to two marks for describing frontal lobe roles such as voluntary movement and higher-order thinking. One mark for an example behaviour change from prefrontal damage. Answers that describe only movement, or give a vague 'acts differently' example, lose marks.
 
 **A48.** Hippocampus: forms new explicit/declarative memories and is involved in spatial memory (1); Amygdala: processes emotions, especially fear and aggression, and adds emotional significance to memories (1).
 <!-- id: psych12a1-stru-8 -->
 
-Explanation:
+Explanation: One mark for each structure's function, written so the contrast is clear: the hippocampus forms explicit memories, while the amygdala handles emotion, especially fear. Saying both 'deal with memory' without distinguishing them earns nothing.
 
 **A49.** A. occipital lobe
 <!-- id: psych12a1-stru-9 -->
@@ -343,62 +343,62 @@ Explanation: The central sulcus separates the frontal lobe from the parietal lob
 **A67.** Body parts requiring fine, precise movement have a larger representation in the motor cortex [1]
 <!-- id: psych12a1-stru-27 -->
 
-Explanation:
+Explanation: The mark needs the link between representation size and the precision of movement, not size of the body part. Saying fingers and lips are 'more important' without mentioning fine motor control is too vague.
 
 **A68.** Temporal lobe [1]
 <!-- id: psych12a1-stru-28 -->
 
-Explanation:
+Explanation: The temporal lobe earns the mark. Students often confuse Wernicke's area with Broca's area, which is in the frontal lobe.
 
 **A69.** Motor pathways cross over in the lower brainstem, so each hemisphere controls the opposite side of the body [1]; the right motor cortex therefore controls the left side of the body, so the left side is weakened [1]
 <!-- id: psych12a1-stru-29 -->
 
-Explanation:
+Explanation: One mark for the contralateral principle, and one for applying it to this case: right cortex damaged, so left side weak. Stating 'the brain is crossed' without applying it to the right motor cortex usually earns only one mark.
 
 **A70.** The cerebellum fine-tunes movement, coordinating timing and balance as the skill is practised [1]; with repetition, movements become smoother and more automatic [1]
 <!-- id: psych12a1-stru-30 -->
 
-Explanation:
+Explanation: First mark: the cerebellum coordinates timing, balance and fine adjustment of movement. Second mark: practice makes the movement smoother and more automatic. Attributing the skill to the motor cortex alone, without the cerebellum's coordinating role, misses the point.
 
 **A71.** The hypothalamus contains a group of cells (the suprachiasmatic nucleus) that acts as the body's internal clock [1]; it uses light signals from the eyes to regulate daily rhythms of sleepiness and alertness [1]
 <!-- id: psych12a1-stru-31 -->
 
-Explanation:
+Explanation: One mark for identifying the suprachiasmatic nucleus in the hypothalamus as the body's internal clock. One for explaining that it uses light input from the eyes to time sleepiness and alertness. Confusing it with the pineal gland alone loses a mark.
 
 **A72.** Auditory pathways are bilateral, so each ear sends signals to both auditory cortices [1]; the right temporal lobe, which is undamaged, still receives input from both ears [1]
 <!-- id: psych12a1-stru-32 -->
 
-Explanation:
+Explanation: First mark: auditory input from each ear reaches both hemispheres. Second mark: the undamaged right temporal lobe still processes sound from both ears. Answers using the contralateral rule for vision or movement get this wrong.
 
 **A73.** The left visual field is processed by the right hemisphere [1]; the right hemisphere controls the left hand, so the patient can point to or pick up a key with the left hand [1]; the patient cannot say 'key' aloud because the information cannot cross the severed corpus callosum to the left hemisphere's language areas [1]
 <!-- id: psych12a1-stru-33 -->
 
-Explanation:
+Explanation: Three steps, a mark each: left visual field goes to the right hemisphere; the right hemisphere controls the left hand, so it can select the key; the word can't be spoken because the information can't cross to left-hemisphere language areas. Reversing hemispheres loses most marks.
 
 **A74.** The hippocampus is involved in spatial memory and navigation [1]; the larger hippocampus suggests that learning and storing detailed spatial maps is associated with changes in its structure [1]; the study is correlational, so it cannot prove that the training caused the enlargement [1]
 <!-- id: psych12a1-stru-34 -->
 
-Explanation:
+Explanation: One mark for the hippocampus's role in spatial memory, one for linking learning to structural change, and one for noting the correlational limitation. Claiming the study proves that driving caused growth loses the third mark.
 
 **A75.** Myelin is a fatty insulating sheath that wraps around axons [1]; it allows the electrical impulse to jump between gaps in the sheath, which is faster than travelling along the whole axon [1]; so messages travel more quickly between brain regions [1]
 <!-- id: psych12a1-stru-35 -->
 
-Explanation:
+Explanation: A mark for describing myelin as insulation around axons, a mark for impulses jumping between gaps (nodes), and a mark for the result: faster communication between regions. Saying myelin 'carries' the message is a common misconception.
 
 **A76.** Medulla oblongata: controls automatic functions such as breathing and heart rate [1]; Cerebellum: coordinates balance and smooth voluntary movement [1]; Damage to the medulla can disrupt breathing and heart rate, which are essential for survival [1]; Cerebellum damage affects coordination but does not directly control vital functions, so it is less immediately life-threatening [1]
 <!-- id: psych12a1-stru-36 -->
 
-Explanation:
+Explanation: One function for each structure earns two marks. The final two marks need a comparison: medulla damage threatens survival because breathing and heart rate depend on it, while cerebellar damage affects coordination but not vital functions. Answers that skip the comparison cap at two.
 
 **A77.** The amygdala detects the threat and triggers a rapid fear response [1]; it sends signals that produce physiological arousal and an immediate reaction [1]; the prefrontal cortex evaluates the situation and sends regulatory signals that can dampen the amygdala's response [1]; this allows the person to respond to the threat in a controlled rather than impulsive way [1]
 <!-- id: psych12a1-stru-37 -->
 
-Explanation:
+Explanation: Award marks for the amygdala's rapid detection, the resulting physiological arousal, the prefrontal cortex's evaluation and dampening, and the controlled response that follows. Describing both structures separately without showing how one regulates the other usually loses the last two marks.
 
 **A78.** Frontal lobe: voluntary movement, planning and decision-making [1]; Parietal lobe: processing touch, pain and temperature [1]; Temporal lobe: auditory processing and object recognition [1]; Occipital lobe: visual processing [1]
 <!-- id: psych12a1-stru-38 -->
 
-Explanation:
+Explanation: One mark per lobe, each needing a correct name and a matching function. Swapping the parietal and temporal functions, or giving the occipital lobe hearing, are the commonest mistakes.
 
 **A79.** B. Pons
 <!-- id: psych12a1-stru-39 -->
@@ -440,17 +440,17 @@ Explanation: Sprouting is the growth of new nerve endings and synaptic connectio
 **A86.** Neuroplasticity is the brain's ability to change its structure and function in response to experience (1); repeated practice repeatedly activates the same neural pathways, strengthening synaptic connections through long-term potentiation (1); new synaptic connections may form (sprouting) while unused connections weaken or are pruned, making the neural network more efficient so skills improve (1).
 <!-- id: psych12a1-neur-6 -->
 
-Explanation:
+Explanation: Award a mark for defining neuroplasticity, one for repeated practice strengthening synapses (LTP), and one for sprouting or pruning making the network more efficient. Answers that say 'the brain gets better' without naming a mechanism earn only the definition mark.
 
 **A87.** Changes (any two): synaptic pruning of unused connections; myelination increasing the speed of neural transmission; ongoing development of the prefrontal cortex; limbic system maturing earlier (1 for two changes identified); Link: the prefrontal cortex, responsible for judgement and impulse control, is still developing while the limbic system (reward and emotion) is highly active, so adolescents may be more prone to risk-taking (2).
 <!-- id: psych12a1-neur-7 -->
 
-Explanation:
+Explanation: One mark for identifying two adolescent changes. Two marks for the link: an immature prefrontal cortex for judgement alongside a highly active reward system explains risk-taking. Naming the changes without explaining the imbalance gets one mark.
 
 **A88.** LTP: long-lasting strengthening of synapses after frequent/repeated stimulation, making transmission more efficient (1); LTD: long-lasting weakening of synaptic connections after infrequent or low stimulation, which can lead to the connection being pruned (1).
 <!-- id: psych12a1-neur-8 -->
 
-Explanation:
+Explanation: One mark each, and each must include the trigger and the effect: LTP is strengthening after frequent stimulation, LTD is weakening after infrequent stimulation. Defining only one of them, or omitting what causes each, loses a mark.
 
 **A89.** A. change its structure and function in response to experience
 <!-- id: psych12a1-neur-9 -->
@@ -540,52 +540,52 @@ Explanation: The brain keeps changing throughout life, though young brains are g
 **A106.** Frequently used synaptic connections can be strengthened, or new connections can form (sprouting) [1]
 <!-- id: psych12a1-neur-26 -->
 
-Explanation:
+Explanation: Either strengthening of frequently used synapses or formation of new connections earns the mark. Answers claiming new neurons grow in large numbers are inaccurate.
 
 **A107.** The neural pathways for the skill are used less, so their synaptic connections are weakened and some are pruned [1]; without repeated activation the network becomes less efficient, so movements are slower and less accurate [1]
 <!-- id: psych12a1-neur-27 -->
 
-Explanation:
+Explanation: First mark: reduced use weakens and prunes the synaptic connections for the skill. Second mark: the network becomes less efficient, so performance declines. Blaming only the knee injury or muscle loss ignores the neuroplasticity explanation the question asks for.
 
 **A108.** Myelin insulates axons, which speeds the transmission of nerve impulses [1]; faster and more reliable signals between the brain and muscles improve the timing and coordination of the movement [1]
 <!-- id: psych12a1-neur-28 -->
 
-Explanation:
+Explanation: One mark for myelin speeding impulse transmission, one for linking faster signals to better timing and coordination of the spike. Answers that describe myelin without applying it to the sporting skill lose the second mark.
 
 **A109.** The study is correlational, so it shows an association rather than proving that navigation experience caused the difference [1]; people with stronger spatial abilities may have been more likely to choose taxi driving, so pre-existing differences may explain the result [1]
 <!-- id: psych12a1-neur-29 -->
 
-Explanation:
+Explanation: First mark: the design is correlational. Second mark: a plausible alternative explanation such as people with good spatial ability choosing taxi work. Stating only 'small sample' does not address causation and won't earn full marks.
 
 **A110.** Adaptive plasticity is change that improves function or helps the brain adjust to experience [1], for example reorganisation that restores a lost ability after injury [1]; maladaptive plasticity is change associated with harmful or unhelpful outcomes [1], for example cortical reorganisation linked to persistent phantom limb pain [1]
 <!-- id: psych12a1-neur-30 -->
 
-Explanation:
+Explanation: A definition and a matching example for each type earns four marks. Phantom limb pain is the standard maladaptive example. Students often give two adaptive examples, or describe maladaptive plasticity as simply 'not working', which loses marks.
 
 **A111.** Early childhood is a critical (sensitive) period when the brain is especially responsive to language input [1]; children's greater plasticity allows language networks to form readily and efficiently [1]; adults have reduced plasticity and build new connections more slowly, so fluency develops more slowly [1]
 <!-- id: psych12a1-neur-31 -->
 
-Explanation:
+Explanation: One mark for describing the critical or sensitive period, one for children's greater plasticity allowing language networks to form, and one for adults' reduced plasticity. Answers that ignore either term named in the question cap at two marks.
 
 **A112.** Connections that are not stimulated are less likely to be maintained, so they are pruned [1]; the networks that remain are those that were activated, which may limit the range of skills developed [1]; later enriched experiences can partly reorganise these networks, so the effects are not always permanent [1]
 <!-- id: psych12a1-neur-32 -->
 
-Explanation:
+Explanation: A mark for unstimulated connections being pruned, a mark for remaining networks limiting skills, and a mark for noting later experience can partly reorganise them. Saying pruning destroys neurons rather than synapses is a common error.
 
 **A113.** Evidence: the prefrontal cortex, which supports planning and impulse control, continues developing into the mid-20s [1]; the limbic system, involved in reward and emotion, is highly responsive during adolescence, which can increase risk-taking [1]; evaluation: the claim is overstated, as adolescents can make good decisions and outcomes depend on context, emotional state and peer presence [1]; neuroplasticity means experience and training can improve decision-making skills, so development is not fixed [1]
 <!-- id: psych12a1-neur-33 -->
 
-Explanation:
+Explanation: Two marks for two accurate pieces of evidence (prefrontal maturation and limbic reward sensitivity). Two marks for evaluation: the claim is overstated, and context and experience matter. One-sided answers that just agree with the claim cap at two marks.
 
 **A114.** Most neurons are generated before birth, and neurogenesis in the adult brain is limited and restricted to a few regions [1]; neurons lost to injury are generally not replaced in large numbers [1]; recovery therefore depends on changes in existing networks, such as sprouting, rerouting and strengthening of surviving synapses [1]; rehabilitation that repeatedly uses the affected function encourages these changes [1]
 <!-- id: psych12a1-neur-34 -->
 
-Explanation:
+Explanation: Four points, a mark each: adult neurogenesis is limited; lost neurons aren't replaced in large numbers; recovery relies on sprouting, rerouting and strengthening; rehabilitation drives these changes. Claiming the brain regrows damaged tissue is wrong and loses marks.
 
 **A115.** Neuroplasticity continues across the lifespan, so new synaptic connections can form and existing ones can be strengthened with practice [1]; learning is typically slower than in childhood because plasticity is generally greater earlier in life [1]
 <!-- id: psych12a1-neur-35 -->
 
-Explanation:
+Explanation: First mark: plasticity continues across the lifespan, so practice builds and strengthens connections. Second mark: it's slower than in childhood because plasticity declines. Saying adults 'can't form new connections' contradicts the premise.
 
 **A116.** C. experience-dependent plasticity during a critical period, in which reduced input from one eye weakens its cortical representation
 <!-- id: psych12a1-neur-36 -->
@@ -600,12 +600,12 @@ Explanation: Neuroplasticity allows the brain to learn to interpret unfamiliar p
 **A118.** Lasting changes depend on repeated stimulation that strengthens synapses over time, through long-term potentiation [1]; spacing allows the changes to consolidate between sessions, whereas a single intense session produces only short-lived changes [1]
 <!-- id: psych12a1-neur-38 -->
 
-Explanation:
+Explanation: One mark for linking lasting change to repeated stimulation and LTP, one for consolidation between spaced sessions. Answers about tiredness or attention alone don't mention neural change, so they miss the marks.
 
 **A119.** The study measures an association between practice and brain structure without manipulating practice [1]; the groups may already differ, for example in motor ability or motivation, which could explain the difference [1]; randomly assigning adolescents to a juggling training group or a control group, and scanning both groups before and after training, would test cause and effect [1]
 <!-- id: psych12a1-neur-39 -->
 
-Explanation:
+Explanation: One mark each: no variable is manipulated; a pre-existing difference such as motor ability could explain the result; random allocation with before-and-after scans would test causation. A design without random allocation or a baseline scan won't earn the third mark.
 
 **A120.** C. The amygdala and reward systems develop earlier than the prefrontal cortex, which matures in the mid-20s
 <!-- id: vce-psych12-np-c1 -->
@@ -642,17 +642,17 @@ Explanation: Effects depend on location and extent, and can include physical, co
 **A126.** Any two with justification: difficulty planning and making decisions; impulsivity or poor judgement; changes in personality or emotional regulation (e.g. irritability, aggression); reduced attention or problem solving; difficulty with voluntary movement (1 mark each).
 <!-- id: psych12a1-acqu-6 -->
 
-Explanation:
+Explanation: One mark per change, and each should be typical of frontal damage: poor planning, impulsivity, personality or emotional change, reduced problem solving. Effects linked to other lobes, such as vision loss, don't earn marks.
 
 **A127.** Neuroplasticity allows the brain to reorganise after damage (1); undamaged areas can take over function through rerouting and sprouting new synaptic connections (1); rehabilitation such as physiotherapy, speech therapy or repeated practice of lost skills strengthens the new pathways (1).
 <!-- id: psych12a1-acqu-7 -->
 
-Explanation:
+Explanation: A mark for neuroplasticity allowing reorganisation, a mark for the mechanism (rerouting or sprouting), and a mark for a named rehabilitation approach that drives it. Naming therapy without explaining how it uses plasticity loses a mark.
 
 **A128.** Traumatic: caused by external physical force to the head, e.g. a fall or car accident (1+1 for definition and example); Non-traumatic: caused by internal factors such as a blockage, bleed, infection or lack of oxygen, e.g. stroke or tumour (1).
 <!-- id: psych12a1-acqu-8 -->
 
-Explanation:
+Explanation: Marks for each definition and an example: traumatic comes from external force, non-traumatic from internal causes such as stroke, tumour or lack of oxygen. Classing stroke as traumatic is the most common error.
 
 **A129.** A. Slow, effortful speech with impaired grammar
 <!-- id: psych12a1-acqu-9 -->
@@ -742,62 +742,62 @@ Explanation: Difficulty remembering recent events is one of the earliest and mos
 **A146.** Any two, [1] each: inherited, autosomal dominant genetic disorder; involuntary, jerky movements (chorea) caused by degeneration of neurons in the basal ganglia; progressive cognitive decline and changes in mood or personality.
 <!-- id: psych12a1-acqu-26 -->
 
-Explanation:
+Explanation: One mark per accurate feature. Being inherited and dominant, involuntary chorea from basal ganglia degeneration, and progressive cognitive or mood changes all count. Features of Parkinson's, such as resting tremor, don't earn marks.
 
 **A147.** Amyloid-β plaques build up between neurons, interfering with synaptic signalling and triggering inflammation [1]; tau tangles form inside neurons and disrupt the internal transport of nutrients along axons [1]; the resulting neuronal death causes brain atrophy and memory loss [1].
 <!-- id: psych12a1-acqu-27 -->
 
-Explanation:
+Explanation: A mark for plaques between neurons disrupting synapses, a mark for tangles inside neurons disrupting transport, and a mark for the outcome of neuron death and memory loss. Placing plaques inside neurons or tangles outside them loses marks.
 
 **A148.** Visual agnosia [1]
 <!-- id: psych12a1-acqu-28 -->
 
-Explanation:
+Explanation: The mark needs 'visual agnosia'. Answers such as 'blindness' or 'prosopagnosia' (faces only) don't fit because vision is intact and the deficit covers objects generally.
 
 **A149.** The left hemisphere is usually dominant for language, so a left-sided stroke may cause aphasia, such as difficulty speaking or understanding [1]; the right hemisphere is more involved in spatial awareness and attention, so right-sided damage may cause neglect of the left side of space [1]; each hemisphere controls the opposite side of the body, so a left stroke causes right-sided weakness and a right stroke causes left-sided weakness [1]; the size and location of the damage determine the severity and the specific deficits [1].
 <!-- id: psych12a1-acqu-29 -->
 
-Explanation:
+Explanation: Four marks: left-sided language effects, right-sided spatial or attention effects, the contralateral motor pattern, and severity depending on location and size. Answers that discuss only language, or reverse the motor sides, lose marks.
 
 **A150.** Their damaged memory system cannot accurately store or retrieve past events [1]; the brain fills the gaps with plausible but false information, which the person may believe is true [1].
 <!-- id: psych12a1-acqu-30 -->
 
-Explanation:
+Explanation: First mark: memory storage and retrieval are damaged. Second mark: the gaps are filled with plausible false information that the person believes. Calling confabulation deliberate lying is wrong and loses the second mark.
 
 **A151.** Each concussion can disrupt neuronal function and cause further damage before the brain has recovered from the previous one [1]; repeated injury can lead to longer-lasting cognitive, emotional or behavioural problems [1].
 <!-- id: psych12a1-acqu-31 -->
 
-Explanation:
+Explanation: One mark for each concussion causing further damage before recovery from the last, one for the cumulative, longer-lasting cognitive or behavioural effects. Answers saying only that 'more hits are worse' without the recovery point earn one mark.
 
 **A152.** Levodopa crosses the blood-brain barrier and is converted into dopamine in the brain, which relieves movement symptoms [1]; it replaces some of the lost dopamine rather than stopping the degeneration of dopamine neurons [1]; the neurons continue to die, so the disease progresses and treatment does not cure it [1].
 <!-- id: psych12a1-acqu-32 -->
 
-Explanation:
+Explanation: A mark for levodopa being converted to dopamine in the brain, a mark for it replacing dopamine rather than protecting neurons, and a mark for continued neuron loss. Saying it 'cures symptoms for good' or omitting why progression continues loses marks.
 
 **A153.** A group of neurons produces sudden, excessive and abnormal electrical discharges [1]; the abnormal activity spreads or synchronises across brain regions, disrupting normal function and causing altered consciousness, movement or sensation [1].
 <!-- id: psych12a1-acqu-33 -->
 
-Explanation:
+Explanation: First mark: sudden, excessive electrical discharges from a group of neurons. Second mark: the activity spreads or synchronises, disrupting consciousness, movement or sensation. Describing only the visible convulsion without the neural cause loses the first mark.
 
 **A154.** Neurons need a continuous oxygen supply and begin to die within minutes without it [1]; reduced oxygen affects the whole brain rather than a single localised area, so damage is diffuse [1]; the hippocampus and cortex are particularly vulnerable, which can cause memory and attention deficits [1].
 <!-- id: psych12a1-acqu-34 -->
 
-Explanation:
+Explanation: A mark for neurons dying within minutes without oxygen, a mark for oxygen loss affecting the whole brain diffusely, and a mark for vulnerable areas such as the hippocampus explaining memory problems. Treating hypoxia like a focal stroke misses the point.
 
 **A155.** Any two, [1] each: brain tumour; infection such as encephalitis or meningitis; toxic exposure, such as long-term alcohol or drug misuse.
 <!-- id: psych12a1-acqu-35 -->
 
-Explanation:
+Explanation: One mark per valid non-traumatic cause, such as a tumour, infection or toxic exposure. Stroke is excluded by the question, and head injuries are traumatic, so neither earns a mark.
 
 **A156.** Myelin is the fatty insulating sheath around axons that allows impulses to travel quickly by jumping between nodes [1]; in MS the immune system attacks and destroys myelin, a process called demyelination [1]; without myelin, signals are slowed or blocked, causing symptoms such as weakness, numbness, fatigue or vision problems [1].
 <!-- id: psych12a1-acqu-36 -->
 
-Explanation:
+Explanation: Marks for describing myelin's normal role, for the immune attack causing demyelination, and for the slowed or blocked signals producing symptoms. Answers that call MS a disease of neurons dying from lack of oxygen confuse it with other conditions.
 
 **A157.** Repeated structured practice of word-finding or naming tasks [1]; melodic intonation therapy, which uses singing and rhythm to engage intact right-hemisphere areas [1]; neuroplasticity allows repeated practice to strengthen existing or newly formed connections [1]; reorganisation can shift some language function to undamaged regions, including the right hemisphere [1].
 <!-- id: psych12a1-acqu-37 -->
 
-Explanation:
+Explanation: Two marks for two specific rehabilitation strategies; two for explaining how plasticity supports them, through strengthened connections and reorganisation to undamaged areas. Generic 'speech therapy' named twice counts as one strategy.
 
 **A158.** C. Changes in personality, planning and self-control
 <!-- id: psych12a1-acqu-38 -->
@@ -807,7 +807,7 @@ Explanation: The frontal lobe supports planning, judgement and self-control, so 
 **A159.** A stroke is caused by a sudden blockage or bleed that deprives brain cells of oxygen, so neurons die within minutes or hours [1]; Alzheimer's disease involves progressive degeneration of neurons and connections over years, so symptoms emerge slowly [1]
 <!-- id: psych12a1-acqu-39 -->
 
-Explanation:
+Explanation: First mark: a stroke's sudden blockage or bleed starves neurons of oxygen, so damage happens within minutes or hours. Second mark: Alzheimer's involves progressive degeneration over years. Answers that describe both conditions without addressing the timing contrast lose marks.
 
 **A160.** A. Loss of dopamine-producing neurons in the substantia nigra
 <!-- id: vce-psych12-ab2-c1 -->
@@ -846,17 +846,17 @@ Explanation: Both biological predisposition and environmental stressors contribu
 **A166.** Nature: genetic and biological factors that influence development, e.g. inherited capacity for language/brain structures (1); Nurture: environmental influences, e.g. exposure to language, interaction with caregivers (1); both interact, as a child needs both the biological capacity and exposure to language to develop speech (1).
 <!-- id: psych12a1-natu-6 -->
 
-Explanation:
+Explanation: One mark for defining nature with a language example, one for nurture with a language example, and one for explaining that the two interact. Answers that define both terms but skip the child's language context, or omit the interaction, drop a mark.
 
 **A167.** Biological: genetic predisposition, imbalance of neurotransmitters, or hormonal changes (1); Psychological: negative thought patterns, low self-esteem or poor coping skills (1); Social: bullying, family conflict, social isolation or lack of support (1).
 <!-- id: psych12a1-natu-7 -->
 
-Explanation:
+Explanation: One mark per category, and each factor must clearly belong to it. Placing low self-esteem under social, or bullying under psychological, is the usual mistake. Factors should be plausible contributors to depression, not just any feature of adolescence.
 
 **A168.** Identical twins raised together share both genes and environment, so it is hard to separate the two influences (1); twins raised apart are rare, giving small samples, and they may still share prenatal or similar environments, limiting generalisability (1). Accept another valid limitation.
 <!-- id: psych12a1-natu-8 -->
 
-Explanation:
+Explanation: First mark: identify the problem, such as shared genes and environment being hard to separate. Second mark: explain why it limits conclusions. A limitation of research in general, such as 'small sample' with no link to twins, earns one mark at most.
 
 **A169.** A. their biological parents and their adoptive parents
 <!-- id: psych12a1-natu-9 -->
@@ -951,62 +951,62 @@ Explanation: The biopsychosocial approach addresses biological (for example visi
 **A187.** Socialisation is the process by which people learn the behaviours, values and norms of their culture or community through interaction with others [1]; e.g. a child learning to take turns during a game with friends [1].
 <!-- id: psych12a1-natu-27 -->
 
-Explanation:
+Explanation: One mark for a definition that includes learning norms and values through interaction with others, one for a concrete example of a child's behaviour. Answers that define socialisation as just 'making friends' miss the cultural learning element.
 
 **A188.** A consistent, early-emerging pattern of emotional and behavioural reactivity to the environment [1].
 <!-- id: psych12a1-natu-28 -->
 
-Explanation:
+Explanation: The mark needs the idea of a consistent, early-appearing pattern of emotional or behavioural reactivity. Confusing temperament with personality formed later through experience, or with a passing mood, doesn't earn the mark.
 
 **A189.** Socioeconomic status is a social factor reflecting family income, parental education and neighbourhood resources [1]; lower income can increase family stress and reduce access to enriching activities [1]; parental stress may reduce responsive parenting, affecting the child's emotional development [1].
 <!-- id: psych12a1-natu-29 -->
 
-Explanation:
+Explanation: Award a mark for describing socioeconomic status as a social factor (income, education, resources), a mark for a pathway such as family stress or limited access to activities, and a mark for the effect on the child. Answers that stop at defining SES cap at one.
 
 **A190.** Biological: disrupted sleep or raised stress hormones such as cortisol [1]; Psychological: catastrophic thinking about failing, or a fear-of-failure belief [1]; Social: high pressure from parents or school, or limited support from friends [1]; Interaction: poor sleep reduces concentration and recall, which increases self-critical thinking, which intensifies anxiety [1].
 <!-- id: psych12a1-natu-30 -->
 
-Explanation:
+Explanation: Three marks for one plausible factor in each category, and one for showing how two factors feed each other. Listing factors without a linked chain such as poor sleep worsening anxious thinking loses the interaction mark.
 
 **A191.** Depression usually results from several interacting biological, psychological and social influences [1]; a single-cause explanation ignores these factors and may lead to incomplete understanding or to treatment that addresses only one of them [1].
 <!-- id: psych12a1-natu-31 -->
 
-Explanation:
+Explanation: First mark: depression usually has several interacting causes. Second mark: a single-cause account gives an incomplete picture or one-sided treatment. Stating that the approach is 'more holistic' without explaining why earns little.
 
 **A192.** Nurture: an environmental influence on development [1].
 <!-- id: psych12a1-natu-32 -->
 
-Explanation:
+Explanation: Nurture earns the mark because language exposure comes from the environment. Answers that pick nature because language ability is innate misread the question, which asks about the exposure.
 
 **A193.** A heritable trait is one whose variation is influenced by genes passed from parents to offspring [1]; a trait present at birth may instead be caused by the prenatal environment, such as infection during pregnancy, so being present at birth does not mean a trait is heritable [1].
 <!-- id: psych12a1-natu-33 -->
 
-Explanation:
+Explanation: One mark for defining heritability as genetic transmission from parents. One for explaining that a trait present at birth can come from the prenatal environment instead. Treating 'present at birth' and 'inherited' as the same thing loses both marks.
 
 **A194.** Effective coping strategies, such as problem-solving or seeking support, reduce the impact of the stressor on mood and wellbeing [1]; poor coping may increase distress and make the person more vulnerable to a mental health problem [1].
 <!-- id: psych12a1-natu-34 -->
 
-Explanation:
+Explanation: First mark: effective coping, such as problem-solving or seeking support, reduces the stressor's impact. Second mark: poor coping increases distress and vulnerability. Answers that only list coping strategies without explaining their effect on mental health earn one mark.
 
 **A195.** The biopsychosocial approach considers biological, psychological and social factors together, whereas a purely biological model considers only physical causes [1]; biological: airway inflammation or an inherited tendency to asthma [1]; psychological: stress from exam pressure [1]; social: exposure to smoke in the household [1].
 <!-- id: psych12a1-natu-35 -->
 
-Explanation:
+Explanation: One mark for contrasting the biopsychosocial approach with a purely biological model, then one each for a biological, psychological and social factor from the scenario. Factors not drawn from the case, such as generic diet, are less likely to earn marks.
 
 **A196.** Children's genes cannot be randomly assigned or manipulated [1]; deliberately creating harmful or deprived environments would be unethical [1]; researchers therefore rely on naturally occurring groups such as twins and adoptees, which contain confounding variables [1].
 <!-- id: psych12a1-natu-36 -->
 
-Explanation:
+Explanation: A mark each for: genes can't be assigned, harmful environments can't ethically be imposed, and researchers must use natural groups that contain confounds. Answers that mention only ethics miss the first and third marks.
 
 **A197.** Adoption agencies often place children in homes similar in socioeconomic status, which reduces the range of environments studied [1]; the early environment with the biological mother, including prenatal conditions, is not controlled, so genetic and environmental effects cannot be fully separated [1].
 <!-- id: psych12a1-natu-37 -->
 
-Explanation:
+Explanation: First mark: identify the limitation, such as selective placement or uncontrolled prenatal environment. Second mark: explain how it prevents separating genes from environment. Naming a limitation without that consequence earns one mark.
 
 **A198.** Nurture: reading to a child is an environmental influence [1]; correlation does not establish cause, because children who are read to may differ in other ways, such as family income [1]; another factor the study should consider is the child's inherited verbal ability [1].
 <!-- id: psych12a1-natu-38 -->
 
-Explanation:
+Explanation: One mark for nurture, one for explaining that correlation can't show causation with a named confound such as family income, and one for another relevant factor such as inherited verbal ability. Repeating the confound as the 'other factor' doesn't earn the third mark.
 
 **A199.** C. About 60 per cent of the variation in the trait among people in that population is associated with genetic differences
 <!-- id: psych12a1-natu-39 -->
@@ -1048,17 +1048,17 @@ Explanation: Sensitive, consistent caregiving builds the infant's trust that nee
 **A206.** Infant and caregiver are placed in an unfamiliar room with toys, with a series of episodes in which the caregiver and a stranger enter and leave, separating and reuniting the infant and caregiver (1+1); observers record the infant's exploration, reaction to separation, reaction to the stranger and behaviour on reunion to classify attachment type (1).
 <!-- id: psych12a1-emot-6 -->
 
-Explanation:
+Explanation: Two marks for the procedure: an unfamiliar room with a sequence of separations and reunions involving the caregiver and a stranger. One mark for what is recorded, such as exploration and reunion behaviour, to classify attachment. Omitting the reunion episodes is a common gap.
 
 **A207.** Insecure-avoidant: little distress when the caregiver leaves, avoids or ignores the caregiver on return (1); Insecure-resistant: highly distressed on separation, seeks contact on return but also resists or is angry and is not easily comforted (1).
 <!-- id: psych12a1-emot-7 -->
 
-Explanation:
+Explanation: One mark for each type, and the reunion behaviour is the key: avoidant infants ignore the caregiver on return, resistant infants seek contact but also resist it. Describing distress on separation alone doesn't distinguish the two.
 
 **A208.** Secure attachment (1); distress at separation, quick comfort on return and exploration using the caregiver as a secure base (1); Limitation: a single observation or behaviour in one context may not reflect attachment, and temperament or cultural differences may influence behaviour (1).
 <!-- id: psych12a1-emot-8 -->
 
-Explanation:
+Explanation: One mark for secure attachment, one for linking each behaviour to it (distress, quick comfort, secure-base exploration), and one for a valid limitation such as relying on one context. Calling the crying 'resistant' ignores the quick comfort on reunion.
 
 **A209.** A. Infants are biologically predisposed to form attachments with caregivers because this increases their chance of survival
 <!-- id: psych12a1-emot-9 -->
@@ -1143,57 +1143,57 @@ Explanation: Ekman found that people from very different cultures could recognis
 **A225.** Bowlby proposed that attachment is an innate behaviour that evolved to keep infants close to protective caregivers and so improve survival [1]; learning theory proposes that attachment is learned through association with feeding and reinforcement [1].
 <!-- id: psych12a1-emot-25 -->
 
-Explanation:
+Explanation: One mark per theory, and each needs its mechanism: Bowlby sees attachment as innate and evolved for survival; learning theory sees it as learned through feeding and reinforcement. Describing Bowlby without the survival function loses a mark.
 
 **A226.** Infants progress from indiscriminate attachment from about 6 weeks to a specific attachment, usually to a primary caregiver, by around 7 months [1]; many then form multiple attachments [1]; attachment strength was linked to the caregiver's responsiveness rather than to feeding, which challenges the view that attachment is based on feeding [1].
 <!-- id: psych12a1-emot-26 -->
 
-Explanation:
+Explanation: A mark for the progression to a specific attachment by around seven months, a mark for multiple attachments forming, and a mark for responsiveness, not feeding, predicting attachment. Answers that omit how this challenges learning theory lose the third mark.
 
 **A227.** An internal working model is a mental representation of self and others, built from early caregiving experiences, that sets expectations about how relationships will work [1]; these expectations guide how a person interprets and behaves in later relationships, such as friendships and romantic partnerships [1]; one method is the Adult Attachment Interview, which asks adults about their childhood experiences [1]; Main, Kaplan and Cassidy (1985) found that parents' Adult Attachment Interview classifications predicted the attachment type of their infants in the Strange Situation [1].
 <!-- id: psych12a1-emot-27 -->
 
-Explanation:
+Explanation: Award a mark for defining the internal working model, one for its effect on later relationships, one for naming a method such as the Adult Attachment Interview, and one for a supporting finding. Naming the Strange Situation as the method for adults is an error.
 
 **A228.** Stranger anxiety shows the infant can distinguish familiar from unfamiliar people [1]; distress towards strangers, especially when the familiar caregiver is not present, shows that a specific attachment to that caregiver has formed [1].
 <!-- id: psych12a1-emot-28 -->
 
-Explanation:
+Explanation: First mark: stranger anxiety shows the infant can tell familiar from unfamiliar people. Second mark: distress towards strangers shows a bond with a particular caregiver. Answers that just say the baby is scared of strangers earn nothing for the explanation.
 
 **A229.** Primary emotions, such as happiness, sadness, fear and anger, appear in infancy [1]; self-conscious emotions, such as embarrassment, pride and guilt, emerge later, around 18 to 24 months, and depend on a sense of self [1].
 <!-- id: psych12a1-emot-29 -->
 
-Explanation:
+Explanation: One mark per type, each with an accurate example and its timing or basis: primary emotions appear in infancy, self-conscious emotions need a sense of self and emerge later. Listing fear as self-conscious is a common error.
 
 **A230.** The caregiver helps calm the infant's distress, so the infant's emotional arousal is managed through co-regulation [1]; repeated experiences teach the infant that distress is followed by comfort, building expectations that needs will be met [1]; over time the infant gradually develops self-regulation and manages emotions independently [1].
 <!-- id: psych12a1-emot-30 -->
 
-Explanation:
+Explanation: A mark for co-regulation (the caregiver calms the infant), a mark for the infant learning that distress leads to comfort, and a mark for the gradual move to self-regulation. Answers that describe comforting without the development of the infant's own skill cap at two.
 
 **A231.** Strength: the standardised, repeatable procedure allows researchers to compare attachment classifications across countries [1]; a large meta-analysis of studies from many countries (van IJzendoorn and Kroonenberg, 1988) was possible because the same procedure was used [1]. Limitation: the procedure takes place in an unfamiliar laboratory setting, which may not reflect how infants behave at home [1]; behaviours labelled insecure in one culture may be normal in another, so classifications may reflect cultural expectations rather than the quality of attachment [1].
 <!-- id: psych12a1-emot-31 -->
 
-Explanation:
+Explanation: Two marks for a strength with its consequence, such as standardisation allowing cross-cultural comparison. Two marks for a limitation with its consequence, such as cultural bias in what counts as insecure. Single-word strengths or limitations without explanation earn half.
 
 **A232.** A sensitive period is a time in early childhood when an infant is most ready to form an attachment [1]; if attachment has not formed by the end of this period, forming one later may be more difficult [1].
 <!-- id: psych12a1-emot-32 -->
 
-Explanation:
+Explanation: First mark: a time in early childhood when the infant is most ready to attach. Second mark: forming an attachment later becomes harder. Describing it as an absolute deadline after which attachment can never form overstates Bowlby's later position.
 
 **A233.** The caregiver acts as a secure base, a safe point from which the toddler can explore the environment [1]; the toddler ventures away but returns for comfort or reassurance when frightened [1]; knowing the caregiver is available allows the toddler to explore with confidence, for example playing on a playground and returning to the parent for reassurance after a fall [1].
 <!-- id: psych12a1-emot-33 -->
 
-Explanation:
+Explanation: A mark for defining the secure base, a mark for describing the explore-and-return pattern, and a mark for a concrete example showing confident exploration. Examples that don't involve leaving and returning to the caregiver miss the third mark.
 
 **A234.** The social smile is directed at people and typically appears around 6 to 8 weeks, unlike the reflexive smiles of newborns [1]; it encourages caregivers to respond and interact, strengthening the bond between infant and caregiver [1].
 <!-- id: psych12a1-emot-34 -->
 
-Explanation:
+Explanation: One mark for describing the social smile as directed at people from about six to eight weeks, distinct from reflexive smiles. One for explaining how it draws caregiver interaction and strengthens the bond. Stating only the age earns one mark at most.
 
 **A235.** Early secure attachment builds an internal working model with positive expectations about relationships [1]; learning to regulate emotions helps children cope with friendships and social situations [1]; limitation: later experiences, such as changes in family circumstances, may explain outcomes [1]; this makes it hard to show that early emotional development caused later relationships, because the link cannot be separated from other influences [1].
 <!-- id: psych12a1-emot-35 -->
 
-Explanation:
+Explanation: Two marks for two distinct pathways, such as internal working models and emotion regulation. Two for a limitation of longitudinal research and why it weakens causal claims. Answers that name dropouts but don't explain the impact on conclusions earn one of the last two.
 
 **A236.** B. social referencing
 <!-- id: psych12a1-emot-36 -->
@@ -1208,12 +1208,12 @@ Explanation: Early empathy and prosocial acts appear in the second year as toddl
 **A238.** A strategy such as turning away from the frustrating task, seeking comfort from a caregiver or using a toy to distract themselves [1]; adults can help by naming the feeling, modelling calm responses and offering support so the child gradually manages emotions independently [1]
 <!-- id: psych12a1-emot-38 -->
 
-Explanation:
+Explanation: One mark for an age-appropriate regulation strategy. One for how an adult helps, such as naming the feeling or modelling calm. Strategies too advanced for a 3-year-old, like cognitive reappraisal, are unlikely to earn the first mark.
 
 **A239.** Naming emotions helps children label what they feel, so the emotion is understood rather than overwhelming them [1]; recognising emotions in others allows the child to predict others' responses and adjust their own behaviour [1]; this emotional understanding supports the use of regulation strategies, such as calming down or asking for help [1]
 <!-- id: psych12a1-emot-39 -->
 
-Explanation:
+Explanation: A mark for labelling helping the child understand their feelings, a mark for recognising others' emotions guiding behaviour, and a mark for linking understanding to using regulation strategies. Answers that only repeat 'they know what they feel' cap at one.
 
 **A240.** A. Insecure-resistant (ambivalent)
 <!-- id: vce-psych12-ea-c1 -->
@@ -1250,17 +1250,17 @@ Explanation: Accommodation involves changing or creating a schema to fit new inf
 **A246.** Egocentrism is the inability to see a situation from another person's perspective (1); Example: a child holding a picture up so only they can see it while describing it to a parent, or assuming others see the same view they do (1).
 <!-- id: psych12a1-cogn-6 -->
 
-Explanation:
+Explanation: First mark: define egocentrism as being unable to take another's perspective. Second mark: a fitting example. Describing egocentrism as selfishness confuses the everyday meaning with Piaget's, and loses the first mark.
 
 **A247.** Assimilation: fitting new information into an existing schema (1); Accommodation: modifying an existing schema or creating a new one when new information doesn't fit (1); Example: a child with a 'bird' schema sees a bat, first calls it a bird (assimilation), then adjusts the schema or forms a new one for bat (accommodation) (1).
 <!-- id: psych12a1-cogn-7 -->
 
-Explanation:
+Explanation: One mark for each definition and one for an example that shows both processes in sequence. Answers that reverse the definitions, or give an example illustrating only one process, lose marks.
 
 **A248.** Piaget may have underestimated children's abilities because tasks were complex or language-heavy, and later research shows younger children can succeed on simplified tasks (1+1). Accept other valid limitations such as the stages being less rigid than proposed or a lack of focus on social and cultural influences.
 <!-- id: psych12a1-cogn-8 -->
 
-Explanation:
+Explanation: Two marks: identify a limitation and explain its consequence or the evidence for it. Other valid limitations are accepted, such as stages being less fixed. Naming a limitation in one phrase without support earns one mark.
 
 **A249.** A. secondary circular reaction
 <!-- id: psych12a1-cogn-9 -->
@@ -1350,57 +1350,57 @@ Explanation: An operation is an internalised mental action that is reversible an
 **A266.** A primary circular reaction repeats an action on the infant's own body, e.g. repeatedly sucking the thumb [1]; a secondary circular reaction repeats an action on an object to produce an effect in the environment, e.g. repeatedly shaking a rattle to hear the sound [1].
 <!-- id: psych12a1-cogn-26 -->
 
-Explanation:
+Explanation: A mark for each reaction with its focus and a matching example: primary centres on the infant's own body, secondary on objects in the environment. Giving a toy example for the primary reaction is the usual mistake.
 
 **A267.** New information that conflicts with existing schemas creates cognitive disequilibrium [1]; the child uses assimilation and accommodation to resolve the conflict [1]; this produces a new, more stable state of understanding (equilibrium) that moves development to a higher level [1].
 <!-- id: psych12a1-cogn-27 -->
 
-Explanation:
+Explanation: Award a mark for disequilibrium arising from conflicting information, a mark for resolving it through assimilation and accommodation, and a mark for the new, higher equilibrium. Answers that only define balance without describing the cycle earn one mark.
 
 **A268.** Children form and test their own theories about the world, much like scientists [1]; they actively explore and revise their schemas when evidence does not fit their current understanding [1].
 <!-- id: psych12a1-cogn-28 -->
 
-Explanation:
+Explanation: First mark: children form and test their own theories. Second mark: they explore actively and revise schemas when evidence conflicts. Answers that say children 'like science' or 'learn from teachers' miss the active-learner idea.
 
 **A269.** Concrete operational thinking applies logic to concrete, observable objects and events [1], e.g. ordering objects by weight to work out which is heaviest [1]; formal operational thinking applies logic to abstract and hypothetical ideas and possibilities [1], e.g. reasoning about how a society would change if a rule were removed, or testing a hypothesis in a science experiment [1].
 <!-- id: psych12a1-cogn-29 -->
 
-Explanation:
+Explanation: Four marks: a description and a matching example for each stage. Concrete thinking needs observable objects, while formal thinking handles abstract or hypothetical ideas. Examples that don't clearly fit their stage, such as conservation for formal operations, lose marks.
 
 **A270.** Use hands-on, concrete materials so children can manipulate objects and test ideas [1]; include activities involving reversibility and conservation, such as pouring liquids or rearranging counters [1]; introduce abstract concepts only after concrete examples, rather than expecting hypothetical reasoning [1].
 <!-- id: psych12a1-cogn-30 -->
 
-Explanation:
+Explanation: One mark per strategy that fits the concrete operational stage: hands-on materials, conservation or reversibility activities, and concrete examples before abstract ones. Strategies that rely on hypothetical reasoning suit older students and won't earn marks.
 
 **A271.** Deductive reasoning [1]; it is valid because the conclusion must follow logically from the premises: if every student who passes has studied and Mia did not study, then Mia cannot have passed [1].
 <!-- id: psych12a1-cogn-31 -->
 
-Explanation:
+Explanation: Deductive reasoning earns the first mark. The second requires explaining that the conclusion must follow from the premises. Calling it inductive, or saying it's valid because it sounds sensible, loses marks.
 
 **A272.** Each stage involves a different kind of reasoning, not simply more information [1]; each stage builds on and reorganises the structures of the previous stage rather than adding to them [1].
 <!-- id: psych12a1-cogn-32 -->
 
-Explanation:
+Explanation: First mark: each stage involves a different kind of thinking, not more facts. Second mark: each stage reorganises earlier structures. Answers that say children simply 'know more' as they age contradict the qualitative view.
 
 **A273.** The child sees a quantity transformed in appearance, and is then asked whether the amount is still the same [1]; a child who says it is the same and gives a reason such as 'nothing was added or taken away' or 'it can be changed back' shows conservation [1].
 <!-- id: psych12a1-cogn-33 -->
 
-Explanation:
+Explanation: One mark for describing the transformation and the question asked, one for the conserving response with a justification such as reversibility. Saying the child must answer correctly without giving a reason is incomplete.
 
 **A274.** The theory emphasises that children are active learners and that teaching should match their stage of thinking [1]; this helps teachers design hands-on activities suited to the child's level rather than expecting abstract reasoning too early [1].
 <!-- id: psych12a1-cogn-34 -->
 
-Explanation:
+Explanation: First mark: a strength such as viewing children as active learners or matching teaching to the stage. Second mark: how this shapes teaching practice. A strength stated without any link to education earns one mark.
 
 **A275.** Sensorimotor thinking is based on physical actions and sensory experience, whereas preoperational thinking involves the use of symbols and mental representations [1].
 <!-- id: psych12a1-cogn-35 -->
 
-Explanation:
+Explanation: The mark needs a contrast: sensorimotor thinking relies on action and senses, preoperational thinking uses symbols and mental representation. Describing only one stage won't earn the mark.
 
 **A276.** Seriation, the systematic ordering of items along a dimension such as length, is not yet developed in preoperational children [1]; the child cannot yet mentally compare and organise all the sticks, so the arrangement is random [1].
 <!-- id: psych12a1-cogn-36 -->
 
-Explanation:
+Explanation: One mark for naming seriation as not yet developed in the preoperational stage, one for explaining that the child can't yet compare and order the sticks mentally. Using conservation to explain this response is incorrect.
 
 **A277.** B. artificialism, because natural events are believed to be made by people
 <!-- id: psych12a1-cogn-37 -->
@@ -1415,7 +1415,7 @@ Explanation: Accommodation occurs when existing schemas must change to deal with
 **A279.** A 12-year-old is in the formal operational stage, so can reason abstractly and systematically test combinations of variables [1]; a 7-year-old is in the concrete operational stage, so reasoning is tied to concrete, observable objects and does not yet extend to systematic testing of many variables [1]
 <!-- id: psych12a1-cogn-39 -->
 
-Explanation:
+Explanation: One mark per child, each linking the stage to the ability: formal operations allow abstract, systematic testing of variables, while concrete operations limit reasoning to observable objects. Naming stages without saying what each allows earns at most one mark.
 
 **A280.** C. Pre-operational stage, because she cannot yet conserve
 <!-- id: vce-psych12-pg-c1 -->
@@ -1452,17 +1452,17 @@ Explanation: The school-age crisis is industry versus inferiority. Encouragement
 **A286.** A psychosocial crisis is a conflict between the individual's psychological needs and the demands of society at each stage (1); successful resolution leads to a psychological strength or virtue (e.g. hope, will) (1); unsuccessful resolution may make later crises harder to resolve, though earlier crises can be revisited (1).
 <!-- id: psych12a1-psyc-6 -->
 
-Explanation:
+Explanation: A mark for defining the crisis as a conflict between personal needs and social demands, a mark for successful resolution producing a strength, and a mark for unsuccessful resolution's effect on later stages. Saying an unresolved crisis can never be revisited is incorrect.
 
 **A287.** The teenager is in the identity versus role confusion stage (1); exploring different roles, values and peer groups helps form a sense of self (1); if this goes well, a stable identity develops, otherwise they may experience role confusion and uncertainty about who they are (1).
 <!-- id: psych12a1-psyc-7 -->
 
-Explanation:
+Explanation: One mark for naming the stage, one for linking role exploration to forming a sense of self, and one for the outcomes of success or role confusion. Placing the teenager in intimacy versus isolation is a common misidentification.
 
 **A288.** Piaget focuses on cognitive development (how thinking and reasoning develop through stages) (1); Erikson focuses on psychosocial development, the development of identity and social relationships through crises across the lifespan (1).
 <!-- id: psych12a1-psyc-8 -->
 
-Explanation:
+Explanation: One mark for each theory's focus, written as a contrast: Piaget on cognitive development, Erikson on psychosocial development across the lifespan. Answers that describe stages for both without stating the focus earn nothing.
 
 **A289.** C. Intimacy versus isolation
 <!-- id: psych12a1-psyc-9 -->
@@ -1547,52 +1547,52 @@ Explanation: The first three crises are trust versus mistrust in infancy, autono
 **A305.** Intimacy versus isolation is the young adult crisis of forming close, committed relationships with others [1]; an unsuccessful resolution leads to loneliness, social withdrawal and difficulty trusting others in close relationships [1].
 <!-- id: psych12a1-psyc-25 -->
 
-Explanation:
+Explanation: First mark: the young adult crisis of forming close, committed relationships. Second mark: unsuccessful resolution leads to loneliness and difficulty trusting others. Confusing it with the adolescent identity crisis loses the first mark.
 
 **A306.** Fidelity, the ability to commit to shared values, beliefs and relationships [1]; this helps adults stay loyal to partners, friends and roles such as work and family [1].
 <!-- id: psych12a1-psyc-26 -->
 
-Explanation:
+Explanation: Fidelity earns the first mark. The second needs a link to adult commitments, such as loyalty in relationships or work. Naming 'identity' as the virtue confuses the crisis with its strength.
 
 **A307.** Eight stages [1]; the first crisis is trust versus mistrust and the last is integrity versus despair [1].
 <!-- id: psych12a1-psyc-27 -->
 
-Explanation:
+Explanation: One mark for eight stages, one for naming both trust versus mistrust and integrity versus despair. Both crises must be correct for the second mark.
 
 **A308.** Initiative versus guilt occurs in the preschool years, about 3 to 5 years, and concerns planning and starting activities such as games [1]; industry versus inferiority occurs in middle childhood, about 6 to 12 years, and concerns mastering skills, especially at school [1]; successful initiative gives a sense of purpose, while successful industry gives a sense of competence [1].
 <!-- id: psych12a1-psyc-28 -->
 
-Explanation:
+Explanation: A mark for initiative versus guilt with its age and activity, a mark for industry versus inferiority with its age and activity, and a mark for contrasting purpose and competence. Mixing up the age ranges is the most common error.
 
 **A309.** The theory was developed mainly from observations of individuals in Western societies [1]; its emphasis on independence and an identity separate from family may not fit collectivist cultures, where identity is closely tied to family and community [1].
 <!-- id: psych12a1-psyc-29 -->
 
-Explanation:
+Explanation: First mark: the theory came mainly from Western observations. Second mark: its focus on independence may not fit collectivist cultures. Answers that call it 'biased' without saying how or why earn one mark.
 
 **A310.** Integrity versus despair is the final crisis, in late adulthood, when people review their lives [1]; a sense of integrity results when people accept their life as meaningful and worthwhile [1]; despair results when people regret missed opportunities and feel that life cannot be lived again [1].
 <!-- id: psych12a1-psyc-30 -->
 
-Explanation:
+Explanation: A mark for placing the crisis in late adulthood with life review, a mark for integrity from accepting one's life, and a mark for despair from regret. Describing only the positive outcome loses a mark.
 
 **A311.** Autonomy versus shame and doubt occurs in toddlerhood, when children learn to do things for themselves and make choices [1]; successful resolution produces will, the determination to exercise free choice [1].
 <!-- id: psych12a1-psyc-31 -->
 
-Explanation:
+Explanation: First mark: the toddler stage of doing things independently and making choices. Second mark: will as the resulting strength. Naming autonomy itself as the strength is a common mistake.
 
 **A312.** Identity development continues across the lifespan, so the adult can re-examine their values, beliefs and roles [1]; changes such as a new job, a relationship or parenthood can prompt exploration and commitment to a clearer sense of self [1]; a secure identity formed in adulthood can then strengthen commitments in relationships and career [1].
 <!-- id: psych12a1-psyc-32 -->
 
-Explanation:
+Explanation: A mark for identity development continuing across the lifespan, a mark for adult life events prompting exploration and commitment, and a mark for the benefit of a secure identity. Saying identity is fixed after adolescence contradicts Erikson.
 
 **A313.** Competence and skills gained through successful industry build confidence and self-esteem [1]; this confidence allows adolescents to explore different roles and commit to a sense of who they are [1].
 <!-- id: psych12a1-psyc-33 -->
 
-Explanation:
+Explanation: One mark for industry building competence and confidence, one for that confidence supporting role exploration in adolescence. Describing industry alone without the link to identity earns one mark.
 
 **A314.** Identity versus role confusion occurs in adolescence and intimacy versus isolation in young adulthood [1]; identity asks 'Who am I?' while intimacy asks 'Can I form close, committed relationships?' [1]; successful identity produces fidelity, while successful intimacy produces love [1]; a secure identity provides the foundation for successful intimacy [1].
 <!-- id: psych12a1-psyc-34 -->
 
-Explanation:
+Explanation: Four marks: timing, the central question, the strength produced, and the link that identity underpins intimacy. Answers that describe each crisis separately without comparing them usually miss the final mark.
 
 **A315.** A. Care
 <!-- id: psych12a1-psyc-35 -->
@@ -1612,12 +1612,12 @@ Explanation: Successful resolution of initiative versus guilt produces purpose, 
 **A318.** A child who develops trust has learned that caregivers are reliable, so feels secure enough to explore and take risks [1]; a child who has developed mistrust may be wary of new situations and less willing to try new experiences [1]
 <!-- id: psych12a1-psyc-38 -->
 
-Explanation:
+Explanation: One mark for trust leading to feeling secure enough to explore, one for mistrust leading to wariness of new situations. Answers that describe the crisis without connecting it to exploration later in childhood earn little.
 
 **A319.** The crisis is industry versus inferiority [1]; because her successes depend on help, she may not develop a sense of competence and may feel inferior to her peers [1]; a likely outcome is reduced confidence and reluctance to attempt tasks independently [1]
 <!-- id: psych12a1-psyc-39 -->
 
-Explanation:
+Explanation: A mark for identifying industry versus inferiority, a mark for explaining that success always relying on help blocks a sense of competence, and a mark for a predicted outcome such as reluctance to try tasks alone. Naming initiative versus guilt misplaces her age.
 
 **A320.** D. Identity versus role confusion
 <!-- id: vce-psych12-er-c1 -->
@@ -1654,17 +1654,17 @@ Explanation: Maladaptive behaviour impairs functioning, relationships or wellbei
 **A326.** Atypical behaviour is behaviour that is uncommon or differs from the norm, but it may not harm the person or interfere with functioning (1); it can be adaptive or beneficial (1); Example: a person with exceptional musical talent or someone who lives a very different lifestyle but functions well and is content (1).
 <!-- id: psych12a1-typi-6 -->
 
-Explanation:
+Explanation: A mark for defining atypical as uncommon, a mark for explaining that it may not harm or impair functioning, and a mark for a fitting example. Examples where the behaviour is clearly harmful contradict the point and lose the third mark.
 
 **A327.** Typical and atypical behaviour is judged relative to cultural norms (1); the same behaviour may be considered typical in one culture and atypical in another (1); so behaviour should be assessed in the cultural and social context, and not by one culture's standards (1).
 <!-- id: psych12a1-typi-7 -->
 
-Explanation:
+Explanation: Award a mark for judging typicality against cultural norms, a mark for the same behaviour being typical in one culture and atypical in another, and a mark for assessing behaviour in context. Answers that call one culture's practice wrong miss the point.
 
 **A328.** Any two: the behaviour is atypical for the person's age, culture and context (1); it causes distress to the person or others (1); it is maladaptive or interferes with daily functioning (1); it persists over time or is severe in intensity (1). Maximum 2 marks.
 <!-- id: psych12a1-typi-8 -->
 
-Explanation:
+Explanation: One mark per distinct criterion, up to two, each described rather than just named. Listing 'atypical' and 'uncommon' as two criteria counts once, since they mean the same thing.
 
 **A329.** A. A behaviour is judged atypical when only a small proportion of people in a comparable group show it
 <!-- id: psych12a1-typi-9 -->
@@ -1744,47 +1744,47 @@ Explanation: Shyness that does not stop a child forming friendships, enjoying sc
 **A344.** Ethnocentrism [1]
 <!-- id: psych12a1-typi-24 -->
 
-Explanation:
+Explanation: Ethnocentrism earns the mark. Related terms such as cultural bias or stereotyping don't name this specific concept, which is judging other cultures only by the standards of one's own.
 
 **A345.** 15 ÷ 500 × 100 = 3% [1]; the behaviour is statistically uncommon (infrequent) in this group [1]
 <!-- id: psych12a1-typi-25 -->
 
-Explanation:
+Explanation: First mark: 15 ÷ 500 × 100 = 3%. Second mark: describing the behaviour as statistically uncommon. Calling it 'abnormal' or a disorder goes beyond what frequency alone can show.
 
 **A346.** A brief response to a stressful event is usually expected, whereas a behaviour that continues for a long time is more likely to indicate an ongoing problem [1]; persistence suggests the behaviour may be affecting functioning beyond the situation that triggered it [1]
 <!-- id: psych12a1-typi-26 -->
 
-Explanation:
+Explanation: One mark for contrasting a brief, expected reaction with a long-lasting behaviour. One for explaining that persistence suggests an ongoing effect on functioning. Saying 'longer is worse' without the reason earns only one mark.
 
 **A347.** Typical behaviour is judged against age-based developmental expectations, so the same ability is expected at different ages [1]; a sixteen-year-old is expected to read fluently, so the difficulty is unusual for their age [1]
 <!-- id: psych12a1-typi-27 -->
 
-Explanation:
+Explanation: First mark: typicality is judged against age-based expectations. Second mark: fluent reading is expected by sixteen, so the difficulty is unusual at that age. Answers that just call the older student 'behind' without the developmental norm earn one mark.
 
 **A348.** A single atypical behaviour does not show distress, impaired functioning or persistence, so the label may not be accurate [1]; labels can lead to stigma and discrimination from others [1]; a label may change how the person sees themselves and affect their relationships, self-esteem or opportunities [1]
 <!-- id: psych12a1-typi-28 -->
 
-Explanation:
+Explanation: A mark for a single behaviour not meeting other criteria such as distress or persistence, a mark for stigma and discrimination, and a mark for effects on self-concept or opportunities. Answers that only mention stigma cap at one or two marks.
 
 **A349.** The continuum shows a range of states rather than a simple healthy or unhealthy split [1]; a person can move along it over time, for example from flourishing to a mental health problem after a stressful event [1]; with support they can move back towards wellbeing [1]
 <!-- id: psych12a1-typi-29 -->
 
-Explanation:
+Explanation: One mark for the continuum as a range of states rather than a two-way split, one for moving along it after a stressor, and one for moving back with support. Describing the continuum without showing change over time misses two marks.
 
 **A350.** Whether a behaviour is adaptive depends on the person's circumstances, goals and context [1]; e.g., working long hours may be adaptive for a person whose job requires it and who has time for rest, but maladaptive for a person who is exhausted and neglecting their health [1]; judgements should focus on the effect on the person's functioning and wellbeing [1]
 <!-- id: psych12a1-typi-30 -->
 
-Explanation:
+Explanation: A mark for adaptiveness depending on circumstances, a mark for an example showing the same behaviour helping one person and harming another, and a mark for judging by effect on functioning. An example with two different behaviours loses the second mark.
 
 **A351.** Distress can be a typical response to events such as loss, illness or exam stress [1]; a behaviour is a concern when distress is combined with other criteria such as impaired functioning, persistence or severity [1]; whether it is atypical also depends on the person's age, culture and context [1]
 <!-- id: psych12a1-typi-31 -->
 
-Explanation:
+Explanation: One mark for distress being a typical response to many events, one for needing other criteria such as impaired functioning or persistence, and one for considering age, culture and context. Treating distress as proof of a disorder loses marks.
 
 **A352.** Her behaviour is a marked change from her usual pattern and atypical for her age [1]; she reports distress, feeling sad and tired most days [1]; it interferes with her functioning at school and in sport [1]; it has persisted for three months, so it is a cause for concern and warrants support from a professional [1]
 <!-- id: psych12a1-typi-32 -->
 
-Explanation:
+Explanation: Four marks for applying at least three criteria to Mia's details and reaching a judgement. Each criterion must use evidence from the case, such as three months for duration. Listing criteria without the evidence, or omitting the conclusion, loses marks.
 
 **A353.** A. culture-bound syndrome
 <!-- id: psych12a1-typi-33 -->
@@ -1804,17 +1804,17 @@ Explanation: Statistical infrequency shows how rare a score is, but not whether 
 **A356.** A criterion such as harm, dysfunction or distress [1]; it considers the impact on the person and others, rather than only how rare the behaviour is, so harmless rare behaviours are not labelled as problems [1]
 <!-- id: psych12a1-typi-36 -->
 
-Explanation:
+Explanation: First mark: name a criterion such as distress or dysfunction. Second mark: explain that it considers impact, so rare but harmless behaviours aren't labelled problems. Simply calling statistical infrequency 'unreliable' doesn't explain why the other criterion is better.
 
 **A357.** The clinician should consider whether the behaviour is typical within the client's cultural group rather than judging it by the clinician's own norms [1]; the behaviour may be adaptive and expected within her family norms, so it should not be labelled atypical without further context [1]; the clinician should still assess whether it causes distress or impairment in her daily life [1]
 <!-- id: psych12a1-typi-37 -->
 
-Explanation:
+Explanation: A mark for judging against the client's cultural norms, a mark for recognising the behaviour may be expected and adaptive, and a mark for still checking distress or impairment. Answers that dismiss any need to assess further miss the third mark.
 
 **A358.** Duration: the behaviour has lasted five weeks, which is longer than a temporary reaction [1]; dysfunction: it prevents the child from attending school and taking part in family life [1]
 <!-- id: psych12a1-typi-38 -->
 
-Explanation:
+Explanation: One mark per criterion, and each must be applied to the case: five weeks for duration, missed school and family outings for dysfunction. Naming two criteria without case evidence earns at most one mark.
 
 **A359.** B. Being statistically rare is not the same as being maladaptive or a problem
 <!-- id: vce-psych12-ta-c1 -->
@@ -1851,17 +1851,17 @@ Explanation: The dimensional approach places people along a spectrum of severity
 **A365.** Categorical approach: a disorder is diagnosed as present or absent when a person meets a set of specified criteria (e.g. DSM-5-TR); dimensional approach: symptoms are rated along a continuum of severity, so people differ in degree rather than kind; one valid difference in use, e.g. categorical gives a clear diagnosis that guides treatment, while dimensional captures severity and sub-threshold cases.
 <!-- id: psych12a2-mw-6 -->
 
-Explanation:
+Explanation: One mark for describing the categorical approach as present-or-absent against criteria, one for the dimensional approach rating severity on a continuum, and one for a difference in use. Defining both without a contrast in use drops the third mark.
 
 **A366.** Mia is likely flourishing; she shows positive emotional, social and psychological functioning (social connection, coping, personal growth); Jo is likely languishing; low emotional and social wellbeing even without a diagnosed disorder shows that mental health is not just the absence of disorder.
 <!-- id: psych12a2-mw-7 -->
 
-Explanation:
+Explanation: Award a mark for placing Mia as flourishing with evidence, a mark for placing Jo as languishing with evidence, and a mark for noting mental health isn't just absence of disorder. Saying Jo has depression overreaches, since he has no diagnosis.
 
 **A367.** Mental health is a continuum and wellbeing varies over time and across emotional, social and cognitive domains; with effective treatment, supports and coping strategies, a person with a disorder can function well and report positive wellbeing, so disorder and wellbeing are not opposites.
 <!-- id: psych12a2-mw-8 -->
 
-Explanation:
+Explanation: First mark: wellbeing varies over time and across domains on a continuum. Second mark: treatment, support and coping can allow good functioning despite a diagnosis. Answers treating disorder and wellbeing as opposite ends of one scale miss the point.
 
 **A368.** A. moderately mentally healthy
 <!-- id: psych12a2-mw-9 -->
@@ -1961,57 +1961,57 @@ Explanation: Criteria are revised as research improves understanding of a disord
 **A387.** The co-occurrence of two or more mental disorders in the same person at the same time [1]
 <!-- id: psych12a2-mw-28 -->
 
-Explanation:
+Explanation: The mark needs two or more disorders present in the same person at the same time. A definition that omits the 'same time' element, or describes one disorder causing another, is incomplete.
 
 **A388.** A provisional diagnosis is recorded when a disorder is strongly suspected but there is insufficient information to confirm all criteria [1]; for example, symptoms are present but their duration cannot yet be established [1]
 <!-- id: psych12a2-mw-29 -->
 
-Explanation:
+Explanation: One mark for describing a provisional diagnosis as a strongly suspected disorder awaiting full confirmation. One for a fitting situation, such as unknown duration. Describing it as a guess or a misdiagnosis loses the first mark.
 
 **A389.** Self-acceptance, e.g. holding a positive view of oneself and one's past [1]; purpose in life, e.g. having goals that give one's life direction and meaning [1]
 <!-- id: psych12a2-mw-30 -->
 
-Explanation:
+Explanation: One mark per component, and each needs a named component plus a concrete example. Examples of emotional or social wellbeing, such as feeling happy or having friends, belong to other parts of Keyes' model and don't earn marks.
 
 **A390.** Reliability means different clinicians reach the same diagnosis for the same person [1]; validity means the classification accurately describes the disorder it names [1]; without both, people may receive inconsistent or inaccurate diagnoses and inappropriate treatment [1]
 <!-- id: psych12a2-mw-31 -->
 
-Explanation:
+Explanation: A mark for defining reliability as consistency across clinicians, a mark for validity as accuracy, and a mark for the consequence of lacking either. Swapping the two definitions is the most common error.
 
 **A391.** Advantage: clear criteria give a diagnosis that supports consistent communication between clinicians [1]; advantage: a clear diagnosis can guide treatment decisions and eligibility for services [1]; limitation: people just below the threshold may be excluded, so their severity is ignored [1]; limitation: labels can oversimplify a complex experience and may create stigma [1]
 <!-- id: psych12a2-mw-32 -->
 
-Explanation:
+Explanation: One mark per point: two advantages and two limitations, each explained rather than just named. Answers that list four points without any explanation of their effect usually cap at two marks.
 
 **A392.** The degree or severity of symptoms along a continuum [1]; changes over time, such as improvement or worsening, including people below a diagnostic cut-off who still have significant difficulties [1]
 <!-- id: psych12a2-mw-33 -->
 
-Explanation:
+Explanation: First mark: severity along a continuum. Second mark: change over time, including people below a cut-off. Answers that just repeat 'it's not yes or no' without naming what is captured earn one mark.
 
 **A393.** A categorical approach would not diagnose major depressive disorder, because Jade has four symptoms and five are required [1]; a dimensional approach would rate the severity of her symptoms, for example as mild to moderate [1]; this captures her real difficulties and allows her progress to be tracked over time [1]
 <!-- id: psych12a2-mw-34 -->
 
-Explanation:
+Explanation: One mark for the categorical verdict with the reason (four symptoms, five needed), one for the dimensional severity rating, and one for the benefit of capturing her difficulties. Saying she would be diagnosed ignores the threshold.
 
 **A394.** Symptoms and distress may be expressed differently across cultures [1]; some beliefs or idioms of distress are culturally normal, so a clinician may mistake them for a disorder or miss a disorder [1]
 <!-- id: psych12a2-mw-35 -->
 
-Explanation:
+Explanation: One mark per reason. Valid reasons include different expressions of distress and culturally normal beliefs being mistaken for symptoms. Two reasons that say the same thing in different words count as one.
 
 **A395.** Emotional wellbeing [1]
 <!-- id: psych12a2-mw-36 -->
 
-Explanation:
+Explanation: Emotional wellbeing earns the mark. Psychological wellbeing covers purpose and growth, and social wellbeing covers belonging, so neither fits life satisfaction and positive emotions.
 
 **A396.** Social wellbeing is most affected [1]; he lacks social integration, as he does not feel he belongs to any community [1]; his social contribution is low, as he believes he has nothing useful to offer others [1]
 <!-- id: psych12a2-mw-37 -->
 
-Explanation:
+Explanation: A mark for social wellbeing, then one mark each for linking a detail of Mohammed's situation to a named component such as social integration or contribution. Naming the dimension correctly but not using the case details loses two marks.
 
 **A397.** A categorical diagnosis gives a clear classification for communication, service access and treatment guidelines [1]; a dimensional rating captures the severity of symptoms and how they change over time [1]; used together, the clinician can diagnose and also track severity for the same client [1]; benefit: a fuller picture guides treatment choices and allows progress to be monitored [1]
 <!-- id: psych12a2-mw-38 -->
 
-Explanation:
+Explanation: Award a mark for what the categorical approach contributes, a mark for the dimensional contribution, a mark for how they're combined with one client, and a mark for a benefit. Describing each approach separately without combining them caps at two.
 
 **A398.** D. the proportion of a population who have a disorder at a particular point in time or period
 <!-- id: psych12a2-mw-39 -->
@@ -2055,17 +2055,17 @@ Explanation: Situational attributions explain behaviour by factors outside the p
 **A405.** Dispositional attribution: behaviour explained by internal characteristics such as personality, ability or attitudes; situational attribution: behaviour explained by external factors such as circumstances, other people or the environment; two appropriate examples, e.g. 'he is rude' (dispositional) vs 'he was stressed by a deadline' (situational).
 <!-- id: psych12a2-pp-6 -->
 
-Explanation:
+Explanation: One mark for each definition (internal versus external causes) and one for two examples that clearly fit. Examples that could be read either way, or that both describe the same type, lose the third mark.
 
 **A406.** Actor-observer bias (a form of the fundamental attribution error when judging others); we explain others' behaviour dispositionally (unpleasant person); we explain our own behaviour situationally (being exhausted); we have more access to our own situational context than to others'.
 <!-- id: psych12a2-pp-7 -->
 
-Explanation:
+Explanation: A mark for naming actor-observer bias, a mark for the dispositional explanation of the stranger, and a mark for the situational explanation of herself. Naming the fundamental attribution error without the self-other contrast earns only partial credit.
 
 **A407.** An interviewer's unfavourable first impression of one trait (e.g. appearance, nervousness or accent) can generalise to unrelated traits; the applicant may be rated as less competent or reliable than their actual skills warrant, so they are unfairly judged.
 <!-- id: psych12a2-pp-8 -->
 
-Explanation:
+Explanation: First mark: a negative first impression of one trait spreads to unrelated traits. Second mark: the applicant is rated below their actual skills. Describing the halo effect only in its positive form doesn't answer how it disadvantages someone.
 
 **A408.** A. the tendency for information presented first to carry more weight in forming an impression than later information
 <!-- id: psych12a2-pp-9 -->
@@ -2160,47 +2160,47 @@ Explanation: The representativeness heuristic judges the likelihood of a categor
 **A426.** Vivid, widely reported accidents come to mind easily, so the driver overestimates how common such accidents are among the brand's drivers [1]; the judgement ignores base rates, so it is biased and inaccurate [1].
 <!-- id: psych12a2-pp-27 -->
 
-Explanation:
+Explanation: One mark for vivid, frequent reports making examples easy to recall, one for overestimating how common recklessness is while ignoring base rates. Explaining the bias without the ease-of-recall mechanism misses the first mark.
 
 **A427.** The teacher's expectation shapes how they treat the student, reducing opportunities and feedback [1]; the student responds to these cues with lower confidence and effort, so their results decline [1]; the decline appears to confirm the original expectation, creating a self-reinforcing cycle [1]; the cycle could be broken by the teacher giving the student challenging tasks and feedback, or by the student being shown evidence that contradicts the expectation [1].
 <!-- id: psych12a2-pp-28 -->
 
-Explanation:
+Explanation: Award marks for the teacher's expectation changing their behaviour, the student's response, the result seeming to confirm the expectation, and a realistic way to break the cycle. Answers that skip the student's change in behaviour lose the causal link.
 
 **A428.** The strong opening is early information, which is given more weight in forming the overall impression [1]; the marker interprets the later, weaker paragraphs in light of that favourable first impression, so their weaknesses are underweighted [1]; the mark therefore does not accurately reflect the whole essay [1].
 <!-- id: psych12a2-pp-29 -->
 
-Explanation:
+Explanation: One mark for early information carrying more weight, one for later weaker paragraphs being read through that favourable impression, and one for the inaccurate final mark. Confusing primacy with recency loses marks.
 
 **A429.** The student worries that poor performance will confirm the stereotype, which creates anxiety and pressure [1]; this anxiety uses up attention and working memory, lowering performance on the test [1].
 <!-- id: psych12a2-pp-30 -->
 
-Explanation:
+Explanation: First mark: fear of confirming the stereotype creates anxiety. Second mark: anxiety takes up attention or working memory, lowering performance. Saying the student believes the stereotype misses the point, since awareness is enough.
 
 **A430.** The observer believes people get what they deserve, so the victim must have done something to bring the robbery on [1]; blaming the victim protects the observer's belief that the world is fair and that similar misfortune can be avoided [1].
 <!-- id: psych12a2-pp-31 -->
 
-Explanation:
+Explanation: One mark for the belief that people get what they deserve, so the victim must be partly at fault. One for explaining that blaming the victim protects the observer's sense that the world is fair. Defining the hypothesis without applying it earns one mark.
 
 **A431.** A non-verbal cue such as eye contact or tone of voice [1]; steady eye contact may lead the interviewer to judge the applicant as confident and honest, making the impression more favourable [1].
 <!-- id: psych12a2-pp-32 -->
 
-Explanation:
+Explanation: First mark: name a non-verbal cue such as eye contact, posture or tone. Second mark: explain how it shapes the impression. Verbal content, such as what the applicant says, is not a non-verbal cue and won't earn the first mark.
 
 **A432.** The coach notices and remembers the player's mistakes because they fit the belief [1]; the coach overlooks or discounts good plays that contradict it [1]; the belief is therefore maintained despite balanced evidence, so the evaluation is biased [1].
 <!-- id: psych12a2-pp-33 -->
 
-Explanation:
+Explanation: Award a mark for noticing mistakes that fit the belief, a mark for discounting good plays, and a mark for the belief being maintained and the evaluation biased. Answers describing only one side of the selective attention cap at two.
 
 **A433.** Outgroup homogeneity: members of the outgroup are seen as all alike, so one negative example is generalised to the whole group [1]; ultimate attribution error: negative behaviour by outgroup members is attributed to their dispositions, while the same behaviour by ingroup members is excused as situational [1]; negative outgroup behaviour is therefore seen as typical and inherent, while ingroup failings are explained away [1]; individual counter-examples are dismissed as exceptions, so the prejudice resists contrary evidence [1].
 <!-- id: psych12a2-pp-34 -->
 
-Explanation:
+Explanation: Four marks: explain each bias, then show how they combine to make negative behaviour seem typical and counter-examples get dismissed. Defining each bias without explaining how they reinforce each other usually earns two.
 
 **A434.** A positive mood can lead the person to interpret the stranger's ambiguous behaviour more favourably [1]; a negative mood can lead to more unfavourable judgements, so the impression reflects the perceiver's state as well as the stranger's behaviour [1].
 <!-- id: psych12a2-pp-35 -->
 
-Explanation:
+Explanation: One mark for a positive mood leading to favourable interpretations, one for a negative mood leading to unfavourable ones. Answers that only describe the stranger's behaviour miss that the impression reflects the perceiver's state.
 
 **A435.** C. illusory correlation
 <!-- id: psych12a2-pp-36 -->
@@ -2210,12 +2210,12 @@ Explanation: An illusory correlation occurs when people perceive a link between 
 **A436.** The tendency to attribute successes to internal, dispositional factors and failures to external, situational factors, which protects self-esteem [1]; for example, a student who does well credits her ability, but blames an unfair test when she does poorly [1]
 <!-- id: psych12a2-pp-37 -->
 
-Explanation:
+Explanation: First mark: successes attributed internally, failures externally, to protect self-esteem. Second mark: an exam example showing both sides. An example showing only the success or only the failure is incomplete.
 
 **A437.** The representativeness heuristic, in which a person is judged by how closely they match a stereotype or prototype of a group [1]; the owner ignores the applicant's qualifications and work history, which are better evidence of ability [1]; this could lead to rejecting a capable applicant for irrelevant reasons [1]
 <!-- id: psych12a2-pp-38 -->
 
-Explanation:
+Explanation: A mark for the representativeness heuristic, a mark for ignoring relevant evidence such as qualifications, and a mark for the unfair outcome. Naming the availability heuristic instead is the most common error.
 
 **A438.** D. The fundamental attribution error
 <!-- id: vce-psych12-pp-c1 -->
@@ -2252,17 +2252,17 @@ Explanation: With little external justification for lying, dissonance is higher 
 **A444.** Cognitive: beliefs or thoughts about the object (e.g. recycling reduces landfill); affective: feelings about it (e.g. feeling proud or good about recycling); behavioural: how the person acts or intends to act (e.g. sorting rubbish into the recycling bin).
 <!-- id: psych12a2-ad-6 -->
 
-Explanation:
+Explanation: One mark per component, each with a definition and a recycling example. Examples that belong to the wrong component, such as 'liking recycling' given as cognitive, lose that mark.
 
 **A445.** She experiences dissonance (psychological discomfort) because her behaviour conflicts with her attitude about honesty; reduction by changing the attitude (e.g. 'white lies are kind'), adding a new cognition (it avoided hurting her friend) or changing behaviour (telling the friend the truth); one strategy clearly linked to the scenario.
 <!-- id: psych12a2-ad-7 -->
 
-Explanation:
+Explanation: Award a mark for identifying the conflict between behaviour and attitude, a mark for the resulting discomfort, and a mark for a reduction strategy linked to Leila. A strategy that doesn't fit the scenario earns no credit.
 
 **A446.** Behaviour can be shaped by situational factors such as social pressure, cost or convenience; attitudes may be weak or conflicting across components, or the person may not have the opportunity or ability to act on them.
 <!-- id: psych12a2-ad-8 -->
 
-Explanation:
+Explanation: Two marks for two distinct reasons, such as situational pressure and inconsistent attitude components. Saying people are 'hypocritical' isn't an explanation and won't earn marks.
 
 **A447.** A. Signing a petition to ban single-use plastic bags
 <!-- id: psych12a2-ad-9 -->
@@ -2357,42 +2357,42 @@ Explanation: Seeking colleagues who agree adds supporting cognitions, which redu
 **A465.** A message that only presents facts engages only the cognitive component, which may be insufficient because attitudes are also driven by emotion [1]; an appeal to feelings such as guilt or fear engages the affective component and can motivate action [1]; a stronger affective response makes it more likely that the behavioural component (intention to act) will change [1].
 <!-- id: psych12a2-ad-27 -->
 
-Explanation:
+Explanation: A mark for facts targeting only the cognitive component, a mark for emotional appeals engaging the affective component, and a mark for that strengthening behavioural intentions. Answers that don't name the components ignore the model the question specifies.
 
 **A466.** Her behaviour (helping) conflicts with her belief that hunting is cruel, creating cognitive dissonance [1]; the family request provides external justification, which may ease the tension somewhat [1]; she could change her attitude, e.g. by deciding that hunting is a tradition that is not truly cruel [1]; or she could change her behaviour or add a new cognition, e.g. by telling herself she helped only to support her family and declining future events [1].
 <!-- id: psych12a2-ad-28 -->
 
-Explanation:
+Explanation: Award a mark for the conflict between belief and behaviour, a mark for the family request as external justification, then a mark for each of two reduction strategies. Two strategies that are really the same, such as two attitude changes, count once.
 
 **A467.** A reason outside the person, such as a reward or pressure from others, that explains why they acted against their attitude, so less dissonance is felt [1].
 <!-- id: psych12a2-ad-29 -->
 
-Explanation:
+Explanation: The mark needs a reason outside the person, such as a reward or pressure, that reduces dissonance. Answers that describe an excuse the person invents internally confuse it with adding a cognition.
 
 **A468.** She feels tension because the new information conflicts with her decision to buy the phone [1]; she could reduce it by focusing on the strengths of her phone and devaluing the competitor's model [1].
 <!-- id: psych12a2-ad-30 -->
 
-Explanation:
+Explanation: First mark: tension from new information conflicting with her purchase decision. Second mark: a reduction strategy, such as emphasising her phone's strengths. Suggesting she simply return the phone is possible but should be framed as changing behaviour.
 
 **A469.** The person may hold beliefs that public transport is cheap and efficient (cognitive) [1]; while also feeling anxious or annoyed about crowded trains (affective), so the two components do not match [1].
 <!-- id: psych12a2-ad-31 -->
 
-Explanation:
+Explanation: One mark for a cognitive belief about public transport, one for an affective response that conflicts with it. Both parts of the example must clearly belong to the named components for full marks.
 
 **A470.** Acting in a way that conflicts with a belief creates dissonance, so the person may change the belief to match the action [1]; e.g. someone who spends heavily on a brand comes to believe its products are superior to those of other brands [1].
 <!-- id: psych12a2-ad-32 -->
 
-Explanation:
+Explanation: First mark: acting against a belief creates dissonance, prompting a change in belief. Second mark: an example of the belief shifting to match behaviour. Describing attitudes changing behaviour, the opposite direction, loses both marks.
 
 **A471.** The child watches and imitates models, such as parents or teachers, who read enthusiastically [1]; the child sees reading valued or enjoyed and so adopts the attitude (e.g. wanting to read because a parent visibly enjoys books) [1].
 <!-- id: psych12a2-ad-33 -->
 
-Explanation:
+Explanation: One mark for the child observing and imitating a model who reads, one for the child seeing reading valued and adopting the attitude. Answers about rewards alone describe operant conditioning, not observational learning.
 
 **A472.** Behavioural component [1].
 <!-- id: psych12a2-ad-34 -->
 
-Explanation:
+Explanation: Behavioural component earns the mark. The cognitive component covers beliefs and the affective component covers feelings, so neither fits actions or intentions.
 
 **A473.** B. Reducing cognitive dissonance by changing a belief to fit the behaviour
 <!-- id: vce-psych12-ac-c1 -->
