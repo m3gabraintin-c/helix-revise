@@ -36,17 +36,17 @@ Explanation: Gradients: −2/k and 6/9 = 2/3. Setting −2/k = 2/3 gives k = −
 **A6.** Midpoint of AB = (2, 4) [1]; gradient of AB = 4/6 = 2/3, so perpendicular gradient = −3/2 [1]; y − 4 = −(3/2)(x − 2), giving y = −3x/2 + 7, or 3x + 2y = 14 [1]. Check: (2, 4) satisfies 3(2) + 2(4) = 14.
 <!-- id: methods12a1-lin-6 -->
 
-Explanation:
+Explanation: One mark for the midpoint (2, 4), one for the perpendicular gradient −3/2, one for the equation. Using the gradient of AB itself (2/3) gives a line through the midpoint that is not perpendicular.
 
 **A7.** From the second equation y = 5x − 7 [1]; substitute: 3x + 10x − 14 = 12, so 13x = 26, x = 2 and y = 3 [1]; the solution (2, 3) is the point of intersection of the two lines [1]. Check: 3(2) + 2(3) = 12 and 5(2) − 3 = 7.
 <!-- id: methods12a1-lin-7 -->
 
-Explanation:
+Explanation: One mark for rearranging and substituting, one for x = 2 and y = 3, one for saying it is the intersection point of the two lines. Substituting back into both equations is a quick check that catches sign slips.
 
 **A8.** (a) Gradient 2.2: the cost increases by $2.20 for each extra kilometre; vertical intercept 4.5: the fixed charge of $4.50 at the start of the trip (d = 0) [1 for both]. (b) 26.5 = 4.5 + 2.2d [1]; 2.2d = 22, so d = 10 km [1].
 <!-- id: methods12a1-lin-8 -->
 
-Explanation:
+Explanation: One mark for interpreting both the gradient (cost per km) and the intercept (fixed fee) in context, one for setting up the equation, one for d = 10 km. Interpretations without units or context earn nothing.
 
 **A9.** A. 3/4
 <!-- id: methods12a1-lin-9 -->
@@ -141,62 +141,62 @@ Explanation: Both points have y = 3, so the line is horizontal with equation y =
 **A27.** Gradient = (8 − (−1))/(5 − 2) = 9/3 = 3 [1]; y + 1 = 3(x − 2), so y = 3x − 7 [1].
 <!-- id: methods12a1-lin-27 -->
 
-Explanation:
+Explanation: One mark for the gradient 3, one for y = 3x − 7. Subtracting the coordinates in different orders on top and bottom gives the wrong sign.
 
 **A28.** (a) AB = √((5 − (−4))² + (−9 − 3)²) = √(81 + 144) [1] = √225 = 15 [1]. (b) Midpoint = ((−4 + 5)/2, (3 + (−9))/2) = (1/2, −3) [1].
 <!-- id: methods12a1-lin-28 -->
 
-Explanation:
+Explanation: One mark for setting up the distance formula, one for 15, one for the midpoint (1/2, −3). Forgetting to square the negative difference, or subtracting in the midpoint formula, are common slips.
 
 **A29.** Gradient of AB = 2/4 = 1/2 [1]; gradient of AC = 2/(−1) = −2 [1]; the product is −1, so AB ⊥ AC and the angle at A is 90° [1]. AB = √20, AC = √5, so area = ½ × √20 × √5 = ½ × 10 = 5 square units [1].
 <!-- id: methods12a1-lin-29 -->
 
-Explanation:
+Explanation: One mark per gradient, one for showing their product is −1, one for an area of 5 square units. Using ½ × base × height with the wrong sides (such as BC) needs a perpendicular height, so stick to AB and AC.
 
 **A30.** Substitute y = 2x − 1: 3x + 2(2x − 1) = 12 [1]; 7x − 2 = 12, so x = 2 [1]; y = 2(2) − 1 = 3, so the intersection is (2, 3) [1].
 <!-- id: methods12a1-lin-30 -->
 
-Explanation:
+Explanation: One mark for substituting, one for x = 2, one for (2, 3). Giving only the x-value does not state the point and loses the last mark.
 
 **A31.** (10 − k)/(4 − 1) = 3 [1]; 10 − k = 9, so k = 1 [1].
 <!-- id: methods12a1-lin-31 -->
 
-Explanation:
+Explanation: One mark for setting the gradient expression equal to 3, one for k = 1. Writing (k − 10)/(4 − 1) mixes the order of points and flips the sign.
 
 **A32.** Rearrange: y = 2x − 5/2, so the gradient is 2 [1]; parallel line has gradient 2, so y + 2 = 2(x − 3) [1]; y = 2x − 8 [1].
 <!-- id: methods12a1-lin-32 -->
 
-Explanation:
+Explanation: One mark for rearranging to find gradient 2, one for using the point-gradient form, one for y = 2x − 8. Reading the gradient as 4 straight from 4x − 2y = 5 is the usual error.
 
 **A33.** (a) 40 + 8t = 15 + 13t [1], so 25 = 5t and t = 5 hours [1]. (b) C = 40 + 8(5) = $80 [1]. (c) At t = 3: X = $64, Y = $54, so Company Y is cheaper [1].
 <!-- id: methods12a1-lin-33 -->
 
-Explanation:
+Explanation: One mark for equating the costs, one for t = 5, one for the cost of 80 dollars, one for Company Y being cheaper at 3 hours with both costs shown. Comparing only the fixed fees is not enough.
 
 **A34.** Put y = 0: 3x = 30, so the x-intercept is (10, 0) [1]; put x = 0: −5y = 30, so the y-intercept is (0, −6) [1]; rearranging gives y = (3/5)x − 6, so the gradient is 3/5 [1].
 <!-- id: methods12a1-lin-34 -->
 
-Explanation:
+Explanation: One mark per intercept, written as coordinates, one for gradient 3/5. Dividing by −5 incorrectly gives −3/5; rearranging fully to y = mx + c avoids this.
 
 **A35.** Let the point be (a, 0): (a − 1)² + 9 = (a − 5)² + 1 [1]; a² − 2a + 10 = a² − 10a + 26, so 8a = 16 [1]; a = 2, so the point is (2, 0). Check: both distances are √10 [1].
 <!-- id: methods12a1-lin-35 -->
 
-Explanation:
+Explanation: One mark for equating squared distances from (a, 0), one for simplifying to 8a = 16, one for (2, 0). Forgetting that the point lies on the x-axis (y = 0) leaves two unknowns.
 
 **A36.** Gradient of AB = (4 − (−2))/(2 − (−1)) = 6/3 = 2 [1]; gradient of BC = (8 − 4)/(4 − 2) = 2; equal gradients with the common point B, so the points are collinear [1].
 <!-- id: methods12a1-lin-36 -->
 
-Explanation:
+Explanation: One mark for the gradient of AB, one for the gradient of BC equal to it with the shared point B. Equal gradients alone only show parallel lines; the common point is what proves collinearity.
 
 **A37.** x: (−2 + x)/2 = 3, so x = 8 [1]; y: (4 + y)/2 = −1, so y = −6, giving Q(8, −6) [1]; PQ = √(10² + (−10)²) = √200 = 10√2 [1].
 <!-- id: methods12a1-lin-37 -->
 
-Explanation:
+Explanation: One mark per coordinate of Q, one for the length 10√2. Averaging P and M instead of solving the midpoint equation gives the wrong point.
 
 **A38.** y − 1 = −(3/4)(x − 8) [1]; multiply by 4: 4y − 4 = −3x + 24, so 3x + 4y = 28 [1]; put y = 0: x = 28/3 [1].
 <!-- id: methods12a1-lin-38 -->
 
-Explanation:
+Explanation: One mark for the point-gradient form, one for 3x + 4y = 28, one for the x-intercept 28/3. Leaving fractions in the final form loses the second mark.
 
 **A39.** A. y = 1.5x − 2
 <!-- id: vce-methods12-lf-c1 -->
@@ -233,17 +233,17 @@ Explanation: A strict inequality at −2 gives a round bracket and ≤ at 5 give
 **A45.** (a) f(−2) = 2(4) + 6 = 14 [1]. (b) f(a + 1) = 2(a² + 2a + 1) − 3a − 3 = 2a² + a − 1 [1]. (c) f(a + 1) − f(a) = (2a² + a − 1) − (2a² − 3a) = 4a − 1 [1].
 <!-- id: methods12a1-fdr-6 -->
 
-Explanation:
+Explanation: One mark per part. In (b), expanding (a + 1)² correctly as a² + 2a + 1 is the key step; in (c), subtract the whole of f(a), including the −3a term.
 
 **A46.** (a) Need 9 − x² ≥ 0, so domain = [−3, 3] [1]; the output is a square root so is ≥ 0, with maximum √9 = 3 at x = 0, so range = [0, 3] [1]. (b) x² + y² = 9 is a circle; for example x = 0 gives y = 3 and y = −3 [1], so one input has two outputs and it fails the vertical line test [1]. f is only the upper semicircle.
 <!-- id: methods12a1-fdr-7 -->
 
-Explanation:
+Explanation: One mark for the domain, one for the range, one for an x-value giving two y-values, one for naming the vertical line test. Giving the range as [−3, 3] forgets the square root is never negative.
 
 **A47.** (a) f(−2) = 1; f(1) = 1; f(3) = 9 [1 for all three]. (b) For x < 1, x + 3 takes values in (−∞, 4) [1]; for x ≥ 1, x² takes values in [1, ∞) [1]; the union covers every real number, so range = R [1].
 <!-- id: methods12a1-fdr-8 -->
 
-Explanation:
+Explanation: One mark for all three values, then one each for the range of each piece and their union being R. Using x² for f(1) is correct; using x + 3 at x = 1 picks the wrong piece.
 
 **A48.** B. R \ {−4}
 <!-- id: methods12a1-fdr-9 -->
@@ -338,42 +338,42 @@ Explanation: √(x + 2) ≥ 0, so f(x) ≤ 3 with equality at x = −2. The refl
 **A66.** (a) x + 2 ≠ 0, so domain = R \ {−2} [1]. (b) 3/(x + 2) never equals 0, so g(x) never equals −1; range = R \ {−1} [1]. (c) Vertical asymptote x = −2 [1]; horizontal asymptote y = −1 [1].
 <!-- id: methods12a1-fdr-27 -->
 
-Explanation:
+Explanation: One mark each for the domain, range and both asymptotes. Writing the horizontal asymptote as y = 0 ignores the translation by −1.
 
 **A67.** (−∞, −3] ∪ (2, ∞) [1]. The numbers not in the set are (−3, 2] [1].
 <!-- id: methods12a1-fdr-28 -->
 
-Explanation:
+Explanation: One mark for the interval notation, one for the complement (−3, 2]. Getting the brackets wrong (round versus square) at −3 or 2 is the usual lost mark.
 
 **A68.** (a) f(x) = (x + 1)² − 9, so the minimum is −9 and range = [−9, ∞) [1][1]. (b) The vertex x = −1 is outside [0, 3], so f is increasing on the domain [1]; f(0) = −8 and f(3) = 7, so range = [−8, 7] [1].
 <!-- id: methods12a1-fdr-29 -->
 
-Explanation:
+Explanation: Two marks for completing the square and the range [−9, ∞), one for noting the vertex is outside [0, 3], one for [−8, 7]. Using the vertex value in (b) gives the wrong range.
 
 **A69.** (a) When x = 5, y² = 4 so y = 2 or y = −2 [1]; one input gives two outputs, so a vertical line cuts the graph twice and it is not a function [1]. (b) Domain = [1, ∞) and range = [0, ∞) [1].
 <!-- id: methods12a1-fdr-30 -->
 
-Explanation:
+Explanation: One mark for an x-value with two y-values, one for linking this to failing the vertical line test, one for both domain and range of the square root function. Giving the range as all reals ignores the square root.
 
 **A70.** (a) Length = 20 − w, so A(w) = w(20 − w) = 20w − w² [1]. (b) Both side lengths must be positive, so domain = (0, 20) [1]. The maximum is A(10) = 100 and A approaches 0 at the ends, so range = (0, 100] [1].
 <!-- id: methods12a1-fdr-31 -->
 
-Explanation:
+Explanation: One mark for A = w(20 − w), one for the domain (0, 20), one for the range (0, 100]. Using 40 − w as the length forgets that the fencing covers two lengths and two widths.
 
 **A71.** (a) f(x) = 2x − 4 for x ≥ 2 and f(x) = 4 − 2x for x < 2 [1]. (b) Domain = R [1]; absolute value is non-negative and 0 is reached at x = 2, so range = [0, ∞) [1].
 <!-- id: methods12a1-fdr-32 -->
 
-Explanation:
+Explanation: One mark for both pieces with the split at x = 2, one for the domain, one for the range [0, ∞). Splitting at x = 4 is a common error from not dividing by 2.
 
 **A72.** f is decreasing, so the largest value is f(−2) = 5, included [1]. The smallest value approaches f(5) = −2 but is not reached as x = 5 is excluded, so range = (−2, 5] [1].
 <!-- id: methods12a1-fdr-33 -->
 
-Explanation:
+Explanation: One mark for f(−2) = 5 included, one for −2 excluded giving (−2, 5]. Getting the brackets reversed because the domain is [−2, 5) is the classic slip for a decreasing function.
 
 **A73.** (a) f(0) = 0 and f(2) = 0, so two different inputs give the same output [1]; equivalently a horizontal line such as y = 0 cuts the graph twice [1]. (b) The turning point is at x = 1, so restricting to [1, ∞) makes f one-to-one [1].
 <!-- id: methods12a1-fdr-34 -->
 
-Explanation:
+Explanation: Two marks for two inputs with the same output (or a horizontal line cutting twice), one for [1, ∞). Choosing [0, ∞) still includes both 0 and 2, so it is not one-to-one.
 
 **A74.** D. [−6, 3]
 <!-- id: methods12a1-fdr-35 -->
@@ -383,7 +383,7 @@ Explanation: The vertex is (2, 3), the maximum, and the endpoint values are f(0)
 **A75.** f(x) = (x − 1)² − 1 so the minimum is f(1) = −1 [1]. f(−2) = 8 is included in the domain and exceeds the limiting value f(3) = 3 [1]. Range [−1, 8] [1].
 <!-- id: methods12a1-fdr-36 -->
 
-Explanation:
+Explanation: One mark for the minimum −1, one for f(−2) = 8 being included, one for [−1, 8]. Giving (−1, 3) or [−1, 3) uses the excluded endpoint and misses the larger value at x = −2.
 
 **A76.** D. [1, 3) ∪ (3, ∞)
 <!-- id: vce-methods12-fd-c1 -->
@@ -420,17 +420,17 @@ Explanation: y = −(x − 4)² + 9, so the maximum is 9 when x = 4. (Roots 1 an
 **A82.** Quadratic formula: x = (−2 ± √(4 + 48))/6 [1] = (−2 ± √52)/6 = (−2 ± 2√13)/6 = (−1 ± √13)/3 [1].
 <!-- id: methods12a1-quad-6 -->
 
-Explanation:
+Explanation: One mark for the quadratic formula correctly substituted, one for simplifying to (−1 ± √13)/3. Leaving the answer as (−2 ± √52)/6 is correct but not simplified, and may lose the second mark.
 
 **A83.** y-intercept: (0, −5) [1]. x-intercepts: (x − 5)(x + 1) = 0, so (5, 0) and (−1, 0) [1]. Turning point: y = (x − 2)² − 9, so minimum at (2, −9) [1]. Upward-opening parabola through these points, symmetric about x = 2 [1].
 <!-- id: methods12a1-quad-7 -->
 
-Explanation:
+Explanation: One mark each for the y-intercept, both x-intercepts, the turning point, and a correctly shaped graph. Coordinates must be labelled; a parabola with unlabelled points earns little.
 
 **A84.** Set x² + 1 = 2x + k, so x² − 2x + (1 − k) = 0 [1]. Discriminant Δ = 4 − 4(1 − k) = 4k. (a) Tangent when Δ = 0, so k = 0 [1] (touching at (1, 2)). (b) Two intersections when Δ > 0, so k > 0 [1].
 <!-- id: methods12a1-quad-8 -->
 
-Explanation:
+Explanation: One mark for forming the quadratic, one for k = 0 when Δ = 0, one for k > 0. Forgetting to move all terms to one side before finding the discriminant is the usual slip.
 
 **A85.** A. x = −5
 <!-- id: methods12a1-quad-9 -->
@@ -525,62 +525,62 @@ Explanation: The vertex lies midway between the roots, whose sum is −b/a, so t
 **A103.** Factorise: (2x + 1)(x − 3) = 0 [1]. So x = −½ or x = 3 [1].
 <!-- id: methods12a1-quad-27 -->
 
-Explanation:
+Explanation: One mark for the factorisation, one for both solutions. Checking by expanding (2x + 1)(x − 3) catches sign errors before they cost the second mark.
 
 **A104.** Complete the square: y = (x + 3)² − 9 + 2 = (x + 3)² − 7 [1]. Turning point is (−3, −7) [1].
 <!-- id: methods12a1-quad-28 -->
 
-Explanation:
+Explanation: One mark for completing the square to (x + 3)² − 7, one for (−3, −7). Writing the turning point as (3, −7) misreads the sign inside the bracket.
 
 **A105.** Use y = a(x + 2)(x − 3) [1]. At x = 0: −6a = −12, so a = 2 [1]. y = 2(x + 2)(x − 3) = 2x² − 2x − 12 [1].
 <!-- id: methods12a1-quad-29 -->
 
-Explanation:
+Explanation: One mark for the factored form with a, one for a = 2 from the point (0, −12), one for the expanded equation. Leaving a out (assuming a = 1) gives the wrong y-intercept.
 
 **A106.** Δ = k² − 4(k + 3) = k² − 4k − 12 [1]. Δ = (k − 6)(k + 2), which is zero at k = 6 and k = −2 [1]. Two distinct solutions need Δ > 0, so k < −2 or k > 6 [1].
 <!-- id: methods12a1-quad-30 -->
 
-Explanation:
+Explanation: One mark for the discriminant, one for its zeros at k = −2 and 6, one for k < −2 or k > 6. Writing −2 < k < 6 gives the values with no real solutions.
 
 **A107.** (a) −5t(t − 3) = 0, so the ball lands at t = 3 s [1]. (b) The maximum occurs midway at t = 1.5 s [1], where h = −5(2.25) + 22.5 = 11.25 m [1].
 <!-- id: methods12a1-quad-31 -->
 
-Explanation:
+Explanation: One mark for t = 3 s, one for the maximum at t = 1.5 s, one for 11.25 m. Giving t = 1.5 as the maximum height confuses time with height.
 
 **A108.** y-intercept: (0, 3) [1]. x-intercepts: −(x − 3)(x + 1) = 0, so (3, 0) and (−1, 0) [1]. Turning point: y = −(x − 1)² + 4, so maximum at (1, 4) [1]. Downward-opening parabola through these points, symmetric about x = 1 [1].
 <!-- id: methods12a1-quad-32 -->
 
-Explanation:
+Explanation: One mark each for the y-intercept, x-intercepts, turning point, and a downward parabola. Drawing it opening upwards ignores the negative leading coefficient.
 
 **A109.** Set equal: x² − 2x − 3 = 2x + 2, so x² − 4x − 5 = 0 [1]. (x − 5)(x + 1) = 0, so x = 5 or x = −1 [1]. Points are (5, 12) and (−1, 0) [1].
 <!-- id: methods12a1-quad-33 -->
 
-Explanation:
+Explanation: One mark for forming the quadratic, one for both x-values, one for both points with y-values. Giving x-values only does not answer "coordinates".
 
 **A110.** Let the two sides perpendicular to the wall be x m, so the third is (60 − 2x) m and A = x(60 − 2x) = −2x² + 60x [1]. Maximum at x = −60/(−4) = 15 [1]. A = 15 × 30 = 450 m² [1].
 <!-- id: methods12a1-quad-34 -->
 
-Explanation:
+Explanation: One mark for the area function, one for x = 15, one for 450 m². Fencing all four sides (perimeter 60) ignores the wall and gives a smaller area.
 
 **A111.** (x + 2)² − 4 − 7 = 0, so (x + 2)² = 11 [1]. x = −2 ± √11 [1].
 <!-- id: methods12a1-quad-35 -->
 
-Explanation:
+Explanation: One mark for (x + 2)² = 11, one for −2 ± √11. Forgetting the ± gives only one solution.
 
 **A112.** Reflection in the x-axis [1]. Dilation by a factor of 2 from the x-axis [1]. Translation 1 unit to the left and 5 units up [1]. y-intercept: y = −2(1) + 5 = 3, so (0, 3) [1].
 <!-- id: methods12a1-quad-36 -->
 
-Explanation:
+Explanation: One mark per transformation and one for the y-intercept (0, 3). The translation is left (not right) because of x + 1, which is the most common slip.
 
 **A113.** Δ = 9 − 4(2)(4) = −23 [1]. Since Δ < 0 there are no real roots, so no x-intercepts [1]. Minimum at x = 3/4: y = 2(9/16) − 9/4 + 4 = 23/8 [1].
 <!-- id: methods12a1-quad-37 -->
 
-Explanation:
+Explanation: One mark for Δ = −23, one for concluding no real roots, one for the minimum 23/8. Using the discriminant without stating what its sign means loses the second mark.
 
 **A114.** The axis passes midway between the x-intercepts 4 and −10, so x = −3 [1].
 <!-- id: methods12a1-quad-38 -->
 
-Explanation:
+Explanation: One mark for x = −3, the midpoint of 4 and −10. Reading the intercepts as −4 and 10 (sign errors) gives x = 3.
 
 **A115.** B. c = 0
 <!-- id: vce-methods12-qf-c1 -->
@@ -619,17 +619,17 @@ Explanation: x⁴ − 5x² + 4 = (x² − 1)(x² − 4) = 0, so x = ±1 and x = 
 **A121.** f(x) = x(x² − x − 6) = x(x − 3)(x + 2) [1]. x-intercepts at −2, 0 and 3; y-intercept (0, 0) [1]. Positive leading coefficient, so y → −∞ as x → −∞ and y → ∞ as x → ∞ [1]. Graph crosses the axis at each intercept (three single factors), positive between −2 and 0 and negative between 0 and 3 [1].
 <!-- id: methods12a1-cq-6 -->
 
-Explanation:
+Explanation: One mark for the factorisation, one for intercepts, one for end behaviour, one for the correct shape between intercepts. Missing the common factor x and trying to factorise the cubic directly is the usual stumble.
 
 **A122.** Form: y = a(x + 3)²(x − 2) [1]. At x = 0: a(9)(−2) = −18a = 18, so a = −1 [1]. y = −(x + 3)²(x − 2). Leading coefficient negative, so y → −∞ as x → ∞ [1].
 <!-- id: methods12a1-cq-7 -->
 
-Explanation:
+Explanation: One mark for the form a(x + 3)²(x − 2), one for a = −1, one for y → −∞. Using (x − 3)² for "touches at x = −3" flips the sign of the root.
 
 **A123.** (a) x-intercepts at −3, 0, 2. At x = 0 the factor is squared so the graph touches the axis and turns (flat); crosses at −3 and 2 [1]. Leading coefficient −1 (degree 4), so y → −∞ at both ends [1]. (b) Test: f(1) = −1(−1)(4) = 4 > 0, f(−1) = −1(−3)(2) = 6 > 0, f(3) < 0, f(−4) < 0 [1]. So f(x) > 0 for −3 < x < 2, x ≠ 0, i.e. (−3, 0) ∪ (0, 2) [1].
 <!-- id: methods12a1-cq-8 -->
 
-Explanation:
+Explanation: One mark for the intercept behaviour (touch at 0, cross at −3 and 2), one for end behaviour, one for testing signs, one for (−3, 0) ∪ (0, 2). Including x = 0 in the solution forgets that f(0) = 0.
 
 **A124.** B. y → −∞
 <!-- id: methods12a1-cq-9 -->
@@ -699,47 +699,47 @@ Explanation: Dilation by 3 from the x-axis multiplies y by 3 to give 3x⁴, then
 **A137.** x-intercepts at x = −1 and x = 2 [1]. y-intercept: (1)²(2) = 2, so (0, 2) [1]. The factor (x + 1) is squared, so the graph touches the x-axis and turns at x = −1; it crosses at x = 2 [1]. The leading term is −x³ (negative), so y → ∞ as x → −∞ and y → −∞ as x → ∞ [1].
 <!-- id: methods12a1-cq-22 -->
 
-Explanation:
+Explanation: One mark each for the intercepts, the y-intercept, the touch at −1 and cross at 2, and end behaviour. Reading the leading term as positive ignores the −x from (2 − x).
 
 **A138.** Let u = x², so u² − 3u − 4 = 0 and (u − 4)(u + 1) = 0, giving (x² − 4)(x² + 1) = 0 [1]. x² = 4 gives x = ±2 [1]. x² = −1 has no real solutions, so the only x-intercepts are (−2, 0) and (2, 0) [1].
 <!-- id: methods12a1-cq-23 -->
 
-Explanation:
+Explanation: One mark for substituting u = x² and factorising, one for x = ±2, one for rejecting x² = −1. Giving x = ±1 from x² = −1 is not valid for real intercepts.
 
 **A139.** Form: y = a(x − 2)²(x + 1)(x − 4) [1]. At x = 0: a(4)(1)(−4) = −16a = 16, so a = −1 [1]. y = −(x − 2)²(x + 1)(x − 4) [1].
 <!-- id: methods12a1-cq-24 -->
 
-Explanation:
+Explanation: One mark for the form, one for a = −1, one for the equation. Using (x − 2) instead of (x − 2)² for a touching point is the usual error.
 
 **A140.** f has even degree and negative leading coefficient, so f(x) → −∞ as x → −∞ and as x → ∞ [1]. g has odd degree and positive leading coefficient, so g(x) → −∞ as x → −∞ and g(x) → ∞ as x → ∞ [1].
 <!-- id: methods12a1-cq-25 -->
 
-Explanation:
+Explanation: One mark per function's end behaviour, each tied to degree and leading coefficient sign. Describing f as going to +∞ at both ends ignores the negative leading coefficient.
 
 **A141.** (a) y = −(x − 3)³ + 2 [1]. (b) The inflection point moves from (0, 0) to (3, 2) [1]. (c) y-intercept: −(−3)³ + 2 = 27 + 2 = 29, so (0, 29) [1]. x-intercept: (x − 3)³ = 2, so x = 3 + ∛2 ≈ 4.26 [1].
 <!-- id: methods12a1-cq-26 -->
 
-Explanation:
+Explanation: One mark each for the image equation, the inflection point (3, 2), the y-intercept 29, and the x-intercept 3 + ∛2. Writing (x + 3) for a translation right is the classic sign slip.
 
 **A142.** x³ − 9x = x(x − 3)(x + 3), with roots −3, 0 and 3 [1]. Positive leading coefficient: the graph is below the axis for x < −3 and for 0 < x < 3, and above for −3 < x < 0 and x > 3 [1]. So x³ − 9x ≤ 0 for x ≤ −3 or 0 ≤ x ≤ 3 (roots included) [1].
 <!-- id: methods12a1-cq-27 -->
 
-Explanation:
+Explanation: One mark for the factorisation and roots, one for the sign of each interval, one for x ≤ −3 or 0 ≤ x ≤ 3 with endpoints included. Using strict inequalities drops the roots, which do satisfy ≤ 0.
 
 **A143.** The ends of a cubic go in opposite directions (one up, one down), so the continuous graph must cross the x-axis at least once [1]. The ends of a quartic go in the same direction, so with a positive leading coefficient the graph can stay entirely above the axis [1]. Example: y = x⁴ + 1 (any quartic whose minimum is above the axis) [1].
 <!-- id: methods12a1-cq-28 -->
 
-Explanation:
+Explanation: One mark for a cubic's ends going in opposite directions so it must cross, one for a quartic's ends going the same way, one for a valid example. An example such as x⁴ − 1 has intercepts and does not work.
 
 **A144.** Form: y = a(x + 2)(x − 1)(x − 3) [1]. At x = 2: a(4)(1)(−1) = −4a = 8 [1]. So a = −2 and y = −2(x + 2)(x − 1)(x − 3) [1]. At x = 0: −2(2)(−1)(−3) = −12, so the y-intercept is (0, −12) [1].
 <!-- id: methods12a1-cq-29 -->
 
-Explanation:
+Explanation: One mark for the factored form, one for substituting (2, 8), one for a = −2, one for the y-intercept −12. Forgetting to multiply by a when finding the y-intercept is the usual slip.
 
 **A145.** (a) The base is (12 − 2x) by (8 − 2x) and the height is x, so V = x(12 − 2x)(8 − 2x) [1]. (b) x-intercepts at x = 0, 4 and 6 [1]. The cut must be positive and less than half the shorter side, so 0 < x < 4 [1].
 <!-- id: methods12a1-cq-30 -->
 
-Explanation:
+Explanation: One mark for the base and height expressions, one for the intercepts 0, 4 and 6, one for 0 < x < 4. Using 0 < x < 6 ignores that the 8 cm side runs out first.
 
 **A146.** C. It crosses the x-axis with a stationary point of inflection
 <!-- id: methods12a1-cq-31 -->
@@ -769,12 +769,12 @@ Explanation: The dominant term −x⁴ is negative for all large |x|, so both en
 **A151.** f(1) = 0 gives a + b = −7 and f(2) = 0 gives 4a + 2b = −14 [1]. Solving gives a = 0 and b = −7 [1]. f(x) = x³ − 7x + 6 = (x − 1)(x − 2)(x + 3), so the third intercept is x = −3 [1].
 <!-- id: methods12a1-cq-36 -->
 
-Explanation:
+Explanation: One mark for the two equations from f(1) = 0 and f(2) = 0, one for a = 0 and b = −7, one for x = −3. Forgetting the constant 6 when substituting gives wrong equations.
 
 **A152.** y = (x² − 4)² = (x − 2)²(x + 2)² [1]. x-intercepts at x = ±2, where the graph touches the axis (repeated factors) [1]. y-intercept (0, 16), which is a local maximum [1]. Positive leading coefficient so y → ∞ as x → ±∞, giving a W-shape [1].
 <!-- id: methods12a1-cq-37 -->
 
-Explanation:
+Explanation: One mark for recognising the perfect square, one for touching at ±2, one for the y-intercept (0, 16) as a local maximum, one for the W shape. Saying the graph crosses at ±2 ignores the repeated factors.
 
 **A153.** B. It touches the x-axis at x = 1, crosses at x = −2, and its y-intercept is −2
 <!-- id: vce-methods12-cq-c1 -->
@@ -811,17 +811,17 @@ Explanation: Remainder = P(−1/2) = 4(−1/8) + 1/2 + 2 = −1/2 + 1/2 + 2 = 2.
 **A159.** P(2) = 8 − 12 − 8 + 12 = 0, so (x − 2) is a factor [1]. Division gives P(x) = (x − 2)(x² − x − 6) [1] = (x − 2)(x − 3)(x + 2) [1].
 <!-- id: methods12a1-frt-6 -->
 
-Explanation:
+Explanation: One mark for P(2) = 0, one for the quadratic quotient, one for the full factorisation. Stopping at (x − 2)(x² − x − 6) is not "completely" factorised.
 
 **A160.** P(1) = 0: 1 + a + b − 6 = 0, so a + b = 5 [1]. P(−1) = 2: −1 + a − b − 6 = 2, so a − b = 9 [1]. Adding: 2a = 14, a = 7 and b = −2 [1]. Check: P(x) = x³ + 7x² − 2x − 6; P(1) = 0 and P(−1) = 2.
 <!-- id: methods12a1-frt-7 -->
 
-Explanation:
+Explanation: One mark for each equation from the two conditions, one for a = 7 and b = −2. Setting P(−1) = 0 instead of 2 ignores the remainder condition.
 
 **A161.** Q(x) = x² + 4x + 3 [1]; remainder R = P(2) = 8 + 8 − 10 + 1 = 7 [1]. P(x) = (x − 2)(x² + 4x + 3) + 7 [1]. Check: (x − 2)(x² + 4x + 3) = x³ + 2x² − 5x − 6, and adding 7 gives P(x).
 <!-- id: methods12a1-frt-8 -->
 
-Explanation:
+Explanation: One mark for the quotient, one for the remainder 7, one for the final form. Expanding the answer back out, as in the check, catches arithmetic slips in the division.
 
 **A162.** A. 10
 <!-- id: methods12a1-frt-9 -->
@@ -916,62 +916,62 @@ Explanation: P(x) − R has value P(a) − R = 0 at x = a, so (x − a) is a fac
 **A180.** By the remainder theorem the remainder is P(−1) [1]. P(−1) = −2 − 1 − 3 − 4 = −10 [1].
 <!-- id: methods12a1-frt-27 -->
 
-Explanation:
+Explanation: One mark for using P(−1), one for −10. Using P(1) is the common error; dividing by (x + 1) means substituting x = −1.
 
 **A181.** P(−3) = −27 + 18 + 15 − 6 = 0, so (x + 3) is a factor [1]. Division gives P(x) = (x + 3)(x² − x − 2) [1] = (x + 3)(x − 2)(x + 1) [1].
 <!-- id: methods12a1-frt-28 -->
 
-Explanation:
+Explanation: One mark for P(−3) = 0, one for the quotient, one for the full factorisation. Substituting x = 3 instead of −3 is the classic sign error.
 
 **A182.** P(3) = 27 + 9k − 21 + 6 = 12 + 9k = −6 [1], so k = −2 [1]. Then P(x) = x³ − 2x² − 7x + 6 and P(−1) = −1 − 2 + 7 + 6 = 10, so the remainder is 10 [1].
 <!-- id: methods12a1-frt-29 -->
 
-Explanation:
+Explanation: One mark for setting P(3) = −6, one for k = −2, one for the remainder 10. Using P(3) = 0 treats the remainder as zero.
 
 **A183.** Let P(x) = x³ − 3x² − 6x + 8. P(1) = 1 − 3 − 6 + 8 = 0, so (x − 1) is a factor [1]. Division gives P(x) = (x − 1)(x² − 2x − 8) [1] = (x − 1)(x − 4)(x + 2) [1]. So x = 1, x = 4 or x = −2 [1].
 <!-- id: methods12a1-frt-30 -->
 
-Explanation:
+Explanation: One mark for finding a root by testing, one for the quotient, one for the factorisation, one for all three solutions. Listing factors without stating the x-values loses the final mark.
 
 **A184.** P(1) = 1 + 1 − 7 − 1 + 6 = 0 [1]. P(−1) = 1 − 1 − 7 + 1 + 6 = 0 [1]. So (x − 1)(x + 1) = x² − 1 is a factor, and dividing gives P(x) = (x² − 1)(x² + x − 6) [1] = (x − 1)(x + 1)(x − 2)(x + 3) [1].
 <!-- id: methods12a1-frt-31 -->
 
-Explanation:
+Explanation: One mark for each of P(1) = 0 and P(−1) = 0, one for dividing by x² − 1, one for the full factorisation. Dividing by each factor separately is fine if done carefully.
 
 **A185.** The remainder is P(1/2) since 2x − 1 = 0 when x = 1/2 [1]. P(1/2) = 6/8 − 1/4 + 2 − 1 = 3/2 [1].
 <!-- id: methods12a1-frt-32 -->
 
-Explanation:
+Explanation: One mark for using P(1/2), one for 3/2. Using P(1) or P(2) ignores that the divisor's zero is x = 1/2.
 
 **A186.** P(−1/2) = −1/4 + 7/4 − k/2 − 3 = 0 [1], so −3/2 − k/2 = 0 and k = −3 [1]. Division gives P(x) = (2x + 1)(x² + 3x − 3), so the quotient is x² + 3x − 3 [1].
 <!-- id: methods12a1-frt-33 -->
 
-Explanation:
+Explanation: One mark for setting P(−1/2) = 0, one for k = −3, one for the quotient. Fractions are where errors creep in; checking by expanding the product helps.
 
 **A187.** P(−2) = −8 + 16 + 2 − 6 = 4 [1]. Since P(−2) ≠ 0, (x + 2) is not a factor of P(x) [1].
 <!-- id: methods12a1-frt-34 -->
 
-Explanation:
+Explanation: One mark for P(−2) = 4, one for concluding it is not a factor. Stating the value without the conclusion, or the reverse, earns only one mark.
 
 **A188.** V(−3) = −27 + 27 + 12 − 12 = 0, so (x + 3) is a factor [1]. Division gives V(x) = (x + 3)(x² − 4) [1] = (x + 3)(x − 2)(x + 2), so the dimensions are (x + 3), (x − 2) and (x + 2) cm [1]. When x = 5: 8 × 3 × 7 = 168 cm³ [1].
 <!-- id: methods12a1-frt-35 -->
 
-Explanation:
+Explanation: One mark for V(−3) = 0, one for the quotient, one for the three dimensions, one for 168 cm³. Leaving x² − 4 unfactorised gives only two dimensions.
 
 **A189.** Let P(x) = 2x³ − 3x² − 11x + 6. P(3) = 54 − 27 − 33 + 6 = 0, so (x − 3) is a factor [1]. Division gives P(x) = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2) [1]. So x = 3, x = 1/2 or x = −2 [1].
 <!-- id: methods12a1-frt-36 -->
 
-Explanation:
+Explanation: One mark for finding x = 3 as a root, one for the factorisation, one for all three solutions. Trying only ±1 and ±2 and giving up misses that 3 divides the constant 6.
 
 **A190.** P(1) = 1 − 5 + 7 − 3 = 0, so (x − 1) is a factor [1]. Division gives P(x) = (x − 1)(x² − 4x + 3) [1] = (x − 1)²(x − 3), so (x − 1) is the repeated factor [1].
 <!-- id: methods12a1-frt-37 -->
 
-Explanation:
+Explanation: One mark for P(1) = 0, one for the quotient, one for (x − 1)²(x − 3) with the repeated factor named. Writing (x − 1)(x − 1)(x − 3) is fine if the repeat is pointed out.
 
 **A191.** P(x) = (x − 3)(x² + 2x − 1) + 4 [1] = x³ − x² − 7x + 3 + 4, which gives P(x) = x³ − x² − 7x + 7 [1]. P(3) = 27 − 9 − 21 + 7 = 4, as required [1].
 <!-- id: methods12a1-frt-38 -->
 
-Explanation:
+Explanation: One mark for P(x) = (x − 3)Q(x) + 4, one for the expanded form, one for verifying P(3) = 4. Forgetting to add the remainder after expanding is the usual slip.
 
 **A192.** D. 4
 <!-- id: methods12a1-frt-39 -->
@@ -1013,17 +1013,17 @@ Explanation: x³ + 8 = (x + 2)(x² − 2x + 4). The quadratic has discriminant 4
 **A199.** Try x = 2: 8 − 12 − 20 + 24 = 0, so (x − 2) is a factor [1]. Dividing: (x − 2)(x² − x − 12) [1] = (x − 2)(x − 4)(x + 3), so x = 2, 4 or −3 [1].
 <!-- id: methods12a1-spe-6 -->
 
-Explanation:
+Explanation: One mark for finding x = 2 as a root, one for the quotient, one for all three solutions. Stating factors without solving for x leaves the question unanswered.
 
 **A200.** (a) Let u = x²: u² − 10u + 9 = (u − 1)(u − 9) = 0, so x² = 1 or 9, x = ±1 or ±3 [2]. (b) u² + u − 6 = (u + 3)(u − 2) = 0; x² = −3 has no real solution, x² = 2 gives x = ±√2 [2].
 <!-- id: methods12a1-spe-7 -->
 
-Explanation:
+Explanation: Two marks per part: the substitution and factorisation, then the real solutions. In (b), x² = −3 must be rejected; giving x = ±√3 is wrong.
 
 **A201.** x(x + 2)(x + 5) = 120, so x³ + 7x² + 10x − 120 = 0 [1]. Try x = 3: 27 + 63 + 30 − 120 = 0, so (x − 3) is a factor [1]. Dividing: (x − 3)(x² + 10x + 40) = 0; the quadratic has discriminant 100 − 160 < 0 so no further real roots [1]. x = 3, so the dimensions are 3 cm, 5 cm, 8 cm (3 × 5 × 8 = 120) [1].
 <!-- id: methods12a1-spe-8 -->
 
-Explanation:
+Explanation: One mark for the cubic, one for finding x = 3, one for showing the quadratic has no real roots, one for the dimensions. Giving x = 3 without the three dimensions misses the question.
 
 **A202.** A. x = 1, x = −4 or x = 3/2
 <!-- id: methods12a1-spe-9 -->
@@ -1113,47 +1113,47 @@ Explanation: Rearranging, x³ + 3x² − 4 = 0, and x = 1 works, giving (x − 1
 **A219.** x(x² − 9) = x(x − 3)(x + 3) = 0 [1]. x = 0, x = 3 or x = −3 [1].
 <!-- id: methods12a1-spe-26 -->
 
-Explanation:
+Explanation: One mark for factorising fully as x(x − 3)(x + 3), one for all three solutions. Dividing both sides by x loses the solution x = 0, which is the usual way to drop a mark.
 
 **A220.** Try x = 2: 8 + 8 − 10 − 6 = 0, so (x − 2) is a factor [1]. Dividing gives (x − 2)(x² + 4x + 3) [1] = (x − 2)(x + 1)(x + 3), so x = 2, −1 or −3 [1].
 <!-- id: methods12a1-spe-27 -->
 
-Explanation:
+Explanation: One mark for the root x = 2, one for the quotient, one for all three solutions. Sign errors when testing values are common, so substitute carefully.
 
 **A221.** Group: x²(2x − 1) − 4(2x − 1) [1] = (2x − 1)(x² − 4) = (2x − 1)(x − 2)(x + 2) [1]. So x = 1/2, x = 2 or x = −2 [1].
 <!-- id: methods12a1-spe-28 -->
 
-Explanation:
+Explanation: One mark for grouping, one for the full factorisation, one for all three solutions. Grouping −4(2x − 1) with the wrong sign is the usual slip.
 
 **A222.** Let u = x²: 2u² − 11u + 5 = 0 [1]. (2u − 1)(u − 5) = 0, so u = 1/2 or u = 5 [1]. x² = 1/2 gives x = ±√2/2 [1]. x² = 5 gives x = ±√5 [1].
 <!-- id: methods12a1-spe-29 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for u = 1/2 or 5, one each for the two pairs of x-values. Giving x = ±1/√2 is accepted but rationalising to ±√2/2 is neater.
 
 **A223.** Substitute x = −1: −1 + k + 4 − 6 = 0 [1], so k = 3 [1]. Dividing x³ + 3x² − 4x − 6 by (x + 1) gives (x + 1)(x² + 2x − 6) [1]. The quadratic gives x = −1 ± √7, so the solutions are x = −1, −1 + √7 and −1 − √7 [1].
 <!-- id: methods12a1-spe-30 -->
 
-Explanation:
+Explanation: One mark for substituting x = −1, one for k = 3, one for the quotient, one for all three solutions. Forgetting to include x = −1 in the final list is a common oversight.
 
 **A224.** The box has base (12 − 2x) by (12 − 2x) and height x, so x(12 − 2x)² = 128, giving 4x³ − 48x² + 144x − 128 = 0 and x³ − 12x² + 36x − 32 = 0 [1]. Try x = 2: 8 − 48 + 72 − 32 = 0, so (x − 2) is a factor [1]. Dividing: (x − 2)(x² − 10x + 16) = (x − 2)(x − 2)(x − 8), so x = 2 or x = 8 [1]. Since 12 − 2x > 0 requires x < 6, x = 8 is rejected and x = 2 cm [1].
 <!-- id: methods12a1-spe-31 -->
 
-Explanation:
+Explanation: One mark for deriving the cubic, one for finding x = 2, one for the factorisation, one for rejecting x = 8 with a reason. Keeping x = 8 ignores that the base length would be negative.
 
 **A225.** Let u = x² − 3x: u² − 2u − 8 = 0 [1]. (u − 4)(u + 2) = 0, so u = 4 or u = −2 [1]. x² − 3x − 4 = 0 gives (x − 4)(x + 1) = 0, so x = 4 or x = −1 [1]. x² − 3x + 2 = 0 gives (x − 1)(x − 2) = 0, so x = 1 or x = 2 [1].
 <!-- id: methods12a1-spe-32 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for u = 4 or −2, one mark for each quadratic solved. Expanding (x² − 3x)² directly makes the problem much harder.
 
 **A226.** Try x = 1: 1 − 7 + 14 − 8 = 0, so (x − 1) is a factor [1]. Dividing gives (x − 1)(x² − 6x + 8) [1] = (x − 1)(x − 2)(x − 4), so x = 1, 2 or 4 [1].
 <!-- id: methods12a1-spe-33 -->
 
-Explanation:
+Explanation: One mark for x = 1, one for the quotient, one for all three solutions. A quick check that the roots multiply to 8 confirms the answer.
 
 **A227.** Dividing by x² assumes x ≠ 0, so the solution x = 0 is lost [1]. Correctly, x³ − 4x² = x²(x − 4) = 0, so x = 0 or x = 4 [1].
 <!-- id: methods12a1-spe-34 -->
 
-Explanation:
+Explanation: One mark for identifying that dividing by x² loses x = 0, one for x = 0 or 4. Saying the student should have divided by x³ is not a correction.
 
 **A228.** A. x = 1 and x = −1
 <!-- id: methods12a1-spe-35 -->
@@ -1168,12 +1168,12 @@ Explanation: Factorising gives x(x − 5)(x + 3) = 0 with solutions 0, 5 and −
 **A230.** Test x = 3: 27 + 36 − 33 − 30 = 0, so (x − 3) is a factor [1]. x³ + 4x² − 11x − 30 = (x − 3)(x² + 7x + 10) = (x − 3)(x + 2)(x + 5) [1]. Solutions x = 3, x = −2, x = −5 [1].
 <!-- id: methods12a1-spe-37 -->
 
-Explanation:
+Explanation: One mark for x = 3, one for the factorisation, one for all three solutions. Testing only small values like ±1 and ±2 misses the root at 3.
 
 **A231.** x²(x + 2) = 45, so x³ + 2x² − 45 = 0 [1]. 27 + 18 − 45 = 0, so x = 3 is a solution [1]. x³ + 2x² − 45 = (x − 3)(x² + 5x + 15) and the discriminant 25 − 60 < 0, so no other real solutions [1]. The base has side 3 cm [1].
 <!-- id: methods12a1-spe-38 -->
 
-Explanation:
+Explanation: One mark for the cubic, one for verifying x = 3, one for showing no other real solutions, one for 3 cm. Stating x = 3 without checking the quadratic loses the third mark.
 
 **A232.** x = −2, 1, 3
 <!-- id: vce-methods12-sp-c1 -->
@@ -1212,17 +1212,17 @@ Explanation: For 0 < x < 1, a smaller index gives a larger value. For x = 0.25: 
 **A238.** Asymptotes: x = 1 and y = 2 [1]. y-intercept: 3/(−1) + 2 = −1, so (0, −1) [1]. x-intercept: 3/(x − 1) = −2, so x − 1 = −3/2 and x = −1/2, so (−1/2, 0) [1]. Domain R \ {1}, range R \ {2} [1].
 <!-- id: methods12a1-pwr-6 -->
 
-Explanation:
+Explanation: One mark for both asymptotes, one each for the intercepts, one for domain and range. Writing the vertical asymptote as x = −1 flips the sign of the translation.
 
 **A239.** 4/x = x + 3, so 4 = x² + 3x (x ≠ 0) and x² + 3x − 4 = 0 [1]. (x + 4)(x − 1) = 0, so x = 1 or x = −4 [1]. Points: (1, 4) and (−4, −1) [1]. Check: −4 + 3 = −1 = 4/(−4).
 <!-- id: methods12a1-pwr-7 -->
 
-Explanation:
+Explanation: One mark for forming the quadratic, one for the x-values, one for both points. Forgetting that x ≠ 0 does not matter here, but multiplying through incorrectly does.
 
 **A240.** (1, 2): a(1)^n = 2, so a = 2 [1]. (2, 16): 2(2^n) = 16, so 2^n = 8 and n = 3 [1]. y = 2x³; f(−x) = −2x³ = −f(x), so it is an odd function [1].
 <!-- id: methods12a1-pwr-8 -->
 
-Explanation:
+Explanation: One mark for a = 2, one for n = 3, one for odd with the f(−x) reasoning. Saying odd because n is odd is fine if the test is shown.
 
 **A241.** A. R \ {−4}
 <!-- id: methods12a1-pwr-9 -->
@@ -1312,52 +1312,52 @@ Explanation: Substituting gives 4 = a/(−3), so a = −12. Using a = 12 ignores
 **A258.** Asymptotes: x = −1 and y = 4 [1]. Domain: R \ {−1} [1]. Range: R \ {4} [1].
 <!-- id: methods12a1-pwr-26 -->
 
-Explanation:
+Explanation: One mark for both asymptotes, one each for domain and range. The negative numerator reflects the graph but does not change the asymptotes.
 
 **A259.** Form: y = a/(x − 1) + 3 [1]. Substitute (3, 5): 5 = a/2 + 3 [1]. So a = 4 and y = 4/(x − 1) + 3 [1].
 <!-- id: methods12a1-pwr-27 -->
 
-Explanation:
+Explanation: One mark for the form with the given asymptotes, one for substituting (3, 5), one for a = 4. Using (x + 1) in the denominator flips the vertical asymptote.
 
 **A260.** f(−x) = (−x)⁻³ = −x⁻³ = −f(x), so the function is odd [1]. Domain: R \ {0} [1].
 <!-- id: methods12a1-pwr-28 -->
 
-Explanation:
+Explanation: One mark for showing f(−x) = −f(x), one for the domain R \ {0}. Showing one numerical example is not a proof that it is odd.
 
 **A261.** 2x + 5 = 2(x + 1) + 3, so y = 3/(x + 1) + 2 [1]. Asymptotes: x = −1 and y = 2 [1]. y-intercept: when x = 0, y = 5, so (0, 5) [1].
 <!-- id: methods12a1-pwr-29 -->
 
-Explanation:
+Explanation: One mark for rewriting as 3/(x + 1) + 2, one for the asymptotes, one for (0, 5). Long division errors usually show up as the wrong numerator.
 
 **A262.** 16^(3/4) = (⁴√16)³ = 2³ = 8 [1]. 125^(−2/3) = 1/(∛125)² = 1/5² = 1/25 [1].
 <!-- id: methods12a1-pwr-30 -->
 
-Explanation:
+Explanation: One mark per value. Fractional indices mean root then power; reading 125^(−2/3) as −25 ignores that the negative index means a reciprocal.
 
 **A263.** Dilation by a factor of 2 from the x-axis (y = 2/x) [1]. Reflection in the x-axis (y = −2/x) [1]. Translation 3 units to the left and 1 unit up [1].
 <!-- id: methods12a1-pwr-31 -->
 
-Explanation:
+Explanation: One mark for the dilation, one for the reflection, one for the translation with correct directions. Translating right because of +3 is the classic sign error.
 
 **A264.** 6 = k/4, so k = 24 [1]. With 8 pumps, T = 24/8 = 3 hours [1]. 24/n = 2, so n = 12 pumps [1].
 <!-- id: methods12a1-pwr-32 -->
 
-Explanation:
+Explanation: One mark each for k = 24, 3 hours, and 12 pumps. Treating it as direct proportion (more pumps, more time) gives impossible answers.
 
 **A265.** Raise both sides of x^(3/2) = 27 to the power 2/3 [1]. x = 27^(2/3) = 9 [1]. x^(−1/3) = 1/2 gives x^(1/3) = 2 [1]. So x = 8 [1].
 <!-- id: methods12a1-pwr-33 -->
 
-Explanation:
+Explanation: One mark for the method and one for the answer in each equation. Raising to the power 3/2 instead of 2/3 is the usual slip.
 
 **A266.** x⁻² = x⁻⁴ gives x⁴ = x², so x²(x² − 1) = 0 and x = ±1 (x ≠ 0) [1]. Points: (1, 1) and (−1, 1) [1]. For |x| > 1, x⁻² > x⁻⁴ (e.g. x = 2: 1/4 > 1/16), so y = x⁻² is higher [1].
 <!-- id: methods12a1-pwr-34 -->
 
-Explanation:
+Explanation: One mark for solving x⁴ = x², one for both points, one for y = x⁻² being higher with a reason. Including x = 0 as a solution ignores the domain.
 
 **A267.** Swap x and y: x = 1/(y − 2) + 3 [1]. Rearrange: y − 2 = 1/(x − 3), so f⁻¹(x) = 1/(x − 3) + 2 [1]. Domain R \ {3}, range R \ {2} [1].
 <!-- id: methods12a1-pwr-35 -->
 
-Explanation:
+Explanation: One mark for swapping x and y, one for the inverse rule, one for domain and range. The inverse's domain is the original range, so R \ {3}.
 
 **A268.** D. −1
 <!-- id: methods12a1-pwr-36 -->
@@ -1372,12 +1372,12 @@ Explanation: The cube root function has domain R and range R, and scaling by −
 **A270.** Asymptotes x = 3 and y = 2 [1]. Domain R \ {3} [1]. Range (−∞, 2) [1]. Solving 1/(x − 3)² = 2 gives (x − 3)² = 1/2, so x = 3 ± √2/2 [1].
 <!-- id: methods12a1-pwr-38 -->
 
-Explanation:
+Explanation: One mark each for asymptotes, domain, range and the x-intercepts. Giving the range as R \ {2} ignores that the squared term keeps f below 2.
 
 **A271.** 2 = k/9 so k = 18 [1]. y = 18/36 = 1/2 when x = −6 [1]. f(−x) = 18/(−x)² = f(x), so the function is even and symmetrical about the y-axis [1].
 <!-- id: methods12a1-pwr-39 -->
 
-Explanation:
+Explanation: One mark for k = 18, one for y = 1/2, one for f(−x) = f(x) showing symmetry. Getting a negative y at x = −6 forgets that the square removes the sign.
 
 **A272.** D. x = 1, y = 3; x-intercept at x = 1/3
 <!-- id: vce-methods12-ph-c1 -->
@@ -1414,17 +1414,17 @@ Explanation: √(4 − x) ≥ 0, so −√(4 − x) ≤ 0 and y ≤ 1. The range
 **A278.** Dilation by factor 2 from the x-axis, reflection in the x-axis, translation 1 unit left and 5 units up [1]. Vertex (−1, 5) [1]. y-intercept: −2(1) + 5 = 3, so (0, 3) [1].
 <!-- id: methods12a1-trf-6 -->
 
-Explanation:
+Explanation: One mark for the transformations in a valid order, one for the vertex, one for the y-intercept. Translating right because of (x + 1) is the common sign error.
 
 **A279.** Each point (x, y) maps to (x + 1, −y + 2) [1]. (−3, 4) → (−2, −2) [1]; (0, 0) → (1, 2); (2, −1) → (3, 3) [1].
 <!-- id: methods12a1-trf-7 -->
 
-Explanation:
+Explanation: One mark for the mapping rule (x + 1, −y + 2), one for the first point, one for the other two. Applying the reflection after the translation of 2 gives −(y + 2), which is wrong.
 
 **A280.** (a) Dilation gives y = 2(x³ − x) [1]; reflection in the y-axis replaces x with −x: y = 2(−x³ + x) = −2x³ + 2x [1]. (b) (x, y) → (−x, 2y), so (2, 6) → (−2, 12) [1]. Check: −2(−8) + 2(−2) = 16 − 4 = 12 [1].
 <!-- id: methods12a1-trf-8 -->
 
-Explanation:
+Explanation: One mark per transformation step in the equation, one for the image point, one for checking it. Reflecting in the x-axis instead of the y-axis is the classic mix-up.
 
 **A281.** B. y = (x + 5)²
 <!-- id: methods12a1-trf-9 -->
@@ -1519,52 +1519,52 @@ Explanation: Replace x with −x: (−x)³ + (−x)² = −x³ + x². Only the o
 **A299.** y = (x − 2)² − 3 [1]. Translation 2 units right and 3 units down, so the vertex is (2, −3) [1].
 <!-- id: methods12a1-trf-27 -->
 
-Explanation:
+Explanation: One mark for (x − 2)² − 3, one for the translation and vertex. Describing the translation as 2 units left reverses the sign.
 
 **A300.** Equation y = 2/(x + 1) − 3 [1]. Asymptotes x = −1 and y = −3 [1]. y-intercept 2 − 3 = −1, so (0, −1); x-intercept 2/(x + 1) = 3 gives x = −1/3, so (−1/3, 0) [1].
 <!-- id: methods12a1-trf-28 -->
 
-Explanation:
+Explanation: One mark for the equation, one for the asymptotes, one for both intercepts. Applying the dilation to the translated graph (giving −6) changes the result, so order matters.
 
 **A301.** x/2 = 4 gives x = 8 [1]. y = 3(−6) + 1 = −17, so the image point is (8, −17) [1].
 <!-- id: methods12a1-trf-29 -->
 
-Explanation:
+Explanation: One mark for the x-coordinate 8 (dilation by 2 from the y-axis), one for the y-coordinate −17. Halving the x-coordinate to 2 reverses the effect of x/2.
 
 **A302.** Translation: y = (x + 2)²; dilation: y = 3(x + 2)²; reflection: y = −3(x + 2)² [1]. Vertex (−2, 0) [1]. y-intercept: −3(2)² = −12, so (0, −12) [1].
 <!-- id: methods12a1-trf-30 -->
 
-Explanation:
+Explanation: One mark for the equation after each step in order, one for the vertex, one for the y-intercept. Applying the reflection before the dilation gives the same rule here, but the order should still be shown.
 
 **A303.** g(x) = −√(x/4) + 3 [1]. Domain [0, ∞) [1]. Range (−∞, 3] [1]. x-intercept: √(x/4) = 3, x/4 = 9, so x = 36 [1].
 <!-- id: methods12a1-trf-31 -->
 
-Explanation:
+Explanation: One mark each for the rule, domain, range and x-intercept. Writing √(4x) for a dilation from the y-axis by factor 4 is the classic error; it should be √(x/4).
 
 **A304.** Reflection in the x-axis, translation 3 units left and 6 units up [1]. Vertex (−3, 6) [1]. (x + 3)² = 6 gives x = −3 ± √6 [1].
 <!-- id: methods12a1-trf-32 -->
 
-Explanation:
+Explanation: One mark for the transformations, one for the vertex, one for both x-intercepts. Forgetting the ± when taking the square root gives only one intercept.
 
 **A305.** Replace x with x − 4 and subtract 1: y = 3(x − 4) − 2 − 1 [1]. y = 3x − 15 [1].
 <!-- id: methods12a1-trf-33 -->
 
-Explanation:
+Explanation: One mark for replacing x with x − 4 and subtracting 1, one for y = 3x − 15. Replacing x with x + 4 moves the line left instead of right.
 
 **A306.** y = a(x + 1)² + 3 [1]. At x = 1: 4a + 3 = −5, so a = −2 and y = −2(x + 1)² + 3 [1]. Dilation by factor 2 from the x-axis, reflection in the x-axis, translation 1 unit left and 3 units up [1].
 <!-- id: methods12a1-trf-34 -->
 
-Explanation:
+Explanation: One mark for the turning point form, one for a = −2, one for the transformations. Forgetting the reflection when a is negative is the common omission.
 
 **A307.** (a) y = 4(x + 1)² − 1 [1]. (b) Dilation by factor 4 from the x-axis, translation 1 unit left and 1 unit down [1]. (c) 4(x + 1)² = 1 gives (x + 1)² = 1/4 [1], so x = −1/2 and x = −3/2 [1].
 <!-- id: methods12a1-trf-35 -->
 
-Explanation:
+Explanation: One mark for 4(x + 1)² − 1, one for the transformations, one for setting up the intercept equation, one for both x-values. Completing the square without factoring out the 4 first leads to errors.
 
 **A308.** Each point (x, y) maps to (x − 1, 2y). x-intercepts (−2, 0) and (4, 0) [1]. Turning point (1, 18) [1]. It is still a maximum since the dilation factor is positive [1].
 <!-- id: methods12a1-trf-36 -->
 
-Explanation:
+Explanation: One mark for the intercepts, one for the turning point, one for keeping it a maximum. The mapping is (x − 1, 2y); adding 1 to x shifts the wrong way.
 
 **A309.** B. (5, −1)
 <!-- id: methods12a1-trf-37 -->
@@ -1579,7 +1579,7 @@ Explanation: The x-value shifts 2 units left to −1, and the y-value becomes �
 **A311.** Dilation from the y-axis replaces x with x/2, giving y = 4/x² [1]. Reflection and translation give y = −4/(x − 1)² + 4 [1]. Asymptotes x = 1 and y = 4 [1]. Range (−∞, 4) [1].
 <!-- id: methods12a1-trf-39 -->
 
-Explanation:
+Explanation: One mark for the dilation giving 4/x², one for the final rule, one each for the asymptotes and range. Writing 1/(2x)² for a dilation from the y-axis by factor 2 is the common error.
 
 **A312.** D. y = ((x + 3)/2)²
 <!-- id: vce-methods12-tg-c1 -->
@@ -1616,17 +1616,17 @@ Explanation: f has horizontal asymptote y = 3. Reflecting in y = x swaps x and y
 **A318.** Domain of f: x + 3 ≥ 0, so [−3, ∞); range [−1, ∞) [1]. Swap: x = √(y + 3) − 1, so √(y + 3) = x + 1 and y = (x + 1)² − 3 [1]. f⁻¹(x) = (x + 1)² − 3 [1], with domain equal to the range of f, [−1, ∞) [1].
 <!-- id: methods12a1-inv-6 -->
 
-Explanation:
+Explanation: One mark for the domain and range of f, one for swapping and rearranging, one for the inverse rule, one for its domain. Giving f⁻¹ the domain R ignores that it must equal the range of f.
 
 **A319.** (a) f(x) = (x − 2)² − 3 has its turning point at x = 2, so the largest such domain is [2, ∞) [1]. (b) x = (y − 2)² − 3, so y − 2 = √(x + 3) (positive root since y ≥ 2) [1]; f⁻¹(x) = 2 + √(x + 3) [1]; domain [−3, ∞) [1]. Check: f(5) = 6 and f⁻¹(6) = 2 + 3 = 5.
 <!-- id: methods12a1-inv-7 -->
 
-Explanation:
+Explanation: One mark for [2, ∞), one for choosing the positive root, one for the rule, one for its domain. Choosing the negative root gives the inverse of the other branch.
 
 **A320.** f(f(x)) = ((x + 3)/(x − 1) + 3) / ((x + 3)/(x − 1) − 1) [1]. Numerator: (x + 3 + 3x − 3)/(x − 1) = 4x/(x − 1); denominator: (x + 3 − x + 1)/(x − 1) = 4/(x − 1) [1]. So f(f(x)) = 4x/4 = x, hence f = f⁻¹ [1].
 <!-- id: methods12a1-inv-8 -->
 
-Explanation:
+Explanation: One mark for setting up f(f(x)), one for simplifying numerator and denominator, one for getting x. Showing f(x) = f⁻¹(x) by finding the inverse is also accepted if fully worked.
 
 **A321.** B. 4
 <!-- id: methods12a1-inv-9 -->
@@ -1711,62 +1711,62 @@ Explanation: Swapping gives x = √y, so y = x², and the domain of f⁻¹ is th
 **A337.** Swap and solve: x = 5 − 2y, so y = (5 − x)/2, giving f⁻¹(x) = (5 − x)/2 [1]. Domain of f⁻¹ is R [1]. Range of f⁻¹ is R [1].
 <!-- id: methods12a1-inv-25 -->
 
-Explanation:
+Explanation: One mark for the inverse rule, one each for its domain and range. Writing f⁻¹(x) = 1/(5 − 2x) confuses an inverse function with a reciprocal.
 
 **A338.** Swap: x = 2/(y + 1) − 3, so x + 3 = 2/(y + 1) [1]. Then y + 1 = 2/(x + 3), so f⁻¹(x) = 2/(x + 3) − 1 [1]. Domain of f⁻¹ = range of f = R \ {−3} [1]. Range of f⁻¹ = domain of f = R \ {−1} [1].
 <!-- id: methods12a1-inv-26 -->
 
-Explanation:
+Explanation: One mark each for swapping and isolating, the rule, the domain and the range. Mixing up which asymptote becomes the domain restriction is a common slip.
 
 **A339.** g(h(x)) = 3 × (x + 7)/3 − 7 = x + 7 − 7 = x [1]. h(g(x)) = (3x − 7 + 7)/3 = x, so h = g⁻¹ [1].
 <!-- id: methods12a1-inv-27 -->
 
-Explanation:
+Explanation: One mark for g(h(x)) = x, one for h(g(x)) = x. Showing only one composition is not enough to prove they are inverses.
 
 **A340.** Swap: x = (y + 1)² − 5, so (y + 1)² = x + 5 [1]. Since y ≤ −1, y + 1 = −√(x + 5), so f⁻¹(x) = −1 − √(x + 5) [1]. Domain of f⁻¹ = range of f = [−5, ∞) [1]. Range of f⁻¹ = domain of f = (−∞, −1] [1].
 <!-- id: methods12a1-inv-28 -->
 
-Explanation:
+Explanation: One mark for the rearranging step, one for choosing the negative root because y ≤ −1, one for the domain, one for the range. Taking the positive root gives the wrong branch.
 
 **A341.** Swap: x = √(2y + 3), so x² = 2y + 3 and f⁻¹(x) = (x² − 3)/2 [1]. Domain of f⁻¹ = range of f = [0, ∞) [1]. Intersection lies on y = x: √(2x + 3) = x, so 2x + 3 = x², i.e. (x − 3)(x + 1) = 0 [1]. x = −1 is rejected since √1 ≠ −1, so the point is (3, 3) [1].
 <!-- id: methods12a1-inv-29 -->
 
-Explanation:
+Explanation: One mark each for the inverse rule, its domain, the equation f(x) = x, and the point (3, 3) with x = −1 rejected. Keeping x = −1 ignores that the square root cannot be negative.
 
 **A342.** Swap: x = (3y + 1)/(y − 2), so xy − 2x = 3y + 1 [1]. Then y(x − 3) = 2x + 1, so f⁻¹(x) = (2x + 1)/(x − 3) [1]. Domain of f⁻¹ = range of f = R \ {3} [1]. Range of f⁻¹ = domain of f = R \ {2} [1].
 <!-- id: methods12a1-inv-30 -->
 
-Explanation:
+Explanation: One mark for swapping and cross-multiplying, one for the rule, one each for the domain and range. Collecting y terms on one side is the step where most sign errors occur.
 
 **A343.** A horizontal line such as y = 0 cuts the graph at two points [1], so f is not one-to-one, e.g. f(−2) = f(2) = 0 [1]. Restricting the domain to x ≥ 0 (or x ≤ 0) makes f one-to-one, so an inverse exists [1].
 <!-- id: methods12a1-inv-31 -->
 
-Explanation:
+Explanation: One mark for a horizontal line cutting twice, one for showing two inputs give the same output, one for a valid restricted domain. Using the vertical line test checks for a function, not for one-to-one.
 
 **A344.** Swap: x = 2ʸ + 1, so 2ʸ = x − 1 and f⁻¹(x) = log₂(x − 1) [1]. Domain of f⁻¹ = range of f = (1, ∞) [1]. Range of f⁻¹ = domain of f = R [1].
 <!-- id: methods12a1-inv-32 -->
 
-Explanation:
+Explanation: One mark each for the rule, the domain (1, ∞) and the range R. Writing log₂(x) − 1 instead of log₂(x − 1) applies the inverse steps in the wrong order.
 
 **A345.** Swap: x = (y − 1)³ + 2, so (y − 1)³ = x − 2 [1]. f⁻¹(x) = 1 + ∛(x − 2) [1]. f⁻¹(10) = 1 + ∛8 = 3 [1].
 <!-- id: methods12a1-inv-33 -->
 
-Explanation:
+Explanation: One mark for isolating the cube, one for the rule, one for f⁻¹(10) = 3. Computing f(10) instead of f⁻¹(10) answers a different question.
 
 **A346.** For x ≤ 3, |x − 3| = 3 − x, so f(x) = 4 − x [1]. Swap: x = 4 − y, so f⁻¹(x) = 4 − x [1]. Domain of f⁻¹ = range of f = [1, ∞) [1]. Range of f⁻¹ = domain of f = (−∞, 3] [1].
 <!-- id: methods12a1-inv-34 -->
 
-Explanation:
+Explanation: One mark for simplifying to 4 − x on x ≤ 3, one for the inverse rule, one each for its domain and range. Keeping the absolute value makes the algebra harder and invites sign errors.
 
 **A347.** Make C the subject: F − 32 = 1.8C [1], so C = (F − 32)/1.8 [1]. When F = 86, C = 54/1.8 = 30°C [1].
 <!-- id: methods12a1-inv-35 -->
 
-Explanation:
+Explanation: One mark for subtracting 32, one for dividing by 1.8, one for 30 °C. Dividing before subtracting gives the wrong rule.
 
 **A348.** Swap: x = −√(4 − y), so x² = 4 − y [1]. f⁻¹(x) = 4 − x² [1]. Domain of f⁻¹ = range of f = (−∞, 0] [1]. Range of f⁻¹ = domain of f = (−∞, 4] [1].
 <!-- id: methods12a1-inv-36 -->
 
-Explanation:
+Explanation: One mark for squaring after swapping, one for the rule, one each for the domain (−∞, 0] and range. Giving the domain as R forgets that f only outputs non-positive values.
 
 **A349.** D. f⁻¹(x) = (3x − 1)/2
 <!-- id: methods12a1-inv-37 -->
@@ -1781,7 +1781,7 @@ Explanation: Solving x² + 2 = 11 gives x² = 9, and the domain restriction mean
 **A351.** f(x) = (x + 2)² − 4 so f⁻¹(x) = √(x + 4) − 2 [1]. Domain of f⁻¹ is [−4, ∞) (the range of f) [1]. Solve f(x) = x: x² + 3x = 0 so x = 0 or x = −3 [1]. x = −3 is outside the domain, so the intersection is (0, 0) [1].
 <!-- id: methods12a1-inv-39 -->
 
-Explanation:
+Explanation: One mark for the inverse rule, one for its domain, one for solving f(x) = x, one for (0, 0) after rejecting x = −3. Keeping (−3, −3) ignores that −3 is outside the domain of f.
 
 **A352.** A. f⁻¹(x) = 1 + √(x − 2), for x ≥ 2
 <!-- id: vce-methods12-if-c1 -->
@@ -1820,17 +1820,17 @@ Explanation: Multiply top and bottom by (√5 + 1): 6(√5 + 1)/(5 − 1) = 6(�
 **A358.** Write both sides with base 3: 3^(2x) = 3^(3(x − 1)) = 3^(3x − 3); equate indices: 2x = 3x − 3; x = 3 (check: 9³ = 729 = 27²).
 <!-- id: methods12a2-idx-6 -->
 
-Explanation:
+Explanation: One mark for writing both sides as powers of 3, one for equating indices, one for x = 3. Equating 2x and x − 1 without converting the bases is the classic error.
 
 **A359.** (a^(1/2) b⁻¹)⁴ = a²b⁻⁴; (a^(3/2) b²)⁻² = a⁻³b⁻⁴; product = a^(2 − 3) b^(−4 − 4) = a⁻¹b⁻⁸ = 1/(a b⁸).
 <!-- id: methods12a2-idx-7 -->
 
-Explanation:
+Explanation: One mark per bracket expanded correctly, one for the final answer with positive indices. Leaving negative indices in the answer loses the last mark.
 
 **A360.** Common denominator: [(2 − √3) + (2 + √3)] / [(2 + √3)(2 − √3)]; numerator = 4; denominator = 4 − 3 = 1; so the sum = 4/1 = 4.
 <!-- id: methods12a2-idx-8 -->
 
-Explanation:
+Explanation: One mark for the common denominator, one for the numerator 4, one for the denominator 1. Rationalising each fraction separately also works if each step is shown.
 
 **A361.** B. a¹²
 <!-- id: methods12a2-idx-9 -->
@@ -1920,57 +1920,57 @@ Explanation: 2⁻³ = 1/8 and 4² = 16, so the product is 2. Reading 2⁻³ as �
 **A378.** (3x²y⁻¹)² = 9x⁴y⁻² [1]; (x⁻³y)³ = x⁻⁹y³ [1]; product = 9x⁻⁵y = 9y/x⁵ [1].
 <!-- id: methods12a2-idx-26 -->
 
-Explanation:
+Explanation: One mark per bracket expanded, one for 9y/x⁵. Forgetting to square the 3 (writing 3 instead of 9) is the usual slip.
 
 **A379.** 27^(2/3) = (∛27)² = 9 [1]; 16^(−1/2) = 1/4, so the result is 9 − 1/4 = 35/4 [1].
 <!-- id: methods12a2-idx-27 -->
 
-Explanation:
+Explanation: One mark for 27^(2/3) = 9, one for 35/4. Treating 16^(−1/2) as −4 ignores that a negative index gives a reciprocal.
 
 **A380.** Let u = 2ˣ so u² − 5u + 4 = 0 [1]; (u − 1)(u − 4) = 0 so u = 1 or u = 4 [1]; 2ˣ = 1 gives x = 0 [1]; 2ˣ = 4 gives x = 2 [1].
 <!-- id: methods12a2-idx-28 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for u = 1 or 4, one for each x-value. Forgetting that 2^(2x) = (2ˣ)² stops the substitution from working.
 
 **A381.** (√2)⁵ = 2^(5/2) [1]; 2^(5/2) ÷ 2^(−1/2) = 2^(5/2 + 1/2) = 2³ = 8 [1].
 <!-- id: methods12a2-idx-29 -->
 
-Explanation:
+Explanation: One mark for writing (√2)⁵ as 2^(5/2), one for 8. Subtracting indices as 5/2 − 1/2 forgets that dividing by a negative power adds.
 
 **A382.** Multiply top and bottom by (3 + √5) [1]; denominator = 9 − 5 = 4 [1]; 10(3 + √5)/4 = (15 + 5√5)/2 [1].
 <!-- id: methods12a2-idx-30 -->
 
-Explanation:
+Explanation: One mark for multiplying by the conjugate, one for denominator 4, one for (15 + 5√5)/2. Leaving the answer as 10(3 + √5)/4 is not in simplest form.
 
 **A383.** √18 = 3√2, √50 = 5√2, √8 = 2√2 [1]; 3√2 + 5√2 − 2√2 = 6√2 [1].
 <!-- id: methods12a2-idx-31 -->
 
-Explanation:
+Explanation: One mark for simplifying each surd (3√2, 5√2, 2√2), one for 6√2. Adding the numbers under the root to get √60 is not allowed and earns no marks.
 
 **A384.** (√7 + 2)² = 11 + 4√7 and (√7 − 2)² = 11 − 4√7 [1]; difference = 8√7 [1].
 <!-- id: methods12a2-idx-32 -->
 
-Explanation:
+Explanation: One mark for expanding both squares, one for the difference. Forgetting the middle term 4√7 when expanding is the classic error.
 
 **A385.** 4ˣ = (2ˣ)² = a² [1]; 2^(x+1) = 2 × 2ˣ = 2a, so the expression is a² + 2a [1].
 <!-- id: methods12a2-idx-33 -->
 
-Explanation:
+Explanation: One mark for 4ˣ = (2ˣ)² = a², one for 2^(x+1) = 2 × 2ˣ = 2a. Writing 4ˣ = 2a confuses squaring the base with doubling the power.
 
 **A386.** 1/81 = 3⁻⁴ [1]; x + 1 = −4 so x = −5 [1].
 <!-- id: methods12a2-idx-34 -->
 
-Explanation:
+Explanation: One mark for writing 1/81 as 3⁻⁴, one for solving x + 1 = −4 to get x = −5. Writing 1/81 as 3⁴ drops the negative sign and gives x = 3.
 
 **A387.** (8a³)^(2/3) = 8^(2/3) a² = 4a² [1]; (a^(1/2))² = a [1]; 4a² ÷ a = 4a [1].
 <!-- id: methods12a2-idx-35 -->
 
-Explanation:
+Explanation: One mark for 4a², one for a, one for 4a. Computing 8^(2/3) as 16/3 multiplies instead of taking the cube root first.
 
 **A388.** Multiply top and bottom by (2 + √3) [1]; denominator = 4 − 3 = 1 [1]; numerator (2 + √3)² = 7 + 4√3, so a = 7, b = 4 [1].
 <!-- id: methods12a2-idx-36 -->
 
-Explanation:
+Explanation: One mark for the conjugate, one for denominator 1, one for a = 7 and b = 4. Expanding (2 + √3)² as 4 + 3 forgets the middle term.
 
 **A389.** B. 3^(−x − 2)
 <!-- id: methods12a2-idx-37 -->
@@ -1985,7 +1985,7 @@ Explanation: Multiplying top and bottom by √6 gives 4√6/6 = 2√6/3. Forgett
 **A391.** Multiply top and bottom by (√5 + √2) [1]. Numerator (√5 + √2)² = 5 + 2√10 + 2 = 7 + 2√10 [1]. Denominator 5 − 2 = 3 [1].
 <!-- id: methods12a2-idx-39 -->
 
-Explanation:
+Explanation: One mark for multiplying by the conjugate, one for the numerator, one for the denominator. In a "show that", every step must be written; jumping to the result earns little.
 
 **A392.** D. ab
 <!-- id: vce-methods12-il-c1 -->
@@ -2022,17 +2022,17 @@ Explanation: 2^x > 0 for all x, so −2^x < 0 and f(x) < 5. f takes every value 
 **A398.** (a) y = −8; (b) f(0) = 2 − 8 = −6, so (0, −6); (c) 2^(x + 1) = 8 = 2³, so x + 1 = 3 and x = 2, giving (2, 0); (d) range (−8, ∞).
 <!-- id: methods12a2-expg-6 -->
 
-Explanation:
+Explanation: One mark per part. The x-intercept needs 8 written as 2³ before equating indices; giving the range as [−8, ∞) wrongly includes the asymptote value.
 
 **A399.** Translate 1 unit right, reflect in the x-axis, translate 3 units up; asymptote y = 3; y-intercept: −2⁻¹ + 3 = 5/2, i.e. (0, 2.5).
 <!-- id: methods12a2-expg-7 -->
 
-Explanation:
+Explanation: One mark for the transformations in order, one for the asymptote, one for the y-intercept. Translating left because of (x − 1) is the usual sign error.
 
 **A400.** Asymptote gives c = −2; at x = 0: a + c = 1 so a = 3; rule y = 3 × 2^x − 2; at x = 2: y = 3 × 4 − 2 = 10.
 <!-- id: methods12a2-expg-8 -->
 
-Explanation:
+Explanation: One mark for c = −2 from the asymptote, one for a = 3, one for y = 10. Taking c = 1 from the y-intercept confuses the two features.
 
 **A401.** A. (−1, 1/5)
 <!-- id: methods12a2-expg-9 -->
@@ -2132,62 +2132,62 @@ Explanation: Reflection in the x-axis negates the whole output: y = −(2^x − 
 **A420.** Horizontal asymptote y = 2 [1]; y-intercept: 4 × 1 + 2 = 6, so (0, 6) [1].
 <!-- id: methods12a2-expg-28 -->
 
-Explanation:
+Explanation: One mark for y = 2, one for (0, 6). Giving the y-intercept as 4 forgets to add the vertical translation.
 
 **A421.** Set y = 0: 5 × 2^x = 20, so 2^x = 4 [1]; 2^x = 2², so x = 2 and the intercept is (2, 0) [1].
 <!-- id: methods12a2-expg-29 -->
 
-Explanation:
+Explanation: One mark for 2^x = 4, one for (2, 0). Dividing 20 by 5 is needed before taking the log or matching powers.
 
 **A422.** Substitute: 9a = 18 [1]; a = 2 [1]; y = 2 × 3⁻¹ = 2/3 [1].
 <!-- id: methods12a2-expg-30 -->
 
-Explanation:
+Explanation: One mark for 9a = 18, one for a = 2, one for 2/3. Using 3² as 6 is a common arithmetic slip.
 
 **A423.** b³ = 64, so b = 4 [1]; b > 1 so the function is increasing [1]; y = 4⁻² = 1/16 [1].
 <!-- id: methods12a2-expg-31 -->
 
-Explanation:
+Explanation: One mark for b = 4, one for increasing with a reason, one for 1/16. Saying decreasing because the base is positive misreads the rule.
 
 **A424.** They share the y-intercept (0, 1) (or the horizontal asymptote y = 0) [1]; (1/2)^x = 2^(−x), so one is the reflection of the other in the y-axis [1].
 <!-- id: methods12a2-expg-32 -->
 
-Explanation:
+Explanation: One mark for a shared feature, one for the reflection in the y-axis. Saying reflection in the x-axis is wrong, since both graphs stay above the axis.
 
 **A425.** (a) y = 2 [1]; (b) f(0) = 3⁻¹ + 2 = 7/3, so (0, 7/3) [1]; (c) 3^(x − 1) > 0 so f(x) > 2 for all x and never equals 0 [1]; (d) range (2, ∞) [1].
 <!-- id: methods12a2-expg-33 -->
 
-Explanation:
+Explanation: One mark per part. Part (c) needs the reason that 3^(x − 1) is always positive; saying "it never touches" without a reason earns nothing.
 
 **A426.** Translate 1 unit to the left [1]; dilate by factor 2 from the x-axis [1]; translate 5 units down [1]; asymptote y = −5 [1].
 <!-- id: methods12a2-expg-34 -->
 
-Explanation:
+Explanation: One mark per transformation, one for the asymptote y = −5. Translating right because of (x + 1) is the classic slip.
 
 **A427.** a + c = 4 and 8a + c = 25 [1]; subtracting: 7a = 21, so a = 3 and c = 1 [1]; rule y = 3 × 2^x + 1 [1].
 <!-- id: methods12a2-expg-35 -->
 
-Explanation:
+Explanation: One mark for both equations, one for a = 3 and c = 1, one for the rule. Using 2³ = 6 by mistake throws off the system.
 
 **A428.** Equate: 2^x + 1 = 3 × 2^x − 7, so 2 × 2^x = 8 [1]; 2^x = 4, so x = 2 [1]; y = 4 + 1 = 5, so the point is (2, 5) [1].
 <!-- id: methods12a2-expg-36 -->
 
-Explanation:
+Explanation: One mark for collecting 2^x terms, one for x = 2, one for (2, 5). Forgetting to find y leaves the point incomplete.
 
 **A429.** P(0) = 200 [1]; P(2) = 200 × 2.25 = 450 [1]; horizontal asymptote P = 0 [1].
 <!-- id: methods12a2-expg-37 -->
 
-Explanation:
+Explanation: One mark each for P(0) = 200, P(2) = 450 and the asymptote P = 0. Computing 1.5² as 3 instead of 2.25 is the usual arithmetic slip in this question.
 
 **A430.** (a) f(0) = 6 − 1 = 5, so (0, 5) [1]; (b) as x → ∞, 2^(−x) → 0, so y = 6 [1]; (c) 2^(−x) > 0 so f(x) < 6; range (−∞, 6) [1].
 <!-- id: methods12a2-expg-38 -->
 
-Explanation:
+Explanation: One mark per part. The asymptote comes from 2^(−x) → 0 as x → ∞; giving y = 0 ignores the 6.
 
 **A431.** Equation y = 3^(−x) − 4 [1]; asymptote y = −4 [1]; y-intercept: 1 − 4 = −3, so (0, −3) [1].
 <!-- id: methods12a2-expg-39 -->
 
-Explanation:
+Explanation: One mark for 3^(−x) − 4, one for the asymptote, one for the y-intercept. Writing −3^x − 4 reflects in the x-axis instead.
 
 **A432.** A. y = −4; x = 3; y = −3.5
 <!-- id: vce-methods12-eg-c1 -->
@@ -2224,17 +2224,17 @@ Explanation: Swap x and y: x = 2^y + 1, so 2^y = x − 1 and y = log₂(x − 1)
 **A438.** Combine: log₂[x(x − 2)] = 3 so x(x − 2) = 8; x² − 2x − 8 = 0, (x − 4)(x + 2) = 0; x = 4 or −2; reject x = −2 as log₂ x is undefined; x = 4.
 <!-- id: methods12a2-log-6 -->
 
-Explanation:
+Explanation: One mark for combining the logs, one for solving the quadratic, one for rejecting x = −2. Keeping x = −2 ignores that log₂ x needs x > 0.
 
 **A439.** (a) log₄ 32 = log₂ 32 / log₂ 4 = 5/2; (b) log₅ 9 = log₃ 9 / log₃ 5, so the product = log₃ 9 = 2.
 <!-- id: methods12a2-log-7 -->
 
-Explanation:
+Explanation: One mark for 5/2 in (a), two for the change of base and simplification giving 2 in (b). Multiplying the arguments (log 45) uses a law that does not exist.
 
 **A440.** Need x − 3 > 0, so domain x > 3 (i.e. (3, ∞)); vertical asymptote x = 3; f(x) = 0: log₂(x − 3) = −1, x − 3 = 1/2, x = 7/2.
 <!-- id: methods12a2-log-8 -->
 
-Explanation:
+Explanation: One mark each for the domain with its asymptote, the equation log₂(x − 3) = −1, and x = 7/2. Setting the argument to zero confuses the asymptote with the intercept.
 
 **A441.** A. 4
 <!-- id: methods12a2-log-9 -->
@@ -2329,57 +2329,57 @@ Explanation: log_{a}(x²y) = 2 log_{a} x + log_{a} y = 4 + 3 = 7. Doing 2 × 3 =
 **A459.** log₂(1/8) = log₂ 2⁻³ = −3. [1]
 <!-- id: methods12a2-log-27 -->
 
-Explanation:
+Explanation: One mark for −3, which comes from writing 1/8 as 2⁻³. Answering 3 drops the negative sign that the reciprocal creates, so the mark is lost.
 
 **A460.** 2 log₃ 5 = log₃ 25, so the first two terms cancel to 0. [1] Remaining term log₃ 9 = 2. [1]
 <!-- id: methods12a2-log-28 -->
 
-Explanation:
+Explanation: One mark for showing the first two terms cancel, one for log₃ 9 = 2. Combining all three terms in one step is fine if the laws are applied correctly.
 
 **A461.** 3x − 1 = 5² = 25. [1] 3x = 26, so x = 26/3 (valid as 3x − 1 > 0). [1]
 <!-- id: methods12a2-log-29 -->
 
-Explanation:
+Explanation: One mark for converting to 3x − 1 = 25, one for x = 26/3. Writing 3x − 1 = 10 confuses base 5 with squaring.
 
 **A462.** Take logs of both sides: x = log₁₀ 50 / log₁₀ 3 (or equivalent). [1] x = 1.69897 / 0.47712 [1] x ≈ 3.56. [1]
 <!-- id: methods12a2-log-30 -->
 
-Explanation:
+Explanation: One mark for taking logs, one for the correct division, one for 3.56. Dividing 50 by 3 is a common misreading of the method.
 
 **A463.** Combine: log₂((x + 6)/x) = 2. [1] (x + 6)/x = 4, so x + 6 = 4x. [1] x = 2 (valid, as x > 0 and x + 6 > 0). [1]
 <!-- id: methods12a2-log-31 -->
 
-Explanation:
+Explanation: One mark for combining logs, one for the equation x + 6 = 4x, one for x = 2 with a validity check. Subtracting arguments instead of dividing breaks the quotient law.
 
 **A464.** (a) 12 = 2² × 3, so log_{a} 12 = 2(0.35) + 0.55. [1] = 1.25. [1] (b) log_{a}(2/3) = 0.35 − 0.55 = −0.2. [1]
 <!-- id: methods12a2-log-32 -->
 
-Explanation:
+Explanation: One mark for writing 12 as 2² × 3, one for 1.25, one for −0.2. Multiplying 0.35 by 0.55 for (b) misapplies the quotient law.
 
 **A465.** Swap x and y: x = 2 log₅ y − 1. [1] log₅ y = (x + 1)/2. [1] f⁻¹(x) = 5^((x + 1)/2). [1] Domain R (all reals), range (0, ∞). [1]
 <!-- id: methods12a2-log-33 -->
 
-Explanation:
+Explanation: One mark each for swapping, isolating the log, the exponential rule, and the domain and range. Mixing up the domain and range of the inverse is the usual lost mark.
 
 **A466.** log_{a}(1/b) = log_{a} 1 − log_{a} b by the quotient law. [1] Since log_{a} 1 = 0, this equals −log_{a} b. [1]
 <!-- id: methods12a2-log-34 -->
 
-Explanation:
+Explanation: One mark for the quotient law, one for log_a 1 = 0. Substituting numbers does not prove the general result.
 
 **A467.** 500 × 1.5^t = 4000, so 1.5^t = 8. [1] t = log₁₀ 8 / log₁₀ 1.5 = 0.90309 / 0.17609. [1] t ≈ 5.13 hours. [1]
 <!-- id: methods12a2-log-35 -->
 
-Explanation:
+Explanation: One mark for 1.5^t = 8, one for the log division, one for about 5.13 hours. Dividing 4000 by 500 first is essential; skipping it gives a wrong equation.
 
 **A468.** (a) log₂(x²/y) = 2 log₂ x − log₂ y = 6 − 5. [1] = 1. [1] (b) log₂ √(xy) = ½(3 + 5) = 4. [1]
 <!-- id: methods12a2-log-36 -->
 
-Explanation:
+Explanation: One mark for 2 log₂ x − log₂ y, one for 1, one for 4. Forgetting the ½ from the square root gives 8 in part (b).
 
 **A469.** Take logs: (x − 1) log 5 = x log 3. [1] x(log 5 − log 3) = log 5. [1] x = log 5 / log(5/3) = 0.69897 / 0.22185. [1] x ≈ 3.15. [1]
 <!-- id: methods12a2-log-37 -->
 
-Explanation:
+Explanation: One mark for taking logs, one for collecting x terms, one for the exact form, one for 3.15. Expanding (x − 1) log 5 incorrectly is the usual slip.
 
 **A470.** D. 2m + 1
 <!-- id: methods12a2-log-38 -->
@@ -2389,7 +2389,7 @@ Explanation: log_{a}(25a) = log_{a} 25 + log_{a} a = 2m + 1. The term log_{a} a 
 **A471.** log₃[(x + 2)(x − 4)] = 3 so (x + 2)(x − 4) = 27 [1]. x² − 2x − 35 = 0 so x = 7 or x = −5 [1]. x = −5 is rejected because x − 4 must be positive, so x = 7 [1].
 <!-- id: methods12a2-log-39 -->
 
-Explanation:
+Explanation: One mark for combining logs, one for solving the quadratic, one for rejecting x = −5. Both arguments must be positive, which rules out −5.
 
 **A472.** x = 9
 <!-- id: vce-methods12-lg-c1 -->
@@ -2426,17 +2426,17 @@ Explanation: 2000 × 1.06⁵ = 2000 × 1.33823 ≈ $2676.45. $2600 results from 
 **A478.** (a) N(0) = 200; (b) N(4) = 200 × 3² = 1800; (c) 3^(t/2) = 5400/200 = 27 = 3³, so t/2 = 3 and t = 6 hours.
 <!-- id: methods12a2-expm-6 -->
 
-Explanation:
+Explanation: One mark per part, with the fourth for the method in (c). Writing 27 as 3³ and equating indices is the key step; trial and error without working may lose a mark.
 
 **A479.** (a) V = 30 000 × 0.85³ = 30 000 × 0.614125 = $18 423.75; (b) solve 0.85^t = 0.5: t = log 0.5 / log 0.85 ≈ 4.27 years (value is below half after about 4.27 years).
 <!-- id: methods12a2-expm-7 -->
 
-Explanation:
+Explanation: Two marks per part. Part (a) needs 0.85³ applied to 30 000; part (b) needs 0.85^t = 0.5 solved with logs. Using 1.15 instead of 0.85 models growth, not loss.
 
 **A480.** Let u = 3^x: u² − 4u − 45 = 0, (u − 9)(u + 5) = 0; u = 9 or u = −5; 3^x > 0 so reject −5; 3^x = 9 gives x = 2.
 <!-- id: methods12a2-expm-8 -->
 
-Explanation:
+Explanation: One mark for the substitution and factorising, one for rejecting u = −5, one for x = 2. Keeping 3^x = −5 ignores that exponentials are positive.
 
 **A481.** A. x = 5
 <!-- id: methods12a2-expm-9 -->
@@ -2531,52 +2531,52 @@ Explanation: N = 400e⁻¹ ≈ 400 × 0.3679 ≈ 147.2. The quantity decays cont
 **A499.** Take logs: (x + 1) log 2 = x log 3 [1]; x(log 3 − log 2) = log 2, so x = log 2 / (log 3 − log 2) [1]; x ≈ 1.71 [1].
 <!-- id: methods12a2-expm-27 -->
 
-Explanation:
+Explanation: One mark for taking logs, one for the exact answer, one for 1.71. Writing (x + 1) log 2 as x log 2 + 1 is a common error.
 
 **A500.** (a) C = 80 × 0.8³ = 80 × 0.512 [1] = 40.96 mg/L [1]; (b) solve 0.8^t = 10/80 = 1/8 [1]; t = log(1/8) / log 0.8 ≈ 9.32 hours [1].
 <!-- id: methods12a2-expm-28 -->
 
-Explanation:
+Explanation: One mark each for the setup and value in (a), the equation 0.8^t = 1/8, and about 9.32 hours. Using 0.2 as the base models the drug falling by 80% each hour.
 
 **A501.** Let u = 5^x: u² − 6u + 5 = 0 [1]; (u − 1)(u − 5) = 0, so u = 1 or u = 5 (both positive) [1]; 5^x = 1 gives x = 0 and 5^x = 5 gives x = 1 [1].
 <!-- id: methods12a2-expm-29 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for u = 1 or 5, one for both x-values. Missing that 25^x = (5^x)² stops the substitution from working.
 
 **A502.** (a) y-intercept gives a = 5 [1]; 5b³ = 40, so b³ = 8 and b = 2 [1]; (b) y = 5 × 2⁵ = 160 [1].
 <!-- id: methods12a2-expm-30 -->
 
-Explanation:
+Explanation: One mark for a = 5, one for b = 2, one for 160. Dividing 40 by 3 instead of 5 before taking the cube root is a common slip.
 
 **A503.** Solve 12 000 × 1.06^t = 20 000 [1]; 1.06^t = 5/3 [1]; t = log(5/3) / log 1.06 ≈ 8.8 years [1].
 <!-- id: methods12a2-expm-31 -->
 
-Explanation:
+Explanation: One mark for the equation, one for 1.06^t = 5/3, one for about 8.8 years. Rounding 5/3 too early can change the final decimal.
 
 **A504.** (a) m = 240 × (1/2)^2.5 [1] ≈ 42.4 g [1]; (b) 15/240 = 1/16 = (1/2)⁴ [1]; t/8 = 4, so t = 32 days [1].
 <!-- id: methods12a2-expm-32 -->
 
-Explanation:
+Explanation: One mark each for substituting t = 20, about 42.4 g, writing 1/16 as (1/2)⁴, and t = 32 days. Using 20/8 as 2 instead of 2.5 is the usual error.
 
 **A505.** e^(3x) = 5, so 3x = log_{e} 5 and x = (log_{e} 5)/3 [1]; x ≈ 0.536 [1].
 <!-- id: methods12a2-expm-33 -->
 
-Explanation:
+Explanation: One mark for the exact answer, one for 0.536. Taking log of 10 before dividing by 2 gives the wrong equation.
 
 **A506.** (a) 3000 × 1.06² = $3370.80 [1]; (b) 24 months: 3000 × 1.005²⁴ [1] ≈ $3381.48, which is about $10.68 more than annual compounding [1].
 <!-- id: methods12a2-expm-34 -->
 
-Explanation:
+Explanation: One mark for the annual value, one for the monthly setup with 24 periods, one for the monthly value and the difference. Using 6% per month, or 2 periods for monthly, are common mistakes.
 
 **A507.** Let u = 3^x: 3u² − 28u + 9 = 0 [1]; (3u − 1)(u − 9) = 0 [1]; u = 1/3 or u = 9, both positive [1]; so x = −1 or x = 2 [1].
 <!-- id: methods12a2-expm-35 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for factorising, one for both u-values, one for x = −1 or 2. Forgetting the coefficient 3 when factorising gives the wrong roots.
 
 **A508.** (a) e^(3k) = 2 [1], so k = (log_{e} 2)/3 ≈ 0.231 [1]; (b) 9 hours is three doublings, so the factor is 2³ = 8 [1].
 <!-- id: methods12a2-expm-36 -->
 
-Explanation:
+Explanation: One mark for e^(3k) = 2, one for k, one for a factor of 8. Multiplying 2 by 3 (factor 6) misreads repeated doubling.
 
 **A509.** A. 20 500
 <!-- id: methods12a2-expm-37 -->
@@ -2586,7 +2586,7 @@ Explanation: P = 15 000 × 1.04⁸ ≈ 15 000 × 1.3686 ≈ 20 500. Adding 4% of
 **A510.** At t = 0, T = 20 + 70 = 90 °C [1]. 70e^(−0.1t) = 20 so e^(−0.1t) = 2/7 [1]. t = 10 log_{e}(3.5) ≈ 12.5 minutes [1].
 <!-- id: methods12a2-expm-38 -->
 
-Explanation:
+Explanation: One mark for 90 °C, one for e^(−0.1t) = 2/7, one for about 12.5 minutes. Forgetting to subtract 20 before dividing by 70 gives the wrong equation.
 
 **A511.** 15 years
 <!-- id: vce-methods12-ee-c1 -->
