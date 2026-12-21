@@ -11,7 +11,7 @@ The full list for all three projects is `TASKS.md` in `m3gabraintin-c/main`.
 **Ground rules for every task**
 
 - Write everything yourself. Don't copy text from textbooks, past exams or websites, and never claim a question is an official VCAA or exam-board question.
-- Australian English (except GCSE Biology, which uses UK English). Plain words.
+- Australian English. Plain words.
 - Work from the latest default branch of the target repo. Clone it read-only: `git clone https://github.com/m3gabraintin-c/<repo>`. If a repo is private and you can't clone it, say so and stop that task.
 - Keep each change to the files the task names. Don't reformat other files.
 - Run the commands listed for the task and put their last lines of output in your NOTE.md.
@@ -84,8 +84,6 @@ Many written questions have an empty explanation (index 4 of a written item `[id
 | HX-22 | `vce-methods12` | from `vce-methods12-unit-circle-and-exact-values` to the end | 189 |
 | HX-23 | `vce-psych12` | first 12 subtopics (up to, not including, `vce-psych12-stereotypes-prejudice-and-discrimination`) | 176 |
 | HX-24 | `vce-psych12` | from `vce-psych12-stereotypes-prejudice-and-discrimination` to the end | 164 |
-| HX-25 | `gcse-bio` (UK English) | first 49 subtopics (up to, not including, `treating-cardiovascular-disease`) | 196 |
-| HX-26 | `gcse-bio` (UK English) | from `treating-cardiovascular-disease` to the end | 192 |
 | HX-27 | `vce-physics12` | all | 161 |
 | HX-28 | `vce-spec12` | all (skip multi-part dict items) | 217 |
 | HX-29 | `chem` | all | 94 |

@@ -1,0 +1,484 @@
+[
+ {
+  "slug": "vce-psych12-approaches-to-understanding-the-brain",
+  "id": "vce-psych12-d1",
+  "type": "mcq",
+  "prompt": "A researcher places electrodes on a participant's scalp and records the electrical activity of the brain while the participant completes a memory task. Which approach to understanding the brain is being used?",
+  "options": [
+   "Electroencephalography (EEG), which detects electrical activity produced by brain cells",
+   "Functional magnetic resonance imaging (fMRI), which detects changes in blood flow associated with brain activity",
+   "Computerised tomography (CT), which uses X-rays to build a cross-sectional picture of brain structure",
+   "Lesioning studies, which examine the effects of damage to particular brain areas"
+  ],
+  "answer_index": 0,
+  "explanation": "EEG records electrical activity from electrodes placed on the scalp and can track rapid changes during a task. fMRI also measures activity during tasks, so it is the tempting choice, but it uses magnetic fields to map blood oxygen changes rather than electrical signals. CT shows structure, not activity, and lesioning studies examine the effects of damage rather than recording live activity."
+ },
+ {
+  "slug": "vce-psych12-approaches-to-understanding-the-brain",
+  "id": "vce-psych12-d2",
+  "type": "written",
+  "prompt": "Explain one strength and one limitation of using functional magnetic resonance imaging (fMRI) to study the brain. (2 marks)",
+  "model_answer": "Strength: it is non-invasive and can show which brain areas are active while a healthy, living person performs a task, so brain activity can be linked to behaviour [1]. Limitation: it measures blood flow rather than the electrical activity of neurons directly, and the images show a correlation with the task rather than proving that an area causes the behaviour (it is also expensive and requires the person to stay very still) [1].",
+  "explanation": "One mark for a valid strength explained (non-invasive, shows activity during tasks in living people), and one mark for a valid limitation explained (indirect measure via blood flow, correlation not causation, cost or movement restrictions)."
+ },
+ {
+  "slug": "vce-psych12-structure-and-function-of-the-brain",
+  "id": "vce-psych12-d3",
+  "type": "mcq",
+  "prompt": "Which part of the brain contains the control centres for vital automatic functions such as breathing, heart rate and swallowing?",
+  "options": [
+   "The cerebellum",
+   "The medulla oblongata",
+   "The hypothalamus",
+   "The corpus callosum"
+  ],
+  "answer_index": 1,
+  "explanation": "The medulla oblongata sits at the base of the brainstem and controls automatic functions such as breathing, heart rate and swallowing. The hypothalamus is the tempting alternative because it also regulates body functions, but it controls body temperature, hunger, thirst and the endocrine system. The cerebellum coordinates movement and balance, and the corpus callosum carries messages between the hemispheres."
+ },
+ {
+  "slug": "vce-psych12-structure-and-function-of-the-brain",
+  "id": "vce-psych12-d4",
+  "type": "written",
+  "prompt": "Describe the main function of the cerebellum and explain one likely consequence for a person whose cerebellum has been damaged. (2 marks)",
+  "model_answer": "The cerebellum coordinates smooth, controlled voluntary movements, posture and balance, and is involved in learning motor skills [1]. Damage may result in uncoordinated movements, poor balance, tremors or difficulty with fine motor tasks such as buttoning a shirt, while a person's thinking and memory may be largely unaffected [1].",
+  "explanation": "One mark for describing the cerebellum's role in coordinating movement, balance and posture, and one mark for a consequence of damage such as clumsiness, poor balance or difficulty with fine motor skills."
+ },
+ {
+  "slug": "vce-psych12-neuroplasticity-and-adolescent-brain-development",
+  "id": "vce-psych12-d5",
+  "type": "mcq",
+  "prompt": "During adolescent brain development, synaptic pruning involves",
+  "options": [
+   "the growth of new neurons in the frontal lobe only",
+   "the replacement of brain tissue with cerebrospinal fluid",
+   "the elimination of unused synapses, while frequently used connections are strengthened",
+   "the joining together of the left and right hemispheres"
+  ],
+  "answer_index": 2,
+  "explanation": "Synaptic pruning is the use-it-or-lose-it process in which unused synapses are eliminated while frequently used ones are strengthened, making brain circuits more efficient. Growing new neurons is the tempting alternative, but neurogenesis is limited and is not what pruning means. Pruning refines existing networks; it does not replace tissue or join the hemispheres."
+ },
+ {
+  "slug": "vce-psych12-neuroplasticity-and-adolescent-brain-development",
+  "id": "vce-psych12-d6",
+  "type": "written",
+  "prompt": "A 15-year-old who has never played the piano starts daily lessons. After six months, the area of her motor cortex controlling her fingers has changed. Using the concept of neuroplasticity, explain how this change may occur. (3 marks)",
+  "model_answer": "Repeated practice repeatedly activates the same motor pathways, which strengthens existing synapses and promotes the formation of new synaptic connections in the motor cortex [1]. The axons of the frequently used neurons become myelinated, which speeds up the transmission of nerve impulses and makes the pathway more efficient [1]. Because the brain can reorganise itself in response to experience, the motor cortex devotes more area to the fingers that are used, while connections that are not used may be pruned [1].",
+  "explanation": "Three marks: one for strengthening existing synapses or forming new ones through repeated use, one for myelination speeding up transmission along the practised pathway, and one for the cortex reorganising or reallocating area to the fingers in response to experience."
+ },
+ {
+  "slug": "vce-psych12-emotional-development-and-attachment",
+  "id": "vce-psych12-d7",
+  "type": "mcq",
+  "prompt": "In Ainsworth's Strange Situation, an infant shows little distress when the caregiver leaves and avoids or ignores the caregiver when they return. This attachment style is best classified as",
+  "options": [
+   "secure",
+   "insecure-resistant (ambivalent)",
+   "disorganised",
+   "insecure-avoidant"
+  ],
+  "answer_index": 3,
+  "explanation": "Insecure-avoidant infants show little distress at separation and avoid or ignore the caregiver on reunion, having learned that their needs are not consistently met. Disorganised attachment is the tempting choice because it also looks unusual, but those infants show contradictory, confused behaviour rather than consistent avoidance. Secure infants are comforted on return, and resistant infants are distressed and hard to soothe."
+ },
+ {
+  "slug": "vce-psych12-emotional-development-and-attachment",
+  "id": "vce-psych12-d8",
+  "type": "written",
+  "prompt": "Explain the difference between secure and insecure attachment in infancy, and state one outcome associated with secure attachment. (2 marks)",
+  "model_answer": "Securely attached infants are upset when the caregiver leaves but are easily comforted when the caregiver returns, and they use the caregiver as a secure base for exploring [1]. Insecurely attached infants show patterns such as avoiding the caregiver or remaining distressed and hard to soothe, and secure attachment is associated with later outcomes such as better emotional regulation, self-confidence and more positive peer relationships [1].",
+  "explanation": "One mark for describing the securely attached infant's response (distress at separation, easily comforted, secure base) and contrasting it with insecure patterns; one mark for a valid later outcome of secure attachment such as better relationships, emotional regulation or confidence."
+ },
+ {
+  "slug": "vce-psych12-cognitive-development-and-piaget",
+  "id": "vce-psych12-d9",
+  "type": "mcq",
+  "prompt": "A 9-year-old understands that a ball of clay rolled into a long sausage still contains the same amount of clay as before. According to Piaget, this shows the child has developed",
+  "options": [
+   "conservation, which develops in the concrete operational stage",
+   "object permanence, which develops in the sensorimotor stage",
+   "abstract reasoning, which develops in the formal operational stage",
+   "centration, which develops in the preoperational stage"
+  ],
+  "answer_index": 0,
+  "explanation": "Conservation is the understanding that the amount of a substance stays the same despite changes in its appearance, and it develops in the concrete operational stage (roughly 7 to 11 years). Abstract reasoning is the tempting alternative, but that belongs to the formal operational stage and involves hypothetical thinking, which this task does not require. Object permanence concerns infants, and centration is the preoperational tendency the child has now overcome."
+ },
+ {
+  "slug": "vce-psych12-cognitive-development-and-piaget",
+  "id": "vce-psych12-d10",
+  "type": "written",
+  "prompt": "Describe egocentrism in Piaget's preoperational stage and explain how it differs from the perspective-taking of a child in the concrete operational stage. (3 marks)",
+  "model_answer": "Egocentrism is the preoperational child's inability to see a situation from another person's point of view [1]. The child assumes that others see, hear and feel the same things they do, for example choosing their own view as what a doll or another child would see in a perspective-taking task [1]. A child in the concrete operational stage can decentre and take another's perspective, for example correctly choosing the picture showing what the doll sees from the opposite side [1].",
+  "explanation": "One mark for defining egocentrism, one for an example of how it appears in the preoperational stage, and one for explaining that concrete operational children can take another's perspective and giving an example of this."
+ },
+ {
+  "slug": "vce-psych12-psychosocial-development-and-erikson",
+  "id": "vce-psych12-d11",
+  "type": "mcq",
+  "prompt": "When Erikson's crisis of identity versus role confusion is resolved successfully in adolescence, the core strength (virtue) that develops is",
+  "options": [
+   "hope",
+   "will",
+   "fidelity",
+   "care"
+  ],
+  "answer_index": 2,
+  "explanation": "Identity versus role confusion is resolved when the adolescent forms a coherent sense of who they are and what they value, producing the strength of fidelity, the ability to commit to values, beliefs and relationships. Hope is the tempting alternative because it is also an Erikson virtue, but it comes from trust versus mistrust in infancy. Will comes from autonomy versus shame and doubt, and care from generativity versus stagnation."
+ },
+ {
+  "slug": "vce-psych12-psychosocial-development-and-erikson",
+  "id": "vce-psych12-d12",
+  "type": "written",
+  "prompt": "Describe Erikson's crisis of industry versus inferiority and explain one way a teacher could help a Year 4 student resolve it positively. (3 marks)",
+  "model_answer": "Industry versus inferiority occurs in middle childhood, when children need to master tasks that are valued by adults and peers, such as schoolwork, sport and making things [1]. Success builds a sense of competence (industry), while repeated failure or criticism leads to feelings of inferiority [1]. A teacher could help by setting tasks the student can achieve, noticing and praising effort and progress, and giving specific feedback so the student builds confidence and a belief in their own ability [1].",
+  "explanation": "One mark for naming the age/stage and the need to master valued tasks, one for explaining the two possible outcomes (industry or inferiority), and one for a practical teacher strategy such as achievable tasks, praise for effort or specific feedback."
+ },
+ {
+  "slug": "vce-psych12-person-perception-and-attributions",
+  "id": "vce-psych12-d13",
+  "type": "mcq",
+  "prompt": "A student fails a test and says, 'The questions were unfair and the room was too noisy.' This explanation is best described as",
+  "options": [
+   "an internal attribution, because the cause is located within the student",
+   "an attitude, because it shows how the student feels about tests",
+   "an external attribution, because the cause is attributed to factors outside the student",
+   "the fundamental attribution error, because the student is blaming the teacher"
+  ],
+  "answer_index": 2,
+  "explanation": "An attribution is a judgement about the cause of behaviour, and blaming the difficulty of the test or the noise attributes the failure to situational factors outside the person, so it is an external attribution. The tempting alternative is the fundamental attribution error, but that error is overestimating internal causes in other people's behaviour; here the student is making an external attribution for their own performance. An internal attribution would point to the student's own ability or effort."
+ },
+ {
+  "slug": "vce-psych12-person-perception-and-attributions",
+  "id": "vce-psych12-d14",
+  "type": "written",
+  "prompt": "Explain the fundamental attribution error and give an example of how it might occur when a stranger trips over in the street. (2 marks)",
+  "model_answer": "The fundamental attribution error is the tendency to overestimate the role of personal or dispositional factors and underestimate the role of situational factors when explaining other people's behaviour [1]. For example, a passer-by might judge that the stranger is clumsy or careless (an internal attribution) without considering the situation, such as a cracked footpath or an obstacle that caused the trip [1].",
+  "explanation": "One mark for explaining the error as overemphasising personal factors and underemphasising situational factors in others' behaviour, and one mark for applying it to the example, such as judging the stranger clumsy rather than considering the footpath."
+ },
+ {
+  "slug": "vce-psych12-stereotypes-prejudice-and-discrimination",
+  "id": "vce-psych12-d15",
+  "type": "mcq",
+  "prompt": "Which statement best explains the relationship between prejudice and discrimination?",
+  "options": [
+   "Discrimination is an attitude, while prejudice is a behaviour",
+   "Prejudice is always deliberate and obvious, while discrimination is always subtle",
+   "Prejudice and discrimination are the same thing described in two different words",
+   "Prejudice is an attitude involving negative feelings toward a group, while discrimination is behaviour that treats people unfairly because of their group membership"
+  ],
+  "answer_index": 3,
+  "explanation": "Prejudice is the attitude component: negative beliefs or feelings about a group and its members, usually based on stereotypes. Discrimination is the behaviour component: acting unfairly toward people because of their group, such as refusing someone a job or service. Treating the two terms as the same thing is the tempting alternative, but one is an attitude and the other is behaviour, and the link between them is not automatic."
+ },
+ {
+  "slug": "vce-psych12-stereotypes-prejudice-and-discrimination",
+  "id": "vce-psych12-d16",
+  "type": "written",
+  "prompt": "Identify one strategy that a school could use to reduce prejudice between groups of students, and explain how the strategy could work. (2 marks)",
+  "model_answer": "One strategy is cooperative contact: bringing students from different groups together to work on a joint task with a shared goal, such as a mixed-group project, with everyone having equal status [1]. Working together helps students see members of the other group as individuals rather than as stereotypes, builds friendships and reduces anxiety between groups, which can reduce prejudice [1].",
+  "explanation": "One mark for naming a suitable strategy such as cooperative contact with a shared goal or education about the group, and one mark for explaining how it reduces prejudice, for example by individualising group members and undermining stereotypes."
+ },
+ {
+  "slug": "vce-psych12-heuristics-and-cognitive-biases",
+  "id": "vce-psych12-d17",
+  "type": "mcq",
+  "prompt": "A person judges that a quiet, shy neighbour is more likely to be a librarian than an accountant because quietness matches their idea of a librarian. This mental shortcut is best described as",
+  "options": [
+   "the representativeness heuristic",
+   "the availability heuristic",
+   "the anchoring effect",
+   "hindsight bias"
+  ],
+  "answer_index": 0,
+  "explanation": "The representativeness heuristic is judging the likelihood of something by how closely it matches a mental prototype, here the stereotype of a librarian, which leads the person to ignore base rates such as there being far more accountants than librarians. The availability heuristic is the tempting alternative, but that involves judging likelihood by how easily examples come to mind. The anchoring effect relies on a starting value, and hindsight bias is the feeling that an outcome was predictable once it is known."
+ },
+ {
+  "slug": "vce-psych12-heuristics-and-cognitive-biases",
+  "id": "vce-psych12-d18",
+  "type": "written",
+  "prompt": "Explain how the availability heuristic might lead a parent to overestimate the danger of a child being injured by a shark. (2 marks)",
+  "model_answer": "The availability heuristic is a mental shortcut in which a person judges the likelihood of an event by how easily examples of it come to mind [1]. Vivid and repeated media reports of shark attacks are highly memorable, so the parent can easily recall examples and judges the risk to be much higher than the actual statistics suggest [1].",
+  "explanation": "One mark for explaining the availability heuristic as judging likelihood by how easily examples come to mind, and one mark for linking it to the example, such as vivid media reports making attacks seem more frequent than they are."
+ },
+ {
+  "slug": "vce-psych12-conformity-and-group-influence",
+  "id": "vce-psych12-d19",
+  "type": "mcq",
+  "prompt": "In adaptations of Asch's line-judgement experiments, conformity was most likely to decrease when",
+  "options": [
+   "the group was made larger than seven people",
+   "the task was made more difficult",
+   "one other participant (an ally) gave the correct answer",
+   "the other group members were strangers to the participant"
+  ],
+  "answer_index": 2,
+  "explanation": "Conformity relies on group unanimity, so when one other person gives the correct answer and breaks the unanimous wrong response, conformity drops sharply. Making the group larger than seven is the tempting alternative, but conformity rises with group size up to about three or four people and then levels off rather than falling. A harder task and a group of strangers tend to increase informational and normative influence, not reduce it."
+ },
+ {
+  "slug": "vce-psych12-conformity-and-group-influence",
+  "id": "vce-psych12-d20",
+  "type": "written",
+  "prompt": "Describe what is meant by social loafing and explain one way a teacher could reduce it when students work in group assignments. (2 marks)",
+  "model_answer": "Social loafing is the tendency for people to put in less effort when working in a group than they would when working alone, because individual contributions are not identified and responsibility is spread across the group [1]. A teacher could give each student a named role or section and mark individual contributions, so that each student's effort is visible and can be evaluated, which reduces the diffusion of responsibility [1].",
+  "explanation": "One mark for defining social loafing (less effort in a group, diffusion of responsibility), and one mark for a suitable strategy such as assigning individual roles or marking individual contributions and explaining why it helps."
+ },
+ {
+  "slug": "vce-psych12-sensation-and-the-visual-system",
+  "id": "vce-psych12-d21",
+  "type": "mcq",
+  "prompt": "A person walks from a bright sunny street into a dark cinema. At first they cannot see, but after several minutes more details become visible. This is best explained by",
+  "options": [
+   "light adaptation, in which cones recover their sensitivity within seconds",
+   "dark adaptation, in which rod sensitivity gradually increases over several minutes",
+   "accommodation, in which the lens changes shape to focus light on the retina",
+   "the blind spot, where the optic nerve leaves the eye"
+  ],
+  "answer_index": 1,
+  "explanation": "In dim light the rods, which are very sensitive to low light, gradually increase their sensitivity (dark adaptation), which is why vision improves after several minutes in a dark cinema. Light adaptation is the tempting alternative, but it is the opposite process and happens when moving from dark to bright conditions. Accommodation is the lens changing shape to focus, and the blind spot is a region with no photoreceptors."
+ },
+ {
+  "slug": "vce-psych12-sensation-and-the-visual-system",
+  "id": "vce-psych12-d22",
+  "type": "written",
+  "prompt": "Distinguish between sensation and perception, giving one example of each. (2 marks)",
+  "model_answer": "Sensation is the process by which sensory receptors detect stimuli in the environment and send messages to the brain, for example photoreceptors in the retina detecting light energy from a friend's face [1]. Perception is the process of selecting, organising and interpreting that sensory information to give it meaning, for example recognising the pattern of light as the face of a friend [1].",
+  "explanation": "One mark for sensation as the detection of stimuli by receptors and transmission to the brain with an example, and one mark for perception as organising and interpreting sensory information into meaning with an example."
+ },
+ {
+  "slug": "vce-psych12-scientific-methodologies-and-variables",
+  "id": "vce-psych12-d23",
+  "type": "mcq",
+  "prompt": "A researcher tests whether background music affects concentration. Half the participants listen to music through headphones while solving a puzzle, and the other half solve it in silence. The researcher records how long each participant takes. In this study, the dependent variable is",
+  "options": [
+   "the background music condition (music or silence)",
+   "the participants' preferred type of music",
+   "the age of the participants",
+   "the time taken to complete the puzzle"
+  ],
+  "answer_index": 3,
+  "explanation": "The dependent variable is what the researcher measures, here the time taken to complete the puzzle. The background music condition is the tempting alternative, but the researcher manipulates that variable (music versus silence), so it is the independent variable. Preferred music and age are other variables that would need to be controlled so they do not confound the results."
+ },
+ {
+  "slug": "vce-psych12-scientific-methodologies-and-variables",
+  "id": "vce-psych12-d24",
+  "type": "written",
+  "prompt": "A researcher finds that students who eat breakfast score higher on a test than students who skip breakfast. Explain why the researcher cannot conclude that eating breakfast causes better test scores, and identify one variable that might be confounding the results. (2 marks)",
+  "model_answer": "The study compares groups that already exist rather than randomly allocating participants to conditions, so it shows an association between breakfast and test scores rather than a cause-and-effect relationship [1]. A possible confounding variable is family income, sleep, motivation or time in the morning: these could affect both whether a student eats breakfast and how they perform on the test [1].",
+  "explanation": "One mark for explaining that the design shows a relationship or correlation, not causation, because participants were not randomly assigned; one mark for naming a plausible confounding variable such as sleep, income, motivation or time."
+ },
+ {
+  "slug": "vce-psych12-data-analysis-and-conclusions",
+  "id": "vce-psych12-d25",
+  "type": "mcq",
+  "prompt": "A researcher records how many words each participant recalls from a list. One participant recalls an unusually large number of words. Which measure of central tendency is most affected by this outlier?",
+  "options": [
+   "The mean",
+   "The median",
+   "The mode",
+   "The standard deviation"
+  ],
+  "answer_index": 0,
+  "explanation": "The mean is calculated using every score, so an unusually large score pulls the mean up towards it. The median is the tempting alternative, but it depends only on the middle position and is barely affected by extreme scores. The mode is simply the most frequent score, and the standard deviation is a measure of spread rather than central tendency."
+ },
+ {
+  "slug": "vce-psych12-data-analysis-and-conclusions",
+  "id": "vce-psych12-d26",
+  "type": "written",
+  "prompt": "Explain the difference between a conclusion and an inference in a research report. (2 marks)",
+  "model_answer": "A conclusion is a judgement about what the results of the study show in relation to the hypothesis or research question, based on the data collected [1]. An inference goes beyond the data, generalising the findings to the wider population, setting or other situations, and how far this is justified depends on how representative the sample is and how well the study was designed [1].",
+  "explanation": "One mark for a conclusion as a statement about what the results mean for the hypothesis, and one mark for an inference as a generalisation beyond the data to the wider population, which depends on the sample and design."
+ },
+ {
+  "slug": "vce-psych12-acquired-brain-injury-and-neurological-disorders",
+  "id": "vce-psych12-d27",
+  "type": "mcq",
+  "prompt": "A stroke damages a small area in the left frontal lobe of a patient's brain. The patient's speech becomes slow and effortful, but they can still understand what others say. This condition is best known as",
+  "options": [
+   "Wernicke's aphasia",
+   "Broca's aphasia",
+   "spatial neglect",
+   "anterograde amnesia"
+  ],
+  "answer_index": 1,
+  "explanation": "Broca's area is in the left frontal lobe and is responsible for producing speech, so damage to it causes Broca's aphasia, with slow, effortful speech and relatively intact comprehension. Wernicke's aphasia is the tempting alternative, but it follows damage to the left temporal lobe and gives fluent but meaningless speech with poor comprehension. Spatial neglect follows right parietal damage, and anterograde amnesia is linked to damage to the hippocampus."
+ },
+ {
+  "slug": "vce-psych12-nature-nurture-and-the-biopsychosocial-approach",
+  "id": "vce-psych12-d28",
+  "type": "mcq",
+  "prompt": "Which statement best reflects the biopsychosocial approach to explaining behaviour?",
+  "options": [
+   "Behaviour is determined mainly by inherited genetic factors",
+   "Behaviour is determined mainly by learning and the environment",
+   "Behaviour results from the interaction of biological, psychological and social factors",
+   "Behaviour can be explained fully by the structure of the brain alone"
+  ],
+  "answer_index": 2,
+  "explanation": "The biopsychosocial approach explains behaviour as the product of interacting biological factors (such as genes, brain structure and hormones), psychological factors (such as thoughts, emotions and personality) and social factors (such as family, peers and culture). The heredity-only option is the tempting alternative, but it describes the nature view, which the biopsychosocial approach rejects as a complete explanation. The environment-only option is the nurture view, and the brain-only option is purely biological."
+ },
+ {
+  "slug": "vce-psych12-typical-and-atypical-behaviour",
+  "id": "vce-psych12-d29",
+  "type": "mcq",
+  "prompt": "Which of the following best describes adaptive behaviour?",
+  "options": [
+   "Behaviour that is unusual and shared by very few people",
+   "Behaviour that upsets other people in a social situation",
+   "Behaviour that causes distress to the person or to others",
+   "Behaviour that helps a person to cope with the demands of daily life and function effectively"
+  ],
+  "answer_index": 3,
+  "explanation": "Adaptive behaviour helps a person adjust to their environment and function well, such as studying for an exam or seeking help when feeling overwhelmed. Being unusual and shared by few people is the tempting alternative, but that describes statistical infrequency, which makes behaviour atypical, and atypical behaviour can still be adaptive. Distress to self or others is a criterion of maladaptive behaviour, not adaptive behaviour."
+ },
+ {
+  "slug": "vce-psych12-mental-wellbeing-and-categorising-mental-disorders",
+  "id": "vce-psych12-d30",
+  "type": "mcq",
+  "prompt": "Which statement best distinguishes a mental health problem from a mental disorder on the mental wellbeing continuum?",
+  "options": [
+   "A mental health problem involves symptoms that interfere somewhat with daily functioning but are less severe or persistent than a mental disorder, which is diagnosed using criteria such as the DSM and causes significant distress or impairment",
+   "A mental health problem is always caused by one stressful event, while a mental disorder is always inherited",
+   "A mental health problem lasts a lifetime, while a mental disorder is always short-lived",
+   "A mental health problem has no effect on daily functioning, while a mental disorder stops a person from working or studying at all"
+  ],
+  "answer_index": 0,
+  "explanation": "A mental health problem involves symptoms that are more intense or persistent than usual and interfere with functioning, but they are less severe than a disorder and do not meet diagnostic criteria. A mental disorder such as depression or an anxiety disorder is diagnosed using standard criteria and causes significant distress or impairment. The tempting alternative claims problems have no effect on functioning, but by definition they do interfere with daily life to some degree."
+ },
+ {
+  "slug": "vce-psych12-attitudes-and-cognitive-dissonance",
+  "id": "vce-psych12-d31",
+  "type": "mcq",
+  "prompt": "A person who strongly values protecting the environment flies overseas for a holiday every year. According to cognitive dissonance theory, the discomfort this person feels is most likely caused by",
+  "options": [
+   "pressure from a group to conform",
+   "an inconsistency between the person's attitude and their behaviour",
+   "a lack of information about climate change",
+   "an external attribution for their behaviour"
+  ],
+  "answer_index": 1,
+  "explanation": "Cognitive dissonance is the uncomfortable psychological tension that occurs when a person holds two cognitions that conflict, or when their behaviour contradicts an important attitude, as when flying conflicts with valuing the environment. The person is motivated to reduce the discomfort by changing the behaviour, changing the attitude or adding justifications. Group conformity pressure is the tempting alternative, but that is a form of social influence rather than an inconsistency between attitude and behaviour."
+ },
+ {
+  "slug": "vce-psych12-obedience",
+  "id": "vce-psych12-d32",
+  "type": "mcq",
+  "prompt": "Which change to Milgram's original obedience study would be most likely to reduce the level of obedience?",
+  "options": [
+   "Having the experimenter give the orders in person",
+   "Bringing the experimenter into the same room as the teacher",
+   "Moving the learner into the same room as the teacher so their protests can be heard clearly",
+   "Paying the teacher before the study begins"
+  ],
+  "answer_index": 2,
+  "explanation": "Obedience was lowest when the teacher was close to the learner, especially when they had to physically place the learner's hand on the shock plate, because the victim's distress made it harder to continue. The temptation is to think that the experimenter being present raises obedience, so having them nearby must lower it; in fact, a close, legitimate authority figure tends to increase obedience. Payment in advance does not address the authority or proximity factors that drive obedience."
+ },
+ {
+  "slug": "vce-psych12-top-down-and-bottom-up-processing",
+  "id": "vce-psych12-d33",
+  "type": "mcq",
+  "prompt": "A reader understands a handwritten note easily even though the letter 'e' is missing from the word 'the' in every line. This is best explained by",
+  "options": [
+   "bottom-up processing, because the brain builds the word from the individual features of the letters",
+   "sensory transduction, because the photoreceptors detect the ink on the page",
+   "depth perception, because the letters appear at different distances",
+   "top-down processing, because prior knowledge and the context of the sentence guide the interpretation of the stimulus"
+  ],
+  "answer_index": 3,
+  "explanation": "Top-down processing begins with prior knowledge, expectations and context, which is why the reader fills in the missing letter from the meaning of the sentence. Bottom-up processing is the tempting alternative, but that begins with the raw sensory data, the individual features of the strokes, and would not explain how a missing letter is supplied. Transduction is the conversion of light into neural signals, which happens before perception, and depth perception is unrelated here."
+ },
+ {
+  "slug": "vce-psych12-depth-cues-and-gestalt-principles",
+  "id": "vce-psych12-d34",
+  "type": "mcq",
+  "prompt": "In a photograph, people standing further from the camera look smaller than those in the foreground. Viewers still perceive them as normal-sized people at different distances. This is best described as",
+  "options": [
+   "size constancy",
+   "shape constancy",
+   "perceptual set",
+   "the Ponzo illusion"
+  ],
+  "answer_index": 0,
+  "explanation": "Size constancy is the tendency to perceive an object as the same size despite changes in the size of its image on the retina, using depth cues such as relative size and height in the visual field. The Ponzo illusion is the tempting alternative because it also uses converging depth cues, but that is an illusion in which identical figures are seen as different sizes; here the perception of the people is accurate. Shape constancy concerns form, and perceptual set is an expectation that influences interpretation."
+ },
+ {
+  "slug": "vce-psych12-gustatory-perception",
+  "id": "vce-psych12-d35",
+  "type": "mcq",
+  "prompt": "After a head injury, a person loses their sense of smell and complains that food now tastes bland. The best explanation is that",
+  "options": [
+   "taste receptor cells on the tongue were destroyed, so no gustatory information reaches the brain",
+   "flavour depends on gustatory information combined with olfactory information, so without smell the brain receives less information about the food",
+   "damage to the medulla has stopped taste messages reaching the brain",
+   "taste is detected only by olfactory receptors in the nose"
+  ],
+  "answer_index": 1,
+  "explanation": "What we experience as flavour is a combination of taste (gustation) from the tongue and smell (olfaction) from the nose, along with texture and temperature, so a lost sense of smell makes food seem bland. Destroying the taste receptor cells is the tempting alternative, but a head injury that removes smell does not destroy the taste buds, and the basic tastes could still be detected. Taste is not detected only by the nose, and the medulla is not the site described here."
+ },
+ {
+  "slug": "vce-psych12-distortions-of-perception-and-illusions",
+  "id": "vce-psych12-d36",
+  "type": "mcq",
+  "prompt": "In the Müller-Lyer illusion, two lines of equal length appear to be different lengths because",
+  "options": [
+   "the lines are actually different lengths on the page",
+   "the blind spot removes part of one of the lines",
+   "the arrowheads at the ends act as misleading depth cues, making one line appear further away and therefore larger",
+   "cones are more sensitive than rods in bright light"
+  ],
+  "answer_index": 2,
+  "explanation": "The inward- and outward-pointing arrowheads are misinterpreted as depth cues, like the corners of a room, so the line with inward arrows seems further away and size constancy makes it appear longer. That the lines are actually different lengths is the tempting alternative, but the two shafts are identical in length, which is what defines the illusion. The blind spot and the sensitivity of cones do not explain the effect."
+ },
+ {
+  "slug": "vce-psych12-sampling-and-experimental-designs",
+  "id": "vce-psych12-d37",
+  "type": "mcq",
+  "prompt": "A researcher divides a school into year levels, then randomly selects students from each year level in proportion to the number of students in that year. This sampling method is best described as",
+  "options": [
+   "convenience sampling",
+   "simple random sampling",
+   "random allocation",
+   "stratified random sampling"
+  ],
+  "answer_index": 3,
+  "explanation": "Stratified random sampling divides the population into strata (here, year levels) and then randomly selects participants from each stratum in proportion to its size, so every group is represented in the sample. Simple random sampling is the tempting alternative, but it selects from the whole population at random without dividing it into strata. Convenience sampling uses whoever is easiest to reach, and random allocation is how participants are assigned to conditions rather than how the sample is chosen."
+ },
+ {
+  "slug": "vce-psych12-ethics-in-psychological-research",
+  "id": "vce-psych12-d38",
+  "type": "mcq",
+  "prompt": "Before a study begins, participants are told its purpose, what they will be asked to do and that they may withdraw at any time without penalty. This best illustrates",
+  "options": [
+   "informed consent",
+   "deception",
+   "confidentiality",
+   "debriefing"
+  ],
+  "answer_index": 0,
+  "explanation": "Informed consent means participants are given full information about the nature and purpose of the study and the procedures involved, and agree to take part voluntarily, knowing they can withdraw. Debriefing is the tempting alternative because it also involves giving information, but it happens at the end of the study, especially after any deception. Confidentiality is about protecting participants' data, and deception is deliberately withholding or misleading information."
+ },
+ {
+  "slug": "vce-psych12-validity-reliability-and-errors",
+  "id": "vce-psych12-d39",
+  "type": "mcq",
+  "prompt": "A questionnaire about anxiety gives very similar scores when the same people complete it two weeks apart, but its questions do not actually measure anxiety. This means the questionnaire is",
+  "options": [
+   "valid but not reliable",
+   "reliable but not valid",
+   "both valid and reliable",
+   "neither reliable nor valid"
+  ],
+  "answer_index": 1,
+  "explanation": "Reliability is about consistency, and the questionnaire produces consistent scores on repeat testing, so it is reliable. Validity is about measuring what it is intended to measure, and these questions do not measure anxiety, so it is not valid. Valid but not reliable is the tempting alternative, but a measure that is not consistent cannot be valid, and the problem here is that consistency comes without accuracy."
+ },
+ {
+  "slug": "vce-psych12-challenge",
+  "id": "vce-psych12-d40",
+  "type": "mcq",
+  "prompt": "A researcher finds that students who slept fewer than six hours made more errors on a memory test than students who slept eight hours. Which conclusion is most appropriate?",
+  "options": [
+   "Sleeping less causes more memory errors",
+   "Making more errors causes people to sleep less",
+   "Sleeping less was associated with more errors, but possible confounding variables need to be considered before concluding that less sleep causes more errors",
+   "There is no relationship between sleep and memory errors"
+  ],
+  "answer_index": 2,
+  "explanation": "The study reports an association between sleep and errors, and because the groups were not randomly assigned, other variables such as stress, age, caffeine or study habits could be confounding the results, so a causal conclusion is not yet justified. The tempting alternative is the direct causal claim, but a correlational finding cannot show that less sleep causes more errors. The last option is wrong because a relationship was observed, and the second reverses the direction without evidence."
+ }
+]

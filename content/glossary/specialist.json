@@ -1,0 +1,797 @@
+{
+ "terms": [
+  {
+   "term": "acceleration",
+   "aliases": [
+    "accelerations"
+   ],
+   "def": "The rate of change of velocity with respect to time."
+  },
+  {
+   "term": "action–reaction pair",
+   "aliases": [
+    "action-reaction pair",
+    "action–reaction pairs"
+   ],
+   "def": "Two equal and opposite forces acting on two different bodies that interact with each other."
+  },
+  {
+   "term": "air resistance",
+   "aliases": [],
+   "def": "The resistive force that air exerts on an object moving through it."
+  },
+  {
+   "term": "alternative hypothesis",
+   "aliases": [
+    "alternative hypotheses"
+   ],
+   "def": "The statement about the population that the test looks for evidence to support, written \\(H_1\\)."
+  },
+  {
+   "term": "antiderivative",
+   "aliases": [
+    "antiderivatives"
+   ],
+   "def": "A function whose derivative is the given function; another name for an indefinite integral."
+  },
+  {
+   "term": "arc length",
+   "aliases": [],
+   "def": "The distance measured along a curve between two points on it."
+  },
+  {
+   "term": "Argand diagram",
+   "aliases": [
+    "Argand diagrams"
+   ],
+   "def": "A coordinate plane on which complex numbers are plotted, with the real part on the horizontal axis."
+  },
+  {
+   "term": "argument",
+   "aliases": [
+    "arguments"
+   ],
+   "def": "The angle measured anticlockwise from the positive real axis to the line joining the origin to a complex number."
+  },
+  {
+   "term": "asymptote",
+   "aliases": [
+    "asymptotes"
+   ],
+   "def": "A straight line that a curve approaches more and more closely as it heads towards infinity."
+  },
+  {
+   "term": "base case",
+   "aliases": [
+    "base cases"
+   ],
+   "def": "The starting value in an induction proof, where the statement is checked directly."
+  },
+  {
+   "term": "biconditional",
+   "aliases": [
+    "biconditionals"
+   ],
+   "def": "A statement of the form 'P if and only if Q', true when both parts share the same truth value."
+  },
+  {
+   "term": "carrying capacity",
+   "aliases": [],
+   "def": "The largest population that an environment can sustain; the upper limiting value in a logistic model."
+  },
+  {
+   "term": "Cartesian equation",
+   "aliases": [
+    "Cartesian equations"
+   ],
+   "def": "An equation relating coordinates directly, such as \\(x+2y+z=6\\), with no parameter."
+  },
+  {
+   "term": "Cartesian form",
+   "aliases": [],
+   "def": "A way of writing a complex number as \\(x+yi\\), showing its real and imaginary parts."
+  },
+  {
+   "term": "central limit theorem",
+   "aliases": [],
+   "def": "The result that the distribution of the sample mean is approximately normal for large sample sizes."
+  },
+  {
+   "term": "cis",
+   "aliases": [],
+   "def": "Short way of writing \\(\\cos\\theta+i\\sin\\theta\\), used for a complex number in polar form."
+  },
+  {
+   "term": "coefficient of friction",
+   "aliases": [
+    "coefficients of friction"
+   ],
+   "def": "The ratio of the friction force to the normal reaction force between two surfaces, often written \\(\\mu\\)."
+  },
+  {
+   "term": "collinear",
+   "aliases": [],
+   "def": "Describes points that lie on the same straight line."
+  },
+  {
+   "term": "complex number",
+   "aliases": [
+    "complex numbers"
+   ],
+   "def": "A quantity that can be written as \\(a+bi\\), where \\(a\\) and \\(b\\) are real numbers and \\(i^2=-1\\)."
+  },
+  {
+   "term": "confidence interval",
+   "aliases": [
+    "confidence intervals"
+   ],
+   "def": "A range of values built from sample data that is likely to contain the unknown population parameter."
+  },
+  {
+   "term": "confidence level",
+   "aliases": [
+    "confidence levels"
+   ],
+   "def": "The percentage of intervals from repeated samples expected to contain the parameter, such as 95%."
+  },
+  {
+   "term": "contrapositive",
+   "aliases": [
+    "contrapositives"
+   ],
+   "def": "The statement formed by negating and swapping the hypothesis and conclusion; it is logically equivalent to the original."
+  },
+  {
+   "term": "converse",
+   "aliases": [
+    "converses"
+   ],
+   "def": "The statement formed by swapping the hypothesis and conclusion of a conditional statement."
+  },
+  {
+   "term": "cosec",
+   "aliases": [],
+   "def": "The trigonometric function that is the reciprocal of sine, equal to \\(1/\\sin x\\)."
+  },
+  {
+   "term": "cot",
+   "aliases": [],
+   "def": "The trigonometric function that is the reciprocal of tangent, equal to \\(\\cos x/\\sin x\\)."
+  },
+  {
+   "term": "counterexample",
+   "aliases": [
+    "counterexamples"
+   ],
+   "def": "An example that shows a general statement or claim is false."
+  },
+  {
+   "term": "cross product",
+   "aliases": [
+    "cross products"
+   ],
+   "def": "The product of two vectors giving a vector at right angles to both, with size \\(|a||b|\\sin\\theta\\)."
+  },
+  {
+   "term": "De Moivre's theorem",
+   "aliases": [
+    "De Moivre"
+   ],
+   "def": "The rule that \\((r\\,\\mathrm{cis}\\,\\theta)^n=r^n\\mathrm{cis}(n\\theta)\\) for any integer \\(n\\)."
+  },
+  {
+   "term": "definite integral",
+   "aliases": [
+    "definite integrals"
+   ],
+   "def": "An integral evaluated between two limits, giving a signed area under a curve."
+  },
+  {
+   "term": "differential equation",
+   "aliases": [
+    "differential equations"
+   ],
+   "def": "An equation involving one or more derivatives of an unknown function."
+  },
+  {
+   "term": "direct proof",
+   "aliases": [
+    "direct proofs"
+   ],
+   "def": "A proof that starts from the given assumptions and uses logical steps to reach the conclusion."
+  },
+  {
+   "term": "direction vector",
+   "aliases": [
+    "direction vectors"
+   ],
+   "def": "A vector that gives the direction of a line, being parallel to it."
+  },
+  {
+   "term": "displacement",
+   "aliases": [],
+   "def": "The change in position of an object from its starting point; a vector quantity."
+  },
+  {
+   "term": "divisible",
+   "aliases": [],
+   "def": "Describes a whole number that leaves no remainder when divided by another whole number."
+  },
+  {
+   "term": "double angle",
+   "aliases": [
+    "double angle formula",
+    "double angle formulas"
+   ],
+   "def": "A trigonometric identity expressing \\(\\sin 2x\\), \\(\\cos 2x\\) or \\(\\tan 2x\\) in terms of \\(x\\)."
+  },
+  {
+   "term": "equilibrium solution",
+   "aliases": [
+    "equilibrium solutions"
+   ],
+   "def": "A constant solution of a differential equation, where the quantity stays at the same value forever."
+  },
+  {
+   "term": "Euler's method",
+   "aliases": [
+    "Euler method"
+   ],
+   "def": "A numerical way of approximating a solution by following the tangent line to the curve in small steps."
+  },
+  {
+   "term": "even",
+   "aliases": [],
+   "def": "Describes an integer that can be written as \\(2k\\) for some integer \\(k\\)."
+  },
+  {
+   "term": "friction",
+   "aliases": [],
+   "def": "The force that opposes sliding, or attempted sliding, between two surfaces in contact."
+  },
+  {
+   "term": "general solution",
+   "aliases": [
+    "general solutions"
+   ],
+   "def": "The family of all solutions of a differential equation, containing one or more arbitrary constants."
+  },
+  {
+   "term": "half-life",
+   "aliases": [
+    "half-lives"
+   ],
+   "def": "The time taken for a decaying quantity to fall to half of its starting amount."
+  },
+  {
+   "term": "half-plane",
+   "aliases": [
+    "half-planes"
+   ],
+   "def": "The region of the plane on one side of a straight line, which may or may not include the line."
+  },
+  {
+   "term": "horizontal asymptote",
+   "aliases": [
+    "horizontal asymptotes"
+   ],
+   "def": "The line \\(y=c\\) that a curve approaches as \\(x\\) tends to infinity or negative infinity."
+  },
+  {
+   "term": "hyperbola",
+   "aliases": [
+    "hyperbolas"
+   ],
+   "def": "A curve with two branches and a pair of asymptotes, such as the graph of \\(y=1/x\\)."
+  },
+  {
+   "term": "impulse",
+   "aliases": [
+    "impulses"
+   ],
+   "def": "The product of a force and the time for which it acts; equal to the change in momentum."
+  },
+  {
+   "term": "inclined plane",
+   "aliases": [
+    "plane inclined",
+    "inclined planes"
+   ],
+   "def": "A flat surface tilted at an angle to the horizontal, along which an object may slide."
+  },
+  {
+   "term": "induction",
+   "aliases": [],
+   "def": "A proof method for statements about whole numbers: prove the first case, then show each case forces the next."
+  },
+  {
+   "term": "inductive step",
+   "aliases": [],
+   "def": "The part of an induction proof that shows the statement for one case implies it for the next."
+  },
+  {
+   "term": "integer",
+   "aliases": [
+    "integers"
+   ],
+   "def": "A whole number: positive, negative or zero, with no fractional part."
+  },
+  {
+   "term": "integrand",
+   "aliases": [
+    "integrands"
+   ],
+   "def": "The function that is being integrated."
+  },
+  {
+   "term": "inverse cosine",
+   "aliases": [
+    "cos⁻¹"
+   ],
+   "def": "The angle in \\([0,\\pi]\\) whose cosine is a given value; written \\(\\cos^{-1}x\\)."
+  },
+  {
+   "term": "inverse sine",
+   "aliases": [
+    "sin⁻¹"
+   ],
+   "def": "The angle in \\([-\\pi/2,\\pi/2]\\) whose sine is a given value; written \\(\\sin^{-1}x\\)."
+  },
+  {
+   "term": "inverse tangent",
+   "aliases": [
+    "tan⁻¹"
+   ],
+   "def": "The angle in \\((-\\pi/2,\\pi/2)\\) whose tangent is a given value; written \\(\\tan^{-1}x\\)."
+  },
+  {
+   "term": "irrational",
+   "aliases": [],
+   "def": "Describes a real number that cannot be written as a fraction of two integers."
+  },
+  {
+   "term": "linearly dependent",
+   "aliases": [],
+   "def": "Describes a set of vectors in which one can be written as a linear combination of the others."
+  },
+  {
+   "term": "locus",
+   "aliases": [],
+   "def": "The set of all points in the plane that satisfy a given condition or equation."
+  },
+  {
+   "term": "logically equivalent",
+   "aliases": [],
+   "def": "Describes two statements that are true in exactly the same situations, so each implies the other."
+  },
+  {
+   "term": "logistic model",
+   "aliases": [
+    "logistic models"
+   ],
+   "def": "A growth model in which the rate of change is proportional to the current size times the gap to a maximum."
+  },
+  {
+   "term": "magnitude",
+   "aliases": [
+    "magnitudes"
+   ],
+   "def": "The size or length of a vector, written \\(|a|\\); always a non-negative number."
+  },
+  {
+   "term": "margin of error",
+   "aliases": [
+    "margins of error"
+   ],
+   "def": "The amount added to and subtracted from an estimate to form a confidence interval; half its width."
+  },
+  {
+   "term": "mass",
+   "aliases": [
+    "masses"
+   ],
+   "def": "A measure of the amount of matter in an object, and of its resistance to acceleration."
+  },
+  {
+   "term": "maximal domain",
+   "aliases": [],
+   "def": "The largest set of real numbers for which a function can be evaluated."
+  },
+  {
+   "term": "momentum",
+   "aliases": [],
+   "def": "The product of an object's mass and its velocity; a vector quantity."
+  },
+  {
+   "term": "multiple",
+   "aliases": [
+    "multiples"
+   ],
+   "def": "The result of multiplying a given number by a whole number."
+  },
+  {
+   "term": "necessary condition",
+   "aliases": [],
+   "def": "A condition that must hold for a statement to be true, but may not be enough on its own."
+  },
+  {
+   "term": "negation",
+   "aliases": [
+    "negations"
+   ],
+   "def": "The statement that denies another statement, true exactly when the original is false."
+  },
+  {
+   "term": "Newton's third law",
+   "aliases": [],
+   "def": "The rule that every force has an equal and opposite partner acting on a different body."
+  },
+  {
+   "term": "normal reaction",
+   "aliases": [
+    "normal reaction force",
+    "normal force"
+   ],
+   "def": "The push of a surface on an object touching it, acting at right angles to the surface."
+  },
+  {
+   "term": "normal vector",
+   "aliases": [
+    "normal vectors"
+   ],
+   "def": "A vector at right angles to a line or plane."
+  },
+  {
+   "term": "normally distributed",
+   "aliases": [],
+   "def": "Describes a variable whose values follow the symmetric bell-shaped curve set by a mean and standard deviation."
+  },
+  {
+   "term": "null hypothesis",
+   "aliases": [
+    "null hypotheses"
+   ],
+   "def": "The statement of no change or no effect, written \\(H_0\\), assumed true until the evidence suggests otherwise."
+  },
+  {
+   "term": "oblique asymptote",
+   "aliases": [
+    "oblique asymptotes"
+   ],
+   "def": "A slanted line that a curve approaches as \\(x\\) tends to infinity or negative infinity."
+  },
+  {
+   "term": "odd",
+   "aliases": [],
+   "def": "Describes an integer that can be written as \\(2k+1\\) for some integer \\(k\\)."
+  },
+  {
+   "term": "p-value",
+   "aliases": [
+    "p-values"
+   ],
+   "def": "The probability, assuming the null hypothesis is true, of getting a result at least as extreme as observed."
+  },
+  {
+   "term": "parallel",
+   "aliases": [],
+   "def": "Describes vectors with the same or opposite direction, so one is a scalar multiple of the other."
+  },
+  {
+   "term": "parametric equations",
+   "aliases": [
+    "parametric"
+   ],
+   "def": "Equations that give each coordinate as a function of a parameter such as \\(t\\), rather than relating \\(x\\), \\(y\\) and \\(z\\) directly."
+  },
+  {
+   "term": "partial fractions",
+   "aliases": [],
+   "def": "The technique of rewriting a rational expression as a sum of simpler fractions with linear or quadratic denominators."
+  },
+  {
+   "term": "perpendicular",
+   "aliases": [],
+   "def": "Describes lines or vectors that meet or act at right angles (90°)."
+  },
+  {
+   "term": "plane",
+   "aliases": [
+    "planes"
+   ],
+   "def": "A flat surface extending forever in every direction; in three dimensions it can be written \\(ax+by+cz=d\\)."
+  },
+  {
+   "term": "polar form",
+   "aliases": [],
+   "def": "A way of writing a complex number using its modulus and angle, as \\(r(\\cos\\theta+i\\sin\\theta)\\)."
+  },
+  {
+   "term": "polynomial",
+   "aliases": [
+    "polynomials"
+   ],
+   "def": "An expression formed by adding terms of the form \\(ax^n\\), where \\(n\\) is a whole number."
+  },
+  {
+   "term": "population parameter",
+   "aliases": [
+    "population parameters"
+   ],
+   "def": "A fixed number describing a whole population, such as its mean \\(\\mu\\)."
+  },
+  {
+   "term": "position vector",
+   "aliases": [
+    "position vectors"
+   ],
+   "def": "An arrow from the origin to a point, often written \\(\\mathbf{r}\\)."
+  },
+  {
+   "term": "prime",
+   "aliases": [
+    "primes"
+   ],
+   "def": "A whole number greater than 1 whose only positive factors are 1 and itself."
+  },
+  {
+   "term": "principal argument",
+   "aliases": [
+    "principal arguments"
+   ],
+   "def": "The angle of a complex number chosen from the interval \\((-\\pi,\\pi]\\)."
+  },
+  {
+   "term": "projectile",
+   "aliases": [
+    "projectiles"
+   ],
+   "def": "An object launched into the air that then moves under gravity alone, ignoring air resistance."
+  },
+  {
+   "term": "proof by contradiction",
+   "aliases": [
+    "proofs by contradiction"
+   ],
+   "def": "A proof that assumes the statement is false and shows this assumption leads to an impossibility."
+  },
+  {
+   "term": "pulley",
+   "aliases": [
+    "pulleys"
+   ],
+   "def": "A wheel over which a string runs, changing the direction of the tension in the string."
+  },
+  {
+   "term": "purely imaginary",
+   "aliases": [],
+   "def": "Describes a complex number with real part zero and a non-zero imaginary part."
+  },
+  {
+   "term": "random variable",
+   "aliases": [
+    "random variables"
+   ],
+   "def": "A variable whose value is a number determined by the outcome of a random experiment."
+  },
+  {
+   "term": "recoil",
+   "aliases": [],
+   "def": "The backward motion of an object, such as a fired rifle, caused by pushing something forwards."
+  },
+  {
+   "term": "resultant force",
+   "aliases": [
+    "resultant forces"
+   ],
+   "def": "The single force that has the same effect as all the forces on a body combined."
+  },
+  {
+   "term": "root of unity",
+   "aliases": [
+    "roots of unity"
+   ],
+   "def": "A complex number whose positive integer power equals 1."
+  },
+  {
+   "term": "sample mean",
+   "aliases": [
+    "sample means"
+   ],
+   "def": "The average of the values in a sample, often written \\(\\bar{x}\\)."
+  },
+  {
+   "term": "sample size",
+   "aliases": [
+    "sample sizes"
+   ],
+   "def": "The number of observations or individuals in a sample, often written \\(n\\)."
+  },
+  {
+   "term": "sample statistic",
+   "aliases": [
+    "sample statistics"
+   ],
+   "def": "A number calculated from sample data, used to estimate a population parameter."
+  },
+  {
+   "term": "sampling distribution",
+   "aliases": [
+    "sampling distributions"
+   ],
+   "def": "The distribution of a statistic, such as the mean, over all possible random samples of a given size."
+  },
+  {
+   "term": "scalar product",
+   "aliases": [
+    "scalar products"
+   ],
+   "def": "The sum of the products of matching components of two vectors; equals \\(|a||b|\\cos\\theta\\)."
+  },
+  {
+   "term": "scalar resolute",
+   "aliases": [
+    "scalar resolutes"
+   ],
+   "def": "The signed component of one vector in the direction of another, found using the scalar product with the unit direction."
+  },
+  {
+   "term": "sec",
+   "aliases": [],
+   "def": "The trigonometric function that is the reciprocal of cosine, equal to \\(1/\\cos x\\)."
+  },
+  {
+   "term": "separable",
+   "aliases": [],
+   "def": "Describes a first-order equation that can be rearranged so all \\(y\\) terms are on one side and all \\(x\\) terms on the other."
+  },
+  {
+   "term": "significance level",
+   "aliases": [
+    "significance levels"
+   ],
+   "def": "The probability of rejecting a true null hypothesis, often written \\(\\alpha\\) and chosen before the test."
+  },
+  {
+   "term": "slope field",
+   "aliases": [
+    "slope fields"
+   ],
+   "def": "A diagram of short segments showing the gradient of solution curves at many points in the plane."
+  },
+  {
+   "term": "speed",
+   "aliases": [
+    "speeds"
+   ],
+   "def": "The magnitude of a velocity vector, or the rate of covering distance."
+  },
+  {
+   "term": "standard deviation",
+   "aliases": [
+    "standard deviations"
+   ],
+   "def": "A measure of spread equal to the square root of the variance."
+  },
+  {
+   "term": "stationary point",
+   "aliases": [
+    "stationary points"
+   ],
+   "def": "A point on a graph where the gradient is zero, such as a local maximum or minimum."
+  },
+  {
+   "term": "step size",
+   "aliases": [
+    "step sizes"
+   ],
+   "def": "The fixed gap, often called \\(h\\), between successive points in a numerical method."
+  },
+  {
+   "term": "substitution",
+   "aliases": [
+    "substitutions"
+   ],
+   "def": "An integration technique where a new variable replaces part of the integrand to make it simpler."
+  },
+  {
+   "term": "tension",
+   "aliases": [
+    "tensions"
+   ],
+   "def": "The pulling force carried by a string, rope or rod when it is stretched."
+  },
+  {
+   "term": "test statistic",
+   "aliases": [
+    "test statistics"
+   ],
+   "def": "A standardised value calculated from the sample and compared with critical values to make a decision."
+  },
+  {
+   "term": "two-tailed",
+   "aliases": [],
+   "def": "Describes a test or interval that considers both directions, splitting the tail probability between the two ends."
+  },
+  {
+   "term": "Type I error",
+   "aliases": [
+    "Type 1 error"
+   ],
+   "def": "Rejecting a true null hypothesis."
+  },
+  {
+   "term": "Type II error",
+   "aliases": [
+    "Type 2 error"
+   ],
+   "def": "Failing to reject a null hypothesis that is actually false."
+  },
+  {
+   "term": "unit vector",
+   "aliases": [
+    "unit vectors"
+   ],
+   "def": "A vector of length one, used to specify a direction."
+  },
+  {
+   "term": "upper-tailed",
+   "aliases": [],
+   "def": "Describes a test that rejects the null hypothesis only when the test statistic is unusually large."
+  },
+  {
+   "term": "variance",
+   "aliases": [
+    "variances"
+   ],
+   "def": "A measure of spread equal to the mean of the squared deviations from the mean."
+  },
+  {
+   "term": "vector",
+   "aliases": [
+    "vectors"
+   ],
+   "def": "A quantity with both magnitude and direction, such as displacement or force."
+  },
+  {
+   "term": "vector equation",
+   "aliases": [
+    "vector equations"
+   ],
+   "def": "An equation that gives a line or curve in terms of vectors, such as \\(\\mathbf{r}=\\mathbf{a}+t\\mathbf{b}\\)."
+  },
+  {
+   "term": "vector resolute",
+   "aliases": [
+    "vector resolutes"
+   ],
+   "def": "The component of one vector in the direction of another, found by multiplying the unit direction by its scalar component."
+  },
+  {
+   "term": "velocity",
+   "aliases": [
+    "velocities"
+   ],
+   "def": "The rate of change of displacement with respect to time, including its direction."
+  },
+  {
+   "term": "vertical asymptote",
+   "aliases": [
+    "vertical asymptotes"
+   ],
+   "def": "The line \\(x=a\\) that a curve approaches when the function grows without bound near \\(x=a\\)."
+  },
+  {
+   "term": "weight",
+   "aliases": [],
+   "def": "The force of gravity acting on an object, equal to its mass times the gravitational field strength."
+  },
+  {
+   "term": "z-value",
+   "aliases": [
+    "z-values"
+   ],
+   "def": "A number telling how many standard deviations a value lies from the mean of a standard normal distribution."
+  }
+ ]
+}
