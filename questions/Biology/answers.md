@@ -2589,17 +2589,17 @@ Explanation: Glucose is always filtered. Normally the proximal tubule reabsorbs 
 **A509.** Type 1 is an autoimmune disease in which beta cells are destroyed, so little or no insulin is made; type 2 involves insulin resistance (cells respond poorly to insulin), sometimes with reduced insulin output later, and is linked to genetics, obesity and inactivity; type 1 is managed with insulin injections or a pump, while type 2 is often first managed with diet, exercise and weight loss, then oral medication and sometimes insulin.
 <!-- id: bio12a2-mal-6 -->
 
-Explanation:
+Explanation: One mark for the cause of each type (autoimmune loss of beta cells versus insulin resistance), one for management that contrasts the two. Saying type 2 means "no insulin" confuses it with type 1 and loses the cause mark.
 
 **A510.** Without ADH, the distal tubules and collecting ducts stay poorly permeable to water, so little water is reabsorbed; the person produces a very large volume of dilute urine; as a result they lose water and become dehydrated, and blood solute concentration rises, which is detected by osmoreceptors, so they feel extreme thirst and drink large amounts.
 <!-- id: bio12a2-mal-7 -->
 
-Explanation:
+Explanation: One mark for collecting ducts staying impermeable to water without ADH, one for a large volume of dilute urine, one for a linked symptom such as dehydration and thirst. Predicting concentrated urine reverses the effect.
 
 **A511.** Thyroxine normally inhibits the release of TRH from the hypothalamus and TSH from the anterior pituitary (negative feedback); with low thyroxine, this inhibition is removed, so TSH levels stay high; continuous TSH stimulation makes thyroid cells grow and divide, so the gland enlarges, yet it still cannot make thyroxine without iodine.
 <!-- id: bio12a2-mal-8 -->
 
-Explanation:
+Explanation: One mark for thyroxine normally inhibiting TRH and TSH, one for low thyroxine leaving TSH high, one for constant TSH making the gland grow. Saying iodine itself makes the thyroid swell misses the feedback.
 
 **A512.** B. Alpha cells release glucagon, which stimulates the liver to break down glycogen and release glucose.
 <!-- id: bio12a2-mal-9 -->
@@ -2654,42 +2654,42 @@ Explanation: The kidneys normally excrete urea, so it accumulates when they fail
 **A522.** The pump delivers a small, continuous (basal) dose of insulin over 24 hours, similar to the steady insulin release of a healthy pancreas between meals [1]; it can also deliver extra bolus doses at mealtimes, so insulin is available as glucose enters the blood after eating [1]; the dose can be adjusted for activity and food, so blood glucose stays closer to the normal range and hyperglycaemia or hypoglycaemia is less likely [1].
 <!-- id: bio12a2-mal-19 -->
 
-Explanation:
+Explanation: One mark each for steady basal delivery, extra doses at meals, and adjustable dosing keeping glucose in range. Saying the pump makes the pancreas work again is wrong; it only supplies insulin.
 
 **A523.** Beta cells in the islets of Langerhans detect the rise and secrete insulin into the blood [1]; insulin causes liver and muscle cells to take up glucose and store it as glycogen, so blood glucose falls back towards normal [1]; in type 1 diabetes the beta cells have been destroyed by the immune system, so no insulin is released and glucose stays high in the blood [1].
 <!-- id: bio12a2-mal-20 -->
 
-Explanation:
+Explanation: One mark for beta cells secreting insulin, one for cells taking up glucose and storing glycogen, one for beta cells being destroyed in type 1. Describing insulin resistance answers for type 2, not type 1.
 
 **A524.** The failed kidneys cannot excrete urea and other nitrogenous wastes, so these build up in the blood [1]; excess water and ions such as potassium also accumulate, which can cause swelling, high blood pressure and heart problems [1]; in haemodialysis, blood flows past a semi-permeable membrane and wastes diffuse into the dialysis fluid down their concentration gradient [1]; the dialysis fluid has suitable ion concentrations so useful ions are not lost, and excess water can be removed by applying pressure to the blood side [1].
 <!-- id: bio12a2-mal-21 -->
 
-Explanation:
+Explanation: One mark each for wastes building up, water and ion imbalance with an effect, diffusion across the dialysis membrane, and the fluid's composition keeping useful ions. Students often explain dialysis well but skip why it is needed.
 
 **A525.** Desmopressin binds to receptors on the cells of the distal tubule and collecting duct, increasing their permeability to water [1]; more water is reabsorbed by osmosis, so less urine is produced and it is more concentrated [1].
 <!-- id: bio12a2-mal-22 -->
 
-Explanation:
+Explanation: One mark for desmopressin acting like ADH to make the ducts permeable to water, one for more reabsorption so less, more concentrated urine. Saying it stops the kidneys filtering is incorrect.
 
 **A526.** Sweating and the evaporation of sweat are the main cooling responses, so with sweating stopped much less heat is lost from the body [1]; heat is still produced by metabolism and gained from the environment, so body temperature keeps rising [1]; at this temperature enzymes and proteins begin to denature, disrupting metabolic reactions and damaging cells, especially in the brain [1]; the negative feedback responses have failed to return the body to its set point, so the condition becomes life-threatening without rapid cooling [1].
 <!-- id: bio12a2-mal-23 -->
 
-Explanation:
+Explanation: One mark each for lost evaporative cooling, heat still being gained so temperature keeps rising, proteins denaturing, and the failure of negative feedback. Leaving out why temperature keeps rising is a common gap.
 
 **A527.** At 37 °C with a set point of 39 °C, the body detects its temperature as too low, so it shivers and constricts skin blood vessels to produce and conserve heat [1]; with the set point back at 37 °C and body temperature at 38.5 °C, the temperature is detected as too high, so the body sweats and dilates skin arterioles to lose heat [1]; in both cases the responses oppose the change and stop once body temperature returns to the set point [1].
 <!-- id: bio12a2-mal-24 -->
 
-Explanation:
+Explanation: One mark for each scenario explained against its set point, one for both responses opposing the change until the set point is reached. The key idea is that the body compares with the set point, not with 37 °C.
 
 **A528.** Target cells respond poorly to insulin, so blood glucose stays high and the beta cells are stimulated to secrete more insulin [1]; over years the beta cells are overworked and can be damaged, so their insulin output falls [1]; with less insulin and continuing resistance, glucose uptake and storage decline, so blood glucose rises further and is harder to control [1].
 <!-- id: bio12a2-mal-25 -->
 
-Explanation:
+Explanation: One mark each for beta cells overworking to overcome resistance, beta cells being damaged so output falls, and the combined effect making control harder. Saying the immune system destroys beta cells describes type 1.
 
 **A529.** The brain relies almost entirely on glucose as its energy source for cellular respiration [1]; low blood glucose reduces the glucose supplied to brain cells, so less ATP is produced and neurons cannot function normally, causing confusion [1]; the body responds by releasing adrenaline and glucagon, and the adrenaline causes shakiness [1].
 <!-- id: bio12a2-mal-26 -->
 
-Explanation:
+Explanation: One mark for the brain depending on glucose, one for less ATP so neurons fail (confusion), one for adrenaline causing shakiness. Answers that blame "low energy" without mentioning glucose or ATP lose marks.
 
 **A530.** A. The antibodies stimulate the thyroid regardless of TSH, so reducing TSH has no effect
 <!-- id: vce-bio12-mh-c1 -->
@@ -2728,17 +2728,17 @@ Explanation: Alleles differ in their base sequences. These differences may chang
 **A536.** Genome: the complete set of DNA (genetic material) of an organism; gene: a section of DNA at a particular locus that carries the code for a functional product such as a protein; allele: one of the different forms (variants) of a gene, with a slightly different base sequence, found at the same locus.
 <!-- id: bio12a2-gen-6 -->
 
-Explanation:
+Explanation: One mark per definition. Allele must be a form of a gene at the same locus; defining it as "a gene" or "a trait" loses the mark.
 
 **A537.** Prokaryotes usually have a single circular chromosome found free in the cytosol (nucleoid region), while eukaryotes have several linear chromosomes inside a nucleus; prokaryotes often also carry small circular plasmids, whereas eukaryotes have DNA in mitochondria (and chloroplasts) and much more non-coding DNA wound around histone proteins.
 <!-- id: bio12a2-gen-7 -->
 
-Explanation:
+Explanation: One mark per difference, each comparing both organisms. Plasmids, chromosome shape and location, and histones are all accepted. Saying prokaryotes have no DNA is wrong.
 
 **A538.** The alleles have different base sequences, so they may code for a different amino acid sequence; this changes the shape and function of the protein (or stops it being made or working), which changes the observable characteristic.
 <!-- id: bio12a2-gen-8 -->
 
-Explanation:
+Explanation: One mark for different base sequences giving different amino acid sequences, one for the changed protein giving a different characteristic. Leaving out the protein step loses the second mark.
 
 **A539.** B. 23
 <!-- id: bio12a2-gen-9 -->
@@ -2803,47 +2803,47 @@ Explanation: Each eukaryotic chromosome is one linear DNA molecule wound around 
 **A551.** DNA (deoxyribonucleic acid) [1]
 <!-- id: bio12a2-gen-21 -->
 
-Explanation:
+Explanation: One mark for DNA. RNA and "genes" are not accepted, since the question asks for the molecule that stores the information.
 
 **A552.** A variation in the DNA sequence in which a single base (nucleotide) differs at a specific position [1], and the variant is common enough to be found in a substantial proportion of a population [1].
 <!-- id: bio12a2-gen-22 -->
 
-Explanation:
+Explanation: One mark for a single base difference at a specific position, one for it being common in a population. A one-off mutation in one person is not a SNP, so leaving out frequency loses the second mark.
 
 **A553.** Diploid genome = 2 × haploid genome [1]; 2 × 3 × 10⁹ = 6 × 10⁹ base pairs [1].
 <!-- id: bio12a2-gen-23 -->
 
-Explanation:
+Explanation: One mark for doubling the haploid number, one for 6 × 10⁹ in correct scientific notation. Writing 6 × 10¹⁸ (multiplying the powers) is a common slip.
 
 **A554.** Comparing sequences can identify genes or alleles linked to a trait or disease [1]; this can support diagnostic tests, treatments or the study of evolutionary relationships [1].
 <!-- id: bio12a2-gen-24 -->
 
-Explanation:
+Explanation: One mark for a use of the sequence (identifying genes or alleles linked to a trait or disease), one for its benefit. "It helps science" is too vague for either mark.
 
 **A555.** Dominance describes how an allele's effect shows in a heterozygote, not how often the allele occurs [1]; allele frequency depends on factors such as mutation, selection and chance in a population [1].
 <!-- id: bio12a2-gen-25 -->
 
-Explanation:
+Explanation: One mark for dominance describing expression in a heterozygote, not frequency, one for frequency depending on selection, mutation or chance. Naming an example of a rare dominant allele strengthens the answer.
 
 **A556.** Copies of allele A = 4 × 2 + 3 × 1 = 11 [1]; total alleles = 10 × 2 = 20 [1]; frequency of A = 11 ÷ 20 = 0.55 (55%) [1].
 <!-- id: bio12a2-gen-26 -->
 
-Explanation:
+Explanation: One mark each for counting A alleles (11), total alleles (20), and frequency 0.55. Dividing by 10 instead of 20, or counting genotypes instead of alleles, are the common errors.
 
 **A557.** Having two identical alleles of a gene at a locus (for example AA or aa) [1].
 <!-- id: bio12a2-gen-27 -->
 
-Explanation:
+Explanation: One mark for two identical alleles of a gene. Defining it as having "the same genes" is not precise enough and earns no mark.
 
 **A558.** Both cells developed by mitosis from the same fertilised egg, so each carries an identical copy of the DNA [1]; the cells express different sets of genes, producing different proteins that give each cell its structure and function [1].
 <!-- id: bio12a2-gen-28 -->
 
-Explanation:
+Explanation: One mark for both cells coming from the same zygote by mitosis, one for different genes being expressed. Saying the cells have different DNA is wrong.
 
 **A559.** Having a single set of chromosomes, so one allele of each gene in a cell [1].
 <!-- id: bio12a2-gen-29 -->
 
-Explanation:
+Explanation: One mark for one set of chromosomes. Defining haploid as "half the DNA" without mentioning sets is weaker and may not be accepted.
 
 **A560.** A. Occupy the same locus on homologous chromosomes but differ in nucleotide sequence
 <!-- id: vce-bio12-gg-c1 -->
@@ -2880,17 +2880,17 @@ Explanation: Karyotypes show chromosome number and large structural changes. A c
 **A566.** At metaphase the chromosomes are fully condensed (supercoiled), so they are at their shortest and thickest and easiest to see and count; each chromosome is made of two sister chromatids joined at the centromere, so their size, shape, centromere position and banding pattern can be compared to pair them.
 <!-- id: bio12a2-chr-6 -->
 
-Explanation:
+Explanation: One mark for chromosomes being fully condensed and easy to see, one for being able to compare size, centromere position and banding to pair them. Saying chromosomes are "visible only at metaphase" is too strong.
 
 **A567.** Diploid number 2n = 78; haploid number n = 39; a sperm cell has 38 autosomes, because a gamete contains one chromosome from each of the 39 pairs, and one of these is a sex chromosome (X or Y), leaving 38 autosomes.
 <!-- id: bio12a2-chr-7 -->
 
-Explanation:
+Explanation: One mark each for 2n = 78 and n = 39, and one for 38 autosomes with the reason (one of the 39 is a sex chromosome). Giving 39 autosomes forgets the sex chromosome.
 
 **A568.** Nondisjunction occurred during meiosis in one parent; the sex chromosomes (homologues in meiosis I, or sister chromatids in meiosis II) failed to separate, producing a gamete with no sex chromosome; this gamete was fertilised by a normal gamete carrying one X, giving a zygote with 45 chromosomes and a single X.
 <!-- id: bio12a2-chr-8 -->
 
-Explanation:
+Explanation: One mark each for nondisjunction, a gamete with no sex chromosome, and fertilisation by a normal X gamete giving 45,X. Mitosis errors after fertilisation do not answer the question about gamete formation.
 
 **A569.** A. sister chromatids, each now an individual chromosome.
 <!-- id: bio12a2-chr-9 -->
@@ -2955,47 +2955,47 @@ Explanation: Sperm cells are gametes and contain one set of 23 chromosomes. A zy
 **A581.** 47,XXX [1]
 <!-- id: bio12a2-chr-21 -->
 
-Explanation:
+Explanation: One mark for 47,XXX written in standard notation. Leaving out the comma or the total number is a common slip.
 
 **A582.** A karyotype is an image of the chromosomes from one cell, showing their number and structure [1]; a pedigree is a family diagram that traces the inheritance of a trait across generations [1].
 <!-- id: bio12a2-chr-22 -->
 
-Explanation:
+Explanation: One mark for a karyotype showing the chromosomes of one cell, one for a pedigree tracing a trait through a family. Saying both show inheritance blurs the difference.
 
 **A583.** The X and Y differ in size and carry different genes, so most of their length does not pair [1]; they share only a small pairing region at their tips, where they can pair and cross over in meiosis I [1].
 <!-- id: bio12a2-chr-23 -->
 
-Explanation:
+Explanation: One mark for X and Y differing in size and genes, one for pairing only at a small region at the tips. Saying they cannot pair at all is incorrect.
 
 **A584.** Crossing over: non-sister chromatids of a homologous pair exchange segments in prophase I [1], so the chromatids carry new combinations of alleles [1]; independent assortment: during metaphase I each homologous pair lines up and orients at random [1], so each gamete receives a random mix of maternal and paternal chromosomes [1].
 <!-- id: bio12a2-chr-24 -->
 
-Explanation:
+Explanation: Two marks per process: name and timing (crossing over in prophase I, independent assortment at metaphase I), then how it creates new combinations. Describing random fertilisation does not count, because it is not part of meiosis.
 
 **A585.** Diploid number 2n = 24 [1]; a triploid cell has 3n = 36 chromosomes [1]; triploidy adds a complete extra haploid set so every chromosome appears three times, whereas trisomy involves an extra copy of only one chromosome [1].
 <!-- id: bio12a2-chr-25 -->
 
-Explanation:
+Explanation: One mark for 2n = 24, one for 3n = 36, one for triploidy being a whole extra set versus trisomy being one extra chromosome. Giving 25 for the triploid confuses it with trisomy.
 
 **A586.** Klinefelter (male): 47 chromosomes [1], sex chromosomes XXY [1]; Turner (female): 45 chromosomes [1], a single X chromosome with no second sex chromosome (45,X) [1].
 <!-- id: bio12a2-chr-26 -->
 
-Explanation:
+Explanation: One mark for each total and each sex chromosome make-up. Writing Turner syndrome as XO is accepted, but saying it is a male condition loses the marks.
 
 **A587.** Monosomy removes one copy of every gene on the chromosome, halving the expression of those genes and usually disrupting development so the embryo does not survive [1]; trisomy 21 adds one copy of one of the smallest autosomes, which has relatively few genes, so the extra dose is tolerated and the embryo can develop to birth [1]; the extra dose still causes Down syndrome features, such as intellectual disability [1].
 <!-- id: bio12a2-chr-27 -->
 
-Explanation:
+Explanation: One mark each for monosomy halving gene doses across a whole chromosome, chromosome 21 being small with few genes, and the extra dose still causing Down syndrome features. Leaving out the chromosome size reason is common.
 
 **A588.** Giemsa stain [1]
 <!-- id: bio12a2-chr-28 -->
 
-Explanation:
+Explanation: One mark for Giemsa stain, which gives the G in G-banding. Iodine and methylene blue are common wrong guesses because they are familiar from other practical work.
 
 **A589.** Female (XX) [1]; 46 chromosomes, so there is no change in the total number [1]; a translocation in which segments are exchanged between chromosomes 9 and 22 [1].
 <!-- id: bio12a2-chr-29 -->
 
-Explanation:
+Explanation: One mark each for female, 46 chromosomes, and a translocation between chromosomes 9 and 22. Reading "t" as trisomy is a frequent mistake.
 
 **A590.** A. Non-disjunction during meiosis, giving a gamete with an extra chromosome 21
 <!-- id: vce-bio12-ck-c1 -->
@@ -3032,17 +3032,17 @@ Explanation: If a homologous pair moves to the same pole in meiosis I, one cell 
 **A596.** Mitosis involves one division and produces two daughter cells, while meiosis involves two divisions and produces four; mitosis keeps the chromosome number the same (diploid to diploid), while meiosis halves it (diploid to haploid); mitosis produces genetically identical cells for growth and repair, while meiosis produces genetically different gametes because of crossing over and independent assortment (homologues pair up only in meiosis).
 <!-- id: bio12a2-mei-6 -->
 
-Explanation:
+Explanation: One mark per difference, each contrasting both processes (number of divisions or cells, chromosome number, genetic identity). Three versions of the same point only earn one mark.
 
 **A597.** During prophase I, non-sister chromatids of homologous chromosomes exchange equivalent segments of DNA at chiasmata; this creates chromatids with new combinations of maternal and paternal alleles (recombinants), so each gamete gets a unique combination of alleles.
 <!-- id: bio12a2-mei-7 -->
 
-Explanation:
+Explanation: One mark for non-sister chromatids of homologues swapping segments in prophase I, one for new allele combinations in gametes. Saying crossing over happens between sister chromatids is wrong and loses the first mark.
 
 **A598.** Crossing over in prophase I swaps segments between non-sister chromatids, making new allele combinations on each chromosome; independent assortment of homologous pairs at metaphase I produces many different combinations of maternal and paternal chromosomes in each gamete; random fertilisation means any one of the father's genetically different sperm can fuse with any one of the mother's genetically different eggs.
 <!-- id: bio12a2-mei-8 -->
 
-Explanation:
+Explanation: One mark per process: crossing over, independent assortment, random fertilisation. Each needs a short explanation. Mutation is not wrong, but the three processes named in the answer are expected.
 
 **A599.** A. A bivalent, also called a tetrad.
 <!-- id: bio12a2-mei-9 -->
@@ -3107,47 +3107,47 @@ Explanation: Gametes must be haploid so that fusing two of them produces a diplo
 **A611.** Homologous chromosomes are separated and move into different daughter cells [1]; each daughter cell therefore has half the chromosome number of the parent cell, so it is haploid [1].
 <!-- id: bio12a2-mei-21 -->
 
-Explanation:
+Explanation: One mark for homologous pairs separating into different cells, one for the chromosome number halving. Saying sister chromatids separate in meiosis I is the usual error.
 
 **A612.** Crossing over occurs in prophase I and exchanges segments between non-sister chromatids, creating chromosomes with mixed alleles [1]; independent assortment occurs at metaphase I when each homologous pair is oriented at random, so each gamete receives a random mix of whole maternal and paternal chromosomes [1]; both occur in the same meiosis, so together they make each gamete genetically different from the others [1].
 <!-- id: bio12a2-mei-22 -->
 
-Explanation:
+Explanation: One mark for crossing over (when, what it does), one for independent assortment (when, what it does), one for how they combine to make gametes unique. Swapping the timing of the two loses marks.
 
 **A613.** Sister chromatids are two copies of the same chromosome, made by DNA replication during S phase [1]; homologous chromosomes come from different parents, so they may carry different alleles of the same genes [1].
 <!-- id: bio12a2-mei-23 -->
 
-Explanation:
+Explanation: One mark for sister chromatids being copies made by replication, one for homologues coming from different parents. Saying homologues are identical copies is wrong.
 
 **A614.** 46 chromosomes in the replicated cell [1]; 92 chromatids, since each chromosome has two chromatids [1]; 23 chromosomes in each gamete, because gametes are haploid [1].
 <!-- id: bio12a2-mei-24 -->
 
-Explanation:
+Explanation: One mark each for 46 chromosomes, 92 chromatids and 23 in each gamete. Counting 92 chromosomes after replication is the classic error; replication doubles chromatids, not chromosomes.
 
 **A615.** A mutation is a change in the base sequence of DNA, so it creates new alleles [1]; crossing over only rearranges existing alleles into new combinations on chromosomes [1]; mutations are rare and random, whereas crossing over occurs regularly during prophase I of meiosis [1].
 <!-- id: bio12a2-mei-25 -->
 
-Explanation:
+Explanation: One mark each for mutation changing the base sequence to create new alleles, crossing over only reshuffling existing alleles, and the difference in frequency or timing. Saying both create new alleles loses marks.
 
 **A616.** The centromere of each chromosome divides, so the two sister chromatids become separate chromosomes [1]; spindle fibres attached to the centromeres pull each chromosome to opposite poles of the cell [1].
 <!-- id: bio12a2-mei-26 -->
 
-Explanation:
+Explanation: One mark for centromeres dividing so chromatids become separate chromosomes, one for spindle fibres pulling them to opposite poles. Describing homologues separating describes anaphase I.
 
 **A617.** In prophase I, homologous chromosomes pair up (synapsis) to form bivalents, and crossing over may occur [1]; at metaphase I, bivalents line up at the equator with the two homologues of each pair facing opposite poles [1]; at anaphase I, homologous chromosomes are pulled to opposite poles while sister chromatids remain joined at their centromeres [1].
 <!-- id: bio12a2-mei-27 -->
 
-Explanation:
+Explanation: One mark per stage: synapsis and crossing over in prophase I, bivalents at the equator in metaphase I, homologues pulled apart in anaphase I. Chromatids separating in anaphase I is the error to avoid.
 
 **A618.** Crossing over and independent assortment occur only in meiosis, not in mitosis [1]; in mitosis homologous chromosomes do not pair and the daughter cells are genetically identical, so no new variation is produced [1].
 <!-- id: bio12a2-mei-28 -->
 
-Explanation:
+Explanation: One mark for identifying that these processes are only in meiosis, one for explaining that mitosis gives identical cells because homologues do not pair. Agreeing with the student earns nothing.
 
 **A619.** n = 6, so independent assortment gives 2⁶ = 64 different gametes [1]; 64 different sperm types can each combine with 64 different egg types [1]; 64 × 64 = 4096 possible zygotes [1].
 <!-- id: bio12a2-mei-29 -->
 
-Explanation:
+Explanation: One mark for n = 6 and 2⁶ = 64, one for combining sperm and egg types, one for 4096. Using 2¹² for gametes uses the diploid number instead of the haploid.
 
 **A620.** D. About 8.4 million (2²³)
 <!-- id: vce-bio12-me-c1 -->
@@ -3184,17 +3184,17 @@ Explanation: Identical twins share all their DNA. Their higher concordance shows
 **A626.** Continuous variation shows a range of values with no distinct categories, usually because the trait is polygenic and affected by environment, e.g. height or skin colour; discontinuous variation falls into a few distinct categories, usually controlled by one or a few genes, e.g. ABO blood group or attached versus free earlobes.
 <!-- id: bio12a2-gpe-6 -->
 
-Explanation:
+Explanation: One mark per type of variation with a correct example. Continuous variation should mention a range with no clear categories; giving blood group as continuous loses the mark.
 
 **A627.** The genotype (homozygous recessive) cannot be changed, so the enzyme is still non-functional; the environment (a diet low in phenylalanine) stops phenylalanine building up to harmful levels; so the phenotype depends on the interaction of genotype and environment, and the same genotype can produce a different phenotype under different conditions.
 <!-- id: bio12a2-gpe-7 -->
 
-Explanation:
+Explanation: One mark each for the genotype staying the same, the diet preventing phenylalanine build-up, and the phenotype depending on both genotype and environment. Saying the diet cures or changes the gene is wrong.
 
 **A628.** Methyl groups can be added to DNA (or histones can be modified), which can switch genes off or reduce their expression without changing the base sequence; the twins experience different environments (diet, smoking, stress), which cause different methylation patterns, so different genes are expressed and their phenotypes diverge.
 <!-- id: bio12a2-gpe-8 -->
 
-Explanation:
+Explanation: One mark for methylation switching genes off without changing the sequence, one for different environments causing different methylation over time. Saying the twins' DNA sequence changes misses the point of epigenetics.
 
 **A629.** A. norm of reaction
 <!-- id: bio12a2-gpe-9 -->
@@ -3264,32 +3264,32 @@ Explanation: Soil nitrogen is an environmental factor that affects plant growth 
 **A642.** The plants have the same genotype, so genes do not explain the difference [1]; sunlight (the environment) acts on this genotype to produce a different phenotype [1].
 <!-- id: bio12a2-gpe-22 -->
 
-Explanation:
+Explanation: One mark for identical genotypes ruling out genetic causes, one for light causing the different phenotype. Saying the sunny plant has "better genes" contradicts the question.
 
 **A643.** Other genes and environmental factors, such as diet, lifestyle or medical care, interact with the genotype [1]; so the same genotype can produce different phenotypes [1].
 <!-- id: bio12a2-gpe-23 -->
 
-Explanation:
+Explanation: One mark for other genes or environmental factors interacting with the genotype, one for the same genotype giving different phenotypes. Naming a factor (diet, treatment) helps secure the first mark.
 
 **A644.** Sunlight (UV exposure) increases melanin production, so the skin darkens [1].
 <!-- id: bio12a2-gpe-24 -->
 
-Explanation:
+Explanation: One mark for a factor and its effect, such as UV exposure increasing melanin and darkening skin. Naming the factor without the change earns no mark.
 
 **A645.** Environmental factors such as diet, temperature or light act on the genotype during development [1]; the genotype sets a range of possible phenotypes and the environment determines where in that range the organism falls [1].
 <!-- id: bio12a2-gpe-25 -->
 
-Explanation:
+Explanation: One mark for the environment acting on the genotype, one for the genotype setting a possible range of phenotypes. Answers that only list environmental factors earn at most one mark.
 
 **A646.** The claim is not valid [1]; environmental differences, such as diet, illness or lifestyle, can produce different phenotypes from the same genotype [1]; epigenetic changes or mutations that arise after the twins develop can also change gene expression [1].
 <!-- id: bio12a2-gpe-26 -->
 
-Explanation:
+Explanation: One mark for rejecting the claim, one for environmental differences, one for epigenetic changes or new mutations. Rejecting the claim with only one reason earns two marks at most.
 
 **A647.** Partly incorrect: environmental factors change the phenotype without altering the DNA sequence in most cases [1]; but environmental mutagens such as UV radiation or chemicals can cause mutations that do change the genotype [1].
 <!-- id: bio12a2-gpe-27 -->
 
-Explanation:
+Explanation: One mark for agreeing that most environmental effects change phenotype only, one for mutagens as an exception. Simply agreeing with the statement misses the mutagen point and earns one mark.
 
 **A648.** C. Their genotypes are the same, but environmental factors such as nutrition affected their phenotypes
 <!-- id: vce-bio12-ge-c1 -->
@@ -3326,17 +3326,17 @@ Explanation: A group O child is ii, so it received an i allele from each parent.
 **A654.** (a) Parents Bb (black) and bb (brown); Bb produces B and b gametes, bb produces only b gametes; (b) offspring genotypes 1 Bb : 1 bb; phenotypes 1 black : 1 brown (50% each).
 <!-- id: bio12a3-mono-6 -->
 
-Explanation:
+Explanation: One mark for parent genotypes and their gametes, one for the 1 Bb : 1 bb genotype ratio, one for the 1 black : 1 brown phenotype ratio. Giving a 3 : 1 ratio means the brown parent was wrongly written as Bb.
 
 **A655.** Fertilisation is random, so each offspring has an independent 3/4 probability of being round and real counts deviate by chance from the predicted ratio; a larger sample (more offspring) or repeating the cross would make the results more reliable and closer to 3 : 1.
 <!-- id: bio12a3-mono-7 -->
 
-Explanation:
+Explanation: One mark for chance in random fertilisation making real counts vary, one for a larger sample or repeats improving reliability. Saying the student made a mistake, or that the ratio is wrong, misses the role of chance.
 
 **A656.** Genotype is the combination of alleles an organism has for a gene (e.g. Tt); phenotype is the observable characteristic produced by the genotype interacting with the environment (e.g. tall); homozygous means having two identical alleles for a gene (TT or tt); for example a TT plant and a Tt plant are both tall because T is dominant, so the same phenotype can come from different genotypes.
 <!-- id: bio12a3-mono-8 -->
 
-Explanation:
+Explanation: One mark for genotype and phenotype definitions, one for homozygous, one for an example such as TT and Tt both being tall. The example must name both genotypes to earn its mark.
 
 **A657.** A. Alleles
 <!-- id: bio12a3-mono-9 -->
@@ -3411,42 +3411,42 @@ Explanation: A monohybrid cross follows the inheritance of one characteristic co
 **A671.** The homozygous recessive partner contributes only recessive alleles, so each offspring's phenotype directly reflects the allele passed on by the unknown parent [1]; crossing with another dominant-phenotype individual can hide a recessive allele, because heterozygotes and homozygous dominant individuals look the same [1].
 <!-- id: bio12a3-mono-23 -->
 
-Explanation:
+Explanation: One mark for the recessive parent passing only recessive alleles so the offspring show what the unknown parent gave, one for a dominant partner hiding recessive alleles. Restating the definition of a test cross earns little.
 
 **A672.** 1 TT : 2 Tt : 1 tt [1].
 <!-- id: bio12a3-mono-24 -->
 
-Explanation:
+Explanation: One mark for 1 TT : 2 Tt : 1 tt. Giving the 3 : 1 phenotype ratio instead of the genotype ratio is the most common way to lose this mark.
 
 **A673.** Probability that one child is aa = 1/4 [1]; both children aa = 1/4 × 1/4 = 1/16 (6.25%) [1].
 <!-- id: bio12a3-mono-25 -->
 
-Explanation:
+Explanation: One mark for 1/4 per child, one for multiplying independent events to get 1/16. Adding the probabilities (1/2) or giving 1/4 for both children are the usual errors.
 
 **A674.** (a) rr; produces only r gametes [1]; (b) RR gives all rough offspring (Rr) [1]; Rr gives about 1 rough : 1 smooth offspring [1]; (c) each smooth offspring must have received r from the unknown parent, since the smooth parent contributes only r [1].
 <!-- id: bio12a3-mono-26 -->
 
-Explanation:
+Explanation: One mark each for rr with only r gametes, the RR outcome, the Rr outcome, and the reasoning that a smooth offspring needs r from the unknown parent. Writing ratios without phenotypes may lose part (b) marks.
 
 **A675.** It has one copy of the recessive allele, which it can pass on to its offspring [1]; it shows the dominant phenotype because the dominant allele masks the recessive one [1].
 <!-- id: bio12a3-mono-27 -->
 
-Explanation:
+Explanation: One mark for having one recessive allele that can be passed on, one for not showing it because the dominant allele masks it. Defining a carrier as "having the disease mildly" is wrong.
 
 **A676.** (a) 1/2 (two of four squares are Pp) [1]; (b) 3/4 (PP or Pp are unaffected) [1]; (c) each conception is an independent event, so earlier children do not change the chance for later ones [1].
 <!-- id: bio12a3-mono-28 -->
 
-Explanation:
+Explanation: One mark each for 1/2 carrier, 3/4 unaffected, and each conception being independent. Students often give 2/3 for part (a), which only applies when the child is already known to be unaffected.
 
 **A677.** (a) Rr [1]; (b) 3 red : 1 white [1]; (c) homozygous for the trait, so it breeds true and produces offspring with the same phenotype for that trait when self-pollinated [1]; (d) the R allele is dominant, so the heterozygous Rr plants express red [1].
 <!-- id: bio12a3-mono-29 -->
 
-Explanation:
+Explanation: One mark per part: Rr, 3 red : 1 white, pure-breeding meaning homozygous and breeding true, and the R allele being dominant. Giving a 1 : 2 : 1 phenotype ratio confuses genotype and phenotype.
 
 **A678.** Bb [1]; the white offspring (bb) must have received a b allele from the black parent, so that parent carries b, and as it shows black it must be heterozygous [1].
 <!-- id: bio12a3-mono-30 -->
 
-Explanation:
+Explanation: One mark for Bb, one for reasoning that the white bb offspring needed a b from the black parent. Stating Bb without the justification earns only the first mark.
 
 **A679.** D. Tt
 <!-- id: vce-bio12-mc-c1 -->
@@ -3483,17 +3483,17 @@ Explanation: The further apart two loci are, the more likely a crossover will oc
 **A685.** (a) BbRr produces BR, Br, bR and br gametes in equal proportions; bbrr produces only br gametes; (b) offspring 1 black rough (BbRr) : 1 black smooth (Bbrr) : 1 white rough (bbRr) : 1 white smooth (bbrr), i.e. 1 : 1 : 1 : 1.
 <!-- id: bio12a3-dihy-6 -->
 
-Explanation:
+Explanation: One mark for the four gamete types from BbRr and the single type from bbrr, one for the four phenotypes, one for the 1 : 1 : 1 : 1 ratio. Gametes written with two copies of one gene (such as Bb) are wrong.
 
 **A686.** Genes on different (non-homologous) chromosomes assort independently because the orientation of each homologous pair at metaphase I is random; this gives all allele combinations in gametes in equal proportions; linked genes are on the same chromosome and tend to be inherited together, so parental combinations of alleles are more common in gametes and new combinations only arise when crossing over occurs between the loci.
 <!-- id: bio12a3-dihy-7 -->
 
-Explanation:
+Explanation: One mark for independent assortment of genes on different chromosomes, one for equal gamete combinations, one for linked genes staying together except when crossing over separates them. Leaving out crossing over loses the last mark.
 
 **A687.** The 1 : 1 : 1 : 1 ratio is consistent with independent assortment, so the genes are probably unlinked; however genes very far apart on the same chromosome can also recombine at close to 50%, so the result alone does not prove they are on different chromosomes.
 <!-- id: bio12a3-dihy-8 -->
 
-Explanation:
+Explanation: One mark for the ratio supporting independent assortment, one for noting that distant genes on one chromosome can give the same result. Accepting the conclusion without the limitation earns only one mark.
 
 **A688.** C. 1/16
 <!-- id: bio12a3-dihy-9 -->
@@ -3568,42 +3568,42 @@ Explanation: A test cross of a heterozygote for two unlinked genes with a homozy
 **A702.** (a) Recombination frequency = 150 ÷ 1000 × 100 = 15% [1]; (b) the genes are linked because recombinant phenotypes make up only 15% (less than 50%), so the parental phenotypes are far more common [1].
 <!-- id: bio12a3-dihy-23 -->
 
-Explanation:
+Explanation: One mark for (75 + 75) ÷ 1000 × 100 = 15%, one for concluding linkage because it is under 50%. Using only one recombinant class (7.5%) is the common slip.
 
 **A703.** Crossing over occurs in prophase I [1]; homologous chromosomes pair and non-sister chromatids exchange equal segments at chiasmata [1]; the chromatids then carry new combinations of alleles, so the gametes formed from them are recombinant [1].
 <!-- id: bio12a3-dihy-24 -->
 
-Explanation:
+Explanation: One mark each for prophase I, exchange between non-sister chromatids at chiasmata, and new allele combinations in gametes. Saying sister chromatids cross over loses the middle mark.
 
 **A704.** The percentage of offspring (or gametes) that show recombinant phenotypes (or genotypes), calculated as recombinant ÷ total × 100 [1].
 <!-- id: bio12a3-dihy-25 -->
 
-Explanation:
+Explanation: One mark for the percentage of recombinant offspring out of the total. Leaving out "recombinant" or forgetting it is a percentage of the total makes the definition incomplete.
 
 **A705.** (a) TtRr produces TR, Tr, tR and tr in equal proportions [1]; ttRr produces tR and tr in equal proportions [1]; (b) tall red : tall white : dwarf red : dwarf white = 3 : 1 : 3 : 1 [1]; (c) 1/2 × 1/4 = 1/8, so 1/8 × 320 = 40 tall white offspring [1].
 <!-- id: bio12a3-dihy-26 -->
 
-Explanation:
+Explanation: One mark for each parent's gametes, one for the 3 : 1 : 3 : 1 ratio, one for 40 offspring. Listing ttRr gametes as four types (some repeated) is fine if the proportions are right.
 
 **A706.** Independent assortment: random orientation of homologous pairs at metaphase I produces different combinations of maternal and paternal chromosomes in gametes [1]; crossing over: exchange of segments between non-sister chromatids in prophase I produces new combinations of alleles on the same chromosome [1].
 <!-- id: bio12a3-dihy-27 -->
 
-Explanation:
+Explanation: One mark for independent assortment mixing whole chromosomes at metaphase I, one for crossing over making new allele combinations within a chromosome at prophase I. The two must not be described as the same thing.
 
 **A707.** (a) 35% of gametes are AB (70% parental, split equally) [1]; (b) 30% × 500 = 150 recombinant offspring [1]; (c) ab gametes are 35%, so 35% × 500 = 175 ab/ab offspring [1].
 <!-- id: bio12a3-dihy-28 -->
 
-Explanation:
+Explanation: One mark each for 35% AB, 150 recombinants, and 175 ab/ab. Students often give 50% for part (a), forgetting the 30% recombinants reduce the parental gametes.
 
 **A708.** Probability of aa from Aa × Aa = 1/4 [1]; probability of B_ from Bb × Bb = 3/4, so aaB_ = 1/4 × 3/4 = 3/16 [1].
 <!-- id: bio12a3-dihy-29 -->
 
-Explanation:
+Explanation: One mark for 1/4 aa, one for 3/4 B_ and the product 3/16. Using 1/4 for B_ (only BB) gives 1/16 and loses the second mark.
 
 **A709.** ABC, ABc, AbC and Abc, each 25% [1].
 <!-- id: bio12a3-dihy-30 -->
 
-Explanation:
+Explanation: One mark for all four gametes (ABC, ABc, AbC, Abc). Including lower-case a, or listing gametes with two letters for one gene, loses the mark.
 
 **A710.** B. Genes A and B are linked, and the few recombinants come from crossing over
 <!-- id: vce-bio12-dh-c1 -->
@@ -3640,17 +3640,17 @@ Explanation: A trait seen in every generation, with affected children always hav
 **A716.** (a) Both parents are Ff; (b) Ff × Ff gives 1 FF : 2 Ff : 1 ff, so the probability of a carrier (Ff) child is 1/2; (c) the daughter is unaffected so she cannot be ff; of the remaining unaffected outcomes (1 FF : 2 Ff) two out of three are carriers, so her probability is 2/3.
 <!-- id: bio12a3-ped-6 -->
 
-Explanation:
+Explanation: One mark for both parents Ff, one for 1/2 carrier, two for 2/3 with the reasoning that ff is excluded because she is unaffected. Giving 1/2 for part (c) is the classic error.
 
 **A717.** Autosomal dominant traits usually appear in every generation and every affected person has at least one affected parent, whereas recessive traits can skip generations; two affected parents can have an unaffected child with a dominant trait, but two affected parents with a recessive trait (both homozygous recessive) will only have affected children.
 <!-- id: bio12a3-ped-7 -->
 
-Explanation:
+Explanation: One mark per feature, each comparing dominant and recessive patterns: generation skipping, and what two affected parents can produce. Features that apply equally to both modes earn nothing.
 
 **A718.** Males have one X chromosome (XY), so a single recessive allele (XʰY) is enough to cause haemophilia; females have two X chromosomes and need two copies of the recessive allele (XʰXʰ), which is much less likely; a father passes his Y chromosome, not his X, to his sons, so sons get their X from their mother and cannot inherit the allele from their father.
 <!-- id: bio12a3-ped-8 -->
 
-Explanation:
+Explanation: One mark for males needing only one recessive allele, one for females needing two, one for fathers passing Y to sons. Saying the allele is on the Y chromosome is wrong.
 
 **A719.** A. An affected male
 <!-- id: bio12a3-ped-9 -->
@@ -3720,37 +3720,37 @@ Explanation: The affected child is aa and must receive an a allele from II-3, wh
 **A732.** A carrier is a person who is heterozygous for the recessive allele, so is unaffected but can pass the allele to their offspring [1].
 <!-- id: bio12a3-ped-22 -->
 
-Explanation:
+Explanation: One mark for being heterozygous, unaffected and able to pass on the allele. Defining a carrier as someone who has the disease is wrong.
 
 **A733.** The affected grandfather (XᵃY) passes Xᵃ to his daughter, who is an unaffected carrier (XᴬXᵃ) [1]; the dominant Xᴬ masks the recessive allele, so she does not show the trait and the generation is skipped [1]; her son receives Xᵃ with probability 1/2 and is affected, so the trait reappears in the next generation [1].
 <!-- id: bio12a3-ped-23 -->
 
-Explanation:
+Explanation: One mark each for the grandfather passing Xᵃ to his daughter, the daughter being an unaffected carrier, and the grandson inheriting it and being affected. Leaving out why the daughter is unaffected loses the middle mark.
 
 **A734.** Sons: probability 0, because sons receive Y from their father and Xᵈ from their unaffected mother [1]; daughters: probability 1, because every daughter receives Xᴰ from her affected father [1]; daughters are affected even though they are heterozygous (XᴰXᵈ), because the allele is dominant [1].
 <!-- id: bio12a3-ped-24 -->
 
-Explanation:
+Explanation: One mark for sons at 0 with the reason (they get Y from the father), one for daughters at 1 (they get his X), one for heterozygous daughters showing the dominant trait. Giving 1/2 for each ignores X-linkage.
 
 **A735.** (a) I-2 is Aa, because she must have given the recessive allele to the affected daughter II-2 [1]; II-1 is Aa, because he received a from his affected father and is unaffected [1]; (b) the probability is 1/4 (25%) [1], because Aa × Aa gives 1 AA : 2 Aa : 1 aa and only aa children are affected [1].
 <!-- id: bio12a3-ped-25 -->
 
-Explanation:
+Explanation: One mark for each genotype with its reason, one for 1/4, one for the Aa × Aa reasoning. Students often get II-1 wrong as AA, forgetting he must have received a from his affected father.
 
 **A736.** She needs two copies of the recessive allele, so she must receive Xᵃ from her father as well as from her mother [1]; a father has only one X chromosome, so he must carry Xᵃ and be affected (XᵃY) [1].
 <!-- id: bio12a3-ped-26 -->
 
-Explanation:
+Explanation: One mark for her needing two recessive alleles including one from her father, one for the father's single X meaning he must be affected. Saying the allele could come from the father's Y loses the second mark.
 
 **A737.** Related parents are more likely to carry the same recessive allele, inherited from a common ancestor [1]; so the child is more likely to inherit two copies of that allele and show the condition [1].
 <!-- id: bio12a3-ped-27 -->
 
-Explanation:
+Explanation: One mark for related parents being more likely to share a recessive allele from a common ancestor, one for a higher chance the child inherits two copies. Saying cousin marriage causes mutations is wrong.
 
 **A738.** Yes, it rules out X-linked dominant inheritance [1]; an affected father with X-linked dominant inheritance passes the dominant allele to all his daughters, who would all be affected [1].
 <!-- id: bio12a3-ped-28 -->
 
-Explanation:
+Explanation: One mark for stating that it rules out X-linked dominant inheritance, one for the reason that an affected father gives his X to all daughters. Answering "no" loses both marks.
 
 **A739.** C. An affected mother has an unaffected son
 <!-- id: vce-bio12-pd-c1 -->
@@ -3789,17 +3789,17 @@ Explanation: Asexual reproduction needs only one parent, there is no need to fin
 **A745.** The circular chromosome is replicated and the two copies attach to the plasma membrane; the cell elongates, separating the copies, and the membrane and cell wall pinch in across the middle to form two daughter cells; each daughter receives an identical copy of the replicated DNA, so they are genetically identical unless a mutation occurred during replication.
 <!-- id: bio12a3-asex-6 -->
 
-Explanation:
+Explanation: One mark each for chromosome replication, elongation and division of the cell, and identical DNA in each daughter (barring mutation). Mentioning a spindle or mitosis phases confuses binary fission with eukaryotic division.
 
 **A746.** Advantages: no mate is needed so isolated individuals can reproduce; reproduction is fast and energy-efficient, allowing rapid population growth; (also accept: successful genotypes are passed on unchanged). Disadvantages: offspring have little genetic variation, so the population may not survive a change in the environment or a new disease; harmful mutations can build up in the lineage; offspring may compete closely with the parent for resources.
 <!-- id: bio12a3-asex-7 -->
 
-Explanation:
+Explanation: One mark per advantage and per disadvantage. Each needs a reason; "it is faster" without saying why that helps the population is weaker. Repeating the low variation point twice only earns one mark.
 
 **A747.** In spring and summer food is plentiful and conditions are stable, so asexual reproduction allows rapid population growth to exploit resources; in autumn conditions change and become harsher, so sexual reproduction produces genetically diverse offspring (and overwintering eggs), increasing the chance some will survive the changed conditions.
 <!-- id: bio12a3-asex-8 -->
 
-Explanation:
+Explanation: One mark for asexual reproduction allowing rapid growth while conditions are good, one for sexual reproduction giving variation to cope with harsher, changing conditions. Students often explain only one half of the switch.
 
 **A748.** C. Mitosis of stem cells (neoblasts) that replace the missing tissues
 <!-- id: bio12a3-asex-9 -->
@@ -3869,47 +3869,47 @@ Explanation: Mitosis produces daughter cells with the same chromosome number as 
 **A761.** A small piece of plant tissue (explant) is removed and placed on sterile nutrient medium containing plant hormones [1]; its cells divide by mitosis to form a mass of undifferentiated cells, which is then induced to form shoots and roots, producing plantlets [1]; the cells are produced by mitosis with no meiosis or fertilisation, so each plantlet has the same genotype as the parent plant [1].
 <!-- id: bio12a3-asex-22 -->
 
-Explanation:
+Explanation: One mark each for the explant on sterile medium with hormones, cells dividing to form plantlets, and identical genotypes because only mitosis occurs. Leaving out sterility or hormones weakens the first mark.
 
 **A762.** A group of genetically identical individuals produced asexually from one parent, by mitosis [1].
 <!-- id: bio12a3-asex-23 -->
 
-Explanation:
+Explanation: One mark for genetically identical individuals produced from one parent by asexual reproduction. Defining a clone as "a copy" without saying genetically identical is too vague.
 
 **A763.** Each eye contains a bud from which shoots grow, and the cells of the shoots are produced by mitosis from the parent's own cells [1]; no meiosis or fertilisation is involved, so no new combination of alleles is formed [1]; the new plants have the same genotype as the parent tuber, so they keep its desirable traits [1].
 <!-- id: bio12a3-asex-24 -->
 
-Explanation:
+Explanation: One mark each for new cells forming by mitosis, no meiosis or fertilisation, and the same genotype as the parent. Saying the tuber is a seed is wrong; tubers are stems.
 
 **A764.** Asexual reproduction involves no meiosis or fertilisation, so no new combinations of existing alleles are produced [1]; new alleles can arise only from mutations, which occur during DNA replication [1]; a beneficial mutation in one cell is passed to all of its clone offspring by mitosis [1]; if it improves survival or reproduction, natural selection causes the clone lineage carrying it to increase in frequency in the population [1].
 <!-- id: bio12a3-asex-25 -->
 
-Explanation:
+Explanation: One mark each for no new allele combinations without meiosis or fertilisation, mutation as the only source of new alleles, the mutation passing to all clone offspring, and selection increasing that lineage. Skipping the selection step is common.
 
 **A765.** Buds form at the leaf margin, and their cells divide by mitosis to produce a small plant with roots and shoots [1]; the plantlet develops from the parent's own body cells, with no meiosis or fertilisation [1]; so it has the same genotype as the parent and is a clone [1].
 <!-- id: bio12a3-asex-26 -->
 
-Explanation:
+Explanation: One mark each for buds forming plantlets by mitosis, no meiosis or fertilisation, and the plantlet being a clone. Describing the plantlets as seeds loses marks.
 
 **A766.** Gemmae are formed by mitosis in the parent plant, so no meiosis or fertilisation is involved [1]; each gemma grows into a new plant that is genetically identical to the single parent [1].
 <!-- id: bio12a3-asex-27 -->
 
-Explanation:
+Explanation: One mark for gemmae forming by mitosis with no fertilisation, one for each gemma growing into a clone of one parent. Saying gemmae are spores from meiosis is incorrect.
 
 **A767.** Advantage: many genetically identical plants can be produced quickly from a small amount of tissue, keeping the desirable traits of the variety [1]; disadvantage: the plants have little genetic variation, so the whole group is at risk from a new disease or environmental change [1].
 <!-- id: bio12a3-asex-28 -->
 
-Explanation:
+Explanation: One mark for an advantage (many identical plants quickly, traits kept), one for a disadvantage (low variation, disease risk, or cost). Two advantages and no disadvantage only earn one mark.
 
 **A768.** Asexual reproduction in plants in which a new plant grows from a non-reproductive part of the parent, such as a stem, root or leaf [1].
 <!-- id: bio12a3-asex-29 -->
 
-Explanation:
+Explanation: One mark for asexual reproduction in plants from a non-reproductive part such as a stem, root or leaf. Defining it as growing from seeds is wrong.
 
 **A769.** Cells in the fragment divide by mitosis and reorganise to form the body structures of a complete sponge [1]; the new sponge is genetically identical to the parent because no meiosis or fertilisation occurred [1].
 <!-- id: bio12a3-asex-30 -->
 
-Explanation:
+Explanation: One mark for fragment cells dividing by mitosis and reorganising into a sponge, one for being genetically identical. Saying the fragment produces gametes describes sexual reproduction.
 
 **A770.** B. Runners quickly colonise a good area with clones, while seeds produce variation and spread further
 <!-- id: vce-bio12-as-c1 -->
@@ -3946,17 +3946,17 @@ Explanation: Crossing over (prophase I), independent assortment (metaphase I) an
 **A776.** Crossing over: during prophase I homologous chromosomes pair and non-sister chromatids exchange segments at chiasmata; this produces recombinant chromatids with new combinations of alleles on the same chromosome. Independent assortment: during metaphase I each homologous pair lines up at the equator in a random orientation independent of other pairs; so maternal and paternal chromosomes are distributed to gametes in many different combinations (2ⁿ).
 <!-- id: bio12a3-sex-6 -->
 
-Explanation:
+Explanation: Two marks per process: what happens and when (prophase I, metaphase I), then how it creates new combinations. Crossing over between sister chromatids, or independent assortment of alleles on one chromosome, are errors that cost marks.
 
 **A777.** Genetic diversity means individuals carry different alleles, so some are more likely to have traits that let them survive a new selection pressure such as disease or climate change; these individuals survive and reproduce so the population persists; for example the Tasmanian devil has very low genetic diversity, which has made it highly vulnerable to devil facial tumour disease, which spreads between devils because their immune systems do not recognise the tumour cells as foreign.
 <!-- id: bio12a3-sex-7 -->
 
-Explanation:
+Explanation: One mark for diversity meaning some individuals can survive a new pressure, one for survivors reproducing so the population persists, one for an Australian example linked to the idea. An example with no link to diversity earns little.
 
 **A778.** In meiosis I homologous chromosomes separate, so the two cells produced are haploid (n) although each chromosome still has two chromatids; in meiosis II sister chromatids separate, like mitosis; this produces four haploid cells, each chromosome with a single chromatid, and the ploidy does not change in meiosis II.
 <!-- id: bio12a3-sex-8 -->
 
-Explanation:
+Explanation: One mark for meiosis I separating homologues to give haploid cells, one for meiosis II separating sister chromatids, one for ploidy not changing in meiosis II. Saying meiosis II halves the chromosome number again is wrong.
 
 **A779.** A. 23 and 46
 <!-- id: bio12a3-sex-9 -->
@@ -4026,37 +4026,37 @@ Explanation: Oogenesis is a meiotic process, so polar bodies are haploid and con
 **A792.** A haploid sperm nucleus fuses with a haploid ovum nucleus to form a diploid zygote [1]; this restores the diploid chromosome number that meiosis halved, so each generation keeps the same number [1].
 <!-- id: bio12a3-sex-22 -->
 
-Explanation:
+Explanation: One mark for haploid sperm and egg nuclei fusing to form a diploid zygote, one for restoring the number halved by meiosis. Leaving out the haploid to diploid change loses the second mark.
 
 **A793.** Meiosis II non-disjunction: sister chromatids of one chromosome fail to separate in anaphase II, so two of the four gametes are normal and two are abnormal, one with an extra chromosome and one missing a chromosome [1]; meiosis I non-disjunction: a homologous pair fails to separate in anaphase I, so all four gametes are abnormal, two with an extra chromosome and two missing one [1]; so meiosis II non-disjunction produces a mix of normal and abnormal gametes, whereas meiosis I non-disjunction makes every gamete abnormal [1].
 <!-- id: bio12a3-sex-23 -->
 
-Explanation:
+Explanation: One mark for the meiosis II outcome (two normal, two abnormal), one for the meiosis I outcome (all four abnormal), one for the comparison. Mixing up which division separates homologues and which separates chromatids loses marks.
 
 **A794.** Gametes are the cells that fuse to form a zygote, so a mutation in a gamete's DNA can be passed on to the offspring [1]; mutations in body (somatic) cells are not inherited by offspring, so their effects are limited to that individual [1].
 <!-- id: bio12a3-sex-24 -->
 
-Explanation:
+Explanation: One mark for gamete mutations being passed to offspring, one for somatic mutations staying in that individual. Saying body cell mutations are harmless is not the point and earns nothing.
 
 **A795.** Mitosis has one division whereas meiosis has two divisions [1]; mitosis produces two daughter cells and meiosis produces four daughter cells [1]; mitosis daughter cells are diploid and meiosis daughter cells are haploid [1]; mitosis daughter cells are genetically identical to the parent cell, whereas meiosis daughter cells are genetically different from each other and from the parent [1].
 <!-- id: bio12a3-sex-25 -->
 
-Explanation:
+Explanation: One mark per feature, each giving both processes. Saying meiosis gives two haploid cells, or mitosis gives four, are the common factual slips.
 
 **A796.** Any gamete from one parent can fuse with any gamete from the other, so each zygote combines a random gamete from each parent [1]; each gamete carries a random mix of maternal and paternal chromosomes from independent assortment, so each parent produces 2ⁿ different gametes [1]; the number of possible zygotes is therefore (2ⁿ) × (2ⁿ), a very large number of different combinations [1].
 <!-- id: bio12a3-sex-26 -->
 
-Explanation:
+Explanation: One mark for any gamete fusing with any other, one for each parent making 2ⁿ gamete types, one for 2ⁿ × 2ⁿ combinations. Students often describe random fertilisation but leave out the number.
 
 **A797.** Two sister chromatids, joined at the centromere [1].
 <!-- id: bio12a3-sex-27 -->
 
-Explanation:
+Explanation: One mark for two sister chromatids joined at the centromere. Answering one confuses anaphase I with anaphase II, which is when the sister chromatids finally separate.
 
 **A798.** Females have two X chromosomes (XX) and males have one X and one Y chromosome (XY) [1]; each ovum carries an X chromosome, and the sex of the offspring depends on whether the sperm that fertilises it carries an X (female) or a Y (male) [1].
 <!-- id: bio12a3-sex-28 -->
 
-Explanation:
+Explanation: One mark for XX females and XY males, one for the sperm's X or Y deciding the sex. Saying the mother determines the sex is wrong, because every ovum carries an X.
 
 **A799.** A. Mitosis
 <!-- id: vce-bio12-sr2-c1 -->
@@ -4093,17 +4093,17 @@ Explanation: Clones copy existing genotypes, so they do not raise the low geneti
 **A805.** A somatic (body) cell is taken from the cow to be cloned and its nucleus extracted; an egg cell is taken from a donor cow and its nucleus removed (enucleated); the donor nucleus is inserted into (or the somatic cell fused with) the enucleated egg and an electric pulse or chemicals stimulate it to divide; the resulting embryo is grown in culture to an early embryo and implanted into the uterus of a surrogate cow, which gives birth to a calf genetically identical (in nuclear DNA) to the somatic cell donor.
 <!-- id: bio12a3-clone-6 -->
 
-Explanation:
+Explanation: One mark each for taking the somatic nucleus, enucleating a donor egg, fusing and stimulating division, and implanting into a surrogate. Leaving out removing the egg's own nucleus is the most common lost mark.
 
 **A806.** Gene expression is affected by the environment and by random events in development (e.g. X-chromosome inactivation in female cats determines coat patches), so the same genotype can give a different phenotype; the clone also has mitochondrial DNA from the egg donor and develops in a different uterine environment from the donor.
 <!-- id: bio12a3-clone-7 -->
 
-Explanation:
+Explanation: One mark per reason: environmental or random developmental effects on gene expression (such as X inactivation), and mitochondrial DNA or the uterine environment. Saying the clone has different nuclear DNA is wrong.
 
 **A807.** Benefit: animals or plants with desirable traits (e.g. high milk yield, disease resistance) can be copied exactly and quickly; risk: herds or crops of clones have low genetic diversity, so a single disease or environmental change could devastate them (also accept low success rates and health problems in cloned animals, or ethical concerns about animal welfare).
 <!-- id: bio12a3-clone-8 -->
 
-Explanation:
+Explanation: One mark for a benefit such as copying desirable traits quickly, one for a risk such as low genetic diversity or poor animal health. Two benefits and no risk only earns one mark.
 
 **A808.** C. the cytoplasm of the egg donor, which is not removed when the egg nucleus is removed
 <!-- id: bio12a3-clone-9 -->
@@ -4168,42 +4168,42 @@ Explanation: The donor nucleus supplies a full set of 60 chromosomes, and the en
 **A820.** Early embryo cells are undifferentiated and totipotent, so each can develop into any cell type [1]; each separated group of cells can therefore develop into a complete embryo [1].
 <!-- id: bio12a3-clone-21 -->
 
-Explanation:
+Explanation: One mark for early embryo cells being undifferentiated (totipotent), one for each separated part forming a whole embryo. Saying the cells are specialised contradicts the reasoning.
 
 **A821.** Sterile conditions prevent contamination by bacteria or fungi [1]; contaminants would compete with the explant for nutrients or kill the plant tissue [1].
 <!-- id: bio12a3-clone-22 -->
 
-Explanation:
+Explanation: One mark for preventing contamination by microbes, one for explaining the harm (competition for nutrients or killing the tissue). Saying sterility makes plants grow faster is too vague.
 
 **A822.** Collect DNA samples (e.g. from tissue or blood) from the clone and the donor [1]; compare DNA profiles or markers, such as microsatellites or sequence data, at several loci [1]; matching results at all loci indicate identical nuclear DNA [1].
 <!-- id: bio12a3-clone-23 -->
 
-Explanation:
+Explanation: One mark for taking DNA from both animals, one for comparing profiles at several loci, one for matching results confirming identity. Comparing appearance is not a genetic test and earns nothing.
 
 **A823.** Only the cells of an early, undifferentiated embryo can each form a whole organism, and the embryo has a limited number of cells [1]; splitting it into too many pieces leaves each piece with too few cells to develop successfully [1].
 <!-- id: bio12a3-clone-24 -->
 
-Explanation:
+Explanation: One mark for only early, undifferentiated embryos being able to split and the limited cell number, one for too few cells per piece to develop. Saying the embryo "runs out of DNA" is wrong.
 
 **A824.** Micropropagation uses small pieces of plant tissue (explants, often meristem), whereas SCNT uses a body cell nucleus placed in an enucleated egg [1]; micropropagation grows explants on sterile nutrient media with hormones, whereas SCNT embryos are stimulated to divide and then implanted into a surrogate uterus [1]; both produce offspring genetically identical to the source of the nuclear DNA [1]; micropropagation involves no egg or sperm, whereas SCNT uses an egg but no sperm [1].
 <!-- id: bio12a3-clone-25 -->
 
-Explanation:
+Explanation: One mark per comparison point: starting material, growth conditions, genetic outcome, and use of gametes. Each point needs both techniques; describing them separately with no comparison loses marks.
 
 **A825.** Many cloned embryos fail or die before or soon after birth, so many animals suffer [1]; surviving clones may have health problems such as abnormal organ development or shortened lifespan [1].
 <!-- id: bio12a3-clone-26 -->
 
-Explanation:
+Explanation: One mark per concern, each about the animals' welfare: high embryo or newborn loss, and health problems in survivors. Low genetic diversity is a production risk, not a welfare concern.
 
 **A826.** Working: 12 ÷ 250 × 100 [1]; answer: 4.8% of transferred embryos produced a live calf [1].
 <!-- id: bio12a3-clone-27 -->
 
-Explanation:
+Explanation: One mark for 12 ÷ 250 × 100, one for 4.8%. Dividing 250 by 12, or forgetting to multiply by 100, are the usual errors.
 
 **A827.** Clones are genetically identical in nuclear DNA, so the same mutation is copied into every clone [1]; if the mutation is harmful, all of the clones are affected, so the problem is repeated across the population [1].
 <!-- id: bio12a3-clone-28 -->
 
-Explanation:
+Explanation: One mark for clones sharing identical nuclear DNA so the mutation is in every one, one for the harmful effect being repeated across all of them. Saying cloning causes the mutation misreads the question.
 
 **A828.** B. Sheep A
 <!-- id: vce-bio12-rc-c1 -->
@@ -4240,17 +4240,17 @@ Explanation: CAM photosynthesis is a physiological (biochemical) adaptation: sto
 **A834.** Structural adaptations are physical features of the body, e.g. the large ears of the bilby, which lose heat; physiological adaptations are internal functions or processes, e.g. the spinifex hopping mouse producing highly concentrated urine to conserve water; behavioural adaptations are actions an organism carries out, e.g. kangaroos licking their forearms so evaporation cools the blood in surface vessels.
 <!-- id: bio12a3-adapt-6 -->
 
-Explanation:
+Explanation: One mark per adaptation type: a correct definition with an Australian example. Examples must match the type; a kangaroo licking its forearms is behavioural, not physiological, so check classifications carefully.
 
 **A835.** A thick waxy cuticle on leaves is waterproof, so less water evaporates through the leaf surface; sunken stomata or stomata in hair-lined pits trap a layer of humid air, which reduces the water vapour concentration gradient and slows transpiration (also accept: reduced leaf surface area/needle-like leaves lower the area for water loss; vertically hanging leaves, as in eucalypts, reduce heat absorbed in the midday sun; rolled leaves enclose stomata).
 <!-- id: bio12a3-adapt-7 -->
 
-Explanation:
+Explanation: Two marks per adaptation: the feature, then how it reduces water loss. Naming "thick cuticle" without saying it is waterproof and cuts evaporation earns only half the credit for that point.
 
 **A836.** Longer ears have a larger surface area with many blood vessels, which increases heat loss to the environment by radiation and convection; in hot climates rabbits with longer ears are more likely to avoid overheating, survive and reproduce, so the trait becomes more common, while in cooler regions shorter ears reduce heat loss.
 <!-- id: bio12a3-adapt-8 -->
 
-Explanation:
+Explanation: One mark for long ears giving more surface area and blood flow for heat loss, one for selection favouring long ears in hot regions. Saying rabbits grew longer ears because they needed them describes the wrong mechanism.
 
 **A837.** B. A camel's body temperature rising by several degrees during the day rather than being held constant
 <!-- id: bio12a3-adapt-9 -->
@@ -4325,42 +4325,42 @@ Explanation: Excreting uric acid is an internal process that saves water, so it 
 **A851.** An action or behaviour carried out by an organism [1] that improves its chance of survival or reproduction, e.g. an echidna curling into a ball with its spines facing outwards when threatened [1].
 <!-- id: bio12a3-adapt-23 -->
 
-Explanation:
+Explanation: One mark for a definition (an action that improves survival or reproduction), one for a correct Australian example. An example of a body feature, such as spines, is structural and does not count.
 
 **A852.** Structural [1].
 <!-- id: bio12a3-adapt-24 -->
 
-Explanation:
+Explanation: One mark for structural, because the exoskeleton is a physical body feature. Calling it physiological confuses a body part with an internal process.
 
 **A853.** Pale colours reflect a greater proportion of incoming solar radiation [1]; less radiant energy is absorbed by the skin [1]; so less heat is gained from the environment, and less evaporative cooling and water loss is needed [1].
 <!-- id: bio12a3-adapt-25 -->
 
-Explanation:
+Explanation: One mark each for pale coats reflecting solar radiation, less energy absorbed, and less heat gained (so less water used for cooling). Saying pale coats release heat confuses reflecting with losing heat.
 
 **A854.** Vasoconstriction: blood vessels in the skin narrow [1], reducing blood flow to the surface so less heat is lost to the air [1]; shivering: rapid, involuntary muscle contractions [1] release heat from the metabolism of the muscles [1].
 <!-- id: bio12a3-adapt-26 -->
 
-Explanation:
+Explanation: Two marks per adaptation: the process and how it conserves or produces heat. Huddling or nesting are behavioural, not physiological, so they earn nothing here.
 
 **A855.** Water evaporates from the skin surface [1], and the energy needed to change it from liquid to vapour (latent heat) is taken from the skin and blood, cooling the body [1].
 <!-- id: bio12a3-adapt-27 -->
 
-Explanation:
+Explanation: One mark for sweat evaporating from the skin, one for latent heat being taken from the body to turn liquid to vapour. Saying sweat cools because it is cold, or because it is wet, misses latent heat.
 
 **A856.** Huddling with other individuals [1], which reduces the surface area exposed to cold air per animal and so reduces heat loss [1]; sheltering in a nest or burrow lined with insulating material [1], which traps warm air and reduces exposure to wind and cold [1].
 <!-- id: bio12a3-adapt-28 -->
 
-Explanation:
+Explanation: Two marks per behaviour: what the animal does, then how it reduces heat loss. Physiological responses such as shivering are not behavioural and earn nothing here.
 
 **A857.** Larger leaves provide more surface area for light capture in low light [1]; thin leaves shorten the diffusion path for CO₂ to reach the chloroplasts [1]; exposed, dry habitats favour smaller, thicker leaves, which reduce the surface area for water loss [1].
 <!-- id: bio12a3-adapt-29 -->
 
-Explanation:
+Explanation: One mark for large leaves catching more light in shade, one for thin leaves shortening the CO₂ diffusion path, one for dry habitats favouring small thick leaves to reduce water loss. Covering only the rainforest leaf misses the comparison.
 
 **A858.** Chloride cells in the gills actively pump excess salt out of the body [1].
 <!-- id: bio12a3-adapt-30 -->
 
-Explanation:
+Explanation: One mark for a valid physiological process, such as gill cells actively pumping out salt or producing small amounts of concentrated urine. Structural features such as scales do not count.
 
 **A859.** D. A desert rodent producing very concentrated urine
 <!-- id: vce-bio12-sa-c1 -->
@@ -4397,17 +4397,17 @@ Explanation: The grooves between the scales are a physical body feature, which m
 **A865.** Structural: a dense network of blood vessels close to the skin of the forearms, which loses heat when licked; physiological: produces concentrated urine and can slow or pause embryo development (embryonic diapause) when conditions are poor; behavioural: rests in shade during the hottest part of the day and is mostly active at dawn, dusk and night, and licks forearms so evaporation cools the blood.
 <!-- id: bio12a3-aus-6 -->
 
-Explanation:
+Explanation: One mark per type, each with how it helps with heat or water shortage. Three behavioural examples only earn one mark, because the question needs one of each type.
 
 **A866.** Elastic tendons in the hind legs (e.g. the Achilles tendon) store energy on landing and release it in the next hop, so above a certain speed the energy cost of hopping barely rises with speed; this lets kangaroos travel long distances between scattered food and water sources with relatively little energy use.
 <!-- id: bio12a3-aus-7 -->
 
-Explanation:
+Explanation: One mark for elastic tendons storing and releasing energy so hopping costs little extra at speed, one for linking this to travelling far between scattered food. Saying hopping is "fast" without the energy idea earns nothing.
 
 **A867.** Vertically hanging leaves present their edge to the midday sun, so less light and heat are absorbed in the hottest part of the day, lowering leaf temperature and transpiration; the thick waxy cuticle is waterproof and reduces evaporation of water from the leaf surface.
 <!-- id: bio12a3-aus-8 -->
 
-Explanation:
+Explanation: One mark for vertical leaves absorbing less midday heat and light, one for the waxy cuticle reducing evaporation. Each feature needs its own explanation to earn its mark.
 
 **A868.** A. electroreceptors in its bill that detect the weak electric fields produced by prey
 <!-- id: bio12a3-aus-9 -->
@@ -4472,42 +4472,42 @@ Explanation: For similar shapes, surface area scales with length squared and vol
 **A880.** Structural: a very long caecum (around 2 m) that houses microbes which ferment cellulose and help break down toxic compounds [1]; behavioural: sleeps for around 18 hours or more each day, which reduces energy use on a low-energy diet [1].
 <!-- id: bio12a3-aus-21 -->
 
-Explanation:
+Explanation: One mark for a structural feature such as the long caecum with fermenting microbes, one for a behaviour such as long sleep saving energy. Two structural features only earn one mark.
 
 **A881.** (i) behavioural: an action the emu performs to find food and water [1]; (ii) structural: a physical feature of the body covering [1].
 <!-- id: bio12a3-aus-22 -->
 
-Explanation:
+Explanation: One mark per correct classification with a reason. Nomadic movement is behavioural; dense fur is structural. Calling fur physiological is the usual slip.
 
 **A882.** Gliding lets it cross between widely spaced trees with much less energy than travelling along the ground [1]; this allows it to reach scattered feeding sites, such as flowering eucalypts and trees with sap or insects, more quickly [1]; it avoids ground predators during travel, so more time and energy go into finding food [1].
 <!-- id: bio12a3-aus-23 -->
 
-Explanation:
+Explanation: One mark each for gliding saving energy between trees, reaching scattered food sooner, and avoiding ground predators. Saying sugar gliders fly confuses gliding with powered flight.
 
 **A883.** The mother can bask and move between sunny and shaded sites to keep herself and her developing embryos warmer than the cold surroundings [1]; the young develop inside the mother, so they are protected from frost and cold, and are born early enough in the season to feed and grow before winter [1].
 <!-- id: bio12a3-aus-24 -->
 
-Explanation:
+Explanation: One mark for the mother keeping embryos warm by basking, one for young being protected and born in time to grow before winter. Eggs in cold soil developing slowly is the comparison that makes the point.
 
 **A884.** An animal whose body temperature depends mainly on external sources of heat, such as the sun, rather than on heat produced by its own metabolism [1].
 <!-- id: bio12a3-aus-25 -->
 
-Explanation:
+Explanation: One mark for body temperature depending mainly on external heat sources. Calling ectotherms "cold-blooded" is not accepted as a definition.
 
 **A885.** Structural: tough, armoured skin of bony plates (scutes) that reduces water loss and protects against injury [1]; behavioural: basks on riverbanks in the morning to warm up before hunting [1]; behavioural: builds mound nests from vegetation whose decomposition generates heat for the eggs [1].
 <!-- id: bio12a3-aus-26 -->
 
-Explanation:
+Explanation: One mark per adaptation that is correctly described and classified. An adaptation with the wrong classification, such as calling basking physiological, does not earn its mark.
 
 **A886.** Fleshy leaves store water and have a thick cuticle that reduces water loss [1]; a low, trailing growth habit reduces exposure to wind and heat [1]; stems root at the nodes, so the plant anchors itself in shifting sand [1]; it spreads vegetatively along the ground, allowing it to colonise and hold dune sand after disturbance [1].
 <!-- id: bio12a3-aus-27 -->
 
-Explanation:
+Explanation: One mark per feature with how it helps (water storage, low growth, rooting in sand, spreading to hold dunes). Listing features without saying what each does earns half credit at most.
 
 **A887.** The frog sheds layers of skin that harden into a cocoon around its body while it sits in mud [1]; the cocoon reduces evaporative water loss from the skin, so the water stored in its body lasts longer [1].
 <!-- id: bio12a3-aus-28 -->
 
-Explanation:
+Explanation: One mark for shed skin layers forming a cocoon, one for the cocoon reducing water loss so stored water lasts. Saying the cocoon stores water itself is incorrect.
 
 **A888.** C. structural
 <!-- id: bio12a3-aus-29 -->
@@ -4522,7 +4522,7 @@ Explanation: Large, well-vascularised ears act as radiators, releasing heat when
 **A890.** Torpor lowers the animal's body temperature and metabolic rate, so it uses much less energy [1]; this allows it to survive on stored body fat and limited food through the cold winter months when food is scarce [1].
 <!-- id: bio12a3-aus-31 -->
 
-Explanation:
+Explanation: One mark for lower body temperature and metabolic rate saving energy, one for surviving on fat reserves through winter. Calling torpor hibernation is acceptable only if the energy saving is explained.
 
 **A891.** B. Seeds land on cleared ground with less competition and nutrients from ash
 <!-- id: vce-bio12-au-c1 -->
@@ -4559,17 +4559,17 @@ Explanation: Dingoes kill and scare away foxes and cats (mesopredators). When di
 **A897.** Intraspecific competition is competition for limited resources between individuals of the same species, e.g. male red kangaroos competing for mates, or eucalypt seedlings of one species competing for light; interspecific competition is competition between individuals of different species for the same resource, e.g. introduced European honeybees and native bees competing for nectar and tree hollows, or rabbits and native herbivores competing for grasses.
 <!-- id: bio12a3-inter-6 -->
 
-Explanation:
+Explanation: One mark for each definition, one for correct Australian examples of both. Mixing up "inter" (between species) and "intra" (within a species) is the common error and costs two marks.
 
 **A898.** Flying foxes pollinate the flowers of many native trees (e.g. eucalypts) as they feed on nectar; they disperse seeds over long distances, often tens of kilometres, which helps regenerate forests and maintain gene flow between fragmented patches; because many plant species depend on them and, in turn, many other animals depend on those plants, losing flying foxes would have a disproportionately large effect on forest structure.
 <!-- id: bio12a3-inter-7 -->
 
-Explanation:
+Explanation: One mark each for pollination, long-distance seed dispersal, and the disproportionate effect of their loss on the forest. Describing flying foxes as common does not make them keystone.
 
 **A899.** The skink population would decrease; grasshoppers are the skinks' food source, so less food would lead to lower survival and reproduction of skinks (and they may face greater predation pressure as kookaburras have less alternative prey).
 <!-- id: bio12a3-inter-8 -->
 
-Explanation:
+Explanation: One mark for predicting a decrease, one for explaining that skinks lose their food source. Saying skinks increase because they have less competition from grasshoppers misreads the web.
 
 **A900.** B. commensalism
 <!-- id: bio12a3-inter-9 -->
@@ -4639,47 +4639,47 @@ Explanation: The + shows that one species gains a benefit and the 0 shows that t
 **A913.** The position an organism occupies in a food chain or food web, based on its feeding relationship and source of energy [1]
 <!-- id: bio12a3-inter-22 -->
 
-Explanation:
+Explanation: One mark for the feeding position of an organism in a food chain or web. Defining it as an organism's habitat or size earns nothing.
 
 **A914.** At each trophic level about 90% of the energy is lost, mainly as heat from respiration, and so is not passed on to the next level [1]; by the top level too little energy remains to support a viable population of consumers [1]
 <!-- id: bio12a3-inter-23 -->
 
-Explanation:
+Explanation: One mark for energy lost (mostly as heat) at each level, one for too little energy left to support another level. Saying energy is "used up" without saying it is lost as heat is weaker.
 
 **A915.** The fungal hyphae extend the tree's root system, increasing the absorption of water and mineral nutrients such as phosphorus for the tree [1]; in return the tree supplies the fungus with sugars produced by photosynthesis [1]
 <!-- id: bio12a3-inter-24 -->
 
-Explanation:
+Explanation: One mark for fungi increasing water and mineral uptake for the tree, one for the tree supplying sugars to the fungus. Describing only one direction of benefit loses a mark.
 
 **A916.** A keystone species has a disproportionately large effect on community structure relative to its abundance, so a common species is only a keystone if its removal causes major changes to the community [1]; many abundant species can be replaced by other species, so their loss would have only small effects on other organisms [1]
 <!-- id: bio12a3-inter-25 -->
 
-Explanation:
+Explanation: One mark for keystone meaning an effect out of proportion to abundance, one for common species often being replaceable. Saying keystone species must be rare overstates the idea.
 
 **A917.** In predation, the predator kills and eats its prey, so the prey is harmed immediately [1]; in parasitism, the parasite lives on or in the host and gains nutrients from it while usually not killing it quickly [1]
 <!-- id: bio12a3-inter-26 -->
 
-Explanation:
+Explanation: One mark for predation (predator kills and eats prey), one for parasitism (lives on or in a living host, usually not killing it quickly). Saying parasites never harm the host is wrong.
 
 **A918.** Quolls that eat cane toads are poisoned and die, so the quoll population declines [1]; with fewer quolls, predation pressure on the quoll's prey, such as insects and small vertebrates, is reduced, so prey numbers are likely to increase [1]; changes in the prey population may then affect other species that depend on the prey or compete with it [1]
 <!-- id: bio12a3-inter-27 -->
 
-Explanation:
+Explanation: One mark for quolls dying after eating toads, one for less predation so prey increase, one for further flow-on effects. Saying cane toads eat quolls misreads the mechanism.
 
 **A919.** Termites physically change the environment by moving soil and building mounds and tunnels, which alters soil structure, drainage and the distribution of nutrients [1]; these structures create shelter and habitat for other invertebrates and small animals [1]; if termites were removed, these species would lose their shelter and could decline [1]
 <!-- id: bio12a3-inter-28 -->
 
-Explanation:
+Explanation: One mark each for termites changing soil and building structures, those structures providing habitat, and an effect on other species if termites were lost. Describing termites only as decomposers misses the engineer idea.
 
 **A920.** Water fleas receive 10% of 60 000 kJ = 6000 kJ [1]; small fish receive 10% of 6000 kJ = 600 kJ [1]; kingfisher receives 10% of 600 kJ = 60 kJ [1]
 <!-- id: bio12a3-inter-29 -->
 
-Explanation:
+Explanation: One mark for each 10% step: 6000 kJ, 600 kJ, 60 kJ. Taking 10% only once, or giving 600 kJ to the kingfisher, are the common slips.
 
 **A921.** Dugongs and green turtles lose their main food source, so their survival and reproduction decline [1]; juvenile fish and prawns lose their shelter and nursery habitat, so their numbers fall [1]; larger predators of these fish and prawns lose prey and may also decline [1]; reduced seagrass means less sediment is trapped and stabilised, increasing turbidity and harming other organisms such as filter feeders and corals [1]
 <!-- id: bio12a3-inter-30 -->
 
-Explanation:
+Explanation: One mark each for herbivores losing food, juveniles losing nursery habitat, predators losing prey, and a wider effect such as more sediment. Listing affected species without saying why each changes earns little.
 
 **A922.** D. mutualism, because the wasp and the fig both benefit and depend on each other to reproduce
 <!-- id: bio12a3-inter-31 -->
@@ -4721,17 +4721,17 @@ Explanation: Traditional knowledge is built from observing particular places ove
 **A929.** Cool, low-intensity burns at the right time remove understorey fuel such as dry grass and leaf litter, so later fires have less fuel and are less intense; burning in small patches creates a mosaic of different-aged vegetation that acts as firebreaks and gives animals refuges; regrowth after burning provides fresh food for herbivores and promotes germination of fire-adapted plants, maintaining a diversity of habitats and species.
 <!-- id: bio12a3-ik-6 -->
 
-Explanation:
+Explanation: One mark each for cool burns reducing fuel, patchy burns making a mosaic of refuges and breaks, and regrowth supporting diverse species. Saying burning removes all vegetation misdescribes cultural burning.
 
 **A930.** Example: in parts of south-eastern Australia the flowering of certain wattles signals that fish such as mullet are running or that eels are moving (accept other valid examples, e.g. flowering of a plant indicating turtles or dugong are fat and ready to hunt); such indicators are reliable because both species respond to the same seasonal environmental cues (e.g. temperature, day length, rainfall), so their life cycle events happen at consistent times relative to each other.
 <!-- id: bio12a3-ik-7 -->
 
-Explanation:
+Explanation: One mark for a valid example linking one species to another or to the environment, one for both responding to the same seasonal cues. An example without the biological reason earns only one mark.
 
 **A931.** Knowledge of breeding seasons, feeding grounds and population changes guides when and where hunting occurs, avoiding times when animals are breeding; community-based management plans and cultural rules limit how many animals are taken and which individuals (e.g. avoiding pregnant females or young), helping keep populations stable.
 <!-- id: bio12a3-ik-8 -->
 
-Explanation:
+Explanation: One mark per way, each linking knowledge or a rule to keeping populations stable. Answers that only say "they hunt less" without a mechanism earn half credit at most.
 
 **A932.** A. knowledge built over many generations through close observation of particular places and passed on through language, stories and practice
 <!-- id: bio12a3-ik-9 -->
@@ -4806,27 +4806,27 @@ Explanation: Low tides expose intertidal shellfish, making them accessible and r
 **A946.** The ongoing responsibility of Traditional Owners to look after land, sea, plants, animals and cultural places, using their knowledge, law and practices [1].
 <!-- id: bio12a3-ik-23 -->
 
-Explanation:
+Explanation: One mark for the ongoing responsibility of Traditional Owners to look after land, sea and culture using their knowledge and law. Defining it as general environmental volunteering misses the cultural meaning.
 
 **A947.** It is based on long-term, direct observation of changes in species, seasons and water that short-term records would miss [1]; it captures local species interactions and environmental cues, so management can be tailored to that specific area [1].
 <!-- id: bio12a3-ik-24 -->
 
-Explanation:
+Explanation: One mark for long-term observation capturing changes that short records miss, one for local detail letting management fit that place. "It is traditional" alone does not explain the value.
 
 **A948.** Consult the Traditional Owners and use their knowledge of timing, weather and seasonal indicators to choose when to burn [1]; assess fuel loads, wind and humidity, prepare firebreaks, then burn cool and in small patches [1]; monitor the results and plan a mosaic of burns of different ages over time to maintain habitat diversity [1].
 <!-- id: bio12a3-ik-25 -->
 
-Explanation:
+Explanation: One mark per step: consulting Traditional Owners on timing and indicators, preparing and burning safely in small patches, and monitoring outcomes over time. Leaving out consultation misses the point of cultural burning.
 
 **A949.** Sea Country includes the reefs, waters and animals that are part of people's culture and identity, so people hold detailed local knowledge of changes [1]; involving them gives management a basis in their rights, responsibilities and long-term care, which supports compliance and continuity [1].
 <!-- id: bio12a3-ik-26 -->
 
-Explanation:
+Explanation: One mark for people holding detailed local knowledge as part of their culture, one for their rights and long-term care supporting effective management. Saying scientists know nothing about the sea is not a fair reason.
 
 **A950.** Early dry season burns are cooler and patchy, so they reduce the fuel available for later fires [1]; this reduces the area burnt by late-season wildfires, which are hotter and more extensive and release more greenhouse gases in total [1]; savanna burning projects led by Traditional Owners can earn Australian Carbon Credit Units under the Emissions Reduction Fund for emissions avoided [1]; patchy burning also protects large trees and other vegetation that store carbon, so less carbon is lost [1].
 <!-- id: bio12a3-ik-27 -->
 
-Explanation:
+Explanation: One mark each for cool early burns reducing fuel, fewer hot late-season fires and lower total emissions, carbon credit recognition, and protection of stored carbon in trees. Saying any burning lowers emissions misses the timing argument.
 
 **A951.** C. underground water flows beneath the dry creek bed, close enough to the surface to reach by digging
 <!-- id: bio12a3-ik-28 -->
@@ -4836,12 +4836,12 @@ Explanation: Water moves through the sand and gravel beneath dry creek beds, so 
 **A952.** A fire moving into the wind spreads slowly with a low flame height, so it burns at lower intensity and is easier to control [1]; the cooler fire consumes less of the canopy and understorey, leaving unburnt patches and reducing the risk of large, hot wildfires later [1].
 <!-- id: bio12a3-ik-29 -->
 
-Explanation:
+Explanation: One mark for a backing fire spreading slowly at low intensity, one for leaving unburnt patches and lowering later wildfire risk. Saying it moves against the wind "so it goes out" is not accurate.
 
 **A953.** The stone rows (weirs) funnelled fish into pools and enclosures as water levels fell, so fish could be caught when they were concentrated [1]; openings in the traps let smaller fish and many others pass upstream, which supports continued breeding and a sustainable catch [1].
 <!-- id: bio12a3-ik-30 -->
 
-Explanation:
+Explanation: One mark for traps concentrating fish as water levels fell, one for openings letting many fish pass so breeding continues. Answers describing only the catch, without the escape route, lose the sustainability mark.
 
 **A954.** C. Cool, low-intensity, patchy burns timed by seasonal indicators, reducing fuel and promoting new growth
 <!-- id: vce-bio12-ak-c1 -->
