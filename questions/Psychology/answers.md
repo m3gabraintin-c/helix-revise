@@ -2429,17 +2429,17 @@ Explanation: Cooperative contact on equal status towards superordinate goals red
 **A479.** Prejudice: an unjustified, usually negative, attitude or feeling towards people because of their group membership; discrimination: unfair behaviour or treatment of people because of their group membership; examples, e.g. disliking colleagues who wear a hijab (prejudice) vs. not promoting them because of it (discrimination).
 <!-- id: psych12a2-sp-6 -->
 
-Explanation:
+Explanation: One mark for defining prejudice as an attitude, one for discrimination as behaviour, and one for workplace examples that keep the two apart. Using the same example for both, or calling prejudice an action, is the most common way to lose marks.
 
 **A480.** Stereotypes and prejudice can lead to discriminatory behaviour even when applicants' qualifications are identical; the employers' beliefs affected who was selected; strategy, e.g. blind CV screening, cooperative contact, or diversity training that challenges stereotypes.
 <!-- id: psych12a2-sp-7 -->
 
-Explanation:
+Explanation: A mark for linking stereotypes to discriminatory selection despite identical qualifications, a mark for explaining that beliefs, not merit, drove the choice, and a mark for a workable strategy such as blind screening. Strategies with no link to hiring earn less.
 
 **A481.** People notice and remember information that supports the stereotype (confirmation of belief) while ignoring exceptions; this reinforces the belief and may shape behaviour towards the group in ways that elicit stereotype-consistent responses.
 <!-- id: psych12a2-sp-8 -->
 
-Explanation:
+Explanation: First mark: people notice and remember stereotype-consistent information while ignoring exceptions. Second mark: this reinforces the belief and can shape behaviour that draws out confirming responses. Defining a stereotype alone doesn't explain how it maintains itself.
 
 **A482.** B. an unjustified, usually negative, attitude towards members of a group because of their group membership
 <!-- id: psych12a2-sp-9 -->
@@ -2534,52 +2534,52 @@ Explanation: Individuation means attending to a person's unique attributes, whic
 **A500.** A social group that a person does not belong to, which is often perceived as different from, and less favourably than, their own in-group. [1]
 <!-- id: psych12a2-sp-27 -->
 
-Explanation:
+Explanation: The mark needs a group the person doesn't belong to, usually seen as different and less favourably than the in-group. Defining it simply as a minority group is inaccurate, since out-groups can be any size.
 
 **A501.** People overestimate the link between rare, distinctive behaviours and a minority group, because such pairings stand out in memory. [1] This leads people to believe the group is associated with that behaviour, which becomes a stereotype. [1]
 <!-- id: psych12a2-sp-28 -->
 
-Explanation:
+Explanation: One mark for rare, distinctive pairings standing out in memory so the link is overestimated. One for that perceived link becoming a stereotype about the group. Describing a real correlation misses the 'illusory' part of the concept.
 
 **A502.** Members of an out-group are seen as more alike than members of the in-group, so individual differences are overlooked. [1] This makes it easier to apply one negative belief to all out-group members, supporting prejudice. [1]
 <!-- id: psych12a2-sp-29 -->
 
-Explanation:
+Explanation: First mark: out-group members are seen as more alike than in-group members. Second mark: this makes one negative belief easy to apply to the whole group. Describing in-group favouritism instead is a common mix-up.
 
 **A503.** Direct discrimination: a person or organisation deliberately treats someone less favourably because of their group membership, e.g. refusing to hire someone because of their religion. [1] Institutional discrimination: a policy or practice that appears neutral disadvantages a group regardless of intent, e.g. a roster that excludes people with caring responsibilities. [1] Both produce unfair outcomes based on group membership; the key difference is intent. [1]
 <!-- id: psych12a2-sp-30 -->
 
-Explanation:
+Explanation: A mark for direct discrimination with an example, a mark for institutional discrimination with an example, and a mark for the key difference of intent versus a neutral-seeming policy. Examples that don't clearly show a policy for the institutional type lose marks.
 
 **A504.** Individuating information gives specific personal details that the stereotype does not describe. [1] Because a stereotype is a generalisation, this makes it less likely to be applied to the person. [1] Judgements then rely on the person's own characteristics rather than their group membership. [1]
 <!-- id: psych12a2-sp-31 -->
 
-Explanation:
+Explanation: Award a mark for individuating information giving personal details, a mark for the stereotype being a generalisation that then fits less well, and a mark for judgements shifting to the individual's own traits. Answers that only say 'getting to know them' cap at one.
 
 **A505.** Recategorisation places members of both groups within a shared, superordinate category, so they are seen as one in-group. [1] Former out-group members are then evaluated more favourably as part of the shared group. [1] This weakens the us-versus-them boundary, reducing prejudice and in-group bias. [1]
 <!-- id: psych12a2-sp-32 -->
 
-Explanation:
+Explanation: One mark for recategorisation into a shared superordinate group, one for former out-group members being viewed more favourably, and one for weakening the us-versus-them boundary. Describing simple contact without a shared identity misses the first mark.
 
 **A506.** Categorisation: people sort themselves and others into groups, creating in-groups and out-groups. [1] Identification: people adopt their group's identity, which becomes part of their self-concept. [1] Comparison: people compare their in-group with out-groups and evaluate their own group more positively to protect self-esteem, leading to favouritism. [1]
 <!-- id: psych12a2-sp-33 -->
 
-Explanation:
+Explanation: One mark for each of categorisation, identification and comparison, each explained in a way that builds towards favouritism. The comparison mark needs the self-esteem motive. Defining the three terms without linking them to favouritism earns two at most.
 
 **A507.** Laws target the behavioural component by making discriminatory actions illegal. [1] Prejudice also has affective (feelings) and cognitive (stereotype) components, which laws do not directly change. [1] A person may stop discriminating while still holding negative feelings and stereotypes, so prejudice can persist. [1] Interventions that change beliefs and feelings, such as education and positive contact, are needed to address these components. [1]
 <!-- id: psych12a2-sp-34 -->
 
-Explanation:
+Explanation: Four marks: laws target behaviour; prejudice also has cognitive and affective components; behaviour can change while beliefs and feelings remain; other interventions are needed for those components. Answers that don't use all three named terms lose marks.
 
 **A508.** Competition for scarce resources creates real conflicts of interest between the groups. [1] Groups come to see each other as rivals, increasing hostility and negative stereotypes of the out-group. [1] Realistic group conflict theory predicts that prejudice increases as competition intensifies. [1] A strategy such as introducing superordinate goals that require both groups to cooperate can reduce the conflict. [1]
 <!-- id: psych12a2-sp-35 -->
 
-Explanation:
+Explanation: Award marks for scarce resources creating conflict, groups seeing each other as rivals, prejudice rising with competition, and a strategy such as superordinate goals. Strategies like education alone don't fit realistic conflict theory as well and may lose the fourth mark.
 
 **A509.** Believing that people get what they deserve leads people to see members of a disadvantaged group as responsible for their own misfortune. [1] This justifies unfair treatment or indifference towards the group, supporting prejudice and discrimination. [1]
 <!-- id: psych12a2-sp-36 -->
 
-Explanation:
+Explanation: First mark: believing people get what they deserve leads to blaming the disadvantaged group. Second mark: this justifies unfair treatment or indifference. Answers that define the hypothesis without linking it to prejudice earn one mark.
 
 **A510.** C. The groups work cooperatively, with equal status, towards a shared goal supported by authority
 <!-- id: vce-psych12-sp-c1 -->
@@ -2616,17 +2616,17 @@ Explanation: She is selecting and interpreting information to fit her existing v
 **A516.** Cognitive bias: a systematic error in thinking or judgement that can affect decisions; heuristic: a mental shortcut or rule of thumb used to make quick decisions; heuristics are the strategies and biases are the systematic errors that can result, e.g. availability heuristic causing overestimation of vivid events.
 <!-- id: psych12a2-hc-6 -->
 
-Explanation:
+Explanation: One mark for defining a cognitive bias as a systematic error, one for a heuristic as a mental shortcut, and one for explaining that heuristics can produce biases. Treating the two terms as synonyms loses the third mark.
 
 **A517.** Availability heuristic; the vivid crash coverage makes plane crashes easy to recall, so he overestimates their probability; statistically driving is riskier per distance travelled, so the decision relies on a biased estimate rather than actual risk.
 <!-- id: psych12a2-hc-7 -->
 
-Explanation:
+Explanation: A mark for naming the availability heuristic, a mark for vivid coverage making crashes easy to recall, and a mark for noting that driving is statistically riskier. Answers that say only 'flying is scary' miss the recall mechanism.
 
 **A518.** Advantage: fast and efficient, saving time and cognitive effort when information is limited; disadvantage: can lead to errors or biased judgements, e.g. ignoring base rates or overestimating vivid events.
 <!-- id: psych12a2-hc-8 -->
 
-Explanation:
+Explanation: One mark for an advantage such as speed and saved effort, one for a disadvantage such as systematic errors. Each needs a brief explanation, not just a label like 'quick' or 'wrong'.
 
 **A519.** B. Anchoring effect
 <!-- id: psych12a2-hc-9 -->
@@ -2716,47 +2716,47 @@ Explanation: The conjunction fallacy is judging a combination of two events as m
 **A536.** The first salary figure offered acts as an anchor or reference point [1]; later offers and the final agreement are adjusted insufficiently away from that figure, so the outcome is pulled towards it [1].
 <!-- id: psych12a2-hc-26 -->
 
-Explanation:
+Explanation: First mark: the first figure acts as an anchor. Second mark: later offers adjust too little away from it, pulling the result towards that figure. Saying the first number 'sets the price' without the insufficient adjustment idea earns one mark.
 
 **A537.** Hindsight bias [1].
 <!-- id: psych12a2-hc-27 -->
 
-Explanation:
+Explanation: Hindsight bias earns the mark. Confirmation bias is a common wrong answer, but it concerns seeking supporting evidence, not believing an outcome was predictable.
 
 **A538.** Representativeness heuristic: the diagnosis is judged by how closely the symptoms resemble the doctor's prototype of the virus [1]; base rate (prevalence) information is ignored, so the likelihood of this rare virus is overestimated [1]; the judgement relies on resemblance rather than the statistical probability of the illness [1].
 <!-- id: psych12a2-hc-28 -->
 
-Explanation:
+Explanation: A mark for the representativeness heuristic, a mark for judging by resemblance to a prototype, and a mark for ignoring the base rate. Naming availability instead is the usual error, since the scenario stresses resemblance, not recall.
 
 **A539.** Sunk cost fallacy [1]; her decision is driven by past, unrecoverable costs rather than the expected future costs and benefits [1]; past investment should be irrelevant to whether further investment is worthwhile [1]; a strategy such as evaluating only future prospects or seeking an independent, objective review [1].
 <!-- id: psych12a2-hc-29 -->
 
-Explanation:
+Explanation: One mark for naming the sunk cost fallacy, two for explaining why past unrecoverable costs shouldn't drive the decision, and one for a strategy. Saying she's 'stubborn' doesn't explain the error.
 
 **A540.** When only one option is recognised, that option is chosen [1]; this can be accurate because recognition often correlates with the quantity being judged, such as a city's population [1]; it fails when recognition reflects factors unrelated to the judged criterion, such as a small town being well known because of a famous sporting team [1].
 <!-- id: psych12a2-hc-30 -->
 
-Explanation:
+Explanation: A mark for choosing the recognised option, a mark for recognition often correlating with the criterion, and a mark for a failure case where recognition comes from something unrelated. Failure examples that still involve a real correlation won't earn the third mark.
 
 **A541.** The overall frequency or proportion of a condition or event in a population, which should inform judgements about an individual case [1].
 <!-- id: psych12a2-hc-31 -->
 
-Explanation:
+Explanation: The mark needs the overall frequency of an event or condition in a population. Defining it as a starting point or anchor confuses base rate with anchoring.
 
 **A542.** The tendency to overestimate how many other people share one's own beliefs, attitudes or behaviours [1]; the person treats their own views as typical of the majority [1]; this can lead to misperceiving social norms, such as believing most people support a policy simply because the person does [1]; it can also lead to inaccurate predictions of others' behaviour and a reduced understanding of differing views [1].
 <!-- id: psych12a2-hc-32 -->
 
-Explanation:
+Explanation: Award a mark for the definition, a mark for treating one's own view as the majority's, and two marks for effects on judgement, such as misreading norms or mispredicting others. Answers that give a definition with one vague effect cap at two.
 
 **A543.** The belief that one can influence outcomes that are actually determined by chance [1]; e.g. a player who believes that choosing 'lucky' numbers improves their chance of winning a lottery [1].
 <!-- id: psych12a2-hc-33 -->
 
-Explanation:
+Explanation: First mark: believing you can influence outcomes that are actually down to chance. Second mark: a fitting example. Examples where skill genuinely affects the outcome don't illustrate the illusion.
 
 **A544.** Availability heuristic: likelihood is judged by how easily examples come to mind [1]; e.g. a resident who recalls several recent local burglaries overestimates the crime rate in their suburb [1]; representativeness heuristic: likelihood is judged by how closely something matches a prototype or category [1]; e.g. judging an unfamiliar man who is neatly dressed and punctual to be an accountant because he matches that stereotype [1].
 <!-- id: psych12a2-hc-34 -->
 
-Explanation:
+Explanation: One mark for each heuristic's definition and one for each matching example, with different examples for each. Examples that could fit either heuristic, or reusing the same scenario, lose marks.
 
 **A545.** D. The availability heuristic: vivid, easily recalled examples seem more common
 <!-- id: vce-psych12-hb-c1 -->
@@ -2793,17 +2793,17 @@ Explanation: Legitimacy and symbols of authority such as a uniform increase obed
 **A551.** Authority figure physically present/close to the participant; prestigious or legitimate setting (e.g. Yale), lab coat; learner at a distance from the participant; gradual escalation of shocks (any two, each described).
 <!-- id: psych12a2-ob-6 -->
 
-Explanation:
+Explanation: One mark per factor, each described with how it raised obedience. Two factors from the same idea, such as lab coat and Yale, may count once. Personality traits aren't situational and don't earn marks.
 
 **A552.** Perceived legitimacy and expertise of the authority figure (doctor in a hospital setting); diffusion of responsibility, believing the doctor is responsible for the outcome; a third factor such as the pressure of hierarchy or gradual escalation; at least two reasons linked to the scenario.
 <!-- id: psych12a2-ob-7 -->
 
-Explanation:
+Explanation: Award marks for two reasons drawn from obedience research, each linked to the nurse scenario, with a third mark for clear development. Reasons not tied to the hospital setting, or not from obedience research, earn less.
 
 **A553.** Breach identified, e.g. informed consent (participants were deceived), or protection from harm/withdrawal rights (participants were pressed to continue); explanation of how it is breached; modern approach, e.g. full debriefing, ethics committee approval, risk assessment, stopping at lower shock levels, or allowing withdrawal without pressure.
 <!-- id: psych12a2-ob-8 -->
 
-Explanation:
+Explanation: A mark for naming the guideline, a mark for explaining how Milgram breached it, and a mark for a realistic modern safeguard. Naming deception without saying how consent was affected loses the explanation mark.
 
 **A554.** A. an actor who pretended to receive the shocks and gave scripted responses
 <!-- id: psych12a2-ob-9 -->
@@ -2878,47 +2878,47 @@ Explanation: Standardised procedures, such as scripted prods and set shock level
 **A568.** Teachers experienced conflict between their own values (not harming another person) and the experimenter's instructions [1]; continuing despite this shows that the authority's demands can override personal conscience, a key finding of the study [1].
 <!-- id: psych12a2-ob-23 -->
 
-Explanation:
+Explanation: One mark for the conflict between personal values and the experimenter's orders. One for explaining that continuing shows authority can override conscience. Saying participants were cruel misreads the study.
 
 **A569.** Obedience is following a direct order or command from an authority figure [1]; conformity is changing behaviour to match a group or majority without a direct order [1]; valid examples of each, e.g. a soldier following a commander's order (obedience) and a teenager adopting the clothing style of friends (conformity) [1].
 <!-- id: psych12a2-ob-24 -->
 
-Explanation:
+Explanation: One mark for each definition, and one for valid examples of both. The distinction rests on a direct order from authority versus matching a group. Examples where a peer gives an order blur the line and lose the third mark.
 
 **A570.** Strength: the standardised procedure (set shock levels, scripted prods and a confederate learner) allowed the study to be replicated [1]; strength: later replications have supported the general finding that ordinary people obey strongly, adding reliability [1]; limitation: the original sample was small and all male, limiting generalisability [1]; limitation: deception and psychological distress raise serious ethical concerns [1].
 <!-- id: psych12a2-ob-25 -->
 
-Explanation:
+Explanation: Two strengths and two limitations, a mark each, with each point explained. Evaluate means weighing, so bare labels like 'ethical issues' without saying what they were earn less.
 
 **A571.** The prods were scripted instructions to continue (e.g. 'The experiment requires that you continue') [1]; they standardised the pressure so every participant received the same instructions, allowing fair comparison [1].
 <!-- id: psych12a2-ob-26 -->
 
-Explanation:
+Explanation: First mark: the prods were scripted instructions to continue. Second mark: they standardised pressure across participants for fair comparison. Answers that describe the prods without their purpose earn one mark.
 
 **A572.** The study was stopped for ethical reasons, to reduce the risk of psychological harm to participants [1]; 150 volts is where the learner first protests and asks to be released, so the most distressing shocks were avoided [1]; obedience up to that point was similar to Milgram's original results, supporting the replicability of the findings [1].
 <!-- id: psych12a2-ob-27 -->
 
-Explanation:
+Explanation: A mark for stopping for ethical reasons, a mark for 150 volts being the learner's first protest, and a mark for obedience rates matching Milgram's. Saying the replication disproved Milgram reverses the finding.
 
 **A573.** An authority figure whose power is seen as rightful or accepted, for example because of their position, expertise or the institution they represent [1].
 <!-- id: psych12a2-ob-28 -->
 
-Explanation:
+Explanation: The mark needs authority seen as rightful or accepted, with a source such as position or institution. Defining it as anyone giving orders misses the legitimacy element.
 
 **A574.** Each step was only slightly higher than the last, so refusing at any point felt inconsistent with having already complied [1]; once teachers had continued through earlier levels they were committed to going on, a foot-in-the-door effect [1].
 <!-- id: psych12a2-ob-29 -->
 
-Explanation:
+Explanation: First mark: each step was only slightly higher, so refusing felt inconsistent. Second mark: earlier compliance built commitment, a foot-in-the-door effect. Answers that just say 'the shocks went up' without the commitment mechanism earn nothing.
 
 **A575.** Advantage: variables such as shock levels and prods can be controlled, so cause-and-effect conclusions and replication are possible [1]; limitation: the artificial setting may reduce ecological validity, so results may not generalise to everyday situations [1].
 <!-- id: psych12a2-ob-30 -->
 
-Explanation:
+Explanation: One mark for an advantage such as control allowing cause-and-effect claims, one for a limitation such as low ecological validity. Each needs a short consequence, not just the label.
 
 **A576.** Participants were ordinary people from varied occupations, and most obeyed to the maximum, suggesting obedience is common rather than limited to unusual personalities [1]; obedience changed substantially when situational features changed, such as the authority figure's presence or the learner's proximity, which fixed traits cannot explain [1]; so the situation is a key determinant of obedience [1].
 <!-- id: psych12a2-ob-31 -->
 
-Explanation:
+Explanation: Award a mark for ordinary participants obeying, a mark for obedience shifting when situational features changed, and a mark for concluding the situation is key. Answers that ignore the variations, such as proximity, miss the strongest evidence.
 
 **A577.** D. The experimenter gave instructions by telephone instead of in person
 <!-- id: vce-psych12-ob-c1 -->
@@ -2955,17 +2955,17 @@ Explanation: Social loafing is reduced individual effort in a group, often becau
 **A583.** Group size (conformity increases up to a point, e.g. 3 or 4 members); unanimity (a dissenter reduces conformity); also task ambiguity, group status or whether responses are public/private (any two, each described).
 <!-- id: psych12a2-cg-6 -->
 
-Explanation:
+Explanation: One mark per factor, and each must say how it changes conformity, such as a dissenter lowering it. Naming 'group size' without describing the effect earns no mark.
 
 **A584.** Social loafing; make individual contributions identifiable or assess them individually; use smaller groups or give each member a defined role; (any two strategies, linked to the concept).
 <!-- id: psych12a2-cg-7 -->
 
-Explanation:
+Explanation: A mark for naming social loafing, then a mark for each of two strategies linked to reducing it. Strategies such as 'tell her to work harder' don't address the cause and won't earn marks.
 
 **A585.** Normative influence: conforming to be accepted or avoid rejection by the group (e.g. wearing a brand because friends do); informational influence: conforming because the group is seen as having correct information in an ambiguous situation (e.g. copying others' choice of exit in an unfamiliar building); clear difference in motivation (belonging vs accuracy).
 <!-- id: psych12a2-cg-8 -->
 
-Explanation:
+Explanation: One mark for each type with an example, and one for the clear difference in motive: belonging versus accuracy. Informational examples need an ambiguous situation, so unambiguous examples lose a mark.
 
 **A586.** B. informational influence, where people look to others to judge an ambiguous situation
 <!-- id: psych12a2-cg-9 -->
@@ -3055,57 +3055,57 @@ Explanation: Janis linked groupthink to high cohesion, isolation from outside vi
 **A603.** A naive participant was seated among confederates who had been instructed in advance to give answers [1]; the group judged which of three comparison lines matched a standard line over 18 trials [1]; on the 12 critical trials the confederates unanimously gave the same incorrect answer, and the participant usually answered last [1].
 <!-- id: psych12a2-cg-26 -->
 
-Explanation:
+Explanation: Award marks for a naive participant among confederates, the line-matching task over trials, and confederates giving unanimous wrong answers on critical trials. Omitting that the participant answered near the end, or the critical trials, loses detail marks.
 
 **A604.** Compliance: changing behaviour to gain a reward or avoid punishment, without private acceptance [1]; identification: adopting behaviour to maintain a satisfying relationship with a respected person or group, with private beliefs possibly unchanged [1]; internalisation: genuinely accepting the belief or behaviour, so it is maintained even when no one is watching [1]; the key difference is motivation and permanence, as compliance and identification depend on the social context while internalisation depends on the person's own values [1].
 <!-- id: psych12a2-cg-27 -->
 
-Explanation:
+Explanation: One mark per process, each with its motive and whether private beliefs change, plus a mark for the key difference in permanence. Treating identification and compliance as the same thing is the usual error.
 
 **A605.** Diffusion of responsibility: each bystander feels less personally responsible for acting, so responsibility is shared among those present [1]; informational influence: bystanders look to one another, see no one acting, and conclude that help is not needed [1].
 <!-- id: psych12a2-cg-28 -->
 
-Explanation:
+Explanation: First mark: diffusion of responsibility. Second mark: looking to others and concluding help isn't needed. Two explanations that both describe shared responsibility count once.
 
 **A606.** Anonymity in a crowd reduces a person's sense of individual identity and accountability [1]; lower self-awareness weakens normal self-restraint and personal moral standards [1]; the crowd's emotional arousal and norms can then encourage behaviour, such as vandalism, that the person would not normally perform [1].
 <!-- id: psych12a2-cg-29 -->
 
-Explanation:
+Explanation: A mark for anonymity reducing individual identity, a mark for lowered self-awareness weakening restraint, and a mark for crowd norms prompting antisocial acts. Answers that only say people copy each other describe conformity, not deindividuation.
 
 **A607.** Self-censorship: the directors with doubts keep quiet [1]; pressure on dissenters: the chair labels critics as disloyal [1]; illusion of unanimity: the board treats silence as agreement [1].
 <!-- id: psych12a2-cg-30 -->
 
-Explanation:
+Explanation: One mark per symptom, each named and linked to a detail in the scenario. Symptoms not shown in the scenario, such as stereotyping outsiders, don't earn marks even if they're valid symptoms of groupthink.
 
 **A608.** Conformity: changing behaviour or beliefs to match a group or social norm, without a direct order [1]; obedience: following a direct order from an authority figure [1]; example of conformity: a student wears the same style of clothing as her friends to fit in [1]; example of obedience: a nurse gives a patient a medication dose because a doctor instructs it [1].
 <!-- id: psych12a2-cg-31 -->
 
-Explanation:
+Explanation: Two marks for definitions and two for examples, one of each type. The conformity example must lack a direct order and the obedience example must have one. Swapping the examples loses both example marks.
 
 **A609.** An estimate formed through group interaction continued to be used by participants when they were later tested alone [1]; this showed the norm had been accepted privately, not just displayed for others [1]; participants relied on the group's estimate as a guide to accuracy because the task was ambiguous [1].
 <!-- id: psych12a2-cg-32 -->
 
-Explanation:
+Explanation: A mark for the group estimate persisting when tested alone, a mark for this showing private acceptance, and a mark for the ambiguous task explaining reliance on the group. Confusing Sherif's study with Asch's lines is a common error.
 
 **A610.** An actor who secretly works with the researcher and gives pre-arranged answers [1].
 <!-- id: psych12a2-cg-33 -->
 
-Explanation:
+Explanation: The mark needs someone working secretly with the researcher and giving pre-arranged answers. Calling them a participant in the study misses that they're part of the setup.
 
 **A611.** Average output = 28 ÷ 4 = 7 units per student [1]; this is less than the 10 units each student produced alone [1]; the reduction in individual effort in a group is consistent with social loafing [1].
 <!-- id: psych12a2-cg-34 -->
 
-Explanation:
+Explanation: First mark: 28 ÷ 4 = 7 units each. Second mark: comparing 7 with 10. Third mark: concluding this fits social loafing. Calculating the group total difference without the per-student average loses the first mark.
 
 **A612.** Limitation: the task was artificial and low-stakes, so it has low ecological validity [1]; limitation: the sample was an all-male group of American college students, so the findings may not generalise to women or other cultures [1]; strength: the controlled procedure and clear measure of incorrect answers allowed reliable comparison across conditions [1]; limitation: participants were deceived by confederates and may have experienced stress, raising ethical concerns [1].
 <!-- id: psych12a2-cg-35 -->
 
-Explanation:
+Explanation: Four points, a mark each, mixing strengths and limitations with brief explanations. The question asks about everyday life, so ecological validity should feature. Listing four limitations without any strength makes the evaluation one-sided.
 
 **A613.** Appointing a devil's advocate to challenge the proposal [1], which encourages critical discussion and reduces the pressure to agree [1]; asking members to form and record independent views before the group discusses the issue [1], so that doubts are voiced rather than suppressed [1].
 <!-- id: psych12a2-cg-36 -->
 
-Explanation:
+Explanation: One mark for each strategy and one for explaining how each counters groupthink. Two strategies that both amount to 'encourage discussion' count once.
 
 **A614.** C. One other group member (a confederate) gave the correct answer
 <!-- id: vce-psych12-cg-c1 -->
@@ -3144,17 +3144,17 @@ Explanation: Dark adaptation involves increased sensitivity of rods, taking seve
 **A620.** Light enters through the cornea and passes through the pupil and lens (focused by accommodation); falls on the retina where rods and cones detect it (transduction into neural signals); signals travel via bipolar and ganglion cells through the optic nerve; to the thalamus and then the visual cortex in the occipital lobe.
 <!-- id: psych12a2-sv-6 -->
 
-Explanation:
+Explanation: Award marks for the path through cornea, pupil and lens, transduction by rods and cones in the retina, travel via the optic nerve, and arrival at the visual cortex via the thalamus. Getting the order wrong or omitting transduction loses marks.
 
 **A621.** The fovea contains a high density of cones, which provide sharp detail and colour vision, so reading is impaired; the periphery of the retina has mostly rods, which remain intact; rods detect motion and low-light stimuli in the periphery.
 <!-- id: psych12a2-sv-7 -->
 
-Explanation:
+Explanation: One mark for the fovea's concentration of cones giving detail, one for peripheral rods being intact, and one for rods detecting motion. Saying rods give colour vision reverses their roles.
 
 **A622.** Sensation: detection of light by photoreceptors and conversion into neural signals; perception: the brain's organisation and interpretation of these signals, e.g. recognising a face.
 <!-- id: psych12a2-sv-8 -->
 
-Explanation:
+Explanation: One mark for sensation as detecting light and converting it into neural signals, one for perception as interpreting those signals. Visual examples are expected; general definitions with no visual link may lose a mark.
 
 **A623.** A. cornea
 <!-- id: psych12a2-sv-9 -->
@@ -3254,52 +3254,52 @@ Explanation: The optic nerve is a bundle of ganglion cell axons that transmits v
 **A642.** The iris contracts or relaxes its muscles to change the size of the pupil [1]; the pupil constricts in bright light to limit the light entering, and dilates in dim light to admit more [1].
 <!-- id: psych12a2-sv-28 -->
 
-Explanation:
+Explanation: First mark: iris muscles change pupil size. Second mark: constriction in bright light, dilation in dim light. Reversing the direction of the change loses the second mark.
 
 **A643.** The cornea bends incoming light and provides most of the eye's focusing power [1]; the lens makes fine adjustments to the focus [1]; the ciliary muscles change the shape of the lens so that light from objects at different distances is focused on the retina [1].
 <!-- id: psych12a2-sv-29 -->
 
-Explanation:
+Explanation: A mark for the cornea doing most of the bending, a mark for the lens fine-tuning, and a mark for the ciliary muscles changing lens shape for near and far objects. Crediting the lens with most of the focusing power is a common error.
 
 **A644.** The blind spot in each eye falls in a different part of the visual field, so the other eye detects that region [1]; the brain also fills in the gap using information from the surrounding visual field [1].
 <!-- id: psych12a2-sv-30 -->
 
-Explanation:
+Explanation: One mark for each eye's blind spot covering a different part of the field, so the other eye fills it. One for the brain filling in from surrounding information. Saying the blind spot moves around is inaccurate.
 
 **A645.** Faint light is detected mainly by rods [1]; rods are concentrated in the periphery of the retina and are largely absent from the fovea [1]; looking to the side places the image of the star on the rod-rich periphery, increasing sensitivity [1].
 <!-- id: psych12a2-sv-31 -->
 
-Explanation:
+Explanation: Award a mark for rods detecting faint light, a mark for rods being concentrated in the periphery and absent from the fovea, and a mark for looking aside landing the image on rods. Mixing up rods and cones loses all three.
 
 **A646.** The right visual cortex receives information from the left visual field of both eyes [1]; at the optic chiasm, fibres from the nasal half of each retina cross to the opposite hemisphere, sending left visual field signals to the right hemisphere [1]; damage therefore causes loss of vision in the left visual field of both eyes [1].
 <!-- id: psych12a2-sv-32 -->
 
-Explanation:
+Explanation: One mark for the right cortex receiving the left visual field, one for nasal fibres crossing at the optic chiasm, and one for the resulting loss in the left field of both eyes. Saying only the left eye is affected is the most common error.
 
 **A647.** Transduction is the conversion of light energy into neural signals by photoreceptors in the retina [1]; accommodation is the change in lens shape that allows light from objects at different distances to be focused on the retina [1].
 <!-- id: psych12a2-sv-33 -->
 
-Explanation:
+Explanation: One mark per process. Transduction converts light to neural signals in photoreceptors; accommodation changes lens shape to focus. Describing accommodation as the pupil changing size confuses it with the iris response.
 
 **A648.** The area of the external world that can be seen at one moment when the eyes are fixed on a single point [1].
 <!-- id: psych12a2-sv-34 -->
 
-Explanation:
+Explanation: The mark needs the area visible at one moment with the eyes fixed on a point. Defining it as everything a person can see by moving their eyes or head is too broad.
 
 **A649.** Loss of colour vision, because cones are required to detect colour [1]; reduced visual acuity and detail, because cones are concentrated in the fovea and are needed for sharp vision [1].
 <!-- id: psych12a2-sv-35 -->
 
-Explanation:
+Explanation: One mark per effect, each with its reason: no colour vision because cones detect colour, and reduced acuity because cones fill the fovea. Saying night vision would be lost is wrong, since rods are normal.
 
 **A650.** The claim is incorrect [1]; rods do not detect colour, as colour vision requires cones [1]; in low light cones are much less active, so colours appear faded and the scene is seen mainly in shades of grey [1].
 <!-- id: psych12a2-sv-36 -->
 
-Explanation:
+Explanation: Award a mark for judging the claim incorrect, a mark for rods not detecting colour, and a mark for colours fading at night as cones become less active. Agreeing with the claim, or giving no judgement, loses the first mark.
 
 **A651.** The iris muscles dilate the pupil within seconds, letting more light reach the retina [1]; this is a fast reflex that changes the amount of light entering the eye [1]; rods and cones increase their sensitivity through regeneration of photopigment, which takes minutes to around 30 minutes [1]; so overall sensitivity adjusts much more slowly than the pupil does [1].
 <!-- id: psych12a2-sv-37 -->
 
-Explanation:
+Explanation: Four marks: the iris dilates the pupil within seconds, this is a fast reflex, photoreceptors regain sensitivity by regenerating photopigment over many minutes, and so overall adaptation lags. Answers covering only the pupil cap at two.
 
 **A652.** B. Reception, transduction, transmission, selection, organisation, interpretation
 <!-- id: vce-psych12-sv-c1 -->
@@ -3336,17 +3336,17 @@ Explanation: Identical sensory input was interpreted differently owing to expect
 **A658.** Bottom-up: perception built from the sensory features of the stimulus upward to recognition; example, e.g. noticing the shapes, edges and colours of an unfamiliar object; top-down: perception guided by prior knowledge, context and expectation; example, e.g. reading messy handwriting by using context.
 <!-- id: psych12a2-td-6 -->
 
-Explanation:
+Explanation: One mark for each definition and one for each matching example. Bottom-up examples should rely on raw features of something unfamiliar; top-down examples should use knowledge or context. Examples that fit both types equally may lose marks.
 
 **A659.** Their perception is influenced by expectations, prior experience or context (e.g. recent priming or interests) rather than only the stimulus; this leads to different interpretations of the same sensory input.
 <!-- id: psych12a2-td-7 -->
 
-Explanation:
+Explanation: First mark: expectations, experience or context shape perception. Second mark: so the same input is interpreted differently by each person. Answers that say one person 'saw it wrong' miss that both interpretations are valid.
 
 **A660.** Bottom-up processing registers the visual features of the object (shape, colour, edges); top-down processing uses knowledge and context (e.g. a kitchen setting) to interpret the features and recognise it quickly; together they allow efficient, accurate perception, especially when input is incomplete.
 <!-- id: psych12a2-td-8 -->
 
-Explanation:
+Explanation: A mark for bottom-up registering features, a mark for top-down using knowledge and context, and a mark for the combination giving fast, accurate recognition when input is incomplete. Describing only one process caps at one mark.
 
 **A661.** A. top-down processing filling in missing sensory information using knowledge of the word
 <!-- id: psych12a2-td-9 -->
@@ -3436,47 +3436,47 @@ Explanation: Knowledge of the song lets the listener recognise it from very litt
 **A678.** Stored knowledge of the brand and its logo fills in the hidden part of the image [1]; the shopper's expectation of finding that product guides how the visible features are interpreted [1].
 <!-- id: psych12a2-td-26 -->
 
-Explanation:
+Explanation: One mark for stored knowledge of the logo filling in the hidden part. One for expectation guiding interpretation. Explaining it with visible features alone describes bottom-up processing.
 
 **A679.** The sensory input is ambiguous, so the bottom-up features alone do not form a recognised face [1]; being told there is a face creates an expectation that is used to organise the blotches [1]; the same input is now interpreted differently, so the perception changes [1].
 <!-- id: psych12a2-td-27 -->
 
-Explanation:
+Explanation: Award a mark for the ambiguous input not forming a face on its own, a mark for the instruction creating an expectation, and a mark for the changed interpretation of identical input. Saying the image itself changed misreads the scenario.
 
 **A680.** An unfamiliar stimulus with no relevant prior knowledge, such as encountering a new object or species [1]; perception must then be built from the sensory features themselves [1]; relying on expectations could lead to a misperception because the wrong expectations would be applied [1].
 <!-- id: psych12a2-td-28 -->
 
-Explanation:
+Explanation: One mark for a situation with no relevant prior knowledge, one for perception having to rely on sensory features, and one for wrong expectations causing errors. Familiar situations don't fit and lose the first mark.
 
 **A681.** Early reading relies mainly on bottom-up processing, decoding each letter and sound from its sensory features [1]; as skill develops, stored knowledge of words and spelling patterns allows top-down processing [1]; the skilled reader uses context and expectation to recognise words quickly [1]; bottom-up features are still used for unfamiliar or misspelt words [1].
 <!-- id: psych12a2-td-29 -->
 
-Explanation:
+Explanation: Four marks: early decoding is bottom-up; stored word knowledge enables top-down; skilled readers use context to recognise words fast; bottom-up remains for unfamiliar words. Answers saying bottom-up stops entirely miss the last mark.
 
 **A682.** Top-down processing, because the tourist's expectation shapes the interpretation of the sign [1]; the expectation overrides the sensory detail, so the misreading occurs [1]; the error could be reduced by attending more closely to the sensory features of the sign, such as reading each word carefully [1].
 <!-- id: psych12a2-td-30 -->
 
-Explanation:
+Explanation: A mark for naming top-down processing, a mark for explaining that expectation overrode the sensory detail, and a mark for a fix that increases attention to features. Naming bottom-up processing misreads the cause of the error.
 
 **A683.** Perception also depends on expectations, prior experience and context, which can influence the interpretation of clear input [1]; so the brain may interpret the input in a way that does not match what is actually present, for example by seeing what is expected [1].
 <!-- id: psych12a2-td-31 -->
 
-Explanation:
+Explanation: First mark: perception also depends on expectation, experience and context. Second mark: these can lead to interpreting clear input as something else. Blaming faulty eyes contradicts the premise that the input is clear.
 
 **A684.** Context provides extra information about the likely meaning of an ambiguous stimulus [1]; it narrows the range of possible interpretations, so the most likely one is perceived [1]; e.g. reading the word 'bank' as a river bank when it appears beside a picture of water [1].
 <!-- id: psych12a2-td-32 -->
 
-Explanation:
+Explanation: A mark for context supplying extra information, a mark for narrowing possible interpretations, and a mark for an everyday example. Examples without an ambiguous stimulus don't show context at work.
 
 **A685.** Bottom-up: the faint lights and edges are registered from the sensory input [1]; top-down: the pilot's expectation of a landing strip guides the interpretation of those features [1]; both combine to form the perception [1]; an error could arise if the expectation leads the pilot to perceive a runway where the lights do not show one [1].
 <!-- id: psych12a2-td-33 -->
 
-Explanation:
+Explanation: One mark each: bottom-up registers lights and edges; top-down expectation guides interpretation; the two combine; an error arises if expectation produces a runway that isn't there. Answers lacking the error mechanism lose the final mark.
 
 **A686.** Perception built up from the raw sensory features of a stimulus, without relying on prior knowledge or expectation [1].
 <!-- id: psych12a2-td-34 -->
 
-Explanation:
+Explanation: The mark needs perception built from raw sensory features without relying on prior knowledge. Describing it as 'starting from the bottom of an image' misses the meaning.
 
 **A687.** A. Top-down processing, using context and expectations
 <!-- id: vce-psych12-td-c1 -->
@@ -3513,17 +3513,17 @@ Explanation: Similarity: elements that look alike (here, colour) are grouped tog
 **A693.** Monocular cues require input from only one eye (1); binocular cues require input from both eyes and depend on their different positions (1); example of monocular: relative size, interposition, linear perspective, texture gradient; example of binocular: retinal disparity or convergence (1 for both examples correct).
 <!-- id: psych12a3-dcg-6 -->
 
-Explanation:
+Explanation: One mark for each definition, then one mark for correct examples of both. Listing accommodation as binocular, or retinal disparity as monocular, loses the example mark.
 
 **A694.** Figure-ground is the tendency to organise a visual scene into a distinct object (the figure) that stands out against its background (1); we perceive the figure as having a defined form and the ground as extending behind it (1); a logo could use contrasting colours so that the shape or lettering clearly stands out as the figure, or deliberately use ambiguity so that the negative space forms a second image (1).
 <!-- id: psych12a3-dcg-7 -->
 
-Explanation:
+Explanation: Award marks for defining figure-ground, describing the figure as having form against a background, and a logo application. A logo idea that doesn't use contrast or negative space doesn't show the principle.
 
 **A695.** Interposition (overlap) (1); the object that partially blocks the view of another is perceived as closer, and the partly hidden object as further away (1).
 <!-- id: psych12a3-dcg-8 -->
 
-Explanation:
+Explanation: First mark: interposition. Second mark: the blocking object is seen as closer. Naming relative size ignores the overlap in the scenario.
 
 **A696.** D. convergence
 <!-- id: psych12a3-dcg-9 -->
@@ -3598,37 +3598,37 @@ Explanation: Convergence is the eye-movement signal for near objects, and dispar
 **A710.** Convergence is the inward turning of the two eyes to focus on a near object, with the muscle effort used as a distance signal [1]; it is a binocular cue because it requires both eyes [1].
 <!-- id: psych12a3-dcg-23 -->
 
-Explanation:
+Explanation: One mark for the eyes turning inwards for near objects, with muscle strain signalling distance. One for classifying it as binocular. Confusing convergence with accommodation of the lens loses the first mark.
 
 **A711.** Accommodation [1].
 <!-- id: psych12a3-dcg-24 -->
 
-Explanation:
+Explanation: Accommodation earns the mark. Convergence is a different cue: it involves the two eyes turning inwards towards a near object, not the lens changing shape to focus.
 
 **A712.** The eyes are set apart horizontally, so each eye views the object from a slightly different position [1]; the difference is larger for nearby objects, which the brain uses as a depth cue [1].
 <!-- id: psych12a3-dcg-25 -->
 
-Explanation:
+Explanation: First mark: the eyes are set apart, so each views the object from a slightly different position. Second mark: the difference is greater for near objects, which the brain uses as a depth cue. Naming retinal disparity without explaining it earns one mark.
 
 **A713.** Texture gradient is the change in the size and density of surface detail as distance increases [1]; near blades of grass are large and widely spaced, while distant ones are small and tightly packed [1]; the smooth change in detail signals a surface that extends away from the viewer, so the far end is judged to be further away [1].
 <!-- id: psych12a3-dcg-26 -->
 
-Explanation:
+Explanation: A mark for defining texture gradient, a mark for describing near and far grass, and a mark for linking the gradual change to judged distance. Reversing the direction of change, coarse versus fine, loses marks.
 
 **A714.** Partly valid: relative size suggests the smaller bird is further away if both birds are assumed to be the same size [1]; however, the birds may differ in actual size, so relative size alone is unreliable [1]; a second cue, such as interposition if one bird partly blocks the other, or aerial perspective, would support or refute the judgement [1]; the claim is therefore reasonable only when other cues confirm it [1].
 <!-- id: psych12a3-dcg-27 -->
 
-Explanation:
+Explanation: Award marks for relative size supporting the claim, the assumption of equal actual size, a second cue that could confirm or refute it, and a conclusion. Agreeing outright without noting the size assumption loses two marks.
 
 **A715.** Similarity groups elements that share a visual feature such as colour [1]; all red lines are perceived as one type of service and all blue lines as another [1]; the commuter can therefore identify the train network quickly without reading every label [1].
 <!-- id: psych12a3-dcg-28 -->
 
-Explanation:
+Explanation: One mark for similarity grouping by a shared feature, one for red and blue lines being seen as separate services, and one for the benefit to the commuter. Describing proximity instead of similarity misreads the scenario.
 
 **A716.** The friend's outline or clothing is organised as the figure that stands out against the crowd as background [1]; because the figure is perceived as a distinct object, the person can locate it quickly [1].
 <!-- id: psych12a3-dcg-29 -->
 
-Explanation:
+Explanation: First mark: the friend is organised as figure against the crowd as ground. Second mark: seeing the figure as distinct allows quick location. Answers that describe recognising the face without figure-ground earn nothing.
 
 **A717.** B. Linear perspective, interposition and accommodation
 <!-- id: vce-psych12-dc-c1 -->
@@ -3665,17 +3665,17 @@ Explanation: Chemicals dissolved in saliva stimulate receptor cells in taste bud
 **A723.** Chemicals from the food dissolve in saliva and contact taste receptor cells in taste buds within papillae on the tongue (1); the receptors transduce the chemical stimulus into neural impulses that travel along sensory neurons (1); the information reaches the gustatory cortex where it is interpreted as sweet taste (1).
 <!-- id: psych12a3-gp-6 -->
 
-Explanation:
+Explanation: Award marks for chemicals dissolving and reaching taste receptor cells in taste buds, transduction to neural impulses, and arrival in the gustatory cortex. Omitting transduction or naming the wrong cortex loses a mark.
 
 **A724.** Flavour is the combined perception of taste and smell (1); odour molecules from food travel to the olfactory receptors at the back of the nasal cavity while chewing/swallowing, and the brain integrates this with gustatory input (1).
 <!-- id: psych12a3-gp-7 -->
 
-Explanation:
+Explanation: One mark for flavour combining taste and smell. One for odour molecules reaching olfactory receptors during chewing and the brain integrating the inputs. Saying the tongue detects smell is incorrect.
 
 **A725.** Supertasters have more taste buds/papillae (1); so they would rate the drink as much more intensely bitter (or find it unpleasant) than non-tasters, who would rate it as mild (1).
 <!-- id: psych12a3-gp-8 -->
 
-Explanation:
+Explanation: First mark: supertasters have more taste buds or papillae. Second mark: they perceive the bitterness as more intense. Answers stating the difference without the receptor density reason earn one mark.
 
 **A726.** B. hydrogen ions (H⁺) from acidic substances enter taste receptor cells
 <!-- id: psych12a3-gp-9 -->
@@ -3765,42 +3765,42 @@ Explanation: Taste receptor cells are specialised epithelial cells in taste buds
 **A743.** Soft palate, pharynx or epiglottis (1).
 <!-- id: psych12a3-gp-26 -->
 
-Explanation:
+Explanation: Any one of the soft palate, pharynx or epiglottis earns the mark. Answers naming the nose or nasal cavity confuse taste receptors with olfactory receptors.
 
 **A744.** Mushroom-shaped papillae found mainly on the front and sides of the tongue (1).
 <!-- id: psych12a3-gp-27 -->
 
-Explanation:
+Explanation: The mark needs both the mushroom shape and the location on the front and sides of the tongue. Describing the large V-shaped papillae at the back confuses them with circumvallate papillae.
 
 **A745.** The thalamus receives taste information from the brainstem (1), and relays it onward to the primary gustatory cortex in the cerebral cortex (1).
 <!-- id: psych12a3-gp-28 -->
 
-Explanation:
+Explanation: One mark for receiving taste signals from the brainstem, one for relaying them to the gustatory cortex. Saying the thalamus interprets taste overstates its role as a relay.
 
 **A746.** Both senses respond to chemical molecules from food or the environment (1); their receptors are activated when molecules bind to them, producing neural signals (1).
 <!-- id: psych12a3-gp-29 -->
 
-Explanation:
+Explanation: First mark: both respond to chemical molecules. Second mark: binding of these molecules to receptors produces neural signals. Answers that only say 'both involve food' don't explain the chemical basis.
 
 **A747.** Sourness signals acidity, which can indicate unripe or spoiled food (1); avoiding such food reduces the risk of ingesting harmful bacteria or toxins (1).
 <!-- id: psych12a3-gp-30 -->
 
-Explanation:
+Explanation: One mark for sourness signalling acidity in unripe or spoiled food. One for avoidance reducing the risk of harm. Answers that only say sour food tastes bad don't give the survival link.
 
 **A748.** Taste receptors are in taste buds on the tongue, soft palate, pharynx and epiglottis (1); olfactory receptors are in the olfactory epithelium at the roof of the nasal cavity (1).
 <!-- id: psych12a3-gp-31 -->
 
-Explanation:
+Explanation: One mark for each location, written as a contrast. Taste receptors are in taste buds of the mouth and throat; olfactory receptors are in the olfactory epithelium. Placing taste receptors only on the tongue is incomplete but still usually acceptable.
 
 **A749.** Less sodium is available to stimulate the salt-sensitive receptor cells (1); fewer neural impulses are generated, so the signal reaching the gustatory cortex is weaker (1); flavour also depends on smell, texture or aroma, and reduced aroma or crunch can increase the perceived blandness (1).
 <!-- id: psych12a3-gp-32 -->
 
-Explanation:
+Explanation: A mark for less sodium stimulating salt receptors, a mark for fewer impulses giving a weaker signal, and a mark for another factor such as aroma or texture. Answers that stop at 'less salt, less taste' miss the receptor process.
 
 **A750.** A chemical from food binds to or enters a receptor on the taste receptor cell (1); this changes the cell's electrical activity, producing a receptor potential (1); the cell releases a neurotransmitter onto a sensory neuron, which generates neural impulses sent to the brain (1).
 <!-- id: psych12a3-gp-33 -->
 
-Explanation:
+Explanation: One mark per step in order: the chemical binds or enters, a receptor potential forms, neurotransmitter is released onto a sensory neuron. Skipping the receptor potential or reversing steps loses marks.
 
 **A751.** A. Flavour depends heavily on smell (olfaction) as well as taste
 <!-- id: vce-psych12-gu-c1 -->
@@ -3837,17 +3837,17 @@ Explanation: Illusions show that perception depends on interpretation of sensory
 **A757.** The moon’s retinal image is the same size in both positions (1); near the horizon, objects such as trees and buildings provide depth cues (e.g. relative size/texture gradient) making the moon seem further away (1); the brain therefore perceives it as larger, whereas in the empty sky there are no cues, so it appears smaller (1).
 <!-- id: psych12a3-dpi-6 -->
 
-Explanation:
+Explanation: Award marks for the retinal image being the same size, horizon cues making the moon seem further away, and the brain therefore scaling it up. Saying the moon is physically closer at the horizon is a common misconception.
 
 **A758.** Two lines of equal length appear different in length (1); the line with outward-pointing fins (like an arrowhead pointing inwards) looks shorter than the line with inward-pointing fins (1); explanation: the fins are interpreted as depth cues, like the corners of a room, making one line appear further away and hence longer (1).
 <!-- id: psych12a3-dpi-7 -->
 
-Explanation:
+Explanation: One mark for equal lines appearing unequal, one for identifying which looks shorter, and one for an explanation such as fins read as depth cues. Getting the direction of the fins wrong loses the second mark.
 
 **A759.** A perception in which the observer’s experience differs from the physical properties of the stimulus (1); example: Ponzo illusion, Ames room, moon illusion, Rubin’s vase (1).
 <!-- id: psych12a3-dpi-8 -->
 
-Explanation:
+Explanation: First mark: perception differs from the physical stimulus. Second mark: a valid example other than Müller-Lyer. Examples such as hallucinations aren't distortions of an external stimulus and won't earn the mark.
 
 **A760.** A. a background pattern can distort the perceived straightness and orientation of nearby lines
 <!-- id: psych12a3-dpi-9 -->
@@ -3917,42 +3917,42 @@ Explanation: The vertical edges change how the direction of the diagonal is judg
 **A773.** After prolonged viewing of downward motion, a stationary scene such as the rocks beside a waterfall appears to move upward [1]; motion-detecting neurons tuned to downward movement become fatigued, so neurons responding to upward movement dominate when the still scene is viewed [1].
 <!-- id: psych12a3-dpi-22 -->
 
-Explanation:
+Explanation: One mark for describing the illusion of still rocks appearing to move upward. One for fatigued downward-motion neurons letting upward detectors dominate. Describing the illusion without the neural cause earns one mark.
 
 **A774.** A hollow mask viewed from the inside is perceived as a normal convex face [1]; the viewer’s stored knowledge that faces are convex is applied to the sensory input [1]; this prior expectation (top-down processing) overrides depth cues such as shading and perspective that indicate a concave surface [1]; the percept is therefore constructed from sensory data and experience, not a direct copy of the stimulus [1].
 <!-- id: psych12a3-dpi-23 -->
 
-Explanation:
+Explanation: Four points, a mark each: the concave mask looks convex; stored knowledge of faces is applied; this expectation overrides real depth cues; perception is constructed, not copied. Answers that describe the illusion only cap at one.
 
 **A775.** Three black circles with wedges removed are arranged so that a triangle with clear edges appears to lie over them, although no triangle outline is drawn [1]; the brain completes the missing contours from the arrangement of the shapes, which is a form of perceptual organisation (closure) [1].
 <!-- id: psych12a3-dpi-24 -->
 
-Explanation:
+Explanation: First mark: describe the pac-man shapes and the triangle that seems to appear. Second mark: the brain completes the missing contours through closure. Explaining it with figure-ground alone misses the completion idea.
 
 **A776.** Two tabletops that are identical in shape and size are drawn in perspective and appear to differ [1]; the brain interprets the drawing as a three-dimensional scene and applies perspective and size-distance scaling to the tabletops [1]; the apparent depth makes one tabletop look longer and narrower than the other [1].
 <!-- id: psych12a3-dpi-25 -->
 
-Explanation:
+Explanation: A mark for identical tabletops appearing different, a mark for the brain treating the drawing as three-dimensional, and a mark for size-distance scaling distorting the shapes. Answers that just say 'it's drawn at an angle' lack the mechanism.
 
 **A777.** People from environments without many right-angled, rectangular buildings (non-carpentered environments) were less susceptible to the Müller-Lyer illusion than people from carpentered urban environments [1]; this suggests that experience with the surroundings shapes the depth cues and assumptions used to perceive illusions [1].
 <!-- id: psych12a3-dpi-26 -->
 
-Explanation:
+Explanation: First mark: people from non-carpentered environments were less susceptible. Second mark: experience shapes the assumptions used in perception. Reversing which group was more susceptible loses the first mark.
 
 **A778.** Figure-ground organisation is the perceptual separation of a scene into an object (the figure) and its background, which can reverse in images such as Rubin’s vase, where either the vase or two faces can be seen as the figure [1].
 <!-- id: psych12a3-dpi-27 -->
 
-Explanation:
+Explanation: The mark needs separation into figure and background, with Rubin's vase showing either the vase or two faces as figure. Describing the vase without the reversal misses the illustration.
 
 **A779.** Two identical central circles look different in size when one is surrounded by larger circles and the other by smaller circles [1]; the central circle surrounded by larger circles looks smaller, and the one surrounded by smaller circles looks larger [1]; this is size contrast, in which perceived size is judged relative to the size of nearby objects [1].
 <!-- id: psych12a3-dpi-28 -->
 
-Explanation:
+Explanation: Award a mark for identical circles looking different, a mark for which looks larger and smaller, and a mark for size contrast explaining it. Getting the direction backwards loses the second mark.
 
 **A780.** Perceptual set is a readiness to perceive a stimulus in a particular way, based on expectations, experience or context [1]; the same ambiguous image is interpreted according to what each viewer expects, so each may see a different object [1]; for example, a viewer told the image shows an animal may see an animal, while a viewer told it shows a plant may see a plant [1]; the resulting perception is shaped by top-down processing rather than determined by the stimulus alone [1].
 <!-- id: psych12a3-dpi-29 -->
 
-Explanation:
+Explanation: Four marks: define perceptual set, explain how expectation shapes interpretation, give a two-viewer example with different expectations, and link to top-down processing. Examples with only one viewer don't meet the question.
 
 **A781.** C. The illusion comes from automatic processes, such as reading the arrowheads as depth cues, that knowledge cannot override
 <!-- id: vce-psych12-di-c1 -->
@@ -3991,17 +3991,17 @@ Explanation: A classification study uses a naturally occurring characteristic (h
 **A787.** IV: whether participants listen to classical music (or the type of music/no music) while studying (1); DV: number of words recalled correctly (1); extraneous variable e.g. length of word list, time of day, prior knowledge/age, noise in room, study time (1).
 <!-- id: psych12a3-smv-6 -->
 
-Explanation:
+Explanation: One mark each for the IV, the DV and a relevant extraneous variable. The DV must be measurable, such as words recalled, not just 'memory'. Listing the music as both IV and extraneous variable loses marks.
 
 **A788.** A case study is an in-depth investigation of a single individual, group or event (1); it typically collects detailed qualitative data without manipulating variables (1); a controlled experiment manipulates an IV and measures its effect on a DV while controlling other variables, so it can establish cause and effect (1).
 <!-- id: psych12a3-smv-7 -->
 
-Explanation:
+Explanation: A mark for describing a case study as in-depth study of one case, a mark for its qualitative data without manipulation, and a mark for the experiment's manipulation and cause-and-effect capacity. Defining only one method caps at two.
 
 **A789.** An aim states the purpose of the investigation (what is being investigated), e.g. to investigate the effect of caffeine on reaction time (1); a hypothesis is a testable prediction of the outcome, stating the relationship between the IV and DV, e.g. participants given caffeine will have faster reaction times than those given none (1).
 <!-- id: psych12a3-smv-8 -->
 
-Explanation:
+Explanation: One mark for the aim as the purpose with an example, one for the hypothesis as a testable prediction linking IV and DV with an example. A hypothesis that doesn't predict a direction or name both variables loses its mark.
 
 **A790.** B. a placebo that looks identical to the tablet
 <!-- id: psych12a3-smv-9 -->
@@ -4091,52 +4091,52 @@ Explanation: A repeated measures design tests the same participants in every con
 **A807.** The consistency of a measure, so that it produces similar results when the same test is repeated under the same conditions [1].
 <!-- id: psych12a3-smv-26 -->
 
-Explanation:
+Explanation: The mark needs consistency of results when the measure is repeated under the same conditions. Defining reliability as accuracy confuses it with validity.
 
 **A808.** Social desirability bias: students may answer in ways that make them look favourable rather than honestly [1]; this means the questionnaire measures self-presentation rather than true anxiety, reducing validity [1]; it could be reduced by ensuring anonymity, reassuring students that responses are confidential, or supporting results with another measure such as a physiological indicator [1].
 <!-- id: psych12a3-smv-27 -->
 
-Explanation:
+Explanation: Award a mark for naming a threat such as social desirability bias, a mark for explaining how it distorts what is measured, and a mark for a fitting fix such as anonymity. A fix that doesn't address the named threat loses the third mark.
 
 **A809.** Observation of a problem, such as students' low maths scores, leading to a question about whether the app helps [1]; a testable hypothesis, e.g. students who use the app will score higher than students who do not [1]; a controlled experiment with app use as the IV and test score as the DV, using a control group and collecting data [1]; analysis of the results to decide whether the hypothesis is supported, followed by a conclusion that can be reported and replicated [1].
 <!-- id: psych12a3-smv-28 -->
 
-Explanation:
+Explanation: Four marks for the stages in order, each applied to the maths app: observation and question, hypothesis, controlled experiment with data collection, then analysis and conclusion. Listing steps without applying them to this study caps at two.
 
 **A810.** The sample is not representative of the target population, because university students differ from adolescents in general in age, independence and lifestyle [1]; so the findings may not apply to adolescents more broadly [1].
 <!-- id: psych12a3-smv-29 -->
 
-Explanation:
+Explanation: First mark: the sample doesn't represent the target population, with a reason such as age or lifestyle. Second mark: so findings may not apply to adolescents generally. Saying only 'the sample is too small' misses the representativeness issue.
 
 **A811.** Keep the noise level constant across all participants and sessions, e.g. by testing everyone in a sound-proofed room [1]; this stops noise varying systematically with the IV, so differences in recall can be attributed to the IV [1].
 <!-- id: psych12a3-smv-30 -->
 
-Explanation:
+Explanation: One mark for keeping noise constant, such as testing in a quiet room. One for explaining that this stops noise varying with the IV, so recall differences reflect the IV. Saying 'remove the noise' with no reason earns one mark.
 
 **A812.** Advantage: fewer participants are needed, and individual differences are controlled because each person serves as their own control [1]; disadvantage: order effects, such as practice or fatigue, may influence performance in the second condition [1]; reduce by counterbalancing the order in which participants complete the conditions [1].
 <!-- id: psych12a3-smv-31 -->
 
-Explanation:
+Explanation: A mark for an advantage such as controlling individual differences, a mark for order effects as the disadvantage, and a mark for counterbalancing. Suggesting random allocation as the fix confuses the two designs.
 
 **A813.** Teacher differences: volunteer teachers may be more motivated or skilled, so gains could reflect the teacher rather than the program [1]; school differences: the schools may differ in resources or student background, so outcome differences could reflect the school [1]; because these variables are not controlled, the effect of the program cannot be isolated [1]; reduce by randomly allocating students or classes from the same school to the program and control groups, which balances these variables across groups [1].
 <!-- id: psych12a3-smv-32 -->
 
-Explanation:
+Explanation: One mark per confounding variable with its effect, one for explaining that the program's effect can't be isolated, and one for random allocation within one school. Naming variables that aren't in the scenario earns no marks.
 
 **A814.** To test the procedures, materials and measures so that problems can be identified and fixed before the main study [1]; to check whether the manipulation of the IV works and the study is feasible, saving time and resources [1].
 <!-- id: psych12a3-smv-33 -->
 
-Explanation:
+Explanation: First mark: testing procedures and materials to find problems early. Second mark: checking feasibility and the IV manipulation, saving resources. Saying a pilot gives 'early results' misunderstands its purpose.
 
 **A815.** Method: case study [1]; strength: provides rich, detailed in-depth data about an individual, including rare cases [1]; limitation: findings cannot be generalised to other people, and cause and effect cannot be established because no variables are manipulated [1].
 <!-- id: psych12a3-smv-34 -->
 
-Explanation:
+Explanation: One mark for naming a case study, one for a strength such as rich detail, and one for a limitation such as poor generalisability. Calling it a longitudinal experiment misses that no variable is manipulated.
 
 **A816.** The extent to which a measure or study measures what it is intended to measure [1].
 <!-- id: psych12a3-smv-35 -->
 
-Explanation:
+Explanation: The mark needs the extent to which a study measures what it intends to measure. Defining validity as consistency confuses it with reliability.
 
 **A817.** D. It is correlational: nothing was manipulated, and other variables or reverse causation could explain the link
 <!-- id: vce-psych12-sm-c1 -->
@@ -4173,17 +4173,17 @@ Explanation: Because each participant experiences all conditions, performance ma
 **A823.** Convenience sampling (1); the sample may not be representative of the population, limiting generalisability, or may be biased (1).
 <!-- id: psych12a3-sed-6 -->
 
-Explanation:
+Explanation: First mark: convenience sampling. Second mark: a limitation such as an unrepresentative sample limiting generalisation. Calling it random sampling because passers-by are unplanned is a common error.
 
 **A824.** Random sampling is the selection of participants from the population so that each member has an equal chance of being chosen (1); random allocation is the assignment of the sample’s participants to experimental or control groups by chance (1); sampling aims to produce a representative sample, whereas allocation aims to distribute participant characteristics evenly across groups to control participant variables (1).
 <!-- id: psych12a3-sed-7 -->
 
-Explanation:
+Explanation: One mark for random sampling as selection from the population, one for random allocation as assignment to groups, and one for their different purposes. Treating the two as the same process loses at least two marks.
 
 **A825.** Two separate groups are formed, one taught with the new method and one with the usual method, and their test scores are compared (1, with random allocation as an acceptable addition); each participant experiences only one condition (1); strength: no order effects/practice effects, since participants do not repeat the task (1).
 <!-- id: psych12a3-sed-8 -->
 
-Explanation:
+Explanation: A mark for describing two separate groups receiving different methods, a mark for each participant experiencing one condition only, and a mark for avoiding order effects. Describing a design where the same students try both methods is within-subjects.
 
 **A826.** B. so that findings can be generalised to the wider population
 <!-- id: psych12a3-sed-9 -->
@@ -4243,22 +4243,22 @@ Explanation: Participant variables are characteristics of individuals, such as p
 **A837.** Systematic error in the way participants are selected, so that the sample is not representative of the population [1].
 <!-- id: psych12a3-sed-20 -->
 
-Explanation:
+Explanation: The mark needs a systematic error in selection that makes the sample unrepresentative. Describing bias in how results are interpreted confuses it with researcher bias.
 
 **A838.** In a within-subjects design the same participants experience every condition of the independent variable [1]; in a between-subjects design different participants are allocated to each condition [1].
 <!-- id: psych12a3-sed-21 -->
 
-Explanation:
+Explanation: One mark per design, written as a contrast: within-subjects uses the same participants in every condition, between-subjects uses different participants per condition. Defining only one design earns one mark.
 
 **A839.** To control order effects such as practice or fatigue [1], by varying the order of conditions across participants so that order effects are spread evenly between conditions [1].
 <!-- id: psych12a3-sed-22 -->
 
-Explanation:
+Explanation: First mark: counterbalancing controls order effects such as practice or fatigue. Second mark: it varies the order of conditions so these effects are spread evenly. Saying it removes order effects entirely overstates it.
 
 **A840.** Between-subjects: participants are randomly allocated to a walking group or a sitting group, and each person completes the concentration task in one condition only [1]; within-subjects: the same participants complete the task after walking and after sitting [1]; advantage of within-subjects: fewer participants are needed because each person contributes data to both conditions [1]; disadvantage of between-subjects: individual differences may affect the groups unevenly, since each person completes only one condition [1].
 <!-- id: psych12a3-sed-23 -->
 
-Explanation:
+Explanation: Four marks: describe each design applied to the walk study, then one advantage of within-subjects and one disadvantage of between-subjects. Giving an advantage of between-subjects instead answers a different question.
 
 **A841.** B. Random sampling selects participants from a population; random allocation assigns them to conditions
 <!-- id: vce-psych12-se-c1 -->
@@ -4295,17 +4295,17 @@ Explanation: A good conclusion is based on the data, indicates whether the hypot
 **A847.** Mean = (210 + 220 + 230 + 240 + 250 + 250 + 260) ÷ 7 = 1660 ÷ 7 ≈ 237.1 ms (1); mode = 250 ms (1).
 <!-- id: psych12a3-dac-6 -->
 
-Explanation:
+Explanation: First mark: the mean, 1660 ÷ 7 ≈ 237.1 ms, with working shown. Second mark: the mode, 250 ms. Dividing by 6 instead of 7, or giving the median (240) as the mode, are the usual errors.
 
 **A848.** Qualitative data are descriptive, non-numerical information about qualities or experiences (1); quantitative data are numerical measurements that can be statistically analysed (1); examples: interview responses or observation notes (qualitative); scores on a questionnaire, time taken or number correct (quantitative) (1 for both examples).
 <!-- id: psych12a3-dac-7 -->
 
-Explanation:
+Explanation: One mark for each definition, and one for correct examples of both. Examples such as 'rating mood on a 1–10 scale' are quantitative, so classifying them as qualitative loses the example mark.
 
 **A849.** The conclusion may not be justified (1); without random allocation, participant variables (e.g. age, ability, motivation) may differ between groups and act as confounding variables (1); so the difference may not be due only to sleep deprivation and a causal conclusion cannot be confidently drawn (1).
 <!-- id: psych12a3-dac-8 -->
 
-Explanation:
+Explanation: A mark for judging the conclusion not fully justified, a mark for naming participant variables as possible confounds, and a mark for explaining that causation can't be confidently claimed. Agreeing with the conclusion loses the first mark.
 
 **A850.** D. Mode
 <!-- id: psych12a3-dac-9 -->
@@ -4395,47 +4395,47 @@ Explanation: The total is 2.00 s, and 2.00 ÷ 5 = 0.40 s. The total of 2.00 s ha
 **A867.** The extent to which the findings of a study, based on its sample, can be applied to the wider population or other settings [1].
 <!-- id: psych12a3-dac-26 -->
 
-Explanation:
+Explanation: The mark needs the extent to which findings from the sample apply to the wider population or other settings. Defining it as whether results can be repeated confuses it with reliability.
 
 **A868.** 45 ÷ 60 × 100 = 75% [1]; the number of participants who improved is numerical, so it is quantitative data [1].
 <!-- id: psych12a3-dac-27 -->
 
-Explanation:
+Explanation: First mark: 45 ÷ 60 × 100 = 75%. Second mark: the count is numerical, so quantitative. Reporting 0.75 without converting to a percentage loses the first mark.
 
 **A869.** Median = 9, the middle value of the ordered scores [1]; range = 12 − 4 = 8 [1].
 <!-- id: psych12a3-dac-28 -->
 
-Explanation:
+Explanation: One mark for the median of 9, the middle of the ordered scores. One for the range, 12 − 4 = 8. Giving the mean (8.4) as the median is a common slip.
 
 **A870.** Limitations, such as a small or non-random sample or reliance on self-report, affect how confidently the results can be interpreted [1]; stating them shows the extent to which the findings can be generalised [1]; this avoids overstating the findings or implying causation that the design cannot support [1].
 <!-- id: psych12a3-dac-29 -->
 
-Explanation:
+Explanation: Award marks for limitations affecting how results are interpreted, for showing how far findings generalise, and for avoiding overstated or causal claims. Answers that say only 'to be honest' without the effect on interpretation earn one mark.
 
 **A871.** The sample is small and specific (15 first-year university students), so the finding cannot be generalised to all adults [1]; with no control group, practice effects or other factors could explain the improvement, so caffeine cannot be confirmed as the cause [1]; a better conclusion would state that reaction times improved after caffeine in this sample of 15 students, and that further research is needed [1].
 <!-- id: psych12a3-dac-30 -->
 
-Explanation:
+Explanation: One mark per reason: the small, specific sample, and the lack of a control group. One for a reworded conclusion limited to this sample. A rewording that still says 'all adults' loses the third mark.
 
 **A872.** Difference = 18.4 − 15.1 = 3.3 [1]; the experimental group had the higher mean score [1]; suggested conclusion: the intervention was associated with higher scores in this sample of 40 students [1]; the result may not generalise beyond this one school, a limitation that should be acknowledged [1].
 <!-- id: psych12a3-dac-31 -->
 
-Explanation:
+Explanation: First mark: 18.4 − 15.1 = 3.3. Second mark: the experimental group scored higher. Third and fourth marks: a conclusion limited to this sample that names the single-school limitation. Claiming the intervention 'causes' improvement for everyone loses marks.
 
 **A873.** ‘Support’ means the data are consistent with the hypothesis [1]; ‘prove’ overstates certainty, as a single study with a limited sample cannot establish a claim beyond doubt [1].
 <!-- id: psych12a3-dac-32 -->
 
-Explanation:
+Explanation: One mark for 'support' meaning consistent with the hypothesis, one for 'prove' overstating certainty from one limited study. Saying the two words mean the same thing earns nothing.
 
 **A874.** Mean = 1860 ÷ 6 = 310 ms [1]; median = (305 + 310) ÷ 2 = 307.5 ms [1]; range = 330 − 295 = 35 ms [1].
 <!-- id: psych12a3-dac-33 -->
 
-Explanation:
+Explanation: One mark each: mean 1860 ÷ 6 = 310 ms; median (305 + 310) ÷ 2 = 307.5 ms after ordering; range 330 − 295 = 35 ms. Taking the median from the unordered list is the most common error.
 
 **A875.** Excluding participants because of their results, rather than a pre-stated criterion, biases the data and reduces validity [1]; the conclusion ignores the three excluded participants, so the findings do not reflect the whole group tested [1]; the claim that the intervention ‘works for everyone’ overgeneralises beyond the sample studied [1]; a justified conclusion would report the exclusions and limit its claims to the participants tested [1].
 <!-- id: psych12a3-dac-34 -->
 
-Explanation:
+Explanation: Four marks: excluding data by result biases it, the conclusion ignores excluded participants, 'works for everyone' overgeneralises, and a justified conclusion reports exclusions with limited claims. Answers that only criticise the wording cap at one or two marks.
 
 **A876.** B. Only the population the sample came from, and only if the sample represents it
 <!-- id: vce-psych12-da-c1 -->
@@ -4472,17 +4472,17 @@ Explanation: Researchers should replace animals with alternatives where possible
 **A882.** Informed consent must be obtained from the students and from their parents/guardians as they are under 18 (1); confidentiality and privacy of responses must be maintained, e.g. de-identified data stored securely (1); other acceptable: right to withdraw, voluntary participation, minimising distress with support available (1 for explaining how each is addressed).
 <!-- id: psych12a3-eth-6 -->
 
-Explanation:
+Explanation: A mark for informed consent including parents because students are under 18, a mark for confidentiality, and a mark for explaining how each is addressed. Omitting parental consent is the usual way to lose the first mark.
 
 **A883.** Debriefing occurs at the end of the study to ensure participants leave in the same state in which they entered (1); it explains the true aim and any deception used and answers questions (1); it checks for distress/offers support and gives participants the opportunity to withdraw their data (1).
 <!-- id: psych12a3-eth-7 -->
 
-Explanation:
+Explanation: Award marks for timing and the aim of leaving participants unharmed, explaining the true aim and any deception, and checking wellbeing and offering withdrawal of data. Answers that describe only 'telling them the results' cap at one.
 
 **A884.** Deception may be necessary because knowing the true aim could alter participants’ behaviour and invalidate the results (1); it is acceptable only if the potential benefits outweigh the risks, there is no suitable alternative, it causes no more than minimal harm, and participants are fully debriefed (1).
 <!-- id: psych12a3-eth-8 -->
 
-Explanation:
+Explanation: First mark: knowing the aim could change behaviour and invalidate results. Second mark: the conditions, such as benefits outweighing risks, minimal harm and full debriefing. Saying deception is fine whenever it's needed omits the safeguards.
 
 **A885.** B. no one, including the researcher, can link any response to the person who gave it
 <!-- id: psych12a3-eth-9 -->
@@ -4562,52 +4562,52 @@ Explanation: Researchers must report results accurately, including harmful effec
 **A900.** Anonymity means that no one, including the researcher, can link a participant to their data [1]; confidentiality means the researcher knows who the participant is but does not disclose or publish identifying information [1].
 <!-- id: psych12a3-eth-24 -->
 
-Explanation:
+Explanation: One mark per term, written as a contrast. With anonymity, no one can link a participant to their data. With confidentiality, the researcher knows identities but doesn't disclose them. Swapping the two is the common error.
 
 **A901.** Informed consent requires participants to understand what the study involves, so the statement must be clear [1]; jargon may cause misunderstanding, meaning participants could agree without fully understanding the risks and procedures [1].
 <!-- id: psych12a3-eth-25 -->
 
-Explanation:
+Explanation: First mark: informed consent depends on understanding. Second mark: jargon could mean agreeing without grasping the risks. Answers that only say jargon is 'confusing' without linking to consent earn one mark.
 
 **A902.** Tell participants that they can skip any question and withdraw at any time without penalty [1]; provide a debriefing at the end of the study that checks participants’ wellbeing [1]; give participants a list of support services, such as a counselling line [1].
 <!-- id: psych12a3-eth-26 -->
 
-Explanation:
+Explanation: One mark per step, each a concrete action such as allowing questions to be skipped, a wellbeing debrief, or support service contacts. Three steps that all restate 'the right to withdraw' count once.
 
 **A903.** Concern: the children cannot give informed consent and were not told they were being observed [1]; concern: their privacy is invaded because their behaviour is recorded without permission [1]; address the first by seeking ethics approval and consent from parents or guardians and the school, with the children’s assent where possible [1]; address the second by recording behaviour without identifying individuals and storing data securely [1].
 <!-- id: psych12a3-eth-27 -->
 
-Explanation:
+Explanation: Award a mark for each concern (consent and privacy) and a mark for a fitting fix for each. Fixes that don't address the matching concern, such as debriefing for privacy, may lose marks.
 
 **A904.** A large payment may pressure people, particularly those experiencing financial hardship, to take part even though they would otherwise decline [1]; their participation is then not free, and they may accept risks they would normally avoid [1].
 <!-- id: psych12a3-eth-28 -->
 
-Explanation:
+Explanation: First mark: a large payment can pressure people, especially those in financial need, to take part. Second mark: participation is then not freely chosen, and people may accept unusual risks. Saying payment is always unethical overstates it.
 
 **A905.** Replacement: use cell cultures or computer models where possible instead of live mice [1]; reduction: collect multiple measurements from each mouse where scientifically appropriate, so fewer mice are needed [1]; refinement: use humane anaesthetic and appropriate housing to reduce pain and distress [1].
 <!-- id: psych12a3-eth-29 -->
 
-Explanation:
+Explanation: One mark for each R with an example fitted to the mouse study. Replacement swaps animals for alternatives, reduction uses fewer animals, and refinement reduces suffering. Mixing up reduction and refinement is the usual error.
 
 **A906.** Reviewing research proposals to assess their risks, benefits and ethical acceptability [1]; approving a study, or requiring changes, before data collection begins [1]; monitoring approved research, including adverse events and any changes to procedures [1].
 <!-- id: psych12a3-eth-30 -->
 
-Explanation:
+Explanation: One mark per responsibility, such as reviewing proposals, approving or requiring changes before data collection, and monitoring approved research. Saying the committee runs the research is incorrect.
 
 **A907.** Informed consent: participants must understand the study and their right to withdraw, and agree without pressure [1]; minimising harm: questions about mood may cause distress, so the researcher should monitor wellbeing and stop if needed [1]; confidentiality: sensitive health information must be stored securely and not identifiable in reports [1]; duty of care: participants at risk should be given information about support services and referral procedures [1].
 <!-- id: psych12a3-eth-31 -->
 
-Explanation:
+Explanation: One mark per consideration, each applied to people with depression, not just named. Generic definitions without reference to this group, such as risk of distress about mood, usually earn half credit at most.
 
 **A908.** Other researchers, practitioners and the public rely on accurate reports to build knowledge and make decisions [1]; withholding unsupported results would distort the evidence base and waste participants’ contributions [1].
 <!-- id: psych12a3-eth-32 -->
 
-Explanation:
+Explanation: First mark: others rely on accurate reports to build knowledge and make decisions. Second mark: hiding results distorts the evidence base and wastes participants' contributions. Answers that only say 'it's dishonest' earn one mark.
 
 **A909.** Duty of care [1]
 <!-- id: psych12a3-eth-33 -->
 
-Explanation:
+Explanation: Duty of care earns the mark. Terms such as 'beneficence' or 'confidentiality' relate to ethics but don't name this obligation.
 
 **A910.** B. Debriefing, so participants learn the true purpose and any harm is addressed
 <!-- id: vce-psych12-et-c1 -->
@@ -4644,17 +4644,17 @@ Explanation: Repeatability — consistent results when an investigation is repea
 **A916.** Internal validity is the extent to which the results are due to the manipulation of the IV and not other factors such as confounding variables (1); external validity is the extent to which the results can be generalised to other people, settings and times (1).
 <!-- id: psych12a3-vre-6 -->
 
-Explanation:
+Explanation: One mark for internal validity as results reflecting the IV, not confounds. One for external validity as generalisation to other people, settings and times. Reversing the two definitions is the common error.
 
 **A917.** Random errors are unpredictable variations in measurement that vary in size and direction and affect precision (1); systematic errors are consistent biases in the same direction that affect accuracy (1); random errors reduced by taking repeated measurements and averaging, or using a larger sample (1); systematic errors reduced by calibrating equipment, standardising procedures, or using a control group/blinding (1).
 <!-- id: psych12a3-vre-7 -->
 
-Explanation:
+Explanation: Award a mark for defining each error type and a mark for a matching reduction method for each. Suggesting repeated measurements to fix systematic error doesn't work, because the bias is the same every time.
 
 **A918.** Threat: participant expectations/demand characteristics or placebo effect, or investigator effect (1); in a double-blind procedure neither participants nor the researcher(s) collecting data know who is in the experimental or control group (1); this reduces the influence of expectations on responses and measurement, improving validity (1).
 <!-- id: psych12a3-vre-8 -->
 
-Explanation:
+Explanation: A mark for naming a threat such as demand characteristics, a mark for describing a double-blind procedure, and a mark for explaining how it reduces expectation effects. A single-blind description loses the second mark.
 
 **A919.** A. reliability
 <!-- id: psych12a3-vre-9 -->
@@ -4749,42 +4749,42 @@ Explanation: Knowing they are being watched can make children act differently, s
 **A937.** Reliability is the extent to which a test gives consistent results [1]; a reliable test produces similar scores when the same participants are tested again under the same conditions [1].
 <!-- id: psych12a3-vre-27 -->
 
-Explanation:
+Explanation: First mark: the extent to which a test gives consistent results. Second mark: similar scores when re-tested under the same conditions. Defining reliability as measuring the right thing confuses it with validity.
 
 **A938.** A variable other than the independent variable that changes systematically with it and may affect the dependent variable, so it provides an alternative explanation for the results [1].
 <!-- id: psych12a3-vre-28 -->
 
-Explanation:
+Explanation: The mark needs a variable that changes systematically with the IV and offers an alternative explanation. A definition of any extraneous variable without the systematic link is incomplete.
 
 **A939.** External validity (generalisability) [1].
 <!-- id: psych12a3-vre-29 -->
 
-Explanation:
+Explanation: External validity earns the mark. Internal validity is about whether the IV caused the result, not whether it applies to other groups.
 
 **A940.** A pilot study tests the procedures, instructions and equipment with a small group before the main study [1]; problems such as unclear instructions or inconsistent timing are identified and corrected [1]; this leads to standardised procedures that produce more consistent results across all participants [1].
 <!-- id: psych12a3-vre-30 -->
 
-Explanation:
+Explanation: A mark for a pilot testing procedures with a small group, a mark for problems being found and fixed, and a mark for standardised procedures producing consistent results. Answers that don't link to consistency miss the reliability mark.
 
 **A941.** Standardised procedures mean all participants experience the same conditions, reducing variation caused by differences in instructions or handling [1]; this produces more consistent results that can be repeated [1].
 <!-- id: psych12a3-vre-31 -->
 
-Explanation:
+Explanation: First mark: all participants experience the same conditions, reducing variation. Second mark: results are more consistent and repeatable. Saying standardisation makes results 'correct' confuses reliability with validity.
 
 **A942.** Mean reading = 150.6 ÷ 4 = 37.65 °C [1]; mean error = 37.65 − 37.0 = +0.65 °C, so the thermometer reads too high [1]; this consistent offset in one direction is systematic error, which affects accuracy [1]; the small spread of readings (37.5–37.8 °C) shows low random error, so the thermometer is precise [1].
 <!-- id: psych12a3-vre-32 -->
 
-Explanation:
+Explanation: One mark each: mean 150.6 ÷ 4 = 37.65 °C; mean error +0.65 °C; systematic error affecting accuracy; small spread showing precision. Calling the error random because readings vary slightly loses the third mark.
 
 **A943.** Confusing wording means participants may interpret questions differently, producing inconsistent answers [1]; this lowers the reliability of the questionnaire [1]; responses may reflect confusion about the wording rather than stress, which lowers validity [1].
 <!-- id: psych12a3-vre-33 -->
 
-Explanation:
+Explanation: A mark for confusing wording causing inconsistent interpretations, a mark for this lowering reliability, and a mark for responses reflecting confusion rather than stress, lowering validity. Answers covering only one of the two terms cap at two.
 
 **A944.** Accuracy is how close a measurement is to the true value [1]; precision is how close repeated measurements are to each other, showing consistency [1].
 <!-- id: psych12a3-vre-34 -->
 
-Explanation:
+Explanation: One mark for accuracy as closeness to the true value, one for precision as closeness of repeated measurements to each other. Treating the two words as interchangeable earns nothing.
 
 **A945.** C. Reliable (consistent) but not accurate, because of a systematic error
 <!-- id: vce-psych12-vr-c1 -->
