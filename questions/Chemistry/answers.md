@@ -5580,17 +5580,17 @@ Explanation: Ethanol is hygroscopic because its hydroxyl group hydrogen bonds wi
 **A1039.** C₆H₁₂O₆(aq) → 2C₂H₅OH(aq) + 2CO₂(g); the reaction is catalysed by enzymes in yeast (anaerobic conditions).
 <!-- id: chem34a1-ffb-6 -->
 
-Explanation:
+Explanation: One mark for the balanced equation with correct states. One for naming yeast and the anaerobic conditions. Writing ethanol as C₂H₆O is accepted only if balanced, while omitting CO₂ or the coefficient of 2 loses the equation mark.
 
 **A1040.** The CO₂ released when a biofuel burns was absorbed from the atmosphere by the plants during photosynthesis, so in theory there is no net increase in atmospheric CO₂; however, fossil fuels are used in farming, fertiliser production, harvesting, transport and processing (e.g. distillation), so there is a net release of CO₂; land clearing for crops can also release CO₂.
 <!-- id: chem34a1-ffb-7 -->
 
-Explanation:
+Explanation: A mark for CO₂ released on burning having been absorbed in photosynthesis, then a mark for each specific source of net emissions, such as fossil fuel use in farming and processing or land clearing. A vague 'it still pollutes' earns nothing.
 
 **A1041.** They formed from the remains of ancient plants and marine organisms buried and subjected to heat and pressure over millions of years; they are used far faster than they are formed, so supplies cannot be replenished on a human timescale.
 <!-- id: chem34a1-ffb-8 -->
 
-Explanation:
+Explanation: First mark: formation from buried ancient organisms under heat and pressure over millions of years. Second mark: they're consumed far faster than they form. Saying they 'run out' without comparing rates misses the definition of non-renewable.
 
 **A1042.** D. Fossil fuels are used to grow, harvest and transport the crop and to make the methanol used to process it
 <!-- id: chem-1-1-c1 -->
@@ -5752,17 +5752,17 @@ Explanation: Products contain 2 + 3 = 5 O atoms; ethanol supplies 1, so 4 O atom
 **A1073.** 2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l) ΔH = −5748 kJ mol⁻¹ (or C₄H₁₀(g) + 13/2 O₂(g) → 4CO₂(g) + 5H₂O(l) ΔH = −2874 kJ mol⁻¹); correct formulas, balancing and states; ΔH sign and value consistent with the coefficients.
 <!-- id: chem34a1-cte-6 -->
 
-Explanation:
+Explanation: One mark for correct formulas, balancing and states, with water as a liquid at SLC. One for a ΔH value consistent with the coefficients: −5748 kJ for 2 mol butane. Keeping −2874 with doubled coefficients is the commonest error.
 
 **A1074.** n(CH₃OH) = 80.0 ÷ 32.0 = 2.50 mol; energy = 2.50 × 726 = 1815 kJ ≈ 1.82 × 10³ kJ released.
 <!-- id: chem34a1-cte-7 -->
 
-Explanation:
+Explanation: First mark: n = 80.0 ÷ 32.0 = 2.50 mol. Second mark: 2.50 × 726 = 1.82 × 10³ kJ released. Using a molar mass of 31 or 33, or reporting the answer as negative 'energy released', loses marks.
 
 **A1075.** At SLC (25 °C, 100 kPa) water is a liquid, so the standard value refers to liquid water; if water were formed as a gas, less energy would be released because energy is absorbed when water vaporises, so |ΔH| would be smaller (less negative).
 <!-- id: chem34a1-cte-8 -->
 
-Explanation:
+Explanation: One mark for water being liquid at SLC (25 °C, 100 kPa). One for predicting a smaller magnitude for gaseous water because vaporisation absorbs energy. Predicting a larger magnitude reverses the reasoning.
 
 **A1076.** C. 17
 <!-- id: chem-1-2-c1 -->
@@ -5924,17 +5924,17 @@ Explanation: Energy must be absorbed to break bonds (endothermic) and is release
 **A1107.** Axes: enthalpy (vertical) against reaction progress (horizontal); reactants CH₄(g) + 2O₂(g) on a higher level, products CO₂(g) + 2H₂O(l) 890 kJ mol⁻¹ lower, with a hump between labelled transition state; Ea arrow from reactants to top of hump (250 kJ mol⁻¹) and ΔH arrow from reactants down to products; Ea(reverse) = 250 + 890 = 1140 kJ mol⁻¹.
 <!-- id: chem34a1-eep-6 -->
 
-Explanation:
+Explanation: A mark for the axes and the reactant and product levels 890 kJ apart, a mark for labelled Ea and ΔH arrows, and a mark for Ea(reverse) = 250 + 890 = 1140 kJ mol⁻¹. Drawing products above reactants shows an endothermic profile and loses marks.
 
 **A1108.** The reaction has a high activation energy, so at room temperature very few collisions between CH₄ and O₂ have enough energy to break the reactant bonds; a spark or flame provides enough energy to overcome Ea, after which the energy released sustains the reaction.
 <!-- id: chem34a1-eep-7 -->
 
-Explanation:
+Explanation: First mark: Ea is high, so few collisions at room temperature have enough energy. Second mark: a spark supplies the energy, and the heat released then sustains the reaction. Saying the reaction is 'endothermic at first' is wrong.
 
 **A1109.** Energy absorbed breaking bonds = 2(436) + 498 = 1370 kJ; energy released forming bonds = 4 × 463 = 1852 kJ; ΔH = 1370 − 1852 = −482 kJ mol⁻¹ (exothermic).
 <!-- id: chem34a1-eep-8 -->
 
-Explanation:
+Explanation: One mark for bonds broken, 2(436) + 498 = 1370 kJ. One for bonds formed, 4 × 463 = 1852 kJ. One for ΔH = −482 kJ mol⁻¹. Counting only two O–H bonds, or subtracting in the wrong order, gives the wrong sign.
 
 **A1110.** B. 16.9 L
 <!-- id: chem34a1-gse-1 -->
@@ -5964,17 +5964,17 @@ Explanation: Energy from octane = 1000 × 47.9 = 47 900 kJ; mass of ethanol = 47
 **A1115.** n(C₃H₈) = 450 ÷ 44.0 = 10.2 mol; (a) energy = 10.2 × 2220 = 2.27 × 10⁴ kJ; (b) n(CO₂) = 3 × 10.2 = 30.7 mol, V = 30.7 × 24.8 = 761 L (7.61 × 10² L).
 <!-- id: chem34a1-gse-6 -->
 
-Explanation:
+Explanation: A mark for n(C₃H₈) = 450 ÷ 44.0 = 10.2 mol, a mark for energy 2.27 × 10⁴ kJ, and a mark for V(CO₂) = 3 × 10.2 × 24.8 = 761 L. Forgetting the 3:1 mole ratio for CO₂ is the usual slip.
 
 **A1116.** n(CH₄) = 5.00 ÷ 24.8 = 0.202 mol; energy released = 0.202 × 890 = 179 kJ; energy transferred = 0.650 × 179 = 117 kJ.
 <!-- id: chem34a1-gse-7 -->
 
-Explanation:
+Explanation: One mark each: n = 5.00 ÷ 24.8 = 0.202 mol; energy = 0.202 × 890 = 179 kJ; transferred = 0.650 × 179 = 117 kJ. Using 22.4 L mol⁻¹ (STP) instead of 24.8 at SLC loses the first mark.
 
 **A1117.** H₂: (1 ÷ 24.8) × 286 = 11.5 kJ L⁻¹; CH₄: (1 ÷ 24.8) × 890 = 35.9 kJ L⁻¹; hydrogen releases about one-third the energy per litre, so it must be compressed to high pressure or liquefied at very low temperature to store useful amounts, which costs energy and needs strong tanks.
 <!-- id: chem34a1-gse-8 -->
 
-Explanation:
+Explanation: A mark for each energy per litre (11.5 and 35.9 kJ L⁻¹) and a mark for a storage implication such as compression or liquefaction. Comparing per gram instead of per litre answers a different question.
 
 **A1118.** 359 kJ
 <!-- id: chem-1-3-c1 -->
@@ -6136,17 +6136,17 @@ Explanation: Energy = 8.62 × 5.80 = 50.0 kJ; per gram = 50.0 ÷ 1.20 = 41.7 kJ 
 **A1149.** Energy released = 420 × 13.6 = 5712 J = 5.71 kJ; n(H₂O) = n(H⁺) = 0.1000 L × 1.00 M = 0.100 mol; ΔH = −5.71 ÷ 0.100 = −57.1 kJ mol⁻¹ (negative sign because exothermic).
 <!-- id: chem34a1-cal-6 -->
 
-Explanation:
+Explanation: One mark for energy = 420 × 13.6 = 5.71 kJ, one for n(H₂O) = 0.100 mol, and one for ΔH = −57.1 kJ mol⁻¹ with the negative sign. Using 0.200 L total volume to find moles doubles the mole count and halves ΔH.
 
 **A1150.** The calibration factor is the energy needed to raise the temperature of the calorimeter and its contents by 1 °C; changing the volume of water changes the total heat capacity, so the old calibration factor no longer applies.
 <!-- id: chem34a1-cal-7 -->
 
-Explanation:
+Explanation: First mark: the calibration factor is the energy needed to raise the calorimeter and contents by 1 °C. Second mark: changing the water volume changes this total heat capacity. Saying only 'conditions changed' is too vague.
 
 **A1151.** Extrapolate the cooling section of the graph back to the time the reaction (or heating) began and take ΔT as the difference between this extrapolated temperature and the initial temperature; this corrects for heat lost to the surroundings while the temperature was rising.
 <!-- id: chem34a1-cal-8 -->
 
-Explanation:
+Explanation: One mark for extrapolating the cooling line back to the start time to find the maximum temperature. One for explaining that this corrects for heat lost while the temperature rose. Using the raw peak value loses the first mark.
 
 **A1152.** −961 kJ/mol; heat is lost to the surroundings and the container, and combustion may be incomplete.
 <!-- id: chem-1-4-c1 -->
@@ -6185,17 +6185,17 @@ Explanation: As an oxidising agent Fe²⁺ gains electrons (reduced to Fe); as a
 **A1158.** Blue colour fades and a brown/pink solid (copper) forms; zinc dissolves and the mixture warms; oxidation: Zn(s) → Zn²⁺(aq) + 2e⁻; reduction: Cu²⁺(aq) + 2e⁻ → Cu(s); overall: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).
 <!-- id: chem34a1-ecs-6 -->
 
-Explanation:
+Explanation: A mark for observations (blue fading, brown solid forming), a mark for both half-equations, and a mark for the overall equation. Swapping which species is oxidised, or leaving electrons in the overall equation, loses marks.
 
 **A1159.** Y < X < Z; X reduces Y²⁺ so X is a stronger reducing agent than Y; Z reduces X²⁺ so Z is stronger than X; consistent with Y not reducing Z²⁺.
 <!-- id: chem34a1-ecs-7 -->
 
-Explanation:
+Explanation: First mark: the order Y < X < Z. Second mark: justification from each displacement result. Writing the order without linking it to the reactions earns only one mark.
 
 **A1160.** Br₂ is above I⁻ in the series (+1.09 V > +0.54 V), so Br₂ is a stronger oxidising agent than I₂ and reacts: Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq); Br₂ is below Cl₂ (+1.09 V < +1.36 V), so it is not strong enough to oxidise Cl⁻.
 <!-- id: chem34a1-ecs-8 -->
 
-Explanation:
+Explanation: One mark for Br₂ being above I⁻ and so able to oxidise it, with the equation or E° comparison. One for Br₂ being below Cl₂ and so unable to oxidise Cl⁻. Comparing Br₂ with I₂ rather than with I⁻ misapplies the series.
 
 **A1161.** C. Copper
 <!-- id: chem-2-1-c1 -->
@@ -6232,17 +6232,17 @@ Explanation: E° values apply only under standard conditions (1 M, 25 °C, 100 k
 **A1167.** Anode: magnesium, negative electrode; anode: Mg(s) → Mg²⁺(aq) + 2e⁻; cathode (carbon, positive): Fe³⁺(aq) + e⁻ → Fe²⁺(aq); E°cell = 0.77 − (−2.37) = 3.14 V.
 <!-- id: chem34a1-gc-6 -->
 
-Explanation:
+Explanation: Award a mark for Mg as the negative anode, a mark for each half-equation, and a mark for E°cell = 0.77 − (−2.37) = 3.14 V. Calling the anode positive, as in electrolysis, is the commonest error in galvanic cells.
 
 **A1168.** If mixed, electrons would transfer directly between the reactants and the chemical energy would be released as heat; separating them forces electrons to travel through an external circuit, so chemical energy is converted into electrical energy.
 <!-- id: chem34a1-gc-7 -->
 
-Explanation:
+Explanation: First mark: mixed reactants transfer electrons directly, releasing heat. Second mark: separating them forces electrons through an external circuit, producing electrical energy. Saying they would 'explode' or 'cancel out' isn't the reason.
 
 **A1169.** The zinc anode loses mass because Zn is oxidised to Zn²⁺ which goes into solution; the copper cathode gains mass because Cu²⁺ is reduced and deposited as Cu; the blue colour of the Cu²⁺ solution fades as Cu²⁺ concentration decreases.
 <!-- id: chem34a1-gc-8 -->
 
-Explanation:
+Explanation: One mark each: zinc anode loses mass by oxidation, copper cathode gains mass by Cu²⁺ reduction, and the blue colour fades as [Cu²⁺] falls. Stating the changes without the redox explanation caps at half marks.
 
 **A1170.** B. Zn(s) + 2Ag⁺(aq) → Zn²⁺(aq) + 2Ag(s), 1.56 V
 <!-- id: chem-2-2-c1 -->
@@ -6279,17 +6279,17 @@ Explanation: Methanol is oxidised at the anode. Balance C, then O with H₂O, th
 **A1176.** Advantages: higher energy efficiency because chemical energy converts directly to electrical energy (avoiding heat → mechanical → electrical steps); only product is water, so no CO₂ or other pollutants at point of use; quiet with no moving parts; disadvantage: hydrogen is expensive and difficult to store/transport, catalysts such as platinum are costly, or most hydrogen is currently made from fossil fuels.
 <!-- id: chem34a1-fc-6 -->
 
-Explanation:
+Explanation: Two marks for two distinct advantages, such as higher efficiency and no CO₂ at the point of use. One for a valid disadvantage. Claiming fuel cells produce no emissions anywhere ignores how most hydrogen is currently made.
 
 **A1177.** Anode: CH₄(g) + 2H₂O(l) → CO₂(g) + 8H⁺(aq) + 8e⁻; cathode: O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l) (×2); overall: CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l).
 <!-- id: chem34a1-fc-7 -->
 
-Explanation:
+Explanation: One mark for each half-equation in acid, balanced for atoms and charge, and one for the overall equation. Using OH⁻ in an acidic cell, or leaving H⁺ and electrons in the overall equation, loses marks.
 
 **A1178.** H⁺ ions are produced at the anode (H₂ → 2H⁺ + 2e⁻) and consumed at the cathode (O₂ + 4H⁺ + 4e⁻ → 2H₂O), so they migrate through the electrolyte from anode to cathode; this completes the circuit and maintains charge balance as electrons flow externally.
 <!-- id: chem34a1-fc-8 -->
 
-Explanation:
+Explanation: First mark: H⁺ forms at the anode and is consumed at the cathode, so it moves anode to cathode. Second mark: this completes the circuit and keeps charge balanced. Saying electrons travel through the electrolyte is a common misconception.
 
 **A1179.** B. CH₃OH(l) + H₂O(l) → CO₂(g) + 6H⁺(aq) + 6e⁻
 <!-- id: chem-2-3-c1 -->
@@ -6326,17 +6326,17 @@ Explanation: Ammonia liquefies at about −33 °C or under moderate pressure, ma
 **A1185.** Water is electrolysed using electricity from renewable sources such as solar or wind; 2H₂O(l) → 2H₂(g) + O₂(g); the process uses renewable energy and an abundant feedstock (water), produces no CO₂, and using the hydrogen in a fuel cell regenerates water, so the cycle does not deplete resources or add greenhouse gases.
 <!-- id: chem34a1-ghs-6 -->
 
-Explanation:
+Explanation: A mark for electrolysis of water using renewable electricity, a mark for the balanced equation, and a mark for explaining sustainability through renewable inputs and no CO₂. Omitting the renewable source makes it ordinary electrolysis, not green hydrogen.
 
 **A1186.** An energy source occurs naturally and can be harvested directly, e.g. solar energy from the Sun; an energy carrier stores and transports energy produced from a source, e.g. hydrogen must be manufactured (by electrolysis using solar power) and releases that energy later in a fuel cell.
 <!-- id: chem34a1-ghs-7 -->
 
-Explanation:
+Explanation: One mark for an energy source occurring naturally, with solar as the example. One for an energy carrier storing energy made from a source, with hydrogen as the example. Calling hydrogen a source because it burns loses the second mark.
 
 **A1187.** Blue hydrogen lowers CO₂ emissions compared with grey hydrogen because much of the CO₂ is captured and stored underground; however, it still relies on a finite fossil fuel (natural gas), capture is not 100% efficient and methane leaks during extraction add greenhouse gases; therefore it is less sustainable than green hydrogen, though it may be a transitional option while renewable capacity grows.
 <!-- id: chem34a1-ghs-8 -->
 
-Explanation:
+Explanation: Award a mark for lower emissions than grey hydrogen, a mark for the remaining problems (finite gas, incomplete capture, methane leaks), and a mark for a judgement. A one-sided answer with no conclusion can't earn the evaluation mark.
 
 **A1188.** A. 42%
 <!-- id: chem-2-4-c1 -->
@@ -6500,17 +6500,17 @@ Explanation: Compressing a gas increases the number of particles per unit volume
 **A1219.** Coal dust has a much larger surface area exposed to oxygen than a lump of the same mass; this greatly increases the frequency of collisions between carbon and O₂ molecules, so the reaction rate is so high that energy is released almost instantly, producing an explosion.
 <!-- id: chem34a1-ctr-6 -->
 
-Explanation:
+Explanation: First mark: dust has far larger surface area exposed to oxygen. Second mark: collision frequency rises so sharply that energy is released almost instantly. Saying dust has a lower activation energy is wrong.
 
 **A1220.** Experiment 2 has a steeper initial gradient (faster rate) because the higher HCl concentration increases collision frequency; it levels off sooner; it reaches the same final volume of H₂ because magnesium is the limiting reactant and the same amount is used in both.
 <!-- id: chem34a1-ctr-7 -->
 
-Explanation:
+Explanation: One mark for the steeper initial gradient from more frequent collisions, one for levelling off sooner, and one for the same final volume because Mg is limiting. Predicting double the gas volume is the classic error.
 
 **A1221.** Spoilage involves chemical (enzyme-catalysed and microbial) reactions; at lower temperature particles have less kinetic energy, so fewer collisions have energy ≥ activation energy and collisions are less frequent, so the rate of spoilage reactions decreases.
 <!-- id: chem34a1-ctr-8 -->
 
-Explanation:
+Explanation: First mark: spoilage is a set of chemical and microbial reactions. Second mark: lower temperature means fewer collisions with energy above Ea and less frequent collisions, so rate falls. Saying cold 'kills bacteria' is inaccurate.
 
 **A1222.** D. A much larger proportion of collisions have energy equal to or greater than the activation energy
 <!-- id: chem-3-1-c1 -->
@@ -6672,17 +6672,17 @@ Explanation: The solid metals are in a different phase from the gaseous reactant
 **A1253.** Axes: number of particles (vertical) against kinetic energy (horizontal); curve starts at origin, rises to a peak and has a long tail that approaches but never reaches zero; the T₂ curve is lower and broader with its peak shifted to the right, with the same area; with Ea marked, the area to the right of Ea is much larger at T₂, so a greater proportion of collisions are successful and the rate increases.
 <!-- id: chem34a1-mbc-6 -->
 
-Explanation:
+Explanation: A mark for correct axes and curve shape, a mark for the T₂ curve being lower, broader and shifted right with equal area, and a mark for the larger area beyond Ea at T₂. Drawing a taller T₂ peak is a common error.
 
 **A1254.** A catalyst lowers the activation energy, so the Ea line moves to the left and the area under the curve beyond Ea increases, meaning more particles can react; the curve depends only on temperature (the energy distribution of the particles), which a catalyst does not change.
 <!-- id: chem34a1-mbc-7 -->
 
-Explanation:
+Explanation: One mark for the Ea line moving left, increasing the area beyond it. One for explaining that the curve depends only on temperature, which a catalyst doesn't change. Redrawing the curve shifted right confuses a catalyst with heating.
 
 **A1255.** MnO₂ is a catalyst that provides an alternative pathway with lower activation energy, so more collisions are successful and O₂ is produced rapidly (bubbling); because it is regenerated at the end of the reaction, its mass is unchanged; it is a heterogeneous catalyst (solid catalyst with aqueous reactant).
 <!-- id: chem34a1-mbc-8 -->
 
-Explanation:
+Explanation: Award a mark for the lower-Ea alternative pathway explaining fast bubbling, a mark for the unchanged mass showing it's regenerated, and a mark for heterogeneous. Calling MnO₂ a reactant contradicts the recovered mass.
 
 **A1256.** C. Leaving the curve unchanged and moving the activation-energy line to a lower energy
 <!-- id: chem-3-2-c1 -->
@@ -6844,17 +6844,17 @@ Explanation: A very large K means the equilibrium position lies far to the right
 **A1287.** n(H₂) reacted = n(I₂) reacted = 0.780/2 = 0.390 mol, so 0.110 mol of each remains; equilibrium concentrations: [H₂] = [I₂] = 0.110/2.00 = 0.0550 M, [HI] = 0.780/2.00 = 0.390 M; K = [HI]²/([H₂][I₂]) = 0.390²/(0.0550 × 0.0550) = 50.3 (no units, as the mole totals on each side are equal).
 <!-- id: chem34a2-eq-6 -->
 
-Explanation:
+Explanation: One mark for 0.390 mol of each reactant used and 0.110 mol left, one for concentrations from dividing by 2.00 L, and one for K = 0.390² ÷ (0.0550)² = 50.3. Forgetting the 2:1 ratio for HI or using moles instead of concentrations loses marks.
 
 **A1288.** Q = [N₂O₄]/[NO₂]² = 0.50/(0.20)² = 12.5 M⁻¹; Q > K (12.5 > 6.0), so the system is not at equilibrium; net reverse reaction occurs, so [NO₂] increases (and [N₂O₄] decreases) until Q = K.
 <!-- id: chem34a2-eq-7 -->
 
-Explanation:
+Explanation: First mark: Q = 0.50 ÷ (0.20)² = 12.5 M⁻¹. Second mark: Q > K, so not at equilibrium. Third mark: net reverse reaction, so [NO₂] increases. Forgetting to square [NO₂] is the usual error.
 
 **A1289.** In a closed system the forward and reverse reactions continue to occur at equal rates, so the concentrations of reactants and products stay constant (no net change), even though particles are still reacting; only a change in temperature changes the value of K.
 <!-- id: chem34a2-eq-8 -->
 
-Explanation:
+Explanation: One mark for forward and reverse reactions continuing at equal rates with constant concentrations in a closed system. One for temperature being the only factor changing K. Saying concentrations are equal confuses constant with equal.
 
 **A1290.** K ≈ 0.051 M
 <!-- id: chem-3-3-c1 -->
@@ -7016,17 +7016,17 @@ Explanation: Only [SO₃] shows an instantaneous jump, which indicates SO₃ was
 **A1321.** Decreasing volume increases the concentrations of all gases (increases pressure); by Le Chatelier's principle the system partially opposes this by shifting to the side with fewer gas particles, i.e. forward (3 mol → 1 mol); so the yield of methanol increases; K is unchanged because temperature is constant.
 <!-- id: chem34a2-lc-6 -->
 
-Explanation:
+Explanation: A mark for raised concentrations of all gases, a mark for the shift to fewer gas particles (3 → 1), and a mark for K staying constant at fixed temperature. Saying K increases because yield rose is the classic error.
 
 **A1322.** Dilution halves every concentration, so Q = [FeSCN²⁺]/([Fe³⁺][SCN⁻]) becomes (½)/(½ × ½) = 2 × the original value, i.e. Q > K; the net reverse reaction occurs (towards the side with more particles in solution) until Q = K; the solution becomes paler red, both due to dilution and to some FeSCN²⁺ converting back to Fe³⁺ and SCN⁻.
 <!-- id: chem34a2-lc-7 -->
 
-Explanation:
+Explanation: One mark for showing Q doubles on dilution so Q > K, one for the net reverse reaction, and one for the paler colour from both dilution and the shift. Stating the shift without the reaction quotient argument ignores the instruction.
 
 **A1323.** There is no sudden vertical jump in any concentration at the moment of change; [NH₃] gradually decreases while [N₂] and [H₂] gradually increase (the changes in N₂ : H₂ : NH₃ are in the ratio 1 : 3 : 2) until new constant (horizontal) values are reached; K decreases because the reverse (endothermic) reaction is favoured at higher temperature.
 <!-- id: chem34a2-lc-8 -->
 
-Explanation:
+Explanation: Award a mark for no sudden jumps at the moment of change, a mark for gradual changes in the 1:3:2 ratio with new plateaus, and a mark for K decreasing. Drawing vertical jumps, as for a concentration change, is the common error.
 
 **A1324.** C. Lower temperatures would give a higher yield, but the rate would be too slow to be economical.
 <!-- id: chem34a2-ind-1 -->
@@ -7056,17 +7056,17 @@ Explanation: Higher temperature increases the proportion of successful collision
 **A1329.** Lower temperature would favour a higher equilibrium yield (exothermic forward reaction) but the rate would be too slow, so a moderate temperature with a catalyst gives an acceptable rate; high pressure increases both rate (more frequent collisions) and yield (shift to fewer gas particles, 3 mol → 1 mol); pressure is not raised further because of the energy cost of compression and the cost and safety risk of stronger equipment.
 <!-- id: chem34a2-ind-6 -->
 
-Explanation:
+Explanation: One mark for the temperature trade-off between yield and rate, with a catalyst. One for high pressure raising rate and yield. One for the cost and safety limits on pressure. Treating temperature and pressure as having the same trade-off loses marks.
 
 **A1330.** n(N₂) = 10.0 × 10⁶ g / 28.0 g mol⁻¹ = 3.57 × 10⁵ mol; n(NH₃) theoretical = 2 × 3.57 × 10⁵ = 7.14 × 10⁵ mol, mass = 7.14 × 10⁵ × 17.0 = 1.21 × 10⁷ g (12.1 t); percentage yield = 2.50/12.1 × 100 = 20.6%.
 <!-- id: chem34a2-ind-7 -->
 
-Explanation:
+Explanation: A mark for n(N₂) = 3.57 × 10⁵ mol, a mark for theoretical NH₃ of 12.1 t using the 1:2 ratio, and a mark for 20.6%. Forgetting to convert tonnes to grams consistently, or skipping the 2:1 ratio, gives the wrong yield.
 
 **A1331.** A catalyst lowers the activation energy, so an acceptable rate can be reached at a lower temperature; this means less energy (often from fossil fuels) is needed for heating, reducing costs and CO₂ emissions; a catalyst is also not consumed, so it can be reused.
 <!-- id: chem34a2-ind-8 -->
 
-Explanation:
+Explanation: First mark: a catalyst lowers Ea, allowing an acceptable rate at lower temperature. Second mark: less heating means less energy use and fewer emissions. Saying a catalyst increases yield is wrong and loses the first mark.
 
 **A1332.** B. Does not change, because the concentrations of the reacting gases are unchanged
 <!-- id: chem-3-4-c1 -->
@@ -7230,17 +7230,17 @@ Explanation: An electrolytic cell converts electrical energy into chemical energ
 **A1363.** Cathode: 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq) (water, −0.83 V, is a stronger oxidant than K⁺, −2.93 V); anode: 2I⁻(aq) → I₂(aq) + 2e⁻ (I⁻ is a stronger reductant than H₂O, since I₂/I⁻ at +0.54 V is below O₂/H₂O at +1.23 V); overall: 2I⁻(aq) + 2H₂O(l) → I₂(aq) + H₂(g) + 2OH⁻(aq); observations: bubbles of colourless gas at the cathode (pH rises there), brown/yellow colour forming around the anode.
 <!-- id: chem34a2-ely-6 -->
 
-Explanation:
+Explanation: One mark for each half-equation with an E° justification, one for the overall equation, and one for an observation at each electrode. Writing K⁺ reduced to potassium at the cathode ignores that water is the stronger oxidant.
 
 **A1364.** In aqueous solution water is a much stronger oxidant than Na⁺ (E° −0.83 V vs −2.71 V), so water would be reduced to H₂ at the cathode instead of Na⁺; in addition, any sodium formed would react vigorously with water; in molten NaCl there is no water, so Na⁺ is the only species that can be reduced.
 <!-- id: chem34a2-ely-7 -->
 
-Explanation:
+Explanation: First mark: water is a stronger oxidant than Na⁺ in solution, so H₂ forms instead. Second mark: molten NaCl has no water, so Na⁺ is reduced. Mentioning only sodium's reaction with water gives a partial answer.
 
 **A1365.** The spoon is the cathode, connected to the negative terminal; a silver anode is connected to the positive terminal, with AgNO₃(aq) (a solution of Ag⁺) as the electrolyte; cathode: Ag⁺(aq) + e⁻ → Ag(s); anode: Ag(s) → Ag⁺(aq) + e⁻, which replaces the Ag⁺ removed so [Ag⁺] stays constant.
 <!-- id: chem34a2-ely-8 -->
 
-Explanation:
+Explanation: A mark for the spoon as the negative cathode, a mark for the silver anode and Ag⁺ electrolyte, and a mark for both half-equations. Making the spoon the anode would dissolve it instead of plating it.
 
 **A1366.** C. Hydrogen gas at the cathode; iodine at the anode
 <!-- id: chem-4-1-c1 -->
@@ -7402,17 +7402,17 @@ Explanation: n(e⁻) = 3 × 0.500 = 1.50 mol; Q = 1.50 × 96 500 = 1.45 × 10⁵
 **A1397.** Q = It = 3.50 × (45.0 × 60) = 9.45 × 10³ C; n(e⁻) = 9450/96 500 = 0.0979 mol; n(Cr) = 0.0979/3 = 0.0326 mol (Cr³⁺ + 3e⁻ → Cr); m(Cr) = 0.0326 × 52.0 = 1.70 g.
 <!-- id: chem34a2-far-6 -->
 
-Explanation:
+Explanation: One mark for Q = 3.50 × 2700 = 9.45 × 10³ C, one for n(e⁻) and the 3:1 ratio giving n(Cr) = 0.0326 mol, and one for 1.70 g. Using minutes instead of seconds, or ignoring the three electrons per Cr³⁺, are the usual errors.
 
 **A1398.** Q = 0.500 × 1930 = 965 C; n(e⁻) = 965/96 500 = 0.0100 mol; n(Ni) = 0.300/58.7 = 0.00511 mol; ratio n(e⁻) : n(Ni) = 0.0100/0.00511 ≈ 2, so the ion is Ni²⁺.
 <!-- id: chem34a2-far-7 -->
 
-Explanation:
+Explanation: Award a mark for Q = 965 C and n(e⁻) = 0.0100 mol, a mark for n(Ni) = 0.00511 mol, and a mark for the ratio of about 2, giving Ni²⁺. Using 58.7 for the charge calculation without the mole ratio skips the logic.
 
 **A1399.** Q = 5.00 × (2.00 × 3600) = 3.60 × 10⁴ C; n(e⁻) = 36 000/96 500 = 0.373 mol; 2Cl⁻ → Cl₂ + 2e⁻ so n(Cl₂) = 0.373/2 = 0.187 mol; V = 0.187 × 24.8 = 4.63 L.
 <!-- id: chem34a2-far-8 -->
 
-Explanation:
+Explanation: One mark for Q = 5.00 × 7200 = 3.60 × 10⁴ C and n(e⁻) = 0.373 mol, one for halving to n(Cl₂) = 0.187 mol, and one for V = 4.63 L at 24.8 L mol⁻¹. Forgetting that two electrons form each Cl₂ doubles the answer.
 
 **A1400.** About 19.9 minutes (1.19 × 10³ s)
 <!-- id: chem-4-2-c1 -->
@@ -7574,17 +7574,17 @@ Explanation: Over many cycles, unwanted side reactions (e.g. electrolyte breakdo
 **A1431.** (a) C₆(s) + Li⁺ + e⁻ → LiC₆(s); (b) the negative terminal of the charger; during recharge reduction occurs at the graphite electrode (it is the cathode), so it must be supplied with electrons from the negative terminal (it remains the negative electrode of the cell).
 <!-- id: chem34a2-bat-6 -->
 
-Explanation:
+Explanation: Part (a) earns a mark for the reverse of the discharge anode reaction. Part (b) needs the negative terminal and the reason: reduction happens at graphite on recharge, so it must receive electrons. Connecting it to the positive terminal reverses the process.
 
 **A1432.** 2PbSO₄(s) + 2H₂O(l) → Pb(s) + PbO₂(s) + 4H⁺(aq) + 2SO₄²⁻(aq); PbSO₄ at the positive electrode is oxidised (Pb from +2 to +4 in PbO₂); PbSO₄ at the negative electrode is reduced (Pb from +2 to 0).
 <!-- id: chem34a2-bat-7 -->
 
-Explanation:
+Explanation: A mark for the balanced overall recharge equation, then a mark for each species correctly identified with its oxidation number change: PbSO₄ oxidised to PbO₂, PbSO₄ reduced to Pb. Writing the discharge equation instead loses the first mark.
 
 **A1433.** Lithium is a very strong reductant (Li⁺/Li E° = −3.04 V) and would react with water to produce H₂ gas, and water would be reduced/oxidised in preference at the high cell voltage; safety concern: the organic electrolyte is flammable, so overcharging, damage or overheating can lead to thermal runaway and fire.
 <!-- id: chem34a2-bat-8 -->
 
-Explanation:
+Explanation: First mark: lithium is a very strong reductant that would react with water, which would also be electrolysed at that voltage. Second mark: a valid safety concern such as flammable electrolyte causing thermal runaway. Naming only 'it can explode' without a cause is too vague.
 
 **A1434.** A. The cathode, connected to the negative terminal of the charger
 <!-- id: chem-4-3-c1 -->
@@ -7880,17 +7880,17 @@ Explanation: The longest chain containing the double bond has 4 carbons. Numberi
 **A1491.** (a) CH₃CH₂CH(CH₃)CH₂COOH (carbon 1 is the carboxyl carbon, methyl on carbon 3); (b) CH₂ClCHClCH₃.
 <!-- id: chem34a2-nom-6 -->
 
-Explanation:
+Explanation: One mark per formula. In (a) numbering starts at the carboxyl carbon, so the methyl sits on carbon 3. In (b) the chlorines are on adjacent carbons 1 and 2. Numbering (a) from the methyl end is the usual error.
 
 **A1492.** The name does not use the longest carbon chain: an ethyl group on carbon 2 of butane extends the main chain to 5 carbons; drawing it as CH₃CH(CH₂CH₃)CH₂CH₃ shows the longest chain is 5 carbons with a methyl on carbon 3, so the correct name is 3-methylpentane.
 <!-- id: chem34a2-nom-7 -->
 
-Explanation:
+Explanation: First mark: explain that the name doesn't use the longest chain, since the ethyl branch extends it to five carbons. Second mark: 3-methylpentane. Giving 2-methylpentane suggests the structure was redrawn incorrectly.
 
 **A1493.** Propyl butanoate; CH₃CH₂CH₂COOCH₂CH₂CH₃.
 <!-- id: chem34a2-nom-8 -->
 
-Explanation:
+Explanation: One mark for propyl butanoate, naming the alcohol part first. One for the formula with the acid's carbonyl in the right place. Writing butyl propanoate reverses the parts and loses both marks.
 
 **A1494.** B. 4-methylpentan-2-ol
 <!-- id: chem-5-1-c1 -->
@@ -8052,17 +8052,17 @@ Explanation: Chlorine can be on an end carbon (1-chloropropane) or the middle ca
 **A1525.** There is no rotation about a carbon–carbon double bond, so groups attached to the double-bond carbons are fixed in position; in but-2-ene each double-bond carbon has two different groups (H and CH₃), so the CH₃ groups can be on the same side (cis) or opposite sides (trans); in propene one double-bond carbon has two identical H atoms, so swapping them gives the same molecule and no cis–trans isomers exist.
 <!-- id: chem34a2-iso-6 -->
 
-Explanation:
+Explanation: Award a mark for no rotation about C=C, a mark for but-2-ene having two different groups on each double-bond carbon, and a mark for propene's carbon with two identical H atoms. Saying propene is 'too small' gives no chemical reason.
 
 **A1526.** Butan-1-ol, butan-2-ol, 2-methylpropan-1-ol and 2-methylpropan-2-ol; butan-2-ol is chiral because carbon 2 is bonded to four different groups (H, OH, CH₃, C₂H₅).
 <!-- id: chem34a2-iso-7 -->
 
-Explanation:
+Explanation: Two marks for all four isomers correctly named (one mark for three). One mark for butan-2-ol being chiral, with its four different groups. Including ethers such as diethyl ether answers outside the question, which asks for alcohols.
 
 **A1527.** Biological receptors and enzymes are themselves chiral, so only one enantiomer may fit the active site and produce the desired effect; the other enantiomer may be inactive (wasting material) or cause harmful side effects, as in the case of thalidomide.
 <!-- id: chem34a2-iso-8 -->
 
-Explanation:
+Explanation: First mark: receptors and enzymes are chiral, so only one enantiomer may fit. Second mark: the other may be inactive or harmful, with an example such as thalidomide. Saying enantiomers have different formulas is wrong.
 
 **A1528.** D. 4 isomers; 1 is chiral
 <!-- id: chem-5-2-c1 -->
@@ -8224,17 +8224,17 @@ Explanation: Alkanes are saturated, so they undergo substitution, not addition: 
 **A1559.** CH₃COOH(l) + CH₃OH(l) ⇌ CH₃COOCH₃(l) + H₂O(l); product is methyl ethanoate; conditions: a few drops of concentrated H₂SO₄ as a catalyst and heating under reflux.
 <!-- id: chem34a2-rxn-6 -->
 
-Explanation:
+Explanation: A mark for the balanced equation with semi-structural formulas, a mark for naming methyl ethanoate, and a mark for concentrated H₂SO₄ and heating under reflux. Calling it ethyl methanoate reverses the parts.
 
 **A1560.** CH₃CH₂Cl + NH₃ → CH₃CH₂NH₂ + HCl; the product is ethanamine; this is a substitution reaction (the Cl atom is replaced by –NH₂).
 <!-- id: chem34a2-rxn-7 -->
 
-Explanation:
+Explanation: One mark for the balanced equation, one for ethanamine, and one for substitution. Calling it an addition reaction is the most common error, as no double bond is involved.
 
 **A1561.** Propene decolourises the orange/brown bromine water quickly; Br₂ adds across the C=C double bond: CH₂=CHCH₃ + Br₂ → CH₂BrCHBrCH₃ (1,2-dibromopropane); propane is saturated and does not react (without UV light), so the orange colour remains.
 <!-- id: chem34a2-rxn-8 -->
 
-Explanation:
+Explanation: A mark for propene decolourising bromine water, a mark for the addition equation forming 1,2-dibromopropane, and a mark for propane showing no change because it's saturated. Saying bromine water 'turns clear' without the starting colour still earns the mark.
 
 **A1562.** C. But-2-ene
 <!-- id: chem-5-3-c1 -->
@@ -8396,17 +8396,17 @@ Explanation: Percentage yield compares actual with theoretical product. Atom eco
 **A1593.** n(CH₃COOH) = 12.0/60.0 = 0.200 mol; 1 : 1 ratio, so theoretical n(CH₃COOCH₂CH₃) = 0.200 mol, mass = 0.200 × 88.0 = 17.6 g; percentage yield = 11.0/17.6 × 100 = 62.5%.
 <!-- id: chem34a2-syn-6 -->
 
-Explanation:
+Explanation: One mark for n(acid) = 12.0 ÷ 60.0 = 0.200 mol, one for the theoretical mass of 17.6 g, and one for 62.5%. Using ethanol as the limiting reagent is wrong because ethanol is in excess.
 
 **A1594.** Step 1: ethene + steam with H₃PO₄ catalyst (about 300 °C) → ethanol; step 2: oxidise part of the ethanol with acidified K₂Cr₂O₇ (or KMnO₄), heated, → ethanoic acid; step 3: react ethanoic acid with the remaining ethanol, heated under reflux with concentrated H₂SO₄ as a catalyst → ethyl ethanoate + water.
 <!-- id: chem34a2-syn-7 -->
 
-Explanation:
+Explanation: One mark per step, each needing its reagent and condition: hydration of ethene with a phosphoric acid catalyst, oxidation with acidified dichromate or permanganate, then esterification with H₂SO₄ under reflux. Steps missing conditions lose marks.
 
 **A1595.** Molar masses: CH₃COOH 60.0, C₂H₅OH 46.0, ester 88.0 g mol⁻¹; atom economy = 88.0/(60.0 + 46.0) × 100 = 83.0%; yield could be increased by using an excess of one reactant (e.g. ethanol) or by removing the ester or water as it forms, shifting the equilibrium to the right.
 <!-- id: chem34a2-syn-8 -->
 
-Explanation:
+Explanation: First mark: correct molar masses. Second mark: atom economy 88.0 ÷ 106.0 × 100 = 83.0%. Third mark: a valid yield strategy such as excess reactant or removing a product. Using the products' total in the denominator is the usual slip.
 
 **A1596.** 14.4 g
 <!-- id: chem-5-4-c1 -->
@@ -8443,17 +8443,17 @@ Explanation: Longer chains have stronger dispersion forces and can tangle, so th
 **A1602.** The two molecules have similar molar masses, so their dispersion forces are of similar strength; ethanol has an –OH group (H bonded to highly electronegative O), so hydrogen bonds form between ethanol molecules; propane is non-polar with only dispersion forces, so much less energy is needed to separate its molecules, giving a much lower boiling point.
 <!-- id: chem34a2-phys-6 -->
 
-Explanation:
+Explanation: A mark for similar molar masses giving similar dispersion forces, a mark for ethanol's hydrogen bonding through O–H, and a mark for propane having only dispersion forces. Saying bonds within molecules break on boiling is a serious misconception.
 
 **A1603.** Propanoic acid has an O–H group, so it can form hydrogen bonds between its molecules (including dimers); methyl ethanoate has no H atom bonded to O, so it cannot form hydrogen bonds between its own molecules and has only weaker dipole–dipole and dispersion forces, which need less energy to overcome.
 <!-- id: chem34a2-phys-7 -->
 
-Explanation:
+Explanation: One mark for propanoic acid forming hydrogen bonds through O–H, one for methyl ethanoate having no H on O and only weaker forces. Saying the ester has no polar bonds is inaccurate, since C=O is polar.
 
 **A1604.** Both the amine (N–H) and the alcohol (O–H) can form hydrogen bonds between molecules, whereas butane has only dispersion forces, so they boil higher; N is less electronegative than O, so the N–H bond is less polar and the hydrogen bonds in the amine are weaker; therefore less energy is needed to separate amine molecules than alcohol molecules.
 <!-- id: chem34a2-phys-8 -->
 
-Explanation:
+Explanation: Award a mark for both forming hydrogen bonds while butane has only dispersion forces, a mark for N being less electronegative than O, and a mark for weaker hydrogen bonds in the amine. Comparing molar masses alone doesn't explain the difference.
 
 **A1605.** A. Propan-1-ol > propanal > butane
 <!-- id: chem-5-5-c1 -->
@@ -8617,17 +8617,17 @@ Explanation: Ethanoic acid, CH₃COOH, has M = 60. Loss of CH₃ gives COOH⁺ (
 **A1636.** The molecular ion is the whole molecule with one electron removed (charge 1+), so its m/z equals its mass, which is the relative molecular mass (the lost electron has negligible mass); the molecular ion may be unstable and fragment almost completely before reaching the detector, so the M⁺ peak is small or missing.
 <!-- id: chem34a3-ms-6 -->
 
-Explanation:
+Explanation: First mark: the molecular ion is the molecule minus one electron, so m/z equals its relative molecular mass. Second mark: it may fragment before detection. Saying the ion has lost a proton confuses it with something else.
 
 **A1637.** (a) Peaks at m/z = 108 (CH₃CH₂⁷⁹Br⁺) and m/z = 110 (CH₃CH₂⁸¹Br⁺); approximately equal heights (1 : 1) because the two isotopes are about equally abundant; (b) m/z = 29 is CH₃CH₂⁺ (C₂H₅⁺), formed by loss of a Br atom from the molecular ion.
 <!-- id: chem34a3-ms-7 -->
 
-Explanation:
+Explanation: Part (a) needs m/z 108 and 110 at about equal height for the two marks. Part (b) needs C₂H₅⁺ from loss of Br. Forgetting the positive charge on fragment formulas commonly loses the mark.
 
 **A1638.** Propanone, CH₃COCH₃ (M = 58); the base peak at 43 is CH₃CO⁺ formed by loss of a CH₃ group (58 − 15 = 43); the peak at 15 is CH₃⁺; the absence of a peak at 29 (C₂H₅⁺ or CHO⁺) argues against propanal, CH₃CH₂CHO, which has the same molar mass.
 <!-- id: chem34a3-ms-8 -->
 
-Explanation:
+Explanation: One mark for identifying propanone, one for explaining 43 as CH₃CO⁺ from loss of CH₃, and one for using the absence of 29 to rule out propanal. Naming propanal ignores the missing 29 peak.
 
 **A1639.** B. Contains one chlorine atom
 <!-- id: chem-6-1-c1 -->
@@ -8789,17 +8789,17 @@ Explanation: Pentan-2-one and pentan-3-one are both ketones with the same functi
 **A1670.** Propan-1-ol: broad O–H (alcohol) absorption around 3200–3600 cm⁻¹ and no C=O absorption; propanal: strong C=O absorption around 1700–1740 cm⁻¹ and no broad O–H band; propanoic acid: both a C=O absorption near 1700 cm⁻¹ and a very broad O–H (acid) absorption from about 2500–3300 cm⁻¹ overlapping the C–H region.
 <!-- id: chem34a3-ir-6 -->
 
-Explanation:
+Explanation: One mark per compound, each identified by its specific absorptions and wavenumber ranges: alcohol O–H only, aldehyde C=O only, acid both with a very broad O–H. Answers that don't give approximate wavenumbers usually lose marks.
 
 **A1671.** Alcohol molecules are hydrogen bonded to each other in the liquid; the strength of these hydrogen bonds varies between molecules, so O–H bonds vibrate over a range of frequencies (wavenumbers), producing a broad absorption band.
 <!-- id: chem34a3-ir-7 -->
 
-Explanation:
+Explanation: First mark: alcohol molecules are hydrogen bonded in the liquid. Second mark: varying hydrogen bond strengths spread the O–H vibration over a range of wavenumbers. Saying 'O–H bonds are strong' doesn't explain broadness.
 
 **A1672.** The student is correct: the ester has no O–H group, so a pure sample shows no broad O–H absorption (a band there would indicate unreacted ethanol, ethanoic acid or water); a strong C=O absorption around 1735–1750 cm⁻¹ should be present (C–O and C–H absorptions are also acceptable).
 <!-- id: chem34a3-ir-8 -->
 
-Explanation:
+Explanation: One mark for agreeing, because the ester has no O–H, so an absorption there would mean an impurity. One for a strong C=O absorption around 1735–1750 cm⁻¹. Disagreeing because of ester C–H bonds misplaces those absorptions.
 
 **A1673.** B. A carboxylic acid
 <!-- id: chem-6-2-c1 -->
@@ -8961,17 +8961,17 @@ Explanation: Peak area (integration) is proportional to the number of hydrogen a
 **A1704.** Three signals (three H environments); CH₃: triplet (split by 2 H on CH₂), relative area 3, about 1.2 ppm; CH₂: quartet (split by 3 H on CH₃), relative area 2, about 3.6 ppm (shifted downfield by the O); OH: singlet, relative area 1, variable shift (about 2–5 ppm).
 <!-- id: chem34a3-nmr-6 -->
 
-Explanation:
+Explanation: Award a mark for three signals, a mark for the CH₃ triplet (area 3) and CH₂ quartet (area 2), and a mark for the OH singlet (area 1). Applying the n + 1 rule backwards, calling CH₃ a quartet, is the usual error.
 
 **A1705.** Ethyl ethanoate has a CH₃ singlet near 2.0 ppm (CH₃ next to C=O), whereas methyl propanoate has a CH₃ singlet near 3.7 ppm (CH₃ bonded to O); in ethyl ethanoate the CH₂ quartet is near 4.1 ppm (CH₂ bonded to O), whereas in methyl propanoate the CH₂ quartet is near 2.3 ppm (CH₂ next to C=O). Both show a triplet/quartet/singlet pattern with areas 3 : 2 : 3, so chemical shift is the key difference.
 <!-- id: chem34a3-nmr-7 -->
 
-Explanation:
+Explanation: One mark per difference, and each must state the chemical shift and the reason, such as CH₃ near 2.0 ppm beside C=O versus near 3.7 ppm on O. Citing splitting patterns alone won't work, since both compounds show the same pattern.
 
 **A1706.** Propan-2-ol, CH₃CH(OH)CH₃; two ¹³C peaks show two carbon environments (the two equivalent CH₃ carbons and the CH carbon), whereas propan-1-ol would give three; the doublet with area 6 arises from 6 equivalent CH₃ hydrogens split by the single H on the adjacent CH carbon (n + 1 = 2).
 <!-- id: chem34a3-nmr-8 -->
 
-Explanation:
+Explanation: A mark for propan-2-ol, a mark for two ¹³C peaks showing two carbon environments, and a mark for the area-6 doublet from six equivalent CH₃ hydrogens next to one CH. Choosing propan-1-ol ignores the two-peak ¹³C spectrum.
 
 **A1707.** C. 6 : 1 : 1
 <!-- id: chem-6-3-c1 -->
@@ -9133,17 +9133,17 @@ Explanation: A less polar mobile phase dissolves a non-polar compound better, so
 **A1738.** (a) Retention time is used for qualitative identification: a component is identified by comparing its retention time with that of a known standard run under identical conditions (same column, mobile phase, flow rate, temperature); (b) peak area is proportional to the amount/concentration of the component; it is used quantitatively by comparing with a calibration curve made from standards of known concentration.
 <!-- id: chem34a3-chr-6 -->
 
-Explanation:
+Explanation: Award marks for retention time identifying a component against a standard under identical conditions, peak area being proportional to amount, and using a calibration curve. Omitting 'identical conditions' weakens the retention time mark.
 
 **A1739.** Different compounds can have the same (or very similar) retention time under a given set of conditions, so a match is not proof of identity; confirmation could be obtained by spiking the sample with the standard and checking that only the single peak increases (no new peak), by repeating with a different column or mobile phase, or by coupling HPLC to a mass spectrometer.
 <!-- id: chem34a3-chr-7 -->
 
-Explanation:
+Explanation: First mark: different compounds can share a retention time. Second mark: a confirmation method such as spiking, changing the column or using MS. Suggesting a repeat run under the same conditions doesn't confirm identity.
 
 **A1740.** Concentration in original drink = 12.4 × (50.0 ÷ 10.0) = 62.0 mg L⁻¹; mass in 0.600 L = 62.0 × 0.600 = 37.2 mg.
 <!-- id: chem34a3-chr-8 -->
 
-Explanation:
+Explanation: One mark for correcting for dilution: 12.4 × 5 = 62.0 mg L⁻¹. One for scaling to the bottle: 62.0 × 0.600 = 37.2 mg. Forgetting the dilution factor gives 7.44 mg.
 
 **A1741.** C. 0.875 mol L⁻¹
 <!-- id: chem34a3-vol-1 -->
@@ -9173,17 +9173,17 @@ Explanation: While vitamin C is present, added iodine is reduced to colourless i
 **A1746.** n(I₂) = 0.0250 × 0.02270 = 5.675 × 10⁻⁴ mol = n(vitamin C) in 20.00 mL; n in 100.0 mL = 5.675 × 10⁻⁴ × (100.0 ÷ 20.00) = 2.838 × 10⁻³ mol; m = 2.838 × 10⁻³ × 176.0 = 0.499 g (3 significant figures, limited by 0.0250 mol L⁻¹).
 <!-- id: chem34a3-vol-6 -->
 
-Explanation:
+Explanation: A mark for n(I₂) = 5.675 × 10⁻⁴ mol in the aliquot, a mark for scaling by 100.0 ÷ 20.00, and a mark for 0.499 g to three significant figures. Forgetting the aliquot scaling gives one-fifth of the correct mass.
 
 **A1747.** Concordant titres are titres that agree closely with each other, typically within 0.10 mL; averaging only concordant titres excludes the rough/trial titre and any outliers, which reduces the effect of random errors and improves the precision (and reliability) of the result.
 <!-- id: chem34a3-vol-7 -->
 
-Explanation:
+Explanation: First mark: concordant titres agree within about 0.10 mL. Second mark: averaging only those excludes the rough titre and outliers, improving precision. Saying concordant titres are 'correct' confuses precision with accuracy.
 
 **A1748.** n(NaOH) = 0.115 × 0.02465 = 2.835 × 10⁻³ mol = n(acid) (1 : 1 for a monoprotic acid); M = 0.250 ÷ 2.835 × 10⁻³ = 88.2 g mol⁻¹; this matches butanoic acid, CH₃CH₂CH₂COOH (88.0 g mol⁻¹).
 <!-- id: chem34a3-vol-8 -->
 
-Explanation:
+Explanation: One mark for n(NaOH) = 2.835 × 10⁻³ mol, equal to n(acid). One for M = 0.250 ÷ 2.835 × 10⁻³ = 88.2 g mol⁻¹. One for identifying butanoic acid. Using the titre in mL without converting to litres is the commonest slip.
 
 **A1749.** 0.860 M
 <!-- id: chem-6-4-c1 -->
@@ -9347,17 +9347,17 @@ Explanation: Each sequence is a different primary structure, and a tripeptide ha
 **A1780.** Changing the pH alters the concentration of H⁺, which changes the charges on acidic and basic R groups (e.g. –COOH/–COO⁻ and –NH₂/–NH₃⁺) in the enzyme; this disrupts ionic interactions and hydrogen bonds that maintain the tertiary structure, changing the shape of the active site; the substrate can no longer bind as effectively (and charged groups involved in catalysis may be altered), so activity decreases; large changes cause denaturation.
 <!-- id: chem34a3-prot-6 -->
 
-Explanation:
+Explanation: Award marks for pH changing the charges on acidic and basic R groups, for disrupted ionic and hydrogen bonds changing the active site's shape, and for reduced substrate binding. Saying the enzyme 'dies' is not a chemical explanation.
 
 **A1781.** A coenzyme is a non-protein organic molecule that binds to an enzyme (often at or near the active site) and is required for the enzyme to catalyse its reaction, frequently by carrying electrons, atoms or groups; without enough of the vitamin, the coenzyme cannot be made, so the enzymes that depend on it are less active and those reactions proceed more slowly.
 <!-- id: chem34a3-prot-7 -->
 
-Explanation:
+Explanation: First mark: a coenzyme is a non-protein organic molecule needed for the enzyme to work, often carrying electrons or groups. Second mark: without the vitamin, dependent enzymes are less active. Calling coenzymes proteins loses the first mark.
 
 **A1782.** H₂NCH₂CONHCH(CH₃)COOH, i.e. glycine is at the N-terminal end: the –COOH of glycine and the –NH₂ of alanine join to form –CO–NH–; it is a condensation reaction releasing one H₂O molecule; the bond formed is a peptide (amide) bond.
 <!-- id: chem34a3-prot-8 -->
 
-Explanation:
+Explanation: One mark for the dipeptide with glycine's carbonyl joined to alanine's nitrogen, one for condensation releasing water, and one for the peptide (amide) bond. Joining alanine's carboxyl to glycine's amino group forms the other dipeptide.
 
 **A1783.** C. Hydrogen bonds between backbone C=O and N–H groups in an α-helix
 <!-- id: chem-7-1-c1 -->
@@ -9519,17 +9519,17 @@ Explanation: An unbranched chain of 500 units contains 499 glycosidic links. Hyd
 **A1814.** Glycogen is more highly branched than starch (amylopectin), with α(1→6) branch points occurring more frequently; the many branch ends provide many sites where enzymes can hydrolyse glucose units at the same time, allowing rapid release of glucose when needed.
 <!-- id: chem34a3-carb-6 -->
 
-Explanation:
+Explanation: First mark: glycogen is more highly branched than starch. Second mark: more branch ends allow enzymes to release glucose from many sites at once. Saying glycogen has different monomers is wrong, since both are made of α-glucose.
 
 **A1815.** Because aspartame is about 200 times sweeter, only a tiny mass is needed to achieve the same sweetness; although it releases a similar amount of energy per gram to sucrose (it is a dipeptide derivative, around 17 kJ g⁻¹), the very small mass contributes negligible energy to the drink.
 <!-- id: chem34a3-carb-7 -->
 
-Explanation:
+Explanation: One mark for only a tiny mass being needed because aspartame is far sweeter. One for its energy per gram being similar to sucrose, so that tiny mass adds negligible energy. Claiming aspartame releases no energy contradicts the question.
 
 **A1816.** Amylose is unbranched and coils tightly into a helix, so it has fewer exposed chain ends for amylase enzymes to act on and is hydrolysed more slowly; glucose is therefore released into the bloodstream more slowly, giving a smaller, slower rise in blood glucose (lower GI); a benefit is better blood-glucose control (e.g. for people with diabetes) or feeling full for longer / more sustained energy release.
 <!-- id: chem34a3-carb-8 -->
 
-Explanation:
+Explanation: A mark for amylose's unbranched helix offering fewer sites for amylase, a mark for slower glucose release giving a lower GI, and a mark for a health benefit. Saying amylose is indigestible overstates the difference.
 
 **A1817.** B. three water molecules
 <!-- id: chem34a3-fat-1 -->
@@ -9559,17 +9559,17 @@ Explanation: Linolenic acid has 3 C=C double bonds (C₁₇H₂₉COOH is 6 H sh
 **A1822.** An omega-3 fatty acid is an unsaturated fatty acid whose first carbon–carbon double bond is located at the third carbon counting from the methyl (omega) end of the chain; it is essential because the human body cannot synthesise it (cannot insert a double bond at that position), so it must be obtained from food (e.g. fish, flaxseed).
 <!-- id: chem34a3-fat-6 -->
 
-Explanation:
+Explanation: First mark: the first C=C is on the third carbon from the methyl end. Second mark: the body can't make it, so it must come from food. Counting from the carboxyl end is the usual error.
 
 **A1823.** Oxidative rancidity occurs when oxygen reacts at carbon–carbon double bonds, breaking the chains into smaller, unpleasant-smelling aldehydes, ketones and acids; polyunsaturated oils have more C=C bonds, so they oxidise more readily than saturated fats; manufacturers add antioxidants (e.g. vitamin E/tocopherols), store in airtight, opaque or nitrogen-flushed containers, or refrigerate to slow oxidation.
 <!-- id: chem34a3-fat-7 -->
 
-Explanation:
+Explanation: Award a mark for oxygen attacking C=C bonds to form smelly breakdown products, a mark for more C=C bonds meaning faster oxidation, and a mark for a prevention method such as antioxidants. Confusing oxidative with hydrolytic rancidity loses the first mark.
 
 **A1824.** Vitamin C's many –OH groups form hydrogen bonds with water, making it water-soluble; vitamin A is largely non-polar, so it interacts by dispersion forces with fats and is fat-soluble rather than water-soluble; consequence: vitamin C is not stored and excess is excreted, so it must be consumed regularly, whereas vitamin A is stored in body fat/liver and excessive intake can accumulate to toxic levels.
 <!-- id: chem34a3-fat-8 -->
 
-Explanation:
+Explanation: One mark for vitamin C's –OH groups hydrogen bonding with water, one for vitamin A being largely non-polar and fat-soluble, and one for a dietary consequence such as regular intake or toxicity risk. Explaining solubility without intermolecular forces loses marks.
 
 **A1825.** B. 6
 <!-- id: chem-7-2-c1 -->
@@ -9863,17 +9863,17 @@ Explanation: Energy per gram = 2803 ÷ 180.0 = 15.6 kJ g⁻¹, consistent with t
 **A1882.** Energy released = 2.50 × 6.40 = 16.0 kJ; energy content = 16.0 ÷ 1.20 = 13.3 kJ g⁻¹.
 <!-- id: chem34a3-en-6 -->
 
-Explanation:
+Explanation: First mark: energy = 2.50 × 6.40 = 16.0 kJ. Second mark: 16.0 ÷ 1.20 = 13.3 kJ g⁻¹. Multiplying by the mass instead of dividing is the usual slip.
 
 **A1883.** q = 200 × 4.18 × 15.0 = 12 540 J = 12.54 kJ; n(ethanol) = 0.850 ÷ 46.0 = 1.848 × 10⁻² mol; ΔH = −12.54 ÷ 1.848 × 10⁻² = −679 kJ mol⁻¹; much less negative than −1364 kJ mol⁻¹ because heat is lost to the surroundings/container (and combustion may be incomplete), so not all the energy released is absorbed by the water.
 <!-- id: chem34a3-en-7 -->
 
-Explanation:
+Explanation: One mark for q = 200 × 4.18 × 15.0 = 12.54 kJ, one for n = 0.01848 mol and ΔH = −679 kJ mol⁻¹, and one for heat loss to the surroundings as the reason. Forgetting the negative sign, or using J without converting, loses marks.
 
 **A1884.** Fats consist mostly of long hydrocarbon chains with many C–H bonds and very little oxygen, so they are in a much less oxidised (more reduced) state than carbohydrates, which already contain many C–O/O–H groups; oxidising fats to CO₂ and H₂O therefore forms many more strong C=O and O–H bonds per gram, releasing more energy (about 37 kJ g⁻¹ versus 16 kJ g⁻¹).
 <!-- id: chem34a3-en-8 -->
 
-Explanation:
+Explanation: First mark: fats are mostly C–H chains with little oxygen, so they're less oxidised than carbohydrates. Second mark: full oxidation therefore forms more C=O and O–H bonds per gram, releasing more energy. Saying fats have 'more bonds' without the oxidation state idea earns one mark.
 
 **A1885.** 396 kJ
 <!-- id: chem-7-4-c1 -->
