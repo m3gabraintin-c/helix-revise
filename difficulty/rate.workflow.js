@@ -12,8 +12,8 @@ export const meta = {
 
 // args: { root,
 //   packs: [[pack, needsResearch]]                       evidence packs to finish before their courses are judged
-//   courses: [[course, pack|null, [batch paths]]]        batches to rate, from manifest-remaining.json (any prefix)
-//   qaOnly?: [[course, pack|null, [batch paths]]]        rated earlier, only reviewed now }
+//   courses: [[course, pack, [batch paths]]]             batches to rate, from manifest-remaining.json (any prefix)
+//   qaOnly?: [[course, pack, [batch paths]]]             rated earlier, only reviewed now }
 // Workers read and write files themselves and return only small counts, so this script's state stays small.
 const ROOT = args.root
 const packPath = p => `${ROOT}/difficulty/evidence/${p}.json`
@@ -32,11 +32,9 @@ DEFINITIONS
 - Anchor on the pack's base_rates for the course, then adjust for: number of steps, by-hand vs technology, abstraction,
   unfamiliar context, plausibility of distractors, common errors in examiner notes. 4-option MCQs rarely go below ~20%.`
 
-const COURSE_NOTES = (course, pack) => !pack
-  ? 'GCSE (Edexcel), not VCE. No VCAA data applies: reasoned estimate for a GCSE Higher Triple Biology cohort, confidence "low", evidence [].'
-  : course.endsWith('12')
-    ? `VCE Units 1&2: VCAA publishes no statistics. Use the Units 3&4 pack ${packPath(pack)} only for analogous skills, rate for a typical Year 11 student, confidence at most "medium".`
-    : `VCE Units 3&4. Evidence pack: ${packPath(pack)}.`
+const COURSE_NOTES = (course, pack) => course.endsWith('12')
+  ? `VCE Units 1&2: VCAA publishes no statistics. Use the Units 3&4 pack ${packPath(pack)} only for analogous skills, rate for a typical Year 11 student, confidence at most "medium".`
+  : `VCE Units 3&4. Evidence pack: ${packPath(pack)}.`
 
 const VCAA_ONLY = `Only VCAA-hosted reports count: vcaa.vic.edu.au URLs, read live or as an Internet Archive copy of that exact
 URL. No third-party mirrors. vcaa.vic.edu.au may show a maintenance page and WebFetch refuses web.archive.org, so use curl:
