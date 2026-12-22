@@ -1,0 +1,543 @@
+{
+"vce-psych12-approaches-to-understanding-the-brain": {
+ "points": [
+  "EEG records the brain's electrical activity through electrodes on the scalp; it has excellent timing (when activity happens) but poor spatial resolution (exactly where).",
+  "CT uses X-rays to build cross-sectional pictures and shows bleeding and skull fractures quickly, so it suits emergencies; MRI uses magnetic fields and radio waves to give detailed structural images without ionising radiation.",
+  "fMRI shows brain activity by detecting changes in blood oxygen flow; PET uses a radioactive tracer that is taken up by active brain cells (it shows function but exposes the person to radiation).",
+  "Lesions are areas of damaged brain tissue: naturally occurring lesions come from stroke, injury or disease and are studied in case studies; experimentally induced lesions are made on purpose in animals to see the effect.",
+  "A case study is an in-depth study of one person or a small group over time; the findings are rich in detail but hard to generalise to the whole population."
+ ],
+ "example": {
+  "question": "A researcher wants to compare which brain areas are active when a person reads silently compared with reading aloud, and needs the same healthy volunteer scanned several times. Which technique is most suitable, and why is the technique you rejected less suitable?",
+  "steps": [
+   "The researcher needs a functional technique (one that shows activity, not just structure), so CT and a plain structural MRI are not suitable.",
+   "fMRI shows activity through blood-oxygen changes and uses no radioactive tracer, so the volunteer can safely be scanned on several occasions; it also gives good spatial resolution of which areas are active.",
+   "PET also shows activity, but it needs an injection of a radioactive tracer, so repeated scanning gives accumulating radiation exposure, which is an ethical concern for a healthy volunteer.",
+   "EEG shows when activity happens very precisely but cannot pinpoint the deep brain areas as accurately, so it is less suited to identifying where the activity occurs."
+  ],
+  "answer": "fMRI is most suitable: it shows brain activity with good spatial resolution and no radiation, so the volunteer can be scanned repeatedly. PET was rejected because its radioactive tracer exposes the participant to radiation each time."
+ },
+ "watch": "Confusing structure with function: CT and MRI show structure (what the brain looks like), while fMRI, PET and EEG show activity (what the brain is doing). Also avoid calling an experimentally induced lesion a naturally occurring one."
+},
+"vce-psych12-structure-and-function-of-the-brain": {
+ "points": [
+  "The central nervous system is the brain and spinal cord; the peripheral nervous system is the nerves connecting them to the rest of the body. The brain's role is to take in information, process it and coordinate responses.",
+  "Each cerebral hemisphere has four lobes: the frontal lobe (planning, decision making, voluntary movement, speech production), the parietal lobe (touch, spatial awareness), the temporal lobe (hearing, memory, language comprehension) and the occipital lobe (vision).",
+  "Broca's area, in the left frontal lobe, controls speech production; damage causes slow, effortful speech. Wernicke's area, in the left temporal lobe, controls language comprehension; damage causes fluent but meaningless speech.",
+  "The cerebellum coordinates balance, posture and smooth movement. The medulla oblongata controls automatic functions such as heart rate, breathing and swallowing, and the hypothalamus regulates temperature, hunger, thirst and hormones (for example the sleep-wake cycle through the suprachiasmatic nucleus).",
+  "The thalamus relays sensory information (except smell) to the cortex, the corpus callosum carries messages between the hemispheres, and the spinal cord carries signals and manages simple reflexes."
+ ],
+ "example": {
+  "question": "After a stroke, a patient can understand everything said to her and knows what she wants to say, but her speech is slow and effortful and the words are poorly formed. Name the brain area most likely damaged and explain why it is not Wernicke's area.",
+  "steps": [
+   "The patient's comprehension is intact, so the language comprehension area is working.",
+   "Her difficulty is producing speech, which is the job of Broca's area in the left frontal lobe.",
+   "Wernicke's area, in the left temporal lobe, is responsible for understanding language; damage there produces fluent speech that is hard to understand, which is the opposite pattern to this patient's.",
+   "So the stroke most likely damaged Broca's area, leaving comprehension and the wish to speak intact but making speech slow and effortful."
+  ],
+  "answer": "Broca's area (left frontal lobe). Wernicke's area is for language comprehension, and damage to it gives fluent but meaningless speech; this patient understands speech well and her problem is production, which points to Broca's area."
+ },
+ "watch": "Swapping Broca's and Wernicke's areas. Broca's area (frontal lobe) produces speech; Wernicke's area (temporal lobe) understands language. Also remember the occipital lobe handles vision, not the temporal lobe."
+},
+"vce-psych12-neuroplasticity-and-adolescent-brain-development": {
+ "points": [
+  "Neuroplasticity is the brain's ability to change its structure and connections in response to experience: strengthening connections that are used (long-term potentiation) and pruning those that are rarely used (synaptic pruning).",
+  "Synaptic pruning and myelination reshape the adolescent brain: unused connections are eliminated while frequently used pathways are insulated with myelin, which speeds up signalling. The prefrontal cortex (planning, impulse control) matures later than the limbic system (emotion, reward).",
+  "A critical period is a fixed time early in life when a skill must be acquired for normal development; a sensitive period is a time of heightened plasticity when learning is easier but still possible later.",
+  "Experience-expectant plasticity is change that normally happens as the brain waits for expected experiences (such as visual input); experience-dependent plasticity is change that comes from individual, unique experiences (such as learning to navigate a city).",
+  "Research on London taxi drivers found a larger posterior hippocampus than in matched non-drivers, an association between long-term spatial navigation and structural change; the design is correlational, so it cannot prove that driving caused the change."
+ ],
+ "example": {
+  "question": "Explain why a child who is deaf from birth and receives a cochlear implant at age two may develop spoken language more easily than a child who receives one at age twelve. Refer to critical and sensitive periods.",
+  "steps": [
+   "The early years are a sensitive (and for some aspects of language, a critical) period in which the auditory cortex is highly plastic and readily wires itself to process sound.",
+   "A child given the implant at age two provides the brain with sound input while it is still highly plastic, so the auditory pathways are used and strengthened and spoken language can develop close to the typical pattern.",
+   "By age twelve the auditory cortex has been without sound input for years, so unused auditory connections have been pruned and the cortex may have reorganised for other uses.",
+   "The older child can still make progress because the brain remains plastic to some degree, but the sensitive period has largely passed, so language learning is usually slower and less complete."
+  ],
+  "answer": "Early childhood is a sensitive (and partly critical) period of high plasticity when the auditory cortex can be shaped by sound input, so the implant at age two lets language pathways develop normally. By age twelve those connections have been pruned or reorganised, so learning is harder, though plasticity never disappears completely."
+ },
+ "watch": "Saying plasticity ends at childhood, or that pruning removes useful connections. Plasticity continues through life, and pruning removes weak or rarely used connections while used ones are strengthened and myelinated."
+},
+"vce-psych12-acquired-brain-injury-and-neurological-disorders": {
+ "points": [
+  "Acquired brain injury is damage to the brain after birth; it is traumatic when caused by an external force (falls, road accidents, blows) and non-traumatic when caused by internal events such as stroke, loss of oxygen, infection or a tumour.",
+  "Stroke happens when blood flow to part of the brain is blocked or a blood vessel bursts; the affected functions depend on the area damaged (for example aphasia after left-hemisphere stroke, or weakness on one side of the body).",
+  "Neurological disorders include Parkinson's disease (loss of dopamine-producing neurons in the substantia nigra, causing tremor, slow movement and rigidity), Huntington's disease (inherited loss of GABA-releasing neurons in the basal ganglia, causing involuntary jerky movements) and Alzheimer's disease.",
+  "Amnesia is memory loss: retrograde amnesia is loss of memories formed before the injury, and anterograde amnesia is difficulty forming new memories after it.",
+  "Rehabilitation helps the brain rewire around the damage by making use of plasticity; constraint-induced movement therapy forces the use of an affected limb by restraining the unaffected one, and repeated practice strengthens the relevant connections."
+ ],
+ "example": {
+  "question": "A man has a stroke that damages the left motor cortex. He cannot move his right arm well and has anterograde amnesia. Identify which side of the body is affected and explain why, and describe what anterograde amnesia means.",
+  "steps": [
+   "The motor cortex on the left side of the brain controls movement on the right side of the body, because the motor pathways cross over (decussate) at the brainstem.",
+   "So damage to the left motor cortex produces weakness or paralysis on the right side of the body, which matches the right-arm weakness.",
+   "Anterograde amnesia is a loss of the ability to form new memories after the injury, so the person can remember the past (before the stroke) but struggles to learn new facts or events.",
+   "This is different from retrograde amnesia, which is loss of memories formed before the injury."
+  ],
+  "answer": "The right arm is affected because the left motor cortex controls the right side of the body (motor pathways cross over). Anterograde amnesia means the person cannot form new memories after the injury, even though older memories may be kept."
+ },
+ "watch": "Mixing up the types of amnesia: retrograde = retro (before) the injury; anterograde = after the injury, new learning. Also remember Parkinson's involves dopamine and Huntington's involves GABA."
+},
+"vce-psych12-nature-nurture-and-the-biopsychosocial-approach": {
+ "points": [
+  "Nature refers to inherited, biological influences (genes, hormones, brain structure); nurture refers to environmental influences (family, culture, education, diet, experiences, peers).",
+  "Rarely is behaviour caused by one alone: the biopsychosocial approach explains behaviour and mental processes through the interaction of biological, psychological and social factors.",
+  "Biological factors include genetics, brain chemistry and hormones; psychological factors include thoughts, emotions, learning and coping style; social factors include family, friends, culture and socioeconomic circumstances.",
+  "Epigenetics shows that the environment can change how genes are expressed without changing the DNA sequence, so nature and nurture interact at the level of the gene.",
+  "An interaction is shown by diathesis-stress, where an inherited vulnerability (diathesis) needs an environmental trigger (stress) before a disorder appears, and by twin studies comparing identical and non-identical twins."
+ ],
+ "example": {
+  "question": "A student with a genetic risk of depression has a good support network, exercises regularly and uses problem-focused coping. Use the biopsychosocial approach to explain why this student may still have high mental wellbeing.",
+  "steps": [
+   "Biological: the student carries a genetic vulnerability (nature), which is a risk factor, but regular exercise can increase protective neurotransmitters and reduce stress responses.",
+   "Psychological: using problem-focused coping and helpful thinking styles builds resilience, so difficult events are appraised as manageable rather than threatening.",
+   "Social: the strong support network provides emotional and practical help, which buffers the effect of stress and reduces isolation.",
+   "The model shows the factors interact: the biological risk is reduced by protective psychological and social factors, so the overall outcome can be positive."
+  ],
+  "answer": "Although the student has a biological vulnerability (genetic risk), protective psychological factors (problem-focused coping and helpful thinking) and social factors (a strong support network) interact with it and reduce its effect, so the student's mental wellbeing can remain high."
+ },
+ "watch": "Treating nature and nurture as separate causes. Most behaviour comes from their interaction, and the biopsychosocial approach requires all three factors (biological, psychological, social) with an explanation of how they interact."
+},
+"vce-psych12-emotional-development-and-attachment": {
+ "points": [
+  "Attachment is a long-lasting emotional bond between an infant and a caregiver that gives the infant a sense of safety and security; it develops through consistent, responsive caregiving.",
+  "Stranger anxiety (fear of unfamiliar people) and separation anxiety (distress when the caregiver leaves) are normal stages of attachment development that appear in the second half of the first year.",
+  "A secure attachment (a child explores when the caregiver is present and is comforted on return) is linked to healthy emotional development; insecure attachments are less settled and harder to soothe.",
+  "Temperament (an infant's inborn style of responding) and the caregiver's behaviour and responsiveness both shape attachment; attachment is most likely to form in the sensitive period of the first year or so.",
+  "Emotional development is the growth of the ability to experience, recognise and regulate emotions, and to understand the feelings of others."
+ ],
+ "example": {
+  "question": "A one-year-old tested in the Strange Situation explores happily while her mother is in the room, is distressed when the mother leaves, and is quickly comforted and returns to playing when she returns. Name the attachment style and explain how the mother's behaviour is likely to have contributed to it.",
+  "steps": [
+   "The child uses the mother as a safe base to explore, shows separation anxiety when she leaves, and is easily comforted when she returns: this is the pattern of secure attachment.",
+   "Secure attachment usually develops when the caregiver is consistently responsive and sensitive to the baby's needs, such as feeding when hungry and comforting when distressed.",
+   "Through this reliable care, the child learns that the caregiver can be trusted to return, which reduces anxiety and supports exploration.",
+   "The child also begins to regulate her emotions with the caregiver's help, which is part of healthy emotional development."
+  ],
+  "answer": "Secure attachment. It is likely to have developed because the mother has been consistently responsive and sensitive to the child's needs, so the child trusts her as a safe base to explore from and can be soothed when she returns."
+ },
+ "watch": "Saying an insecure attachment is caused by the child being 'naughty' or spoilt. It is shaped by the quality and consistency of caregiving and the child's temperament; secure attachment is associated with responsive care."
+},
+"vce-psych12-cognitive-development-and-piaget": {
+ "points": [
+  "A schema is a mental framework for organising knowledge. Assimilation fits new information into an existing schema; accommodation changes or creates a schema to fit new information.",
+  "Piaget's four stages are sensorimotor (0-2 years: learning through senses and actions, developing object permanence), preoperational (2-7: imaginative, egocentric thinking, no conservation yet), concrete operational (7-11: logical thinking about concrete things, conservation, understanding perspective) and formal operational (11+: abstract and hypothetical thinking).",
+  "Object permanence is the understanding that objects still exist when out of sight; it develops during the sensorimotor stage.",
+  "Conservation is the understanding that quantity stays the same despite a change in appearance; it develops in the concrete operational stage.",
+  "Piaget argued that development happens through active exploration and the balance of assimilation and accommodation, and that all children pass through the stages in the same order."
+ ],
+ "example": {
+  "question": "A four-year-old is shown two equal glasses of water. Water from one is poured into a tall, thin glass and the child says the tall glass now has 'more'. Identify the error and the stage, and explain how the child's thinking would change at the next stage.",
+  "steps": [
+   "The child focuses on the height of the water in the tall glass and ignores the width, so her judgement is based on appearance rather than the amount of liquid.",
+   "This is a failure of conservation, which is typical of the preoperational stage (about 2 to 7 years).",
+   "At the concrete operational stage (about 7 to 11 years), she would understand conservation: the amount of water is unchanged because it is only the shape of the container that has changed.",
+   "Children at that stage can think logically about concrete objects and can take more than one aspect (height and width) into account at the same time."
+  ],
+  "answer": "The child cannot conserve (she thinks a taller, thinner glass holds more water), which is typical of the preoperational stage. In the concrete operational stage she would understand that the amount of water is unchanged despite the different glass, as logical thinking about concrete objects develops."
+ },
+ "watch": "Saying the preoperational child is 'less intelligent'. The child is at a different stage of thinking; also keep assimilation (fitting new information into an existing schema) and accommodation (changing a schema) the right way round."
+},
+"vce-psych12-psychosocial-development-and-erikson": {
+ "points": [
+  "Erikson proposed eight psychosocial stages across the lifespan; each stage presents a crisis between two opposing outcomes that must be resolved, and success in one stage helps the next.",
+  "Infancy (trust vs mistrust): consistent care gives a sense of trust in others. Early childhood (autonomy vs shame and doubt): encouraging independence gives a sense of autonomy.",
+  "Preschool years (initiative vs guilt): being allowed to explore and plan gives initiative. School years (industry vs inferiority): success in learning and tasks gives a sense of competence.",
+  "Adolescence (identity vs role confusion): trying out roles and values to form a personal identity; failing to resolve it leaves confusion about who you are.",
+  "Adulthood stages continue the sequence (intimacy vs isolation, generativity vs stagnation, integrity vs despair), so development is lifelong."
+ ],
+ "example": {
+  "question": "A 15-year-old changes friendship groups, tries several styles and hobbies and talks about what kind of job they want. Which Erikson stage is this, and what would a lack of resolution of this stage look like?",
+  "steps": [
+   "The teenager is trying out different roles, values and plans for the future, which is the task of the adolescent stage, identity vs role confusion.",
+   "Trying activities and reflecting on what fits is the process of forming an identity.",
+   "The positive resolution is a clear sense of identity (knowing their values, goals and place in society).",
+   "The negative resolution, role confusion, would look like uncertainty about who they are, unclear goals and difficulty committing to values or directions."
+  ],
+  "answer": "Erikson's stage of identity vs role confusion (adolescence). A positive resolution gives a sense of identity; lacking resolution gives role confusion, with uncertainty about values, goals and who they are."
+ },
+ "watch": "Matching the stage to the wrong age or outcome. The early stages are trust (infancy), autonomy (toddler), initiative (preschool), industry (school age), identity (adolescence); the crisis is always between a positive and a negative outcome."
+},
+"vce-psych12-typical-and-atypical-behaviour": {
+ "points": [
+  "Typical behaviour is what is expected and common for a person's age, culture and situation; atypical behaviour differs noticeably from these expectations but is not automatically a disorder.",
+  "Norms are shared social rules about how people should behave; behaviour that breaks norms may be considered atypical, though it may still be harmless or even valuable (for example creative or eccentric behaviour).",
+  "Adaptive behaviour helps a person cope with everyday life and meet their needs; maladaptive behaviour interferes with daily functioning and causes distress or harm to the person or others.",
+  "Mental health is described as a continuum from high mental wellbeing through a mental health problem to a mental health disorder, and people move along it over time.",
+  "Mental wellbeing includes feeling able to cope with stress, work productively, relate to others and contribute to the community; stigma is a negative label in society that can stop people seeking help."
+ ],
+ "example": {
+  "question": "A person has been feeling intensely anxious for weeks, is avoiding work and friends, and is sleeping poorly. Decide whether the behaviour is typical or atypical and adaptive or maladaptive, and explain your reasoning.",
+  "steps": [
+   "Persistent intense anxiety lasting weeks, with avoidance of work and friends, is not what is expected for the person's situation and age, so the behaviour is best described as atypical.",
+   "The behaviour is not helping them manage daily life: avoiding work and friends interferes with responsibilities and relationships, so it is maladaptive.",
+   "Maladaptive behaviour that causes distress and interferes with daily functioning fits the low end of the mental health continuum (a mental health problem or disorder).",
+   "It is important to note that one piece of atypical behaviour alone is not a diagnosis; it is the duration, distress and impact on functioning that matter."
+  ],
+  "answer": "Atypical and maladaptive. The intense, persistent anxiety is not typical for the situation, and avoiding work and friends is interfering with daily functioning and causing distress, which places the person towards the low end of the mental health continuum."
+ },
+ "watch": "Saying all atypical behaviour is a mental disorder. Atypical just means different from the norm; a disorder requires significant distress or impaired functioning. Also keep adaptive and maladaptive apart."
+},
+"vce-psych12-mental-wellbeing-and-categorising-mental-disorders": {
+ "points": [
+  "Mental wellbeing is a positive state in which a person can cope with normal stress, work productively, form good relationships and contribute to their community; mental health is not just the absence of illness.",
+  "Mental health lies on a continuum: a person can be at high mental wellbeing with few symptoms, in a mental health problem (mild or short-lived symptoms that interfere with daily life), or have a mental health disorder (a diagnosable condition with significant symptoms and distress).",
+  "A mental disorder is diagnosed using a classification system such as the DSM, which lists criteria for each disorder (for example symptoms, duration and the level of impairment required) so that diagnoses are consistent.",
+  "Stigma is a negative label attached to a condition that can cause shame, discrimination and isolation, and it is a major barrier to seeking help; education and open discussion can reduce it.",
+  "Biopsychosocial risk and protective factors influence where a person sits on the continuum; protective factors include good support networks, coping skills, physical activity and a sense of belonging."
+ ],
+ "example": {
+  "question": "A student has felt very low and unmotivated for six months, has lost interest in things they used to enjoy, is skipping class and is sleeping badly. Using the mental health continuum, explain where this student is placed and why it is more than ordinary sadness.",
+  "steps": [
+   "Ordinary sadness is usually linked to a specific event and fades over time without major disruption to daily life.",
+   "This student has had low mood and loss of interest for six months, with disturbed sleep and skipping class: the symptoms are persistent and are interfering with everyday functioning.",
+   "That pattern fits the low end of the continuum, a mental health disorder, rather than high wellbeing or a brief mental health problem.",
+   "A formal diagnosis would require the student to be assessed against the DSM criteria by a qualified professional, but the duration and the impairment of functioning are key indicators."
+  ],
+  "answer": "The student is likely at the low end of the mental health continuum (a possible mental health disorder), because the low mood and loss of interest have lasted six months and are interfering with study, sleep and daily life, unlike ordinary sadness which is short-lived and does not disrupt functioning."
+ },
+ "watch": "Treating mental health as simply 'mentally ill or not'. It is a continuum, and a mental health problem can be mild or temporary without being a disorder. Also don't say a diagnosis can be made from one or two symptoms; classification needs the full criteria and duration."
+},
+"vce-psych12-person-perception-and-attributions": {
+ "points": [
+  "Person perception is the process of forming impressions of other people using physical cues (appearance, clothing, facial expression), non-verbal cues (body language, eye contact, tone of voice) and verbal cues (what they say).",
+  "Impression formation is quick and often based on limited information; first impressions tend to persist even when later information contradicts them.",
+  "Attribution is the process of explaining the causes of behaviour, either to internal, dispositional factors (personality, ability, effort) or to external, situational factors (environment, other people, luck).",
+  "The fundamental attribution error is the tendency to overestimate dispositional causes for other people's behaviour and underestimate situational ones; the self-serving bias attributes our own successes to ourselves and our failures to the situation.",
+  "Attributions can be biased by just-world beliefs (the assumption that people get what they deserve), which can lead to blaming victims, and by the actor-observer effect."
+ ],
+ "example": {
+  "question": "A driver cuts in front of another car in traffic. The driver behind says, 'What a rude, selfish person!' Explain which attribution this is and how the fundamental attribution error applies.",
+  "steps": [
+   "The driver behind has explained the behaviour by the other driver's personality ('rude, selfish'), which is a dispositional attribution.",
+   "The fundamental attribution error is the tendency to overestimate personal factors and ignore situational ones when explaining other people's behaviour.",
+   "The driver behind did not consider possible situational causes, such as an emergency, a missed turn or an unfamiliar road.",
+   "If the same driver cut in front of someone, they would more likely attribute it to the situation (self-serving bias), showing the bias goes in different directions for self and others."
+  ],
+  "answer": "A dispositional attribution. The fundamental attribution error applies because the driver behind attributes the other person's action to their character while overlooking possible situational factors, whereas for their own similar behaviour they would tend to blame the situation."
+ },
+ "watch": "Mixing up dispositional (internal, to do with the person) and situational (external, to do with the situation) attributions, and which bias applies to others (fundamental attribution error) and which to ourselves (self-serving bias)."
+},
+"vce-psych12-attitudes-and-cognitive-dissonance": {
+ "points": [
+  "An attitude is a learned evaluation of a person, object, issue or group. The tri-component model describes it as affective (feelings), behavioural (intended actions) and cognitive (beliefs).",
+  "Attitudes tend to predict behaviour when they are strong, specific, stable and formed through direct experience, but they do not always match actual behaviour.",
+  "Cognitive dissonance is the discomfort felt when a person holds two conflicting cognitions (beliefs or attitudes) or when their behaviour contradicts an attitude.",
+  "People reduce dissonance by changing the cognition (changing their belief or attitude), changing the behaviour, or adding a new cognition that justifies the behaviour (such as a reason or excuse).",
+  "Dissonance is stronger when the behaviour was freely chosen, public and involved effort or consequences, which is why it is used to explain attitude change after commitment."
+ ],
+ "example": {
+  "question": "A student believes strongly that smoking is harmful (cognitive), feels disgust at smoking (affective) and avoids smokers (behavioural). Use the tri-component model to label each part, then explain how the student could reduce cognitive dissonance if they started smoking at parties.",
+  "steps": [
+   "Cognitive: the belief that smoking is harmful. Affective: the feeling of disgust. Behavioural: the action of avoiding smokers (the intended behaviour).",
+   "If the student started smoking, the behaviour (smoking) would conflict with their belief (smoking is harmful), creating cognitive dissonance.",
+   "One way to reduce it is to change the cognition, such as downplaying the risks ('only at parties, it won't hurt me').",
+   "Another way is to change the behaviour (stop smoking), or to add a justifying cognition ('everyone does it, so it can't be that bad')."
+  ],
+  "answer": "Cognitive = belief that smoking is harmful; affective = feeling of disgust; behavioural = avoiding smokers. If the student started smoking, dissonance between that behaviour and the harmful-smoking belief could be reduced by changing the belief, stopping the behaviour or adding a justification."
+ },
+ "watch": "Putting the tri-component labels on the wrong part (cognition = belief, affect = feeling, behaviour = action). For dissonance reduction, changing the behaviour is only one option; people often change or justify their belief instead."
+},
+"vce-psych12-stereotypes-prejudice-and-discrimination": {
+ "points": [
+  "A stereotype is a fixed, generalised belief about all members of a group, which ignores individual differences; it is cognitive (a belief).",
+  "Prejudice is a negative attitude towards a person or group based only on group membership; it is affective (a feeling) and is built on stereotypes.",
+  "Discrimination is unfair behaviour towards a person because of their group membership; it is behavioural, and can be direct (insults, exclusion) or indirect (unfair rules).",
+  "Prejudice develops through social learning (family, peers, media), in-group bias and out-group homogeneity, and scapegoating (blaming a group for problems).",
+  "Prejudice can be reduced by education, contact between groups working towards shared goals, and making people aware of their biases and of the individual rather than the stereotype."
+ ],
+ "example": {
+  "question": "A manager believes that older workers cannot learn new computer systems (statement A), feels annoyed at the idea of training them (statement B) and gives the training place to a younger worker instead (statement C). Label each statement as a stereotype, prejudice or discrimination.",
+  "steps": [
+   "Statement A is a fixed generalised belief about a group (older workers), so it is a stereotype (cognitive).",
+   "Statement B is a negative feeling towards the group, so it is prejudice (affective).",
+   "Statement C is an action that treats a person unfairly because of group membership, so it is discrimination (behavioural).",
+   "The three are linked: the stereotype supports the prejudiced feeling, which leads to the discriminatory behaviour."
+  ],
+  "answer": "A = stereotype (belief), B = prejudice (feeling), C = discrimination (behaviour). The stereotype and prejudice lead to the discriminatory action."
+ },
+ "watch": "Using prejudice and discrimination interchangeably. Prejudice is the attitude (a feeling); discrimination is the behaviour that follows from it; a stereotype is the belief underneath both."
+},
+"vce-psych12-heuristics-and-cognitive-biases": {
+ "points": [
+  "Heuristics are mental shortcuts that allow fast decisions or judgements; they are usually efficient but can produce systematic errors called cognitive biases.",
+  "The availability heuristic judges likelihood or frequency by how easily examples come to mind, so vivid, recent or emotional events seem more common than they are.",
+  "The representativeness heuristic judges likelihood by how well something matches a prototype or stereotype of a category, ignoring base rates.",
+  "Anchoring bias is relying too heavily on the first piece of information (the anchor) when making a judgement, and confirmation bias is seeking or noticing evidence that supports existing beliefs while ignoring contrary evidence.",
+  "The affect heuristic is judging risk or benefit by the emotion felt about something, so something we like seems safer and more beneficial than it is."
+ ],
+ "example": {
+  "question": "After seeing several news stories about shark attacks, a swimmer decides that sharks are the biggest danger at the beach even though drowning and sunburn are far more common. Which heuristic is involved, and why is the resulting judgement biased?",
+  "steps": [
+   "The swimmer is judging how likely shark attacks are by how easily examples come to mind (the vivid news stories), which is the availability heuristic.",
+   "News stories are selected because they are dramatic and unusual, so shark attacks receive far more coverage than their real frequency.",
+   "This makes the attacks feel more common than they are, so the swimmer overestimates the risk compared with the base rates for drowning and sunburn.",
+   "The judgement is therefore affected by media exposure, not by actual statistical likelihood."
+  ],
+  "answer": "The availability heuristic: the swimmer judges risk by how easily shark attacks come to mind because of vivid news stories. The bias occurs because news coverage over-represents rare, dramatic events, so the perceived frequency is much higher than the real one."
+ },
+ "watch": "Confusing the heuristics: availability = how easily it comes to mind; representativeness = how well it matches a stereotype or prototype; anchoring = first number or idea; confirmation bias = noticing only supporting evidence."
+},
+"vce-psych12-obedience": {
+ "points": [
+  "Obedience is following an order or request from a person in authority; it is different from conformity, which is matching the behaviour of a group.",
+  "Milgram's obedience experiments found that a high proportion of participants would give what they believed were dangerous electric shocks to a stranger when told to by an authority figure in a lab coat; this showed the power of situational factors.",
+  "Factors that increase obedience include the perceived authority and legitimacy of the person giving orders, their physical presence (proximity), a uniform or symbols of authority, and the gradual escalation of requests (the foot-in-the-door effect); having an ally who disobeys reduces it.",
+  "Dispositional explanations look at the individual's personality and upbringing, while situational explanations look at the social situation; Milgram's results are mostly explained by situational factors.",
+  "Milgram's experiments raised serious ethical concerns: deception, psychological distress and the right to withdraw, which is why such research could not be done today without strict safeguards."
+ ],
+ "example": {
+  "question": "In a replication of Milgram's study, obedience dropped sharply when the experimenter gave instructions by phone instead of standing in the room. Explain why this happened and name the factor involved.",
+  "steps": [
+   "When the experimenter was in the room, their physical presence reminded participants of their authority and made orders harder to ignore.",
+   "When instructions were given by phone, the social pressure of the authority figure's presence was removed (reduced proximity), and participants felt freer to disobey.",
+   "This shows that obedience depends on situational factors, such as the proximity and authority of the person giving the orders, rather than only on the participants' personalities.",
+   "Other situational factors that increase obedience include a uniform, the perceived legitimacy of the authority and gradual escalation of the requests."
+  ],
+  "answer": "Proximity to the authority figure. When the experimenter was physically present their authority was stronger; giving orders by phone removed that social pressure, so obedience fell. This supports a situational explanation of obedience."
+ },
+ "watch": "Confusing obedience (following an authority's order) with conformity (matching a group's behaviour). Also remember Milgram's study is explained mainly by situational factors (authority, proximity, escalation), not by saying participants were simply cruel people."
+},
+"vce-psych12-conformity-and-group-influence": {
+ "points": [
+  "Conformity is changing one's behaviour or beliefs to match a group; Asch's line-judgement study showed that many participants agreed with an obviously wrong group answer.",
+  "Normative social influence is conforming to be accepted or liked and avoid rejection; informational social influence is conforming because we believe the group knows more than we do, especially when the task is ambiguous or the group is expert.",
+  "Group size, unanimity (one dissenter reduces conformity), task difficulty, anonymity and the individual's culture and confidence influence conformity.",
+  "Types of social influence include compliance (going along to gain approval, which may be temporary), identification (matching a group we admire or want to belong to) and internalisation (truly accepting the group's belief, which is lasting).",
+  "Group behaviour includes groupthink (poor decisions because agreement is valued over critical thinking), the bystander effect (less helping when others are present) and diffusion of responsibility."
+ ],
+ "example": {
+  "question": "A new employee quietly agrees to work late on a project that many others in the team support, even though she thinks it is unnecessary. She later decides the extra work is acceptable because the team is experienced. Name the type of conformity before and after, and who the dissenting person would be.",
+  "steps": [
+   "At first she goes along publicly to fit in with the team, without agreeing privately: this is compliance, driven by normative influence.",
+   "Later she changes her private belief to agree that the extra work is acceptable, based on the team's experience: this is internalisation, influenced by informational social influence (believing the group's judgement is right).",
+   "Internalisation produces a lasting change, while compliance may last only while the group is watching.",
+   "If the whole team agreed, one dissenting person who said the extra work was unnecessary would reduce conformity by breaking the group's unanimity."
+  ],
+  "answer": "At first: compliance (public agreement to fit in, normative influence). Later: internalisation (privately accepting the group's view, informational influence). One dissenter would reduce conformity by breaking the group's unanimity."
+ },
+ "watch": "Saying all conformity is the same. Compliance is public and often temporary, identification comes from belonging to a group, and internalisation is a genuine, lasting change of belief. Also remember one dissenter reduces conformity."
+},
+"vce-psych12-sensation-and-the-visual-system": {
+ "points": [
+  "Sensation is the detection of stimuli by sensory receptors (reception), which convert the energy into nerve signals (transduction) and send them to the brain (transmission); perception is the brain's interpretation of those signals.",
+  "Light enters the eye and is focused by the cornea and lens onto the retina; the retina contains rods (dim light, black and white, peripheral vision, highly sensitive) and cones (bright light, colour, fine detail, concentrated in the fovea).",
+  "The optic nerve carries visual signals to the brain, and the blind spot is where the optic nerve leaves the eye, where there are no rods or cones.",
+  "The visual cortex in the occipital lobe processes signals from the retina; feature detectors in the cortex respond to specific features such as edges, orientation and movement.",
+  "Visual perception takes place in the brain: different areas process colour, movement, form and depth, and damage to different areas (for example after stroke) can produce specific deficits such as trouble recognising faces."
+ ],
+ "example": {
+  "question": "A person can see fine detail and colour in bright daylight but has great difficulty seeing in a dark room. Explain which receptor cells are involved and how they are distributed in the retina.",
+  "steps": [
+   "Fine detail and colour vision in bright light depend on cones, which are concentrated in the fovea at the centre of the retina and need bright light to work.",
+   "Rods are more sensitive and work in dim light, but they show only black and white and give poor detail; they are spread around the peripheral retina.",
+   "In a dark room, cones are barely activated, so colour and detail fade, while rods take time (dark adaptation) to become more sensitive.",
+   "This explains why the person can see colour and detail in daylight but struggles to see details in low light."
+  ],
+  "answer": "Cones (concentrated in the fovea) detect colour and fine detail and need bright light; rods (spread across the retina) detect dim light but give poor detail and no colour. In a dark room the cones are barely activated, so vision is poor until the rods adapt."
+ },
+ "watch": "Swapping rods and cones: rods = dim light, black and white, peripheral; cones = bright light, colour, detail, fovea. Also remember sensation is the detection of the stimulus; perception is the interpretation in the brain."
+},
+"vce-psych12-top-down-and-bottom-up-processing": {
+ "points": [
+  "Bottom-up processing (data-driven) starts with the raw sensory information and builds up to a whole perception, such as detecting edges, colour and lines first.",
+  "Top-down processing (concept-driven) starts with knowledge, expectations and context, which guide how the sensory information is interpreted; it is what lets us read messy handwriting.",
+  "Perceptual set is the tendency to perceive a stimulus in a particular way because of expectations, context, motivation or past experience, which can make ambiguous information appear clear.",
+  "Context effects occur when the surrounding information changes how a stimulus is perceived, for example reading a letter as 'B' or '13' depending on whether it appears among letters or numbers.",
+  "Top-down and bottom-up processing work together: sensory data deliver the raw information, and expectations and knowledge shape its meaning."
+ ],
+ "example": {
+  "question": "A waiter is reading a faded order written in messy handwriting on a notepad. Explain how bottom-up and top-down processing work together to let the waiter read it.",
+  "steps": [
+   "Bottom-up processing: the waiter's eyes detect the raw features of the marks, such as the lines, shapes and letter-like forms on the page.",
+   "Top-down processing: the waiter uses knowledge of the menu, common dish names, the context of taking an order and expectations of what customers order to interpret those features.",
+   "Because the handwriting is ambiguous, the context and expectations act as a perceptual set, so the waiter 'reads' the marks as familiar menu items, guided by the expected words.",
+   "Without top-down processing, messy marks would be unreadable; without bottom-up processing, the waiter would have no sensory input to guide the interpretation."
+  ],
+  "answer": "Bottom-up processing detects the raw marks and shapes of the messy writing, while top-down processing uses the waiter's knowledge of the menu, the context and expectations to interpret them as familiar dish names. Together they make the faded order readable."
+ },
+ "watch": "Saying top-down processing is 'better' or that it comes before bottom-up processing. Both happen together: bottom-up is data-driven from the senses, top-down is concept-driven from knowledge and expectations."
+},
+"vce-psych12-depth-cues-and-gestalt-principles": {
+ "points": [
+  "Depth perception is the ability to see how far away objects are, using binocular cues (both eyes) and monocular cues (one eye or pictorial cues).",
+  "Binocular cues are retinal disparity (the slightly different image on each retina, which the brain combines) and convergence (the eyes turn inwards for near objects, and the brain uses how much they turn).",
+  "Monocular cues include relative size, interposition (one object blocks another so it is closer), linear perspective (parallel lines seem to converge in the distance), texture gradient, height in plane, light and shadow and relative height.",
+  "Gestalt principles describe how people group visual elements into whole patterns: figure-ground (separating an object from its background), proximity, similarity, closure, continuity and common fate.",
+  "Depth cues and Gestalt principles are behavioural and cognitive processes used in perception to make sense of the three-dimensional world from a two-dimensional image on the retina."
+ ],
+ "example": {
+  "question": "Explain what depth cues are used in this description: two people of the same height sit on a bus, and the one further from the camera looks smaller; a tree is partly hidden behind the bus; the road edges appear to meet in the distance. Then name the Gestalt principle that makes the tree count as one object.",
+  "steps": [
+   "The far person looks smaller while being the same real height, so the brain uses relative size as a monocular depth cue: smaller image means further away.",
+   "The tree being partly hidden behind the bus is interposition: the object that blocks another is perceived as closer.",
+   "The road edges that appear to meet in the distance are linear perspective: parallel lines seem to converge, which the brain interprets as distance.",
+   "The tree is still seen as one whole object even though parts of it are hidden, which is the Gestalt principle of closure (the brain fills in the hidden parts to perceive a complete object)."
+  ],
+  "answer": "Relative size (the far person looks smaller), interposition (the bus blocks part of the tree), and linear perspective (the road edges converge in the distance). The tree is seen as one complete object because of the Gestalt principle of closure."
+ },
+ "watch": "Sorting cues into the wrong group: retinal disparity and convergence are the two binocular cues; everything else listed (relative size, interposition, linear perspective, texture gradient, height in plane, light and shadow) is monocular."
+},
+"vce-psych12-gustatory-perception": {
+ "points": [
+  "Gustation is the sense of taste: chemicals dissolved in food and drink are detected by taste receptors in taste buds, which are mainly on the papillae of the tongue.",
+  "There are five basic tastes: sweet, salty, sour, bitter and umami (savoury). Taste buds detect these chemicals and send signals through the gustatory pathway to the gustatory cortex.",
+  "Perception of flavour is not just taste: it combines taste with smell (olfaction), texture, temperature, colour, trigeminal sensations (such as the 'burn' of chilli) and past experience.",
+  "Taste perception is influenced by expectations, culture and learning: the same food can taste different if it is expected to be pleasant or unpleasant, or is presented in a different colour.",
+  "Taste preferences are learned through experience and culture, and some people are supertasters (with more taste buds), who detect bitter tastes more strongly."
+ ],
+ "example": {
+  "question": "A person with a heavy cold says that food 'has no flavour', even though sweet and salty tastes can still be detected. Explain why, using the distinction between taste and flavour.",
+  "steps": [
+   "Taste (gustation) is detected by taste buds on the tongue for sweet, salty, sour, bitter and umami, so these basic tastes can still be noticed when a person has a cold.",
+   "Flavour is a combined perception: it depends strongly on smell (olfaction), which detects volatile chemicals from food moving through the back of the nose.",
+   "A blocked nose stops these chemicals reaching the olfactory receptors, so the smell component of flavour is lost.",
+   "Texture, temperature and trigeminal sensations still contribute, but without smell the food seems bland, which is why it is described as having no flavour."
+  ],
+  "answer": "Taste buds still detect basic tastes such as sweet and salty, but flavour depends heavily on smell. A cold blocks the olfactory receptors, so the smell component of flavour is lost and the food seems bland."
+ },
+ "watch": "Saying taste and flavour are the same. Taste is the five basic tastes detected by taste buds; flavour is the overall perception that also includes smell, texture, temperature and experience."
+},
+"vce-psych12-distortions-of-perception-and-illusions": {
+ "points": [
+  "An illusion is a perception that does not match the real stimulus; perceptual distortions show that perception is an active process shaped by the brain's interpretations.",
+  "The Müller-Lyer illusion makes lines of equal length look different when arrowheads point in or out; the Ponzo illusion makes two equal lines over converging lines look different in length because of linear perspective.",
+  "The Ames room is a distorted room that makes two people of similar size look very different in height; it works because the room is built at an angle so its true shape is hidden, and the brain assumes it is a normal rectangular room.",
+  "Ambiguous figures (such as the young woman/old woman drawing) and figure-ground illusions can be seen in two different ways; perception flips between the two interpretations but cannot see both at once.",
+  "Perceptual constancy (size, shape and colour constancy) helps us perceive the world as stable, but it also contributes to illusions when the brain uses its assumptions in a misleading situation."
+ ],
+ "example": {
+  "question": "Two people of the same height stand in opposite corners of an Ames room, and the one on the left looks like a giant. Explain how the illusion works and which perceptual assumption is involved.",
+  "steps": [
+   "The Ames room is not rectangular: it is trapezoidal in shape, with one corner much closer to the viewer, but it is built so that it looks like a normal rectangular room when viewed through a peephole.",
+   "The person in the near corner produces a much larger image on the retina than the person in the far corner, even though they are the same height.",
+   "The brain assumes the room is a normal room and that both people are therefore at the same distance, so it interprets the larger image as a larger person (size-distance assumption).",
+   "This is an illusion because the perception does not match reality; the brain's use of depth assumptions and size constancy creates the distortion."
+  ],
+  "answer": "The Ames room is distorted so that one corner is much closer to the viewer, but it is viewed so that it looks like a normal rectangular room. The brain assumes both people are at the same distance and uses relative size, so the person in the nearer corner looks like a giant."
+ },
+ "watch": "Saying illusions are errors of the eye. They happen because the brain applies normal perceptual assumptions (such as linear perspective and size constancy) to a misleading stimulus, so they are errors of perception, not of the eye."
+},
+"vce-psych12-scientific-methodologies-and-variables": {
+ "points": [
+  "The scientific method involves asking a question, forming a testable hypothesis, designing a study, collecting and analysing data, and drawing a conclusion that supports or does not support the hypothesis.",
+  "The independent variable (IV) is the factor the researcher manipulates or changes; the dependent variable (DV) is the factor that is measured to see the effect of the IV.",
+  "Operational definitions state exactly how each variable is measured or manipulated in the study (for example, 'sleep deprivation' as fewer than 5 hours' sleep in the night before testing, 'reaction time' as the time in milliseconds to press a button).",
+  "Controlled variables are kept constant across conditions so they do not affect the DV; extraneous variables are unwanted factors that might affect the DV, and confounding variables are extraneous variables that vary systematically with the IV, making it unclear what caused the effect.",
+  "The experimental group receives the treatment (the changed IV) and the control group does not, so the two groups can be compared; random allocation helps make the groups equivalent."
+ ],
+ "example": {
+  "question": "A researcher predicts that students who listen to music while studying will recall fewer words in a memory test than students who study in silence. Identify the IV, the DV, one controlled variable and an operational definition for the DV.",
+  "steps": [
+   "The IV is what the researcher changes, so it is the study condition: studying with music versus studying in silence.",
+   "The DV is what is measured to see the effect: the number of words recalled in the memory test.",
+   "A controlled variable is something kept the same for both groups so it cannot influence recall, such as the list of words, the time given to study, or the study environment.",
+   "An operational definition of the DV is: the number of words correctly recalled out of a 20-word list in a 2-minute written recall test immediately after study."
+  ],
+  "answer": "IV: study condition (music vs silence). DV: memory recall. Controlled variable: the same word list for both groups (others: study time, room). Operational definition of the DV: the number of words correctly recalled out of 20 in a 2-minute recall test."
+ },
+ "watch": "Mixing up the IV and the DV: the IV is what the researcher changes, the DV is what is measured. Also confuse extraneous (any unwanted variable) with confounding (an extraneous variable that varies along with the IV)."
+},
+"vce-psych12-sampling-and-experimental-designs": {
+ "points": [
+  "The population is the whole group of interest; the sample is the smaller group chosen from it to take part. A larger and more random sample is more likely to be representative, so results can be generalised.",
+  "Random sampling gives every member of the population an equal chance of being selected; stratified sampling samples from subgroups in the same proportions as the population; convenience (opportunity) sampling uses whoever is easiest to access, which may bias the results.",
+  "In an independent-groups design, different participants are used in each condition; in a repeated-measures design, the same participants take part in every condition; in a matched-participants design, different participants are matched on relevant characteristics and placed in different conditions.",
+  "Repeated measures reduces the effect of individual differences, but it can cause order effects (practice, fatigue or boredom) from doing conditions successively.",
+  "Counterbalancing changes the order of conditions for different participants (for example, half do A then B and half do B then A) to spread order effects evenly, and random allocation assigns participants to conditions by chance."
+ ],
+ "example": {
+  "question": "A researcher wants to test whether background noise reduces concentration. Design A tests the same 20 participants in silence and then in noise. Design B tests 20 participants in silence and a different 20 in noise. State which design is which, and name one advantage and one limitation of Design A.",
+  "steps": [
+   "Design A uses the same participants in both conditions, so it is a repeated-measures design; Design B uses different participants in each condition, so it is an independent-groups design.",
+   "Advantage of Design A: individual differences (such as natural concentration ability) are controlled because each person's two scores are compared, so fewer participants are needed and the comparison is fairer.",
+   "Limitation: order effects, because participants who do the silent condition first may be more practised or less tired in the second (noise) condition, or the reverse, which could affect results.",
+   "Counterbalancing (half the participants do noise first and half do silence first) would help control the order effects; the researcher should also change the order of conditions across participants."
+  ],
+  "answer": "Design A = repeated measures; Design B = independent groups. Design A's advantage: individual differences are controlled (same people in both conditions). Its limitation: order effects (practice or fatigue) from doing one condition after the other, which counterbalancing can help control."
+ },
+ "watch": "Calling a repeated-measures design 'independent groups' or forgetting order effects. Also remember convenience sampling is easy but not representative, so it limits generalisation."
+},
+"vce-psych12-data-analysis-and-conclusions": {
+ "points": [
+  "Quantitative data are numerical and can be summarised with statistics; qualitative data are descriptive and give detail about experiences and behaviour.",
+  "Measures of central tendency: the mean (average) is sensitive to extreme scores, the median (middle score when ordered) is not, and the mode is the most frequent score.",
+  "Measures of spread: the range (highest minus lowest) is quick but depends only on extreme scores; the standard deviation shows how far scores typically lie from the mean, with a smaller standard deviation meaning scores are more closely clustered.",
+  "Graphs and tables summarise data: bar charts compare groups or categories, line graphs show trends or change over time, and scatterplots show correlations. A correlation shows a relationship between variables but does not prove that one causes the other.",
+  "A conclusion states whether the results support the hypothesis, refers to the data, and notes limitations. Generalisation from the sample to the wider population is only justified if the sample is representative and the study has good validity."
+ ],
+ "example": {
+  "question": "Five students scored these marks in a memory test: 12, 15, 15, 18, 20. Calculate the mean, median, mode and range, and explain what the range tells the researcher.",
+  "steps": [
+   "Mean: add the scores and divide by 5: (12 + 15 + 15 + 18 + 20) = 80, and 80 ÷ 5 = 16.",
+   "Median: order the scores (12, 15, 15, 18, 20); the middle score is the third one, 15.",
+   "Mode: the score that appears most often is 15 (it appears twice).",
+   "Range: highest minus lowest = 20 − 12 = 8, so the scores are spread over 8 marks, showing a moderate spread among these five students."
+  ],
+  "answer": "Mean = 16, median = 15, mode = 15, range = 8 marks. The range shows that the scores are spread over 8 marks, so the researcher should consider the spread as well as the average."
+ },
+ "watch": "Forgetting to order the scores before finding the median, or calling the range a measure of central tendency. The range measures spread; the mean, median and mode measure the centre of a set of scores."
+},
+"vce-psych12-ethics-in-psychological-research": {
+ "points": [
+  "Ethical guidelines protect participants from harm and make sure research is fair; an ethics committee reviews research proposals before the study begins.",
+  "Informed consent means participants are told the purpose and procedures of the study and agree freely to take part; participants have a right to withdraw at any time without penalty.",
+  "Confidentiality and privacy mean participants' personal details are kept secret and their data are not linked to their names in the report; deception involves misleading participants and is only acceptable when necessary and harmless.",
+  "Debriefing is explaining the true purpose and results of the study to participants after it ends, and it is especially important if deception was used.",
+  "Protection from harm requires researchers to avoid physical and psychological distress, while gaining no unfair benefit and treating all participants with respect (beneficence and non-maleficence)."
+ ],
+ "example": {
+  "question": "A researcher plans to tell participants a study is about 'memory' when it is really about obedience, and to test them in a room where they will be unable to leave for 30 minutes. Identify the ethical problems and how the researcher could fix them.",
+  "steps": [
+   "Telling participants the study is about memory when it is really about obedience is deception, which raises ethical concerns because participants are not giving fully informed consent.",
+   "Keeping participants in a room where they cannot leave for 30 minutes violates their right to withdraw without penalty.",
+   "Fix: participants should be told in the informed consent process that they are free to leave at any time, and the door should be unlocked and the researcher should allow them to withdraw.",
+   "Any deception must be necessary, cause no harm, and be fully explained in a debriefing at the end of the study, with data (and consent) checked with participants afterwards."
+  ],
+  "answer": "Deception (incomplete informed consent) and denial of the right to withdraw. Fix: obtain consent that explains the real procedure, allow participants to leave at any time without penalty, and debrief participants fully afterwards, explaining any deception and checking that they are comfortable with their data being used."
+ },
+ "watch": "Saying gaining consent once is enough. Informed consent includes the right to withdraw at any time, and if deception is used, debriefing afterwards is essential; confidentiality and protection from harm apply throughout."
+},
+"vce-psych12-validity-reliability-and-errors": {
+ "points": [
+  "Validity is the extent to which a study measures or tests what it claims to: internal validity is about whether the IV caused the change in the DV, and external validity is about whether the results can be generalised to other people and settings.",
+  "Reliability is the consistency of the measure or study: repeated testing or measurement gives similar results, and standardised procedures help reliability.",
+  "Experimenter bias is the researcher's expectations influencing the results or the way participants respond; demand characteristics are cues in the study that lead participants to guess what is wanted and change their behaviour.",
+  "The placebo effect is a change caused by expectation rather than the treatment, and can be controlled with a placebo control group; a single-blind study hides the condition from participants, and a double-blind study hides it from both participants and the experimenter.",
+  "Counterbalancing controls order effects, random allocation controls individual differences between groups, and a representative sample improves generalisability. Poor control of these factors introduces error and reduces validity."
+ ],
+ "example": {
+  "question": "A researcher tests a new study technique and tells participants that 'this technique is proven to work'. Both the researcher and participants know who is in the technique group and who is in the control group. Name the sources of bias and the design that would reduce them.",
+  "steps": [
+   "Telling participants the technique is proven creates demand characteristics: participants may try harder or report better results because they expect the technique to work.",
+   "The researcher knowing which participants are in which group can lead to experimenter bias, for example in how they encourage or score the participants.",
+   "Expectation can also produce a placebo effect, where improvement comes from expecting to improve rather than from the technique itself.",
+   "Using a double-blind design (neither participants nor the researcher knowing who is in each group) and standardised instructions that do not reveal the expected result would reduce these biases."
+  ],
+  "answer": "Demand characteristics (participants expect the technique to work), experimenter bias (researcher knows the groups), and the placebo effect. A double-blind design with neutral, standardised instructions would reduce these biases."
+ },
+ "watch": "Confusing validity (are we measuring what we claim?) with reliability (do we get the same result consistently?). A study can be reliable but invalid, for example a scale that is always 2 kg over."
+},
+"vce-psych12-challenge": {
+ "points": [
+  "Challenge questions combine several areas: research design (variables, operational definitions, sampling), data analysis (mean, median, mode, range), evaluation (validity, reliability, ethics) and content from Units 1 and 2.",
+  "When a study compares two groups, look for the IV (the group difference or condition), the DV (what is measured), the sample and how it was chosen, and any confounding variables that vary along with the IV.",
+  "For calculations, compute the mean by adding and dividing by the number of scores, the median from the ordered list, and the range as highest minus lowest; state the units and round sensibly.",
+  "A conclusion should say whether the results support the hypothesis, note the size of the difference, and name limitations (sample size, sampling method, order effects, bias, ethics) that affect validity and generalisation.",
+  "Ethical analysis requires naming the specific principle (informed consent, withdrawal, deception, confidentiality, debriefing, protection from harm) and explaining how to fix the problem, not just saying 'it is unethical'."
+ ],
+ "example": {
+  "question": "In a study of sleep deprivation and attention, 16 students were kept awake all night and 16 students slept normally. The next morning, 12 of the sleep-deprived group and 4 of the other group made at least one error on a 10-minute attention task. Calculate the error rate in each group and the relative risk of making an error when sleep-deprived, then name one ethical issue and one way to improve the study.",
+  "steps": [
+   "Sleep-deprived group error rate: 12 ÷ 16 = 0.75, so 75% made at least one error.",
+   "Control group error rate: 4 ÷ 16 = 0.25, so 25% made at least one error.",
+   "Difference = 75% − 25% = 50 percentage points; relative risk = 75% ÷ 25% = 3, so the sleep-deprived students were three times as likely to make an error.",
+   "Ethical issue: keeping students awake all night may cause distress and must be justified; students should give informed consent, be allowed to withdraw and be checked for harm, and be debriefed.",
+   "Improvement: allocate students to groups randomly rather than letting them choose, so individual differences (for example natural attention span) are less likely to confound the results, and keep the conditions otherwise identical."
+  ],
+  "answer": "Error rates: sleep-deprived 12/16 = 75%; control 4/16 = 25%. Relative risk = 75% ÷ 25% = 3 (three times as likely). Ethical issue: possible distress from sleep deprivation, so informed consent, withdrawal, monitoring and debriefing are needed. Improvement: random allocation to groups, standardised testing conditions and a larger sample."
+ },
+ "watch": "Computing a relative risk the wrong way round (divide the sleep-deprived rate by the control rate, not the reverse), and offering a vague ethical answer. Name the ethical principle, say what could go wrong and how to fix it."
+}
+}

@@ -1,0 +1,631 @@
+{
+ "specialist-1-1": {
+  "points": [
+   "A statement is a sentence that is either true or false, not both. A predicate is a statement containing a variable and becomes a statement once the variable is given a value.",
+   "The negation of 'for all \\(x\\), \\(P(x)\\)' is 'there exists an \\(x\\) such that not \\(P(x)\\)'. One counterexample disproves a 'for all' claim.",
+   "The converse swaps hypothesis and conclusion. A statement and its converse are not logically equivalent.",
+   "Proof by exhaustion checks every case when there are only finitely many."
+  ],
+  "example": {
+   "question": "Show that the statement 'If \\(x^2 \\gt 9\\) then \\(x \\gt 3\\)' is false, and write down its converse.",
+   "steps": [
+    "The statement claims this is true for every real \\(x\\), so one counterexample is enough.",
+    "Try a negative number with \\(x^2 \\gt 9\\): let \\(x = -4\\).",
+    "Then \\(x^2 = 16 \\gt 9\\), but \\(x = -4\\) is not greater than 3.",
+    "A value that makes the hypothesis true and the conclusion false disproves the statement. The converse is 'If \\(x \\gt 3\\) then \\(x^2 \\gt 9\\)', which is true."
+   ],
+   "answer": "False: \\(x=-4\\) gives \\((-4)^2=16 \\gt 9\\) but \\(-4 \\lt 3\\). The converse, 'if \\(x \\gt 3\\) then \\(x^2 \\gt 9\\)', is true."
+  },
+  "watch": "Negating 'for all' by writing 'for all not' instead of 'there exists one that fails'. Write the negation as \\(\\exists x, \\neg P(x)\\)."
+ },
+ "specialist-1-2": {
+  "points": [
+   "A direct proof starts from the assumption, uses definitions and known facts, and ends with the conclusion.",
+   "An integer \\(n\\) is even if \\(n = 2k\\) for some integer \\(k\\), and odd if \\(n = 2k+1\\).",
+   "Write the variable in the form the definition gives, do the algebra, then put the result back into that form.",
+   "For divisibility, show the expression equals an integer multiple of the divisor."
+  ],
+  "example": {
+   "question": "Prove directly that the product of any two odd integers is odd.",
+   "steps": [
+    "Let the two odd integers be \\(m = 2a+1\\) and \\(n = 2b+1\\), where \\(a\\) and \\(b\\) are integers.",
+    "Multiply: \\(mn = (2a+1)(2b+1) = 4ab + 2a + 2b + 1\\).",
+    "Factor out 2 from the first three terms: \\(mn = 2(2ab + a + b) + 1\\).",
+    "Since \\(a\\) and \\(b\\) are integers, \\(2ab+a+b\\) is an integer, so \\(mn\\) has the form \\(2k+1\\) and is odd."
+   ],
+   "answer": "The product of two odd integers is odd."
+  },
+  "watch": "Writing \\(n = 2k+1\\) for two different numbers with the same letter \\(k\\). Use different letters for different integers."
+ },
+ "specialist-1-3": {
+  "points": [
+   "Proving the contrapositive (\\(\\neg q \\to \\neg p\\)) proves \\(p \\to q\\), because they are logically equivalent.",
+   "In a proof by contradiction, assume the statement is false and show this leads to a statement that is impossible.",
+   "A proof by contradiction may assume the hypothesis and the negation of the conclusion, then reach a contradiction.",
+   "Classic uses: \\(\\sqrt{2}\\) is irrational, there are infinitely many primes, and there is no largest even integer."
+  ],
+  "example": {
+   "question": "Prove that if \\(n^2\\) is even then \\(n\\) is even, using a proof by contrapositive.",
+   "steps": [
+    "The contrapositive is: if \\(n\\) is odd then \\(n^2\\) is odd. Proving this proves the original statement.",
+    "Let \\(n = 2k+1\\) for an integer \\(k\\).",
+    "\\(n^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1\\).",
+    "This has the form \\(2m+1\\), so \\(n^2\\) is odd. Therefore, if \\(n^2\\) is even, \\(n\\) cannot be odd, so \\(n\\) is even."
+   ],
+   "answer": "The contrapositive holds, so if \\(n^2\\) is even then \\(n\\) is even."
+  },
+  "watch": "Assuming the conclusion instead of its negation in a contradiction proof, or writing a contrapositive that is really the converse."
+ },
+ "specialist-1-4": {
+  "points": [
+   "Induction has three parts: the base case, the inductive assumption for \\(n=k\\), and the inductive step proving the result for \\(n=k+1\\).",
+   "In the inductive step, use the assumption for \\(n=k\\) to build the case \\(n=k+1\\). Never assume what you are proving.",
+   "Finish by stating the conclusion: true for all integers \\(n \\ge\\) the base value.",
+   "Suitable for sums, divisibility, inequalities and matrix powers."
+  ],
+  "example": {
+   "question": "Prove by induction that \\(1+2+3+\\cdots+n = \\dfrac{n(n+1)}{2}\\) for all integers \\(n \\ge 1\\).",
+   "steps": [
+    "Base case \\(n=1\\): left side is 1 and \\(\\dfrac{1(2)}{2}=1\\), so the statement is true.",
+    "Assume it is true for \\(n=k\\): \\(1+2+\\cdots+k = \\dfrac{k(k+1)}{2}\\).",
+    "For \\(n=k+1\\): add \\(k+1\\) to both sides: \\(\\dfrac{k(k+1)}{2} + (k+1)\\).",
+    "Factorise: \\((k+1)\\left(\\dfrac{k}{2}+1\\right) = \\dfrac{(k+1)(k+2)}{2}\\), which is the formula with \\(k+1\\) in place of \\(k\\).",
+    "The base case holds and the inductive step holds, so the statement is true for all \\(n \\ge 1\\)."
+   ],
+   "answer": "\\(1+2+\\cdots+n = \\dfrac{n(n+1)}{2}\\) for all integers \\(n \\ge 1\\), by induction."
+  },
+  "watch": "Forgetting the base case, or skipping the algebra that links the \\(k\\) case to the \\(k+1\\) case by writing 'which is true'."
+ },
+ "specialist-2-1": {
+  "points": [
+   "For \\(z = a+bi\\), the modulus is \\(|z| = \\sqrt{a^2+b^2}\\) and the argument \\(\\theta\\) satisfies \\(\\tan\\theta = b/a\\), with the quadrant checked from the signs of \\(a\\) and \\(b\\).",
+   "Use the principal argument \\(-\\pi \\lt \\theta \\le \\pi\\).",
+   "Polar form: \\(z = r\\operatorname{cis}\\theta = r(\\cos\\theta + i\\sin\\theta)\\).",
+   "The conjugate \\(\\bar z = a-bi\\) has modulus \\(|z|\\) and argument \\(-\\theta\\)."
+  ],
+  "example": {
+   "question": "Write \\(z = -1 + \\sqrt{3}\\,i\\) in polar form and state its conjugate in polar form.",
+   "steps": [
+    "Modulus: \\(|z| = \\sqrt{(-1)^2 + (\\sqrt{3})^2} = \\sqrt{1+3} = 2\\).",
+    "\\(\\tan\\theta = \\dfrac{\\sqrt{3}}{-1}\\), so the reference angle is \\(\\dfrac{\\pi}{3}\\).",
+    "The point \\((-1, \\sqrt{3})\\) is in the second quadrant, so \\(\\theta = \\pi - \\dfrac{\\pi}{3} = \\dfrac{2\\pi}{3}\\).",
+    "So \\(z = 2\\operatorname{cis}\\dfrac{2\\pi}{3}\\) and \\(\\bar z = 2\\operatorname{cis}\\left(-\\dfrac{2\\pi}{3}\\right)\\)."
+   ],
+   "answer": "\\(z = 2\\operatorname{cis}\\dfrac{2\\pi}{3}\\), \\(\\bar z = 2\\operatorname{cis}\\left(-\\dfrac{2\\pi}{3}\\right)\\)."
+  },
+  "watch": "Using \\(\\arctan(b/a)\\) without checking the quadrant: \\(\\arctan(-\\sqrt{3}) = -\\dfrac{\\pi}{3}\\) is in the wrong quadrant for \\(-1+\\sqrt{3}\\,i\\)."
+ },
+ "specialist-2-2": {
+  "points": [
+   "De Moivre's theorem: \\((r\\operatorname{cis}\\theta)^n = r^n\\operatorname{cis}(n\\theta)\\) for integer \\(n\\) and holds for negative \\(n\\) too.",
+   "\\(z^{1/n}\\) has exactly \\(n\\) values: modulus \\(r^{1/n}\\) and arguments \\(\\dfrac{\\theta + 2k\\pi}{n}\\) for \\(k = 0, 1, \\dots, n-1\\).",
+   "The \\(n\\)th roots are equally spaced around a circle, \\(\\dfrac{2\\pi}{n}\\) apart.",
+   "The \\(n\\)th roots of unity are \\(\\operatorname{cis}\\dfrac{2k\\pi}{n}\\); they add to zero and their product is \\((-1)^{n-1}\\)."
+  ],
+  "example": {
+   "question": "Solve \\(z^3 = 1\\) over the complex numbers and mark the solutions on an Argand diagram description.",
+   "steps": [
+    "Write the right side in polar form: \\(1 = 1\\operatorname{cis}(0 + 2k\\pi)\\).",
+    "Take cube roots: modulus \\(1^{1/3} = 1\\) and argument \\(\\dfrac{0 + 2k\\pi}{3}\\) for \\(k = 0, 1, 2\\).",
+    "\\(k=0\\): \\(z=1\\). \\(k=1\\): \\(z = \\operatorname{cis}\\dfrac{2\\pi}{3} = -\\dfrac{1}{2} + \\dfrac{\\sqrt{3}}{2}i\\). \\(k=2\\): \\(z = \\operatorname{cis}\\dfrac{4\\pi}{3} = -\\dfrac{1}{2} - \\dfrac{\\sqrt{3}}{2}i\\).",
+    "The three roots lie on the unit circle, spaced \\(120^\\circ\\) apart."
+   ],
+   "answer": "\\(z = 1,\\ -\\dfrac{1}{2} + \\dfrac{\\sqrt{3}}{2}i,\\ -\\dfrac{1}{2} - \\dfrac{\\sqrt{3}}{2}i\\)."
+  },
+  "watch": "Finding only the obvious real root, or forgetting to divide the full set of angles by \\(n\\) before listing \\(k = 0, \\dots, n-1\\)."
+ },
+ "specialist-2-3": {
+  "points": [
+   "If \\(P(a) = 0\\) then \\((z-a)\\) is a factor of \\(P(z)\\); divide to get the remaining factor.",
+   "For a polynomial with real coefficients, non-real roots come in conjugate pairs: if \\(a+bi\\) is a root, so is \\(a-bi\\).",
+   "For \\(P(z) = a_nz^n + a_{n-1}z^{n-1} + \\cdots + a_0\\): sum of roots \\(= -\\dfrac{a_{n-1}}{a_n}\\), product of roots \\(= (-1)^n\\dfrac{a_0}{a_n}\\).",
+   "Every polynomial of degree \\(n\\) has exactly \\(n\\) roots over the complex numbers, counted with multiplicity."
+  ],
+  "example": {
+   "question": "Factorise \\(P(z) = z^3 - z^2 + 4z - 4\\) fully over the complex numbers.",
+   "steps": [
+    "Test simple roots: \\(P(1) = 1 - 1 + 4 - 4 = 0\\), so \\((z-1)\\) is a factor.",
+    "Divide: \\(z^3 - z^2 + 4z - 4 = (z-1)(z^2 + 4)\\).",
+    "Solve \\(z^2 = -4\\): \\(z = \\pm 2i\\), so \\(z^2+4 = (z-2i)(z+2i)\\).",
+    "Check the sum of roots: \\(1 + 2i - 2i = 1 = -\\dfrac{-1}{1}\\)."
+   ],
+   "answer": "\\(P(z) = (z-1)(z-2i)(z+2i)\\)."
+  },
+  "watch": "Stopping at a quadratic factor with negative discriminant and calling it 'no solution'. Over the complex numbers \\(z^2+4\\) splits into linear factors."
+ },
+ "specialist-2-4": {
+  "points": [
+   "\\(|z - z_0| = r\\) is the circle with centre \\(z_0\\) and radius \\(r\\); an inequality like \\(\\le\\) gives the inside or the boundary.",
+   "\\(|z - z_1| = |z - z_2|\\) is the perpendicular bisector of the segment joining \\(z_1\\) and \\(z_2\\).",
+   "\\(\\arg(z - z_0) = \\theta\\) is a ray from \\(z_0\\) at angle \\(\\theta\\); an inequality gives a region between two rays.",
+   "Translate the geometry into an equation in \\(x\\) and \\(y\\) using \\(z = x+yi\\) when unsure of the shape."
+  ],
+  "example": {
+   "question": "Describe the set of points \\(z\\) such that \\(|z - (1+i)| = 2\\), and give two points on it.",
+   "steps": [
+    "Write \\(z = x+yi\\), so \\(|z - (1+i)| = |(x-1) + (y-1)i| = \\sqrt{(x-1)^2 + (y-1)^2}\\).",
+    "The equation is \\(\\sqrt{(x-1)^2+(y-1)^2} = 2\\), a circle with centre \\((1,1)\\) and radius 2.",
+    "Two points: \\(z = 1+i+2 = 3+i\\) (to the right) and \\(z = 1+i-2i = 1-i\\) (below the centre).",
+    "Check: \\(|(3+i) - (1+i)| = 2\\) and \\(|(1-i) - (1+i)| = |-2i| = 2\\)."
+   ],
+   "answer": "A circle with centre \\(1+i\\) and radius 2; for example \\(3+i\\) and \\(1-i\\) lie on it."
+  },
+  "watch": "Reading \\(|z - (1+i)| = 2\\) as centre \\(-1-i\\). The centre is the value of \\(z\\) that makes the bracket zero: \\(z = 1+i\\)."
+ },
+ "specialist-3-1": {
+  "points": [
+   "A rational function is a ratio of polynomials. Cancel common factors first; a factor that cancels can leave a hole.",
+   "Vertical asymptotes occur where the denominator is zero and the factor does not cancel.",
+   "If the numerator degree is less than the denominator degree, the horizontal asymptote is \\(y = 0\\). If they are equal, it is the ratio of leading coefficients.",
+   "If the numerator degree is one more, there is an oblique asymptote: divide polynomials to find the linear part."
+  ],
+  "example": {
+   "question": "Find all asymptotes of \\(y = \\dfrac{x^2+1}{x-1}\\), and the intercepts.",
+   "steps": [
+    "Vertical asymptote where \\(x-1=0\\), and \\(x^2+1 \\ne 0\\) there: \\(x = 1\\).",
+    "Divide: \\(x^2+1 = (x-1)(x+1) + 2\\), so \\(y = x+1 + \\dfrac{2}{x-1}\\).",
+    "For large \\(|x|\\), \\(\\dfrac{2}{x-1} \\to 0\\), so the oblique asymptote is \\(y = x+1\\). There is no horizontal asymptote.",
+    "y-intercept: \\(y = \\dfrac{0+1}{0-1} = -1\\). x-intercept: \\(x^2+1=0\\) has no real solution, so none."
+   ],
+   "answer": "Vertical asymptote \\(x=1\\), oblique asymptote \\(y=x+1\\), y-intercept \\((0,-1)\\), no x-intercepts."
+  },
+  "watch": "Keeping a factor that cancelled as an asymptote. If \\((x-a)\\) cancels, there is a hole at \\(x=a\\), not a vertical asymptote."
+ },
+ "specialist-3-2": {
+  "points": [
+   "\\(\\sec x = \\dfrac{1}{\\cos x}\\), \\(\\operatorname{cosec} x = \\dfrac{1}{\\sin x}\\), \\(\\cot x = \\dfrac{\\cos x}{\\sin x}\\).",
+   "Graphs are drawn by reflecting the cosine, sine or tangent graph where the value is zero into a vertical asymptote, and turning values \\(\\pm 1\\) into vertices.",
+   "\\(|\\sec x| \\ge 1\\) and \\(|\\operatorname{cosec} x| \\ge 1\\); their graphs never lie between \\(y=-1\\) and \\(y=1\\).",
+   "Asymptotes: \\(x = \\dfrac{\\pi}{2}+k\\pi\\) for \\(\\sec x\\) and \\(\\tan x\\), and \\(x = k\\pi\\) for \\(\\operatorname{cosec} x\\) and \\(\\cot x\\)."
+  ],
+  "example": {
+   "question": "State the asymptotes and the turning points of \\(y = \\sec x\\) for \\(0 \\le x \\le 2\\pi\\).",
+   "steps": [
+    "The asymptotes occur where \\(\\cos x = 0\\): \\(x = \\dfrac{\\pi}{2}\\) and \\(x = \\dfrac{3\\pi}{2}\\).",
+    "Turning points occur where \\(\\cos x = \\pm 1\\). At \\(x = 0\\): \\(\\sec 0 = 1\\), a minimum.",
+    "At \\(x = \\pi\\): \\(\\sec\\pi = -1\\), a maximum. At \\(x = 2\\pi\\): \\(\\sec 2\\pi = 1\\), a minimum.",
+    "On \\(\\left[0, \\dfrac{\\pi}{2}\\right)\\), \\(\\sec x \\ge 1\\) increases from 1 to \\(+\\infty\\)."
+   ],
+   "answer": "Asymptotes \\(x = \\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2}\\). Minima at \\((0,1)\\) and \\((2\\pi,1)\\); maximum at \\((\\pi,-1)\\)."
+  },
+  "watch": "Drawing \\(y = \\sec x\\) as a wave that crosses zero. \\(\\sec x\\) can never be between -1 and 1, or zero."
+ },
+ "specialist-3-3": {
+  "points": [
+   "Each inverse circular function uses a restricted domain: \\(\\sin^{-1}\\) has range \\(\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]\\), \\(\\cos^{-1}\\) has range \\([0, \\pi]\\), and \\(\\tan^{-1}\\) has range \\(\\left(-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right)\\).",
+   "\\(\\sin(\\sin^{-1} x) = x\\) for all \\(x\\) in \\([-1,1]\\), but \\(\\sin^{-1}(\\sin x) = x\\) only when \\(x\\) is already in the principal range.",
+   "\\(\\cos^{-1}(-x) = \\pi - \\cos^{-1} x\\) and \\(\\sin^{-1}(-x) = -\\sin^{-1} x\\).",
+   "\\(\\tan^{-1} x\\) has horizontal asymptotes \\(y = \\pm \\dfrac{\\pi}{2}\\)."
+  ],
+  "example": {
+   "question": "Find the exact value of \\(\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{4}\\right)\\).",
+   "steps": [
+    "\\(\\sin\\dfrac{3\\pi}{4} = \\dfrac{\\sqrt{2}}{2}\\), so we need \\(\\sin^{-1}\\left(\\dfrac{\\sqrt{2}}{2}\\right)\\).",
+    "The range of \\(\\sin^{-1}\\) is \\(\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]\\), and \\(\\dfrac{3\\pi}{4}\\) is not in it.",
+    "Look for the angle in \\(\\left[-\\dfrac{\\pi}{2}, \\dfrac{\\pi}{2}\\right]\\) with the same sine: \\(\\sin\\dfrac{\\pi}{4} = \\dfrac{\\sqrt{2}}{2}\\), and \\(\\dfrac{\\pi}{4}\\) is in the range.",
+    "So \\(\\sin^{-1}\\left(\\sin\\dfrac{3\\pi}{4}\\right) = \\dfrac{\\pi}{4}\\)."
+   ],
+   "answer": "\\(\\dfrac{\\pi}{4}\\)."
+  },
+  "watch": "Cancelling \\(\\sin^{-1}(\\sin\\theta)\\) to \\(\\theta\\) without checking the angle is in the principal range. Here it would wrongly give \\(\\dfrac{3\\pi}{4}\\)."
+ },
+ "specialist-3-4": {
+  "points": [
+   "\\(\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B\\) and \\(\\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B\\).",
+   "\\(\\tan(A \\pm B) = \\dfrac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}\\).",
+   "Double angles: \\(\\sin 2A = 2\\sin A\\cos A\\) and \\(\\cos 2A = \\cos^2A - \\sin^2A = 2\\cos^2A - 1 = 1 - 2\\sin^2A\\).",
+   "Exact values such as \\(15^\\circ = 45^\\circ - 30^\\circ\\) and \\(75^\\circ = 45^\\circ + 30^\\circ\\) come from the sum and difference formulas."
+  ],
+  "example": {
+   "question": "Find the exact value of \\(\\cos 15^\\circ\\).",
+   "steps": [
+    "Write \\(15^\\circ = 45^\\circ - 30^\\circ\\).",
+    "\\(\\cos(45^\\circ - 30^\\circ) = \\cos 45^\\circ\\cos 30^\\circ + \\sin 45^\\circ\\sin 30^\\circ\\).",
+    "Substitute: \\(\\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{\\sqrt{3}}{2} + \\dfrac{\\sqrt{2}}{2}\\cdot\\dfrac{1}{2} = \\dfrac{\\sqrt{6}}{4} + \\dfrac{\\sqrt{2}}{4}\\).",
+    "Check with a calculator: \\(\\dfrac{\\sqrt{6}+\\sqrt{2}}{4} \\approx 0.9659\\) and \\(\\cos 15^\\circ \\approx 0.9659\\)."
+   ],
+   "answer": "\\(\\cos 15^\\circ = \\dfrac{\\sqrt{6}+\\sqrt{2}}{4}\\)."
+  },
+  "watch": "Using the wrong sign in the cosine expansion. \\(\\cos(A-B)\\) has a plus sign: \\(\\cos A\\cos B + \\sin A\\sin B\\)."
+ },
+ "specialist-4-1": {
+  "points": [
+   "Let \\(u = g(x)\\), so \\(du = g'(x)\\,dx\\). The integrand must contain the factor \\(g'(x)\\) (up to a constant).",
+   "For a definite integral, change the limits to \\(u\\)-values as well, or change back to \\(x\\) before substituting.",
+   "If the integrand is a fraction with the derivative of the denominator on top, the result is a logarithm: \\(\\int \\dfrac{f'(x)}{f(x)}\\,dx = \\ln|f(x)| + c\\).",
+   "For linear inner functions like \\((ax+b)^n\\), \\(u = ax+b\\) with \\(dx = \\dfrac{du}{a}\\)."
+  ],
+  "example": {
+   "question": "Evaluate \\(\\displaystyle\\int_0^1 x(x^2+1)^3\\,dx\\).",
+   "steps": [
+    "Let \\(u = x^2+1\\), so \\(du = 2x\\,dx\\) and \\(x\\,dx = \\dfrac{du}{2}\\).",
+    "Change limits: when \\(x=0\\), \\(u=1\\); when \\(x=1\\), \\(u=2\\).",
+    "The integral becomes \\(\\dfrac{1}{2}\\displaystyle\\int_1^2 u^3\\,du = \\dfrac{1}{2}\\left[\\dfrac{u^4}{4}\\right]_1^2\\).",
+    "Evaluate: \\(\\dfrac{1}{8}(16-1) = \\dfrac{15}{8}\\)."
+   ],
+   "answer": "\\(\\dfrac{15}{8}\\) (which is 1.875)."
+  },
+  "watch": "Changing the variable but keeping the old \\(x\\)-limits, or forgetting the \\(\\dfrac{1}{2}\\) from \\(du = 2x\\,dx\\)."
+ },
+ "specialist-4-2": {
+  "points": [
+   "A proper rational function with distinct linear factors splits as \\(\\dfrac{ax+b}{(x-r)(x-s)} = \\dfrac{A}{x-r} + \\dfrac{B}{x-s}\\).",
+   "Find constants by multiplying through by the denominator and choosing values of \\(x\\) that make one factor zero, or by comparing coefficients.",
+   "Integrate each piece to a log: \\(\\int \\dfrac{A}{x-r}\\,dx = A\\ln|x-r| + c\\).",
+   "For an irreducible quadratic factor use \\(\\dfrac{Cx+D}{x^2+px+q}\\) and split into a log part and an arctan part."
+  ],
+  "example": {
+   "question": "Find \\(\\displaystyle\\int \\dfrac{3x+5}{(x-1)(x+3)}\\,dx\\).",
+   "steps": [
+    "Write \\(\\dfrac{3x+5}{(x-1)(x+3)} = \\dfrac{A}{x-1} + \\dfrac{B}{x+3}\\), so \\(3x+5 = A(x+3) + B(x-1)\\).",
+    "\\(x=1\\): \\(8 = 4A\\), so \\(A=2\\). \\(x=-3\\): \\(-4 = -4B\\), so \\(B=1\\).",
+    "Check: \\(A+B = 3\\) and \\(3A-B = 5\\), both match.",
+    "Integrate: \\(\\displaystyle\\int \\left(\\dfrac{2}{x-1} + \\dfrac{1}{x+3}\\right)dx = 2\\ln|x-1| + \\ln|x+3| + c\\)."
+   ],
+   "answer": "\\(2\\ln|x-1| + \\ln|x+3| + c\\)."
+  },
+  "watch": "Using absolute value bars only sometimes. \\(\\ln|x-1|\\) needs them because \\(x-1\\) can be negative."
+ },
+ "specialist-4-3": {
+  "points": [
+   "\\(\\displaystyle\\int \\dfrac{1}{\\sqrt{a^2-x^2}}\\,dx = \\sin^{-1}\\dfrac{x}{a} + c\\) and \\(\\displaystyle\\int \\dfrac{-1}{\\sqrt{a^2-x^2}}\\,dx = \\cos^{-1}\\dfrac{x}{a} + c\\).",
+   "\\(\\displaystyle\\int \\dfrac{1}{a^2+x^2}\\,dx = \\dfrac{1}{a}\\tan^{-1}\\dfrac{x}{a} + c\\).",
+   "Complete the square to turn \\(\\dfrac{1}{x^2+bx+c}\\) into the arctan form when the discriminant is negative.",
+   "Split \\(\\dfrac{px+q}{x^2+bx+c}\\) into a log part from the derivative on top and an arctan part from what is left."
+  ],
+  "example": {
+   "question": "Evaluate \\(\\displaystyle\\int_0^{1/2} \\dfrac{1}{\\sqrt{1-x^2}}\\,dx\\).",
+   "steps": [
+    "This matches the arcsine form with \\(a=1\\): an antiderivative is \\(\\sin^{-1}x\\).",
+    "Evaluate at the limits: \\(\\sin^{-1}\\dfrac{1}{2} - \\sin^{-1}0\\).",
+    "\\(\\sin^{-1}\\dfrac{1}{2} = \\dfrac{\\pi}{6}\\) and \\(\\sin^{-1}0 = 0\\).",
+    "So the value is \\(\\dfrac{\\pi}{6} \\approx 0.5236\\)."
+   ],
+   "answer": "\\(\\dfrac{\\pi}{6}\\)."
+  },
+  "watch": "Writing \\(\\ln\\) or a power for these integrals. Forms with \\(\\sqrt{a^2-x^2}\\) on the bottom give inverse sine; forms with \\(a^2+x^2\\) give inverse tan."
+ },
+ "specialist-4-4": {
+  "points": [
+   "Volume of revolution about the x-axis: \\(V = \\pi\\displaystyle\\int_a^b y^2\\,dx\\).",
+   "Arc length of a curve given by \\(y=f(x)\\): \\(L = \\displaystyle\\int_a^b \\sqrt{1 + \\left(\\dfrac{dy}{dx}\\right)^2}\\,dx\\).",
+   "Surface area of revolution about the x-axis: \\(S = 2\\pi\\displaystyle\\int_a^b y\\sqrt{1 + \\left(\\dfrac{dy}{dx}\\right)^2}\\,dx\\).",
+   "These formulas are on the VCAA formula sheet, so the skill is setting up the integral and evaluating it."
+  ],
+  "example": {
+   "question": "Find the arc length of \\(y = \\dfrac{2}{3}x^{3/2}\\) from \\(x=0\\) to \\(x=1\\).",
+   "steps": [
+    "Differentiate: \\(\\dfrac{dy}{dx} = x^{1/2}\\), so \\(\\left(\\dfrac{dy}{dx}\\right)^2 = x\\).",
+    "Set up: \\(L = \\displaystyle\\int_0^1 \\sqrt{1+x}\\,dx\\).",
+    "Antiderivative: \\(\\dfrac{2}{3}(1+x)^{3/2}\\).",
+    "Evaluate: \\(\\dfrac{2}{3}\\left(2^{3/2} - 1\\right) = \\dfrac{2}{3}\\left(2\\sqrt{2}-1\\right) \\approx 1.2190\\)."
+   ],
+   "answer": "\\(\\dfrac{2}{3}(2\\sqrt{2}-1) \\approx 1.219\\)."
+  },
+  "watch": "Using \\(y^2\\) where the arc length formula needs \\(1 + \\left(\\dfrac{dy}{dx}\\right)^2\\). Read the question to see whether it asks for volume, arc length or surface area."
+ },
+ "specialist-5-1": {
+  "points": [
+   "A separable equation can be written \\(\\dfrac{dy}{dx} = g(x)h(y)\\). Separate to \\(\\dfrac{1}{h(y)}\\,dy = g(x)\\,dx\\) and integrate both sides.",
+   "Include one constant of integration, then use the given condition to find it.",
+   "Give the answer in the form asked for: general solution, particular solution, or \\(y\\) as a function of \\(x\\).",
+   "For growth and decay, the solution is exponential: \\(\\dfrac{dP}{dt} = kP\\) gives \\(P = P_0e^{kt}\\)."
+  ],
+  "example": {
+   "question": "Solve \\(\\dfrac{dy}{dx} = xy\\) with \\(y = 2\\) when \\(x = 0\\).",
+   "steps": [
+    "Separate: \\(\\dfrac{1}{y}\\,dy = x\\,dx\\).",
+    "Integrate: \\(\\ln|y| = \\dfrac{x^2}{2} + c\\).",
+    "Use \\(x=0, y=2\\): \\(\\ln 2 = c\\).",
+    "So \\(y = e^{x^2/2 + \\ln 2} = 2e^{x^2/2}\\). Check at \\(x=1\\): \\(y = 2e^{0.5} \\approx 3.297\\), and \\(xy = 1 \\times 3.297\\), matching the derivative."
+   ],
+   "answer": "\\(y = 2e^{x^2/2}\\)."
+  },
+  "watch": "Finding \\(c\\) before integrating both sides, or writing \\(\\ln y = \\dfrac{x^2}{2}\\) and forgetting to exponentiate the constant as \\(e^c\\)."
+ },
+ "specialist-5-2": {
+  "points": [
+   "The logistic equation is \\(\\dfrac{dP}{dt} = kP\\left(1 - \\dfrac{P}{M}\\right)\\): growth is slow when \\(P\\) is small and again as \\(P\\) nears the carrying capacity \\(M\\).",
+   "Its solution is \\(P = \\dfrac{M}{1 + Ae^{-kt}}\\) with \\(A = \\dfrac{M - P_0}{P_0}\\).",
+   "The growth rate is greatest when \\(P = \\dfrac{M}{2}\\), where \\(\\dfrac{dP}{dt} = \\dfrac{kM}{4}\\).",
+   "The curve is S-shaped: initially roughly exponential, with a point of inflection at \\(P = \\dfrac{M}{2}\\), approaching \\(P = M\\) from below."
+  ],
+  "example": {
+   "question": "A population grows according to \\(\\dfrac{dP}{dt} = 0.08P\\left(1 - \\dfrac{P}{2000}\\right)\\). At what population size is the growth rate fastest, and what is the growth rate there?",
+   "steps": [
+    "Here \\(k = 0.08\\) and \\(M = 2000\\). In the logistic model the fastest growth is at \\(P = \\dfrac{M}{2}\\).",
+    "\\(P = \\dfrac{2000}{2} = 1000\\).",
+    "Substitute: \\(\\dfrac{dP}{dt} = 0.08 \\times 1000\\left(1 - \\dfrac{1000}{2000}\\right) = 0.08 \\times 1000 \\times 0.5\\).",
+    "\\(\\dfrac{dP}{dt} = 40\\) per unit of time, which equals \\(\\dfrac{kM}{4} = \\dfrac{0.08 \\times 2000}{4} = 40\\)."
+   ],
+   "answer": "Fastest when \\(P = 1000\\), at a rate of 40 per unit time."
+  },
+  "watch": "Saying the growth rate keeps increasing with \\(P\\). The factor \\(\\left(1-\\dfrac{P}{M}\\right)\\) pulls the rate back down once \\(P \\gt \\dfrac{M}{2}\\)."
+ },
+ "specialist-5-3": {
+  "points": [
+   "Euler's method: \\(y_{n+1} = y_n + h\\,f(x_n, y_n)\\), with \\(x_{n+1} = x_n + h\\). It steps along the tangent line at each point.",
+   "A smaller step size \\(h\\) usually gives a more accurate estimate, with more steps to compute.",
+   "A slope field draws short segments with gradient \\(f(x,y)\\) at grid points; solution curves follow the segments.",
+   "If the solution curve is concave up, Euler's method underestimates; if concave down, it overestimates (for a step forward)."
+  ],
+  "example": {
+   "question": "Use Euler's method with step size \\(h = 0.2\\) to estimate \\(y(0.4)\\) for \\(\\dfrac{dy}{dx} = x+y\\) with \\(y(0) = 1\\).",
+   "steps": [
+    "Step 1: \\(y_1 = y_0 + h(x_0 + y_0) = 1 + 0.2(0 + 1) = 1.2\\) at \\(x_1 = 0.2\\).",
+    "Step 2: \\(y_2 = y_1 + h(x_1 + y_1) = 1.2 + 0.2(0.2 + 1.2) = 1.2 + 0.28 = 1.48\\) at \\(x_2 = 0.4\\).",
+    "Check against the exact solution \\(y = 2e^x - x - 1\\): \\(y(0.4) = 2e^{0.4} - 1.4 \\approx 1.5836\\).",
+    "Euler's estimate 1.48 is below the exact value, as expected because the solution is concave up."
+   ],
+   "answer": "\\(y(0.4) \\approx 1.48\\) (exact value about 1.584)."
+  },
+  "watch": "Using \\(x_{n+1}\\) in the slope instead of \\(x_n\\), or forgetting to update \\(x\\) as well as \\(y\\) at each step."
+ },
+ "specialist-5-4": {
+  "points": [
+   "For a mixing tank: \\(\\dfrac{dQ}{dt} = (\\text{rate in}) - (\\text{rate out})\\), where \\(Q\\) is the amount of substance and rate out \\(= (\\text{outflow rate}) \\times \\dfrac{Q}{V}\\).",
+   "If inflow equals outflow, the volume \\(V\\) stays constant and the equation is separable.",
+   "The equation has the form \\(\\dfrac{dQ}{dt} = a - bQ\\); its equilibrium is \\(Q = \\dfrac{a}{b}\\), and the solution approaches it exponentially.",
+   "Read the units carefully: g/L times L/min gives g/min."
+  ],
+  "example": {
+   "question": "A tank holds 100 L of water with 10 kg of salt dissolved. Brine containing 0.2 kg of salt per litre flows in at 5 L/min, and the well-mixed solution flows out at 5 L/min. Find the amount of salt \\(Q\\) at time \\(t\\), and \\(Q\\) after 20 minutes.",
+   "steps": [
+    "Rate in: \\(0.2 \\times 5 = 1\\) kg/min. Rate out: \\(5 \\times \\dfrac{Q}{100} = \\dfrac{Q}{20}\\) kg/min.",
+    "\\(\\dfrac{dQ}{dt} = 1 - \\dfrac{Q}{20}\\), with \\(Q(0) = 10\\). The equilibrium is \\(Q = 20\\).",
+    "Separate and solve: \\(Q = 20 + (10 - 20)e^{-t/20} = 20 - 10e^{-t/20}\\).",
+    "At \\(t = 20\\): \\(Q = 20 - 10e^{-1} \\approx 20 - 3.679 = 16.32\\) kg."
+   ],
+   "answer": "\\(Q(t) = 20 - 10e^{-t/20}\\) kg; \\(Q(20) \\approx 16.32\\) kg."
+  },
+  "watch": "Using a constant concentration for the outflow. The outflow concentration is \\(\\dfrac{Q}{V}\\), which changes as \\(Q\\) changes."
+ },
+ "specialist-6-1": {
+  "points": [
+   "Position, velocity and acceleration are linked by differentiation: \\(v = \\dfrac{dx}{dt}\\) and \\(a = \\dfrac{dv}{dt} = \\dfrac{d^2x}{dt^2}\\).",
+   "When acceleration is a function of position \\(x\\), use \\(a = \\dfrac{dv}{dt} = \\dfrac{dv}{dx}\\dfrac{dx}{dt} = v\\dfrac{dv}{dx}\\).",
+   "Then \\(\\displaystyle\\int v\\,dv = \\int a\\,dx\\), so \\(\\dfrac{1}{2}v^2 = \\int a\\,dx + c\\).",
+   "When acceleration is a function of time \\(t\\), integrate with respect to \\(t\\) and use initial conditions."
+  ],
+  "example": {
+   "question": "A particle moves along a straight line with acceleration \\(a = 2x\\) m/s\\(^2\\), where \\(x\\) is its position in metres. Its velocity is 4 m/s when \\(x = 0\\). Find its velocity when \\(x = 3\\).",
+   "steps": [
+    "Use \\(a = v\\dfrac{dv}{dx}\\): \\(v\\dfrac{dv}{dx} = 2x\\).",
+    "Separate and integrate: \\(\\dfrac{1}{2}v^2 = x^2 + c\\).",
+    "Use \\(v = 4\\) at \\(x = 0\\): \\(\\dfrac{1}{2}(16) = 0 + c\\), so \\(c = 8\\) and \\(v^2 = 2x^2 + 16\\).",
+    "At \\(x = 3\\): \\(v^2 = 2(9) + 16 = 34\\), so \\(v = \\sqrt{34} \\approx 5.83\\) m/s."
+   ],
+   "answer": "\\(v = \\sqrt{34} \\approx 5.83\\) m/s."
+  },
+  "watch": "Trying to integrate \\(a = 2x\\) with respect to \\(t\\) directly. It is a function of \\(x\\), so use \\(a = v\\dfrac{dv}{dx}\\)."
+ },
+ "specialist-6-2": {
+  "points": [
+   "Draw a force diagram for each particle separately, with the direction of motion positive for each.",
+   "Apply \\(F_{\\text{net}} = ma\\) to each particle. Weight is \\(mg\\) (use \\(g = 9.8\\) m/s\\(^2\\) unless told otherwise).",
+   "A light inextensible string has the same tension throughout, and its two ends have the same magnitude of acceleration.",
+   "Solve the simultaneous equations from the two particles; add them to eliminate the tension."
+  ],
+  "example": {
+   "question": "Masses of 3 kg and 2 kg are connected by a light string over a smooth pulley. The 3 kg mass rests on a smooth horizontal table and the 2 kg mass hangs freely. Find the acceleration and the tension in the string.",
+   "steps": [
+    "Hanging mass: \\(2g - T = 2a\\). Table mass: \\(T = 3a\\).",
+    "Add the equations: \\(2g = 5a\\), so \\(a = \\dfrac{2 \\times 9.8}{5} = 3.92\\) m/s\\(^2\\).",
+    "Then \\(T = 3a = 3 \\times 3.92 = 11.76\\) N.",
+    "Check with the hanging mass: \\(2(9.8) - 11.76 = 19.6 - 11.76 = 7.84 = 2 \\times 3.92\\)."
+   ],
+   "answer": "\\(a = 3.92\\) m/s\\(^2\\) and \\(T = 11.76\\) N."
+  },
+  "watch": "Assuming the tension equals the weight of the hanging mass. If it did, the hanging mass would not accelerate; here \\(T \\lt 2g\\)."
+ },
+ "specialist-6-3": {
+  "points": [
+   "On an incline at angle \\(\\theta\\), the weight has components \\(mg\\sin\\theta\\) down the slope and \\(mg\\cos\\theta\\) perpendicular to it.",
+   "The normal force is \\(N = mg\\cos\\theta\\) (when there are no other forces pushing into the surface).",
+   "Kinetic friction is \\(F = \\mu N\\) opposing motion; static friction satisfies \\(F \\le \\mu_s N\\).",
+   "On the point of sliding down a slope, \\(mg\\sin\\theta = \\mu_s mg\\cos\\theta\\), so \\(\\tan\\theta = \\mu_s\\)."
+  ],
+  "example": {
+   "question": "A 5 kg block slides down a plane inclined at \\(30^\\circ\\) to the horizontal. The coefficient of kinetic friction is 0.2. Find the acceleration of the block.",
+   "steps": [
+    "Force down the slope: \\(mg\\sin 30^\\circ = 5 \\times 9.8 \\times 0.5 = 24.5\\) N.",
+    "Normal force: \\(N = mg\\cos 30^\\circ = 49 \\times 0.8660 = 42.435\\) N; friction \\(= 0.2 \\times 42.435 = 8.487\\) N up the slope.",
+    "Net force: \\(24.5 - 8.487 = 16.013\\) N, so \\(a = \\dfrac{16.013}{5} = 3.20\\) m/s\\(^2\\).",
+    "Short way: \\(a = g(\\sin 30^\\circ - \\mu\\cos 30^\\circ) = 9.8(0.5 - 0.2 \\times 0.8660) \\approx 3.20\\) m/s\\(^2\\)."
+   ],
+   "answer": "\\(a \\approx 3.20\\) m/s\\(^2\\) down the slope."
+  },
+  "watch": "Using \\(N = mg\\) on an incline. The normal force is \\(mg\\cos\\theta\\), so friction is \\(\\mu mg\\cos\\theta\\)."
+ },
+ "specialist-6-4": {
+  "points": [
+   "Momentum is a vector: \\(p = mv\\). Choose one direction as positive and keep signs consistent.",
+   "Impulse is the change in momentum: \\(I = \\Delta p = m(v - u) = \\displaystyle\\int F\\,dt\\), which is the area under an \\(F\\)–\\(t\\) graph.",
+   "Force and impulse are positive in opposite directions for a bounce: if a ball reverses direction, \\(v\\) has the opposite sign to \\(u\\).",
+   "Total momentum is conserved when the net external force on the system is zero."
+  ],
+  "example": {
+   "question": "A 0.2 kg ball strikes a wall horizontally at 8 m/s and rebounds horizontally at 6 m/s. The contact lasts 0.02 s. Find the impulse on the ball and the average force exerted by the wall.",
+   "steps": [
+    "Take the initial direction as positive: \\(u = 8\\), \\(v = -6\\).",
+    "\\(\\Delta p = m(v-u) = 0.2(-6 - 8) = 0.2(-14) = -2.8\\) kg m/s.",
+    "Impulse magnitude \\(= 2.8\\) N s, directed away from the wall.",
+    "Average force: \\(F = \\dfrac{\\Delta p}{\\Delta t} = \\dfrac{-2.8}{0.02} = -140\\) N, so 140 N away from the wall."
+   ],
+   "answer": "Impulse of 2.8 N s away from the wall; average force 140 N away from the wall."
+  },
+  "watch": "Using \\(\\Delta p = m(v-u)\\) with both speeds positive. The rebound reverses direction, so one speed must be negative."
+ },
+ "specialist-7-1": {
+  "points": [
+   "For \\(\\mathbf{a} = (a_1, a_2, a_3)\\): \\(|\\mathbf{a}| = \\sqrt{a_1^2+a_2^2+a_3^2}\\) and the unit vector is \\(\\dfrac{\\mathbf{a}}{|\\mathbf{a}|}\\).",
+   "The scalar product is \\(\\mathbf{a}\\cdot\\mathbf{b} = a_1b_1 + a_2b_2 + a_3b_3\\) and also equals \\(|\\mathbf{a}||\\mathbf{b}|\\cos\\theta\\).",
+   "\\(\\mathbf{a}\\cdot\\mathbf{b} = 0\\) for non-zero vectors means they are perpendicular.",
+   "The scalar product is used for the angle between vectors, for projections and for work done."
+  ],
+  "example": {
+   "question": "For \\(\\mathbf{a} = 2\\mathbf{i} - \\mathbf{j} + 3\\mathbf{k}\\) and \\(\\mathbf{b} = \\mathbf{i} + 4\\mathbf{j} + 2\\mathbf{k}\\), find \\(\\mathbf{a}\\cdot\\mathbf{b}\\) and the angle between them.",
+   "steps": [
+    "\\(\\mathbf{a}\\cdot\\mathbf{b} = (2)(1) + (-1)(4) + (3)(2) = 2 - 4 + 6 = 4\\).",
+    "\\(|\\mathbf{a}| = \\sqrt{4+1+9} = \\sqrt{14}\\), \\(|\\mathbf{b}| = \\sqrt{1+16+4} = \\sqrt{21}\\).",
+    "\\(\\cos\\theta = \\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{a}||\\mathbf{b}|} = \\dfrac{4}{\\sqrt{294}} \\approx 0.2333\\).",
+    "\\(\\theta = \\cos^{-1}(0.2333) \\approx 76.5^\\circ\\)."
+   ],
+   "answer": "\\(\\mathbf{a}\\cdot\\mathbf{b} = 4\\) and \\(\\theta \\approx 76.5^\\circ\\)."
+  },
+  "watch": "Using \\(\\mathbf{a}\\cdot\\mathbf{b} = |\\mathbf{a}||\\mathbf{b}|\\cos\\theta\\) with a negative dot product and then forgetting the angle is obtuse. A negative dot product means \\(\\theta \\gt 90^\\circ\\)."
+ },
+ "specialist-7-2": {
+  "points": [
+   "The cross product of \\(\\mathbf{a} = (a_1,a_2,a_3)\\) and \\(\\mathbf{b} = (b_1,b_2,b_3)\\) is the determinant with rows \\(\\mathbf{i}, \\mathbf{j}, \\mathbf{k}\\), then \\(\\mathbf{a}\\), then \\(\\mathbf{b}\\).",
+   "\\(\\mathbf{a} \\times \\mathbf{b}\\) is perpendicular to both \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\), with direction from the right-hand rule, and \\(\\mathbf{b} \\times \\mathbf{a} = -\\mathbf{a} \\times \\mathbf{b}\\).",
+   "\\(|\\mathbf{a} \\times \\mathbf{b}| = |\\mathbf{a}||\\mathbf{b}|\\sin\\theta\\) is the area of the parallelogram spanned by \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\); half of it is the area of the triangle.",
+   "\\(\\mathbf{a}\\cdot(\\mathbf{b} \\times \\mathbf{c})\\) gives the volume of the parallelepiped."
+  ],
+  "example": {
+   "question": "Find \\(\\mathbf{a} \\times \\mathbf{b}\\) for \\(\\mathbf{a} = (1, 0, 2)\\) and \\(\\mathbf{b} = (3, -1, 1)\\), and the area of the triangle with these two vectors as sides from the origin.",
+   "steps": [
+    "\\(\\mathbf{a} \\times \\mathbf{b} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 1 & 0 & 2 \\\\ 3 & -1 & 1 \\end{vmatrix}\\).",
+    "\\(= \\mathbf{i}(0 \\times 1 - 2 \\times (-1)) - \\mathbf{j}(1 \\times 1 - 2 \\times 3) + \\mathbf{k}(1 \\times (-1) - 0 \\times 3) = 2\\mathbf{i} + 5\\mathbf{j} - \\mathbf{k}\\).",
+    "Check perpendicular: \\((2,5,-1)\\cdot(1,0,2) = 2-2 = 0\\) and \\((2,5,-1)\\cdot(3,-1,1) = 6-5-1 = 0\\).",
+    "Area of triangle \\(= \\dfrac{1}{2}|\\mathbf{a} \\times \\mathbf{b}| = \\dfrac{1}{2}\\sqrt{4+25+1} = \\dfrac{\\sqrt{30}}{2} \\approx 2.74\\)."
+   ],
+   "answer": "\\(\\mathbf{a} \\times \\mathbf{b} = (2, 5, -1)\\); triangle area \\(\\dfrac{\\sqrt{30}}{2} \\approx 2.74\\) square units."
+  },
+  "watch": "Getting the sign of \\(\\mathbf{b} \\times \\mathbf{a}\\) wrong, or forgetting to halve the parallelogram area for a triangle."
+ },
+ "specialist-7-3": {
+  "points": [
+   "A line has equation \\(\\mathbf{r} = \\mathbf{a} + t\\mathbf{d}\\), where \\(\\mathbf{a}\\) is a point on it and \\(\\mathbf{d}\\) is a direction vector.",
+   "A plane has equation \\(\\mathbf{r}\\cdot\\mathbf{n} = k\\) (or \\(ax+by+cz = k\\)), where \\(\\mathbf{n}\\) is a normal vector. A normal can be found by a cross product of two vectors in the plane.",
+   "To intersect a line with a plane, substitute the line into the plane equation and solve for \\(t\\).",
+   "A line is parallel to a plane when \\(\\mathbf{d}\\cdot\\mathbf{n} = 0\\); it lies in the plane if, in addition, a point of the line satisfies the plane equation."
+  ],
+  "example": {
+   "question": "Find the point where the line \\(\\mathbf{r} = (1, 1, 0) + t(2, -1, 1)\\) meets the plane \\(x + y + z = 4\\).",
+   "steps": [
+    "On the line: \\(x = 1 + 2t\\), \\(y = 1 - t\\), \\(z = t\\).",
+    "Substitute into the plane: \\((1+2t) + (1-t) + t = 4\\).",
+    "Simplify: \\(2 + 2t = 4\\), so \\(t = 1\\).",
+    "Point: \\((1+2, 1-1, 1) = (3, 0, 1)\\). Check: \\(3 + 0 + 1 = 4\\)."
+   ],
+   "answer": "The line meets the plane at \\((3, 0, 1)\\)."
+  },
+  "watch": "Using a direction vector as the normal of a plane. The normal must be perpendicular to the plane; check its dot product with a direction in the plane is zero."
+ },
+ "specialist-7-4": {
+  "points": [
+   "If \\(\\mathbf{r}(t)\\) is the position vector, the velocity is \\(\\mathbf{v}(t) = \\mathbf{r}'(t)\\) and the acceleration is \\(\\mathbf{a}(t) = \\mathbf{v}'(t) = \\mathbf{r}''(t)\\).",
+   "Speed is the magnitude of velocity, \\(|\\mathbf{v}(t)|\\), not \\(\\dfrac{d}{dt}|\\mathbf{r}(t)|\\) in general.",
+   "Differentiate component by component. Integrate component by component to go from acceleration to velocity to position, using initial conditions.",
+   "The unit tangent vector is \\(\\dfrac{\\mathbf{v}}{|\\mathbf{v}|}\\)."
+  ],
+  "example": {
+   "question": "A particle has position \\(\\mathbf{r}(t) = t^2\\mathbf{i} + t^3\\mathbf{j} + 2t\\mathbf{k}\\) (metres, seconds). Find its velocity, acceleration and speed at \\(t = 1\\).",
+   "steps": [
+    "\\(\\mathbf{v}(t) = 2t\\mathbf{i} + 3t^2\\mathbf{j} + 2\\mathbf{k}\\), so \\(\\mathbf{v}(1) = 2\\mathbf{i} + 3\\mathbf{j} + 2\\mathbf{k}\\).",
+    "\\(\\mathbf{a}(t) = 2\\mathbf{i} + 6t\\mathbf{j}\\), so \\(\\mathbf{a}(1) = 2\\mathbf{i} + 6\\mathbf{j}\\).",
+    "Speed at \\(t=1\\): \\(|\\mathbf{v}(1)| = \\sqrt{4 + 9 + 4} = \\sqrt{17} \\approx 4.12\\) m/s.",
+    "Magnitude of acceleration: \\(\\sqrt{4 + 36} = \\sqrt{40} \\approx 6.32\\) m/s\\(^2\\)."
+   ],
+   "answer": "\\(\\mathbf{v}(1) = (2, 3, 2)\\), \\(\\mathbf{a}(1) = (2, 6, 0)\\), speed \\(= \\sqrt{17} \\approx 4.12\\) m/s."
+  },
+  "watch": "Writing speed as the derivative of the distance \\(|\\mathbf{r}(t)|\\). Speed is \\(|\\mathbf{v}(t)|\\), the magnitude of the velocity vector."
+ },
+ "specialist-8-1": {
+  "points": [
+   "\\(E(aX + bY) = aE(X) + bE(Y)\\) for any random variables and constants.",
+   "\\(\\operatorname{Var}(aX + b) = a^2\\operatorname{Var}(X)\\): adding a constant does not change the spread, and the constant \\(a\\) is squared.",
+   "For independent \\(X\\) and \\(Y\\): \\(\\operatorname{Var}(aX + bY) = a^2\\operatorname{Var}(X) + b^2\\operatorname{Var}(Y)\\). Subtracting makes no difference to variance when independent.",
+   "Standard deviation is the square root of the variance, and linear combinations of independent normal variables are normal."
+  ],
+  "example": {
+   "question": "The masses of a small box \\(X\\) and a large box \\(Y\\) are independent, with \\(E(X) = 20\\) g, \\(\\operatorname{sd}(X) = 3\\) g, \\(E(Y) = 10\\) g and \\(\\operatorname{sd}(Y) = 4\\) g. Find the mean and standard deviation of the total mass \\(W = 2X + Y\\).",
+   "steps": [
+    "\\(E(W) = 2E(X) + E(Y) = 2(20) + 10 = 50\\) g.",
+    "\\(\\operatorname{Var}(W) = 2^2\\operatorname{Var}(X) + \\operatorname{Var}(Y) = 4(9) + 16 = 52\\).",
+    "\\(\\operatorname{sd}(W) = \\sqrt{52} \\approx 7.21\\) g.",
+    "Note the standard deviations are not added: \\(3 + 4 = 7\\) would be wrong, and not multiplying by 2 either: we used \\(2^2\\operatorname{Var}(X)\\)."
+   ],
+   "answer": "\\(E(W) = 50\\) g and \\(\\operatorname{sd}(W) = \\sqrt{52} \\approx 7.21\\) g."
+  },
+  "watch": "Adding standard deviations directly, or forgetting to square the coefficient in the variance. \\(\\operatorname{sd}(2X) = 2\\operatorname{sd}(X)\\), but \\(\\operatorname{sd}(X+Y) \\ne \\operatorname{sd}(X) + \\operatorname{sd}(Y)\\)."
+ },
+ "specialist-8-2": {
+  "points": [
+   "For a sample mean \\(\\bar X\\) of \\(n\\) independent observations: \\(E(\\bar X) = \\mu\\) and \\(\\operatorname{sd}(\\bar X) = \\dfrac{\\sigma}{\\sqrt{n}}\\).",
+   "The central limit theorem says that for large \\(n\\), \\(\\bar X\\) is approximately normal even if the population is not normal.",
+   "If the population is already normal, \\(\\bar X\\) is exactly normal for any sample size.",
+   "Standardise with \\(z = \\dfrac{\\bar x - \\mu}{\\sigma/\\sqrt{n}}\\) before using normal tables."
+  ],
+  "example": {
+   "question": "A population has mean 50 and standard deviation 12. A random sample of 36 is taken. Find the probability that the sample mean is greater than 53.",
+   "steps": [
+    "\\(\\bar X\\) is approximately normal with mean 50 and standard deviation \\(\\dfrac{12}{\\sqrt{36}} = 2\\).",
+    "\\(z = \\dfrac{53 - 50}{2} = 1.5\\).",
+    "\\(\\Pr(\\bar X \\gt 53) = \\Pr(Z \\gt 1.5) = 1 - \\Pr(Z \\le 1.5)\\).",
+    "From tables, \\(\\Pr(Z \\le 1.5) \\approx 0.9332\\), so the probability is about 0.0668."
+   ],
+   "answer": "\\(\\Pr(\\bar X \\gt 53) \\approx 0.0668\\)."
+  },
+  "watch": "Using the population standard deviation 12 as the standard deviation of \\(\\bar X\\). Divide by \\(\\sqrt{n}\\): for \\(n=36\\) it is 2."
+ },
+ "specialist-8-3": {
+  "points": [
+   "A \\(1-\\alpha\\) confidence interval for \\(\\mu\\) when \\(\\sigma\\) is known is \\(\\bar x \\pm z^*\\dfrac{\\sigma}{\\sqrt n}\\).",
+   "Common critical values: \\(z^* = 1.645\\) for 90%, 1.96 for 95%, 2.576 for 99%.",
+   "The interval is about the sample mean, not about individual values from the population.",
+   "A wider confidence level makes the interval wider; a larger sample size makes it narrower."
+  ],
+  "example": {
+   "question": "A sample of 25 measurements has mean 48.2 from a population with standard deviation 6. Find a 95% confidence interval for the population mean.",
+   "steps": [
+    "\\(z^* = 1.96\\), \\(n = 25\\), \\(\\sigma = 6\\), so standard error \\(= \\dfrac{6}{\\sqrt{25}} = \\dfrac{6}{5} = 1.2\\).",
+    "Margin of error: \\(1.96 \\times 1.2 = 2.352\\).",
+    "Interval: \\(48.2 - 2.352\\) to \\(48.2 + 2.352\\).",
+    "That is \\((45.85, 50.55)\\) to two decimal places."
+   ],
+   "answer": "\\(48.2 \\pm 2.352\\), giving \\((45.85, 50.55)\\)."
+  },
+  "watch": "Forgetting to divide by \\(\\sqrt{n}\\). The margin of error uses the standard error \\(\\dfrac{\\sigma}{\\sqrt n}\\), not \\(\\sigma\\)."
+ },
+ "specialist-8-4": {
+  "points": [
+   "Set up \\(H_0\\) as a statement of no change or no difference, and \\(H_1\\) as the claim being tested, in terms of the population parameter.",
+   "Test statistic for a mean with known \\(\\sigma\\): \\(z = \\dfrac{\\bar x - \\mu_0}{\\sigma/\\sqrt n}\\).",
+   "The p-value is the probability, assuming \\(H_0\\) is true, of getting a test statistic as extreme as, or more extreme than, the one observed. Reject \\(H_0\\) when p-value \\(\\lt \\alpha\\).",
+   "Type I error: rejecting a true \\(H_0\\). Type II error: failing to reject a false \\(H_0\\)."
+  ],
+  "example": {
+   "question": "A machine is supposed to fill bags to a mean of 100 g. Historically \\(\\sigma = 15\\) g. A sample of 36 bags has mean 106 g. Test at the 5% level, two-tailed, whether the mean has changed.",
+   "steps": [
+    "\\(H_0: \\mu = 100\\), \\(H_1: \\mu \\ne 100\\), \\(\\alpha = 0.05\\).",
+    "Standard error \\(= \\dfrac{15}{\\sqrt{36}} = 2.5\\), so \\(z = \\dfrac{106 - 100}{2.5} = 2.4\\).",
+    "\\(\\Pr(Z \\gt 2.4) \\approx 0.0082\\), so the two-tailed p-value is about \\(2 \\times 0.0082 = 0.0164\\).",
+    "Since \\(0.0164 \\lt 0.05\\), reject \\(H_0\\): there is evidence the mean fill has changed."
+   ],
+   "answer": "\\(z = 2.4\\), p-value \\(\\approx 0.0164 \\lt 0.05\\), so reject \\(H_0\\)."
+  },
+  "watch": "Halving the p-value for a two-tailed test instead of doubling the tail, and claiming the test proves \\(H_0\\) is true when it is not rejected."
+ },
+ "specialist-challenge": {
+  "points": [
+   "Challenge questions combine two or more topics: read what is given and what is asked, then pick the tool for each step.",
+   "For induction with a divisor, show the \\(k+1\\) expression equals a multiple of the divisor using the \\(k\\) assumption.",
+   "When a result must hold for all cases, check the boundary cases and any excluded values first.",
+   "If a step seems to need information you do not have, look for a hidden relationship such as a conjugate, an identity or the contrapositive."
+  ],
+  "example": {
+   "question": "Prove by induction that \\(7^{2n} - 1\\) is divisible by 48 for all integers \\(n \\ge 1\\).",
+   "steps": [
+    "Base case \\(n=1\\): \\(7^2 - 1 = 48\\), which is divisible by 48.",
+    "Assume true for \\(n=k\\): \\(7^{2k} - 1 = 48m\\) for some integer \\(m\\).",
+    "For \\(n=k+1\\): \\(7^{2k+2} - 1 = 49 \\cdot 7^{2k} - 1 = 49(7^{2k} - 1) + 49 - 1 = 49 \\cdot 48m + 48\\).",
+    "Factorise: \\(48(49m + 1)\\), which is divisible by 48.",
+    "So by induction \\(7^{2n}-1\\) is divisible by 48 for all \\(n \\ge 1\\)."
+   ],
+   "answer": "\\(7^{2n}-1 = 48(49m+1)\\) in the inductive step, so \\(7^{2n}-1\\) is divisible by 48 for all \\(n \\ge 1\\)."
+  },
+  "watch": "In induction for divisibility, writing \\(7^{2k+2}-1 = 49(7^{2k}-1)\\) and forgetting the \\(49 - 1 = 48\\) you still have to subtract."
+ }
+}
