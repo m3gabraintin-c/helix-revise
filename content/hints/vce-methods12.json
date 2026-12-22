@@ -1,0 +1,41 @@
+{
+ "vce-methods12-x1#0": "Complete the square on the first two terms: halve the coefficient of \\(x\\), square it, then adjust the constant so the expression stays equal. Read the turning point from the completed form.",
+ "vce-methods12-x1#1": "An x-intercept has \\(y = 0\\), so solve the quadratic equation by factorising: look for two numbers that multiply to the constant and add to the \\(x\\)-coefficient.",
+ "vce-methods12-x1#2": "A tangent needs a point and a gradient: evaluate \\(f(4)\\) for the point and \\(f'(4)\\) for the gradient, then substitute into the point-gradient form of a straight line.",
+ "vce-methods12-x1#3": "Set the two rules equal and solve for \\(x\\), giving a quadratic equation. Then substitute each \\(x\\)-value back into the simpler linear rule to find the matching \\(y\\)-values.",
+ "vce-methods12-x1#4": "For a translation left, replace \\(x\\) with \\(x\\) plus the amount moved; for a move up, add the amount to \\(y\\). Simplify the result, perhaps using turning point form.",
+ "vce-methods12-x1#5": "The average rate of change is the gradient of the chord joining the two end points: \\(f(4) - f(0)\\) divided by \\(4 - 0\\).",
+
+ "vce-methods12-x2#0": "Substitute \\(t = 0\\) into the rule and use the index law that any non-zero base raised to the power zero equals 1.",
+ "vce-methods12-x2#1": "Substitute \\(t = 6\\), simplify the fractional index first, then work out the power of 2 before multiplying by 500.",
+ "vce-methods12-x2#2": "Set \\(N = 8000\\), divide both sides by 500 to isolate the power of 2, write the result as a power of 2, then equate the indices and solve for \\(t\\).",
+ "vce-methods12-x2#3": "Write 2 as \\(e\\) raised to \\(\\log_e 2\\), use index laws to bring the \\(t/3\\) into the exponent, then compare the result with \\(e^{kt}\\) to read off \\(k\\).",
+ "vce-methods12-x2#4": "Without replacement, the second draw depends on the first: find the chance the first is contaminated, then the chance the second is contaminated from the smaller total, and multiply.",
+ "vce-methods12-x2#5": "Exactly one contaminated dish can happen in two orders: contaminated then normal, or normal then contaminated. Work out each with changing totals, then add them.",
+ "vce-methods12-x2#6": "This is conditional probability: divide the chance of both being contaminated by the chance of at least one. The given event includes both, so find its probability using the complement.",
+
+ "vce-methods12-x3#0": "The minimum and maximum heights come from the cosine term taking its lowest and highest values of −1 and 1; the period is \\(2\\pi\\) divided by the coefficient of \\(t\\).",
+ "vce-methods12-x3#1": "Substitute \\(t = 5\\), simplify the angle inside the cosine, and use the exact value of cosine for that special angle.",
+ "vce-methods12-x3#2": "Set \\(h = 29\\) and rearrange to isolate the cosine. Find the first angle with that cosine value, which lies in the second quadrant, then solve for \\(t\\).",
+ "vce-methods12-x3#3": "Average rate of change is the change in height divided by the time taken: evaluate \\(h\\) at the start and at 5 minutes, subtract, and divide by 5.",
+ "vce-methods12-x3#4": "Solve \\(h > 29\\) as an inequality in cosine, find the two angles in the first rotation that bound the interval, convert them to times, and subtract to get the duration.",
+
+ "vce-methods12-x4#0": "Substitute the value of \\(x\\) that makes the factor zero into \\(p(x)\\) and check the value is zero, which is what the factor theorem requires.",
+ "vce-methods12-x4#1": "Take out the known linear factor, then factorise the remaining quadratic (look for a difference of squares), and read the solutions from each factor.",
+ "vce-methods12-x4#2": "Differentiate, solve \\(p'(x) = 0\\) for \\(x\\), substitute back to find the \\(y\\)-coordinates, and use the shape of the cubic or a sign check to name each turning point.",
+ "vce-methods12-x4#3": "Reverse the power rule: raise each power by one and divide by the new power. The question asks for one example, so no constant of integration is needed.",
+ "vce-methods12-x4#4": "Without replacement, the total drops by one after the first pick: find the probability of two reds and of two blues using changing totals, then add.",
+
+ "vce-methods12-cx1#0": "Evaluate \\(f\\) at the value that makes the factor zero to confirm it, then divide or group terms to get the quadratic quotient and factorise it completely.",
+ "vce-methods12-cx1#1": "Differentiate and solve \\(f'(x) = 0\\), substitute back for the \\(y\\)-values, then use the shape of the cubic or a gradient check to classify each turning point.",
+ "vce-methods12-cx1#2": "Find \\(f(0)\\) for the \\(y\\)-intercept and read the \\(x\\)-intercepts from the factorised form. A single factor means the graph crosses; a squared factor means it touches.",
+ "vce-methods12-cx1#3": "A tangent needs a point and a gradient: evaluate \\(f(1)\\) and \\(f'(1)\\), then substitute into the point-gradient form and expand.",
+ "vce-methods12-cx1#4": "Sketch the cubic's turning points and think about horizontal lines. Exactly three solutions occur when the line lies strictly between the local minimum and local maximum values.",
+ "vce-methods12-cx1#5": "Average rate of change is the gradient of the chord: work out \\(f\\) at each end of the interval, subtract, and divide by the width of the interval.",
+
+ "vce-methods12-cx2#0": "The cosine term varies between −1 and 1, so the height is the middle value plus or minus the amplitude.",
+ "vce-methods12-cx2#1": "The period is \\(2\\pi\\) divided by the coefficient of \\(t\\) inside the cosine.",
+ "vce-methods12-cx2#2": "Set \\(h = 32\\) and rearrange to isolate the cosine. That cosine is negative, so the first angle is in the second quadrant; use the related acute angle to find it.",
+ "vce-methods12-cx2#3": "Solve \\(h > 32\\) as an inequality in cosine to find the two boundary times where the cabin reaches and leaves that height, then subtract to get the duration.",
+ "vce-methods12-cx2#4": "For 'at least one', use the complement: find the chance that none of the friends gets a cabin by multiplying the chance each one misses, then subtract from 1."
+}

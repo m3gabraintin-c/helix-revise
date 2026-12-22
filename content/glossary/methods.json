@@ -1,0 +1,522 @@
+{
+ "terms": [
+  {
+   "term": "amplitude",
+   "aliases": [],
+   "def": "The greatest distance a periodic graph reaches above or below its central line."
+  },
+  {
+   "term": "antiderivative",
+   "aliases": [],
+   "def": "A function whose derivative is the given function, so finding it reverses differentiation."
+  },
+  {
+   "term": "approximate confidence interval",
+   "aliases": [],
+   "def": "An interval built from a sample proportion, using the normal approximation, that is likely to contain the population proportion."
+  },
+  {
+   "term": "average rate of change",
+   "aliases": [],
+   "def": "The change in a quantity divided by the time taken, found from two points as the gradient of the chord joining them."
+  },
+  {
+   "term": "average value",
+   "aliases": [],
+   "def": "The mean height of a graph over an interval, found by integrating over the interval and dividing by its width."
+  },
+  {
+   "term": "binomial",
+   "aliases": [],
+   "def": "A setting with a fixed number of independent trials, each having two outcomes and the same chance of success."
+  },
+  {
+   "term": "binomial distribution",
+   "aliases": [],
+   "def": "The probability distribution of the number of successes in a fixed number of independent trials, each with the same chance of success."
+  },
+  {
+   "term": "chain rule",
+   "aliases": [],
+   "def": "The rule for differentiating a composite function: differentiate the outer function, then multiply by the derivative of the inner one."
+  },
+  {
+   "term": "coefficient",
+   "aliases": [
+    "coefficients"
+   ],
+   "def": "A number that multiplies a variable or a term in an expression."
+  },
+  {
+   "term": "composite",
+   "aliases": [],
+   "def": "Made by applying one function and then another, with one function's output becoming the other's input."
+  },
+  {
+   "term": "confidence interval",
+   "aliases": [
+    "confidence intervals"
+   ],
+   "def": "A range of values, worked out from sample data, that is intended to contain an unknown population value."
+  },
+  {
+   "term": "constant",
+   "aliases": [
+    "constants"
+   ],
+   "def": "A quantity that stays the same; in an expression, a number with no variable attached."
+  },
+  {
+   "term": "continuous random variable",
+   "aliases": [],
+   "def": "A variable that can take any value in an interval, with chances described by a probability density function."
+  },
+  {
+   "term": "cubic",
+   "aliases": [],
+   "def": "A polynomial of degree three, whose graph is a smooth curve with at most two turning points."
+  },
+  {
+   "term": "definite integral",
+   "aliases": [],
+   "def": "The signed area between a graph and the x-axis over an interval, found by integrating between two limits."
+  },
+  {
+   "term": "degree",
+   "aliases": [],
+   "def": "The highest power of the variable in a polynomial."
+  },
+  {
+   "term": "derivative",
+   "aliases": [],
+   "def": "The instantaneous rate of change of a function, equal to the gradient of the tangent at a point."
+  },
+  {
+   "term": "differentiable",
+   "aliases": [],
+   "def": "Having a derivative at a point, so the graph is smooth there with no corner or break."
+  },
+  {
+   "term": "differentiate",
+   "aliases": [],
+   "def": "To work out the gradient function, or the gradient of the tangent at a point, using differentiation rules."
+  },
+  {
+   "term": "dilation",
+   "aliases": [
+    "dilations"
+   ],
+   "def": "A transformation that stretches or squashes a graph away from or towards an axis by a scale factor."
+  },
+  {
+   "term": "discrete random variable",
+   "aliases": [],
+   "def": "A variable that takes separate, countable values, each with its own probability."
+  },
+  {
+   "term": "displacement",
+   "aliases": [],
+   "def": "The position of an object measured from a fixed origin, including direction."
+  },
+  {
+   "term": "domain",
+   "aliases": [],
+   "def": "The set of all input values for which a function is defined."
+  },
+  {
+   "term": "endpoint",
+   "aliases": [
+    "endpoints"
+   ],
+   "def": "A point at one end of an interval."
+  },
+  {
+   "term": "exact value",
+   "aliases": [
+    "exact values"
+   ],
+   "def": "A number written exactly, as a fraction or surd, rather than as a rounded decimal."
+  },
+  {
+   "term": "factor theorem",
+   "aliases": [],
+   "def": "If \\(p(a) = 0\\) then \\(x - a\\) is a factor of \\(p(x)\\), and if \\(x - a\\) is a factor then \\(p(a) = 0\\)."
+  },
+  {
+   "term": "function",
+   "aliases": [
+    "functions"
+   ],
+   "def": "A rule that gives exactly one output value for each allowed input value."
+  },
+  {
+   "term": "general solution",
+   "aliases": [],
+   "def": "The full family of solutions to a trigonometric equation, written with a whole-number multiple of the period."
+  },
+  {
+   "term": "gradient",
+   "aliases": [],
+   "def": "The steepness of a graph or line: the change in output for each one unit of change in input."
+  },
+  {
+   "term": "horizontal asymptote",
+   "aliases": [],
+   "def": "A line \\(y = c\\) that a graph gets closer to as \\(x\\) becomes very large or very small."
+  },
+  {
+   "term": "image",
+   "aliases": [
+    "images"
+   ],
+   "def": "The point or value that a transformation or function produces from a given point."
+  },
+  {
+   "term": "independent",
+   "aliases": [],
+   "def": "Describes events where the chance of one happening is not changed by whether the other happens."
+  },
+  {
+   "term": "infinitely many solutions",
+   "aliases": [],
+   "def": "Describes a system of equations whose graphs coincide, so every point on them satisfies all the equations."
+  },
+  {
+   "term": "instantaneous rate of change",
+   "aliases": [],
+   "def": "The rate at which a quantity is changing at one moment, equal to the gradient of the tangent there."
+  },
+  {
+   "term": "integral",
+   "aliases": [],
+   "def": "The result of integrating a function; an area or accumulated change found from a graph."
+  },
+  {
+   "term": "intercept",
+   "aliases": [
+    "intercepts"
+   ],
+   "def": "A point where a graph crosses an axis."
+  },
+  {
+   "term": "local maximum",
+   "aliases": [],
+   "def": "A point where a graph is higher than all nearby points; the top of a peak."
+  },
+  {
+   "term": "local minimum",
+   "aliases": [],
+   "def": "A point where a graph is lower than all nearby points; the bottom of a trough."
+  },
+  {
+   "term": "log",
+   "aliases": [],
+   "def": "The power to which a base must be raised to give a number; for example, base 10 of 100 is 2."
+  },
+  {
+   "term": "mapping",
+   "aliases": [],
+   "def": "A rule or diagram that shows how each input value is matched to an output value."
+  },
+  {
+   "term": "margin of error",
+   "aliases": [],
+   "def": "The distance from a sample proportion to either end of its approximate confidence interval."
+  },
+  {
+   "term": "maximal domain",
+   "aliases": [],
+   "def": "The largest set of real input values for which a function's rule gives a real output."
+  },
+  {
+   "term": "maximum turning point",
+   "aliases": [],
+   "def": "A turning point where the graph changes from rising to falling."
+  },
+  {
+   "term": "mean",
+   "aliases": [
+    "means"
+   ],
+   "def": "The average of a set of values: add them and divide by how many there are."
+  },
+  {
+   "term": "median",
+   "aliases": [],
+   "def": "The middle value when the data are put in order, or the average of the two middle values."
+  },
+  {
+   "term": "minimum turning point",
+   "aliases": [],
+   "def": "A turning point where the graph changes from falling to rising."
+  },
+  {
+   "term": "mutually exclusive",
+   "aliases": [],
+   "def": "Describes events that cannot happen at the same time, so their probabilities can be added."
+  },
+  {
+   "term": "no solution",
+   "aliases": [],
+   "def": "Describes a system of equations whose graphs are parallel and never meet, so no point satisfies all of them."
+  },
+  {
+   "term": "normal approximation",
+   "aliases": [],
+   "def": "Using a normal distribution as a close model for the distribution of a sample proportion."
+  },
+  {
+   "term": "normal distribution",
+   "aliases": [],
+   "def": "A symmetric, bell-shaped distribution for a continuous variable, described by its mean and standard deviation."
+  },
+  {
+   "term": "normally distributed",
+   "aliases": [],
+   "def": "Describes a continuous variable whose probabilities follow a symmetric bell curve centred on its mean."
+  },
+  {
+   "term": "one-to-one",
+   "aliases": [],
+   "def": "Describes a function where each output value comes from only one input value, so its inverse is also a function."
+  },
+  {
+   "term": "parabola",
+   "aliases": [],
+   "def": "The U-shaped graph of a quadratic function."
+  },
+  {
+   "term": "parameter",
+   "aliases": [],
+   "def": "A symbol or unknown number in a rule or expression that stands for a fixed but unspecified value."
+  },
+  {
+   "term": "period",
+   "aliases": [],
+   "def": "The length of one complete cycle of a periodic graph."
+  },
+  {
+   "term": "point of inflection",
+   "aliases": [],
+   "def": "A point where a graph changes from curving upwards to curving downwards, or the reverse."
+  },
+  {
+   "term": "polynomial",
+   "aliases": [],
+   "def": "An expression that is a sum of whole-number powers of a variable, such as a quadratic or cubic."
+  },
+  {
+   "term": "population",
+   "aliases": [
+    "populations"
+   ],
+   "def": "The whole group of people or items that information is wanted about."
+  },
+  {
+   "term": "probability",
+   "aliases": [
+    "probabilities"
+   ],
+   "def": "A number between 0 and 1 that says how likely an event is to happen."
+  },
+  {
+   "term": "probability density function",
+   "aliases": [],
+   "def": "A function whose integral over an interval gives the probability that a continuous random variable falls in that interval."
+  },
+  {
+   "term": "probability distribution",
+   "aliases": [],
+   "def": "A table, graph or formula listing each value a random variable can take and its probability."
+  },
+  {
+   "term": "product rule",
+   "aliases": [],
+   "def": "The rule for differentiating a product: derivative of the first times the second, plus the first times derivative of the second."
+  },
+  {
+   "term": "proportion",
+   "aliases": [],
+   "def": "The fraction of a group that has a particular feature."
+  },
+  {
+   "term": "quadratic",
+   "aliases": [],
+   "def": "A polynomial of degree two, whose graph is a parabola."
+  },
+  {
+   "term": "quotient rule",
+   "aliases": [],
+   "def": "The rule for differentiating one function divided by another: bottom times derivative of top, minus top times derivative of bottom, over bottom squared."
+  },
+  {
+   "term": "random sample",
+   "aliases": [
+    "random samples"
+   ],
+   "def": "A group chosen from a population so that every member has an equal chance of being selected."
+  },
+  {
+   "term": "random variable",
+   "aliases": [
+    "random variables"
+   ],
+   "def": "A variable whose value depends on the outcome of a random experiment."
+  },
+  {
+   "term": "range",
+   "aliases": [],
+   "def": "The set of output values that a function actually takes."
+  },
+  {
+   "term": "real number",
+   "aliases": [],
+   "def": "Any value on the number line, including negatives, zero, fractions and surds."
+  },
+  {
+   "term": "reflection",
+   "aliases": [
+    "reflections"
+   ],
+   "def": "A transformation that flips a graph across a line, like a mirror image."
+  },
+  {
+   "term": "root",
+   "aliases": [
+    "roots"
+   ],
+   "def": "A value of the variable that makes an expression equal to zero."
+  },
+  {
+   "term": "rule",
+   "aliases": [
+    "rules"
+   ],
+   "def": "An equation or formula that defines the output of a function for each input."
+  },
+  {
+   "term": "sample",
+   "aliases": [
+    "samples"
+   ],
+   "def": "A selected part of a population, used to gather information about the whole."
+  },
+  {
+   "term": "sample proportion",
+   "aliases": [],
+   "def": "The fraction of a sample that has the feature being investigated."
+  },
+  {
+   "term": "sample size",
+   "aliases": [],
+   "def": "The number of items or people in a sample."
+  },
+  {
+   "term": "sequence",
+   "aliases": [],
+   "def": "An ordered list of numbers or terms that follows a pattern."
+  },
+  {
+   "term": "spread",
+   "aliases": [],
+   "def": "How far apart the values in a data set or distribution are from each other."
+  },
+  {
+   "term": "standard deviation",
+   "aliases": [
+    "standard deviations"
+   ],
+   "def": "A measure of how spread out a set of values or a distribution is around its mean."
+  },
+  {
+   "term": "standard error",
+   "aliases": [],
+   "def": "The standard deviation of the distribution of a sample proportion, found from the sample and its size."
+  },
+  {
+   "term": "stationary point",
+   "aliases": [
+    "stationary points"
+   ],
+   "def": "A point on a graph where the gradient is zero, such as a turning point or a point of inflection."
+  },
+  {
+   "term": "statistic",
+   "aliases": [],
+   "def": "A number worked out from sample data, such as a sample proportion."
+  },
+  {
+   "term": "strictly decreasing",
+   "aliases": [],
+   "def": "Describes a function whose output falls as its input rises, with no flat sections."
+  },
+  {
+   "term": "strictly increasing",
+   "aliases": [],
+   "def": "Describes a function whose output rises as its input rises, with no flat sections."
+  },
+  {
+   "term": "tangent",
+   "aliases": [],
+   "def": "A straight line that touches a curve at a point and has the same gradient as the curve there."
+  },
+  {
+   "term": "transformation",
+   "aliases": [
+    "transformations"
+   ],
+   "def": "A mapping that moves or reshapes a graph, such as a translation, reflection or dilation."
+  },
+  {
+   "term": "translation",
+   "aliases": [],
+   "def": "A transformation that slides a graph without changing its shape or turning it."
+  },
+  {
+   "term": "trapezium rule",
+   "aliases": [],
+   "def": "A way to estimate a definite integral by adding up the areas of trapeziums drawn under the graph."
+  },
+  {
+   "term": "turning point",
+   "aliases": [
+    "turning points"
+   ],
+   "def": "A point where a graph changes from rising to falling, or from falling to rising."
+  },
+  {
+   "term": "unique solution",
+   "aliases": [],
+   "def": "Describes a system of equations that has exactly one point satisfying all of them, so the graphs meet once."
+  },
+  {
+   "term": "variance",
+   "aliases": [],
+   "def": "The average of the squared distances of the values from the mean."
+  },
+  {
+   "term": "velocity",
+   "aliases": [],
+   "def": "The rate at which position changes, including direction."
+  },
+  {
+   "term": "vertical asymptote",
+   "aliases": [
+    "vertical asymptotes"
+   ],
+   "def": "A vertical line that a graph gets closer to as the function's values grow very large or very small."
+  },
+  {
+   "term": "x-intercept",
+   "aliases": [
+    "x-intercepts"
+   ],
+   "def": "The point where a graph crosses or touches the x-axis."
+  },
+  {
+   "term": "y-intercept",
+   "aliases": [],
+   "def": "The point where a graph crosses the y-axis."
+  }
+ ]
+}
