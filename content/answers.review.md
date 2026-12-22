@@ -1,14 +1,19 @@
-# answers.json review sample (40 of 287)
+# answers.json review sample (40 of 293)
+
+## vce-spec12-sp-13
+- Question: Find a · b if a = 5i − 2j and b = 3i + 4j. (1 mark)
+- Model answer: a · b = 5×3 + (−2)×4 = 15 − 8 = 7 [1]
+- Extracted: `{"v": 7.0, "tol": 0.5}`
 
 ## vce-bio34-cx2#4
 - Question: R₀ for the virus is 4. Using 1 − 1/R₀, find the herd immunity threshold.
 - Model answer: 75%
 - Extracted: `{"v": 75.0, "tol": 0.5, "unit": "%", "units": ["%", "percent"]}`
 
-## vce-spec12-pp-m2#1
-- Question: Find \(A\).
-- Model answer: \(A = 2\)
-- Extracted: `{"v": 2.0, "tol": 0.5}`
+## vce-spec12-pf-13
+- Question: Find |−5 + 12i|. (1 mark)
+- Model answer: |z| = √(25 + 144) = 13 [1]
+- Extracted: `{"v": 13.0, "tol": 0.5}`
 
 ## vce-physics12-x4#1
 - Question: Calculate the speed of light in the glass.
@@ -29,6 +34,11 @@
 - Question: Find \(\text{E}(X)\).
 - Model answer: \(\frac{6}{5}\)
 - Extracted: `{"v": 1.2, "tol": 1e-09}`
+
+## vce-spec12-x4#4
+- Question: How many of these integers are divisible by 4, 6 or 10 (at least one of them)?
+- Model answer: \(74\)
+- Extracted: `{"v": 74.0, "tol": 0.0}`
 
 ## methods-challenge-9
 - Question: Each trial succeeds with probability 0.1, independently. Find the least number of trials so that the probability of at least one success exceeds 0.95.
@@ -85,10 +95,10 @@
 - Model answer: \(6\)
 - Extracted: `{"v": 6.0, "tol": 0.5}`
 
-## vce-spec12-te-m3#2
-- Question: For how long in each revolution is the seat above 30 m? Give your answer correct to two decimal places.
-- Model answer: About 9.38 seconds
-- Extracted: `{"v": 9.38, "tol": 0.005, "unit": "seconds", "units": ["seconds"]}`
+## vce-spec12-pp-35
+- Question: Technology-free. When x³ + kx² − 3x + 1 is divided by x − 2 the remainder is 5. Find k. (2 marks)
+- Model answer: P(2) = 8 + 4k − 6 + 1 = 4k + 3 = 5, so k = 1/2 [2]
+- Extracted: `{"v": 0.5, "tol": 1e-09}`
 
 ## methods-7-3-m1#1
 - Question: Find \(\Pr(X \ge 2)\), correct to four decimal places.
@@ -189,13 +199,3 @@
 - Question: Calculate the pH of 0.0050 M Ba(OH)₂ solution at 25 °C.
 - Model answer: pH = 12.0
 - Extracted: `{"v": 12.0, "tol": 0.05}`
-
-## methods-7-3-21
-- Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
-- Model answer: 0.6554
-- Extracted: `{"v": 0.6554, "tol": 5e-05}`
-
-## physics-cx1#3
-- Question: Calculate the radius of the electrons' circular path in the magnetic field.
-- Model answer: About 7.5 × 10⁻² m
-- Extracted: `{"v": 0.075, "tol": 0.0005, "unit": "m", "units": ["m"]}`
