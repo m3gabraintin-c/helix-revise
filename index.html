@@ -1211,6 +1211,33 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   // Seconds count only while a question is on screen and the tab is visible, capped at three times its estimated time
   // (at least 3 minutes), so a tab left open does not inflate study time. legacy is true when best scores or error log entries
   // already existed when the history started, so the dashboard can say that older quizzes are not in it.
+  /* <review-schedule> */
+  // Spaced review, worked out from the activity history (so nothing new is stored). Each question, or each part of a
+  // multi-part question, climbs a ladder of review gaps. Full marks when it is due moves it one rung up; full marks before
+  // it is due (practising again the same day) leaves the date alone; any lost mark puts it back to the first rung.
+  // A new question starts on the first rung either way, so it comes back the next day.
+  const REVIEW_DAYS = [1, 3, 7, 14, 30];
+  // rows: attempts [time, questionId, part, slug, got, of, ...] oldest first; dayOf(time) -> whole local day number.
+  // Returns Map questionId -> { due (day number), step (rung, 0-based) }. A multi-part question is due when its first part is.
+  function reviewSchedule(rows, dayOf) {
+    const parts = new Map();
+    for (const r of rows) {
+      const [t, id, part, , got, of] = r, k = id + "#" + part, day = dayOf(t), st = parts.get(k);
+      if (got < of || !st) parts.set(k, { id, step: 0, due: day + REVIEW_DAYS[0] });
+      else if (day >= st.due) { const step = Math.min(st.step + 1, REVIEW_DAYS.length - 1); parts.set(k, { id, step, due: day + REVIEW_DAYS[step] }); }
+    }
+    const out = new Map();
+    for (const p of parts.values()) { const o = out.get(p.id); if (!o || p.due < o.due) out.set(p.id, { due: p.due, step: p.step }); }
+    return out;
+  }
+  // The questions due on or before today, earliest first, grouped by subject (subjOf(id) -> subject id, or "" to skip).
+  function dueBySubject(sched, today, subjOf) {
+    const out = {};
+    [...sched].filter(([, v]) => v.due <= today).sort((a, b) => a[1].due - b[1].due || (a[0] < b[0] ? -1 : 1))
+      .forEach(([id]) => { const s = subjOf(id); if (s) (out[s] || (out[s] = [])).push(id); });
+    return out;
+  }
+  /* </review-schedule> */
   const AKEY = "helix-activity-v1", A_MAX = 20000, S_MAX = 2000;
   const nowS = () => Math.floor(Date.now() / 1000);
   const okA = r => Array.isArray(r) && r.length >= 8 && Number.isFinite(r[0]) && typeof r[1] === "string" && Number.isInteger(r[2]) && typeof r[3] === "string"
@@ -1506,13 +1533,18 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       if (!act.a.length) return todayCard(host); // another tab deleted the history while the plan was loading
       const d = dashData(), { qs, why } = todayPlan(d), st = streakOf(dayCounts(), g, Math.round(dayStart(nowS()) / DAY)), wq = weakSpots(d, 10);
       const last = act.a[act.a.length - 1], slug = slugOfQ[last[1]], s = slug && bank[slug] && subBySlug[slug];
+      // Due for review, per subject: My subjects first, in site order.
+      const mine = myIds(), dueSubs = subjects.map(x => x.id).filter(sid => d.dueBy[sid] && (!hasMine() || mine.has(sid)));
+      const dueHtml = dueSubs.length ? `<div class="stack" style="gap:6px"><h3 class="h2s">Due for review</h3><ul class="dlist">${dueSubs.map(sid => { const n = d.dueBy[sid].length;
+        return `<li><span class="small">${esc(subjShort(sid))}: <b>${n}</b> ${n === 1 ? "question" : "questions"}</span><button class="btn btn-ghost btn-sm" data-act="rev-${esc(sid)}">Review ${n > 20 ? "20" : n === 1 ? "it" : n}<span class="sr-only"> in ${esc(subjById[sid].name)}</span></button></li>`; }).join("")}</ul></div>` : "";
       host.innerHTML = `<section class="card pad stack" style="gap:12px" aria-labelledby="today-h"><div class="row" style="justify-content:space-between;gap:4px 12px"><h2 class="section-h" id="today-h">Today</h2>
         <span class="small">${st.streak ? `${st.streak}-day streak${st.free ? " (free day used)" : ""}` : "No streak yet. Meet today's goal to start one."}</span></div>
         ${qs.length ? `<p class="small muted">${esc(why)}</p><div class="row"><button class="btn btn-primary btn-lg" data-act="today">Start today's session</button>${s ? `<a class="link" href="#${slug}">Continue: ${esc(s.name)}</a>` : ""}</div>`
           : `<p class="small muted">Nothing is due and there is nothing new in My subjects to start.</p>${s ? `<div class="row"><a class="btn btn-primary" href="#${slug}">Continue: ${esc(s.name)}</a></div>` : ""}`}
         <div class="stack" style="gap:4px">${bar(Math.min(1, st.today / g), "Today's goal")}<p class="small">${Math.min(st.today, g)} of ${g} questions${st.met ? ". Today's goal is met. Nicely done." : ""} ${goalLink}</p></div>
-        ${planSummaryHtml()}<div class="row">${weakBlock(d, wq)}</div></section>`;
-      wire({ today: () => dashQuiz("Today's session", qs, "today", "", true), weak: () => dashQuiz("Weak spots", wq, "weak", "", true), sprint: () => startSprint(true) });
+        ${planSummaryHtml()}${dueHtml}<div class="row">${weakBlock(d, wq)}</div></section>`;
+      const review = Object.fromEntries(dueSubs.map(sid => [`rev-${sid}`, () => dashQuiz(`Review: ${subjById[sid].name}`, d.dueBy[sid].slice(0, 20).map(id => qById[id]), "due", sid, true)]));
+      wire({ today: () => dashQuiz("Today's session", qs, "today", "", true), weak: () => dashQuiz("Weak spots", wq, "weak", "", true), sprint: () => startSprint(true), ...review });
     };
     // Today's plan reads the student's history and, when they chose subjects, those subjects' questions.
     const start = () => {
@@ -2468,24 +2500,16 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     d.recent = groups.filter(g => qById[g.id]).slice(0, 8);
     d.wrong = groups.filter(g => qById[g.id] && g.got < g.of).slice(0, 6);
     d.sessions = act.s.slice(-6).reverse();
-    // Due for revision: a question you lost marks on comes back a day later; once you get it right it comes back a week later,
-    // to check it stuck. Ticking Resolved in the error log stops it. Questions not in the error log (automatic adding off)
-    // come back a day after you last got them wrong.
-    const dueAt = new Map(), sooner = (id, at) => { if (!dueAt.has(id) || at < dueAt.get(id)) dueAt.set(id, at); };
-    for (const e of Object.values(elog.items)) {
-      if (e.done || !qById[e.id] || !e.last) continue;
-      const fixed = e.right && e.right >= e.last;
-      sooner(e.id, dateNum(fixed ? e.right : e.last) + (fixed ? 7 : 1) * DAY);
-    }
-    for (const r of d.latest.values()) {
-      const [t, id, part, , got, of] = r, q = qById[id]; if (!q || got >= of) continue;
-      if (elog.items[ekey(q, part >= 0 && q.type === "multi" ? q.parts[part] : null)]) continue; // the error log's dates decide
-      sooner(id, dayStart(t) + DAY);
-    }
-    const dueList = [...dueAt].sort((a, b) => a[1] - b[1]);
-    d.due = dueList.filter(([, at]) => at <= now).map(([id]) => qById[id]);
-    const later = dueList.filter(([, at]) => at > now);
-    d.nextDue = later.length ? later[0][1] : 0; d.later = later.length;
+    // Due for revision: the spaced-review ladder (reviewSchedule). Times are day numbers, turned back into Unix seconds for display.
+    const dayNo = t => Math.round(dayStart(t) / DAY), todayNo = dayNo(now);
+    const sched = reviewSchedule(A, dayNo);
+    // Error log entries from before the activity history started have no attempts to schedule from: they come back a day after their last miss.
+    for (const e of Object.values(elog.items)) if (!e.done && e.last && qById[e.id] && !sched.has(e.id)) sched.set(e.id, { due: dayNo(dateNum(e.last)) + 1, step: 0 });
+    const dueMap = dueBySubject(sched, todayNo, id => { const q = qById[id]; if (!q) return ""; const h = slugOfQ[id] && subBySlug[slugOfQ[id]]; return (h && h.subject) || q.subject || "?"; });
+    d.dueBy = dueMap;
+    d.due = Object.values(dueMap).flat().map(id => qById[id]).sort((a, b) => sched.get(a.id).due - sched.get(b.id).due);
+    const later = [...sched].filter(([id, v]) => v.due > todayNo && qById[id]).sort((a, b) => a[1].due - b[1].due);
+    d.nextDue = later.length ? dayStart(now) + (later[0][1].due - todayNo) * DAY : 0; d.later = later.length;
     // Recommendations. Developing and weak subtopics, weakest first.
     d.m = masteryNow();
     const weak = Object.entries(d.m.subs).filter(([sl]) => subBySlug[sl] && mine.has(subBySlug[sl].subject)).filter(([, r]) => r.level === "Beginning" || r.level === "Developing")
@@ -2658,7 +2682,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         ${r.act ? `<button class="btn btn-ghost btn-sm" data-act="rec${k}">${r.cta}</button>` : `<a class="btn btn-ghost btn-sm" href="${esc(r.href)}">${r.cta}</a>`}</div></li>`).join("")}</ul>` : `<p class="small muted">Nothing to suggest yet.</p>`;
     const s6 = dsec("d-next", "Recommended next steps", "", `<div class="dnext">
       <div class="card pad stack" style="gap:10px"><h3 class="h2s">Weakest subtopics</h3>${weakHtml}${weakBlock(d, wq)}</div>
-      <div class="card pad stack" style="gap:10px;align-items:flex-start"><h3 class="h2s">Due for revision</h3>${dueHtml}<p class="xs muted">Questions you lost marks on come back a day later. Once you get one right, it comes back a week later to check it stuck. Getting it right twice in a row clears it, or tick Resolved in the error log.</p></div>
+      <div class="card pad stack" style="gap:10px;align-items:flex-start"><h3 class="h2s">Due for revision</h3>${dueHtml}<p class="xs muted">Every question you answer comes back for review: after 1 day, then 3, 7, 14 and 30 days each time you get it right when it is due. Losing marks starts it again at 1 day.</p></div>
       <div class="card pad stack" style="gap:10px"><h3 class="h2s">Recommended practice</h3>${recHtml}</div></div>`);
 
     return { acts, html: notesHtml + examPlanHtml() + s1 + s2 + s3 + s3b + s4 + s5 + s6 + footer() };
