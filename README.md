@@ -26,7 +26,7 @@ Question types:
 - **Auto-marked answers.** Written questions and multi-part parts whose answer is a single number (listed in `content/answers.json`, made by `scripts/extract_answers.py`) show a number box and a Check button instead of a free-text box. Checking accepts decimals, fractions, `3.2×10^-4`, `%` and `$`, and counts an answer correct if it is within the tolerance in that file (set from the decimal places or significant figures of the model answer). A wrong unit only adds a gentle note and never changes the mark. The mark goes through the same path as self-marking, and a small "Mark it myself instead" link on written questions falls back to self-marking in case the answer was misread. For a part, Check shows the solution and fills in the marks (full marks if correct, 0 if not) and you can still change them. Questions with no entry stay self-marked, and so does everything when the page is opened from a file, because the answers file cannot be loaded. On phones and tablets (coarse pointer) a row of keys above the box inserts `−`, `.`, `/`, `×10^`, `^`, `%` (and `$` for money) at the cursor.
 - **Multi-part** (SAC-style, inside a subtopic quiz): a short context followed by parts a, b, c… Each part has a model answer, a worked solution whose steps show the marks they earn, and a common mistake. You give yourself the marks you earned for each part.
 - **Exam-style** (listed at the bottom of each subject page): long multi-part questions where one context runs through several topics, like the extended-response section of a VCE exam. Each opens on its own page (`#x-<id>`), and **Full exam-style test** (`#test-<subject>`) puts all of a subject's exam-style questions on one page. Each page has an optional **Timed mode**: reading time (15 minutes on a full test; on a single question min(15, max(2, ceil(writing minutes ÷ 6)))) with answers and solutions locked, then writing time (the questions' estimated minutes added up, rounded up to the minute), with a sticky countdown that announces 5 minutes left and time's up. Plain practice stays the default, and a part's worked solution can be shown one step at a time. The results show marks by question and which subtopics lost marks. Every VCE maths and science subject, plus Biology and Psychology (Units 1 & 2 and Units 3 & 4), has six, two of them Challenge questions; Units 3 & 4 Mathematical Methods has seven. English and EAL and Chinese Second Language keep their long tasks (essays, argument analysis, reading passages, writing tasks) inside their subtopics instead.
-- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (624 challenge questions in all).
+- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (626 challenge questions in all).
 
 Scores are counted in marks: multiple-choice and written questions are worth 1 mark each, multi-part questions the sum of their parts.
 
@@ -182,10 +182,11 @@ Mastery is worked out again shortly after every answer, and cached until the his
 **Tests:**
 
 ```bash
+npm ci            # once: installs KaTeX for the LaTeX test
 node --test tests/*.test.mjs
 ```
 
-This runs the 21 mastery tests below and the maths-formatting tests. The mastery tests cover these properties:
+This runs the 21 mastery tests below, the maths-formatting tests, and `tests/katex.test.mjs`, which renders every `\( \)` and `\[ \]` in `data/` and `content/` with the same KaTeX version the page loads and fails on any parse error or unclosed delimiter. (The page renders with `throwOnError: false`, so without this a typo only shows up as red raw TeX in front of a student.) The mastery tests cover these properties:
 
 - **Small samples:** smoothing, and one right answer not counting as mastery.
 - **Repeats:** they do not inflate mastery or count towards enough data.
@@ -200,6 +201,8 @@ This runs the 21 mastery tests below and the maths-formatting tests. The mastery
 - **Groups and readiness:** group mastery and exam readiness are calculated correctly.
 - **Snapshots:** saved and replaced as described.
 
+Browser smoke tests in `tests/e2e/` load the real site in Chromium (a shared quiz, a subtopic sprint and every page). They need Playwright: `npm install --no-save playwright && npx playwright install chromium`, then `node --test tests/e2e/*.test.mjs`. CI runs them as a separate job.
+
 ## Writing maths in questions
 
 - **Unicode:** most maths is plain Unicode (x², √, ×, −, ≤), which needs nothing special.
@@ -208,7 +211,7 @@ This runs the 21 mastery tests below and the maths-formatting tests. The mastery
   - a single number or symbol: `x^2`, `e^x`, `10^-19`, `e^π`;
   - an explicit group: `x^{...}`.
 - **Subscripts:** need the explicit form `_{...}`, for example `log_{e}(x)`, `V_{RMS}` or `x_{n+1}`. A bare underscore is shown as it is, because Biology uses it for "any allele" (`A_bb`), Psychology for a missing letter (`ch_ir`) and Chinese for blanks (`___`).
-- **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before.
+- **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before; CI fails if any of it doesn't parse.
 - **Code and tests:** the formatter is the `supsub` block between `/* <maths-text> */` markers in `index.html`, tested in `tests/maths-text.test.mjs`.
 
 ## Refreshers, hints and glossary
