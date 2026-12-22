@@ -1866,7 +1866,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     // Sprints (opts.sprint): the quiz is a slice of the pool of 5, 10, 20 or all (0) questions, remembered in localStorage.
     // Only a run that covers the whole pool can set a subtopic's best score, so a best-of-10 never stands in for the subtopic.
     const mix = l => opts.ordered ? [...l] : shuffle(l); // opts.ordered keeps the given order (Build a quiz, easy first)
-    let pool = initial, queue = mix(pool), cap = 0, i = 0, results = [], picked = null, revealed = false, mst = null, sdraft = "", chk = null, selfMark = false; // chk: result of Check on an auto-marked question; selfMark: "Mark it myself instead"
+    let pool = initial, queue = mix(pool), cap = 0, i = 0, results = [], picked = null, revealed = false, mst = null, sdraft = "", chk = null, selfMark = false, qhint = false; // qhint: the hint for a single question is open; chk: result of Check on an auto-marked question; selfMark: "Mark it myself instead"
     const sprintOn = !!opts.sprint && initial.length > 5, seen = new Map(), SPK = "helix-sprint-v1";
     if (sprintOn) { try { const v = localStorage.getItem(SPK); cap = v === "all" ? 0 : [5, 10, 20].includes(+v) ? +v : 10; } catch { cap = 10; } }
     let told = false; // opts.onDone has been called for this run
@@ -1886,10 +1886,10 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const record = (got, extra) => { const q = order[i], row = addAttempt(sess, q, null, got, 1, capSecs(qClock(), estSecs(q)), conf);
       mk = got < 1 ? addMistake(row, q, null, extra).k : ""; commit({ got, of: 1, by: [[testedSlug(q, null), got, 1]] }); focusTo = "after"; render(); };
     let early = false; // finished before the end: results cover the questions answered, and the best score is not saved
-    const restart = (p, c, q2) => { pool = p; queue = q2 || mix(pool); cap = c; told = false; order = take(); m0 = opts.sprint ? masteryNow() : null; i = 0; results = []; picked = null; revealed = false; mst = null; chk = null; selfMark = false; mk = ""; conf = null; early = false; sess = newSession(opts.kind || "mix", opts.ref); shown = -1; focusTo = "prompt"; render(); };
+    const restart = (p, c, q2) => { pool = p; queue = q2 || mix(pool); cap = c; told = false; order = take(); m0 = opts.sprint ? masteryNow() : null; i = 0; results = []; picked = null; revealed = false; mst = null; chk = null; selfMark = false; qhint = false; mk = ""; conf = null; early = false; sess = newSession(opts.kind || "mix", opts.ref); shown = -1; focusTo = "prompt"; render(); };
     const finishEarly = () => { if (opts.slug) raiseCover(opts.slug); order = order.slice(0, results.length); i = order.length; early = true; mst = null; mk = ""; conf = null;
       endSession(sess, order.length, sum("got"), sum("of")); focusTo = "result"; render(); host.scrollIntoView({ block: "nearest" }); };
-    const next = () => { picked = null; revealed = false; mst = null; chk = null; selfMark = false; mk = ""; conf = null; i++; focusTo = i >= order.length ? "result" : "prompt"; render(); host.scrollIntoView({ block: "nearest" }); };
+    const next = () => { picked = null; revealed = false; mst = null; chk = null; selfMark = false; qhint = false; mk = ""; conf = null; i++; focusTo = i >= order.length ? "result" : "prompt"; render(); host.scrollIntoView({ block: "nearest" }); };
     const nextLabel = () => i + 1 === order.length ? "See results" : "Next question";
     const multiStatus = q => { const t = tally(mst); return t.marked === q.parts.length ? `All parts marked: ${t.got} of ${marksTxt(q.marks)}.${t.got < q.marks ? ` Parts that lost marks are saved to your mistake analysis${elog.auto ? " and error log" : ""} when you continue.` : ""}` : `${t.marked} of ${q.parts.length} parts marked. Show each solution and give yourself a mark to continue.`; };
     const logLine = q => inLog(q, null) ? `<p class="small muted" data-logline tabindex="-1">Saved to your <a class="link" href="#errors">error log</a>.</p>` : `<button class="link" id="addlog" style="align-self:flex-start">Add to error log</button>`;
@@ -1905,6 +1905,23 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         <p class="small">${weak ? `Weakest this sprint: ${esc(subBySlug[weak].name)} (${by[weak].of - by[weak].got} ${by[weak].of - by[weak].got === 1 ? "mark" : "marks"} lost).` : "You lost no marks this sprint."}</p>
         ${slugs.length ? `<div class="stack" style="width:100%;text-align:left;gap:8px"><h3 class="h2s">Mastery change</h3><ul class="mlist">${slugs.map(row).join("")}</ul></div>` : ""}`;
     }
+    // A hint for a single (not multi-part) question, keyed by its id in content/hints/<subject>.json. Offered until the answer is seen.
+    const qhintHtml = (q, done) => {
+      const h = hintMap[q.id];
+      if (!h || done) return "";
+      return qhint ? `<div class="model hint" data-hintbox tabindex="-1"><b class="sub">Hint</b><p>${txt(h)}</p><p class="xs muted">${aiNote("hint for " + q.id)}</p></div>`
+        : `<button class="btn btn-ghost" id="qhintb">Show a hint</button>`;
+    };
+    const wireHint = (q, done) => {
+      const box = host.querySelector("#qhint"); if (!box) return;
+      const paint = () => { box.innerHTML = qhintHtml(q, done); typeset(box);
+        const b = box.querySelector("#qhintb"); if (b) b.onclick = () => { qhint = true; paint(); box.querySelector("[data-hintbox]").focus(); }; };
+      paint();
+      const sid = sidOf(q);
+      if (sid && !(q.id in hintMap)) loadContent("hints", sid).then(h => {
+        if (!h || !h[q.id]) return; hintMap[q.id] = h[q.id];
+        if (order[i] === q && box.isConnected && !box.contains(document.activeElement)) paint(); });
+    };
     function render() {
       if (!order.length) { host.innerHTML = `<p class="muted">No questions yet for this subtopic.</p>`; return; }
       if (i >= order.length) {
@@ -1963,7 +1980,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         <div class="qtrack" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="${order.length}" aria-valuenow="${i + 1}" aria-valuetext="Question ${i + 1} of ${order.length}"><span style="width:${(i + 1) / order.length * 100}%"></span></div></div>`;
       host.innerHTML = `${bar}<div class="stack" style="gap:20px">${lenHtml}<div class="dots" aria-hidden="true">${dots}</div>
         <div class="qcard"><div class="qmeta">${challenge.has(q.id) ? '<span class="chip chip-c">Challenge</span>' : ""}<span class="chip">${kind}</span>${q.tech ? `<span class="chip">${esc(TECH[q.tech] || q.tech)}</span>` : ""}${diffChip(diffOf(q.id))}</div>
-        <h2 class="qprompt" data-focus="prompt">${txt(q.type === "multi" ? q.title : q.prompt)}</h2>${q.type === "multi" ? "" : listenBtn()}${q.type === "multi" ? "" : qinfoHtml(q)}${confHtml}${body}${after}</div>
+        <h2 class="qprompt" data-focus="prompt">${txt(q.type === "multi" ? q.title : q.prompt)}</h2>${q.type === "multi" ? "" : listenBtn()}${q.type === "multi" ? "" : qinfoHtml(q)}${q.type === "multi" ? "" : `<div id="qhint">${qhintHtml(q, answered || revealed)}</div>`}${confHtml}${body}${after}</div>
         ${results.length && results.length < order.length && order.length > 5 ? `<button class="link qend" id="endq">Finish now and see results for the ${results.length} ${results.length === 1 ? "question" : "questions"} answered</button>` : ""}
         <p class="xs muted keys">Keys: ${q.type === "mcq" ? "1–9 or A–I choose · " : q.type === "short" ? (autoOf(q.id) && !selfMark && !revealed ? "Enter checks your answer · " : "R show answer (Ctrl/⌘+Enter while typing) · G got it · M missed it · ") : ""}Enter next</p></div>`;
       host.querySelectorAll(".opt").forEach(b => b.onclick = () => { const k = +b.dataset.k, g = k === q.answer ? 1 : 0; picked = k; logResult(q, null, g, 1, { pick: k, draft: "" }); record(g, { pick: k }); });
@@ -1979,6 +1996,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       if ($("miss")) $("miss").onclick = () => { logResult(q, null, 0, 1, { draft: sdraft }); record(0, { draft: sdraft }); };
       if ($("next")) $("next").onclick = next;
       if ($("endq")) $("endq").onclick = finishEarly;
+      if (q.type !== "multi") wireHint(q, answered || revealed);
       if ($("addlog")) $("addlog").onclick = () => {
         logResult(q, null, res.got, 1, q.type === "mcq" ? { pick: picked, draft: "" } : { draft: sdraft }, true);
         $("addlog").outerHTML = logLine(q);
