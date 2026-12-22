@@ -1600,8 +1600,85 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     if (m[1] === "-") x = -x;
     return isFinite(x) ? { x, unit } : null;
   }
-  // e = { v, tol, unit?, units? }. Returns null (not a number) or { ok, note }; the note never changes ok.
+  // ---- algebraic answers: e = { expr, vars?, anti? } ----
+  // Reads a typed expression such as 2(x+1), 3x² − 2x, (1/2)e^(2x), √(x+1), sin²x, ln(1 − 2x), log_2(x) into a
+  // function of the variables, or null. No library: a small recursive-descent parser over the tokens below.
+  const EFN = { sqrt: Math.sqrt, sin: Math.sin, cos: Math.cos, tan: Math.tan, ln: Math.log, exp: Math.exp, abs: Math.abs,
+    sec: v => 1 / Math.cos(v), csc: v => 1 / Math.sin(v), cot: v => 1 / Math.tan(v), arcsin: Math.asin, arccos: Math.acos, arctan: Math.atan };
+  const ENAMES = ["arcsin", "arccos", "arctan", "sqrt", "sin", "cos", "tan", "sec", "csc", "cot", "exp", "abs", "log", "ln", "pi"];
+  function parseExpr(str, vars = ["x"]) {
+    let s = String(str).replace(/[−–﹣]/g, "-").replace(/[×·∙]/g, "*").replace(/÷/g, "/").replace(/π/g, "pi").replace(/[\[{]/g, "(").replace(/[\]}]/g, ")")
+      .replace(/log_?\(?e\)?(?=\s*\(|\s*[a-z0-9])|logₑ/g, "ln").replace(/\s*\+\s*[cC]\s*$/, "").trim();
+    s = s.replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, m => "^(" + [...m].map(c => "0123456789-"["⁰¹²³⁴⁵⁶⁷⁸⁹⁻".indexOf(c)]).join("") + ")");
+    s = s.replace(/[½⅓¼⅔¾]/g, c => "(" + { "½": "1/2", "⅓": "1/3", "¼": "1/4", "⅔": "2/3", "¾": "3/4" }[c] + ")");
+    const T = [];
+    for (let i = 0; i < s.length;) {
+      const c = s[i];
+      if (/\s/.test(c)) { i++; continue; }
+      let m = s.slice(i).match(/^(\d+\.?\d*|\.\d+)/);
+      if (m) { T.push({ t: "n", v: +m[1] }); i += m[1].length; continue; }
+      m = s.slice(i).match(/^log_?\(?(\d+(?:\.\d+)?)\)?(?=\s*\()/);
+      if (m) { T.push({ t: "f", v: "log", b: +m[1] }); i += m[0].length; continue; }
+      if (/[a-zA-Z]/.test(c)) {
+        const name = ENAMES.find(n => s.startsWith(n, i));
+        if (name === "pi") { T.push({ t: "n", v: Math.PI }); i += 2; continue; }
+        if (name === "log") return null; // log without a base is ambiguous
+        if (name) { T.push({ t: "f", v: name }); i += name.length; continue; }
+        if (vars.includes(c)) T.push({ t: "v", v: c }); else if (c === "e") T.push({ t: "n", v: Math.E }); else return null;
+        i++; continue;
+      }
+      if ("+-*/^()√".includes(c)) { T.push({ t: c }); i++; continue; }
+      return null;
+    }
+    let k = 0;
+    const peek = () => T[k], eat = t => (T[k] && T[k].t === t ? T[k++] : null);
+    const starts = tok => tok && (tok.t === "n" || tok.t === "v" || tok.t === "f" || tok.t === "(" || tok.t === "√");
+    function expr() { let a = term(); if (!a) return null; for (;;) { if (eat("+")) { const b = term(); if (!b) return null; const l = a; a = e => l(e) + b(e); }
+      else if (eat("-")) { const b = term(); if (!b) return null; const l = a; a = e => l(e) - b(e); } else return a; } }
+    function term() { let a = unary(); if (!a) return null; for (;;) { if (eat("*")) { const b = unary(); if (!b) return null; const l = a; a = e => l(e) * b(e); }
+      else if (eat("/")) { const b = unary(); if (!b) return null; const l = a; a = e => l(e) / b(e); }
+      else if (starts(peek())) { const b = power(); if (!b) return null; const l = a; a = e => l(e) * b(e); } else return a; } }
+    function unary() { if (eat("-")) { const a = unary(); return a && (e => -a(e)); } if (eat("+")) return unary(); return power(); }
+    function power() { const a = atom(); if (!a) return null; if (eat("^")) { const b = unary(); return b && (e => Math.pow(a(e), b(e))); } return a; }
+    function atom() {
+      const tok = T[k++]; if (!tok) return null;
+      if (tok.t === "n") { const v = tok.v; return () => v; }
+      if (tok.t === "v") { const n = tok.v; return e => e[n]; }
+      if (tok.t === "(") { const a = expr(); return a && eat(")") ? a : null; }
+      if (tok.t === "√") { const a = atom(); return a && (e => Math.sqrt(a(e))); }
+      if (tok.t === "f") {
+        let p = null; if (eat("^")) { p = atom(); if (!p) return null; } // sin^2(x) or sin²x = (sin x)^2
+        const arg = peek() && peek().t === "(" ? atom() : power(); if (!arg) return null;
+        const f = tok.v === "log" ? (b => v => Math.log(v) / Math.log(b))(tok.b) : EFN[tok.v];
+        return p ? e => Math.pow(f(arg(e)), p(e)) : e => f(arg(e));
+      }
+      return null;
+    }
+    const f = expr();
+    return f && k === T.length ? f : null;
+  }
+  // Points spread over negatives, fractions and larger values, so a wrong answer rarely agrees by chance.
+  const EPTS = [0.37, 1.23, 2.71, -0.83, 3.4, 0.61, -1.9, 5.3, 1.77, -2.6, 0.13, 4.1, -0.29, 7.9, -4.4, 0.88];
+  // Equivalent if the two agree (to 1e-7 relative) at every sample point where the model answer is a real number, with at least
+  // 4 such points. anti: an antiderivative, so any constant difference is accepted. Null if the typed text doesn't parse.
+  function checkExpr(str, e) {
+    const vars = e.vars || ["x"], want = parseExpr(e.expr, vars), got = parseExpr(str, vars);
+    if (!want || !got) return null;
+    let n = 0, d0 = null;
+    for (let i = 0; i < EPTS.length; i++) {
+      const env = Object.fromEntries(vars.map((v, j) => [v, EPTS[(i + 5 * j) % EPTS.length]]));
+      const a = want(env); if (!isFinite(a)) continue;
+      const b = got(env); if (!isFinite(b)) return { ok: false, note: "" };
+      const d = a - b, scale = 1e-7 * Math.max(1, Math.abs(a), Math.abs(b));
+      if (e.anti) { if (d0 === null) d0 = d; else if (Math.abs(d - d0) > scale) return { ok: false, note: "" }; }
+      else if (Math.abs(d) > scale) return { ok: false, note: "" };
+      n++;
+    }
+    return n >= 4 ? { ok: true, note: e.anti && !/\+\s*[cC]\s*$/.test(String(str).trim()) ? "Remember the + c" : "" } : null;
+  }
+  // e = { v, tol, unit?, units? } or an algebraic e (above). Returns null (can't read it) or { ok, note }; the note never changes ok.
   function checkAnswer(str, e) {
+    if (e.expr) return checkExpr(str, e);
     const r = parseAnswer(str); if (!r) return null;
     const ok = Math.abs(r.x - e.v) <= e.tol * (1 + 1e-9) + 1e-12 * Math.abs(e.v);
     const known = [e.unit, ...(e.units || [])].map(unitKey);
@@ -1614,12 +1691,13 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const loadAnswers = () => ansP || (ansP = fetch("content/answers.json").then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => (ANS = j)));
   const autoOf = (id) => ANS && ANS[id];
   const isTouch = () => !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
-  // Answers with π or surds are excluded from auto-marking, so the keys need no √ or π.
+  // Number answers with π or surds are excluded from auto-marking, so their keys need no √ or π. Algebraic answers get their own keys.
   const AKEYS = [["−", "minus"], [".", "decimal point"], ["/", "fraction bar"], ["×10^", "times ten to the power"], ["^", "power"], ["%", "percent"]];
+  const XKEYS = [["x", "x"], ["^", "power"], ["(", "open bracket"], [")", "close bracket"], ["/", "fraction bar"], ["√(", "square root"], ["π", "pi"], ["e^(", "e to the power"]];
   // Single-line answer box with Check. id is unique on the page; what names the box for screen readers.
   const autoHtml = (id, e, what) => `<div class="autoin"><label class="sr" for="ai-${id}">${what}</label>
-    ${isTouch() ? `<div class="akeys">${(e.unit === "$" ? [...AKEYS, ["$", "dollar sign"]] : AKEYS).map(([c, n]) => `<button type="button" data-ins="${c}" aria-label="${n}">${c}</button>`).join("")}</div>` : ""}
-    <div class="arow"><input class="aval" id="ai-${id}" data-ain type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false">${e.unit ? `<span aria-hidden="true">${esc(fmtUnit(e.unit))}</span>` : ""}<button type="button" class="btn btn-primary" data-chk>Check</button></div>
+    ${isTouch() ? `<div class="akeys">${(e.expr ? XKEYS : e.unit === "$" ? [...AKEYS, ["$", "dollar sign"]] : AKEYS).map(([c, n]) => `<button type="button" data-ins="${c}" aria-label="${n}">${c}</button>`).join("")}</div>` : ""}
+    <div class="arow"><input class="aval" id="ai-${id}" data-ain type="text" inputmode="${e.expr ? "text" : "decimal"}" autocomplete="off" autocapitalize="off" spellcheck="false">${e.unit ? `<span aria-hidden="true">${esc(fmtUnit(e.unit))}</span>` : ""}<button type="button" class="btn btn-primary" data-chk>Check</button></div>
     <p class="small" role="status" data-amsg></p></div>`;
   // Shared by the quiz and the multi-part view: Check button, Enter, and the phone keys (which must not take focus from the box).
   const autoWire = (root, check) => {
@@ -1633,6 +1711,9 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     root.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("[data-ain]")) { e.preventDefault(); check(e.target.closest(".autoin")); } });
   };
   const BADNUM = "Enter a single number, e.g. 2.4 or 3/4";
+  const badMsg = e => e.expr ? `Enter an expression in ${(e.vars || ["x"]).join(" and ")}, e.g. 3x^2 - 2x or (1/2)e^(2x)` : BADNUM;
+  // The answer as shown after a wrong attempt.
+  const ansShown = e => e.expr ? (e.show || e.expr) + (e.anti ? " + c" : "") : `${e.unit === "$" ? "$" : ""}${e.v}${e.unit && e.unit !== "$" ? " " + fmtUnit(e.unit) : ""}`;
 
   // ---- multi-part questions ----
   // st = { parts: [{ open, got, draft }] } belongs to the caller, so re-rendering a question restores the student's place.
@@ -1675,7 +1756,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const check = box => {
       const slot = box.closest("[data-slot]"), n = +slot.dataset.slot, p = q.parts[n], s = st.parts[n];
       const r = checkAnswer(box.querySelector("[data-ain]").value, autoOf(q.id + "#" + n));
-      if (!r) { box.querySelector("[data-amsg]").textContent = BADNUM; return; }
+      if (!r) { box.querySelector("[data-amsg]").textContent = badMsg(autoOf(q.id + "#" + n)); return; }
       s.chk = r; s.open = true; s.got = r.ok ? p.marks : 0;
       slot.innerHTML = slotHtml(q, p, s); typeset(slot);
       const f = slot.querySelector("[data-focus]"); f.tabIndex = -1; f.focus();
@@ -1821,7 +1902,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         // The explanation sits with the model answer, so it is there while you mark yourself.
         body = `<div class="stack"><div class="model" data-focus="model"><b>Model answer</b><p>${txt(q.answer)}</p>${q.explanation ? `<b class="sub">Explanation</b><p>${txt(q.explanation)}</p>` : ""}</div>${listenBtn()}${answered ? "" :`<div class="row" style="gap:8px"><span class="small muted" style="width:100%">Did you get it?</span><button class="btn btn-good" id="got">Got it</button><button class="btn btn-bad" id="miss">Missed it</button></div>`}</div>`;
       }
-      const after = answered ? `<div class="stack" data-focus="after" style="margin-top:20px;align-items:flex-start">${q.type === "mcq" ? `<p class="verdict ${res.got ? "ok" : "no"}">${res.got ? "Correct!" : `Not quite. The answer is ${String.fromCharCode(65 + q.answer)}.`}</p>${q.explanation ? `<p class="small muted">${txt(q.explanation)}</p>` : ""}` : `<p class="verdict ${res.got ? "ok" : "no"}">${chk ? (res.got ? "Correct" : `Not quite: the answer is ${autoOf(q.id).unit === "$" ? "$" : ""}${esc(String(autoOf(q.id).v))}${autoOf(q.id).unit && autoOf(q.id).unit !== "$" ? " " + esc(fmtUnit(autoOf(q.id).unit)) : ""}`) : res.got ? "Marked as got it." : "Marked as missed."}</p>${chk && chk.note ? `<p class="small muted">${esc(chk.note)}</p>` : ""}`}${res.got < res.of && mk && misIdx.get(mk) ? mpanelHtml(misIdx.get(mk)) : ""}${logLine(q)}<button class="btn btn-primary" id="next">${nextLabel()}</button></div>` : "";
+      const after = answered ? `<div class="stack" data-focus="after" style="margin-top:20px;align-items:flex-start">${q.type === "mcq" ? `<p class="verdict ${res.got ? "ok" : "no"}">${res.got ? "Correct!" : `Not quite. The answer is ${String.fromCharCode(65 + q.answer)}.`}</p>${q.explanation ? `<p class="small muted">${txt(q.explanation)}</p>` : ""}` : `<p class="verdict ${res.got ? "ok" : "no"}">${chk ? (res.got ? "Correct" : `Not quite: the answer is ${esc(ansShown(autoOf(q.id)))}`) : res.got ? "Marked as got it." : "Marked as missed."}</p>${chk && chk.note ? `<p class="small muted">${esc(chk.note)}</p>` : ""}`}${res.got < res.of && mk && misIdx.get(mk) ? mpanelHtml(misIdx.get(mk)) : ""}${logLine(q)}<button class="btn btn-primary" id="next">${nextLabel()}</button></div>` : "";
       const kind = q.type === "mcq" ? "Multiple choice" : q.type === "multi" ? `Multi-part · ${marksTxt(q.marks)}` : (q.type === "short" && autoOf(q.id) && !selfMark ? "Written · auto-marked" : "Written · self-mark");
       // Asked before the answer is seen, so it reflects how sure the student really was. It feeds topic mastery.
       const confHtml = q.type !== "multi" && !answered && !(q.type === "short" && revealed) ? `<fieldset class="conf"><legend>How sure are you? <span class="muted">(optional)</span></legend>${[[0, "Guessing"], [1, "Unsure"], [2, "Sure"]].map(([v, t]) =>
@@ -1858,7 +1939,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       const ab = host.querySelector(".autoin");
       if (ab) { const e = autoOf(q.id);
         autoWire(ab.parentNode, box => { const v = box.querySelector("[data-ain]").value, r = checkAnswer(v, e);
-          if (!r) { box.querySelector("[data-amsg]").textContent = BADNUM; return; }
+          if (!r) { box.querySelector("[data-amsg]").textContent = badMsg(e); return; }
           chk = r; sdraft = v.trim(); revealed = true; logResult(q, null, +r.ok, 1, { draft: sdraft }); record(+r.ok, { draft: sdraft }); }); }
       if (q.type === "multi") {
         // The result is committed on Next, so marks can be changed until then.
