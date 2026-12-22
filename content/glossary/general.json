@@ -1,0 +1,737 @@
+{
+ "terms": [
+  {
+   "term": "activity",
+   "aliases": [
+    "activities"
+   ],
+   "def": "A task in a project network that takes time and may depend on earlier tasks being finished."
+  },
+  {
+   "term": "age group",
+   "aliases": [
+    "age groups"
+   ],
+   "def": "A category of individuals of similar age, such as 0–1 years, used as a state in population models."
+  },
+  {
+   "term": "annuity",
+   "aliases": [],
+   "def": "A sum of money invested so that regular equal amounts are withdrawn until the balance reaches zero."
+  },
+  {
+   "term": "balance",
+   "aliases": [],
+   "def": "The amount of money in an account, or still owed on a loan, at a particular time."
+  },
+  {
+   "term": "binary matrix",
+   "aliases": [],
+   "def": "A matrix in which every entry is either 0 or 1."
+  },
+  {
+   "term": "capacity",
+   "aliases": [
+    "capacities"
+   ],
+   "def": "The maximum amount of flow that can pass through an edge in a flow network."
+  },
+  {
+   "term": "categorical nominal",
+   "aliases": [],
+   "def": "Describes data that are names or labels with no natural order, such as postcodes or favourite sports."
+  },
+  {
+   "term": "categorical ordinal",
+   "aliases": [],
+   "def": "Describes data that are names or labels with a clear order, such as poor, average, good and excellent."
+  },
+  {
+   "term": "centred moving mean",
+   "aliases": [],
+   "def": "A moving mean placed at the middle of its group, used when the number of points being averaged is even."
+  },
+  {
+   "term": "coefficient of determination",
+   "aliases": [
+    "r²"
+   ],
+   "def": "A value from 0 to 1, shown as a percentage, giving the proportion of variation in the response explained by the regression line."
+  },
+  {
+   "term": "communication matrix",
+   "aliases": [],
+   "def": "A matrix where an entry of 1 means one person can send a message directly to another."
+  },
+  {
+   "term": "compound interest",
+   "aliases": [],
+   "def": "Money earned or charged on both the original amount and on interest already added."
+  },
+  {
+   "term": "compounding",
+   "aliases": [
+    "compound"
+   ],
+   "def": "The process of adding interest to an account so that later interest is calculated on a larger balance."
+  },
+  {
+   "term": "connected graph",
+   "aliases": [],
+   "def": "A graph in which there is a path between every pair of vertices."
+  },
+  {
+   "term": "correlation",
+   "aliases": [],
+   "def": "A measure of the strength and direction of the linear relationship between two numerical variables."
+  },
+  {
+   "term": "correlation coefficient",
+   "aliases": [],
+   "def": "A number between −1 and 1 that measures the strength and direction of a linear association."
+  },
+  {
+   "term": "critical path",
+   "aliases": [],
+   "def": "The longest route through a project network, made up of activities that cannot be delayed."
+  },
+  {
+   "term": "cut",
+   "aliases": [
+    "cuts"
+   ],
+   "def": "A set of edges whose removal separates the source from the sink in a flow network."
+  },
+  {
+   "term": "cycle",
+   "aliases": [
+    "cycles"
+   ],
+   "def": "A rise and fall in a time series that lasts longer than a year and has no fixed length."
+  },
+  {
+   "term": "degree",
+   "aliases": [
+    "degrees"
+   ],
+   "def": "The number of edges that meet at a vertex."
+  },
+  {
+   "term": "depreciation",
+   "aliases": [
+    "depreciates",
+    "depreciating"
+   ],
+   "def": "The fall in the value of an asset over time."
+  },
+  {
+   "term": "deseasonalised",
+   "aliases": [
+    "deseasonalise",
+    "deseasonalising",
+    "deseasonalised data",
+    "deseasonalised sales"
+   ],
+   "def": "Having the seasonal pattern removed from a time series, leaving the trend and irregular parts."
+  },
+  {
+   "term": "determinant",
+   "aliases": [],
+   "def": "A number worked out from a square matrix that shows whether the matrix has an inverse."
+  },
+  {
+   "term": "dummy activity",
+   "aliases": [
+    "dummy activities"
+   ],
+   "def": "A zero-duration task used in a project network to show a dependency correctly."
+  },
+  {
+   "term": "earliest start time",
+   "aliases": [
+    "earliest start times"
+   ],
+   "def": "The earliest time an activity can begin, once all of its predecessors have finished."
+  },
+  {
+   "term": "edge",
+   "aliases": [
+    "edges"
+   ],
+   "def": "A line or link that joins two vertices in a graph or network."
+  },
+  {
+   "term": "effective annual rate",
+   "aliases": [
+    "effective annual interest rate"
+   ],
+   "def": "The yearly percentage increase in an investment after compounding within the year is taken into account."
+  },
+  {
+   "term": "element",
+   "aliases": [
+    "elements"
+   ],
+   "def": "One of the numbers inside a matrix, identified by its row and column position."
+  },
+  {
+   "term": "Euler circuit",
+   "aliases": [],
+   "def": "A closed route that uses every edge of a graph exactly once and starts and ends at the same vertex."
+  },
+  {
+   "term": "Euler trail",
+   "aliases": [],
+   "def": "A route that uses every edge of a graph exactly once but starts and ends at different vertices."
+  },
+  {
+   "term": "explanatory variable",
+   "aliases": [],
+   "def": "The variable plotted on the horizontal axis that is used to explain or predict the other variable."
+  },
+  {
+   "term": "extrapolation",
+   "aliases": [],
+   "def": "Using a regression line to predict a value outside the range of the observed data, where predictions may be unreliable."
+  },
+  {
+   "term": "fecundity",
+   "aliases": [],
+   "def": "The average number of offspring produced by individuals of a given age in a population model."
+  },
+  {
+   "term": "finance solver",
+   "aliases": [],
+   "def": "A calculator tool that finds an unknown such as a payment, interest rate or number of periods."
+  },
+  {
+   "term": "flat-rate depreciation",
+   "aliases": [
+    "flat-rate",
+    "flat rate"
+   ],
+   "def": "A method where the same percentage of the original purchase price is lost each year."
+  },
+  {
+   "term": "float",
+   "aliases": [
+    "float time"
+   ],
+   "def": "The amount of time an activity can be delayed without delaying the project beyond its minimum completion time."
+  },
+  {
+   "term": "flow network",
+   "aliases": [],
+   "def": "A directed network where each edge has a capacity and flow travels from the source to the sink."
+  },
+  {
+   "term": "forecast",
+   "aliases": [
+    "forecasts",
+    "forecasting"
+   ],
+   "def": "A prediction of a future value of a time series, often made from the trend line."
+  },
+  {
+   "term": "graph",
+   "aliases": [],
+   "def": "A set of vertices joined by edges, used to model connections between objects."
+  },
+  {
+   "term": "Hamiltonian cycle",
+   "aliases": [],
+   "def": "A closed route that visits every vertex of a graph exactly once and returns to its starting point."
+  },
+  {
+   "term": "histogram",
+   "aliases": [],
+   "def": "A graph that shows the frequency of numerical data using vertical bars with no gaps, grouped into intervals."
+  },
+  {
+   "term": "identity matrix",
+   "aliases": [],
+   "def": "A square matrix with 1s on the leading diagonal and 0s elsewhere, which leaves a matrix unchanged when multiplied."
+  },
+  {
+   "term": "initial state matrix",
+   "aliases": [
+    "initial state"
+   ],
+   "def": "The column matrix that gives the number of members in each state before any steps are applied."
+  },
+  {
+   "term": "interest",
+   "aliases": [],
+   "def": "Money paid for the use of borrowed money, or earned on money saved or invested."
+  },
+  {
+   "term": "interest rate",
+   "aliases": [
+    "interest rates"
+   ],
+   "def": "The percentage of an amount charged or earned as interest over a given period, usually a year."
+  },
+  {
+   "term": "interpolation",
+   "aliases": [],
+   "def": "Using a regression line to predict a value within the range of the observed data."
+  },
+  {
+   "term": "interquartile range",
+   "aliases": [],
+   "def": "The spread of the middle half of a data set, found by subtracting the first quartile from the third."
+  },
+  {
+   "term": "inverse",
+   "aliases": [
+    "inverse matrix"
+   ],
+   "def": "The matrix that gives the identity matrix when multiplied by the original square matrix."
+  },
+  {
+   "term": "investment",
+   "aliases": [
+    "invests"
+   ],
+   "def": "Money placed in an account or asset in the hope that it will grow in value."
+  },
+  {
+   "term": "irregular fluctuations",
+   "aliases": [
+    "irregular fluctuation"
+   ],
+   "def": "Unpredictable, short-term movements in a time series that have no clear pattern."
+  },
+  {
+   "term": "latest start time",
+   "aliases": [
+    "latest start times"
+   ],
+   "def": "The latest time an activity can begin without delaying the whole project."
+  },
+  {
+   "term": "leading diagonal",
+   "aliases": [
+    "main diagonal"
+   ],
+   "def": "The entries of a square matrix that run from the top left corner to the bottom right corner."
+  },
+  {
+   "term": "least squares regression line",
+   "aliases": [
+    "least squares line",
+    "regression line"
+   ],
+   "def": "The straight line fitted to bivariate data that keeps the sum of the squared vertical distances from the points as small as possible."
+  },
+  {
+   "term": "Leslie matrix",
+   "aliases": [
+    "Leslie matrices"
+   ],
+   "def": "A matrix used to model the females in an age-based population, with birth rates in the first row and survival rates below the diagonal."
+  },
+  {
+   "term": "linear association",
+   "aliases": [],
+   "def": "A pattern in a scatterplot that the points follow a straight line reasonably well."
+  },
+  {
+   "term": "linear model",
+   "aliases": [],
+   "def": "A straight-line equation used to describe the relationship between two numerical variables or to make predictions."
+  },
+  {
+   "term": "loan",
+   "aliases": [],
+   "def": "Money borrowed that must be paid back, usually with interest, over an agreed time."
+  },
+  {
+   "term": "log",
+   "aliases": [],
+   "def": "A power to which a base must be raised to give a number; base 10 is used in this course."
+  },
+  {
+   "term": "matrix",
+   "aliases": [
+    "matrices"
+   ],
+   "def": "A rectangular array of numbers arranged in rows and columns."
+  },
+  {
+   "term": "matrix recurrence relation",
+   "aliases": [
+    "matrix recurrence"
+   ],
+   "def": "A rule such as S(n+1) = T S(n) + B that updates a state matrix at each step."
+  },
+  {
+   "term": "maximum flow",
+   "aliases": [],
+   "def": "The greatest total amount of flow that can travel through a network from source to sink."
+  },
+  {
+   "term": "maximum-flow minimum-cut theorem",
+   "aliases": [],
+   "def": "The rule that the largest possible flow through a network equals the total capacity of its smallest cut."
+  },
+  {
+   "term": "mean",
+   "aliases": [],
+   "def": "The sum of all the values in a data set divided by how many values there are."
+  },
+  {
+   "term": "median",
+   "aliases": [],
+   "def": "The middle value of an ordered data set, or the average of the two middle values when there is an even number of values."
+  },
+  {
+   "term": "median smoothing",
+   "aliases": [],
+   "def": "Replacing each value in a time series with the middle value of a small group of neighbouring points."
+  },
+  {
+   "term": "minimum completion time",
+   "aliases": [],
+   "def": "The shortest time in which a whole project can be finished, found from the critical path."
+  },
+  {
+   "term": "minimum spanning tree",
+   "aliases": [],
+   "def": "A spanning tree whose edges add up to the smallest possible total weight."
+  },
+  {
+   "term": "moving mean",
+   "aliases": [
+    "moving means"
+   ],
+   "def": "The mean of a group of consecutive values in a time series, used to smooth short-term variation."
+  },
+  {
+   "term": "network",
+   "aliases": [
+    "networks"
+   ],
+   "def": "A diagram of vertices joined by edges, often with numbers or directions, used to model a real system."
+  },
+  {
+   "term": "nominal data",
+   "aliases": [
+    "nominal"
+   ],
+   "def": "Data that are names or categories with no natural order, such as colours or postcodes."
+  },
+  {
+   "term": "nominal rate",
+   "aliases": [
+    "nominal annual rate",
+    "nominal annual interest rate"
+   ],
+   "def": "The stated yearly interest rate, before any compounding within the year is taken into account."
+  },
+  {
+   "term": "normal distribution",
+   "aliases": [],
+   "def": "A symmetric bell-shaped distribution of a numerical variable, described by its mean and standard deviation."
+  },
+  {
+   "term": "normally distributed",
+   "aliases": [],
+   "def": "Describes a numerical variable whose values follow a symmetric bell-shaped pattern around the mean."
+  },
+  {
+   "term": "numerical continuous",
+   "aliases": [
+    "continuous data"
+   ],
+   "def": "Describes data that are measured and can take any value in a range, such as time or height."
+  },
+  {
+   "term": "numerical discrete",
+   "aliases": [],
+   "def": "Describes data that are counted and can only take separate whole-number values, such as goals or people."
+  },
+  {
+   "term": "ordinal data",
+   "aliases": [
+    "ordinal"
+   ],
+   "def": "Data that are names or categories with a clear order, such as poor, average, good and excellent."
+  },
+  {
+   "term": "outlier",
+   "aliases": [
+    "outliers"
+   ],
+   "def": "A data value that lies well outside the general pattern of the rest of the data."
+  },
+  {
+   "term": "path",
+   "aliases": [
+    "paths"
+   ],
+   "def": "A route through a graph from one vertex to another, with no edge used more than once."
+  },
+  {
+   "term": "permutation matrix",
+   "aliases": [],
+   "def": "A square matrix made of 0s and 1s with exactly one 1 in each row and each column."
+  },
+  {
+   "term": "perpetuity",
+   "aliases": [],
+   "def": "An investment that pays the same amount at regular intervals forever, without the balance running out."
+  },
+  {
+   "term": "planar graph",
+   "aliases": [
+    "connected planar graph",
+    "planar"
+   ],
+   "def": "A graph that can be drawn on a flat surface without any edges crossing each other."
+  },
+  {
+   "term": "positive association",
+   "aliases": [
+    "positive linear association",
+    "positive correlation"
+   ],
+   "def": "A pattern in a scatterplot where the vertical variable tends to increase as the horizontal variable increases."
+  },
+  {
+   "term": "positively skewed",
+   "aliases": [],
+   "def": "Describes a distribution with a long tail stretching to the right, so most values are low."
+  },
+  {
+   "term": "predecessor",
+   "aliases": [
+    "predecessors"
+   ],
+   "def": "An activity that must be completed before another activity can begin."
+  },
+  {
+   "term": "predicted value",
+   "aliases": [],
+   "def": "The value of the response variable worked out from the regression line for a given value of the explanatory variable."
+  },
+  {
+   "term": "principal",
+   "aliases": [],
+   "def": "The original amount of money invested or borrowed, before any interest is added."
+  },
+  {
+   "term": "recurrence relation",
+   "aliases": [
+    "recurrence relations",
+    "recurrence"
+   ],
+   "def": "A rule that defines each term of a sequence using one or more earlier terms."
+  },
+  {
+   "term": "reducing-balance depreciation",
+   "aliases": [
+    "reducing-balance",
+    "reducing balance"
+   ],
+   "def": "A method where each year's loss is a percentage of the value at the start of that year."
+  },
+  {
+   "term": "repayment",
+   "aliases": [
+    "repayments"
+   ],
+   "def": "A regular payment made to reduce the balance of a loan."
+  },
+  {
+   "term": "residual",
+   "aliases": [
+    "residuals"
+   ],
+   "def": "The difference between an actual data value and the value predicted by the regression line."
+  },
+  {
+   "term": "residual plot",
+   "aliases": [],
+   "def": "A scatterplot of the residuals against the explanatory variable, used to check whether a linear model fits."
+  },
+  {
+   "term": "response variable",
+   "aliases": [
+    "response variables"
+   ],
+   "def": "The variable plotted on the vertical axis that is being predicted or explained."
+  },
+  {
+   "term": "scatterplot",
+   "aliases": [],
+   "def": "A graph that shows pairs of numerical values as points on a set of axes."
+  },
+  {
+   "term": "seasonal index",
+   "aliases": [
+    "seasonal indices"
+   ],
+   "def": "A number showing how a typical value in one season compares with the overall average, where 1 means typical."
+  },
+  {
+   "term": "seasonality",
+   "aliases": [
+    "seasonal variation",
+    "seasonal pattern"
+   ],
+   "def": "A regular pattern in a time series that repeats at fixed intervals of one year or less."
+  },
+  {
+   "term": "sequence",
+   "aliases": [],
+   "def": "An ordered list of numbers or terms, such as the balance of an account at the end of each month."
+  },
+  {
+   "term": "shortest path",
+   "aliases": [
+    "shortest paths"
+   ],
+   "def": "The route between two vertices with the smallest total weight."
+  },
+  {
+   "term": "simple interest",
+   "aliases": [],
+   "def": "Money paid or earned only on the original amount, with no interest added to interest."
+  },
+  {
+   "term": "simultaneous equations",
+   "aliases": [],
+   "def": "Two or more equations with the same variables that must all be true at the same time."
+  },
+  {
+   "term": "sink",
+   "aliases": [],
+   "def": "The ending vertex of a flow network, where the flow finishes."
+  },
+  {
+   "term": "slope",
+   "aliases": [],
+   "def": "The steepness of a line, showing how much the vertical value changes for each one-unit increase in the horizontal value."
+  },
+  {
+   "term": "smoothed value",
+   "aliases": [
+    "smoothed values"
+   ],
+   "def": "A value in a time series after averaging or taking medians to reduce short-term variation."
+  },
+  {
+   "term": "smoothing",
+   "aliases": [
+    "smooth"
+   ],
+   "def": "The process of reducing short-term variation in a time series, for example by using a moving mean."
+  },
+  {
+   "term": "source",
+   "aliases": [],
+   "def": "The starting vertex of a flow network, where all the flow begins."
+  },
+  {
+   "term": "spanning tree",
+   "aliases": [],
+   "def": "A subgraph that contains every vertex of a connected graph and has no cycles."
+  },
+  {
+   "term": "standard deviation",
+   "aliases": [
+    "standard deviations"
+   ],
+   "def": "A measure of spread that shows the typical distance of values from the mean."
+  },
+  {
+   "term": "state matrix",
+   "aliases": [
+    "state matrices"
+   ],
+   "def": "A column matrix listing the number or proportion of members in each state at a given time."
+  },
+  {
+   "term": "steady-state matrix",
+   "aliases": [
+    "steady state",
+    "steady-state"
+   ],
+   "def": "A state matrix that stays the same from one step to the next."
+  },
+  {
+   "term": "structural change",
+   "aliases": [],
+   "def": "A sudden, lasting shift in the level of a time series caused by a change in how it is measured or defined."
+  },
+  {
+   "term": "survival rate",
+   "aliases": [
+    "survival rates"
+   ],
+   "def": "The proportion of individuals in one age group that live long enough to enter the next age group."
+  },
+  {
+   "term": "symmetric",
+   "aliases": [],
+   "def": "Describes a distribution whose left and right halves are mirror images, with no skew."
+  },
+  {
+   "term": "time series",
+   "aliases": [
+    "time series data"
+   ],
+   "def": "A set of values recorded at regular intervals of time, in order, such as monthly sales."
+  },
+  {
+   "term": "transformation",
+   "aliases": [
+    "transformations",
+    "transformed"
+   ],
+   "def": "A change made to one or both variables, such as taking a log or a square, to make a curved pattern straighter."
+  },
+  {
+   "term": "transition matrix",
+   "aliases": [],
+   "def": "A matrix whose columns show the proportions moving from each current state to each next state."
+  },
+  {
+   "term": "tree",
+   "aliases": [],
+   "def": "A connected graph with no cycles, in which there is exactly one path between any two vertices."
+  },
+  {
+   "term": "trend",
+   "aliases": [],
+   "def": "The underlying movement of a time series over a long period, which may be rising or falling."
+  },
+  {
+   "term": "trend line",
+   "aliases": [
+    "trend lines"
+   ],
+   "def": "A straight line fitted to a time series to show its long-term movement."
+  },
+  {
+   "term": "vertex",
+   "aliases": [
+    "vertices"
+   ],
+   "def": "A point in a graph or network where edges meet."
+  },
+  {
+   "term": "weighted graph",
+   "aliases": [],
+   "def": "A graph in which each edge has a number, called a weight, such as a distance, cost or time."
+  },
+  {
+   "term": "z-score",
+   "aliases": [
+    "z-scores"
+   ],
+   "def": "A value that tells how many standard deviations a data point lies above or below the mean."
+  }
+ ]
+}

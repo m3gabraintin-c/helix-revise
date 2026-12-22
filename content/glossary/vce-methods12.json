@@ -1,0 +1,583 @@
+{
+ "terms": [
+  {
+   "term": "amplitude",
+   "aliases": [],
+   "def": "Half the distance between the highest and lowest values of a sine or cosine graph."
+  },
+  {
+   "term": "antiderivative",
+   "aliases": [
+    "antiderivatives"
+   ],
+   "def": "A function whose derivative is the given function, so finding it reverses differentiation."
+  },
+  {
+   "term": "arrangements",
+   "aliases": [],
+   "def": "The different orders in which a set of items can be placed."
+  },
+  {
+   "term": "asymptote",
+   "aliases": [
+    "asymptotes"
+   ],
+   "def": "A line that a graph gets closer to but does not usually meet."
+  },
+  {
+   "term": "at random",
+   "aliases": [],
+   "def": "Chosen so that every item or person has the same chance of being picked."
+  },
+  {
+   "term": "average rate of change",
+   "aliases": [],
+   "def": "The change in a quantity divided by the time taken, found from two points as the gradient of the chord joining them."
+  },
+  {
+   "term": "average velocity",
+   "aliases": [],
+   "def": "The total displacement divided by the total time taken."
+  },
+  {
+   "term": "axis",
+   "aliases": [
+    "axes"
+   ],
+   "def": "One of the fixed reference lines on a graph, such as the horizontal or vertical line through the origin."
+  },
+  {
+   "term": "axis of symmetry",
+   "aliases": [],
+   "def": "A line that splits a graph into two mirror-image halves."
+  },
+  {
+   "term": "base",
+   "aliases": [],
+   "def": "The number that is raised to a power in an expression such as \\(a^x\\)."
+  },
+  {
+   "term": "closed interval",
+   "aliases": [],
+   "def": "A set of values from one endpoint to another, with both endpoints included."
+  },
+  {
+   "term": "coefficient",
+   "aliases": [],
+   "def": "A number that multiplies a variable or a term in an expression."
+  },
+  {
+   "term": "continuous",
+   "aliases": [],
+   "def": "Describes a graph with no breaks, gaps or jumps in its curve."
+  },
+  {
+   "term": "coordinate",
+   "aliases": [
+    "coordinates"
+   ],
+   "def": "A number, or pair of numbers, that gives a point's position on a graph."
+  },
+  {
+   "term": "cosine",
+   "aliases": [],
+   "def": "A trigonometric function that gives the x-coordinate of a point on the unit circle at a given angle."
+  },
+  {
+   "term": "cubic",
+   "aliases": [],
+   "def": "A polynomial of degree three, whose graph is a smooth curve with at most two turning points."
+  },
+  {
+   "term": "degree",
+   "aliases": [
+    "degrees"
+   ],
+   "def": "The highest power of the variable in a polynomial."
+  },
+  {
+   "term": "derivative",
+   "aliases": [],
+   "def": "The instantaneous rate of change of a function, equal to the gradient of the tangent at a point."
+  },
+  {
+   "term": "differentiable",
+   "aliases": [],
+   "def": "Having a derivative at a point, so the graph is smooth there with no corner or break."
+  },
+  {
+   "term": "dilation",
+   "aliases": [],
+   "def": "A transformation that stretches or squashes a graph away from or towards an axis by a scale factor."
+  },
+  {
+   "term": "discriminant",
+   "aliases": [],
+   "def": "The value \\(b^2 - 4ac\\), which tells how many real solutions a quadratic equation has."
+  },
+  {
+   "term": "displacement",
+   "aliases": [],
+   "def": "The position of an object measured from a fixed origin, including direction."
+  },
+  {
+   "term": "distance",
+   "aliases": [],
+   "def": "How far apart two points or positions are, without direction."
+  },
+  {
+   "term": "domain",
+   "aliases": [],
+   "def": "The set of all input values for which a function is defined."
+  },
+  {
+   "term": "exact values",
+   "aliases": [],
+   "def": "The values of sine, cosine and tangent for angles such as 30°, 45° and 60°, written as surds."
+  },
+  {
+   "term": "expand",
+   "aliases": [],
+   "def": "To multiply out brackets to write an expression as a sum of terms."
+  },
+  {
+   "term": "exponential",
+   "aliases": [],
+   "def": "Describes a function or growth pattern where a quantity is multiplied by the same factor at each step."
+  },
+  {
+   "term": "expression",
+   "aliases": [
+    "expressions"
+   ],
+   "def": "A combination of numbers, variables and operations, without an equals sign."
+  },
+  {
+   "term": "factor",
+   "aliases": [
+    "factors"
+   ],
+   "def": "A number or expression that divides another exactly, with no remainder."
+  },
+  {
+   "term": "factor theorem",
+   "aliases": [],
+   "def": "If \\(p(a) = 0\\) then \\(x - a\\) is a factor of \\(p(x)\\), and if \\(x - a\\) is a factor then \\(p(a) = 0\\)."
+  },
+  {
+   "term": "factorise",
+   "aliases": [],
+   "def": "To write an expression as a product of its factors."
+  },
+  {
+   "term": "first principles",
+   "aliases": [],
+   "def": "The method of finding a gradient function by taking the limit of the gradient of a chord as the two points get closer."
+  },
+  {
+   "term": "function",
+   "aliases": [
+    "functions"
+   ],
+   "def": "A rule that gives exactly one output value for each allowed input value."
+  },
+  {
+   "term": "gradient",
+   "aliases": [],
+   "def": "The steepness of a graph or line: the change in output for each one unit of change in input."
+  },
+  {
+   "term": "gradient function",
+   "aliases": [],
+   "def": "A function that gives the gradient of a curve at each value of \\(x\\)."
+  },
+  {
+   "term": "half-life",
+   "aliases": [],
+   "def": "The time it takes for a quantity that decays exponentially to fall to half its starting amount."
+  },
+  {
+   "term": "horizontal asymptote",
+   "aliases": [],
+   "def": "A line \\(y = c\\) that a graph gets closer to as \\(x\\) becomes very large or very small."
+  },
+  {
+   "term": "horizontal line test",
+   "aliases": [],
+   "def": "A test where a horizontal line is drawn across a graph to see whether each output value comes from only one input."
+  },
+  {
+   "term": "hyperbola",
+   "aliases": [],
+   "def": "The graph of a function with the form \\(y = a/(x - h) + k\\), made of two separate branches."
+  },
+  {
+   "term": "image",
+   "aliases": [],
+   "def": "The point or value that a transformation or function produces from a given point."
+  },
+  {
+   "term": "independent",
+   "aliases": [],
+   "def": "Describes events where the chance of one happening is not changed by whether the other happens."
+  },
+  {
+   "term": "independent events",
+   "aliases": [],
+   "def": "Events where the chance of one happening is not changed by whether the other happens."
+  },
+  {
+   "term": "index",
+   "aliases": [
+    "indices"
+   ],
+   "def": "The power to which a base is raised, written above and to the right of the base."
+  },
+  {
+   "term": "infinitely many solutions",
+   "aliases": [],
+   "def": "Describes a system of equations whose graphs coincide, so every point on them satisfies all the equations."
+  },
+  {
+   "term": "instantaneous rate of change",
+   "aliases": [],
+   "def": "The rate at which a quantity is changing at one moment, equal to the gradient of the tangent there."
+  },
+  {
+   "term": "instantaneous velocity",
+   "aliases": [],
+   "def": "The velocity of an object at one particular moment, equal to the gradient of its displacement-time graph."
+  },
+  {
+   "term": "integer",
+   "aliases": [
+    "integers"
+   ],
+   "def": "A whole number, positive, negative or zero, with no fraction part."
+  },
+  {
+   "term": "intercept",
+   "aliases": [
+    "intercepts"
+   ],
+   "def": "A point where a graph crosses an axis."
+  },
+  {
+   "term": "intersection",
+   "aliases": [
+    "intersections"
+   ],
+   "def": "The point or set of points where two graphs or sets overlap."
+  },
+  {
+   "term": "interval",
+   "aliases": [],
+   "def": "A set of values between two endpoints."
+  },
+  {
+   "term": "inverse function",
+   "aliases": [],
+   "def": "The function that reverses another, sending each output back to its original input."
+  },
+  {
+   "term": "linear",
+   "aliases": [],
+   "def": "Describes a relationship whose graph is a straight line and whose rule has the variable to the power one."
+  },
+  {
+   "term": "local maximum",
+   "aliases": [],
+   "def": "A point where a graph is higher than all nearby points; the top of a peak."
+  },
+  {
+   "term": "local minimum",
+   "aliases": [],
+   "def": "A point where a graph is lower than all nearby points; the bottom of a trough."
+  },
+  {
+   "term": "log laws",
+   "aliases": [],
+   "def": "The rules for combining and splitting logarithms, such as the product, quotient and power rules."
+  },
+  {
+   "term": "many-to-one",
+   "aliases": [],
+   "def": "Describes a function where two or more different inputs give the same output."
+  },
+  {
+   "term": "maximal domain",
+   "aliases": [],
+   "def": "The largest set of real input values for which a function's rule works."
+  },
+  {
+   "term": "maximum value",
+   "aliases": [],
+   "def": "The highest output value a function reaches on its domain."
+  },
+  {
+   "term": "midpoint",
+   "aliases": [],
+   "def": "The point exactly halfway between two points, found by averaging their coordinates."
+  },
+  {
+   "term": "minimum value",
+   "aliases": [],
+   "def": "The lowest output value a function reaches on its domain."
+  },
+  {
+   "term": "modelled",
+   "aliases": [],
+   "def": "Described by a mathematical rule or function that fits a real situation."
+  },
+  {
+   "term": "mutually exclusive",
+   "aliases": [],
+   "def": "Describes events that cannot happen at the same time, so their probabilities can be added."
+  },
+  {
+   "term": "one-to-one",
+   "aliases": [],
+   "def": "Describes a function where each output value comes from only one input value, so its inverse is also a function."
+  },
+  {
+   "term": "origin",
+   "aliases": [],
+   "def": "The point \\((0, 0)\\) where the x-axis and y-axis meet."
+  },
+  {
+   "term": "parabola",
+   "aliases": [],
+   "def": "The U-shaped graph of a quadratic function."
+  },
+  {
+   "term": "parallel",
+   "aliases": [],
+   "def": "Describes lines or curves that have the same gradient and never meet."
+  },
+  {
+   "term": "particle",
+   "aliases": [],
+   "def": "A moving point, used in rate-of-change questions about position, velocity and acceleration."
+  },
+  {
+   "term": "perpendicular",
+   "aliases": [],
+   "def": "Describes lines or curves that meet at a right angle."
+  },
+  {
+   "term": "point of inflection",
+   "aliases": [],
+   "def": "A point where a graph changes from curving upwards to curving downwards, or the reverse."
+  },
+  {
+   "term": "polynomial",
+   "aliases": [],
+   "def": "An expression that is a sum of whole-number powers of a variable, such as a quadratic or cubic."
+  },
+  {
+   "term": "positive",
+   "aliases": [],
+   "def": "Greater than zero."
+  },
+  {
+   "term": "power",
+   "aliases": [],
+   "def": "The result of raising a base to an index, or another name for the index itself."
+  },
+  {
+   "term": "probability",
+   "aliases": [],
+   "def": "A number between 0 and 1 that says how likely an event is to happen."
+  },
+  {
+   "term": "quadrant",
+   "aliases": [
+    "quadrants"
+   ],
+   "def": "One of the four regions into which the axes divide the number plane."
+  },
+  {
+   "term": "range",
+   "aliases": [],
+   "def": "The set of output values that a function actually takes."
+  },
+  {
+   "term": "rate of change",
+   "aliases": [],
+   "def": "How quickly one quantity changes as another changes."
+  },
+  {
+   "term": "real",
+   "aliases": [],
+   "def": "Describes numbers on the number line, including negatives, zero, fractions and surds."
+  },
+  {
+   "term": "reference angle",
+   "aliases": [],
+   "def": "The acute angle between the x-axis and the terminal side of an angle, used to find trigonometric values."
+  },
+  {
+   "term": "reflection",
+   "aliases": [],
+   "def": "A transformation that flips a graph across a line, like a mirror image."
+  },
+  {
+   "term": "relation",
+   "aliases": [
+    "relations"
+   ],
+   "def": "A set of ordered pairs or a rule that links input values to output values."
+  },
+  {
+   "term": "remainder theorem",
+   "aliases": [],
+   "def": "When a polynomial \\(p(x)\\) is divided by \\(x - a\\), the remainder equals \\(p(a)\\)."
+  },
+  {
+   "term": "root",
+   "aliases": [],
+   "def": "A value of the variable that makes an expression equal to zero."
+  },
+  {
+   "term": "rule",
+   "aliases": [],
+   "def": "An equation or formula that defines the output of a function for each input."
+  },
+  {
+   "term": "secant",
+   "aliases": [],
+   "def": "A straight line that cuts a curve at two or more points."
+  },
+  {
+   "term": "sector",
+   "aliases": [],
+   "def": "The region of a circle bounded by two radii and an arc."
+  },
+  {
+   "term": "set",
+   "aliases": [],
+   "def": "A collection of distinct values or objects."
+  },
+  {
+   "term": "simplify",
+   "aliases": [],
+   "def": "To write an expression in a shorter or neater equivalent form."
+  },
+  {
+   "term": "sine",
+   "aliases": [],
+   "def": "A trigonometric function that gives the y-coordinate of a point on the unit circle at a given angle."
+  },
+  {
+   "term": "speed",
+   "aliases": [],
+   "def": "The magnitude of velocity, without its direction."
+  },
+  {
+   "term": "stationary point",
+   "aliases": [
+    "stationary points"
+   ],
+   "def": "A point on a graph where the gradient is zero, such as a turning point or a point of inflection."
+  },
+  {
+   "term": "strictly decreasing",
+   "aliases": [],
+   "def": "Describes a function whose output falls as its input rises, with no flat sections."
+  },
+  {
+   "term": "strictly increasing",
+   "aliases": [],
+   "def": "Describes a function whose output rises as its input rises, with no flat sections."
+  },
+  {
+   "term": "surd",
+   "aliases": [],
+   "def": "A number written with a square root sign that cannot be simplified to a whole number or fraction."
+  },
+  {
+   "term": "symmetry",
+   "aliases": [],
+   "def": "The property of a graph being unchanged when it is reflected, rotated or shifted onto itself."
+  },
+  {
+   "term": "tan",
+   "aliases": [],
+   "def": "The tangent function, equal to sine divided by cosine, or the y-coordinate divided by the x-coordinate."
+  },
+  {
+   "term": "tangent",
+   "aliases": [
+    "tangents"
+   ],
+   "def": "A straight line that touches a curve at a point and has the same gradient as the curve there."
+  },
+  {
+   "term": "transformation",
+   "aliases": [
+    "transformations"
+   ],
+   "def": "A mapping that moves or reshapes a graph, such as a translation, reflection or dilation."
+  },
+  {
+   "term": "translation",
+   "aliases": [
+    "translations"
+   ],
+   "def": "A transformation that slides a graph without changing its shape or turning it."
+  },
+  {
+   "term": "turning point",
+   "aliases": [
+    "turning points"
+   ],
+   "def": "A point where a graph changes from rising to falling, or from falling to rising."
+  },
+  {
+   "term": "unit circle",
+   "aliases": [],
+   "def": "A circle of radius 1 centred on the origin, used to define trigonometric functions."
+  },
+  {
+   "term": "velocity",
+   "aliases": [],
+   "def": "The rate at which position changes, including direction."
+  },
+  {
+   "term": "vertex",
+   "aliases": [
+    "vertices"
+   ],
+   "def": "A sharp corner point of a graph, or the turning point of a parabola."
+  },
+  {
+   "term": "vertical asymptote",
+   "aliases": [
+    "vertical asymptotes"
+   ],
+   "def": "A vertical line that a graph gets closer to as the function's values grow very large or very small."
+  },
+  {
+   "term": "with replacement",
+   "aliases": [],
+   "def": "Describes selecting items and putting each one back before the next selection, so the total stays the same."
+  },
+  {
+   "term": "without replacement",
+   "aliases": [],
+   "def": "Describes selecting items without putting them back, so the total changes for the next selection."
+  },
+  {
+   "term": "x-intercept",
+   "aliases": [
+    "x-intercepts"
+   ],
+   "def": "The point where a graph crosses or touches the x-axis."
+  },
+  {
+   "term": "y-intercept",
+   "aliases": [],
+   "def": "The point where a graph crosses the y-axis."
+  }
+ ]
+}
