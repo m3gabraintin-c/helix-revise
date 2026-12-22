@@ -695,6 +695,9 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const challenge = new Set(DATA.C || []); // ids of harder questions, shown with a Challenge tag
   const subBySlug = {};
   subjects.forEach(sj => sj.allTopics.forEach(t => t.subtopics.forEach(s => { subBySlug[s.slug] = { ...s, topicName: t.name }; }))); // hidden ones too, for past results
+  // Subject and subtopic names for the report link. A question opened from an exam or a share link may have no subtopic.
+  const reportInfo = q => { const sb = subBySlug[slugOfQ[q.id]], sid = sidOf(q), sj = subjects.find(x => x.id === sid);
+    return { id: q.id, subject: sj ? `${sj.name} (${sj.label})` : sid || "", subtopic: sb ? sb.name : "" }; };
   // Counts and marks come from the catalogue, so lists, progress bars and totals need no question files.
   const examStubs = DATA.X || {}, examSid = {};
   Object.entries(examStubs).forEach(([sid, l]) => l.forEach(x => { examSid[x[0]] = sid; }));
@@ -902,6 +905,16 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const issueLink = what => `<a class="link" href="${REPO}/issues/new?title=${encodeURIComponent("Mistake in " + what)}">report a mistake</a>`;
   const aiNote = what => `AI-written. Check it against your notes; ${issueLink(what)}.`;
   const hintMap = {}; // "<question id>#<part>" -> hint text, filled as each subject's hints load
+
+  /* <report-link> */
+  // A plain link that opens a new GitHub issue from .github/ISSUE_TEMPLATE/wrong-answer.yml, with the question's
+  // details filled in. GitHub issue forms take each field's id as a query parameter. No backend and no token.
+  const reportUrl = (repo, q) => {
+    const p = new URLSearchParams({ template: "wrong-answer.yml", title: `Problem with ${q.id}`, labels: "wrong-answer",
+      "question-id": q.id, subject: q.subject || "", subtopic: q.subtopic || "" });
+    return `${repo}/issues/new?${p.toString()}`;
+  };
+  /* </report-link> */
 
   /* <content-helpers> */
   // Glossary matching. glossBuild makes one regex of every term and alias, longest first, whole words, case-insensitive.
@@ -1982,6 +1995,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         <div class="qcard"><div class="qmeta">${challenge.has(q.id) ? '<span class="chip chip-c">Challenge</span>' : ""}<span class="chip">${kind}</span>${q.tech ? `<span class="chip">${esc(TECH[q.tech] || q.tech)}</span>` : ""}${diffChip(diffOf(q.id))}</div>
         <h2 class="qprompt" data-focus="prompt">${txt(q.type === "multi" ? q.title : q.prompt)}</h2>${q.type === "multi" ? "" : listenBtn()}${q.type === "multi" ? "" : qinfoHtml(q)}${q.type === "multi" ? "" : `<div id="qhint">${qhintHtml(q, answered || revealed)}</div>`}${confHtml}${body}${after}</div>
         ${results.length && results.length < order.length && order.length > 5 ? `<button class="link qend" id="endq">Finish now and see results for the ${results.length} ${results.length === 1 ? "question" : "questions"} answered</button>` : ""}
+        <p class="xs"><a class="link" href="${esc(reportUrl(REPO, reportInfo(q)))}" target="_blank" rel="noopener">Report a problem with this question</a></p>
         <p class="xs muted keys">Keys: ${q.type === "mcq" ? "1–9 or A–I choose · " : q.type === "short" ? (autoOf(q.id) && !selfMark && !revealed ? "Enter checks your answer · " : "R show answer (Ctrl/⌘+Enter while typing) · G got it · M missed it · ") : ""}Enter next</p></div>`;
       host.querySelectorAll(".opt").forEach(b => b.onclick = () => { const k = +b.dataset.k, g = k === q.answer ? 1 : 0; picked = k; logResult(q, null, g, 1, { pick: k, draft: "" }); record(g, { pick: k }); });
       const $ = id => host.querySelector("#" + id);
