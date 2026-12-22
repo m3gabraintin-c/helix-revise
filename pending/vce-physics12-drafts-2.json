@@ -1,0 +1,2418 @@
+[
+ {
+  "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+  "id": "vce-physics12-d301",
+  "type": "mcq",
+  "prompt": "A thermometer in a cold room reads −23 °C. What is this temperature on the kelvin scale?",
+  "options": [
+   "227 K",
+   "250 K",
+   "296 K",
+   "273 K"
+  ],
+  "answer_index": 1,
+  "explanation": "Convert with T(K) = T(°C) + 273, so −23 + 273 = 250 K. Dropping the minus sign and adding 23 to 273 gives the tempting 296 K, and 227 K comes from subtracting 23 a second time from 250 instead of adding it to 273. For any temperature above absolute zero the kelvin reading is larger than the Celsius reading, which rules out 227 K."
+ },
+ {
+  "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+  "id": "vce-physics12-d302",
+  "type": "mcq",
+  "prompt": "The pressure of a fixed mass of gas in a rigid container is measured at several temperatures and plotted on the vertical axis against temperature in degrees Celsius on the horizontal axis. The points lie on a straight line. Where does the extrapolated line cut the horizontal axis?",
+  "options": [
+   "At 0 °C",
+   "At 100 °C",
+   "At −273 °C",
+   "At 273 °C"
+  ],
+  "answer_index": 2,
+  "explanation": "Pressure is proportional to absolute temperature, so P = 0 at T = 0 K, which is −273 °C. A graph against Celsius temperature is therefore a straight line that cuts the temperature axis at −273 °C, not at 0 °C; the intercept at 0 °C is tempting because the origin feels natural, but at 0 °C (273 K) the pressure is still well above zero. The line does not cut at 273 °C either, since that is where the Celsius reading equals the kelvin reading."
+ },
+ {
+  "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+  "id": "vce-physics12-d303",
+  "type": "mcq",
+  "prompt": "A fixed mass of gas occupies 2.0 L at 300 K and 100 kPa. It is heated at constant pressure until its volume is 3.0 L. What is its new temperature?",
+  "options": [
+   "200 K",
+   "400 K",
+   "600 K",
+   "450 K"
+  ],
+  "answer_index": 3,
+  "explanation": "At constant pressure, volume is proportional to absolute temperature (V/T = constant), so T₂ = 300 × (3.0/2.0) = 450 K. Using the inverse ratio gives 200 K, which would apply if the volume had been compressed, and 600 K comes from doubling the temperature instead of multiplying by 1.5."
+ },
+ {
+  "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+  "id": "vce-physics12-d304",
+  "type": "mcq",
+  "prompt": "Gas A and gas B are in separate containers. The particles of gas A have twice the average kinetic energy of the particles of gas B. What is the ratio of the absolute temperature of gas A to the absolute temperature of gas B?",
+  "options": [
+   "2:1",
+   "1:2",
+   "4:1",
+   "1:1"
+  ],
+  "answer_index": 0,
+  "explanation": "Average kinetic energy is directly proportional to absolute temperature, so doubling the average kinetic energy means doubling the kelvin temperature: 2:1. The ratio 1:2 reverses the relationship, and 4:1 incorrectly assumes kinetic energy is proportional to the square of temperature; 1:1 would mean the temperatures are equal, which contradicts the different kinetic energies."
+ },
+ {
+  "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+  "id": "vce-physics12-d305",
+  "type": "mcq",
+  "prompt": "A sample of gas is at 27 °C. At what Celsius temperature would the average kinetic energy of its particles be three times as great?",
+  "options": [
+   "81 °C",
+   "627 °C",
+   "900 °C",
+   "354 °C"
+  ],
+  "answer_index": 1,
+  "explanation": "First convert to kelvin: 27 + 273 = 300 K. Three times the average kinetic energy needs three times the absolute temperature, 900 K, which is 900 − 273 = 627 °C. Multiplying the Celsius value by three to get 81 °C is the most tempting error, but the Celsius scale does not start at absolute zero; 900 °C confuses the kelvin answer with the Celsius answer."
+ },
+ {
+  "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+  "id": "vce-physics12-d306",
+  "type": "written",
+  "prompt": "A few drops of perfume are released at one corner of a closed room. After a few minutes the smell can be detected on the far side of the room, even though there is no draught. Use the kinetic particle model to explain this observation. (2 marks)",
+  "model_answer": "The perfume particles are in constant random motion at high speed and collide with the much more numerous air particles [1]. These collisions make the path of each perfume particle a random zigzag, but over time the particles spread out and mix through the air until they are distributed throughout the room (diffusion) [1].",
+  "explanation": "The key idea is random motion of particles: individual perfume particles travel quickly, but repeated collisions with air particles scatter them in random directions, so the net result is slow spreading from a region of high concentration to the rest of the room. A good answer mentions both the random motion and the collisions with air particles, rather than saying the perfume is 'carried by a breeze', because there is no draught in the room."
+ },
+ {
+  "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+  "id": "vce-physics12-d307",
+  "type": "written",
+  "prompt": "The air in a sealed, rigid container is at 20 °C and a pressure of 100 kPa. The container is heated until the pressure of the air reaches 150 kPa. (a) Convert 20 °C to kelvin. (b) Calculate the temperature at which the pressure reaches 150 kPa, in degrees Celsius. (3 marks)",
+  "model_answer": "(a) T = 20 + 273 = 293 K [1]. (b) At constant volume, P/T is constant, so T₂ = 293 × (150/100) = 439.5 K [1]. In degrees Celsius, T₂ = 439.5 − 273 = 166.5 °C, which is about 167 °C [1].",
+  "explanation": "Because the volume and the amount of gas are fixed, pressure is proportional to absolute temperature, so the kelvin temperature rises by the same factor as the pressure (1.5). The final step converts the answer back to degrees Celsius, because the question asks for the temperature in °C. A common error is to multiply 20 °C by 1.5, but the proportionality only holds on the kelvin scale."
+ },
+ {
+  "slug": "vce-physics12-temperature-and-the-kinetic-particle-model",
+  "id": "vce-physics12-d308",
+  "type": "written",
+  "prompt": "A student claims that if a gas could be cooled to absolute zero, its particles would stop moving completely. Evaluate this claim in terms of the kinetic particle model, and explain why absolute zero is described as the lowest temperature possible. (2 marks)",
+  "model_answer": "In the kinetic particle model, temperature is proportional to the average kinetic energy of the particles, so at 0 K the particles would have their minimum possible kinetic energy [1]. The claim is an idealised extrapolation: absolute zero (0 K, −273 °C) has never been reached and cannot be reached in practice, and real gases condense or solidify well before then, so the ideal-gas model no longer applies [1].",
+  "explanation": "The model predicts that the kinetic energy decreases in proportion to the absolute temperature, so 0 K is the limiting temperature at which the particles have the least possible kinetic energy. However, the statement that particles would 'stop completely' is a simplification: absolute zero is unattainable, and before it is approached a real gas changes into a liquid or solid, so the ideal gas model breaks down."
+ },
+ {
+  "slug": "vce-physics12-specific-heat-capacity",
+  "id": "vce-physics12-d309",
+  "type": "mcq",
+  "prompt": "How much energy must be removed from 0.400 kg of water to cool it from 60 °C to 20 °C? (c of water = 4180 J kg⁻¹ K⁻¹)",
+  "options": [
+   "1.67 × 10⁴ J",
+   "2.67 × 10⁵ J",
+   "6.69 × 10⁴ J",
+   "6.69 × 10⁵ J"
+  ],
+  "answer_index": 2,
+  "explanation": "Use Q = mcΔT with ΔT = 60 − 20 = 40 K: Q = 0.400 × 4180 × 40 = 66 880 J ≈ 6.69 × 10⁴ J. The temperature change is 40 K, not 60 K, so dividing by 60 instead of 40 leads to the 1.67 × 10⁴ J distractor, and the powers of ten in the other options are out by factors of 4 and 10."
+ },
+ {
+  "slug": "vce-physics12-specific-heat-capacity",
+  "id": "vce-physics12-d310",
+  "type": "mcq",
+  "prompt": "A 0.20 kg block of metal absorbs 7.2 × 10³ J of energy and its temperature rises from 20 °C to 120 °C. What is the specific heat capacity of the metal?",
+  "options": [
+   "36 J kg⁻¹ K⁻¹",
+   "600 J kg⁻¹ K⁻¹",
+   "144 J kg⁻¹ K⁻¹",
+   "360 J kg⁻¹ K⁻¹"
+  ],
+  "answer_index": 3,
+  "explanation": "Rearrange Q = mcΔT to c = Q/(mΔT) = 7200/(0.20 × 100) = 360 J kg⁻¹ K⁻¹. Forgetting the mass and calculating 7200/100 = 72, or forgetting to divide by the 100 K change and using 7200/0.20 = 36 000, leads to errors; the 36 option comes from dividing by 100 and by 2 instead of 0.20."
+ },
+ {
+  "slug": "vce-physics12-specific-heat-capacity",
+  "id": "vce-physics12-d311",
+  "type": "mcq",
+  "prompt": "Two blocks, P and Q, of equal mass are made of different metals. The same amount of energy is transferred to each block. The temperature of block Q rises twice as much as the temperature of block P. What is the ratio of the specific heat capacity of P to the specific heat capacity of Q?",
+  "options": [
+   "2:1",
+   "1:2",
+   "4:1",
+   "1:4"
+  ],
+  "answer_index": 0,
+  "explanation": "From Q = mcΔT with the same energy and mass, c is inversely proportional to ΔT. Since ΔT for Q is twice ΔT for P, the specific heat capacity of Q is half that of P, so cP:cQ = 2:1. The 1:2 answer reverses the ratio; a larger temperature rise means the material needs less energy per kilogram per kelvin, not more."
+ },
+ {
+  "slug": "vce-physics12-specific-heat-capacity",
+  "id": "vce-physics12-d312",
+  "type": "mcq",
+  "prompt": "An electric kettle rated at 2.0 kW transfers 80% of its electrical energy to 0.50 kg of water. How long does it take to raise the temperature of the water by 40 K? (c of water = 4180 J kg⁻¹ K⁻¹)",
+  "options": [
+   "42 s",
+   "52 s",
+   "65 s",
+   "21 s"
+  ],
+  "answer_index": 1,
+  "explanation": "Energy needed by the water is Q = mcΔT = 0.50 × 4180 × 40 = 83 600 J. The useful power is 80% of 2000 W, which is 1600 W, so t = 83 600/1600 = 52.25 s, about 52 s. Ignoring the 80% efficiency gives 83 600/2000 = 41.8 s, the tempting 42 s option; 65 s comes from dividing by 0.8 once more."
+ },
+ {
+  "slug": "vce-physics12-specific-heat-capacity",
+  "id": "vce-physics12-d313",
+  "type": "mcq",
+  "prompt": "Equal masses of water and an unknown liquid are heated by identical heaters for the same time. The temperature of the liquid rises three times as much as the temperature of the water. What is the specific heat capacity of the liquid? (c of water = 4180 J kg⁻¹ K⁻¹)",
+  "options": [
+   "1.25 × 10⁴ J kg⁻¹ K⁻¹",
+   "4180 J kg⁻¹ K⁻¹",
+   "1.39 × 10³ J kg⁻¹ K⁻¹",
+   "1.39 × 10² J kg⁻¹ K⁻¹"
+  ],
+  "answer_index": 2,
+  "explanation": "Identical heaters for the same time transfer the same energy to equal masses, so c is inversely proportional to ΔT. The liquid's temperature rise is three times that of water, so its specific heat capacity is 4180/3 ≈ 1.39 × 10³ J kg⁻¹ K⁻¹. Multiplying by 3 instead of dividing gives 1.25 × 10⁴, and 4180 would only be right if both temperatures rose by the same amount."
+ },
+ {
+  "slug": "vce-physics12-specific-heat-capacity",
+  "id": "vce-physics12-d314",
+  "type": "written",
+  "prompt": "A 1.5 kg aluminium saucepan (c of aluminium = 900 J kg⁻¹ K⁻¹) is heated from 20 °C to 120 °C. (a) Calculate the energy absorbed by the saucepan. (b) The same amount of energy is then transferred to 1.5 kg of water at 20 °C (c of water = 4180 J kg⁻¹ K⁻¹). Calculate the resulting temperature rise of the water. (3 marks)",
+  "model_answer": "(a) Q = mcΔT = 1.5 × 900 × 100 = 1.35 × 10⁵ J [1]. (b) ΔT = Q/(mc) = 1.35 × 10⁵/(1.5 × 4180) [1] = 21.5 K, so the water's temperature rises by about 22 K [1].",
+  "explanation": "Part (a) is a direct substitution in Q = mcΔT with ΔT = 100 K. Part (b) rearranges the same equation for ΔT and shows that water, with a much larger specific heat capacity, warms far less than aluminium for the same energy and mass. Keep the temperature change in kelvin or Celsius degrees, since a change of 1 °C equals a change of 1 K."
+ },
+ {
+  "slug": "vce-physics12-specific-heat-capacity",
+  "id": "vce-physics12-d315",
+  "type": "written",
+  "prompt": "A 0.50 kg block of metal at 150 °C is dropped into 1.0 kg of water at 20.0 °C in an insulated container. The final temperature of the mixture is 24.0 °C. Calculate the specific heat capacity of the metal. (c of water = 4180 J kg⁻¹ K⁻¹) (3 marks)",
+  "model_answer": "Energy gained by the water: Q = mcΔT = 1.0 × 4180 × 4.0 = 16 720 J [1]. Assuming no energy is lost, the metal releases the same energy, so 16 720 = 0.50 × c × (150 − 24.0) = 63c [1]. Hence c = 16 720/63 ≈ 2.7 × 10² J kg⁻¹ K⁻¹ [1].",
+  "explanation": "The insulated container means energy lost by the hot metal equals energy gained by the water. The metal's temperature change is 150 − 24 = 126 K, not 24 or 150 K, and the specific heat capacity follows from rearranging Q = mcΔT. The answer, about 270 J kg⁻¹ K⁻¹, is smaller than that of water, as expected for a metal."
+ },
+ {
+  "slug": "vce-physics12-specific-heat-capacity",
+  "id": "vce-physics12-d316",
+  "type": "written",
+  "prompt": "A household hot-water system heats 120 kg of water from 15 °C to 65 °C each day. (c of water = 4180 J kg⁻¹ K⁻¹) (a) Calculate the energy required. (b) The heater is rated at 4.8 kW. Assuming all of its energy goes into the water, calculate how long, in hours, the heater must operate each day. (3 marks)",
+  "model_answer": "(a) Q = mcΔT = 120 × 4180 × 50 = 2.508 × 10⁷ J [1]. (b) t = E/P = 2.508 × 10⁷/4800 = 5225 s [1] = 5225/3600 ≈ 1.45 h, so the heater must operate for about 1.5 hours each day [1].",
+  "explanation": "The 50 K temperature change is 65 − 15, and the energy is found directly from Q = mcΔT. For part (b), power is energy per second, so time in seconds is energy divided by power; dividing by 3600 converts to hours. A common error is to multiply energy by power instead of dividing, which is why keeping track of units matters."
+ },
+ {
+  "slug": "vce-physics12-latent-heat-and-phase-change",
+  "id": "vce-physics12-d317",
+  "type": "mcq",
+  "prompt": "How much energy is released when 0.80 kg of molten aluminium at its melting point (660 °C) completely solidifies? (specific latent heat of fusion of aluminium = 4.0 × 10⁵ J kg⁻¹)",
+  "options": [
+   "3.2 × 10⁶ J",
+   "4.0 × 10⁵ J",
+   "1.6 × 10⁵ J",
+   "3.2 × 10⁵ J"
+  ],
+  "answer_index": 3,
+  "explanation": "The aluminium is already at its melting point, so the energy released is Q = mL = 0.80 × 4.0 × 10⁵ = 3.2 × 10⁵ J. The temperature stays at 660 °C during solidification, so the specific heat capacity and the value 660 are not used; using 0.80 × 4.0 × 10⁵ gives 3.2 × 10⁵, while multiplying by 10 or halving the mass gives the distractors. The value 4.0 × 10⁵ J is the energy per kilogram, not for 0.80 kg."
+ },
+ {
+  "slug": "vce-physics12-latent-heat-and-phase-change",
+  "id": "vce-physics12-d318",
+  "type": "mcq",
+  "prompt": "It takes 9.0 × 10³ J of energy to melt a 0.030 kg sample of a solid completely at its melting point. What is the specific latent heat of fusion of the substance?",
+  "options": [
+   "3.0 × 10³ J kg⁻¹",
+   "2.7 × 10² J kg⁻¹",
+   "9.0 × 10⁵ J kg⁻¹",
+   "3.0 × 10⁵ J kg⁻¹"
+  ],
+  "answer_index": 3,
+  "explanation": "Using Q = mL, the specific latent heat is L = Q/m = 9.0 × 10³/0.030 = 3.0 × 10⁵ J kg⁻¹. Multiplying instead of dividing gives 2.7 × 10², and 9.0 × 10⁵ comes from an error with the powers of ten; 3.0 × 10³ would be the answer if the mass were 3.0 kg rather than 0.030 kg."
+ },
+ {
+  "slug": "vce-physics12-latent-heat-and-phase-change",
+  "id": "vce-physics12-d319",
+  "type": "mcq",
+  "prompt": "A heater of constant power melts a 0.20 kg block of ice at 0 °C in 4.0 minutes. How long would the same heater take to raise the temperature of the resulting 0.20 kg of water from 0 °C to 10 °C? (L fusion = 3.34 × 10⁵ J kg⁻¹; c of water = 4180 J kg⁻¹ K⁻¹)",
+  "options": [
+   "20 s",
+   "45 s",
+   "240 s",
+   "30 s"
+  ],
+  "answer_index": 3,
+  "explanation": "Energy to melt the ice is 0.20 × 3.34 × 10⁵ = 6.68 × 10⁴ J, supplied in 240 s, so the heater's power is 6.68 × 10⁴/240 = 278 W. Energy to warm the water by 10 K is 0.20 × 4180 × 10 = 8360 J, which takes 8360/278 = 30 s. The 240 s option is the melting time and does not apply to the warming stage, and 20 s or 45 s come from arithmetic slips in the power."
+ },
+ {
+  "slug": "vce-physics12-latent-heat-and-phase-change",
+  "id": "vce-physics12-d320",
+  "type": "mcq",
+  "prompt": "Which statement about evaporation is correct?",
+  "options": [
+   "Evaporation can occur only at the boiling point of a liquid.",
+   "Evaporation warms the liquid that remains behind.",
+   "Evaporation occurs at temperatures below the boiling point, when the most energetic particles escape from the surface.",
+   "Evaporation does not involve a change of state."
+  ],
+  "answer_index": 2,
+  "explanation": "Evaporation happens at the surface of a liquid at any temperature below its boiling point: the fastest-moving particles near the surface have enough energy to overcome the forces holding them in the liquid and escape as a gas. Because the escapees are the most energetic, the average kinetic energy of the particles left behind falls, so the remaining liquid cools, not warms. Evaporation is a liquid-to-gas change of state, so the last option is wrong; boiling is the special case that happens throughout the liquid at a fixed temperature."
+ },
+ {
+  "slug": "vce-physics12-latent-heat-and-phase-change",
+  "id": "vce-physics12-d321",
+  "type": "mcq",
+  "prompt": "A freezer removes energy from 1.0 kg of water at 20 °C at a steady rate of 200 W. How long does it take to cool the water to 0 °C and then freeze it completely? (c of water = 4180 J kg⁻¹ K⁻¹; L fusion = 3.34 × 10⁵ J kg⁻¹)",
+  "options": [
+   "0.12 h",
+   "0.46 h",
+   "1.2 h",
+   "0.58 h"
+  ],
+  "answer_index": 3,
+  "explanation": "Energy to cool the water: 1.0 × 4180 × 20 = 8.36 × 10⁴ J. Energy to freeze it: 1.0 × 3.34 × 10⁵ = 3.34 × 10⁵ J. Total = 4.18 × 10⁵ J, so t = 4.18 × 10⁵/200 = 2088 s ≈ 0.58 h. The 0.46 h option comes from forgetting the cooling stage and using only the latent heat, while 0.12 h is only the cooling stage."
+ },
+ {
+  "slug": "vce-physics12-latent-heat-and-phase-change",
+  "id": "vce-physics12-d322",
+  "type": "written",
+  "prompt": "A 0.400 kg block of ice at −15.0 °C is placed in 1.20 kg of water at 25.0 °C in an insulated container. Determine, with calculations, whether all of the ice will melt. (c of ice = 2100 J kg⁻¹ K⁻¹; L fusion = 3.34 × 10⁵ J kg⁻¹; c of water = 4180 J kg⁻¹ K⁻¹) (4 marks)",
+  "model_answer": "Maximum energy the water can release before reaching 0 °C: Q = 1.20 × 4180 × 25.0 = 1.254 × 10⁵ J [1]. Energy needed to warm the ice to 0 °C: 0.400 × 2100 × 15.0 = 1.26 × 10⁴ J [1]. Energy then needed to melt all the ice: 0.400 × 3.34 × 10⁵ = 1.336 × 10⁵ J [1]. Total needed = 1.26 × 10⁴ + 1.336 × 10⁵ = 1.462 × 10⁵ J, which is greater than 1.254 × 10⁵ J, so not all of the ice melts [1].",
+  "explanation": "The test is whether the energy released by the water cooling to 0 °C is enough to warm all the ice to 0 °C and then melt it. The water can supply 1.254 × 10⁵ J, but the ice needs about 1.46 × 10⁵ J to become water at 0 °C, so some ice remains. The final mixture is therefore at 0 °C. A full-credit answer includes both the warming and melting stages and an explicit comparison."
+ },
+ {
+  "slug": "vce-physics12-latent-heat-and-phase-change",
+  "id": "vce-physics12-d323",
+  "type": "written",
+  "prompt": "A 60 W immersion heater is placed in a beaker containing 0.25 kg of a liquid at its boiling point. After the heater has operated for 5.0 minutes, 0.020 kg of the liquid has boiled away. Assuming no energy is lost to the surroundings, calculate the specific latent heat of vaporisation of the liquid. (3 marks)",
+  "model_answer": "Energy supplied: E = Pt = 60 × (5.0 × 60) = 1.8 × 10⁴ J [1]. The temperature stays at the boiling point, so all this energy is used to change the state; L = E/m [1] = 1.8 × 10⁴/0.020 = 9.0 × 10⁵ J kg⁻¹ [1].",
+  "explanation": "While the liquid is boiling its temperature does not rise, so the energy supplied is used entirely as latent heat. Converting 5.0 minutes to 300 s gives 1.8 × 10⁴ J, and dividing by the mass that vaporised gives 9.0 × 10⁵ J kg⁻¹. The 0.25 kg of liquid in the beaker is not used, because only the 0.020 kg that boiled away absorbed latent heat."
+ },
+ {
+  "slug": "vce-physics12-latent-heat-and-phase-change",
+  "id": "vce-physics12-d324",
+  "type": "written",
+  "prompt": "Steam at 100 °C causes a more severe burn than the same mass of liquid water at 100 °C. Using the data below, calculate the energy transferred to a person's skin when 2.0 g of steam at 100 °C condenses on the skin and the resulting water cools to body temperature, 37 °C. (L vaporisation = 2.26 × 10⁶ J kg⁻¹; c of water = 4180 J kg⁻¹ K⁻¹) (4 marks)",
+  "model_answer": "Mass of steam = 2.0 g = 2.0 × 10⁻³ kg. Energy released on condensation: Q₁ = mL = 2.0 × 10⁻³ × 2.26 × 10⁶ = 4.52 × 10³ J [1]. Energy released as the condensed water cools by 63 K: Q₂ = mcΔT = 2.0 × 10⁻³ × 4180 × 63 = 5.27 × 10² J [1]. Total energy = 4.52 × 10³ + 5.27 × 10² = 5.05 × 10³ J, about 5.0 × 10³ J [1]. The condensation energy is much larger than the energy from cooling, which is why steam at 100 °C burns more severely than water at 100 °C [1].",
+  "explanation": "Steam first releases its large latent heat of vaporisation as it condenses, then the hot water it becomes releases a further, much smaller amount as it cools to 37 °C. The comparison makes clear that the condensation stage dominates, which is the physical reason steam burns are worse. Marks are awarded for the condensation energy, the cooling energy, the total, and the explanation."
+ },
+ {
+  "slug": "vce-physics12-conduction-convection-and-radiation",
+  "id": "vce-physics12-d325",
+  "type": "mcq",
+  "prompt": "A glass pane has thermal conductivity 0.80 W m⁻¹ K⁻¹, an area of 1.2 m² and a thickness of 4.0 mm. The temperature difference between its two surfaces is 10 K. What is the rate of energy transfer through the pane by conduction?",
+  "options": [
+   "2400 W",
+   "240 W",
+   "96 W",
+   "24 W"
+  ],
+  "answer_index": 0,
+  "explanation": "The conduction rate is P = kAΔT/L, with L = 4.0 mm = 0.0040 m: P = 0.80 × 1.2 × 10/0.0040 = 2400 W. Forgetting to convert millimetres to metres gives 2.4 W, and dropping the factor of 10 in the thickness conversion gives 240 W; the 96 W option comes from multiplying by the thickness instead of dividing by it."
+ },
+ {
+  "slug": "vce-physics12-conduction-convection-and-radiation",
+  "id": "vce-physics12-d326",
+  "type": "mcq",
+  "prompt": "A household ducted heating system uses a fan to blow warm air out of a floor vent and circulate it around a room. The energy is transferred through the room mainly by",
+  "options": [
+   "conduction",
+   "convection",
+   "radiation",
+   "evaporation"
+  ],
+  "answer_index": 1,
+  "explanation": "The moving air carries energy around the room, which is convection (forced convection when a fan drives it). Conduction is tempting because the floor vent itself becomes warm, but air is a poor conductor and the bulk movement of warmed air is what heats the room. Radiation and evaporation are not the main mechanisms here: the air is being moved directly."
+ },
+ {
+  "slug": "vce-physics12-conduction-convection-and-radiation",
+  "id": "vce-physics12-d327",
+  "type": "mcq",
+  "prompt": "Two rods, X and Y, are made of the same metal. Rod X has twice the cross-sectional area of rod Y and half the length. Both rods have the same temperature difference between their ends. What is the ratio of the rate of energy transfer by conduction in rod X to that in rod Y?",
+  "options": [
+   "1:4",
+   "1:1",
+   "4:1",
+   "2:1"
+  ],
+  "answer_index": 2,
+  "explanation": "The rate of conduction is P = kAΔT/L, so for the same material and the same ΔT, P is proportional to A/L. For rod X, A is doubled and L is halved, so A/L increases by a factor of 2 × 2 = 4: the ratio is 4:1. The 1:1 option assumes the two changes cancel out, and 2:1 only accounts for the change in area or only the change in length."
+ },
+ {
+  "slug": "vce-physics12-conduction-convection-and-radiation",
+  "id": "vce-physics12-d328",
+  "type": "mcq",
+  "prompt": "A shiny metal teapot and a matt black teapot of the same size are both filled with hot water and left on a bench. After 10 minutes the water in the matt black teapot is slightly cooler. The best explanation is that the matt black surface",
+  "options": [
+   "is a better conductor of thermal energy",
+   "absorbs more radiation from its surroundings, so it warms up",
+   "has a lower specific heat capacity",
+   "is a better emitter of thermal radiation"
+  ],
+  "answer_index": 3,
+  "explanation": "Matt black surfaces are better absorbers and better emitters of thermal radiation than shiny surfaces, so the black teapot radiates energy faster and its water cools more. Option B confuses absorption with emission: because the teapot is hotter than its surroundings it is losing energy overall, so the relevant property is its stronger emission. The material and its specific heat capacity are the same for both teapots, and convection from the surface is not what makes the black one different."
+ },
+ {
+  "slug": "vce-physics12-conduction-convection-and-radiation",
+  "id": "vce-physics12-d329",
+  "type": "mcq",
+  "prompt": "Which of the following is NOT an example of energy transfer by convection?",
+  "options": [
+   "A metal spoon becoming hot in a cup of hot soup",
+   "A sea breeze blowing towards the land on a warm afternoon",
+   "Smoke rising from a chimney",
+   "Warm water rising towards the top of a pot as it is heated"
+  ],
+  "answer_index": 0,
+  "explanation": "In the spoon, energy passes from particle to particle through the metal, with no bulk movement of matter, so this is conduction, not convection. The sea breeze, rising smoke and rising warm water all involve a warmed fluid expanding, becoming less dense and moving as a bulk current, which is convection. The spoon is the tempting option because it is hot and the soup is a fluid, but the fluid is not moving to carry the energy along the spoon."
+ },
+ {
+  "slug": "vce-physics12-conduction-convection-and-radiation",
+  "id": "vce-physics12-d330",
+  "type": "written",
+  "prompt": "A house wall contains a 0.20 m thick layer of brick with thermal conductivity 0.60 W m⁻¹ K⁻¹. On a cold day the inside surface of the wall is at 20 °C and the outside surface is at 5 °C. (a) Calculate the rate of energy transfer by conduction through a 15 m² section of the wall. (b) State and explain one way the rate of energy transfer could be reduced without changing the thickness of the wall. (3 marks)",
+  "model_answer": "(a) P = kAΔT/L = 0.60 × 15 × (20 − 5)/0.20 [1] = 675 W [1]. (b) Replace the brick with a material of lower thermal conductivity, or add a layer of insulation of low thermal conductivity (such as foam or trapped air), because the rate of conduction is proportional to k [1].",
+  "explanation": "Part (a) substitutes the temperature difference of 15 K and the 0.20 m thickness into P = kAΔT/L. Part (b) looks for a change that lowers k, since the thickness, area and temperatures are fixed; a material with trapped air has low thermal conductivity and slows the energy transfer. Note that the rate is in watts, so the answer is 675 J each second."
+ },
+ {
+  "slug": "vce-physics12-conduction-convection-and-radiation",
+  "id": "vce-physics12-d331",
+  "type": "written",
+  "prompt": "Describe an experiment that could be used to show that a matt black surface is a better absorber of thermal radiation than a shiny metallic surface. State what would be measured, one variable that must be kept the same, and the expected result. (3 marks)",
+  "model_answer": "Use two identical metal plates of the same size, material and thickness, one painted matt black and the other polished or covered in shiny foil. Place them at equal distances from the same radiant heater or lamp, with a thermometer attached to each plate [1]. Measure the temperature rise of each plate over the same time interval, or the time each takes to reach the same temperature [1]. The matt black plate shows the larger temperature rise in the same time (or reaches the given temperature first), showing that it absorbs radiation faster [1]. Variables kept the same could include distance from the heater, heater power, plate area and starting temperature.",
+  "explanation": "A fair comparison needs identical plates that differ only in surface finish, exposed to the same radiation for the same time. The thermometer readings give a measure of energy absorbed, since the energy raises the plates' temperature. If the black plate's temperature rises faster, it must have absorbed thermal radiation more quickly, because conduction and convection are controlled by keeping the plates identical and at the same distance from the source."
+ },
+ {
+  "slug": "vce-physics12-conduction-convection-and-radiation",
+  "id": "vce-physics12-d332",
+  "type": "written",
+  "prompt": "An igloo built from blocks of snow can keep the air inside at about 0 °C even when the air outside is at −30 °C. Explain how the snow blocks reduce the energy lost from the inside of the igloo, referring to the methods of energy transfer. (3 marks)",
+  "model_answer": "Snow is mostly trapped air, and still air is a poor conductor of thermal energy, so the blocks have a low thermal conductivity and the rate of conduction through a thick wall is small [1]. The wall of packed snow also stops the outside wind and blocks bulk movement of air, so convection on the outside is reduced [1]. The igloo's rounded, compact shape has a relatively small surface area for its volume, which reduces the area through which energy can be transferred and limits radiation loss [1].",
+  "explanation": "The answer needs specific features of the snow structure linked to transfer methods: air pockets give low conductivity (conduction), the solid wall prevents wind-driven air movement (convection), and the compact dome shape reduces exposed surface area (radiation and conduction). Saying only 'snow is a good insulator' is not enough for full marks without explaining why, namely the trapped air and low thermal conductivity."
+ },
+ {
+  "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+  "id": "vce-physics12-d333",
+  "type": "mcq",
+  "prompt": "A blackbody radiates most strongly at a wavelength of 0.50 µm. Using Wien's law (constant 2.898 × 10⁻³ m K), what is the temperature of the blackbody?",
+  "options": [
+   "1.45 × 10³ K",
+   "5.8 × 10³ K",
+   "1.7 × 10² K",
+   "2.9 × 10³ K"
+  ],
+  "answer_index": 1,
+  "explanation": "Wien's law gives T = 2.898 × 10⁻³/λ_max = 2.898 × 10⁻³/(0.50 × 10⁻⁶) ≈ 5.8 × 10³ K. Forgetting to convert 0.50 µm to 5.0 × 10⁻⁷ m gives 1.7 × 10² K or 2.9 × 10³ K depending on the slip, and 1.45 × 10³ K comes from halving the constant by mistake. A peak in the visible at about 500 nm corresponds to a surface at roughly 5800 K, like the Sun."
+ },
+ {
+  "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+  "id": "vce-physics12-d334",
+  "type": "mcq",
+  "prompt": "The Sun's radiation peaks at a wavelength of about 500 nm, while the Earth's emitted radiation peaks at about 10 µm. From these peak wavelengths, what is the ratio of the Sun's surface temperature to the Earth's average surface temperature?",
+  "options": [
+   "1.5",
+   "2.0",
+   "20",
+   "200"
+  ],
+  "answer_index": 2,
+  "explanation": "Wien's law says the peak wavelength is inversely proportional to absolute temperature, so T_Sun/T_Earth = λ_Earth/λ_Sun = 10 × 10⁻⁶/(500 × 10⁻⁹) = 20. The ratio of temperatures is the inverse of the ratio of wavelengths: the 200 option comes from a power-of-ten slip when converting micrometres or nanometres, and 1.5 or 2.0 come from treating the wavelengths as if they were comparable rather than using the full ratio."
+ },
+ {
+  "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+  "id": "vce-physics12-d335",
+  "type": "mcq",
+  "prompt": "A hot object is cooled until its absolute temperature is halved. What happens to the wavelength at which its thermal emission peaks?",
+  "options": [
+   "It halves",
+   "It stays the same",
+   "It becomes one quarter of its original value",
+   "It doubles"
+  ],
+  "answer_index": 3,
+  "explanation": "Wien's law, λ_max T = constant, means the peak wavelength is inversely proportional to absolute temperature. Halving the kelvin temperature therefore doubles the peak wavelength. Halving it is the tempting mistake, which would happen if the temperature had been doubled; the peak only shifts into the infrared, because the object is cooler."
+ },
+ {
+  "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+  "id": "vce-physics12-d336",
+  "type": "mcq",
+  "prompt": "The intensity-wavelength graph for a blackbody at temperature T has its peak at 600 nm. A second blackbody has its peak at 300 nm. Which statement is correct?",
+  "options": [
+   "The second body is at twice the absolute temperature and radiates more energy per square metre at every wavelength",
+   "The second body is at half the absolute temperature and radiates less energy per square metre at every wavelength",
+   "Both bodies are at the same temperature but have different surface emissivities",
+   "The second body is at twice the absolute temperature but radiates less total energy per square metre"
+  ],
+  "answer_index": 0,
+  "explanation": "From λ_max T = constant, halving the peak wavelength means doubling the absolute temperature. A hotter blackbody's curve lies above the cooler one at every wavelength, so it radiates more energy per square metre at every wavelength, and its total power per unit area rises as T⁴ (16 times here). Option D correctly doubles the temperature but wrongly claims less total energy; the two bodies cannot be at the same temperature because their peaks differ."
+ },
+ {
+  "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+  "id": "vce-physics12-d337",
+  "type": "mcq",
+  "prompt": "The spectrum of a star peaks at a wavelength of 966 nm. Using Wien's law (constant 2.898 × 10⁻³ m K), what is the surface temperature of the star?",
+  "options": [
+   "1500 K",
+   "3000 K",
+   "6000 K",
+   "300 K"
+  ],
+  "answer_index": 1,
+  "explanation": "T = 2.898 × 10⁻³/λ_max = 2.898 × 10⁻³/(966 × 10⁻⁹) = 3000 K. Halving the answer gives 1500 K, which would follow from using 1932 nm, and 6000 K comes from a factor-of-two slip or from doubling the temperature instead of halving the wavelength; 300 K would correspond to a peak near 10 µm."
+ },
+ {
+  "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+  "id": "vce-physics12-d338",
+  "type": "written",
+  "prompt": "The heating element of an electric heater glows dull red when its temperature is 900 K. (a) Using Wien's law (constant 2.898 × 10⁻³ m K), calculate the peak wavelength of the radiation it emits and state the region of the electromagnetic spectrum in which this lies. (b) The heater is switched to a higher setting so that its temperature doubles. Calculate the new peak wavelength and describe two ways in which the emitted spectrum changes. (3 marks)",
+  "model_answer": "(a) λ_max = 2.898 × 10⁻³/900 = 3.2 × 10⁻⁶ m = 3.2 µm, which lies in the infrared [1]. (b) At 1800 K, λ_max = 2.898 × 10⁻³/1800 = 1.6 × 10⁻⁶ m = 1.6 µm (the peak wavelength halves) [1]. The peak shifts to a shorter wavelength (towards the visible) and the intensity at every wavelength increases, so the total power radiated per unit area rises by a factor of 2⁴ = 16 [1].",
+  "explanation": "Substituting each temperature into Wien's law gives the peak wavelength, and doubling the temperature halves it. The spectrum changes in two ways: the peak moves to shorter wavelengths, and the whole curve rises so that much more energy is radiated per square metre each second. It is this rise in intensity, not a change in the peak alone, that makes the element glow brighter."
+ },
+ {
+  "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+  "id": "vce-physics12-d339",
+  "type": "written",
+  "prompt": "A radiant electric heater element operates at 1800 K and a household radiator operates at 350 K. (a) Use Wien's law (constant 2.898 × 10⁻³ m K) to calculate the peak wavelength of the radiation emitted by each. (b) Both peak wavelengths lie in the infrared, yet only the heater element is seen to glow. Explain why. (3 marks)",
+  "model_answer": "(a) Heater element: λ_max = 2.898 × 10⁻³/1800 = 1.6 × 10⁻⁶ m = 1.6 µm [1]. Radiator: λ_max = 2.898 × 10⁻³/350 = 8.3 × 10⁻⁶ m = 8.3 µm [1]. (b) The heater element is hot enough for the short-wavelength tail of its emission curve to extend into the visible (red) part of the spectrum at an intensity the eye can detect, whereas at 350 K the intensity at visible wavelengths is negligible, so all the radiation from the radiator is invisible infrared [1].",
+  "explanation": "Wien's law gives the wavelength of maximum emission, but a blackbody emits at all wavelengths. At 1800 K the peak is infrared, yet the curve still has enough intensity at red wavelengths for the element to glow; at 350 K the whole curve is shifted to longer wavelengths and there is essentially no visible emission. The common error is to say the radiator emits no radiation at all, when it emits plenty of infrared."
+ },
+ {
+  "slug": "vce-physics12-thermal-radiation-and-wiens-law",
+  "id": "vce-physics12-d340",
+  "type": "written",
+  "prompt": "A blackbody at absolute temperature T radiates energy at a rate P per square metre of surface. Its absolute temperature is then raised to 3T. (a) By what factor does the total power radiated per square metre change? (b) By what factor does the peak wavelength of its emission change? Justify each answer. (2 marks)",
+  "model_answer": "(a) Total power per unit area is proportional to T⁴, so it increases by a factor of 3⁴ = 81 [1]. (b) From Wien's law, λ_max is inversely proportional to T, so the peak wavelength decreases to one third of its original value [1].",
+  "explanation": "The two scaling laws act in opposite directions: the total power per unit area grows steeply with the fourth power of absolute temperature, while the peak wavelength is inversely proportional to temperature. A common error is to say the power triples, applying the temperature factor directly instead of to the fourth power."
+ },
+ {
+  "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+  "id": "vce-physics12-d341",
+  "type": "mcq",
+  "prompt": "Which of the following is NOT a greenhouse gas?",
+  "options": [
+   "Nitrogen (N₂)",
+   "Carbon dioxide (CO₂)",
+   "Methane (CH₄)",
+   "Water vapour (H₂O)"
+  ],
+  "answer_index": 0,
+  "explanation": "Nitrogen molecules consist of two identical atoms joined by a strong triple bond, so they do not absorb or emit infrared radiation and are not greenhouse gases, even though nitrogen is the most abundant gas in the atmosphere. Carbon dioxide, methane and water vapour all have molecular vibrations that absorb infrared radiation, so they are greenhouse gases. Nitrogen is the tempting choice to overlook because it is so abundant, but abundance is not what makes a gas a greenhouse gas."
+ },
+ {
+  "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+  "id": "vce-physics12-d342",
+  "type": "mcq",
+  "prompt": "Which surface has the lowest albedo?",
+  "options": [
+   "Fresh snow",
+   "Dark ocean water",
+   "Light-coloured desert sand",
+   "A thick white cloud"
+  ],
+  "answer_index": 1,
+  "explanation": "Albedo is the fraction of incident radiation reflected, and dark ocean water reflects only about 5–10%, the lowest of these surfaces. Fresh snow and thick cloud reflect most of the radiation falling on them, and light sand reflects a moderate fraction. Dark surfaces are tempting to confuse with 'no reflection', but the ocean still reflects a small amount; it is simply much less reflective than the pale surfaces."
+ },
+ {
+  "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+  "id": "vce-physics12-d343",
+  "type": "mcq",
+  "prompt": "The Earth's average incident solar intensity is about 340 W m⁻² and its average albedo is 0.30. What is the average intensity of solar radiation absorbed by the Earth system?",
+  "options": [
+   "102 W m⁻²",
+   "340 W m⁻²",
+   "238 W m⁻²",
+   "486 W m⁻²"
+  ],
+  "answer_index": 2,
+  "explanation": "With an albedo of 0.30, 30% of the incoming radiation is reflected and 70% is absorbed: 340 × 0.70 = 238 W m⁻². The 102 W m⁻² option is the reflected part, 340 × 0.30, while 486 W m⁻² comes from mistakenly adding 30% instead of subtracting it."
+ },
+ {
+  "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+  "id": "vce-physics12-d344",
+  "type": "mcq",
+  "prompt": "Without any greenhouse gases in its atmosphere, the Earth's average surface temperature would be",
+  "options": [
+   "about 33 °C warmer than it is now",
+   "about 15 °C, the same as it is now",
+   "about 33 °C below absolute zero",
+   "about 33 °C colder than it is now, roughly −18 °C"
+  ],
+  "answer_index": 3,
+  "explanation": "Greenhouse gases keep the Earth about 33 °C warmer than it would otherwise be: the natural greenhouse effect raises the average surface temperature from roughly −18 °C to about 15 °C. Option A reverses this, and option C confuses a 33 °C difference with the kelvin scale, which would be impossible since absolute zero is −273 °C."
+ },
+ {
+  "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+  "id": "vce-physics12-d345",
+  "type": "mcq",
+  "prompt": "As the Arctic warms, sea ice melts and exposes dark ocean water. Which sequence correctly describes the resulting feedback in the climate system?",
+  "options": [
+   "Melting ice lowers the albedo, more solar radiation is absorbed, the ocean warms further, and the original warming is amplified (positive feedback)",
+   "Melting ice raises the albedo, less solar radiation is absorbed, the ocean cools, and the original warming is reduced (negative feedback)",
+   "Melting ice has no effect on the climate because ice and water absorb the same amount of solar radiation",
+   "Melting ice lowers the albedo, more solar radiation is absorbed, the ocean cools, and the original warming is reversed (negative feedback)"
+  ],
+  "answer_index": 0,
+  "explanation": "Ice is highly reflective while open water is dark, so replacing ice with water lowers the albedo and causes more solar radiation to be absorbed. The extra energy warms the ocean further, which melts more ice: the change reinforces itself, which is a positive feedback. Option D describes the right first steps but an impossible ending, since absorbing more energy warms the surface rather than cooling it; option B has the albedo change the wrong way round."
+ },
+ {
+  "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+  "id": "vce-physics12-d346",
+  "type": "written",
+  "prompt": "A climate model predicts that doubling the atmospheric carbon dioxide concentration will raise the Earth's average surface temperature by about 3 °C before any feedbacks are included. Describe two feedback processes that could change this prediction. For each, state whether it is a positive or a negative feedback. (3 marks)",
+  "model_answer": "Positive feedback: a warmer atmosphere holds more water vapour [1]. Water vapour is a greenhouse gas, so the extra water vapour absorbs more outgoing infrared radiation and adds further warming, amplifying the original change [1]. Negative feedback: a warmer surface radiates more energy to space, because the power radiated per unit area is proportional to the fourth power of temperature, which tends to oppose the initial warming (a cooling effect) [1]. Accept also: melting ice lowers albedo and amplifies warming (positive feedback); increased low cloud cover reflecting more sunlight (negative feedback).",
+  "explanation": "A feedback is any change caused by the initial warming that then alters the amount of warming. Positive feedbacks, such as more water vapour or lower albedo from melting ice, reinforce the warming; negative feedbacks, such as extra infrared radiation emitted as the surface warms, oppose it. Each feedback must be described as a chain of cause and effect and labelled with its sign, not simply named."
+ },
+ {
+  "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+  "id": "vce-physics12-d347",
+  "type": "written",
+  "prompt": "Atmospheric carbon dioxide has risen from about 280 ppm before the industrial revolution to about 415 ppm today. (a) Calculate the percentage increase. (b) Given that 1 ppm by mass corresponds to about 5.1 × 10¹² kg of carbon dioxide in the atmosphere, estimate the present mass of atmospheric carbon dioxide. (c) State why this increase strengthens the greenhouse effect. (3 marks)",
+  "model_answer": "(a) Percentage increase = (415 − 280)/280 × 100 ≈ 48% [1]. (b) Mass = 415 × 5.1 × 10¹² ≈ 2.1 × 10¹⁵ kg [1]. (c) There are more carbon dioxide molecules in the atmosphere, so a greater fraction of the infrared radiation emitted by the Earth's surface is absorbed and re-emitted back towards the surface, reducing the net energy radiated to space and warming the surface [1].",
+  "explanation": "The percentage increase compares the change with the original value, 280 ppm. Multiplying the concentration in ppm by the mass that 1 ppm represents gives the total mass. Physically, adding carbon dioxide increases the atmosphere's ability to absorb outgoing infrared radiation, which is the enhanced greenhouse effect."
+ },
+ {
+  "slug": "vce-physics12-climate-and-the-enhanced-greenhouse-effect",
+  "id": "vce-physics12-d348",
+  "type": "written",
+  "prompt": "A news report states that the global average surface temperature has risen by about 1.0 °C since pre-industrial times. Explain why a rise of only about 1 °C in the global average can still cause large changes, such as more frequent heatwaves and the melting of ice sheets. (2 marks)",
+  "model_answer": "The global average rise represents a very large amount of extra energy stored in the oceans, land, atmosphere and ice, because warming involves enormous masses of material [1]. This extra energy shifts the distribution of temperatures, making extreme hot events much more frequent and intense, and ice near its melting point is very sensitive to small temperature rises because further energy melts it (latent heat) rather than warming it [1].",
+  "explanation": "A global average is an average over the whole planet, so a 1 °C rise is the signature of a huge quantity of energy added to the Earth system. Extremes change faster than the average: a small shift in the average temperature greatly increases the likelihood of heat records, and ice at around 0 °C responds strongly to any additional energy."
+ },
+ {
+  "slug": "vce-physics12-wave-model-of-light",
+  "id": "vce-physics12-d349",
+  "type": "mcq",
+  "prompt": "A laser emits light of wavelength 633 nm in a vacuum. What is the frequency of this light? (c = 3.00 × 10⁸ m s⁻¹)",
+  "options": [
+   "4.74 × 10⁵ Hz",
+   "1.90 × 10² Hz",
+   "4.74 × 10¹¹ Hz",
+   "4.74 × 10¹⁴ Hz"
+  ],
+  "answer_index": 3,
+  "explanation": "Using c = fλ gives f = c/λ = 3.00 × 10⁸/(633 × 10⁻⁹) = 4.74 × 10¹⁴ Hz. The 4.74 × 10¹¹ Hz option comes from treating 633 nm as 633 × 10⁻⁶ m, a power-of-ten slip in the nanometre prefix; red light always has a frequency in the hundreds of terahertz, around 4.7 × 10¹⁴ Hz."
+ },
+ {
+  "slug": "vce-physics12-wave-model-of-light",
+  "id": "vce-physics12-d350",
+  "type": "mcq",
+  "prompt": "In a Young's double-slit experiment with light of wavelength λ, a third bright fringe is observed on the screen. What is the path difference from the two slits to this fringe?",
+  "options": [
+   "3λ",
+   "2.5λ",
+   "1.5λ",
+   "2λ"
+  ],
+  "answer_index": 0,
+  "explanation": "Bright fringes occur where the two waves arrive in phase, which requires a path difference of a whole number of wavelengths: mλ. The third bright fringe corresponds to m = 3, so the path difference is 3λ. A path difference of 2.5λ or 1.5λ would produce destructive interference and a dark fringe, which is the tempting half-integer mistake; 2λ corresponds to the second bright fringe."
+ },
+ {
+  "slug": "vce-physics12-wave-model-of-light",
+  "id": "vce-physics12-d351",
+  "type": "mcq",
+  "prompt": "In a double-slit experiment the spacing between adjacent bright fringes on the screen is 4.0 mm. If the distance from the slits to the screen is doubled and the wavelength of the light is halved, with everything else unchanged, what is the new fringe spacing?",
+  "options": [
+   "2.0 mm",
+   "4.0 mm",
+   "8.0 mm",
+   "16 mm"
+  ],
+  "answer_index": 1,
+  "explanation": "Fringe spacing is Δx = λD/d, so it is proportional to the wavelength and to the screen distance. Doubling D multiplies the spacing by 2 and halving λ multiplies it by 1/2, so the two changes cancel and the spacing stays 4.0 mm. The 2.0 mm option accounts only for the halved wavelength, and 8.0 mm only for the doubled distance."
+ },
+ {
+  "slug": "vce-physics12-wave-model-of-light",
+  "id": "vce-physics12-d352",
+  "type": "mcq",
+  "prompt": "Unpolarised light of intensity I₀ is incident on two ideal polarising filters placed one behind the other, with their transmission axes parallel to each other. What is the intensity of the light transmitted through both filters?",
+  "options": [
+   "I₀",
+   "I₀/4",
+   "I₀/2",
+   "0"
+  ],
+  "answer_index": 2,
+  "explanation": "The first filter transmits half the intensity of unpolarised light, giving I₀/2, because only the component along its axis passes. The light is now polarised parallel to the second filter's axis, so the second filter transmits all of it, leaving I₀/2 overall. The I₀/4 option wrongly halves the intensity a second time, which would only happen if the axes were crossed at 90°, in which case the transmitted intensity would be zero."
+ },
+ {
+  "slug": "vce-physics12-wave-model-of-light",
+  "id": "vce-physics12-d353",
+  "type": "mcq",
+  "prompt": "Polarising sunglasses reduce glare from sunlight reflected off a horizontal water surface. The transmission axis of the sunglasses is oriented",
+  "options": [
+   "horizontally, because the reflected glare is vertically polarised",
+   "at 45° to the vertical, because this blocks all colours equally",
+   "randomly, because the reflected glare is unpolarised",
+   "vertically, because the reflected glare is partially polarised in the horizontal direction"
+  ],
+  "answer_index": 3,
+  "explanation": "Light reflected at a shallow angle from a horizontal water surface is partially polarised with its electric field oscillating horizontally, so a filter with a vertical transmission axis blocks most of it. Option A reverses the polarisation direction; the glare is not unpolarised, which is why polarising filters can reduce it at all."
+ },
+ {
+  "slug": "vce-physics12-wave-model-of-light",
+  "id": "vce-physics12-d354",
+  "type": "written",
+  "prompt": "Light of wavelength 480 nm in a vacuum enters a glass block of refractive index 1.60 at normal incidence. Calculate (a) the speed of the light in the glass, (b) the frequency of the light in the glass, and (c) the wavelength of the light in the glass. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+  "model_answer": "(a) v = c/n = 3.00 × 10⁸/1.60 = 1.88 × 10⁸ m s⁻¹ [1]. (b) The frequency is unchanged from its vacuum value: f = c/λ = 3.00 × 10⁸/(480 × 10⁻⁹) = 6.25 × 10¹⁴ Hz [1]. (c) λ_glass = λ_vacuum/n = 480/1.60 = 300 nm (or v/f = 300 nm) [1].",
+  "explanation": "When light enters a denser medium its speed falls and its wavelength shortens in the same proportion, while the frequency stays the same because the wave crests arrive at the boundary at the same rate. Part (c) can be found either by dividing the vacuum wavelength by the refractive index or by using v = fλ in the glass; both give 300 nm."
+ },
+ {
+  "slug": "vce-physics12-wave-model-of-light",
+  "id": "vce-physics12-d355",
+  "type": "written",
+  "prompt": "In a double-slit experiment, coherent light of wavelength 600 nm passes through slits that are 0.40 mm apart and falls on a screen 1.5 m away. (a) Calculate the spacing between adjacent bright fringes. (b) The whole apparatus is then submerged in water of refractive index 1.33, with the light and geometry otherwise unchanged. Calculate the new fringe spacing. (3 marks)",
+  "model_answer": "(a) Δx = λD/d = (600 × 10⁻⁹ × 1.5)/(0.40 × 10⁻³) = 2.25 × 10⁻³ m = 2.25 mm [1]. (b) In water the speed of light is lower, so the wavelength becomes λ' = 600/1.33 = 451 nm [1]. Hence Δx' = (451 × 10⁻⁹ × 1.5)/(0.40 × 10⁻³) = 1.69 × 10⁻³ m ≈ 1.7 mm [1].",
+  "explanation": "The fringe spacing formula uses the wavelength of the light in the medium where the experiment takes place. Water slows the light, reducing its wavelength (but not its frequency), so the fringes move closer together. A common error is to keep the vacuum wavelength of 600 nm when working in water, which would miss the change altogether."
+ },
+ {
+  "slug": "vce-physics12-wave-model-of-light",
+  "id": "vce-physics12-d356",
+  "type": "written",
+  "prompt": "Unpolarised light from a distant star passes through a single ideal polarising filter and its intensity is reduced by half. Explain why the transmitted intensity is halved, and state what this observation tells us about the light arriving from the star. (2 marks)",
+  "model_answer": "The light from the star is unpolarised, meaning its electric field oscillates in random directions perpendicular to the direction of travel, with no preferred orientation [1]. A polarising filter transmits only the component of the oscillation along its axis, which on average is half the incident intensity [1].",
+  "explanation": "An unpolarised beam can be thought of as containing equal components in all directions perpendicular to its travel. A polariser passes only one component, so half the energy is transmitted and the emerging light is polarised along the filter axis. The halving of intensity is the signature of unpolarised light; if the light were already polarised parallel to the axis, all of it would pass."
+ },
+ {
+  "slug": "vce-physics12-the-electromagnetic-spectrum",
+  "id": "vce-physics12-d357",
+  "type": "mcq",
+  "prompt": "A radar system emits pulses of radiation with a wavelength of 3.0 cm. What is the frequency of this radiation? (c = 3.00 × 10⁸ m s⁻¹)",
+  "options": [
+   "1.0 × 10¹⁰ Hz",
+   "9.0 × 10⁷ Hz",
+   "1.0 × 10⁸ Hz",
+   "9.0 × 10¹⁰ Hz"
+  ],
+  "answer_index": 0,
+  "explanation": "Using c = fλ gives f = c/λ = 3.00 × 10⁸/0.030 = 1.0 × 10¹⁰ Hz, which is 10 GHz. Forgetting to convert 3.0 cm to 0.030 m gives 1.0 × 10⁸ Hz, and inverting the relation, λ/c, leads to the 9.0 × 10⁷ Hz option. A 10 GHz frequency is typical of microwave radar."
+ },
+ {
+  "slug": "vce-physics12-the-electromagnetic-spectrum",
+  "id": "vce-physics12-d358",
+  "type": "mcq",
+  "prompt": "Which list orders the named regions of the electromagnetic spectrum from shortest to longest wavelength?",
+  "options": [
+   "Infrared, visible, ultraviolet, radio",
+   "Gamma rays, X-rays, ultraviolet, visible",
+   "Visible, ultraviolet, X-rays, gamma rays",
+   "Radio waves, microwaves, infrared, visible"
+  ],
+  "answer_index": 1,
+  "explanation": "In order of increasing wavelength the spectrum runs gamma rays, X-rays, ultraviolet, visible, infrared, microwaves, radio waves, so gamma, X-ray, ultraviolet, visible is correct. Option C runs from longer to shorter, and options A and D increase in the wrong places (visible has a shorter wavelength than infrared, for example)."
+ },
+ {
+  "slug": "vce-physics12-the-electromagnetic-spectrum",
+  "id": "vce-physics12-d359",
+  "type": "mcq",
+  "prompt": "A mobile phone transmits a signal at 1.8 GHz and a Wi-Fi router transmits at 2.4 GHz. Which statement is correct?",
+  "options": [
+   "The Wi-Fi signal has the longer wavelength and the lower frequency",
+   "The Wi-Fi signal has the shorter wavelength and the higher frequency",
+   "Both signals have the same wavelength because both are radio waves",
+   "The mobile signal has the shorter wavelength because its frequency is lower"
+  ],
+  "answer_index": 1,
+  "explanation": "Both signals travel at the same speed, 3.00 × 10⁸ m s⁻¹, so a higher frequency means a shorter wavelength (λ = c/f). Since 2.4 GHz is higher than 1.8 GHz, the Wi-Fi signal has the higher frequency and the shorter wavelength, about 0.125 m compared with about 0.167 m. Option A reverses the relationship, and option D wrongly claims that a lower frequency gives a shorter wavelength."
+ },
+ {
+  "slug": "vce-physics12-the-electromagnetic-spectrum",
+  "id": "vce-physics12-d360",
+  "type": "mcq",
+  "prompt": "An infrared lamp emits radiation of wavelength 1.5 µm. What is the frequency of this radiation? (c = 3.00 × 10⁸ m s⁻¹)",
+  "options": [
+   "4.5 × 10¹⁴ Hz",
+   "2.0 × 10¹¹ Hz",
+   "4.5 × 10² Hz",
+   "2.0 × 10¹⁴ Hz"
+  ],
+  "answer_index": 3,
+  "explanation": "f = c/λ = 3.00 × 10⁸/(1.5 × 10⁻⁶) = 2.0 × 10¹⁴ Hz. Treating 1.5 µm as 1.5 × 10⁻³ m gives 2.0 × 10¹¹ Hz, a common prefix error since 1 µm = 10⁻⁶ m; the 4.5 × 10¹⁴ Hz option comes from multiplying rather than dividing the wavelength by the speed."
+ },
+ {
+  "slug": "vce-physics12-the-electromagnetic-spectrum",
+  "id": "vce-physics12-d361",
+  "type": "mcq",
+  "prompt": "Which observation provides the best evidence that visible light and radio waves belong to the same family of waves?",
+  "options": [
+   "Both can be detected directly by the human eye",
+   "Both are longitudinal waves",
+   "Both travel at 3.00 × 10⁸ m s⁻¹ in a vacuum and can show diffraction and interference",
+   "Both have the same wavelength and frequency"
+  ],
+  "answer_index": 2,
+  "explanation": "Visible light and radio waves are both electromagnetic waves: they have the same speed in a vacuum and show the same wave behaviours of diffraction and interference, which places them in one continuous spectrum. Option B is wrong because electromagnetic waves are transverse, and option D is wrong because radio wavelengths are metres long while visible wavelengths are hundreds of nanometres. The fact that only visible light affects the eye says nothing about the wave family."
+ },
+ {
+  "slug": "vce-physics12-the-electromagnetic-spectrum",
+  "id": "vce-physics12-d362",
+  "type": "written",
+  "prompt": "Explain why gamma rays are far more hazardous to living tissue than visible light, even though both are electromagnetic waves. Refer to frequency, wavelength and photon energy in your answer. (3 marks)",
+  "model_answer": "Gamma rays have a much higher frequency and a much shorter wavelength than visible light [1]. The energy of a photon is proportional to frequency (E = hf), so gamma-ray photons carry far more energy than visible photons [1]. Gamma photons have enough energy to ionise atoms and molecules, breaking chemical bonds and damaging DNA in cells, whereas visible-light photons are not energetic enough to ionise biological molecules [1].",
+  "explanation": "All electromagnetic waves have the same speed in a vacuum, so the difference lies in frequency and wavelength. Energy per photon increases with frequency, and the ionising ability of gamma rays is what makes them dangerous to living cells, even though visible light carries much more total energy in everyday sunlight and is harmless at normal intensities."
+ },
+ {
+  "slug": "vce-physics12-the-electromagnetic-spectrum",
+  "id": "vce-physics12-d363",
+  "type": "written",
+  "prompt": "A satellite orbits the Earth at a height of 400 km. (a) Calculate the time for a radio signal to travel from the ground to the satellite and back. (b) Explain why the signal is sent as a microwave rather than as a sound wave. (c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+  "model_answer": "(a) Total distance = 2 × 400 km = 8.0 × 10⁵ m [1]. t = d/c = 8.0 × 10⁵/(3.00 × 10⁸) = 2.7 × 10⁻³ s, about 2.7 ms [1]. (b) Sound is a mechanical wave that needs a medium to travel through, so it cannot cross the vacuum of space; electromagnetic waves such as microwaves need no medium and travel through a vacuum at 3.00 × 10⁸ m s⁻¹ [1].",
+  "explanation": "The signal makes a round trip, so the distance is twice the satellite height; dividing by the speed of light gives a few milliseconds. Microwaves are used because they are electromagnetic waves that propagate through the vacuum between the ground and the satellite, whereas sound cannot."
+ },
+ {
+  "slug": "vce-physics12-the-electromagnetic-spectrum",
+  "id": "vce-physics12-d364",
+  "type": "written",
+  "prompt": "Describe how a microwave oven heats food, and explain why the viewing window in the oven door contains a metal mesh rather than plain glass. (3 marks)",
+  "model_answer": "Microwaves are absorbed by water molecules in the food, increasing their internal energy and hence the temperature of the food [1]. The holes in the metal mesh are much smaller than the wavelength of the microwaves (about 12 cm at 2.45 GHz), so the mesh reflects the microwaves back into the oven and they cannot escape [1]. Visible light has a wavelength of only a few hundred nanometres, far smaller than the holes, so light passes through the mesh and the food can be seen [1].",
+  "explanation": "The heating mechanism is absorption of microwave energy by water molecules in the food. The mesh acts as a barrier to microwaves because their wavelength is large compared with the holes, while visible light passes through because its wavelength is much smaller. The key comparison is wavelength against hole size."
+ },
+ {
+  "slug": "vce-physics12-refraction-and-snells-law",
+  "id": "vce-physics12-d365",
+  "type": "mcq",
+  "prompt": "A ray of light in air strikes the flat surface of a glass block (n = 1.50) at an angle of incidence of 30.0°. What is the angle of refraction inside the glass? (n of air = 1.00)",
+  "options": [
+   "48.6°",
+   "30.0°",
+   "22.6°",
+   "19.5°"
+  ],
+  "answer_index": 3,
+  "explanation": "Snell's law gives n₁ sin θ₁ = n₂ sin θ₂, so sin θ₂ = (1.00 × sin 30.0°)/1.50 = 0.333, giving θ₂ = 19.5°. The angle of refraction is smaller than the angle of incidence because light slows down in the denser glass. The tempting 48.6° comes from inverting the ratio and calculating sin θ₂ = 1.50 × sin 30.0°, which would make the ray bend away from the normal instead of towards it."
+ },
+ {
+  "slug": "vce-physics12-refraction-and-snells-law",
+  "id": "vce-physics12-d366",
+  "type": "mcq",
+  "prompt": "Light of wavelength 500 nm in air enters a glass block of refractive index 1.25. What is the wavelength of the light inside the glass?",
+  "options": [
+   "400 nm",
+   "625 nm",
+   "500 nm",
+   "250 nm"
+  ],
+  "answer_index": 0,
+  "explanation": "The frequency of the light does not change when it enters the glass, and the speed falls by the factor n, so the wavelength also falls by n: λ_glass = 500/1.25 = 400 nm. Multiplying by 1.25 instead of dividing gives the tempting 625 nm, which would mean the light had a longer wavelength and travelled faster in the denser glass."
+ },
+ {
+  "slug": "vce-physics12-refraction-and-snells-law",
+  "id": "vce-physics12-d367",
+  "type": "mcq",
+  "prompt": "A ray of light travelling in a liquid strikes the flat boundary with air at an angle of incidence of 35.0°. The angle of refraction in the air is 52.0°. What is the refractive index of the liquid? (n of air = 1.00)",
+  "options": [
+   "0.73",
+   "1.37",
+   "1.43",
+   "1.09"
+  ],
+  "answer_index": 1,
+  "explanation": "Using n_liquid sin 35.0° = 1.00 × sin 52.0° gives n_liquid = sin 52.0°/sin 35.0° = 0.788/0.574 = 1.37. The ray bends away from the normal on entering the air, which confirms that the liquid is optically denser than air and that n must be greater than 1. The 0.73 option is the reciprocal, which comes from inverting Snell's law; a refractive index below 1 is impossible for a transparent medium."
+ },
+ {
+  "slug": "vce-physics12-refraction-and-snells-law",
+  "id": "vce-physics12-d368",
+  "type": "mcq",
+  "prompt": "A ray of light travels from medium X into medium Y and bends away from the normal at the boundary. Which statement is correct?",
+  "options": [
+   "Light travels more slowly in Y than in X.",
+   "The refractive index of Y is greater than that of X.",
+   "Light travels faster in Y than in X, and the refractive index of Y is less than that of X.",
+   "Increasing the angle of incidence at X will cause the ray to bend towards the normal in Y."
+  ],
+  "answer_index": 2,
+  "explanation": "A ray bends away from the normal when it enters a medium in which it travels faster, which means the second medium has the smaller refractive index. Options A and B describe the opposite situation, in which the ray would bend towards the normal. Increasing the angle of incidence simply increases the angle of refraction for the same two media, so the ray still bends away from the normal."
+ },
+ {
+  "slug": "vce-physics12-refraction-and-snells-law",
+  "id": "vce-physics12-d369",
+  "type": "mcq",
+  "prompt": "A ray of light passes from glass (n = 1.60) into water (n = 1.33) at an angle of incidence of 30.0°. What is the angle of refraction in the water?",
+  "options": [
+   "24.6°",
+   "30.0°",
+   "42.2°",
+   "37.0°"
+  ],
+  "answer_index": 3,
+  "explanation": "Snell's law gives sin θ_water = (1.60/1.33) × sin 30.0° = 0.602, so θ_water = 37.0°. The light is passing into the less dense medium and speeds up, so it bends away from the normal and the angle of refraction is larger than 30.0°. The 24.6° option comes from inverting the ratio of refractive indices, which would wrongly make the ray bend towards the normal."
+ },
+ {
+  "slug": "vce-physics12-refraction-and-snells-law",
+  "id": "vce-physics12-d370",
+  "type": "written",
+  "prompt": "A ray of light in air strikes the flat surface of a transparent liquid at an angle of incidence of 50.0°. The ray enters the liquid at an angle of refraction of 30.0°. (a) Calculate the refractive index of the liquid. (b) Calculate the speed of light in the liquid. (c) Given that the wavelength of the light in air is 600 nm, calculate its wavelength in the liquid. (n of air = 1.00; c = 3.00 × 10⁸ m s⁻¹) (3 marks)",
+  "model_answer": "(a) n = sin 50.0°/sin 30.0° = 0.766/0.500 = 1.53 [1]. (b) v = c/n = 3.00 × 10⁸/1.53 = 1.96 × 10⁸ m s⁻¹ [1]. (c) λ_liquid = λ_air/n = 600/1.53 ≈ 392 nm, about 3.9 × 10⁻⁷ m [1].",
+  "explanation": "The refractive index follows from Snell's law with n_air = 1.00. Once n is known, the speed in the liquid is c divided by n, and the wavelength is divided by the same factor because the frequency is unchanged. Parts (b) and (c) depend on part (a), so an error in n carries through; a refractive index of about 1.5 is typical of glass or a dense liquid."
+ },
+ {
+  "slug": "vce-physics12-refraction-and-snells-law",
+  "id": "vce-physics12-d371",
+  "type": "written",
+  "prompt": "A laser beam in air strikes one face of a rectangular glass block (n = 1.50) at an angle of incidence of 45.0°. The beam refracts into the block, travels to the opposite face, which is parallel to the first, and emerges into the air. (a) Calculate the angle of refraction inside the block. (b) Calculate the angle at which the beam meets the opposite face inside the glass, and the angle at which it emerges into the air. (3 marks)",
+  "model_answer": "(a) sin r = sin 45.0°/1.50 = 0.471, so r = 28.1° [1]. (b) Because the two faces are parallel, the beam meets the second face at the same angle, 28.1° to the normal inside the glass [1]. Applying Snell's law again: sin θ_air = 1.50 × sin 28.1° = 0.707, so θ_air = 45.0°; the beam emerges at 45.0° to the normal, parallel to its original direction [1].",
+  "explanation": "At the first face, light slows and bends towards the normal. Geometry of the parallel faces makes the angle of incidence at the second face equal to the angle of refraction at the first, and applying Snell's law in reverse returns the ray to its original angle. This is why a light beam passing through a parallel-sided block is displaced sideways but not changed in direction."
+ },
+ {
+  "slug": "vce-physics12-refraction-and-snells-law",
+  "id": "vce-physics12-d372",
+  "type": "written",
+  "prompt": "A student claims that a laser beam can be 'slowed down permanently' by shining it through a block of glass, so that it continues travelling at a lower speed after it leaves the block. Evaluate this claim, referring to the speed of light in glass and in air. (2 marks)",
+  "model_answer": "The claim is incorrect. While inside the glass (n = 1.50) the light travels at v = c/n = 3.00 × 10⁸/1.50 = 2.00 × 10⁸ m s⁻¹ [1]. When it leaves the glass and re-enters air it travels at 3.00 × 10⁸ m s⁻¹ again, because the speed of light in a medium depends only on the refractive index of that medium, not on where the light has been [1].",
+  "explanation": "The speed of light is slower in glass only while it is in the glass; the change is caused by the interaction of the light with the material of each medium. Once the beam is back in air, it travels at the speed of light in air again, exactly as it did before entering the block."
+ },
+ {
+  "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+  "id": "vce-physics12-d373",
+  "type": "mcq",
+  "prompt": "The critical angle for light travelling from a certain liquid into air is 42.0°. What is the refractive index of the liquid? (n of air = 1.00)",
+  "options": [
+   "1.49",
+   "0.67",
+   "1.34",
+   "1.67"
+  ],
+  "answer_index": 0,
+  "explanation": "At the critical angle, sin c = n_air/n_liquid, so n_liquid = 1.00/sin 42.0° = 1/0.669 = 1.49. The 0.67 option is just sin 42.0°, which forgets to take the reciprocal; a refractive index must be greater than 1, since total internal reflection only happens when light travels from a denser medium into a less dense one."
+ },
+ {
+  "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+  "id": "vce-physics12-d374",
+  "type": "mcq",
+  "prompt": "Light in glass of refractive index 1.50 strikes a glass–air boundary at an angle of incidence of 35.0°. Which statement best describes what happens?",
+  "options": [
+   "The light is totally internally reflected, because 35.0° is close to the critical angle.",
+   "Most of the light refracts into the air at about 59°, and a weak reflected ray remains in the glass.",
+   "No light can cross the boundary, because glass is optically denser than air.",
+   "The light travels along the boundary at the critical angle."
+  ],
+  "answer_index": 1,
+  "explanation": "The critical angle for glass–air is sin c = 1/1.50, giving c = 41.8°. Since 35.0° is smaller than the critical angle, the light is not totally internally reflected; most of it refracts into the air, with sin θ_air = 1.50 × sin 35.0° = 0.860, so θ_air ≈ 59°. Total internal reflection only occurs at angles greater than the critical angle, so the 35.0° ray cannot run along the boundary either."
+ },
+ {
+  "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+  "id": "vce-physics12-d375",
+  "type": "mcq",
+  "prompt": "Diamond has a refractive index of 2.42. For which angles of incidence, measured from the normal at a diamond–air boundary, will total internal reflection occur? (n of air = 1.00)",
+  "options": [
+   "For angles greater than 65.6°",
+   "For all angles greater than 0°",
+   "For angles greater than 24.4°",
+   "For angles between 0° and 24.4°"
+  ],
+  "answer_index": 2,
+  "explanation": "The critical angle is found from sin c = 1.00/2.42 = 0.413, so c = 24.4°. Total internal reflection occurs for angles of incidence greater than the critical angle, that is, greater than 24.4°, so the 65.6° option (the complement of the critical angle) is the tempting trap. Angles below 24.4° give normal refraction into the air, and not every angle gives total internal reflection."
+ },
+ {
+  "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+  "id": "vce-physics12-d376",
+  "type": "mcq",
+  "prompt": "A ray of light inside an optical fibre is totally internally reflected at the core–cladding boundary. Which statement is correct?",
+  "options": [
+   "The light is absorbed by the cladding and then re-emitted back into the core.",
+   "The angle of reflection is greater than the angle of incidence.",
+   "Some light refracts into the cladding and some is reflected.",
+   "All of the light is reflected back into the core, and the angle of reflection equals the angle of incidence."
+  ],
+  "answer_index": 3,
+  "explanation": "Total internal reflection means that none of the light escapes across the boundary: all of it is reflected back into the denser medium, and the law of reflection still applies, with the angle of reflection equal to the angle of incidence. Option C describes partial reflection, which happens below the critical angle, not total internal reflection. The 100% reflection is what lets optical fibres carry signals over long distances without loss through the sides."
+ },
+ {
+  "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+  "id": "vce-physics12-d377",
+  "type": "mcq",
+  "prompt": "Which of the following is an example of total internal reflection?",
+  "options": [
+   "Light reflecting from the inside face of a glass prism used to turn a beam through 90° in binoculars",
+   "A torch beam reflecting from the silvered surface of an ordinary mirror",
+   "A ray passing from air into water and bending towards the normal",
+   "Sunlight being scattered by dust particles in the air"
+  ],
+  "answer_index": 0,
+  "explanation": "In the prism, light travelling inside the glass strikes the internal glass–air face at more than the critical angle and is entirely reflected back into the glass, which is total internal reflection. An ordinary mirror reflects from a metal coating, so no light enters the second medium, and refraction or scattering are different processes."
+ },
+ {
+  "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+  "id": "vce-physics12-d378",
+  "type": "written",
+  "prompt": "A right-angled glass prism (n = 1.55) is used to turn a light beam through 90°. The beam enters one short face at normal incidence, travels through the glass and strikes the hypotenuse at an angle of incidence of 45.0°. (a) Calculate the critical angle for the glass–air boundary. (b) Show by comparison that total internal reflection occurs at the hypotenuse, and state the direction in which the beam leaves the prism. (3 marks)",
+  "model_answer": "(a) sin c = n_air/n_glass = 1.00/1.55 = 0.645, so c = 40.2° [1]. (b) The angle of incidence on the hypotenuse is 45.0°, which is greater than the critical angle of 40.2°, so the beam undergoes total internal reflection [1]. It is turned through 90° and leaves the second short face at normal incidence, that is, at 0° to the normal, travelling at 90° to its original direction [1].",
+  "explanation": "Total internal reflection requires the ray to be travelling in the denser medium and striking the boundary at an angle greater than the critical angle. Here 45.0° exceeds 40.2°, so the whole beam reflects at 45° from the hypotenuse and exits the other short face perpendicular to it. No silvered coating is needed, which is why such prisms are used instead of mirrors in some optical instruments."
+ },
+ {
+  "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+  "id": "vce-physics12-d379",
+  "type": "written",
+  "prompt": "Describe an experiment, using a semicircular glass block, a ray box and a protractor, to determine the critical angle for a glass–air boundary. State the measurements you would take and how you would find the critical angle from them. (3 marks)",
+  "model_answer": "Direct a narrow ray from the ray box through the curved face towards the centre of the flat face, so that the ray inside the glass travels along a radius and meets the flat glass–air face at the centre [1]. Starting with a small angle of incidence, measure the angle of incidence at the flat face with the protractor and increase it until the refracted ray in the air just disappears and the ray runs along the flat surface (angle of refraction 90°) [1]. Record this angle of incidence as the critical angle; repeat several times and average, and check the result against sin c = 1/n using an independently measured value of n [1].",
+  "explanation": "The semicircular block is used so the ray enters the curved face along a normal and is not refracted there; the only refraction is at the flat face, which makes the angle inside the glass equal to the measured angle of incidence. The critical angle is identified by the refracted ray reaching 90° and disappearing, after which the ray is totally internally reflected. Repeating the measurement and comparing with sin c = 1/n improves reliability."
+ },
+ {
+  "slug": "vce-physics12-total-internal-reflection-and-dispersion",
+  "id": "vce-physics12-d380",
+  "type": "written",
+  "prompt": "A person swimming underwater looks up towards the flat surface of the pool at a shallow (grazing) angle. Explain why the underside of the water surface can act like a mirror in this situation, and describe what the swimmer sees when looking straight up. (2 marks)",
+  "model_answer": "Light from objects in the pool reaches the water surface at angles of incidence, measured from the normal, that exceed the critical angle for water–air (about 49°); these rays undergo total internal reflection back into the water, so the surface acts like a mirror at grazing viewing angles [1]. Looking straight up, the swimmer is within the critical angle and sees a bright circular 'window' through which light from the sky enters the pool; the rest of the surface around this circle is reflective [1].",
+  "explanation": "This is total internal reflection seen from below the surface: at shallow angles the light tries to leave the water at an angle beyond 90°, which is impossible, so it is reflected back. Only rays close to the normal can escape into the air, creating the circular window directly overhead."
+ },
+ {
+  "slug": "vce-physics12-nuclear-stability-and-isotopes",
+  "id": "vce-physics12-d381",
+  "type": "mcq",
+  "prompt": "A nucleus of iron-56 (²⁶⁵⁶Fe) has a mass defect of 0.528 u. Taking 1 u to be equivalent to 931.5 MeV, what is the binding energy per nucleon of this nucleus?",
+  "options": [
+   "8.78 MeV",
+   "491.8 MeV",
+   "0.528 MeV",
+   "17.6 MeV"
+  ],
+  "answer_index": 0,
+  "explanation": "The total binding energy is 0.528 × 931.5 = 491.8 MeV, and dividing by the 56 nucleons gives 491.8/56 = 8.78 MeV per nucleon. The 491.8 MeV option is the total binding energy rather than the value per nucleon, which is the most common error; 8.78 MeV per nucleon is close to the peak of the binding-energy curve, which is why iron-56 is so strongly bound."
+ },
+ {
+  "slug": "vce-physics12-nuclear-stability-and-isotopes",
+  "id": "vce-physics12-d382",
+  "type": "mcq",
+  "prompt": "Which statement about the strong nuclear force is correct?",
+  "options": [
+   "It acts only between protons.",
+   "It acts between all nucleons but only over very short distances, and at those distances it is much stronger than the electrostatic repulsion between protons.",
+   "It acts over long distances and is what holds the whole nucleus together.",
+   "It repels neutrons from one another and is weaker than the electrostatic force."
+  ],
+  "answer_index": 1,
+  "explanation": "The strong nuclear force attracts all pairs of nucleons — proton–proton, neutron–neutron and proton–neutron — but only when they are within about 10⁻¹⁵ m of each other. At these very short separations it is far stronger than the electrostatic repulsion between protons, which is why nuclei hold together at all. Option C is wrong because the force's short range is precisely why very large nuclei become unstable, and option A is wrong because the force acts on neutrons too."
+ },
+ {
+  "slug": "vce-physics12-nuclear-stability-and-isotopes",
+  "id": "vce-physics12-d383",
+  "type": "mcq",
+  "prompt": "Which of the following nuclei is most likely to be unstable because it has too many neutrons relative to its number of protons?",
+  "options": [
+   "¹²₆C (6 protons, 6 neutrons)",
+   "¹⁴₇N (7 protons, 7 neutrons)",
+   "³₂He (2 protons, 1 neutron)",
+   "³₁H (1 proton, 2 neutrons)"
+  ],
+  "answer_index": 3,
+  "explanation": "Tritium, ³₁H, has two neutrons for each proton, and for a nucleus this light the stable balance is roughly equal numbers of protons and neutrons, so it is unstable and undergoes beta-minus decay. Carbon-12 and nitrogen-14 have about equal numbers of protons and neutrons and are stable; helium-3 has fewer neutrons than protons, not too many."
+ },
+ {
+  "slug": "vce-physics12-nuclear-stability-and-isotopes",
+  "id": "vce-physics12-d384",
+  "type": "mcq",
+  "prompt": "The mass of a nucleus is always slightly less than the total mass of its separate protons and neutrons. Which statement best describes this difference?",
+  "options": [
+   "It is the mass of the electrons that orbit the nucleus.",
+   "It is the energy released when the nucleus splits into two smaller nuclei.",
+   "It is the extra mass gained when protons and neutrons bind together.",
+   "It is the mass defect, which is equivalent to the binding energy needed to separate the nucleus into its individual nucleons."
+  ],
+  "answer_index": 3,
+  "explanation": "The missing mass is called the mass defect. According to E = mc², it is equivalent to the energy that would be needed to pull the nucleus apart into its separate nucleons, which is the binding energy. Option B confuses the mass defect with the energy released in fission of a heavy nucleus, which is only a small fraction of the total binding energy; the nucleus has less mass than its separated nucleons precisely because energy was released when it formed."
+ },
+ {
+  "slug": "vce-physics12-nuclear-stability-and-isotopes",
+  "id": "vce-physics12-d385",
+  "type": "mcq",
+  "prompt": "A nucleus of americium-241 (²⁴¹₉₅Am) emits an alpha particle. How many neutrons are in the daughter nucleus?",
+  "options": [
+   "144",
+   "146",
+   "149",
+   "95"
+  ],
+  "answer_index": 0,
+  "explanation": "An alpha particle removes 2 protons and 2 neutrons, leaving a daughter with A = 241 − 4 = 237 and Z = 95 − 2 = 93. Its neutron number is 237 − 93 = 144. The 146 option is the neutron number of the parent americium nucleus (241 − 95 = 146) and is the tempting error if the two neutrons carried away by the alpha particle are forgotten; the daughter must have two fewer neutrons than the parent, so 144 is the only consistent answer."
+ },
+ {
+  "slug": "vce-physics12-nuclear-stability-and-isotopes",
+  "id": "vce-physics12-d386",
+  "type": "mcq",
+  "prompt": "A stable isotope and a radioactive isotope of the same element have the same chemical properties but different nuclear stability. Why?",
+  "options": [
+   "They have the same number of neutrons but different numbers of protons.",
+   "They have the same mass number but different numbers of electrons.",
+   "They have the same number of protons and the same electron arrangement, but different numbers of neutrons, which changes the balance of forces in the nucleus.",
+   "They have different numbers of protons, so their electron arrangements differ."
+  ],
+  "answer_index": 2,
+  "explanation": "Isotopes of an element have the same number of protons, so the same electron arrangement and chemical behaviour, but different numbers of neutrons. Adding neutrons changes the balance between the short-range strong nuclear force and the electrostatic repulsion, and for some neutron numbers the nucleus is unstable. Options A and D wrongly change the proton number, which would make them different elements, not isotopes."
+ },
+ {
+  "slug": "vce-physics12-nuclear-stability-and-isotopes",
+  "id": "vce-physics12-d387",
+  "type": "written",
+  "prompt": "Nuclear fusion in the Sun combines light nuclei such as hydrogen into helium and releases energy. Use the graph of binding energy per nucleon against mass number to explain why this fusion releases energy, and explain why fusion of nuclei heavier than iron does not release energy. (3 marks)",
+  "model_answer": "The binding energy per nucleon curve is low for the lightest nuclei, rises steeply to a broad peak near iron-56 (about 8.8 MeV per nucleon) and then falls slowly for heavier nuclei. Hydrogen nuclei have a low binding energy per nucleon, while helium-4 is more tightly bound, so when hydrogen nuclei fuse the products are more tightly bound and the increase in binding energy is released as energy [1] [1]. For nuclei heavier than iron, fusion would produce a nucleus with a lower binding energy per nucleon, so the products would be less tightly bound and energy would not be released [1].",
+  "explanation": "Nuclei release energy when they move towards the peak of the binding-energy-per-nucleon curve, because the products are then more tightly bound (they have more binding energy per nucleon) and the difference appears as energy. Fusion moves very light nuclei up the rising part of the curve towards iron, releasing energy; beyond iron the curve slopes downwards, so fusion no longer gives a gain in binding energy per nucleon."
+ },
+ {
+  "slug": "vce-physics12-nuclear-stability-and-isotopes",
+  "id": "vce-physics12-d388",
+  "type": "written",
+  "prompt": "A student says that because protons repel each other electrostatically, a nucleus containing many protons should fly apart. Explain why most nuclei are stable, referring to the forces between nucleons and the role of neutrons. (2 marks)",
+  "model_answer": "The strong nuclear force attracts every pair of neighbouring nucleons (proton–proton, neutron–neutron and proton–neutron) and, at very short range, is much stronger than the electrostatic repulsion between protons, so it holds the nucleus together [1]. Neutrons add strong attractive force without adding any electrostatic repulsion, which is why light stable nuclei have roughly equal numbers of protons and neutrons and heavy stable nuclei need more neutrons than protons [1].",
+  "explanation": "A stable nucleus is one where the attractive strong nuclear force overcomes the electrostatic repulsion. Neutrons are essential because they contribute to the attraction but carry no charge; the balance between the two forces explains the trend in the neutron-to-proton ratio for stable nuclei."
+ },
+ {
+  "slug": "vce-physics12-alpha-beta-and-gamma-radiation",
+  "id": "vce-physics12-d389",
+  "type": "mcq",
+  "prompt": "Which statement describes the change that occurs in a nucleus during beta-plus decay?",
+  "options": [
+   "A proton changes into a neutron, so the atomic number decreases by 1 and the mass number is unchanged.",
+   "A neutron changes into a proton, so the atomic number increases by 1 and the mass number is unchanged.",
+   "The nucleus loses two protons and two neutrons, so the mass number decreases by 4.",
+   "The nucleus emits a high-energy photon, so neither the atomic number nor the mass number changes."
+  ],
+  "answer_index": 0,
+  "explanation": "In beta-plus decay a proton changes into a neutron, releasing a positron and a neutrino; the mass number stays the same and the atomic number falls by 1. Option B describes beta-minus decay, in which a neutron becomes a proton and the atomic number rises, which is the most tempting confusion. Option C is alpha decay and option D is gamma emission."
+ },
+ {
+  "slug": "vce-physics12-alpha-beta-and-gamma-radiation",
+  "id": "vce-physics12-d390",
+  "type": "mcq",
+  "prompt": "A nucleus of polonium-210 (²¹⁰₈₄Po) emits an alpha particle, and the daughter nucleus then emits a beta-minus particle. What is the final nuclide?",
+  "options": [
+   "²⁰⁶₈₂Pb",
+   "²⁰⁶₈₃Bi",
+   "²¹⁰₈₅At",
+   "²⁰⁴₈₃Bi"
+  ],
+  "answer_index": 1,
+  "explanation": "Alpha decay of ²¹⁰₈₄Po gives ²⁰⁶₈₂Pb (mass number 210 − 4 = 206, atomic number 84 − 2 = 82). Beta-minus decay then converts a neutron into a proton, so the atomic number rises by 1 to 83 while the mass number stays at 206, giving ²⁰⁶₈₃Bi. The ²⁰⁶₈₂Pb option stops after the alpha decay and forgets the beta-minus step; the other options change the mass number or atomic number incorrectly."
+ },
+ {
+  "slug": "vce-physics12-alpha-beta-and-gamma-radiation",
+  "id": "vce-physics12-d391",
+  "type": "mcq",
+  "prompt": "A mixed beam of alpha, beta-minus and gamma radiation enters a uniform magnetic field at right angles to its direction of travel. Which statement correctly describes what happens to the three components of the beam?",
+  "options": [
+   "All three components curve in the same direction, because all are emitted by the nucleus.",
+   "Only the alpha component is deflected, because it is the heaviest.",
+   "The gamma component is deflected most, because it carries the most energy.",
+   "The alpha and beta-minus components curve in opposite directions, while the gamma component passes through undeflected."
+  ],
+  "answer_index": 3,
+  "explanation": "A magnetic field exerts a force only on moving charged particles. Alpha particles are positive and beta-minus particles are negative, so they curve in opposite directions, while gamma radiation is uncharged and is not deflected at all. The gamma component is not deflected more strongly because it carries more energy; being uncharged, it experiences no magnetic force, so option C is the key trap."
+ },
+ {
+  "slug": "vce-physics12-alpha-beta-and-gamma-radiation",
+  "id": "vce-physics12-d392",
+  "type": "mcq",
+  "prompt": "Which statement best explains why alpha particles have a much shorter range in air than beta-minus particles of similar energy?",
+  "options": [
+   "Alpha particles travel much more slowly than the speed of light, so they stop quickly.",
+   "Alpha particles have a relatively large mass and a charge of +2e, so they ionise air molecules densely and lose their energy over a short distance.",
+   "Alpha particles are attracted back towards the nucleus they were emitted from.",
+   "Alpha particles are electromagnetic waves and are absorbed by air."
+  ],
+  "answer_index": 1,
+  "explanation": "An alpha particle is a helium nucleus with charge +2e and a mass about 7300 times that of an electron, so it interacts strongly with the electrons of air molecules and ionises them densely along its path. It therefore gives up its energy in a few centimetres of air, whereas a beta particle is much lighter, singly charged and much more penetrating. Option D is wrong because alpha particles are not electromagnetic waves, and alpha particles do not stay close to their parent nucleus."
+ },
+ {
+  "slug": "vce-physics12-alpha-beta-and-gamma-radiation",
+  "id": "vce-physics12-d393",
+  "type": "mcq",
+  "prompt": "Which list correctly orders alpha, beta-minus and gamma radiation from greatest to least penetrating power?",
+  "options": [
+   "Alpha, beta-minus, gamma",
+   "Beta-minus, gamma, alpha",
+   "Gamma, beta-minus, alpha",
+   "Gamma, alpha, beta-minus"
+  ],
+  "answer_index": 2,
+  "explanation": "Gamma radiation is the most penetrating because it is uncharged and interacts only weakly with matter, beta-minus particles are stopped by a few millimetres of aluminium, and alpha particles are stopped by a sheet of paper or a few centimetres of air. The first option reverses the order by confusing penetrating power with ionising ability; alpha radiation is the most ionising but the least penetrating."
+ },
+ {
+  "slug": "vce-physics12-alpha-beta-and-gamma-radiation",
+  "id": "vce-physics12-d394",
+  "type": "written",
+  "prompt": "The radioactive decay chain from thorium-232 to lead-208 involves six alpha decays and four beta-minus decays. (a) Show that the mass numbers are consistent with this sequence. (b) Show that the atomic numbers are consistent with this sequence, given that thorium has Z = 90 and lead has Z = 82. (c) State how the mass number and atomic number change in each type of decay. (3 marks)",
+  "model_answer": "(a) Each alpha decay reduces the mass number by 4 and beta-minus decay leaves it unchanged: 232 − 6 × 4 = 208, which matches lead-208 [1]. (b) Each alpha decay reduces Z by 2 and each beta-minus decay raises Z by 1: 90 − 6 × 2 + 4 = 90 − 12 + 4 = 82, which matches lead [1]. (c) In alpha decay the mass number falls by 4 and the atomic number falls by 2; in beta-minus decay the mass number is unchanged while the atomic number rises by 1 [1].",
+  "explanation": "The conservation of mass number and of charge (atomic number) in nuclear equations lets the counts of each decay type be checked. Six alpha particles remove 24 nucleons and 12 units of charge, and the four beta-minus decays convert four neutrons into protons, adding back 4 to the atomic number. A common slip is to subtract the beta-minus contributions instead of adding them."
+ },
+ {
+  "slug": "vce-physics12-alpha-beta-and-gamma-radiation",
+  "id": "vce-physics12-d395",
+  "type": "written",
+  "prompt": "Explain why alpha radiation is highly ionising but poorly penetrating, and why an alpha-emitting source is therefore relatively harmless outside the body but very dangerous if the material is inhaled or ingested. (3 marks)",
+  "model_answer": "An alpha particle is a relatively massive, doubly charged helium nucleus, so it interacts strongly with the atoms it passes and ionises them densely, losing its energy over a very short path [1]. It is therefore stopped by a sheet of paper or by the outer, dead layers of skin and cannot penetrate to living cells from outside the body [1]. If inhaled or ingested, however, the source is in direct contact with living tissue, and all of its ionisation energy is absorbed in a small volume of cells, causing severe local damage [1].",
+  "explanation": "The same property explains both effects: strong ionisation means rapid energy loss, which gives the alpha particle a short range. Outside the body this shields living cells, but inside the body the short range means the energy is concentrated in a small amount of tissue, which is especially harmful."
+ },
+ {
+  "slug": "vce-physics12-half-life-and-activity",
+  "id": "vce-physics12-d396",
+  "type": "mcq",
+  "prompt": "A radioactive tracer has a half-life of 2.0 hours. What fraction of its initial activity remains after 10 hours?",
+  "options": [
+   "1/5",
+   "1/10",
+   "1/32",
+   "1/1024"
+  ],
+  "answer_index": 2,
+  "explanation": "Ten hours is five half-lives (10/2.0 = 5), so the activity falls by a factor of 2 five times: 1/2⁵ = 1/32. The 1/5 option comes from simply dividing by the number of half-lives, which treats the decay as linear rather than halving; 1/1024 would need ten half-lives, not five."
+ },
+ {
+  "slug": "vce-physics12-half-life-and-activity",
+  "id": "vce-physics12-d397",
+  "type": "mcq",
+  "prompt": "The background-corrected count rate from a radioactive source falls from 600 counts per minute to 75 counts per minute in 9.0 days. What is the half-life of the source?",
+  "options": [
+   "1.5 days",
+   "3.0 days",
+   "4.5 days",
+   "6.0 days"
+  ],
+  "answer_index": 1,
+  "explanation": "The count rate has fallen by a factor of 600/75 = 8, which is 2³, so three half-lives have passed in 9.0 days. Each half-life is therefore 9.0/3 = 3.0 days. The 4.5 days option comes from halving 9.0 once rather than dividing by three, and 1.5 days from assuming six half-lives."
+ },
+ {
+  "slug": "vce-physics12-half-life-and-activity",
+  "id": "vce-physics12-d398",
+  "type": "mcq",
+  "prompt": "A piece of ancient wood has a carbon-14 activity equal to 12.5% of that of living wood. The half-life of carbon-14 is 5730 years. What is the age of the wood?",
+  "options": [
+   "About 1.7 × 10⁴ years",
+   "About 2.3 × 10⁴ years",
+   "About 4.6 × 10⁴ years",
+   "About 8.6 × 10³ years"
+  ],
+  "answer_index": 0,
+  "explanation": "A factor of 12.5% is 1/8 = (1/2)³, so three half-lives have passed: 3 × 5730 = 17 190 years, about 1.7 × 10⁴ years. The 8.6 × 10³ option is the tempting answer from two half-lives (which would leave 25%), 2.3 × 10⁴ years is four half-lives (which would leave 6.25%), and 4.6 × 10⁴ years is eight half-lives, far too old for this activity ratio."
+ },
+ {
+  "slug": "vce-physics12-half-life-and-activity",
+  "id": "vce-physics12-d399",
+  "type": "mcq",
+  "prompt": "A radioactive source with a half-life of 30 minutes gives a detector reading of 160 counts per minute, which includes a background count rate of 10 counts per minute. What will the detector read 2.0 hours later?",
+  "options": [
+   "10 counts per minute",
+   "19 counts per minute",
+   "9.4 counts per minute",
+   "38 counts per minute"
+  ],
+  "answer_index": 1,
+  "explanation": "First subtract the background: the source alone gives 160 − 10 = 150 counts per minute. Two hours is four half-lives (120/30 = 4), so the source contribution falls to 150/16 = 9.4 counts per minute. The background is still present, so the detector reads 9.4 + 10 = 19 counts per minute. The 9.4 option forgets to add the background back, and the 10 option wrongly assumes the source has disappeared completely while the background remains."
+ },
+ {
+  "slug": "vce-physics12-half-life-and-activity",
+  "id": "vce-physics12-d400",
+  "type": "mcq",
+  "prompt": "Which statement best explains why the activity of a radioactive sample decreases with time?",
+  "options": [
+   "The nuclei are used up like fuel in a chemical reaction, so the reaction slows as the fuel runs out.",
+   "Each nucleus decays a fixed time after it was formed, so all the nuclei of an isotope decay together.",
+   "Radioactive decay is random: each undecayed nucleus has a fixed probability of decaying per second, so the number of undecayed nuclei falls by half in each half-life.",
+   "The half-life doubles after every decay, so the activity falls faster and faster."
+  ],
+  "answer_index": 2,
+  "explanation": "Decay is a random, spontaneous process at the level of individual nuclei, with a constant probability per unit time for each undecayed nucleus. This means a constant fraction of the remaining nuclei decays in each half-life, giving the characteristic exponential fall in activity. Option B is the tempting 'fixed lifetime' picture, but nuclei do not all decay together; some decay immediately and others survive many half-lives."
+ },
+ {
+  "slug": "vce-physics12-half-life-and-activity",
+  "id": "vce-physics12-d401",
+  "type": "written",
+  "prompt": "A radioisotope with a half-life of 4.0 hours has an activity of 960 MBq at 9:00 am. (a) Calculate its activity at 5:00 pm the same day. (b) Calculate how long after 9:00 am it takes for the activity to fall to 30 MBq. (3 marks)",
+  "model_answer": "(a) From 9:00 am to 5:00 pm is 8.0 hours, which is 8.0/4.0 = 2.0 half-lives [1]. The activity is 960 × (1/2)² = 240 MBq [1]. (b) The activity must fall by a factor of 960/30 = 32 = 2⁵, so five half-lives are needed: 5 × 4.0 = 20 hours [1].",
+  "explanation": "For part (a), the number of half-lives is the elapsed time divided by the half-life, and the activity is multiplied by (1/2) to that power. For part (b), it is easiest to express the ratio as a power of two: 32 = 2⁵. A common error is to divide the activity by the number of half-lives instead of multiplying by (1/2) each time."
+ },
+ {
+  "slug": "vce-physics12-half-life-and-activity",
+  "id": "vce-physics12-d402",
+  "type": "written",
+  "prompt": "A wooden tool recovered from a peat bog has a carbon-14 activity of 3.0 decays per minute per gram of carbon. Living wood has an activity of 16 decays per minute per gram of carbon. The half-life of carbon-14 is 5730 years. (a) Estimate the age of the tool. (b) State one assumption made in this method of dating. (3 marks)",
+  "model_answer": "(a) The activity ratio is 3.0/16 = 0.1875 [1]. This equals (1/2)ⁿ with n = log(1/0.1875)/log 2 ≈ 2.42 half-lives, so the age is 2.42 × 5730 ≈ 1.4 × 10⁴ years [1]. (b) The method assumes that the carbon-14 activity of living things has stayed at about 16 decays per minute per gram throughout the tool's lifetime (that the initial ratio of carbon-14 to carbon-12 matched today's atmosphere), and that the sample has not been contaminated or lost carbon since it was buried [1].",
+  "explanation": "The ratio of the present activity to the activity of living wood shows how many half-lives have passed; since the ratio is not a simple fraction like 1/4 or 1/8, logarithms (or repeated halving) are needed to find n ≈ 2.4. Carbon dating depends on the assumption that the activity of living material has remained essentially constant over time and that the sample has remained sealed since the plant or tree died."
+ },
+ {
+  "slug": "vce-physics12-nuclear-fission-and-fusion",
+  "id": "vce-physics12-d403",
+  "type": "mcq",
+  "prompt": "In one fission reaction, the total mass of the products is 0.050 u less than the total mass of the reactants. How much energy is released? (1 u = 1.66 × 10⁻²⁷ kg; c = 3.00 × 10⁸ m s⁻¹)",
+  "options": [
+   "7.5 × 10⁻¹² J",
+   "2.5 × 10⁻²¹ J",
+   "7.5 × 10⁻¹⁴ J",
+   "1.5 × 10⁻¹¹ J"
+  ],
+  "answer_index": 0,
+  "explanation": "First convert the mass defect to kilograms: 0.050 × 1.66 × 10⁻²⁷ = 8.3 × 10⁻²⁹ kg. Then E = Δmc² = 8.3 × 10⁻²⁹ × (3.00 × 10⁸)² = 7.5 × 10⁻¹² J. Forgetting to square the speed of light and using 3.00 × 10⁸ gives the misleading 2.5 × 10⁻²¹ J option, while 1.5 × 10⁻¹¹ J comes from squaring the mass defect by mistake."
+ },
+ {
+  "slug": "vce-physics12-nuclear-fission-and-fusion",
+  "id": "vce-physics12-d404",
+  "type": "mcq",
+  "prompt": "A sample of uranium-235 has a mass smaller than the critical mass. Which statement best explains why a sustained chain reaction does not occur in it?",
+  "options": [
+   "Each fission releases less energy in a small sample than in a large one.",
+   "Uranium-235 can fission only when it has been enriched to pure uranium-235.",
+   "Too many neutrons escape through the surface without causing fission, so on average fewer than one neutron from each fission goes on to cause another fission, and the chain reaction dies out.",
+   "A chain reaction can occur in any mass of uranium-235, because every fission releases neutrons."
+  ],
+  "answer_index": 2,
+  "explanation": "A chain reaction is sustained only if, on average, at least one neutron released in each fission goes on to cause another fission. In a sample below the critical mass the surface area is large compared with the volume, so too many neutrons escape before they are captured, and the reaction stops. The energy released per fission does not depend on the sample size, and uranium-235 fissions readily with slow neutrons at any enrichment once a critical mass is assembled."
+ },
+ {
+  "slug": "vce-physics12-nuclear-fission-and-fusion",
+  "id": "vce-physics12-d405",
+  "type": "mcq",
+  "prompt": "In a fission reactor, control rods of boron or cadmium are lowered further into the core. What is the immediate effect?",
+  "options": [
+   "More neutrons are absorbed, so fewer fission events occur each second and the power output decreases.",
+   "More neutrons are slowed down, so the fission rate increases and the power output rises.",
+   "More neutrons are reflected back into the fuel, so the chain reaction is sustained at a higher rate.",
+   "The coolant flow increases, so the reactor core becomes hotter."
+  ],
+  "answer_index": 0,
+  "explanation": "Control rods are made of materials that strongly absorb neutrons. Lowering them further into the core removes more neutrons from the chain reaction, so fewer fissions happen per second and the power output falls. Option B confuses control rods with the moderator, which slows neutrons but does not absorb them; slowing neutrons is done by the moderator, not by the control rods."
+ },
+ {
+  "slug": "vce-physics12-nuclear-fission-and-fusion",
+  "id": "vce-physics12-d406",
+  "type": "mcq",
+  "prompt": "Which equation correctly represents a deuterium–tritium fusion reaction?",
+  "options": [
+   "²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3¹₀n",
+   "²₁H + ³₁H → ⁴₂He + ¹₀n",
+   "²¹⁴₈₄Po → ⁴₂He + ²¹⁰₈₂Pb",
+   "²₁H + ²₁H → ⁴₂He + ¹₀n"
+  ],
+  "answer_index": 1,
+  "explanation": "In deuterium–tritium fusion a hydrogen-2 nucleus and a hydrogen-3 nucleus combine to form helium-4 and a neutron. Mass numbers balance (2 + 3 = 4 + 1) and atomic numbers balance (1 + 1 = 2 + 0). Option D is tempting because it also shows fusion, but its mass numbers do not balance (2 + 2 ≠ 4 + 1) and it uses two deuterium nuclei, not deuterium and tritium; the other options show fission and alpha decay."
+ },
+ {
+  "slug": "vce-physics12-nuclear-fission-and-fusion",
+  "id": "vce-physics12-d407",
+  "type": "mcq",
+  "prompt": "Complete the fission equation: ²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + ?",
+  "options": [
+   "1 neutron",
+   "2 neutrons",
+   "4 neutrons",
+   "3 neutrons"
+  ],
+  "answer_index": 3,
+  "explanation": "The total mass number must be conserved: 235 + 1 = 236, and the two named products account for 141 + 92 = 233, leaving 3 nucleons, which must be 3 neutrons. Charge also balances, since 92 = 56 + 36. Counting only the nucleons in the two product nuclei and forgetting to include the incoming neutron gives 2 neutrons, the tempting error."
+ },
+ {
+  "slug": "vce-physics12-nuclear-fission-and-fusion",
+  "id": "vce-physics12-d408",
+  "type": "written",
+  "prompt": "A fission reactor fissions 3.0 × 10¹⁹ uranium nuclei every second. Each fission releases about 200 MeV of energy. (a) Convert 200 MeV to joules (1 MeV = 1.60 × 10⁻¹³ J). (b) Calculate the total energy released each second. (c) Hence calculate the power output of the reactor in megawatts. (3 marks)",
+  "model_answer": "(a) 200 × 1.60 × 10⁻¹³ = 3.2 × 10⁻¹¹ J per fission [1]. (b) Energy each second = 3.0 × 10¹⁹ × 3.2 × 10⁻¹¹ = 9.6 × 10⁸ J [1]. (c) Power = energy per second = 9.6 × 10⁸ W = 960 MW, about 9.6 × 10² MW [1].",
+  "explanation": "Multiplying the energy per fission by the number of fissions per second gives the energy released each second, which is the power in watts. Converting to megawatts means dividing by 10⁶, giving 960 MW. A common error is to multiply by 10⁶ instead of dividing when converting watts to megawatts."
+ },
+ {
+  "slug": "vce-physics12-nuclear-fission-and-fusion",
+  "id": "vce-physics12-d409",
+  "type": "written",
+  "prompt": "Explain why fusion of hydrogen isotopes in a star releases energy, but the same nuclei cannot be made to fuse in a container on Earth at room temperature. Refer to the forces between nuclei and to the kinetic energy needed. (3 marks)",
+  "model_answer": "Fusion releases energy because the helium nucleus produced is more tightly bound (has a greater binding energy per nucleon) than the hydrogen nuclei that combined, so the small loss of mass appears as energy [1]. Hydrogen nuclei are positively charged and repel each other electrostatically, so they must be brought within about 10⁻¹⁵ m of each other for the short-range strong nuclear force to act [1]. At room temperature the nuclei have far too little kinetic energy to overcome this repulsion; only at extremely high temperatures (millions of degrees) do they move fast enough to get close enough to fuse [1].",
+  "explanation": "Fusion requires two conditions: the nuclei must be able to get close enough for the strong force to bind them, which means overcoming electrostatic repulsion with high kinetic energy, and the reaction must be energetically favourable because the products are more tightly bound. The second is satisfied for light nuclei such as hydrogen, but the first requires stellar temperatures."
+ },
+ {
+  "slug": "vce-physics12-radiation-dose-and-biological-effects",
+  "id": "vce-physics12-d410",
+  "type": "mcq",
+  "prompt": "The sievert (Sv) is the unit of",
+  "options": [
+   "absorbed dose, the energy absorbed per kilogram of tissue",
+   "equivalent dose, which takes account of the type of radiation and its biological effect",
+   "activity, the number of nuclear decays per second",
+   "exposure, the amount of charge created in air by radiation"
+  ],
+  "answer_index": 1,
+  "explanation": "Equivalent dose, measured in sieverts, is the absorbed dose multiplied by the radiation weighting factor for the type of radiation, so it reflects the biological harm done. The gray (Gy) is the unit of absorbed dose, J kg⁻¹, and option A is the tempting confusion between the two dose units; the becquerel is the unit of activity."
+ },
+ {
+  "slug": "vce-physics12-radiation-dose-and-biological-effects",
+  "id": "vce-physics12-d411",
+  "type": "mcq",
+  "prompt": "A worker's whole body absorbs an absorbed dose of 0.50 mGy from gamma radiation and 0.020 mGy from alpha radiation. The radiation weighting factor is 1 for gamma radiation and 20 for alpha radiation. What is the total equivalent dose received by the worker?",
+  "options": [
+   "0.90 mSv",
+   "0.52 mSv",
+   "0.40 mSv",
+   "10.4 mSv"
+  ],
+  "answer_index": 0,
+  "explanation": "For each type, equivalent dose = absorbed dose × weighting factor: gamma gives 0.50 × 1 = 0.50 mSv and alpha gives 0.020 × 20 = 0.40 mSv, for a total of 0.90 mSv. The 0.52 mSv option simply adds the absorbed doses without applying the weighting factors, which ignores the much greater biological harm per unit energy of alpha radiation; 10.4 mSv wrongly applies the alpha weighting factor to both types."
+ },
+ {
+  "slug": "vce-physics12-radiation-dose-and-biological-effects",
+  "id": "vce-physics12-d412",
+  "type": "mcq",
+  "prompt": "A small gamma source gives a dose rate of 160 µSv h⁻¹ at a distance of 0.50 m. Treating the source as a point source, what is the dose rate at a distance of 2.0 m?",
+  "options": [
+   "40 µSv h⁻¹",
+   "2.5 µSv h⁻¹",
+   "10 µSv h⁻¹",
+   "80 µSv h⁻¹"
+  ],
+  "answer_index": 2,
+  "explanation": "Dose rate from a point source is inversely proportional to the square of the distance. The distance increases by a factor of 2.0/0.50 = 4, so the dose rate falls by a factor of 4² = 16: 160/16 = 10 µSv h⁻¹. The 40 µSv h⁻¹ option comes from assuming the dose rate falls in proportion to distance rather than distance squared."
+ },
+ {
+  "slug": "vce-physics12-radiation-dose-and-biological-effects",
+  "id": "vce-physics12-d413",
+  "type": "mcq",
+  "prompt": "Which of the following is a stochastic biological effect of ionising radiation?",
+  "options": [
+   "A skin burn that appears within hours of a high dose",
+   "Cataract formation after a large dose",
+   "Acute radiation sickness after a dose of several sieverts",
+   "An increased probability of cancer developing many years after exposure"
+  ],
+  "answer_index": 3,
+  "explanation": "Stochastic effects are those whose probability of occurring increases with dose but whose severity does not depend on the dose; cancer and heritable effects are the main examples, appearing years or decades after exposure. Burns, cataracts and acute radiation sickness are deterministic effects, which only occur above a threshold dose and become more severe as the dose increases. Option A is the tempting choice because it is clearly radiation damage, but its severity increases with dose, so it is not stochastic."
+ },
+ {
+  "slug": "vce-physics12-radiation-dose-and-biological-effects",
+  "id": "vce-physics12-d414",
+  "type": "mcq",
+  "prompt": "In radiotherapy, a tumour is given a high total dose of gamma radiation in many small fractions spread over several weeks. Why is the dose delivered in fractions rather than all at once?",
+  "options": [
+   "Because the total energy needed would be too large to deliver in a single treatment.",
+   "Because the source activity falls with a half-life and must be allowed to recover between treatments.",
+   "Because healthy cells can repair much of the damage between fractions, while tumour cells are less able to repair, so the tumour can receive a high total dose with less harm to normal tissue.",
+   "Because the absorbed dose is defined only for radiation delivered in small fractions."
+  ],
+  "answer_index": 2,
+  "explanation": "Fractionation exploits the different repair abilities of healthy and cancerous cells: normal cells recover between treatments, whereas tumour cells are generally less able to repair radiation damage and accumulate it over the course of treatment. The absorbed dose is a physical quantity independent of how it is delivered, so the last option is wrong, and the total energy is small enough to deliver in one session but would be far too damaging to healthy tissue."
+ },
+ {
+  "slug": "vce-physics12-radiation-dose-and-biological-effects",
+  "id": "vce-physics12-d415",
+  "type": "written",
+  "prompt": "During a scan, a patient's thyroid gland of mass 0.030 kg absorbs 1.8 × 10⁻³ J of energy from gamma radiation. (a) Calculate the absorbed dose to the gland. (b) State the equivalent dose, taking the radiation weighting factor for gamma radiation as 1. (c) Explain why the same absorbed dose from alpha radiation would give a much larger equivalent dose. (3 marks)",
+  "model_answer": "(a) D = E/m = 1.8 × 10⁻³/0.030 = 0.060 Gy [1]. (b) With a weighting factor of 1, the equivalent dose is 0.060 Sv, or 60 mSv [1]. (c) The radiation weighting factor for alpha radiation is 20, so the same absorbed dose would give an equivalent dose of 20 × 0.060 = 1.2 Sv, because alpha particles ionise densely over a short track and cause much more biological damage per joule of energy absorbed [1].",
+  "explanation": "Absorbed dose is energy absorbed per kilogram of tissue, in gray. For gamma radiation the weighting factor is 1, so the equivalent dose in sieverts has the same numerical value. Alpha radiation is assigned a weighting factor of 20 to reflect its dense ionisation and greater harm per unit energy, which is why the equivalent dose would be 20 times larger."
+ },
+ {
+  "slug": "vce-physics12-radiation-dose-and-biological-effects",
+  "id": "vce-physics12-d416",
+  "type": "written",
+  "prompt": "Explain why an alpha-emitting source held outside the body delivers a very small equivalent dose to internal organs, even if the absorbed dose to the skin where it is held is relatively high. (2 marks)",
+  "model_answer": "Alpha particles have a very short range and are stopped by the dead outer layer of skin, so they cannot reach living cells or penetrate into the body [1]. The energy is therefore absorbed in cells that are already dead, and no alpha radiation reaches internal organs, so the equivalent dose to internal organs is negligible [1].",
+  "explanation": "Alpha radiation has low penetrating power: its high ionisation density makes it give up its energy within a few tens of micrometres, less than the thickness of the dead skin layer. High absorbed dose to the surface does not mean high dose to living tissue underneath. The situation is very different if the alpha source is inhaled or ingested, because then it is in direct contact with living cells."
+ },
+ {
+  "slug": "vce-physics12-charge-current-and-potential-difference",
+  "id": "vce-physics12-d417",
+  "type": "mcq",
+  "prompt": "A 12 V car battery supplies a current of 120 A to the starter motor for 3.0 s. What is the total electrical energy transferred to the motor?",
+  "options": [
+   "360 J",
+   "1.4 × 10³ J",
+   "4.3 × 10⁶ J",
+   "4.3 × 10³ J"
+  ],
+  "answer_index": 3,
+  "explanation": "The charge that flows is Q = It = 120 × 3.0 = 360 C, and the energy is W = VQ = 12 × 360 = 4320 J ≈ 4.3 × 10³ J. The 360 J option is just the charge in coulombs, not the energy; 4.3 × 10⁶ J comes from a power-of-ten slip when multiplying."
+ },
+ {
+  "slug": "vce-physics12-charge-current-and-potential-difference",
+  "id": "vce-physics12-d418",
+  "type": "mcq",
+  "prompt": "A steady current of 0.50 A flows through a wire for 1.0 minute. How many electrons pass a point in the wire in this time? (e = 1.60 × 10⁻¹⁹ C)",
+  "options": [
+   "3.1 × 10¹⁹",
+   "1.9 × 10²⁰",
+   "4.8 × 10¹⁹",
+   "1.9 × 10²²"
+  ],
+  "answer_index": 1,
+  "explanation": "The charge that passes is Q = It = 0.50 × 60 = 30 C. Since each electron carries 1.60 × 10⁻¹⁹ C, the number of electrons is Q/e = 30/(1.60 × 10⁻¹⁹) = 1.9 × 10²⁰. Using 1.0 minute as 1.0 s instead of 60 s gives the 3.1 × 10¹⁹ option; forgetting the 60 s conversion is the most common mistake here."
+ },
+ {
+  "slug": "vce-physics12-charge-current-and-potential-difference",
+  "id": "vce-physics12-d419",
+  "type": "mcq",
+  "prompt": "A charge of 60 C flows through a lamp connected to a 12 V supply. How much electrical energy is transferred to the lamp?",
+  "options": [
+   "5.0 J",
+   "72 J",
+   "720 J",
+   "7.2 × 10³ J"
+  ],
+  "answer_index": 2,
+  "explanation": "Potential difference is the energy transferred per coulomb, so W = VQ = 12 × 60 = 720 J. The 72 J option comes from multiplying 12 by 6 instead of 60, and 5.0 J comes from dividing the charge by the voltage instead of multiplying, which is the tempting mix-up of the formula."
+ },
+ {
+  "slug": "vce-physics12-charge-current-and-potential-difference",
+  "id": "vce-physics12-d420",
+  "type": "mcq",
+  "prompt": "In two separate circuits a charge of 5.0 C passes through a component. In circuit P the component transfers 30 J of energy to the charge, and in circuit Q the component transfers 60 J. What is the potential difference across each component?",
+  "options": [
+   "P: 6.0 V; Q: 12 V",
+   "P: 12 V; Q: 6.0 V",
+   "P: 150 V; Q: 300 V",
+   "P: 0.17 V; Q: 0.083 V"
+  ],
+  "answer_index": 0,
+  "explanation": "Potential difference is energy per unit charge: V = W/Q. For P, V = 30/5.0 = 6.0 V, and for Q, V = 60/5.0 = 12 V. The 150 V and 300 V options come from multiplying energy by charge instead of dividing, which is the most tempting formula slip since the numbers are small."
+ },
+ {
+  "slug": "vce-physics12-charge-current-and-potential-difference",
+  "id": "vce-physics12-d421",
+  "type": "mcq",
+  "prompt": "A current of 2.0 mA flows in a wire. How much charge passes a point in the wire in 5.0 minutes?",
+  "options": [
+   "10 C",
+   "0.60 C",
+   "6.0 C",
+   "0.010 C"
+  ],
+  "answer_index": 1,
+  "explanation": "Convert both quantities first: 2.0 mA = 2.0 × 10⁻³ A and 5.0 minutes = 300 s. Then Q = It = 2.0 × 10⁻³ × 300 = 0.60 C. The 10 C option comes from using 2.0 A instead of 2.0 mA, and the 0.010 C option comes from forgetting to convert minutes to seconds."
+ },
+ {
+  "slug": "vce-physics12-charge-current-and-potential-difference",
+  "id": "vce-physics12-d422",
+  "type": "written",
+  "prompt": "A phone battery is rated at 3000 mAh at a potential difference of 3.7 V. (a) Convert the charge capacity to coulombs. (b) Calculate the energy stored in the battery in joules, and express it in kilojoules. (3 marks)",
+  "model_answer": "(a) 3000 mAh = 3.0 A × 3600 s = 1.08 × 10⁴ C [1]. (b) Energy = VQ = 3.7 × 1.08 × 10⁴ = 4.0 × 10⁴ J [1] = 40 kJ [1].",
+  "explanation": "'mAh' means milliampere-hours: a current of 1 mA flowing for 1 hour. Converting 3000 mAh to 3.0 A × 3600 s gives about 1.1 × 10⁴ C of charge. The energy is then the potential difference multiplied by the charge, giving 40 kJ, which is a reasonable value for a phone battery."
+ },
+ {
+  "slug": "vce-physics12-charge-current-and-potential-difference",
+  "id": "vce-physics12-d423",
+  "type": "written",
+  "prompt": "In a metal wire the drift of the conduction electrons is extremely slow, typically less than a millimetre per second, yet a lamp lights almost immediately when the switch is closed. Explain why. (2 marks)",
+  "model_answer": "When the switch is closed, an electric field is established throughout the circuit almost at once (the change propagates at close to the speed of light), so all the conduction electrons along the wire begin to drift at the same time [1]. The lamp therefore lights because energy is transferred to it by the electrons throughout the circuit straight away, not because a particular electron has travelled from the switch to the lamp [1].",
+  "explanation": "It is the electric field, not the individual electrons, that carries the 'start' signal through the circuit. The lamp filament already contains free electrons, and they start moving as soon as the field reaches them, which is why the lamp appears to light instantaneously despite the slow drift speed."
+ },
+ {
+  "slug": "vce-physics12-resistance-and-ohms-law",
+  "id": "vce-physics12-d424",
+  "type": "mcq",
+  "prompt": "Resistor X has a resistance of 12 Ω and resistor Y has a resistance of 4.0 Ω. The same potential difference is applied across each resistor separately. What is the ratio of the current in X to the current in Y?",
+  "options": [
+   "3:1",
+   "1:3",
+   "1:9",
+   "9:1"
+  ],
+  "answer_index": 1,
+  "explanation": "For the same potential difference, I = V/R, so the current is inversely proportional to resistance. The resistance of X is three times that of Y, so the current in X is one third of the current in Y: 1:3. The 3:1 option reverses the ratio, which is the tempting error of assuming a larger resistance carries a larger current."
+ },
+ {
+  "slug": "vce-physics12-resistance-and-ohms-law",
+  "id": "vce-physics12-d425",
+  "type": "mcq",
+  "prompt": "A battery of emf 9.0 V and internal resistance 0.40 Ω is connected in series with a 4.1 Ω resistor. What is the terminal voltage of the battery?",
+  "options": [
+   "8.2 V",
+   "9.0 V",
+   "7.8 V",
+   "8.6 V"
+  ],
+  "answer_index": 0,
+  "explanation": "The current is I = emf/(R + r) = 9.0/(4.1 + 0.40) = 2.0 A. The terminal voltage is the emf minus the voltage dropped across the internal resistance: V = 9.0 − (2.0 × 0.40) = 8.2 V. The 9.0 V option ignores the internal resistance altogether, and 8.6 V comes from subtracting the internal resistance (0.40 V) rather than the voltage drop Ir."
+ },
+ {
+  "slug": "vce-physics12-resistance-and-ohms-law",
+  "id": "vce-physics12-d426",
+  "type": "mcq",
+  "prompt": "A potential difference of 4.0 V is applied across a length of nichrome wire and the current through it is 0.20 A. The wire is then cut in half, and the same 4.0 V is applied across one of the halves. What is the current in the half-length wire now?",
+  "options": [
+   "0.10 A",
+   "0.20 A",
+   "0.40 A",
+   "0.80 A"
+  ],
+  "answer_index": 2,
+  "explanation": "The original resistance is R = V/I = 4.0/0.20 = 20 Ω. Resistance is proportional to length, so halving the length halves the resistance to 10 Ω, and the current becomes I = 4.0/10 = 0.40 A. The 0.10 A option assumes the resistance also halves the current, when in fact halving the resistance doubles the current at constant voltage."
+ },
+ {
+  "slug": "vce-physics12-resistance-and-ohms-law",
+  "id": "vce-physics12-d427",
+  "type": "mcq",
+  "prompt": "A uniform metal wire is stretched so that its length is doubled while its volume stays constant. What happens to the resistance of the wire?",
+  "options": [
+   "It doubles",
+   "It quadruples",
+   "It stays the same",
+   "It halves"
+  ],
+  "answer_index": 1,
+  "explanation": "Stretching the wire to twice its length at constant volume halves its cross-sectional area. Since R = ρL/A, the length doubling multiplies the resistance by 2 and the area halving multiplies it by a further 2, so the resistance becomes four times larger. The 2 option allows only for the extra length and overlooks that the wire must also become thinner."
+ },
+ {
+  "slug": "vce-physics12-resistance-and-ohms-law",
+  "id": "vce-physics12-d428",
+  "type": "mcq",
+  "prompt": "A thermistor is a component whose resistance decreases markedly as its temperature increases. Which application makes direct use of this property?",
+  "options": [
+   "A temperature sensor in a thermostat that switches a heater on when the room is cold",
+   "A rectifier that allows current to flow in one direction only in a power supply",
+   "A fuse that melts when the current becomes too large",
+   "A fixed resistor that sets the current in a light-emitting diode circuit"
+  ],
+  "answer_index": 0,
+  "explanation": "In a thermostat, the thermistor's resistance falls as the room warms, and this resistance change is used in a circuit (typically as part of a potential divider) to switch the heater. A rectifier is a diode, a fuse melts by design, and a fixed resistor does not respond to temperature, so none of these uses temperature-dependent resistance."
+ },
+ {
+  "slug": "vce-physics12-resistance-and-ohms-law",
+  "id": "vce-physics12-d429",
+  "type": "written",
+  "prompt": "A student is given a cell, a length of uniform resistance wire, an ammeter, a voltmeter, a switch and a metre rule. Describe how the student could investigate how the resistance of the wire depends on its length. State what would be measured and how the results would be used. (3 marks)",
+  "model_answer": "Connect the chosen length of wire in series with the cell, switch and ammeter, and connect the voltmeter in parallel across the length of wire being tested [1]. For several different lengths, measured with the metre rule, close the switch, record the potential difference V and current I, and calculate the resistance using R = V/I [1]. Plot a graph of resistance against length; if the points lie on a straight line through the origin, the resistance is proportional to the length, and the gradient represents the resistance per unit length [1].",
+  "explanation": "The circuit must measure both current and potential difference for the same length of wire, so the ammeter goes in series and the voltmeter in parallel. Using several lengths and plotting R against L shows the proportional relationship, and taking readings quickly or keeping the current small avoids the wire heating up, which would change its resistance."
+ },
+ {
+  "slug": "vce-physics12-resistance-and-ohms-law",
+  "id": "vce-physics12-d430",
+  "type": "written",
+  "prompt": "A 1.0 m length of uniform wire has a resistance of 3.0 Ω. The wire is cut into three equal pieces and the three pieces are bundled together side by side to form a thicker conductor. Show that the resistance of the bundled conductor is about 0.33 Ω. (2 marks)",
+  "model_answer": "Each piece has one third of the original length, so each has resistance 3.0/3 = 1.0 Ω [1]. The three pieces are connected in parallel: 1/R = 1/1.0 + 1/1.0 + 1/1.0 = 3, so R = 1/3 Ω ≈ 0.33 Ω [1].",
+  "explanation": "Cutting the wire into thirds divides the resistance by three, giving 1.0 Ω per piece. Joining three identical 1.0 Ω pieces in parallel divides the resistance by three again, to 0.33 Ω. This is consistent with the combined conductor having one third of the length and three times the cross-sectional area of the original wire."
+ },
+ {
+  "slug": "vce-physics12-series-and-parallel-circuits",
+  "id": "vce-physics12-d431",
+  "type": "mcq",
+  "prompt": "A 9.0 V battery of negligible internal resistance is connected to a 2.0 Ω resistor in series with a parallel combination of a 6.0 Ω resistor and a 12 Ω resistor. What is the total current drawn from the battery?",
+  "options": [
+   "1.5 A",
+   "4.5 A",
+   "2.3 A",
+   "0.75 A"
+  ],
+  "answer_index": 0,
+  "explanation": "The parallel combination has resistance (6.0 × 12)/(6.0 + 12) = 4.0 Ω. Adding the series 2.0 Ω gives a total of 6.0 Ω, so the current is I = 9.0/6.0 = 1.5 A. The 4.5 A option comes from adding the two parallel resistors as if they were in series, giving a total resistance of only 2.0 Ω."
+ },
+ {
+  "slug": "vce-physics12-series-and-parallel-circuits",
+  "id": "vce-physics12-d432",
+  "type": "mcq",
+  "prompt": "Three identical resistors, each of resistance R, are connected so that two are in series with each other and this pair is connected in parallel with the third resistor. What is the equivalent resistance of the combination?",
+  "options": [
+   "3R",
+   "2R/3",
+   "3R/2",
+   "R/3"
+  ],
+  "answer_index": 1,
+  "explanation": "The series pair has resistance 2R. This is in parallel with R, so the equivalent resistance is (2R × R)/(2R + R) = 2R²/3R = 2R/3. The 3R/2 option comes from adding 2R and R as if they were in parallel incorrectly, and 3R would be the result if all three were in series."
+ },
+ {
+  "slug": "vce-physics12-series-and-parallel-circuits",
+  "id": "vce-physics12-d433",
+  "type": "mcq",
+  "prompt": "A 12 V battery of negligible internal resistance is connected in series with an 18 Ω resistor and a 6.0 Ω resistor. What is the potential difference across the 6.0 Ω resistor?",
+  "options": [
+   "9.0 V",
+   "6.0 V",
+   "3.0 V",
+   "4.0 V"
+  ],
+  "answer_index": 2,
+  "explanation": "The total resistance is 24 Ω, so the current is I = 12/24 = 0.50 A. The potential difference across the 6.0 Ω resistor is V = IR = 0.50 × 6.0 = 3.0 V. The 9.0 V option is the potential difference across the 18 Ω resistor, which is the more tempting error because it is the larger share of the supply voltage."
+ },
+ {
+  "slug": "vce-physics12-series-and-parallel-circuits",
+  "id": "vce-physics12-d434",
+  "type": "mcq",
+  "prompt": "Resistor P (4.0 Ω) and resistor Q (8.0 Ω) are connected in parallel across a battery. Which statement is correct?",
+  "options": [
+   "The potential difference across P is half the potential difference across Q.",
+   "The current in P is twice the current in Q, and the total current is three times the current in Q.",
+   "The current in Q is twice the current in P, because its resistance is greater.",
+   "The equivalent resistance of the pair is 12 Ω."
+  ],
+  "answer_index": 1,
+  "explanation": "Components in parallel have the same potential difference across them. Since P has half the resistance of Q, it carries twice the current (I = V/R). The total current is the sum of the two branch currents: 2I_Q + I_Q = 3I_Q. Option C reverses the inverse relationship between resistance and current, and the equivalent resistance of 4.0 Ω and 8.0 Ω in parallel is 2.7 Ω, not 12 Ω."
+ },
+ {
+  "slug": "vce-physics12-series-and-parallel-circuits",
+  "id": "vce-physics12-d435",
+  "type": "mcq",
+  "prompt": "A 12 V supply of negligible internal resistance is connected to a 6.0 Ω resistor in series with a variable resistor. The potential difference across the 6.0 Ω resistor is to be 4.0 V. What resistance must the variable resistor have?",
+  "options": [
+   "3.0 Ω",
+   "6.0 Ω",
+   "12 Ω",
+   "24 Ω"
+  ],
+  "answer_index": 2,
+  "explanation": "The current is I = V/R = 4.0/6.0 = 0.67 A. The variable resistor must take the remaining 12 − 4.0 = 8.0 V, so its resistance is R = 8.0/0.67 = 12 Ω. The 3.0 Ω option swaps the two potential differences: with a 3.0 Ω variable resistor the 6.0 Ω resistor would take 8.0 V and the variable resistor only 4.0 V, the opposite of what is required."
+ },
+ {
+  "slug": "vce-physics12-series-and-parallel-circuits",
+  "id": "vce-physics12-d436",
+  "type": "written",
+  "prompt": "A 9.0 V battery of negligible internal resistance is connected to a 6.0 Ω resistor in series with two 4.0 Ω resistors that are connected in parallel with each other. (a) Calculate the equivalent resistance of the circuit. (b) Calculate the total current from the battery. (c) Calculate the potential difference across the 6.0 Ω resistor and the current in each 4.0 Ω resistor. (4 marks)",
+  "model_answer": "The two 4.0 Ω resistors in parallel give 2.0 Ω, so the total resistance is 6.0 + 2.0 = 8.0 Ω [1]. Total current I = 9.0/8.0 = 1.125 A ≈ 1.1 A [1]. The potential difference across the 6.0 Ω resistor is V = 1.125 × 6.0 = 6.75 V ≈ 6.8 V [1]. The parallel pair therefore has 9.0 − 6.75 = 2.25 V across it, so each 4.0 Ω resistor carries 2.25/4.0 = 0.56 A [1].",
+  "explanation": "The parallel pair is replaced by its equivalent resistance, then the series combination gives the total resistance and current. The 6.0 Ω resistor takes the larger share of the voltage because it has the larger resistance. The remaining voltage across the parallel section is shared equally between the identical 4.0 Ω resistors, and the two branch currents add to the total current."
+ },
+ {
+  "slug": "vce-physics12-series-and-parallel-circuits",
+  "id": "vce-physics12-d437",
+  "type": "written",
+  "prompt": "Describe how a student could use a battery, an ammeter, a voltmeter and a variable resistor to test whether a component obeys Ohm's law. State what would be measured, how the results would be plotted, and what graph would confirm that the component is ohmic. (3 marks)",
+  "model_answer": "Connect the component in series with the battery, the variable resistor and the ammeter, and connect the voltmeter in parallel across the component [1]. Use the variable resistor to obtain several different currents, and for each setting record the potential difference across the component and the current through it [1]. Plot a graph of potential difference against current; if the graph is a straight line through the origin, V/I is constant, so the resistance is constant and the component obeys Ohm's law (provided its temperature does not change) [1].",
+  "explanation": "The ammeter must be in series and the voltmeter in parallel to measure the current through and the voltage across the same component. A straight line through the origin shows that the ratio V/I stays constant, which is what it means to be ohmic. The variable resistor allows several readings rather than a single point, and keeping the current small avoids heating the component and changing its resistance."
+ },
+ {
+  "slug": "vce-physics12-electrical-power-and-energy",
+  "id": "vce-physics12-d438",
+  "type": "mcq",
+  "prompt": "An electric kettle rated at 240 V and 1800 W is connected to a 240 V supply. What is the resistance of its heating element while it is operating?",
+  "options": [
+   "7.5 Ω",
+   "32 Ω",
+   "0.13 Ω",
+   "432 000 Ω"
+  ],
+  "answer_index": 1,
+  "explanation": "Using P = V²/R, rearrange to R = V²/P = 240²/1800 = 57 600/1800 = 32 Ω. The 7.5 Ω option comes from dividing the power by the voltage and then by the voltage again (P/V²), which is the wrong rearrangement; 32 Ω is also consistent with a current of 7.5 A (1800/240)."
+ },
+ {
+  "slug": "vce-physics12-electrical-power-and-energy",
+  "id": "vce-physics12-d439",
+  "type": "mcq",
+  "prompt": "An electric drill connected to a 240 V supply draws a current of 3.5 A. Its useful mechanical power output is 588 W. What is the efficiency of the drill?",
+  "options": [
+   "70%",
+   "30%",
+   "58%",
+   "88%"
+  ],
+  "answer_index": 0,
+  "explanation": "The electrical power input is P = VI = 240 × 3.5 = 840 W. Efficiency = useful output/input × 100% = 588/840 × 100% = 70%. The 30% option is the fraction of energy wasted as heat, not the efficiency, which is the tempting mix-up when comparing the two powers."
+ },
+ {
+  "slug": "vce-physics12-electrical-power-and-energy",
+  "id": "vce-physics12-d440",
+  "type": "mcq",
+  "prompt": "A 100 W incandescent lamp is replaced by a 15 W LED lamp that produces the same amount of light. The lamp is used for 6.0 hours each day. How much electrical energy is saved over 30 days?",
+  "options": [
+   "1.53 kWh",
+   "15.3 kWh",
+   "153 kWh",
+   "18.0 kWh"
+  ],
+  "answer_index": 1,
+  "explanation": "The power saved is 100 − 15 = 85 W = 0.085 kW. Energy saved = 0.085 × 6.0 × 30 = 15.3 kWh. The 18.0 kWh option comes from using the LED's 100 W rating by mistake, or from not subtracting the LED power, and 1.53 kWh is a factor-of-ten slip."
+ },
+ {
+  "slug": "vce-physics12-electrical-power-and-energy",
+  "id": "vce-physics12-d441",
+  "type": "mcq",
+  "prompt": "An electric heater has a resistance of 20 Ω and carries a current of 3.0 A. What power does it dissipate?",
+  "options": [
+   "60 W",
+   "6.0 × 10² W",
+   "180 W",
+   "1.8 × 10³ W"
+  ],
+  "answer_index": 2,
+  "explanation": "The power dissipated in a resistor is P = I²R = (3.0)² × 20 = 9.0 × 20 = 180 W. The 60 W option comes from calculating V = IR = 60 V and stopping there, or from using P = IR without squaring the current; the voltage across the heater is 60 V, and P = VI = 60 × 3.0 = 180 W confirms the answer."
+ },
+ {
+  "slug": "vce-physics12-electrical-power-and-energy",
+  "id": "vce-physics12-d442",
+  "type": "mcq",
+  "prompt": "A 12 V battery of negligible internal resistance is connected across a 6.0 Ω resistor. How much energy is transferred to the resistor in 5.0 minutes?",
+  "options": [
+   "120 J",
+   "1.4 × 10³ J",
+   "7.2 × 10³ J",
+   "4.3 × 10⁵ J"
+  ],
+  "answer_index": 2,
+  "explanation": "The power is P = V²/R = 12²/6.0 = 24 W. The time is 5.0 × 60 = 300 s, so the energy is E = Pt = 24 × 300 = 7200 J = 7.2 × 10³ J. The 120 J option comes from multiplying 24 W by 5.0 minutes without converting minutes to seconds, the most common error in this type of question."
+ },
+ {
+  "slug": "vce-physics12-electrical-power-and-energy",
+  "id": "vce-physics12-d443",
+  "type": "written",
+  "prompt": "An electric hot-water urn contains 8.0 kg of water and is rated at 2400 W when connected to a 240 V supply. (a) Calculate the current drawn by the urn. (b) Assuming all the electrical energy is transferred to the water, calculate how long it takes to heat the water from 15 °C to 95 °C. (c of water = 4180 J kg⁻¹ K⁻¹) (3 marks)",
+  "model_answer": "(a) I = P/V = 2400/240 = 10 A [1]. (b) Energy needed: Q = mcΔT = 8.0 × 4180 × 80 = 2.675 × 10⁶ J [1]. Time t = Q/P = 2.675 × 10⁶/2400 = 1115 s, which is about 1.1 × 10³ s or 19 minutes [1].",
+  "explanation": "The current follows from P = VI. The energy needed depends on the mass of water and the 80 K temperature rise, and dividing this energy by the heater's power gives the time in seconds. Sensible rounding (about 19 minutes) shows the answer is physically reasonable for heating 8 kg of water."
+ },
+ {
+  "slug": "vce-physics12-electrical-power-and-energy",
+  "id": "vce-physics12-d444",
+  "type": "written",
+  "prompt": "Electricity is charged at 28 cents per kilowatt-hour. A 1800 W panel heater runs for 4.0 hours each day. (a) Calculate the energy it uses each day in kilowatt-hours. (b) Calculate the cost of running the heater for 30 days. (3 marks)",
+  "model_answer": "(a) Energy per day = 1.8 kW × 4.0 h = 7.2 kWh [1]. (b) Energy for 30 days = 7.2 × 30 = 216 kWh [1]. Cost = 216 × 28 cents = 6048 cents, which is 60.48 dollars, about 60.5 dollars [1].",
+  "explanation": "Power must be converted to kilowatts so that multiplying by hours gives kilowatt-hours. The cost is the number of kilowatt-hours multiplied by the price per kilowatt-hour; 6048 cents is 60.48 dollars. A common error is to multiply the power in watts by hours and forget the factor of 1000."
+ },
+ {
+  "slug": "vce-physics12-electrical-safety",
+  "id": "vce-physics12-d445",
+  "type": "mcq",
+  "prompt": "A 240 V appliance draws a normal operating current of 6.0 A. Which fuse rating is most appropriate to protect the appliance?",
+  "options": [
+   "3 A",
+   "5 A",
+   "10 A",
+   "20 A"
+  ],
+  "answer_index": 2,
+  "explanation": "A fuse should be rated just above the normal operating current so it does not melt during normal use but melts quickly when the current becomes dangerously large. A 10 A fuse suits a 6.0 A appliance; the 5 A fuse is the tempting choice closest to the current, but it would melt during normal operation because 6.0 A exceeds its rating. The 20 A fuse is too high to protect the appliance."
+ },
+ {
+  "slug": "vce-physics12-electrical-safety",
+  "id": "vce-physics12-d446",
+  "type": "mcq",
+  "prompt": "In an Australian three-pin plug, which wire is the earth wire, and what colour is its insulation?",
+  "options": [
+   "The earth wire, coloured brown",
+   "The earth wire, coloured blue",
+   "The earth wire, coloured green and yellow",
+   "The earth wire, coloured black"
+  ],
+  "answer_index": 2,
+  "explanation": "In Australian plugs and fixed wiring the earth wire is coloured green and yellow (green/yellow stripes). The brown wire is the active (live) wire and the blue wire is the neutral wire, so options A and B confuse the earth with the live or neutral conductors."
+ },
+ {
+  "slug": "vce-physics12-electrical-safety",
+  "id": "vce-physics12-d447",
+  "type": "mcq",
+  "prompt": "A fault inside a metal-cased toaster causes the live wire to touch the metal casing, which is connected to the earth wire. Why might the fuse in the plug blow even before anyone touches the toaster?",
+  "options": [
+   "The casing is earthed, so a large current flows from the live wire through the casing and earth wire to the supply; this exceeds the fuse rating and melts the fuse.",
+   "The casing becomes positively charged and repels the fuse wire.",
+   "The faulty toaster draws less current than normal, and the reduced current melts the fuse.",
+   "The earth wire absorbs the current, so the fuse is unaffected."
+  ],
+  "answer_index": 0,
+  "explanation": "The earth wire provides a low-resistance path to earth. When the live wire touches the earthed casing, a very large current flows, which melts the fuse (or trips the circuit breaker) and disconnects the live supply before the casing can stay at a dangerous voltage. A fuse protects against excessive current, so option C has the logic backwards, and the earth wire does not absorb current without the fuse being affected."
+ },
+ {
+  "slug": "vce-physics12-electrical-safety",
+  "id": "vce-physics12-d448",
+  "type": "mcq",
+  "prompt": "A residual current device (RCD) trips when it detects a difference between the current in the active wire and the current in the neutral wire. Why does this protect a person who touches a live part of a faulty appliance?",
+  "options": [
+   "Some current flows through the person's body to earth instead of returning through the neutral wire, so the active and neutral currents are unequal and the RCD rapidly disconnects the supply.",
+   "The RCD measures the resistance of the person's body and switches off if it is too low.",
+   "The RCD contains a fuse wire that melts when the current becomes too large.",
+   "The RCD boosts the neutral current until the two currents are equal again."
+  ],
+  "answer_index": 0,
+  "explanation": "In a healthy circuit the current flowing out through the active wire returns through the neutral wire, so the two are equal. If a person touches a live part, some current passes through the body to earth and does not return through the neutral wire, creating an imbalance that the RCD detects within milliseconds and uses to switch off the supply. Option C confuses the RCD with a fuse or circuit breaker, which respond to a large total current, not to an imbalance."
+ },
+ {
+  "slug": "vce-physics12-electrical-safety",
+  "id": "vce-physics12-d449",
+  "type": "mcq",
+  "prompt": "Why is it safer to stand on a dry rubber mat rather than a wet concrete floor when using a mains-powered appliance?",
+  "options": [
+   "Rubber attracts the current away from the person's body.",
+   "Rubber is an insulator, which increases the resistance between the person and earth and so reduces the current through the body.",
+   "Rubber lowers the mains voltage to a safe level.",
+   "Rubber increases the current to earth so that the fuse blows faster."
+  ],
+  "answer_index": 1,
+  "explanation": "For a given voltage, the current through a person is I = V/R_body+earth, so a larger resistance to earth means a smaller and less dangerous current. Dry rubber is an insulator and creates a high resistance path, whereas wet concrete conducts well and makes a severe shock more likely. The rubber does not change the mains voltage or 'attract' current; it simply limits the current that can flow through the person."
+ },
+ {
+  "slug": "vce-physics12-electrical-safety",
+  "id": "vce-physics12-d450",
+  "type": "written",
+  "prompt": "A person with wet hands touches a faulty appliance whose metal casing has become live at 240 V. The resistance of the person's body to earth is 1200 Ω. (a) Calculate the current through the person's body. (b) Explain why this current is dangerous. (c) Calculate the power dissipated in the person's body. (3 marks)",
+  "model_answer": "(a) I = V/R = 240/1200 = 0.20 A [1]. (b) A current of 0.20 A passing through the chest can disrupt the heart's rhythm (ventricular fibrillation) and is potentially fatal, especially if contact is prolonged; a residual current device would normally disconnect the supply within milliseconds [1]. (c) P = VI = 240 × 0.20 = 48 W [1].",
+  "explanation": "The body current is set by the mains voltage and the body's resistance to earth, which is lowered by wet skin. Currents of a few tens of milliamps can be dangerous, so 0.20 A is well above the threshold that can cause fatal heart disruption, and the power calculation shows that tens of watts are being absorbed by tissue."
+ },
+ {
+  "slug": "vce-physics12-electrical-safety",
+  "id": "vce-physics12-d451",
+  "type": "written",
+  "prompt": "A household circuit protected by a 16 A circuit breaker supplies a 240 V power point. A 2000 W heater and a 1200 W kettle are plugged into the same power point through a double adaptor and switched on at the same time. (a) Calculate the total current drawn from the power point. (b) Explain whether the circuit breaker will trip in this situation. (3 marks)",
+  "model_answer": "(a) Current in the heater: I = P/V = 2000/240 = 8.3 A [1]. Current in the kettle: I = 1200/240 = 5.0 A [1]. Total current = 8.3 + 5.0 = 13.3 A. (b) The total current of about 13 A is less than the 16 A rating of the circuit breaker, so the breaker will not trip under these conditions; it would trip only if the current exceeded 16 A, for example if another high-power appliance were added or a fault occurred [1].",
+  "explanation": "Appliances connected to the same power point in parallel each draw their own current, and the total current is the sum. Since 13.3 A is below 16 A, the circuit is not overloaded yet; the breaker responds only to currents above its rating. Adding another device of more than about 650 W would push the total past 16 A and trip the breaker."
+ },
+ {
+  "slug": "vce-physics12-motion-graphs",
+  "id": "vce-physics12-d452",
+  "type": "mcq",
+  "prompt": "The velocity–time graph of an object moving in a straight line is a single straight line with a negative gradient. The line starts above the time axis and crosses the time axis part-way through the motion. Which statement best describes the motion?",
+  "options": [
+   "The object moves with constant negative velocity throughout.",
+   "The object speeds up in the negative direction from the start.",
+   "The object decelerates uniformly, stops momentarily, then accelerates uniformly in the negative direction.",
+   "The object decelerates uniformly and then moves back towards its starting point at constant speed."
+  ],
+  "answer_index": 2,
+  "explanation": "The constant negative gradient means a constant negative acceleration. While the velocity is positive the object is slowing down; when the line crosses the time axis the velocity is momentarily zero; after that the velocity is negative and becoming more negative, so the object speeds up in the opposite direction. The last option is tempting because the object does return towards its starting point, but its speed is increasing, not constant, since the graph is still a sloping straight line."
+ },
+ {
+  "slug": "vce-physics12-motion-graphs",
+  "id": "vce-physics12-d453",
+  "type": "mcq",
+  "prompt": "The gradient of a velocity–time graph at a given instant represents",
+  "options": [
+   "the displacement of the object",
+   "the acceleration of the object",
+   "the total distance travelled",
+   "the speed of the object"
+  ],
+  "answer_index": 1,
+  "explanation": "Gradient is the rate of change of the quantity on the vertical axis with respect to time, so the gradient of a velocity–time graph is the rate of change of velocity, which is acceleration. The value of the graph itself gives the velocity, and the area under the graph gives displacement; the 0 option confuses gradient with area."
+ },
+ {
+  "slug": "vce-physics12-motion-graphs",
+  "id": "vce-physics12-d454",
+  "type": "mcq",
+  "prompt": "A toy car moves along a straight line. Its velocity is a constant 3.0 m s⁻¹ for 4.0 s, and then a constant −3.0 m s⁻¹ for the next 4.0 s. What are the total distance travelled and the final displacement after 8.0 s?",
+  "options": [
+   "Distance 24 m; displacement 24 m",
+   "Distance 0 m; displacement 0 m",
+   "Distance 24 m; displacement 0 m",
+   "Distance 12 m; displacement 0 m"
+  ],
+  "answer_index": 2,
+  "explanation": "In the first 4.0 s the car travels 12 m in the positive direction; in the next 4.0 s it travels 12 m in the negative direction. Distance is the total path length, 12 + 12 = 24 m, while displacement is the change in position, +12 − 12 = 0 m. The first option is tempting if distance and displacement are treated as the same thing, but displacement includes direction and the two legs cancel."
+ },
+ {
+  "slug": "vce-physics12-motion-graphs",
+  "id": "vce-physics12-d455",
+  "type": "mcq",
+  "prompt": "An object starts from rest at t = 0. Its velocity increases uniformly to 8.0 m s⁻¹ at t = 4.0 s, and then decreases uniformly to zero at t = 10 s. What is the total displacement of the object?",
+  "options": [
+   "40 m",
+   "32 m",
+   "64 m",
+   "48 m"
+  ],
+  "answer_index": 0,
+  "explanation": "Displacement is the area under the velocity–time graph. The rising section is a triangle of area ½ × 4.0 × 8.0 = 16 m, and the falling section is a triangle of area ½ × 6.0 × 8.0 = 24 m, giving 40 m in total. The 48 m option treats the peak velocity of 8.0 m s⁻¹ as if it were maintained for the full 6.0 s of the second stage, which overestimates the area of the triangle."
+ },
+ {
+  "slug": "vce-physics12-motion-graphs",
+  "id": "vce-physics12-d456",
+  "type": "mcq",
+  "prompt": "The position–time graph for a runner moving in a straight line is a curve whose gradient is always positive but is steadily decreasing. Which statement describes the runner's motion?",
+  "options": [
+   "Moving in the positive direction at increasing speed",
+   "Moving in the negative direction at decreasing speed",
+   "Stationary",
+   "Moving in the positive direction and slowing down"
+  ],
+  "answer_index": 3,
+  "explanation": "The positive gradient means the position is increasing, so the runner moves in the positive direction. The decreasing gradient means the velocity (the slope of a position–time graph) is getting smaller, so the runner is slowing down. Increasing speed would require the gradient to become steeper, which is the tempting confusion, while a stationary object would have a horizontal line."
+ },
+ {
+  "slug": "vce-physics12-motion-graphs",
+  "id": "vce-physics12-d457",
+  "type": "written",
+  "prompt": "A car's velocity–time graph has three stages: from t = 0 to t = 8.0 s the velocity increases uniformly from 0 to 12 m s⁻¹; from 8.0 s to 20 s the velocity stays at 12 m s⁻¹; from 20 s to 26 s the velocity decreases uniformly to 4.0 m s⁻¹. (a) Calculate the total displacement of the car over the 26 s. (b) Calculate the average velocity of the car over the 26 s. (3 marks)",
+  "model_answer": "(a) Displacement is the area under the graph: first stage ½ × 8.0 × 12 = 48 m; second stage 12 × 12 = 144 m; third stage ½ × (12 + 4.0) × 6.0 = 48 m [1]. Total displacement = 48 + 144 + 48 = 240 m [1]. (b) Average velocity = displacement/time = 240/26 = 9.2 m s⁻¹ [1].",
+  "explanation": "Each stage is a separate region under the graph: two trapeziums (here one triangle and one trapezium) and a rectangle. Adding the three areas gives the total displacement, and dividing by the total time gives the average velocity. The third stage is a trapezium because the velocity does not fall to zero, so its area is the average of 12 and 4.0 multiplied by 6.0 s."
+ },
+ {
+  "slug": "vce-physics12-motion-graphs",
+  "id": "vce-physics12-d458",
+  "type": "written",
+  "prompt": "Two cars, A and B, are side by side at t = 0. Car A travels at a constant 15 m s⁻¹. Car B starts from rest and accelerates uniformly at 2.5 m s⁻². (a) Show that the cars are again side by side at t = 12 s. (b) Calculate the speed of car B at that time. (3 marks)",
+  "model_answer": "(a) Displacement of A after time t: s_A = 15t. Displacement of B: s_B = ½ × 2.5 × t² = 1.25t² [1]. The cars are side by side when 15t = 1.25t², giving t = 15/1.25 = 12 s (ignoring t = 0) [1]. (b) Speed of B = at = 2.5 × 12 = 30 m s⁻¹ [1].",
+  "explanation": "Each car's displacement is the area under its velocity–time graph, or can be found from the constant-acceleration equations. Setting the displacements equal gives the time when the faster-but-steady car is caught by the accelerating car. Car B must be travelling faster than 15 m s⁻¹ at that instant, because it has been catching up from rest, and 30 m s⁻¹ is consistent with that."
+ },
+ {
+  "slug": "vce-physics12-equations-of-constant-acceleration",
+  "id": "vce-physics12-d459",
+  "type": "mcq",
+  "prompt": "A car accelerates uniformly from 15 m s⁻¹ to 25 m s⁻¹ in 4.0 s. What distance does it cover in this time?",
+  "options": [
+   "80 m",
+   "100 m",
+   "160 m",
+   "40 m"
+  ],
+  "answer_index": 0,
+  "explanation": "Use s = ((u + v)/2) × t = ((15 + 25)/2) × 4.0 = 20 × 4.0 = 80 m. The 100 m option comes from using the final speed of 25 m s⁻¹ for the whole 4.0 s, which overestimates the distance because the car was slower at the start; 160 m doubles the average speed by mistake."
+ },
+ {
+  "slug": "vce-physics12-equations-of-constant-acceleration",
+  "id": "vce-physics12-d460",
+  "type": "mcq",
+  "prompt": "A train decelerates uniformly from 30 m s⁻¹ and comes to rest in 12 s. What distance does it travel while stopping?",
+  "options": [
+   "360 m",
+   "90 m",
+   "250 m",
+   "180 m"
+  ],
+  "answer_index": 3,
+  "explanation": "For uniform deceleration to rest, s = ((u + v)/2) × t = ((30 + 0)/2) × 12 = 180 m. The 360 m option comes from using s = vt = 30 × 12, which assumes the train kept its full speed until it stopped; 90 m comes from halving the time by mistake."
+ },
+ {
+  "slug": "vce-physics12-equations-of-constant-acceleration",
+  "id": "vce-physics12-d461",
+  "type": "mcq",
+  "prompt": "A stone is dropped from rest from a height and takes 2.5 s to reach the ground. Taking g = 9.8 m s⁻² and ignoring air resistance, from what height was it dropped?",
+  "options": [
+   "12 m",
+   "25 m",
+   "31 m",
+   "61 m"
+  ],
+  "answer_index": 2,
+  "explanation": "Starting from rest, s = ½gt² = ½ × 9.8 × (2.5)² = ½ × 9.8 × 6.25 = 30.6 m, about 31 m. The 61 m option comes from forgetting the factor of ½ and calculating gt², which is the most common error with this equation; 12 m would be the distance in about 1.6 s."
+ },
+ {
+  "slug": "vce-physics12-equations-of-constant-acceleration",
+  "id": "vce-physics12-d462",
+  "type": "mcq",
+  "prompt": "A ball is thrown vertically upwards at 9.8 m s⁻¹ from ground level. Taking g = 9.8 m s⁻² and ignoring air resistance, how long does it take to return to the ground?",
+  "options": [
+   "1.0 s",
+   "1.5 s",
+   "2.0 s",
+   "4.0 s"
+  ],
+  "answer_index": 2,
+  "explanation": "The time to reach the highest point is t = u/g = 9.8/9.8 = 1.0 s. By symmetry (no air resistance), the ball takes another 1.0 s to fall back, so the total time is 2.0 s. The 1.0 s option is only the time to the top, which is the tempting trap; 4.0 s wrongly doubles the full journey."
+ },
+ {
+  "slug": "vce-physics12-equations-of-constant-acceleration",
+  "id": "vce-physics12-d463",
+  "type": "mcq",
+  "prompt": "A cyclist travelling at 8.0 m s⁻¹ applies the brakes and decelerates uniformly at 1.6 m s⁻². How far does the cyclist travel before stopping?",
+  "options": [
+   "20 m",
+   "5.0 m",
+   "40 m",
+   "50 m"
+  ],
+  "answer_index": 0,
+  "explanation": "Use v² = u² + 2as with v = 0, u = 8.0 m s⁻¹ and a = −1.6 m s⁻²: 0 = 64 − 3.2s, so s = 20 m. The 5.0 m option comes from dividing the speed by the deceleration (which gives seconds, not metres), and 40 m comes from omitting the factor of 2 in 2as."
+ },
+ {
+  "slug": "vce-physics12-equations-of-constant-acceleration",
+  "id": "vce-physics12-d464",
+  "type": "written",
+  "prompt": "A plane lands on a runway at 70 m s⁻¹ and decelerates uniformly to rest in a distance of 1400 m. (a) Calculate the magnitude of its deceleration. (b) Calculate the time it takes to stop. (c) The runway is 1800 m long. Explain whether the plane can stop before the end of the runway. (3 marks)",
+  "model_answer": "(a) v² = u² + 2as gives 0 = 70² + 2a × 1400, so a = −4900/2800 = −1.75 m s⁻²; the magnitude is 1.75 m s⁻² (about 1.8 m s⁻²) [1]. (b) t = (v − u)/a = (0 − 70)/(−1.75) = 40 s [1]. (c) The plane stops in 1400 m, which is 400 m before the end of the 1800 m runway, so it can stop on the runway as calculated (assuming the stated uniform deceleration is achieved) [1].",
+  "explanation": "The equation v² = u² + 2as is the most direct route because it links speed, acceleration and distance without time. The stopping time then follows from the definition of acceleration. Comparing the stopping distance with the runway length is the final check: 1400 m is less than 1800 m, so the plane stops with a 400 m margin."
+ },
+ {
+  "slug": "vce-physics12-equations-of-constant-acceleration",
+  "id": "vce-physics12-d465",
+  "type": "written",
+  "prompt": "A cricketer hits a ball vertically upwards from a height of 1.0 m above the ground with a speed of 15 m s⁻¹. Taking g = 9.8 m s⁻² and ignoring air resistance, calculate (a) the maximum height of the ball above the ground, and (b) the total time from when it is hit until it reaches the ground. (4 marks)",
+  "model_answer": "(a) At the highest point v = 0, so using v² = u² − 2gh: h = u²/(2g) = 15²/(2 × 9.8) = 11.5 m above the point of release [1]. The maximum height above the ground is 11.5 + 1.0 = 12.5 m [1]. (b) Time to reach the top: t = u/g = 15/9.8 = 1.53 s [1]. Falling from 12.5 m from rest: t = √(2 × 12.5/9.8) = 1.60 s. Total time = 1.53 + 1.60 ≈ 3.1 s [1].",
+  "explanation": "The ball is released 1.0 m above the ground, so the height found from the equation must have 1.0 m added to give the height above the ground. The upward and downward stages must be treated separately because the ball does not fall back to its release point; it falls the extra 1.0 m to the ground. Forgetting that extra height is the most common error in part (b)."
+ },
+ {
+  "slug": "vce-physics12-newtons-laws-of-motion",
+  "id": "vce-physics12-d466",
+  "type": "mcq",
+  "prompt": "A horizontal force of 20 N is applied to a 2.0 kg box on a horizontal floor, and a constant friction force of 8.0 N acts on the box. What is the acceleration of the box?",
+  "options": [
+   "4.0 m s⁻²",
+   "6.0 m s⁻²",
+   "10 m s⁻²",
+   "14 m s⁻²"
+  ],
+  "answer_index": 1,
+  "explanation": "The net force is 20 − 8.0 = 12 N, so a = F_net/m = 12/2.0 = 6.0 m s⁻². Using the applied force alone gives 10 m s⁻², the tempting option that ignores friction, while 4.0 m s⁻² comes from using the friction force alone or subtracting incorrectly."
+ },
+ {
+  "slug": "vce-physics12-newtons-laws-of-motion",
+  "id": "vce-physics12-d467",
+  "type": "mcq",
+  "prompt": "A 2.0 kg object is held at rest in a person's hand. Taking g = 9.8 m s⁻², which statement about the forces on the object is correct?",
+  "options": [
+   "The upward force from the hand and the object's weight are a Newton's third law pair.",
+   "The object is at rest, so no forces act on it.",
+   "The upward force from the hand balances the weight, so the net force is zero; the third-law partner of the weight is the gravitational pull of the object on the Earth.",
+   "The hand pushes upwards with a force greater than the weight to stop the object falling."
+  ],
+  "answer_index": 2,
+  "explanation": "Because the object is at rest, its acceleration is zero and the net force is zero, so the 19.6 N upward force from the hand equals the 19.6 N weight. Those two forces act on the same object and are not a third-law pair. The third-law partner of Earth's gravitational pull on the object is the equal and opposite gravitational pull of the object on the Earth, which acts on the Earth instead."
+ },
+ {
+  "slug": "vce-physics12-newtons-laws-of-motion",
+  "id": "vce-physics12-d468",
+  "type": "mcq",
+  "prompt": "A 1500 kg lift is accelerating upwards at 0.50 m s⁻². Taking g = 9.8 m s⁻², what is the tension in the cable supporting the lift?",
+  "options": [
+   "1.47 × 10⁴ N",
+   "1.55 × 10⁴ N",
+   "1.40 × 10⁴ N",
+   "7.5 × 10² N"
+  ],
+  "answer_index": 1,
+  "explanation": "Taking upwards as positive: T − mg = ma, so T = m(g + a) = 1500 × (9.8 + 0.50) = 15 450 N ≈ 1.55 × 10⁴ N. The 1.47 × 10⁴ N option is just the weight, which would apply only if the lift were at rest or moving at constant velocity; because the lift accelerates upwards the cable must pull harder than the weight."
+ },
+ {
+  "slug": "vce-physics12-newtons-laws-of-motion",
+  "id": "vce-physics12-d469",
+  "type": "mcq",
+  "prompt": "Which statement is Newton's first law of motion?",
+  "options": [
+   "For every action force there is an equal and opposite reaction force.",
+   "The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass.",
+   "An object at rest, or moving with constant velocity, will continue to do so unless a net external force acts on it.",
+   "The total momentum of an isolated system remains constant."
+  ],
+  "answer_index": 2,
+  "explanation": "Newton's first law describes inertia: without a net external force, an object's velocity stays constant. Option B is Newton's second law and option A is the third law; option D is the law of conservation of momentum, which follows from the second and third laws but is not Newton's first law."
+ },
+ {
+  "slug": "vce-physics12-newtons-laws-of-motion",
+  "id": "vce-physics12-d470",
+  "type": "mcq",
+  "prompt": "A hockey puck slides across a frictionless ice rink at a constant velocity. Which statement is correct?",
+  "options": [
+   "A constant forward force must act on the puck to keep it moving.",
+   "The net force on the puck is zero, so its velocity remains constant until a net force acts on it.",
+   "The puck's weight provides the forward force that keeps it moving.",
+   "The puck is accelerating because the force of gravity acts on it."
+  ],
+  "answer_index": 1,
+  "explanation": "Constant velocity means zero acceleration, which by Newton's second law means the net force is zero. The puck keeps moving because of its inertia, not because a forward force is needed. The 0 option is the tempting 'force is needed to keep moving' idea, but on frictionless ice there is no horizontal force at all, and gravity is balanced by the normal force from the ice."
+ },
+ {
+  "slug": "vce-physics12-newtons-laws-of-motion",
+  "id": "vce-physics12-d471",
+  "type": "written",
+  "prompt": "A 1500 kg car is travelling at 20 m s⁻¹. The driver brakes and the car stops in 4.0 s. (a) Calculate the magnitude of the car's deceleration. (b) Calculate the average braking force on the car. (c) The same car then travels at 20 m s⁻¹ but is loaded with an extra 500 kg of cargo. Assuming the brakes provide the same average braking force as in (b), calculate the new stopping time. (3 marks)",
+  "model_answer": "(a) a = (v − u)/t = (0 − 20)/4.0 = −5.0 m s⁻², so the magnitude is 5.0 m s⁻² [1]. (b) F = ma = 1500 × 5.0 = 7500 N [1]. (c) With a total mass of 2000 kg, a = F/m = 7500/2000 = 3.75 m s⁻², so t = u/a = 20/3.75 = 5.33 s, about 5.3 s [1].",
+  "explanation": "The deceleration follows from the definition of acceleration, and Newton's second law then gives the braking force. For the same force, a larger mass has a smaller deceleration, so the car takes longer to stop. A common error is to assume the stopping time is unchanged because the initial speed is the same, which overlooks the effect of the extra mass."
+ },
+ {
+  "slug": "vce-physics12-newtons-laws-of-motion",
+  "id": "vce-physics12-d472",
+  "type": "written",
+  "prompt": "A rocket in deep space fires its engines and accelerates forwards even though there is nothing for it to push against. Explain how this is possible using Newton's third law and the idea of conservation of momentum. (3 marks)",
+  "model_answer": "The rocket exerts a large backward force on the exhaust gases, expelling them at high speed in the direction opposite to the desired motion [1]. By Newton's third law, the gases exert an equal and opposite forward force on the rocket, so the rocket accelerates forwards [1]. Equivalently, the rocket and its exhaust gases form an isolated system, so their total momentum stays constant: as the gases carry momentum backwards, the rocket gains an equal amount of momentum forwards, and no external object is needed [1].",
+  "explanation": "A rocket does not need air or a surface to push against, because the two parts of the isolated system — the rocket and the expelled gas — push on each other. The third-law force pair and the conservation of momentum are two ways of describing the same process."
+ },
+ {
+  "slug": "vce-physics12-momentum-and-impulse",
+  "id": "vce-physics12-d473",
+  "type": "mcq",
+  "prompt": "A 0.25 kg ball travelling horizontally at 8.0 m s⁻¹ strikes a wall and rebounds horizontally at 6.0 m s⁻¹. What is the magnitude of the impulse delivered to the ball by the wall?",
+  "options": [
+   "0.50 N s",
+   "2.0 N s",
+   "14 N s",
+   "3.5 N s"
+  ],
+  "answer_index": 3,
+  "explanation": "Taking the initial direction as positive, the initial momentum is 0.25 × 8.0 = 2.0 kg m s⁻¹ and the final momentum is 0.25 × (−6.0) = −1.5 kg m s⁻¹. The change in momentum is −1.5 − 2.0 = −3.5 kg m s⁻¹, so the magnitude of the impulse is 3.5 N s. The 0.50 N s option comes from subtracting the speeds (8.0 − 6.0) instead of adding them, which ignores that the ball has reversed direction."
+ },
+ {
+  "slug": "vce-physics12-momentum-and-impulse",
+  "id": "vce-physics12-d474",
+  "type": "mcq",
+  "prompt": "A 3.0 kg trolley moving at 4.0 m s⁻¹ collides head-on with a stationary 1.0 kg trolley. After the collision the 3.0 kg trolley continues to move in the same direction at 2.0 m s⁻¹. What is the velocity of the 1.0 kg trolley after the collision?",
+  "options": [
+   "2.0 m s⁻¹ in the same direction",
+   "4.0 m s⁻¹ in the same direction",
+   "6.0 m s⁻¹ in the same direction",
+   "12 m s⁻¹ in the same direction"
+  ],
+  "answer_index": 2,
+  "explanation": "Total momentum before the collision is 3.0 × 4.0 = 12 kg m s⁻¹. After the collision the 3.0 kg trolley carries 3.0 × 2.0 = 6.0 kg m s⁻¹, leaving 6.0 kg m s⁻¹ for the 1.0 kg trolley, so its velocity is 6.0 m s⁻¹ in the same direction. The 2.0 m s⁻¹ option just copies the first trolley's final speed, which would not conserve momentum."
+ },
+ {
+  "slug": "vce-physics12-momentum-and-impulse",
+  "id": "vce-physics12-d475",
+  "type": "mcq",
+  "prompt": "A 0.050 kg golf ball is at rest on a tee. A club exerts an average force of 1800 N on the ball for 1.5 ms. What is the speed of the ball as it leaves the club?",
+  "options": [
+   "27 m s⁻¹",
+   "2.7 m s⁻¹",
+   "120 m s⁻¹",
+   "54 m s⁻¹"
+  ],
+  "answer_index": 3,
+  "explanation": "The impulse is F × t = 1800 × 0.0015 = 2.7 N s, and this equals the ball's change in momentum, so v = Δp/m = 2.7/0.050 = 54 m s⁻¹. The 27 m s⁻¹ option comes from using 3.0 ms or dividing by 0.10 kg by mistake, and 2.7 m s⁻¹ forgets to divide the impulse by the mass."
+ },
+ {
+  "slug": "vce-physics12-momentum-and-impulse",
+  "id": "vce-physics12-d476",
+  "type": "mcq",
+  "prompt": "Two ice skaters, of mass 80 kg and 60 kg, are initially at rest on frictionless ice and push each other apart. Immediately after the push, the 60 kg skater moves at 2.5 m s⁻¹. What is the speed of the 80 kg skater?",
+  "options": [
+   "1.9 m s⁻¹",
+   "2.5 m s⁻¹",
+   "3.3 m s⁻¹",
+   "1.5 m s⁻¹"
+  ],
+  "answer_index": 0,
+  "explanation": "The total momentum before the push is zero, so it must be zero afterwards: 60 × 2.5 = 80 × v, giving v = 150/80 = 1.9 m s⁻¹ in the opposite direction. The 3.3 m s⁻¹ option comes from multiplying 60 × 2.5 and dividing by 60 instead of 80, or from assuming the heavier skater moves faster; the heavier skater must move more slowly to carry the same magnitude of momentum."
+ },
+ {
+  "slug": "vce-physics12-momentum-and-impulse",
+  "id": "vce-physics12-d477",
+  "type": "mcq",
+  "prompt": "A 1200 kg car travelling at 10 m s⁻¹ collides with a stationary 1800 kg van. The two vehicles lock together and move off together. What are their common speed and the total momentum of the combined vehicles immediately after the collision?",
+  "options": [
+   "18 000 kg m s⁻¹; 6.0 m s⁻¹",
+   "12 000 kg m s⁻¹; 10 m s⁻¹",
+   "12 000 kg m s⁻¹; 6.7 m s⁻¹",
+   "12 000 kg m s⁻¹; 4.0 m s⁻¹"
+  ],
+  "answer_index": 3,
+  "explanation": "Momentum is conserved: the initial momentum is 1200 × 10 = 12 000 kg m s⁻¹ and the stationary van has none, so the total momentum after the collision is also 12 000 kg m s⁻¹. The combined mass is 3000 kg, so the common speed is 12 000/3000 = 4.0 m s⁻¹. The 6.7 m s⁻¹ option divides by the 1800 kg van alone instead of the total mass, and the first option wrongly adds the two masses' momenta."
+ },
+ {
+  "slug": "vce-physics12-momentum-and-impulse",
+  "id": "vce-physics12-d478",
+  "type": "written",
+  "prompt": "A 0.20 kg ball is dropped from a height of 1.8 m onto a hard floor and rebounds to a height of 0.80 m. Taking g = 9.8 m s⁻² and ignoring air resistance, calculate (a) the speed of the ball just before it hits the floor, (b) the speed just after it leaves the floor, and (c) the magnitude of the impulse delivered to the ball by the floor. (3 marks)",
+  "model_answer": "(a) v = √(2gh) = √(2 × 9.8 × 1.8) = √35.28 = 5.9 m s⁻¹ [1]. (b) v = √(2 × 9.8 × 0.80) = √15.68 = 4.0 m s⁻¹ [1]. (c) Taking upwards as positive, the velocity changes from −5.9 m s⁻¹ to +4.0 m s⁻¹, so the impulse is mΔv = 0.20 × (4.0 + 5.9) = 1.98 ≈ 2.0 N s, directed upwards [1].",
+  "explanation": "The speeds before and after the bounce follow from conservation of energy (or v² = u² + 2as) applied to each fall and rise. For the impulse, the velocities are in opposite directions, so they must be subtracted with signs, which makes their magnitudes add. The impulse is the change in momentum, about 2.0 N s upwards."
+ },
+ {
+  "slug": "vce-physics12-momentum-and-impulse",
+  "id": "vce-physics12-d479",
+  "type": "written",
+  "prompt": "A 60 kg driver is travelling at 15 m s⁻¹ when the car is brought to rest suddenly in a collision lasting 0.050 s. (a) Calculate the driver's change in momentum. (b) Calculate the average force acting on the driver. (c) In another crash the car has an airbag that increases the time taken for the driver to come to rest to 0.25 s. Calculate the new average force on the driver and explain why the airbag reduces injury. (3 marks)",
+  "model_answer": "(a) Δp = mΔv = 60 × 15 = 900 kg m s⁻¹ [1]. (b) F = Δp/t = 900/0.050 = 18 000 N, about 1.8 × 10⁴ N [1]. (c) F = 900/0.25 = 3600 N, about 3.6 × 10³ N. For the same change in momentum, a longer stopping time gives a much smaller average force on the driver, so there is less stress on the body and less injury [1].",
+  "explanation": "The driver's change in momentum is fixed by the mass and the speed change. Impulse equals change in momentum, so the average force is the change in momentum divided by the contact time. The airbag does not change the momentum change; it extends the time over which it happens, reducing the force by a factor of five."
+ },
+ {
+  "slug": "vce-physics12-work-energy-and-power",
+  "id": "vce-physics12-d480",
+  "type": "mcq",
+  "prompt": "A 0.50 kg ball is kicked and leaves the ground with a speed of 12 m s⁻¹. Ignoring air resistance and taking g = 9.8 m s⁻², what are the ball's kinetic energy as it leaves the ground and the maximum height it reaches?",
+  "options": [
+   "36 J; 7.3 m",
+   "36 J; 14.7 m",
+   "72 J; 7.3 m",
+   "18 J; 7.3 m"
+  ],
+  "answer_index": 0,
+  "explanation": "The kinetic energy is ½mv² = ½ × 0.50 × 12² = 36 J. At the highest point all of this becomes gravitational potential energy: mgh = 36 J, so h = 36/(0.50 × 9.8) = 7.3 m. The 72 J option forgets the factor of ½, and 14.7 m comes from using v²/g instead of v²/(2g) for the height."
+ },
+ {
+  "slug": "vce-physics12-work-energy-and-power",
+  "id": "vce-physics12-d481",
+  "type": "mcq",
+  "prompt": "A machine is supplied with 1000 J of energy in 4.0 s and does 600 J of useful work in that time. What are its useful power output and its efficiency?",
+  "options": [
+   "150 W; 60%",
+   "250 W; 60%",
+   "150 W; 40%",
+   "400 W; 60%"
+  ],
+  "answer_index": 0,
+  "explanation": "Useful power output is useful work divided by time: 600/4.0 = 150 W. Efficiency is useful output divided by total input: 600/1000 × 100% = 60%. The 250 W option comes from dividing the 1000 J input by 4.0 s, which gives the input power, not the useful output power; 40% is the fraction of energy wasted rather than the efficiency."
+ },
+ {
+  "slug": "vce-physics12-work-energy-and-power",
+  "id": "vce-physics12-d482",
+  "type": "mcq",
+  "prompt": "A 1200 kg car accelerates from 10 m s⁻¹ to 20 m s⁻¹. What is the increase in the car's kinetic energy?",
+  "options": [
+   "6.0 × 10⁴ J",
+   "1.8 × 10⁵ J",
+   "2.4 × 10⁵ J",
+   "3.0 × 10⁵ J"
+  ],
+  "answer_index": 1,
+  "explanation": "Initial kinetic energy = ½ × 1200 × 10² = 6.0 × 10⁴ J; final kinetic energy = ½ × 1200 × 20² = 2.4 × 10⁵ J. The increase is 2.4 × 10⁵ − 6.0 × 10⁴ = 1.8 × 10⁵ J. The 2.4 × 10⁵ J option is the final kinetic energy, not the increase, and is the most tempting mistake; 6.0 × 10⁴ J is the initial kinetic energy."
+ },
+ {
+  "slug": "vce-physics12-work-energy-and-power",
+  "id": "vce-physics12-d483",
+  "type": "mcq",
+  "prompt": "A force of 80 N pulls a sled 12 m along level ground. The force is directed at 35° above the horizontal. How much work does this force do on the sled? (cos 35° = 0.819)",
+  "options": [
+   "960 J",
+   "7.9 × 10² J",
+   "3.9 × 10² J",
+   "2.3 × 10⁴ J"
+  ],
+  "answer_index": 1,
+  "explanation": "Only the component of the force along the displacement does work: F cos 35° = 80 × 0.819 = 65.5 N. Then W = Fscosθ = 80 × 12 × 0.819 = 786 J ≈ 7.9 × 10² J. The 960 J option uses the full 80 N and ignores the angle, which is the tempting error; the vertical component of the force does no work because the sled does not move vertically."
+ },
+ {
+  "slug": "vce-physics12-work-energy-and-power",
+  "id": "vce-physics12-d484",
+  "type": "mcq",
+  "prompt": "An electric motor lifts a 15 kg load vertically at a constant speed of 0.80 m s⁻¹. The motor is 60% efficient. What electrical power does the motor draw? (g = 9.8 m s⁻²)",
+  "options": [
+   "1.2 × 10² W",
+   "1.5 × 10² W",
+   "2.0 × 10² W",
+   "4.4 × 10² W"
+  ],
+  "answer_index": 2,
+  "explanation": "At constant speed the lifting force equals the weight, 15 × 9.8 = 147 N, so the useful power output is Fv = 147 × 0.80 = 118 W. Since the motor is 60% efficient, the electrical input power is 118/0.60 = 196 W ≈ 2.0 × 10² W. The 1.2 × 10² W option is the useful output power, not the input, and multiplying by 0.60 instead of dividing gives the misleading 4.4 × 10² W option."
+ },
+ {
+  "slug": "vce-physics12-work-energy-and-power",
+  "id": "vce-physics12-d485",
+  "type": "written",
+  "prompt": "A 0.15 kg toy rocket is launched vertically from the ground. Its motor does 24 J of work on the rocket before cutting out. Taking g = 9.8 m s⁻², and ignoring air resistance and any change in mass, calculate (a) the speed of the rocket when the motor cuts out, and (b) the maximum height the rocket reaches above the ground. (3 marks)",
+  "model_answer": "(a) All 24 J becomes kinetic energy: ½ × 0.15 × v² = 24 [1], so v² = 320 and v = 18 m s⁻¹ (17.9 m s⁻¹) [1]. (b) At the highest point all the energy is gravitational potential energy: mgh = 24, so h = 24/(0.15 × 9.8) = 16 m (16.3 m) [1].",
+  "explanation": "The work done by the motor is transferred to the rocket's kinetic energy, so the speed follows from equating 24 J to ½mv². The rocket then rises until all of its energy becomes gravitational potential energy, which gives the maximum height directly without needing the equations of motion. The same 24 J is used for both parts because energy is conserved."
+ },
+ {
+  "slug": "vce-physics12-work-energy-and-power",
+  "id": "vce-physics12-d486",
+  "type": "written",
+  "prompt": "A 60 kg student runs up a flight of stairs of vertical height 4.0 m in 5.0 s. Taking g = 9.8 m s⁻², (a) calculate the gain in gravitational potential energy, (b) calculate the useful power developed, and (c) explain why the actual power developed by the student is greater than your answer to (b). (3 marks)",
+  "model_answer": "(a) ΔE_p = mgh = 60 × 9.8 × 4.0 = 2352 J ≈ 2.4 × 10³ J [1]. (b) P = E/t = 2352/5.0 = 470 W [1]. (c) Some of the energy released by the student is transferred to kinetic energy of the body and limbs and to internal energy (heating of muscles and surroundings), so the total energy converted by the body is greater than the gravitational potential energy gained; the body is not 100% efficient [1].",
+  "explanation": "The useful energy is the gain in gravitational potential energy, and dividing it by the time gives the useful power. The actual power is larger because the student must also supply energy that ends up as kinetic energy and heat, not only as gravitational potential energy. Answering that the student 'needs more energy to move' without naming where the extra energy goes would not earn the third mark."
+ },
+ {
+  "slug": "vce-physics12-torque-and-equilibrium",
+  "id": "vce-physics12-d487",
+  "type": "mcq",
+  "prompt": "A force of 30 N is applied at the end of a 0.40 m spanner at an angle of 60° to the length of the spanner. What is the torque about the nut? (sin 60° = 0.866)",
+  "options": [
+   "12 N m",
+   "6.0 N m",
+   "1.0 N m",
+   "10.4 N m"
+  ],
+  "answer_index": 3,
+  "explanation": "Torque is τ = Fd sin θ, where θ is the angle between the force and the spanner: τ = 30 × 0.40 × 0.866 = 10.4 N m. Using the full force without the sine factor gives 12 N m, the tempting error, which would only be right if the force were perpendicular to the spanner; 6.0 N m comes from using cos 60° instead of sin 60°."
+ },
+ {
+  "slug": "vce-physics12-torque-and-equilibrium",
+  "id": "vce-physics12-d488",
+  "type": "mcq",
+  "prompt": "A uniform metre ruler of weight 2.0 N is pivoted at its centre, the 50 cm mark. A 3.0 N weight hangs from the ruler at the 20 cm mark. At which mark must a 2.0 N weight be hung to balance the ruler?",
+  "options": [
+   "95 cm",
+   "90 cm",
+   "80 cm",
+   "75 cm"
+  ],
+  "answer_index": 0,
+  "explanation": "Take moments about the pivot at 50 cm. The 3.0 N weight is 0.30 m from the pivot and gives a moment of 3.0 × 0.30 = 0.90 N m. For balance, 2.0 × d = 0.90, so d = 0.45 m on the other side of the pivot, which is the 50 + 45 = 95 cm mark. The ruler's own weight acts at the pivot and has no moment. The 80 cm option comes from forgetting to add the 50 cm pivot position to the 0.30 m lever arm."
+ },
+ {
+  "slug": "vce-physics12-torque-and-equilibrium",
+  "id": "vce-physics12-d489",
+  "type": "mcq",
+  "prompt": "A loaded wheelbarrow has a total weight of 500 N. Its centre of mass is 0.60 m horizontally from the wheel, which acts as the pivot. What upward force must be applied at the handles, 1.5 m from the wheel, to hold the wheelbarrow steady?",
+  "options": [
+   "500 N",
+   "300 N",
+   "1.3 × 10³ N",
+   "200 N"
+  ],
+  "answer_index": 3,
+  "explanation": "For the wheelbarrow to be in equilibrium, the moments about the wheel must balance: the weight gives 500 × 0.60 = 300 N m, so the upward force F at the handles must satisfy F × 1.5 = 300, giving F = 200 N. The 300 N option is the value of the moment, not the force, which is the tempting slip; the 500 N option would mean the handles carry the whole weight, which is not true because the wheel also supports part of it."
+ },
+ {
+  "slug": "vce-physics12-torque-and-equilibrium",
+  "id": "vce-physics12-d490",
+  "type": "mcq",
+  "prompt": "A light uniform beam 6.0 m long rests on two supports, one at each end, A on the left and B on the right. A 200 N load is placed on the beam 2.0 m from support A. What are the upward forces exerted by supports A and B?",
+  "options": [
+   "A: 133 N; B: 67 N",
+   "A: 67 N; B: 133 N",
+   "A: 100 N; B: 100 N",
+   "A: 200 N; B: 0 N"
+  ],
+  "answer_index": 0,
+  "explanation": "Take moments about A: the load's moment is 200 × 2.0 = 400 N m, and the upward force at B acts 6.0 m from A, so B × 6.0 = 400 gives B = 67 N. Forces must also balance vertically, so A = 200 − 67 = 133 N. Option B swaps the two forces; since the load is closer to A, A must carry the larger share, which is the quickest way to check the answer."
+ },
+ {
+  "slug": "vce-physics12-torque-and-equilibrium",
+  "id": "vce-physics12-d491",
+  "type": "mcq",
+  "prompt": "Which statement about the centre of mass of an object is correct?",
+  "options": [
+   "The centre of mass is the point where all of the object's mass is physically located.",
+   "The centre of mass is always a point inside the material of the object.",
+   "An object topples as soon as its centre of mass is above the ground, regardless of the width of its base.",
+   "The weight of an object can be taken to act through its centre of mass, and the object topples when its centre of mass moves outside the area of its base."
+  ],
+  "answer_index": 3,
+  "explanation": "For calculations the whole weight of an object can be treated as acting at its centre of mass, and an object is stable as long as the vertical line through its centre of mass falls within its base. It topples when tipping moves the centre of mass beyond the edge of the base. Option B is wrong because the centre of mass can lie outside the material, for example at the centre of a ring; option C ignores the importance of the width of the base."
+ },
+ {
+  "slug": "vce-physics12-torque-and-equilibrium",
+  "id": "vce-physics12-d492",
+  "type": "written",
+  "prompt": "A uniform plank of mass 8.0 kg and length 4.0 m rests horizontally on two supports, A at the left end and B at the right end. A 20 kg box is placed on the plank 0.50 m from A. Taking g = 9.8 m s⁻², calculate the upward force exerted by each support. (3 marks)",
+  "model_answer": "The weight of the plank is 8.0 × 9.8 = 78.4 N, acting at its centre 2.0 m from A, and the box weighs 20 × 9.8 = 196 N at 0.50 m from A. Taking moments about A: F_B × 4.0 = 196 × 0.50 + 78.4 × 2.0 = 98 + 156.8 = 254.8 N m [1], so F_B = 63.7 N ≈ 64 N [1]. Vertical forces balance, so F_A = (196 + 78.4) − 63.7 = 210.7 N ≈ 2.1 × 10² N [1].",
+  "explanation": "Taking moments about one support eliminates its unknown force and lets the other be found directly. The plank's own weight must be included and acts at its centre, 2.0 m from A, because the plank is uniform. The remaining force then follows from the condition that the upward forces equal the total downward weight."
+ },
+ {
+  "slug": "vce-physics12-torque-and-equilibrium",
+  "id": "vce-physics12-d493",
+  "type": "written",
+  "prompt": "A uniform ladder 4.0 m long and weighing 300 N rests in equilibrium with its foot on rough horizontal ground 3.0 m from a smooth vertical wall. The top of the ladder leans against the wall. (a) Explain why the force from the smooth wall on the ladder must be horizontal. (b) Taking moments about the foot of the ladder, calculate the magnitude of the force exerted by the wall. (3 marks)",
+  "model_answer": "(a) A smooth wall can exert only a normal contact force, which is perpendicular to the wall, so the force on the ladder is horizontal (outwards from the wall) [1]. (b) The top of the ladder is at height h = √(4.0² − 3.0²) = √7 = 2.65 m above the ground, and the ladder's weight acts at its centre, 1.5 m horizontally from the foot [1]. Taking moments about the foot: F_wall × 2.65 = 300 × 1.5 = 450 N m, so F_wall = 450/2.65 = 170 N [1].",
+  "explanation": "The wall force acts horizontally at the top of the ladder, so its perpendicular distance from the foot is the vertical height of the top, found using Pythagoras. The weight acts vertically through the ladder's centre, so its perpendicular distance from the foot is half the horizontal reach, 1.5 m. Equating the two moments gives the wall force, about 170 N."
+ },
+ {
+  "slug": "vce-physics12-challenge",
+  "id": "vce-physics12-d494",
+  "type": "mcq",
+  "prompt": "An electric kettle rated at 240 V and 2000 W contains 1.0 kg of water at 20 °C. Assuming no energy losses, how long does it take to heat the water to 100 °C and then boil away 0.10 kg of it? (c of water = 4180 J kg⁻¹ K⁻¹; L vaporisation = 2.26 × 10⁶ J kg⁻¹)",
+  "options": [
+   "2.8 min",
+   "1.9 min",
+   "5.4 min",
+   "4.7 min"
+  ],
+  "answer_index": 3,
+  "explanation": "Energy to heat the water: Q₁ = 1.0 × 4180 × 80 = 3.344 × 10⁵ J. Energy to vaporise 0.10 kg: Q₂ = 0.10 × 2.26 × 10⁶ = 2.26 × 10⁵ J. Total energy = 5.604 × 10⁵ J, so t = 5.604 × 10⁵/2000 = 280 s = 4.7 min. The 2.8 min option includes only the heating stage and forgets the latent heat, which is the most tempting error; 1.9 min includes only the boiling stage, and 5.4 min comes from heating the water through 100 K instead of the actual 80 K rise."
+ },
+ {
+  "slug": "vce-physics12-challenge",
+  "id": "vce-physics12-d495",
+  "type": "mcq",
+  "prompt": "A diver of mass 60 kg steps off a platform 10 m above the water surface and falls from rest. Ignoring air resistance and taking g = 9.8 m s⁻², what are her speed just as she reaches the water and her kinetic energy at that instant?",
+  "options": [
+   "9.9 m s⁻¹; 2.9 × 10³ J",
+   "14 m s⁻¹; 1.2 × 10⁴ J",
+   "196 m s⁻¹; 5.9 × 10³ J",
+   "14 m s⁻¹; 5.9 × 10³ J"
+  ],
+  "answer_index": 3,
+  "explanation": "The loss in gravitational potential energy is mgh = 60 × 9.8 × 10 = 5880 J ≈ 5.9 × 10³ J, and this becomes kinetic energy, so ½mv² = 5880 gives v = √(2 × 9.8 × 10) = 14 m s⁻¹. The 1.2 × 10⁴ J option comes from forgetting the ½ in ½mv² and using mv² = 60 × 14² = 11 760 J, and 196 m s⁻¹ comes from forgetting the square root and calculating 2gh."
+ },
+ {
+  "slug": "vce-physics12-challenge",
+  "id": "vce-physics12-d496",
+  "type": "mcq",
+  "prompt": "A 12 Ω resistor and a 4.0 Ω resistor are connected in parallel across a 6.0 V battery of negligible internal resistance. What is the total power delivered by the battery?",
+  "options": [
+   "1.5 W",
+   "3.0 W",
+   "27 W",
+   "12 W"
+  ],
+  "answer_index": 3,
+  "explanation": "The parallel combination has resistance (12 × 4.0)/(12 + 4.0) = 3.0 Ω, so the total power is P = V²/R = 6.0²/3.0 = 12 W. Checking by branch: the 12 Ω resistor takes 6.0/12 = 0.50 A and 3.0 W, and the 4.0 Ω resistor takes 1.5 A and 9.0 W, which adds to 12 W. The 3.0 W option is the power in the 12 Ω branch only, not the total."
+ },
+ {
+  "slug": "vce-physics12-challenge",
+  "id": "vce-physics12-d497",
+  "type": "mcq",
+  "prompt": "A freshly prepared radioactive sample has an activity of 3.2 MBq. The half-life of the isotope is 12 hours. How long does it take for the activity to fall to 0.10 MBq?",
+  "options": [
+   "48 h",
+   "72 h",
+   "96 h",
+   "60 h"
+  ],
+  "answer_index": 3,
+  "explanation": "The activity must fall by a factor of 3.2/0.10 = 32 = 2⁵, so five half-lives are needed: 5 × 12 = 60 h. The 48 h option corresponds to four half-lives (a factor of 16), which would leave 0.20 MBq, not 0.10 MBq, and 72 h corresponds to six half-lives."
+ },
+ {
+  "slug": "vce-physics12-challenge",
+  "id": "vce-physics12-d498",
+  "type": "mcq",
+  "prompt": "A 12 V battery of negligible internal resistance is connected to a 3.0 Ω resistor in series with a parallel pair of 6.0 Ω and 4.0 Ω resistors. What is the power dissipated in the 3.0 Ω resistor?",
+  "options": [
+   "6.0 W",
+   "26.7 W",
+   "48 W",
+   "14.8 W"
+  ],
+  "answer_index": 3,
+  "explanation": "The parallel pair has resistance (6.0 × 4.0)/(6.0 + 4.0) = 2.4 Ω, so the total resistance is 3.0 + 2.4 = 5.4 Ω. The current is I = 12/5.4 = 2.22 A, and the power in the 3.0 Ω resistor is P = I²R = 2.22² × 3.0 = 14.8 W. The 6.0 W option comes from assuming the 3.0 Ω resistor takes half the supply voltage, which ignores the 2.4 Ω of the parallel section, and 48 W comes from incorrectly giving the 3.0 Ω resistor the full 12 V (12²/3.0)."
+ },
+ {
+  "slug": "vce-physics12-challenge",
+  "id": "vce-physics12-d499",
+  "type": "written",
+  "prompt": "A 2000 kg car accelerates uniformly from rest to 20 m s⁻¹ in 8.0 s against a constant total resistive force of 600 N. (a) Calculate the acceleration of the car. (b) Calculate the net force on the car. (c) Calculate the driving force produced by the engine. (d) Calculate the average useful power developed by the engine during this 8.0 s. (4 marks)",
+  "model_answer": "(a) a = (v − u)/t = 20/8.0 = 2.5 m s⁻² [1]. (b) F_net = ma = 2000 × 2.5 = 5000 N [1]. (c) The driving force must overcome both the resistive force and provide the net force: F_drive = 5000 + 600 = 5600 N [1]. (d) Distance travelled s = ½at² = ½ × 2.5 × 8.0² = 80 m, so work done by the engine = 5600 × 80 = 4.48 × 10⁵ J, and average power = 4.48 × 10⁵/8.0 = 5.6 × 10⁴ W = 56 kW [1].",
+  "explanation": "The acceleration comes from the definition of uniform acceleration, and Newton's second law gives the net force needed. The engine must also overcome the 600 N resistive force, so the driving force is larger than the net force. The average power is the total work done by the engine divided by the time, using the distance travelled during the acceleration."
+ },
+ {
+  "slug": "vce-physics12-challenge",
+  "id": "vce-physics12-d500",
+  "type": "written",
+  "prompt": "A 6.0 V battery of negligible internal resistance is connected in series with a 4.0 Ω resistor and a filament lamp, and the current is 0.60 A. (a) Show that the resistance of the lamp is 6.0 Ω. (b) Explain why the resistance of the lamp would be greater if the current were larger. (c) The 4.0 Ω resistor and the lamp (resistance 6.0 Ω) are now connected in parallel across the same 6.0 V battery. Calculate the total current drawn from the battery and the total power delivered. (4 marks)",
+  "model_answer": "(a) Total resistance = V/I = 6.0/0.60 = 10 Ω, so the lamp's resistance = 10 − 4.0 = 6.0 Ω [1]. (b) A larger current heats the filament to a higher temperature; the metal ions vibrate more strongly and collide more frequently with the conduction electrons, so the resistance increases [1]. (c) In parallel, the resistor carries 6.0/4.0 = 1.5 A and the lamp carries 6.0/6.0 = 1.0 A, so the total current is 2.5 A [1]. Total power = VI = 6.0 × 2.5 = 15 W [1].",
+  "explanation": "In series the same current passes through both components, so the lamp's resistance is found by subtracting the resistor's resistance from the total. A filament lamp is non-ohmic because its resistance increases as it heats up. In parallel both components have the full 6.0 V across them, so their currents are calculated separately and then added."
+ }
+]

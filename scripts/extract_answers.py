@@ -19,6 +19,13 @@ Tolerance (tol), by how the model answer is written:
   * fraction a/b               -> tol 1e-9 if it terminates as a decimal, else 5e-4
   * percentages are stored as the number (93.3) with unit "%".
 Integers hedged with about/approximately are excluded (rounding unknown).
+
+Algebraic answers (subjects in EXPR_SUBJECTS only): a written question that asks for exactly one expression
+(differentiate, find an antiderivative or indefinite integral, find f(x) from f'(x), find the equation of a line or
+tangent, find the rule for an inverse) and whose model answer ends in one expression in x gets
+{"expr": "<that expression>"}, plus "anti": true for an antiderivative (any constant accepted). The site marks it by
+evaluating both expressions at sample points. Questions that ask for a particular form (factorised, simplified,
+exact...) or for more than one thing are excluded, since an equivalent but unfactorised answer would be accepted.
 """
 import json, math, os, random, re, sys
 from collections import Counter, defaultdict
@@ -169,6 +176,48 @@ def extract(prompt, answer):
     return item, None
 
 
+EXPR_SUBJECTS = {'methods', 'vce-methods12', 'vce-spec12'}
+EXPR_ASK = re.compile(r'^(?:Differentiate\b|Find (?:an antiderivative of|∫)|For [^.]*?, find ∫|Given f′\(x\) = [^.]*?, find f\(x\)'
+                      r'|Find the equation of the (?:tangent|normal|straight line|line)\b|Find the rule for f⁻¹|Find f⁻¹\(x\))')
+EXPR_BAD_Q = re.compile(r',\s*and\b|\band (?:find|state|hence|its|the x|fully|show|give|evaluate|determine)\b|hence|state|factoris|form\b|first principles|show|explain|\(a\)|simplif|exact|\\\(|values?\b|at x = .*find dy/dx|evaluate', re.I)
+EXPR_LHS = r'(?:dy/dx|d/dx\s*\([^)]*\)|f′\(x\)|f\(x\)|g\(x\)|y|f⁻¹\(x\)|∫[^=]*?d[x])'
+EXPR_CHARS = re.compile(r'^(?:[0-9x+\-−×·/^()\[\]√π ²³⁴⁵⁶⁷⁸⁹⁰¹⁻.½e]|sin|cos|tan|log_\{e\}|log_e|ln)+$')
+
+
+def extract_expr(prompt, answer):
+    """Return ({'expr': ..., 'anti'?: True}, None) or (None, reason)."""
+    q = prompt.strip()
+    if not EXPR_ASK.search(q):
+        return None, 'question_not_single_expression'
+    if EXPR_BAD_Q.search(q) or (q.count('∫') > 1):
+        return None, 'question_multi_or_form'
+    if re.search(r'∫\S*[₀-₉ᵃ-ᶻ^]', q) or re.search(r'∫_', q):
+        return None, 'definite_integral'
+    a = re.sub(r'\s*\[\d\]|\s*\(\d marks?\)', '', answer).strip().rstrip('.').strip()
+    a = re.sub(r'\s*\(any constant may be added\)$', ' + c', a)
+    if '\\' in a:
+        return None, 'latex'
+    last = re.split(r';|\. |, so |\bso\b|\bgiving\b|\bhence\b|\bis\b|\bget\b', a)[-1].strip()
+    last = re.sub(r'^Tangent:\s*', '', last)
+    pieces = [x.strip() for x in last.split('=')]
+    if len(pieces) > 1 and not re.fullmatch(EXPR_LHS, pieces[0]) and not re.fullmatch(EXPR_LHS, pieces[-2]):
+        return None, 'answer_not_single_expression'
+    e = pieces[-1]
+    anti = bool(re.search(r'antiderivative|∫', q))
+    if anti:
+        if not re.search(r'\+\s*c$', e):
+            return None, 'answer_not_single_expression'
+        e = re.sub(r'\s*\+\s*c$', '', e)
+    if not e or not EXPR_CHARS.match(e) or 'x' not in e and not anti:
+        return None, 'answer_not_single_expression'
+    if e.count('(') != e.count(')'):
+        return None, 'answer_not_single_expression'
+    item = {'expr': e}
+    if anti:
+        item['anti'] = True
+    return item, None
+
+
 def load():
     import helix_data
     return helix_data.read_data()
@@ -204,6 +253,9 @@ def main():
     for subj, key, prompt, ans in candidates(d):
         info[subj]['candidates'] += 1
         item, reason = extract(prompt, ans)
+        if not item and subj in EXPR_SUBJECTS and '#' not in key:
+            item, r2 = extract_expr(prompt, ans)
+            reason = reason if not item and r2 == 'question_not_single_expression' else r2
         if item:
             out[key] = item
             meta[key] = (prompt, ans)
