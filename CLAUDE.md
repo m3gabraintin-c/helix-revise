@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Helix Revise is a free VCE (and GCSE Biology) revision site: one static page, `index.html`, that fetches its questions from `data/`. No framework, no bundler, no server, no build step. Student progress lives only in the browser's `localStorage`. It is hosted on GitHub Pages from `main`.
+Helix Revise is a free VCE revision site: one static page, `index.html`, that fetches its questions from `data/`. No framework, no bundler, no server, no build step. Student progress lives only in the browser's `localStorage`. It is hosted on GitHub Pages from `main`.
 
 `README.md` is the full reference for how every feature behaves. Read the section for the feature you're changing before you change it, and update that section in the same PR when behaviour changes.
 
@@ -87,7 +87,7 @@ A smoke failure with "uncaught errors" usually means a view threw while renderin
 
 Rules for the data, enforced by `verify.py` and `validate_data.py` where they can be:
 
-- MCQ is `[id, 0, prompt, options, answerIndex, explanation, higherOnly]`; written is `[id, 1, prompt, answer, explanation, higherOnly]`; multi-part is an object (format in README, "Contributing").
+- MCQ is `[id, 0, prompt, options, answerIndex, explanation]`; written is `[id, 1, prompt, answer, explanation]`; multi-part is an object (format in README, "Contributing").
 - Every new question needs a `T` entry in its subject file; every new subtopic needs an `M` entry in the catalogue. `N`, `X`, `P` and `D` are derived by `helix_data.write_data`; don't hand-edit them.
 - A part's step marks add up to its `marks`. Challenge question ids go in `C`. New questions go before a subtopic's `-cN` challenge item.
 - LaTeX goes in `\( \)` or `\[ \]`, with every backslash doubled in JSON. `$` is money, never a maths delimiter.
