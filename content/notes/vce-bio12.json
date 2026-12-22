@@ -1,0 +1,659 @@
+{
+ "vce-bio12-cell-theory-and-cell-size": {
+  "points": [
+   "Cell theory: all living things are made of one or more cells, the cell is the basic unit of life, and all cells arise from pre-existing cells.",
+   "Cells are small, mostly 10–100 µm across (a typical animal cell is 10–30 µm), because a small size gives a large surface-area-to-volume ratio for exchanging materials.",
+   "For a cube of side \\(L\\), surface area is \\(6L^2\\) and volume is \\(L^3\\), so the surface-area-to-volume ratio is \\(6/L\\); doubling the side halves the ratio.",
+   "As a cell gets bigger, its volume grows faster than its surface area, so it has less membrane per unit of volume to take in nutrients and remove wastes, and diffusion to the centre gets slower.",
+   "The light microscope allowed cells to be seen and led to cell theory; an eyepiece graticule is calibrated with a stage micrometer to measure cell size."
+  ],
+  "example": {
+   "question": "Two cube-shaped cells have sides of 10 µm and 20 µm. Calculate the surface-area-to-volume ratio of each and explain what the difference means for the larger cell.",
+   "steps": [
+    "For the 10 µm cell: surface area = \\(6 \\times 10^2 = 600\\) µm² and volume = \\(10^3 = 1000\\) µm³, so SA:V = 600 ÷ 1000 = 0.6 µm⁻¹.",
+    "For the 20 µm cell: surface area = \\(6 \\times 20^2 = 2400\\) µm² and volume = \\(20^3 = 8000\\) µm³, so SA:V = 2400 ÷ 8000 = 0.3 µm⁻¹.",
+    "Doubling the side halved the ratio, so each unit of volume in the 20 µm cell has only half as much membrane surface to exchange materials through."
+   ],
+   "answer": "10 µm cell: SA:V = 0.6 µm⁻¹. 20 µm cell: SA:V = 0.3 µm⁻¹. The larger cell has half the surface area per unit of volume, so oxygen, nutrients and wastes are exchanged relatively more slowly and it may need to divide or change shape to keep up."
+  },
+  "watch": "Computing surface area or volume wrongly for a cube (it is \\(6L^2\\) and \\(L^3\\), not \\(L^2\\) and \\(L^3\\)), and writing the ratio the wrong way up. The ratio is surface area divided by volume and falls as the cell gets bigger."
+ },
+ "vce-bio12-prokaryotic-and-eukaryotic-cells": {
+  "points": [
+   "Prokaryotic cells (bacteria and archaea) have no membrane-bound nucleus or membrane-bound organelles; their DNA is a circular chromosome in the nucleoid, with small circular plasmids, 70S ribosomes, a cell membrane and usually a cell wall and a capsule.",
+   "Eukaryotic cells (protists, fungi, plants and animals) have a nucleus with a nuclear envelope and membrane-bound organelles such as mitochondria, endoplasmic reticulum and Golgi apparatus, with 80S ribosomes in the cytosol.",
+   "All cells share a plasma membrane, cytoplasm, ribosomes and DNA, which is evidence that all life has a common origin.",
+   "Bacterial cell walls are made of peptidoglycan, plant cell walls of cellulose and fungal cell walls of chitin; animal cells have no cell wall.",
+   "Typical prokaryotes are 1–5 µm and eukaryotes 10–100 µm; cyanobacteria are photosynthetic prokaryotes, and yeasts are single-celled eukaryotes."
+  ],
+  "example": {
+   "question": "State one structure found in both prokaryotic and eukaryotic cells, and two structures found only in eukaryotic cells. Explain how a large central vacuole helps a plant cell stay firm.",
+   "steps": [
+    "Both cell types have ribosomes (and a plasma membrane, cytoplasm and DNA); prokaryotes have smaller 70S ribosomes and eukaryotes have 80S ribosomes.",
+    "Structures found only in eukaryotes include the nucleus with its nuclear envelope, mitochondria, the Golgi apparatus and the endoplasmic reticulum.",
+    "The plant vacuole takes up water and pushes outwards, creating turgor pressure; this presses the plasma membrane against the cellulose cell wall, which resists stretching and keeps the cell firm."
+   ],
+   "answer": "Shared structure: ribosomes. Eukaryote-only structures: any two of nucleus/nuclear envelope, mitochondria, Golgi apparatus, endoplasmic reticulum. The vacuole stores water and creates turgor pressure, pushing against the cell wall and keeping the cell firm."
+  },
+  "watch": "Saying prokaryotes have no ribosomes or that bacteria have a nucleus. Prokaryotes do have ribosomes; what they lack is a membrane-bound nucleus and membrane-bound organelles."
+ },
+ "vce-bio12-organelles-and-their-functions": {
+  "points": [
+   "The nucleus contains the chromosomes (DNA) and controls cell activities; genes are transcribed into mRNA, which leaves through nuclear pores so ribosomes can make proteins. The nucleolus makes ribosomal subunits.",
+   "Ribosomes are the site of protein synthesis; rough endoplasmic reticulum folds and transports proteins, and smooth endoplasmic reticulum makes lipids and stores calcium in muscle cells.",
+   "Mitochondria are the site of the Krebs cycle and electron transport chain, producing most of the cell's ATP by aerobic respiration; chloroplasts carry out photosynthesis in plant cells.",
+   "The Golgi apparatus modifies, sorts and packages proteins into vesicles for secretion; lysosomes contain hydrolytic enzymes that digest ingested material and worn-out organelles.",
+   "Plant cells: the large central vacuole stores cell sap and gives turgor; the cellulose cell wall gives shape and protection; chloroplasts contain chlorophyll for photosynthesis."
+  ],
+  "example": {
+   "question": "A white blood cell engulfs a bacterium and its vesicle fuses with an organelle containing digestive enzymes. Name the organelle. Then state the function of the nucleolus.",
+   "steps": [
+    "The enzyme-containing organelle that fuses with the engulfed vesicle is a lysosome; its hydrolytic enzymes digest the bacterium.",
+    "The nucleolus is found inside the nucleus.",
+    "Its function is to produce ribosomal subunits, including the synthesis of ribosomal RNA (rRNA)."
+   ],
+   "answer": "Lysosome. The nucleolus makes ribosomal subunits (rRNA and proteins), which form the ribosomes."
+  },
+  "watch": "Mixing up the Golgi apparatus and lysosomes, or the nucleolus and the nucleus. The Golgi modifies and packages proteins; lysosomes digest. The nucleolus makes ribosomal subunits; the nucleus holds the DNA and controls the cell."
+ },
+ "vce-bio12-plasma-membrane-structure": {
+  "points": [
+   "The plasma membrane has a phospholipid bilayer: hydrophilic phosphate heads face outwards to the watery fluids, and hydrophobic fatty-acid tails point inwards, forming a barrier to water-soluble substances.",
+   "In the fluid mosaic model, 'fluid' means the phospholipids and proteins can move sideways, and 'mosaic' means the proteins are scattered through the bilayer.",
+   "Membrane proteins include channel proteins (water-filled pores for ions and water), carrier proteins (bind a specific substance and change shape), receptor proteins, enzymes, and glycoproteins for cell recognition and adhesion.",
+   "Cholesterol sits between the phospholipid tails and keeps the membrane stable and flexible over a range of temperatures.",
+   "Some proteins have carbohydrate chains on the outer surface (glycoproteins and glycolipids) for cell recognition and signalling; the two sides of the membrane are not identical."
+  ],
+  "example": {
+   "question": "State two functions of membrane proteins, and explain how a carrier protein differs from a channel protein.",
+   "steps": [
+    "Membrane proteins can act as transport proteins (channels and carriers), receptors for hormones and other signalling molecules, enzymes, and recognition or attachment points (glycoproteins).",
+    "A channel protein forms a continuous water-filled pore through the membrane, so certain ions or water can pass through it.",
+    "A carrier protein binds a specific substance on one side, then changes shape to move it to the other side; some carriers use ATP, and the process can be saturated when all carriers are occupied."
+   ],
+   "answer": "Any two of: transport, receptor for signalling molecules, enzyme activity, cell recognition or adhesion. A channel protein forms a pore, while a carrier protein binds a specific solute and changes shape to move it across."
+  },
+  "watch": "Describing the membrane as a rigid wall or putting the fatty-acid tails on the outside. The heads face the water on both surfaces and the tails face inwards, and the membrane is fluid, not rigid."
+ },
+ "vce-bio12-passive-transport-across-membranes": {
+  "points": [
+   "Passive transport moves substances down their concentration gradient (from higher to lower concentration) and needs no ATP.",
+   "Simple diffusion lets small, uncharged, fat-soluble molecules (e.g. O₂, CO₂) pass directly through the phospholipid bilayer.",
+   "Facilitated diffusion is passive but uses channel proteins (e.g. for water and ions) or carrier proteins (e.g. GLUT carriers for glucose); it can become saturated when all the proteins are in use.",
+   "Osmosis is the diffusion of water through a partially permeable membrane from a region of higher water concentration (lower solute concentration) to a region of lower water concentration (higher solute concentration).",
+   "The diffusion rate increases with a steeper concentration gradient, higher temperature, a shorter diffusion distance and a larger surface area; it roughly halves if the distance doubles."
+  ],
+  "example": {
+   "question": "A dialysis bag made of partially permeable tubing contains a glucose solution and a starch solution and is placed in distilled water. Predict which substances are found in the water outside the bag after 30 minutes, and explain why glucose enters body cells by facilitated diffusion rather than simple diffusion.",
+   "steps": [
+    "The pores of the tubing let small molecules through but not large ones, so glucose molecules (small) diffuse out of the bag into the distilled water, down their concentration gradient.",
+    "Starch molecules are very large polymers and cannot pass through the pores, so starch stays inside the bag.",
+    "Glucose is a relatively large, polar molecule that cannot pass through the hydrophobic core of the phospholipid bilayer, so it needs carrier (GLUT) proteins to move down its concentration gradient."
+   ],
+   "answer": "Glucose only is found outside the bag (starch is too large to pass through). Glucose enters cells by facilitated diffusion because it is polar and too large for simple diffusion, so it needs specific carrier proteins; no ATP is used."
+  },
+  "watch": "Saying facilitated diffusion uses ATP or moves substances against the gradient. It is still passive and down the gradient; only the need for a transport protein makes it different from simple diffusion."
+ },
+ "vce-bio12-active-transport-endocytosis-and-exocytosis": {
+  "points": [
+   "Active transport moves substances against their concentration gradient through carrier proteins (pumps) and requires energy from ATP.",
+   "The sodium–potassium pump uses one ATP per cycle to move 3 Na⁺ out of the cell and 2 K⁺ in, both against their concentration gradients; this helps maintain the resting membrane potential.",
+   "Endocytosis is bulk transport into the cell: the plasma membrane folds inwards around material and pinches off to form a vesicle. Phagocytosis takes in solid particles, pinocytosis takes in liquid.",
+   "Exocytosis is bulk transport out of the cell: vesicles from the Golgi apparatus fuse with the plasma membrane and release their contents, such as hormones, digestive enzymes or neurotransmitters.",
+   "Both endocytosis and exocytosis need ATP, because they involve the movement and fusion of membranes."
+  ],
+  "example": {
+   "question": "A cell's sodium–potassium pumps move 300 Na⁺ ions out of the cell. Assuming one ATP is hydrolysed per cycle and each cycle moves 3 Na⁺ out, how many ATP molecules are used, and how many K⁺ ions are moved into the cell?",
+   "steps": [
+    "Each pump cycle moves 3 Na⁺ out, so the number of cycles is 300 ÷ 3 = 100.",
+    "Each cycle hydrolyses one ATP, so 100 ATP molecules are used.",
+    "Each cycle also moves 2 K⁺ in, so 100 × 2 = 200 K⁺ ions are moved into the cell."
+   ],
+   "answer": "100 ATP molecules are hydrolysed, and 200 K⁺ ions are moved into the cell."
+  },
+  "watch": "Using one ATP per ion (300 ATP) or dividing by 2 for the K⁺ count. Work out the number of cycles first (ions ÷ 3), then apply the 3 Na⁺ out : 2 K⁺ in : 1 ATP ratio of each cycle."
+ },
+ "vce-bio12-binary-fission": {
+  "points": [
+   "Binary fission is asexual reproduction in prokaryotes such as bacteria: the circular chromosome replicates, the two copies attach to the cell membrane, the cell grows and the membrane and wall pinch inwards at the middle to form a septum, giving two identical daughter cells.",
+   "It is fast: each round of division doubles the number of cells, so after \\(n\\) generations the number of cells is the starting number multiplied by \\(2^n\\).",
+   "Genetic variation in bacteria comes from mutation and from transfer of DNA between cells, such as plasmid exchange (conjugation), transformation and transduction; bacteria do not undergo meiosis or fertilisation.",
+   "Exponential growth cannot continue forever: nutrients run out, wastes accumulate, space and oxygen become limited, so the population eventually levels off.",
+   "Binary fission differs from mitosis: prokaryotes have one circular chromosome (no nucleus or spindle), and the septum forms by the membrane and cell wall growing inwards."
+  ],
+  "example": {
+   "question": "Escherichia coli has a generation time of 30 minutes. Calculate the number of cells present after 4 hours starting from 10 cells, and suggest one reason why real populations do not continue to grow at this rate.",
+   "steps": [
+    "Change 4 hours to minutes: 4 × 60 = 240 minutes.",
+    "Number of generations = 240 ÷ 30 = 8.",
+    "Each generation doubles the number of cells, so after 8 generations there are \\(10 \\times 2^8 = 10 \\times 256 = 2560\\) cells.",
+    "In a real culture or body, growth slows because nutrients are used up, wastes build up and space becomes limited."
+   ],
+   "answer": "2560 cells. Real populations stop growing at this rate because nutrients run out, toxic wastes accumulate and space or oxygen becomes limiting."
+  },
+  "watch": "Multiplying by 2 eight times and calling that 2560 without the start, or using generations = 240 ÷ 30 wrongly. Number of cells = starting number × \\(2^n\\), where \\(n\\) = time ÷ generation time."
+ },
+ "vce-bio12-the-eukaryotic-cell-cycle-and-mitosis": {
+  "points": [
+   "The cell cycle has interphase (G1 growth, S phase DNA replication, G2 growth and preparation) and the M phase (mitosis and cytokinesis); the cycle has checkpoints at G1, G2 and M.",
+   "In mitosis, one diploid cell divides to give two genetically identical diploid daughter cells, keeping the chromosome number constant; it is used for growth, repair and replacement of cells.",
+   "Mitosis stages: prophase (chromosomes condense, spindle forms, nuclear envelope breaks down), metaphase (chromosomes line up at the equator), anaphase (sister chromatids separate and move to the poles), telophase (nuclei re-form) and cytokinesis (cytoplasm divides).",
+   "Cyclins bind to cyclin-dependent kinases (CDKs) and regulate progress through the cell cycle; their levels rise and fall through the cycle.",
+   "In animal cells, cytokinesis forms a cleavage furrow by a contractile ring of actin filaments; in plant cells a cell plate forms between the two nuclei. Cytokinesis follows mitosis in time, but is not part of mitosis itself."
+  ],
+  "example": {
+   "question": "A cell has 46 chromosomes. Name the phase in which DNA is replicated, state what happens in metaphase and anaphase, and give the chromosome number of each daughter cell after mitosis and cytokinesis.",
+   "steps": [
+    "DNA replication occurs in the S phase of interphase, so each chromosome is now made of two sister chromatids joined at a centromere; the chromosome number is still 46.",
+    "In metaphase the chromosomes line up at the equator (metaphase plate) and attach to spindle fibres at their centromeres.",
+    "In anaphase the sister chromatids separate and are pulled to opposite poles, so each pole receives 46 single-chromatid chromosomes.",
+    "After telophase and cytokinesis the cell has divided into two cells, each with 46 chromosomes and the same DNA as the parent cell."
+   ],
+   "answer": "DNA is replicated in S phase. Metaphase: chromosomes line up at the equator; anaphase: sister chromatids separate and move to the poles. Each daughter cell has 46 chromosomes."
+  },
+  "watch": "Saying anaphase separates homologous chromosomes or that mitosis gives haploid cells. In mitosis, anaphase separates sister chromatids, and the two daughter cells are diploid and genetically identical."
+ },
+ "vce-bio12-apoptosis-and-cancer": {
+  "points": [
+   "Apoptosis is programmed cell death, a controlled sequence in which the cell shrinks, its DNA fragments and the membrane blebs; cell fragments are packaged into bodies that are engulfed and removed by other cells, without inflammation.",
+   "Necrosis is cell death caused by injury or damage; cells swell and burst and trigger inflammation.",
+   "Apoptosis is useful: it removes cells between developing fingers and toes, extra or damaged cells and cells with damaged DNA; a balance between mitosis and apoptosis keeps tissue size constant in an adult.",
+   "Cancer results from mutations in genes that control the cell cycle (proto-oncogenes and tumour-suppressor genes): cells divide uncontrollably, may invade tissues and avoid apoptosis.",
+   "A mutagen (e.g. UV light, some chemicals) raises the rate of change in the base sequence of DNA; a carcinogen is an agent that increases the risk of cancer. Benign tumours stay in one place; malignant tumours invade tissue and can spread (metastasis)."
+  ],
+  "example": {
+   "question": "Explain why a balance between mitosis and apoptosis is important in an adult organism, and why a benign tumour is usually less dangerous than a malignant tumour.",
+   "steps": [
+    "Mitosis adds new cells to replace old, worn-out or damaged ones, while apoptosis removes cells that are old, damaged or no longer needed.",
+    "If apoptosis is too low, cells accumulate, which can lead to cancer; if it is too high, tissue is lost, as in some degenerative diseases, so a balance keeps tissue size constant.",
+    "A benign tumour is usually enclosed and stays in one place, so it does not invade nearby tissue and cannot spread to other organs (it can still be dangerous if it presses on important structures).",
+    "A malignant tumour invades surrounding tissue and cells can travel in blood or lymph to form new tumours elsewhere, disrupting organ function."
+   ],
+   "answer": "Mitosis replaces cells and apoptosis removes cells, so their balance keeps tissue size constant; too little apoptosis lets abnormal cells build up, too much causes tissue loss. A benign tumour stays in one place and does not invade or spread, while a malignant tumour invades tissue and can spread (metastasis)."
+  },
+  "watch": "Calling all cell death apoptosis. Death from injury is necrosis, which causes inflammation; apoptosis is controlled, programmed and does not cause inflammation."
+ },
+ "vce-bio12-stem-cells-and-specialisation": {
+  "points": [
+   "Stem cells are unspecialised cells that can divide to make more stem cells (self-renew) and can differentiate into other cell types.",
+   "Totipotent cells (e.g. the zygote) can form every cell type, including the placenta; pluripotent cells (embryonic stem cells) can form all cell types of the body but not the placenta; multipotent cells (e.g. bone marrow stem cells) form a limited range of related cells; unipotent cells form one type.",
+   "Specialisation happens because cells switch on only some genes, so each cell type makes only the proteins needed for its job and develops a structure suited to its function.",
+   "Examples: red blood cells have no nucleus or most organelles, are full of haemoglobin and are biconcave discs for a high SA:V and easy diffusion of O₂; sperm cells have a tail for swimming, many mitochondria and an acrosome of enzymes; skeletal muscle fibres are long, multinucleated cells.",
+   "Stem cells are used to treat conditions such as leukaemia by bone marrow or cord blood transplants, and are studied for repairing damaged tissues."
+  ],
+  "example": {
+   "question": "Classify a zygote, an embryonic stem cell and a bone marrow stem cell as totipotent, pluripotent or multipotent. Then explain how a red blood cell is specialised for its function.",
+   "steps": [
+    "A zygote can form every cell type including the placenta, so it is totipotent.",
+    "Embryonic stem cells can form all the cell types of the body but not the placenta, so they are pluripotent.",
+    "Bone marrow stem cells form blood cells and related cells only, so they are multipotent.",
+    "A red blood cell carries oxygen. It has no nucleus and few organelles, leaving more room for haemoglobin, and its biconcave disc shape gives a large surface area to volume ratio for rapid exchange of oxygen and makes it flexible enough to squeeze through narrow capillaries."
+   ],
+   "answer": "Zygote: totipotent. Embryonic stem cell: pluripotent. Bone marrow stem cell: multipotent. A red blood cell is specialised by having no nucleus and little other organelles, so it can hold more haemoglobin, and a biconcave disc shape that gives a high surface-area-to-volume ratio for exchanging oxygen and keeps it flexible in capillaries."
+  },
+  "watch": "Swapping pluripotent and totipotent. Only totipotent cells can make the placenta; pluripotent embryonic stem cells make all body cell types but not the placenta."
+ },
+ "vce-bio12-plant-transport-systems": {
+  "points": [
+   "Xylem transports water and dissolved mineral ions upwards from the roots to the leaves; it is made of dead, hollow, lignified vessels and tracheids joined end to end, with pits that let water move sideways.",
+   "Phloem transports sugars (mainly sucrose) and amino acids both up and down the plant from sources (leaves) to sinks (roots, fruits and growing tips); it is made of living sieve tube elements with sieve plates, helped by companion cells.",
+   "Transpiration is the loss of water vapour from the aerial parts of a plant, mostly through the stomata in the leaves; it pulls a continuous column of water up the xylem (the transpiration stream).",
+   "Water moves up the xylem because of cohesion between water molecules and adhesion to the xylem walls; the transpiration rate rises with more light, warmth, wind and dry air.",
+   "Companion cells load sugars into the sieve tubes by active transport, using ATP from their many mitochondria; water then follows by osmosis."
+  ],
+  "example": {
+   "question": "Compare the structure and function of xylem and phloem.",
+   "steps": [
+    "Xylem is made of dead, hollow vessels with lignified walls and pits; phloem is made of living sieve tube elements with sieve plates, supported by companion cells.",
+    "Xylem transports water and dissolved mineral ions from the roots to the leaves (upwards), driven mainly by the transpiration stream.",
+    "Phloem transports sugars (sucrose) and amino acids from sources to sinks, in both directions, with sugars loaded by active transport in companion cells.",
+    "Both are tissues that form transport systems running through the plant, and both move substances along tubes formed from cells joined end to end."
+   ],
+   "answer": "Xylem: dead, hollow, lignified vessels with pits; transports water and minerals from roots to leaves, upward. Phloem: living sieve tube elements with sieve plates and companion cells; transports sugars (sucrose) and amino acids from sources to sinks, in both directions."
+  },
+  "watch": "Saying xylem is living or that phloem only moves sugars downwards. Xylem vessels are dead at maturity and carry water upward; phloem elements are living and carry sugars in both directions."
+ },
+ "vce-bio12-digestive-system": {
+  "points": [
+   "Digestion breaks large food molecules into small, soluble ones that can be absorbed: physical digestion (teeth, stomach churning and emulsifying by bile) and chemical digestion (hydrolysis by enzymes).",
+   "Enzymes are specific: the shape of the active site is complementary to its substrate. Amylase breaks starch into maltose, maltase breaks maltose into glucose, proteases (pepsin, trypsin, peptidases) break proteins into amino acids, and lipase breaks fats into fatty acids and glycerol.",
+   "Most chemical digestion is completed and most nutrients are absorbed in the small intestine, helped by pancreatic enzymes and bile, which emulsifies fats.",
+   "Villi and microvilli give the small intestine a large surface area, and each villus has a thin wall with capillaries and a lacteal for absorbing nutrients into the blood and lymph.",
+   "The stomach begins protein digestion with pepsin in acidic conditions; the large intestine absorbs water and some ions; the liver makes bile and processes absorbed nutrients."
+  ],
+  "example": {
+   "question": "Maltase breaks maltose into glucose but does not digest starch. Explain why. Then explain why a person whose small intestinal villi are damaged and flattened absorbs fewer nutrients.",
+   "steps": [
+    "Enzymes are specific: the active site of maltase has a shape complementary to the maltose molecule, not the much larger starch molecule, so starch does not fit and is not broken down by maltase.",
+    "Starch is first broken into maltose by amylase, and then maltase breaks the maltose into glucose.",
+    "Flattened villi greatly reduce the surface area of the small intestine, so fewer nutrient molecules such as glucose, amino acids, iron and vitamins are absorbed.",
+    "This can lead to malnutrition, weight loss and tiredness even if the person is eating enough food."
+   ],
+   "answer": "Maltase's active site is complementary to maltose, not to the much larger starch molecule, so only maltose fits. Flattened villi reduce the surface area for absorption, so less glucose, amino acids and other nutrients are absorbed, which can cause malnutrition and weight loss."
+  },
+  "watch": "Saying bile digests fat. Bile emulsifies fat into small droplets (physical digestion); lipase carries out the chemical digestion. Also remember amylase gives maltose, not glucose."
+ },
+ "vce-bio12-endocrine-and-excretory-systems": {
+  "points": [
+   "Endocrine glands are ductless and secrete hormones into the blood; hormones travel in the bloodstream and act only on target cells with matching receptors.",
+   "The pancreas is both exocrine (enzymes passed through ducts to the small intestine) and endocrine: beta cells of the islets of Langerhans secrete insulin, and alpha cells secrete glucagon.",
+   "Ultrafiltration in the kidney: high blood pressure in the glomerulus forces water and small solutes (glucose, urea, ions) into Bowman's capsule; blood cells and large proteins are too big to pass through.",
+   "Selective reabsorption in the proximal tubule returns all the glucose and some ions and water to the blood; the loop of Henle sets up a concentration gradient, and the collecting duct reabsorbs water under the control of ADH.",
+   "The remaining fluid leaves as urine, which carries urea and excess salts and water to the bladder; the liver deaminates excess amino acids to make urea."
+  ],
+  "example": {
+   "question": "Explain why a person with type 1 diabetes must inject insulin rather than swallow it as a tablet. In your answer, state which cells normally make insulin and what stimulates them to release it.",
+   "steps": [
+    "Beta cells of the islets of Langerhans in the pancreas make insulin and release it when blood glucose rises, for example after a meal (they sense a rise in glucose concentration).",
+    "In type 1 diabetes, the beta cells are destroyed, usually by the immune system, so the body makes little or no insulin.",
+    "Insulin is a protein hormone, so if it is swallowed it is digested by enzymes in the stomach and small intestine, losing its function before it can be absorbed.",
+    "Injection delivers intact insulin directly into the blood, where it can reach its target cells in the liver, muscle and fat."
+   ],
+   "answer": "Beta cells of the islets of Langerhans in the pancreas make insulin and release it when blood glucose rises. Insulin is a protein, so it is digested in the stomach and small intestine if swallowed; injecting delivers intact insulin into the blood."
+  },
+  "watch": "Confusing endocrine glands (ductless, hormones into the blood) with exocrine glands (enzymes through a duct), or saying alpha cells make insulin. Beta cells make insulin; alpha cells make glucagon."
+ },
+ "vce-bio12-stimulus-response-model-and-negative-feedback": {
+  "points": [
+   "The stimulus-response model: stimulus (a change in the internal or external environment) → receptor (detects the change) → modulator or control centre (processes the information) → effector (a muscle or gland) → response.",
+   "Negative feedback reverses the original change and brings a factor back towards its set point; the response stops once the factor is back to normal.",
+   "Keeping body temperature and pH within narrow ranges is important because enzymes have optimum values; large changes slow enzymes or denature them, so metabolism cannot work properly.",
+   "Positive feedback amplifies a change instead of reversing it and is much rarer (for example, contractions in childbirth and blood clotting).",
+   "Example of negative feedback: when blood becomes more concentrated, osmoreceptors in the hypothalamus detect it, more ADH is released, the collecting ducts reabsorb more water, and the blood becomes more dilute."
+  ],
+  "example": {
+   "question": "When the blood becomes more concentrated, osmoreceptors in the hypothalamus detect the change and more ADH is released. Identify the stimulus, receptor, modulator, effector and response in this loop, and state why this is negative feedback.",
+   "steps": [
+    "Stimulus: a rise in the concentration (solute concentration) of the blood.",
+    "Receptor: osmoreceptors in the hypothalamus, which detect the change.",
+    "Modulator: the hypothalamus, which triggers release of ADH from the posterior pituitary gland.",
+    "Effector: the collecting ducts (and distal tubules) of the kidneys, which reabsorb more water under the influence of ADH.",
+    "Response: more water returns to the blood, so the blood becomes more dilute, which reverses the original stimulus and so reduces ADH release."
+   ],
+   "answer": "Stimulus: blood becomes more concentrated. Receptor: osmoreceptors in the hypothalamus. Modulator: hypothalamus (with the posterior pituitary). Effector: the collecting ducts of the kidneys. Response: more water is reabsorbed, so the blood becomes more dilute. It is negative feedback because the response reverses the original change."
+  },
+  "watch": "Leaving out the modulator or describing negative feedback as making the change bigger. Negative feedback reverses the change (the variable goes back down after it rises), and the sequence is stimulus → receptor → modulator → effector → response."
+ },
+ "vce-bio12-thermoregulation": {
+  "points": [
+   "The hypothalamus is the thermoregulatory control centre; it receives signals from thermoreceptors in the skin (peripheral) and in the hypothalamus and other organs (central).",
+   "Endotherms (e.g. humans) keep a nearly constant core body temperature (about 37 °C in humans) mainly by metabolic heat; ectotherms (e.g. lizards and fish) gain most heat from the environment and use behaviour to adjust their body temperature.",
+   "Responses to heat: vasodilation of arterioles supplying the skin (more blood flows near the surface, so heat is lost by radiation), sweating (evaporative cooling), and seeking shade, being less active or extending ears.",
+   "Responses to cold: vasoconstriction of skin arterioles (less heat lost), shivering (muscle contraction releases heat), raising of body hairs by erector muscles, sweating stops, and more thyroxine and adrenaline raise metabolic rate.",
+   "During hard exercise, extra heat is produced; the resulting vasodilation makes the skin look flushed (red)."
+  ],
+  "example": {
+   "question": "A person's skin often looks flushed after hard exercise. Explain why. Then describe two responses that would help the same person keep a constant core temperature on a cold morning.",
+   "steps": [
+    "Exercise raises core temperature, which is detected by thermoreceptors and processed by the hypothalamus.",
+    "The hypothalamus triggers vasodilation of the arterioles supplying the skin, so more warm blood flows close to the skin surface, making the skin look red and increasing heat loss by radiation.",
+    "On a cold morning, vasoconstriction of skin arterioles reduces blood flow near the skin, so less heat is lost.",
+    "Shivering (rapid, small muscle contractions) releases heat, and less sweating plus raising body hairs (goosebumps) reduces heat loss."
+   ],
+   "answer": "Exercise produces extra heat; vasodilation sends more warm blood to the skin, making it look flushed and increasing heat loss by radiation. In the cold, vasoconstriction reduces heat loss and shivering generates heat (also hairs raised, less sweating)."
+  },
+  "watch": "Saying vasodilation happens in response to cold. Cold triggers vasoconstriction (less heat lost); heat triggers vasodilation (more heat lost)."
+ },
+ "vce-bio12-blood-glucose-regulation": {
+  "points": [
+   "Beta cells of the pancreatic islets sense a rise in blood glucose and secrete insulin; alpha cells sense a fall and secrete glucagon.",
+   "Insulin lowers blood glucose: it increases glucose uptake into body cells (more carrier proteins in the membrane), glycogenesis (glucose → glycogen in liver and muscle), lipogenesis and protein synthesis.",
+   "Glucagon raises blood glucose mainly by glycogenolysis (glycogen → glucose in the liver) and by making glucose from other molecules (gluconeogenesis).",
+   "Adrenaline from the adrenal medulla also raises blood glucose by stimulating glycogen breakdown, supplying extra fuel for muscles and brain during fight or flight.",
+   "A healthy fasting blood glucose is about 4–6 mmol L⁻¹; insulin and glucagon work by negative feedback to bring glucose back to the set point after meals or exercise."
+  ],
+  "example": {
+   "question": "A person's blood glucose concentration is 4.2 mmol L⁻¹ before a 45-minute run and 3.1 mmol L⁻¹ after it. Identify the stimulus and receptor, and explain which hormonal changes are most consistent with this fall and why they are an advantage.",
+   "steps": [
+    "The stimulus is the fall in blood glucose concentration (from 4.2 to 3.1 mmol L⁻¹); it is detected by alpha cells in the islets of Langerhans (and the lower glucose means beta cells are less stimulated).",
+    "In response, glucagon secretion increases and insulin secretion decreases.",
+    "Glucagon acts on liver cells to increase glycogenolysis (and gluconeogenesis), releasing glucose into the blood, while less insulin means less glucose is taken up and stored.",
+    "The extra glucose supplies muscle cells with fuel for cellular respiration, producing ATP for continued exercise, and helps return blood glucose towards its set point."
+   ],
+   "answer": "Stimulus: falling blood glucose (4.2 to 3.1 mmol L⁻¹), detected by the alpha cells of the pancreas. Glucagon secretion increases and insulin secretion decreases; glucagon raises blood glucose by breaking down liver glycogen. This supplies muscles with glucose for respiration during exercise and keeps blood glucose near its set point."
+  },
+  "watch": "Swapping the hormones — insulin lowers blood glucose and glucagon raises it. Also keep glycogenesis (making glycogen) and glycogenolysis (breaking glycogen down) apart."
+ },
+ "vce-bio12-water-balance": {
+  "points": [
+   "Osmoreceptors in the hypothalamus detect the concentration of the blood; ADH is made in the hypothalamus and released into the blood from the posterior pituitary gland.",
+   "When the blood is too concentrated (e.g. after sweating or not drinking), more ADH is released. ADH makes the collecting ducts of the kidneys more permeable to water, so more water is reabsorbed and a small volume of concentrated urine is produced.",
+   "When the blood is too dilute (e.g. after drinking a lot of water), less ADH is released, less water is reabsorbed and a large volume of dilute urine is produced.",
+   "Urine colour shows its concentration: darker urine means more water has been reabsorbed, so less water is lost from the body.",
+   "Water balance also depends on behaviour: thirst makes the person drink, which replaces the lost water."
+  ],
+  "example": {
+   "question": "Explain why urine is usually darker in colour on a hot day when a person has not drunk much water.",
+   "steps": [
+    "On a hot day the person sweats more, losing water, so the blood becomes more concentrated.",
+    "Osmoreceptors in the hypothalamus detect this and more ADH is released from the posterior pituitary.",
+    "More ADH makes the collecting ducts more permeable to water, so more water is reabsorbed into the blood.",
+    "The same amount of urea and pigment is dissolved in a smaller volume of water, so the urine is more concentrated and darker in colour."
+   ],
+   "answer": "Sweating loses water and concentrates the blood, so more ADH is released and more water is reabsorbed from the collecting ducts. The same amount of urea and pigment is dissolved in a smaller volume of water, so the urine is darker."
+  },
+  "watch": "Saying ADH makes the collecting duct reabsorb salt, or that it acts on the glomerulus. ADH increases the reabsorption of water from the distal tubules and collecting ducts."
+ },
+ "vce-bio12-malfunctions-of-homeostasis": {
+  "points": [
+   "Type 1 diabetes mellitus: an autoimmune reaction destroys the beta cells, so little or no insulin is made; glucose builds up in the blood but cells cannot take in enough; it is treated with insulin by injection or pump.",
+   "Type 2 diabetes mellitus: body cells become less responsive to insulin (insulin resistance) and insulin secretion may also fall; it is linked to genetics, diet, obesity and inactivity, and managed with diet, exercise and medication.",
+   "In untreated type 1 diabetes, cells cannot use glucose effectively, so fats are broken down for energy and acidic ketones build up (ketoacidosis), lowering blood pH.",
+   "Diabetes insipidus: too little ADH is released (central, a pituitary problem) or the kidneys do not respond to ADH (nephrogenic); the person produces very large volumes of dilute urine, becomes dehydrated and very thirsty.",
+   "An insulin pump delivers a small continuous basal dose of insulin over 24 hours plus extra bolus doses at meals, so it mimics a healthy pancreas more closely than daily injections."
+  ],
+  "example": {
+   "question": "In central diabetes insipidus, the posterior pituitary releases little or no ADH. Predict the volume and concentration of the urine produced, and explain one other symptom the person may show.",
+   "steps": [
+    "Without ADH, the distal tubules and collecting ducts stay poorly permeable to water, so little water is reabsorbed into the blood.",
+    "Therefore the person produces a very large volume of dilute urine (polyuria).",
+    "Because much water is lost in the urine, the blood becomes more concentrated and the person becomes dehydrated; osmoreceptors detect this and the person feels very thirsty (polydipsia)."
+   ],
+   "answer": "The person produces a very large volume of dilute urine. The water loss concentrates the blood and causes dehydration, so the person feels very thirsty and may also feel tired or dizzy."
+  },
+  "watch": "Confusing type 1 diabetes (no insulin, a problem with beta cells) with diabetes insipidus (a problem with ADH), or type 1 with type 2. Type 1 is autoimmune destruction of beta cells; diabetes insipidus affects water balance."
+ },
+ "vce-bio12-genomes-genes-and-alleles": {
+  "points": [
+   "A genome is the complete set of genetic material (DNA) in an organism's cells; it includes coding genes and non-coding DNA, and in eukaryotes also the DNA in mitochondria (and chloroplasts in plants).",
+   "A gene is a section of DNA at a particular locus on a chromosome that codes for a protein or a functional RNA; the DNA sequence is transcribed into mRNA and translated into a polypeptide.",
+   "Alleles are different versions of the same gene, differing in their base sequence; different alleles may code for a slightly different protein, which can change the phenotype.",
+   "A mutation is a permanent change in the base sequence of DNA, such as a substitution, insertion or deletion; because the genetic code is degenerate, some base changes leave the amino acid (and the protein) unchanged.",
+   "A single nucleotide polymorphism (SNP) is a one-base variant at a specific position in the DNA that is common in a population (roughly 1% or more)."
+  ],
+  "example": {
+   "question": "Explain how two different alleles of the same gene can result in different phenotypes. Then define a single nucleotide polymorphism (SNP).",
+   "steps": [
+    "Alleles of a gene have different base sequences, so during transcription and translation they may produce mRNA and a polypeptide with a different amino acid sequence.",
+    "A changed amino acid sequence can alter the shape and function of the protein, for example reducing or removing an enzyme's activity, or changing a structural protein.",
+    "A different protein (or no working protein) produces a different observable characteristic, so the two alleles give different phenotypes; the environment also affects the phenotype.",
+    "A SNP is a variation in the DNA sequence in which a single base (nucleotide) differs at a specific position, and the variant is common enough to be found in a substantial proportion of a population."
+   ],
+   "answer": "Different alleles have different base sequences, so they may code for a different amino acid sequence, which alters the shape and function of the protein and so changes the phenotype. A SNP is a single-base difference at a specific DNA position that is common in a population."
+  },
+  "watch": "Using 'gene' and 'allele' as if they mean the same thing. A gene is the section of DNA coding for a characteristic; alleles are the different versions of that gene."
+ },
+ "vce-bio12-chromosomes-and-karyotypes": {
+  "points": [
+   "Chromosomes are made of DNA and protein; human somatic (body) cells are diploid, 2n = 46, with 22 pairs of autosomes and one pair of sex chromosomes (XX in females, XY in males).",
+   "A karyotype is an image of all the chromosomes from one cell, arranged in pairs by size and shape; it shows the number and structure of chromosomes and can reveal conditions such as trisomy 21 or Turner syndrome (45,X).",
+   "Gametes are haploid (n = 23): 22 autosomes and one sex chromosome.",
+   "DNA replication does not change the chromosome number: a replicated chromosome has two sister chromatids joined at a centromere but still counts as one chromosome.",
+   "The SRY gene on the Y chromosome normally triggers development of the testes; nondisjunction during meiosis can produce gametes with an extra or a missing chromosome."
+  ],
+  "example": {
+   "question": "A normal human somatic cell has 46 chromosomes. State how many autosomes and sex chromosomes it has, how many chromosomes a gamete contains, and describe the chromosomes of a female with Turner syndrome (45,X).",
+   "steps": [
+    "A somatic cell has 46 chromosomes = 44 autosomes (22 pairs) + 2 sex chromosomes (XX or XY).",
+    "A gamete is haploid, so it has half the chromosome number: 23 chromosomes = 22 autosomes + 1 sex chromosome.",
+    "A female with Turner syndrome has 45 chromosomes: 44 autosomes (22 pairs) + only one sex chromosome, a single X, so there is no second X or Y.",
+    "This can arise if nondisjunction during meiosis produces a gamete with no sex chromosome, which then fuses with a normal X gamete."
+   ],
+   "answer": "Somatic cell: 44 autosomes (22 pairs) and 2 sex chromosomes. Gamete: 23 chromosomes (22 autosomes and 1 sex chromosome). Turner syndrome (45,X): 44 autosomes and a single X chromosome, with no second sex chromosome."
+  },
+  "watch": "Thinking DNA replication doubles the chromosome number, or that a gamete has 46 chromosomes. Replication makes sister chromatids but the count stays at 46 until the cell divides; gametes have 23."
+ },
+ "vce-bio12-meiosis-and-variation": {
+  "points": [
+   "Meiosis is two divisions, meiosis I and meiosis II, that turn one diploid cell into four haploid cells; in humans it happens in the testes (sperm) and ovaries (eggs).",
+   "Meiosis I separates homologous chromosomes, so the chromosome number halves; meiosis II separates sister chromatids, and there is no DNA replication between the two divisions.",
+   "Crossing over happens in prophase I between non-sister chromatids of homologous chromosomes at chiasmata, swapping segments and producing new combinations of alleles.",
+   "Independent assortment at metaphase I: each homologous pair lines up independently of the others, giving \\(2^n\\) possible combinations of chromosomes for \\(n\\) pairs.",
+   "Random fertilisation of two haploid gametes adds further variation; together, meiosis and fertilisation keep the chromosome number constant from generation to generation."
+  ],
+  "example": {
+   "question": "How many different combinations of chromosomes can be produced by independent assortment alone in a human gamete? Humans have 23 pairs of chromosomes.",
+   "steps": [
+    "For each homologous pair there are 2 choices of which chromosome goes to a given gamete.",
+    "There are 23 pairs, and each pair assorts independently, so the number of combinations is \\(2^{23}\\).",
+    "\\(2^{23} = 8\\,388\\,608\\), so independent assortment alone gives 8 388 608 possible combinations of chromosomes in a gamete.",
+    "Crossing over and random fertilisation produce far more combinations again."
+   ],
+   "answer": "\\(2^{23} = 8\\,388\\,608\\) different combinations of chromosomes from independent assortment alone (before crossing over and fertilisation add more)."
+  },
+  "watch": "Swapping what separates in meiosis I and meiosis II. Homologous pairs separate in meiosis I; sister chromatids separate in meiosis II. Crossing over happens in prophase I, not prophase II."
+ },
+ "vce-bio12-genotype-phenotype-and-environment": {
+  "points": [
+   "Genotype is the set of alleles an organism has for a gene or genes (e.g. Tt); phenotype is its observable characteristics (e.g. tall), produced by the genotype interacting with the environment.",
+   "Homozygous means two identical alleles (TT or tt), heterozygous means two different alleles (Tt); homozygous dominant and homozygous recessive describe which alleles are present.",
+   "Some traits are controlled by a single gene with clearly distinct phenotypes; many traits (e.g. height, milk yield) are polygenic and show continuous variation and are also affected by the environment.",
+   "The norm of reaction is the range of phenotypes a genotype produces across different environments: a narrow norm means the environment has little effect; a wide norm means the phenotype is very sensitive to the environment.",
+   "Epigenetic changes such as DNA methylation and histone modification can switch genes on or off without changing the base sequence, so genetically identical organisms (e.g. twins) can differ."
+  ],
+  "example": {
+   "question": "Two genetically identical plants are grown, one in bright sun and one in shade. The sunny plant is taller with thicker stems. Explain this difference in terms of genotype and environment.",
+   "steps": [
+    "The two plants have identical genotypes (the same alleles), so differences in their genes cannot explain the difference in height.",
+    "The environment is different: the sunny plant receives more light, which it uses for photosynthesis, so it has more energy and materials for growth.",
+    "The same genotype therefore produces different phenotypes in different environments: the genes set the potential for growth, and the environment determines how much of that potential is reached.",
+    "This shows that phenotype = genotype + environment (genotype interacting with the environment), and that the environment can change phenotype without changing DNA."
+   ],
+   "answer": "Both plants have the same genotype, so genes do not explain the difference. The sunny plant has more light for photosynthesis, so the environment acts on the same genotype to produce a different phenotype (taller, thicker stems)."
+  },
+  "watch": "Assuming identical genotypes always give identical phenotypes. Phenotype comes from the genotype interacting with the environment, so the environment can change phenotype without changing the DNA."
+ },
+ "vce-bio12-monohybrid-crosses-and-test-crosses": {
+  "points": [
+   "A monohybrid cross follows one characteristic controlled by one gene; capital letters show dominant alleles and lower-case letters recessive alleles.",
+   "A homozygous parent makes one kind of gamete; a heterozygote makes two kinds in equal numbers (e.g. Pp gives P and p in a 1 : 1 ratio).",
+   "For Pp × Pp the Punnett square gives the genotype ratio 1 PP : 2 Pp : 1 pp and the phenotype ratio 3 dominant : 1 recessive.",
+   "A test cross is a cross of an individual showing the dominant phenotype with a homozygous recessive individual; a heterozygote gives about 1 : 1 dominant : recessive offspring, while a homozygote dominant gives all dominant offspring.",
+   "Expected ratios are probabilities for large numbers of offspring; actual numbers may differ by chance, especially in small samples."
+  ],
+  "example": {
+   "question": "In pea plants, purple flowers (P) are dominant to white flowers (p). Two heterozygous purple plants are crossed. Give the expected genotype and phenotype ratios of the offspring, and the phenotype ratio of a test cross of a heterozygous plant with a white-flowered plant.",
+   "steps": [
+    "Each parent is Pp, so each makes two kinds of gamete, P and p, in equal numbers.",
+    "Punnett square (P and p down the side, P and p across the top): PP, Pp, Pp, pp.",
+    "Genotypes: 1 PP : 2 Pp : 1 pp. PP and Pp are purple and only pp is white, so phenotypes are 3 purple : 1 white.",
+    "Test cross Pp × pp: gametes P or p from the heterozygote and only p from the white plant, giving Pp (purple) and pp (white) in a 1 : 1 ratio."
+   ],
+   "answer": "Pp × Pp: genotype ratio 1 PP : 2 Pp : 1 pp; phenotype ratio 3 purple : 1 white. Test cross Pp × pp: 1 purple : 1 white."
+  },
+  "watch": "Writing 1 : 2 : 1 as the phenotype ratio of Pp × Pp. That is the genotype ratio; the phenotype ratio is 3 purple : 1 white because PP and Pp look the same."
+ },
+ "vce-bio12-dihybrid-crosses-and-linked-genes": {
+  "points": [
+   "A dihybrid cross follows two characteristics controlled by two genes; a double heterozygote (e.g. YyRr) makes four kinds of gamete (YR, Yr, yR, yr) in equal numbers if the genes are on different chromosomes.",
+   "With independent assortment, YyRr × YyRr gives the phenotype ratio 9 : 3 : 3 : 1 (9 yellow round : 3 yellow wrinkled : 3 green round : 1 green wrinkled).",
+   "A test cross of a double heterozygote with a double recessive (AaBb × aabb) gives four phenotypes in a 1 : 1 : 1 : 1 ratio if the genes are unlinked.",
+   "Genes close together on the same chromosome are linked and tend to be inherited together, so a test cross gives fewer recombinant types than 1 : 1 : 1 : 1; crossing over can separate them, and genes far apart recombine at close to 50%.",
+   "For independent events, multiply the separate probabilities: in AaBb × aabb, P(Aabb) = 1/2 × 1/2 = 1/4."
+  ],
+  "example": {
+   "question": "A plant of genotype AaBb is test crossed with aabb. The genes are unlinked and the cross produces 300 offspring. How many offspring are expected to have genotype Aabb? Where in the offspring would you look for a deviation from the expected ratio if the genes were linked?",
+   "steps": [
+    "Treat the two genes separately because they are unlinked. Aa × aa gives 1/2 Aa and 1/2 aa, so the probability of Aa is 1/2.",
+    "Bb × bb gives 1/2 Bb and 1/2 bb, so the probability of bb is 1/2.",
+    "For genotype Aabb, both events must happen: P(Aabb) = 1/2 × 1/2 = 1/4.",
+    "Expected number = 1/4 × 300 = 75 offspring.",
+    "If the genes were linked, the parental types (AaBb and aabb here) would appear more often than 75 each and the recombinant types (Aabb and aaBb) less often."
+   ],
+   "answer": "75 offspring (1/4 × 300). If the genes were linked, the offspring would show more of the parental combinations (AaBb and aabb) and fewer of the recombinants (Aabb and aaBb) than the 1 : 1 : 1 : 1 ratio predicts."
+  },
+  "watch": "Using 9 : 3 : 3 : 1 for a test cross. That ratio comes from AaBb × AaBb; a test cross (AaBb × aabb) of unlinked genes gives 1 : 1 : 1 : 1."
+ },
+ "vce-bio12-pedigree-charts-and-modes-of-inheritance": {
+  "points": [
+   "A pedigree chart uses squares for males and circles for females, a horizontal line between partners for a mating, and shaded symbols for affected individuals; generations are given Roman numerals and individuals within a generation are numbered.",
+   "Autosomal recessive: the trait can skip generations; unaffected parents can have an affected child (both are carriers), with a 1 in 4 chance for each child of two carriers.",
+   "Autosomal dominant: the trait usually appears in every generation; an affected person has at least one affected parent, but two affected heterozygous parents can have an unaffected child.",
+   "X-linked recessive (e.g. haemophilia A): far more common in males, because males have one X so one recessive allele is enough; an affected father cannot pass the condition to his sons (he gives them his Y), but all his daughters are carriers.",
+   "A double line between partners shows a consanguineous mating (the partners are related), which raises the chance of a recessive condition; a carrier is a heterozygote who is unaffected but can pass the recessive allele on."
+  ],
+  "example": {
+   "question": "In a pedigree, two unaffected parents have an affected daughter. Which mode of inheritance is most strongly supported, and why are X-linked recessive and autosomal dominant unlikely?",
+   "steps": [
+    "Unaffected parents having an affected child means the trait is recessive: both parents must carry the recessive allele but also have a dominant normal allele (they are heterozygotes).",
+    "It cannot be X-linked recessive: an affected daughter would need two recessive alleles, one from each parent, and her father (XY) with the recessive allele on his only X would be affected, but both parents are unaffected.",
+    "It cannot be autosomal dominant: an affected child must inherit the dominant allele from at least one parent, which would make that parent affected.",
+    "So the trait is most likely autosomal recessive, with both parents heterozygous carriers."
+   ],
+   "answer": "Autosomal recessive. Unaffected parents of an affected child must both be carriers (heterozygous), which fits a recessive allele. X-linked recessive is ruled out because the father would have to be affected to give his daughter a recessive X, and autosomal dominant is ruled out because an affected child needs an affected parent."
+  },
+  "watch": "Deciding a condition is X-linked recessive just because it is recessive. If unaffected parents have an affected daughter, X-linked recessive is impossible, because the father would have to be affected."
+ },
+ "vce-bio12-asexual-reproduction": {
+  "points": [
+   "Asexual reproduction makes offspring from one parent by mitosis, so the offspring are genetically identical to the parent (clones); it needs no mate and can rapidly increase numbers.",
+   "Examples: binary fission in bacteria, budding in yeast and Hydra, vegetative propagation in plants (runners in strawberries, tubers in potatoes, bulbs in daffodils, suckers in bananas) and parthenogenesis in some insects.",
+   "Micropropagation (tissue culture): an explant is taken and grown on sterile nutrient medium with plant hormones; cells divide by mitosis to form a callus and then plantlets, which are genetically identical to the parent plant.",
+   "Asexual reproduction lets an organism exploit plentiful, stable conditions quickly; sexual reproduction, by contrast, produces variation that may help in changing conditions.",
+   "With little genetic variation, a whole clone population can be destroyed by one disease or environmental change; a somatic mutation in one bud gives a new trait only to the branch grown from that bud."
+  ],
+  "example": {
+   "question": "Aphids can reproduce asexually in spring and summer and then switch to sexual reproduction in autumn. Explain why this is an advantage. Then describe the steps of micropropagating an orchid from a small piece of tissue.",
+   "steps": [
+    "In spring and summer food is plentiful and conditions are stable, so asexual reproduction lets aphids multiply quickly and make the most of the resources.",
+    "In autumn conditions become harsher and changeable, so sexual reproduction produces genetically varied offspring, some of which may survive the winter and found new populations.",
+    "For micropropagation, a small piece of orchid tissue (explant) is removed and placed on sterile nutrient medium containing plant hormones.",
+    "The cells divide by mitosis to form a callus (a mass of undifferentiated cells), which is then moved to medium with different hormones to form roots and shoots, giving plantlets.",
+    "The plantlets are genetically identical to the parent because they grow from its cells by mitosis, with no meiosis or fertilisation."
+   ],
+   "answer": "Asexual reproduction lets aphids multiply rapidly when conditions are good; sexual reproduction in autumn produces varied offspring that may survive harsher conditions. Micropropagation: cut an explant, grow it on sterile nutrient medium with hormones, form a callus by mitosis, then induce roots and shoots to get genetically identical plantlets."
+  },
+  "watch": "Saying asexual reproduction creates genetic variation. It makes clones by mitosis; new alleles come only from mutation, and variation mainly comes from sexual reproduction."
+ },
+ "vce-bio12-sexual-reproduction-and-genetic-diversity": {
+  "points": [
+   "Sexual reproduction involves two parents making haploid gametes by meiosis, then fertilisation of two gametes to form a diploid zygote.",
+   "Meiosis produces variation by crossing over (prophase I, non-sister chromatids of homologous chromosomes) and independent assortment (metaphase I), plus the random separation of sister chromatids in meiosis II.",
+   "Meiosis I separates homologous chromosomes, halving the chromosome number from diploid to haploid; meiosis II separates sister chromatids and gives four haploid cells.",
+   "Fertilisation restores the diploid number, and it is random, so which sperm meets which egg adds more genetic variation.",
+   "Genetic diversity helps a population survive environmental change and disease; a population with almost no variation (e.g. a banana plantation grown from suckers) is at risk from a single pathogen."
+  ],
+  "example": {
+   "question": "In humans, a body cell has 46 chromosomes. How many chromosomes are in a gamete, and how many does the zygote have after fertilisation? Explain why this keeps the chromosome number constant from generation to generation.",
+   "steps": [
+    "Meiosis halves the chromosome number, so each gamete has n = 23 chromosomes (22 autosomes and one sex chromosome).",
+    "Fertilisation joins the haploid sperm nucleus and the haploid egg nucleus, so the zygote has 23 + 23 = 46 chromosomes.",
+    "The zygote is diploid (2n = 46), the same as the parents, and grows by mitosis, so all its body cells have 46 chromosomes.",
+    "When this person makes gametes, meiosis halves the number to 23 again, so each generation keeps 46 chromosomes."
+   ],
+   "answer": "A gamete has 23 chromosomes. After fertilisation the zygote has 46 chromosomes. Meiosis halves the number and fertilisation doubles it again, so the diploid number stays at 46 in each generation."
+  },
+  "watch": "Saying meiosis produces two cells or that gametes are diploid. Meiosis produces four haploid cells from one diploid cell, and fertilisation between two haploid gametes restores the diploid number."
+ },
+ "vce-bio12-reproductive-cloning": {
+  "points": [
+   "Reproductive cloning makes a genetically identical copy of a whole organism; natural cloning also happens (identical twins, runners in plants).",
+   "Somatic cell nuclear transfer (SCNT): the nucleus from a body (somatic) cell of the animal to be cloned is placed into an egg cell whose own nucleus has been removed (an enucleated egg); the egg is stimulated to divide, and the embryo is put into a surrogate mother.",
+   "The clone has nuclear DNA identical to the somatic cell donor, but its mitochondrial DNA comes from the egg cell.",
+   "Most SCNT attempts fail or produce abnormal embryos because the donor nucleus is not fully reprogrammed, so the genes needed for normal development are not switched on correctly.",
+   "Uses and risks: cloning copies desirable farm animals quickly, but herds or crops of clones have low genetic diversity, so one disease or environmental change can affect them all. Plant cloning (cuttings, micropropagation) grows explants in sterile conditions to prevent contamination by bacteria and fungi."
+  ],
+  "example": {
+   "question": "Describe the steps of somatic cell nuclear transfer to clone a sheep, and give one benefit and one risk of using reproductive cloning in agriculture.",
+   "steps": [
+    "A somatic cell is taken from the sheep to be cloned, and its nucleus is removed.",
+    "An egg cell is taken from another sheep and its nucleus is removed (the egg is enucleated).",
+    "The donor nucleus is inserted into the enucleated egg, which is stimulated to divide (e.g. by an electric pulse) to form an embryo.",
+    "The embryo is implanted into a surrogate mother, which gives birth to a lamb whose nuclear DNA is identical to the donor.",
+    "Benefit: animals with desirable traits (e.g. high milk yield or disease resistance) can be copied exactly and quickly. Risk: the herd has low genetic diversity, so one disease or change in conditions could affect many animals."
+   ],
+   "answer": "Remove the nucleus from a somatic cell of the sheep to be cloned; put it into an enucleated egg cell; stimulate the egg to divide and implant the embryo in a surrogate. The lamb has the donor's nuclear DNA. Benefit: exact, rapid copying of desirable animals; risk: low genetic diversity in the herd, so a single disease could spread widely."
+  },
+  "watch": "Saying the donor nucleus goes into a fertilised egg, or an egg that still has its own nucleus. SCNT uses an egg cell whose nucleus has been removed (enucleated)."
+ },
+ "vce-bio12-structural-physiological-and-behavioural-adaptations": {
+  "points": [
+   "A structural (anatomical) adaptation is a physical feature of the body, e.g. thick fur, long ears, sunken stomata or pneumatophores.",
+   "A physiological adaptation is an internal working process, e.g. producing concentrated urine, excreting uric acid, shivering or adjusting metabolic rate.",
+   "A behavioural adaptation is something the organism does, e.g. basking in the sun, sheltering in a burrow, migrating or seeking shade at midday.",
+   "Adaptations arise over many generations by natural selection: individuals with features suited to their environment survive and reproduce more, so the alleles for those features become more common; individuals do not change their adaptations during their lifetime.",
+   "The same problem may be solved by different types of adaptation: an animal can lose heat through big ears (structural), by panting (physiological) or by sheltering in the shade (behavioural)."
+  ],
+  "example": {
+   "question": "Classify each of these as a structural, physiological or behavioural adaptation and explain your choice: a bearded dragon basking in the morning sun; pneumatophores on a mangrove; a desert bird excreting uric acid instead of urea.",
+   "steps": [
+    "Basking in the sun is something the animal does to raise its body temperature, so it is a behavioural adaptation.",
+    "Pneumatophores are aerial roots that stick up above the waterlogged mud and take in oxygen for the submerged roots, so they are a body part: a structural adaptation.",
+    "Excreting uric acid is an internal chemical process in the kidneys that saves water, so it is a physiological adaptation (even though the kidneys are organs, the adaptation is the process)."
+   ],
+   "answer": "Basking: behavioural (a behaviour). Pneumatophores: structural (a body part that takes in oxygen). Excreting uric acid: physiological (an internal metabolic process that conserves water)."
+  },
+  "watch": "Calling an internal process such as uric acid excretion 'structural' because a kidney is an organ. Structural means a body part; an internal working process is physiological."
+ },
+ "vce-bio12-adaptations-to-australian-environments": {
+  "points": [
+   "Australian environments include arid deserts, fire-prone bushland, alpine areas and coastal or marine habitats, and organisms have adaptations suited to each.",
+   "Serotiny: some Banksia and Hakea species hold seeds in woody fruits that open after fire, releasing seeds into ash-rich soil with plenty of light and little competition.",
+   "Arid-zone animals: hopping mice produce concentrated urine and have efficient kidneys; many desert frogs and reptiles shelter in burrows during the heat and are active at night (nocturnal).",
+   "Ectotherms (e.g. reptiles, frogs and many fish) gain most heat from the environment and use behaviour such as basking or seeking shade; endotherms (e.g. kangaroos, echidnas) use metabolic heat.",
+   "Australian examples: echidna spines are modified hairs; the platypus finds prey with electroreceptors in its bill while its eyes, ears and nostrils are closed; many eucalypts have thick bark and dormant buds that resprout after fire."
+  ],
+  "example": {
+   "question": "Many Banksia species have serotinous fruits that stay closed until exposed to heat. Explain the advantage of this adaptation. Then explain why echidna spines are described as modified hairs.",
+   "steps": [
+    "The woody fruit protects the seeds and holds them closed until a fire heats it.",
+    "After the fire the fruit opens and releases the seeds onto ground that is clear of plants, with plenty of light and nutrients from the ash.",
+    "So the seedlings face little competition and have good conditions to grow, which increases the chance that the plant's offspring survive.",
+    "Echidna spines are made of keratin and grow from the skin like hair, so they are hairs that have become hard and sharp for protection, not scales or feathers."
+   ],
+   "answer": "Serotiny releases seeds after a fire, when there is little competition, plenty of light and nutrients from the ash, so the seedlings are more likely to survive. Echidna spines are modified hairs: they are made of keratin and develop from hair follicles, becoming hard and sharp for protection."
+  },
+  "watch": "Saying serotiny protects seeds from fire so the plant avoids burning. The advantage is that seeds are released after a fire, when ash gives nutrients, light is plentiful and competition is low."
+ },
+ "vce-bio12-interdependencies-and-keystone-species": {
+  "points": [
+   "Species in an ecosystem are interdependent through feeding (food webs and energy flow), shelter, pollination, seed dispersal and decomposition, so a change in one species can affect many others.",
+   "A keystone species has an effect on community structure that is far larger than its abundance would suggest; removing it causes major changes to the ecosystem (e.g. a top predator or a grazing herbivore).",
+   "A common or dominant species is not necessarily a keystone species: what matters is the size of its effect when it is removed, not how many individuals there are.",
+   "Symbiosis: mutualism (both species benefit, +/+), commensalism (one benefits, the other is unaffected, +/0), parasitism (the parasite benefits and the host is harmed, +/–); competition is (–/–).",
+   "The competitive exclusion principle: two species with identical niches cannot coexist indefinitely in the same place, and one is eventually outcompeted; species can coexist by using slightly different niches."
+  ],
+  "example": {
+   "question": "Barnacles attach to the skin of a whale and filter plankton from the water as the whale swims. The whale is neither helped nor harmed. Name this relationship. Then explain why a common and widespread species is not necessarily a keystone species.",
+   "steps": [
+    "The barnacles benefit because they get a moving supply of food and a place to attach; the whale is unaffected.",
+    "One species benefits and the other is unaffected (+/0), so the relationship is commensalism (not mutualism, because the whale does not benefit, and not parasitism, because the whale is not harmed).",
+    "A keystone species is defined by having a disproportionately large effect on community structure relative to its abundance.",
+    "A common species is only a keystone species if its removal causes major changes to the community; many abundant species have a large total effect simply because there are so many of them."
+   ],
+   "answer": "Commensalism (+/0): the barnacles benefit and the whale is unaffected. A common species is not automatically a keystone species, because being a keystone depends on having a disproportionately large effect when removed, not on being abundant."
+  },
+  "watch": "Equating 'keystone species' with 'most abundant species' or 'top predator'. A keystone species is defined by its disproportionately large effect on the community relative to its abundance."
+ },
+ "vce-bio12-aboriginal-and-torres-strait-islander-ecological-knowledge": {
+  "points": [
+   "Aboriginal and Torres Strait Islander peoples have cared for Country and Sea Country for tens of thousands of years; their ecological knowledge comes from long observation and is passed on through stories, ceremony, song and teaching.",
+   "Cultural burning uses small, cool, patchy fires at particular times of year, guided by knowledge of Country, plants, animals and weather; it creates a mosaic of burnt and unburnt areas, reduces fuel loads and supports biodiversity.",
+   "Knowledge of seasons, tides, breeding times and feeding grounds guides sustainable harvests; for example, Torres Strait Islander communities plan the hunting of dugong and green turtles around breeding seasons, sizes and numbers through community-based management.",
+   "Food plants such as yams were tended, not just collected: parts of tubers were replanted and patches were left to regrow so they would supply food in later seasons.",
+   "Coastal peoples plan shellfish gathering around the lowest tides, when intertidal flats are exposed; this knowledge belongs to particular communities and should be shared with consent and respect."
+  ],
+  "example": {
+   "question": "Describe how cultural burning differs from a large, intense summer fire, and explain one ecological benefit of cultural burning.",
+   "steps": [
+    "Cultural burning uses small, cool, low-intensity fires lit at particular times of year, often in the cooler months, guided by knowledge of the plants, animals and weather of that Country.",
+    "Because the fires are patchy, they leave a mosaic of burnt and unburnt areas rather than one large burnt area.",
+    "The cool fires burn fuel such as dry grass and leaf litter, so there is less fuel available if a wildfire comes later.",
+    "The unburnt patches give animals shelter and food, and the patchwork supports a range of plants and animals, so biodiversity is maintained."
+   ],
+   "answer": "Cultural burning is small, cool, patchy and timed by local knowledge, unlike a large, intense summer fire. One benefit: it reduces fuel loads while leaving unburnt patches that shelter plants and animals and support biodiversity (a mosaic of habitats)."
+  },
+  "watch": "Describing cultural burning as uncontrolled or the same as a hazard-reduction burn, or generalising one practice to all groups. It is low-intensity, patchy and guided by knowledge held by particular communities."
+ },
+ "vce-bio12-challenge": {
+  "points": [
+   "Challenge questions combine ideas: cell size and transport (SA:V sets limits), control of the cell cycle (mitosis, checkpoints, apoptosis) and inheritance (meiosis, dominance, probability ratios).",
+   "For a cube of side \\(L\\), surface area is \\(6L^2\\) and volume is \\(L^3\\), so SA:V = \\(6/L\\); doubling the side halves the ratio, so the larger cell exchanges materials relatively more slowly.",
+   "Inheritance logic: unaffected parents with an affected child means recessive; affected parents with an unaffected child means dominant (both parents are heterozygotes); an affected daughter of unaffected parents cannot be X-linked recessive.",
+   "Mitosis versus meiosis: mitosis is one division giving two identical diploid cells for growth and repair; meiosis is two divisions giving four genetically different haploid gametes.",
+   "Apply ratios to numbers: multiply the probabilities of independent events, then multiply by the number of offspring; a test cross of a heterozygote gives 1 : 1 for each unlinked gene."
+  ],
+  "example": {
+   "question": "In a dihybrid cross AaBb × AaBb for two unlinked genes, how many of 640 offspring are expected to be homozygous recessive for both genes, and how many are expected to show both dominant phenotypes?",
+   "steps": [
+    "Treat the two genes separately: for each gene, Aa × Aa gives 1/4 homozygous recessive (aa) and 3/4 dominant phenotype (A_).",
+    "Homozygous recessive for both genes means aa and bb. The genes are unlinked, so multiply: P(aabb) = 1/4 × 1/4 = 1/16.",
+    "Expected aabb offspring = 640 × 1/16 = 40.",
+    "Both dominant phenotypes means A_ and B_: P(A_B_) = 3/4 × 3/4 = 9/16.",
+    "Expected offspring showing both dominant phenotypes = 640 × 9/16 = 360."
+   ],
+   "answer": "40 offspring are expected to be aabb (1/16 × 640), and 360 offspring are expected to show both dominant phenotypes (9/16 × 640)."
+  },
+  "watch": "Adding probabilities for events that must both happen instead of multiplying them, or using 9 : 3 : 3 : 1 for a single gene. For independent genes, multiply the fractions and then multiply by the total number of offspring."
+ }
+}

@@ -32,15 +32,14 @@ QTYPES = [("recall", "Recall", "remember a fact, term or definition"), ("concept
           ("lang", "Language use", "choose or use the right word, grammar or register"), ("speak", "Speaking", "answer aloud, as in a conversation")]
 DISCIPLINE = {"methods": "methods", "vce-methods12": "methods", "vce-spec12": "specialist", "general": "general", "specialist": "specialist", "chem": "chemistry",
               "vce-chem12": "chemistry", "physics": "physics", "vce-physics12": "physics", "vce-bio34": "biology", "vce-bio12": "biology",
-              "vce-psych34": "psychology", "vce-psych12": "psychology", "vce-english34": "english", "vce-english12": "english", "vce-chinese-sl34": "chinese-sl",
-              "gcse-bio": "gcse-biology"}
+              "vce-psych34": "psychology", "vce-psych12": "psychology", "vce-english34": "english", "vce-english12": "english", "vce-chinese-sl34": "chinese-sl"}
 
 def allowed_types(sid):
     base = {"recall", "concept", "apply", "data", "eval"}
     if sid in MATHS: return base | {"calc", "proof"}
     if sid in ("vce-english34", "vce-english12"): return base | {"text", "write"}
     if sid == "vce-chinese-sl34": return base | {"read", "write", "lang", "speak"}
-    return base | {"calc", "design"}  # sciences, psychology and GCSE Biology
+    return base | {"calc", "design"}  # sciences and psychology
 
 now = lambda: datetime.datetime.now().replace(microsecond=0).isoformat()
 
@@ -121,13 +120,13 @@ def sync(con, d):
         u = (int(m.group(1)), int(m.group(2))) if m else (None, None)
         cur.execute("""INSERT INTO subject VALUES(?,?,?,?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET name=excluded.name, label=excluded.label,
                        grp=excluded.grp, position=excluded.position""",
-                    (sid, name, label, grp, "GCSE" if label.startswith("GCSE") else "VCE", u[0], u[1], DISCIPLINE.get(sid, sid), 1000 + pos))
+                    (sid, name, label, grp, "VCE", u[0], u[1], DISCIPLINE.get(sid, sid), 1000 + pos))
         for code in allowed_types(sid): cur.execute("INSERT OR IGNORE INTO subject_question_type VALUES(?,?)", (sid, code))
         row = cur.execute("SELECT id FROM study_design WHERE subject_id=? AND status='current'", (sid,)).fetchone()
         if row: did = row[0]
         else:
             cur.execute("INSERT INTO study_design(subject_id, version, title, status, notes) VALUES(?,?,?,?,?)",
-                        (sid, "current", ("Edexcel GCSE (9-1) Biology specification" if label.startswith("GCSE") else f"VCE {name} study design"),
+                        (sid, "current", f"VCE {name} study design",
                          "current", "Imported from the site. Confirm the version and accreditation years, and map each topic to its area of study."))
             did = cur.lastrowid
         for num, tname, subs in T:
@@ -148,13 +147,13 @@ def sync(con, d):
                         cur.execute("INSERT INTO area_of_study(study_design_id, unit, code, name, position) VALUES(?,?,?,?,?)", (did, unit, code, aname, npos))
                         aos = cur.lastrowid
                 cur.execute("INSERT INTO topic(study_design_id, area_of_study_id, number, name) VALUES(?,?,?,?)", (did, aos, num, tname)); tid = cur.lastrowid
-            for p, (slug, sname, triple) in enumerate(subs):
+            for p, (slug, sname) in enumerate(subs):
                 meta = d.get("M", {}).get(slug)
                 kind = "collection" if slug.endswith("-challenge") else "syllabus"
-                vals = (tid, -1 - p, sname, kind, int(bool(triple)), meta[0] if meta else None, meta[2] if meta else "", meta[3] if meta and len(meta) > 3 else None)
+                vals = (tid, -1 - p, sname, kind, meta[0] if meta else None, meta[2] if meta else "", meta[3] if meta and len(meta) > 3 else None)
                 srow = cur.execute("SELECT id FROM subtopic WHERE slug=?", (slug,)).fetchone()
-                if srow: cur.execute("UPDATE subtopic SET topic_id=?, position=?, name=?, kind=?, triple_only=?, exam_weight=?, prior_knowledge=?, format_note=? WHERE id=?", vals + (srow[0],)); slug_ids[slug] = srow[0]
-                else: cur.execute("INSERT INTO subtopic(topic_id, position, name, kind, triple_only, exam_weight, prior_knowledge, format_note, slug) VALUES(?,?,?,?,?,?,?,?,?)", vals + (slug,)); slug_ids[slug] = cur.lastrowid
+                if srow: cur.execute("UPDATE subtopic SET topic_id=?, position=?, name=?, kind=?, exam_weight=?, prior_knowledge=?, format_note=? WHERE id=?", vals + (srow[0],)); slug_ids[slug] = srow[0]
+                else: cur.execute("INSERT INTO subtopic(topic_id, position, name, kind, exam_weight, prior_knowledge, format_note, slug) VALUES(?,?,?,?,?,?,?,?)", vals + (slug,)); slug_ids[slug] = cur.lastrowid
         cur.execute("UPDATE subtopic SET position = -position - 1 WHERE position < 0")  # two steps, so positions never collide
         e = d.get("E", {}).get(sid)
         if e: cur.execute("INSERT OR REPLACE INTO relevance_wording VALUES(?,?,?,?,?,?,?,?)", (sid, *e["w"], e["mcq"], e["short"], e["multi"], e.get("free")))
@@ -165,7 +164,7 @@ def sync(con, d):
 
     # questions
     design_of = {sid: cur.execute("SELECT id FROM study_design WHERE subject_id=? AND status='current'", (sid,)).fetchone()[0] for sid, *_ in d["S"]}
-    subj_of = {slug: s[0] for s in d["S"] for _, _, subs in s[4] for slug, _, _ in subs}
+    subj_of = {slug: s[0] for s in d["S"] for _, _, subs in s[4] for slug, _ in subs}
     chal, T = set(d.get("C", [])), d.get("T", {})
     seen = []
     def upsert(r, sid, home, hpos, xpos):
@@ -173,14 +172,17 @@ def sync(con, d):
         if before.get(qid) == after[qid]: return
         t = T[qid]
         if isinstance(r, dict):
-            fmt, prompt, answer, expl, higher, tech, steps_label = "multi", r["title"], None, None, 0, r.get("tech"), r.get("steps_label")
-        elif r[1] == 0: fmt, prompt, answer, expl, higher, tech, steps_label = "mcq", r[2], None, r[5], r[6], None, None
-        else: fmt, prompt, answer, expl, higher, tech, steps_label = "written", r[2], r[3], r[4], r[5], None, None
+            fmt, prompt, answer, expl, tech, steps_label = "multi", r["title"], None, None, r.get("tech"), r.get("steps_label")
+        elif r[1] == 0: fmt, prompt, answer, expl, tech, steps_label = "mcq", r[2], None, r[5], None, None
+        else: fmt, prompt, answer, expl, tech, steps_label = "written", r[2], r[3], r[4], None, None
         area = t[3] if len(t) > 3 and t[3] not in subj_of else None
         source = r.get("source") if isinstance(r, dict) else None
         old = cur.execute("SELECT exam_marks FROM question WHERE id=?", (qid,)).fetchone()
+        if home:  # a question inserted mid-list takes a place another still holds: park that one (it moves to its own new place later)
+            cur.execute("UPDATE question SET home_position = -1 - home_position WHERE home_subtopic_id=? AND home_position=? AND id<>?",
+                        (slug_ids[home], hpos, qid))
         cols = dict(subject_id=sid, format=fmt, home_subtopic_id=slug_ids[home] if home else None, home_position=hpos, exam_position=xpos,
-                    prompt=prompt, answer=answer, explanation=expl, higher_only=int(bool(higher)), tech=tech, steps_label=steps_label,
+                    prompt=prompt, answer=answer, explanation=expl, tech=tech, steps_label=steps_label,
                     is_challenge=int(qid in chal), exam_marks=t[1], minutes=float(t[2]), area_label=area, source=source)
         if old:
             cur.execute("UPDATE question SET %s, updated_at=? WHERE id=?" % ", ".join(f"{k}=?" for k in cols), (*cols.values(), stamp, qid))
@@ -268,7 +270,7 @@ def export_data(con):
     primary = dict(q1("""SELECT x.question_id, s.slug FROM question_topic x JOIN subtopic s ON s.id = x.subtopic_id JOIN study_design d ON d.id = x.study_design_id
                          WHERE x.role = 'primary' AND d.status = 'current'"""))
     def row_of(q):
-        qid, fmt, prompt, answer, expl, higher, tech, steps_label, source = q
+        qid, fmt, prompt, answer, expl, tech, steps_label, source = q
         if fmt == "multi":
             r = {"id": qid, "type": "multi", "title": prompt, "source": source}
             if steps_label: r["steps_label"] = steps_label
@@ -277,16 +279,16 @@ def export_data(con):
             return r
         if fmt == "mcq":
             opts = options_of[qid]
-            return [qid, 0, prompt, [o for o, _ in opts], next(k for k, (_, ok) in enumerate(opts) if ok), expl, higher]
-        return [qid, 1, prompt, answer, expl, higher]
-    QCOLS = "q.id, q.format, q.prompt, q.answer, q.explanation, q.higher_only, q.tech, q.steps_label, q.source"
+            return [qid, 0, prompt, [o for o, _ in opts], next(k for k, (_, ok) in enumerate(opts) if ok), expl]
+        return [qid, 1, prompt, answer, expl]
+    QCOLS = "q.id, q.format, q.prompt, q.answer, q.explanation, q.tech, q.steps_label, q.source"
     for sid, name, label, grp in q1("SELECT id, name, label, grp FROM subject ORDER BY position"):
         did = q1("SELECT id FROM study_design WHERE subject_id=? AND status='current'", sid)[0][0]
         topics = []
         for tid, num, tname in q1("SELECT id, number, name FROM topic WHERE study_design_id=? ORDER BY number", did):
             subs = []
-            for stid, slug, sname, kind, triple, w, prior, note in q1("SELECT id, slug, name, kind, triple_only, exam_weight, prior_knowledge, format_note FROM subtopic WHERE topic_id=? ORDER BY position", tid):
-                subs.append([slug, sname, triple])
+            for stid, slug, sname, kind, w, prior, note in q1("SELECT id, slug, name, kind, exam_weight, prior_knowledge, format_note FROM subtopic WHERE topic_id=? ORDER BY position", tid):
+                subs.append([slug, sname])
                 if w is not None:
                     M[slug] = [w, [x[0] for x in q1("SELECT s.slug FROM subtopic_prerequisite p JOIN subtopic s ON s.id = p.prerequisite_id WHERE p.subtopic_id=? ORDER BY p.position", stid)], prior] + ([note] if note else [])
                 rows = q1(f"SELECT {QCOLS} FROM question q WHERE q.home_subtopic_id=? ORDER BY q.home_position", stid)
@@ -365,7 +367,7 @@ def validate(con, qids=None):
     for (qid,) in q(f"""SELECT q.id FROM question q JOIN subtopic s ON s.id = q.home_subtopic_id JOIN topic t ON t.id = s.topic_id
                         JOIN study_design d ON d.id = t.study_design_id WHERE d.subject_id <> q.subject_id{only}"""):
         errs.append(f"question {qid}: listed under a subtopic of another subject")
-    rows = q(f"""SELECT q.id, q.subject_id, q.format, q.home_subtopic_id, s.kind, q.exam_marks, q.area_label, q.tech, q.higher_only, sj.curriculum,
+    rows = q(f"""SELECT q.id, q.subject_id, q.format, q.home_subtopic_id, s.kind, q.exam_marks, q.area_label, q.tech,
                         (SELECT x.subtopic_id FROM question_topic x JOIN study_design d ON d.id = x.study_design_id WHERE x.question_id = q.id AND x.role = 'primary' AND d.status = 'current')
                  FROM question q JOIN subject sj ON sj.id = q.subject_id LEFT JOIN subtopic s ON s.id = q.home_subtopic_id WHERE 1=1{only}""")
     types = {}
@@ -384,7 +386,7 @@ def validate(con, qids=None):
     for qid, sub in q(f"SELECT question_id, subtopic_id FROM question_topic x JOIN question q ON q.id = x.question_id WHERE 1=1{only}"): tags.setdefault(qid, set()).add(sub)
     opts = {}
     for qid, ok in q(f"SELECT question_id, is_correct FROM mcq_option o JOIN question q ON q.id = o.question_id WHERE 1=1{only}"): opts.setdefault(qid, []).append(ok)
-    for qid, sid, fmt, home, hkind, marks, area, tech, higher, curric, prim in rows:
+    for qid, sid, fmt, home, hkind, marks, area, tech, prim in rows:
         w = f"question {qid}:"
         ty = types.get(qid, [])
         if not ty: errs.append(f"{w} no question type")
@@ -397,7 +399,6 @@ def validate(con, qids=None):
             if prim is None: errs.append(f"{w} no primary subtopic in the current study design")
             elif home is not None and prim != home: errs.append(f"{w} its primary subtopic must be the subtopic it is listed under")
         if tech and sid not in MATHS: errs.append(f"{w} technology-free/active applies to maths courses only")
-        if higher and curric != "GCSE": errs.append(f"{w} higher tier applies to GCSE only")
         if fmt == "mcq":
             o = opts.get(qid, [])
             if len(o) < 2 or sum(o) != 1: errs.append(f"{w} needs at least two options and exactly one correct")

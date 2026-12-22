@@ -1,7 +1,7 @@
 {
   "name": "Helix Revise",
   "short_name": "Helix",
-  "description": "Free self-marking revision quizzes for VCE and GCSE. No sign-up; progress stays on your device.",
+  "description": "Free self-marking revision quizzes for VCE. No sign-up; progress stays on your device.",
   "lang": "en-AU",
   "start_url": "./",
   "scope": "./",
