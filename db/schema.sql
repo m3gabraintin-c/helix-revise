@@ -7,11 +7,11 @@ PRAGMA foreign_keys = ON;
 
 -- A course as the site lists it, e.g. Mathematical Methods, VCE Units 3 & 4.
 CREATE TABLE subject (
-  id          TEXT PRIMARY KEY,                       -- site id: 'methods', 'vce-bio12', 'gcse-bio'
+  id          TEXT PRIMARY KEY,                       -- site id: 'methods', 'vce-bio12'
   name        TEXT NOT NULL,
   label       TEXT NOT NULL,                          -- 'VCE · Units 3 & 4'
   grp         TEXT NOT NULL,                          -- the heading the site groups it under
-  curriculum  TEXT NOT NULL CHECK (curriculum IN ('VCE', 'GCSE')),
+  curriculum  TEXT NOT NULL CHECK (curriculum IN ('VCE')),
   unit_from   INTEGER CHECK (unit_from BETWEEN 1 AND 4),  -- 3 for Units 3 & 4; NULL when the course has no VCE units
   unit_to     INTEGER CHECK (unit_to BETWEEN 1 AND 4),
   discipline  TEXT NOT NULL,                          -- links a course's Units 1 & 2 and 3 & 4: 'methods', 'chemistry'
@@ -37,7 +37,7 @@ CREATE TABLE study_design (
 );
 CREATE UNIQUE INDEX study_design_one_current ON study_design(subject_id) WHERE status = 'current';
 
--- A VCAA area of study (or a GCSE topic area). code is NULL until it has been checked against the study design.
+-- A VCAA area of study. code is NULL until it has been checked against the study design.
 CREATE TABLE area_of_study (
   id               INTEGER PRIMARY KEY,
   study_design_id  INTEGER NOT NULL REFERENCES study_design(id),
@@ -67,7 +67,6 @@ CREATE TABLE subtopic (
   position       INTEGER NOT NULL,
   name           TEXT NOT NULL,
   kind           TEXT NOT NULL DEFAULT 'syllabus' CHECK (kind IN ('syllabus', 'collection')),
-  triple_only    INTEGER NOT NULL DEFAULT 0 CHECK (triple_only IN (0, 1)),
   exam_weight    INTEGER CHECK (exam_weight BETWEEN 1 AND 3),  -- exam relevance: 3 high, 2 medium, 1 low
   prior_knowledge TEXT NOT NULL DEFAULT '',           -- knowledge needed from outside the site
   format_note    TEXT,                                -- replaces the subject's format wording (English essays, Chinese tasks)
@@ -129,7 +128,6 @@ CREATE TABLE question (
   prompt           TEXT NOT NULL,                     -- the question; for multi-part questions, the title
   answer           TEXT,                              -- written: model answer
   explanation      TEXT,                              -- mcq and written
-  higher_only      INTEGER NOT NULL DEFAULT 0 CHECK (higher_only IN (0, 1)),
   tech             TEXT CHECK (tech IN ('free', 'active')),
   steps_label      TEXT,
   is_challenge     INTEGER NOT NULL DEFAULT 0 CHECK (is_challenge IN (0, 1)),
@@ -271,7 +269,7 @@ BEGIN SELECT RAISE(ABORT, 'prerequisite comes from a later unit'); END;
 -- One row per question with everything the admin page filters on.
 CREATE VIEW question_overview AS
 SELECT q.id, q.subject_id, sj.name AS subject_name, sj.label AS subject_label, sj.unit_from, sj.unit_to,
-       q.format, q.is_challenge, q.higher_only, q.tech, q.exam_marks, q.minutes, q.origin, q.ai_assisted,
+       q.format, q.is_challenge, q.tech, q.exam_marks, q.minutes, q.origin, q.ai_assisted,
        q.source, q.prompt, q.area_label, q.home_subtopic_id, q.exam_position,
        pt.subtopic_id AS primary_subtopic_id, ps.slug AS primary_slug, ps.name AS primary_name, ps.exam_weight AS primary_weight,
        pt.study_design_id,
