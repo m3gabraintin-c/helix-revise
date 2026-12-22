@@ -13,9 +13,9 @@ qid = lambda r: r["id"] if isinstance(r, dict) else r[0]
 
 expect, subj_of, subname = {}, {}, {}  # id -> (folder, row); slug -> subject id; slug -> name
 for sid, name, label, g, T in d["S"]:
-    folder = "_unsorted" if label.startswith("GCSE") else name.replace(" ", "-")
+    folder = name.replace(" ", "-")
     for n, tn, subs in T:
-        for slug, sn, tr in subs:
+        for slug, sn in subs:
             subj_of[slug], subname[slug] = sid, sn
             for r in d["Q"].get(slug, []):
                 expect[qid(r)] = (folder, r)
