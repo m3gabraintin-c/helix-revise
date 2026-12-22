@@ -17,6 +17,13 @@ test("pages are network-first, data and content stale-while-revalidate", () => {
   assert.equal(S("/helix-revise/icons/icon-192.png"), "cache-first");
 });
 
+test("the page's modules are network-first under their own address; other scripts are left alone", () => {
+  assert.equal(S("/helix-revise/js/app.js"), "module");
+  assert.equal(S("/helix-revise/js/mastery-engine.js"), "module");
+  assert.equal(S("/helix-revise/sw.js"), null);
+  assert.equal(S("/helix-revise/js/app.js", "POST"), null);
+});
+
 test("fonts and pinned KaTeX are cache-first; other hosts and non-GET are not handled", () => {
   assert.equal(strategyFor("https://fonts.gstatic.com/s/a.woff2", "GET", "cors", O), "cache-first");
   assert.equal(strategyFor("https://fonts.googleapis.com/css2?family=Figtree", "GET", "no-cors", O), "cache-first");

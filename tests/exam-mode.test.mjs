@@ -1,13 +1,13 @@
-// Unit tests for exam mode's set selection. The functions live in index.html between /* <exam-select> */ and
+// Unit tests for exam mode's set selection. The functions live in js/exams.js between /* <exam-select> */ and
 // /* </exam-select> */. Run: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <exam-select> */"), end = html.indexOf("/* </exam-select> */");
-assert.ok(start > 0 && end > start, "exam-select markers not found in index.html");
-const { examSelect, examWeight } = new Function(html.slice(start, end) + "\nreturn { examSelect, examWeight };")();
+const source = readFileSync(new URL("../js/exams.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <exam-select> */"), end = source.indexOf("/* </exam-select> */");
+assert.ok(start > 0 && end > start, "exam-select markers not found in js/exams.js");
+const { examSelect, examWeight } = new Function(source.slice(start, end) + "\nreturn { examSelect, examWeight };")();
 
 // A small seeded generator, so every run picks the same set.
 const seeded = (s = 1) => () => ((s = (s * 1103515245 + 12345) % 2147483648) / 2147483648);

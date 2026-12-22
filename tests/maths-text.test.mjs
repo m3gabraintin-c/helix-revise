@@ -1,13 +1,13 @@
 // Unit tests for plain-text maths formatting (powers and subscripts). Run: node --test tests/*.test.mjs
-// The formatter lives in index.html between /* <maths-text> */ and /* </maths-text> */.
+// The formatter lives in js/helpers.js between /* <maths-text> */ and /* </maths-text> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <maths-text> */"), end = html.indexOf("/* </maths-text> */");
-assert.ok(start > 0 && end > start, "maths-text markers not found in index.html");
-const { supsub, nobreak } = new Function(html.slice(start, end) + "\nreturn { supsub, nobreak };")();
+const source = readFileSync(new URL("../js/helpers.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <maths-text> */"), end = source.indexOf("/* </maths-text> */");
+assert.ok(start > 0 && end > start, "maths-text markers not found in js/helpers.js");
+const { supsub, nobreak } = new Function(source.slice(start, end) + "\nreturn { supsub, nobreak };")();
 const NB = " ";
 const shown = s => supsub(s).replace(/<span class="sr-only">[^<]*<\/span>/g, ""); // what is seen, without screen-reader words
 

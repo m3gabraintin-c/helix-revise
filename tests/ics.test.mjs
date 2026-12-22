@@ -1,12 +1,12 @@
-// Tests for the exam calendar file. The builder lives in index.html between /* <ics> */ and /* </ics> */.
+// Tests for the exam calendar file. The builder lives in js/plan.js between /* <ics> */ and /* </ics> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <ics> */"), end = html.indexOf("/* </ics> */");
-assert.ok(start > 0 && end > start, "ics markers not found in index.html");
-const buildIcs = new Function(html.slice(start, end) + "\nreturn buildIcs;")();
+const source = readFileSync(new URL("../js/plan.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <ics> */"), end = source.indexOf("/* </ics> */");
+assert.ok(start > 0 && end > start, "ics markers not found in js/plan.js");
+const buildIcs = new Function(source.slice(start, end) + "\nreturn buildIcs;")();
 
 const now = new Date(2026, 4, 10, 9, 30); // Sunday 10 May 2026, local time
 const unfold = s => s.replace(/\r\n /g, "");

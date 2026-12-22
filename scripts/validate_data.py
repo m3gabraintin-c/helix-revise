@@ -265,7 +265,7 @@ def main(base=ROOT):
                 err(f"content/answers.json[{key!r}]: {i} is multiple choice, not a written question")
 
     # ---- 8. images and diagrams have useful alt text ----
-    # The only way to show a picture is an info piece's diagram: {svg, alt}. index.html draws it as role="img" with the alt as
+    # The only way to show a picture is an info piece's diagram: {svg, alt}. js/multi-part.js draws it as role="img" with the alt as
     # its accessible name, so the SVG itself must be aria-hidden, and the alt must say what a student needs from the picture.
     for i, (sid, _, q) in qs.items():
         for path, text in strings(q):
