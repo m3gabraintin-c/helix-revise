@@ -1,14 +1,19 @@
-# answers.json review sample (40 of 288)
+# answers.json review sample (40 of 290)
+
+## vce-spec12-x4#3
+- Question: How many committees contain at least one woman?
+- Model answer: \(315\)
+- Extracted: `{"v": 315.0, "tol": 0.0}`
 
 ## specialist-x4#2
 - Question: Find the speed of the particle when \(t = 1\), correct to two decimal places.
 - Model answer: 3.61 m/s
 - Extracted: `{"v": 3.61, "tol": 0.005, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
 
-## vce-spec12-pp-m1#3
-- Question: Find the remainder when \(P(x)\) is divided by \(x + 1\).
-- Model answer: \(10\)
-- Extracted: `{"v": 10.0, "tol": 0.5}`
+## vce-spec12-pp-41
+- Question: Technology-free. The roots of x³ − 4x² + x + 6 = 0 are α, β and γ. Find the value of 1/α + 1/β + 1/γ. (2 marks)
+- Model answer: 1/α + 1/β + 1/γ = (αβ + βγ + γα)/(αβγ) = 1/(−6) = −1/6 [2]
+- Extracted: `{"v": -0.166666666667, "tol": 0.0005}`
 
 ## vce-physics12-x2#4
 - Question: The cyclist then free-wheels down a hill, dropping 5.0 m in height. Ignoring friction and air resistance, calculate the speed at the bottom if the speed at the top is 10 m s⁻¹.
@@ -85,10 +90,10 @@
 - Model answer: 41.8°
 - Extracted: `{"v": 41.8, "tol": 0.05, "unit": "°", "units": ["°"]}`
 
-## vce-spec12-sp-13
-- Question: Find a · b if a = 5i − 2j and b = 3i + 4j. (1 mark)
-- Model answer: a · b = 5×3 + (−2)×4 = 15 − 8 = 7 [1]
-- Extracted: `{"v": 7.0, "tol": 0.5}`
+## vce-spec12-pp-m1#3
+- Question: Find the remainder when \(P(x)\) is divided by \(x + 1\).
+- Model answer: \(10\)
+- Extracted: `{"v": 10.0, "tol": 0.5}`
 
 ## methods-7-3-m1#1
 - Question: Find \(\Pr(X \ge 2)\), correct to four decimal places.
@@ -194,8 +199,3 @@
 - Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
 - Model answer: 0.6554
 - Extracted: `{"v": 0.6554, "tol": 5e-05}`
-
-## physics-cx1#3
-- Question: Calculate the radius of the electrons' circular path in the magnetic field.
-- Model answer: About 7.5 × 10⁻² m
-- Extracted: `{"v": 0.075, "tol": 0.0005, "unit": "m", "units": ["m"]}`

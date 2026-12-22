@@ -10,7 +10,7 @@ File: `vce12-unreviewed.json` (one object per question, with its subtopic `slug`
 | Biology | 77 | 922 | 78 |
 | Psychology | 79 | 919 | 81 |
 | Mathematical Methods | 0 | 988 | 12 |
-| Specialist Mathematics | 0 | 730 | 270 |
+| Specialist Mathematics | 0 | 790 | 210 |
 | Physics | 0 | 1000 | 0 |
 
 Next step: have Opus review each draft (accuracy, answer key, format, subtopic fit, no duplicates against index.html),
