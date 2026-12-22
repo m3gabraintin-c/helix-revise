@@ -30,7 +30,8 @@ Run from the repo root. These are exactly what CI runs (`.github/workflows/ci.ym
 python3 -m pip install jsonschema          # once
 python3 scripts/validate_data.py --selftest && python3 scripts/validate_data.py   # schemas + cross-file references
 python3 scripts/helix_data.py              # data/ round-trips through the reader/writer
-node --test tests/*.test.mjs               # unit tests (no npm install needed)
+npm ci                                     # once: installs KaTeX (dev-only) for katex.test.mjs
+node --test tests/*.test.mjs               # unit tests
 python3 scripts/verify.py                  # questions/ matches data/; multi-part questions are well formed
 python3 scripts/build_questions.py && git status --porcelain -- questions/   # must print nothing
 
@@ -43,7 +44,7 @@ In a Claude Code cloud container Playwright and Chromium are preinstalled global
 
 To run the site: `python3 -m http.server 8000`, then open http://localhost:8000. Opening `index.html` as a `file://` URL doesn't work because the page uses `fetch()`. The cloud container can't reach `cdn.jsdelivr.net`, so KaTeX and fonts don't load there; the site still works and maths shows as raw LaTeX.
 
-The question database: `python3 scripts/db.py build` (build `db/helix.sqlite` from `data.sql`), then `python3 scripts/db.py check` (database reproduces `data/` exactly). `check` fails on `main` until PR 21 brings `db/data.sql` up to date.
+The question database: `python3 scripts/db.py build` (build `db/helix.sqlite` from `data.sql`), then `python3 scripts/db.py check` (database reproduces `data/` exactly). CI runs both.
 
 ## How the tests work, and what a failure means
 
@@ -61,7 +62,7 @@ The pure logic in `index.html` sits in marked blocks such as `/* <mastery-engine
 | `share-codec` | `share.test.mjs` |
 | `backup-check` | `backup.test.mjs` |
 
-`data-split.test.mjs` checks the catalogue agrees with the subject files and `sw.test.mjs` checks the service worker.
+`data-split.test.mjs` checks the catalogue agrees with the subject files and `sw.test.mjs` checks the service worker. `katex.test.mjs` renders every `\( \)` and `\[ \]` in `data/` and `content/` with KaTeX (split with the page's `MATH_SPLIT`) and fails on a parse error or an unclosed delimiter, naming the string's path; the page itself renders with `throwOnError: false`, so these never error in the browser. Money inside maths must be `\$`. The installed KaTeX must match the version `index.html` loads: when you upgrade KaTeX, bump `package.json` too.
 
 New pure logic should go in a new marked block with its own test file. Logic tangled with the DOM or storage is covered by `tests/e2e/smoke.test.mjs`, which serves the repo, loads the real page in Chromium with all other hosts blocked and `Math.random` seeded, and checks:
 
@@ -95,7 +96,7 @@ Optional content (`content/notes`, `content/hints`, glossary) isn't in the datab
 
 ## Code conventions
 
-- Keep it one dependency-free page. KaTeX 0.19.1 from jsDelivr is the only third-party script; upgrading it means changing the version and all three `integrity` hashes together.
+- Keep it one dependency-free page (`package.json` is dev-only, for tests). KaTeX 0.19.1 from jsDelivr is the only third-party script; upgrading it means changing the version and all three `integrity` hashes together.
 - `localStorage` keys are `helix-<name>-v<n>`. Bump the version when the stored shape changes incompatibly, and add an import from the old key. Writes merge with what is stored so two open tabs never undo each other; keep that when touching the activity, mistakes or error-log code.
 - Bump `CACHE` in `sw.js` (`helix-v1` → `helix-v2`) whenever precached shell assets change (icons, manifest, KaTeX version). Page and data updates don't need a bump.
 - Hard-coded per-subject lists exist (for example `NO_CALC`, `HIDDEN_PREFIXES` in `index.html`). Check them when adding a subject.
