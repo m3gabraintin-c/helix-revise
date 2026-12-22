@@ -12,13 +12,12 @@ Topic-by-topic practice quizzes for:
 
 - **VCE Units 3 & 4:** Mathematical Methods, General Mathematics, Specialist Mathematics, Chemistry, Physics, Biology, Psychology, English and EAL, Chinese Second Language
 - **VCE Units 1 & 2:** Chemistry, Biology, Psychology, Mathematical Methods, Specialist Mathematics, Physics, English and EAL
-- **GCSE (Edexcel, Triple Higher):** Biology
 
 Each subject is split into topics and subtopics. Each subtopic shows its mastery level (Not started, Not enough data yet, Beginning, Developing, Secure or Mastered), and each topic shows how many of its subtopics are Secure or better, out of all the subtopics in the topic header. You can quiz one subtopic at a time or use **Build a quiz** to mix several. Progress is stored only in your browser (`localStorage`). Nothing is sent to a server.
 
 **Searching questions**: `#search?q=<words or id>&s=<subject id or all>` searches question text (prompts, options, multi-part info and parts) and ids, with results grouped by subtopic and a link to practise each one. The header search box offers it as its last suggestion. Only the chosen subject is searched; "All subjects" fetches every subject file first. The matching is `qsFind` in `index.html` between `/* <qsearch> */` and `/* </qsearch> */`, tested in `tests/search.test.mjs` (including a speed check over every question).
 
-**Backing up progress**: because progress lives only in one browser, clearing the browser's data or switching phones loses it. **Settings** (`#settings`) has a **Download backup** button that saves every `helix-` key from `localStorage` to a `helix-revise-backup-YYYY-MM-DD.json` file. **Restore from a backup** checks the file (a Helix Revise backup under 5 MB, with only `helix-` keys and string values), asks for confirmation, then replaces the progress on the device and reloads the page. The check is `backupCheck` in `index.html`, between `/* <backup-check> */` and `/* </backup-check> */`, and `tests/backup.test.mjs` covers it.
+**Backing up progress**: because progress lives only in one browser, clearing the browser's data or switching phones loses it. **Settings** (`#settings`) has a **Download backup** button that saves every `helix-` key from `localStorage` to a `helix-revise-backup-YYYY-MM-DD.json` file. **Restore from a backup** checks the file (a Helix Revise backup under 5 MB, with only `helix-` keys and string values), refuses files written by a newer backup format (`version` above `BK_VERSION`), asks for confirmation, then merges the backup into the progress on the device and reloads the page. Merging loses nothing on the device: activity history and mistake records are combined without duplicates, the better score wins, the error log, exam dates, subject list and mastery snapshots are combined, and single settings (theme, goal, reading options) keep the device's value. The check and the merge are `backupCheck` and `backupMerge` in `index.html`, between `/* <backup-check> */` and `/* </backup-check> */`, and `tests/backup.test.mjs` covers them.
 
 **Shared quizzes:** after building a quiz, choose **Share this quiz** to get a link (up to 30 questions). The question ids are stored in the link itself (`#share=…`), so anyone can open the same quiz with no account and nothing sent to a server. Exam-style questions are not included, and questions that have since been removed are skipped with a note. When a shared quiz ends, **Share your score** lets a friend try to beat it.
 
@@ -26,10 +25,10 @@ Question types:
 
 - **Multiple choice**, marked instantly, with an explanation.
 - **Written**, where you compare your answer with a model answer and its explanation, then mark yourself.
-- **Auto-marked answers.** Written questions and multi-part parts whose answer is a single number (listed in `content/answers.json`, made by `scripts/extract_answers.py`) show a number box and a Check button instead of a free-text box. Checking accepts decimals, fractions, `3.2×10^-4`, `%` and `$`, and counts an answer correct if it is within the tolerance in that file (set from the decimal places or significant figures of the model answer). A wrong unit only adds a gentle note and never changes the mark. The mark goes through the same path as self-marking, and a small "Mark it myself instead" link on written questions falls back to self-marking in case the answer was misread. For a part, Check shows the solution and fills in the marks (full marks if correct, 0 if not) and you can still change them. Questions with no entry stay self-marked, and so does everything when the page is opened from a file, because the answers file cannot be loaded. On phones and tablets (coarse pointer) a row of keys above the box inserts `−`, `.`, `/`, `×10^`, `^`, `%` (and `$` for money) at the cursor.
+- **Auto-marked answers.** Written questions and multi-part parts whose answer is a single number (listed in `content/answers.json`, made by `scripts/extract_answers.py`) show a number box and a Check button instead of a free-text box. Checking accepts decimals, fractions, `3.2×10^-4`, `%` and `$`, and counts an answer correct if it is within the tolerance in that file (set from the decimal places or significant figures of the model answer). A wrong unit only adds a gentle note and never changes the mark. The mark goes through the same path as self-marking, and a small "Mark it myself instead" link on written questions falls back to self-marking in case the answer was misread. For a part, Check shows the solution and fills in the marks (full marks if correct, 0 if not) and you can still change them. Questions with no entry stay self-marked, and so does everything when the page is opened from a file, because the answers file cannot be loaded. On phones and tablets (coarse pointer) a row of keys above the box inserts `−`, `.`, `/`, `×10^`, `^`, `%` (and `$` for money) at the cursor. Some Methods and Specialist 1&2 questions (derivatives, antiderivatives, finding f(x), tangent and line equations) take an algebraic answer instead: the entry is `{"expr": ...}` (plus `"anti": true` for an antiderivative, where any constant is accepted), and Check accepts anything equivalent, such as `2(x+1)` for `2x + 2`, by evaluating both at 16 sample points. The parser is a few dozen lines inside the `<automark>` block, with no library. `extract_answers.py` only picks questions that don't ask for a particular form, since an unfactorised answer would also be accepted.
 - **Multi-part** (SAC-style, inside a subtopic quiz): a short context followed by parts a, b, c… Each part has a model answer, a worked solution whose steps show the marks they earn, and a common mistake. You give yourself the marks you earned for each part.
-- **Exam-style** (listed at the bottom of each subject page): long multi-part questions where one context runs through several topics, like the extended-response section of a VCE exam. Each opens on its own page (`#x-<id>`), and **Full exam-style test** (`#test-<subject>`) puts all of a subject's exam-style questions on one page. Each page has an optional **Timed mode**: reading time (15 minutes on a full test; on a single question min(15, max(2, ceil(writing minutes ÷ 6)))) with answers and solutions locked, then writing time (the questions' estimated minutes added up, rounded up to the minute), with a sticky countdown that announces 5 minutes left and time's up. Plain practice stays the default, and a part's worked solution can be shown one step at a time. The results show marks by question and which subtopics lost marks. Every VCE maths and science subject, plus Biology and Psychology (Units 1 & 2 and Units 3 & 4), has six, two of them Challenge questions; Units 3 & 4 Mathematical Methods has seven. English and EAL and Chinese Second Language keep their long tasks (essays, argument analysis, reading passages, writing tasks) inside their subtopics instead. GCSE Biology has none, so its page has no exam-style section.
-- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (727 challenge questions in all).
+- **Exam-style** (listed at the bottom of each subject page): long multi-part questions where one context runs through several topics, like the extended-response section of a VCE exam. Each opens on its own page (`#x-<id>`), and **Full exam-style test** (`#test-<subject>`) puts all of a subject's exam-style questions on one page. Each page has an optional **Timed mode**: reading time (15 minutes on a full test; on a single question min(15, max(2, ceil(writing minutes ÷ 6)))) with answers and solutions locked, then writing time (the questions' estimated minutes added up, rounded up to the minute), with a sticky countdown that announces 5 minutes left and time's up. Plain practice stays the default, and a part's worked solution can be shown one step at a time. The results show marks by question and which subtopics lost marks. Every VCE maths and science subject, plus Biology and Psychology (Units 1 & 2 and Units 3 & 4), has six, two of them Challenge questions; Units 3 & 4 Mathematical Methods has seven. English and EAL and Chinese Second Language keep their long tasks (essays, argument analysis, reading passages, writing tasks) inside their subtopics instead.
+- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (626 challenge questions in all).
 
 Scores are counted in marks: multiple-choice and written questions are worth 1 mark each, multi-part questions the sum of their parts.
 
@@ -185,10 +184,11 @@ Mastery is worked out again shortly after every answer, and cached until the his
 **Tests:**
 
 ```bash
+npm ci            # once: installs KaTeX for the LaTeX test
 node --test tests/*.test.mjs
 ```
 
-This runs the 21 mastery tests below and the maths-formatting tests. The mastery tests cover these properties:
+This runs the 21 mastery tests below, the maths-formatting tests, and `tests/katex.test.mjs`, which renders every `\( \)` and `\[ \]` in `data/` and `content/` with the same KaTeX version the page loads and fails on any parse error or unclosed delimiter. (The page renders with `throwOnError: false`, so without this a typo only shows up as red raw TeX in front of a student.) The mastery tests cover these properties:
 
 - **Small samples:** smoothing, and one right answer not counting as mastery.
 - **Repeats:** they do not inflate mastery or count towards enough data.
@@ -203,6 +203,8 @@ This runs the 21 mastery tests below and the maths-formatting tests. The mastery
 - **Groups and readiness:** group mastery and exam readiness are calculated correctly.
 - **Snapshots:** saved and replaced as described.
 
+Browser smoke tests in `tests/e2e/` load the real site in Chromium (a shared quiz, a subtopic sprint and every page). They need Playwright: `npm install --no-save playwright && npx playwright install chromium`, then `node --test tests/e2e/*.test.mjs`. CI runs them as a separate job.
+
 ## Writing maths in questions
 
 - **Unicode:** most maths is plain Unicode (x², √, ×, −, ≤), which needs nothing special.
@@ -211,7 +213,7 @@ This runs the 21 mastery tests below and the maths-formatting tests. The mastery
   - a single number or symbol: `x^2`, `e^x`, `10^-19`, `e^π`;
   - an explicit group: `x^{...}`.
 - **Subscripts:** need the explicit form `_{...}`, for example `log_{e}(x)`, `V_{RMS}` or `x_{n+1}`. A bare underscore is shown as it is, because Biology uses it for "any allele" (`A_bb`), Psychology for a missing letter (`ch_ir`) and Chinese for blanks (`___`).
-- **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before.
+- **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before; CI fails if any of it doesn't parse.
 - **Code and tests:** the formatter is the `supsub` block between `/* <maths-text> */` markers in `index.html`, tested in `tests/maths-text.test.mjs`.
 
 ## Refreshers, hints and glossary
@@ -232,6 +234,14 @@ The data files also have JSON Schemas in `schema/`: `catalogue.schema.json` (`da
 python3 -m pip install jsonschema
 python3 scripts/validate_data.py            # validate
 python3 scripts/validate_data.py --selftest # check that deliberately broken copies are caught
+```
+
+`scripts/check_maths.py` recomputes Methods (Units 1&2 and 3&4) and Specialist 1&2 answers with SymPy where it can read the question: derivatives, antiderivatives and definite integrals, equations to solve, polynomial division and partial fractions. It writes `reports/maths_check.md` (possible mismatches, plus counts of what it could and couldn't check) and never changes data. It isn't in CI. It needs `sympy`:
+
+```bash
+python3 -m pip install sympy
+python3 scripts/check_maths.py              # write reports/maths_check.md
+python3 scripts/check_maths.py --selftest   # parser and handler checks on known right and wrong answers
 ```
 
 ## Question database and admin page
@@ -261,6 +271,31 @@ Then visit http://localhost:8000. (Opened as a file, the page says so and shows 
 
 The one third-party script is [KaTeX](https://katex.org/) 0.19.1 (MIT licence), which typesets maths. It loads from the jsDelivr CDN at a pinned version with subresource integrity hashes; to upgrade, change the version and the three `integrity` values together. Without a connection the quizzes still work, but maths shows as raw LaTeX.
 
+## Links that open a practice set
+
+Add `?subject=…&subtopic=…&n=…` to the site's address to open a practice set straight away, for example from a study planner:
+
+| Parameter | Meaning |
+|---|---|
+| `subject` | Subject id, e.g. `vce-spec12`, `methods`, `vce-methods12` (required) |
+| `subtopic` | Subtopic slug, with or without the subject prefix. Leave it out for a mixed set from the whole subject. |
+| `n` | Number of questions, 1–50 (default 10) |
+
+Chapter 4 of Specialist 1&2, partial fractions (10 questions):
+
+```
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=polynomials-and-partial-fractions&n=10
+```
+
+The same, with the full slug, and a 5-question version:
+
+```
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=vce-spec12-polynomials-and-partial-fractions&n=10
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=polynomials-and-partial-fractions&n=5
+```
+
+A 10-question Methods 3&4 mix: `?subject=methods`. The parameters are removed from the address once the set opens, so reloading or going back shows the subtopic page, not a new set. A subject, subtopic or count the site doesn't have opens Home with a short note. Subtopic slugs are the part after `#` on a subtopic's page.
+
 ## Offline use
 
 A service worker (`sw.js`, registered from `index.html` only over http(s)) makes the site work without internet after the first visit. Request by request:
@@ -278,7 +313,7 @@ A service worker (`sw.js`, registered from `index.html` only over http(s)) makes
 `index.html` is only the app (about 300 KB). The questions live in `data/`, per subject, and are fetched on demand:
 
 - `data/index.json` (about 150 KB, 30 KB compressed) is the catalogue, the only data file fetched at startup. It holds `S` (subjects, topics, subtopics), `E` (how each subject words exam relevance), `C` (challenge-question ids), `M` (each subtopic's exam weight and prerequisites), and what the home page, subject lists, topic pages, search and progress bars need without any question: `N` (per subtopic `[question count, marks]`), `X` (per subject, a stub for each exam-style question: `[id, title, tech, marks, parts, topic slugs]`), `P` (the question-id stem, meaning the id without its trailing digits, mapped to an index into `S`, so the site can tell which subject file holds a question id from a share link or the student's history) and `D` (how many difficulty ratings exist).
-- `data/<subjectId>.json` (65 KB to 580 KB each, 17 files) holds that subject's `Q` (`{slug: [question]}`), `X` (its exam-style questions, left out when it has none), `T` (`{id: [type, exam marks, minutes, topic?]}`) and `DIFF` (`{id: [stars, % correct, confidence]}`). Every `T` and `DIFF` id belongs to a question in the same file, and `tests/data-split.test.mjs` checks that.
+- `data/<subjectId>.json` (65 KB to 580 KB each, 16 files) holds that subject's `Q` (`{slug: [question]}`), `X` (its exam-style questions, left out when it has none), `T` (`{id: [type, exam marks, minutes, topic?]}`) and `DIFF` (`{id: [stars, % correct, confidence]}`). Every `T` and `DIFF` id belongs to a question in the same file, and `tests/data-split.test.mjs` checks that.
 
 The page loads the subject files a view needs with `ensureSubjects(ids)` (cached; a failed fetch shows a message with **Try again**). A subject, subtopic or exam page loads that one subject. The quiz builder loads the subject being built. Shared links (`#share=`) load the subjects their question ids belong to. The dashboard, error log, mistake analysis, mastery page and the Today card load the subjects the student's history, error log, mistake records and best scores refer to, plus (for the Today card) their chosen My subjects. Home, Subjects, the exam-style list and search use the catalogue alone.
 
@@ -338,4 +373,4 @@ Corrections and new questions are welcome as [issues](https://github.com/m3gabra
 
 ## Disclaimer
 
-Not affiliated with or endorsed by the VCAA, Pearson Edexcel or any other exam board or revision provider. Questions are original and were written for this site; some were drafted with AI help and then reviewed.
+Not affiliated with or endorsed by the VCAA or any other exam board or revision provider. Questions are original and were written for this site; some were drafted with AI help and then reviewed.

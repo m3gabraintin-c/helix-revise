@@ -1,0 +1,11 @@
+{
+  "name": "helix-revise",
+  "private": true,
+  "description": "Dev tooling only: the site itself has no build step.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "katex": "0.19.1"
+  }
+}
