@@ -1,0 +1,35 @@
+name: Problem with a question
+description: Report a wrong answer, a typo, a broken equation or anything else wrong with a question.
+title: "Problem with "
+labels: ["wrong-answer"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting this. If you opened this form from the question's "Report a problem" link, the details below are already filled in.
+  - type: input
+    id: question-id
+    attributes:
+      label: Question id
+      description: Shown in the link you followed, for example vce-spec12-poly-12.
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: Subject
+  - type: input
+    id: subtopic
+    attributes:
+      label: Subtopic
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: For example, the marked answer is wrong, an option is missing, the working has an error, or an equation doesn't display.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it be? (optional)
+      description: The answer or wording you think is right, and how you worked it out.

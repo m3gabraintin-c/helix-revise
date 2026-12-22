@@ -27,3 +27,20 @@ test("only the first occurrence of each term (aliases count as the same term)", 
 test("capped at max terms", () => {
   assert.equal(find("acid pH", 1).length, 1);
 });
+
+// The physics and biology glossaries were built from terms the questions use, so every term should be tappable somewhere.
+const readJson = p => JSON.parse(readFileSync(new URL("../" + p, import.meta.url), "utf8"));
+const subjectText = d => [...Object.values(d.Q).flat(), ...(d.X || [])].flatMap(q =>
+  Array.isArray(q) ? [q[2]] : q.pieces.map(p => [p.text, p.question].filter(Boolean).join(" "))).join("\n");
+for (const sid of ["vce-physics12", "vce-bio34"]) {
+  test(`glossary/${sid}.json: well formed, no duplicate names, every term appears in a question`, () => {
+    const { terms } = readJson(`content/glossary/${sid}.json`), text = subjectText(readJson(`data/${sid}.json`));
+    const names = terms.flatMap(t => [t.term, ...(t.aliases || [])].map(n => n.toLowerCase()));
+    assert.equal(new Set(names).size, names.length, "a term or alias is listed twice");
+    for (const t of terms) {
+      assert.ok(t.term && t.def && t.def.trim().length > 10, `${t.term}: needs a term and a definition`);
+      const hits = glossFind(text, glossBuild([t]), new Set(), 1);
+      assert.ok(hits.length, `${t.term} never appears in ${sid} questions`);
+    }
+  });
+}

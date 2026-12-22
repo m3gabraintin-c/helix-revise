@@ -52,3 +52,67 @@ test("files of 5 MB or more are rejected before the content is looked at", () =>
 test("a missing exported date gives an empty string, not a failure", () => {
   assert.equal(backupCheck(10, text({ ...good, exported: undefined })).exported, "");
 });
+
+// Version check and merging (restore adds a backup to what the device holds instead of replacing it).
+const { backupMerge, BK_VERSION } = new Function(html.slice(start, end) + "\nreturn { backupMerge, BK_VERSION };")();
+const J = JSON.stringify, P = (m, k) => JSON.parse(m[k]);
+
+test("a backup from a newer version is refused; the current and older versions are accepted", () => {
+  assert.match(backupCheck(10, text({ ...good, version: BK_VERSION + 1 })).error, /newer version/);
+  assert.equal(backupCheck(10, text({ ...good, version: BK_VERSION })).error, undefined);
+  assert.equal(backupCheck(10, text({ ...good, version: 0 })).error, undefined);
+  const { version, ...noVersion } = good; assert.equal(backupCheck(10, text(noVersion)).error, undefined);
+});
+
+test("keys only in the backup are added, and keys only on the device are kept", () => {
+  const m = backupMerge({ "helix-theme": "dark" }, { "helix-goal-v1": "10" });
+  assert.deepEqual(m, { "helix-theme": "dark", "helix-goal-v1": "10" });
+});
+
+test("single settings keep the device's value", () => {
+  assert.equal(backupMerge({ "helix-theme": "dark" }, { "helix-theme": "light" })["helix-theme"], "dark");
+});
+
+test("activity histories are combined without duplicates, in time order", () => {
+  const r1 = [100, "q1", 0, "s", 1, 1, 30, 1], r2 = [200, "q2", 0, "s", 0, 1, 40, 2], r3 = [150, "q3", 0, "s", 1, 1, 20, 3];
+  const cur = { "helix-activity-v1": J({ since: 90, legacy: false, trimmed: false, a: [r1, r2], s: [] }) };
+  const inc = { "helix-activity-v1": J({ since: 50, legacy: true, trimmed: false, a: [r1, r3], s: [] }) };
+  const a = P(backupMerge(cur, inc), "helix-activity-v1");
+  assert.deepEqual(a.a.map(r => r[1]), ["q1", "q3", "q2"]);
+  assert.equal(a.since, 50);
+  assert.equal(a.legacy, true);
+});
+
+test("for scores, the better result wins and attempts take the larger count", () => {
+  const cur = { "helix-progress-v2": J({ t1: { best: 3, total: 10, attempts: 2 }, t2: { best: 9, total: 10, attempts: 5 } }) };
+  const inc = { "helix-progress-v2": J({ t1: { best: 8, total: 10, attempts: 1 }, t2: { best: 4, total: 10, attempts: 7 }, t3: { best: 1, total: 2, attempts: 1 } }) };
+  const p = P(backupMerge(cur, inc), "helix-progress-v2");
+  assert.deepEqual(p.t1, { best: 8, total: 10, attempts: 2 });
+  assert.deepEqual(p.t2, { best: 9, total: 10, attempts: 7 });
+  assert.deepEqual(p.t3, { best: 1, total: 2, attempts: 1 });
+});
+
+test("mistake records merge by key, with the later edit winning", () => {
+  const rec = (k, t, note) => ({ k, t, id: "q", part: 0, got: 0, of: 1, cats: [], note });
+  const cur = { "helix-mistakes-v1": J({ imported: false, m: [rec("a", 10, "device"), rec("b", 5, "b")] }) };
+  const inc = { "helix-mistakes-v1": J({ imported: false, m: [rec("a", 20, "backup"), rec("c", 1, "c")] }) };
+  const m = P(backupMerge(cur, inc), "helix-mistakes-v1").m;
+  assert.deepEqual(m.map(r => [r.k, r.note]), [["c", "c"], ["b", "b"], ["a", "backup"]]);
+});
+
+test("error log, exam dates, subjects and mastery snapshots are combined", () => {
+  const cur = { "helix-errors-v1": J({ auto: true, items: { x: { n: 1 } } }), "helix-exams-v1": J({ chem: "2026-11-01" }),
+    "helix-subjects-v1": J(["chem"]), "helix-mastery-v1": J({ snaps: [["2026-10-02", { a: 1 }]] }) };
+  const inc = { "helix-errors-v1": J({ auto: false, items: { x: { n: 9 }, y: { n: 2 } } }), "helix-exams-v1": J({ chem: "2026-12-01", methods: "2026-11-05" }),
+    "helix-subjects-v1": J(["methods", "chem"]), "helix-mastery-v1": J({ snaps: [["2026-10-01", { a: 0 }], ["2026-10-02", { a: 5 }]] }) };
+  const m = backupMerge(cur, inc);
+  assert.deepEqual(P(m, "helix-errors-v1"), { auto: true, items: { x: { n: 1 }, y: { n: 2 } } });
+  assert.deepEqual(P(m, "helix-exams-v1"), { chem: "2026-11-01", methods: "2026-11-05" });
+  assert.deepEqual(P(m, "helix-subjects-v1"), ["chem", "methods"]);
+  assert.deepEqual(P(m, "helix-mastery-v1").snaps, [["2026-10-01", { a: 0 }], ["2026-10-02", { a: 1 }]]);
+});
+
+test("an unreadable copy on the device is replaced by a readable backup; an unreadable backup changes nothing", () => {
+  assert.equal(backupMerge({ "helix-errors-v1": "{bad" }, { "helix-errors-v1": J({ auto: true, items: {} }) })["helix-errors-v1"], J({ auto: true, items: {} }));
+  assert.equal(backupMerge({ "helix-errors-v1": J({ auto: true, items: {} }) }, { "helix-errors-v1": "{bad" })["helix-errors-v1"], J({ auto: true, items: {} }));
+});

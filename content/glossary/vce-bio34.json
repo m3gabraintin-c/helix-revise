@@ -1,0 +1,552 @@
+{
+ "terms": [
+  {
+   "term": "active site",
+   "def": "The part of an enzyme where the substrate binds."
+  },
+  {
+   "term": "allele",
+   "aliases": [
+    "alleles"
+   ],
+   "def": "One of the different versions of a gene."
+  },
+  {
+   "term": "allele frequency",
+   "aliases": [
+    "allele frequencies"
+   ],
+   "def": "How common an allele is in a population, as a proportion."
+  },
+  {
+   "term": "allopatric speciation",
+   "def": "Speciation after a population is split by a geographic barrier."
+  },
+  {
+   "term": "antibody",
+   "aliases": [
+    "antibodies"
+   ],
+   "def": "A Y-shaped protein that binds a specific antigen."
+  },
+  {
+   "term": "anticodon",
+   "aliases": [
+    "anticodons"
+   ],
+   "def": "The three bases on a tRNA that pair with a codon on mRNA."
+  },
+  {
+   "term": "antigen",
+   "aliases": [
+    "antigens"
+   ],
+   "def": "A molecule, often on a pathogen, that triggers an immune response."
+  },
+  {
+   "term": "antiparallel",
+   "def": "Running in opposite directions: one DNA strand runs 5′ to 3′ and its partner runs 3′ to 5′."
+  },
+  {
+   "term": "ATP",
+   "aliases": [
+    "adenosine triphosphate"
+   ],
+   "def": "The molecule that carries energy in cells; breaking it to ADP releases energy."
+  },
+  {
+   "term": "attenuation",
+   "def": "Early termination of transcription in the trp operon when tryptophan is plentiful."
+  },
+  {
+   "term": "B cell",
+   "aliases": [
+    "B cells",
+    "B lymphocytes"
+   ],
+   "def": "A lymphocyte that makes antibodies when activated."
+  },
+  {
+   "term": "bipedalism",
+   "aliases": [
+    "bipedal"
+   ],
+   "def": "Walking upright on two legs."
+  },
+  {
+   "term": "bottleneck effect",
+   "def": "Genetic drift after a sharp fall in population size."
+  },
+  {
+   "term": "C4 plant",
+   "aliases": [
+    "C4 plants",
+    "C4"
+   ],
+   "def": "A plant that first fixes CO₂ in mesophyll cells, then releases it to rubisco in bundle sheath cells."
+  },
+  {
+   "term": "Calvin cycle",
+   "aliases": [
+    "light-independent reactions"
+   ],
+   "def": "The stage of photosynthesis in the stroma that uses ATP and NADPH to fix CO₂ into glucose."
+  },
+  {
+   "term": "CAM plant",
+   "aliases": [
+    "CAM plants",
+    "CAM"
+   ],
+   "def": "A plant that opens its stomata at night to take in CO₂, and uses it during the day."
+  },
+  {
+   "term": "chloroplast",
+   "aliases": [
+    "chloroplasts"
+   ],
+   "def": "The organelle where photosynthesis happens."
+  },
+  {
+   "term": "codon",
+   "aliases": [
+    "codons"
+   ],
+   "def": "A sequence of three mRNA bases that codes for one amino acid or a stop signal."
+  },
+  {
+   "term": "coenzyme",
+   "aliases": [
+    "coenzymes"
+   ],
+   "def": "A non-protein molecule, such as NADH or ATP, that helps an enzyme by carrying energy, electrons or hydrogen."
+  },
+  {
+   "term": "competitive inhibitor",
+   "aliases": [
+    "competitive inhibition"
+   ],
+   "def": "An inhibitor that binds the active site and blocks the substrate."
+  },
+  {
+   "term": "complement",
+   "aliases": [
+    "complement proteins"
+   ],
+   "def": "Blood proteins that can burst bacteria, coat them for phagocytes, and attract immune cells."
+  },
+  {
+   "term": "complementary base pairing",
+   "aliases": [
+    "complementary"
+   ],
+   "def": "The pairing of bases by hydrogen bonds: A with T (or U in RNA) and C with G."
+  },
+  {
+   "term": "CRISPR",
+   "aliases": [
+    "CRISPR-Cas9",
+    "Cas9"
+   ],
+   "def": "A bacterial defence system adapted as a gene-editing tool: a guide RNA directs Cas9 to cut DNA at a chosen sequence."
+  },
+  {
+   "term": "cytotoxic T cell",
+   "aliases": [
+    "cytotoxic T cells"
+   ],
+   "def": "A T cell that kills infected or cancerous cells showing a matching antigen on MHC I."
+  },
+  {
+   "term": "degenerate",
+   "def": "Describes the genetic code: most amino acids are coded by more than one codon."
+  },
+  {
+   "term": "dendritic cell",
+   "aliases": [
+    "dendritic cells"
+   ],
+   "def": "An antigen-presenting cell that carries antigen to lymph nodes."
+  },
+  {
+   "term": "DNA ligase",
+   "aliases": [
+    "ligase"
+   ],
+   "def": "An enzyme that joins DNA fragments by forming phosphodiester bonds."
+  },
+  {
+   "term": "electron transport chain",
+   "def": "The final stage of aerobic respiration, on the inner mitochondrial membrane, which makes most of the ATP."
+  },
+  {
+   "term": "enzyme",
+   "aliases": [
+    "enzymes"
+   ],
+   "def": "A protein that speeds up a reaction by lowering its activation energy."
+  },
+  {
+   "term": "exon",
+   "aliases": [
+    "exons"
+   ],
+   "def": "A section of a gene that stays in the mature mRNA and codes for the protein."
+  },
+  {
+   "term": "fermentation",
+   "aliases": [
+    "anaerobic respiration"
+   ],
+   "def": "Making ATP without oxygen, producing lactate in animals or ethanol and CO₂ in yeast."
+  },
+  {
+   "term": "foramen magnum",
+   "def": "The hole in the skull where the spinal cord joins the brain. It is further forward in bipedal hominins."
+  },
+  {
+   "term": "fossil",
+   "aliases": [
+    "fossils"
+   ],
+   "def": "Preserved remains or traces of a once-living organism."
+  },
+  {
+   "term": "founder effect",
+   "def": "Genetic drift when a small group starts a new population."
+  },
+  {
+   "term": "gel electrophoresis",
+   "def": "Separating DNA fragments by size by moving them through a gel with an electric current."
+  },
+  {
+   "term": "gene",
+   "aliases": [
+    "genes"
+   ],
+   "def": "A section of DNA that codes for a protein or a functional RNA."
+  },
+  {
+   "term": "gene pool",
+   "def": "All the alleles in a population."
+  },
+  {
+   "term": "genetic drift",
+   "def": "Random change in allele frequencies, strongest in small populations."
+  },
+  {
+   "term": "genome",
+   "def": "All the genetic material of an organism."
+  },
+  {
+   "term": "glycolysis",
+   "def": "The first stage of respiration, in the cytosol, splitting glucose into two pyruvate."
+  },
+  {
+   "term": "Golgi apparatus",
+   "aliases": [
+    "Golgi"
+   ],
+   "def": "The organelle that modifies, sorts and packages proteins into vesicles."
+  },
+  {
+   "term": "guide RNA",
+   "aliases": [
+    "gRNA",
+    "sgRNA"
+   ],
+   "def": "RNA that matches the target DNA sequence and leads Cas9 to it."
+  },
+  {
+   "term": "helper T cell",
+   "aliases": [
+    "helper T cells"
+   ],
+   "def": "A T cell that releases cytokines to activate B cells and cytotoxic T cells."
+  },
+  {
+   "term": "herd immunity",
+   "def": "Protection of a whole population when enough people are immune that a disease can't spread easily."
+  },
+  {
+   "term": "hominin",
+   "aliases": [
+    "hominins"
+   ],
+   "def": "Modern humans and extinct species more closely related to us than to chimpanzees."
+  },
+  {
+   "term": "index fossil",
+   "aliases": [
+    "index fossils"
+   ],
+   "def": "A fossil from a widespread, short-lived species, used to match the ages of rock layers."
+  },
+  {
+   "term": "inflammation",
+   "aliases": [
+    "inflammatory response"
+   ],
+   "def": "Redness, heat and swelling caused when mast cells release histamine, bringing immune cells to an injury."
+  },
+  {
+   "term": "intron",
+   "aliases": [
+    "introns"
+   ],
+   "def": "A non-coding section of a gene that is removed from pre-mRNA."
+  },
+  {
+   "term": "Krebs cycle",
+   "aliases": [
+    "citric acid cycle"
+   ],
+   "def": "The stage of aerobic respiration in the mitochondrial matrix that releases CO₂ and loads coenzymes."
+  },
+  {
+   "term": "lymph node",
+   "aliases": [
+    "lymph nodes"
+   ],
+   "def": "A small organ where lymph is filtered and lymphocytes meet antigens."
+  },
+  {
+   "term": "MHC",
+   "aliases": [
+    "MHC I",
+    "MHC II",
+    "MHC class I",
+    "MHC class II"
+   ],
+   "def": "Markers on cell surfaces that show antigen fragments to T cells. MHC I is on all nucleated cells; MHC II on antigen-presenting cells."
+  },
+  {
+   "term": "mitochondrial DNA",
+   "aliases": [
+    "mtDNA"
+   ],
+   "def": "DNA in mitochondria, inherited only from the mother."
+  },
+  {
+   "term": "molecular clock",
+   "def": "Using the rate at which DNA or protein changes accumulate to estimate when species diverged."
+  },
+  {
+   "term": "monoclonal antibody",
+   "aliases": [
+    "monoclonal antibodies"
+   ],
+   "def": "Identical antibodies from one B cell clone, all binding the same antigen."
+  },
+  {
+   "term": "mutation",
+   "aliases": [
+    "mutations"
+   ],
+   "def": "A change in the DNA sequence."
+  },
+  {
+   "term": "NADH",
+   "def": "A loaded coenzyme from glycolysis and the Krebs cycle that carries electrons to the electron transport chain."
+  },
+  {
+   "term": "natural selection",
+   "def": "Individuals with traits better suited to the environment survive and reproduce more, so their alleles become more common."
+  },
+  {
+   "term": "nucleotide",
+   "aliases": [
+    "nucleotides"
+   ],
+   "def": "The building block of DNA and RNA: a phosphate, a five-carbon sugar and a nitrogenous base."
+  },
+  {
+   "term": "operator",
+   "def": "The DNA sequence in an operon where a repressor binds."
+  },
+  {
+   "term": "operon",
+   "aliases": [
+    "trp operon"
+   ],
+   "def": "A group of bacterial genes controlled by one promoter and operator."
+  },
+  {
+   "term": "pathogen",
+   "aliases": [
+    "pathogens"
+   ],
+   "def": "An agent that causes disease, such as a bacterium, virus, fungus, protist or prion."
+  },
+  {
+   "term": "PCR",
+   "aliases": [
+    "polymerase chain reaction"
+   ],
+   "def": "A technique that makes millions of copies of a DNA section by repeated heating and cooling cycles."
+  },
+  {
+   "term": "peptide bond",
+   "aliases": [
+    "peptide bonds"
+   ],
+   "def": "The bond joining two amino acids, formed by a condensation reaction."
+  },
+  {
+   "term": "phagocyte",
+   "aliases": [
+    "phagocytes",
+    "phagocytosis"
+   ],
+   "def": "A white blood cell that engulfs and digests pathogens and debris."
+  },
+  {
+   "term": "photorespiration",
+   "def": "When rubisco binds O₂ instead of CO₂, wasting energy and reducing photosynthesis."
+  },
+  {
+   "term": "phylogenetic tree",
+   "aliases": [
+    "phylogenetic trees"
+   ],
+   "def": "A diagram showing evolutionary relationships and common ancestors."
+  },
+  {
+   "term": "plasma cell",
+   "aliases": [
+    "plasma cells"
+   ],
+   "def": "An activated B cell that releases large amounts of antibody."
+  },
+  {
+   "term": "plasmid",
+   "aliases": [
+    "plasmids"
+   ],
+   "def": "A small circle of DNA in bacteria, separate from the main chromosome."
+  },
+  {
+   "term": "polypeptide",
+   "aliases": [
+    "polypeptides"
+   ],
+   "def": "A chain of amino acids joined by peptide bonds."
+  },
+  {
+   "term": "primary structure",
+   "def": "The sequence of amino acids in a polypeptide."
+  },
+  {
+   "term": "primer",
+   "aliases": [
+    "primers"
+   ],
+   "def": "A short single strand of DNA that pairs with the template and gives DNA polymerase a starting point."
+  },
+  {
+   "term": "proteome",
+   "def": "All the proteins expressed by a cell or organism at a given time."
+  },
+  {
+   "term": "recombinant",
+   "aliases": [
+    "recombinant DNA",
+    "recombinant plasmid"
+   ],
+   "def": "DNA made by joining pieces from different sources."
+  },
+  {
+   "term": "repressor",
+   "aliases": [
+    "repressor protein"
+   ],
+   "def": "A protein that binds the operator and blocks transcription."
+  },
+  {
+   "term": "restriction enzyme",
+   "aliases": [
+    "restriction enzymes",
+    "restriction endonuclease"
+   ],
+   "def": "An enzyme that cuts DNA at a specific recognition sequence."
+  },
+  {
+   "term": "RNA polymerase",
+   "def": "The enzyme that builds an RNA strand during transcription."
+  },
+  {
+   "term": "rubisco",
+   "def": "The enzyme that fixes CO₂ in the Calvin cycle. It can also bind O₂, causing photorespiration."
+  },
+  {
+   "term": "selection pressure",
+   "aliases": [
+    "selection pressures"
+   ],
+   "def": "A factor in the environment that affects which individuals survive and reproduce."
+  },
+  {
+   "term": "selective breeding",
+   "aliases": [
+    "artificial selection"
+   ],
+   "def": "Humans choosing which individuals reproduce to get desired traits."
+  },
+  {
+   "term": "speciation",
+   "def": "The formation of a new species."
+  },
+  {
+   "term": "splicing",
+   "aliases": [
+    "alternative splicing"
+   ],
+   "def": "Removing introns and joining exons in pre-mRNA. Alternative splicing joins different exons to make different proteins."
+  },
+  {
+   "term": "stomata",
+   "aliases": [
+    "stoma"
+   ],
+   "def": "Pores in a leaf that let gases in and out and that close to save water."
+  },
+  {
+   "term": "substrate",
+   "aliases": [
+    "substrates"
+   ],
+   "def": "The molecule an enzyme acts on."
+  },
+  {
+   "term": "template strand",
+   "def": "The DNA strand that RNA polymerase reads to make a complementary RNA."
+  },
+  {
+   "term": "transcription",
+   "def": "Making an RNA copy of a gene, using one DNA strand as the template."
+  },
+  {
+   "term": "transformation",
+   "def": "The uptake of foreign DNA, such as a plasmid, by a bacterial cell."
+  },
+  {
+   "term": "transgenic",
+   "aliases": [
+    "transgenic organism"
+   ],
+   "def": "An organism that contains a gene from another species."
+  },
+  {
+   "term": "translation",
+   "def": "Making a polypeptide on a ribosome using the codons of an mRNA."
+  },
+  {
+   "term": "vaccine",
+   "aliases": [
+    "vaccines",
+    "vaccination"
+   ],
+   "def": "A preparation of antigen that triggers immunity without causing the disease."
+  }
+ ]
+}
