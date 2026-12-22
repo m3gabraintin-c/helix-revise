@@ -63,7 +63,6 @@ The models never output stars. Stars come from `p` in code, so the bands are app
 |---|---|---|
 | VCE Units 3&4 | That subject's VCAA exam reports | high |
 | VCE Units 1&2 | No VCAA exam, so no statistics. The Units 3&4 pack is used for similar skills, rated for a Year 11 student. | medium |
-| GCSE Biology | VCAA data does not apply | low |
 
 ## Confidence
 

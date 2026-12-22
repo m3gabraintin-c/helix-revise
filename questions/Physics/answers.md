@@ -36,17 +36,17 @@ Explanation: Average kinetic energy is proportional to T, so it increases by 120
 **A6.** (a) 77 − 273 = −196 °C; (b) 20 + 273 = 293 K; (c) 293 − 77 = 216 K (a difference of 216 K is the same as 216 °C).
 <!-- id: physics12a1-tkp-6 -->
 
-Explanation:
+Explanation: One mark per part: −196 °C, 293 K, and a difference of 216 K. Adding 273 in part (a) instead of subtracting is the usual slip. A temperature difference is the same in kelvin and degrees Celsius, so don't add 273 again in part (c).
 
 **A7.** Temperature is a measure of the average random kinetic energy of the particles; internal energy is the total of the kinetic and potential energies of all the particles; example: a bathtub of water and a cup of water at the same temperature have the same average particle KE but the bathtub has far greater internal energy because it has many more particles.
 <!-- id: physics12a1-tkp-7 -->
 
-Explanation:
+Explanation: Award a mark for temperature as average particle kinetic energy, a mark for internal energy as the total kinetic and potential energy of all particles, and a mark for a two-body example. Saying hotter objects always have more internal energy ignores how many particles there are.
 
 **A8.** Heating increases the average kinetic energy (and speed) of the air particles; particles collide with the can walls more frequently; each collision exerts a greater force (greater change in momentum); the volume and number of particles are constant so the pressure increases.
 <!-- id: physics12a1-tkp-8 -->
 
-Explanation:
+Explanation: One mark each: particles gain kinetic energy and speed, they hit the walls more often, and each collision gives a larger momentum change at fixed volume. Saying the particles themselves expand is a common misconception.
 
 **A9.** C. 273 K
 <!-- id: physics12a1-tkp-9 -->
@@ -136,42 +136,42 @@ Explanation: The temperature, and so the average kinetic energy, is constant dur
 **A26.** (a) 25 + 273 = 298 K [1]; (b) 350 − 273 = 77 °C [1].
 <!-- id: physics12a1-tkp-26 -->
 
-Explanation:
+Explanation: One mark per conversion: 25 + 273 = 298 K and 350 − 273 = 77 °C. Using 273.15 is also fine. Reversing the operation in either part loses that mark.
 
 **A27.** Air molecules are in constant random motion [1]; they collide with the smoke particles from all directions [1]; at any instant the collisions on different sides do not balance, so there is a net force and the smoke particle moves in a random, jerky way [1].
 <!-- id: physics12a1-tkp-27 -->
 
-Explanation:
+Explanation: A mark for air molecules moving randomly, a mark for them striking the smoke particles from all sides, and a mark for unbalanced collisions causing the jerky motion. Saying the smoke particles move by themselves misses the cause.
 
 **A28.** At the same temperature the average translational kinetic energies are equal [1]; since ½mv² is equal, v is proportional to 1/√m [1]; ratio of speeds = √(16/4) = 2, so helium particles are on average twice as fast [1].
 <!-- id: physics12a1-tkp-28 -->
 
-Explanation:
+Explanation: One mark for equal average kinetic energies at the same temperature, one for v ∝ 1/√m, and one for the ratio √(16/4) = 2. Writing a ratio of 4 forgets the square root.
 
 **A29.** When the objects are in contact, particles at the interface collide and transfer kinetic energy from the particles with greater average kinetic energy to those with less [1]; there is a net transfer from the hotter to the colder object until the average random kinetic energy per particle is the same in both [1]; at this point the temperatures are equal and there is no net energy transfer [1].
 <!-- id: physics12a1-tkp-29 -->
 
-Explanation:
+Explanation: Award a mark for particle collisions at the boundary transferring energy, a mark for net transfer from hot to cold until average kinetic energies match, and a mark for equal temperatures with no net transfer. Saying energy transfer stops completely ignores the equal two-way exchange.
 
 **A30.** Solid: particles are closely packed in fixed positions and vibrate about them [1]; liquid: particles are close together but not in fixed positions, and they move past one another [1]; gas: particles are far apart and move rapidly and randomly, with negligible forces between them except in collisions [1].
 <!-- id: physics12a1-tkp-30 -->
 
-Explanation:
+Explanation: One mark per state, each describing both the arrangement and the motion of particles. Saying particles in a solid don't move at all ignores their vibration.
 
 **A31.** (a) 120 + 273 = 393 K [1]; −153 + 273 = 120 K [1]; (b) change = 393 − 120 = 273 K (a decrease of 273 K) [1].
 <!-- id: physics12a1-tkp-31 -->
 
-Explanation:
+Explanation: One mark for each conversion (393 K and 120 K) and one for the 273 K decrease. Calculating the change in Celsius gives the same 273, but both kelvin values must be shown for the first two marks.
 
 **A32.** The particles in the liquid have a range of kinetic energies, and the fastest, most energetic particles near the surface escape as vapour [1]; the particles that escape take away more than the average kinetic energy [1]; the average kinetic energy of the remaining particles therefore falls, so the temperature decreases [1].
 <!-- id: physics12a1-tkp-32 -->
 
-Explanation:
+Explanation: A mark for the most energetic particles escaping, a mark for them taking more than the average kinetic energy, and a mark for the remaining average, and so the temperature, falling. Saying evaporation 'removes heat' without the particle explanation earns one mark.
 
 **A33.** Average kinetic energy is proportional to the temperature in kelvin, not degrees Celsius [1]; 10 °C = 283 K and 20 °C = 293 K [1]; the ratio is 293/283 ≈ 1.04, so the kinetic energy increases by only about 4% and the claim is incorrect [1].
 <!-- id: physics12a1-tkp-33 -->
 
-Explanation:
+Explanation: One mark for kinetic energy being proportional to kelvin temperature. One for converting to 283 K and 293 K. One for the ratio of about 1.04 and rejecting the claim. Reasoning in Celsius only is exactly the error being tested.
 
 **A34.** B. Doubles
 <!-- id: vce-physics12-tk-c1 -->
@@ -208,17 +208,17 @@ Explanation: Water's high specific heat capacity means large amounts of energy a
 **A40.** Energy lost by Al = energy gained by water; 0.250 × 900 × (100.0 − T) = 0.400 × 4180 × (T − 20.0); 225(100 − T) = 1672(T − 20); 22 500 + 33 440 = 1897T so 55 940 = 1897T; T = 29.5 °C.
 <!-- id: physics12a1-shc-6 -->
 
-Explanation:
+Explanation: Award a mark for setting heat lost equal to heat gained, a mark for substituting correctly, a mark for the algebra (55 940 = 1897T), and a mark for T = 29.5 °C. Swapping (100 − T) and (T − 20) gives a nonsensical answer.
 
 **A41.** (a) Q = mcΔT = 1.50 × 4180 × 82.0 = 5.14 × 10⁵ J; (b) t = Q/P = 514 140/2000 = 257 s; (c) energy input = 514 140/0.85 = 6.05 × 10⁵ J; t = 604 871/2000 = 302 s.
 <!-- id: physics12a1-shc-7 -->
 
-Explanation:
+Explanation: One mark for Q = 1.50 × 4180 × 82.0 = 5.14 × 10⁵ J, one for 257 s, and two for part (c): input energy 6.05 × 10⁵ J and t = 302 s. Multiplying by 0.85 instead of dividing gives a shorter time, which can't be right.
 
 **A42.** (a) Q = Pt = 50 × 300 = 15 000 J; c = Q/(mΔT) = 15 000/(1.0 × 17) = 882 J kg⁻¹ K⁻¹ (≈ 880); (b) some energy is lost to the surroundings so the block gains less energy than Pt, yet the student used the full Pt, giving too large a value; improvement: insulate the block (e.g. lag it with foam).
 <!-- id: physics12a1-shc-8 -->
 
-Explanation:
+Explanation: One mark for c = 15 000 ÷ 17 ≈ 882 J kg⁻¹ K⁻¹. Two marks for explaining that energy lost to the surroundings makes c too large and for suggesting insulation. Saying the value is too large because of a reading error doesn't explain the direction.
 
 **A43.** B. J kg⁻¹ K⁻¹
 <!-- id: physics12a1-shc-9 -->
@@ -308,27 +308,27 @@ Explanation: Q = mcΔT = 200 × 4.18 × 10 = 8360 J. Using 200 g with 4180 J kg�
 **A60.** Specific heat capacity is the energy required to raise the temperature of 1 kg of a substance by 1 K [1]; its SI unit is J kg⁻¹ K⁻¹ [1].
 <!-- id: physics12a1-shc-26 -->
 
-Explanation:
+Explanation: One mark for the energy to raise 1 kg by 1 K, one for the unit J kg⁻¹ K⁻¹. Leaving out 'per kilogram' or giving the unit as J K⁻¹ (heat capacity) loses marks.
 
 **A61.** Q = Pt = 2400 × 240 = 5.76 × 10⁵ J [1]; ΔT = Q/(mc) = 576 000/(5.0 × 4180) = 27.6 K [1]; final temperature = 15 + 27.6 = 42.6 °C [1].
 <!-- id: physics12a1-shc-27 -->
 
-Explanation:
+Explanation: One mark for Q = 2400 × 240 = 5.76 × 10⁵ J, one for ΔT = 27.6 K, and one for a final temperature of 42.6 °C. Using 4.0 instead of 240 s for the time is the classic error.
 
 **A62.** Measure the mass of the block with a balance [1]; heat it with an electric heater of known power (or measured voltage and current) for a measured time, recording the initial and final temperatures with a thermometer, with the block insulated to reduce losses [1]; calculate the energy supplied using Q = Pt (or VIt) and the temperature rise ΔT [1]; calculate c = Q/(mΔT) [1].
 <!-- id: physics12a1-shc-28 -->
 
-Explanation:
+Explanation: Four marks: measuring mass, heating with known power for a measured time while recording temperatures with insulation, calculating Q = Pt, and finding c = Q/(mΔT). Methods without insulation or a measured time lose marks.
 
 **A63.** Energy gained by water = 0.200 × 4180 × 6.0 = 5016 J [1]; energy lost by metal = 0.300 × c × 74.0 [1]; equate: 0.300 × c × 74.0 = 5016 [1]; c = 5016/22.2 = 226 J kg⁻¹ K⁻¹ [1].
 <!-- id: physics12a1-shc-29 -->
 
-Explanation:
+Explanation: One mark for energy gained by water, 5016 J, one for the metal's loss expression, one for equating them, and one for c = 226 J kg⁻¹ K⁻¹. Using 80 K instead of 74 K for the metal's change is a common slip.
 
 **A64.** Q = mcΔT = 0.80 × 900 × 45 = 3.24 × 10⁴ J [1]; t = Q/P [1] = 32 400/500 = 64.8 s ≈ 65 s [1].
 <!-- id: physics12a1-shc-30 -->
 
-Explanation:
+Explanation: One mark for Q = 0.80 × 900 × 45 = 3.24 × 10⁴ J, one for t = Q/P, and one for 64.8 s ≈ 65 s. Multiplying Q by P instead of dividing gives an impossible answer.
 
 **A65.** B. 44 °C
 <!-- id: vce-physics12-sh-c1 -->
@@ -365,17 +365,17 @@ Explanation: Melting: 0.100 × 3.34 × 10⁵ = 33 400 J. Warming: 0.100 × 4180 
 **A71.** Warm ice: 0.300 × 2100 × 10.0 = 6300 J; melt: 0.300 × 3.34 × 10⁵ = 100 200 J; warm water: 0.300 × 4180 × 100 = 125 400 J; vaporise: 0.300 × 2.26 × 10⁶ = 678 000 J; total = 909 900 J ≈ 9.10 × 10⁵ J.
 <!-- id: physics12a1-lat-6 -->
 
-Explanation:
+Explanation: Four stages, a mark each: warming ice (6300 J), melting (100 200 J), warming water (125 400 J) and vaporising (678 000 J), totalling 9.10 × 10⁵ J. Leaving out a stage, often the warming of the ice, loses marks.
 
 **A72.** Energy to melt ice = 0.0500 × 3.34 × 10⁵ = 16 700 J; melted ice then warms: 0.0500 × 4180 × T = 209T; warm water cools: 0.300 × 4180 × (25.0 − T) = 1254(25.0 − T); 16 700 + 209T = 31 350 − 1254T; 1463T = 14 650; T = 10.0 °C.
 <!-- id: physics12a1-lat-7 -->
 
-Explanation:
+Explanation: Award marks for the melting energy (16 700 J), the melted ice warming term, the warm water cooling term, and solving for T = 10.0 °C. Forgetting that the meltwater must also warm up is the most common error.
 
 **A73.** Temperature depends on average kinetic energy of the particles; during melting the supplied energy is used to break the bonds holding particles in a fixed lattice, increasing their potential energy; the kinetic energy (and so temperature) does not change until all the ice has melted.
 <!-- id: physics12a1-lat-8 -->
 
-Explanation:
+Explanation: One mark for temperature depending on average kinetic energy, one for energy breaking bonds and raising potential energy, and one for kinetic energy staying constant until melting finishes. Saying energy 'disappears' or is lost is incorrect.
 
 **A74.** A. The energy needed to melt 1 kg of the solid at its melting point without a change in temperature
 <!-- id: physics12a1-lat-9 -->
@@ -460,32 +460,32 @@ Explanation: Condensing: 0.100 × 2.26 × 10⁶ = 226 000 J. Cooling: 0.100 × 4
 **A90.** Specific latent heat of vaporisation is the energy required to change 1 kg of a liquid to a gas at its boiling point without a change in temperature [1]; unit J kg⁻¹ [1].
 <!-- id: physics12a1-lat-25 -->
 
-Explanation:
+Explanation: One mark for the energy to change 1 kg of liquid to gas at constant temperature, one for J kg⁻¹. Omitting 'without a temperature change' or giving J kg⁻¹ K⁻¹ loses marks.
 
 **A91.** Energy released by condensing = 0.0400 × 2.26 × 10⁶ = 90 400 J [1]; energy released by condensed water cooling = 0.0400 × 4180 × (100 − T) [1]; energy gained by cool water = 0.500 × 4180 × (T − 20.0) [1]; equate: 90 400 + 167.2(100 − T) = 2090(T − 20.0), giving T = 66.0 °C [1].
 <!-- id: physics12a1-lat-26 -->
 
-Explanation:
+Explanation: One mark each for the condensation energy (90 400 J), the condensed water cooling term, the cold water warming term, and solving for T = 66.0 °C. Forgetting the condensed steam then cools from 100 °C is the usual gap.
 
 **A92.** Temperature rises steadily as ice warms to 0 °C [1]; a horizontal section at 0 °C while the ice melts [1]; a rise to 100 °C that is less steep than the ice section, as water has a higher specific heat capacity [1]; a longer horizontal section at 100 °C during boiling because L vaporisation is much greater than L fusion, then a steady rise as steam is heated [1].
 <!-- id: physics12a1-lat-27 -->
 
-Explanation:
+Explanation: Four features, a mark each: rising ice section, flat section at 0 °C, a less steep rise for water, and a longer flat section at 100 °C before steam heats up. Drawing equal plateaus ignores that L vaporisation is much larger.
 
 **A93.** Energy released by water cooling = 0.250 × 4180 × 30.0 = 31 350 J [1]; energy absorbed by melting ice = mL, so 31 350 = m × 3.34 × 10⁵ [1]; m = 0.0939 kg [1].
 <!-- id: physics12a1-lat-28 -->
 
-Explanation:
+Explanation: One mark for the water's energy release, 31 350 J, one for setting it equal to mL, and one for m = 0.0939 kg. Including a warming term for the ice is wrong, as it only reaches 0 °C.
 
 **A94.** Energy to cool water = 0.400 × 4180 × 20.0 = 33 440 J; energy to freeze = 0.400 × 3.34 × 10⁵ = 133 600 J; total = 167 040 J [1]; t = E/P [1]; t = 167 040 ÷ 150 = 1.11 × 10³ s (about 18.6 minutes) [1].
 <!-- id: physics12a1-lat-29 -->
 
-Explanation:
+Explanation: One mark for the total energy, 167 040 J, from cooling and freezing; one for t = E/P; and one for 1.11 × 10³ s. Leaving out the cooling stage gives about 891 s.
 
 **A95.** Energy to warm ice to 0 °C = 0.100 × 2100 × 20.0 = 4200 J; energy to melt = 0.100 × 3.34 × 10⁵ = 33 400 J; total 37 600 J, less than the 66 880 J available from cooling the water to 0 °C so all the ice melts [1]; energy to warm melted ice: 0.100 × 4180 × T = 418T [1]; energy released by warm water: 0.400 × 4180 × (40.0 − T) = 1672(40.0 − T) [1]; 37 600 + 418T = 66 880 − 1672T, giving T = 14.0 °C [1].
 <!-- id: physics12a1-lat-30 -->
 
-Explanation:
+Explanation: Award a mark for checking all the ice melts (37 600 J < 66 880 J), a mark for the meltwater warming term, a mark for the warm water cooling term, and a mark for T = 14.0 °C. Skipping the check is acceptable only if the answer is still correct.
 
 **A96.** About 2.2 × 10⁵ J
 <!-- id: vce-physics12-lh-c1 -->
@@ -522,17 +522,17 @@ Explanation: A thin trapped air (or evacuated) layer has low thermal conductivit
 **A102.** The tile is a better thermal conductor than the carpet; energy is conducted from the warmer foot to the tile at a faster rate; skin temperature drops more quickly (and the carpet, a poor conductor, stays warm at the surface), so the tile feels colder even though both are at the same temperature.
 <!-- id: physics12a1-ccr-6 -->
 
-Explanation:
+Explanation: One mark for the tile being a better conductor, one for energy leaving the foot faster, and one for skin temperature dropping faster. Saying the tile is colder than the carpet contradicts the premise that both are at 20 °C.
 
 **A103.** Energy is conducted from the element through the base of the pot to the water at the bottom; the heated water expands, becomes less dense and rises while cooler, denser water sinks, forming convection currents; this circulation transports energy throughout the water to the top.
 <!-- id: physics12a1-ccr-7 -->
 
-Explanation:
+Explanation: A mark for conduction through the pot base, a mark for heated water becoming less dense and rising, and a mark for convection currents circulating energy to the top. Saying 'heat rises' without the density change earns less.
 
 **A104.** Evacuated space between the walls reduces conduction and convection (no particles to transfer energy); silvered surfaces reduce radiation (low emissivity, reflecting infrared); insulating stopper reduces conduction and convection at the opening (poor conductor and traps air).
 <!-- id: physics12a1-ccr-8 -->
 
-Explanation:
+Explanation: One mark per feature with the transfer it reduces: the vacuum stops conduction and convection, the silvering reduces radiation, and the stopper reduces conduction and convection. Saying the silvering stops conduction is the usual error.
 
 **A105.** C. fluids (liquids and gases)
 <!-- id: physics12a1-ccr-9 -->
@@ -632,47 +632,47 @@ Explanation: Water cools more slowly than land, so air over the sea stays warmer
 **A124.** Air next to the radiator is heated, expands and becomes less dense, so it rises [1]; cooler, denser air moves in to replace it, producing a convection current that circulates warm air around the room [1].
 <!-- id: physics12a1-ccr-28 -->
 
-Explanation:
+Explanation: First mark: air near the radiator heats, expands, becomes less dense and rises. Second mark: cooler air replaces it, forming a convection current around the room. Answers that just say 'heat rises' earn little.
 
 **A125.** Substitute into P = kAΔT/L [1]; P = 0.040 × 12 × 15 ÷ 0.10 [1]; P = 72 W [1].
 <!-- id: physics12a1-ccr-29 -->
 
-Explanation:
+Explanation: One mark for using P = kAΔT/L, one for correct substitution, and one for 72 W. Forgetting to divide by the thickness gives 7.2 W, a factor of ten too small.
 
 **A126.** The matt black surface is a good absorber of radiation, so it absorbs most of the radiation from the Sun [1]; the white surface reflects much of the incident radiation, so less energy is absorbed and the white car warms less [1].
 <!-- id: physics12a1-ccr-30 -->
 
-Explanation:
+Explanation: One mark for matt black being a good absorber of sunlight, one for white reflecting more radiation. Saying black 'attracts heat' is imprecise and earns no credit.
 
 **A127.** The feathers trap many small pockets of air [1]; air is a poor conductor, so conduction of energy away from the body is reduced [1]; the pockets are too small for convection currents to form, so the trapped air stays still and convection loss is also reduced [1].
 <!-- id: physics12a1-ccr-31 -->
 
-Explanation:
+Explanation: A mark for trapped air pockets, a mark for air being a poor conductor, and a mark for the pockets being too small for convection currents. Saying feathers 'produce heat' is a misconception.
 
 **A128.** Conduction transfers energy through a material by collisions or vibrations between neighbouring particles, with no overall movement of the material [1]; convection transfers energy by the bulk movement of a fluid, with heated, less dense fluid rising and cooler fluid sinking [1].
 <!-- id: physics12a1-ccr-32 -->
 
-Explanation:
+Explanation: One mark for conduction through particle collisions with no bulk movement, one for convection through bulk fluid movement driven by density differences. Saying convection happens in solids loses the second mark.
 
 **A129.** Convert thickness to metres: L = 4.0 × 10⁻³ m [1]; P = 0.84 × 1.5 × 6.0 ÷ (4.0 × 10⁻³) [1]; P = 1.9 × 10³ W (1890 W) [1].
 <!-- id: physics12a1-ccr-33 -->
 
-Explanation:
+Explanation: One mark for converting 4.0 mm to 4.0 × 10⁻³ m, one for substitution, and one for 1.9 × 10³ W. Leaving the thickness in millimetres gives an answer a thousand times too small.
 
 **A130.** Convection currents carry heated air upwards, away from a person standing to the side, and air is a poor conductor [1]; the fire emits infrared radiation in all directions, which travels through the air and is absorbed by the person's skin [1].
 <!-- id: physics12a1-ccr-34 -->
 
-Explanation:
+Explanation: First mark: convection carries hot air upwards and air conducts poorly, so neither reaches the person to the side. Second mark: infrared radiation travels in all directions and is absorbed by the skin. Explaining only radiation without ruling out the others earns one mark.
 
 **A131.** A large surface area increases the area in contact with the air, so more energy is transferred by conduction to the air and convection [1]; matt black surfaces are good emitters of radiation, so more energy is radiated away [1]; warmed air near the fins rises and is replaced by cooler air, which maintains a convection current [1].
 <!-- id: physics12a1-ccr-35 -->
 
-Explanation:
+Explanation: One mark for large surface area increasing conduction and convection to the air, one for matt black being a good emitter, and one for the convection current carrying warm air away. Saying black absorbs heat from the room reverses the purpose.
 
 **A132.** Metal is a good thermal conductor, so energy is rapidly conducted along the spoon (by free electrons and vibrations) to the handle [1]; wood is a poor conductor, so energy travels along it very slowly and the handle stays cool [1].
 <!-- id: physics12a1-ccr-36 -->
 
-Explanation:
+Explanation: One mark for metal conducting energy quickly to the handle, through free electrons and vibrations. One for wood conducting poorly. Saying the metal spoon was hotter to begin with misreads the scenario.
 
 **A133.** A. The vacuum stops conduction and convection, and the silvered walls reduce radiation
 <!-- id: vce-physics12-cc-c1 -->
@@ -709,17 +709,17 @@ Explanation: Good absorbers are good emitters. A matte black surface has high em
 **A139.** (a) T = 2.898 × 10⁻³ / 1.45 × 10⁻⁶ = 2.00 × 10³ K; (b) peak lies in the infrared; most energy emitted is infrared, not visible, so the lamp is inefficient as a light source.
 <!-- id: physics12a1-wien-6 -->
 
-Explanation:
+Explanation: One mark for T = 2.898 × 10⁻³ ÷ 1.45 × 10⁻⁶ = 2.00 × 10³ K. Two marks for identifying the infrared peak and concluding the lamp is inefficient for lighting. Forgetting to convert µm to m gives an absurd temperature.
 
 **A140.** λmax = 2.898 × 10⁻³ / 288 (1); = 1.01 × 10⁻⁵ m, or about 10 µm (1); this is in the infrared region (1).
 <!-- id: physics12a1-wien-7 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for λmax ≈ 1.01 × 10⁻⁵ m (about 10 µm), and one for infrared. Using 15 °C instead of 288 K gives a wildly wrong result.
 
 **A141.** The graph is a continuous curve with a single peak; as temperature increases the peak moves to a shorter wavelength; the intensity is greater at all wavelengths so the area under the curve (total power emitted) increases.
 <!-- id: physics12a1-wien-8 -->
 
-Explanation:
+Explanation: One mark for a single-peaked curve, one for the peak moving to shorter wavelength at higher temperature, and one for greater intensity at all wavelengths. Drawing the peak moving to longer wavelengths reverses Wien's law.
 
 **A142.** A. The product of the peak wavelength and the absolute temperature is constant
 <!-- id: physics12a1-wien-9 -->
@@ -814,57 +814,57 @@ Explanation: Adding the intensity over all wavelengths gives the total power emi
 **A160.** T = 2.898 × 10⁻³ / 4.50 × 10⁻⁷ [1]; T = 6.44 × 10³ K [1].
 <!-- id: physics12a1-wien-27 -->
 
-Explanation:
+Explanation: One mark for the substitution with 450 nm as 4.50 × 10⁻⁷ m, one for T = 6.44 × 10³ K. Leaving the wavelength in nanometres is the commonest error.
 
 **A161.** The peak wavelength halves because it is inversely proportional to the absolute temperature [1]; the peak moves towards the visible region so a greater proportion of the emitted radiation is visible and the sphere glows brighter [1].
 <!-- id: physics12a1-wien-28 -->
 
-Explanation:
+Explanation: One mark for the peak wavelength halving, since λmax ∝ 1/T. One for more of the radiation falling in the visible, so the sphere glows brighter. Saying the wavelength doubles reverses the relationship.
 
 **A162.** Furnace: λmax = 2.898 × 10⁻³ / 1500 = 1.93 × 10⁻⁶ m [1]; bench: λmax = 2.898 × 10⁻³ / 300 = 9.66 × 10⁻⁶ m [1]; the hotter furnace has a peak wavelength five times shorter than the bench [1].
 <!-- id: physics12a1-wien-29 -->
 
-Explanation:
+Explanation: One mark for each peak wavelength (1.93 × 10⁻⁶ m and 9.66 × 10⁻⁶ m), and one for comparing them: five times shorter for the furnace. Calculating both without a comparison loses the third mark.
 
 **A163.** Conduction and convection require a medium (particles) to carry the energy, and space between the Sun and Earth is almost a vacuum [1]; radiation is electromagnetic waves, which can travel through a vacuum without a medium [1].
 <!-- id: physics12a1-wien-30 -->
 
-Explanation:
+Explanation: First mark: conduction and convection need particles, and space is nearly a vacuum. Second mark: radiation is electromagnetic waves that travel through a vacuum. Saying space is 'too cold' isn't the reason.
 
 **A164.** A dark surface is a good absorber so it absorbs more of the Sun's incident radiation than the white surface [1]; good absorbers are also good emitters, so the dark surface has a higher emissivity [1]; therefore at night the dark car radiates more energy per second and cools faster [1].
 <!-- id: physics12a1-wien-31 -->
 
-Explanation:
+Explanation: A mark for dark surfaces absorbing more sunlight, a mark for good absorbers also being good emitters, and a mark for the dark car radiating more at night. Explaining only the daytime half earns one mark.
 
 **A165.** The vacuum between the walls prevents conduction and convection across the gap [1]; the silvered surfaces are poor emitters of thermal radiation [1]; they also reflect radiation back towards the hot contents, so little energy is lost by radiation [1].
 <!-- id: physics12a1-wien-32 -->
 
-Explanation:
+Explanation: One mark for the vacuum stopping conduction and convection, one for silvered surfaces being poor emitters, and one for them reflecting radiation back in. Saying the vacuum stops radiation is incorrect.
 
 **A166.** Betelgeuse: λmax = 2.898 × 10⁻³ / 3500 = 8.28 × 10⁻⁷ m [1]; Rigel: λmax = 2.898 × 10⁻³ / 12 000 = 2.42 × 10⁻⁷ m [1]; Betelgeuse's peak is in the infrared with its visible output strongest at the red end, so it appears red [1]; Rigel's peak is in the ultraviolet with strong output at the blue end of the visible, so it appears blue-white [1].
 <!-- id: physics12a1-wien-33 -->
 
-Explanation:
+Explanation: One mark for each peak wavelength (8.28 × 10⁻⁷ m and 2.42 × 10⁻⁷ m), and one each for explaining Betelgeuse's red and Rigel's blue-white appearance from where their output peaks. Calculating without the colour explanation earns two.
 
 **A167.** (a) T = 2.898 × 10⁻³ / 1.2 × 10⁻⁶ = 2.42 × 10³ K [1]; (b) new temperature = 3.42 × 10³ K [1]; λmax = 2.898 × 10⁻³ / 3415 = 8.5 × 10⁻⁷ m [1].
 <!-- id: physics12a1-wien-34 -->
 
-Explanation:
+Explanation: One mark for T = 2.42 × 10³ K, one for the new temperature of about 3.42 × 10³ K, and one for λmax ≈ 8.5 × 10⁻⁷ m. Adding 1000 to the wavelength instead of the temperature is a misreading.
 
 **A168.** T = 100 + 273 = 373 K [1]; λmax = 2.898 × 10⁻³ / 373 = 7.77 × 10⁻⁶ m [1]; this is in the infrared region [1].
 <!-- id: physics12a1-wien-35 -->
 
-Explanation:
+Explanation: One mark for converting to 373 K, one for λmax = 7.77 × 10⁻⁶ m, and one for infrared. Using 100 instead of 373 gives a wavelength nearly four times too long.
 
 **A169.** A blackbody is an ideal object that absorbs all radiation incident on it and emits the maximum possible thermal radiation at its temperature [1]; radiation entering the small hole is reflected many times inside the cavity and is almost completely absorbed, so almost none escapes [1]; the radiation leaving the hole has a spectrum that depends only on the cavity temperature [1].
 <!-- id: physics12a1-wien-36 -->
 
-Explanation:
+Explanation: Award a mark for a blackbody absorbing all incident radiation and emitting the maximum at its temperature, a mark for radiation being absorbed after many internal reflections, and a mark for the escaping spectrum depending only on temperature. Saying a blackbody must be black misses the definition.
 
 **A170.** T = 80 + 273 = 353 K [1]; λmax = 2.898 × 10⁻³ / 353 = 8.21 × 10⁻⁶ m, in the infrared [1]; the hotter tea emits more infrared radiation per second than its surroundings [1]; the camera detects this greater intensity so the cup appears brighter [1].
 <!-- id: physics12a1-wien-37 -->
 
-Explanation:
+Explanation: One mark for converting to 353 K, one for λmax = 8.21 × 10⁻⁶ m in the infrared, one for the hotter tea emitting more infrared per second, and one for the camera showing greater intensity as brighter. Omitting the temperature conversion costs two marks.
 
 **A171.** A. 5800 K
 <!-- id: vce-physics12-tw-c1 -->
@@ -901,17 +901,17 @@ Explanation: A net energy gain raises the temperature. The Earth then radiates m
 **A177.** Natural greenhouse effect: warming from greenhouse gases that occur naturally in the atmosphere (e.g. H₂O, CO₂, CH₄); enhanced: additional warming due to increased greenhouse gas concentrations from human activity such as fossil fuel combustion; the natural effect keeps the Earth's average surface temperature at about 288 K (15 °C) rather than about 255 K (−18 °C), allowing liquid water.
 <!-- id: physics12a1-gh-6 -->
 
-Explanation:
+Explanation: One mark for the natural effect from naturally occurring gases, one for the enhanced effect from human-added gases, and one for the natural effect keeping Earth near 288 K rather than 255 K. Calling all greenhouse warming harmful misses the third mark.
 
 **A178.** Thermal expansion: as the oceans warm, the water expands, increasing its volume; melting of land-based ice (glaciers and ice sheets, e.g. Greenland and Antarctica) adds water to the oceans; floating sea ice contributes little because it already displaces its own mass of water (any two, with explanation).
 <!-- id: physics12a1-gh-7 -->
 
-Explanation:
+Explanation: Award marks for two mechanisms, each explained: thermal expansion of warming seawater and melting land ice adding water. Naming melting sea ice as a main cause loses a mark, since floating ice already displaces its own mass.
 
 **A179.** Sunlight is mostly visible and passes through the atmosphere largely unabsorbed to heat the surface; the Earth, at a much lower temperature, emits at longer wavelengths (infrared, by Wien's law); greenhouse gases absorb infrared strongly, trapping energy and re-emitting some back to the surface.
 <!-- id: physics12a1-gh-8 -->
 
-Explanation:
+Explanation: One mark for sunlight being mostly visible and passing through the atmosphere, one for Earth emitting longer-wavelength infrared because it's cooler, and one for greenhouse gases absorbing and re-emitting that infrared. Saying gases trap sunlight on the way in reverses the mechanism.
 
 **A180.** A. water vapour, H₂O
 <!-- id: physics12a1-gh-9 -->
@@ -1011,52 +1011,52 @@ Explanation: Climate is the long-term statistical pattern of weather, usually av
 **A199.** Burning fossil fuels releases carbon dioxide (a greenhouse gas) into the atmosphere, increasing its concentration [1]; the extra greenhouse gas absorbs and re-emits more of the infrared radiation emitted by the Earth, returning more energy to the surface and raising the average temperature [1].
 <!-- id: physics12a1-gh-28 -->
 
-Explanation:
+Explanation: First mark: burning releases CO₂, raising its concentration. Second mark: more CO₂ absorbs and re-emits Earth's infrared, returning energy to the surface. Linking fossil fuels to the ozone hole confuses two separate problems.
 
 **A200.** λ_max = 2.898 × 10⁻³ ÷ 330 = 8.8 × 10⁻⁶ m (8.8 µm) [1]; this is in the infrared region [1].
 <!-- id: physics12a1-gh-29 -->
 
-Explanation:
+Explanation: One mark for λmax = 2.898 × 10⁻³ ÷ 330 = 8.8 × 10⁻⁶ m. One for naming infrared. Rounding to the wrong power of ten is the usual slip.
 
 **A201.** Snow compacts into ice and traps small bubbles of air from the time it fell [1]; analysing the gas in the bubbles at different depths gives past CO₂ concentrations, with deeper ice being older [1]; the ratios of isotopes (e.g. oxygen or hydrogen) in the ice depend on the temperature at the time, giving past temperatures [1].
 <!-- id: physics12a1-gh-30 -->
 
-Explanation:
+Explanation: A mark for ice trapping air bubbles from when it formed, a mark for gas analysis at depth giving past CO₂ with depth showing age, and a mark for isotope ratios indicating past temperature. Saying ice cores measure temperature directly with thermometers is wrong.
 
 **A202.** A positive feedback is a process in which an initial change causes a further change in the same direction, amplifying the original effect [1]; warming thaws permafrost, releasing trapped methane and CO₂ [1]; these greenhouse gases enhance warming, causing more thawing [1].
 <!-- id: physics12a1-gh-31 -->
 
-Explanation:
+Explanation: One mark for defining positive feedback as amplifying the original change. One for warming thawing permafrost and releasing methane and CO₂. One for these gases causing more warming. Describing a balancing effect confuses it with negative feedback.
 
 **A203.** At equilibrium, the rate at which the Earth absorbs solar energy equals the rate at which it radiates energy to space [1]; extra CO₂ absorbs more of the infrared emitted by the surface and re-emits some back downward, so less energy escapes to space [1]; absorbed energy now exceeds energy radiated, so the Earth gains energy and its temperature rises [1]; as it warms, it emits more radiation until emitted and absorbed rates are equal again at a higher temperature [1].
 <!-- id: physics12a1-gh-32 -->
 
-Explanation:
+Explanation: Four marks: equilibrium of absorbed and emitted power, extra CO₂ reducing infrared escaping to space, the resulting energy gain and warming, and a new equilibrium at a higher temperature. Answers missing the new equilibrium lose the last mark.
 
 **A204.** Fractional increase in volume = 2.1 × 10⁻⁴ × 0.80 = 1.68 × 10⁻⁴ [1]; for a fixed area, the fractional change in depth equals the fractional change in volume [1]; rise = 800 × 1.68 × 10⁻⁴ = 0.13 m [1].
 <!-- id: physics12a1-gh-33 -->
 
-Explanation:
+Explanation: One mark for the fractional volume change, 2.1 × 10⁻⁴ × 0.80 = 1.68 × 10⁻⁴. One for depth changing by the same fraction at fixed area. One for 800 × 1.68 × 10⁻⁴ = 0.13 m. Forgetting the 0.80 K factor gives 0.17 m.
 
 **A205.** Net power = 0.60 × 5.1 × 10¹⁴ = 3.1 × 10¹⁴ W [1]; energy = power × time [1]; E = 3.06 × 10¹⁴ × 3.15 × 10⁷ = 9.6 × 10²¹ J [1].
 <!-- id: physics12a1-gh-34 -->
 
-Explanation:
+Explanation: One mark for net power, 0.60 × 5.1 × 10¹⁴ ≈ 3.1 × 10¹⁴ W, one for E = Pt, and one for 9.6 × 10²¹ J. Leaving out the area and multiplying 0.60 W m⁻² by time alone gives the wrong units.
 
 **A206.** CO₂ dissolves in seawater to form carbonic acid, lowering the pH of the oceans (ocean acidification) [1]; this makes it harder for organisms such as corals and shellfish to build calcium carbonate shells and skeletons, threatening marine ecosystems [1].
 <!-- id: physics12a1-gh-35 -->
 
-Explanation:
+Explanation: First mark: dissolved CO₂ forms carbonic acid, lowering ocean pH. Second mark: this makes it harder for corals and shellfish to build calcium carbonate structures. Saying CO₂ makes the ocean warmer answers a different effect.
 
 **A207.** A large eruption injects sulfate aerosols into the upper atmosphere that reflect incoming sunlight, increasing albedo and cooling the Earth [1]; this effect is short lived (a year or two) as the aerosols settle out [1]; increased CO₂ absorbs infrared emitted by the Earth, trapping more energy and causing long-lasting warming [1].
 <!-- id: physics12a1-gh-36 -->
 
-Explanation:
+Explanation: A mark for volcanic aerosols reflecting sunlight and cooling, a mark for this being short-lived, and a mark for CO₂ trapping infrared and causing long-lasting warming. Saying eruptions mainly warm the planet through their CO₂ overstates their contribution.
 
 **A208.** A cold week is a short-term weather event, the state of the atmosphere over a short time [1]; climate is the average of weather over long periods (decades), so global warming is assessed from long-term trends in average temperature [1]; a single cold week is consistent with warming because short-term variation occurs about a rising average, so the claim is not valid [1].
 <!-- id: physics12a1-gh-37 -->
 
-Explanation:
+Explanation: One mark for a cold week as weather, one for climate as long-term averages, and one for judging the claim invalid because short-term variation sits around a rising trend. Defining both terms without a judgement loses the third mark.
 
 **A209.** D. Absorb infrared radiation emitted by the Earth's surface and re-emit some of it back towards the surface
 <!-- id: vce-physics12-cg-c1 -->
@@ -1095,17 +1095,17 @@ Explanation: A path difference of (n + ½)λ gives waves exactly out of phase, s
 **A215.** (a) f = c/λ = 3.00 × 10⁸ / 650 × 10⁻⁹ = 4.62 × 10¹⁴ Hz; (b) v = c/n = 3.00 × 10⁸ / 1.50 = 2.00 × 10⁸ m s⁻¹; (c) λ = v/f = 2.00 × 10⁸ / 4.62 × 10¹⁴ = 4.33 × 10⁻⁷ m (433 nm).
 <!-- id: physics12a1-wave-6 -->
 
-Explanation:
+Explanation: One mark per part: f = 4.62 × 10¹⁴ Hz, v = 2.00 × 10⁸ m s⁻¹, and λ = 433 nm. The frequency stays the same in glass, so changing it is the usual error. Leaving nm unconverted in part (a) gives an answer 10⁹ times too big.
 
 **A216.** Intensity is a maximum when axes are parallel and decreases to (almost) zero when the filters are at 90° (crossed); this occurs because only the component of the light's oscillation along the transmission axis passes through; sound is a longitudinal wave, whose oscillations are along the direction of travel, so there is no transverse direction to filter.
 <!-- id: physics12a1-wave-7 -->
 
-Explanation:
+Explanation: A mark for maximum intensity when parallel falling to almost zero at 90°, a mark for only the oscillation component along the transmission axis passing, and a mark for sound being longitudinal. Saying sound is too slow to polarise isn't the reason.
 
 **A217.** Diffraction is significant when the opening is comparable to the wavelength; visible light has a wavelength of about 5 × 10⁻⁷ m, far smaller than a doorway (about 1 m), so there is negligible spreading; audible sound has wavelengths of about 0.1 m to several metres, comparable to the doorway, so it diffracts noticeably.
 <!-- id: physics12a1-wave-8 -->
 
-Explanation:
+Explanation: One mark for diffraction being significant when the opening is comparable to the wavelength, one for light's wavelength (about 5 × 10⁻⁷ m) being far smaller than a doorway, and one for sound's metre-scale wavelengths. Omitting the magnitudes loses marks.
 
 **A218.** A. It consists of oscillating electric and magnetic fields perpendicular to each other and to the direction of travel
 <!-- id: physics12a1-wave-9 -->
@@ -1205,37 +1205,37 @@ Explanation: Red has the longest wavelength of these, and diffraction is greates
 **A237.** Coherent sources emit waves of the same frequency with a constant phase difference [1]; both slits are illuminated by the same wavefront from one source, so they keep a fixed phase relationship and produce a stable interference pattern [1].
 <!-- id: physics12a1-wave-28 -->
 
-Explanation:
+Explanation: First mark: coherent sources have the same frequency and a constant phase difference. Second mark: both slits are lit by one wavefront, so they stay in phase and the pattern is stable. Saying coherent means 'same brightness' is wrong.
 
 **A238.** Use Δx = λL/d [1]; Δx = (550 × 10⁻⁹ × 2.0) / (0.25 × 10⁻³) [1]; Δx = 4.4 × 10⁻³ m (4.4 mm) [1].
 <!-- id: physics12a1-wave-29 -->
 
-Explanation:
+Explanation: One mark for Δx = λL/d, one for substituting in metres, and one for 4.4 × 10⁻³ m. Leaving the slit separation in millimetres is the most common error.
 
 **A239.** Light diffracts at each slit so that waves spread out and overlap [1]; where the path difference is a whole number of wavelengths the waves arrive in phase and interfere constructively, giving a bright fringe [1]; where the path difference is an odd number of half wavelengths they arrive out of phase and interfere destructively, giving a dark fringe [1].
 <!-- id: physics12a1-wave-30 -->
 
-Explanation:
+Explanation: A mark for diffraction at each slit so the waves overlap, a mark for whole-wavelength path differences giving bright fringes, and a mark for half-wavelength path differences giving dark fringes. Saying the slits simply block light misses interference.
 
 **A240.** Path difference in wavelengths = 2.4 × 10⁻⁶ / 6.00 × 10⁻⁷ = 4.0 [1]; a whole number of wavelengths means constructive interference, so P is a bright fringe [1].
 <!-- id: physics12a1-wave-31 -->
 
-Explanation:
+Explanation: One mark for the path difference of 2.4 × 10⁻⁶ ÷ 6.00 × 10⁻⁷ = 4.0 wavelengths. One for concluding constructive interference and a bright fringe. Stating 'bright' without working earns one mark at most.
 
 **A241.** λ = c/f = 3.00 × 10⁸ / 1.00 × 10⁸ = 3.0 m [1]; diffraction is significant when the obstacle or opening is comparable in size to the wavelength [1]; radio wavelengths (metres) are comparable to buildings, whereas visible light (about 5 × 10⁻⁷ m) is far smaller, so it shows negligible diffraction [1].
 <!-- id: physics12a1-wave-32 -->
 
-Explanation:
+Explanation: One mark for λ = 3.0 m, one for the diffraction condition, and one for comparing radio's metre wavelengths with light's tiny ones. Saying radio waves are faster than light is a misconception.
 
 **A242.** The fringe spacing decreases [1]; the frequency stays the same but the speed of light is lower in water, so the wavelength decreases [1]; since Δx = λL/d, a smaller λ gives a smaller fringe spacing [1].
 <!-- id: physics12a1-wave-33 -->
 
-Explanation:
+Explanation: One mark for the spacing decreasing, one for the lower speed in water reducing wavelength at fixed frequency, and one for Δx = λL/d. Saying frequency changes in water loses the second mark.
 
 **A243.** Rearrange Δx = λL/d to λ = Δx d / L [1]; λ = (3.6 × 10⁻³ × 3.0 × 10⁻⁴) / 1.8 [1]; λ = 6.0 × 10⁻⁷ m (600 nm) [1].
 <!-- id: physics12a1-wave-34 -->
 
-Explanation:
+Explanation: One mark for rearranging to λ = Δx d/L, one for substitution in metres, and one for 6.0 × 10⁻⁷ m. Swapping d and L in the rearrangement is the usual error.
 
 **A244.** C. 3.0 m
 <!-- id: vce-physics12-wm-c1 -->
@@ -1272,17 +1272,17 @@ Explanation: The visible region is roughly 400 nm to 700 nm; 450 nm is blue-viol
 **A250.** (a) radio, microwave, infrared, visible, ultraviolet, X-ray, gamma (all in correct order for 2 marks); (b) c = fλ, so frequency is inversely proportional to wavelength (constant speed in a vacuum).
 <!-- id: physics12a1-em-6 -->
 
-Explanation:
+Explanation: Two marks for all seven regions in the correct order, one if a single pair is swapped. One mark for c = fλ, showing frequency is inversely proportional to wavelength. Listing in order of increasing wavelength reverses the order asked for.
 
 **A251.** (a) f = c/λ = 3.00 × 10⁸ / 1.00 × 10⁻¹⁰ = 3.00 × 10¹⁸ Hz; (b) t = d/c = 1.50 × 10¹¹ / 3.00 × 10⁸ = 500 s (about 8.3 minutes).
 <!-- id: physics12a1-em-7 -->
 
-Explanation:
+Explanation: Part (a) earns a mark for f = 3.00 × 10¹⁸ Hz with nm converted to m. Part (b) needs t = d/c = 500 s for the remaining marks. Forgetting that 0.100 nm is 1.00 × 10⁻¹⁰ m is the usual error.
 
 **A252.** Ultraviolet has a higher frequency (shorter wavelength) so each photon carries more energy; this energy can damage DNA and cells (e.g. sunburn, skin cancer) whereas visible light photons do not; protection: the ozone layer absorbs UV, or sunscreen, clothing and sunglasses absorb or block it.
 <!-- id: physics12a1-em-8 -->
 
-Explanation:
+Explanation: A mark for UV's higher frequency giving more energy per photon, a mark for that energy damaging DNA and cells, and a mark for a protection method such as the ozone layer or sunscreen. Saying UV is harmful because it's 'hotter' is wrong.
 
 **A253.** B. radio waves
 <!-- id: physics12a1-em-9 -->
@@ -1367,52 +1367,52 @@ Explanation: λ = c/f = 3.00 × 10⁸ / 1.0 × 10¹⁰ = 0.030 m (3 cm), which i
 **A269.** They all travel at the same speed, c = 3.00 × 10⁸ m s⁻¹ [1]; they are all transverse waves of oscillating electric and magnetic fields (and can travel through a vacuum) [1]; frequency (or wavelength, or photon energy) differs between regions [1].
 <!-- id: physics12a1-em-25 -->
 
-Explanation:
+Explanation: One mark for the same speed c, one for all being transverse electromagnetic waves that travel through a vacuum, and one for a differing property such as frequency. Saying they all have the same wavelength contradicts the spectrum.
 
 **A270.** All objects above absolute zero emit infrared radiation, with warmer objects emitting more, due to the thermal motion of their particles [1]; application, e.g. thermal imaging cameras, remote controls or infrared heaters [1].
 <!-- id: physics12a1-em-26 -->
 
-Explanation:
+Explanation: First mark: all objects above absolute zero emit infrared, more when hotter, from thermal particle motion. Second mark: a valid application. Saying only hot objects emit infrared loses the first mark.
 
 **A271.** Ionising radiation has photons with enough energy to remove electrons from atoms or molecules [1]; non-ionising radiation does not have enough energy to do so [1]; examples: ionising: ultraviolet (high end), X-rays or gamma rays; non-ionising: radio, microwave, infrared or visible [1].
 <!-- id: physics12a1-em-27 -->
 
-Explanation:
+Explanation: One mark for ionising radiation removing electrons, one for non-ionising lacking that energy, and one for a correct example of each. Listing visible light as ionising is the common error.
 
 **A272.** X-rays are directed through the arm onto a detector or film [1]; bone absorbs more X-rays than soft tissue, so fewer X-rays reach the detector behind the bone [1]; this produces contrast, with the bone appearing as a different brightness from the surrounding tissue, so the fracture is visible [1].
 <!-- id: physics12a1-em-28 -->
 
-Explanation:
+Explanation: A mark for X-rays passing through to a detector, a mark for bone absorbing more than soft tissue, and a mark for the resulting contrast showing the fracture. Saying bone reflects X-rays is incorrect.
 
 **A273.** Total distance travelled = ct = 3.00 × 10⁸ × 4.0 × 10⁻⁴ = 1.2 × 10⁵ m [1]; this is a round trip, so divide by 2 [1]; distance = 6.0 × 10⁴ m (60 km) [1].
 <!-- id: physics12a1-em-29 -->
 
-Explanation:
+Explanation: One mark for d = ct = 1.2 × 10⁵ m, one for halving for the round trip, and one for 6.0 × 10⁴ m. Forgetting to halve is the classic error.
 
 **A274.** Gamma rays have a much higher frequency than radio waves [1]; gamma rays have a much shorter wavelength than radio waves [1]; gamma-ray photons carry much more energy than radio-wave photons [1].
 <!-- id: physics12a1-em-30 -->
 
-Explanation:
+Explanation: One mark per property: gamma rays have higher frequency, shorter wavelength and more energy per photon. Saying gamma rays travel faster is wrong and won't earn credit.
 
 **A275.** Sterilising water or equipment, because ultraviolet photons have enough energy to damage the DNA of microbes [1]; detecting forged banknotes (or fluorescence), because certain materials absorb ultraviolet and re-emit visible light [1].
 <!-- id: physics12a1-em-31 -->
 
-Explanation:
+Explanation: One mark per use with the property that enables it, such as photon energy damaging microbial DNA or fluorescence. Uses without a stated property earn nothing.
 
 **A276.** f = c/λ [1]; violet: 3.00 × 10⁸ / 4.00 × 10⁻⁷ = 7.50 × 10¹⁴ Hz [1]; red: 3.00 × 10⁸ / 7.00 × 10⁻⁷ = 4.29 × 10¹⁴ Hz [1]; violet has the higher frequency (shorter wavelength) [1].
 <!-- id: physics12a1-em-32 -->
 
-Explanation:
+Explanation: One mark for f = c/λ, one for each frequency (7.50 × 10¹⁴ Hz and 4.29 × 10¹⁴ Hz), and one for violet being higher. Leaving wavelengths in nm gives frequencies 10⁹ times too large.
 
 **A277.** The claim is incorrect: all electromagnetic waves, including radio and visible light, travel at the same speed c = 3.00 × 10⁸ m s⁻¹ in a vacuum [1]; radio waves are used for communication because of their long wavelengths and how they interact with the atmosphere, not because they are faster [1].
 <!-- id: physics12a1-em-33 -->
 
-Explanation:
+Explanation: First mark: judge the claim incorrect, since all EM waves travel at c in a vacuum. Second mark: radio is used for its wavelength and atmospheric behaviour, not speed. Agreeing with the claim loses both marks.
 
 **A278.** λ = c/f [1]; 5G: 3.00 × 10⁸ / 2.80 × 10¹⁰ = 1.07 × 10⁻² m [1]; older: 3.00 × 10⁸ / 7.00 × 10⁸ = 0.429 m [1].
 <!-- id: physics12a1-em-34 -->
 
-Explanation:
+Explanation: One mark for λ = c/f, one for the 5G wavelength of 1.07 × 10⁻² m, and one for the older signal's 0.429 m. Mixing up GHz and MHz prefixes is the commonest error.
 
 **A279.** C. Infrared
 <!-- id: vce-physics12-em-c1 -->
@@ -1449,17 +1449,17 @@ Explanation: sin θc = n₂/n₁ = 1.00/1.50 = 0.667, so θc = 41.8°. 48.2° is
 **A285.** (a) sin θ₂ = sin 30.0° / 1.33 = 0.3759, θ₂ = 22.1°; (b) v = c/n = 3.00 × 10⁸ / 1.33 = 2.26 × 10⁸ m s⁻¹; (c) towards the normal, as light slows in the higher-index medium.
 <!-- id: physics12a1-ref-6 -->
 
-Explanation:
+Explanation: One mark for sin θ₂ = sin 30.0° ÷ 1.33 and one for θ₂ = 22.1°. One for v = 2.26 × 10⁸ m s⁻¹. One for bending towards the normal. Multiplying by 1.33 instead of dividing gives an impossible sine.
 
 **A286.** (a) sin θc = 1/2.42 = 0.413, so θc = 24.4°; (b) the critical angle is small so light entering the diamond strikes internal surfaces at angles larger than θc and is totally internally reflected many times before exiting through certain faces, producing intense sparkle.
 <!-- id: physics12a1-ref-7 -->
 
-Explanation:
+Explanation: One mark for sin θc = 1/2.42, one for θc = 24.4°, and one for explaining that the small critical angle causes repeated total internal reflection. Saying diamonds sparkle because they reflect at the surface misses the internal reflection.
 
 **A287.** Rays from a point on the bottom bend away from the normal as they pass from water into air (lower n); the eye traces the rays back in straight lines to an apparent source position; this apparent position is higher than the real position, so the pool looks shallower.
 <!-- id: physics12a1-ref-8 -->
 
-Explanation:
+Explanation: Award a mark for rays bending away from the normal as they leave water, a mark for the eye tracing them back in straight lines, and a mark for the image appearing higher. Saying the rays bend towards the normal reverses the direction.
 
 **A288.** B. 32.1°
 <!-- id: physics12a1-ref-9 -->
@@ -1549,62 +1549,62 @@ Explanation: Since n = c/v and v cannot exceed c in a material, n is at least 1.
 **A305.** sin θ₂ = (1.00 × sin 35.0°)/1.52 = 0.5736/1.52 = 0.3774 [1]; θ₂ = 22.2° [1]
 <!-- id: physics12a1-ref-26 -->
 
-Explanation:
+Explanation: First mark: sin θ₂ = sin 35.0° ÷ 1.52 = 0.3774. Second mark: θ₂ = 22.2°. Having the calculator in radians mode is a frequent source of nonsense answers.
 
 **A306.** (a) v = c/n = 3.00 × 10⁸ / 1.52 = 1.97 × 10⁸ m s⁻¹ [1]; (b) frequency is unchanged, so λ = λ₀/n = 589/1.52 [1] = 388 nm [1]
 <!-- id: physics12a1-ref-27 -->
 
-Explanation:
+Explanation: One mark for v = 1.97 × 10⁸ m s⁻¹, one for recognising that frequency is unchanged so λ = λ₀/n, and one for 388 nm. Multiplying by 1.52 gives a longer wavelength, which is the wrong direction.
 
 **A307.** Light travels more slowly in glass than in air (higher refractive index) [1]; the part of the wavefront that enters the glass first slows down first, so the wavefront swings and the ray bends towards the normal [1]
 <!-- id: physics12a1-ref-28 -->
 
-Explanation:
+Explanation: First mark: light is slower in glass. Second mark: the part of the wavefront that enters first slows first, so the wavefront swings towards the normal. Saying light bends because glass is denser, with no reference to speed, earns one mark at most.
 
 **A308.** (a) sin θc = 1.00/1.60 = 0.625 [1], θc = 38.7° [1]; (b) light must travel from the higher-index glass towards air, and the angle of incidence must exceed the critical angle [1]
 <!-- id: physics12a1-ref-29 -->
 
-Explanation:
+Explanation: Two marks for sin θc = 1/1.60 and θc = 38.7°. One mark for both conditions: travelling from higher to lower index, and incidence greater than θc. Giving only one condition loses the third mark.
 
 **A309.** sin θ₂ = 1.33 × sin 40.0° / 1.50 = 1.33 × 0.6428/1.50 = 0.5700 [1]; θ₂ = 34.7° [1]
 <!-- id: physics12a1-ref-30 -->
 
-Explanation:
+Explanation: First mark: n₁ sin θ₁ = n₂ sin θ₂ giving sin θ₂ = 0.5700. Second mark: θ₂ = 34.7°. Treating the first medium as air (n = 1) ignores that the ray starts in water.
 
 **A310.** Shine a narrow ray from the ray box into the block at several different angles of incidence, tracing the incident and emergent rays and the block outline on paper [1]; draw the normal and join the entry and exit points to find the refracted ray inside the block [1]; measure the angles of incidence and refraction with a protractor for each trial [1]; plot sin θ₁ against sin θ₂ (or calculate sin θ₁/sin θ₂ for each trial) and the gradient (average) gives the refractive index of the glass [1]
 <!-- id: physics12a1-ref-31 -->
 
-Explanation:
+Explanation: Four marks: trace rays at several angles, draw the normal and refracted ray, measure both angles, and use the gradient of sin θ₁ against sin θ₂. Using a single trial without averaging or a graph loses the last mark.
 
 **A311.** The fibre has a core of higher refractive index surrounded by cladding of lower refractive index [1]; light enters the core and strikes the core–cladding boundary at an angle of incidence greater than the critical angle [1]; it is totally internally reflected repeatedly, so none escapes and it travels along the fibre [1]
 <!-- id: physics12a1-ref-32 -->
 
-Explanation:
+Explanation: A mark for the core having a higher index than the cladding, a mark for incidence exceeding the critical angle, and a mark for repeated total internal reflection. Saying the cladding is a mirror misses the refractive index idea.
 
 **A312.** Light from the submerged part of the straw bends away from the normal as it passes from water into air [1]; the eye traces these rays back in straight lines, so the submerged part appears at a different (shallower) position from the part in air, making the straw look bent [1]
 <!-- id: physics12a1-ref-33 -->
 
-Explanation:
+Explanation: First mark: light from the submerged straw bends away from the normal as it leaves water. Second mark: the eye traces rays back in straight lines, so the submerged part appears displaced. Bending towards the normal reverses the direction.
 
 **A313.** (a) sin θ₂ = 1.50 × sin 55.0° / 1.33 = 1.50 × 0.8192/1.33 = 0.9238 [1], θ₂ = 67.5° [1]; (b) no, because the angle of incidence (55.0°) is less than the critical angle sin⁻¹(1.33/1.50) = 62.5° [1]
 <!-- id: physics12a1-ref-34 -->
 
-Explanation:
+Explanation: Two marks for sin θ₂ = 0.9238 and θ₂ = 67.5°. One mark for no TIR, because 55.0° is less than the 62.5° critical angle. Saying TIR occurs because the angle is 'large' ignores the comparison.
 
 **A314.** Trial 1: n = sin 20.0°/sin 13.0° = 0.3420/0.2250 = 1.52 [1]; Trial 2: n = sin 40.0°/sin 25.0° = 0.6428/0.4226 = 1.52 [1]; average refractive index = 1.52 [1]
 <!-- id: physics12a1-ref-35 -->
 
-Explanation:
+Explanation: One mark for each trial's n = sin θ₁ ÷ sin θ₂ (both 1.52), and one for the average of 1.52. Dividing the angles directly (20/13) instead of their sines is the classic error.
 
 **A315.** (a) λ = c/f = 3.00 × 10⁸ / 5.00 × 10¹⁴ = 6.00 × 10⁻⁷ m [1]; (b) v = c/n = 3.00 × 10⁸ / 1.33 = 2.26 × 10⁸ m s⁻¹ [1]; (c) λ = v/f = 2.26 × 10⁸ / 5.00 × 10¹⁴ = 4.51 × 10⁻⁷ m [1]; (d) frequency is unchanged, 5.00 × 10¹⁴ Hz [1]
 <!-- id: physics12a1-ref-36 -->
 
-Explanation:
+Explanation: One mark per part: λ = 6.00 × 10⁻⁷ m, v = 2.26 × 10⁸ m s⁻¹, λ = 4.51 × 10⁻⁷ m, and frequency unchanged at 5.00 × 10¹⁴ Hz. Changing the frequency in water loses the last mark and often the third.
 
 **A316.** The refractive index of glass is slightly different for different wavelengths, being larger for violet/blue light than for red light [1]; so on entering the prism each colour is refracted through a different angle (violet bends most, red least) [1]; the separation increases at the second face, producing a spectrum [1]
 <!-- id: physics12a1-ref-37 -->
 
-Explanation:
+Explanation: A mark for refractive index depending on wavelength, larger for violet, a mark for each colour refracting through a different angle, and a mark for the separation growing at the second face. Saying the prism adds colour to white light is a misconception.
 
 **A317.** About 25°
 <!-- id: vce-physics12-rs-c1 -->
@@ -1641,17 +1641,17 @@ Explanation: TIR requires the light to be in the higher-index medium meeting a l
 **A323.** (a) sin θc = 1/2.42 = 0.413, so θc ≈ 24.4°; (b) the critical angle is small, so most rays inside the diamond strike internal faces at angles greater than θc; they undergo total internal reflection several times before leaving through the top, giving bright sparkle (and dispersion adds colour).
 <!-- id: physics12a2-tir-6 -->
 
-Explanation:
+Explanation: One mark for sin θc = 1/2.42 and θc ≈ 24.4°. Two marks for explaining that the small critical angle causes repeated total internal reflection before light exits, giving sparkle. Mentioning only surface reflection misses the mechanism.
 
 **A324.** (a) sin θc = 1.33/1.52 = 0.875, so θc ≈ 61°; (b) at 55° (< θc) the ray is partly refracted into the water, bending away from the normal, with a weak partial reflection; at 65° (> θc) there is total internal reflection, so no light enters the water.
 <!-- id: physics12a2-tir-7 -->
 
-Explanation:
+Explanation: One mark for θc ≈ 61°. One for the 55° ray partly refracting away from the normal. One for the 65° ray being totally internally reflected. Using 1/1.52 for the critical angle ignores the water.
 
 **A325.** White light is a mixture of wavelengths; the refractive index of the glass or water depends on wavelength, being greater for shorter wavelengths; so each colour refracts by a different amount and separates (violet bends most, red least); in a raindrop the red light is deviated least, so it reaches the observer from the higher, outer part of the bow.
 <!-- id: physics12a2-tir-8 -->
 
-Explanation:
+Explanation: A mark for refractive index depending on wavelength, a mark for each colour refracting differently (violet most), and a mark for red being deviated least, so it appears on the outer edge. Reversing which colour bends most loses two marks.
 
 **A326.** C. 42°
 <!-- id: vce-physics12-ti-c1 -->
@@ -1690,17 +1690,17 @@ Explanation: The curve peaks near iron-56 (about 8.8 MeV per nucleon), so it is 
 **A332.** (a) E = 0.0304 × 931.5 ≈ 28.3 MeV; (b) 4 nucleons, so 28.3 / 4 ≈ 7.08 MeV per nucleon (≈ 7.1 MeV).
 <!-- id: physics12a2-nsi-6 -->
 
-Explanation:
+Explanation: First mark: E = 0.0304 × 931.5 ≈ 28.3 MeV. Second and third marks: dividing by four nucleons for about 7.08 MeV per nucleon. Dividing by two (the protons only) is a common slip.
 
 **A333.** (a) each has 6 protons; neutrons 6, 7 and 8 respectively; (b) ¹⁴C has too many neutrons for its number of protons (N/Z above the stable band), so the nucleus is unstable; it changes by decay (beta-minus) to reach a more stable ratio.
 <!-- id: physics12a2-nsi-7 -->
 
-Explanation:
+Explanation: Part (a) needs 6 protons each with 6, 7 and 8 neutrons for its mark. Part (b) needs ¹⁴C's neutron excess putting N/Z above the stable band, and decay to reach stability. Saying ¹⁴C has extra protons is wrong.
 
 **A334.** The strong force is attractive but very short range, so each nucleon only attracts its near neighbours; the electrostatic repulsion between protons has a long range and acts between all proton pairs, so it grows faster with size; extra neutrons add strong-force attraction and spread the protons apart without adding repulsion; so heavy nuclei need N > Z to be stable.
 <!-- id: physics12a2-nsi-8 -->
 
-Explanation:
+Explanation: A mark for the strong force being short-range, a mark for proton repulsion being long-range and growing with size, and a mark for extra neutrons adding attraction without repulsion. Answers that mention only one force cap at one mark.
 
 **A335.** C. Extra neutrons add strong-force attraction without adding electrostatic repulsion
 <!-- id: vce-physics12-ns-c1 -->
@@ -1737,17 +1737,17 @@ Explanation: Paper not reducing the count rules out alpha. Aluminium removing ne
 **A341.** (a) ²⁴¹₉₅Am → ²³⁷₉₃Np + ⁴₂He; (b) ¹⁴₆C → ¹⁴₇N + ⁰₋₁e + antineutrino (ν̄); mass numbers and atomic numbers balance on both sides in each equation.
 <!-- id: physics12a2-abg-6 -->
 
-Explanation:
+Explanation: One mark for each balanced equation, and one for correctly showing the emitted particle in each, including the antineutrino for beta-minus. Unbalanced mass or atomic numbers lose that equation's mark.
 
 **A342.** Alpha: greatest ionising ability (large mass and +2 charge), least penetrating (stopped by paper or a few cm of air); beta: moderate ionising ability, moderate penetration (stopped by a few mm of aluminium); gamma: weakest ionising ability (no charge), most penetrating (needs thick lead or concrete); ionising ability and penetrating power are inversely related.
 <!-- id: physics12a2-abg-7 -->
 
-Explanation:
+Explanation: One mark per radiation type, each describing both ionising ability and penetrating power. One idea that earns credit is their inverse relationship. Saying gamma is the most ionising reverses the pattern.
 
 **A343.** Alpha particles strongly ionise the air in the chamber, producing a steady current between the plates; smoke particles absorb or attach to the ions and reduce the current, triggering the alarm; alpha radiation is stopped by the detector casing and a few cm of air, so little escapes; the source is only dangerous if ingested or inhaled.
 <!-- id: physics12a2-abg-8 -->
 
-Explanation:
+Explanation: A mark for alpha ionising air to produce a current, a mark for smoke reducing the current to trigger the alarm, and a mark for alpha being stopped by the casing and air. Saying alpha is safe because it's weak ignores the ingestion risk.
 
 **A344.** A. a helium-4 nucleus
 <!-- id: physics12a2-abg-9 -->
@@ -1842,27 +1842,27 @@ Explanation: Alpha particles carry positive charge, so they are attracted to the
 **A362.** Measure the count rate with no absorber and subtract background radiation [1] place each absorber in turn between source and detector; a drop with paper indicates alpha, a drop with aluminium indicates beta [1] a count that remains until thick lead is added indicates gamma [1]
 <!-- id: physics12a2-abg-27 -->
 
-Explanation:
+Explanation: One mark for measuring the unshielded count rate and subtracting background, one for drops with paper and aluminium identifying alpha and beta, and one for gamma persisting until thick lead. Omitting background correction loses the first mark.
 
 **A363.** Alpha particles are massive, slow and carry a +2 charge, so they interact strongly with atoms and strip electrons from them [1] this means they lose their energy in a very short distance and are stopped by paper or a few cm of air [1] gamma photons are uncharged and interact rarely with matter, so they ionise little per unit distance but travel far through dense materials [1]
 <!-- id: physics12a2-abg-28 -->
 
-Explanation:
+Explanation: A mark for alpha's mass and +2 charge causing strong ionisation, a mark for it losing energy quickly so it's stopped easily, and a mark for uncharged gamma photons rarely interacting and travelling far. Explaining only one type caps at one or two marks.
 
 **A364.** ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He with mass numbers and atomic numbers balanced [1]
 <!-- id: physics12a2-abg-29 -->
 
-Explanation:
+Explanation: The mark needs a balanced equation: ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He. Writing the daughter as polonium-222 forgets that alpha decay reduces A by 4.
 
 **A365.** Alpha particles are positively charged and are deflected in one direction along a curved path [1] beta-minus particles are negatively charged and are deflected in the opposite direction, with a tighter curve because of their much smaller mass [1] gamma rays have no charge so they are not deflected [1]
 <!-- id: physics12a2-abg-30 -->
 
-Explanation:
+Explanation: One mark per type: alpha curves one way, beta-minus curves the other way more tightly, gamma goes straight. Saying beta curves less ignores its much smaller mass.
 
 **A366.** ²¹⁴₈₃Bi → ²¹⁴₈₄Po + ⁰₋₁e + antineutrino (ν̄) [1] polonium-214 with Z = 84 identified as the daughter [1] ²¹⁴₈₄Po → ²¹⁰₈₂Pb + ⁴₂He [1] lead-210 with Z = 82 identified, with A and Z balanced in both equations [1]
 <!-- id: physics12a2-abg-31 -->
 
-Explanation:
+Explanation: Two marks per decay: the balanced equation and the correctly identified daughter. Forgetting the antineutrino, or writing polonium with Z = 82, loses marks.
 
 **A367.** A. Protactinium-234 (Z = 91)
 <!-- id: vce-physics12-ab-c1 -->
@@ -1899,17 +1899,17 @@ Explanation: Decay is random for each nucleus, but with many nuclei the decay ra
 **A373.** (a) 24 days is 3 half-lives: 64 → 32 → 16 → 8.0 MBq; (b) 64 to 2.0 MBq is a factor of 32 = 2⁵, so 5 half-lives; 5 × 8.0 = 40 days.
 <!-- id: physics12a2-hla-6 -->
 
-Explanation:
+Explanation: Part (a) earns a mark for three half-lives, giving 8.0 MBq. Part (b) earns marks for a factor of 32 = 2⁵, so five half-lives, and 40 days. Dividing 64 by 3 instead of halving three times is the usual error.
 
 **A374.** 25% is two halvings (100 → 50 → 25), so 2 half-lives; age ≈ 2 × 5730 = 11 460 years (about 1.1 × 10⁴ years); assumption: the ratio of carbon-14 in living organisms (atmosphere) was constant over time, so the original activity equals that of living wood.
 <!-- id: physics12a2-hla-7 -->
 
-Explanation:
+Explanation: One mark for 25% meaning two half-lives, one for an age of about 11 460 years, and one for a valid assumption such as a constant atmospheric carbon-14 level. Giving four half-lives misreads 25% as a quarter of the half-life.
 
 **A375.** (a) 24 h is 4 half-lives, (1/2)⁴ = 1/16 ≈ 6.25%; (b) long enough for the imaging to be carried out after preparation and delivery; short enough that the activity (and the patient's dose) falls quickly so it does not stay in the body for long.
 <!-- id: physics12a2-hla-8 -->
 
-Explanation:
+Explanation: One mark for four half-lives leaving 1/16 (6.25%). Two marks for a justification covering both sides: long enough to image, short enough to limit the patient's dose. Mentioning only one side earns one of the two.
 
 **A376.** B. 6 hours
 <!-- id: vce-physics12-hl-c1 -->
@@ -1946,17 +1946,17 @@ Explanation: Each fission releases two or three neutrons, but in steady operatio
 **A382.** (a) E = 0.20 × 931.5 = 186 MeV (186.3); (b) 186.3 × 10⁶ eV × 1.60 × 10⁻¹⁹ J eV⁻¹ ≈ 2.98 × 10⁻¹¹ J (about 3.0 × 10⁻¹¹ J).
 <!-- id: physics12a2-nff-6 -->
 
-Explanation:
+Explanation: First mark: E = 0.20 × 931.5 = 186 MeV. Second and third marks: converting via 10⁶ and 1.60 × 10⁻¹⁹ to about 3.0 × 10⁻¹¹ J. Forgetting the 10⁶ for MeV gives an answer a million times too small.
 
 **A383.** Fission: heavy nuclei (e.g. U-235) split, started by neutron absorption, at moderate temperatures, producing radioactive fission products that need long-term storage; fusion: light nuclei (e.g. H-2 and H-3) join, requiring extremely high temperature and pressure, producing helium and neutrons with much less long-lived waste; both release energy because binding energy per nucleon increases.
 <!-- id: physics12a2-nff-7 -->
 
-Explanation:
+Explanation: One mark per criterion compared across both processes: the nuclei involved, the conditions needed and the waste produced. Describing fission fully but fusion only briefly loses marks, since each mark needs both sides.
 
 **A384.** A neutron is absorbed by a U-235 nucleus, which splits and releases two or three more neutrons; these can cause further fissions (a chain reaction); a moderator slows the neutrons so they are more likely to be absorbed; control rods absorb excess neutrons so that, on average, one neutron per fission causes another fission and the power stays steady.
 <!-- id: physics12a2-nff-8 -->
 
-Explanation:
+Explanation: A mark for each fission releasing two or three neutrons that cause more fissions, a mark for the moderator slowing neutrons, and a mark for control rods absorbing neutrons so one per fission continues. Confusing the moderator with the control rods is the common error.
 
 **A385.** About 2.8 × 10⁻¹¹ J
 <!-- id: vce-physics12-nf-c1 -->
@@ -1993,17 +1993,17 @@ Explanation: Damage to DNA that is not repaired can lead to cancer many years la
 **A391.** (a) D = E/m = 2.5 × 10⁻³ / 50 = 5.0 × 10⁻⁵ Gy; (b) H = wR × D = 20 × 5.0 × 10⁻⁵ = 1.0 × 10⁻³ Sv (1.0 mSv).
 <!-- id: physics12a2-rdb-6 -->
 
-Explanation:
+Explanation: One mark for D = 2.5 × 10⁻³ ÷ 50 = 5.0 × 10⁻⁵ Gy. Two marks for H = 20 × D = 1.0 × 10⁻³ Sv. Forgetting to convert mJ to J gives a dose a thousand times too large.
 
 **A392.** (a) reduce the time of exposure, increase the distance, use shielding (e.g. lead); (b) at 2.0 m the dose rate is 80 / 2² = 20 µSv h⁻¹; dose = 20 × 3.0 = 60 µSv.
 <!-- id: physics12a2-rdb-7 -->
 
-Explanation:
+Explanation: One mark for time, distance and shielding. One for the inverse square law: 80 ÷ 2² = 20 µSv h⁻¹. One for a 60 µSv dose. Halving rather than quartering the dose rate at double the distance is the classic error.
 
 **A393.** Ionising radiation removes electrons from atoms and molecules in cells, producing ions and free radicals that can break DNA strands or alter bases; damaged cells may die, mutate or become cancerous if the damage is not repaired; rapidly dividing cells (such as tumour cells) are more sensitive; radiotherapy aims a high dose at the tumour from several directions to kill cancer cells while limiting the dose to surrounding healthy tissue.
 <!-- id: physics12a2-rdb-8 -->
 
-Explanation:
+Explanation: A mark for ionisation producing ions and free radicals that damage DNA, a mark for cell death or mutation, and a mark for tumour cells dividing quickly and being targeted from several directions. Saying radiation makes cells radioactive is a misconception.
 
 **A394.** D. 40 mSv
 <!-- id: vce-physics12-rd-c1 -->
@@ -2042,17 +2042,17 @@ Explanation: The ammeter has very low resistance and must carry the lamp's curre
 **A400.** (a) Q = I t = 0.25 × 120 = 30 C; (b) n = 30 / 1.60 × 10⁻¹⁹ ≈ 1.9 × 10²⁰ electrons; (c) W = qV = 30 × 6.0 = 180 J.
 <!-- id: physics12a2-cpd-6 -->
 
-Explanation:
+Explanation: One mark per part: Q = 0.25 × 120 = 30 C, n = 30 ÷ 1.60 × 10⁻¹⁹ ≈ 1.9 × 10²⁰ electrons, and W = 30 × 6.0 = 180 J. Using 2.0 instead of 120 s for the time is the usual slip.
 
 **A401.** Current is the rate of flow of charge past a point (I = Q/t), measured in amperes and measured in series with a component; potential difference is the energy transferred per unit charge between two points (V = W/q), measured in volts and measured in parallel across a component; current is a flow through the component while potential difference is across it (the supply provides the energy, charge carriers do not get used up).
 <!-- id: physics12a2-cpd-7 -->
 
-Explanation:
+Explanation: One mark for current as the rate of charge flow measured in series, one for potential difference as energy per unit charge measured in parallel, and one for the through-versus-across distinction. Saying current is used up in components is a misconception.
 
 **A402.** (a) I = Q/t = 90 / 300 = 0.30 A; (b) V = W/q = 540 / 90 = 6.0 V; (c) P = VI = 6.0 × 0.30 = 1.8 W (also 540 / 300 = 1.8 W).
 <!-- id: physics12a2-cpd-8 -->
 
-Explanation:
+Explanation: One mark per part: I = 90 ÷ 300 = 0.30 A, V = 540 ÷ 90 = 6.0 V, and P = 1.8 W. Leaving the time in minutes gives a current sixty times too large.
 
 **A403.** 360 C; about 2.3 × 10²¹ electrons
 <!-- id: vce-physics12-cp-c1 -->
@@ -2089,17 +2089,17 @@ Explanation: P = V²/R = 12² / 4.0 = 36 W (check: I = 3.0 A, P = VI = 36 W). 48
 **A409.** (a) length ×3 gives ×3; half the diameter gives one quarter the area, so resistance ×4; R = 6.0 × 3 × 4 = 72 Ω; (b) R is directly proportional to length and inversely proportional to cross-sectional area (area proportional to diameter squared) for the same material.
 <!-- id: physics12a2-rol-6 -->
 
-Explanation:
+Explanation: One mark for tripling length tripling resistance, one for halving diameter quartering the area so resistance quadruples, and one for R = 72 Ω with both relationships stated. Halving the area instead of quartering it gives 36 Ω.
 
 **A410.** (a) R = V/I gives 10 Ω, 11 Ω (11.1), 12.5 Ω; (b) the component is non-ohmic because its resistance is not constant (I is not proportional to V; the I–V graph curves rather than being a straight line through the origin); resistance increases as current increases, consistent with heating.
 <!-- id: physics12a2-rol-7 -->
 
-Explanation:
+Explanation: One mark for all three resistances (10, 11 and 12.5 Ω). Two marks for judging the component non-ohmic because resistance isn't constant, linked to heating. Calling it ohmic because each point obeys V = IR misunderstands Ohm's law.
 
 **A411.** (a) R = V/I = 230 / 8.0 ≈ 29 Ω (28.75); (b) P = VI = 230 × 8.0 = 1840 W; (c) E = Pt = 1840 × 1800 ≈ 3.3 × 10⁶ J.
 <!-- id: physics12a2-rol-8 -->
 
-Explanation:
+Explanation: One mark per part: R ≈ 29 Ω, P = 1840 W, and E = 1840 × 1800 ≈ 3.3 × 10⁶ J. Using 30 instead of 1800 s for part (c) is the common error.
 
 **A412.** D. The lamp is non-ohmic: its resistance increases as the filament heats up
 <!-- id: vce-physics12-ro-c1 -->
@@ -2136,17 +2136,17 @@ Explanation: An extra parallel path offers more routes for current, so the equiv
 **A418.** (a) parallel part: 1/R = 1/6 + 1/3 = 1/2, so 2.0 Ω; total = 4.0 + 2.0 = 6.0 Ω; (b) I = 12 / 6.0 = 2.0 A; (c) V = 2.0 × 4.0 = 8.0 V; (d) pd across the parallel part = 12 − 8.0 = 4.0 V, so I = 4.0 / 6.0 ≈ 0.67 A.
 <!-- id: physics12a2-spc-6 -->
 
-Explanation:
+Explanation: One mark per part: total 6.0 Ω with the parallel pair at 2.0 Ω, supply current 2.0 A, 8.0 V across the 4.0 Ω resistor, and about 0.67 A in the 6.0 Ω branch. Adding the parallel resistors as 9.0 Ω is the classic slip.
 
 **A419.** Total R = 300 Ω; I = 9.0 / 300 = 0.030 A (30 mA); V₁ = 0.030 × 100 = 3.0 V; V₂ = 0.030 × 200 = 6.0 V; the voltages add to 9.0 V.
 <!-- id: physics12a2-spc-7 -->
 
-Explanation:
+Explanation: One mark for total R = 300 Ω and I = 0.030 A, then one mark for each potential difference (3.0 V and 6.0 V). Checking they sum to 9.0 V is good practice. Giving each resistor the full 9.0 V treats them as parallel.
 
 **A420.** In parallel each appliance is connected across the full supply voltage so it operates at its rated voltage; each appliance can be switched on or off independently without affecting the others; if one appliance fails (open circuit) the others continue to work, whereas in series the voltage would be shared and one failure would stop all of them.
 <!-- id: physics12a2-spc-8 -->
 
-Explanation:
+Explanation: A mark for each appliance receiving the full supply voltage, a mark for independent switching, and a mark for a failure not stopping the others. Saying parallel circuits 'use less power' isn't the reason.
 
 **A421.** 2.0 A; about 1.3 A
 <!-- id: vce-physics12-sp-c1 -->
@@ -2183,17 +2183,17 @@ Explanation: Energy = 2.0 kW × 3.0 h = 6.0 kWh. Cost = 6.0 × 30 c = 180 c = $1
 **A427.** (a) R total = 4.0 + 8.0 = 12 Ω, so I = V/R = 12/12 = 1.0 A; (b) V = IR = 1.0 × 8.0 = 8.0 V; (c) P = VI = 8.0 × 1.0 = 8.0 W (equivalently I²R = 1.0² × 8.0 = 8.0 W).
 <!-- id: physics12a3-epe-6 -->
 
-Explanation:
+Explanation: One mark per part: I = 12 ÷ 12 = 1.0 A, V = 8.0 V, and P = 8.0 W. Using only the 8.0 Ω resistor to find the current ignores the series 4.0 Ω.
 
 **A428.** (a) I₁ = 240/60 = 4.0 A and I₂ = 240/120 = 2.0 A (same voltage across each branch); (b) total current = 4.0 + 2.0 = 6.0 A (equivalent resistance 40 Ω, 240/40 = 6.0 A); (c) P = VI = 240 × 6.0 = 1440 W (960 W + 480 W).
 <!-- id: physics12a3-epe-7 -->
 
-Explanation:
+Explanation: One mark for each branch current (4.0 A and 2.0 A), one for the total of 6.0 A, and one for P = 1440 W. Adding resistances as 180 Ω treats a parallel circuit as series.
 
 **A429.** (a) Efficiency = useful output / input = 350/500 = 0.70 = 70%; (b) waste power = 500 − 350 = 150 W; energy = Pt = 150 × (10 × 60) = 150 × 600 = 9.0 × 10⁴ J.
 <!-- id: physics12a3-epe-8 -->
 
-Explanation:
+Explanation: One mark for efficiency = 350 ÷ 500 = 70%. Two marks for waste power of 150 W and energy 150 × 600 = 9.0 × 10⁴ J. Using total power instead of waste power for part (b) loses those marks.
 
 **A430.** D. $54
 <!-- id: vce-physics12-pe-c1 -->
@@ -2230,17 +2230,17 @@ Explanation: Harm is caused by current; its magnitude, path (for example through
 **A436.** The fuse contains a thin wire that heats (I²R) and melts when the current exceeds its rating, breaking the circuit; this stops excessive current that could overheat wiring or start a fire; it is placed in the live wire so that when it blows the appliance is disconnected from the live (high potential) side, so the appliance does not remain at a dangerous potential.
 <!-- id: physics12a3-es-6 -->
 
-Explanation:
+Explanation: A mark for the fuse wire melting when current exceeds its rating, a mark for preventing overheating or fire, and a mark for placing it in the live wire so the appliance is isolated from high potential. Saying the fuse protects people from shock is only partly correct.
 
 **A437.** (a) Earthed: a large current flows through the low-resistance earth wire, which blows the fuse or trips the circuit breaker/RCD, disconnecting the supply so the casing is no longer live; (b) not earthed: the casing becomes live at about 230 V but no large current flows, so the fuse does not blow; a person touching the casing then provides a path to earth and receives a (possibly lethal) shock.
 <!-- id: physics12a3-es-7 -->
 
-Explanation:
+Explanation: One mark for the earthed case: a large current flows to earth, blowing the fuse or tripping the breaker. Two for the unearthed case: the casing becomes live and a person touching it receives a shock. Mixing up the two cases loses marks.
 
 **A438.** (a) I = V/R = 230/1500 = 0.15 A (153 mA); (b) this leakage current (about 150 mA) is well above 30 mA, so the RCD detects the live-neutral imbalance and cuts the supply within milliseconds, before serious harm; the 15 A breaker only trips on current above 15 A, and 0.15 A is far below this, so it would not trip even though 0.15 A is dangerous to a person.
 <!-- id: physics12a3-es-8 -->
 
-Explanation:
+Explanation: One mark for I = 230 ÷ 1500 ≈ 0.15 A. Two for explaining that 150 mA exceeds the RCD's 30 mA threshold, while the breaker needs 15 A, so only the RCD trips. Saying the breaker would trip because 0.15 A is dangerous misreads how it works.
 
 **A439.** C. Detecting a difference between the currents in the active and neutral wires, then cutting the power
 <!-- id: vce-physics12-es-c1 -->
@@ -2279,17 +2279,17 @@ Explanation: The velocity reaches zero at 3.0 s. Each triangle has area ½ × 3.
 **A445.** (a) Section 1: a = 12/4.0 = +3.0 m s⁻²; section 2: a = 0; section 3: a = (0 − 12)/4.0 = −3.0 m s⁻²; (b) displacement = area = ½ × 4.0 × 12 + 6.0 × 12 + ½ × 4.0 × 12 = 24 + 72 + 24 = 120 m; average velocity = 120/14 = 8.6 m s⁻¹ (8.57).
 <!-- id: physics12a3-mg-6 -->
 
-Explanation:
+Explanation: One mark for the three accelerations (+3.0, 0, −3.0 m s⁻²), two for the displacement of 120 m from the areas, and one for an average velocity of 8.6 m s⁻¹. Dividing the top speed by two to get the average ignores the flat section.
 
 **A446.** (a) 0–8 s: v = 40/8.0 = +5.0 m s⁻¹; 8–12 s: v = 0; 12–20 s: v = −40/8.0 = −5.0 m s⁻¹; (b) displacement = 0 m (returns to the start); distance = 40 + 40 = 80 m.
 <!-- id: physics12a3-mg-7 -->
 
-Explanation:
+Explanation: One mark for the three velocities (+5.0, 0, −5.0 m s⁻¹), one for displacement 0 m, and one for distance 80 m. Giving a positive velocity for the return section ignores direction.
 
 **A447.** The graph is a single straight line with a negative gradient (−9.8 m s⁻²) starting at a positive initial velocity; gradient = acceleration, which is constant and equal to −g throughout (including at the top); the intercept on the time axis is the instant at the top of the flight where v = 0; the area above the axis (upward displacement) equals the area below (downward displacement) because the ball returns to its launch height, so net displacement is zero.
 <!-- id: physics12a3-mg-8 -->
 
-Explanation:
+Explanation: A mark for a straight line with gradient −9.8 m s⁻², a mark for the time-axis intercept at the top of the flight, and a mark for equal areas above and below the axis giving zero displacement. Saying acceleration is zero at the top is the classic error.
 
 **A448.** C. 80 m
 <!-- id: vce-physics12-mg-c1 -->
@@ -2326,17 +2326,17 @@ Explanation: Time to the top: t = u/g = 14.7/9.8 = 1.5 s. By symmetry the return
 **A454.** (a) s = ut + ½at²: 400 = 12 × 20 + ½ × a × 20², so 400 = 240 + 200a and a = 0.80 m s⁻²; (b) v = u + at = 12 + 0.80 × 20 = 28 m s⁻¹ (check: average speed ½(12 + 28) = 20 m s⁻¹, 20 × 20 = 400 m).
 <!-- id: physics12a3-eca-6 -->
 
-Explanation:
+Explanation: Two marks for a = 0.80 m s⁻² from s = ut + ½at². One for v = 28 m s⁻¹. Using v = s/t (20 m s⁻¹) as the final speed confuses average and final velocity.
 
 **A455.** Reaction distance = 20 × 0.60 = 12 m; braking distance from v² = u² + 2as: 0 = 400 − 2(8.0)s, so s = 400/16 = 25 m; total stopping distance = 12 + 25 = 37 m.
 <!-- id: physics12a3-eca-7 -->
 
-Explanation:
+Explanation: One mark for the reaction distance (12 m), two for the braking distance from v² = u² + 2as (25 m), and one for the total of 37 m. Leaving out the reaction distance is the most common error.
 
 **A456.** (a) s = ½gt² = ½ × 9.8 × 3.0² = 44.1 m ≈ 44 m; (b) v = gt = 9.8 × 3.0 = 29.4 m s⁻¹ ≈ 29 m s⁻¹ (check: v² = 2gs = 2 × 9.8 × 44.1 = 864, v = 29.4).
 <!-- id: physics12a3-eca-8 -->
 
-Explanation:
+Explanation: Two marks for s = ½ × 9.8 × 3.0² ≈ 44 m. One for v = 9.8 × 3.0 ≈ 29 m s⁻¹. Using s = gt without the half doubles the height.
 
 **A457.** 82.5 m
 <!-- id: vce-physics12-ca-c1 -->
@@ -2373,17 +2373,17 @@ Explanation: The component of weight along the slope is mg sin 30° = 0.5mg, so 
 **A463.** (a) Treat as one system: a = F/m total = 10/(2.0 + 3.0) = 2.0 m s⁻²; (b) the net force on the 3.0 kg block is the contact force: F = ma = 3.0 × 2.0 = 6.0 N.
 <!-- id: physics12a3-nlm-6 -->
 
-Explanation:
+Explanation: Two marks for treating both blocks as one system: a = 10 ÷ 5.0 = 2.0 m s⁻². One for the contact force F = 3.0 × 2.0 = 6.0 N. Giving 10 N as the contact force ignores that some force accelerates the first block.
 
 **A464.** (a) F_{net} = 3000 − 1000 = 2000 N, a = 2000/1200 = 1.67 m s⁻²; (b) v = u + at = 0 + 1.67 × 10 = 16.7 m s⁻¹; (c) s = ½at² = ½ × 1.67 × 10² = 83 m.
 <!-- id: physics12a3-nlm-7 -->
 
-Explanation:
+Explanation: One mark for the net force of 2000 N, one for a ≈ 1.67 m s⁻², one for v ≈ 16.7 m s⁻¹, and one for s ≈ 83 m. Using 3000 N without subtracting resistance carries the error through every part.
 
 **A465.** Newton's first law: with no net force acting on it, the passenger keeps moving at the car's original velocity while the car slows down, so appears to lurch forward; a seatbelt exerts a backward force on the passenger, so the passenger decelerates with the car (F = ma) and does not hit the dashboard or windscreen; the belt also spreads the force over a larger area/time, reducing injury.
 <!-- id: physics12a3-nlm-8 -->
 
-Explanation:
+Explanation: A mark for Newton's first law keeping the passenger moving as the car slows, a mark for the seatbelt supplying a backward force so the passenger decelerates with the car, and a mark for spreading the force over a larger area or time. Saying the passenger is 'thrown forward' by a force misreads inertia.
 
 **A466.** D. 708 N
 <!-- id: vce-physics12-nl-c1 -->
@@ -2420,17 +2420,17 @@ Explanation: Momentum before = 4.0 and after = 1.0 + 3.0 = 4.0 kg m s⁻¹, so i
 **A472.** (a) Taking the final direction as positive: Δp = 0.16 × (40 − (−30)) = 0.16 × 70 = 11.2 N s; (b) F = Δp/Δt = 11.2/(5.0 × 10⁻³) = 2.2 × 10³ N (2240 N).
 <!-- id: physics12a3-mi-6 -->
 
-Explanation:
+Explanation: Two marks for the impulse, 0.16 × (40 − (−30)) = 11.2 N s, with the sign change. One for F = 11.2 ÷ 5.0 × 10⁻³ ≈ 2.2 × 10³ N. Using 40 − 30 = 10 m s⁻¹ ignores the reversal of direction.
 
 **A473.** (a) 1000 × 15 = 3000 v, so v = 5.0 m s⁻¹; (b) KE before = ½ × 1000 × 15² = 1.125 × 10⁵ J; KE after = ½ × 3000 × 5.0² = 3.75 × 10⁴ J; loss = 7.5 × 10⁴ J; (c) inelastic, because kinetic energy is not conserved (momentum is conserved).
 <!-- id: physics12a3-mi-7 -->
 
-Explanation:
+Explanation: One mark for v = 5.0 m s⁻¹ from conservation of momentum, two for KE before and after giving a 7.5 × 10⁴ J loss, and one for classifying it as inelastic. Conserving kinetic energy to find v is the usual error.
 
 **A474.** (a) Total momentum is zero: 60v + 40 × 3.0 = 0, so v = −2.0 m s⁻¹ (2.0 m s⁻¹ in the opposite direction); (b) KE = ½ × 40 × 3.0² + ½ × 60 × 2.0² = 180 + 120 = 300 J; this came from chemical energy stored in the skaters' muscles (momentum is conserved but kinetic energy increases).
 <!-- id: physics12a3-mi-8 -->
 
-Explanation:
+Explanation: One mark for v = −2.0 m s⁻¹ from zero total momentum. One for total KE = 300 J. One for its source in muscle chemical energy. Leaving out the direction of the 60 kg skater loses the first mark.
 
 **A475.** 7.5 N s; 750 N
 <!-- id: vce-physics12-mi-c1 -->
@@ -2467,17 +2467,17 @@ Explanation: At constant speed the lifting force equals the weight: F = mg = 500
 **A481.** (a) E = ½kx² = ½ × 200 × 0.10² = 1.0 J; (b) all the elastic energy becomes kinetic: ½mv² = 1.0, so v = √(2 × 1.0/0.050) = √40 = 6.3 m s⁻¹.
 <!-- id: physics12a3-wep-6 -->
 
-Explanation:
+Explanation: One mark for E = ½ × 200 × 0.10² = 1.0 J. Two marks for setting ½mv² = 1.0 and finding v ≈ 6.3 m s⁻¹. Forgetting to square the compression gives ten times the energy.
 
 **A482.** (a) Loss of gravitational PE = mgh = 2.0 × 9.8 × 3.0 = 58.8 J; KE at bottom = ½ × 2.0 × 6.0² = 36 J; energy lost = 58.8 − 36 = 22.8 J ≈ 23 J; (b) work done by friction = Fs, so F = 22.8/5.0 = 4.6 N.
 <!-- id: physics12a3-wep-7 -->
 
-Explanation:
+Explanation: Two marks for the energy lost, 58.8 − 36 = 22.8 J. Two for the friction force, 22.8 ÷ 5.0 ≈ 4.6 N. Dividing by the height (3.0 m) instead of the ramp length is the common slip.
 
 **A483.** (a) ΔE = mgh = 70 × 9.8 × 12 = 8232 J ≈ 8.2 × 10³ J; (b) P = E/t = 8232/30 = 274 W ≈ 2.7 × 10² W; (c) chemical energy = useful energy/efficiency = 8232/0.25 = 32 928 J ≈ 3.3 × 10⁴ J.
 <!-- id: physics12a3-wep-8 -->
 
-Explanation:
+Explanation: One mark for ΔE = 70 × 9.8 × 12 ≈ 8.2 × 10³ J, one for P ≈ 2.7 × 10² W, and two for chemical energy = 8232 ÷ 0.25 ≈ 3.3 × 10⁴ J. Multiplying by 0.25 instead of dividing gives less energy than the useful output.
 
 **A484.** B. 510 W
 <!-- id: vce-physics12-we-c1 -->
@@ -2514,17 +2514,17 @@ Explanation: τ = rF, so increasing r (the lever arm) increases torque for the s
 **A490.** Take torques about A: B × 4.0 = (30 × 9.8) × 1.0 + (20 × 9.8) × 2.0 = 294 + 392 = 686 N m, so B = 171.5 N ≈ 1.7 × 10² N; vertical forces balance: A + B = (30 + 20) × 9.8 = 490 N, so A = 490 − 171.5 = 318.5 N ≈ 3.2 × 10² N.
 <!-- id: physics12a3-te-6 -->
 
-Explanation:
+Explanation: Two marks for taking torques about A, with the beam's weight at its midpoint, giving B ≈ 1.7 × 10² N. Two for balancing vertical forces to find A ≈ 3.2 × 10² N. Ignoring the beam's own weight is the most common error.
 
 **A491.** (a) Torques about the hinge: T × 2.0 = (10 × 9.8) × 1.0 + (4.0 × 9.8) × 2.0 = 98 + 78.4 = 176.4, so T = 88.2 N ≈ 88 N; (b) vertical forces: hinge force + T = total weight = 14 × 9.8 = 137.2 N, so hinge force = 137.2 − 88.2 = 49 N upward.
 <!-- id: physics12a3-te-7 -->
 
-Explanation:
+Explanation: Two marks for torques about the hinge giving T ≈ 88 N, with the beam's weight acting at 1.0 m. Two for the hinge force of 49 N upward from balancing vertical forces. Placing the beam's weight at its end overestimates the tension.
 
 **A492.** While tilting, the weight acts at the centre of mass and produces a torque about the pivot edge; the cupboard returns to its original position while the vertical line through the centre of mass still falls inside the base (restoring torque); it topples when this line passes beyond the pivot edge; a tall, narrow cupboard has a high centre of mass and a narrow base, so this happens at a smaller tilt angle than for a short, wide one.
 <!-- id: physics12a3-te-8 -->
 
-Explanation:
+Explanation: A mark for the weight at the centre of mass giving a torque about the pivot edge, a mark for toppling when the line of action passes beyond the edge, and a mark for a high centre of mass and narrow base reaching this sooner. Saying tall objects are heavier misreads the scenario.
 
 **A493.** D. 1.5 m from the pivot
 <!-- id: vce-physics12-te-c1 -->
