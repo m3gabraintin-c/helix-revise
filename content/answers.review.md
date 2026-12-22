@@ -1,24 +1,29 @@
-# answers.json review sample (40 of 287)
+# answers.json review sample (40 of 290)
 
-## vce-bio34-cx2#4
-- Question: R₀ for the virus is 4. Using 1 − 1/R₀, find the herd immunity threshold.
-- Model answer: 75%
-- Extracted: `{"v": 75.0, "tol": 0.5, "unit": "%", "units": ["%", "percent"]}`
+## vce-spec12-x4#3
+- Question: How many committees contain at least one woman?
+- Model answer: \(315\)
+- Extracted: `{"v": 315.0, "tol": 0.0}`
 
-## vce-spec12-pp-m2#1
-- Question: Find \(A\).
-- Model answer: \(A = 2\)
-- Extracted: `{"v": 2.0, "tol": 0.5}`
+## specialist-x4#2
+- Question: Find the speed of the particle when \(t = 1\), correct to two decimal places.
+- Model answer: 3.61 m/s
+- Extracted: `{"v": 3.61, "tol": 0.005, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
 
-## vce-physics12-x4#1
-- Question: Calculate the speed of light in the glass.
-- Model answer: 2.0 × 10⁸ m s⁻¹
-- Extracted: `{"v": 200000000.0, "tol": 5000000.0, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
+## vce-spec12-pp-41
+- Question: Technology-free. The roots of x³ − 4x² + x + 6 = 0 are α, β and γ. Find the value of 1/α + 1/β + 1/γ. (2 marks)
+- Model answer: 1/α + 1/β + 1/γ = (αβ + βγ + γα)/(αβγ) = 1/(−6) = −1/6 [2]
+- Extracted: `{"v": -0.166666666667, "tol": 0.0005}`
 
-## vce-methods12-x3#1
-- Question: Find the height of the seat after 5 minutes.
-- Model answer: 11 m
-- Extracted: `{"v": 11.0, "tol": 0.5, "unit": "m", "units": ["m"]}`
+## vce-physics12-x2#4
+- Question: The cyclist then free-wheels down a hill, dropping 5.0 m in height. Ignoring friction and air resistance, calculate the speed at the bottom if the speed at the top is 10 m s⁻¹.
+- Model answer: 14 m s⁻¹
+- Extracted: `{"v": 14.0, "tol": 0.5, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
+
+## vce-methods12-x2#0
+- Question: Find the number of bacteria at the start of the experiment.
+- Model answer: 500
+- Extracted: `{"v": 500.0, "tol": 0.0}`
 
 ## general-7-1-22
 - Question: For commuters with T = [0.8 0.3; 0.2 0.7] (matrices written row by row, rows separated by semicolons) and S0 = [800; 200] (train, car), how many drivers switch to the train in the first week?
@@ -60,15 +65,15 @@
 - Model answer: c = (4200 ÷ 3000) × 20.0 = 28.0 mg/L
 - Extracted: `{"v": 28.0, "tol": 0.05, "unit": "mg L^-1", "units": ["mg L^-1", "mg L⁻¹", "mg/L"]}`
 
-## vce-chem12-cx1#4
-- Question: Downstream, the river water is diluted tenfold by a clean creek. Predict the new pH, assuming the acid is strong.
-- Model answer: pH = 3.30
-- Extracted: `{"v": 3.3, "tol": 0.005}`
+## vce-chem12-challenge-4
+- Question: 0.010 mol of AgNO₃ is mixed with 0.015 mol of NaCl in solution. What mass of AgCl (M = 143.4 g/mol) forms?
+- Model answer: 1.43 g
+- Extracted: `{"v": 1.43, "tol": 0.005, "unit": "g", "units": ["g"]}`
 
-## vce-physics12-challenge-9
-- Question: A motor that is 75% efficient lifts a 50 kg load through 10 m. How much electrical energy does it use?
-- Model answer: About 6.5 × 10³ J
-- Extracted: `{"v": 6500.0, "tol": 50.0, "unit": "J", "units": ["J"]}`
+## vce-methods12-x3#1
+- Question: Find the height of the seat after 5 minutes.
+- Model answer: 11 m
+- Extracted: `{"v": 11.0, "tol": 0.5, "unit": "m", "units": ["m"]}`
 
 ## chem-cx1#4
 - Question: The fuel cell converts 50% of the chemical energy to electrical energy. How much electrical energy can 1.00 kg of methanol supply?
@@ -80,15 +85,15 @@
 - Model answer: 2.3 × 10⁻³ m (2.3 mm)
 - Extracted: `{"v": 0.0023, "tol": 5e-05, "unit": "m", "units": ["m"]}`
 
-## vce-spec12-cg-m3#0
-- Question: Find \(PD\).
-- Model answer: \(6\)
-- Extracted: `{"v": 6.0, "tol": 0.5}`
+## vce-physics12-x4#2
+- Question: Calculate the critical angle for light passing from this glass into air.
+- Model answer: 41.8°
+- Extracted: `{"v": 41.8, "tol": 0.05, "unit": "°", "units": ["°"]}`
 
-## vce-spec12-te-m3#2
-- Question: For how long in each revolution is the seat above 30 m? Give your answer correct to two decimal places.
-- Model answer: About 9.38 seconds
-- Extracted: `{"v": 9.38, "tol": 0.005, "unit": "seconds", "units": ["seconds"]}`
+## vce-spec12-pp-m1#3
+- Question: Find the remainder when \(P(x)\) is divided by \(x + 1\).
+- Model answer: \(10\)
+- Extracted: `{"v": 10.0, "tol": 0.5}`
 
 ## methods-7-3-m1#1
 - Question: Find \(\Pr(X \ge 2)\), correct to four decimal places.
@@ -115,10 +120,10 @@
 - Model answer: 80.0%
 - Extracted: `{"v": 80.0, "tol": 0.05, "unit": "%", "units": ["%", "percent"]}`
 
-## specialist-x2#5
-- Question: The drone can safely lift at most 8.5 kg. Find \(\Pr(T > 8.5)\), correct to three decimal places.
-- Model answer: \(0.062\)
-- Extracted: `{"v": 0.062, "tol": 0.0005}`
+## specialist-cx2#2
+- Question: Use Euler's method with a step of 5 minutes to estimate \(T(5)\), correct to two decimal places.
+- Model answer: 70.41 °C
+- Extracted: `{"v": 70.41, "tol": 0.005, "unit": "°C", "units": ["°C"]}`
 
 ## general-x1#4
 - Question: Find the residual for the day with a maximum temperature of 15 °C, correct to one decimal place.
@@ -135,10 +140,10 @@
 - Model answer: Slowing while moving down means the acceleration is upwards: N = m(g + a) = 65 × (9.8 + 1.2) = 715 N.
 - Extracted: `{"v": 715.0, "tol": 0.5, "unit": "N", "units": ["N"]}`
 
-## vce-physics12-cx2#3
-- Question: Find their speed just after the collision.
-- Model answer: 6.0 m/s
-- Extracted: `{"v": 6.0, "tol": 0.05, "unit": "m s^-1", "units": ["m s^-1", "m s⁻¹", "m/s"]}`
+## vce-physics12-ca-c1
+- Question: A driver travelling at 25 m/s reacts after 0.80 s, then brakes at 5.0 m/s². Find the total stopping distance.
+- Model answer: 82.5 m
+- Extracted: `{"v": 82.5, "tol": 0.05, "unit": "m", "units": ["m"]}`
 
 ## methods-x2#0
 - Question: Find the height of a seedling when it is planted.
@@ -160,42 +165,37 @@
 - Model answer: 25
 - Extracted: `{"v": 25.0, "tol": 0.5}`
 
-## vce-methods12-x2#5
-- Question: Find the probability that exactly one of the dishes is contaminated.
-- Model answer: \(\frac{7}{15}\)
-- Extracted: `{"v": 0.466666666667, "tol": 0.0005}`
+## vce-methods12-x1#5
+- Question: Find the average rate of change of \(f\) between \(x = 0\) and \(x = 4\).
+- Model answer: \(0\)
+- Extracted: `{"v": 0.0, "tol": 0.5}`
 
-## vce-chem12-cx2#2
-- Question: What volume would this carbon dioxide occupy at SLC?
-- Model answer: 3.72 × 10³ L
-- Extracted: `{"v": 3720.0, "tol": 5.0, "unit": "L", "units": ["L"]}`
+## vce-chem12-cx1#1
+- Question: Calculate the chloride concentration of the river water in ppm (mg/L).
+- Model answer: About 1.42 × 10³ ppm
+- Extracted: `{"v": 1420.0, "tol": 5.0, "unit": "ppm", "units": ["ppm"]}`
 
 ## general-4-2-23
 - Question: Find the effective annual interest rate, correct to two decimal places, for 7.2% per annum compounding quarterly.
 - Model answer: About 7.40%.
 - Extracted: `{"v": 7.4, "tol": 0.005, "unit": "%", "units": ["%", "percent"]}`
 
-## vce-physics12-x2#0
-- Question: Calculate the acceleration of the cyclist.
-- Model answer: 2.0 m s⁻²
-- Extracted: `{"v": 2.0, "tol": 0.05, "unit": "m s^-2", "units": ["m s^-2", "m s⁻²", "m/s^2"]}`
+## vce-physics12-x1#1
+- Question: The kettle heats 1.50 kg of water from 20.0 °C to 100.0 °C. Calculate the energy absorbed by the water. The specific heat capacity of water is 4200 J kg⁻¹ K⁻¹.
+- Model answer: 5.04 × 10⁵ J
+- Extracted: `{"v": 504000.0, "tol": 500.0, "unit": "J", "units": ["J"]}`
 
-## vce-chem12-x2#4
-- Question: Calculate the concentration of the sodium hydroxide solution.
-- Model answer: 0.0184 M
-- Extracted: `{"v": 0.0184, "tol": 5e-05, "unit": "M", "units": ["M"]}`
+## vce-chem12-va-c1
+- Question: A 20.00 mL aliquot of sodium carbonate solution needs 18.40 mL of 0.100 M HCl to react completely: Na₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O. Find the concentration of the sodium carbonate.
+- Model answer: 0.0460 M
+- Extracted: `{"v": 0.046, "tol": 5e-05, "unit": "M", "units": ["M"]}`
 
-## vce-chem12-ph-c1
-- Question: Calculate the pH of 0.0050 M Ba(OH)₂ solution at 25 °C.
-- Model answer: pH = 12.0
-- Extracted: `{"v": 12.0, "tol": 0.05}`
+## vce-chem12-ga-c1
+- Question: Excess silver nitrate is added to 50.0 mL of a water sample, and 0.287 g of dried AgCl (M = 143.4 g/mol) forms. Find the chloride concentration in g/L.
+- Model answer: 1.42 g/L
+- Extracted: `{"v": 1.42, "tol": 0.005, "unit": "g L^-1", "units": ["g L^-1", "g L⁻¹", "g/L"]}`
 
 ## methods-7-3-21
 - Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
 - Model answer: 0.6554
 - Extracted: `{"v": 0.6554, "tol": 5e-05}`
-
-## physics-cx1#3
-- Question: Calculate the radius of the electrons' circular path in the magnetic field.
-- Model answer: About 7.5 × 10⁻² m
-- Extracted: `{"v": 0.075, "tol": 0.0005, "unit": "m", "units": ["m"]}`
