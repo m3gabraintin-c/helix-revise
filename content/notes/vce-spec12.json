@@ -1,0 +1,573 @@
+{
+ "vce-spec12-propositional-logic-and-truth-tables": {
+  "points": [
+   "A statement (proposition) is a sentence that is definitely true or false. Questions, commands and open sentences like \\(x+3=7\\) are not statements.",
+   "\\(\\neg p\\) is true when \\(p\\) is false; \\(p \\land q\\) needs both true; \\(p \\lor q\\) needs at least one true.",
+   "\\(p \\Rightarrow q\\) is false only when \\(p\\) is true and \\(q\\) is false. Its contrapositive \\(\\neg q \\Rightarrow \\neg p\\) is equivalent; the converse \\(q \\Rightarrow p\\) is not.",
+   "With \\(n\\) variables a truth table has \\(2^n\\) rows. A tautology is true in every row, a contradiction false in every row."
+  ],
+  "example": {
+   "question": "Use a truth table to decide whether \\(\\neg(p \\land q)\\) is equivalent to \\(\\neg p \\lor \\neg q\\).",
+   "steps": [
+    "Rows for \\((p, q)\\): TT, TF, FT, FF.",
+    "\\(p \\land q\\): T, F, F, F, so \\(\\neg(p \\land q)\\): F, T, T, T.",
+    "\\(\\neg p\\): F, F, T, T and \\(\\neg q\\): F, T, F, T, so \\(\\neg p \\lor \\neg q\\): F, T, T, T."
+   ],
+   "answer": "The columns match in every row, so they are equivalent (De Morgan's law)."
+  },
+  "watch": "Mixing up the converse and the contrapositive. Only the contrapositive \\(\\neg q \\Rightarrow \\neg p\\) always has the same truth value as \\(p \\Rightarrow q\\)."
+ },
+ "vce-spec12-boolean-algebra-and-logic-circuits": {
+  "points": [
+   "In Boolean algebra \\(\\cdot\\) is AND, \\(+\\) is OR and \\(\\neg\\) is NOT. Switches in series act as AND; switches in parallel act as OR.",
+   "Useful laws: \\(x + x = x\\), \\(x + \\neg x = 1\\), \\(x \\cdot \\neg x = 0\\), \\(x + 1 = 1\\), \\(x \\cdot 1 = x\\).",
+   "Absorption: \\(x + x \\cdot y = x\\). Distribution works both ways: \\(x \\cdot (y + z) = x \\cdot y + x \\cdot z\\) and \\(x + y \\cdot z = (x + y)\\cdot(x + z)\\).",
+   "De Morgan: \\(\\neg(x + y) = \\neg x \\cdot \\neg y\\) and \\(\\neg(x \\cdot y) = \\neg x + \\neg y\\)."
+  ],
+  "example": {
+   "question": "Simplify \\(x \\cdot y + x \\cdot \\neg y\\).",
+   "steps": [
+    "Factor out \\(x\\): \\(x \\cdot (y + \\neg y)\\).",
+    "\\(y + \\neg y = 1\\), so this is \\(x \\cdot 1\\)."
+   ],
+   "answer": "\\(x\\)"
+  },
+  "watch": "Treating \\(+\\) like ordinary addition. In Boolean algebra \\(x + x = x\\), not \\(2x\\), and \\(x + y \\cdot z\\) does factor as \\((x + y)\\cdot(x + z)\\)."
+ },
+ "vce-spec12-direct-proof-and-counterexamples": {
+  "points": [
+   "A direct proof starts from what is given and reaches the conclusion by a chain of valid steps.",
+   "Write an even integer as \\(2k\\) and an odd integer as \\(2k + 1\\), with \\(k \\in Z\\). Use different letters for two different integers.",
+   "\\(a\\) divides \\(b\\) (written \\(a \\mid b\\)) means \\(b = ak\\) for some integer \\(k\\).",
+   "One counterexample is enough to disprove a 'for all' statement. Checking examples never proves one."
+  ],
+  "example": {
+   "question": "Prove that the product of two odd integers is odd.",
+   "steps": [
+    "Let the integers be \\(2m + 1\\) and \\(2n + 1\\), where \\(m, n \\in Z\\).",
+    "\\((2m + 1)(2n + 1) = 4mn + 2m + 2n + 1 = 2(2mn + m + n) + 1\\).",
+    "\\(2mn + m + n\\) is an integer, so the product has the form \\(2k + 1\\)."
+   ],
+   "answer": "The product is odd, as required."
+  },
+  "watch": "Using the same letter for both integers, such as \\(2k + 1\\) and \\(2k + 1\\). That only proves the result for an odd number times itself."
+ },
+ "vce-spec12-contrapositive-and-contradiction": {
+  "points": [
+   "To prove \\(P \\Rightarrow Q\\) by contrapositive, prove \\(\\neg Q \\Rightarrow \\neg P\\) directly instead. It is logically equivalent.",
+   "Contrapositive works well when \\(\\neg Q\\) gives you a form to work with, such as 'n is odd, so \\(n = 2k + 1\\)'.",
+   "For proof by contradiction, assume the statement is false and show this leads to something impossible.",
+   "Classic contradiction proofs: \\(\\sqrt{2}\\) is irrational, and there are infinitely many primes."
+  ],
+  "example": {
+   "question": "Prove by contradiction that \\(\\sqrt{2}\\) is irrational.",
+   "steps": [
+    "Assume \\(\\sqrt{2} = \\dfrac{a}{b}\\) with \\(a, b\\) integers, \\(b \\ne 0\\) and the fraction in lowest terms.",
+    "Then \\(a^2 = 2b^2\\), so \\(a^2\\) is even, so \\(a\\) is even: \\(a = 2k\\).",
+    "\\(4k^2 = 2b^2\\) gives \\(b^2 = 2k^2\\), so \\(b\\) is even too.",
+    "Both \\(a\\) and \\(b\\) are even, which contradicts lowest terms."
+   ],
+   "answer": "The assumption is false, so \\(\\sqrt{2}\\) is irrational."
+  },
+  "watch": "Proving the converse instead. The contrapositive of 'if \\(n^2\\) is even then \\(n\\) is even' is 'if \\(n\\) is odd then \\(n^2\\) is odd', not 'if \\(n\\) is even then \\(n^2\\) is even'."
+ },
+ "vce-spec12-mathematical-induction": {
+  "points": [
+   "Base case: show \\(P(1)\\) (or \\(P(n_0)\\)) is true by direct substitution.",
+   "Inductive step: assume \\(P(k)\\) is true and use it to prove \\(P(k + 1)\\).",
+   "For sums, add the \\((k+1)\\)th term to the assumed formula. For divisibility, write the \\((k+1)\\) case in terms of the \\(k\\) case.",
+   "Finish with a conclusion: true for \\(n = 1\\), and true for \\(k\\) implies true for \\(k + 1\\), so true for all \\(n \\ge 1\\)."
+  ],
+  "example": {
+   "question": "Prove by induction that \\(3^n - 1\\) is divisible by 2 for all integers \\(n \\ge 1\\).",
+   "steps": [
+    "Base case: \\(3^1 - 1 = 2\\), which is divisible by 2.",
+    "Assume \\(3^k - 1 = 2m\\) for some integer \\(m\\).",
+    "\\(3^{k+1} - 1 = 3 \\cdot 3^k - 1 = 3(2m + 1) - 1 = 6m + 2 = 2(3m + 1)\\).",
+    "So \\(P(k+1)\\) is true whenever \\(P(k)\\) is true."
+   ],
+   "answer": "By induction, \\(3^n - 1\\) is divisible by 2 for all \\(n \\ge 1\\)."
+  },
+  "watch": "Assuming what you need to prove. In the inductive step you assume \\(P(k)\\), never \\(P(k+1)\\); \\(P(k+1)\\) is where you must end up."
+ },
+ "vce-spec12-number-systems-and-divisibility": {
+  "points": [
+   "\\(N \\subset Z \\subset Q \\subset R\\). A rational number is \\(\\dfrac{a}{b}\\) with \\(a, b\\) integers and \\(b \\ne 0\\); its decimal terminates or recurs.",
+   "Every integer greater than 1 has a unique prime factorisation. HCF takes the lowest power of each common prime; LCM takes the highest power of every prime.",
+   "Recurring decimals: multiply by a power of 10 so the recurring parts line up, then subtract.",
+   "For remainders of large powers, find a small power that leaves remainder 1, such as \\(3^2 = 9 \\equiv 1\\) when dividing by 8."
+  ],
+  "example": {
+   "question": "Express \\(0.\\overline{27}\\) as a fraction in simplest form.",
+   "steps": [
+    "Let \\(x = 0.272727\\ldots\\), so \\(100x = 27.2727\\ldots\\)",
+    "Subtract: \\(99x = 27\\).",
+    "\\(x = \\dfrac{27}{99} = \\dfrac{3}{11}\\)."
+   ],
+   "answer": "\\(\\dfrac{3}{11}\\)"
+  },
+  "watch": "Multiplying by 10 when two digits recur. Multiply by \\(10^n\\), where \\(n\\) is the length of the recurring block, so the tails cancel."
+ },
+ "vce-spec12-algorithms-and-pseudocode": {
+  "points": [
+   "Trace an algorithm with a table: one column per variable, one row per step or loop pass.",
+   "\\(x \\leftarrow 2x + 1\\) means 'replace \\(x\\) with \\(2x + 1\\)', using the old value of \\(x\\) on the right.",
+   "A 'for i from 1 to n' loop runs \\(n\\) times; a 'while' loop runs until its condition is false, which may be zero times.",
+   "To show an algorithm is wrong, give one input where its output is incorrect."
+  ],
+  "example": {
+   "question": "Trace: \\(s \\leftarrow 0\\) | for \\(i\\) from 1 to 4 | \\(s \\leftarrow s + i^2\\) | end for | print \\(s\\).",
+   "steps": [
+    "\\(i = 1\\): \\(s = 0 + 1 = 1\\).",
+    "\\(i = 2\\): \\(s = 1 + 4 = 5\\).",
+    "\\(i = 3\\): \\(s = 5 + 9 = 14\\).",
+    "\\(i = 4\\): \\(s = 14 + 16 = 30\\)."
+   ],
+   "answer": "30 is printed."
+  },
+  "watch": "Updating a variable with a value that has already changed in the same pass. Each assignment uses the values as they stand just before that line runs."
+ },
+ "vce-spec12-sequences-and-series": {
+  "points": [
+   "Arithmetic: \\(t_n = a + (n-1)d\\) and \\(S_n = \\dfrac{n}{2}\\big(2a + (n-1)d\\big)\\).",
+   "Geometric: \\(t_n = ar^{n-1}\\) and \\(S_n = \\dfrac{a(r^n - 1)}{r - 1}\\).",
+   "If \\(-1 < r < 1\\), the infinite geometric sum is \\(S_\\infty = \\dfrac{a}{1 - r}\\).",
+   "A first-order recurrence \\(t_{n+1} = rt_n + d\\) is generated term by term from \\(t_1\\); \\(t_n = S_n - S_{n-1}\\) recovers a term from the sums."
+  ],
+  "example": {
+   "question": "A geometric sequence has \\(t_2 = 12\\) and \\(t_5 = \\dfrac{3}{2}\\). Find \\(r\\), \\(a\\) and \\(S_\\infty\\).",
+   "steps": [
+    "\\(\\dfrac{t_5}{t_2} = r^3 = \\dfrac{3/2}{12} = \\dfrac{1}{8}\\), so \\(r = \\dfrac{1}{2}\\).",
+    "\\(a = \\dfrac{t_2}{r} = 24\\).",
+    "\\(S_\\infty = \\dfrac{24}{1 - \\frac{1}{2}} = 48\\)."
+   ],
+   "answer": "\\(r = \\dfrac{1}{2}\\), \\(a = 24\\), \\(S_\\infty = 48\\)"
+  },
+  "watch": "Using \\(S_\\infty\\) when \\(|r| \\ge 1\\). The infinite sum exists only for \\(-1 < r < 1\\)."
+ },
+ "vce-spec12-counting-principles-and-permutations": {
+  "points": [
+   "Multiplication principle: if one choice has \\(m\\) options and the next has \\(n\\), together there are \\(m \\times n\\) ways.",
+   "Arrangements of \\(n\\) different objects: \\(n!\\). Arranging \\(r\\) of \\(n\\): \\({}^nP_r = \\dfrac{n!}{(n-r)!}\\).",
+   "With repeated letters, divide by the factorial of each repeat count: MISSISSIPPI gives \\(\\dfrac{11!}{4!\\,4!\\,2!}\\).",
+   "Handle restrictions first: fill restricted positions first, or glue items that must be together into one block."
+  ],
+  "example": {
+   "question": "How many ways can 6 people sit in a row if two of them, A and B, must sit together?",
+   "steps": [
+    "Glue A and B into one block: there are now 5 units to arrange, giving \\(5! = 120\\).",
+    "A and B can swap inside the block: \\(2! = 2\\).",
+    "\\(120 \\times 2 = 240\\)."
+   ],
+   "answer": "240"
+  },
+  "watch": "Forgetting that the block itself can be arranged internally. A 'together' block of \\(k\\) items contributes an extra \\(k!\\)."
+ },
+ "vce-spec12-combinations-and-the-binomial-theorem": {
+  "points": [
+   "Choosing \\(r\\) of \\(n\\) when order does not matter: \\({}^nC_r = \\dbinom{n}{r} = \\dfrac{n!}{r!\\,(n-r)!}\\).",
+   "\\(\\dbinom{n}{r} = \\dbinom{n}{n-r}\\), and Pascal's rule: \\(\\dbinom{n}{r} + \\dbinom{n}{r+1} = \\dbinom{n+1}{r+1}\\).",
+   "Binomial theorem: \\((a + b)^n = \\displaystyle\\sum_{r=0}^{n} \\binom{n}{r} a^{n-r} b^r\\).",
+   "For a coefficient, write the general term, collect the power of \\(x\\), and solve for \\(r\\)."
+  ],
+  "example": {
+   "question": "Find the coefficient of \\(x^3\\) in \\((2x - 1)^5\\).",
+   "steps": [
+    "General term: \\(\\dbinom{5}{r}(2x)^{5-r}(-1)^r\\).",
+    "\\(x^3\\) needs \\(5 - r = 3\\), so \\(r = 2\\).",
+    "\\(\\dbinom{5}{2} \\times 2^3 \\times (-1)^2 = 10 \\times 8 = 80\\)."
+   ],
+   "answer": "80"
+  },
+  "watch": "Leaving out the coefficient inside the bracket. In \\((2x)^3\\) the 2 is cubed too, and a negative term carries its sign through \\((-1)^r\\)."
+ },
+ "vce-spec12-pigeonhole-and-inclusion-exclusion": {
+  "points": [
+   "Pigeonhole: if more than \\(n\\) objects go into \\(n\\) boxes, some box holds at least two.",
+   "Generalised: \\(kn + 1\\) objects in \\(n\\) boxes force some box to hold at least \\(k + 1\\).",
+   "Two sets: \\(|A \\cup B| = |A| + |B| - |A \\cap B|\\).",
+   "Three sets: add the singles, subtract the pairs, add back the triple."
+  ],
+  "example": {
+   "question": "How many integers from 1 to 100 are divisible by 2 or 5?",
+   "steps": [
+    "Divisible by 2: 50. Divisible by 5: 20.",
+    "Divisible by both, so by 10: 10.",
+    "\\(50 + 20 - 10 = 60\\)."
+   ],
+   "answer": "60"
+  },
+  "watch": "Subtracting the overlap twice, or not at all. Each element in both sets has been counted twice, so subtract the overlap exactly once."
+ },
+ "vce-spec12-matrix-arithmetic-and-inverses": {
+  "points": [
+   "An \\(m \\times n\\) matrix times an \\(n \\times p\\) matrix gives an \\(m \\times p\\) matrix. The inner numbers must match.",
+   "Matrix multiplication is not commutative: usually \\(AB \\ne BA\\).",
+   "For \\(A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}\\), \\(\\det A = ad - bc\\) and \\(A^{-1} = \\dfrac{1}{ad - bc}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}\\).",
+   "\\(A\\) is singular (no inverse) when \\(\\det A = 0\\). Solve \\(AX = B\\) with \\(X = A^{-1}B\\) and \\(XA = B\\) with \\(X = BA^{-1}\\)."
+  ],
+  "example": {
+   "question": "Find the inverse of \\(A = \\begin{bmatrix} 3 & 5 \\\\ 1 & 2 \\end{bmatrix}\\).",
+   "steps": [
+    "\\(\\det A = 3 \\times 2 - 5 \\times 1 = 1\\).",
+    "Swap the main diagonal and negate the other two entries: \\(\\begin{bmatrix} 2 & -5 \\\\ -1 & 3 \\end{bmatrix}\\).",
+    "Divide by \\(\\det A = 1\\)."
+   ],
+   "answer": "\\(A^{-1} = \\begin{bmatrix} 2 & -5 \\\\ -1 & 3 \\end{bmatrix}\\)"
+  },
+  "watch": "Writing \\(X = A^{-1}B\\) when the equation is \\(XA = B\\). Multiply by \\(A^{-1}\\) on the same side that \\(A\\) is on."
+ },
+ "vce-spec12-linear-transformations-of-the-plane": {
+  "points": [
+   "A linear transformation maps \\(\\begin{bmatrix} x \\\\ y \\end{bmatrix}\\) to \\(M\\begin{bmatrix} x \\\\ y \\end{bmatrix}\\). The columns of \\(M\\) are the images of \\((1, 0)\\) and \\((0, 1)\\).",
+   "Rotation by \\(\\theta\\) anticlockwise: \\(\\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}\\). Reflection in \\(y = x\\): \\(\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}\\).",
+   "Dilation by factor \\(k\\) from the y-axis multiplies x-coordinates: \\(\\begin{bmatrix} k & 0 \\\\ 0 & 1 \\end{bmatrix}\\).",
+   "'\\(A\\) then \\(B\\)' has matrix \\(BA\\). Areas scale by \\(|\\det M|\\); a negative determinant means orientation is reversed."
+  ],
+  "example": {
+   "question": "Find the matrix for a reflection in the x-axis followed by a rotation of \\(90^\\circ\\) anticlockwise.",
+   "steps": [
+    "Reflection in the x-axis: \\(A = \\begin{bmatrix} 1 & 0 \\\\ 0 & -1 \\end{bmatrix}\\). Rotation of \\(90^\\circ\\): \\(B = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}\\).",
+    "The first transformation goes on the right: \\(M = BA\\).",
+    "\\(BA = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}\\)."
+   ],
+   "answer": "\\(\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}\\), which is a reflection in \\(y = x\\)."
+  },
+  "watch": "Multiplying in the order the words are written. For '\\(A\\) followed by \\(B\\)', the matrix is \\(BA\\), not \\(AB\\)."
+ },
+ "vce-spec12-sine-and-cosine-rules": {
+  "points": [
+   "Sine rule: \\(\\dfrac{a}{\\sin A} = \\dfrac{b}{\\sin B} = \\dfrac{c}{\\sin C}\\). Use it with a side and its opposite angle.",
+   "Cosine rule: \\(a^2 = b^2 + c^2 - 2bc\\cos A\\). Use it for two sides and the included angle, or for three sides.",
+   "Area \\(= \\dfrac{1}{2}ab\\sin C\\), using two sides and the angle between them.",
+   "Ambiguous case: given two sides and a non-included angle, the sine rule can give an acute angle and its obtuse supplement. Check both."
+  ],
+  "example": {
+   "question": "In triangle \\(ABC\\), \\(b = 5\\), \\(c = 8\\) and \\(A = 60^\\circ\\). Find \\(a\\).",
+   "steps": [
+    "Two sides and the included angle, so use the cosine rule.",
+    "\\(a^2 = 25 + 64 - 2(5)(8)\\cos 60^\\circ = 89 - 40 = 49\\).",
+    "\\(a = 7\\)."
+   ],
+   "answer": "\\(a = 7\\)"
+  },
+  "watch": "Missing the second triangle in the ambiguous case. If \\(\\sin B = 0.8\\), \\(B\\) could be about \\(53.1^\\circ\\) or \\(126.9^\\circ\\); keep both if the angle sum allows."
+ },
+ "vce-spec12-circular-functions-and-identities": {
+  "points": [
+   "\\(\\pi\\) radians \\(= 180^\\circ\\). Arc length \\(l = r\\theta\\) and sector area \\(\\dfrac{1}{2}r^2\\theta\\), with \\(\\theta\\) in radians.",
+   "\\(\\sin^2\\theta + \\cos^2\\theta = 1\\); dividing through gives \\(1 + \\tan^2\\theta = \\sec^2\\theta\\) and \\(\\cot^2\\theta + 1 = \\csc^2\\theta\\).",
+   "\\(\\sin 2\\theta = 2\\sin\\theta\\cos\\theta\\) and \\(\\cos 2\\theta = \\cos^2\\theta - \\sin^2\\theta = 1 - 2\\sin^2\\theta = 2\\cos^2\\theta - 1\\).",
+   "Compound angles: \\(\\sin(A \\pm B) = \\sin A\\cos B \\pm \\cos A\\sin B\\) and \\(\\cos(A \\pm B) = \\cos A\\cos B \\mp \\sin A\\sin B\\)."
+  ],
+  "example": {
+   "question": "Given \\(\\sin\\theta = \\dfrac{3}{5}\\) with \\(\\theta\\) in the second quadrant, find \\(\\sin 2\\theta\\).",
+   "steps": [
+    "\\(\\cos^2\\theta = 1 - \\dfrac{9}{25} = \\dfrac{16}{25}\\), and cosine is negative in quadrant 2, so \\(\\cos\\theta = -\\dfrac{4}{5}\\).",
+    "\\(\\sin 2\\theta = 2 \\times \\dfrac{3}{5} \\times \\left(-\\dfrac{4}{5}\\right)\\)."
+   ],
+   "answer": "\\(\\sin 2\\theta = -\\dfrac{24}{25}\\)"
+  },
+  "watch": "Dropping the sign from the quadrant. Use the quadrant to choose the sign of each ratio before you substitute."
+ },
+ "vce-spec12-trigonometric-equations": {
+  "points": [
+   "Rearrange to \\(\\sin x = k\\), \\(\\cos x = k\\) or \\(\\tan x = k\\), find the basic angle, then use the quadrants where the ratio has the right sign.",
+   "For \\(\\sin(nx) = k\\) on \\([0, 2\\pi]\\), solve for \\(nx\\) on \\([0, 2n\\pi]\\) first, then divide by \\(n\\).",
+   "General solutions (\\(n \\in Z\\)): \\(\\cos x = \\cos a \\Rightarrow x = \\pm a + 2n\\pi\\); \\(\\sin x = \\sin a \\Rightarrow x = a + 2n\\pi\\) or \\(\\pi - a + 2n\\pi\\); \\(\\tan x = \\tan a \\Rightarrow x = a + n\\pi\\).",
+   "Quadratics in \\(\\sin x\\) or \\(\\cos x\\): factorise, then reject any value outside \\([-1, 1]\\)."
+  ],
+  "example": {
+   "question": "Solve \\(2\\cos x + \\sqrt{3} = 0\\) for \\(0 \\le x \\le 2\\pi\\).",
+   "steps": [
+    "\\(\\cos x = -\\dfrac{\\sqrt{3}}{2}\\). The basic angle is \\(\\dfrac{\\pi}{6}\\).",
+    "Cosine is negative in quadrants 2 and 3.",
+    "\\(x = \\pi - \\dfrac{\\pi}{6}\\) or \\(x = \\pi + \\dfrac{\\pi}{6}\\)."
+   ],
+   "answer": "\\(x = \\dfrac{5\\pi}{6}\\) or \\(x = \\dfrac{7\\pi}{6}\\)"
+  },
+  "watch": "Not widening the domain for a multiple angle. For \\(\\sin 2x\\) on \\([0, 2\\pi]\\), \\(2x\\) runs over \\([0, 4\\pi]\\), so expect twice as many solutions."
+ },
+ "vce-spec12-vector-operations": {
+  "points": [
+   "\\(\\mathbf{a} = x\\mathbf{i} + y\\mathbf{j}\\) has magnitude \\(|\\mathbf{a}| = \\sqrt{x^2 + y^2}\\) and unit vector \\(\\hat{\\mathbf{a}} = \\dfrac{\\mathbf{a}}{|\\mathbf{a}|}\\).",
+   "\\(\\overrightarrow{AB} = \\overrightarrow{OB} - \\overrightarrow{OA}\\): the head minus the tail.",
+   "Add, subtract and scale vectors component by component.",
+   "A vector of magnitude \\(r\\) at angle \\(\\theta\\) to the positive x-axis is \\(r\\cos\\theta\\,\\mathbf{i} + r\\sin\\theta\\,\\mathbf{j}\\)."
+  ],
+  "example": {
+   "question": "Given \\(A(1, 2)\\) and \\(B(4, -2)\\), find \\(\\overrightarrow{AB}\\) and a unit vector in its direction.",
+   "steps": [
+    "\\(\\overrightarrow{AB} = (4 - 1)\\mathbf{i} + (-2 - 2)\\mathbf{j} = 3\\mathbf{i} - 4\\mathbf{j}\\).",
+    "\\(|\\overrightarrow{AB}| = \\sqrt{9 + 16} = 5\\).",
+    "Divide by the magnitude."
+   ],
+   "answer": "\\(\\overrightarrow{AB} = 3\\mathbf{i} - 4\\mathbf{j}\\), unit vector \\(\\dfrac{1}{5}(3\\mathbf{i} - 4\\mathbf{j})\\)"
+  },
+  "watch": "Subtracting the wrong way round. \\(\\overrightarrow{AB}\\) is \\(B - A\\) (where you end minus where you start), not \\(A - B\\)."
+ },
+ "vce-spec12-scalar-product-and-projections": {
+  "points": [
+   "\\(\\mathbf{a}\\cdot\\mathbf{b} = a_1b_1 + a_2b_2 = |\\mathbf{a}||\\mathbf{b}|\\cos\\theta\\).",
+   "Non-zero vectors are perpendicular exactly when \\(\\mathbf{a}\\cdot\\mathbf{b} = 0\\).",
+   "Scalar resolute of \\(\\mathbf{a}\\) on \\(\\mathbf{b}\\): \\(\\mathbf{a}\\cdot\\hat{\\mathbf{b}}\\). Vector resolute: \\((\\mathbf{a}\\cdot\\hat{\\mathbf{b}})\\,\\hat{\\mathbf{b}}\\).",
+   "The component of \\(\\mathbf{a}\\) perpendicular to \\(\\mathbf{b}\\) is \\(\\mathbf{a}\\) minus its vector resolute on \\(\\mathbf{b}\\)."
+  ],
+  "example": {
+   "question": "Find the vector resolute of \\(\\mathbf{a} = 2\\mathbf{i} + 4\\mathbf{j}\\) in the direction of \\(\\mathbf{b} = 3\\mathbf{i} + \\mathbf{j}\\).",
+   "steps": [
+    "\\(\\mathbf{a}\\cdot\\mathbf{b} = 6 + 4 = 10\\) and \\(|\\mathbf{b}|^2 = 10\\).",
+    "Vector resolute \\(= \\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{b}|^2}\\,\\mathbf{b} = 1 \\times \\mathbf{b}\\)."
+   ],
+   "answer": "\\(3\\mathbf{i} + \\mathbf{j}\\)"
+  },
+  "watch": "Dividing by \\(|\\mathbf{b}|\\) instead of \\(|\\mathbf{b}|^2\\) for the vector resolute. One \\(|\\mathbf{b}|\\) makes the unit vector, the other makes the scalar resolute."
+ },
+ "vce-spec12-vector-geometry-and-proof": {
+  "points": [
+   "The midpoint \\(M\\) of \\(AB\\) has \\(\\overrightarrow{OM} = \\dfrac{1}{2}(\\mathbf{a} + \\mathbf{b})\\).",
+   "\\(\\overrightarrow{AB}\\) is parallel to \\(\\overrightarrow{CD}\\) when \\(\\overrightarrow{AB} = k\\,\\overrightarrow{CD}\\) for some scalar \\(k\\). If they share a point, the points are collinear.",
+   "A quadrilateral \\(ABCD\\) is a parallelogram when \\(\\overrightarrow{AB} = \\overrightarrow{DC}\\).",
+   "Use the scalar product to prove a right angle: show the dot product of the two side vectors is 0."
+  ],
+  "example": {
+   "question": "In triangle \\(OAB\\), \\(\\overrightarrow{OA} = \\mathbf{a}\\) and \\(\\overrightarrow{OB} = \\mathbf{b}\\). \\(M\\) and \\(N\\) are the midpoints of \\(OA\\) and \\(OB\\). Prove \\(MN\\) is parallel to \\(AB\\).",
+   "steps": [
+    "\\(\\overrightarrow{MN} = \\overrightarrow{ON} - \\overrightarrow{OM} = \\dfrac{1}{2}\\mathbf{b} - \\dfrac{1}{2}\\mathbf{a}\\).",
+    "\\(\\overrightarrow{AB} = \\mathbf{b} - \\mathbf{a}\\).",
+    "So \\(\\overrightarrow{MN} = \\dfrac{1}{2}\\overrightarrow{AB}\\)."
+   ],
+   "answer": "\\(\\overrightarrow{MN}\\) is a scalar multiple of \\(\\overrightarrow{AB}\\), so \\(MN \\parallel AB\\) and \\(MN = \\dfrac{1}{2}AB\\)."
+  },
+  "watch": "Stating parallel without showing the scalar multiple. Write \\(\\overrightarrow{MN} = k\\,\\overrightarrow{AB}\\) with the value of \\(k\\)."
+ },
+ "vce-spec12-complex-arithmetic": {
+  "points": [
+   "\\(i^2 = -1\\), and powers of \\(i\\) cycle every 4: \\(i, -1, -i, 1\\). Reduce the index mod 4.",
+   "For \\(z = a + bi\\): \\(\\mathrm{Re}(z) = a\\), \\(\\mathrm{Im}(z) = b\\) (a real number), and \\(\\overline{z} = a - bi\\).",
+   "\\(z\\overline{z} = a^2 + b^2\\), which is real. Divide by multiplying top and bottom by the conjugate of the denominator.",
+   "Two complex numbers are equal when their real parts are equal and their imaginary parts are equal."
+  ],
+  "example": {
+   "question": "Express \\(\\dfrac{3 + i}{1 - 2i}\\) in the form \\(a + bi\\).",
+   "steps": [
+    "Multiply top and bottom by \\(1 + 2i\\).",
+    "Numerator: \\((3 + i)(1 + 2i) = 3 + 6i + i + 2i^2 = 1 + 7i\\).",
+    "Denominator: \\(1^2 + 2^2 = 5\\)."
+   ],
+   "answer": "\\(\\dfrac{1}{5} + \\dfrac{7}{5}i\\)"
+  },
+  "watch": "Giving \\(\\mathrm{Im}(z)\\) as \\(bi\\). The imaginary part is the real number \\(b\\), with no \\(i\\)."
+ },
+ "vce-spec12-argand-diagram-and-polar-form": {
+  "points": [
+   "\\(z = x + yi = r\\,\\mathrm{cis}\\,\\theta\\), where \\(r = |z| = \\sqrt{x^2 + y^2}\\) and \\(\\mathrm{cis}\\,\\theta = \\cos\\theta + i\\sin\\theta\\).",
+   "The principal argument \\(\\mathrm{Arg}\\,z\\) lies in \\((-\\pi, \\pi]\\). Plot \\(z\\) first to get the quadrant right.",
+   "Multiply: multiply moduli and add arguments. Divide: divide moduli and subtract arguments.",
+   "De Moivre: \\((r\\,\\mathrm{cis}\\,\\theta)^n = r^n\\,\\mathrm{cis}(n\\theta)\\). \\(|z - z_0| = r\\) is a circle with centre \\(z_0\\) and radius \\(r\\)."
+  ],
+  "example": {
+   "question": "Find \\((1 + i)^6\\) in the form \\(a + bi\\).",
+   "steps": [
+    "\\(1 + i = \\sqrt{2}\\,\\mathrm{cis}\\dfrac{\\pi}{4}\\).",
+    "\\((1 + i)^6 = (\\sqrt{2})^6\\,\\mathrm{cis}\\dfrac{6\\pi}{4} = 8\\,\\mathrm{cis}\\dfrac{3\\pi}{2}\\).",
+    "\\(\\cos\\dfrac{3\\pi}{2} = 0\\) and \\(\\sin\\dfrac{3\\pi}{2} = -1\\)."
+   ],
+   "answer": "\\(-8i\\)"
+  },
+  "watch": "Taking \\(\\tan^{-1}\\dfrac{y}{x}\\) without checking the quadrant. For \\(-1 + i\\) the calculator gives \\(-\\dfrac{\\pi}{4}\\), but the point is in quadrant 2, so \\(\\mathrm{Arg} = \\dfrac{3\\pi}{4}\\)."
+ },
+ "vce-spec12-solving-equations-over-c": {
+  "points": [
+   "\\(z^2 + a^2 = 0\\) gives \\(z = \\pm ai\\). The quadratic formula works over \\(C\\); a negative discriminant gives a conjugate pair.",
+   "Completing the square: \\(z^2 - 2z + 5 = (z - 1)^2 + 4 = (z - 1 - 2i)(z - 1 + 2i)\\).",
+   "A polynomial with real coefficients has non-real roots in conjugate pairs: if \\(a + bi\\) is a root, so is \\(a - bi\\).",
+   "For a cubic with one known root, use the factor theorem to divide it out, then solve the quadratic factor."
+  ],
+  "example": {
+   "question": "Solve \\(z^3 - z^2 + 4z - 4 = 0\\) over \\(C\\).",
+   "steps": [
+    "\\(P(1) = 1 - 1 + 4 - 4 = 0\\), so \\(z - 1\\) is a factor.",
+    "Group: \\(z^2(z - 1) + 4(z - 1) = (z - 1)(z^2 + 4)\\).",
+    "\\(z^2 + 4 = 0\\) gives \\(z = \\pm 2i\\)."
+   ],
+   "answer": "\\(z = 1\\) or \\(z = \\pm 2i\\)"
+  },
+  "watch": "Forgetting the conjugate root. When a real-coefficient polynomial has root \\(2 - 3i\\), list \\(2 + 3i\\) as well and use both to build the quadratic factor."
+ },
+ "vce-spec12-polynomials-and-partial-fractions": {
+  "points": [
+   "Remainder theorem: dividing \\(P(x)\\) by \\(x - a\\) leaves remainder \\(P(a)\\). Factor theorem: \\(x - a\\) is a factor exactly when \\(P(a) = 0\\).",
+   "After finding one linear factor, divide (or equate coefficients) to get the quadratic factor.",
+   "Partial fractions: \\(\\dfrac{A}{x - a}\\) for each linear factor, \\(\\dfrac{A}{x - a} + \\dfrac{B}{(x - a)^2}\\) for a repeated one, and \\(\\dfrac{Bx + C}{x^2 + k}\\) for an irreducible quadratic.",
+   "If the numerator's degree is not less than the denominator's, divide first to get a polynomial plus a proper fraction."
+  ],
+  "example": {
+   "question": "Express \\(\\dfrac{5x - 1}{(x + 1)(x - 2)}\\) in partial fractions.",
+   "steps": [
+    "Write \\(5x - 1 = A(x - 2) + B(x + 1)\\).",
+    "\\(x = 2\\): \\(9 = 3B\\), so \\(B = 3\\).",
+    "\\(x = -1\\): \\(-6 = -3A\\), so \\(A = 2\\)."
+   ],
+   "answer": "\\(\\dfrac{2}{x + 1} + \\dfrac{3}{x - 2}\\)"
+  },
+  "watch": "Giving a repeated factor only one term. \\((x - 1)^2\\) needs both \\(\\dfrac{A}{x - 1}\\) and \\(\\dfrac{B}{(x - 1)^2}\\)."
+ },
+ "vce-spec12-reciprocal-and-rational-functions": {
+  "points": [
+   "For \\(y = \\dfrac{1}{f(x)}\\): zeros of \\(f\\) become vertical asymptotes, and \\(y = \\pm 1\\) points stay fixed.",
+   "Where \\(f\\) has a maximum, \\(\\dfrac{1}{f}\\) has a minimum, and the reverse (for non-zero values). \\(\\dfrac{1}{f}\\) has the same sign as \\(f\\).",
+   "\\(y = \\dfrac{a}{x - h} + k\\) has asymptotes \\(x = h\\) and \\(y = k\\), and range \\(R \\setminus \\{k\\}\\).",
+   "For \\(y = \\dfrac{px + q}{x + r}\\), divide first to get the form above. For \\(y = x + \\dfrac{1}{x}\\), the oblique asymptote is \\(y = x\\)."
+  ],
+  "example": {
+   "question": "Find the asymptotes of \\(y = \\dfrac{2x + 5}{x + 1}\\).",
+   "steps": [
+    "\\(2x + 5 = 2(x + 1) + 3\\), so \\(y = 2 + \\dfrac{3}{x + 1}\\).",
+    "The fraction is undefined at \\(x = -1\\) and tends to 0 for large \\(|x|\\)."
+   ],
+   "answer": "\\(x = -1\\) and \\(y = 2\\)"
+  },
+  "watch": "Reading the horizontal asymptote off the constant term. Divide first: for \\(\\dfrac{2x + 5}{x + 1}\\), the asymptote is \\(y = 2\\), not \\(y = 5\\)."
+ },
+ "vce-spec12-circles-ellipses-and-hyperbolas": {
+  "points": [
+   "Circle: \\((x - h)^2 + (y - k)^2 = r^2\\), centre \\((h, k)\\), radius \\(r\\). Complete the square in \\(x\\) and \\(y\\) to find them.",
+   "Ellipse: \\(\\dfrac{(x - h)^2}{a^2} + \\dfrac{(y - k)^2}{b^2} = 1\\), centre \\((h, k)\\), reaching \\(a\\) horizontally and \\(b\\) vertically from the centre.",
+   "Hyperbola: \\(\\dfrac{(x - h)^2}{a^2} - \\dfrac{(y - k)^2}{b^2} = 1\\) has vertices \\((h \\pm a, k)\\) and asymptotes \\(y - k = \\pm\\dfrac{b}{a}(x - h)\\).",
+   "If the \\(y\\) term is positive instead, the hyperbola opens up and down, with vertices \\((h, k \\pm b)\\)."
+  ],
+  "example": {
+   "question": "Find the centre and radius of \\(x^2 + y^2 - 4x + 6y - 12 = 0\\).",
+   "steps": [
+    "Group: \\((x^2 - 4x) + (y^2 + 6y) = 12\\).",
+    "Complete the squares: \\((x - 2)^2 - 4 + (y + 3)^2 - 9 = 12\\).",
+    "\\((x - 2)^2 + (y + 3)^2 = 25\\)."
+   ],
+   "answer": "Centre \\((2, -3)\\), radius 5"
+  },
+  "watch": "Getting the signs of the centre backwards. \\((x - 2)^2\\) means \\(h = 2\\), and \\((y + 3)^2\\) means \\(k = -3\\)."
+ },
+ "vce-spec12-parametric-equations": {
+  "points": [
+   "Parametric equations give \\(x\\) and \\(y\\) separately in terms of a parameter \\(t\\).",
+   "To get the Cartesian equation, make \\(t\\) the subject of one equation and substitute into the other.",
+   "For trig parameters, use \\(\\cos^2 t + \\sin^2 t = 1\\): \\(x = a\\cos t\\), \\(y = b\\sin t\\) gives \\(\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1\\).",
+   "The domain and range of the curve come from the values of \\(x\\) and \\(y\\) over the allowed values of \\(t\\)."
+  ],
+  "example": {
+   "question": "Find the Cartesian equation of \\(x = 3\\cos t\\), \\(y = 2\\sin t\\), and name the curve.",
+   "steps": [
+    "\\(\\cos t = \\dfrac{x}{3}\\) and \\(\\sin t = \\dfrac{y}{2}\\).",
+    "\\(\\cos^2 t + \\sin^2 t = 1\\) gives \\(\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1\\)."
+   ],
+   "answer": "\\(\\dfrac{x^2}{9} + \\dfrac{y^2}{4} = 1\\), an ellipse centred at the origin"
+  },
+  "watch": "Ignoring the restriction on \\(t\\). If \\(0 \\le t \\le \\pi\\) above, only the top half of the ellipse is drawn."
+ },
+ "vce-spec12-polar-coordinates-and-curves": {
+  "points": [
+   "Polar \\((r, \\theta)\\) to Cartesian: \\(x = r\\cos\\theta\\), \\(y = r\\sin\\theta\\).",
+   "Cartesian to polar: \\(r = \\sqrt{x^2 + y^2}\\), and choose \\(\\theta\\) from the quadrant, with \\(\\tan\\theta = \\dfrac{y}{x}\\).",
+   "\\(r = a\\) is a circle centred at the pole; \\(\\theta = \\alpha\\) is a line through the pole.",
+   "Plot a polar curve by tabulating \\(r\\) at key angles such as \\(0, \\dfrac{\\pi}{2}, \\pi, \\dfrac{3\\pi}{2}\\). Cardioid: \\(r = a(1 + \\cos\\theta)\\)."
+  ],
+  "example": {
+   "question": "Convert the point \\((-1, \\sqrt{3})\\) to polar form with \\(r > 0\\) and \\(-\\pi < \\theta \\le \\pi\\).",
+   "steps": [
+    "\\(r = \\sqrt{1 + 3} = 2\\).",
+    "The point is in quadrant 2 and \\(\\tan\\theta = -\\sqrt{3}\\).",
+    "\\(\\theta = \\pi - \\dfrac{\\pi}{3} = \\dfrac{2\\pi}{3}\\)."
+   ],
+   "answer": "\\(\\left(2, \\dfrac{2\\pi}{3}\\right)\\)"
+  },
+  "watch": "Using the calculator's \\(\\tan^{-1}\\) value without checking the quadrant. \\(\\tan^{-1}(-\\sqrt{3}) = -\\dfrac{\\pi}{3}\\) points to quadrant 4, not 2."
+ },
+ "vce-spec12-simulation-and-random-sampling": {
+  "points": [
+   "A parameter describes a population (such as \\(\\mu\\) or \\(p\\)); a statistic is calculated from a sample (such as \\(\\bar{x}\\) or \\(\\hat{p}\\)).",
+   "In a simple random sample every member of the population has the same chance of being chosen.",
+   "Bias comes from the method: self-selected (voluntary) samples, convenience samples and leading questions all distort results.",
+   "To simulate, assign outcomes of a random device in the right proportions. For probability \\(\\dfrac{1}{3}\\) on a die, use two faces such as 1 and 2."
+  ],
+  "example": {
+   "question": "A survey emails 2000 of a city's residents at random; 300 reply, and 70% of replies support a new bike path. Identify the statistic and a likely source of bias.",
+   "steps": [
+    "70% comes from the people who replied, so it is a sample statistic \\(\\hat{p}\\), not the city-wide parameter \\(p\\).",
+    "Only 300 of 2000 replied, and people with strong views are more likely to reply."
+   ],
+   "answer": "\\(\\hat{p} = 0.7\\) is the statistic; non-response bias could make it overstate support."
+  },
+  "watch": "Calling a sample value a parameter. If it came from a sample, it is a statistic, however large the sample."
+ },
+ "vce-spec12-distribution-of-sample-means": {
+  "points": [
+   "For random samples of size \\(n\\) from a population with mean \\(\\mu\\) and standard deviation \\(\\sigma\\): \\(E(\\bar{X}) = \\mu\\) and \\(\\mathrm{sd}(\\bar{X}) = \\dfrac{\\sigma}{\\sqrt{n}}\\).",
+   "Larger samples give a narrower distribution of \\(\\bar{X}\\): quadrupling \\(n\\) halves the standard deviation.",
+   "For large \\(n\\) (about 30 or more), \\(\\bar{X}\\) is approximately normal even if the population is skewed.",
+   "Use \\(\\bar{X} \\sim N\\left(\\mu, \\left(\\dfrac{\\sigma}{\\sqrt{n}}\\right)^2\\right)\\) and the normal distribution on CAS to find probabilities."
+  ],
+  "example": {
+   "question": "A population has \\(\\mu = 80\\) and \\(\\sigma = 15\\). For samples of size 25, find \\(\\mathrm{sd}(\\bar{X})\\) and \\(\\Pr(\\bar{X} > 83)\\).",
+   "steps": [
+    "\\(\\mathrm{sd}(\\bar{X}) = \\dfrac{15}{\\sqrt{25}} = 3\\).",
+    "\\(83\\) is one standard deviation above the mean: \\(z = \\dfrac{83 - 80}{3} = 1\\).",
+    "\\(\\Pr(Z > 1) \\approx 0.1587\\)."
+   ],
+   "answer": "\\(\\mathrm{sd}(\\bar{X}) = 3\\) and \\(\\Pr(\\bar{X} > 83) \\approx 0.159\\)"
+  },
+  "watch": "Using \\(\\sigma\\) instead of \\(\\dfrac{\\sigma}{\\sqrt{n}}\\). Questions about a sample mean need the standard deviation of \\(\\bar{X}\\), not of one individual."
+ },
+ "vce-spec12-challenge": {
+  "points": [
+   "Challenge questions mix topics. Before starting, decide which subtopic each step belongs to.",
+   "'Hence' means use the previous part. 'Show that' means the target is given, so every step to reach it must be written.",
+   "For multi-step geometry and bearings, draw a labelled diagram first and mark known sides and angles.",
+   "Check the answer against the question: domain restrictions, units, rounding and the form asked for."
+  ],
+  "example": {
+   "question": "Find the values of \\(k\\) for which \\(\\begin{bmatrix} k & 4 \\\\ 1 & k \\end{bmatrix}\\) has no inverse.",
+   "steps": [
+    "A matrix has no inverse when its determinant is 0.",
+    "\\(\\det = k^2 - 4\\).",
+    "\\(k^2 - 4 = 0\\) gives \\(k = \\pm 2\\)."
+   ],
+   "answer": "\\(k = 2\\) or \\(k = -2\\)"
+  },
+  "watch": "Stopping one step short in a 'hence' chain. A challenge part usually needs a result from an earlier part, so reuse it rather than starting again."
+ },
+ "vce-spec12-circle-geometry-and-proof": {
+  "points": [
+   "The angle at the centre is twice the angle at the circumference on the same arc. So angles in the same segment are equal, and the angle in a semicircle is \\(90^\\circ\\).",
+   "Opposite angles of a cyclic quadrilateral add to \\(180^\\circ\\).",
+   "A tangent is perpendicular to the radius, two tangents from one point are equal, and the angle between a tangent and a chord equals the angle in the alternate segment.",
+   "For chords meeting at \\(P\\), \\(PA \\times PB = PC \\times PD\\). For a tangent \\(PT\\) and a secant, \\(PT^2 = PA \\times PB\\)."
+  ],
+  "example": {
+   "question": "Chords \\(AB\\) and \\(CD\\) meet at \\(P\\) inside a circle, with \\(AP = 3\\), \\(PB = 8\\) and \\(CP = 4\\). Find \\(PD\\).",
+   "steps": [
+    "Use \\(AP \\times PB = CP \\times PD\\).",
+    "\\(3 \\times 8 = 4 \\times PD\\)."
+   ],
+   "answer": "\\(PD = 6\\)"
+  },
+  "watch": "In a proof, name the theorem behind each step, and don't assume the result you are proving."
+ },
+ "vce-spec12-graph-theory": {
+  "points": [
+   "The degrees add to twice the number of edges, so there is always an even number of odd vertices.",
+   "A connected graph has an Eulerian circuit when every degree is even, and a trail but no circuit when exactly two are odd. A Hamiltonian cycle visits every vertex once.",
+   "A tree is connected with no cycles and has \\(n - 1\\) edges. \\(K_n\\) has \\(\\frac{n(n-1)}{2}\\) edges and \\(K_{m,n}\\) has \\(mn\\).",
+   "For a connected planar graph, \\(v - e + f = 2\\), counting the outer face. If it is simple with \\(v \\ge 3\\), then \\(e \\le 3v - 6\\)."
+  ],
+  "example": {
+   "question": "A connected planar graph has 7 vertices, each of degree 4. How many faces does it have?",
+   "steps": [
+    "\\(e = \\frac{7 \\times 4}{2} = 14\\).",
+    "\\(f = 2 - v + e = 2 - 7 + 14\\)."
+   ],
+   "answer": "9 faces"
+  },
+  "watch": "Eulerian is about using every edge; Hamiltonian is about visiting every vertex."
+ }
+}
