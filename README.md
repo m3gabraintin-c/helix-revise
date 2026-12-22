@@ -234,6 +234,14 @@ python3 scripts/validate_data.py            # validate
 python3 scripts/validate_data.py --selftest # check that deliberately broken copies are caught
 ```
 
+`scripts/check_maths.py` recomputes Methods (Units 1&2 and 3&4) and Specialist 1&2 answers with SymPy where it can read the question: derivatives, antiderivatives and definite integrals, equations to solve, polynomial division and partial fractions. It writes `reports/maths_check.md` (possible mismatches, plus counts of what it could and couldn't check) and never changes data. It isn't in CI. It needs `sympy`:
+
+```bash
+python3 -m pip install sympy
+python3 scripts/check_maths.py              # write reports/maths_check.md
+python3 scripts/check_maths.py --selftest   # parser and handler checks on known right and wrong answers
+```
+
 ## Question database and admin page
 
 Questions and their metadata are also kept in a SQLite database. It covers:
