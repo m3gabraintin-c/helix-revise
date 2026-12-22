@@ -1018,14 +1018,36 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const today = () => ymdLocal(new Date());
   const ekey = (q, p) => p ? `${q.id}#${p.label}` : q.id;
   const inLog = (q, p) => { const e = elog.items[ekey(q, p)]; return !!e && !e.done; };
+  /* <errlog-rules> */
+  // Pure rules for the error log, so tests/errlog.test.mjs can load this block on its own.
+  // A logged question leaves the list (done) after CLEAR_AFTER full-mark answers in a row; any lost mark starts the count again.
+  const CLEAR_AFTER = 2;
+  // e: the current entry or undefined; base: the fields a new entry starts with; fresh: fields set on every lost mark.
+  // Returns the new entry, or null when nothing is recorded (full marks on an unlogged question, or auto-logging off).
+  function logStep(e, base, fresh, got, of, day, auto, force) {
+    if (got >= of && !force) {
+      if (!e) return null;
+      const streak = (e.streak || 0) + 1, clears = !e.done && streak >= CLEAR_AFTER;
+      return { ...e, right: day, streak, done: e.done || clears, ...(clears ? { cleared: day } : {}) };
+    }
+    if (!e && !auto && !force) return null;
+    const { cleared, ...rest } = e || base; // a new miss brings a cleared question back
+    return { ...rest, ...fresh, last: day, times: (e ? e.times : 0) + 1, streak: 0, done: false };
+  }
+  // rows: [{ e, subject }]; f: { subject, slug, show: "open" | "done" | "all" }. Newest miss first, then most often missed.
+  function elSelect(rows, f) {
+    return rows.filter(r => (!f.subject || r.subject === f.subject) && (!f.slug || r.e.slug === f.slug) && (f.show === "all" || (f.show === "done") === !!r.e.done))
+      .sort((a, b) => (b.e.last || "").localeCompare(a.e.last || "") || (b.e.times || 0) - (a.e.times || 0));
+  }
+  /* </errlog-rules> */
   // Called with every marked result. Lost marks add the question (or part) when auto-logging is on, or update its entry;
-  // full marks on something already logged records the day you got it right. force adds it whatever the score.
+  // full marks on something already logged count towards clearing it (logStep). force adds it whatever the score.
   function logResult(q, p, got, of, extra, force) {
     const k = ekey(q, p), e = elog.items[k];
-    if (got >= of && !force) { if (e) { e.right = today(); saveLog(); } return; }
-    if (!e && !elog.auto && !force) return;
-    elog.items[k] = Object.assign(e || { id: q.id, part: p ? p.n : null, first: today(), times: 0, reason: "", note: "" },
-      { slug: p ? p.topic : slugOfQ[q.id], got, of, last: today(), times: (e ? e.times : 0) + 1, done: false }, extra || {});
+    const n = logStep(e, { id: q.id, part: p ? p.n : null, first: today(), times: 0, reason: "", note: "" },
+      { slug: p ? p.topic : slugOfQ[q.id], got, of }, got, of, today(), elog.auto, force);
+    if (!n) return;
+    elog.items[k] = got >= of && !force ? n : Object.assign(n, extra || {});
     saveLog();
   }
   /* <mastery-engine> */
@@ -2103,12 +2125,12 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   }
 
   // ---- error log page ----
-  let elFilter = { subject: "", show: "open" };
+  let elFilter = { subject: "", slug: "", show: "open" };
   let elRemoved = null; // the last removed entry, for Undo
   const elRows = () => Object.entries(elog.items).map(([k, e]) => {
     const q = qById[e.id], p = q && q.type === "multi" && e.part !== null ? q.parts[e.part] : null, sub = subBySlug[e.slug];
     return { k, e, q, p, sub, subject: sub ? sub.subject : q && q.subject };
-  }).sort((a, b) => (b.e.last || "").localeCompare(a.e.last || "") || b.e.times - a.e.times);
+  });
   function elItem({ k, e, q, p, sub }, n, lm) {
     const mr = q && lm && lm.get(e.id + "#" + (Number.isInteger(e.part) ? e.part : -1));
     const where = sub ? `${esc(subjById[sub.subject].name)} · Topic ${sub.topic}: ${esc(sub.name)}` : "";
@@ -2124,7 +2146,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       <h2 class="h2s" id="eh-${n}" tabindex="-1">${txt(title)}</h2>
       ${p ? `${ctx.length ? `<details class="elmore"><summary>Show the question's context</summary><div class="info">${ctx.map(infoHtml).join("")}</div></details>` : ""}<p class="pq">${txt(p.question)} <span class="pmarks">${marksTxt(p.marks)}</span></p>` : ""}
       ${q.type === "mcq" ? `<ul class="elopts">${q.options.map((o, j) => `<li><b>${String.fromCharCode(65 + j)}.</b> ${txt(o)}</li>`).join("")}</ul>` : ""}
-      <p class="xs muted">Logged ${e.times} ${e.times === 1 ? "time" : "times"} · last on ${esc(e.last)} · scored ${e.got} of ${marksTxt(e.of)}${e.right && e.right >= e.last ? ` · <b>Right on ${esc(e.right)}</b>` : ""}${e.done ? " · <b>Resolved</b>" : ""}</p>
+      <p class="xs muted">Logged ${e.times} ${e.times === 1 ? "time" : "times"} · last on ${esc(e.last)} · scored ${e.got} of ${marksTxt(e.of)}${e.right && e.right >= e.last ? ` · <b>Right on ${esc(e.right)}</b>` : ""}${e.done ? (e.cleared ? ` · <b>Cleared on ${esc(e.cleared)}</b> after ${CLEAR_AFTER} right in a row` : " · <b>Resolved</b>") : e.streak ? ` · right ${e.streak} of ${CLEAR_AFTER} in a row` : ""}</p>
       ${yours}
       <details class="elmore"><summary>Show the ${q.type === "multi" ? "solution" : "answer"}</summary><div class="model">${sol}</div></details>
       ${mr ? mpanelHtml(mr, { compare: false, status: false }) : ""}
@@ -2135,8 +2157,10 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     </li>`;
   }
   function errorsView(focusSel) {
-    const all = elRows();
-    const shown = all.filter(r => (!elFilter.subject || r.subject === elFilter.subject) && (elFilter.show === "all" || (elFilter.show === "done") === !!r.e.done));
+    const all = elSelect(elRows(), { show: "all" });
+    const shown = elSelect(all, elFilter);
+    // Subtopics with entries in the chosen subject, in the subject's own order.
+    const slugOpts = elFilter.subject ? (subjById[elFilter.subject] || { allTopics: [] }).allTopics.flatMap(t => t.subtopics).filter(sb => all.some(r => r.e.slug === sb.slug)) : [];
     const open = shown.filter(r => !r.e.done && r.q);
     const subjOpts = subjects.filter(sj => all.some(r => r.subject === sj.id));
     const count = (list, f) => list.reduce((m, r) => { const k = f(r); if (k) m[k] = (m[k] || 0) + 1; return m; }, {});
@@ -2149,10 +2173,11 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const practise = [...new Map(open.map(r => [r.q.id, r.q])).values()];
     app.innerHTML = `<div class="wrap w3 view stack-lg" style="gap:24px">
       ${ltabs("errors")}<div class="stack" style="gap:12px"><h1 class="page-h1">Error log</h1>
-        <p class="muted">Questions and parts where you lost marks are saved here, on this device only. For each one, pick what went wrong (as many as fit, or none) and note what you will do differently, then practise it again. Tick "Resolved" once you can do it.</p>
+        <p class="muted">Questions and parts where you lost marks are saved here, on this device only. For each one, pick what went wrong (as many as fit, or none) and note what you will do differently, then practise it again. A question leaves the list by itself once you get it right ${CLEAR_AFTER === 2 ? "twice" : CLEAR_AFTER + " times"} in a row, or tick "Resolved" yourself.</p>
         <label class="row small" style="gap:8px"><input type="checkbox" id="elauto" ${elog.auto ? "checked" : ""}>Add questions I lose marks on automatically</label></div>
       ${all.length ? `<div class="row elfilters">
           <label class="row small" style="gap:8px">Subject <select class="subj-sel" id="elsubj"><option value="">All subjects</option>${subjOpts.map(sj => `<option value="${esc(sj.id)}" ${elFilter.subject === sj.id ? "selected" : ""}>${esc(sj.name)} (${esc(sj.group.replace("VCE · ", ""))})</option>`).join("")}</select></label>
+          ${slugOpts.length ? `<label class="row small" style="gap:8px">Subtopic <select class="subj-sel" id="elslug"><option value="">All subtopics</option>${slugOpts.map(sb => `<option value="${esc(sb.slug)}" ${elFilter.slug === sb.slug ? "selected" : ""}>${sb.topic}. ${esc(sb.name)}</option>`).join("")}</select></label>` : ""}
           <label class="row small" style="gap:8px">Show <select class="subj-sel" id="elshow">${[["open", "To review"], ["done", "Resolved"], ["all", "All"]].map(([v, t]) => `<option value="${v}" ${elFilter.show === v ? "selected" : ""}>${t}</option>`).join("")}</select></label></div>
         ${open.length ? `<div class="card pad stack" style="gap:12px">
           <div class="row" style="justify-content:space-between"><p><b>${open.length}</b> to review</p><button class="btn btn-primary" id="elpractise">Practise ${practise.length === 1 ? "this question" : `these ${practise.length} questions`}</button></div>
@@ -2165,7 +2190,8 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     typeset(app);
     const $ = s => app.querySelector(s), status = $("#elstatus");
     $("#elauto").onchange = e => { elog.auto = e.target.checked; saveLog(); status.textContent = elog.auto ? "Questions you lose marks on will be added automatically." : "Automatic adding is off. You can still add questions with the Add to error log button."; };
-    if ($("#elsubj")) $("#elsubj").onchange = e => { elFilter.subject = e.target.value; errorsView("#elsubj"); };
+    if ($("#elsubj")) $("#elsubj").onchange = e => { elFilter.subject = e.target.value; elFilter.slug = ""; errorsView("#elsubj"); };
+    if ($("#elslug")) $("#elslug").onchange = e => { elFilter.slug = e.target.value; errorsView("#elslug"); };
     if ($("#elshow")) $("#elshow").onchange = e => { elFilter.show = e.target.value; errorsView("#elshow"); };
     if ($("#elpractise")) $("#elpractise").onclick = () => {
       app.innerHTML = `<div class="wrap w2 view stack-lg" style="gap:24px"><div class="stack" style="gap:4px"><button class="link" id="elback" style="align-self:flex-start">← Back to error log</button><h1 class="page-h1">Practise your error log</h1></div><div id="quiz"></div></div>`;
@@ -2632,7 +2658,7 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
         ${r.act ? `<button class="btn btn-ghost btn-sm" data-act="rec${k}">${r.cta}</button>` : `<a class="btn btn-ghost btn-sm" href="${esc(r.href)}">${r.cta}</a>`}</div></li>`).join("")}</ul>` : `<p class="small muted">Nothing to suggest yet.</p>`;
     const s6 = dsec("d-next", "Recommended next steps", "", `<div class="dnext">
       <div class="card pad stack" style="gap:10px"><h3 class="h2s">Weakest subtopics</h3>${weakHtml}${weakBlock(d, wq)}</div>
-      <div class="card pad stack" style="gap:10px;align-items:flex-start"><h3 class="h2s">Due for revision</h3>${dueHtml}<p class="xs muted">Questions you lost marks on come back a day later. Once you get one right, it comes back a week later to check it stuck. Tick Resolved in the error log to stop it.</p></div>
+      <div class="card pad stack" style="gap:10px;align-items:flex-start"><h3 class="h2s">Due for revision</h3>${dueHtml}<p class="xs muted">Questions you lost marks on come back a day later. Once you get one right, it comes back a week later to check it stuck. Getting it right twice in a row clears it, or tick Resolved in the error log.</p></div>
       <div class="card pad stack" style="gap:10px"><h3 class="h2s">Recommended practice</h3>${recHtml}</div></div>`);
 
     return { acts, html: notesHtml + examPlanHtml() + s1 + s2 + s3 + s3b + s4 + s5 + s6 + footer() };
