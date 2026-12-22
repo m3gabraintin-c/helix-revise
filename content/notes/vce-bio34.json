@@ -1,0 +1,258 @@
+{
+ "vce-bio34-nucleic-acid-structure": {
+  "points": [
+   "Nucleotides: a phosphate, a 5-carbon sugar (deoxyribose in DNA, ribose in RNA) and a nitrogenous base.",
+   "DNA is double-stranded and antiparallel, with A–T and C–G joined by hydrogen bonds; RNA is single-stranded and uses U in place of T.",
+   "mRNA carries the code, tRNA brings amino acids, rRNA forms part of ribosomes."
+  ],
+  "watch": "Label strand ends 5′ and 3′; complementary strands always run in opposite directions."
+ },
+ "vce-bio34-transcription-and-rna-processing": {
+  "points": [
+   "RNA polymerase binds the promoter and builds mRNA complementary to the template strand, 5′ to 3′.",
+   "Pre-mRNA processing in eukaryotes: a 5′ cap, a poly-A tail, and splicing out of introns.",
+   "Alternative splicing joins different combinations of exons, so one gene can code for several proteins."
+  ],
+  "watch": "The mRNA matches the coding strand (with U for T), not the template strand."
+ },
+ "vce-bio34-translation-and-the-genetic-code": {
+  "points": [
+   "Ribosomes read mRNA in codons of three bases, starting at AUG.",
+   "tRNA anticodons pair with codons and bring the matching amino acid; peptide bonds join them.",
+   "The code is degenerate (several codons per amino acid) and universal; stop codons add no amino acid."
+  ],
+  "watch": "Number of amino acids = codons before the stop codon, not total nucleotides ÷ 3."
+ },
+ "vce-bio34-gene-regulation-and-the-trp-operon": {
+  "points": [
+   "The trp operon makes enzymes for tryptophan synthesis; it is repressible.",
+   "Repression: tryptophan binds the repressor, which then binds the operator and blocks RNA polymerase.",
+   "Attenuation: with high tryptophan, the ribosome moves quickly through the leader, a terminator loop forms and transcription stops early."
+  ],
+  "watch": "Regulatory genes code for proteins that control other genes; structural genes code for the enzymes themselves."
+ },
+ "vce-bio34-protein-structure-and-the-proteome": {
+  "points": [
+   "Primary: amino acid sequence. Secondary: α-helices and β-sheets (hydrogen bonds in the backbone).",
+   "Tertiary: 3D folding from R-group interactions. Quaternary: two or more polypeptides together.",
+   "The proteome is all the proteins a cell expresses at a given time, and it changes with conditions."
+  ],
+  "watch": "A single amino acid change alters the primary structure, which can change the whole fold and function."
+ },
+ "vce-bio34-protein-secretory-pathway": {
+  "points": [
+   "Ribosomes on the rough ER make the protein, which moves into the ER lumen to fold.",
+   "Transport vesicles carry it to the Golgi apparatus, which modifies and packages it.",
+   "Secretory vesicles fuse with the plasma membrane and release it by exocytosis."
+  ],
+  "watch": "Proteins for export are made on the rough ER, not by free ribosomes."
+ },
+ "vce-bio34-enzymes-for-dna-manipulation": {
+  "points": [
+   "Restriction endonucleases cut at specific sequences, leaving sticky or blunt ends.",
+   "DNA ligase joins fragments by forming phosphodiester bonds.",
+   "DNA polymerase builds a new strand from a primer, adding to the 3′ end."
+  ],
+  "watch": "Ligase joins existing pieces; polymerase adds single nucleotides."
+ },
+ "vce-bio34-crispr-cas9": {
+  "points": [
+   "In bacteria, CRISPR stores spacers from past phage DNA as an immune memory.",
+   "Cas9 with a guide RNA cuts DNA at a matching sequence next to a PAM.",
+   "Repair after the cut can knock a gene out, or insert a new sequence if a template is supplied."
+  ],
+  "watch": "Cas9 needs a PAM site next to the target; the guide RNA alone isn't enough."
+ },
+ "vce-bio34-pcr-and-gel-electrophoresis": {
+  "points": [
+   "PCR cycles: denature (~95 °C), anneal primers (~55 °C), extend with Taq polymerase (~72 °C).",
+   "Each cycle doubles the target, so n cycles give about 2ⁿ copies.",
+   "Gel electrophoresis: DNA is negative, moves to the positive electrode, and smaller fragments travel further."
+  ],
+  "watch": "Compare unknown bands with a DNA ladder of known sizes."
+ },
+ "vce-bio34-recombinant-plasmids-and-transformation": {
+  "points": [
+   "Cut the gene and plasmid with the same restriction enzyme, then join with ligase.",
+   "Transformation (heat shock or electroporation) gets the plasmid into bacteria, but only a few take it up.",
+   "Marker genes (e.g. antibiotic resistance) identify transformed cells."
+  ],
+  "watch": "A gene can be inserted backwards relative to the promoter, so it won't be expressed."
+ },
+ "vce-bio34-gmos-and-transgenic-organisms-in-agriculture": {
+  "points": [
+   "A GMO has altered DNA; a transgenic organism contains DNA from another species.",
+   "Agrobacterium's Ti plasmid can carry a gene into plant cells.",
+   "Examples: Bt cotton (pest resistance), herbicide-tolerant crops, golden rice."
+  ],
+  "watch": "Weigh benefits (yield, less spraying) against concerns (cross-pollination, resistance, biodiversity)."
+ },
+ "vce-bio34-enzymes-and-coenzymes": {
+  "points": [
+   "Enzymes are protein catalysts that lower activation energy; the active site is complementary to the substrate.",
+   "Induced fit: the active site changes shape slightly as the substrate binds.",
+   "Coenzymes (ATP, NADH, NADPH, FADH₂) carry energy, electrons or hydrogen between reactions."
+  ],
+  "watch": "Loaded and unloaded forms matter: NAD⁺ picks up electrons to become NADH."
+ },
+ "vce-bio34-factors-affecting-enzymes-and-inhibition": {
+  "points": [
+   "Rate rises with temperature to an optimum, then falls as the enzyme denatures.",
+   "Each enzyme has an optimum pH; rate also depends on substrate and enzyme concentration.",
+   "Competitive inhibitors block the active site; non-competitive ones bind elsewhere and change its shape. Irreversible ones bind permanently."
+  ],
+  "watch": "Cold slows enzymes without denaturing them; heat past the optimum denatures them."
+ },
+ "vce-bio34-photosynthesis": {
+  "points": [
+   "Light-dependent reactions (thylakoid membranes): water is split, O₂ released, ATP and NADPH made.",
+   "Light-independent reactions (Calvin cycle, stroma): rubisco fixes CO₂; ATP and NADPH make glucose.",
+   "Rate is limited by light, CO₂, temperature and water."
+  ],
+  "watch": "The O₂ released comes from water, not from CO₂."
+ },
+ "vce-bio34-c3-c4-and-cam-plants": {
+  "points": [
+   "C3 plants suffer photorespiration when rubisco binds O₂, especially when stomata close in heat.",
+   "C4 plants fix CO₂ in mesophyll cells and release it to rubisco in bundle sheath cells (spatial separation).",
+   "CAM plants open stomata at night and fix CO₂, then use it by day (temporal separation)."
+  ],
+  "watch": "C4 and CAM cost extra ATP, so they only win in hot, dry or bright conditions."
+ },
+ "vce-bio34-cellular-respiration": {
+  "points": [
+   "Glycolysis (cytosol): glucose → 2 pyruvate, 2 ATP net, NADH.",
+   "Krebs cycle (mitochondrial matrix): CO₂, 2 ATP, many NADH and FADH₂.",
+   "Electron transport chain (inner membrane): about 26–34 ATP, with O₂ as the final electron acceptor forming water."
+  ],
+  "watch": "Without O₂ the electron transport chain stops and NADH builds up."
+ },
+ "vce-bio34-anaerobic-respiration-and-fermentation": {
+  "points": [
+   "Without oxygen, only glycolysis makes ATP: 2 per glucose.",
+   "Animals make lactate; yeast makes ethanol and CO₂.",
+   "Fermentation regenerates NAD⁺ so glycolysis can continue."
+  ],
+  "watch": "Anaerobic respiration is fast but yields far less ATP per glucose than aerobic."
+ },
+ "vce-bio34-biotechnology-to-improve-yield": {
+  "points": [
+   "CRISPR-Cas9 and genetic modification can change photosynthesis or resistance traits.",
+   "Targets: reduce photorespiration, improve rubisco, add C4 traits to C3 crops.",
+   "Biofuels from fermentation of plant material."
+  ],
+  "watch": "Link any technique to the specific limiting factor it fixes."
+ },
+ "vce-bio34-pathogens-and-physical-and-chemical-barriers": {
+  "points": [
+   "Pathogens: bacteria, viruses, fungi, protists, worms and prions.",
+   "Antigens are molecules that trigger an immune response; self antigens are tolerated.",
+   "First line: skin, mucous membranes, cilia, stomach acid, lysozyme in tears and saliva."
+  ],
+  "watch": "A pathogen is the organism; an antigen is the molecule on it."
+ },
+ "vce-bio34-innate-immunity": {
+  "points": [
+   "Second line: non-specific responses such as inflammation, fever, phagocytes, NK cells and complement.",
+   "Inflammation: mast cells release histamine, so vessels dilate and become leaky, letting phagocytes in.",
+   "Complement can lyse bacteria, opsonise them and attract phagocytes."
+  ],
+  "watch": "Innate responses are the same every time; they have no memory."
+ },
+ "vce-bio34-antigen-presentation-and-the-lymphatic-system": {
+  "points": [
+   "MHC I is on all nucleated cells and shows internal (e.g. viral) antigens.",
+   "MHC II is on antigen-presenting cells and shows antigens taken in from outside.",
+   "Dendritic cells carry antigen through lymph to lymph nodes to activate T cells."
+  ],
+  "watch": "Cells without a nucleus, like mature red blood cells, have no MHC I."
+ },
+ "vce-bio34-humoral-immunity": {
+  "points": [
+   "B cells with a matching receptor are selected and, with helper T cell cytokines, clone.",
+   "Plasma cells release antibodies; memory B cells remain.",
+   "Antibodies neutralise, agglutinate and opsonise pathogens in body fluids."
+  ],
+  "watch": "Antibodies act outside cells; they can't reach a virus hiding inside one."
+ },
+ "vce-bio34-cell-mediated-immunity": {
+  "points": [
+   "Helper T cells recognise antigen on MHC II and release cytokines.",
+   "Cytotoxic T cells recognise antigen on MHC I and kill infected or cancerous cells.",
+   "Memory T cells allow a faster response next time."
+  ],
+  "watch": "Cell-mediated immunity targets infected cells, not free pathogens."
+ },
+ "vce-bio34-types-of-immunity-and-vaccination": {
+  "points": [
+   "Active immunity: your own response makes memory cells (natural infection or vaccine).",
+   "Passive immunity: antibodies are received (breast milk, antivenom), so protection is short-lived.",
+   "Herd immunity: high vaccination coverage protects people who can't be vaccinated."
+  ],
+  "watch": "A booster gives a faster, larger secondary response because memory cells already exist."
+ },
+ "vce-bio34-emerging-diseases-and-immunotherapy": {
+  "points": [
+   "Emerging diseases often jump from animals (zoonoses) and spread with travel.",
+   "Monoclonal antibodies bind one specific antigen; they can block signals or mark cells for destruction.",
+   "Immunotherapy helps the immune system recognise and kill cancer cells."
+  ],
+  "watch": "Monoclonal antibodies are specific, so they target only cells carrying the antigen."
+ },
+ "vce-bio34-mutations-gene-flow-and-genetic-drift": {
+  "points": [
+   "Mutations are the source of new alleles; only germline mutations are inherited.",
+   "Gene flow moves alleles between populations.",
+   "Genetic drift is a random change in allele frequency, strongest in small populations (bottleneck and founder effects)."
+  ],
+  "watch": "Drift is random; natural selection depends on phenotype."
+ },
+ "vce-bio34-natural-selection-and-selective-breeding": {
+  "points": [
+   "Natural selection: variation, selection pressure, differential survival and reproduction, change in allele frequency.",
+   "Selective breeding: humans choose which individuals reproduce.",
+   "Selection acts on phenotypes but changes allele frequencies."
+  ],
+  "watch": "Individuals don't evolve or adapt on purpose; populations change over generations."
+ },
+ "vce-bio34-antibiotic-and-antiviral-resistance": {
+  "points": [
+   "Resistance alleles arise by random mutation or arrive by plasmid transfer.",
+   "The drug is the selection pressure: susceptible microbes die, resistant ones reproduce.",
+   "Overuse and incomplete courses speed up resistance."
+  ],
+  "watch": "The antibiotic doesn't cause the mutation; it selects for it."
+ },
+ "vce-bio34-speciation": {
+  "points": [
+   "Allopatric speciation: a geographic barrier stops gene flow.",
+   "Different selection pressures and drift change each gene pool.",
+   "Speciation is complete when they can no longer interbreed to produce fertile offspring."
+  ],
+  "watch": "Reproductive isolation, not just looking different, defines a new species."
+ },
+ "vce-bio34-fossil-record-and-dating": {
+  "points": [
+   "Fossils form rarely, usually by rapid burial in sediment.",
+   "Relative dating uses rock layers (superposition) and index fossils.",
+   "Absolute dating uses radioactive decay: C-14 for young organic remains, K-Ar for volcanic rock."
+  ],
+  "watch": "Date volcanic layers above and below a fossil to bracket its age."
+ },
+ "vce-bio34-evidence-of-relatedness-and-phylogenetic-trees": {
+  "points": [
+   "Comparative anatomy: homologous structures show common ancestry; analogous ones show similar selection.",
+   "Molecular evidence: fewer DNA or protein differences means more recent common ancestor.",
+   "Molecular clocks estimate divergence time from a calibrated mutation rate."
+  ],
+  "watch": "Read trees by branching points (common ancestors), not by order along the tips."
+ },
+ "vce-bio34-human-evolution": {
+  "points": [
+   "Hominins share bipedalism: forward foramen magnum, bowl-shaped pelvis, valgus knee angle, arched foot.",
+   "Trends: larger brains, smaller jaws and teeth, tool use.",
+   "Out of Africa: modern humans arose in Africa and migrated; mtDNA diversity is highest in Africa."
+  ],
+  "watch": "Neanderthal and Denisovan DNA in modern humans shows interbreeding."
+ }
+}

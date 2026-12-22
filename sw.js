@@ -3,7 +3,7 @@
    already open keep running the old index.html in memory until they reload, but their later data/ and content/ requests go to the new worker.
    Navigations are network-first, so an online reload always gets the newest page. When the shell assets change, bump CACHE
    (old caches are deleted on activate). data/ and content/ refresh themselves in the background without a bump (stale-while-revalidate). */
-const CACHE = "helix-v1";
+const CACHE = "helix-v2";
 const KATEX = "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/";
 const PRECACHE = ["./", "index.html", "data/index.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"];
 const PRECACHE_CORS = [KATEX + "katex.min.css", KATEX + "katex.min.js", KATEX + "contrib/auto-render.min.js"];
@@ -28,7 +28,9 @@ function strategyFor(url, method, mode, origin) {
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all([
     c.addAll(PRECACHE),
-    ...PRECACHE_CORS.map(u => c.add(new Request(u, { mode: "cors" }))),
+    // KaTeX is best-effort: if the CDN is down or blocked the worker still installs, so the page and data work offline
+    // (maths then shows as plain LaTeX until the files are fetched and cached on a later online visit).
+    ...PRECACHE_CORS.map(u => c.add(new Request(u, { mode: "cors" })).catch(() => {})),
   ])).then(() => self.skipWaiting()));
 });
 

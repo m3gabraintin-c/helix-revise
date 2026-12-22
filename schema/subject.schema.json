@@ -56,13 +56,12 @@
     "text": { "type": "string", "minLength": 1, "pattern": "\\S" },
     "slug": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
     "id": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*$" },
-    "flag": { "description": "1 = higher tier only (GCSE).", "enum": [0, 1] },
     "qtype": { "enum": ["recall", "concept", "calc", "apply", "data", "eval", "proof", "design", "text", "write", "read", "lang", "speak"] },
     "question": {
       "oneOf": [{ "$ref": "#/$defs/mcq" }, { "$ref": "#/$defs/written" }, { "$ref": "#/$defs/multi" }]
     },
     "mcq": {
-      "description": "[id, 0, prompt, options, answer index, explanation, higher-only flag]",
+      "description": "[id, 0, prompt, options, answer index, explanation]",
       "type": "array",
       "prefixItems": [
         { "$ref": "#/$defs/id" },
@@ -70,25 +69,23 @@
         { "$ref": "#/$defs/text" },
         { "type": "array", "items": { "$ref": "#/$defs/text" }, "minItems": 2, "uniqueItems": true },
         { "type": "integer", "minimum": 0 },
-        { "$ref": "#/$defs/text" },
-        { "$ref": "#/$defs/flag" }
+        { "$ref": "#/$defs/text" }
       ],
-      "minItems": 7,
-      "maxItems": 7
+      "minItems": 6,
+      "maxItems": 6
     },
     "written": {
-      "description": "[id, 1, prompt, model answer, explanation, higher-only flag]",
+      "description": "[id, 1, prompt, model answer, explanation]",
       "type": "array",
       "prefixItems": [
         { "$ref": "#/$defs/id" },
         { "const": 1 },
         { "$ref": "#/$defs/text" },
         { "$ref": "#/$defs/text" },
-        { "type": "string" },
-        { "$ref": "#/$defs/flag" }
+        { "type": "string" }
       ],
-      "minItems": 6,
-      "maxItems": 6
+      "minItems": 5,
+      "maxItems": 5
     },
     "multi": {
       "type": "object",

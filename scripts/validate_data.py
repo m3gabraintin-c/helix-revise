@@ -288,7 +288,7 @@ def selftest():
     """Break a copy of the data in known ways and check each break is reported."""
     import shutil, tempfile
     cases = [
-        ("bad MCQ flag", lambda c, f, a: f["chem"]["Q"]["chem-1-1"][0].__setitem__(6, 2), "chem-1-1"),
+        ("extra MCQ item", lambda c, f, a: f["chem"]["Q"]["chem-1-1"][0].append(0), "chem-1-1"),
         ("missing field", lambda c, f, a: f["chem"]["Q"]["chem-1-1"][0].pop(), "chem-1-1"),
         ("duplicate id", lambda c, f, a: f["chem"]["Q"]["chem-1-2"].append(list(f["chem"]["Q"]["chem-1-1"][0])), "used 2 times"),
         ("unknown subtopic", lambda c, f, a: f["chem"]["Q"].__setitem__("chem-9-9", f["chem"]["Q"].pop("chem-1-1")), "unknown subtopic chem-9-9"),
