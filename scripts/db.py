@@ -171,6 +171,9 @@ def sync(con, d):
         area = t[3] if len(t) > 3 and t[3] not in subj_of else None
         source = r.get("source") if isinstance(r, dict) else None
         old = cur.execute("SELECT exam_marks FROM question WHERE id=?", (qid,)).fetchone()
+        if home:  # a question inserted mid-list takes a place another still holds: park that one (it moves to its own new place later)
+            cur.execute("UPDATE question SET home_position = -1 - home_position WHERE home_subtopic_id=? AND home_position=? AND id<>?",
+                        (slug_ids[home], hpos, qid))
         cols = dict(subject_id=sid, format=fmt, home_subtopic_id=slug_ids[home] if home else None, home_position=hpos, exam_position=xpos,
                     prompt=prompt, answer=answer, explanation=expl, tech=tech, steps_label=steps_label,
                     is_challenge=int(qid in chal), exam_marks=t[1], minutes=float(t[2]), area_label=area, source=source)
