@@ -14,8 +14,8 @@ const root = new URL("../", import.meta.url);
 const html = readFileSync(new URL("index.html", root), "utf8");
 
 test("the installed KaTeX matches the version index.html loads", () => {
-  const page = /katex@(\d+\.\d+\.\d+)\/dist\/katex\.min\.js/.exec(html)?.[1];
-  assert.ok(page, "KaTeX script tag not found in index.html");
+  const page = /const KATEX = "[^"]*\/katex@(\d+\.\d+\.\d+)\/dist\/"/.exec(html)?.[1];
+  assert.ok(page, "the KATEX address was not found in index.html");
   assert.equal(katex.version, page, "update package.json's katex version to match index.html");
 });
 
