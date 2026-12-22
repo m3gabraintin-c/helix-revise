@@ -132,7 +132,7 @@
           "additionalProperties": false,
           "properties": {
             "svg": { "type": "string", "pattern": "^<svg[\\s\\S]*</svg>$" },
-            "alt": { "$ref": "#/$defs/text" }
+            "alt": { "$ref": "#/$defs/text", "description": "What a student needs from the picture, read aloud in place of it. scripts/validate_data.py also requires 5+ words, not a bare 'Graph', and an aria-hidden <svg>." }
           }
         }
       }
