@@ -3,7 +3,7 @@
    already open keep running the old index.html in memory until they reload, but their later data/ and content/ requests go to the new worker.
    Navigations are network-first, so an online reload always gets the newest page. When the shell assets change, bump CACHE
    (old caches are deleted on activate). data/ and content/ refresh themselves in the background without a bump (stale-while-revalidate). */
-const CACHE = "helix-v1";
+const CACHE = "helix-v2";
 const KATEX = "https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/";
 const PRECACHE = ["./", "index.html", "data/index.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png"];
 const PRECACHE_CORS = [KATEX + "katex.min.css", KATEX + "katex.min.js", KATEX + "contrib/auto-render.min.js"];

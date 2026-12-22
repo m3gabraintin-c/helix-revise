@@ -36,17 +36,17 @@ Explanation: Gradients: −2/k and 6/9 = 2/3. Setting −2/k = 2/3 gives k = −
 **A6.** Midpoint of AB = (2, 4) [1]; gradient of AB = 4/6 = 2/3, so perpendicular gradient = −3/2 [1]; y − 4 = −(3/2)(x − 2), giving y = −3x/2 + 7, or 3x + 2y = 14 [1]. Check: (2, 4) satisfies 3(2) + 2(4) = 14.
 <!-- id: methods12a1-lin-6 -->
 
-Explanation:
+Explanation: One mark for the midpoint (2, 4), one for the perpendicular gradient −3/2, one for the equation. Using the gradient of AB itself (2/3) gives a line through the midpoint that is not perpendicular.
 
 **A7.** From the second equation y = 5x − 7 [1]; substitute: 3x + 10x − 14 = 12, so 13x = 26, x = 2 and y = 3 [1]; the solution (2, 3) is the point of intersection of the two lines [1]. Check: 3(2) + 2(3) = 12 and 5(2) − 3 = 7.
 <!-- id: methods12a1-lin-7 -->
 
-Explanation:
+Explanation: One mark for rearranging and substituting, one for x = 2 and y = 3, one for saying it is the intersection point of the two lines. Substituting back into both equations is a quick check that catches sign slips.
 
 **A8.** (a) Gradient 2.2: the cost increases by $2.20 for each extra kilometre; vertical intercept 4.5: the fixed charge of $4.50 at the start of the trip (d = 0) [1 for both]. (b) 26.5 = 4.5 + 2.2d [1]; 2.2d = 22, so d = 10 km [1].
 <!-- id: methods12a1-lin-8 -->
 
-Explanation:
+Explanation: One mark for interpreting both the gradient (cost per km) and the intercept (fixed fee) in context, one for setting up the equation, one for d = 10 km. Interpretations without units or context earn nothing.
 
 **A9.** A. 3/4
 <!-- id: methods12a1-lin-9 -->
@@ -141,62 +141,62 @@ Explanation: Both points have y = 3, so the line is horizontal with equation y =
 **A27.** Gradient = (8 − (−1))/(5 − 2) = 9/3 = 3 [1]; y + 1 = 3(x − 2), so y = 3x − 7 [1].
 <!-- id: methods12a1-lin-27 -->
 
-Explanation:
+Explanation: One mark for the gradient 3, one for y = 3x − 7. Subtracting the coordinates in different orders on top and bottom gives the wrong sign.
 
 **A28.** (a) AB = √((5 − (−4))² + (−9 − 3)²) = √(81 + 144) [1] = √225 = 15 [1]. (b) Midpoint = ((−4 + 5)/2, (3 + (−9))/2) = (1/2, −3) [1].
 <!-- id: methods12a1-lin-28 -->
 
-Explanation:
+Explanation: One mark for setting up the distance formula, one for 15, one for the midpoint (1/2, −3). Forgetting to square the negative difference, or subtracting in the midpoint formula, are common slips.
 
 **A29.** Gradient of AB = 2/4 = 1/2 [1]; gradient of AC = 2/(−1) = −2 [1]; the product is −1, so AB ⊥ AC and the angle at A is 90° [1]. AB = √20, AC = √5, so area = ½ × √20 × √5 = ½ × 10 = 5 square units [1].
 <!-- id: methods12a1-lin-29 -->
 
-Explanation:
+Explanation: One mark per gradient, one for showing their product is −1, one for an area of 5 square units. Using ½ × base × height with the wrong sides (such as BC) needs a perpendicular height, so stick to AB and AC.
 
 **A30.** Substitute y = 2x − 1: 3x + 2(2x − 1) = 12 [1]; 7x − 2 = 12, so x = 2 [1]; y = 2(2) − 1 = 3, so the intersection is (2, 3) [1].
 <!-- id: methods12a1-lin-30 -->
 
-Explanation:
+Explanation: One mark for substituting, one for x = 2, one for (2, 3). Giving only the x-value does not state the point and loses the last mark.
 
 **A31.** (10 − k)/(4 − 1) = 3 [1]; 10 − k = 9, so k = 1 [1].
 <!-- id: methods12a1-lin-31 -->
 
-Explanation:
+Explanation: One mark for setting the gradient expression equal to 3, one for k = 1. Writing (k − 10)/(4 − 1) mixes the order of points and flips the sign.
 
 **A32.** Rearrange: y = 2x − 5/2, so the gradient is 2 [1]; parallel line has gradient 2, so y + 2 = 2(x − 3) [1]; y = 2x − 8 [1].
 <!-- id: methods12a1-lin-32 -->
 
-Explanation:
+Explanation: One mark for rearranging to find gradient 2, one for using the point-gradient form, one for y = 2x − 8. Reading the gradient as 4 straight from 4x − 2y = 5 is the usual error.
 
 **A33.** (a) 40 + 8t = 15 + 13t [1], so 25 = 5t and t = 5 hours [1]. (b) C = 40 + 8(5) = $80 [1]. (c) At t = 3: X = $64, Y = $54, so Company Y is cheaper [1].
 <!-- id: methods12a1-lin-33 -->
 
-Explanation:
+Explanation: One mark for equating the costs, one for t = 5, one for the cost of 80 dollars, one for Company Y being cheaper at 3 hours with both costs shown. Comparing only the fixed fees is not enough.
 
 **A34.** Put y = 0: 3x = 30, so the x-intercept is (10, 0) [1]; put x = 0: −5y = 30, so the y-intercept is (0, −6) [1]; rearranging gives y = (3/5)x − 6, so the gradient is 3/5 [1].
 <!-- id: methods12a1-lin-34 -->
 
-Explanation:
+Explanation: One mark per intercept, written as coordinates, one for gradient 3/5. Dividing by −5 incorrectly gives −3/5; rearranging fully to y = mx + c avoids this.
 
 **A35.** Let the point be (a, 0): (a − 1)² + 9 = (a − 5)² + 1 [1]; a² − 2a + 10 = a² − 10a + 26, so 8a = 16 [1]; a = 2, so the point is (2, 0). Check: both distances are √10 [1].
 <!-- id: methods12a1-lin-35 -->
 
-Explanation:
+Explanation: One mark for equating squared distances from (a, 0), one for simplifying to 8a = 16, one for (2, 0). Forgetting that the point lies on the x-axis (y = 0) leaves two unknowns.
 
 **A36.** Gradient of AB = (4 − (−2))/(2 − (−1)) = 6/3 = 2 [1]; gradient of BC = (8 − 4)/(4 − 2) = 2; equal gradients with the common point B, so the points are collinear [1].
 <!-- id: methods12a1-lin-36 -->
 
-Explanation:
+Explanation: One mark for the gradient of AB, one for the gradient of BC equal to it with the shared point B. Equal gradients alone only show parallel lines; the common point is what proves collinearity.
 
 **A37.** x: (−2 + x)/2 = 3, so x = 8 [1]; y: (4 + y)/2 = −1, so y = −6, giving Q(8, −6) [1]; PQ = √(10² + (−10)²) = √200 = 10√2 [1].
 <!-- id: methods12a1-lin-37 -->
 
-Explanation:
+Explanation: One mark per coordinate of Q, one for the length 10√2. Averaging P and M instead of solving the midpoint equation gives the wrong point.
 
 **A38.** y − 1 = −(3/4)(x − 8) [1]; multiply by 4: 4y − 4 = −3x + 24, so 3x + 4y = 28 [1]; put y = 0: x = 28/3 [1].
 <!-- id: methods12a1-lin-38 -->
 
-Explanation:
+Explanation: One mark for the point-gradient form, one for 3x + 4y = 28, one for the x-intercept 28/3. Leaving fractions in the final form loses the second mark.
 
 **A39.** A. y = 1.5x − 2
 <!-- id: vce-methods12-lf-c1 -->
@@ -233,17 +233,17 @@ Explanation: A strict inequality at −2 gives a round bracket and ≤ at 5 give
 **A45.** (a) f(−2) = 2(4) + 6 = 14 [1]. (b) f(a + 1) = 2(a² + 2a + 1) − 3a − 3 = 2a² + a − 1 [1]. (c) f(a + 1) − f(a) = (2a² + a − 1) − (2a² − 3a) = 4a − 1 [1].
 <!-- id: methods12a1-fdr-6 -->
 
-Explanation:
+Explanation: One mark per part. In (b), expanding (a + 1)² correctly as a² + 2a + 1 is the key step; in (c), subtract the whole of f(a), including the −3a term.
 
 **A46.** (a) Need 9 − x² ≥ 0, so domain = [−3, 3] [1]; the output is a square root so is ≥ 0, with maximum √9 = 3 at x = 0, so range = [0, 3] [1]. (b) x² + y² = 9 is a circle; for example x = 0 gives y = 3 and y = −3 [1], so one input has two outputs and it fails the vertical line test [1]. f is only the upper semicircle.
 <!-- id: methods12a1-fdr-7 -->
 
-Explanation:
+Explanation: One mark for the domain, one for the range, one for an x-value giving two y-values, one for naming the vertical line test. Giving the range as [−3, 3] forgets the square root is never negative.
 
 **A47.** (a) f(−2) = 1; f(1) = 1; f(3) = 9 [1 for all three]. (b) For x < 1, x + 3 takes values in (−∞, 4) [1]; for x ≥ 1, x² takes values in [1, ∞) [1]; the union covers every real number, so range = R [1].
 <!-- id: methods12a1-fdr-8 -->
 
-Explanation:
+Explanation: One mark for all three values, then one each for the range of each piece and their union being R. Using x² for f(1) is correct; using x + 3 at x = 1 picks the wrong piece.
 
 **A48.** B. R \ {−4}
 <!-- id: methods12a1-fdr-9 -->
@@ -338,42 +338,42 @@ Explanation: √(x + 2) ≥ 0, so f(x) ≤ 3 with equality at x = −2. The refl
 **A66.** (a) x + 2 ≠ 0, so domain = R \ {−2} [1]. (b) 3/(x + 2) never equals 0, so g(x) never equals −1; range = R \ {−1} [1]. (c) Vertical asymptote x = −2 [1]; horizontal asymptote y = −1 [1].
 <!-- id: methods12a1-fdr-27 -->
 
-Explanation:
+Explanation: One mark each for the domain, range and both asymptotes. Writing the horizontal asymptote as y = 0 ignores the translation by −1.
 
 **A67.** (−∞, −3] ∪ (2, ∞) [1]. The numbers not in the set are (−3, 2] [1].
 <!-- id: methods12a1-fdr-28 -->
 
-Explanation:
+Explanation: One mark for the interval notation, one for the complement (−3, 2]. Getting the brackets wrong (round versus square) at −3 or 2 is the usual lost mark.
 
 **A68.** (a) f(x) = (x + 1)² − 9, so the minimum is −9 and range = [−9, ∞) [1][1]. (b) The vertex x = −1 is outside [0, 3], so f is increasing on the domain [1]; f(0) = −8 and f(3) = 7, so range = [−8, 7] [1].
 <!-- id: methods12a1-fdr-29 -->
 
-Explanation:
+Explanation: Two marks for completing the square and the range [−9, ∞), one for noting the vertex is outside [0, 3], one for [−8, 7]. Using the vertex value in (b) gives the wrong range.
 
 **A69.** (a) When x = 5, y² = 4 so y = 2 or y = −2 [1]; one input gives two outputs, so a vertical line cuts the graph twice and it is not a function [1]. (b) Domain = [1, ∞) and range = [0, ∞) [1].
 <!-- id: methods12a1-fdr-30 -->
 
-Explanation:
+Explanation: One mark for an x-value with two y-values, one for linking this to failing the vertical line test, one for both domain and range of the square root function. Giving the range as all reals ignores the square root.
 
 **A70.** (a) Length = 20 − w, so A(w) = w(20 − w) = 20w − w² [1]. (b) Both side lengths must be positive, so domain = (0, 20) [1]. The maximum is A(10) = 100 and A approaches 0 at the ends, so range = (0, 100] [1].
 <!-- id: methods12a1-fdr-31 -->
 
-Explanation:
+Explanation: One mark for A = w(20 − w), one for the domain (0, 20), one for the range (0, 100]. Using 40 − w as the length forgets that the fencing covers two lengths and two widths.
 
 **A71.** (a) f(x) = 2x − 4 for x ≥ 2 and f(x) = 4 − 2x for x < 2 [1]. (b) Domain = R [1]; absolute value is non-negative and 0 is reached at x = 2, so range = [0, ∞) [1].
 <!-- id: methods12a1-fdr-32 -->
 
-Explanation:
+Explanation: One mark for both pieces with the split at x = 2, one for the domain, one for the range [0, ∞). Splitting at x = 4 is a common error from not dividing by 2.
 
 **A72.** f is decreasing, so the largest value is f(−2) = 5, included [1]. The smallest value approaches f(5) = −2 but is not reached as x = 5 is excluded, so range = (−2, 5] [1].
 <!-- id: methods12a1-fdr-33 -->
 
-Explanation:
+Explanation: One mark for f(−2) = 5 included, one for −2 excluded giving (−2, 5]. Getting the brackets reversed because the domain is [−2, 5) is the classic slip for a decreasing function.
 
 **A73.** (a) f(0) = 0 and f(2) = 0, so two different inputs give the same output [1]; equivalently a horizontal line such as y = 0 cuts the graph twice [1]. (b) The turning point is at x = 1, so restricting to [1, ∞) makes f one-to-one [1].
 <!-- id: methods12a1-fdr-34 -->
 
-Explanation:
+Explanation: Two marks for two inputs with the same output (or a horizontal line cutting twice), one for [1, ∞). Choosing [0, ∞) still includes both 0 and 2, so it is not one-to-one.
 
 **A74.** D. [−6, 3]
 <!-- id: methods12a1-fdr-35 -->
@@ -383,7 +383,7 @@ Explanation: The vertex is (2, 3), the maximum, and the endpoint values are f(0)
 **A75.** f(x) = (x − 1)² − 1 so the minimum is f(1) = −1 [1]. f(−2) = 8 is included in the domain and exceeds the limiting value f(3) = 3 [1]. Range [−1, 8] [1].
 <!-- id: methods12a1-fdr-36 -->
 
-Explanation:
+Explanation: One mark for the minimum −1, one for f(−2) = 8 being included, one for [−1, 8]. Giving (−1, 3) or [−1, 3) uses the excluded endpoint and misses the larger value at x = −2.
 
 **A76.** D. [1, 3) ∪ (3, ∞)
 <!-- id: vce-methods12-fd-c1 -->
@@ -420,17 +420,17 @@ Explanation: y = −(x − 4)² + 9, so the maximum is 9 when x = 4. (Roots 1 an
 **A82.** Quadratic formula: x = (−2 ± √(4 + 48))/6 [1] = (−2 ± √52)/6 = (−2 ± 2√13)/6 = (−1 ± √13)/3 [1].
 <!-- id: methods12a1-quad-6 -->
 
-Explanation:
+Explanation: One mark for the quadratic formula correctly substituted, one for simplifying to (−1 ± √13)/3. Leaving the answer as (−2 ± √52)/6 is correct but not simplified, and may lose the second mark.
 
 **A83.** y-intercept: (0, −5) [1]. x-intercepts: (x − 5)(x + 1) = 0, so (5, 0) and (−1, 0) [1]. Turning point: y = (x − 2)² − 9, so minimum at (2, −9) [1]. Upward-opening parabola through these points, symmetric about x = 2 [1].
 <!-- id: methods12a1-quad-7 -->
 
-Explanation:
+Explanation: One mark each for the y-intercept, both x-intercepts, the turning point, and a correctly shaped graph. Coordinates must be labelled; a parabola with unlabelled points earns little.
 
 **A84.** Set x² + 1 = 2x + k, so x² − 2x + (1 − k) = 0 [1]. Discriminant Δ = 4 − 4(1 − k) = 4k. (a) Tangent when Δ = 0, so k = 0 [1] (touching at (1, 2)). (b) Two intersections when Δ > 0, so k > 0 [1].
 <!-- id: methods12a1-quad-8 -->
 
-Explanation:
+Explanation: One mark for forming the quadratic, one for k = 0 when Δ = 0, one for k > 0. Forgetting to move all terms to one side before finding the discriminant is the usual slip.
 
 **A85.** A. x = −5
 <!-- id: methods12a1-quad-9 -->
@@ -525,62 +525,62 @@ Explanation: The vertex lies midway between the roots, whose sum is −b/a, so t
 **A103.** Factorise: (2x + 1)(x − 3) = 0 [1]. So x = −½ or x = 3 [1].
 <!-- id: methods12a1-quad-27 -->
 
-Explanation:
+Explanation: One mark for the factorisation, one for both solutions. Checking by expanding (2x + 1)(x − 3) catches sign errors before they cost the second mark.
 
 **A104.** Complete the square: y = (x + 3)² − 9 + 2 = (x + 3)² − 7 [1]. Turning point is (−3, −7) [1].
 <!-- id: methods12a1-quad-28 -->
 
-Explanation:
+Explanation: One mark for completing the square to (x + 3)² − 7, one for (−3, −7). Writing the turning point as (3, −7) misreads the sign inside the bracket.
 
 **A105.** Use y = a(x + 2)(x − 3) [1]. At x = 0: −6a = −12, so a = 2 [1]. y = 2(x + 2)(x − 3) = 2x² − 2x − 12 [1].
 <!-- id: methods12a1-quad-29 -->
 
-Explanation:
+Explanation: One mark for the factored form with a, one for a = 2 from the point (0, −12), one for the expanded equation. Leaving a out (assuming a = 1) gives the wrong y-intercept.
 
 **A106.** Δ = k² − 4(k + 3) = k² − 4k − 12 [1]. Δ = (k − 6)(k + 2), which is zero at k = 6 and k = −2 [1]. Two distinct solutions need Δ > 0, so k < −2 or k > 6 [1].
 <!-- id: methods12a1-quad-30 -->
 
-Explanation:
+Explanation: One mark for the discriminant, one for its zeros at k = −2 and 6, one for k < −2 or k > 6. Writing −2 < k < 6 gives the values with no real solutions.
 
 **A107.** (a) −5t(t − 3) = 0, so the ball lands at t = 3 s [1]. (b) The maximum occurs midway at t = 1.5 s [1], where h = −5(2.25) + 22.5 = 11.25 m [1].
 <!-- id: methods12a1-quad-31 -->
 
-Explanation:
+Explanation: One mark for t = 3 s, one for the maximum at t = 1.5 s, one for 11.25 m. Giving t = 1.5 as the maximum height confuses time with height.
 
 **A108.** y-intercept: (0, 3) [1]. x-intercepts: −(x − 3)(x + 1) = 0, so (3, 0) and (−1, 0) [1]. Turning point: y = −(x − 1)² + 4, so maximum at (1, 4) [1]. Downward-opening parabola through these points, symmetric about x = 1 [1].
 <!-- id: methods12a1-quad-32 -->
 
-Explanation:
+Explanation: One mark each for the y-intercept, x-intercepts, turning point, and a downward parabola. Drawing it opening upwards ignores the negative leading coefficient.
 
 **A109.** Set equal: x² − 2x − 3 = 2x + 2, so x² − 4x − 5 = 0 [1]. (x − 5)(x + 1) = 0, so x = 5 or x = −1 [1]. Points are (5, 12) and (−1, 0) [1].
 <!-- id: methods12a1-quad-33 -->
 
-Explanation:
+Explanation: One mark for forming the quadratic, one for both x-values, one for both points with y-values. Giving x-values only does not answer "coordinates".
 
 **A110.** Let the two sides perpendicular to the wall be x m, so the third is (60 − 2x) m and A = x(60 − 2x) = −2x² + 60x [1]. Maximum at x = −60/(−4) = 15 [1]. A = 15 × 30 = 450 m² [1].
 <!-- id: methods12a1-quad-34 -->
 
-Explanation:
+Explanation: One mark for the area function, one for x = 15, one for 450 m². Fencing all four sides (perimeter 60) ignores the wall and gives a smaller area.
 
 **A111.** (x + 2)² − 4 − 7 = 0, so (x + 2)² = 11 [1]. x = −2 ± √11 [1].
 <!-- id: methods12a1-quad-35 -->
 
-Explanation:
+Explanation: One mark for (x + 2)² = 11, one for −2 ± √11. Forgetting the ± gives only one solution.
 
 **A112.** Reflection in the x-axis [1]. Dilation by a factor of 2 from the x-axis [1]. Translation 1 unit to the left and 5 units up [1]. y-intercept: y = −2(1) + 5 = 3, so (0, 3) [1].
 <!-- id: methods12a1-quad-36 -->
 
-Explanation:
+Explanation: One mark per transformation and one for the y-intercept (0, 3). The translation is left (not right) because of x + 1, which is the most common slip.
 
 **A113.** Δ = 9 − 4(2)(4) = −23 [1]. Since Δ < 0 there are no real roots, so no x-intercepts [1]. Minimum at x = 3/4: y = 2(9/16) − 9/4 + 4 = 23/8 [1].
 <!-- id: methods12a1-quad-37 -->
 
-Explanation:
+Explanation: One mark for Δ = −23, one for concluding no real roots, one for the minimum 23/8. Using the discriminant without stating what its sign means loses the second mark.
 
 **A114.** The axis passes midway between the x-intercepts 4 and −10, so x = −3 [1].
 <!-- id: methods12a1-quad-38 -->
 
-Explanation:
+Explanation: One mark for x = −3, the midpoint of 4 and −10. Reading the intercepts as −4 and 10 (sign errors) gives x = 3.
 
 **A115.** B. c = 0
 <!-- id: vce-methods12-qf-c1 -->
@@ -619,17 +619,17 @@ Explanation: x⁴ − 5x² + 4 = (x² − 1)(x² − 4) = 0, so x = ±1 and x = 
 **A121.** f(x) = x(x² − x − 6) = x(x − 3)(x + 2) [1]. x-intercepts at −2, 0 and 3; y-intercept (0, 0) [1]. Positive leading coefficient, so y → −∞ as x → −∞ and y → ∞ as x → ∞ [1]. Graph crosses the axis at each intercept (three single factors), positive between −2 and 0 and negative between 0 and 3 [1].
 <!-- id: methods12a1-cq-6 -->
 
-Explanation:
+Explanation: One mark for the factorisation, one for intercepts, one for end behaviour, one for the correct shape between intercepts. Missing the common factor x and trying to factorise the cubic directly is the usual stumble.
 
 **A122.** Form: y = a(x + 3)²(x − 2) [1]. At x = 0: a(9)(−2) = −18a = 18, so a = −1 [1]. y = −(x + 3)²(x − 2). Leading coefficient negative, so y → −∞ as x → ∞ [1].
 <!-- id: methods12a1-cq-7 -->
 
-Explanation:
+Explanation: One mark for the form a(x + 3)²(x − 2), one for a = −1, one for y → −∞. Using (x − 3)² for "touches at x = −3" flips the sign of the root.
 
 **A123.** (a) x-intercepts at −3, 0, 2. At x = 0 the factor is squared so the graph touches the axis and turns (flat); crosses at −3 and 2 [1]. Leading coefficient −1 (degree 4), so y → −∞ at both ends [1]. (b) Test: f(1) = −1(−1)(4) = 4 > 0, f(−1) = −1(−3)(2) = 6 > 0, f(3) < 0, f(−4) < 0 [1]. So f(x) > 0 for −3 < x < 2, x ≠ 0, i.e. (−3, 0) ∪ (0, 2) [1].
 <!-- id: methods12a1-cq-8 -->
 
-Explanation:
+Explanation: One mark for the intercept behaviour (touch at 0, cross at −3 and 2), one for end behaviour, one for testing signs, one for (−3, 0) ∪ (0, 2). Including x = 0 in the solution forgets that f(0) = 0.
 
 **A124.** B. y → −∞
 <!-- id: methods12a1-cq-9 -->
@@ -699,47 +699,47 @@ Explanation: Dilation by 3 from the x-axis multiplies y by 3 to give 3x⁴, then
 **A137.** x-intercepts at x = −1 and x = 2 [1]. y-intercept: (1)²(2) = 2, so (0, 2) [1]. The factor (x + 1) is squared, so the graph touches the x-axis and turns at x = −1; it crosses at x = 2 [1]. The leading term is −x³ (negative), so y → ∞ as x → −∞ and y → −∞ as x → ∞ [1].
 <!-- id: methods12a1-cq-22 -->
 
-Explanation:
+Explanation: One mark each for the intercepts, the y-intercept, the touch at −1 and cross at 2, and end behaviour. Reading the leading term as positive ignores the −x from (2 − x).
 
 **A138.** Let u = x², so u² − 3u − 4 = 0 and (u − 4)(u + 1) = 0, giving (x² − 4)(x² + 1) = 0 [1]. x² = 4 gives x = ±2 [1]. x² = −1 has no real solutions, so the only x-intercepts are (−2, 0) and (2, 0) [1].
 <!-- id: methods12a1-cq-23 -->
 
-Explanation:
+Explanation: One mark for substituting u = x² and factorising, one for x = ±2, one for rejecting x² = −1. Giving x = ±1 from x² = −1 is not valid for real intercepts.
 
 **A139.** Form: y = a(x − 2)²(x + 1)(x − 4) [1]. At x = 0: a(4)(1)(−4) = −16a = 16, so a = −1 [1]. y = −(x − 2)²(x + 1)(x − 4) [1].
 <!-- id: methods12a1-cq-24 -->
 
-Explanation:
+Explanation: One mark for the form, one for a = −1, one for the equation. Using (x − 2) instead of (x − 2)² for a touching point is the usual error.
 
 **A140.** f has even degree and negative leading coefficient, so f(x) → −∞ as x → −∞ and as x → ∞ [1]. g has odd degree and positive leading coefficient, so g(x) → −∞ as x → −∞ and g(x) → ∞ as x → ∞ [1].
 <!-- id: methods12a1-cq-25 -->
 
-Explanation:
+Explanation: One mark per function's end behaviour, each tied to degree and leading coefficient sign. Describing f as going to +∞ at both ends ignores the negative leading coefficient.
 
 **A141.** (a) y = −(x − 3)³ + 2 [1]. (b) The inflection point moves from (0, 0) to (3, 2) [1]. (c) y-intercept: −(−3)³ + 2 = 27 + 2 = 29, so (0, 29) [1]. x-intercept: (x − 3)³ = 2, so x = 3 + ∛2 ≈ 4.26 [1].
 <!-- id: methods12a1-cq-26 -->
 
-Explanation:
+Explanation: One mark each for the image equation, the inflection point (3, 2), the y-intercept 29, and the x-intercept 3 + ∛2. Writing (x + 3) for a translation right is the classic sign slip.
 
 **A142.** x³ − 9x = x(x − 3)(x + 3), with roots −3, 0 and 3 [1]. Positive leading coefficient: the graph is below the axis for x < −3 and for 0 < x < 3, and above for −3 < x < 0 and x > 3 [1]. So x³ − 9x ≤ 0 for x ≤ −3 or 0 ≤ x ≤ 3 (roots included) [1].
 <!-- id: methods12a1-cq-27 -->
 
-Explanation:
+Explanation: One mark for the factorisation and roots, one for the sign of each interval, one for x ≤ −3 or 0 ≤ x ≤ 3 with endpoints included. Using strict inequalities drops the roots, which do satisfy ≤ 0.
 
 **A143.** The ends of a cubic go in opposite directions (one up, one down), so the continuous graph must cross the x-axis at least once [1]. The ends of a quartic go in the same direction, so with a positive leading coefficient the graph can stay entirely above the axis [1]. Example: y = x⁴ + 1 (any quartic whose minimum is above the axis) [1].
 <!-- id: methods12a1-cq-28 -->
 
-Explanation:
+Explanation: One mark for a cubic's ends going in opposite directions so it must cross, one for a quartic's ends going the same way, one for a valid example. An example such as x⁴ − 1 has intercepts and does not work.
 
 **A144.** Form: y = a(x + 2)(x − 1)(x − 3) [1]. At x = 2: a(4)(1)(−1) = −4a = 8 [1]. So a = −2 and y = −2(x + 2)(x − 1)(x − 3) [1]. At x = 0: −2(2)(−1)(−3) = −12, so the y-intercept is (0, −12) [1].
 <!-- id: methods12a1-cq-29 -->
 
-Explanation:
+Explanation: One mark for the factored form, one for substituting (2, 8), one for a = −2, one for the y-intercept −12. Forgetting to multiply by a when finding the y-intercept is the usual slip.
 
 **A145.** (a) The base is (12 − 2x) by (8 − 2x) and the height is x, so V = x(12 − 2x)(8 − 2x) [1]. (b) x-intercepts at x = 0, 4 and 6 [1]. The cut must be positive and less than half the shorter side, so 0 < x < 4 [1].
 <!-- id: methods12a1-cq-30 -->
 
-Explanation:
+Explanation: One mark for the base and height expressions, one for the intercepts 0, 4 and 6, one for 0 < x < 4. Using 0 < x < 6 ignores that the 8 cm side runs out first.
 
 **A146.** C. It crosses the x-axis with a stationary point of inflection
 <!-- id: methods12a1-cq-31 -->
@@ -769,12 +769,12 @@ Explanation: The dominant term −x⁴ is negative for all large |x|, so both en
 **A151.** f(1) = 0 gives a + b = −7 and f(2) = 0 gives 4a + 2b = −14 [1]. Solving gives a = 0 and b = −7 [1]. f(x) = x³ − 7x + 6 = (x − 1)(x − 2)(x + 3), so the third intercept is x = −3 [1].
 <!-- id: methods12a1-cq-36 -->
 
-Explanation:
+Explanation: One mark for the two equations from f(1) = 0 and f(2) = 0, one for a = 0 and b = −7, one for x = −3. Forgetting the constant 6 when substituting gives wrong equations.
 
 **A152.** y = (x² − 4)² = (x − 2)²(x + 2)² [1]. x-intercepts at x = ±2, where the graph touches the axis (repeated factors) [1]. y-intercept (0, 16), which is a local maximum [1]. Positive leading coefficient so y → ∞ as x → ±∞, giving a W-shape [1].
 <!-- id: methods12a1-cq-37 -->
 
-Explanation:
+Explanation: One mark for recognising the perfect square, one for touching at ±2, one for the y-intercept (0, 16) as a local maximum, one for the W shape. Saying the graph crosses at ±2 ignores the repeated factors.
 
 **A153.** B. It touches the x-axis at x = 1, crosses at x = −2, and its y-intercept is −2
 <!-- id: vce-methods12-cq-c1 -->
@@ -811,17 +811,17 @@ Explanation: Remainder = P(−1/2) = 4(−1/8) + 1/2 + 2 = −1/2 + 1/2 + 2 = 2.
 **A159.** P(2) = 8 − 12 − 8 + 12 = 0, so (x − 2) is a factor [1]. Division gives P(x) = (x − 2)(x² − x − 6) [1] = (x − 2)(x − 3)(x + 2) [1].
 <!-- id: methods12a1-frt-6 -->
 
-Explanation:
+Explanation: One mark for P(2) = 0, one for the quadratic quotient, one for the full factorisation. Stopping at (x − 2)(x² − x − 6) is not "completely" factorised.
 
 **A160.** P(1) = 0: 1 + a + b − 6 = 0, so a + b = 5 [1]. P(−1) = 2: −1 + a − b − 6 = 2, so a − b = 9 [1]. Adding: 2a = 14, a = 7 and b = −2 [1]. Check: P(x) = x³ + 7x² − 2x − 6; P(1) = 0 and P(−1) = 2.
 <!-- id: methods12a1-frt-7 -->
 
-Explanation:
+Explanation: One mark for each equation from the two conditions, one for a = 7 and b = −2. Setting P(−1) = 0 instead of 2 ignores the remainder condition.
 
 **A161.** Q(x) = x² + 4x + 3 [1]; remainder R = P(2) = 8 + 8 − 10 + 1 = 7 [1]. P(x) = (x − 2)(x² + 4x + 3) + 7 [1]. Check: (x − 2)(x² + 4x + 3) = x³ + 2x² − 5x − 6, and adding 7 gives P(x).
 <!-- id: methods12a1-frt-8 -->
 
-Explanation:
+Explanation: One mark for the quotient, one for the remainder 7, one for the final form. Expanding the answer back out, as in the check, catches arithmetic slips in the division.
 
 **A162.** A. 10
 <!-- id: methods12a1-frt-9 -->
@@ -916,62 +916,62 @@ Explanation: P(x) − R has value P(a) − R = 0 at x = a, so (x − a) is a fac
 **A180.** By the remainder theorem the remainder is P(−1) [1]. P(−1) = −2 − 1 − 3 − 4 = −10 [1].
 <!-- id: methods12a1-frt-27 -->
 
-Explanation:
+Explanation: One mark for using P(−1), one for −10. Using P(1) is the common error; dividing by (x + 1) means substituting x = −1.
 
 **A181.** P(−3) = −27 + 18 + 15 − 6 = 0, so (x + 3) is a factor [1]. Division gives P(x) = (x + 3)(x² − x − 2) [1] = (x + 3)(x − 2)(x + 1) [1].
 <!-- id: methods12a1-frt-28 -->
 
-Explanation:
+Explanation: One mark for P(−3) = 0, one for the quotient, one for the full factorisation. Substituting x = 3 instead of −3 is the classic sign error.
 
 **A182.** P(3) = 27 + 9k − 21 + 6 = 12 + 9k = −6 [1], so k = −2 [1]. Then P(x) = x³ − 2x² − 7x + 6 and P(−1) = −1 − 2 + 7 + 6 = 10, so the remainder is 10 [1].
 <!-- id: methods12a1-frt-29 -->
 
-Explanation:
+Explanation: One mark for setting P(3) = −6, one for k = −2, one for the remainder 10. Using P(3) = 0 treats the remainder as zero.
 
 **A183.** Let P(x) = x³ − 3x² − 6x + 8. P(1) = 1 − 3 − 6 + 8 = 0, so (x − 1) is a factor [1]. Division gives P(x) = (x − 1)(x² − 2x − 8) [1] = (x − 1)(x − 4)(x + 2) [1]. So x = 1, x = 4 or x = −2 [1].
 <!-- id: methods12a1-frt-30 -->
 
-Explanation:
+Explanation: One mark for finding a root by testing, one for the quotient, one for the factorisation, one for all three solutions. Listing factors without stating the x-values loses the final mark.
 
 **A184.** P(1) = 1 + 1 − 7 − 1 + 6 = 0 [1]. P(−1) = 1 − 1 − 7 + 1 + 6 = 0 [1]. So (x − 1)(x + 1) = x² − 1 is a factor, and dividing gives P(x) = (x² − 1)(x² + x − 6) [1] = (x − 1)(x + 1)(x − 2)(x + 3) [1].
 <!-- id: methods12a1-frt-31 -->
 
-Explanation:
+Explanation: One mark for each of P(1) = 0 and P(−1) = 0, one for dividing by x² − 1, one for the full factorisation. Dividing by each factor separately is fine if done carefully.
 
 **A185.** The remainder is P(1/2) since 2x − 1 = 0 when x = 1/2 [1]. P(1/2) = 6/8 − 1/4 + 2 − 1 = 3/2 [1].
 <!-- id: methods12a1-frt-32 -->
 
-Explanation:
+Explanation: One mark for using P(1/2), one for 3/2. Using P(1) or P(2) ignores that the divisor's zero is x = 1/2.
 
 **A186.** P(−1/2) = −1/4 + 7/4 − k/2 − 3 = 0 [1], so −3/2 − k/2 = 0 and k = −3 [1]. Division gives P(x) = (2x + 1)(x² + 3x − 3), so the quotient is x² + 3x − 3 [1].
 <!-- id: methods12a1-frt-33 -->
 
-Explanation:
+Explanation: One mark for setting P(−1/2) = 0, one for k = −3, one for the quotient. Fractions are where errors creep in; checking by expanding the product helps.
 
 **A187.** P(−2) = −8 + 16 + 2 − 6 = 4 [1]. Since P(−2) ≠ 0, (x + 2) is not a factor of P(x) [1].
 <!-- id: methods12a1-frt-34 -->
 
-Explanation:
+Explanation: One mark for P(−2) = 4, one for concluding it is not a factor. Stating the value without the conclusion, or the reverse, earns only one mark.
 
 **A188.** V(−3) = −27 + 27 + 12 − 12 = 0, so (x + 3) is a factor [1]. Division gives V(x) = (x + 3)(x² − 4) [1] = (x + 3)(x − 2)(x + 2), so the dimensions are (x + 3), (x − 2) and (x + 2) cm [1]. When x = 5: 8 × 3 × 7 = 168 cm³ [1].
 <!-- id: methods12a1-frt-35 -->
 
-Explanation:
+Explanation: One mark for V(−3) = 0, one for the quotient, one for the three dimensions, one for 168 cm³. Leaving x² − 4 unfactorised gives only two dimensions.
 
 **A189.** Let P(x) = 2x³ − 3x² − 11x + 6. P(3) = 54 − 27 − 33 + 6 = 0, so (x − 3) is a factor [1]. Division gives P(x) = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2) [1]. So x = 3, x = 1/2 or x = −2 [1].
 <!-- id: methods12a1-frt-36 -->
 
-Explanation:
+Explanation: One mark for finding x = 3 as a root, one for the factorisation, one for all three solutions. Trying only ±1 and ±2 and giving up misses that 3 divides the constant 6.
 
 **A190.** P(1) = 1 − 5 + 7 − 3 = 0, so (x − 1) is a factor [1]. Division gives P(x) = (x − 1)(x² − 4x + 3) [1] = (x − 1)²(x − 3), so (x − 1) is the repeated factor [1].
 <!-- id: methods12a1-frt-37 -->
 
-Explanation:
+Explanation: One mark for P(1) = 0, one for the quotient, one for (x − 1)²(x − 3) with the repeated factor named. Writing (x − 1)(x − 1)(x − 3) is fine if the repeat is pointed out.
 
 **A191.** P(x) = (x − 3)(x² + 2x − 1) + 4 [1] = x³ − x² − 7x + 3 + 4, which gives P(x) = x³ − x² − 7x + 7 [1]. P(3) = 27 − 9 − 21 + 7 = 4, as required [1].
 <!-- id: methods12a1-frt-38 -->
 
-Explanation:
+Explanation: One mark for P(x) = (x − 3)Q(x) + 4, one for the expanded form, one for verifying P(3) = 4. Forgetting to add the remainder after expanding is the usual slip.
 
 **A192.** D. 4
 <!-- id: methods12a1-frt-39 -->
@@ -1013,17 +1013,17 @@ Explanation: x³ + 8 = (x + 2)(x² − 2x + 4). The quadratic has discriminant 4
 **A199.** Try x = 2: 8 − 12 − 20 + 24 = 0, so (x − 2) is a factor [1]. Dividing: (x − 2)(x² − x − 12) [1] = (x − 2)(x − 4)(x + 3), so x = 2, 4 or −3 [1].
 <!-- id: methods12a1-spe-6 -->
 
-Explanation:
+Explanation: One mark for finding x = 2 as a root, one for the quotient, one for all three solutions. Stating factors without solving for x leaves the question unanswered.
 
 **A200.** (a) Let u = x²: u² − 10u + 9 = (u − 1)(u − 9) = 0, so x² = 1 or 9, x = ±1 or ±3 [2]. (b) u² + u − 6 = (u + 3)(u − 2) = 0; x² = −3 has no real solution, x² = 2 gives x = ±√2 [2].
 <!-- id: methods12a1-spe-7 -->
 
-Explanation:
+Explanation: Two marks per part: the substitution and factorisation, then the real solutions. In (b), x² = −3 must be rejected; giving x = ±√3 is wrong.
 
 **A201.** x(x + 2)(x + 5) = 120, so x³ + 7x² + 10x − 120 = 0 [1]. Try x = 3: 27 + 63 + 30 − 120 = 0, so (x − 3) is a factor [1]. Dividing: (x − 3)(x² + 10x + 40) = 0; the quadratic has discriminant 100 − 160 < 0 so no further real roots [1]. x = 3, so the dimensions are 3 cm, 5 cm, 8 cm (3 × 5 × 8 = 120) [1].
 <!-- id: methods12a1-spe-8 -->
 
-Explanation:
+Explanation: One mark for the cubic, one for finding x = 3, one for showing the quadratic has no real roots, one for the dimensions. Giving x = 3 without the three dimensions misses the question.
 
 **A202.** A. x = 1, x = −4 or x = 3/2
 <!-- id: methods12a1-spe-9 -->
@@ -1113,47 +1113,47 @@ Explanation: Rearranging, x³ + 3x² − 4 = 0, and x = 1 works, giving (x − 1
 **A219.** x(x² − 9) = x(x − 3)(x + 3) = 0 [1]. x = 0, x = 3 or x = −3 [1].
 <!-- id: methods12a1-spe-26 -->
 
-Explanation:
+Explanation: One mark for factorising fully as x(x − 3)(x + 3), one for all three solutions. Dividing both sides by x loses the solution x = 0, which is the usual way to drop a mark.
 
 **A220.** Try x = 2: 8 + 8 − 10 − 6 = 0, so (x − 2) is a factor [1]. Dividing gives (x − 2)(x² + 4x + 3) [1] = (x − 2)(x + 1)(x + 3), so x = 2, −1 or −3 [1].
 <!-- id: methods12a1-spe-27 -->
 
-Explanation:
+Explanation: One mark for the root x = 2, one for the quotient, one for all three solutions. Sign errors when testing values are common, so substitute carefully.
 
 **A221.** Group: x²(2x − 1) − 4(2x − 1) [1] = (2x − 1)(x² − 4) = (2x − 1)(x − 2)(x + 2) [1]. So x = 1/2, x = 2 or x = −2 [1].
 <!-- id: methods12a1-spe-28 -->
 
-Explanation:
+Explanation: One mark for grouping, one for the full factorisation, one for all three solutions. Grouping −4(2x − 1) with the wrong sign is the usual slip.
 
 **A222.** Let u = x²: 2u² − 11u + 5 = 0 [1]. (2u − 1)(u − 5) = 0, so u = 1/2 or u = 5 [1]. x² = 1/2 gives x = ±√2/2 [1]. x² = 5 gives x = ±√5 [1].
 <!-- id: methods12a1-spe-29 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for u = 1/2 or 5, one each for the two pairs of x-values. Giving x = ±1/√2 is accepted but rationalising to ±√2/2 is neater.
 
 **A223.** Substitute x = −1: −1 + k + 4 − 6 = 0 [1], so k = 3 [1]. Dividing x³ + 3x² − 4x − 6 by (x + 1) gives (x + 1)(x² + 2x − 6) [1]. The quadratic gives x = −1 ± √7, so the solutions are x = −1, −1 + √7 and −1 − √7 [1].
 <!-- id: methods12a1-spe-30 -->
 
-Explanation:
+Explanation: One mark for substituting x = −1, one for k = 3, one for the quotient, one for all three solutions. Forgetting to include x = −1 in the final list is a common oversight.
 
 **A224.** The box has base (12 − 2x) by (12 − 2x) and height x, so x(12 − 2x)² = 128, giving 4x³ − 48x² + 144x − 128 = 0 and x³ − 12x² + 36x − 32 = 0 [1]. Try x = 2: 8 − 48 + 72 − 32 = 0, so (x − 2) is a factor [1]. Dividing: (x − 2)(x² − 10x + 16) = (x − 2)(x − 2)(x − 8), so x = 2 or x = 8 [1]. Since 12 − 2x > 0 requires x < 6, x = 8 is rejected and x = 2 cm [1].
 <!-- id: methods12a1-spe-31 -->
 
-Explanation:
+Explanation: One mark for deriving the cubic, one for finding x = 2, one for the factorisation, one for rejecting x = 8 with a reason. Keeping x = 8 ignores that the base length would be negative.
 
 **A225.** Let u = x² − 3x: u² − 2u − 8 = 0 [1]. (u − 4)(u + 2) = 0, so u = 4 or u = −2 [1]. x² − 3x − 4 = 0 gives (x − 4)(x + 1) = 0, so x = 4 or x = −1 [1]. x² − 3x + 2 = 0 gives (x − 1)(x − 2) = 0, so x = 1 or x = 2 [1].
 <!-- id: methods12a1-spe-32 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for u = 4 or −2, one mark for each quadratic solved. Expanding (x² − 3x)² directly makes the problem much harder.
 
 **A226.** Try x = 1: 1 − 7 + 14 − 8 = 0, so (x − 1) is a factor [1]. Dividing gives (x − 1)(x² − 6x + 8) [1] = (x − 1)(x − 2)(x − 4), so x = 1, 2 or 4 [1].
 <!-- id: methods12a1-spe-33 -->
 
-Explanation:
+Explanation: One mark for x = 1, one for the quotient, one for all three solutions. A quick check that the roots multiply to 8 confirms the answer.
 
 **A227.** Dividing by x² assumes x ≠ 0, so the solution x = 0 is lost [1]. Correctly, x³ − 4x² = x²(x − 4) = 0, so x = 0 or x = 4 [1].
 <!-- id: methods12a1-spe-34 -->
 
-Explanation:
+Explanation: One mark for identifying that dividing by x² loses x = 0, one for x = 0 or 4. Saying the student should have divided by x³ is not a correction.
 
 **A228.** A. x = 1 and x = −1
 <!-- id: methods12a1-spe-35 -->
@@ -1168,12 +1168,12 @@ Explanation: Factorising gives x(x − 5)(x + 3) = 0 with solutions 0, 5 and −
 **A230.** Test x = 3: 27 + 36 − 33 − 30 = 0, so (x − 3) is a factor [1]. x³ + 4x² − 11x − 30 = (x − 3)(x² + 7x + 10) = (x − 3)(x + 2)(x + 5) [1]. Solutions x = 3, x = −2, x = −5 [1].
 <!-- id: methods12a1-spe-37 -->
 
-Explanation:
+Explanation: One mark for x = 3, one for the factorisation, one for all three solutions. Testing only small values like ±1 and ±2 misses the root at 3.
 
 **A231.** x²(x + 2) = 45, so x³ + 2x² − 45 = 0 [1]. 27 + 18 − 45 = 0, so x = 3 is a solution [1]. x³ + 2x² − 45 = (x − 3)(x² + 5x + 15) and the discriminant 25 − 60 < 0, so no other real solutions [1]. The base has side 3 cm [1].
 <!-- id: methods12a1-spe-38 -->
 
-Explanation:
+Explanation: One mark for the cubic, one for verifying x = 3, one for showing no other real solutions, one for 3 cm. Stating x = 3 without checking the quadratic loses the third mark.
 
 **A232.** x = −2, 1, 3
 <!-- id: vce-methods12-sp-c1 -->
@@ -1212,17 +1212,17 @@ Explanation: For 0 < x < 1, a smaller index gives a larger value. For x = 0.25: 
 **A238.** Asymptotes: x = 1 and y = 2 [1]. y-intercept: 3/(−1) + 2 = −1, so (0, −1) [1]. x-intercept: 3/(x − 1) = −2, so x − 1 = −3/2 and x = −1/2, so (−1/2, 0) [1]. Domain R \ {1}, range R \ {2} [1].
 <!-- id: methods12a1-pwr-6 -->
 
-Explanation:
+Explanation: One mark for both asymptotes, one each for the intercepts, one for domain and range. Writing the vertical asymptote as x = −1 flips the sign of the translation.
 
 **A239.** 4/x = x + 3, so 4 = x² + 3x (x ≠ 0) and x² + 3x − 4 = 0 [1]. (x + 4)(x − 1) = 0, so x = 1 or x = −4 [1]. Points: (1, 4) and (−4, −1) [1]. Check: −4 + 3 = −1 = 4/(−4).
 <!-- id: methods12a1-pwr-7 -->
 
-Explanation:
+Explanation: One mark for forming the quadratic, one for the x-values, one for both points. Forgetting that x ≠ 0 does not matter here, but multiplying through incorrectly does.
 
 **A240.** (1, 2): a(1)^n = 2, so a = 2 [1]. (2, 16): 2(2^n) = 16, so 2^n = 8 and n = 3 [1]. y = 2x³; f(−x) = −2x³ = −f(x), so it is an odd function [1].
 <!-- id: methods12a1-pwr-8 -->
 
-Explanation:
+Explanation: One mark for a = 2, one for n = 3, one for odd with the f(−x) reasoning. Saying odd because n is odd is fine if the test is shown.
 
 **A241.** A. R \ {−4}
 <!-- id: methods12a1-pwr-9 -->
@@ -1312,52 +1312,52 @@ Explanation: Substituting gives 4 = a/(−3), so a = −12. Using a = 12 ignores
 **A258.** Asymptotes: x = −1 and y = 4 [1]. Domain: R \ {−1} [1]. Range: R \ {4} [1].
 <!-- id: methods12a1-pwr-26 -->
 
-Explanation:
+Explanation: One mark for both asymptotes, one each for domain and range. The negative numerator reflects the graph but does not change the asymptotes.
 
 **A259.** Form: y = a/(x − 1) + 3 [1]. Substitute (3, 5): 5 = a/2 + 3 [1]. So a = 4 and y = 4/(x − 1) + 3 [1].
 <!-- id: methods12a1-pwr-27 -->
 
-Explanation:
+Explanation: One mark for the form with the given asymptotes, one for substituting (3, 5), one for a = 4. Using (x + 1) in the denominator flips the vertical asymptote.
 
 **A260.** f(−x) = (−x)⁻³ = −x⁻³ = −f(x), so the function is odd [1]. Domain: R \ {0} [1].
 <!-- id: methods12a1-pwr-28 -->
 
-Explanation:
+Explanation: One mark for showing f(−x) = −f(x), one for the domain R \ {0}. Showing one numerical example is not a proof that it is odd.
 
 **A261.** 2x + 5 = 2(x + 1) + 3, so y = 3/(x + 1) + 2 [1]. Asymptotes: x = −1 and y = 2 [1]. y-intercept: when x = 0, y = 5, so (0, 5) [1].
 <!-- id: methods12a1-pwr-29 -->
 
-Explanation:
+Explanation: One mark for rewriting as 3/(x + 1) + 2, one for the asymptotes, one for (0, 5). Long division errors usually show up as the wrong numerator.
 
 **A262.** 16^(3/4) = (⁴√16)³ = 2³ = 8 [1]. 125^(−2/3) = 1/(∛125)² = 1/5² = 1/25 [1].
 <!-- id: methods12a1-pwr-30 -->
 
-Explanation:
+Explanation: One mark per value. Fractional indices mean root then power; reading 125^(−2/3) as −25 ignores that the negative index means a reciprocal.
 
 **A263.** Dilation by a factor of 2 from the x-axis (y = 2/x) [1]. Reflection in the x-axis (y = −2/x) [1]. Translation 3 units to the left and 1 unit up [1].
 <!-- id: methods12a1-pwr-31 -->
 
-Explanation:
+Explanation: One mark for the dilation, one for the reflection, one for the translation with correct directions. Translating right because of +3 is the classic sign error.
 
 **A264.** 6 = k/4, so k = 24 [1]. With 8 pumps, T = 24/8 = 3 hours [1]. 24/n = 2, so n = 12 pumps [1].
 <!-- id: methods12a1-pwr-32 -->
 
-Explanation:
+Explanation: One mark each for k = 24, 3 hours, and 12 pumps. Treating it as direct proportion (more pumps, more time) gives impossible answers.
 
 **A265.** Raise both sides of x^(3/2) = 27 to the power 2/3 [1]. x = 27^(2/3) = 9 [1]. x^(−1/3) = 1/2 gives x^(1/3) = 2 [1]. So x = 8 [1].
 <!-- id: methods12a1-pwr-33 -->
 
-Explanation:
+Explanation: One mark for the method and one for the answer in each equation. Raising to the power 3/2 instead of 2/3 is the usual slip.
 
 **A266.** x⁻² = x⁻⁴ gives x⁴ = x², so x²(x² − 1) = 0 and x = ±1 (x ≠ 0) [1]. Points: (1, 1) and (−1, 1) [1]. For |x| > 1, x⁻² > x⁻⁴ (e.g. x = 2: 1/4 > 1/16), so y = x⁻² is higher [1].
 <!-- id: methods12a1-pwr-34 -->
 
-Explanation:
+Explanation: One mark for solving x⁴ = x², one for both points, one for y = x⁻² being higher with a reason. Including x = 0 as a solution ignores the domain.
 
 **A267.** Swap x and y: x = 1/(y − 2) + 3 [1]. Rearrange: y − 2 = 1/(x − 3), so f⁻¹(x) = 1/(x − 3) + 2 [1]. Domain R \ {3}, range R \ {2} [1].
 <!-- id: methods12a1-pwr-35 -->
 
-Explanation:
+Explanation: One mark for swapping x and y, one for the inverse rule, one for domain and range. The inverse's domain is the original range, so R \ {3}.
 
 **A268.** D. −1
 <!-- id: methods12a1-pwr-36 -->
@@ -1372,12 +1372,12 @@ Explanation: The cube root function has domain R and range R, and scaling by −
 **A270.** Asymptotes x = 3 and y = 2 [1]. Domain R \ {3} [1]. Range (−∞, 2) [1]. Solving 1/(x − 3)² = 2 gives (x − 3)² = 1/2, so x = 3 ± √2/2 [1].
 <!-- id: methods12a1-pwr-38 -->
 
-Explanation:
+Explanation: One mark each for asymptotes, domain, range and the x-intercepts. Giving the range as R \ {2} ignores that the squared term keeps f below 2.
 
 **A271.** 2 = k/9 so k = 18 [1]. y = 18/36 = 1/2 when x = −6 [1]. f(−x) = 18/(−x)² = f(x), so the function is even and symmetrical about the y-axis [1].
 <!-- id: methods12a1-pwr-39 -->
 
-Explanation:
+Explanation: One mark for k = 18, one for y = 1/2, one for f(−x) = f(x) showing symmetry. Getting a negative y at x = −6 forgets that the square removes the sign.
 
 **A272.** D. x = 1, y = 3; x-intercept at x = 1/3
 <!-- id: vce-methods12-ph-c1 -->
@@ -1414,17 +1414,17 @@ Explanation: √(4 − x) ≥ 0, so −√(4 − x) ≤ 0 and y ≤ 1. The range
 **A278.** Dilation by factor 2 from the x-axis, reflection in the x-axis, translation 1 unit left and 5 units up [1]. Vertex (−1, 5) [1]. y-intercept: −2(1) + 5 = 3, so (0, 3) [1].
 <!-- id: methods12a1-trf-6 -->
 
-Explanation:
+Explanation: One mark for the transformations in a valid order, one for the vertex, one for the y-intercept. Translating right because of (x + 1) is the common sign error.
 
 **A279.** Each point (x, y) maps to (x + 1, −y + 2) [1]. (−3, 4) → (−2, −2) [1]; (0, 0) → (1, 2); (2, −1) → (3, 3) [1].
 <!-- id: methods12a1-trf-7 -->
 
-Explanation:
+Explanation: One mark for the mapping rule (x + 1, −y + 2), one for the first point, one for the other two. Applying the reflection after the translation of 2 gives −(y + 2), which is wrong.
 
 **A280.** (a) Dilation gives y = 2(x³ − x) [1]; reflection in the y-axis replaces x with −x: y = 2(−x³ + x) = −2x³ + 2x [1]. (b) (x, y) → (−x, 2y), so (2, 6) → (−2, 12) [1]. Check: −2(−8) + 2(−2) = 16 − 4 = 12 [1].
 <!-- id: methods12a1-trf-8 -->
 
-Explanation:
+Explanation: One mark per transformation step in the equation, one for the image point, one for checking it. Reflecting in the x-axis instead of the y-axis is the classic mix-up.
 
 **A281.** B. y = (x + 5)²
 <!-- id: methods12a1-trf-9 -->
@@ -1519,52 +1519,52 @@ Explanation: Replace x with −x: (−x)³ + (−x)² = −x³ + x². Only the o
 **A299.** y = (x − 2)² − 3 [1]. Translation 2 units right and 3 units down, so the vertex is (2, −3) [1].
 <!-- id: methods12a1-trf-27 -->
 
-Explanation:
+Explanation: One mark for (x − 2)² − 3, one for the translation and vertex. Describing the translation as 2 units left reverses the sign.
 
 **A300.** Equation y = 2/(x + 1) − 3 [1]. Asymptotes x = −1 and y = −3 [1]. y-intercept 2 − 3 = −1, so (0, −1); x-intercept 2/(x + 1) = 3 gives x = −1/3, so (−1/3, 0) [1].
 <!-- id: methods12a1-trf-28 -->
 
-Explanation:
+Explanation: One mark for the equation, one for the asymptotes, one for both intercepts. Applying the dilation to the translated graph (giving −6) changes the result, so order matters.
 
 **A301.** x/2 = 4 gives x = 8 [1]. y = 3(−6) + 1 = −17, so the image point is (8, −17) [1].
 <!-- id: methods12a1-trf-29 -->
 
-Explanation:
+Explanation: One mark for the x-coordinate 8 (dilation by 2 from the y-axis), one for the y-coordinate −17. Halving the x-coordinate to 2 reverses the effect of x/2.
 
 **A302.** Translation: y = (x + 2)²; dilation: y = 3(x + 2)²; reflection: y = −3(x + 2)² [1]. Vertex (−2, 0) [1]. y-intercept: −3(2)² = −12, so (0, −12) [1].
 <!-- id: methods12a1-trf-30 -->
 
-Explanation:
+Explanation: One mark for the equation after each step in order, one for the vertex, one for the y-intercept. Applying the reflection before the dilation gives the same rule here, but the order should still be shown.
 
 **A303.** g(x) = −√(x/4) + 3 [1]. Domain [0, ∞) [1]. Range (−∞, 3] [1]. x-intercept: √(x/4) = 3, x/4 = 9, so x = 36 [1].
 <!-- id: methods12a1-trf-31 -->
 
-Explanation:
+Explanation: One mark each for the rule, domain, range and x-intercept. Writing √(4x) for a dilation from the y-axis by factor 4 is the classic error; it should be √(x/4).
 
 **A304.** Reflection in the x-axis, translation 3 units left and 6 units up [1]. Vertex (−3, 6) [1]. (x + 3)² = 6 gives x = −3 ± √6 [1].
 <!-- id: methods12a1-trf-32 -->
 
-Explanation:
+Explanation: One mark for the transformations, one for the vertex, one for both x-intercepts. Forgetting the ± when taking the square root gives only one intercept.
 
 **A305.** Replace x with x − 4 and subtract 1: y = 3(x − 4) − 2 − 1 [1]. y = 3x − 15 [1].
 <!-- id: methods12a1-trf-33 -->
 
-Explanation:
+Explanation: One mark for replacing x with x − 4 and subtracting 1, one for y = 3x − 15. Replacing x with x + 4 moves the line left instead of right.
 
 **A306.** y = a(x + 1)² + 3 [1]. At x = 1: 4a + 3 = −5, so a = −2 and y = −2(x + 1)² + 3 [1]. Dilation by factor 2 from the x-axis, reflection in the x-axis, translation 1 unit left and 3 units up [1].
 <!-- id: methods12a1-trf-34 -->
 
-Explanation:
+Explanation: One mark for the turning point form, one for a = −2, one for the transformations. Forgetting the reflection when a is negative is the common omission.
 
 **A307.** (a) y = 4(x + 1)² − 1 [1]. (b) Dilation by factor 4 from the x-axis, translation 1 unit left and 1 unit down [1]. (c) 4(x + 1)² = 1 gives (x + 1)² = 1/4 [1], so x = −1/2 and x = −3/2 [1].
 <!-- id: methods12a1-trf-35 -->
 
-Explanation:
+Explanation: One mark for 4(x + 1)² − 1, one for the transformations, one for setting up the intercept equation, one for both x-values. Completing the square without factoring out the 4 first leads to errors.
 
 **A308.** Each point (x, y) maps to (x − 1, 2y). x-intercepts (−2, 0) and (4, 0) [1]. Turning point (1, 18) [1]. It is still a maximum since the dilation factor is positive [1].
 <!-- id: methods12a1-trf-36 -->
 
-Explanation:
+Explanation: One mark for the intercepts, one for the turning point, one for keeping it a maximum. The mapping is (x − 1, 2y); adding 1 to x shifts the wrong way.
 
 **A309.** B. (5, −1)
 <!-- id: methods12a1-trf-37 -->
@@ -1579,7 +1579,7 @@ Explanation: The x-value shifts 2 units left to −1, and the y-value becomes �
 **A311.** Dilation from the y-axis replaces x with x/2, giving y = 4/x² [1]. Reflection and translation give y = −4/(x − 1)² + 4 [1]. Asymptotes x = 1 and y = 4 [1]. Range (−∞, 4) [1].
 <!-- id: methods12a1-trf-39 -->
 
-Explanation:
+Explanation: One mark for the dilation giving 4/x², one for the final rule, one each for the asymptotes and range. Writing 1/(2x)² for a dilation from the y-axis by factor 2 is the common error.
 
 **A312.** D. y = ((x + 3)/2)²
 <!-- id: vce-methods12-tg-c1 -->
@@ -1616,17 +1616,17 @@ Explanation: f has horizontal asymptote y = 3. Reflecting in y = x swaps x and y
 **A318.** Domain of f: x + 3 ≥ 0, so [−3, ∞); range [−1, ∞) [1]. Swap: x = √(y + 3) − 1, so √(y + 3) = x + 1 and y = (x + 1)² − 3 [1]. f⁻¹(x) = (x + 1)² − 3 [1], with domain equal to the range of f, [−1, ∞) [1].
 <!-- id: methods12a1-inv-6 -->
 
-Explanation:
+Explanation: One mark for the domain and range of f, one for swapping and rearranging, one for the inverse rule, one for its domain. Giving f⁻¹ the domain R ignores that it must equal the range of f.
 
 **A319.** (a) f(x) = (x − 2)² − 3 has its turning point at x = 2, so the largest such domain is [2, ∞) [1]. (b) x = (y − 2)² − 3, so y − 2 = √(x + 3) (positive root since y ≥ 2) [1]; f⁻¹(x) = 2 + √(x + 3) [1]; domain [−3, ∞) [1]. Check: f(5) = 6 and f⁻¹(6) = 2 + 3 = 5.
 <!-- id: methods12a1-inv-7 -->
 
-Explanation:
+Explanation: One mark for [2, ∞), one for choosing the positive root, one for the rule, one for its domain. Choosing the negative root gives the inverse of the other branch.
 
 **A320.** f(f(x)) = ((x + 3)/(x − 1) + 3) / ((x + 3)/(x − 1) − 1) [1]. Numerator: (x + 3 + 3x − 3)/(x − 1) = 4x/(x − 1); denominator: (x + 3 − x + 1)/(x − 1) = 4/(x − 1) [1]. So f(f(x)) = 4x/4 = x, hence f = f⁻¹ [1].
 <!-- id: methods12a1-inv-8 -->
 
-Explanation:
+Explanation: One mark for setting up f(f(x)), one for simplifying numerator and denominator, one for getting x. Showing f(x) = f⁻¹(x) by finding the inverse is also accepted if fully worked.
 
 **A321.** B. 4
 <!-- id: methods12a1-inv-9 -->
@@ -1711,62 +1711,62 @@ Explanation: Swapping gives x = √y, so y = x², and the domain of f⁻¹ is th
 **A337.** Swap and solve: x = 5 − 2y, so y = (5 − x)/2, giving f⁻¹(x) = (5 − x)/2 [1]. Domain of f⁻¹ is R [1]. Range of f⁻¹ is R [1].
 <!-- id: methods12a1-inv-25 -->
 
-Explanation:
+Explanation: One mark for the inverse rule, one each for its domain and range. Writing f⁻¹(x) = 1/(5 − 2x) confuses an inverse function with a reciprocal.
 
 **A338.** Swap: x = 2/(y + 1) − 3, so x + 3 = 2/(y + 1) [1]. Then y + 1 = 2/(x + 3), so f⁻¹(x) = 2/(x + 3) − 1 [1]. Domain of f⁻¹ = range of f = R \ {−3} [1]. Range of f⁻¹ = domain of f = R \ {−1} [1].
 <!-- id: methods12a1-inv-26 -->
 
-Explanation:
+Explanation: One mark each for swapping and isolating, the rule, the domain and the range. Mixing up which asymptote becomes the domain restriction is a common slip.
 
 **A339.** g(h(x)) = 3 × (x + 7)/3 − 7 = x + 7 − 7 = x [1]. h(g(x)) = (3x − 7 + 7)/3 = x, so h = g⁻¹ [1].
 <!-- id: methods12a1-inv-27 -->
 
-Explanation:
+Explanation: One mark for g(h(x)) = x, one for h(g(x)) = x. Showing only one composition is not enough to prove they are inverses.
 
 **A340.** Swap: x = (y + 1)² − 5, so (y + 1)² = x + 5 [1]. Since y ≤ −1, y + 1 = −√(x + 5), so f⁻¹(x) = −1 − √(x + 5) [1]. Domain of f⁻¹ = range of f = [−5, ∞) [1]. Range of f⁻¹ = domain of f = (−∞, −1] [1].
 <!-- id: methods12a1-inv-28 -->
 
-Explanation:
+Explanation: One mark for the rearranging step, one for choosing the negative root because y ≤ −1, one for the domain, one for the range. Taking the positive root gives the wrong branch.
 
 **A341.** Swap: x = √(2y + 3), so x² = 2y + 3 and f⁻¹(x) = (x² − 3)/2 [1]. Domain of f⁻¹ = range of f = [0, ∞) [1]. Intersection lies on y = x: √(2x + 3) = x, so 2x + 3 = x², i.e. (x − 3)(x + 1) = 0 [1]. x = −1 is rejected since √1 ≠ −1, so the point is (3, 3) [1].
 <!-- id: methods12a1-inv-29 -->
 
-Explanation:
+Explanation: One mark each for the inverse rule, its domain, the equation f(x) = x, and the point (3, 3) with x = −1 rejected. Keeping x = −1 ignores that the square root cannot be negative.
 
 **A342.** Swap: x = (3y + 1)/(y − 2), so xy − 2x = 3y + 1 [1]. Then y(x − 3) = 2x + 1, so f⁻¹(x) = (2x + 1)/(x − 3) [1]. Domain of f⁻¹ = range of f = R \ {3} [1]. Range of f⁻¹ = domain of f = R \ {2} [1].
 <!-- id: methods12a1-inv-30 -->
 
-Explanation:
+Explanation: One mark for swapping and cross-multiplying, one for the rule, one each for the domain and range. Collecting y terms on one side is the step where most sign errors occur.
 
 **A343.** A horizontal line such as y = 0 cuts the graph at two points [1], so f is not one-to-one, e.g. f(−2) = f(2) = 0 [1]. Restricting the domain to x ≥ 0 (or x ≤ 0) makes f one-to-one, so an inverse exists [1].
 <!-- id: methods12a1-inv-31 -->
 
-Explanation:
+Explanation: One mark for a horizontal line cutting twice, one for showing two inputs give the same output, one for a valid restricted domain. Using the vertical line test checks for a function, not for one-to-one.
 
 **A344.** Swap: x = 2ʸ + 1, so 2ʸ = x − 1 and f⁻¹(x) = log₂(x − 1) [1]. Domain of f⁻¹ = range of f = (1, ∞) [1]. Range of f⁻¹ = domain of f = R [1].
 <!-- id: methods12a1-inv-32 -->
 
-Explanation:
+Explanation: One mark each for the rule, the domain (1, ∞) and the range R. Writing log₂(x) − 1 instead of log₂(x − 1) applies the inverse steps in the wrong order.
 
 **A345.** Swap: x = (y − 1)³ + 2, so (y − 1)³ = x − 2 [1]. f⁻¹(x) = 1 + ∛(x − 2) [1]. f⁻¹(10) = 1 + ∛8 = 3 [1].
 <!-- id: methods12a1-inv-33 -->
 
-Explanation:
+Explanation: One mark for isolating the cube, one for the rule, one for f⁻¹(10) = 3. Computing f(10) instead of f⁻¹(10) answers a different question.
 
 **A346.** For x ≤ 3, |x − 3| = 3 − x, so f(x) = 4 − x [1]. Swap: x = 4 − y, so f⁻¹(x) = 4 − x [1]. Domain of f⁻¹ = range of f = [1, ∞) [1]. Range of f⁻¹ = domain of f = (−∞, 3] [1].
 <!-- id: methods12a1-inv-34 -->
 
-Explanation:
+Explanation: One mark for simplifying to 4 − x on x ≤ 3, one for the inverse rule, one each for its domain and range. Keeping the absolute value makes the algebra harder and invites sign errors.
 
 **A347.** Make C the subject: F − 32 = 1.8C [1], so C = (F − 32)/1.8 [1]. When F = 86, C = 54/1.8 = 30°C [1].
 <!-- id: methods12a1-inv-35 -->
 
-Explanation:
+Explanation: One mark for subtracting 32, one for dividing by 1.8, one for 30 °C. Dividing before subtracting gives the wrong rule.
 
 **A348.** Swap: x = −√(4 − y), so x² = 4 − y [1]. f⁻¹(x) = 4 − x² [1]. Domain of f⁻¹ = range of f = (−∞, 0] [1]. Range of f⁻¹ = domain of f = (−∞, 4] [1].
 <!-- id: methods12a1-inv-36 -->
 
-Explanation:
+Explanation: One mark for squaring after swapping, one for the rule, one each for the domain (−∞, 0] and range. Giving the domain as R forgets that f only outputs non-positive values.
 
 **A349.** D. f⁻¹(x) = (3x − 1)/2
 <!-- id: methods12a1-inv-37 -->
@@ -1781,7 +1781,7 @@ Explanation: Solving x² + 2 = 11 gives x² = 9, and the domain restriction mean
 **A351.** f(x) = (x + 2)² − 4 so f⁻¹(x) = √(x + 4) − 2 [1]. Domain of f⁻¹ is [−4, ∞) (the range of f) [1]. Solve f(x) = x: x² + 3x = 0 so x = 0 or x = −3 [1]. x = −3 is outside the domain, so the intersection is (0, 0) [1].
 <!-- id: methods12a1-inv-39 -->
 
-Explanation:
+Explanation: One mark for the inverse rule, one for its domain, one for solving f(x) = x, one for (0, 0) after rejecting x = −3. Keeping (−3, −3) ignores that −3 is outside the domain of f.
 
 **A352.** A. f⁻¹(x) = 1 + √(x − 2), for x ≥ 2
 <!-- id: vce-methods12-if-c1 -->
@@ -1820,17 +1820,17 @@ Explanation: Multiply top and bottom by (√5 + 1): 6(√5 + 1)/(5 − 1) = 6(�
 **A358.** Write both sides with base 3: 3^(2x) = 3^(3(x − 1)) = 3^(3x − 3); equate indices: 2x = 3x − 3; x = 3 (check: 9³ = 729 = 27²).
 <!-- id: methods12a2-idx-6 -->
 
-Explanation:
+Explanation: One mark for writing both sides as powers of 3, one for equating indices, one for x = 3. Equating 2x and x − 1 without converting the bases is the classic error.
 
 **A359.** (a^(1/2) b⁻¹)⁴ = a²b⁻⁴; (a^(3/2) b²)⁻² = a⁻³b⁻⁴; product = a^(2 − 3) b^(−4 − 4) = a⁻¹b⁻⁸ = 1/(a b⁸).
 <!-- id: methods12a2-idx-7 -->
 
-Explanation:
+Explanation: One mark per bracket expanded correctly, one for the final answer with positive indices. Leaving negative indices in the answer loses the last mark.
 
 **A360.** Common denominator: [(2 − √3) + (2 + √3)] / [(2 + √3)(2 − √3)]; numerator = 4; denominator = 4 − 3 = 1; so the sum = 4/1 = 4.
 <!-- id: methods12a2-idx-8 -->
 
-Explanation:
+Explanation: One mark for the common denominator, one for the numerator 4, one for the denominator 1. Rationalising each fraction separately also works if each step is shown.
 
 **A361.** B. a¹²
 <!-- id: methods12a2-idx-9 -->
@@ -1920,57 +1920,57 @@ Explanation: 2⁻³ = 1/8 and 4² = 16, so the product is 2. Reading 2⁻³ as �
 **A378.** (3x²y⁻¹)² = 9x⁴y⁻² [1]; (x⁻³y)³ = x⁻⁹y³ [1]; product = 9x⁻⁵y = 9y/x⁵ [1].
 <!-- id: methods12a2-idx-26 -->
 
-Explanation:
+Explanation: One mark per bracket expanded, one for 9y/x⁵. Forgetting to square the 3 (writing 3 instead of 9) is the usual slip.
 
 **A379.** 27^(2/3) = (∛27)² = 9 [1]; 16^(−1/2) = 1/4, so the result is 9 − 1/4 = 35/4 [1].
 <!-- id: methods12a2-idx-27 -->
 
-Explanation:
+Explanation: One mark for 27^(2/3) = 9, one for 35/4. Treating 16^(−1/2) as −4 ignores that a negative index gives a reciprocal.
 
 **A380.** Let u = 2ˣ so u² − 5u + 4 = 0 [1]; (u − 1)(u − 4) = 0 so u = 1 or u = 4 [1]; 2ˣ = 1 gives x = 0 [1]; 2ˣ = 4 gives x = 2 [1].
 <!-- id: methods12a2-idx-28 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for u = 1 or 4, one for each x-value. Forgetting that 2^(2x) = (2ˣ)² stops the substitution from working.
 
 **A381.** (√2)⁵ = 2^(5/2) [1]; 2^(5/2) ÷ 2^(−1/2) = 2^(5/2 + 1/2) = 2³ = 8 [1].
 <!-- id: methods12a2-idx-29 -->
 
-Explanation:
+Explanation: One mark for writing (√2)⁵ as 2^(5/2), one for 8. Subtracting indices as 5/2 − 1/2 forgets that dividing by a negative power adds.
 
 **A382.** Multiply top and bottom by (3 + √5) [1]; denominator = 9 − 5 = 4 [1]; 10(3 + √5)/4 = (15 + 5√5)/2 [1].
 <!-- id: methods12a2-idx-30 -->
 
-Explanation:
+Explanation: One mark for multiplying by the conjugate, one for denominator 4, one for (15 + 5√5)/2. Leaving the answer as 10(3 + √5)/4 is not in simplest form.
 
 **A383.** √18 = 3√2, √50 = 5√2, √8 = 2√2 [1]; 3√2 + 5√2 − 2√2 = 6√2 [1].
 <!-- id: methods12a2-idx-31 -->
 
-Explanation:
+Explanation: One mark for simplifying each surd (3√2, 5√2, 2√2), one for 6√2. Adding the numbers under the root to get √60 is not allowed and earns no marks.
 
 **A384.** (√7 + 2)² = 11 + 4√7 and (√7 − 2)² = 11 − 4√7 [1]; difference = 8√7 [1].
 <!-- id: methods12a2-idx-32 -->
 
-Explanation:
+Explanation: One mark for expanding both squares, one for the difference. Forgetting the middle term 4√7 when expanding is the classic error.
 
 **A385.** 4ˣ = (2ˣ)² = a² [1]; 2^(x+1) = 2 × 2ˣ = 2a, so the expression is a² + 2a [1].
 <!-- id: methods12a2-idx-33 -->
 
-Explanation:
+Explanation: One mark for 4ˣ = (2ˣ)² = a², one for 2^(x+1) = 2 × 2ˣ = 2a. Writing 4ˣ = 2a confuses squaring the base with doubling the power.
 
 **A386.** 1/81 = 3⁻⁴ [1]; x + 1 = −4 so x = −5 [1].
 <!-- id: methods12a2-idx-34 -->
 
-Explanation:
+Explanation: One mark for writing 1/81 as 3⁻⁴, one for solving x + 1 = −4 to get x = −5. Writing 1/81 as 3⁴ drops the negative sign and gives x = 3.
 
 **A387.** (8a³)^(2/3) = 8^(2/3) a² = 4a² [1]; (a^(1/2))² = a [1]; 4a² ÷ a = 4a [1].
 <!-- id: methods12a2-idx-35 -->
 
-Explanation:
+Explanation: One mark for 4a², one for a, one for 4a. Computing 8^(2/3) as 16/3 multiplies instead of taking the cube root first.
 
 **A388.** Multiply top and bottom by (2 + √3) [1]; denominator = 4 − 3 = 1 [1]; numerator (2 + √3)² = 7 + 4√3, so a = 7, b = 4 [1].
 <!-- id: methods12a2-idx-36 -->
 
-Explanation:
+Explanation: One mark for the conjugate, one for denominator 1, one for a = 7 and b = 4. Expanding (2 + √3)² as 4 + 3 forgets the middle term.
 
 **A389.** B. 3^(−x − 2)
 <!-- id: methods12a2-idx-37 -->
@@ -1985,7 +1985,7 @@ Explanation: Multiplying top and bottom by √6 gives 4√6/6 = 2√6/3. Forgett
 **A391.** Multiply top and bottom by (√5 + √2) [1]. Numerator (√5 + √2)² = 5 + 2√10 + 2 = 7 + 2√10 [1]. Denominator 5 − 2 = 3 [1].
 <!-- id: methods12a2-idx-39 -->
 
-Explanation:
+Explanation: One mark for multiplying by the conjugate, one for the numerator, one for the denominator. In a "show that", every step must be written; jumping to the result earns little.
 
 **A392.** D. ab
 <!-- id: vce-methods12-il-c1 -->
@@ -2022,17 +2022,17 @@ Explanation: 2^x > 0 for all x, so −2^x < 0 and f(x) < 5. f takes every value 
 **A398.** (a) y = −8; (b) f(0) = 2 − 8 = −6, so (0, −6); (c) 2^(x + 1) = 8 = 2³, so x + 1 = 3 and x = 2, giving (2, 0); (d) range (−8, ∞).
 <!-- id: methods12a2-expg-6 -->
 
-Explanation:
+Explanation: One mark per part. The x-intercept needs 8 written as 2³ before equating indices; giving the range as [−8, ∞) wrongly includes the asymptote value.
 
 **A399.** Translate 1 unit right, reflect in the x-axis, translate 3 units up; asymptote y = 3; y-intercept: −2⁻¹ + 3 = 5/2, i.e. (0, 2.5).
 <!-- id: methods12a2-expg-7 -->
 
-Explanation:
+Explanation: One mark for the transformations in order, one for the asymptote, one for the y-intercept. Translating left because of (x − 1) is the usual sign error.
 
 **A400.** Asymptote gives c = −2; at x = 0: a + c = 1 so a = 3; rule y = 3 × 2^x − 2; at x = 2: y = 3 × 4 − 2 = 10.
 <!-- id: methods12a2-expg-8 -->
 
-Explanation:
+Explanation: One mark for c = −2 from the asymptote, one for a = 3, one for y = 10. Taking c = 1 from the y-intercept confuses the two features.
 
 **A401.** A. (−1, 1/5)
 <!-- id: methods12a2-expg-9 -->
@@ -2132,62 +2132,62 @@ Explanation: Reflection in the x-axis negates the whole output: y = −(2^x − 
 **A420.** Horizontal asymptote y = 2 [1]; y-intercept: 4 × 1 + 2 = 6, so (0, 6) [1].
 <!-- id: methods12a2-expg-28 -->
 
-Explanation:
+Explanation: One mark for y = 2, one for (0, 6). Giving the y-intercept as 4 forgets to add the vertical translation.
 
 **A421.** Set y = 0: 5 × 2^x = 20, so 2^x = 4 [1]; 2^x = 2², so x = 2 and the intercept is (2, 0) [1].
 <!-- id: methods12a2-expg-29 -->
 
-Explanation:
+Explanation: One mark for 2^x = 4, one for (2, 0). Dividing 20 by 5 is needed before taking the log or matching powers.
 
 **A422.** Substitute: 9a = 18 [1]; a = 2 [1]; y = 2 × 3⁻¹ = 2/3 [1].
 <!-- id: methods12a2-expg-30 -->
 
-Explanation:
+Explanation: One mark for 9a = 18, one for a = 2, one for 2/3. Using 3² as 6 is a common arithmetic slip.
 
 **A423.** b³ = 64, so b = 4 [1]; b > 1 so the function is increasing [1]; y = 4⁻² = 1/16 [1].
 <!-- id: methods12a2-expg-31 -->
 
-Explanation:
+Explanation: One mark for b = 4, one for increasing with a reason, one for 1/16. Saying decreasing because the base is positive misreads the rule.
 
 **A424.** They share the y-intercept (0, 1) (or the horizontal asymptote y = 0) [1]; (1/2)^x = 2^(−x), so one is the reflection of the other in the y-axis [1].
 <!-- id: methods12a2-expg-32 -->
 
-Explanation:
+Explanation: One mark for a shared feature, one for the reflection in the y-axis. Saying reflection in the x-axis is wrong, since both graphs stay above the axis.
 
 **A425.** (a) y = 2 [1]; (b) f(0) = 3⁻¹ + 2 = 7/3, so (0, 7/3) [1]; (c) 3^(x − 1) > 0 so f(x) > 2 for all x and never equals 0 [1]; (d) range (2, ∞) [1].
 <!-- id: methods12a2-expg-33 -->
 
-Explanation:
+Explanation: One mark per part. Part (c) needs the reason that 3^(x − 1) is always positive; saying "it never touches" without a reason earns nothing.
 
 **A426.** Translate 1 unit to the left [1]; dilate by factor 2 from the x-axis [1]; translate 5 units down [1]; asymptote y = −5 [1].
 <!-- id: methods12a2-expg-34 -->
 
-Explanation:
+Explanation: One mark per transformation, one for the asymptote y = −5. Translating right because of (x + 1) is the classic slip.
 
 **A427.** a + c = 4 and 8a + c = 25 [1]; subtracting: 7a = 21, so a = 3 and c = 1 [1]; rule y = 3 × 2^x + 1 [1].
 <!-- id: methods12a2-expg-35 -->
 
-Explanation:
+Explanation: One mark for both equations, one for a = 3 and c = 1, one for the rule. Using 2³ = 6 by mistake throws off the system.
 
 **A428.** Equate: 2^x + 1 = 3 × 2^x − 7, so 2 × 2^x = 8 [1]; 2^x = 4, so x = 2 [1]; y = 4 + 1 = 5, so the point is (2, 5) [1].
 <!-- id: methods12a2-expg-36 -->
 
-Explanation:
+Explanation: One mark for collecting 2^x terms, one for x = 2, one for (2, 5). Forgetting to find y leaves the point incomplete.
 
 **A429.** P(0) = 200 [1]; P(2) = 200 × 2.25 = 450 [1]; horizontal asymptote P = 0 [1].
 <!-- id: methods12a2-expg-37 -->
 
-Explanation:
+Explanation: One mark each for P(0) = 200, P(2) = 450 and the asymptote P = 0. Computing 1.5² as 3 instead of 2.25 is the usual arithmetic slip in this question.
 
 **A430.** (a) f(0) = 6 − 1 = 5, so (0, 5) [1]; (b) as x → ∞, 2^(−x) → 0, so y = 6 [1]; (c) 2^(−x) > 0 so f(x) < 6; range (−∞, 6) [1].
 <!-- id: methods12a2-expg-38 -->
 
-Explanation:
+Explanation: One mark per part. The asymptote comes from 2^(−x) → 0 as x → ∞; giving y = 0 ignores the 6.
 
 **A431.** Equation y = 3^(−x) − 4 [1]; asymptote y = −4 [1]; y-intercept: 1 − 4 = −3, so (0, −3) [1].
 <!-- id: methods12a2-expg-39 -->
 
-Explanation:
+Explanation: One mark for 3^(−x) − 4, one for the asymptote, one for the y-intercept. Writing −3^x − 4 reflects in the x-axis instead.
 
 **A432.** A. y = −4; x = 3; y = −3.5
 <!-- id: vce-methods12-eg-c1 -->
@@ -2224,17 +2224,17 @@ Explanation: Swap x and y: x = 2^y + 1, so 2^y = x − 1 and y = log₂(x − 1)
 **A438.** Combine: log₂[x(x − 2)] = 3 so x(x − 2) = 8; x² − 2x − 8 = 0, (x − 4)(x + 2) = 0; x = 4 or −2; reject x = −2 as log₂ x is undefined; x = 4.
 <!-- id: methods12a2-log-6 -->
 
-Explanation:
+Explanation: One mark for combining the logs, one for solving the quadratic, one for rejecting x = −2. Keeping x = −2 ignores that log₂ x needs x > 0.
 
 **A439.** (a) log₄ 32 = log₂ 32 / log₂ 4 = 5/2; (b) log₅ 9 = log₃ 9 / log₃ 5, so the product = log₃ 9 = 2.
 <!-- id: methods12a2-log-7 -->
 
-Explanation:
+Explanation: One mark for 5/2 in (a), two for the change of base and simplification giving 2 in (b). Multiplying the arguments (log 45) uses a law that does not exist.
 
 **A440.** Need x − 3 > 0, so domain x > 3 (i.e. (3, ∞)); vertical asymptote x = 3; f(x) = 0: log₂(x − 3) = −1, x − 3 = 1/2, x = 7/2.
 <!-- id: methods12a2-log-8 -->
 
-Explanation:
+Explanation: One mark each for the domain with its asymptote, the equation log₂(x − 3) = −1, and x = 7/2. Setting the argument to zero confuses the asymptote with the intercept.
 
 **A441.** A. 4
 <!-- id: methods12a2-log-9 -->
@@ -2329,57 +2329,57 @@ Explanation: log_{a}(x²y) = 2 log_{a} x + log_{a} y = 4 + 3 = 7. Doing 2 × 3 =
 **A459.** log₂(1/8) = log₂ 2⁻³ = −3. [1]
 <!-- id: methods12a2-log-27 -->
 
-Explanation:
+Explanation: One mark for −3, which comes from writing 1/8 as 2⁻³. Answering 3 drops the negative sign that the reciprocal creates, so the mark is lost.
 
 **A460.** 2 log₃ 5 = log₃ 25, so the first two terms cancel to 0. [1] Remaining term log₃ 9 = 2. [1]
 <!-- id: methods12a2-log-28 -->
 
-Explanation:
+Explanation: One mark for showing the first two terms cancel, one for log₃ 9 = 2. Combining all three terms in one step is fine if the laws are applied correctly.
 
 **A461.** 3x − 1 = 5² = 25. [1] 3x = 26, so x = 26/3 (valid as 3x − 1 > 0). [1]
 <!-- id: methods12a2-log-29 -->
 
-Explanation:
+Explanation: One mark for converting to 3x − 1 = 25, one for x = 26/3. Writing 3x − 1 = 10 confuses base 5 with squaring.
 
 **A462.** Take logs of both sides: x = log₁₀ 50 / log₁₀ 3 (or equivalent). [1] x = 1.69897 / 0.47712 [1] x ≈ 3.56. [1]
 <!-- id: methods12a2-log-30 -->
 
-Explanation:
+Explanation: One mark for taking logs, one for the correct division, one for 3.56. Dividing 50 by 3 is a common misreading of the method.
 
 **A463.** Combine: log₂((x + 6)/x) = 2. [1] (x + 6)/x = 4, so x + 6 = 4x. [1] x = 2 (valid, as x > 0 and x + 6 > 0). [1]
 <!-- id: methods12a2-log-31 -->
 
-Explanation:
+Explanation: One mark for combining logs, one for the equation x + 6 = 4x, one for x = 2 with a validity check. Subtracting arguments instead of dividing breaks the quotient law.
 
 **A464.** (a) 12 = 2² × 3, so log_{a} 12 = 2(0.35) + 0.55. [1] = 1.25. [1] (b) log_{a}(2/3) = 0.35 − 0.55 = −0.2. [1]
 <!-- id: methods12a2-log-32 -->
 
-Explanation:
+Explanation: One mark for writing 12 as 2² × 3, one for 1.25, one for −0.2. Multiplying 0.35 by 0.55 for (b) misapplies the quotient law.
 
 **A465.** Swap x and y: x = 2 log₅ y − 1. [1] log₅ y = (x + 1)/2. [1] f⁻¹(x) = 5^((x + 1)/2). [1] Domain R (all reals), range (0, ∞). [1]
 <!-- id: methods12a2-log-33 -->
 
-Explanation:
+Explanation: One mark each for swapping, isolating the log, the exponential rule, and the domain and range. Mixing up the domain and range of the inverse is the usual lost mark.
 
 **A466.** log_{a}(1/b) = log_{a} 1 − log_{a} b by the quotient law. [1] Since log_{a} 1 = 0, this equals −log_{a} b. [1]
 <!-- id: methods12a2-log-34 -->
 
-Explanation:
+Explanation: One mark for the quotient law, one for log_a 1 = 0. Substituting numbers does not prove the general result.
 
 **A467.** 500 × 1.5^t = 4000, so 1.5^t = 8. [1] t = log₁₀ 8 / log₁₀ 1.5 = 0.90309 / 0.17609. [1] t ≈ 5.13 hours. [1]
 <!-- id: methods12a2-log-35 -->
 
-Explanation:
+Explanation: One mark for 1.5^t = 8, one for the log division, one for about 5.13 hours. Dividing 4000 by 500 first is essential; skipping it gives a wrong equation.
 
 **A468.** (a) log₂(x²/y) = 2 log₂ x − log₂ y = 6 − 5. [1] = 1. [1] (b) log₂ √(xy) = ½(3 + 5) = 4. [1]
 <!-- id: methods12a2-log-36 -->
 
-Explanation:
+Explanation: One mark for 2 log₂ x − log₂ y, one for 1, one for 4. Forgetting the ½ from the square root gives 8 in part (b).
 
 **A469.** Take logs: (x − 1) log 5 = x log 3. [1] x(log 5 − log 3) = log 5. [1] x = log 5 / log(5/3) = 0.69897 / 0.22185. [1] x ≈ 3.15. [1]
 <!-- id: methods12a2-log-37 -->
 
-Explanation:
+Explanation: One mark for taking logs, one for collecting x terms, one for the exact form, one for 3.15. Expanding (x − 1) log 5 incorrectly is the usual slip.
 
 **A470.** D. 2m + 1
 <!-- id: methods12a2-log-38 -->
@@ -2389,7 +2389,7 @@ Explanation: log_{a}(25a) = log_{a} 25 + log_{a} a = 2m + 1. The term log_{a} a 
 **A471.** log₃[(x + 2)(x − 4)] = 3 so (x + 2)(x − 4) = 27 [1]. x² − 2x − 35 = 0 so x = 7 or x = −5 [1]. x = −5 is rejected because x − 4 must be positive, so x = 7 [1].
 <!-- id: methods12a2-log-39 -->
 
-Explanation:
+Explanation: One mark for combining logs, one for solving the quadratic, one for rejecting x = −5. Both arguments must be positive, which rules out −5.
 
 **A472.** x = 9
 <!-- id: vce-methods12-lg-c1 -->
@@ -2426,17 +2426,17 @@ Explanation: 2000 × 1.06⁵ = 2000 × 1.33823 ≈ $2676.45. $2600 results from 
 **A478.** (a) N(0) = 200; (b) N(4) = 200 × 3² = 1800; (c) 3^(t/2) = 5400/200 = 27 = 3³, so t/2 = 3 and t = 6 hours.
 <!-- id: methods12a2-expm-6 -->
 
-Explanation:
+Explanation: One mark per part, with the fourth for the method in (c). Writing 27 as 3³ and equating indices is the key step; trial and error without working may lose a mark.
 
 **A479.** (a) V = 30 000 × 0.85³ = 30 000 × 0.614125 = $18 423.75; (b) solve 0.85^t = 0.5: t = log 0.5 / log 0.85 ≈ 4.27 years (value is below half after about 4.27 years).
 <!-- id: methods12a2-expm-7 -->
 
-Explanation:
+Explanation: Two marks per part. Part (a) needs 0.85³ applied to 30 000; part (b) needs 0.85^t = 0.5 solved with logs. Using 1.15 instead of 0.85 models growth, not loss.
 
 **A480.** Let u = 3^x: u² − 4u − 45 = 0, (u − 9)(u + 5) = 0; u = 9 or u = −5; 3^x > 0 so reject −5; 3^x = 9 gives x = 2.
 <!-- id: methods12a2-expm-8 -->
 
-Explanation:
+Explanation: One mark for the substitution and factorising, one for rejecting u = −5, one for x = 2. Keeping 3^x = −5 ignores that exponentials are positive.
 
 **A481.** A. x = 5
 <!-- id: methods12a2-expm-9 -->
@@ -2531,52 +2531,52 @@ Explanation: N = 400e⁻¹ ≈ 400 × 0.3679 ≈ 147.2. The quantity decays cont
 **A499.** Take logs: (x + 1) log 2 = x log 3 [1]; x(log 3 − log 2) = log 2, so x = log 2 / (log 3 − log 2) [1]; x ≈ 1.71 [1].
 <!-- id: methods12a2-expm-27 -->
 
-Explanation:
+Explanation: One mark for taking logs, one for the exact answer, one for 1.71. Writing (x + 1) log 2 as x log 2 + 1 is a common error.
 
 **A500.** (a) C = 80 × 0.8³ = 80 × 0.512 [1] = 40.96 mg/L [1]; (b) solve 0.8^t = 10/80 = 1/8 [1]; t = log(1/8) / log 0.8 ≈ 9.32 hours [1].
 <!-- id: methods12a2-expm-28 -->
 
-Explanation:
+Explanation: One mark each for the setup and value in (a), the equation 0.8^t = 1/8, and about 9.32 hours. Using 0.2 as the base models the drug falling by 80% each hour.
 
 **A501.** Let u = 5^x: u² − 6u + 5 = 0 [1]; (u − 1)(u − 5) = 0, so u = 1 or u = 5 (both positive) [1]; 5^x = 1 gives x = 0 and 5^x = 5 gives x = 1 [1].
 <!-- id: methods12a2-expm-29 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for u = 1 or 5, one for both x-values. Missing that 25^x = (5^x)² stops the substitution from working.
 
 **A502.** (a) y-intercept gives a = 5 [1]; 5b³ = 40, so b³ = 8 and b = 2 [1]; (b) y = 5 × 2⁵ = 160 [1].
 <!-- id: methods12a2-expm-30 -->
 
-Explanation:
+Explanation: One mark for a = 5, one for b = 2, one for 160. Dividing 40 by 3 instead of 5 before taking the cube root is a common slip.
 
 **A503.** Solve 12 000 × 1.06^t = 20 000 [1]; 1.06^t = 5/3 [1]; t = log(5/3) / log 1.06 ≈ 8.8 years [1].
 <!-- id: methods12a2-expm-31 -->
 
-Explanation:
+Explanation: One mark for the equation, one for 1.06^t = 5/3, one for about 8.8 years. Rounding 5/3 too early can change the final decimal.
 
 **A504.** (a) m = 240 × (1/2)^2.5 [1] ≈ 42.4 g [1]; (b) 15/240 = 1/16 = (1/2)⁴ [1]; t/8 = 4, so t = 32 days [1].
 <!-- id: methods12a2-expm-32 -->
 
-Explanation:
+Explanation: One mark each for substituting t = 20, about 42.4 g, writing 1/16 as (1/2)⁴, and t = 32 days. Using 20/8 as 2 instead of 2.5 is the usual error.
 
 **A505.** e^(3x) = 5, so 3x = log_{e} 5 and x = (log_{e} 5)/3 [1]; x ≈ 0.536 [1].
 <!-- id: methods12a2-expm-33 -->
 
-Explanation:
+Explanation: One mark for the exact answer, one for 0.536. Taking log of 10 before dividing by 2 gives the wrong equation.
 
 **A506.** (a) 3000 × 1.06² = $3370.80 [1]; (b) 24 months: 3000 × 1.005²⁴ [1] ≈ $3381.48, which is about $10.68 more than annual compounding [1].
 <!-- id: methods12a2-expm-34 -->
 
-Explanation:
+Explanation: One mark for the annual value, one for the monthly setup with 24 periods, one for the monthly value and the difference. Using 6% per month, or 2 periods for monthly, are common mistakes.
 
 **A507.** Let u = 3^x: 3u² − 28u + 9 = 0 [1]; (3u − 1)(u − 9) = 0 [1]; u = 1/3 or u = 9, both positive [1]; so x = −1 or x = 2 [1].
 <!-- id: methods12a2-expm-35 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for factorising, one for both u-values, one for x = −1 or 2. Forgetting the coefficient 3 when factorising gives the wrong roots.
 
 **A508.** (a) e^(3k) = 2 [1], so k = (log_{e} 2)/3 ≈ 0.231 [1]; (b) 9 hours is three doublings, so the factor is 2³ = 8 [1].
 <!-- id: methods12a2-expm-36 -->
 
-Explanation:
+Explanation: One mark for e^(3k) = 2, one for k, one for a factor of 8. Multiplying 2 by 3 (factor 6) misreads repeated doubling.
 
 **A509.** A. 20 500
 <!-- id: methods12a2-expm-37 -->
@@ -2586,7 +2586,7 @@ Explanation: P = 15 000 × 1.04⁸ ≈ 15 000 × 1.3686 ≈ 20 500. Adding 4% of
 **A510.** At t = 0, T = 20 + 70 = 90 °C [1]. 70e^(−0.1t) = 20 so e^(−0.1t) = 2/7 [1]. t = 10 log_{e}(3.5) ≈ 12.5 minutes [1].
 <!-- id: methods12a2-expm-38 -->
 
-Explanation:
+Explanation: One mark for 90 °C, one for e^(−0.1t) = 2/7, one for about 12.5 minutes. Forgetting to subtract 20 before dividing by 70 gives the wrong equation.
 
 **A511.** 15 years
 <!-- id: vce-methods12-ee-c1 -->
@@ -2625,17 +2625,17 @@ Explanation: Arc length = rθ = 6 × 2π/3 = 4π cm.
 **A517.** 11π/6 is in quadrant 4 with reference angle π/6; sin = −1/2; cos = √3/2; tan = (−1/2)/(√3/2) = −1/√3 = −√3/3.
 <!-- id: methods12a2-uc-6 -->
 
-Explanation:
+Explanation: One mark per value, each needing the quadrant 4 sign. Giving sin(11π/6) = +1/2 ignores that sine is negative in quadrant 4.
 
 **A518.** Quadrant 3 so sin θ < 0; sin²θ = 1 − 25/169 = 144/169, sin θ = −12/13; tan θ = sin θ / cos θ = (−12/13)/(−5/13) = 12/5.
 <!-- id: methods12a2-uc-7 -->
 
-Explanation:
+Explanation: One mark for sin²θ = 144/169, one for the negative sign in quadrant 3, one for tan θ = 12/5. A negative tan is wrong here; both sin and cos are negative, so their ratio is positive.
 
 **A519.** sin(6π/5) = sin(π + π/5) = −sin(π/5) = −a; sin(4π/5) = sin(π − π/5) = a; cos(3π/10) = cos(π/2 − π/5) = sin(π/5) = a.
 <!-- id: methods12a2-uc-8 -->
 
-Explanation:
+Explanation: One mark per expression, each from a symmetry of the unit circle. Writing sin(6π/5) = a forgets that π + θ lands in quadrant 3, where sine is negative.
 
 **A520.** A. √3/2
 <!-- id: methods12a2-uc-9 -->
@@ -2725,47 +2725,47 @@ Explanation: Adding π rotates the point to the opposite side of the circle, neg
 **A537.** 210° × π/180 = 7π/6 [1]. 5π/12 × 180/π = 75° [1].
 <!-- id: methods12a2-uc-26 -->
 
-Explanation:
+Explanation: One mark per conversion: multiply by π/180 to get radians, by 180/π to get degrees. Using the wrong factor for either direction is the usual mix-up.
 
 **A538.** cos is negative in quadrants 2 and 3, reference angle π/4 [1]. θ = 3π/4 and θ = 5π/4 [1].
 <!-- id: methods12a2-uc-27 -->
 
-Explanation:
+Explanation: One mark for identifying quadrants 2 and 3 with reference angle π/4, one for both angles. Giving π/4 and 7π/4 uses the quadrants where cosine is positive.
 
 **A539.** Quadrant 2: sin > 0, cos < 0; the hypotenuse is √(25 + 144) = 13, so sin θ = 5/13 [1]; cos θ = −12/13 [1].
 <!-- id: methods12a2-uc-28 -->
 
-Explanation:
+Explanation: One mark per value, with signs from quadrant 2. Making both negative ignores that sine is positive in quadrant 2.
 
 **A540.** Arc length = rθ = 8 × 3π/4 = 6π cm [1]. Area = ½r²θ = ½ × 64 × 3π/4 = 24π cm² [1].
 <!-- id: methods12a2-uc-29 -->
 
-Explanation:
+Explanation: One mark for the arc length 6π cm, one for the area 24π cm². Using degrees in rθ gives a nonsense answer; θ must be in radians.
 
 **A541.** sin(π/6) = 1/2, cos(π/3) = 1/2, tan(π/4) = 1 [1]. (1/2)(1/2) + 1 = 5/4 [1].
 <!-- id: methods12a2-uc-30 -->
 
-Explanation:
+Explanation: One mark for the three exact values, one for 5/4. Using sin(π/6) = √3/2 is the classic mix-up between π/6 and π/3.
 
 **A542.** sin θ = √3/2 [1]. θ = π/3 and θ = 2π/3 [1].
 <!-- id: methods12a2-uc-31 -->
 
-Explanation:
+Explanation: One mark for sin θ = √3/2, one for both solutions. Giving π/3 and 5π/3 uses quadrant 4, where sine is negative.
 
 **A543.** x² + y² = 1 so y² = 1 − 9/25 = 16/25 [1]. Quadrant 4 so y = −4/5 and sin θ = −4/5 [1]. tan θ = y/x = (−4/5)/(3/5) = −4/3 [1].
 <!-- id: methods12a2-uc-32 -->
 
-Explanation:
+Explanation: One mark for y² = 16/25, one for choosing the negative root in quadrant 4, one for tan θ = −4/3. Taking y = +4/5 ignores the quadrant.
 
 **A544.** θ = l/r = 6π/9 = 2π/3 radians [1]. In degrees 2π/3 × 180/π = 120° [1]. Area = ½r²θ = ½ × 81 × 2π/3 = 27π cm² [1].
 <!-- id: methods12a2-uc-33 -->
 
-Explanation:
+Explanation: One mark for θ = 2π/3, one for 120°, one for the area 27π cm². Dividing the radius by the arc length (9/6π) inverts the formula.
 
 **A545.** cos(5π/3): quadrant 4, reference angle π/3, cos positive so 1/2 [1]. sin(5π/6): quadrant 2, reference angle π/6, so 1/2 [1]. tan(5π/4): quadrant 3, reference angle π/4, tan positive so 1 [1]. Total = 1/2 + 1/2 − 1 = 0 [1].
 <!-- id: methods12a2-uc-34 -->
 
-Explanation:
+Explanation: One mark per term with its quadrant and sign, one for the total 0. Taking tan(5π/4) as negative forgets that tangent is positive in quadrant 3.
 
 **A546.** B. −√2/2
 <!-- id: methods12a2-uc-35 -->
@@ -2780,12 +2780,12 @@ Explanation: Cosine is even, so cos(−2π/3) = cos(2π/3), which has reference 
 **A548.** −7π/6 is coterminal with 5π/6 (add 2π), which is in quadrant 2 with reference angle π/6. [1] sin(−7π/6) = 1/2 and cos(−7π/6) = −√3/2. [1]
 <!-- id: methods12a2-uc-37 -->
 
-Explanation:
+Explanation: One mark for finding the coterminal angle 5π/6, one for both values. Treating −7π/6 as quadrant 3 because 7π/6 is in quadrant 3 ignores the direction of rotation.
 
 **A549.** Area = ½r²θ gives 54π = 72θ, so θ = 3π/4. [1] Arc length = rθ = 12 × 3π/4 = 9π cm. [1]
 <!-- id: methods12a2-uc-38 -->
 
-Explanation:
+Explanation: One mark for θ = 3π/4 from the area formula, one for the arc length 9π cm. Using r instead of r² in the area formula gives the wrong angle.
 
 **A550.** D. (√3 + 1)/2
 <!-- id: vce-methods12-uc-c1 -->
@@ -2822,17 +2822,17 @@ Explanation: cos(2x) = 0 when 2x = π/2, 3π/2, 5π/2, 7π/2 (2x ∈ [0, 4π]), 
 **A556.** Write as 2 sin(3(x − π/3)) + 1; amplitude 2; period 2π/3; range [−1, 3]; translated π/3 to the right; y-intercept: 2 sin(−π) + 1 = 1.
 <!-- id: methods12a2-sc-6 -->
 
-Explanation:
+Explanation: One mark for factorising inside the bracket, one for amplitude and period, one for range and translation, one for the y-intercept. Reading the translation as π (not π/3) skips factoring out the 3.
 
 **A557.** (0, −1), (π/4, 0), (π/2, 1), (3π/4, 0), (π, −1); one full period (period π), starting at a minimum, rising to a maximum at π/2 then returning; amplitude 1.
 <!-- id: methods12a2-sc-7 -->
 
-Explanation:
+Explanation: One mark for the five points, one for the period π, one for describing the shape starting at a minimum. Starting at a maximum ignores the negative sign.
 
 **A558.** Period 12 so b = 2π/12 = π/6; a = (6 − 2)/2 = 2; c = 4; h = 2cos(πt/6) + 4; h ≥ 5 means cos(πt/6) ≥ 1/2, so πt/6 ∈ [0, π/3] or [5π/3, 2π]; t ∈ [0, 2] and [10, 12].
 <!-- id: methods12a2-sc-8 -->
 
-Explanation:
+Explanation: One mark each for a, b and c, and one for the intervals [0, 2] and [10, 12]. Finding only t = 2 misses the second interval after low tide.
 
 **A559.** A. 6π
 <!-- id: methods12a2-sc-9 -->
@@ -2917,42 +2917,42 @@ Explanation: Period = 2π/π = 2 for y = sin(πx). sin(2πx) has period 1, sin(2
 **A575.** Period = 2π ÷ (1/2) = 4π, so one full cycle is drawn [1]; amplitude 3 gives maximum 3 and minimum −3 [1]; key points (0, 0), (π, 3), (2π, 0), (3π, −3), (4π, 0) [1].
 <!-- id: methods12a2-sc-25 -->
 
-Explanation:
+Explanation: One mark for the period 4π, one for the amplitude, one for the five key points. Using period π (multiplying by 1/2) inverts the period formula.
 
 **A576.** Amplitude a = (7 − 1)/2 = 3 [1]; c = (7 + 1)/2 = 4 [1]; b = 2π/4π = 1/2, so y = 3cos(x/2) + 4 [1].
 <!-- id: methods12a2-sc-26 -->
 
-Explanation:
+Explanation: One mark each for a = 3, c = 4 and b = 1/2. Using b = 2 confuses the period 4π with the factor in the rule.
 
 **A577.** Period = 2π ÷ (π/12) = 24 hours [1]; minimum 15 − 6 = 9 °C at t = 0 and t = 24 (midnight) [1]; maximum 15 + 6 = 21 °C at t = 12 (noon) [1]; at t = 6, cos(π/2) = 0 so T = 15 °C [1].
 <!-- id: methods12a2-sc-27 -->
 
-Explanation:
+Explanation: One mark each for the period, the minimum with its time, the maximum with its time, and 15 °C at 6 am. Putting the maximum at midnight ignores the minus sign before the cosine.
 
 **A578.** Dilation of factor 2 from the x-axis [1] and reflection in the x-axis [1]; dilation of factor 3 from the y-axis [1]; period 6π and range [−2, 2] [1].
 <!-- id: methods12a2-sc-28 -->
 
-Explanation:
+Explanation: One mark for each transformation, one for period 6π and range [−2, 2]. Describing the factor 1/3 as a dilation by 1/3 from the y-axis gets the factor upside down.
 
 **A579.** y = cos(2(x + π/6)) − 2, so h = −π/6, k = −2 [1]; translated π/6 units to the left and 2 units down [1]; period 2π/2 = π [1]; range [−3, −1] [1].
 <!-- id: methods12a2-sc-29 -->
 
-Explanation:
+Explanation: One mark for the factored form, one for the translation, one for the period, one for the range. Translating π/3 left (not π/6) skips factoring out the 2.
 
 **A580.** a = 3 [1]; b = 2π ÷ (2π/3) = 3, so y = 3 sin(3x) [1]; y = 3 sin(π/4) = 3√2/2 [1].
 <!-- id: methods12a2-sc-30 -->
 
-Explanation:
+Explanation: One mark for a = 3, one for b = 3, one for 3√2/2. Using b = 2π/3 confuses the period with b.
 
 **A581.** Maximum when x − π/3 = 0: (π/3, 2) [1]; minimum when x − π/3 = π: (4π/3, −2) [1]; y-intercept: 2cos(−π/3) = 1, so (0, 1) [1].
 <!-- id: methods12a2-sc-31 -->
 
-Explanation:
+Explanation: One mark each for the maximum, minimum and y-intercept. Placing the maximum at x = −π/3 translates the wrong way.
 
 **A582.** sin(2x) ∈ [−1, 1], so −3 sin(2x) ∈ [−3, 3] and the range is [1, 7] [1].
 <!-- id: methods12a2-sc-32 -->
 
-Explanation:
+Explanation: One mark for [1, 7]. Writing [−3, 3] + 4 incorrectly as [1, 4] or forgetting the vertical shift are the usual slips.
 
 **A583.** A. 3 and 8
 <!-- id: methods12a2-sc-33 -->
@@ -2972,12 +2972,12 @@ Explanation: The centre is (4 + (−2))/2 = 1, the amplitude is 3 and b = 2π/π
 **A586.** Period = 2π ÷ (π/20) = 40 seconds. [1] Maximum height = 12 + 10 = 22 m. [1] Minimum height = 12 − 10 = 2 m. [1] H(10) = 12 − 10cos(π/2) = 12 m. [1]
 <!-- id: methods12a2-sc-36 -->
 
-Explanation:
+Explanation: One mark each for the period, maximum, minimum, and H(10) = 12 m. A period of 20 s comes from forgetting to divide 2π by π/20 properly.
 
 **A587.** Period π gives b = 2π/π = 2. [1] Substituting, a sin(π/3) = 2, so a(√3/2) = 2. [1] a = 4/√3 = 4√3/3. [1]
 <!-- id: methods12a2-sc-37 -->
 
-Explanation:
+Explanation: One mark for b = 2, one for the equation a sin(π/3) = 2, one for a = 4√3/3. Using sin(π/6) instead of sin(2 × π/6) forgets to apply b.
 
 **A588.** C. 3, π, [−2, 4]
 <!-- id: vce-methods12-gs-c1 -->
@@ -3014,17 +3014,17 @@ Explanation: tan x = √3 gives reference angle π/3, and tan is positive in qua
 **A594.** Period π/2; asymptotes where 2x − π/2 = π/2 + kπ, i.e. x = π/2 + kπ/2, so x = 0, π/2, π; x-intercepts where 2x − π/2 = kπ, i.e. x = π/4 + kπ/2, so x = π/4 and 3π/4.
 <!-- id: methods12a2-tan-6 -->
 
-Explanation:
+Explanation: One mark for the period π/2, one for the asymptote equation, one for the asymptotes in the interval, one for the x-intercepts. Using period π ignores the factor 2.
 
 **A595.** 2x ∈ [0, 2π]; tan = 1 at π/4 and π/4 + π = 5π/4; so 2x = π/4 or 5π/4; x = π/8 or 5π/8.
 <!-- id: methods12a2-tan-7 -->
 
-Explanation:
+Explanation: One mark for widening the interval to 2x ∈ [0, 2π], one for both values of 2x, one for both x-values. Solving only for x in [0, π] without adjusting the interval misses 5π/8.
 
 **A596.** tan x = sin x / cos x, where the point on the unit circle is (cos x, sin x); at x = π/2 the point is (0, 1) so cos x = 0 and the quotient is undefined; as x approaches π/2 from below cos x → 0⁺ and tan x → +∞, from above cos x → 0⁻ and tan x → −∞, so the graph has a vertical asymptote.
 <!-- id: methods12a2-tan-8 -->
 
-Explanation:
+Explanation: One mark for tan = sin/cos on the unit circle, one for cos = 0 at π/2, one for the behaviour either side. Saying tan "equals infinity" at π/2 is not an explanation.
 
 **A597.** A. 3π
 <!-- id: methods12a2-tan-9 -->
@@ -3114,57 +3114,57 @@ Explanation: At x = 0, y = tan(π/4) + 1 = 1 + 1 = 2. Giving 1 forgets the verti
 **A614.** Period = π/4 [1]. Asymptotes where 4x = π/2 + kπ, so x = π/8 + kπ/4 [1]. In the interval these are x = π/8 and x = 3π/8 [1].
 <!-- id: methods12a2-tan-26 -->
 
-Explanation:
+Explanation: One mark for the period π/4, one for the general asymptote, one for the two asymptotes in the interval. Using π/2 as the period confuses tan with sin and cos.
 
 **A615.** Reference angle is π/3, and tan is negative in quadrants 2 and 4 [1]. x = π − π/3 = 2π/3 and x = 2π − π/3 = 5π/3 [1].
 <!-- id: methods12a2-tan-27 -->
 
-Explanation:
+Explanation: One mark for the reference angle and quadrants 2 and 4, one for both solutions. Giving π/3 and 4π/3 uses the quadrants where tan is positive.
 
 **A616.** Let u = x − π/6, so −π/6 ≤ u ≤ 11π/6 [1]. tan u = 1 gives u = π/4 or u = 5π/4 [1]. x = u + π/6, so x = 5π/12 or x = 17π/12 [1].
 <!-- id: methods12a2-tan-28 -->
 
-Explanation:
+Explanation: One mark for the adjusted interval, one for both u-values, one for both x-values. Subtracting π/6 instead of adding it when converting back is the common slip.
 
 **A617.** tan(−x) = sin(−x) / cos(−x) [1] = −sin x / cos x = −tan x, so tan is an odd function [1].
 <!-- id: methods12a2-tan-29 -->
 
-Explanation:
+Explanation: One mark for writing tan(−x) as a quotient, one for substituting and simplifying. Testing one value does not prove the identity.
 
 **A618.** Period π [1]. Asymptotes where x + π/4 = π/2 + kπ, so x = π/4 + kπ: x = −3π/4 and x = π/4 [1]. x-intercepts where x + π/4 = kπ, so x = −π/4 + kπ: x = −π/4 and x = 3π/4 [1]. y-intercept f(0) = tan(π/4) = 1 [1].
 <!-- id: methods12a2-tan-30 -->
 
-Explanation:
+Explanation: One mark each for the period, asymptotes, x-intercepts and y-intercept. Shifting the asymptotes right instead of left is the usual sign error.
 
 **A619.** Period π/b = π/2, so b = 2 [1]. Substitute: 3 = a tan(2 × π/8) = a tan(π/4) = a [1]. So a = 3 and b = 2 [1].
 <!-- id: methods12a2-tan-31 -->
 
-Explanation:
+Explanation: One mark for b = 2, one for substituting to get a, one for a = 3. Using 2π/b for the period of tan gives b = 4.
 
 **A620.** In the third quadrant cos x is negative, so cos x = −√(1 − 25/169) = −12/13 [1]. tan x = sin x / cos x = (−5/13) ÷ (−12/13) = 5/12 [1].
 <!-- id: methods12a2-tan-32 -->
 
-Explanation:
+Explanation: One mark for cos x = −12/13 in quadrant 3, one for tan x = 5/12. Giving a negative tan forgets that both sine and cosine are negative in quadrant 3.
 
 **A621.** tan x = sin x / cos x, where (cos x, sin x) is the point on the unit circle at angle x [1]. Adding π moves to the diametrically opposite point (−cos x, −sin x), so sine and cosine both change sign [1]. The ratio is unchanged, so tan(x + π) = tan x, and π is the smallest such shift [1].
 <!-- id: methods12a2-tan-33 -->
 
-Explanation:
+Explanation: One mark for tan as sin/cos on the unit circle, one for adding π giving the opposite point, one for the ratio being unchanged. Saying "the graph repeats every π" restates the claim without explaining.
 
 **A622.** Let u = 3x, so 0 ≤ u ≤ 3π [1]. tan u = −1 gives u = 3π/4, 7π/4, 11π/4 [1]. x = u/3, so x = π/4, 7π/12, 11π/12 [1].
 <!-- id: methods12a2-tan-34 -->
 
-Explanation:
+Explanation: One mark for the interval [0, 3π], one for three u-values, one for the three x-values. Stopping at two solutions misses the third period.
 
 **A623.** tan x = −1/√3 [1]. Reference angle π/6, with tan negative in quadrants 2 and 4 [1]. x = 5π/6 and x = −π/6 [1].
 <!-- id: methods12a2-tan-35 -->
 
-Explanation:
+Explanation: One mark for tan x = −1/√3, one for the reference angle and quadrants, one for 5π/6 and −π/6. Giving 11π/6 instead of −π/6 ignores the interval [−π, π].
 
 **A624.** Dilation by factor 2 from the x-axis [1]. Dilation by factor 3 from the y-axis [1]. Translation 1 unit down [1]. Period = π ÷ (1/3) = 3π [1].
 <!-- id: methods12a2-tan-36 -->
 
-Explanation:
+Explanation: One mark per transformation, one for the period 3π. Describing the dilation as factor 1/3 from the y-axis inverts the factor.
 
 **A625.** A. 2
 <!-- id: methods12a2-tan-37 -->
@@ -3174,7 +3174,7 @@ Explanation: tan(3π/4) = −1, so y = −2 × (−1) = 2. Giving −2 ignores t
 **A626.** The calculator gives the reference solution x = tan⁻¹(2) ≈ 1.11. [1] Tangent has period π, so the second solution is x = 1.11 + π ≈ 4.25. [1]
 <!-- id: methods12a2-tan-38 -->
 
-Explanation:
+Explanation: One mark for 1.11, one for adding π to get 4.25. Adding 2π uses the period of sine and cosine, not tangent.
 
 **A627.** B. Period π/2; asymptotes at x = π/4 + kπ/2
 <!-- id: vce-methods12-tf-c1 -->
@@ -3211,17 +3211,17 @@ Explanation: Factorise: cos x (2cos x − 1) = 0. cos x = 0 gives π/2, 3π/2; c
 **A633.** Factorise: (2 sin x − 1)(sin x + 1) = 0; sin x = 1/2 gives x = π/6, 5π/6; sin x = −1 gives x = 3π/2; solutions x = π/6, 5π/6, 3π/2.
 <!-- id: methods12a2-sol-6 -->
 
-Explanation:
+Explanation: One mark for factorising, one each for the two values from sin x = 1/2, one for 3π/2. Dropping the sin x = −1 case loses a mark.
 
 **A634.** cos(2x − π/3) = 1/√2 = √2/2; let θ = 2x − π/3 ∈ [−π/3, 5π/3]; θ = −π/4 or π/4 (7π/4 is outside the interval); x = (θ + π/3)/2, so x = π/24 or x = 7π/24.
 <!-- id: methods12a2-sol-7 -->
 
-Explanation:
+Explanation: One mark for cos = √2/2, one for the adjusted interval for θ, one for the valid θ-values, one for both x-values. Missing θ = −π/4 because it is negative is the classic error.
 
 **A635.** T = 23: −6cos(πt/12) = 3, cos(πt/12) = −1/2; πt/12 = 2π/3 or 4π/3 so t = 8 or t = 16; T > 23 when cos is less than −1/2, i.e. 8 < t < 16: for 8 hours.
 <!-- id: methods12a2-sol-8 -->
 
-Explanation:
+Explanation: One mark for cos(πt/12) = −1/2, one for both angles, one for t = 8 and 16, one for 8 hours. Finding the times but not the duration misses the final mark.
 
 **A636.** A. π/6 and 5π/6
 <!-- id: methods12a2-sol-9 -->
@@ -3311,47 +3311,47 @@ Explanation: The range of sin x is [−1, 1], and −3/2 lies outside it, so the
 **A653.** cos x = −1/2 [1]; cosine is negative in quadrants 2 and 3 with reference angle π/3, so x = 2π/3 and 4π/3 [1].
 <!-- id: methods12a2-sol-26 -->
 
-Explanation:
+Explanation: One mark for cos x = −1/2, one for both solutions. Using quadrants 1 and 4 gives angles where cosine is positive.
 
 **A654.** sin(2x) = −√2/2 with 2x ∈ [0, 2π] [1]; 2x = 5π/4 or 7π/4 [1]; x = 5π/8 or 7π/8 [1].
 <!-- id: methods12a2-sol-27 -->
 
-Explanation:
+Explanation: One mark for the adjusted interval, one for the values of 2x, one for both x-values. Forgetting to halve the angles gives answers outside [0, π].
 
 **A655.** Factorise: (2cos x − 1)(cos x − 1) = 0 [1]; cos x = 1/2 gives x = π/3 [1] and x = 5π/3 [1]; cos x = 1 gives x = 0 and x = 2π [1].
 <!-- id: methods12a2-sol-28 -->
 
-Explanation:
+Explanation: One mark for factorising, one each for the two cos x = 1/2 solutions, one for x = 0 and 2π. Leaving out x = 2π ignores that the interval is closed.
 
 **A656.** Divide by cos x (cos x = 0 is not a solution since it would force sin x = 0, which is impossible) to give tan x = √3 [1]; x = π/3 [1]; x = π + π/3 = 4π/3 [1].
 <!-- id: methods12a2-sol-29 -->
 
-Explanation:
+Explanation: One mark for dividing to get tan x = √3, one each for the two solutions. Squaring both sides can introduce extra solutions that must be checked.
 
 **A657.** Use cos²x = 1 − sin²x: 2 − 2sin²x + sin x = 1, so 2sin²x − sin x − 1 = 0 [1]; factorise: (2sin x + 1)(sin x − 1) = 0 [1]; sin x = −1/2 gives x = 7π/6 and 11π/6 [1]; sin x = 1 gives x = π/2 [1].
 <!-- id: methods12a2-sol-30 -->
 
-Explanation:
+Explanation: One mark for the identity substitution, one for factorising, one for the two sin x = −1/2 solutions, one for π/2. Using cos²x = 1 + sin²x is a sign error.
 
 **A658.** sin(x + π/4) = √3/2 [1]; let θ = x + π/4 ∈ [−3π/4, 5π/4], so θ = π/3 or 2π/3 [1]; x = θ − π/4 = π/12 or 5π/12 [1].
 <!-- id: methods12a2-sol-31 -->
 
-Explanation:
+Explanation: One mark for sin = √3/2, one for the valid θ-values, one for both x-values. Not shifting the interval for θ can add or lose solutions.
 
 **A659.** h = 2.75: 1.5 sin(πt/6) = 0.75, so sin(πt/6) = 1/2 [1]; πt/6 ∈ [0, 2π] so πt/6 = π/6 or 5π/6 [1]; t = 1 or t = 5 [1]; h > 2.75 when 1 < t < 5, which is 4 hours [1].
 <!-- id: methods12a2-sol-32 -->
 
-Explanation:
+Explanation: One mark each for sin(πt/6) = 1/2, both angles, t = 1 and 5, and 4 hours. Giving the times as 7 am and 11 am is fine if stated clearly.
 
 **A660.** The equation is tan x = 5/3, and tan x has period π and takes each real value once per period [1]; 4π/π = 4 periods, so there are 4 solutions [1].
 <!-- id: methods12a2-sol-33 -->
 
-Explanation:
+Explanation: One mark for tan taking each value once per period π, one for 4 solutions. Using 2π as the period gives 2 solutions.
 
 **A661.** 3x ∈ [0, 3π] [1]; 3x = 5π/6, 7π/6 or 17π/6 [1]; x = 5π/18, 7π/18 or 17π/18 [1].
 <!-- id: methods12a2-sol-34 -->
 
-Explanation:
+Explanation: One mark for the interval [0, 3π], one for the three angles, one for the three x-values. Stopping at two angles misses the solution in the second revolution.
 
 **A662.** C. x = −π/6, π/6
 <!-- id: methods12a2-sol-35 -->
@@ -3366,12 +3366,12 @@ Explanation: sin(2x) = 0 when 2x = 0, π, 2π, 3π, 4π, so x = 0, π/2, π, 3π
 **A664.** Use sin²x = 1 − cos²x to get 2cos²x + 3cos x − 2 = 0. [1] Factorise: (2cos x − 1)(cos x + 2) = 0. [1] cos x = −2 has no solution, so cos x = 1/2. [1] x = π/3 or 5π/3. [1]
 <!-- id: methods12a2-sol-37 -->
 
-Explanation:
+Explanation: One mark for the identity, one for factorising, one for rejecting cos x = −2, one for both solutions. Forgetting to reject −2 does not add solutions but shows the reasoning was incomplete.
 
 **A665.** sin(x/2) = −1/2 with 0 ≤ x/2 ≤ 2π. [1] x/2 = 7π/6 or 11π/6. [1] x = 7π/3 or 11π/3. [1]
 <!-- id: methods12a2-sol-38 -->
 
-Explanation:
+Explanation: One mark for the interval for x/2, one for the two angles, one for doubling them. Halving instead of doubling at the end is the common slip.
 
 **A666.** x = π/12, 5π/12, 13π/12, 17π/12
 <!-- id: vce-methods12-st-c1 -->
@@ -3410,17 +3410,17 @@ Explanation: Not art: 60 − 25 = 35 students. Music but not art: 35 − 10 = 25
 **A672.** (a) Union = 22 + 18 − 8 = 32, so 8 own neither; (b) cat only = 18 − 8 = 10, P = 10/40 = 1/4; (c) P(dog | cat) = 8/18 = 4/9; (d) P(dog) × P(cat) = 22/40 × 18/40 = 0.2475 but P(dog ∩ cat) = 8/40 = 0.2; not equal, so not independent.
 <!-- id: methods12a2-prob-6 -->
 
-Explanation:
+Explanation: One mark per part, with (d) needing both probabilities compared. Adding 22 and 18 without subtracting the 8 who own both counts them twice.
 
 **A673.** (a) P(A ∩ B) = 0.4 + 0.25 − 0.55 = 0.10; (b) P(A) × P(B) = 0.4 × 0.25 = 0.10 = P(A ∩ B), so independent; (c) independent events have independent complements, so P(A | B′) = P(A) = 0.4.
 <!-- id: methods12a2-prob-7 -->
 
-Explanation:
+Explanation: One mark per part. Part (b) needs P(A) × P(B) compared with P(A ∩ B); part (c) follows from independence of complements.
 
 **A674.** (a) P(late) = 0.3 × 0.6 + 0.7 × 0.1 = 0.18 + 0.07 = 0.25; (b) P(rain | late) = P(rain ∩ late)/P(late) = 0.18/0.25 = 0.72.
 <!-- id: methods12a2-prob-8 -->
 
-Explanation:
+Explanation: Two marks per part. In (b), dividing by 0.3 (P(rain)) instead of 0.25 (P(late)) finds P(late | rain), which is the wrong conditional.
 
 **A675.** A. 0.3
 <!-- id: methods12a2-prob-9 -->
@@ -3520,57 +3520,57 @@ Explanation: P(A ∩ B) = 0.3 + 0.5 − 0.65 = 0.15, so P(B | A) = 0.15/0.3 = 0.
 **A694.** (a) P(A ∪ B) = 0.5 + 0.3 − 0.12 = 0.68 [1]; (b) P(A) × P(B) = 0.15 ≠ 0.12 = P(A ∩ B), so not independent [1]; (c) P(A | B) = 0.12/0.3 = 0.4 [1].
 <!-- id: methods12a2-prob-28 -->
 
-Explanation:
+Explanation: One mark per part. Saying independent because the product is "close" to 0.12 is not accepted; they must be equal.
 
 **A695.** (a) P(A ∪ B) = 0.2 + 0.45 = 0.65 [1]; (b) P(A′ ∩ B′) = 1 − 0.65 = 0.35 [1]; (c) P(A | B) = P(A ∩ B)/P(B) = 0/0.45 = 0 [1].
 <!-- id: methods12a2-prob-29 -->
 
-Explanation:
+Explanation: One mark per part. For mutually exclusive events P(A ∩ B) = 0, so P(A | B) = 0; multiplying the probabilities confuses this with independence.
 
 **A696.** (a) Union = 70 + 50 − 30 = 90, so 120 − 90 = 30 play neither [1]; (b) netball only = 70 − 30 = 40 and tennis only = 50 − 30 = 20 [1]; (c) P(tennis | netball) = 30/70 = 3/7 [1]; (d) not tennis = 120 − 50 = 70, of whom 40 play netball, so 40/70 = 4/7 [1].
 <!-- id: methods12a2-prob-30 -->
 
-Explanation:
+Explanation: One mark per part. In (d), the denominator is the 70 who do not play tennis, not all 120 students.
 
 **A697.** (a) P(A ∩ B) = 0.6 × 0.25 = 0.15 [1]; (b) P(A ∪ B) = 0.6 + 0.25 − 0.15 = 0.70 [1]; (c) A′ and B are independent, so P(A′ ∩ B) = 0.4 × 0.25 = 0.10 [1].
 <!-- id: methods12a2-prob-31 -->
 
-Explanation:
+Explanation: One mark per part. In (a), independence means multiplying; in (c), A′ and B are also independent, so use P(A′) = 0.4. Reusing 0.6 ignores the complement.
 
 **A698.** (a) P(A ∩ B) = 0.5 × 0.4 = 0.20 [1]; (b) P(B) = 0.20 + 0.5 × 0.2 = 0.30 [1]; (c) P(A | B) = 0.20/0.30 = 2/3 [1]; (d) not independent, since P(B | A) = 0.4 ≠ 0.3 = P(B) [1].
 <!-- id: methods12a2-prob-32 -->
 
-Explanation:
+Explanation: One mark per part. In (b), P(B) needs both branches, P(A ∩ B) + P(A′) × P(B | A′); leaving out the second branch gives only 0.20.
 
 **A699.** P(A ∩ B) = P(A) − P(A ∩ B′) = 0.8 − 0.32 = 0.48 [1]; P(A) × P(B) = 0.8 × 0.6 = 0.48 = P(A ∩ B), so A and B are independent [1].
 <!-- id: methods12a2-prob-33 -->
 
-Explanation:
+Explanation: One mark for finding P(A ∩ B) = 0.48 from P(A) − P(A ∩ B′), one for comparing with P(A) × P(B). Multiplying 0.32 by something misreads the given information.
 
 **A700.** (a) P(choir ∩ drama) = 0.4 × 0.75 = 0.30 [1]; (b) P(drama) = 0.30 + 0.6 × 0.25 = 0.45 [1]; (c) P(choir | drama) = 0.30/0.45 = 2/3 [1].
 <!-- id: methods12a2-prob-34 -->
 
-Explanation:
+Explanation: One mark per part. In (b), leaving out the "not in choir" branch gives 0.30, which is only part of the drama probability; in (c), divide by P(drama).
 
 **A701.** P(A ∩ B) = 0.4 + 0.5 − 0.7 = 0.2 [1]; A′ ∪ B′ = (A ∩ B)′, so P(A′ ∪ B′) = 1 − 0.2 = 0.8 [1].
 <!-- id: methods12a2-prob-35 -->
 
-Explanation:
+Explanation: One mark for P(A ∩ B) = 0.2, one for using A′ ∪ B′ = (A ∩ B)′ to get 0.8. Calculating 1 − 0.7 finds P(A′ ∩ B′), a different event.
 
 **A702.** (a) Union = 28 + 20 − 9 = 39, so 50 − 39 = 11 study neither [1]; (b) French only = 19 and Japanese only = 11, so P = 30/50 = 3/5 [1]; (c) P(French | Japanese) = 9/20 [1]; (d) P(F) × P(J) = 0.56 × 0.4 = 0.224 but P(F ∩ J) = 9/50 = 0.18; not equal, so not independent [1].
 <!-- id: methods12a2-prob-36 -->
 
-Explanation:
+Explanation: One mark per part. In (b), "exactly one" excludes the 9 who study both, so it is 19 + 11, not 28 + 20.
 
 **A703.** Mutually exclusive events have P(A ∩ B) = 0 [1]; independence requires P(A ∩ B) = P(A) × P(B), which is non-zero when both probabilities are non-zero, so the two conditions contradict [1].
 <!-- id: methods12a2-prob-37 -->
 
-Explanation:
+Explanation: One mark for mutually exclusive meaning P(A ∩ B) = 0, one for independence needing a non-zero product. Treating the two terms as meaning the same thing is the misconception this tests.
 
 **A704.** (a) P(B) = P(A ∩ B)/P(A | B) = 0.2/0.5 = 0.4 [1]; (b) P(A) = P(A ∩ B)/P(B | A) = 0.2/0.4 = 0.5 [1]; (c) P(A ∪ B) = 0.5 + 0.4 − 0.2 = 0.7 [1].
 <!-- id: methods12a2-prob-38 -->
 
-Explanation:
+Explanation: One mark per part. Rearranging the conditional formula wrongly (multiplying instead of dividing) gives values above 1, which should flag an error.
 
 **A705.** D. 0.3
 <!-- id: vce-methods12-pv-c1 -->
@@ -3607,17 +3607,17 @@ Explanation: Independence gives Pr(A ∩ B) = 0.3 × 0.8 = 0.24. Then Pr(A ∪ B
 **A711.** (a) Pr(C | Y) = 36/60 = 0.6 (1 mark); (b) Pr(C) = 90/150 = 0.6 (1 mark); Pr(C | Y) = Pr(C), so C and Y are independent (1 mark). Equivalent check: Pr(C ∩ Y) = 36/150 = 0.24 = 0.6 × 0.4.
 <!-- id: methods12a3-cp-6 -->
 
-Explanation:
+Explanation: One mark for Pr(C | Y) = 0.6, one for Pr(C) = 0.6, one for concluding independence. Using 36/90 finds Pr(Y | C), which is the wrong conditional for (a).
 
 **A712.** Let Pr(B) = p. Independence: Pr(A ∩ B) = 0.4p (1 mark); Pr(A ∪ B) = 0.4 + p − 0.4p = 0.7 (1 mark); 0.6p = 0.3 so Pr(B) = 0.5 (1 mark). Check: 0.4 + 0.5 − 0.2 = 0.7.
 <!-- id: methods12a3-cp-7 -->
 
-Explanation:
+Explanation: One mark for Pr(A ∩ B) = 0.4p, one for the addition rule equation, one for Pr(B) = 0.5. Leaving out the intersection term (0.4 + p = 0.7) ignores the overlap.
 
 **A713.** (a) Pr(D) = 0.6 × 0.03 + 0.4 × 0.05 = 0.018 + 0.020 = 0.038 (2 marks); (b) Pr(X | D) = 0.018/0.038 (1 mark) = 9/19 ≈ 0.474 (1 mark).
 <!-- id: methods12a3-cp-8 -->
 
-Explanation:
+Explanation: Two marks for 0.038, one for setting up Pr(X ∩ D)/Pr(D), one for about 0.474. Dividing by 0.6 instead of 0.038 finds Pr(D | X).
 
 **A714.** A. Pr(A ∩ B)/Pr(B)
 <!-- id: methods12a3-cp-9 -->
@@ -3717,52 +3717,52 @@ Explanation: A and B′ are independent, so Pr(A | B′) = Pr(A) = 0.4. The valu
 **A733.** (a) Pr(GG) = 6/10 × 5/9 = 1/3 [1] (b) Pr(GY) = 6/10 × 4/9 = 4/15 and Pr(YG) = 4/10 × 6/9 = 4/15 [1] Pr(different) = 8/15 [1]
 <!-- id: methods12a3-cp-28 -->
 
-Explanation:
+Explanation: One mark for 1/3, one for each order of different colours, one for 8/15. Forgetting the second order (YG) halves the answer.
 
 **A734.** Pr(A ∩ B) = Pr(A) × Pr(B | A) = 0.7 × 0.2 = 0.14 [1] Pr(A | B) = Pr(A ∩ B)/Pr(B) = 0.14/0.3 [1] = 7/15 ≈ 0.467 [1]
 <!-- id: methods12a3-cp-29 -->
 
-Explanation:
+Explanation: One mark for Pr(A ∩ B) = 0.14, one for dividing by Pr(B), one for 7/15. Dividing by Pr(A) instead gives back Pr(B | A).
 
 **A735.** (a) Pr(positive) = 0.02 × 0.95 + 0.98 × 0.04 [1] = 0.019 + 0.0392 = 0.0582 [1] (b) Pr(condition | positive) = 0.019/0.0582 [1] ≈ 0.326 [1]
 <!-- id: methods12a3-cp-30 -->
 
-Explanation:
+Explanation: Two marks for 0.0582 (both branches), one for the conditional setup, one for about 0.326. Answering 0.95 confuses Pr(positive | condition) with Pr(condition | positive).
 
 **A736.** Pr(A ∩ B) = Pr(A) − Pr(A ∩ B′) = 0.5 − 0.2 = 0.3 [1] Independence: 0.3 = 0.5 × Pr(B) [1] Pr(B) = 0.6 [1]
 <!-- id: methods12a3-cp-31 -->
 
-Explanation:
+Explanation: One mark for Pr(A ∩ B) = 0.3, one for the independence equation, one for Pr(B) = 0.6. Multiplying 0.5 × 0.2 misreads what the given probability means.
 
 **A737.** Pr(A′ ∩ B) = Pr(B) − Pr(A ∩ B) [1] = Pr(B) − Pr(A)Pr(B) by independence [1] = Pr(B)(1 − Pr(A)) = Pr(A′)Pr(B), so A′ and B are independent [1]
 <!-- id: methods12a3-cp-32 -->
 
-Explanation:
+Explanation: One mark for Pr(A′ ∩ B) = Pr(B) − Pr(A ∩ B), one for using independence, one for factorising to Pr(A′)Pr(B). Numerical examples do not prove the general result.
 
 **A738.** (a) 30/70 = 3/7 [1] (b) 30/45 = 2/3 [1] (c) Pr(Physics) = 45/120 = 3/8 [1] Pr(Physics | girl) = 3/7 ≠ 3/8, so the events are not independent [1]
 <!-- id: methods12a3-cp-33 -->
 
-Explanation:
+Explanation: One mark per part, with (c) needing a comparison of Pr(Physics | girl) and Pr(Physics). Dividing 30 by 120 in (a) finds Pr(girl ∩ Physics), not the conditional.
 
 **A739.** (a) Pr(A ∩ B) = 0.6 + 0.5 − 0.9 = 0.2 [1] (b) Pr(A | B) = 0.2/0.5 = 0.4 [1] Pr(A | B) ≠ Pr(A) = 0.6 (or 0.6 × 0.5 = 0.3 ≠ 0.2), so A and B are not independent [1]
 <!-- id: methods12a3-cp-34 -->
 
-Explanation:
+Explanation: One mark for Pr(A ∩ B) = 0.2, one for Pr(A | B) = 0.4, one for the comparison and conclusion. Stating "not independent" without a comparison earns no mark.
 
 **A740.** Pr(sum is 8) = 5/36, from (2,6), (3,5), (4,4), (5,3), (6,2) [1] Pr(sum is 8 and both even) = 3/36, from (2,6), (4,4), (6,2) [1] Pr(both even | sum 8) = 3/36 ÷ 5/36 = 3/5 [1]
 <!-- id: methods12a3-cp-35 -->
 
-Explanation:
+Explanation: One mark for the five outcomes summing to 8, one for the three with both even, one for 3/5. Counting (4, 4) twice gives six outcomes and the wrong denominator.
 
 **A741.** Pr(A ∩ B′) = 0.3 × 0.4 = 0.12 [1] Pr(A′ ∩ B) = 0.7 × 0.6 = 0.42 [1] Pr(exactly one) = 0.12 + 0.42 = 0.54 [1]
 <!-- id: methods12a3-cp-36 -->
 
-Explanation:
+Explanation: One mark per one-only probability, one for the sum 0.54. Using 0.3 + 0.6 − 2(0.18) also works if set up correctly.
 
 **A742.** (a) 0.4 = 0.5 × Pr(B | A) + 0.5 × 0.2 [1] so Pr(B | A) = 0.6 [1] (b) Pr(A | B) = 0.5 × 0.6/0.4 = 0.75 [1] (c) Pr(B | A) = 0.6 ≠ Pr(B) = 0.4, so A and B are not independent [1]
 <!-- id: methods12a3-cp-37 -->
 
-Explanation:
+Explanation: One mark each for the total probability equation, Pr(B | A) = 0.6, Pr(A | B) = 0.75, and the independence check. Forgetting the A′ branch in (a) gives 0.8.
 
 **A743.** B. 0.4
 <!-- id: methods12a3-cp-38 -->
@@ -3804,17 +3804,17 @@ Explanation: n(n − 1)/2 = 45 gives n(n − 1) = 90, so n = 10 (⁹C₂ = 36 an
 **A750.** (a) Treat Alice and Ben as one block: 4! arrangements of 4 objects × 2! orders within the block = 48 (2 marks); (b) total 5! = 120, so 120 − 48 = 72 (1 mark).
 <!-- id: methods12a3-pc-6 -->
 
-Explanation:
+Explanation: Two marks for 4! × 2! = 48 (the block method), one for 120 − 48 = 72. Forgetting the 2! for Alice and Ben swapping gives 24.
 
 **A751.** Cases: 2 girls, 2 boys = ⁵C₂ × ⁶C₂ = 10 × 15 = 150; 3 girls, 1 boy = ⁵C₃ × ⁶C₁ = 10 × 6 = 60; 4 girls = ⁵C₄ = 5 (2 marks for correct cases). Total = 150 + 60 + 5 = 215 (1 mark). Check: ¹¹C₄ = 330, minus 0 girls (15) and 1 girl (100) = 215.
 <!-- id: methods12a3-pc-7 -->
 
-Explanation:
+Explanation: Two marks for the three cases, one for the total 215. Choosing 2 girls then "any 2 others" from the remaining 9 double counts teams.
 
 **A752.** The last digit must be even: 3 choices (2, 4 or 6) (1 mark); the other three places are filled from the remaining 5 digits in order: 5 × 4 × 3 = 60 (1 mark); total 3 × 60 = 180 (1 mark).
 <!-- id: methods12a3-pc-8 -->
 
-Explanation:
+Explanation: One mark for 3 choices for the last digit, one for 5 × 4 × 3, one for 180. Filling the first digit first and then the last makes the count harder and invites errors.
 
 **A753.** C. 42
 <!-- id: methods12a3-pc-9 -->
@@ -3909,52 +3909,52 @@ Explanation: The last digit is odd (1, 3 or 5): 3 choices. The first two digits 
 **A771.** ⁷C₃ = 7!/(3! × 4!) = (7 × 6 × 5)/6 = 35 [1]; ⁷P₃ = 7 × 6 × 5 = 210 [1].
 <!-- id: methods12a3-pc-27 -->
 
-Explanation:
+Explanation: One mark per value: ⁷C₃ = 35 and ⁷P₃ = 210. Swapping them confuses selecting a group (order ignored) with arranging items in order.
 
 **A772.** The first digit must be 3, 4 or 5, so there are 3 choices [1]; each of the other three digits has 5 choices, so 3 × 5 × 5 × 5 = 375 [1].
 <!-- id: methods12a3-pc-28 -->
 
-Explanation:
+Explanation: One mark for 3 choices for the first digit, one for 375. Using permutations without repetition ignores that digits can repeat.
 
 **A773.** n(n − 1) = 12, so n² − n − 12 = 0, giving (n − 4)(n + 3) = 0 [1]; n must be positive, so n = 4 [1].
 <!-- id: methods12a3-pc-29 -->
 
-Explanation:
+Explanation: One mark for writing n(n − 1) = 12 as a quadratic, one for n = 4. Keeping n = −3 ignores that n counts objects, so it must be positive.
 
 **A774.** (a) ¹²C₅ = 792 [1]; (b) ⁵C₃ × ⁷C₂ = 10 × 21 = 210 [1] [1]; (c) subtract the all-women committees: 792 − ⁵C₅ = 792 − 1 = 791 [1].
 <!-- id: methods12a3-pc-30 -->
 
-Explanation:
+Explanation: One mark for 792, two for 210, one for 791. Using ⁷C₅ for "at least one man" counts only all-men committees.
 
 **A775.** ⁸C₃ = 56 [1]; ⁸C₄ = 70, so the sum is 126 [1]; ⁹C₄ = (9 × 8 × 7 × 6)/24 = 126, so the two are equal [1].
 <!-- id: methods12a3-pc-31 -->
 
-Explanation:
+Explanation: One mark for 56, one for 70 and the sum 126, one for ⁹C₄ = 126. Computing ⁹C₄ as 9 × 8 × 7 × 6 without dividing by 4! gives 3024.
 
 **A776.** Runner A can take any one of the 3 medals: 3 ways [1]; the other two medals go to 2 of the remaining 7 runners in order: ⁷P₂ = 42 ways [1]; total 3 × 42 = 126 [1].
 <!-- id: methods12a3-pc-32 -->
 
-Explanation:
+Explanation: One mark for 3 ways for A's medal, one for ⁷P₂ = 42, one for 126. Using ⁷C₂ ignores that the remaining medals are different.
 
 **A777.** (a) 9 × 9 × 8 × 7 = 4536 [1]; (b) ends in 0: 9 × 8 × 7 = 504 [1]; ends in 5: first digit has 8 choices (not 0 or 5), then 8 × 7 for the middle digits, giving 8 × 8 × 7 = 448 [1]; total 504 + 448 = 952 [1].
 <!-- id: methods12a3-pc-33 -->
 
-Explanation:
+Explanation: One mark for 4536, one for numbers ending in 0, one for those ending in 5 with the first digit restriction, one for 952. Treating the two endings the same misses that 0 cannot lead.
 
 **A778.** Choosing 2 toppings: ⁶C₂ = 15, and choosing 3 toppings: ⁶C₃ = 20 [1]; the cases are exclusive, so total 15 + 20 = 35 [1].
 <!-- id: methods12a3-pc-34 -->
 
-Explanation:
+Explanation: One mark for both combinations, one for adding them. Multiplying 15 by 20 treats "2 or 3" as "2 and 3".
 
 **A779.** Treat each couple as a block; the 3 blocks can be arranged in 3! = 6 ways [1]; within each block the two people can swap, giving 2³ = 8 ways [1]; total 6 × 8 = 48 [1].
 <!-- id: methods12a3-pc-35 -->
 
-Explanation:
+Explanation: One mark for 3! block orders, one for 2³ internal swaps, one for 48. Using 2 × 3 instead of 2³ for the swaps is the usual slip.
 
 **A780.** Choose the 2 hearts from 13: ¹³C₂ = 78 [1]; choose the other 3 cards from the 39 non-hearts: ³⁹C₃ = 9139 [1]; total 78 × 9139 = 712 842 [1].
 <!-- id: methods12a3-pc-36 -->
 
-Explanation:
+Explanation: One mark for ¹³C₂, one for ³⁹C₃, one for the product. Using ⁵²C₃ for the other cards could include more hearts.
 
 **A781.** C. 180
 <!-- id: methods12a3-pc-37 -->
@@ -3964,7 +3964,7 @@ Explanation: There are 6 letters with T repeated twice and E repeated twice, so 
 **A782.** Chen can take any of the 5 middle positions. [1] The other 6 people can be arranged in 6! = 720 ways, so the total is 5 × 720 = 3600. [1]
 <!-- id: methods12a3-pc-38 -->
 
-Explanation:
+Explanation: One mark for 5 positions for Chen, one for 5 × 6! = 3600. Subtracting only one end case from 7! undercounts the restriction.
 
 **A783.** C. 74
 <!-- id: vce-methods12-pc-c1 -->
@@ -4003,17 +4003,17 @@ Explanation: ((1 + h)² − 1)/h = (2h + h²)/h = 2 + h. As h → 0 this approac
 **A789.** (a) f(3) = 27 − 6 = 21 and f(1) = 1 − 2 = −1 (1 mark); average rate = (21 − (−1))/(3 − 1) = 22/2 = 11 (1 mark); (b) it is the gradient of the secant (chord) joining (1, −1) and (3, 21) (1 mark).
 <!-- id: methods12a3-rc-6 -->
 
-Explanation:
+Explanation: One mark for both function values, one for 11, one for the secant gradient. Calling it the gradient of the tangent confuses average with instantaneous rate.
 
 **A790.** (a) P(3) = 860, P(0) = 500, so (860 − 500)/3 = 120 bacteria per hour (1 mark); (b) P(4) = 1140, so (1140 − 860)/1 = 280 bacteria per hour (1 mark); (c) the growth rate is increasing over time, as expected for a quadratic with positive coefficient (1 mark).
 <!-- id: methods12a3-rc-7 -->
 
-Explanation:
+Explanation: One mark per rate with units, one for the comment that growth is speeding up. Giving the rates without units may lose marks.
 
 **A791.** 0 to 5 min: (60 − 90)/5 = −6 °C per minute (1 mark); 5 to 10 min: (45 − 60)/5 = −3 °C per minute (1 mark); the tea is cooling in both intervals (negative rates) but the rate of cooling slows down as it approaches room temperature (1 mark).
 <!-- id: methods12a3-rc-8 -->
 
-Explanation:
+Explanation: One mark per rate with units and sign, one for the interpretation. Writing the rates as positive hides that the temperature is falling.
 
 **A792.** B. 4
 <!-- id: methods12a3-rc-9 -->
@@ -4098,52 +4098,52 @@ Explanation: f(4) = 1/4 and f(1) = 1, so the rate is (1/4 − 1)/(4 − 1) = (�
 **A808.** f(5) = 25 + 15 = 40 and f(1) = 1 + 3 = 4 [1]; average rate = (40 − 4)/(5 − 1) = 36/4 = 9 [1].
 <!-- id: methods12a3-rc-25 -->
 
-Explanation:
+Explanation: One mark for f(5) and f(1), one for 9. Dividing by 5 instead of 4 uses the endpoint rather than the interval width.
 
 **A809.** (a) s(2 + h) − s(2) = (4 + 4h + h²) − 4 = 4h + h² [1]; gradient = (4h + h²)/h = 4 + h [1]; (b) as h → 0, 4 + h → 4, so the instantaneous velocity is 4 m s⁻¹ [1].
 <!-- id: methods12a3-rc-26 -->
 
-Explanation:
+Explanation: One mark for the numerator, one for 4 + h, one for the limit 4 m s⁻¹. Substituting h = 0 before dividing gives 0/0.
 
 **A810.** (a) 50/2 = 25 km h⁻¹ and (b) (140 − 50)/3 = 30 km h⁻¹ [1]; (c) 140/5 = 28 km h⁻¹ [1]; the mean of 25 and 30 is 27.5, which differs because the two intervals have different lengths (2 h and 3 h), so the average must be weighted by time [1].
 <!-- id: methods12a3-rc-27 -->
 
-Explanation:
+Explanation: One mark for (a) and (b), one for 28 km h⁻¹, one for explaining the weighting by time. Averaging 25 and 30 is the trap this question tests.
 
 **A811.** (a) f(3) = −3 and f(1) = −3, so the average rate is 0/2 = 0 [1]; (b) f(3 + h) − f(3) = (9 + 6h + h² − 12 − 4h) − (−3) = 2h + h² [1]; dividing by h gives 2 + h, which approaches 2 as h → 0, so the instantaneous rate is 2 [1]; (c) f′(x) = 2x − 4 = 0 gives x = 2 [1].
 <!-- id: methods12a3-rc-28 -->
 
-Explanation:
+Explanation: One mark for the average rate 0, two for the first-principles working to 2, one for x = 2. An average rate of 0 does not mean the function is constant.
 
 **A812.** Change in population = 15 600 − 12 000 = 3600 over 10 years [1]; average rate = 3600/10 = 360 people per year [1].
 <!-- id: methods12a3-rc-29 -->
 
-Explanation:
+Explanation: One mark for the change of 3600 over 10 years, one for 360 people per year. Dividing by 2020 − 2010 + 1 counts years incorrectly.
 
 **A813.** (a) s(3) = 51 and s(1) = 1 [1]; average velocity = (51 − 1)/(3 − 1) = 25 m s⁻¹ [1]; (b) s′(t) = 6t² − 1, so s′(2) = 23 m s⁻¹ [1]; (c) the velocity is not constant, so the average over an interval need not equal the instantaneous value at its midpoint [1].
 <!-- id: methods12a3-rc-30 -->
 
-Explanation:
+Explanation: One mark each for the displacements, the average velocity, the instantaneous velocity, and the explanation. Averaging velocities at t = 1 and t = 3 does not give the average velocity.
 
 **A814.** The average rate is the change in position divided by the change in time over an interval, shown as the gradient of a secant (chord) [1]; the instantaneous rate is the rate at a single moment, like a speedometer reading, found as the limit as the interval shrinks to zero and shown as the gradient of the tangent [1].
 <!-- id: methods12a3-rc-31 -->
 
-Explanation:
+Explanation: One mark for the average rate as a secant gradient, one for the instantaneous rate as a tangent gradient. Using "speed" for both without the graph features loses marks.
 
 **A815.** (a) C(20) = 2100 and C(10) = 900 [1]; average rate = 1200/10 = $120 per item [1]; (b) C′(10) = 8 × 10 = $80 per item [1].
 <!-- id: methods12a3-rc-32 -->
 
-Explanation:
+Explanation: One mark for both costs, one for the average rate, one for C′(10) = 80. Answers need units (dollars per item) to be complete.
 
 **A816.** (30 − 12)/(8 − 2) = 18/6 = 3 cm per week [1].
 <!-- id: methods12a3-rc-33 -->
 
-Explanation:
+Explanation: One mark for (30 − 12) ÷ (8 − 2) = 3 cm per week. Dividing 30 by 8 uses the whole time from week 0 rather than the interval asked for.
 
 **A817.** f(4) = 16 − 24 + 1 = −7 and f(0) = 1 [1]; average rate = (−7 − 1)/4 = −2 [1]; f′(x) = 2x − 6 [1]; setting 2x − 6 = −2 gives x = 2 [1].
 <!-- id: methods12a3-rc-34 -->
 
-Explanation:
+Explanation: One mark each for the function values, the average rate −2, the derivative, and x = 2. Setting f′(x) = 0 instead of −2 answers a different question.
 
 **A818.** D. 7
 <!-- id: methods12a3-rc-35 -->
@@ -4153,12 +4153,12 @@ Explanation: f(1) = 1 and f(3) = 15, so the average rate of change is (15 − 1)
 **A819.** f(1) = 1 and f(1 + h) = 3(1 + h)² − 2(1 + h) = 1 + 4h + 3h². [1] Secant gradient = (4h + 3h²)/h = 4 + 3h. [1] As h → 0, the instantaneous rate of change at x = 1 is 4. [1]
 <!-- id: methods12a3-rc-36 -->
 
-Explanation:
+Explanation: One mark for expanding f(1 + h), one for 4 + 3h, one for 4. Forgetting to subtract f(1) before dividing leaves a 1/h term.
 
 **A820.** (a) h(0) = 0 and h(2) = 60, so the average velocity is 60/2 = 30 m/s. [1] (b) h(4) = 80, so the average velocity is (80 − 60)/2 = 10 m/s. [1] (c) The average velocity is smaller later, so the rocket is slowing down. [1]
 <!-- id: methods12a3-rc-37 -->
 
-Explanation:
+Explanation: One mark per average velocity, one for interpreting the drop as slowing down. Saying the rocket is falling misreads a positive velocity.
 
 **A821.** C. 2
 <!-- id: vce-methods12-rc-c1 -->
@@ -4195,17 +4195,17 @@ Explanation: The graph of |x| has a sharp corner at the origin: the gradient is 
 **A827.** [f(x + h) − f(x)]/h = [(x + h)² + 3(x + h) − x² − 3x]/h (1 mark) = (2xh + h² + 3h)/h = 2x + 3 + h (1 mark); as h → 0, f′(x) = 2x + 3 (1 mark).
 <!-- id: methods12a3-fp-6 -->
 
-Explanation:
+Explanation: One mark for the difference quotient, one for simplifying to 2x + 3 + h, one for the limit. Writing f′(x) = 2x + 3 without the limit step loses the method marks.
 
 **A828.** f(3) = 18 − 3 = 15 (1 mark); f(3 + h) = 2(9 + 6h + h²) − 3 − h = 15 + 11h + 2h² (1 mark); [f(3 + h) − f(3)]/h = 11 + 2h → 11 as h → 0, so f′(3) = 11 (1 mark). Check: f′(x) = 4x − 1 gives 11.
 <!-- id: methods12a3-fp-7 -->
 
-Explanation:
+Explanation: One mark for f(3), one for expanding f(3 + h), one for the limit 11. Expanding (3 + h)² as 9 + h² is the classic error.
 
 **A829.** f(x + h) − f(x) = (x + h)³ − (x + h) − x³ + x = 3x²h + 3xh² + h³ − h (1 mark); dividing by h: 3x² + 3xh + h² − 1 (1 mark); as h → 0 this tends to 3x² − 1 (1 mark).
 <!-- id: methods12a3-fp-8 -->
 
-Explanation:
+Explanation: One mark for expanding (x + h)³, one for dividing by h, one for the limit. In a "show that", using the power rule instead of first principles earns no marks.
 
 **A830.** B. 1
 <!-- id: methods12a3-fp-9 -->
@@ -4280,42 +4280,42 @@ Explanation: [(1 + h)² − 1]/h = 2 + h, which tends to 2 m/s. The expression 2
 **A844.** [f(x + h) − f(x)]/h = [4(x + h)² + 5 − 4x² − 5]/h [1] = (8xh + 4h²)/h = 8x + 4h [1]; as h → 0, f′(x) = 8x [1].
 <!-- id: methods12a3-fp-23 -->
 
-Explanation:
+Explanation: One mark for the quotient, one for 8x + 4h, one for 8x. The constant 5 cancels; keeping it in the derivative is a sign the subtraction was skipped.
 
 **A845.** [f(x + h) − f(x)]/h = [1/(x + h) − 1/x]/h [1]; combine over a common denominator: [x − (x + h)]/[x(x + h)] = −h/[x(x + h)] [1]; dividing by h gives −1/[x(x + h)] [1]; as h → 0, f′(x) = −1/x² [1].
 <!-- id: methods12a3-fp-24 -->
 
-Explanation:
+Explanation: One mark per step: setting up, combining fractions, dividing by h, and taking the limit. Combining the fractions incorrectly is where most marks are lost.
 
 **A846.** f(−2) = 4 + 10 = 14 and f(−2 + h) = 4 − 4h + h² + 10 − 5h = 14 − 9h + h² [1]; [f(−2 + h) − f(−2)]/h = (−9h + h²)/h = −9 + h [1]; as h → 0, f′(−2) = −9 [1].
 <!-- id: methods12a3-fp-25 -->
 
-Explanation:
+Explanation: One mark for both function values, one for −9 + h, one for −9. Sign errors when expanding (−2 + h)² are the usual slip.
 
 **A847.** [2(x + h)³ − 2x³]/h = 2(3x²h + 3xh² + h³)/h [1] = 6x² + 6xh + 2h² [1]; as h → 0, f′(x) = 6x² [1].
 <!-- id: methods12a3-fp-26 -->
 
-Explanation:
+Explanation: One mark for expanding (x + h)³, one for simplifying, one for 6x². Forgetting to multiply every term by 2 gives 3x².
 
 **A848.** The quotient at x = 0 is [f(h) − f(0)]/h = |h|/h [1]; for h > 0 this equals 1, so the limit from the right is 1 [1]; for h < 0 it equals −1, so the limit from the left is −1; the two limits differ, so f′(0) does not exist [1].
 <!-- id: methods12a3-fp-27 -->
 
-Explanation:
+Explanation: One mark for |h|/h, one for each one-sided limit, with the conclusion. Saying the graph has a sharp corner is true but is not the limit argument asked for.
 
 **A849.** f(2) = 2 and f(2 + h) = 4 + 4h + h² − 2 − h = 2 + 3h + h² [1]; [f(2 + h) − f(2)]/h = 3 + h [1]; as h → 0 the gradient is 3 [1]; tangent: y − 2 = 3(x − 2), so y = 3x − 4 [1].
 <!-- id: methods12a3-fp-28 -->
 
-Explanation:
+Explanation: One mark each for expanding, simplifying, the gradient 3, and the tangent y = 3x − 4. Using the point (2, 4) instead of (2, 2) forgets the −x term.
 
 **A850.** [(x + h)² − x²]/h = 2x + h [1]; as h → 0, f′(x) = 2x [1]; 2x = 6 gives x = 3, so the point is (3, 9) [1].
 <!-- id: methods12a3-fp-29 -->
 
-Explanation:
+Explanation: One mark for the quotient, one for 2x, one for (3, 9). Giving only x = 3 does not state the point.
 
 **A851.** 2x + h is the gradient of the secant for a particular value of h; the derivative requires taking the limit as h → 0 [1]; this gives the correct derivative f′(x) = 2x [1].
 <!-- id: methods12a3-fp-30 -->
 
-Explanation:
+Explanation: One mark for explaining 2x + h is a secant gradient and the limit is missing, one for 2x. Saying the student should set h = 1 misses the point.
 
 **A852.** B. 2x + h + 1
 <!-- id: methods12a3-fp-31 -->
@@ -4340,17 +4340,17 @@ Explanation: The quotient is (−2xh − h²)/h = −2x − h, and as h → 0 th
 **A856.** f(x + h) − f(x) = 3(2xh + h²) − 2h = 6xh + 3h² − 2h. [1] [f(x + h) − f(x)]/h = 6x + 3h − 2. [1] As h → 0, f′(x) = 6x − 2. [1]
 <!-- id: methods12a3-fp-35 -->
 
-Explanation:
+Explanation: One mark for the difference, one for dividing by h, one for 6x − 2. The constant 1 cancels; including it in the answer shows the subtraction was not done.
 
 **A857.** (x + h)⁴ = x⁴ + 4x³h + 6x²h² + 4xh³ + h⁴. [1] f(x + h) − f(x) = 4x³h + 6x²h² + 4xh³ + h⁴. [1] Dividing by h gives 4x³ + 6x²h + 4xh² + h³. [1] As h → 0, f′(x) = 4x³. [1]
 <!-- id: methods12a3-fp-36 -->
 
-Explanation:
+Explanation: One mark per step: the expansion, the difference, dividing by h, and the limit. Missing terms in the binomial expansion is the common error.
 
 **A858.** f(−1 + h) = (−1 + h)² + 2(−1 + h) = −1 + h², and f(−1) = −1, so the quotient is h²/h = h. [1] As h → 0 the gradient is 0. [1] The tangent passes through (−1, −1), so its equation is y = −1. [1]
 <!-- id: methods12a3-fp-37 -->
 
-Explanation:
+Explanation: One mark for the quotient h, one for gradient 0, one for y = −1. A horizontal tangent has equation y = constant, not x = constant.
 
 **A859.** f′(x) = 2x + 3
 <!-- id: vce-methods12-dp-c1 -->
@@ -4387,67 +4387,67 @@ Explanation: Expand: f(x) = x⁴ + 2x² + 1, so f′(x) = 4x³ + 4x. Option A fo
 **A865.** f′(x) = 6x² − 18x + 12 (1 mark); = 6(x − 1)(x − 2) (1 mark); so f′(x) = 0 when x = 1 or x = 2 (1 mark).
 <!-- id: methods12a3-dp-6 -->
 
-Explanation:
+Explanation: One mark for f′(x), one for factorising, one for x = 1 or 2. Forgetting to differentiate the constant to 0 can leave an extra term.
 
 **A866.** dy/dx = 2x + b (1 mark); at x = 1: 2 + b = 2, so b = 0 (1 mark); y(0) = c = 3 (1 mark). The curve is y = x² + 3.
 <!-- id: methods12a3-dp-7 -->
 
-Explanation:
+Explanation: One mark for dy/dx, one for b = 0, one for c = 3. Setting y(1) = 2 confuses the gradient condition with a point.
 
 **A867.** (a) h′(t) = 20 − 10t (1 mark); (b) 20 − 10t = 0 gives t = 2 s (1 mark); h(2) = 40 − 20 = 20 m, the maximum height (1 mark).
 <!-- id: methods12a3-dp-8 -->
 
-Explanation:
+Explanation: One mark for h′(t), one for t = 2, one for 20 m. Giving t = 2 as the height confuses time with height.
 
 **A868.** dy/dx = 3x² − 8x + 1 [1]; at x = 3: 27 − 24 + 1 = 4 [1].
 <!-- id: methods12a3-dp-9 -->
 
-Explanation:
+Explanation: One mark for the derivative, one for 4. Substituting x = 3 into y instead of dy/dx gives the y-value, not the gradient.
 
 **A869.** dy/dx = 2x − 3, so the gradient at x = 4 is 5 [1]; y(4) = 16 − 12 + 2 = 6, so the point is (4, 6) [1]; y − 6 = 5(x − 4), so y = 5x − 14 [1].
 <!-- id: methods12a3-dp-10 -->
 
-Explanation:
+Explanation: One mark for the gradient 5, one for the point (4, 6), one for y = 5x − 14. Using the gradient at the wrong x-value, or forgetting to find y, are the usual slips.
 
 **A870.** dy/dx = 3x² − 12 [1]; 3x² − 12 = 0 gives x = 2 or x = −2 [1]; the points are (2, −16) and (−2, 16) [1].
 <!-- id: methods12a3-dp-11 -->
 
-Explanation:
+Explanation: One mark for the derivative, one for x = ±2, one for both points with y-values. Forgetting the negative root gives only one point.
 
 **A871.** f(x + h) = 3(x² + 2xh + h²) − x − h [1]; f(x + h) − f(x) = 6xh + 3h² − h [1]; dividing by h gives 6x + 3h − 1 [1]; as h → 0, f′(x) = 6x − 1 [1].
 <!-- id: methods12a3-dp-12 -->
 
-Explanation:
+Explanation: One mark per step: expanding f(x + h), the difference, dividing by h, and the limit. Using the power rule earns nothing when first principles is asked for.
 
 **A872.** Average rate = (f(3) − f(1))/2 = (21 − (−1))/2 = 11 [1]; f′(x) = 3x² − 2, so f′(2) = 10 [1].
 <!-- id: methods12a3-dp-13 -->
 
-Explanation:
+Explanation: One mark for the average rate 11, one for f′(2) = 10. Using f′(2) for both parts confuses the two kinds of rate.
 
 **A873.** dy/dx = 2x + b [1]; stationary at x = 2: 4 + b = 0, so b = −4 [1]; y(2) = 4 − 8 + c = −1, so c = 3 [1].
 <!-- id: methods12a3-dp-14 -->
 
-Explanation:
+Explanation: One mark for dy/dx, one for b = −4, one for c = 3. Substituting (2, −1) into dy/dx instead of y mixes up the two conditions.
 
 **A874.** The required gradient is 9 [1]; dy/dx = 3x² − 6x [1]; 3x² − 6x = 9 gives (x − 3)(x + 1) = 0, so x = 3 or x = −1 [1]; the points are (3, 2) and (−1, −2) [1].
 <!-- id: methods12a3-dp-15 -->
 
-Explanation:
+Explanation: One mark for the gradient 9, one for the derivative, one for the x-values, one for both points. Setting dy/dx = 5 uses the intercept instead of the gradient.
 
 **A875.** v(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4) [1]; v = 0 when t = 2 s and t = 4 s [1]; s(2) = 20 m and s(4) = 16 m [1].
 <!-- id: methods12a3-dp-16 -->
 
-Explanation:
+Explanation: One mark for the factorised velocity, one for t = 2 and 4, one for both positions. Giving velocities instead of positions at those times answers the wrong part.
 
 **A876.** f′(x) = 2x − 6 [1]; f is decreasing when f′(x) < 0, that is x < 3 [1].
 <!-- id: methods12a3-dp-17 -->
 
-Explanation:
+Explanation: One mark for f′(x) = 2x − 6, one for solving f′(x) < 0 to get x < 3. Giving x > 3 reverses the sign condition and describes where f is increasing.
 
 **A877.** From the point: a + b = 5 [1]; dy/dx = 3ax² + b, so 3a + b = 7 [1]; subtracting gives 2a = 2, so a = 1 and b = 4 [1].
 <!-- id: methods12a3-dp-18 -->
 
-Explanation:
+Explanation: One mark for each equation, one for a = 1 and b = 4. Using the gradient condition on y itself is the usual mix-up.
 
 **A878.** A. 15
 <!-- id: methods12a3-dp-19 -->
@@ -4512,37 +4512,37 @@ Explanation: dy/dx = 2x − 6 = −2 gives x = 2, and y = 4 − 12 + 5 = −3. T
 **A890.** f′(x) = 4x³ − 8x [1]; = 4x(x² − 2) [1]; so f′(x) = 0 when x = 0, x = √2 or x = −√2 [1].
 <!-- id: methods12a3-dp-31 -->
 
-Explanation:
+Explanation: One mark for f′(x), one for factorising, one for all three x-values. Dividing by x loses the solution x = 0.
 
 **A891.** dy/dx = 2ax − 3 [1]; at x = 2: 4a − 3 = 9, so a = 3 [1].
 <!-- id: methods12a3-dp-32 -->
 
-Explanation:
+Explanation: One mark for dy/dx, one for a = 3. Forgetting to differentiate the a coefficient (writing 2x − 3) loses both marks.
 
 **A892.** f(x) = x³ − x² − 6x [1]; f′(x) = 3x² − 2x − 6 [1]; f′(1) = 3 − 2 − 6 = −5 [1].
 <!-- id: methods12a3-dp-33 -->
 
-Explanation:
+Explanation: One mark for the expansion, one for f′(x), one for −5. Differentiating each bracket and multiplying is not a valid rule.
 
 **A893.** V′(t) = 12 − 2t [1]; the volume stops increasing when V′(t) = 0 [1]; 12 − 2t = 0, so t = 6 minutes [1].
 <!-- id: methods12a3-dp-34 -->
 
-Explanation:
+Explanation: One mark for V′(t), one for setting it to zero, one for t = 6 minutes. Finding the maximum volume instead of the time answers a different question.
 
 **A894.** f′(x) = 3x² − 6x − 9 = 3(x − 3)(x + 1) [1]; f is increasing when f′(x) > 0 [1]; so x < −1 or x > 3 [1].
 <!-- id: methods12a3-dp-35 -->
 
-Explanation:
+Explanation: One mark for the factorised derivative, one for the sign condition, one for x < −1 or x > 3. Giving −1 < x < 3 finds where f is decreasing.
 
 **A895.** y = x³ − 3x², so x-intercepts are x = 0 and x = 3 [1]; dy/dx = 3x² − 6x [1]; gradient is 0 at x = 0 and 27 − 18 = 9 at x = 3 [1].
 <!-- id: methods12a3-dp-36 -->
 
-Explanation:
+Explanation: One mark for the intercepts, one for dy/dx, one for both gradients. Forgetting x = 0 as an intercept misses half the answer.
 
 **A896.** Average rate = (f(4) − f(1))/3 = (0 − (−3))/3 = 1 [1]; f′(x) = 2x − 4 [1]; 2c − 4 = 1 gives c = 2.5 [1].
 <!-- id: methods12a3-dp-37 -->
 
-Explanation:
+Explanation: One mark for the average rate 1, one for f′(x), one for c = 2.5. Setting f′(c) = 0 finds the stationary point instead.
 
 **A897.** A. 6x² − 2x + 6
 <!-- id: vce-methods12-dv-c1 -->
@@ -4579,17 +4579,17 @@ Explanation: dy/dx = 2x − 6 = 0 gives x = 3. For y = 0 at x = 3: 9 − 18 + k 
 **A903.** y(2) = 8 − 4 + 1 = 5 (1 mark); dy/dx = 3x² − 2 = 10 at x = 2 (1 mark); tangent: y − 5 = 10(x − 2), so y = 10x − 15 (1 mark); normal gradient −1/10: y − 5 = −(1/10)(x − 2), so x + 10y = 52 (1 mark).
 <!-- id: methods12a3-ts-6 -->
 
-Explanation:
+Explanation: One mark each for the point, the gradient, the tangent and the normal. Using the tangent gradient for the normal is the usual error; the normal's gradient is −1/10.
 
 **A904.** f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) = 0 gives x = 1 or x = 3 (1 mark); f(1) = 4 and f(3) = 0, so points (1, 4) and (3, 0) (1 mark); sign of f′: positive for x < 1, negative for 1 < x < 3, positive for x > 3 (1 mark); so (1, 4) is a local maximum and (3, 0) is a local minimum (1 mark).
 <!-- id: methods12a3-ts-7 -->
 
-Explanation:
+Explanation: One mark each for the x-values, the coordinates, the sign test, and the nature of each point. Stating the nature without a sign test or second derivative check may lose a mark.
 
 **A905.** dy/dx = 2x + a; at x = 1 this equals the line's gradient 4, so 2 + a = 4 and a = 2 (1 mark); y(1) = 1 + 2 = 3, so the point is (1, 3) (1 mark); tangent: y − 3 = 4(x − 1), so y = 4x − 1 (1 mark).
 <!-- id: methods12a3-ts-8 -->
 
-Explanation:
+Explanation: One mark for a = 2, one for the point (1, 3), one for y = 4x − 1. Using the line's y-intercept 3 in the tangent confuses the two lines.
 
 **A906.** A. 12
 <!-- id: methods12a3-ts-9 -->
@@ -4684,57 +4684,57 @@ Explanation: The tangent is y = 3x − 2. Solving x³ = 3x − 2 gives x³ − 3
 **A924.** y(−1) = 1 − 3 = −2 [1]; dy/dx = 2x + 3 = 1 at x = −1 [1]; tangent: y + 2 = 1(x + 1), so y = x − 1 [1].
 <!-- id: methods12a3-ts-27 -->
 
-Explanation:
+Explanation: One mark for the point (−1, −2), one for the gradient 1, one for y = x − 1. Sign errors when substituting x = −1 are the common slip.
 
 **A925.** dy/dx = 2x − 8 = 0 gives x = 4 [1]; y(4) = 16 − 32 + 5 = −11, so the point is (4, −11) [1]; the gradient changes from negative to positive (or the parabola opens upwards), so it is a local minimum [1].
 <!-- id: methods12a3-ts-28 -->
 
-Explanation:
+Explanation: One mark for x = 4, one for (4, −11), one for the nature with a reason. Saying "minimum" without any justification may lose the last mark.
 
 **A926.** f′(x) = 3x² + 6x − 9 = 3(x + 3)(x − 1) = 0 gives x = −3 or x = 1 [1]; f(−3) = −27 + 27 + 27 = 27 and f(1) = 1 + 3 − 9 = −5 [1]; f′ is positive for x < −3, negative for −3 < x < 1 and positive for x > 1 [1]; so (−3, 27) is a local maximum and (1, −5) is a local minimum [1].
 <!-- id: methods12a3-ts-29 -->
 
-Explanation:
+Explanation: One mark each for the x-values, the y-values, the sign test, and the nature of each point. Computing f(−3) carefully matters; sign errors give the wrong y-value.
 
 **A927.** dy/dx = 2x − 4 = 2 gives x = 3 [1]; y(3) = 9 − 12 + 3 = 0, so the point is (3, 0) [1]; tangent: y − 0 = 2(x − 3), so y = 2x − 6 [1].
 <!-- id: methods12a3-ts-30 -->
 
-Explanation:
+Explanation: One mark for x = 3, one for the point (3, 0), one for y = 2x − 6. Using the line's intercept −5 in the tangent is a common mix-up.
 
 **A928.** y(2) = 3 and dy/dx = 2x − 2 = 2 at x = 2 [1]; tangent: y − 3 = 2(x − 2), so y = 2x − 1 [1]; it meets the y-axis at A(0, −1) and the x-axis at B(1/2, 0) [1].
 <!-- id: methods12a3-ts-31 -->
 
-Explanation:
+Explanation: One mark for the point and gradient, one for the tangent, one for both intercepts. Finding where the curve meets the axes instead of the tangent answers a different question.
 
 **A929.** dy/dx = 3x² + 1 [1]; since 3x² ≥ 0, dy/dx ≥ 1 > 0 for all x, so dy/dx is never zero and there are no stationary points [1].
 <!-- id: methods12a3-ts-32 -->
 
-Explanation:
+Explanation: One mark for dy/dx = 3x² + 1, one for showing it is always positive. Saying "it has no solutions" without the reason that 3x² ≥ 0 is incomplete.
 
 **A930.** y(−1) = 1 + 1 = 2 [1]; dy/dx = 2x − 1 = −3 at x = −1 [1]; normal gradient = 1/3 [1]; y − 2 = (1/3)(x + 1), so x − 3y + 7 = 0 [1].
 <!-- id: methods12a3-ts-33 -->
 
-Explanation:
+Explanation: One mark each for the point, the tangent gradient −3, the normal gradient 1/3, and the equation. Using −1/3 forgets that the negative reciprocal of −3 is positive.
 
 **A931.** dy/dx = 3x² − 12 = 0 gives x = 2 or x = −2 [1]; the gradient changes from negative to positive at x = 2, so the local minimum is at x = 2 [1]; y(2) = 8 − 24 + c = 0, so c = 16 [1].
 <!-- id: methods12a3-ts-34 -->
 
-Explanation:
+Explanation: One mark for the stationary x-values, one for identifying x = 2 as the minimum, one for c = 16. Using x = −2 gives c = −16, which is the local maximum condition.
 
 **A932.** Point (1, 3): a + b = 3 [1]; dy/dx = 2ax + b [1]; gradient 5 at x = 1: 2a + b = 5 [1]; subtracting gives a = 2 and b = 1 [1].
 <!-- id: methods12a3-ts-35 -->
 
-Explanation:
+Explanation: One mark for each equation and one for each value. Differentiating a as if it were a variable leads to the wrong gradient equation.
 
 **A933.** dy/dx = 3x² − 3 = 0 [1]; x = 1 or x = −1, giving y(1) = −2 and y(−1) = 2 so the points are (1, −2) and (−1, 2) [1]; the tangents are y = −2 and y = 2 [1].
 <!-- id: methods12a3-ts-36 -->
 
-Explanation:
+Explanation: One mark for dy/dx = 0, one for both points, one for both tangents. Writing the tangents as x = 1 and x = −1 gives vertical lines, not horizontal ones.
 
 **A934.** dy/dx = 3x² = 0 at x = 0, so (0, 0) is stationary [1]; dy/dx > 0 for x < 0 and dy/dx > 0 for x > 0 [1]; the gradient does not change sign, so it is a stationary point of inflection, not a local maximum or minimum [1].
 <!-- id: methods12a3-ts-37 -->
 
-Explanation:
+Explanation: One mark for showing (0, 0) is stationary, one for the gradient being positive on both sides, one for the conclusion. Saying "the graph flattens" without the sign argument is not enough.
 
 **A935.** D. (−1, 6)
 <!-- id: methods12a3-ts-38 -->
@@ -4776,17 +4776,17 @@ Explanation: f′(x) = 2x − 4 = 0 at x = 2, where f(2) = −4 (the minimum). E
 **A942.** Let the two sides perpendicular to the wall be x m, so the side parallel to the wall is 100 − 2x (1 mark); A = x(100 − 2x) = 100x − 2x² (1 mark); A′ = 100 − 4x = 0 gives x = 25 (1 mark); dimensions 25 m by 50 m, maximum area 1250 m² (1 mark).
 <!-- id: methods12a3-ad-6 -->
 
-Explanation:
+Explanation: One mark each for the side expressions, the area function, x = 25, and the dimensions with 1250 m². Fencing all four sides gives a different (smaller) answer.
 
 **A943.** P′(q) = −4q + 80 (1 mark); P′(q) = 0 gives q = 20, a maximum since the parabola opens downward (1 mark); P(20) = −800 + 1600 − 200 = $600 (1 mark).
 <!-- id: methods12a3-ad-7 -->
 
-Explanation:
+Explanation: One mark for P′(q), one for q = 20 with a reason it is a maximum, one for the profit of 600 dollars. Giving q = 20 as the profit confuses units sold with dollars.
 
 **A944.** (a) v(t) = 3t² − 18t + 24 = 3(t − 2)(t − 4) (1 mark); (b) at rest at t = 2 s and t = 4 s (1 mark); x(2) = 8 − 36 + 48 = 20 cm and x(4) = 64 − 144 + 96 = 16 cm (1 mark); (c) v > 0 for 0 < t < 2 (moving in the positive direction), v < 0 for 2 < t < 4 (moving in the negative direction), v > 0 for t > 4 (positive direction again) (1 mark).
 <!-- id: methods12a3-ad-8 -->
 
-Explanation:
+Explanation: One mark per part, with (b) worth two. In (c), the sign of v decides the direction; describing speed instead of direction misses the point.
 
 **A945.** A. x = −1 and x = 1
 <!-- id: methods12a3-ad-9 -->
@@ -4876,47 +4876,47 @@ Explanation: The tangent gradient is 2x = 2, so the normal gradient is the negat
 **A962.** dy/dx = 3x² − 2, so the gradient at x = 2 is 10 [1]. When x = 2, y = 8 − 4 = 4, so the point is (2, 4) [1]. y − 4 = 10(x − 2), so y = 10x − 16 [1].
 <!-- id: methods12a3-ad-26 -->
 
-Explanation:
+Explanation: One mark for the gradient 10, one for the point (2, 4), one for the equation. Using y = 8 at x = 2 forgets the −2x term.
 
 **A963.** f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3) [1]. Stationary at x = 1 and x = 3, with f(1) = 4 and f(3) = 0 [1]. f′ > 0 for x < 1, f′ < 0 for 1 < x < 3 and f′ > 0 for x > 3 [1]. So (1, 4) is a local maximum and (3, 0) is a local minimum [1].
 <!-- id: methods12a3-ad-27 -->
 
-Explanation:
+Explanation: One mark each for factorising f′, the stationary points, the sign test, and the nature. Labelling (3, 0) as a maximum reverses the sign pattern.
 
 **A964.** f′(x) = 6x² − 6x − 12 = 6(x − 2)(x + 1), so x = −1 and x = 2 are stationary points in the interval [1]. f(−1) = 7 and f(2) = −20 [1]. Endpoints: f(−2) = −4 and f(3) = −9 [1]. Greatest value is 7 (at x = −1) and least value is −20 (at x = 2) [1].
 <!-- id: methods12a3-ad-28 -->
 
-Explanation:
+Explanation: One mark for the stationary points, one for their values, one for the endpoint values, one for the greatest and least. Ignoring the endpoints can miss the true maximum or minimum.
 
 **A965.** Height h = 32/x², so S = x² + 4xh = x² + 128/x [1]. S′ = 2x − 128/x² = 0 gives x³ = 64, so x = 4 [1]. S′ is negative for x < 4 and positive for x > 4, so this is a minimum [1]. S(4) = 16 + 32 = 48 cm² [1].
 <!-- id: methods12a3-ad-29 -->
 
-Explanation:
+Explanation: One mark for the surface area function, one for x = 4, one for showing it is a minimum, one for 48 cm². Counting the top in the surface area ignores that the box is open.
 
 **A966.** When x = 1, y = 1 − 3 = −2, so the point is (1, −2) [1]. dy/dx = 2x − 3 = −1 at x = 1, so the normal gradient is 1 [1]. y + 2 = 1(x − 1), so y = x − 3 [1].
 <!-- id: methods12a3-ad-30 -->
 
-Explanation:
+Explanation: One mark for the point, one for the normal gradient 1, one for y = x − 3. Using the tangent gradient −1 in the line gives the tangent, not the normal.
 
 **A967.** (a) v(t) = 6t² − 18t + 12 [1] and a(t) = 12t − 18 [1]. (b) v = 6(t − 1)(t − 2) = 0, so at rest when t = 1 s and t = 2 s [1]. a(1) = −6 m s⁻² and a(2) = 6 m s⁻² [1].
 <!-- id: methods12a3-ad-31 -->
 
-Explanation:
+Explanation: One mark each for v(t) and a(t), one for t = 1 and 2, one for the accelerations. Giving positions at those times answers a different question.
 
 **A968.** Revenue R = q(50 − 2q), so profit P = 50q − 2q² − 10q − 100 = 40q − 2q² − 100 [1]. P′ = 40 − 4q = 0 gives q = 10, a maximum as the parabola opens downward [1]. P(10) = 400 − 200 − 100 = $100 [1].
 <!-- id: methods12a3-ad-32 -->
 
-Explanation:
+Explanation: One mark for the profit function, one for q = 10, one for 100 dollars. Maximising revenue instead of profit ignores the cost function.
 
 **A969.** f′(x) = 3x² + 3 ≥ 3 > 0 for all x, so f′(x) = 0 has no solution [1]. Hence the function is strictly increasing for all x [1].
 <!-- id: methods12a3-ad-33 -->
 
-Explanation:
+Explanation: One mark for f′(x) > 0 for all x, one for concluding f is strictly increasing. Saying "no turning points" alone does not state what this means for f.
 
 **A970.** f′(x) = 3x² − 6x + 3 = 3(x − 1)², which is zero only at x = 1 [1]. f′(x) ≥ 0 on both sides of x = 1, so the gradient does not change sign and the point is a stationary point of inflection, not a maximum or minimum [1]. f(1) = 1 − 3 + 3 = 1, so the point is (1, 1) [1].
 <!-- id: methods12a3-ad-34 -->
 
-Explanation:
+Explanation: One mark for f′(x) = 3(x − 1)², one for no sign change, one for (1, 1). Calling it a minimum because f′ = 0 skips the sign test.
 
 **A971.** A. 45 m
 <!-- id: methods12a3-ad-35 -->
@@ -4931,12 +4931,12 @@ Explanation: dV/ds = 3s², so at s = 3 the rate is 3 × 9 = 27 cm³ per cm. The 
 **A973.** P = 2(x + 36/x) = 2x + 72/x [1]; P′ = 2 − 72/x² = 0 gives x² = 36, so x = 6 m [1]; minimum perimeter P = 12 + 12 = 24 m [1].
 <!-- id: methods12a3-ad-37 -->
 
-Explanation:
+Explanation: One mark for the perimeter function, one for x = 6, one for 24 m. Taking x = −6 from x² = 36 ignores that lengths are positive.
 
 **A974.** T′(t) = −2t + 8 = 0 gives t = 4 [1]; T(4) = −16 + 32 + 5 = 21 [1]; endpoints T(0) = T(8) = 5, so the maximum is 21 °C at 10 am [1].
 <!-- id: methods12a3-ad-38 -->
 
-Explanation:
+Explanation: One mark for t = 4, one for 21 °C, one for checking endpoints and stating 10 am. Giving t = 4 as the time without converting to the clock time may lose the last mark.
 
 **A975.** 128 cm³, when x = 2
 <!-- id: vce-methods12-ad-c1 -->
@@ -4973,17 +4973,17 @@ Explanation: Antiderivatives of 2x have the form x² + c. The derivative of 2x²
 **A981.** f(x) = x³ − 2x² + 2x + c (1 mark); f(2) = 8 − 8 + 4 + c = 9 (1 mark); c = 5, so f(x) = x³ − 2x² + 2x + 5 (1 mark).
 <!-- id: methods12a3-an-6 -->
 
-Explanation:
+Explanation: One mark for the antiderivative with c, one for substituting f(2) = 9, one for c = 5. Forgetting the constant makes the condition impossible to use.
 
 **A982.** x(t) = 3t² − 12t + c (1 mark); x(0) = 5 gives c = 5, so x(t) = 3t² − 12t + 5 (1 mark); x(3) = 27 − 36 + 5 = −4 m (1 mark).
 <!-- id: methods12a3-an-7 -->
 
-Explanation:
+Explanation: One mark for x(t) with c, one for c = 5, one for −4 m. A negative position is fine; it means the particle is on the other side of the origin.
 
 **A983.** Stationary at x = 2: 4 + a = 0, so a = −4 (1 mark); dy/dx = 2x − 4, so y = x² − 4x + c (1 mark); at (2, −1): 4 − 8 + c = −1, so c = 3 (1 mark); y = x² − 4x + 3 (1 mark).
 <!-- id: methods12a3-an-8 -->
 
-Explanation:
+Explanation: One mark for a = −4, one for integrating, one for c = 3, one for the equation. Substituting (2, −1) into dy/dx instead of y mixes up the conditions.
 
 **A984.** A. 7x + c
 <!-- id: methods12a3-an-9 -->
@@ -5063,52 +5063,52 @@ Explanation: v(t) = 6t + c and v(0) = −4 gives v(t) = 6t − 4, so v(3) = 18 �
 **A999.** Integrate term by term: x⁴ − 3x² + 5x [1]; add the constant of integration, so the answer is x⁴ − 3x² + 5x + c [1].
 <!-- id: methods12a3-an-24 -->
 
-Explanation:
+Explanation: One mark for the terms, one for + c. Leaving out the constant of integration is the most common lost mark in indefinite integrals.
 
 **A1000.** f(x) = x³/3 − 3x² + 5x + c [1]; f(0) = 2 gives c = 2, so f(x) = x³/3 − 3x² + 5x + 2 [1]; f(3) = 9 − 27 + 15 + 2 = −1 [1].
 <!-- id: methods12a3-an-25 -->
 
-Explanation:
+Explanation: One mark for f(x) with c, one for c = 2, one for f(3) = −1. Forgetting to divide x³ by 3 when integrating x² is the usual slip.
 
 **A1001.** y = x³ − 12x + c [1]; at (2, −10): 8 − 24 + c = −10, so c = 6 and y = x³ − 12x + 6 [1]; the y-intercept is 6 [1].
 <!-- id: methods12a3-an-26 -->
 
-Explanation:
+Explanation: One mark for y with c, one for c = 6, one for the y-intercept 6. Using the gradient at x = 2 instead of the point condition gives the wrong c.
 
 **A1002.** h(t) = 10t − 5t² + c [1]; h(0) = 2 gives h(t) = 10t − 5t² + 2 [1]; greatest height when v = 0, so t = 1 s [1]; h(1) = 10 − 5 + 2 = 7 m [1].
 <!-- id: methods12a3-an-27 -->
 
-Explanation:
+Explanation: One mark each for h(t) with c, using h(0) = 2, t = 1 s, and 7 m. Forgetting the initial height gives a greatest height of 5 m.
 
 **A1003.** For example 2x² and 2x² + 5 (any two functions of the form 2x² + c) [1]; the derivative of a constant is zero, so any constant can be added to an antiderivative without changing its derivative [1].
 <!-- id: methods12a3-an-28 -->
 
-Explanation:
+Explanation: One mark for two valid antiderivatives, one for the reason. Giving 2x² twice, or a function whose derivative is not 4x, earns nothing.
 
 **A1004.** Write 2/x² as 2x⁻², so y = −2x⁻¹ + 3x + c [1]; at (1, 4): −2 + 3 + c = 4, so c = 3 [1]; y = 3x − 2/x + 3 [1].
 <!-- id: methods12a3-an-29 -->
 
-Explanation:
+Explanation: One mark for integrating 2x⁻² to −2x⁻¹, one for c = 3, one for the equation. Writing 2x⁻³/−3 applies the rule in the wrong direction.
 
 **A1005.** Factorise the numerator: x² − 4 = (x − 2)(x + 2) [1]; cancel to get x − 2 [1]; integrate to get x²/2 − 2x + c [1].
 <!-- id: methods12a3-an-30 -->
 
-Explanation:
+Explanation: One mark for factorising, one for cancelling to x − 2, one for the antiderivative with c. Integrating numerator and denominator separately is not valid.
 
 **A1006.** y = kx²/2 + c [1]; the point (0, 1) gives c = 1 [1]; the point (2, 9) gives 2k + 1 = 9, so k = 4 [1]; y = 2x² + 1 [1].
 <!-- id: methods12a3-an-31 -->
 
-Explanation:
+Explanation: One mark each for y with c, c = 1, k = 4, and the equation. Forgetting to halve when integrating kx gives k = 2 and the wrong curve.
 
 **A1007.** v(t) = 3t² − 2t + c and v(0) = 1 gives v(t) = 3t² − 2t + 1 [1]; x(t) = t³ − t² + t + c with x(0) = 0 giving x(t) = t³ − t² + t [1]; x(2) = 8 − 4 + 2 = 6 m [1].
 <!-- id: methods12a3-an-32 -->
 
-Explanation:
+Explanation: One mark for v(t), one for x(t), one for 6 m. Forgetting the initial velocity when finding v(t) throws off the position.
 
 **A1008.** Differentiate F: F′(x) = 2x³ − 6x + 7 [1]; since F′(x) = f(x), F is an antiderivative of f [1].
 <!-- id: methods12a3-an-33 -->
 
-Explanation:
+Explanation: One mark for differentiating F, one for concluding F′ = f. Antidifferentiating f again instead of differentiating F does not check the claim.
 
 **A1009.** C. x⁴/2 − 3x²/2 + c
 <!-- id: methods12a3-an-34 -->
@@ -5128,12 +5128,12 @@ Explanation: x(t) = 2t² − t, so x(3) = 18 − 3 = 15 m. Evaluating v(3) = 11 
 **A1012.** f(x) = 3x³ − 2x² + x + c [1]; f(−1) = −3 − 2 − 1 + c = 2 [1]; c = 8, so f(x) = 3x³ − 2x² + x + 8 [1].
 <!-- id: methods12a3-an-37 -->
 
-Explanation:
+Explanation: One mark for the antiderivative, one for substituting x = −1, one for c = 8. Sign errors with (−1)³ and (−1)² are the usual slip.
 
 **A1013.** V(t) = 3t² − 0.1t³ + c [1]; V(0) = 50 gives c = 50, so V(t) = 3t² − 0.1t³ + 50 [1]; V(10) = 300 − 100 + 50 = 250 litres [1].
 <!-- id: methods12a3-an-38 -->
 
-Explanation:
+Explanation: One mark for V(t) with c, one for c = 50, one for 250 litres. Forgetting to divide by 3 when integrating t² gives the wrong cubic term.
 
 **A1014.** f(x) = x³ − 2x² + x + 5
 <!-- id: vce-methods12-an-c1 -->
