@@ -688,9 +688,18 @@
   "tol": 0.5,
   "v": 4.0
  },
+ "methods-4-2-19": {
+  "expr": "6(x² − 5x)⁵(2x − 5)"
+ },
  "methods-4-2-23": {
   "tol": 0.5,
   "v": -10.0
+ },
+ "methods-4-3-23": {
+  "expr": "−3cos²(x)sin(x)"
+ },
+ "methods-4-4-21": {
+  "expr": "2x"
  },
  "methods-5-2-23": {
   "tol": 0.5,
@@ -700,6 +709,21 @@
    "cm²"
   ],
   "v": 100.0
+ },
+ "methods-6-1-19": {
+  "anti": true,
+  "expr": "x⁴ + 6/x"
+ },
+ "methods-6-1-20": {
+  "anti": true,
+  "expr": "(3/2)sin(2x) + e^(−x)"
+ },
+ "methods-6-1-21": {
+  "expr": "(1/2)e^(2x) + 5/2"
+ },
+ "methods-6-1-23": {
+  "anti": true,
+  "expr": "(1/3)log_{e}(3x − 2)"
  },
  "methods-6-2-19": {
   "tol": 1e-09,
@@ -891,9 +915,29 @@
   "tol": 5e-05,
   "v": 0.0798
  },
+ "methods12a1-lin-27": {
+  "expr": "3x − 7"
+ },
+ "methods12a1-lin-32": {
+  "expr": "2x − 8"
+ },
  "methods12a2-log-27": {
   "tol": 0.5,
   "v": -3.0
+ },
+ "methods12a3-ad-26": {
+  "expr": "10x − 16"
+ },
+ "methods12a3-ad-30": {
+  "expr": "x − 3"
+ },
+ "methods12a3-an-24": {
+  "anti": true,
+  "expr": "x⁴ − 3x² + 5x"
+ },
+ "methods12a3-an-30": {
+  "anti": true,
+  "expr": "x²/2 − 2x"
  },
  "methods12a3-cp-29": {
   "tol": 0.0005,
@@ -907,6 +951,9 @@
   "tol": 0.005,
   "v": 0.54
  },
+ "methods12a3-dp-10": {
+  "expr": "5x − 14"
+ },
  "methods12a3-rc-33": {
   "tol": 0.5,
   "unit": "cm per week",
@@ -914,6 +961,9 @@
    "cm per week"
   ],
   "v": 3.0
+ },
+ "methods12a3-ts-27": {
+  "expr": "x − 1"
  },
  "physics-1-1-25": {
   "tol": 0.05,
@@ -1677,6 +1727,9 @@
    "g"
   ],
   "v": 0.635
+ },
+ "vce-methods12-an-c1": {
+  "expr": "x³ − 2x² + x + 5"
  },
  "vce-methods12-cx1#5": {
   "tol": 0.5,
