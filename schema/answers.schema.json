@@ -6,15 +6,29 @@
   "type": "object",
   "propertyNames": { "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*(#(0|[1-9][0-9]*))?$" },
   "additionalProperties": {
-    "type": "object",
-    "required": ["v", "tol"],
-    "additionalProperties": false,
-    "dependentRequired": { "units": ["unit"] },
-    "properties": {
-      "v": { "type": "number" },
-      "tol": { "type": "number", "minimum": 0 },
-      "unit": { "type": "string", "minLength": 1 },
-      "units": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1, "uniqueItems": true }
+    "if": { "required": ["expr"] },
+    "then": {
+      "description": "An algebraic answer, marked by evaluating it and the typed answer at sample points.",
+      "type": "object",
+      "required": ["expr"],
+      "additionalProperties": false,
+      "properties": {
+        "expr": { "type": "string", "minLength": 1 },
+        "vars": { "type": "array", "items": { "type": "string", "pattern": "^[a-z]$" }, "minItems": 1, "uniqueItems": true },
+        "anti": { "const": true, "description": "An antiderivative: answers that differ by a constant are accepted." }
+      }
+    },
+    "else": {
+      "type": "object",
+      "required": ["v", "tol"],
+      "additionalProperties": false,
+      "dependentRequired": { "units": ["unit"] },
+      "properties": {
+        "v": { "type": "number" },
+        "tol": { "type": "number", "minimum": 0 },
+        "unit": { "type": "string", "minLength": 1 },
+        "units": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1, "uniqueItems": true }
+      }
     }
   }
 }
