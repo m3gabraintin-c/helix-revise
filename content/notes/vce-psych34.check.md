@@ -1,0 +1,3 @@
+# How the vce-psych34 refreshers and hints were checked
+- 33 refreshers, one per subtopic (the challenge set has none). Each was read against that subtopic's questions and model answers so the key points and watch-outs match what the questions mark. They're kept to definitions and relationships, so there are no worked examples to compute.
+- 60 hints on single questions (keys are question ids): the hardest question in each subtopic by DIFF predicted % correct, then the next hardest, with at most 3 per subtopic. Each hint was read against the model answer to make sure it names the method or idea without giving the answer.

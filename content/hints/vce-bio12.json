@@ -1,0 +1,41 @@
+{
+ "vce-bio12-x1#0": "Compare each molecule's size and polarity with the bilayer's hydrophobic core: think about which one can pass through the lipids and which needs a carrier protein.",
+ "vce-bio12-x1#1": "Think about which way the substance is moving relative to its concentration gradient, and whether carrier proteins that move it this way directly use cell energy.",
+ "vce-bio12-x1#2": "Step through the stimulus–response model: what rises after a meal, which cells detect it, which hormone they release, and how that hormone lowers the level.",
+ "vce-bio12-x1#3": "Negative feedback means the response opposes the change that started it; say how the direction of the glucose change is reversed.",
+ "vce-bio12-x1#4": "Link the missing beta cells to the missing hormone, then explain what fails in body cells and the liver without that signal.",
+ "vce-bio12-x1#5": "Name the organelle that builds proteins and the organelle that packages them, then describe how a vesicle delivers the protein out of the cell.",
+
+ "vce-bio12-x2#0": "A white coat shows only when no dominant allele is present, so give two copies of the recessive allele together.",
+ "vce-bio12-x2#1": "Give each parent one dominant and one recessive allele, write the gametes across the top and side, fill the four boxes, and count the phenotypes.",
+ "vce-bio12-x2#2": "Cross the unknown black guinea pig with a homozygous recessive one; think about what white offspring would reveal and what all-black offspring over many births would suggest.",
+ "vce-bio12-x2#3": "Name two meiotic events: one that swaps segments between homologous chromosomes, and one where pairs line up randomly along the equator.",
+ "vce-bio12-x2#4": "Gametes are made by meiosis, which halves the chromosome number of the body cell.",
+ "vce-bio12-x2#5": "Name the type of adaptation that is a body feature, then link the coat colour to avoiding predators in that habitat.",
+
+ "vce-bio12-x3#0": "List what the cell does to grow, copy its organelles and DNA, and prepare for division before mitosis begins.",
+ "vce-bio12-x3#1": "Recall the four stages in order, then describe where the chromosomes line up and what they attach to along the equator.",
+ "vce-bio12-x3#2": "Describe programmed cell death as a way to remove damaged cells, then say what happens to a damaged cell if that process does not occur.",
+ "vce-bio12-x3#3": "Compare the two types by how many cell types each can become and where each is found in the body.",
+ "vce-bio12-x3#4": "Work out how many 20-minute divisions fit into two hours, then double the cell count once per division.",
+ "vce-bio12-x3#5": "Compare the genetic material and internal structures of a bacterium with a eukaryotic cell to see which division steps it lacks.",
+
+ "vce-bio12-x4#0": "Run through the stimulus–response model: what falls, which receptors sense it, which control centre coordinates the response, and which effectors produce and conserve heat.",
+ "vce-bio12-x4#1": "Explain what narrowing skin arterioles does to blood flow near the body surface, and therefore to heat lost to the cool air.",
+ "vce-bio12-x4#2": "Ectotherms rely on outside heat sources; explain what basking on a warm rock does to body temperature and why that helps the lizard stay active.",
+ "vce-bio12-x4#3": "Describe the osmoreceptors sensing blood solute, the hormone released from the pituitary, the effect on the kidney tubules, and the urine that results.",
+ "vce-bio12-x4#4": "Think of physical features of leaves and their outer surface that limit evaporation, and name two examples.",
+
+ "vce-bio12-cx1#0": "Apply the stimulus–response model: what is rising, which receptors sense it, which control centre coordinates the response, and which glands carry it out.",
+ "vce-bio12-cx1#1": "Explain how widening skin arterioles changes blood flow near the surface, and how that increases heat transfer to the surroundings.",
+ "vce-bio12-cx1#2": "Trace the water-balance pathway: osmoreceptors in the hypothalamus, the hormone released from the pituitary, the kidney tubules, and the change in urine.",
+ "vce-bio12-cx1#3": "When blood glucose falls, which pancreatic cells release which hormone, and what does that hormone make the liver do with its stored glycogen?",
+ "vce-bio12-cx1#4": "For negative feedback, the response must reverse the original change; explain how each response brings the condition back towards the set point.",
+
+ "vce-bio12-cx2#0": "Two unaffected parents with an affected child hiding a recessive allele shows the condition is recessive. For X-linkage, ask whether an affected daughter would need an affected father.",
+ "vce-bio12-cx2#1": "Both parents must be carriers, so write one dominant and one recessive allele for each; then use a Punnett square to count affected outcomes out of four.",
+ "vce-bio12-cx2#2": "An unaffected child of two carrier parents can only be one of the three non-affected outcomes, so work out the fraction of those that are carriers.",
+ "vce-bio12-cx2#3": "Remember that homologous chromosomes, each carrying one of the two alleles, pair up and then separate at the first meiotic division.",
+ "vce-bio12-cx2#4": "A karyotype shows chromosomes by number and size, so think about the size of a change in one gene compared with what it can display.",
+ "vce-bio12-cx2#5": "Distinguish an organism's alleles from its observable features, and ask whether treating symptoms can alter the DNA in its cells."
+}
