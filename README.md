@@ -182,10 +182,11 @@ Mastery is worked out again shortly after every answer, and cached until the his
 **Tests:**
 
 ```bash
+npm ci            # once: installs KaTeX for the LaTeX test
 node --test tests/*.test.mjs
 ```
 
-This runs the 21 mastery tests below and the maths-formatting tests. The mastery tests cover these properties:
+This runs the 21 mastery tests below, the maths-formatting tests, and `tests/katex.test.mjs`, which renders every `\( \)` and `\[ \]` in `data/` and `content/` with the same KaTeX version the page loads and fails on any parse error or unclosed delimiter. (The page renders with `throwOnError: false`, so without this a typo only shows up as red raw TeX in front of a student.) The mastery tests cover these properties:
 
 - **Small samples:** smoothing, and one right answer not counting as mastery.
 - **Repeats:** they do not inflate mastery or count towards enough data.
@@ -200,6 +201,8 @@ This runs the 21 mastery tests below and the maths-formatting tests. The mastery
 - **Groups and readiness:** group mastery and exam readiness are calculated correctly.
 - **Snapshots:** saved and replaced as described.
 
+Browser smoke tests in `tests/e2e/` load the real site in Chromium (a shared quiz, a subtopic sprint and every page). They need Playwright: `npm install --no-save playwright && npx playwright install chromium`, then `node --test tests/e2e/*.test.mjs`. CI runs them as a separate job.
+
 ## Writing maths in questions
 
 - **Unicode:** most maths is plain Unicode (x², √, ×, −, ≤), which needs nothing special.
@@ -208,7 +211,7 @@ This runs the 21 mastery tests below and the maths-formatting tests. The mastery
   - a single number or symbol: `x^2`, `e^x`, `10^-19`, `e^π`;
   - an explicit group: `x^{...}`.
 - **Subscripts:** need the explicit form `_{...}`, for example `log_{e}(x)`, `V_{RMS}` or `x_{n+1}`. A bare underscore is shown as it is, because Biology uses it for "any allele" (`A_bb`), Psychology for a missing letter (`ch_ir`) and Chinese for blanks (`___`).
-- **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before.
+- **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before; CI fails if any of it doesn't parse.
 - **Code and tests:** the formatter is the `supsub` block between `/* <maths-text> */` markers in `index.html`, tested in `tests/maths-text.test.mjs`.
 
 ## Refreshers, hints and glossary
