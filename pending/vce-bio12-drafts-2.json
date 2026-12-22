@@ -1,0 +1,472 @@
+[
+ {
+  "slug": "vce-bio12-cell-theory-and-cell-size",
+  "id": "vce-bio12-d1",
+  "type": "mcq",
+  "prompt": "A student observes a single-celled organism from a pond. It moves, takes in food and reproduces by itself. Which principle of cell theory does this observation most directly illustrate?",
+  "options": [
+   "All living things are composed of one or more cells",
+   "All cells arise from pre-existing cells",
+   "All cells contain a membrane-bound nucleus",
+   "Cells are the smallest structures that can carry out photosynthesis"
+  ],
+  "answer_index": 0,
+  "explanation": "The organism is a complete living thing made of just one cell, so it illustrates that all living things are composed of one or more cells. 'All cells arise from pre-existing cells' is a real principle of cell theory, but it is the tempting choice here because the description says nothing about where the cell came from. Not all cells have a nucleus (bacteria do not), and most cells cannot photosynthesise."
+ },
+ {
+  "slug": "vce-bio12-cell-theory-and-cell-size",
+  "id": "vce-bio12-d2",
+  "type": "written",
+  "prompt": "A cube-shaped cell has sides of 1 mm and another has sides of 3 mm. Calculate the surface area to volume ratio of each and explain which cell would take up oxygen more efficiently. (3 marks)",
+  "model_answer": "1 mm cube: SA = 6 × 1 × 1 = 6 mm², V = 1 mm³, SA:V = 6:1 [1]. 3 mm cube: SA = 6 × 3 × 3 = 54 mm², V = 27 mm³, SA:V = 2:1 [1]. The 1 mm cell has the higher surface area to volume ratio, so it has more membrane surface available for each unit of volume and oxygen can diffuse to its centre more quickly; the 3 mm cell has less membrane per unit volume and longer diffusion distances, so it takes up oxygen less efficiently [1].",
+  "explanation": "One mark for each correctly calculated ratio, and one mark for linking the higher SA:V ratio of the smaller cell to faster exchange across the membrane and shorter diffusion distances."
+ },
+ {
+  "slug": "vce-bio12-prokaryotic-and-eukaryotic-cells",
+  "id": "vce-bio12-d3",
+  "type": "mcq",
+  "prompt": "Which statement correctly compares prokaryotic cells with eukaryotic cells?",
+  "options": [
+   "Prokaryotic cells carry out aerobic respiration in mitochondria, while eukaryotic cells do not use mitochondria",
+   "Prokaryotic cells have a circular chromosome lying free in the cytosol, while eukaryotic cells have linear chromosomes enclosed in a nucleus",
+   "Prokaryotic cells are always larger than eukaryotic cells",
+   "Prokaryotic cells have a membrane-bound nucleus, while eukaryotic cells have a nucleoid region"
+  ],
+  "answer_index": 1,
+  "explanation": "Prokaryotes have a single circular chromosome in a nucleoid region with no nuclear envelope, whereas eukaryotes have linear chromosomes inside a nucleus. The first option is tempting because many prokaryotes do respire aerobically, but they use enzymes attached to the plasma membrane rather than mitochondria, which they lack. Prokaryotes are typically much smaller, and the last option reverses the two cell types."
+ },
+ {
+  "slug": "vce-bio12-organelles-and-their-functions",
+  "id": "vce-bio12-d4",
+  "type": "mcq",
+  "prompt": "A drug prevents vesicles from fusing with the plasma membrane. Which cell activity would be most directly impaired by this drug?",
+  "options": [
+   "Diffusion of oxygen into the cell",
+   "Uptake of water by osmosis",
+   "Exocytosis of hormones from a gland cell",
+   "Production of ATP in the mitochondria"
+  ],
+  "answer_index": 2,
+  "explanation": "Exocytosis releases substances stored in secretory vesicles by fusing those vesicles with the plasma membrane, so blocking fusion directly stops hormone secretion. Diffusion of oxygen is the tempting choice, but small molecules such as oxygen cross the phospholipid bilayer directly without any vesicles. Osmosis also moves water through the membrane without vesicles, and ATP production happens inside mitochondria."
+ },
+ {
+  "slug": "vce-bio12-plasma-membrane-structure",
+  "id": "vce-bio12-d5",
+  "type": "mcq",
+  "prompt": "A molecule crosses the plasma membrane by simple diffusion without the help of any transport protein. Which property would this molecule most likely have?",
+  "options": [
+   "Large and polar",
+   "Charged and surrounded by water molecules",
+   "A long chain of amino acids",
+   "Small and non-polar, such as oxygen or carbon dioxide"
+  ],
+  "answer_index": 3,
+  "explanation": "The core of the membrane is made of hydrophobic fatty acid tails, so small non-polar molecules such as oxygen and carbon dioxide dissolve through it easily. A charged ion is the tempting choice, but ions are repelled by the hydrophobic core and need channel or carrier proteins. Large polar molecules and amino acid chains are also too big or too polar to cross the bilayer by simple diffusion."
+ },
+ {
+  "slug": "vce-bio12-passive-transport-across-membranes",
+  "id": "vce-bio12-d6",
+  "type": "written",
+  "prompt": "A student places one piece of potato in distilled water and an identical piece in concentrated salt solution. Describe what happens to the mass of each piece and explain the process responsible. (3 marks)",
+  "model_answer": "The piece in distilled water gains mass because water moves by osmosis from the dilute solution outside, which has a higher water concentration, through the partially permeable membranes into the potato cells, which contain a higher concentration of dissolved solutes [1] [1]. The piece in concentrated salt solution loses mass because water moves by osmosis out of the potato cells, from the higher water concentration inside the cells to the lower water concentration in the salty solution [1].",
+  "explanation": "Two marks for the water piece: gaining mass and explaining net water movement from a higher to a lower water concentration through a partially permeable membrane. One mark for explaining that the salty piece loses mass because water leaves the cells by osmosis."
+ },
+ {
+  "slug": "vce-bio12-active-transport-endocytosis-and-exocytosis",
+  "id": "vce-bio12-d7",
+  "type": "mcq",
+  "prompt": "Root hair cells absorb nitrate ions from soil water that has a lower nitrate concentration than the inside of the cell. Which statement best explains how the ions are absorbed?",
+  "options": [
+   "Active transport uses energy from ATP to move nitrate ions against their concentration gradient through carrier proteins",
+   "Osmosis carries dissolved nitrate ions into the cell along with water",
+   "Nitrate ions diffuse directly through the phospholipid bilayer down their concentration gradient",
+   "Facilitated diffusion through channel proteins moves nitrate ions against their concentration gradient"
+  ],
+  "answer_index": 0,
+  "explanation": "The ions move from low concentration outside to higher concentration inside, which is against the gradient, so energy from ATP and carrier proteins are needed for active transport. Osmosis is tempting, but it only moves water molecules and does not carry dissolved ions with it. Charged ions cannot pass straight through the hydrophobic bilayer, and facilitated diffusion is passive, so it cannot move ions against a gradient."
+ },
+ {
+  "slug": "vce-bio12-binary-fission",
+  "id": "vce-bio12-d8",
+  "type": "mcq",
+  "prompt": "Which sequence correctly describes binary fission in a bacterial cell?",
+  "options": [
+   "The cell elongates, then DNA replicates, then two daughter cells form, then the membrane fuses",
+   "DNA replicates, the cell elongates, a new membrane and cell wall form across the middle, and the cell divides into two daughter cells",
+   "DNA is packaged into chromosomes, the nuclear envelope breaks down, a spindle forms and the cell divides",
+   "DNA replicates, the cell shrinks, a septum forms and the cell divides into four daughter cells"
+  ],
+  "answer_index": 1,
+  "explanation": "In binary fission the circular DNA replicates first, the cell grows and elongates, new membrane and cell wall form across the middle (a septum), and the cell splits into two identical daughter cells. The third option is tempting because it describes real events, but those are stages of mitosis in eukaryotes, and bacteria have no nucleus or spindle. DNA replication comes before elongation, and binary fission produces two cells, not four."
+ },
+ {
+  "slug": "vce-bio12-the-eukaryotic-cell-cycle-and-mitosis",
+  "id": "vce-bio12-d9",
+  "type": "mcq",
+  "prompt": "Which phase of the cell cycle is correctly matched with its main event?",
+  "options": [
+   "S phase: separation of sister chromatids",
+   "G2 phase: replication of DNA",
+   "M phase: division of the nucleus into two daughter nuclei",
+   "G1 phase: production of spindle proteins only"
+  ],
+  "answer_index": 2,
+  "explanation": "The M phase (mitosis) divides the copied chromosomes and the nucleus into two daughter nuclei. S phase is the tempting choice because it is when DNA is copied, but the separation of sister chromatids happens in anaphase of mitosis, not in S phase. G2 is a period of growth and protein synthesis after DNA replication has already finished, and G1 is general cell growth and normal metabolism, not only spindle production."
+ },
+ {
+  "slug": "vce-bio12-the-eukaryotic-cell-cycle-and-mitosis",
+  "id": "vce-bio12-d10",
+  "type": "written",
+  "prompt": "A cell is found to have damaged DNA at the G1 checkpoint. Describe what normally happens to this cell and explain why the checkpoint is important. (3 marks)",
+  "model_answer": "The cell cycle pauses at the G1 checkpoint while repair enzymes attempt to fix the DNA [1]. If the damage cannot be repaired, the cell is normally directed to undergo apoptosis, or programmed cell death [1]. This is important because it prevents a cell with mutated DNA from copying the damaged DNA in S phase and dividing, so the fault is not passed on to daughter cells, which reduces the risk of cancer [1].",
+  "explanation": "One mark for the cycle pausing for repair, one mark for apoptosis if repair fails, and one mark for explaining that this stops damaged DNA being copied and passed on, reducing the risk of cancer."
+ },
+ {
+  "slug": "vce-bio12-apoptosis-and-cancer",
+  "id": "vce-bio12-d11",
+  "type": "mcq",
+  "prompt": "Which statement best explains how a mutation that inactivates a tumour suppressor gene can lead to cancer?",
+  "options": [
+   "It permanently speeds up the cell cycle by producing extra cyclin proteins",
+   "It makes cells repair DNA damage more efficiently so they never stop dividing",
+   "It causes cells to divide only during G1 phase",
+   "It removes a brake on the cell cycle, so cells with damaged DNA can keep dividing uncontrollably"
+  ],
+  "answer_index": 3,
+  "explanation": "Tumour suppressor genes such as p53 act as brakes that halt the cycle at checkpoints or trigger apoptosis when DNA is damaged, so losing their function lets damaged cells divide without control. The first option is tempting, but extra cyclins come from overactive oncogenes, not from switching off a tumour suppressor. Cancer cells divide less accurately rather than repairing DNA better, and dividing during G1 would not produce uncontrolled growth."
+ },
+ {
+  "slug": "vce-bio12-stem-cells-and-specialisation",
+  "id": "vce-bio12-d12",
+  "type": "written",
+  "prompt": "Explain how an unspecialised stem cell can become a specialised cell such as a red blood cell. (3 marks)",
+  "model_answer": "A stem cell is unspecialised and can divide to make copies of itself (self-renew) and can differentiate into specialised cell types [1]. Differentiation occurs when chemical signals switch particular genes on and others off, so the cell makes only the proteins needed for a particular job [1]. For example, a cell destined to become a red blood cell produces large amounts of haemoglobin and loses its nucleus, while a nerve cell would grow long extensions instead; once specialised, the cell cannot normally change into a different specialised type [1].",
+  "explanation": "One mark for stem cells being unspecialised and able to self-renew and differentiate, one mark for selective gene switching producing the proteins for a specific job, and one mark for a correct example such as haemoglobin production and loss of the nucleus in red blood cells."
+ },
+ {
+  "slug": "vce-bio12-plant-transport-systems",
+  "id": "vce-bio12-d13",
+  "type": "mcq",
+  "prompt": "Which statement best explains how water reaches the top of a tall tree according to the cohesion-tension theory?",
+  "options": [
+   "Evaporation of water from leaf cells creates tension that pulls a continuous column of water up the xylem, held together by hydrogen bonds between water molecules",
+   "Water is pushed up the xylem by root pressure alone throughout the day",
+   "Sugars loaded into the xylem pull water upwards by osmosis",
+   "Water is pumped up xylem vessels by active transport in the living xylem cells"
+  ],
+  "answer_index": 0,
+  "explanation": "Transpiration from the leaves creates a pulling force (tension), and cohesion from hydrogen bonding keeps the water column unbroken from the roots to the leaves. Root pressure is the tempting choice because it is a real mechanism, but it only contributes when transpiration is low, such as at night, and cannot push water to the top of a tall tree. Sugars travel in phloem, not xylem, and mature xylem vessels are dead cells with no active transport."
+ },
+ {
+  "slug": "vce-bio12-digestive-system",
+  "id": "vce-bio12-d14",
+  "type": "mcq",
+  "prompt": "Which statement about the chemical digestion of starch and protein is correct?",
+  "options": [
+   "Bile breaks starch down into glucose",
+   "Amylase breaks starch into smaller sugars such as maltose, while proteases break proteins into amino acids",
+   "Peptidase breaks fats into fatty acids and glycerol",
+   "Hydrochloric acid in the stomach digests starch into glucose"
+  ],
+  "answer_index": 1,
+  "explanation": "Salivary and pancreatic amylase digest starch into smaller sugars such as maltose, and proteases such as pepsin, trypsin and peptidases break proteins down into amino acids. The peptidase option is tempting because it names a real digestive enzyme, but lipases are the enzymes that break fats into fatty acids and glycerol. Bile emulsifies fats and contains no enzymes, and hydrochloric acid in the stomach kills microbes and provides an acidic pH for pepsin; it does not digest starch."
+ },
+ {
+  "slug": "vce-bio12-endocrine-and-excretory-systems",
+  "id": "vce-bio12-d15",
+  "type": "mcq",
+  "prompt": "Which hormone is correctly matched with its source and its action?",
+  "options": [
+   "Insulin, from the pancreas, raises blood glucose concentration",
+   "Antidiuretic hormone, from the adrenal glands, reduces water reabsorption in the kidney",
+   "Aldosterone, from the adrenal glands, increases sodium reabsorption in the kidney",
+   "Glucagon, from the thyroid gland, lowers blood glucose concentration"
+  ],
+  "answer_index": 2,
+  "explanation": "Aldosterone is released from the adrenal cortex and acts on the kidney tubules to increase the reabsorption of sodium ions, and water follows by osmosis. Insulin is the tempting choice because the pair of hormone and organ is right, but insulin lowers blood glucose rather than raising it. Antidiuretic hormone is made in the hypothalamus and released from the posterior pituitary and increases water reabsorption, while glucagon comes from the pancreas and raises blood glucose."
+ },
+ {
+  "slug": "vce-bio12-stimulus-response-model-and-negative-feedback",
+  "id": "vce-bio12-d16",
+  "type": "mcq",
+  "prompt": "A room thermostat switches a heater on when the temperature falls below 20 degrees Celsius and switches it off when the temperature rises above 22 degrees Celsius. This is an example of",
+  "options": [
+   "positive feedback, because the heater increases the temperature",
+   "homeostasis that does not involve a set point",
+   "a reflex arc, because the thermostat detects and responds to a stimulus",
+   "negative feedback, because the response counteracts the initial change and returns the temperature towards the set point"
+  ],
+  "answer_index": 3,
+  "explanation": "The heater response opposes the initial drop in temperature and brings it back into the set range, which is negative feedback. Positive feedback is the tempting choice because the heater does raise the temperature, but positive feedback amplifies a change and drives it further from the set point, as in labour contractions. The thermostat clearly uses a set point, and a reflex arc describes a nervous pathway in an organism rather than a thermostat."
+ },
+ {
+  "slug": "vce-bio12-thermoregulation",
+  "id": "vce-bio12-d17",
+  "type": "written",
+  "prompt": "Describe two ways the human body responds on a hot day and explain how each response lowers body temperature. (4 marks)",
+  "model_answer": "Vasodilation: arterioles in the skin widen so more blood flows close to the skin surface, and more heat is lost to the surroundings by radiation and conduction [1] [1]. Sweating: sweat glands secrete more sweat onto the skin, and as the water in the sweat evaporates it takes latent heat from the skin, cooling the blood [1] [1].",
+  "explanation": "For each response, one mark for correctly describing it (vasodilation or increased sweating) and one mark for explaining how it increases heat loss from the body, for example radiation from the skin or cooling by evaporation."
+ },
+ {
+  "slug": "vce-bio12-blood-glucose-regulation",
+  "id": "vce-bio12-d18",
+  "type": "mcq",
+  "prompt": "After a meal rich in carbohydrate, which sequence of events is expected in a healthy person?",
+  "options": [
+   "Blood glucose rises, insulin is secreted by the pancreas, liver and muscle cells take up more glucose and store it as glycogen, and blood glucose falls",
+   "Blood glucose rises, glucagon is secreted by the pancreas, and the liver converts glucose into glycogen",
+   "Blood glucose falls, insulin is secreted by the pancreas, and the liver breaks down glycogen into glucose",
+   "Blood glucose rises, insulin is secreted by the pancreas, and the liver breaks down glycogen and releases glucose into the blood"
+  ],
+  "answer_index": 0,
+  "explanation": "A rise in blood glucose stimulates the beta cells of the pancreas to release insulin, which increases glucose uptake by cells and its storage as glycogen in the liver and muscles, so blood glucose returns to the set point. The last option is tempting because it names the right hormone, but breaking down glycogen and releasing glucose is the action of glucagon when blood glucose is low. Glucagon is not secreted after a meal, and insulin is not released when blood glucose falls."
+ },
+ {
+  "slug": "vce-bio12-blood-glucose-regulation",
+  "id": "vce-bio12-d19",
+  "type": "written",
+  "prompt": "Explain how glucagon raises blood glucose when a person has not eaten for several hours. (3 marks)",
+  "model_answer": "When blood glucose falls, the alpha cells in the pancreas detect this and secrete glucagon into the blood [1]. Glucagon acts mainly on liver cells, where it stimulates the breakdown of glycogen into glucose, which is released into the blood [1]. It also promotes the conversion of amino acids and glycerol into glucose, so blood glucose rises back towards the set point [1].",
+  "explanation": "One mark for the stimulus and source (low blood glucose, alpha cells of the pancreas), one mark for glycogen being broken down to glucose and released from the liver, and one mark for the additional conversion of amino acids or glycerol into glucose."
+ },
+ {
+  "slug": "vce-bio12-water-balance",
+  "id": "vce-bio12-d20",
+  "type": "mcq",
+  "prompt": "On a hot, dry day a person produces a small volume of concentrated urine. Which statement best explains this?",
+  "options": [
+   "ADH secretion decreases, so the collecting ducts become more permeable to water",
+   "ADH secretion increases, so the collecting ducts reabsorb more water and a small volume of concentrated urine is produced",
+   "Aldosterone secretion decreases, so no water is reabsorbed from the filtrate",
+   "ADH secretion increases, so less water is reabsorbed and more water is lost in the urine"
+  ],
+  "answer_index": 1,
+  "explanation": "Dehydration is detected by osmoreceptors in the hypothalamus, which trigger the release of more ADH from the posterior pituitary; the collecting ducts become more permeable to water, so more water is reabsorbed and the urine is small in volume and concentrated. The first option is tempting because it mentions the right hormone and target, but the direction is reversed: less ADH would produce a large volume of dilute urine. Aldosterone mainly controls sodium reabsorption, and the last option contradicts the effect of ADH."
+ },
+ {
+  "slug": "vce-bio12-malfunctions-of-homeostasis",
+  "id": "vce-bio12-d21",
+  "type": "mcq",
+  "prompt": "Type 1 diabetes is caused by the destruction of the beta cells of the pancreas. Which set of symptoms would a person with untreated type 1 diabetes most likely show?",
+  "options": [
+   "High blood glucose, glucose in the urine, increased thirst and weight loss",
+   "Low blood glucose, confusion and sweating",
+   "Normal blood glucose with no glucose in the urine",
+   "High blood calcium, weak bones and kidney stones"
+  ],
+  "answer_index": 0,
+  "explanation": "Without beta cells there is little or no insulin, so glucose stays in the blood, is filtered into the urine, pulls water out with it causing dehydration and thirst, and cells burn fat and protein for energy, causing weight loss. Low blood glucose is the tempting choice because insulin problems are linked with blood sugar, but low blood glucose occurs when there is too much insulin, as in an insulin overdose. Untreated type 1 diabetes raises blood glucose rather than leaving it normal, and calcium is regulated by different hormones."
+ },
+ {
+  "slug": "vce-bio12-malfunctions-of-homeostasis",
+  "id": "vce-bio12-d22",
+  "type": "written",
+  "prompt": "Explain why a person who has lost a large amount of blood in an accident may feel very thirsty, and suggest why giving a large volume of plain water to drink is not the best treatment. (3 marks)",
+  "model_answer": "Losing blood reduces blood volume and increases the concentration of solutes in the blood, which is detected by osmoreceptors in the hypothalamus and triggers the sensation of thirst and the release of ADH to conserve water [1]. Drinking large amounts of plain water would dilute the blood sodium concentration, which could cause cells to swell and lead to dangerous imbalances [1]. A better treatment replaces lost water and salts together, for example with an intravenous saline drip, so blood volume and solute concentration are both restored [1].",
+  "explanation": "One mark for linking reduced blood volume or raised solute concentration to osmoreceptors and thirst, one mark for explaining that plain water dilutes blood solutes and can disrupt cell function, and one mark for replacing both water and salts, such as with intravenous saline."
+ },
+ {
+  "slug": "vce-bio12-genomes-genes-and-alleles",
+  "id": "vce-bio12-d23",
+  "type": "mcq",
+  "prompt": "Which statement about genes and alleles is correct?",
+  "options": [
+   "An allele is a section of DNA that codes for a protein, and a gene is a different version of that section",
+   "A gene is a section of DNA that codes for a protein or functional RNA, and alleles are different versions of the same gene",
+   "Every gene has only one allele, which is the same in all people",
+   "Alleles are located on different chromosomes at unrelated positions"
+  ],
+  "answer_index": 1,
+  "explanation": "A gene is a length of DNA that codes for a protein or functional RNA, and alleles are the different versions of that gene found at the same locus. The first option is tempting because it uses the right words, but it swaps the definitions of gene and allele. Most genes have several alleles in a population, and alleles of the same gene sit at the same locus on homologous chromosomes."
+ },
+ {
+  "slug": "vce-bio12-chromosomes-and-karyotypes",
+  "id": "vce-bio12-d24",
+  "type": "mcq",
+  "prompt": "A karyotype shows 47 chromosomes, including an extra copy of chromosome 21. Which statement is correct?",
+  "options": [
+   "The person has monosomy for chromosome 21 and will have Turner syndrome",
+   "The extra chromosome is a sex chromosome, so the person has Klinefelter syndrome",
+   "The person has trisomy 21, which is Down syndrome, and the condition results from an additional copy of one chromosome",
+   "The person has a normal karyotype because 47 chromosomes is the usual human number"
+  ],
+  "answer_index": 2,
+  "explanation": "Three copies of chromosome 21 (trisomy 21) is the cause of Down syndrome, usually from the failure of homologous chromosomes to separate during meiosis. Monosomy is the tempting alternative because it also involves an abnormal number of chromosomes, but monosomy means one copy is missing (45 chromosomes), not that one is extra. The extra chromosome is an autosome, not a sex chromosome, and the usual human number is 46."
+ },
+ {
+  "slug": "vce-bio12-meiosis-and-variation",
+  "id": "vce-bio12-d25",
+  "type": "mcq",
+  "prompt": "In which process during meiosis does crossing over occur, and what is its main effect?",
+  "options": [
+   "Crossing over occurs in prophase I, when non-sister chromatids of homologous chromosomes exchange segments, producing new combinations of alleles",
+   "Crossing over occurs in anaphase I, when homologous chromosomes move to opposite poles",
+   "Crossing over occurs in metaphase II, when sister chromatids line up at the equator",
+   "Crossing over occurs in prophase II, when the nuclear envelope breaks down"
+  ],
+  "answer_index": 0,
+  "explanation": "During prophase I homologous chromosomes pair up and non-sister chromatids exchange segments at points called chiasmata, which creates new allele combinations (recombinant chromatids). Anaphase I is the tempting alternative, but there homologous chromosomes separate and move to opposite poles, which is independent assortment rather than crossing over. Metaphase II and prophase II are far too late, since the exchange must happen while homologous chromosomes are paired."
+ },
+ {
+  "slug": "vce-bio12-meiosis-and-variation",
+  "id": "vce-bio12-d26",
+  "type": "written",
+  "prompt": "Explain how independent assortment and random fertilisation contribute to genetic variation in offspring. (3 marks)",
+  "model_answer": "Independent assortment occurs in metaphase I, when each pair of homologous chromosomes lines up at the equator randomly, so each gamete receives a random mix of maternal and paternal chromosomes, giving many possible combinations of alleles [1]. Meiosis also produces gametes with different combinations because of crossing over [1]. Random fertilisation means any one of the many different sperm can fuse with any one of the many different egg cells, creating a unique combination of alleles in the offspring [1].",
+  "explanation": "One mark for independent assortment producing a random mix of chromosomes in gametes, one mark for crossing over or a second source of variation in gametes, and one mark for random fertilisation combining two gametes from many possible combinations."
+ },
+ {
+  "slug": "vce-bio12-monohybrid-crosses-and-test-crosses",
+  "id": "vce-bio12-d27",
+  "type": "written",
+  "prompt": "In guinea pigs, black fur (B) is dominant to white fur (b). A black guinea pig is test-crossed with a white guinea pig, and three of the four offspring are black and one is white. State the genotype of the black parent and explain how a test cross reveals its genotype. (3 marks)",
+  "model_answer": "The black parent is heterozygous (Bb) [1]. A test cross uses a homozygous recessive individual (bb, white fur), which can only pass on a b allele [1]. Because white (bb) offspring were produced, the black parent must have passed on a b allele, so it must be Bb; if it had been BB, all the offspring would have been black [1].",
+  "explanation": "One mark for identifying the parent as Bb, one mark for explaining that the white parent is homozygous recessive and only contributes b alleles, and one mark for linking the white offspring to the black parent having contributed a b allele."
+ },
+ {
+  "slug": "vce-bio12-dihybrid-crosses-and-linked-genes",
+  "id": "vce-bio12-d28",
+  "type": "mcq",
+  "prompt": "In a dihybrid cross between two heterozygous individuals (AaBb × AaBb), the genes are on different chromosomes. What fraction of the offspring is expected to show both dominant phenotypes?",
+  "options": [
+   "1/16",
+   "3/16",
+   "9/16",
+   "1/4"
+  ],
+  "answer_index": 2,
+  "explanation": "Each heterozygous parent makes four kinds of gamete in equal numbers, and the 9:3:3:1 ratio means 9 of 16 offspring show both dominant traits. 3/16 is the tempting choice, but that is the fraction showing one dominant and one recessive trait. 1/16 is the double recessive group, and 1/4 is not the correct proportion for this cross."
+ },
+ {
+  "slug": "vce-bio12-dihybrid-crosses-and-linked-genes",
+  "id": "vce-bio12-d29",
+  "type": "written",
+  "prompt": "Explain what is meant by linked genes and why a dihybrid cross involving linked genes does not give the expected 9:3:3:1 ratio. (3 marks)",
+  "model_answer": "Linked genes are genes located close together on the same chromosome, so they tend to be inherited together rather than assorting independently [1]. During meiosis they usually travel in the same gamete, unless crossing over separates them [1]. As a result, the parental allele combinations are more common in the gametes and recombinant combinations are less common, so the offspring ratios differ from the 9:3:3:1 expected from independent assortment [1].",
+  "explanation": "One mark for defining linked genes as being on the same chromosome, one mark for them being inherited together unless crossing over occurs, and one mark for explaining that the gametes have unequal proportions of parental and recombinant combinations, changing the ratio."
+ },
+ {
+  "slug": "vce-bio12-pedigree-charts-and-modes-of-inheritance",
+  "id": "vce-bio12-d30",
+  "type": "mcq",
+  "prompt": "In a pedigree, two unaffected parents have an affected daughter. Which mode of inheritance is most consistent with this pattern?",
+  "options": [
+   "Autosomal recessive",
+   "Autosomal dominant",
+   "X-linked dominant",
+   "Y-linked"
+  ],
+  "answer_index": 0,
+  "explanation": "Unaffected parents having an affected child shows the trait is recessive, and since the affected child is a daughter who receives an X from each parent, it cannot be X-linked recessive, so autosomal recessive fits. Autosomal dominant is tempting because it is a common mode, but a dominant trait cannot appear in a child when both parents are unaffected. X-linked dominant and Y-linked traits would both show in at least one parent."
+ },
+ {
+  "slug": "vce-bio12-pedigree-charts-and-modes-of-inheritance",
+  "id": "vce-bio12-d31",
+  "type": "written",
+  "prompt": "A colour-blind man and a woman who is not colour-blind and is not a carrier have children. Explain, using a Punnett square or reasoning, the probability that they have a colour-blind son or a colour-blind daughter. Colour blindness is X-linked recessive. (3 marks)",
+  "model_answer": "The man is XᶜY and the woman is XX, so all daughters receive Xᶜ from their father and X from their mother, making them carriers (XXᶜ) who are not colour-blind [1]. All sons receive the Y chromosome from their father and X from their mother, so they are XY and not colour-blind [1]. Therefore the probability of a colour-blind son is 0 and the probability of a colour-blind daughter is 0 [1].",
+  "explanation": "One mark for working out that daughters are carriers because they get the affected X from their father, one mark for sons receiving the normal X from their mother and therefore having normal vision, and one mark for concluding that the probability is zero for both sons and daughters."
+ },
+ {
+  "slug": "vce-bio12-asexual-reproduction",
+  "id": "vce-bio12-d32",
+  "type": "mcq",
+  "prompt": "Which statement about asexual reproduction in a flatworm that splits into two halves, each regenerating a whole worm, is correct?",
+  "options": [
+   "It requires meiosis and produces offspring with new allele combinations",
+   "It produces offspring that are mostly identical clones of the parent, which is an advantage when conditions are stable",
+   "It always produces offspring that are less well adapted to the environment than the parent",
+   "It produces large numbers of gametes that must be fertilised externally"
+  ],
+  "answer_index": 1,
+  "explanation": "Regeneration from splitting is asexual, so the offspring are genetically identical clones of the parent, which is an advantage in stable conditions because a well-adapted genotype is passed on unchanged. The first option is the tempting choice because it mentions genetic variation, but meiosis and new combinations belong to sexual reproduction. Producing identical offspring is not always a disadvantage, and no gametes are involved in this process."
+ },
+ {
+  "slug": "vce-bio12-reproductive-cloning",
+  "id": "vce-bio12-d33",
+  "type": "written",
+  "prompt": "Describe one advantage and one disadvantage of using reproductive cloning to produce livestock for farms. (2 marks)",
+  "model_answer": "Advantage: cloning produces many genetically identical animals with desirable traits, such as high milk production or disease resistance, so farmers know what to expect from the herd [1]. Disadvantage: the herd has no genetic variation, so all the animals may be equally vulnerable to the same disease or change in environment, and clones often have health problems and low survival rates [1].",
+  "explanation": "One mark for a valid advantage such as guaranteed desirable traits or a uniform herd, and one mark for a valid disadvantage such as lack of genetic variation making the herd vulnerable to disease, or health problems in clones."
+ },
+ {
+  "slug": "vce-bio12-structural-physiological-and-behavioural-adaptations",
+  "id": "vce-bio12-d34",
+  "type": "mcq",
+  "prompt": "Two species of desert mouse are kept at the same temperature for a week. Species X has very long loops of Henle in its kidneys, while species Y has short loops. Which prediction is most reasonable?",
+  "options": [
+   "Species Y can produce more concentrated urine and survive with less water",
+   "Species X can produce more concentrated urine and conserve more water",
+   "Both species will produce urine of the same concentration",
+   "Species X will lose more water in its urine than species Y"
+  ],
+  "answer_index": 1,
+  "explanation": "Longer loops of Henle allow a stronger concentration gradient in the kidney, so more water can be reabsorbed and the urine is more concentrated, which conserves water in dry environments. The first option is the tempting choice because it identifies water conservation, but it gives it to the species with short loops. Having different loop lengths means the urine concentrations will not be the same, and species X loses less water, not more."
+ },
+ {
+  "slug": "vce-bio12-adaptations-to-australian-environments",
+  "id": "vce-bio12-d35",
+  "type": "mcq",
+  "prompt": "Many Australian eucalypts have leathery leaves that hang vertically and contain oils. Which combination best explains these adaptations?",
+  "options": [
+   "They are structural and physiological adaptations that reduce water loss and heat load in hot, dry, high-light environments",
+   "They are behavioural adaptations that help the trees avoid herbivores",
+   "They are reproductive adaptations that help the trees attract pollinators",
+   "They are adaptations to cold, wet climates that help the trees shed snow"
+  ],
+  "answer_index": 0,
+  "explanation": "Leathery leaves with thick cuticles and few stomata are structural adaptations that reduce water loss, hanging vertically reduces exposure to strong midday sun and heat, and leaf oils are chemical (physiological) defences that deter herbivores. Behavioural is the tempting choice because the oils deter herbivores, but deterring herbivores through chemicals is physiological, not a behaviour the tree chooses. Leaf shape and oils do not help attract pollinators, and these features suit hot, dry, sunny conditions, not snow."
+ },
+ {
+  "slug": "vce-bio12-interdependencies-and-keystone-species",
+  "id": "vce-bio12-d36",
+  "type": "written",
+  "prompt": "Explain what is meant by an interdependent relationship in an ecosystem and describe one example. (2 marks)",
+  "model_answer": "Interdependence means that species in an ecosystem rely on each other, directly or indirectly, so a change in one species can affect the survival or numbers of others [1]. For example, a plant depends on a bee for pollination while the bee depends on the plant for nectar and pollen; if the bee population declined, the plant would produce fewer seeds, and if the plant declined, the bees would have less food [1].",
+  "explanation": "One mark for explaining interdependence as species relying on each other and being affected by changes in one another, and one mark for a clear example such as a pollinator and a flowering plant that explains the benefit in both directions."
+ },
+ {
+  "slug": "vce-bio12-aboriginal-and-torres-strait-islander-ecological-knowledge",
+  "id": "vce-bio12-d37",
+  "type": "mcq",
+  "prompt": "Aboriginal and Torres Strait Islander peoples have cared for Country for tens of thousands of years using knowledge passed down through generations. Which statement best describes how this knowledge is used in land management?",
+  "options": [
+   "It relies on a single method, such as lighting large hot fires every year",
+   "It is based only on written records collected in recent decades",
+   "It combines long-term observations of seasons, plants, animals and fire, with practices such as cool, patchy burns that maintain healthy Country",
+   "It applies the same management practices to every part of the continent"
+  ],
+  "answer_index": 2,
+  "explanation": "Aboriginal and Torres Strait Islander ecological knowledge is built on detailed, long-term observations of local Country and includes practices such as cool, patchy burning at particular times of year to reduce fuel loads and encourage new growth. The single-method option is tempting because fire is a well-known part of this knowledge, but the approach is varied and carefully timed, not one repeated hot burn. The knowledge is passed on orally and through practice rather than only in recent written records, and it is adapted to the specific place rather than the same everywhere."
+ },
+ {
+  "slug": "vce-bio12-aboriginal-and-torres-strait-islander-ecological-knowledge",
+  "id": "vce-bio12-d38",
+  "type": "written",
+  "prompt": "Use a specific example of Aboriginal or Torres Strait Islander land management to explain one ecological benefit of that practice. (2 marks)",
+  "model_answer": "One mark for a specific example, such as the use of cool, patchy burning in the early dry season by Aboriginal rangers in northern Australia, or the Gunditjmara eel farming systems at Budj Bim [1]. Benefit: cool burns remove fuel such as dry grass and leaf litter, so late-season hot wildfires that could destroy the whole habitat are less likely, and burnt and unburnt patches create a mosaic of habitats that supports many plants and animals [1].",
+  "explanation": "One mark for naming a real practice or place, and one mark for explaining an ecological benefit such as reduced fuel loads, protection from intense wildfire, or a mosaic of habitats that supports biodiversity."
+ },
+ {
+  "slug": "vce-bio12-challenge",
+  "id": "vce-bio12-d39",
+  "type": "mcq",
+  "prompt": "A cell with a diploid number of 8 chromosomes undergoes meiosis. Which statement about the daughter cells is correct?",
+  "options": [
+   "There will be two daughter cells, each with 8 chromosomes",
+   "There will be four daughter cells, each with 8 chromosomes",
+   "There will be two daughter cells, each with 4 chromosomes",
+   "There will be four daughter cells, each with 4 chromosomes"
+  ],
+  "answer_index": 3,
+  "explanation": "Meiosis has two divisions, giving four daughter cells, and the chromosome number is halved from the diploid 8 to the haploid 4. Two daughter cells is the tempting choice because that is what mitosis produces after one division, but meiosis divides twice. Meiosis does not keep the chromosome number at 8, and it produces four cells rather than two."
+ },
+ {
+  "slug": "vce-bio12-challenge",
+  "id": "vce-bio12-d40",
+  "type": "written",
+  "prompt": "Explain why a mutation in a gene can sometimes have no effect on the phenotype of an organism. (3 marks)",
+  "model_answer": "The genetic code is degenerate, so a change to a base may still code for the same amino acid because several codons specify the same amino acid [1]. A change may also occur in a non-coding region, or the new amino acid may have similar properties to the original one, so the protein's shape and function are unchanged [1]. Finally, the mutation may be recessive and the organism may be heterozygous, so the normal allele still produces enough functional protein to give the typical phenotype [1].",
+  "explanation": "Three marks (any three): the degenerate code meaning the amino acid may be unchanged, a mutation in a non-coding region or one that does not change the protein's shape, or a recessive mutation hidden in a heterozygote."
+ }
+]

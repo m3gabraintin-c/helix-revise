@@ -1,0 +1,558 @@
+{
+ "terms": [
+  {
+   "term": "absolute value",
+   "aliases": [],
+   "def": "The distance of a number from zero on the number line, written with straight bars either side."
+  },
+  {
+   "term": "algorithm",
+   "aliases": [],
+   "def": "A step-by-step list of instructions that can be followed to carry out a task."
+  },
+  {
+   "term": "angle",
+   "aliases": [],
+   "def": "The amount of turn between two lines or directions that meet at a point."
+  },
+  {
+   "term": "area",
+   "aliases": [],
+   "def": "The size of a two-dimensional region, measured in square units."
+  },
+  {
+   "term": "argument",
+   "aliases": [],
+   "def": "The angle that the line from the origin to a complex number makes with the positive real axis."
+  },
+  {
+   "term": "asymptote",
+   "aliases": [
+    "asymptotes"
+   ],
+   "def": "A line that a graph gets closer to but does not usually meet."
+  },
+  {
+   "term": "bias",
+   "aliases": [],
+   "def": "A flaw in how a sample is chosen or a question is asked that makes the results unrepresentative."
+  },
+  {
+   "term": "binomial",
+   "aliases": [],
+   "def": "An algebraic expression made of two terms joined by a plus or minus sign."
+  },
+  {
+   "term": "binomial theorem",
+   "aliases": [],
+   "def": "The rule for expanding \\((a + b)^n\\) as a sum of terms using binomial coefficients."
+  },
+  {
+   "term": "boolean",
+   "aliases": [],
+   "def": "Relating to logic where statements or variables have only two possible values, true or false."
+  },
+  {
+   "term": "cartesian form",
+   "aliases": [],
+   "def": "A way of writing a complex number as \\(x + yi\\) using its real and imaginary parts."
+  },
+  {
+   "term": "circle",
+   "aliases": [],
+   "def": "The set of all points in a plane that are the same distance from a fixed centre."
+  },
+  {
+   "term": "circuit",
+   "aliases": [],
+   "def": "A network of logic gates joined by wires that takes inputs and produces an output."
+  },
+  {
+   "term": "cis",
+   "aliases": [],
+   "def": "Short for \\(\\cos\\theta + i\\sin\\theta\\), the form of a complex number with modulus \\(r\\) and argument \\(\\theta\\)."
+  },
+  {
+   "term": "collinear",
+   "aliases": [],
+   "def": "Lying on the same straight line."
+  },
+  {
+   "term": "complex",
+   "aliases": [],
+   "def": "Describes a number made of a real part plus a real multiple of \\(i\\)."
+  },
+  {
+   "term": "complex number",
+   "aliases": [
+    "complex numbers"
+   ],
+   "def": "A number of the form \\(a + bi\\), where \\(a\\) and \\(b\\) are real and \\(i^2 = -1\\)."
+  },
+  {
+   "term": "component",
+   "aliases": [],
+   "def": "One of the parts of a vector along a chosen direction, such as its horizontal or vertical part."
+  },
+  {
+   "term": "conditional",
+   "aliases": [],
+   "def": "A statement of the form if P then Q, which is false only when P is true and Q is false."
+  },
+  {
+   "term": "conjunction",
+   "aliases": [],
+   "def": "A compound statement joining two statements with the word 'and'; it is true only when both are true."
+  },
+  {
+   "term": "contradiction",
+   "aliases": [],
+   "def": "A statement that cannot be true; a proof by one starts by assuming the opposite and showing it leads to an impossibility."
+  },
+  {
+   "term": "contrapositive",
+   "aliases": [],
+   "def": "The statement formed from 'if P then Q' by swapping and negating: 'if not Q then not P'."
+  },
+  {
+   "term": "converse",
+   "aliases": [],
+   "def": "The statement formed by swapping the hypothesis and conclusion of 'if P then Q' to give 'if Q then P'."
+  },
+  {
+   "term": "counterexample",
+   "aliases": [],
+   "def": "An example that shows a general statement is false."
+  },
+  {
+   "term": "curve",
+   "aliases": [
+    "curves"
+   ],
+   "def": "A line drawn on a graph that does not have to be straight, such as a parabola or a circle."
+  },
+  {
+   "term": "degree",
+   "aliases": [
+    "degrees"
+   ],
+   "def": "The highest power of the variable in a polynomial."
+  },
+  {
+   "term": "determinant",
+   "aliases": [],
+   "def": "A number worked out from a square matrix that tells whether the matrix has an inverse."
+  },
+  {
+   "term": "dilation",
+   "aliases": [],
+   "def": "A transformation that stretches or squashes a figure away from or towards a fixed point by a scale factor."
+  },
+  {
+   "term": "direction",
+   "aliases": [],
+   "def": "The way a vector points, often given as an angle or as a bearing."
+  },
+  {
+   "term": "distribution",
+   "aliases": [
+    "distributions"
+   ],
+   "def": "The pattern showing which values a random variable takes and how likely each one is."
+  },
+  {
+   "term": "divisible",
+   "aliases": [],
+   "def": "Describes an integer that can be divided by another with no remainder."
+  },
+  {
+   "term": "domain",
+   "aliases": [],
+   "def": "The set of all input values for which a function is defined."
+  },
+  {
+   "term": "ellipse",
+   "aliases": [],
+   "def": "The set of points where the sum of the distances from two fixed points stays constant."
+  },
+  {
+   "term": "equation",
+   "aliases": [
+    "equations"
+   ],
+   "def": "A statement that two expressions are equal."
+  },
+  {
+   "term": "even",
+   "aliases": [],
+   "def": "Describes an integer that can be written as 2 times another integer."
+  },
+  {
+   "term": "factor",
+   "aliases": [
+    "factors"
+   ],
+   "def": "A number or expression that divides another exactly, with no remainder."
+  },
+  {
+   "term": "function",
+   "aliases": [],
+   "def": "A rule that gives exactly one output value for each allowed input value."
+  },
+  {
+   "term": "general solution",
+   "aliases": [],
+   "def": "The full family of solutions to a trigonometric equation, written using a whole-number parameter."
+  },
+  {
+   "term": "geometric",
+   "aliases": [],
+   "def": "Relating to a sequence where each term is found by multiplying the previous term by a fixed ratio."
+  },
+  {
+   "term": "hyperbola",
+   "aliases": [],
+   "def": "A curve of two branches, such as the graph of \\(y = 1/x\\)."
+  },
+  {
+   "term": "hypothesis",
+   "aliases": [],
+   "def": "A statement about a population that can be tested using sample data."
+  },
+  {
+   "term": "identity matrix",
+   "aliases": [],
+   "def": "A square matrix with 1s on the main diagonal and 0s everywhere else, which leaves a matrix unchanged when multiplied."
+  },
+  {
+   "term": "inclusion–exclusion",
+   "aliases": [],
+   "def": "A counting rule that finds the size of a union by adding sizes and subtracting overlaps."
+  },
+  {
+   "term": "independent",
+   "aliases": [],
+   "def": "Describes events where the chance of one happening is not changed by whether the other happens."
+  },
+  {
+   "term": "induction",
+   "aliases": [],
+   "def": "A proof method that shows a statement holds for the first case and that each case leads on to the next."
+  },
+  {
+   "term": "inequality",
+   "aliases": [],
+   "def": "A statement comparing two expressions that are not necessarily equal, using signs such as <, >, ≤ or ≥."
+  },
+  {
+   "term": "integer",
+   "aliases": [
+    "integers"
+   ],
+   "def": "A whole number, positive, negative or zero, with no fraction part."
+  },
+  {
+   "term": "inverse matrix",
+   "aliases": [],
+   "def": "The matrix that undoes another matrix, giving the identity when the two are multiplied."
+  },
+  {
+   "term": "linear transformation",
+   "aliases": [],
+   "def": "A mapping of the plane that sends straight lines to straight lines and keeps the origin fixed."
+  },
+  {
+   "term": "logic gate",
+   "aliases": [],
+   "def": "A part of a logic circuit that takes true or false inputs and gives one output, such as AND, OR or NOT."
+  },
+  {
+   "term": "magnitude",
+   "aliases": [],
+   "def": "The size or length of a vector, without its direction."
+  },
+  {
+   "term": "matrix",
+   "aliases": [
+    "matrices"
+   ],
+   "def": "A rectangular array of numbers arranged in rows and columns."
+  },
+  {
+   "term": "mean",
+   "aliases": [
+    "means"
+   ],
+   "def": "The average of a set of values: add them and divide by how many there are."
+  },
+  {
+   "term": "median",
+   "aliases": [],
+   "def": "The middle value when the data are put in order, or the average of the two middle values."
+  },
+  {
+   "term": "multiple",
+   "aliases": [],
+   "def": "A number or expression obtained by multiplying another by an integer."
+  },
+  {
+   "term": "negation",
+   "aliases": [],
+   "def": "The opposite of a statement, which is true when the statement is false."
+  },
+  {
+   "term": "normal distribution",
+   "aliases": [],
+   "def": "A symmetric, bell-shaped distribution for a continuous variable, described by its mean and standard deviation."
+  },
+  {
+   "term": "odd",
+   "aliases": [],
+   "def": "Describes an integer that leaves a remainder of 1 when divided by 2."
+  },
+  {
+   "term": "parabola",
+   "aliases": [],
+   "def": "The U-shaped graph of a quadratic function."
+  },
+  {
+   "term": "parallel",
+   "aliases": [],
+   "def": "Describes lines or vectors that point in the same direction and never meet."
+  },
+  {
+   "term": "parameter",
+   "aliases": [],
+   "def": "A symbol or quantity that stays fixed for one case but can take different values in other cases."
+  },
+  {
+   "term": "parametric equations",
+   "aliases": [],
+   "def": "A pair of equations that give \\(x\\) and \\(y\\) separately in terms of a third quantity, such as \\(t\\)."
+  },
+  {
+   "term": "partial fractions",
+   "aliases": [],
+   "def": "A way of writing a rational expression as a sum of simpler fractions with linear or quadratic denominators."
+  },
+  {
+   "term": "pascal's identity",
+   "aliases": [],
+   "def": "The rule \\({}^{n}C_r + {}^{n}C_{r+1} = {}^{n+1}C_{r+1}\\) linking neighbouring binomial coefficients."
+  },
+  {
+   "term": "perpendicular",
+   "aliases": [],
+   "def": "Describes lines or vectors that meet at a right angle."
+  },
+  {
+   "term": "polar coordinates",
+   "aliases": [],
+   "def": "A way of locating a point by its distance from the origin and its angle from the positive x-axis."
+  },
+  {
+   "term": "polar form",
+   "aliases": [],
+   "def": "A way of writing a complex number using its modulus and argument, such as \\(r(\\cos\\theta + i\\sin\\theta)\\)."
+  },
+  {
+   "term": "polynomial",
+   "aliases": [],
+   "def": "An expression that is a sum of whole-number powers of a variable, such as a quadratic or cubic."
+  },
+  {
+   "term": "population",
+   "aliases": [],
+   "def": "The whole group of people or items that information is wanted about."
+  },
+  {
+   "term": "position vector",
+   "aliases": [
+    "position vectors"
+   ],
+   "def": "A vector drawn from the origin to a point, giving the point's position."
+  },
+  {
+   "term": "prime",
+   "aliases": [],
+   "def": "A whole number greater than 1 whose only positive factors are 1 and itself."
+  },
+  {
+   "term": "probability",
+   "aliases": [],
+   "def": "A number between 0 and 1 that says how likely an event is to happen."
+  },
+  {
+   "term": "proof",
+   "aliases": [],
+   "def": "A logical argument that shows a statement is true for all cases, using definitions and known results."
+  },
+  {
+   "term": "proportion",
+   "aliases": [
+    "proportions"
+   ],
+   "def": "The fraction of a group that has a particular feature."
+  },
+  {
+   "term": "pseudocode",
+   "aliases": [],
+   "def": "A plain-language version of an algorithm that mixes English with programming-like steps."
+  },
+  {
+   "term": "quotient",
+   "aliases": [],
+   "def": "The result of dividing one number or expression by another."
+  },
+  {
+   "term": "random",
+   "aliases": [],
+   "def": "Chosen by chance, so that every possible outcome has a known probability."
+  },
+  {
+   "term": "range",
+   "aliases": [],
+   "def": "The set of output values that a function actually takes."
+  },
+  {
+   "term": "rational number",
+   "aliases": [],
+   "def": "A number that can be written as one integer divided by another."
+  },
+  {
+   "term": "real number",
+   "aliases": [
+    "real numbers"
+   ],
+   "def": "Any value on the number line, including negatives, zero, fractions and surds."
+  },
+  {
+   "term": "recurrence relation",
+   "aliases": [],
+   "def": "A rule that defines each term of a sequence from one or more earlier terms."
+  },
+  {
+   "term": "reflection",
+   "aliases": [],
+   "def": "A transformation that flips a figure across a line, like a mirror image."
+  },
+  {
+   "term": "region",
+   "aliases": [],
+   "def": "A part of the plane, often the area that satisfies an inequality or a set of conditions."
+  },
+  {
+   "term": "relative frequency",
+   "aliases": [],
+   "def": "The number of times an event occurs divided by the total number of trials."
+  },
+  {
+   "term": "remainder",
+   "aliases": [
+    "remainders"
+   ],
+   "def": "The amount left over after dividing one number by another."
+  },
+  {
+   "term": "root",
+   "aliases": [
+    "roots"
+   ],
+   "def": "A value of the variable that makes an equation or expression equal to zero."
+  },
+  {
+   "term": "rotation",
+   "aliases": [],
+   "def": "A transformation that turns a figure about a fixed point through a given angle."
+  },
+  {
+   "term": "sample",
+   "aliases": [
+    "samples"
+   ],
+   "def": "A selected part of a population, used to gather information about the whole."
+  },
+  {
+   "term": "sample mean",
+   "aliases": [
+    "sample means"
+   ],
+   "def": "The average of the values in a sample."
+  },
+  {
+   "term": "scalar",
+   "aliases": [],
+   "def": "A quantity with size only, such as a number, and no direction."
+  },
+  {
+   "term": "sequence",
+   "aliases": [],
+   "def": "An ordered list of numbers or terms that follows a pattern."
+  },
+  {
+   "term": "series",
+   "aliases": [
+    "series"
+   ],
+   "def": "The sum of the terms of a sequence."
+  },
+  {
+   "term": "simulation",
+   "aliases": [
+    "simulations"
+   ],
+   "def": "A way to model a random situation by generating many outcomes and recording the results."
+  },
+  {
+   "term": "singular",
+   "aliases": [],
+   "def": "Describes a square matrix whose determinant is zero, so it has no inverse."
+  },
+  {
+   "term": "standard deviation",
+   "aliases": [],
+   "def": "A measure of how spread out a set of values or a distribution is around its mean."
+  },
+  {
+   "term": "statistic",
+   "aliases": [
+    "statistics"
+   ],
+   "def": "A number worked out from sample data, such as a sample mean."
+  },
+  {
+   "term": "tautology",
+   "aliases": [],
+   "def": "A statement that is true for every possible combination of truth values."
+  },
+  {
+   "term": "transformation",
+   "aliases": [],
+   "def": "A mapping that moves or reshapes a figure, such as a translation, rotation or reflection."
+  },
+  {
+   "term": "triangle",
+   "aliases": [
+    "triangles"
+   ],
+   "def": "A three-sided shape, used in trigonometry when applying the sine and cosine rules."
+  },
+  {
+   "term": "truth table",
+   "aliases": [],
+   "def": "A table that lists every combination of true and false inputs and the resulting output."
+  },
+  {
+   "term": "unit vector",
+   "aliases": [],
+   "def": "A vector with a length of one, pointing in a given direction."
+  },
+  {
+   "term": "vector",
+   "aliases": [
+    "vectors"
+   ],
+   "def": "A quantity with both size and direction, often written as an ordered pair or a column."
+  }
+ ]
+}
