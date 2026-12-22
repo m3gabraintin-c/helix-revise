@@ -20,11 +20,11 @@ rating = lambda f: f.replace(os.sep + "batches" + os.sep, os.sep + "ratings" + o
 import helix_data
 d = helix_data.read_data()
 
-# course id -> VCAA evidence pack (Units 1&2 have no VCAA exam, so they borrow the 3&4 pack; GCSE has none).
+# course id -> VCAA evidence pack (Units 1&2 have no VCAA exam, so they borrow the 3&4 pack).
 # Deliberately strict: a new subject must be added here, or this script stops with a KeyError.
 PACK = {"methods": "methods", "general": "general", "specialist": "specialist", "chem": "chem", "physics": "physics",
         "vce-bio34": "biology", "vce-psych34": "psychology", "vce-english34": "english", "vce-chinese-sl34": "chinese-sl", "vce-chem12": "chem", "vce-bio12": "biology",
-        "vce-psych12": "psychology", "vce-methods12": "methods", "vce-spec12": "specialist", "vce-physics12": "physics", "gcse-bio": None}
+        "vce-psych12": "psychology", "vce-methods12": "methods", "vce-spec12": "specialist", "vce-physics12": "physics"}
 MARKS = re.compile(r"\((\d+) marks?\)\s*$")
 
 manifest, total, skipped, held = [], 0, 0, set()
@@ -41,7 +41,7 @@ held -= rated
 for sid, name, label, group, T in d["S"]:
     qs = []
     for num, tname, subs in T:
-        for slug, sname, _ in subs:
+        for slug, sname in subs:
             for r in d["Q"].get(slug, []):
                 if isinstance(r, dict):  # multi-part question: {id, title, pieces: [{kind: info|part, ...}]}
                     parts = [p for p in r["pieces"] if p["kind"] == "part"]
