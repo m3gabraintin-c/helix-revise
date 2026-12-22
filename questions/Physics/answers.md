@@ -196,12 +196,12 @@ Explanation: Collisions constantly exchange energy between particles, so individ
 **A38.** (a) 250 K and 500 K [1] (b) average kinetic energy is proportional to absolute temperature, so the ratio is 500/250 = 2 [1] (c) speed is proportional to √T, so the ratio is √2 ≈ 1.4 [1]
 <!-- id: physics12a1-tkp-38 -->
 
-Explanation:
+Explanation: One mark for 250 K and 500 K, one for the kinetic energy ratio 500/250 = 2, and one for the speed ratio √2 ≈ 1.4. Using Celsius temperatures in the ratio gives a negative or meaningless answer, and a speed ratio of 2 forgets that speed goes as √T.
 
 **A39.** The temperature of the air falls, so the average kinetic energy and speed of the particles decrease [1] The particles hit the balloon wall less often and with less force, so the internal pressure falls below the outside pressure [1] The greater external pressure compresses the balloon until the pressures are equal again, so the volume decreases [1]
 <!-- id: physics12a1-tkp-39 -->
 
-Explanation:
+Explanation: One mark for the particles' average kinetic energy and speed falling, one for fewer and gentler wall collisions lowering the inside pressure, and one for the outside pressure squashing the balloon until the pressures match. Saying the air particles shrink is a misconception.
 
 **A40.** B. Doubles
 <!-- id: vce-physics12-tk-c1 -->
@@ -393,17 +393,17 @@ Explanation: Q = mcΔT = 150 × 4180 × 40 = 2.5 × 10⁷ J. Using 15 K or 55 K 
 **A77.** Energy supplied each second = 3000 J [1] 3000 = 0.050 × 4180 × ΔT [1] ΔT = 3000/209 ≈ 14 K [1]
 <!-- id: physics12a1-shc-37 -->
 
-Explanation:
+Explanation: One mark for 3000 J supplied each second, one for 3000 = 0.050 × 4180 × ΔT, and one for ΔT ≈ 14 K. Using 3.0 instead of 3000 W gives a rise a thousand times too small.
 
 **A78.** (a) E = Pt = 100 × 600 = 6.0 × 10⁴ J [1] (b) c = Q/(mΔT) = 6.0 × 10⁴/(0.50 × 24.0) = 5.0 × 10³ J kg⁻¹ K⁻¹ [1] (c) Some energy was lost to the surroundings, so the water absorbed less than Pt and the measured ΔT was smaller [1] Improve by insulating or lidding the container (and stirring the water) to reduce the energy loss [1]
 <!-- id: physics12a1-shc-38 -->
 
-Explanation:
+Explanation: One mark for E = 6.0 × 10⁴ J, one for c = 6.0 × 10⁴ ÷ (0.50 × 24.0) = 5.0 × 10³ J kg⁻¹ K⁻¹, one for energy lost to the surroundings making ΔT smaller, and one for a sensible fix such as a lid or insulation. Saying the heater supplied too much energy gets the reasoning backwards.
 
 **A79.** Energy absorbed by water = 1.2 × 4180 × 80 = 4.0 × 10⁵ J [1] Useful power = 0.85 × 2200 = 1870 W [1] t = 4.01 × 10⁵/1870 ≈ 215 s [1]
 <!-- id: physics12a1-shc-39 -->
 
-Explanation:
+Explanation: One mark for Q = 1.2 × 4180 × 80 = 4.0 × 10⁵ J, one for the useful power 0.85 × 2200 = 1870 W, and one for t ≈ 215 s. Dividing by 2200 W ignores the efficiency, and using 100 °C as ΔT overstates the energy.
 
 **A80.** B. 44 °C
 <!-- id: vce-physics12-sh-c1 -->
@@ -595,17 +595,17 @@ Explanation: Melting needs 3.34 × 10⁵ J. Dividing by mc = 4180 J K⁻¹ gives
 **A117.** Energy to warm the ice = 0.080 × 2100 × 15 = 2520 J [1] Energy to melt the ice = 0.080 × 3.34 × 10⁵ = 26 720 J [1] Total = 2520 + 26 720 ≈ 2.9 × 10⁴ J [1]
 <!-- id: physics12a1-lat-37 -->
 
-Explanation:
+Explanation: One mark for warming the ice, 0.080 × 2100 × 15 = 2520 J, one for melting it, 0.080 × 3.34 × 10⁵ = 26 720 J, and one for the total of about 2.9 × 10⁴ J. Leaving out the warming stage, or using the specific heat of water for ice, loses a mark.
 
 **A118.** Cooling the water to 0 °C releases 0.60 × 4180 × 30 = 7.5 × 10⁴ J, which exceeds the 0.15 × 3.34 × 10⁵ = 5.0 × 10⁴ J needed to melt all the ice, so all the ice melts [1] Energy lost by warm water = energy to melt ice + energy to warm meltwater: 0.60 × 4180 × (30 − T) = 5.01 × 10⁴ + 0.15 × 4180 × T [1] 75 240 − 2508T = 50 100 + 627T [1] T = 25 140/3135 ≈ 8.0 °C [1]
 <!-- id: physics12a1-lat-38 -->
 
-Explanation:
+Explanation: One mark for showing all the ice melts (7.5 × 10⁴ J available against 5.0 × 10⁴ J needed), one for the energy balance including warming the meltwater, one for the rearranged equation, and one for T ≈ 8.0 °C. Forgetting to warm the meltwater from 0 °C gives a final temperature that is too high.
 
 **A119.** Energy supplied = Pt = 800 × 240 = 1.92 × 10⁵ J [1] L = Q/m [1] L = 1.92 × 10⁵/0.085 ≈ 2.26 × 10⁶ J kg⁻¹ [1]
 <!-- id: physics12a1-lat-39 -->
 
-Explanation:
+Explanation: One mark for Q = Pt = 800 × 240 = 1.92 × 10⁵ J, one for L = Q/m, and one for L ≈ 2.26 × 10⁶ J kg⁻¹. Using 4.0 minutes as 4.0 s gives an answer 60 times too small.
 
 **A120.** About 2.2 × 10⁵ J
 <!-- id: vce-physics12-lh-c1 -->
@@ -807,7 +807,7 @@ Explanation: Good absorbers of thermal radiation are also good emitters. A matt 
 **A159.** Conduction: energy is passed through the glass from the warmer inner surface to the cooler outer surface by particle collisions [1] Convection: air next to the glass is cooled (or warmed) and circulates, carrying energy to (or away from) the glass surfaces [1] Radiation: the warm room surfaces and the glass emit infrared radiation, and the glass radiates to the cooler outside [1]
 <!-- id: physics12a1-ccr-39 -->
 
-Explanation:
+Explanation: A mark each for conduction through the glass by particle collisions, convection currents in the air next to the glass, and infrared radiation from the warm surfaces and glass. Describing all three as 'heat escaping' without naming the mechanism earns little.
 
 **A160.** A. The vacuum stops conduction and convection, and the silvered walls reduce radiation
 <!-- id: vce-physics12-cc-c1 -->
@@ -1009,7 +1009,7 @@ Explanation: T = 2.898 × 10⁻³/(7.25 × 10⁻⁷) ≈ 4.0 × 10³ K. The peak
 **A199.** (a) λmax = 2.898 × 10⁻³/1800 = 1.6 × 10⁻⁶ m [1] (b) infrared [1] (c) The emission spectrum is broad, and the short-wavelength side extends into the visible region, so enough red and orange light is emitted to be seen [1]
 <!-- id: physics12a1-wien-39 -->
 
-Explanation:
+Explanation: One mark for λmax = 2.898 × 10⁻³ ÷ 1800 = 1.6 × 10⁻⁶ m, one for infrared, and one for the broad spectrum's short-wavelength tail reaching visible red and orange. Saying the peak itself is orange contradicts part (b).
 
 **A200.** A. 5800 K
 <!-- id: vce-physics12-tw-c1 -->
@@ -1211,7 +1211,7 @@ Explanation: Floating ice displaces water equal to its own weight, so melting it
 **A239.** Trees remove CO₂ from the air by photosynthesis, so fewer trees means less CO₂ is absorbed [1] Burning or decay of the cleared vegetation releases stored carbon as CO₂ [1] Cleared land is usually lighter in colour, so its albedo increases and more sunlight is reflected (any valid effect) [1]
 <!-- id: physics12a1-gh-39 -->
 
-Explanation:
+Explanation: One mark for less photosynthesis removing CO₂, one for burning or decay releasing stored carbon, and one for another energy-balance effect such as higher albedo. Answers that only mention loss of habitat don't address the energy balance.
 
 **A240.** D. Absorb infrared radiation emitted by the Earth's surface and re-emit some of it back towards the surface
 <!-- id: vce-physics12-cg-c1 -->
@@ -1410,12 +1410,12 @@ Explanation: The first filter transmits I₀/2. The second transmits (I₀/2)cos
 **A278.** Δy = λL/d, so λ = Δy d/L [1] λ = (7.5 × 10⁻³ × 2.00 × 10⁻⁴)/2.50 [1] λ = 6.0 × 10⁻⁷ m (600 nm) [1]
 <!-- id: physics12a1-wave-38 -->
 
-Explanation:
+Explanation: One mark for λ = Δy d/L, one for substitution with both lengths in metres, and one for 6.0 × 10⁻⁷ m. Using 0.200 instead of 2.00 × 10⁻⁴ m for d gives a wildly wrong answer.
 
 **A279.** Light is a transverse wave, so its oscillations are perpendicular to the direction of travel and can be restricted to a single plane by a polarising filter [1] Sound in air is a longitudinal wave, oscillating along the direction of travel, so there is no perpendicular plane to select [1]
 <!-- id: physics12a1-wave-39 -->
 
-Explanation:
+Explanation: First mark: light is transverse, so its oscillations can be restricted to one plane. Second mark: sound in air is longitudinal, so there's no perpendicular plane to select. Saying sound can't pass through a filter misses the reason.
 
 **A280.** C. 3.0 m
 <!-- id: vce-physics12-wm-c1 -->
@@ -1612,12 +1612,12 @@ Explanation: f = c/λ = 3.00 × 10⁸ ÷ 1500 = 2.00 × 10⁵ Hz. Multiplying c 
 **A318.** (a) λ = c/f = 3.00 × 10⁸ ÷ 91.5 × 10⁶ [1] = 3.28 m [1]. (b) t = d/c = 1.50 × 10⁵ ÷ 3.00 × 10⁸ = 5.0 × 10⁻⁴ s [1].
 <!-- id: physics12a1-em-38 -->
 
-Explanation:
+Explanation: Two marks for λ = 3.00 × 10⁸ ÷ 91.5 × 10⁶ = 3.28 m. One for t = 1.50 × 10⁵ ÷ 3.00 × 10⁸ = 5.0 × 10⁻⁴ s. Using 150 instead of 1.50 × 10⁵ m loses the third mark.
 
 **A319.** d = ct = 3.00 × 10⁸ × 1.28 = 3.84 × 10⁸ m [1]. Both are electromagnetic waves, which all travel at c in a vacuum [1].
 <!-- id: physics12a1-em-39 -->
 
-Explanation:
+Explanation: One mark for d = 3.00 × 10⁸ × 1.28 = 3.84 × 10⁸ m. One for both being EM waves travelling at c. Halving the time wrongly treats 1.28 s as a round trip.
 
 **A320.** C. Infrared
 <!-- id: vce-physics12-em-c1 -->
@@ -1819,7 +1819,7 @@ Explanation: v = c/n = 3.00 × 10⁸ ÷ 2.42 = 1.24 × 10⁸ m s⁻¹. Multiplyi
 **A359.** (a) sin θ₁ = 1.47 × sin 25.0° = 0.621 [1], so θ₁ = 38.4° [1]. (b) v = c/n = 3.00 × 10⁸ ÷ 1.47 = 2.04 × 10⁸ m s⁻¹ [1].
 <!-- id: physics12a1-ref-39 -->
 
-Explanation:
+Explanation: Two marks for sin θ₁ = 1.47 × sin 25.0° = 0.621 and θ₁ = 38.4°. One for v = 2.04 × 10⁸ m s⁻¹. Dividing by 1.47 instead of multiplying finds the wrong angle.
 
 **A360.** About 25°
 <!-- id: vce-physics12-rs-c1 -->
@@ -1951,57 +1951,57 @@ Explanation: v = c/n = 3.00 × 10⁸ ÷ 1.532 = 1.96 × 10⁸ m s⁻¹. The spee
 **A385.** (a) sin θc = 1/1.55 = 0.645 [1], so θc = 40.2° [1]. (b) 45° is greater than the critical angle and the light moves from higher to lower refractive index, so the ray is totally internally reflected [1].
 <!-- id: physics12a2-tir-25 -->
 
-Explanation:
+Explanation: Two marks for sin θc = 1/1.55 and θc = 40.2°. One for TIR at 45°, with both conditions met. Saying the ray refracts out ignores that 45° exceeds θc.
 
 **A386.** The ray enters the face along the normal, so it is not deviated [1]. It strikes the long face at 45°, which is greater than the critical angle of about 42° [1]. Total internal reflection occurs, turning the ray through 90° towards the exit face [1].
 <!-- id: physics12a2-tir-26 -->
 
-Explanation:
+Explanation: One mark for entering along the normal without deviation, one for hitting the long face at 45°, greater than 42°, and one for TIR turning the ray through 90°. Saying the prism works like a mirror without TIR loses the last mark.
 
 **A387.** The cladding has a lower refractive index than the core [1]. This allows total internal reflection at the core–cladding boundary when the angle of incidence exceeds the critical angle [1]. Without cladding, light could cross into neighbouring fibres or be lost where the core is scratched or touched, causing signal loss [1].
 <!-- id: physics12a2-tir-27 -->
 
-Explanation:
+Explanation: A mark for the cladding's lower refractive index, a mark for TIR at the core–cladding boundary, and a mark for preventing leakage into neighbouring fibres. Saying cladding is only for protection misses the optical role.
 
 **A388.** Red: sin θ = sin 50.0° ÷ 1.51 = 0.507 [1], so θ = 30.5° [1]. Violet: sin θ = sin 50.0° ÷ 1.53 = 0.501 [1], so θ = 30.0°. Angle between the rays = 30.5° − 30.0° = 0.5° [1].
 <!-- id: physics12a2-tir-28 -->
 
-Explanation:
+Explanation: Award marks for the red calculation (30.5°), the violet sine (0.501, giving 30.0°), and the 0.5° separation. Rounding too early can make the separation vanish, so keep extra figures until the end.
 
 **A389.** (a) sin θc = 1.52/1.62 = 0.938 [1], so θc = 69.8° [1]. (b) The angle of incidence must be greater than the critical angle (69.8°) [1].
 <!-- id: physics12a2-tir-29 -->
 
-Explanation:
+Explanation: Two marks for sin θc = 1.52/1.62 and θc = 69.8°. One for the angle of incidence needing to exceed θc. Using 1/1.62 ignores the cladding.
 
 **A390.** (a) sin θc = 1/1.33 = 0.752 [1], so θc = 48.8° [1]. (b) At 40° (below θc) the ray refracts into the air, while at 60° (above θc) it is totally internally reflected back into the water [1].
 <!-- id: physics12a2-tir-30 -->
 
-Explanation:
+Explanation: Two marks for sin θc = 1/1.33 and θc = 48.8°. One for 40° refracting out and 60° being totally internally reflected. Swapping which ray reflects loses the third mark.
 
 **A391.** Air near the hot road is hotter and less dense, so it has a lower refractive index than the cooler air above [1]. Light from the sky travelling downwards is refracted away from the normal at each layer, so the angle of incidence increases [1]. Eventually it exceeds the critical angle and is totally internally reflected upwards into the observer's eye, appearing to come from the road [1].
 <!-- id: physics12a2-tir-31 -->
 
-Explanation:
+Explanation: A mark for hot air near the road having a lower refractive index, a mark for light bending away from the normal through layers, and a mark for TIR sending light up to the eye. Saying the road reflects like a mirror misses refraction.
 
 **A392.** Red: v = c/n = 3.00 × 10⁸ ÷ 1.51 = 1.99 × 10⁸ m s⁻¹ [1]. Violet: v = 3.00 × 10⁸ ÷ 1.53 = 1.96 × 10⁸ m s⁻¹ [1]. Violet travels slower because it has the higher refractive index [1].
 <!-- id: physics12a2-tir-32 -->
 
-Explanation:
+Explanation: One mark for each speed (1.99 × 10⁸ and 1.96 × 10⁸ m s⁻¹) and one for violet being slower because of its higher index. Multiplying by n instead of dividing gives speeds faster than light.
 
 **A393.** Direct a ray at the curved face towards the centre of the flat face, so it enters along the normal without bending [1]. Rotate the block (or the ray) to increase the angle of incidence at the flat face and measure it with a protractor [1]. At the critical angle the refracted ray emerges along the flat surface, at 90° to the normal [1]. Calculate n = 1/sin θc [1].
 <!-- id: physics12a2-tir-33 -->
 
-Explanation:
+Explanation: Four marks: aim at the centre through the curved face, increase the angle at the flat face while measuring it, identify θc when the ray grazes the surface, and calculate n = 1/sin θc. Missing the curved-face entry loses the first mark.
 
 **A394.** Light enters the prism face along the normal and strikes an inner face at 45° [1]. The critical angle of the plastic is less than 45°, so total internal reflection occurs [1]. Two successive reflections turn the light through 180°, sending it back parallel to its incoming path towards the car [1].
 <!-- id: physics12a2-tir-34 -->
 
-Explanation:
+Explanation: One mark for light entering along the normal and meeting an inner face at 45°, one for θc being less than 45° so TIR occurs, and one for two reflections returning light parallel to its path. One reflection turns light only 90°.
 
 **A395.** (a) sin θc = 1/1.49 = 0.671 [1], so θc = 42.2° [1]. (b) sin θ₂ = 1.49 × sin 35.0° = 0.855, so θ₂ = 58.7° [1]. (c) 50.0° exceeds the critical angle, so the ray is totally internally reflected [1].
 <!-- id: physics12a2-tir-35 -->
 
-Explanation:
+Explanation: Two marks for θc = 42.2°, one for θ₂ = 58.7° from sin θ₂ = 0.855, and one for TIR at 50.0°. Dividing by 1.49 in part (b) treats the ray as entering the plastic.
 
 **A396.** B. 47.3°
 <!-- id: physics12a2-tir-36 -->
@@ -2021,7 +2021,7 @@ Explanation: sin θc = n₂/n₁, so lowering n₂ lowers sin θc and the critic
 **A399.** sin θc = n₂/n₁ [1]. Water has a higher refractive index than air, so n₂/n₁ is closer to 1 for glass–water (0.887) than for glass–air (0.667) [1]. A larger sin θc means a larger critical angle, because the smaller difference in refractive index means less bending away from the normal [1].
 <!-- id: physics12a2-tir-39 -->
 
-Explanation:
+Explanation: One mark for sin θc = n₂/n₁. One for comparing ratios (0.887 versus 0.667). One for a larger ratio giving a larger critical angle. Saying water is denser, without using refractive indices, earns little.
 
 **A400.** C. 42°
 <!-- id: vce-physics12-ti-c1 -->
@@ -2170,62 +2170,62 @@ Explanation: Binding the nucleons releases energy equal to the binding energy, w
 **A428.** Isotopes are nuclei of the same element (same number of protons) with different numbers of neutrons [1]; both uranium isotopes have 92 protons, and uranium-235 has 143 neutrons [1]; uranium-238 has 146 neutrons [1].
 <!-- id: physics12a2-nsi-28 -->
 
-Explanation:
+Explanation: One mark for defining isotopes as same proton number, different neutron number. One each for 143 and 146 neutrons. Giving 235 and 238 neutrons confuses mass number with neutron number.
 
 **A429.** Total mass of separate nucleons = 1.007276 + 1.008665 = 2.015941 u, so the mass defect is 2.015941 − 2.013553 = 0.002388 u [1]; binding energy = 0.002388 × 931.5 ≈ 2.22 MeV [1]; divide by 2 nucleons to give ≈ 1.11 MeV per nucleon [1].
 <!-- id: physics12a2-nsi-29 -->
 
-Explanation:
+Explanation: One mark for the mass defect, 0.002388 u, one for the binding energy, 2.22 MeV, and one for 1.11 MeV per nucleon. Subtracting in the wrong order gives a negative defect.
 
 **A430.** The strong nuclear force is attractive between all nucleons but has a very short range of about 10⁻¹⁵ m [1]; the electrostatic force repels protons from each other and acts over a longer range [1]; in a stable nucleus the attractive strong force must exceed the electrostatic repulsion, otherwise the nucleus would fly apart [1].
 <!-- id: physics12a2-nsi-30 -->
 
-Explanation:
+Explanation: A mark for the strong force being attractive and short-range, a mark for electrostatic repulsion between protons over a longer range, and a mark for attraction needing to dominate. Calling the strong force long-range is the usual error.
 
 **A431.** The curve rises steeply for light nuclei [1] to a broad maximum near mass number 56 (iron-56) and then falls slowly for heavier nuclei [1]; iron-56 has the highest binding energy per nucleon, so its nucleons are the most tightly bound and it is among the most stable nuclei [1].
 <!-- id: physics12a2-nsi-31 -->
 
-Explanation:
+Explanation: One mark for the steep rise for light nuclei, one for the peak near A = 56 and the slow fall after, and one for iron-56 having the most tightly bound nucleons. Saying iron has the most total binding energy confuses total with per nucleon.
 
 **A432.** Mass defect in kilograms = 0.0500 × 1.66 × 10⁻²⁷ = 8.30 × 10⁻²⁹ kg [1]; E = mc² = 8.30 × 10⁻²⁹ × (3.00 × 10⁸)² ≈ 7.47 × 10⁻¹² J [1].
 <!-- id: physics12a2-nsi-32 -->
 
-Explanation:
+Explanation: First mark: convert to kilograms, 8.30 × 10⁻²⁹ kg. Second mark: E = mc² ≈ 7.47 × 10⁻¹² J. Forgetting to square c gives an answer 3 × 10⁸ times too small.
 
 **A433.** F = kq₁q₂/r² with q = 1.60 × 10⁻¹⁹ C for each proton [1]; F = 8.99 × 10⁹ × (1.60 × 10⁻¹⁹)² ÷ (1.5 × 10⁻¹⁵)² ≈ 1.0 × 10² N [1]; the force is repulsive because the charges are alike [1].
 <!-- id: physics12a2-nsi-33 -->
 
-Explanation:
+Explanation: One mark for F = kq²/r² with the proton charge, one for F ≈ 1.0 × 10² N, and one for repulsive. Forgetting to square the separation gives a force about 10¹⁵ times too small.
 
 **A434.** Isotopes have the same number of protons and so the same number and arrangement of electrons, which determines chemical behaviour [1]; they differ in neutron number, which changes the balance between the strong force and electrostatic repulsion, and so the stability of the nucleus [1].
 <!-- id: physics12a2-nsi-34 -->
 
-Explanation:
+Explanation: First mark: same protons means same electron arrangement, so the same chemistry. Second mark: different neutron numbers change the force balance and so nuclear stability. Saying isotopes have different electrons is incorrect.
 
 **A435.** Calcium-40 has 20 neutrons, so N/Z = 1.0 [1]; lead-208 has 126 neutrons, so N/Z ≈ 1.5 [1]; in large nuclei the long-range electrostatic repulsion between many protons requires extra neutrons to add strong-force attraction without adding repulsion [1].
 <!-- id: physics12a2-nsi-35 -->
 
-Explanation:
+Explanation: One mark for Ca-40's N/Z = 1.0, one for Pb-208's N/Z ≈ 1.5, and one for extra neutrons offsetting long-range proton repulsion in large nuclei. Calculating ratios without the explanation earns two.
 
 **A436.** Hydrogen-2 has 1 neutron [1] and hydrogen-3 has 2 neutrons [1]; tritium has too many neutrons for its single proton (N/Z = 2, above the stable band), so it is unstable and decays [1].
 <!-- id: physics12a2-nsi-36 -->
 
-Explanation:
+Explanation: One mark for each neutron count (1 and 2). One for tritium's N/Z = 2 being above the stable band, so it decays. Saying tritium has too few neutrons reverses the cause.
 
 **A437.** Electrostatic repulsion acts between every pair of protons across the nucleus, so it grows rapidly with the number of protons [1]; the strong force acts only between near neighbours so its total does not keep pace [1]; adding neutrons cannot restore stability beyond lead, so all heavier nuclei are radioactive [1].
 <!-- id: physics12a2-nsi-37 -->
 
-Explanation:
+Explanation: A mark for repulsion acting between every proton pair, a mark for the short-range strong force not keeping pace, and a mark for extra neutrons no longer restoring stability beyond lead. Answers that ignore the range difference miss the key idea.
 
 **A438.** Binding energy = 0.1370 × 931.5 [1] ≈ 127.6 MeV [1]; per nucleon = 127.6 ÷ 16 ≈ 7.98 MeV [1].
 <!-- id: physics12a2-nsi-38 -->
 
-Explanation:
+Explanation: One mark for the substitution, one for 127.6 MeV, and one for 7.98 MeV per nucleon. Dividing by 8 (the proton count) instead of 16 is the usual slip.
 
 **A439.** Protons = 27 − 14 = 13 [1]; Z = 13 is aluminium, so the nucleus is ²⁷₁₃Al [1].
 <!-- id: physics12a2-nsi-39 -->
 
-Explanation:
+Explanation: First mark: 27 − 14 = 13 protons. Second mark: aluminium, written ²⁷₁₃Al. Writing Z = 14 confuses protons with neutrons and gives silicon.
 
 **A440.** C. Extra neutrons add strong-force attraction without adding electrostatic repulsion
 <!-- id: vce-physics12-ns-c1 -->
@@ -2417,17 +2417,17 @@ Explanation: Alpha particles lose their energy in only a few centimetres of air,
 **A477.** ²²₁₁Na → ²²₁₀Ne + ⁰₊₁e + neutrino (ν) [1]; mass numbers (22 = 22 + 0) and atomic numbers (11 = 10 + 1) balance [1].
 <!-- id: physics12a2-abg-37 -->
 
-Explanation:
+Explanation: First mark: the equation with a positron and a neutrino. Second mark: checking A and Z balance. Writing an electron (⁰₋₁e) instead of a positron describes beta-minus decay.
 
 **A478.** Gamma radiation is highly penetrating, so it passes through packaging and reaches all parts of the equipment [1]; it ionises and damages microorganisms, killing them [1]; the same penetration means it can harm workers, so thick lead or concrete is needed to reduce the intensity to a safe level [1].
 <!-- id: physics12a2-abg-38 -->
 
-Explanation:
+Explanation: A mark for gamma penetrating packaging to reach all of the equipment, a mark for it ionising and killing microorganisms, and a mark for the same penetration requiring thick shielding. Saying gamma makes equipment radioactive is a misconception.
 
 **A479.** Alpha particles are stopped by a few centimetres of air, paper or the outer dead layer of skin, so an external source does little damage [1]; inside the body they are absorbed by living tissue [1]; alpha particles are strongly ionising and deposit all their energy in a tiny volume, causing severe cell damage [1].
 <!-- id: physics12a2-abg-39 -->
 
-Explanation:
+Explanation: A mark for alpha being stopped by air or the dead outer skin layer, a mark for it reaching living tissue once inside the body, and a mark for its strong ionisation concentrating damage in a small volume. Saying alpha is harmless misses why swallowing it is dangerous.
 
 **A480.** A. Protactinium-234 (Z = 91)
 <!-- id: vce-physics12-ab-c1 -->
@@ -2574,57 +2574,57 @@ Explanation: 6400 / 400 = 16 = 2⁴, so 4 half-lives pass in 20 min and t½ = 20
 **A508.** (a) 90 years is 3 half-lives [1]; 80 → 40 → 20 → 10 kBq, so the activity is 10 kBq [1]; (b) 80 / 2.5 = 32 = 2⁵, so 5 half-lives, 5 × 30 = 150 years [1].
 <!-- id: physics12a2-hla-28 -->
 
-Explanation:
+Explanation: One mark for 90 years being 3 half-lives, one for 10 kBq, and one for 80 ÷ 2.5 = 32 = 2⁵, so 150 years. Dividing 80 by 3 treats decay as linear.
 
 **A509.** Decay is a random process, so each nucleus has the same probability of decaying in a given time, and the moment of any one decay cannot be predicted [1]; in a large sample the fraction that decays in a given time is very predictable, so half of the nuclei decay in each half-life [1].
 <!-- id: physics12a2-hla-29 -->
 
-Explanation:
+Explanation: One mark for decay being random, so a single nucleus's decay time can't be predicted, and one for a large sample decaying by a predictable fraction, so half decays in each half-life. Saying every nucleus lasts exactly one half-life is wrong.
 
 **A510.** 1280 → 320 is a factor of 4 = 2², so 2 half-lives have passed in 30 min [1]; half-life = 15 min [1]; 45 min is 3 half-lives, so activity = 1280 / 8 = 160 Bq [1].
 <!-- id: physics12a2-hla-30 -->
 
-Explanation:
+Explanation: One mark for 1280 → 320 being a factor of 4, so 2 half-lives, one for t½ = 15 min, and one for 1280 ÷ 8 = 160 Bq at 45 min. Subtracting the same activity every 15 minutes treats decay as linear.
 
 **A511.** Corrected source activity = 340 − 20 = 320 counts per second [1]; 36 h is 3 half-lives, so the source activity is 320 / 8 = 40 counts per second [1]; the background remains 20 counts per second, so the measured count rate is 40 + 20 = 60 counts per second [1].
 <!-- id: physics12a2-hla-31 -->
 
-Explanation:
+Explanation: One mark for subtracting background (340 − 20 = 320), one for 320 ÷ 8 = 40 after 3 half-lives, and one for adding the background back to give 60 counts per second. Halving the background along with the source is the usual slip.
 
 **A512.** The short half-life waste decays rapidly, so its activity falls to a very low level in hours or days and it can be stored briefly [1]; the long half-life waste stays at a nearly constant activity for thousands of years [1]; so it must be securely isolated and stored for a very long time [1].
 <!-- id: physics12a2-hla-32 -->
 
-Explanation:
+Explanation: One mark for the short half-life waste decaying to low activity within hours or days, one for the long half-life waste keeping nearly constant activity for thousands of years, and one for the need to isolate and store it for a very long time. Saying the long-lived waste is more active at the start contradicts the given equal activity.
 
 **A513.** The graph is a decreasing exponential curve, which falls steeply at first and then levels off, approaching but never reaching zero [1]; to find the half-life, read the time taken for the number to fall from any value to half of that value [1].
 <!-- id: physics12a2-hla-33 -->
 
-Explanation:
+Explanation: One mark for a curve that falls steeply at first and then levels off towards zero without reaching it, and one for reading the time for any value to halve. Drawing a straight line, or reading the time to reach zero, loses the mark.
 
 **A514.** (a) 12.5% = 1/8 = (1/2)³, so 3 half-lives; age = 3 × 5730 = 17 190 years [1]; (b) 400 000 years is about 70 half-lives [1]; so the carbon-14 activity would be far too small to measure above background radiation [1].
 <!-- id: physics12a2-hla-34 -->
 
-Explanation:
+Explanation: One mark for 12.5% = (1/2)³ and an age of 3 × 5730 = 17 190 years, one for 400 000 years being about 70 half-lives, and one for the remaining activity being far too small to measure above background. Multiplying 5730 by 8 instead of 3 gives the wrong age.
 
 **A515.** 8.0 h is 4 half-lives [1]; 120 → 60 → 30 → 15 → 7.5 MBq [1].
 <!-- id: physics12a2-hla-35 -->
 
-Explanation:
+Explanation: One mark for 8.0 h being 4 half-lives and one for halving four times to 7.5 MBq. Dividing 120 by 4 gives 30 MBq, which treats the decay as linear.
 
 **A516.** X: 8.0 h is 4 half-lives, so 400 / 16 = 25 Bq [1]; Y: 8.0 h is 1 half-life, so 400 / 2 = 200 Bq [1]; Y has the greater activity after 8.0 hours [1].
 <!-- id: physics12a2-hla-36 -->
 
-Explanation:
+Explanation: One mark for X: 400 ÷ 16 = 25 Bq, one for Y: 400 ÷ 2 = 200 Bq, and one for stating Y has the greater activity. Giving both the same number of half-lives ignores their different half-lives.
 
 **A517.** Radioactive decay is a nuclear process, determined by the forces and structure inside the nucleus [1]; heating and chemical reactions involve only the outer electrons and so cannot alter the nucleus or the probability of its decay [1].
 <!-- id: physics12a2-hla-37 -->
 
-Explanation:
+Explanation: One mark for decay being a nuclear process set by the nucleus, and one for heating and chemical reactions involving only the outer electrons. Saying heat speeds up decay as it speeds up chemical reactions is a misconception.
 
 **A518.** 15 days is 3 half-lives, so the number remaining is reduced by a factor of 8 [1]; 2.4 × 10¹⁰ / 8 = 3.0 × 10⁹ nuclei remain [1]; number decayed = 2.4 × 10¹⁰ − 3.0 × 10⁹ = 2.1 × 10¹⁰ nuclei [1].
 <!-- id: physics12a2-hla-38 -->
 
-Explanation:
+Explanation: One mark for 15 days being 3 half-lives (a factor of 8), one for 3.0 × 10⁹ nuclei remaining, and one for 2.1 × 10¹⁰ having decayed. Giving the remaining number as the decayed number swaps the two answers.
 
 **A519.** B. 6 hours
 <!-- id: vce-physics12-hl-c1 -->
@@ -2771,57 +2771,57 @@ Explanation: Power = energy per second, so m = E ÷ c² = 3.8 × 10²⁶ ÷ (9.0
 **A547.** Energy per fission = 200 × 10⁶ × 1.60 × 10⁻¹⁹ = 3.2 × 10⁻¹¹ J [1]. (a) Fissions per second = 2.0 × 10⁹ ÷ 3.2 × 10⁻¹¹ = 6.25 × 10¹⁹ s⁻¹ [1]. (b) Fissions in a day = 6.25 × 10¹⁹ × 86 400 = 5.4 × 10²⁴ [1]; moles = 5.4 × 10²⁴ ÷ 6.02 × 10²³ ≈ 9.0 mol, so mass ≈ 9.0 × 235 ≈ 2.1 kg [1].
 <!-- id: physics12a2-nff-28 -->
 
-Explanation:
+Explanation: One mark for 3.2 × 10⁻¹¹ J per fission, one for 6.25 × 10¹⁹ fissions per second, one for 5.4 × 10²⁴ fissions in a day, and one for about 9.0 mol, or 2.1 kg. Forgetting to convert MeV to joules gives a fission rate that is far too small.
 
 **A548.** Spent fuel contains fission products and other nuclei that are radioactive [1]; some have long half-lives (thousands of years or more), so they remain hazardous and give off thermal energy for a long time [1]; method, for example cooling in water pools then sealing in shielded casks or vitrifying in glass and burying in a deep geological repository [1].
 <!-- id: physics12a2-nff-29 -->
 
-Explanation:
+Explanation: One mark for spent fuel containing radioactive fission products, one for some having long half-lives and staying hazardous and hot, and one for a method such as cooling pools then shielded casks or deep geological storage. Naming a method without saying why storage is long-term earns only one mark.
 
 **A549.** Mass in u = 200 ÷ 931.5 [1] = 0.215 u [1]; mass in kg = 0.215 × 1.66 × 10⁻²⁷ ≈ 3.6 × 10⁻²⁸ kg [1].
 <!-- id: physics12a2-nff-30 -->
 
-Explanation:
+Explanation: One mark for 200 ÷ 931.5, one for 0.215 u, and one for 0.215 × 1.66 × 10⁻²⁷ ≈ 3.6 × 10⁻²⁸ kg. Multiplying 200 by 931.5 runs the conversion backwards.
 
 **A550.** Moderator: slows fast neutrons so they are more likely to cause fission in U-235 [1]; control rods: absorb neutrons to regulate the rate of the chain reaction or shut it down [1]; coolant: carries thermal energy away from the core to the steam generator and prevents overheating [1].
 <!-- id: physics12a2-nff-31 -->
 
-Explanation:
+Explanation: A mark each: the moderator slows neutrons so they cause fission, the control rods absorb neutrons to control the rate, and the coolant carries thermal energy to the steam generator. Saying the moderator absorbs neutrons confuses it with the control rods.
 
 **A551.** Nuclei are positively charged and repel, so they must have very high kinetic energy, requiring temperatures of about 10⁸ K [1]; at these temperatures the fuel is a plasma that cannot touch the reactor walls, so it must be confined, for example by magnetic fields in a tokamak [1]; the plasma must also be kept dense and confined long enough that the energy released exceeds the energy supplied [1].
 <!-- id: physics12a2-nff-32 -->
 
-Explanation:
+Explanation: A mark for nuclei repelling and so needing temperatures of about 10⁸ K, a mark for the plasma needing confinement away from the walls (for example by magnetic fields), and a mark for keeping it dense and confined long enough to release more energy than supplied. Saying fusion needs a moderator mixes it up with fission.
 
 **A552.** Each fission causes more than one further fission, so the reactor is supercritical [1]; number = 5.0 × 10⁸ × 1.02⁵⁰ [1]; = 5.0 × 10⁸ × 2.69 ≈ 1.3 × 10⁹ fissions (1.35 × 10⁹) [1].
 <!-- id: physics12a2-nff-33 -->
 
-Explanation:
+Explanation: One mark for supercritical (more than one further fission each), one for 5.0 × 10⁸ × 1.02⁵⁰, and one for about 1.3 × 10⁹ fissions. Multiplying by 1.02 × 50 = 51 treats the growth as linear.
 
 **A553.** Fission in the core heats the coolant [1]; the hot coolant passes through a steam generator and produces high-pressure steam [1]; the steam turns a turbine connected to a generator, which produces electrical energy by electromagnetic induction [1].
 <!-- id: physics12a2-nff-34 -->
 
-Explanation:
+Explanation: A mark for fission heating the coolant, a mark for the coolant producing steam in a steam generator, and a mark for the steam turning a turbine and generator. Leaving out the generator stops short of electrical energy.
 
 **A554.** Advantage: no carbon dioxide produced during operation, or very large energy released per kilogram of fuel [1]; disadvantage: produces long-lived radioactive waste that needs secure storage, or risk of accidents releasing radioactive material [1].
 <!-- id: physics12a2-nff-35 -->
 
-Explanation:
+Explanation: One mark for an advantage, such as no CO₂ during operation or a large energy release per kilogram, and one for a disadvantage, such as long-lived waste or accident risk. Saying nuclear power produces no waste is wrong.
 
 **A555.** Nucleon number 6 + 1 = 7, so X has 4; charge 3 + 0 = 1 + 2, so X has 2 protons [1]; X is helium-4, an alpha particle (⁴₂He) [1]; neutrons come from the D–T fusion reaction itself, which releases a neutron that is absorbed in a lithium blanket around the plasma [1].
 <!-- id: physics12a2-nff-36 -->
 
-Explanation:
+Explanation: One mark for balancing nucleon and proton numbers, one for X being helium-4 (an alpha particle), and one for neutrons from D–T fusion absorbed in a lithium blanket. Giving X as a neutron leaves the charge unbalanced.
 
 **A556.** The fragments are medium-sized nuclei with a higher binding energy per nucleon than uranium-235 [1]; so the total mass of the products is less than that of the reactants, and the mass difference is released as energy according to E = mc² [1].
 <!-- id: physics12a2-nff-37 -->
 
-Explanation:
+Explanation: One mark for the fragments having a higher binding energy per nucleon than uranium-235, and one for the lower product mass being released as energy by E = mc². Saying the fragments have less binding energy gets the direction wrong.
 
 **A557.** ²³⁵₉₂U + ¹₀n → ¹⁴⁴₅₆Ba + ⁸⁹₃₆Kr + x ¹₀n [1]; nucleon number: 235 + 1 = 144 + 89 + x [1]; x = 3 neutrons (charge 56 + 36 = 92 balances) [1].
 <!-- id: physics12a2-nff-38 -->
 
-Explanation:
+Explanation: One mark for the equation, one for 235 + 1 = 144 + 89 + x, and one for x = 3 with the charges balancing. Forgetting the incoming neutron gives x = 2.
 
 **A558.** About 2.8 × 10⁻¹¹ J
 <!-- id: vce-physics12-nf-c1 -->
@@ -2968,57 +2968,57 @@ Explanation: Chronic risk depends on total dose received, so a badge records acc
 **A586.** Absorbed dose is the energy absorbed per unit mass of tissue, measured in gray (Gy = J kg⁻¹) [1]; equivalent dose is the absorbed dose multiplied by the radiation weighting factor to account for biological effect, measured in sievert (Sv) [1].
 <!-- id: physics12a2-rdb-28 -->
 
-Explanation:
+Explanation: One mark for absorbed dose as energy per kilogram, in gray, and one for equivalent dose as absorbed dose times the radiation weighting factor, in sievert. Swapping the units loses both marks.
 
 **A587.** D = E/m = 6.0 × 10⁻³ / 0.80 [1]; = 7.5 × 10⁻³ Gy (7.5 mGy) [1]; H = wR × D = 1 × 7.5 mGy = 7.5 mSv [1].
 <!-- id: physics12a2-rdb-29 -->
 
-Explanation:
+Explanation: One mark for D = 6.0 × 10⁻³ ÷ 0.80, one for 7.5 mGy, and one for 7.5 mSv with a weighting factor of 1. Leaving the energy in millijoules without converting gives a dose a thousand times too large if it is then called grays.
 
 **A588.** (a) Distance is 4 times greater so the dose rate falls by 4² = 16 [1]; 160 / 16 = 10 µSv h⁻¹ [1]; (b) t = 25 / 10 = 2.5 h [1].
 <!-- id: physics12a2-rdb-30 -->
 
-Explanation:
+Explanation: One mark for a factor of 4 in distance meaning 4² = 16 in dose rate, one for 10 µSv h⁻¹, and one for 25 ÷ 10 = 2.5 h. Dividing by 4 instead of 16 ignores the inverse-square law.
 
 **A589.** Acute effects appear within hours to weeks of a high dose received over a short time [1]; example: radiation burns, nausea or vomiting [1]; chronic effects appear years after exposure and their likelihood depends on the total dose received [1]; example: cancer, or genetic damage [1].
 <!-- id: physics12a2-rdb-31 -->
 
-Explanation:
+Explanation: One mark for acute effects appearing soon after a high, quick dose, one for an example such as nausea or burns, one for chronic effects appearing years later with likelihood rising with dose, and one for an example such as cancer. Giving cancer as an acute effect loses that mark.
 
 **A590.** Alpha particles have a very short range in matter and are stopped by air or the dead outer layer of skin, so outside the body they do not reach living cells [1]; inside the body the source is in direct contact with living tissue and all the alpha energy is absorbed in a very small volume [1]; alpha particles are strongly ionising (high weighting factor), so this causes concentrated damage to DNA and a large equivalent dose [1].
 <!-- id: physics12a2-rdb-32 -->
 
-Explanation:
+Explanation: A mark for alpha's short range keeping it outside living cells when external, a mark for internal sources depositing all their energy in nearby tissue, and a mark for alpha's strong ionisation (high weighting factor) concentrating the damage. Saying alpha is more penetrating than beta is wrong.
 
 **A591.** The dense lead absorbs most of the scattered X-rays so that fewer reach the radiographer [1]; the intensity of radiation from a source falls with the square of the distance, so greater distance reduces the dose rate [1].
 <!-- id: physics12a2-rdb-33 -->
 
-Explanation:
+Explanation: One mark for the lead absorbing most scattered X-rays, and one for intensity falling with the square of the distance, so standing further away cuts the dose rate. Saying lead makes the X-rays less harmful, rather than fewer, misses the point.
 
 **A592.** Gamma: H = 1 × 0.20 = 0.20 mSv [1]; alpha: H = 20 × 0.050 = 1.0 mSv [1]; total = 1.2 mSv [1]; alpha contributes more because its high ionisation density in tissue gives it a much larger weighting factor, so the same absorbed dose is more biologically damaging [1].
 <!-- id: physics12a2-rdb-34 -->
 
-Explanation:
+Explanation: One mark each for 0.20 mSv from gamma and 1.0 mSv from alpha, one for the 1.2 mSv total, and one for alpha's much larger weighting factor making it more damaging per gray. Adding the absorbed doses (0.25 mGy) ignores the weighting factors.
 
 **A593.** E = D × m = 4.0 × 0.15 [1]; = 0.60 J [1]; the beams overlap only at the tumour, giving it a high dose while the dose to any one region of healthy tissue is much lower [1].
 <!-- id: physics12a2-rdb-35 -->
 
-Explanation:
+Explanation: One mark for E = D × m = 4.0 × 0.15, one for 0.60 J, and one for overlapping beams giving the tumour a high dose while sparing any one region of healthy tissue. Dividing the dose by the mass misuses D = E/m.
 
 **A594.** The model assumes that the risk of harm (such as cancer) is proportional to the dose and that there is no dose below which the risk is zero [1]; therefore any reduction in dose is assumed to reduce risk, so exposure should be minimised even when it is small [1].
 <!-- id: physics12a2-rdb-36 -->
 
-Explanation:
+Explanation: One mark for risk being proportional to dose with no safe threshold, and one for any reduction in dose therefore reducing risk, so exposure is kept as low as reasonably achievable. Saying small doses carry no risk contradicts the model.
 
 **A595.** (a) Hours = 7.5 × 220 = 1650 h; dose = 6.0 × 1650 = 9900 µSv [1]; = 9.9 mSv [1]; (b) dose rate ∝ 1/r², so halving it requires the distance to increase by a factor of √2 ≈ 1.4 [1].
 <!-- id: physics12a2-rdb-37 -->
 
-Explanation:
+Explanation: One mark for 1650 hours and 9900 µSv, one for converting to 9.9 mSv, and one for √2 ≈ 1.4. Doubling the distance quarters the dose rate, so a factor of 2 is wrong.
 
 **A596.** Children's cells divide more rapidly and rapidly dividing cells are more sensitive to DNA damage [1]; children have a longer remaining lifetime in which damaged cells can develop into cancer [1].
 <!-- id: physics12a2-rdb-38 -->
 
-Explanation:
+Explanation: One mark for children's cells dividing more rapidly and so being more sensitive, and one for their longer remaining lifetime for cancer to develop. Saying children absorb more radiation for the same exposure misses the biological reasons.
 
 **A597.** D. 40 mSv
 <!-- id: vce-physics12-rd-c1 -->
@@ -3167,57 +3167,57 @@ Explanation: The voltmeter's very high resistance allows almost no current, so t
 **A625.** (a) Q = I t = 4.0 × 25 = 100 C [1]; (b) n = Q / e = 100 / 1.60 × 10⁻¹⁹ ≈ 6.3 × 10²⁰ electrons [1].
 <!-- id: physics12a2-cpd-28 -->
 
-Explanation:
+Explanation: One mark for Q = 4.0 × 25 = 100 C, and one for n = 100 ÷ 1.60 × 10⁻¹⁹ ≈ 6.3 × 10²⁰. Multiplying by e instead of dividing gives a tiny number that can't be a count of electrons.
 
 **A626.** An ammeter is in series, so low resistance means it adds almost no resistance and does not reduce the current it is measuring [1]. A voltmeter is in parallel, so high resistance means it draws almost no current and does not change the potential difference across the component [1].
 <!-- id: physics12a2-cpd-29 -->
 
-Explanation:
+Explanation: One mark for the ammeter being in series, so low resistance leaves the current unchanged, and one for the voltmeter being in parallel, so high resistance draws almost no current. Reversing which meter is in series loses both marks.
 
 **A627.** (a) V = W / q = 1800 / 150 = 12 V [1]; (b) I = q / t = 150 / 30 = 5.0 A [1]; (c) P = V I = 12 × 5.0 = 60 W (also 1800 / 30 = 60 W) [1].
 <!-- id: physics12a2-cpd-30 -->
 
-Explanation:
+Explanation: A mark each for V = 1800 ÷ 150 = 12 V, I = 150 ÷ 30 = 5.0 A, and P = 60 W. Dividing energy by time for the potential difference confuses volts with watts.
 
 **A628.** Conventional current is defined as the flow of positive charge from the positive terminal of the cell through the external circuit to the negative terminal [1]. The electrons, which are the actual moving charge carriers in the metal, drift the opposite way, from the negative terminal to the positive terminal [1].
 <!-- id: physics12a2-cpd-31 -->
 
-Explanation:
+Explanation: One mark for conventional current flowing from positive to negative through the external circuit, and one for electrons drifting the opposite way, negative to positive. Saying both flow the same way loses the second mark.
 
 **A629.** Charge is conserved and cannot be used up, so the same amount of charge per second leaves the lamp as enters it [1]. The lamp transfers energy (the charge carriers lose electrical potential energy as heat and light), which shows up as a potential difference across the lamp, not as a reduction in current [1].
 <!-- id: physics12a2-cpd-32 -->
 
-Explanation:
+Explanation: One mark for charge being conserved, so the same current leaves the lamp as enters it, and one for the lamp transferring energy, which shows up as a potential difference rather than a drop in current. Agreeing that some charge is used up loses both marks.
 
 **A630.** (a) first stage: Q = 2.0 × 10 = 20 C [1]; second stage: Q = 0.50 × 20 = 10 C [1]; (b) average current = total charge / total time = 30 / 30 = 1.0 A [1].
 <!-- id: physics12a2-cpd-33 -->
 
-Explanation:
+Explanation: One mark each for 20 C and 10 C, and one for 30 C ÷ 30 s = 1.0 A. Averaging the two currents (1.25 A) ignores that they last for different times.
 
 **A631.** Potential difference is the energy transferred per unit charge between two points (V = W / q) [1]. 4.5 V means 4.5 J of energy is transferred for each coulomb of charge passing through the lamp [1]. W = q V = 8.0 × 4.5 = 36 J [1].
 <!-- id: physics12a2-cpd-34 -->
 
-Explanation:
+Explanation: One mark for potential difference as energy per unit charge, one for 4.5 J transferred per coulomb, and one for W = 8.0 × 4.5 = 36 J. Dividing 4.5 by 8.0 inverts the relationship.
 
 **A632.** (a) Q = n e = 3.0 × 10¹² × 1.60 × 10⁻¹⁹ = 4.8 × 10⁻⁷ C [1]; the charge is negative because the excess charge carriers are electrons [1]; (b) I = Q / t = 4.8 × 10⁻⁷ / 2.0 × 10⁻⁶ = 0.24 A [1].
 <!-- id: physics12a2-cpd-35 -->
 
-Explanation:
+Explanation: One mark for Q = 3.0 × 10¹² × 1.60 × 10⁻¹⁹ = 4.8 × 10⁻⁷ C, one for the sign being negative, and one for I = 4.8 × 10⁻⁷ ÷ 2.0 × 10⁻⁶ = 0.24 A. Treating 2.0 μs as 2.0 s gives a current a million times too small.
 
 **A633.** The voltmeter has a very high resistance, so it allows only a tiny current in the series circuit and the lamp does not carry enough current to glow [1]. Almost all of the cell's potential difference is across the highest resistance, which is the voltmeter, so it reads close to the cell's potential difference [1].
 <!-- id: physics12a2-cpd-36 -->
 
-Explanation:
+Explanation: One mark for the voltmeter's very high resistance allowing almost no current, so the lamp stays dark, and one for nearly all the potential difference appearing across the largest resistance, the voltmeter. Saying the voltmeter reads zero because it is in series is wrong.
 
 **A634.** (a) Q = I t = 2.0 × 1800 = 3600 C [1]; (b) W = q V = 3600 × 5.0 = 18 000 J [1]; (c) P = V I = 5.0 × 2.0 = 10 W (also 18 000 / 1800 = 10 W) [1].
 <!-- id: physics12a2-cpd-37 -->
 
-Explanation:
+Explanation: A mark each for Q = 2.0 × 1800 = 3600 C, W = 3600 × 5.0 = 18 000 J, and P = 10 W. Using 30 instead of 1800 s makes the charge and energy 60 times too small.
 
 **A635.** (a) Q = I t = 150 × 2.0 = 300 C [1]; (b) n = 300 / 1.60 × 10⁻¹⁹ ≈ 1.9 × 10²¹ electrons [1]; (c) W = q V = 300 × 12 = 3600 J [1]; (d) P = W / t = 3600 / 2.0 = 1800 W (also V I = 12 × 150 = 1800 W) [1].
 <!-- id: physics12a2-cpd-38 -->
 
-Explanation:
+Explanation: A mark each for Q = 300 C, n ≈ 1.9 × 10²¹ electrons, W = 3600 J, and P = 1800 W. Multiplying the charge by e instead of dividing loses the second mark.
 
 **A636.** 360 C; about 2.3 × 10²¹ electrons
 <!-- id: vce-physics12-cp-c1 -->
@@ -3364,57 +3364,57 @@ Explanation: V/I = 4.0 Ω at each point, so the resistance is constant and I is 
 **A664.** (a) R is proportional to length, so R = 9.0 × 5.0/3.0 [1] = 15 Ω [1]; (b) doubling the diameter gives four times the area, so R = 15 / 4 = 3.75 Ω (3.8 Ω) [1].
 <!-- id: physics12a2-rol-28 -->
 
-Explanation:
+Explanation: One mark for scaling by length, 9.0 × 5.0/3.0, one for 15 Ω, and one for doubling the diameter quadrupling the area, so 15 ÷ 4 = 3.75 Ω. Halving the resistance for double the diameter forgets that area goes as diameter squared.
 
 **A665.** The filament heats up, so the lattice ions vibrate with greater amplitude [1]; charge carriers collide more frequently with the ions, reducing the current for a given potential difference and so increasing the resistance [1].
 <!-- id: physics12a2-rol-29 -->
 
-Explanation:
+Explanation: One mark for the hot lattice ions vibrating more, and one for charge carriers colliding more often, so less current flows for the same potential difference. Saying the filament gets longer when hot is not the reason.
 
 **A666.** (a) R = V/I = 12 / 0.60 = 20 Ω [1]; (b) P = VI = 12 × 0.60 = 7.2 W [1]; (c) P = V²/R = 6.0² / 20 = 1.8 W [1].
 <!-- id: physics12a2-rol-30 -->
 
-Explanation:
+Explanation: A mark each for R = 12 ÷ 0.60 = 20 Ω, P = 7.2 W, and P = 6.0² ÷ 20 = 1.8 W. Halving the power for half the voltage forgets that P goes as V².
 
 **A667.** Connect the resistor in series with an ammeter and a variable power supply (or rheostat), with a voltmeter in parallel across the resistor [1]; vary the potential difference, record V and I at several values, allowing the resistor to stay at constant temperature, then plot I against V [1]; if the graph is a straight line through the origin (V/I constant), the resistor is ohmic [1].
 <!-- id: physics12a2-rol-31 -->
 
-Explanation:
+Explanation: A mark for the circuit (ammeter in series, voltmeter in parallel, variable supply), a mark for recording V and I over a range while keeping the temperature constant, and a mark for an I–V graph through the origin showing it is ohmic. A single pair of readings can't show the relationship.
 
 **A668.** (a) I = P/V = 2400 / 240 = 10 A [1]; (b) R = V/I = 240 / 10 = 24 Ω [1].
 <!-- id: physics12a2-rol-32 -->
 
-Explanation:
+Explanation: One mark for I = 2400 ÷ 240 = 10 A and one for R = 240 ÷ 10 = 24 Ω. Using 2.4 instead of 2400 W gives a current a thousand times too small.
 
 **A669.** (a) gradient = ΔI/ΔV = 0.40 / 8.0 = 0.050 A V⁻¹ [1]; (b) R = 1/gradient = 20 Ω [1]; (c) it is ohmic because I is proportional to V (V/I is constant at 20 Ω), giving a straight line through the origin [1].
 <!-- id: physics12a2-rol-33 -->
 
-Explanation:
+Explanation: One mark for the gradient ΔI/ΔV = 0.050 A V⁻¹, one for R = 1/gradient = 20 Ω, and one for I being proportional to V, so the component is ohmic. Giving the gradient itself as the resistance forgets the reciprocal.
 
 **A670.** In a longer wire, charge carriers must travel through more of the lattice, so they undergo more collisions with the vibrating ions [1]; this makes it harder for the charge carriers to move, so a smaller current flows for the same potential difference and resistance is greater [1].
 <!-- id: physics12a2-rol-34 -->
 
-Explanation:
+Explanation: One mark for charge carriers colliding with more lattice ions over a longer path, and one for this reducing the current for the same potential difference, so resistance is greater. Saying the electrons get tired or used up is a misconception.
 
 **A671.** (a) at 25 °C, I = 5.0 / 2000 = 2.5 mA [1]; at 60 °C, I = 5.0 / 500 = 10 mA [1]; (b) heating frees more charge carriers in the semiconductor, so conduction improves and resistance falls [1].
 <!-- id: physics12a2-rol-35 -->
 
-Explanation:
+Explanation: One mark each for 2.5 mA and 10 mA, and one for heating freeing more charge carriers in the semiconductor. Saying the lattice vibrates less when hotter gives the wrong mechanism.
 
 **A672.** 6.0 Ω resistor: I = 9.0 / 6.0 = 1.5 A [1]; 18 Ω resistor: I = 9.0 / 18 = 0.50 A [1].
 <!-- id: physics12a2-rol-36 -->
 
-Explanation:
+Explanation: One mark each for 9.0 ÷ 6.0 = 1.5 A and 9.0 ÷ 18 = 0.50 A. Sharing the 9.0 V between the resistors treats them as if they were in series.
 
 **A673.** (a) volume constant, so the area becomes one-third [1]; R increases ×3 for length and ×3 for area, so R = 8.0 × 9 = 72 Ω [1]; (b) before, P = 12² / 8.0 = 18 W [1]; after, P = 12² / 72 = 2.0 W [1].
 <!-- id: physics12a2-rol-37 -->
 
-Explanation:
+Explanation: One mark for the area becoming one-third, one for R = 8.0 × 9 = 72 Ω, and one each for 18 W before and 2.0 W after. Multiplying the resistance by only 3 forgets the smaller area.
 
 **A674.** (a) R = V²/P = 12² / 6.0 = 24 Ω [1]; (b) the cold filament has a lower resistance than 24 Ω [1], so the initial current is greater than the operating current of 0.50 A for the same 12 V [1].
 <!-- id: physics12a2-rol-38 -->
 
-Explanation:
+Explanation: One mark for R = 12² ÷ 6.0 = 24 Ω, one for the cold filament having lower resistance, and one for the switch-on current therefore exceeding the 0.50 A operating current. Saying the current is smaller at switch-on reverses the effect.
 
 **A675.** D. The lamp is non-ohmic: its resistance increases as the filament heats up
 <!-- id: vce-physics12-ro-c1 -->
@@ -3561,57 +3561,57 @@ Explanation: The 4.0 Ω branch carries 6.0/4.0 = 1.5 A, so the other carries 0.5
 **A703.** Branch resistance 10 + 20 = 30 Ω in parallel with 60 Ω gives R = (30 × 60)/(30 + 60) = 20 Ω [1]. Total current I = 18 / 20 = 0.90 A [1]. The 10 Ω resistor is in the 30 Ω branch, so I = 18 / 30 = 0.60 A [1].
 <!-- id: physics12a2-spc-28 -->
 
-Explanation:
+Explanation: One mark for 30 Ω in parallel with 60 Ω giving 20 Ω, one for I = 18 ÷ 20 = 0.90 A, and one for 18 ÷ 30 = 0.60 A in the 10 Ω resistor. Using 18 ÷ 10 for that resistor ignores the 20 Ω in series with it.
 
 **A704.** Appliances are connected in parallel across the same supply voltage, so each branch draws its own current independent of the others [1]. The total current is the sum of the branch currents, so adding branches lowers the total resistance and raises the current [1].
 <!-- id: physics12a2-spc-29 -->
 
-Explanation:
+Explanation: One mark for appliances being in parallel, each drawing its own current at the same voltage, and one for the total current being the sum, so adding branches lowers the total resistance. Saying each appliance raises the supply voltage is wrong.
 
 **A705.** Lamp current I = P/V = 2.4/6.0 = 0.40 A [1]. Potential difference across the resistor = 9.0 − 6.0 = 3.0 V [1]. R = V/I = 3.0/0.40 = 7.5 Ω [1].
 <!-- id: physics12a2-spc-30 -->
 
-Explanation:
+Explanation: A mark each for I = 2.4 ÷ 6.0 = 0.40 A, 3.0 V across the resistor, and R = 3.0 ÷ 0.40 = 7.5 Ω. Dividing 9.0 V by the current gives the total resistance, not the resistor's.
 
 **A706.** In series there is a single path, so a broken filament creates an open circuit and the current falls to zero everywhere [1]. In parallel each bulb has its own path across the supply, so the other bulbs would stay lit [1].
 <!-- id: physics12a2-spc-31 -->
 
-Explanation:
+Explanation: One mark for the broken filament breaking the single series path, so no current flows anywhere, and one for parallel bulbs each having their own path, so the rest stay lit. Saying the other bulbs get brighter in series is wrong.
 
 **A707.** The ammeter is connected in series with the resistor [1] and should have very low resistance so it does not change the current [1]. The voltmeter is connected in parallel across the resistor [1] and should have very high resistance so it draws negligible current; then R = V/I [1].
 <!-- id: physics12a2-spc-32 -->
 
-Explanation:
+Explanation: A mark each for the ammeter in series, its low resistance, the voltmeter in parallel, and its high resistance (then R = V/I). Connecting both meters in series loses the voltmeter marks.
 
 **A708.** I = V/R gives 30/15 = 2.0 A and 30/10 = 3.0 A [1][1]. Total current = 5.0 A, so the equivalent resistance R = 30/5.0 = 6.0 Ω [1].
 <!-- id: physics12a2-spc-33 -->
 
-Explanation:
+Explanation: Two marks for the branch currents, 2.0 A and 3.0 A, and one for the 5.0 A total giving R = 30 ÷ 5.0 = 6.0 Ω. Adding the resistances (25 Ω) treats them as series.
 
 **A709.** In series each lamp has potential difference V/2 and in parallel each has V [1][1]. Since P = V²/R, each lamp in parallel has four times the power, so it is brighter [1]. The total power in parallel (2V²/R) is four times that in series (V²/2R) [1].
 <!-- id: physics12a2-spc-34 -->
 
-Explanation:
+Explanation: Two marks for V/2 across each lamp in series and V in parallel, one for each parallel lamp having four times the power, and one for the total parallel power (2V²/R) being four times the series total (V²/2R). Saying parallel lamps are twice as bright forgets that P goes as V².
 
 **A710.** 1/R₂ = 1/2.4 − 1/4.0 [1]. 1/R₂ = 0.4167 − 0.25 = 0.1667, so R₂ = 6.0 Ω [1].
 <!-- id: physics12a2-spc-35 -->
 
-Explanation:
+Explanation: One mark for 1/R₂ = 1/2.4 − 1/4.0, and one for R₂ = 6.0 Ω. Subtracting 2.4 from 4.0 uses the series rule.
 
 **A711.** At 6.0 kΩ: V = 6.0 × 6.0/18 = 2.0 V [1]. At 3.0 kΩ: V = 6.0 × 3.0/15 = 1.2 V [1]. The potential difference across the thermistor decreases, as the lower resistance takes a smaller share of the supply voltage [1].
 <!-- id: physics12a2-spc-36 -->
 
-Explanation:
+Explanation: One mark each for 2.0 V at 6.0 kΩ and 1.2 V at 3.0 kΩ, and one for the reading falling as the thermistor's share of the resistance falls. Using only the thermistor's resistance with the full 6.0 V ignores the divider.
 
 **A712.** I = V/R gives 12/2.0 = 6.0 A [1], 12/3.0 = 4.0 A [1] and 12/6.0 = 2.0 A [1]. Total current = 12 A, so R = 12/12 = 1.0 Ω [1].
 <!-- id: physics12a2-spc-37 -->
 
-Explanation:
+Explanation: One mark each for 6.0 A, 4.0 A and 2.0 A, and one for the 12 A total giving R = 1.0 Ω. An equivalent resistance larger than 2.0 Ω can't be right for a parallel set.
 
 **A713.** The wire has negligible resistance, so the total resistance of the circuit drops to nearly zero [1]. By I = V/R, the current becomes very large [1]. This exceeds the fuse rating, melting the fuse and opening the circuit [1].
 <!-- id: physics12a2-spc-38 -->
 
-Explanation:
+Explanation: A mark for the wire dropping the circuit resistance to nearly zero, a mark for I = V/R becoming very large, and a mark for that current exceeding the rating and melting the fuse. Saying the voltage rises is wrong; the current does.
 
 **A714.** C. 60 Ω
 <!-- id: physics12a2-spc-39 -->
@@ -3758,57 +3758,57 @@ Explanation: A kilowatt-hour is power multiplied by time (kW × h), which is ene
 **A742.** (a) I = P/V = 1100/230 = 4.8 A [1]; (b) R = V/I = 230/4.78 = 48 Ω (or V²/P = 230²/1100 = 48 Ω) [1].
 <!-- id: physics12a3-epe-27 -->
 
-Explanation:
+Explanation: One mark for I = 1100 ÷ 230 = 4.8 A, and one for R = 230 ÷ 4.78 ≈ 48 Ω (or V²/P). Dividing V by P gives a number that is neither a current nor a resistance.
 
 **A743.** For a given power delivered, P = VI, so a higher voltage means a smaller current [1]. Power lost as heat in the cables is I²R, so a smaller current greatly reduces the energy loss [1]. The loss falls with the square of the current, so a tenfold drop in current cuts the loss by a factor of 100 [1].
 <!-- id: physics12a3-epe-28 -->
 
-Explanation:
+Explanation: A mark for higher voltage meaning lower current for the same power, a mark for cable losses being I²R, and a mark for losses falling with the square of the current. Saying high voltage reduces the cable's resistance is wrong.
 
 **A744.** (a) R total = 40 Ω, I = 20/40 = 0.50 A [1]; (b) V = IR = 0.50 × 15 = 7.5 V [1]; (c) P = I²R = 0.50² × 25 = 6.3 W (6.25 W) [1]; (d) P = VI = 20 × 0.50 = 10 W [1].
 <!-- id: physics12a3-epe-29 -->
 
-Explanation:
+Explanation: A mark each for I = 0.50 A, 7.5 V across 15 Ω, 6.25 W in the 25 Ω resistor, and 10 W in total. Using 20 V across the 25 Ω resistor alone overstates its power.
 
 **A745.** (a) E = 2.4 kW × 1.5 h = 3.6 kWh [1]; (b) cost = 3.6 × 32 = 115 cents ≈ $1.15 [1]; (c) E = 3.6 × 3.6 × 10⁶ = 1.3 × 10⁷ J [1].
 <!-- id: physics12a3-epe-30 -->
 
-Explanation:
+Explanation: A mark each for 2.4 × 1.5 = 3.6 kWh, a cost of about 115 cents, and 3.6 × 3.6 × 10⁶ ≈ 1.3 × 10⁷ J. Using 90 instead of 1.5 hours inflates the energy sixty-fold.
 
 **A746.** I = P/V = 1800/230 = 7.8 A [1]; the 10 A fuse is most suitable because it is the smallest rating above the operating current (5 A would blow in normal use and 15 A would not protect the circuit well) [1].
 <!-- id: physics12a3-epe-31 -->
 
-Explanation:
+Explanation: One mark for I = 1800 ÷ 230 = 7.8 A, and one for choosing 10 A as the smallest rating above it. Choosing 15 A 'to be safe' gives the wiring less protection.
 
 **A747.** (a) Light output = 0.050 × 60 = 3.0 W [1]; (b) efficiency = 3.0/9.0 = 0.33 = 33% [1]; (c) power saved = 51 W, so energy = 0.051 kW × 1000 h = 51 kWh [1].
 <!-- id: physics12a3-epe-32 -->
 
-Explanation:
+Explanation: A mark each for 3.0 W of light, an LED efficiency of 33%, and 51 kWh saved over 1000 hours. Forgetting to convert 51 W to kilowatts gives 51 000 kWh.
 
 **A748.** (a) I = V/R: 12/8.0 = 1.5 A and 12/24 = 0.50 A [1]; (b) total current = 2.0 A [1]; (c) P = VI = 12 × 2.0 = 24 W [1].
 <!-- id: physics12a3-epe-33 -->
 
-Explanation:
+Explanation: A mark each for the branch currents (1.5 A and 0.50 A), the 2.0 A total, and 24 W in total. Adding the resistances to 32 Ω treats them as series.
 
 **A749.** Energy needed Q = mcΔT = 2.0 × 4180 × 30 = 2.5 × 10⁵ J [1]; useful power = 0.80 × 1500 = 1200 W [1]; t = Q/P = 250 800/1200 = 2.1 × 10² s [1].
 <!-- id: physics12a3-epe-34 -->
 
-Explanation:
+Explanation: One mark for Q = 2.0 × 4180 × 30 ≈ 2.5 × 10⁵ J, one for the useful power of 1200 W, and one for t ≈ 2.1 × 10² s. Dividing by 1500 W ignores the efficiency.
 
 **A750.** Electrons accelerated by the electric field collide with the lattice of metal ions [1]; the electrons transfer kinetic energy to the ions, increasing their vibration and hence the thermal energy of the wire [1].
 <!-- id: physics12a3-epe-35 -->
 
-Explanation:
+Explanation: One mark for electrons accelerated by the field colliding with the lattice ions, and one for that energy making the ions vibrate more, raising the thermal energy. Saying the electrons themselves get hot misses the lattice.
 
 **A751.** (a) I = P/V = 55/12 = 4.6 A [1]; (b) R = V²/P = 144/55 = 2.6 Ω [1]; (c) E = Pt = 55 × 1200 = 6.6 × 10⁴ J [1].
 <!-- id: physics12a3-epe-36 -->
 
-Explanation:
+Explanation: A mark each for I = 55 ÷ 12 = 4.6 A, R = 144 ÷ 55 = 2.6 Ω, and E = 55 × 1200 = 6.6 × 10⁴ J. Using 20 instead of 1200 s gives an energy 60 times too small.
 
 **A752.** Series: R total = 2R so P = V²/(2R); parallel: R total = R/2 so P = V²/(R/2) = 2V²/R [1]; ratio = (2V²/R) ÷ (V²/2R) = 4 [1].
 <!-- id: physics12a3-epe-37 -->
 
-Explanation:
+Explanation: One mark for the series and parallel powers, V²/(2R) and 2V²/R, and one for their ratio of 4. Concluding the ratio is 2 comes from comparing resistances rather than powers.
 
 **A753.** D. $54
 <!-- id: vce-physics12-pe-c1 -->
@@ -3955,57 +3955,57 @@ Explanation: With a large resistance in series on the path to earth, I = V/R is 
 **A781.** Wet skin has a much lower electrical resistance than dry skin [1]; so, for the same voltage, a larger current flows through the body (I = V/R), which is more likely to cause harm [1].
 <!-- id: physics12a3-es-28 -->
 
-Explanation:
+Explanation: One mark for wet skin having a much lower resistance, and one for a larger current (I = V/R) flowing through the body at the same voltage. Saying water raises the mains voltage is wrong.
 
 **A782.** (a) I = P/V = 2760/230 [1] = 12 A [1]; (b) 15 A, because it is above the normal 12 A so it will not blow in normal use, but low enough to protect the wiring if a fault occurs [1].
 <!-- id: physics12a3-es-29 -->
 
-Explanation:
+Explanation: One mark for I = 2760 ÷ 230, one for 12 A, and one for choosing the 15 A fuse because it is above 12 A but still protects the wiring. Picking 10 A means the fuse blows in normal use.
 
 **A783.** Total power = 1200 + 1800 + 900 + 500 = 4400 W [1]; I = P/V = 4400/230 = 19 A [1]; this exceeds the 10 A rating, so the board is overloaded and the wiring could overheat [1].
 <!-- id: physics12a3-es-30 -->
 
-Explanation:
+Explanation: One mark for the 4400 W total, one for I = 4400 ÷ 230 ≈ 19 A, and one for exceeding the 10 A rating, so the board is overloaded. Checking each appliance on its own misses that their currents add.
 
 **A784.** Wet conditions lower body resistance and give a good path to earth, so a small fault can send a dangerous current through a person [1]; an RCD detects a small leakage current within milliseconds and disconnects the supply before serious harm occurs [1].
 <!-- id: physics12a3-es-31 -->
 
-Explanation:
+Explanation: One mark for wet conditions lowering body resistance and giving a good path to earth, and one for an RCD detecting a small leakage and cutting the supply within milliseconds. Saying an RCD protects against overloads confuses it with a fuse.
 
 **A785.** The active wire carries current from the supply to the appliance at a high potential (230 V) [1]; the neutral wire provides the return path for the normal operating current [1]; the earth wire is a safety connection from the casing to earth that carries current only during a fault [1].
 <!-- id: physics12a3-es-32 -->
 
-Explanation:
+Explanation: A mark each: the active wire carries current at high potential to the appliance, the neutral provides the return path, and the earth connects the casing to earth and carries current only in a fault. Saying the earth wire carries the normal return current confuses it with the neutral.
 
 **A786.** The earthed appliance has a metal casing connected to the earth wire, so a live-to-casing fault causes a large current that blows the fuse or trips the breaker [1]; the double-insulated appliance has a non-conducting casing and a second layer of insulation, so exposed parts cannot become live even after a fault [1]; therefore it needs no earth wire (a two-pin plug), while the earthed one relies on the earth connection being intact [1].
 <!-- id: physics12a3-es-33 -->
 
-Explanation:
+Explanation: A mark for the earthed casing producing a large fault current that blows the fuse, a mark for double insulation keeping exposed parts from becoming live, and a mark for the double-insulated appliance needing no earth wire while the earthed one relies on its earth connection. Saying the plastic casing conducts to earth is wrong.
 
 **A787.** Maximum power = VI = 230 × 20 = 4600 W [1]; number = 4600/1380 = 3.3 [1]; so 3 appliances can operate (a fourth would draw more than 20 A and trip the breaker) [1].
 <!-- id: physics12a3-es-34 -->
 
-Explanation:
+Explanation: One mark for the 4600 W limit, one for 4600 ÷ 1380 = 3.3, and one for 3 appliances. Rounding 3.3 up to 4 would trip the breaker.
 
 **A788.** A fuse works by a wire melting, so it is single-use and must be replaced, while a circuit breaker works by a switch mechanism and can be reset [1]; a fuse relies on heating (I²R) to melt, while a circuit breaker may use an electromagnet or heated bimetallic strip to open the switch [1].
 <!-- id: physics12a3-es-35 -->
 
-Explanation:
+Explanation: One mark for the fuse melting and needing replacement while a breaker can be reset, and one for the fuse relying on I²R heating while a breaker uses an electromagnet or bimetallic strip. Two points that both say 'one is reusable' earn only one mark.
 
 **A789.** (a) P = I²R = 8.0² × 2.5 [1] = 160 W [1]; (b) this heat could overheat the lead and its insulation, causing a fire, so a thicker lead with a lower resistance should be used [1].
 <!-- id: physics12a3-es-36 -->
 
-Explanation:
+Explanation: One mark for P = 8.0² × 2.5, one for 160 W, and one for the risk of overheating and fire, so a thicker lead should be used. Using P = IR gives a voltage, not a power.
 
 **A790.** Use an appliance protected by an RCD or one that is double-insulated [1]; keep the appliance and cord away from water and keep hands dry (or do not use it near a bath or basin) [1].
 <!-- id: physics12a3-es-37 -->
 
-Explanation:
+Explanation: One mark each for two distinct precautions, such as an RCD or double insulation, and keeping the appliance, cord and hands away from water. Two versions of 'keep it dry' earn only one mark.
 
 **A791.** A current through the chest passes through the heart [1]; it can disrupt the heart's rhythm (ventricular fibrillation) and cause cardiac arrest, whereas a current through the arm affects muscle and nerves [1].
 <!-- id: physics12a3-es-38 -->
 
-Explanation:
+Explanation: One mark for current through the chest passing through the heart, and one for this disrupting the heart's rhythm (fibrillation), while current in the arm affects only muscle and nerves. Saying the chest has a lower resistance is not the reason given.
 
 **A792.** C. Detecting a difference between the currents in the active and neutral wires, then cutting the power
 <!-- id: vce-physics12-es-c1 -->
@@ -4154,57 +4154,57 @@ Explanation: Distance is the total path length and only increases or stays const
 **A820.** (a) a = Δv/Δt = 10/2.5 = 4.0 m s⁻² [1]; (b) distance in first stage = area of triangle = ½ × 2.5 × 10 = 12.5 m [1]; distance in second stage = 10 × 7.5 = 75 m, so total = 87.5 m [1].
 <!-- id: physics12a3-mg-28 -->
 
-Explanation:
+Explanation: One mark for a = 10 ÷ 2.5 = 4.0 m s⁻², one for 12.5 m in the first stage, and one for 75 m more, giving 87.5 m. Using 10 × 10 = 100 m treats the sprinter as moving at top speed throughout.
 
 **A821.** Draw a tangent to the curve at t = 3.0 s [1]; the gradient of the tangent (rise over run) is the instantaneous velocity at that time [1].
 <!-- id: physics12a3-mg-29 -->
 
-Explanation:
+Explanation: One mark for drawing a tangent to the curve at t = 3.0 s, and one for its gradient being the instantaneous velocity. Dividing the position at 3.0 s by 3.0 gives the average velocity from t = 0, not the instantaneous one.
 
 **A822.** (a) a = (0 − 30)/12 = −2.5 m s⁻² [1]; (b) distance = area of triangle = ½ × 12 × 30 = 180 m [1]; (c) average velocity = 180/12 = 15 m s⁻¹ [1].
 <!-- id: physics12a3-mg-30 -->
 
-Explanation:
+Explanation: A mark each for a = −2.5 m s⁻², 180 m from the triangle's area, and an average velocity of 15 m s⁻¹. Using 30 × 12 = 360 m ignores the slowing down.
 
 **A823.** (a) vA = 50/10 = 5.0 m s⁻¹ [1]; vB = (30 − 20)/10 = 1.0 m s⁻¹ [1]; (b) set 5.0t = 20 + 1.0t, so t = 5.0 s and x = 25 m (where the lines cross) [1].
 <!-- id: physics12a3-mg-31 -->
 
-Explanation:
+Explanation: One mark each for vA = 5.0 m s⁻¹ and vB = 1.0 m s⁻¹, and one for solving 5.0t = 20 + 1.0t to get t = 5.0 s at x = 25 m. Using 30 ÷ 10 for B ignores its starting position of 20 m.
 
 **A824.** Displacement = 12 − 5.0 = +7.0 m [1]; distance = 12 + 5.0 = 17 m [1].
 <!-- id: physics12a3-mg-32 -->
 
-Explanation:
+Explanation: One mark for displacement = 12 − 5.0 = 7.0 m, and one for distance = 12 + 5.0 = 17 m. Swapping the two answers is the usual slip.
 
 **A825.** At 4.0 s: Δv = 3.0 × 4.0 = +12, so v = 12 m s⁻¹ [1]; from 4.0 s to 10 s the acceleration is zero, so v stays 12 m s⁻¹ [1]; from 10 s to 13 s: Δv = −2.0 × 3.0 = −6.0 m s⁻¹ [1]; so v at 13 s = 12 − 6.0 = 6.0 m s⁻¹ [1].
 <!-- id: physics12a3-mg-33 -->
 
-Explanation:
+Explanation: One mark for 12 m s⁻¹ at 4.0 s, one for it staying at 12 m s⁻¹ until 10 s, one for the −6.0 m s⁻¹ change, and one for 6.0 m s⁻¹ at 13 s. Treating zero acceleration as zero velocity loses the second mark.
 
 **A826.** (a) Average velocities are 2.0, 6.0 and 10 m s⁻¹ for successive intervals [1]; the velocity increases by the same amount (4.0 m s⁻¹) each interval, so the acceleration is constant at 2.0 m s⁻² [1]; (b) (36 − 4.0)/(6.0 − 2.0) = 8.0 m s⁻¹ [1].
 <!-- id: physics12a3-mg-34 -->
 
-Explanation:
+Explanation: One mark for the interval velocities 2.0, 6.0 and 10 m s⁻¹, one for the equal 4.0 m s⁻¹ steps showing a constant acceleration of 2.0 m s⁻², and one for (36 − 4.0) ÷ 4.0 = 8.0 m s⁻¹. Dividing each position by its time gives averages from t = 0, not over each interval.
 
 **A827.** First section: v = 0 on the axis, the object is at rest [1]; second section: a horizontal line at a constant positive value, constant velocity [1]; third section: v = 0 again, the object is at rest [1].
 <!-- id: physics12a3-mg-35 -->
 
-Explanation:
+Explanation: One mark each for v = 0 (at rest), a constant positive v (constant velocity), and v = 0 again. Drawing the v–t graph with the same shape as the x–t graph is the common error.
 
 **A828.** (a) v = 1.5 × 8.0 = 12 m s⁻¹ [1]; (b) t = 12/3.0 = 4.0 s [1]; (c) distance = ½ × 8.0 × 12 + 12 × 5.0 + ½ × 4.0 × 12 = 48 + 60 + 24 = 132 m [1]; (d) average speed = 132/17 = 7.8 m s⁻¹ [1].
 <!-- id: physics12a3-mg-36 -->
 
-Explanation:
+Explanation: A mark each for 12 m s⁻¹, 4.0 s of braking, 132 m in total, and 132 ÷ 17 = 7.8 m s⁻¹. Averaging 0 and 12 m s⁻¹ for the whole trip ignores the constant-speed stage.
 
 **A829.** A vertical section would mean the position changes by a finite amount in zero time, which requires infinite velocity [1]; it would also mean the object is at two different positions at the same instant, which is impossible [1].
 <!-- id: physics12a3-mg-37 -->
 
-Explanation:
+Explanation: One mark for a vertical line meaning a change of position in zero time, which needs infinite velocity, and one for the object being in two places at once. Saying the object would just be very fast misses why it's impossible.
 
 **A830.** (a) a = (−4.0 − 8.0)/6.0 = −2.0 m s⁻² [1]; (b) 0 = 8.0 − 2.0t, so t = 4.0 s [1]; (c) displacement = ½ × 4.0 × 8.0 − ½ × 2.0 × 4.0 = 16 − 4.0 = 12 m [1]; (d) distance = 16 + 4.0 = 20 m [1].
 <!-- id: physics12a3-mg-38 -->
 
-Explanation:
+Explanation: A mark each for a = −2.0 m s⁻², rest at t = 4.0 s, a displacement of 16 − 4.0 = 12 m, and a distance of 16 + 4.0 = 20 m. Using the whole graph's area as one triangle misses the sign change at 4.0 s.
 
 **A831.** C. 80 m
 <!-- id: vce-physics12-mg-c1 -->
@@ -4351,57 +4351,57 @@ Explanation: s = ½gt² = ½ × 1.6 × 5.0² = 20 m. 40 m omits the ½ factor, a
 **A859.** (a) v = u + at = 0 + 2.4 × 5.0 = 12 m s⁻¹ [1]; (b) s = ½at² = ½ × 2.4 × 5.0² = 30 m [1].
 <!-- id: physics12a3-eca-28 -->
 
-Explanation:
+Explanation: One mark for v = 2.4 × 5.0 = 12 m s⁻¹, and one for s = ½ × 2.4 × 5.0² = 30 m. Leaving out the ½ gives 60 m.
 
 **A860.** (a) v² = u² + 2as: 25 = 225 + 2a × 40, so a = −200/80 [1] = −2.5 m s⁻² (negative as it slows) [1]; (b) t = (v − u)/a = (5.0 − 15)/(−2.5) = 4.0 s [1].
 <!-- id: physics12a3-eca-29 -->
 
-Explanation:
+Explanation: One mark for using v² = u² + 2as with the right values, one for a = −2.5 m s⁻², and one for t = (5.0 − 15) ÷ (−2.5) = 4.0 s. Dropping the negative sign gives a negative time.
 
 **A861.** (a) At the top v = 0, so t = u/g = 24.5/9.8 = 2.5 s [1]; (b) v² = u² − 2gs gives 0 = 24.5² − 2 × 9.8 × s, so s = 600.25/19.6 [1] ≈ 31 m [1]; (c) the flight is symmetrical, so total time = 2 × 2.5 = 5.0 s [1].
 <!-- id: physics12a3-eca-30 -->
 
-Explanation:
+Explanation: One mark for t = 24.5 ÷ 9.8 = 2.5 s, two for v² = u² − 2gs giving about 31 m, and one for a total flight time of 5.0 s. Using the full flight time to find the height doubles the answer.
 
 **A862.** Starting from rest u = 0, so s = ½at² and s is proportional to t² [1]; doubling t gives s = ½a(2t)² = 4 × ½at², so the displacement is four times as large [1].
 <!-- id: physics12a3-eca-31 -->
 
-Explanation:
+Explanation: One mark for u = 0 giving s = ½at², so s ∝ t², and one for ½a(2t)² = 4 × ½at². Saying displacement doubles treats s as proportional to t.
 
 **A863.** Distance while accelerating: s = ut + ½at² = 10 × 8.0 + ½ × 1.5 × 8.0² = 80 + 48 = 128 m [1]; speed reached: v = 10 + 1.5 × 8.0 = 22 m s⁻¹ [1]; distance at constant speed = 22 × 10 = 220 m [1]; total distance = 128 + 220 = 348 m [1].
 <!-- id: physics12a3-eca-32 -->
 
-Explanation:
+Explanation: A mark each for 128 m while accelerating, a speed of 22 m s⁻¹, 220 m at constant speed, and 348 m in total. Using 10 m s⁻¹ for the second stage forgets that the car sped up.
 
 **A864.** (a) v² = u² + 2gs = 6.0² + 2 × 9.8 × 40 = 36 + 784 = 820 [1], so v ≈ 29 m s⁻¹ [1]; (b) t = (v − u)/g = (28.6 − 6.0)/9.8 [1] ≈ 2.3 s [1].
 <!-- id: physics12a3-eca-33 -->
 
-Explanation:
+Explanation: Two marks for v² = 36 + 784 = 820 and v ≈ 29 m s⁻¹, and two for t = (28.6 − 6.0) ÷ 9.8 ≈ 2.3 s. Ignoring the initial 6.0 m s⁻¹ gives v = 28 m s⁻¹ and a longer time.
 
 **A865.** (a) s = ½at², so 2.0 = ½ × a × 1.0² [1] and a = 4.0 m s⁻² [1]; (b) s = ½ × 4.0 × 3.0² = 18 m [1].
 <!-- id: physics12a3-eca-34 -->
 
-Explanation:
+Explanation: One mark for 2.0 = ½a(1.0)², one for a = 4.0 m s⁻², and one for ½ × 4.0 × 3.0² = 18 m. Tripling 2.0 m to 6.0 m treats the motion as constant velocity.
 
 **A866.** v = u + at = 12 + (−9.8)(2.0) = −7.6 m s⁻¹ [1]; the negative sign means the ball is moving downwards, as it has already passed its highest point [1].
 <!-- id: physics12a3-eca-35 -->
 
-Explanation:
+Explanation: One mark for v = 12 − 9.8 × 2.0 = −7.6 m s⁻¹, and one for the negative sign meaning it is moving down. Writing +7.6 m s⁻¹ loses the direction.
 
 **A867.** Equal displacements: 20t = ½ × 4.0 × t² [1], so t = 10 s [1]; (b) s = 20 × 10 = 200 m [1]; (c) v = at = 4.0 × 10 = 40 m s⁻¹ [1].
 <!-- id: physics12a3-eca-36 -->
 
-Explanation:
+Explanation: One mark for equating 20t = ½ × 4.0 × t², one for t = 10 s, one for 200 m, and one for 40 m s⁻¹. Setting the speeds equal (t = 5.0 s) finds when B matches A's speed, not when it catches A.
 
 **A868.** (a) v² = u² + 2as: 36 = 2 × a × 12 [1], so a = 1.5 m s⁻² [1]; (b) t = v/a = 6.0/1.5 = 4.0 s [1].
 <!-- id: physics12a3-eca-37 -->
 
-Explanation:
+Explanation: One mark for 36 = 2 × a × 12, one for a = 1.5 m s⁻², and one for t = 6.0 ÷ 1.5 = 4.0 s. Using s = vt gives 2.0 s, which assumes a constant 6.0 m s⁻¹.
 
 **A869.** The student is not correct [1]; the acceleration is constant at 9.8 m s⁻² downwards for the entire flight, including the moment at the top and the downward motion, so the equations apply to the whole flight with a = −9.8 m s⁻² [1].
 <!-- id: physics12a3-eca-38 -->
 
-Explanation:
+Explanation: One mark for saying the student is wrong, and one for the acceleration staying at 9.8 m s⁻² downwards throughout the flight, so the equations still apply. Agreeing that the top of the flight needs a separate calculation misses the point.
 
 **A870.** 82.5 m
 <!-- id: vce-physics12-ca-c1 -->
@@ -4548,57 +4548,57 @@ Explanation: The net driving force is (3.0 − 2.0) × 9.8 = 9.8 N acting on a t
 **A898.** As her speed increases, air resistance increases, so the net downward force (weight − air resistance) decreases and by a = F_net/m her acceleration decreases [1]; when air resistance equals her weight the net force is zero [1]; by Newton's first law (or a = 0) she then continues at constant velocity, the terminal velocity [1].
 <!-- id: physics12a3-nlm-28 -->
 
-Explanation:
+Explanation: A mark for rising air resistance lowering the net force and so the acceleration, a mark for air resistance equalling weight so the net force is zero, and a mark for constant velocity by Newton's first law. Saying gravity gets weaker as she falls is wrong.
 
 **A899.** (a) Net force on the system = 6000 − 1000 − 500 = 4500 N [1]; a = 4500/(2000 + 500) = 1.8 m s⁻² [1]; (b) for the trailer alone, T − 500 = 500 × 1.8 [1]; T = 1400 N [1].
 <!-- id: physics12a3-nlm-29 -->
 
-Explanation:
+Explanation: A mark each for the 4500 N net force, a = 1.8 m s⁻², the trailer equation T − 500 = 500 × 1.8, and T = 1400 N. Using the truck alone for the tension ignores the trailer's resistance.
 
 **A900.** (a) N − mg = ma, so N = m(g + a) = 55 × (9.8 + 1.2) [1] = 605 N [1]; (b) acceleration is downwards, so N = m(g − a) = 55 × (9.8 − 1.5) = 55 × 8.3 = 457 N [1].
 <!-- id: physics12a3-nlm-30 -->
 
-Explanation:
+Explanation: Two marks for N = 55 × (9.8 + 1.2) = 605 N, and one for N = 55 × 8.3 ≈ 457 N when slowing on the way up. Adding the 1.5 m s⁻² when the lift slows gets the direction of the acceleration wrong.
 
 **A901.** The rocket exerts a force on the exhaust gases, pushing them backwards [1]; by Newton's third law, the gases exert an equal and opposite force on the rocket, pushing it forwards [1]; this is the net force on the rocket, so by Newton's second law it accelerates forwards (a = F/m) [1].
 <!-- id: physics12a3-nlm-31 -->
 
-Explanation:
+Explanation: A mark each for the rocket pushing the exhaust backwards, the gases pushing the rocket forwards (third law), and that force accelerating the rocket (second law). Saying the exhaust pushes against air or space misses the third-law pair.
 
 **A902.** (a) 50 cos 30° = 43.3 N [1]; (b) F_net = 43.3 − 15 = 28.3 N [1], a = 28.3/12 = 2.4 m s⁻² [1]; (c) N + 50 sin 30° = mg, so N = 12 × 9.8 − 25 = 92.6 N [1].
 <!-- id: physics12a3-nlm-32 -->
 
-Explanation:
+Explanation: A mark each for 43.3 N, a net force of 28.3 N, a = 2.4 m s⁻², and N = 117.6 − 25 = 92.6 N. Taking N as the full weight forgets the rope's upward component.
 
 **A903.** (a) mg sin 25° = 8.0 × 9.8 × 0.4226 = 33.1 N [1]; (b) F_net = 33.1 − 15 = 18.1 N [1]; a = 18.1/8.0 = 2.3 m s⁻² [1].
 <!-- id: physics12a3-nlm-33 -->
 
-Explanation:
+Explanation: One mark for mg sin 25° = 33.1 N, one for the net force of 18.1 N, and one for a = 2.3 m s⁻². Using cos 25° gives the component into the slope, not down it.
 
 **A904.** The only force is weight, F = mg, so a = F/m = mg/m [1]; the mass cancels, so every object has the same acceleration g regardless of its mass [1].
 <!-- id: physics12a3-nlm-34 -->
 
-Explanation:
+Explanation: One mark for the only force being mg, so a = mg/m, and one for the mass cancelling so all objects fall with g. Saying the heavier hammer is pulled harder and so falls faster forgets its greater inertia.
 
 **A905.** (a) The net force on the system is the weight of the hanging mass, 2.0 × 9.8 = 19.6 N [1]; the total mass is 7.0 kg [1], so a = 19.6/7.0 = 2.8 m s⁻² [1]; (b) T = ma for the table block = 5.0 × 2.8 = 14 N [1].
 <!-- id: physics12a3-nlm-35 -->
 
-Explanation:
+Explanation: A mark each for the 19.6 N driving force, the 7.0 kg total mass, a = 2.8 m s⁻², and T = 5.0 × 2.8 = 14 N. Setting the tension equal to the hanging weight (19.6 N) means the hanging mass wouldn't accelerate.
 
 **A906.** By Newton's third law, the force of the truck on the car equals the force of the car on the truck in magnitude [1]; by Newton's second law, a = F/m, so the car's much smaller mass gives it a much greater acceleration (change in velocity) and so a greater risk of injury [1].
 <!-- id: physics12a3-nlm-36 -->
 
-Explanation:
+Explanation: One mark for the forces on each vehicle being equal and opposite (third law), and one for the car's smaller mass giving it a much larger acceleration (second law). Saying the truck exerts a larger force contradicts the third law.
 
 **A907.** By Newton's third law, skater B pushes skater A with an equal and opposite force of 80 N [1]; a_B = 80/40 = 2.0 m s⁻² [1]; a_A = 80/70 = 1.1 m s⁻² in the opposite direction [1].
 <!-- id: physics12a3-nlm-37 -->
 
-Explanation:
+Explanation: One mark for B pushing A with an equal 80 N force, and one each for a_B = 2.0 m s⁻² and a_A = 1.1 m s⁻². Saying only B accelerates ignores the reaction force on A.
 
 **A908.** (a) a = (2.0 − 0.80)/3.0 = 0.40 m s⁻² [1]; F = ma = 1.5 × 0.40 = 0.60 N [1]; (b) s = ½(u + v)t = ½ × 2.8 × 3.0 = 4.2 m [1].
 <!-- id: physics12a3-nlm-38 -->
 
-Explanation:
+Explanation: A mark each for a = 0.40 m s⁻², F = 0.60 N, and s = ½ × 2.8 × 3.0 = 4.2 m. Using only the final speed in s = vt gives 6.0 m.
 
 **A909.** D. 708 N
 <!-- id: vce-physics12-nl-c1 -->
@@ -4745,57 +4745,57 @@ Explanation: Impulse is in the direction of the change in momentum, which here p
 **A937.** (a) Δp = 0.045 × 60 = 2.7 N s [1]; (b) F = Δp/Δt = 2.7/(1.0 × 10⁻³) = 2.7 × 10³ N [1].
 <!-- id: physics12a3-mi-28 -->
 
-Explanation:
+Explanation: One mark for Δp = 0.045 × 60 = 2.7 N s, and one for F = 2.7 ÷ 1.0 × 10⁻³ = 2.7 × 10³ N. Using 1.0 instead of 1.0 × 10⁻³ s gives a force a thousand times too small.
 
 **A938.** Your momentum changes from its landing value to zero, so the impulse (change in momentum) is the same however you land [1]. Impulse = FΔt, so bending the knees increases the stopping time Δt [1]. A longer time means a smaller average force on the legs and joints [1].
 <!-- id: physics12a3-mi-29 -->
 
-Explanation:
+Explanation: A mark for the change in momentum (impulse) being fixed, a mark for bending the knees increasing the stopping time, and a mark for the longer time reducing the average force. Saying bending the knees reduces the momentum change is wrong.
 
 **A939.** (a) Taking up as positive: Δp = 0.60 × (3.0 − (−5.0)) = 4.8 N s upwards [1]; (b) F_net = Δp/Δt = 4.8/0.020 = 240 N upwards [1]; (c) the net force is the floor force minus the weight, so F_floor = 240 + 0.60 × 9.8 [1] = 246 N (2.5 × 10² N) upwards [1].
 <!-- id: physics12a3-mi-30 -->
 
-Explanation:
+Explanation: One mark for Δp = 4.8 N s upwards, one for the net force of 240 N, one for adding the weight, and one for about 246 N from the floor. Subtracting the speeds (Δp = 1.2 N s) ignores the change in direction.
 
 **A940.** (a) Taking east as positive: 1.2 × 3.0 − 0.80 × 1.0 = 2.0v [1], so v = 1.4 m s⁻¹ east [1]; (b) KE before = ½ × 1.2 × 3.0² + ½ × 0.80 × 1.0² = 5.8 J; KE after = ½ × 2.0 × 1.4² = 1.96 J; loss = 3.8 J [1].
 <!-- id: physics12a3-mi-31 -->
 
-Explanation:
+Explanation: One mark for momentum conservation with the west-moving trolley negative, one for v = 1.4 m s⁻¹ east, and one for a kinetic energy loss of about 3.8 J. Adding the momenta without signs gives 2.2 m s⁻¹.
 
 **A941.** (a) Initial momentum is zero, so 3.0 v = 0.015 × 400 [1]; v = 2.0 m s⁻¹ in the direction opposite to the bullet [1]; (b) impulse = Δp = 3.0 × 2.0 = 6.0 N s [1]; F = 6.0/0.050 = 120 N [1].
 <!-- id: physics12a3-mi-32 -->
 
-Explanation:
+Explanation: A mark each for momentum conservation, v = 2.0 m s⁻¹, an impulse of 6.0 N s, and F = 120 N. Using the bullet's momentum change over 0.050 s answers a different question.
 
 **A942.** In an elastic collision, total kinetic energy is conserved [1]. In an inelastic collision, kinetic energy is not conserved; some is transformed to thermal energy, sound or deformation [1]. Total momentum is conserved in both types of collision [1].
 <!-- id: physics12a3-mi-33 -->
 
-Explanation:
+Explanation: A mark each for kinetic energy being conserved in an elastic collision, not conserved in an inelastic one (some becomes heat or sound), and momentum being conserved in both. Saying momentum is lost in inelastic collisions is wrong.
 
 **A943.** (a) Impulse = area under the graph = ½ × 0.030 × 800 [1] = 12 N s [1]; (b) v = Δp/m = 12/0.40 = 30 m s⁻¹ [1].
 <!-- id: physics12a3-mi-34 -->
 
-Explanation:
+Explanation: One mark for the area ½ × 0.030 × 800, one for 12 N s, and one for v = 12 ÷ 0.40 = 30 m s⁻¹. Using only the 0.010 s rise time misses most of the area.
 
 **A944.** Momentum before = 1.0 × 6.0 = 6.0 kg m s⁻¹; after = 1.0 × (−2.0) + 2.0 × 4.0 = 6.0 kg m s⁻¹, so momentum is conserved [1]. KE before = ½ × 1.0 × 6.0² = 18 J; KE after = ½ × 1.0 × 2.0² + ½ × 2.0 × 4.0² = 2 + 16 = 18 J [1]. Kinetic energy is also conserved, so the collision is elastic [1].
 <!-- id: physics12a3-mi-35 -->
 
-Explanation:
+Explanation: One mark for momentum before and after both being 6.0 kg m s⁻¹, one for kinetic energy before and after both being 18 J, and one for concluding it is elastic. Treating the rebound velocity as +2.0 m s⁻¹ makes momentum seem not to balance.
 
 **A945.** (a) F = Δp/Δt = (1200 × 18)/0.15 = 1.4 × 10⁵ N (144 000 N) [1 for method, 1 for answer]; (b) F = (70 × 18)/0.15 = 8.4 × 10³ N [1]; (c) the average force would halve, since the impulse is unchanged [1].
 <!-- id: physics12a3-mi-36 -->
 
-Explanation:
+Explanation: Two marks for F = 21 600 ÷ 0.15 ≈ 1.4 × 10⁵ N, one for 8.4 × 10³ N on the passenger, and one for the force halving if the time doubles. Saying the force doubles with a longer time reverses the relationship.
 
 **A946.** During contact, A and B exert forces on each other that are equal in magnitude and opposite in direction (Newton's third law) [1]. The contact time Δt is the same for both, so the impulses FΔt are equal and opposite [1]. Hence Δp_A = −Δp_B, so the total change in momentum is zero and total momentum is conserved [1].
 <!-- id: physics12a3-mi-37 -->
 
-Explanation:
+Explanation: One mark for the contact forces being equal and opposite (third law), one for the shared contact time making the impulses equal and opposite, and one for Δp_A = −Δp_B, so the total is unchanged. Skipping the equal-time step leaves the argument incomplete.
 
 **A947.** Initial momentum = 1.5 N s east; final momentum = 2.0 N s north. Δp is the vector difference, with components 1.5 west and 2.0 north [1]. Magnitude = √(1.5² + 2.0²) = 2.5 N s [1]. Direction: tan θ = 2.0/1.5, so θ = 53° north of west [1].
 <!-- id: physics12a3-mi-38 -->
 
-Explanation:
+Explanation: One mark for the initial and final momenta and the vector subtraction, one for √(1.5² + 2.0²) = 2.5 N s, and one for 53° north of west. Subtracting the magnitudes (0.5 N s) ignores that the momenta are perpendicular.
 
 **A948.** 7.5 N s; 750 N
 <!-- id: vce-physics12-mi-c1 -->
@@ -4942,57 +4942,57 @@ Explanation: At constant speed the kinetic energy does not change, so all work d
 **A976.** (a) W = Fs cos θ = 80 × 12 × cos 35° [1] = 7.9 × 10² J (786 J) [1]; (b) the speed is constant so the kinetic energy does not change, hence all 786 J of work is transformed to thermal energy by friction [1].
 <!-- id: physics12a3-wep-28 -->
 
-Explanation:
+Explanation: One mark for W = 80 × 12 × cos 35°, one for 786 J, and one for constant speed meaning all of it becomes thermal energy. Using sin 35° finds the vertical component, which does no work here.
 
 **A977.** (a) KE = ½mv² = ½ × 0.40 × 18² = 65 J (64.8 J) [1]; (b) at maximum height all KE has become gravitational PE: mgh = 64.8, so h = 64.8/(0.40 × 9.8) [1] = 16.5 m ≈ 17 m [1]; (c) KE = 64.8 − mgh = 64.8 − 0.40 × 9.8 × 5.0 = 64.8 − 19.6 = 45 J [1].
 <!-- id: physics12a3-wep-29 -->
 
-Explanation:
+Explanation: A mark each for 64.8 J, setting mgh equal to it, h ≈ 16.5 m, and 64.8 − 19.6 = 45 J at 5.0 m. Adding the potential energy instead of subtracting gives more kinetic energy than the ball started with.
 
 **A978.** (a) Work equals the area under the force–extension graph [1] = ½ × 30 × 0.15 = 2.3 J (2.25 J) [1]; (b) k = F/x = 30/0.15 = 2.0 × 10² N m⁻¹ [1].
 <!-- id: physics12a3-wep-30 -->
 
-Explanation:
+Explanation: One mark for work being the area under the graph, one for ½ × 30 × 0.15 = 2.25 J, and one for k = 30 ÷ 0.15 = 200 N m⁻¹. Using 30 × 0.15 = 4.5 J treats the force as constant.
 
 **A979.** (a) KE = ½ × 1200 × 20² = 2.4 × 10⁵ J [1]; (b) Fs = ΔKE, so F = 2.4 × 10⁵/40 = 6.0 × 10³ N [1]; (c) KE at 30 m s⁻¹ = ½ × 1200 × 30² = 5.4 × 10⁵ J [1]; s = 5.4 × 10⁵/6000 = 90 m [1].
 <!-- id: physics12a3-wep-31 -->
 
-Explanation:
+Explanation: A mark each for 2.4 × 10⁵ J, F = 6.0 × 10³ N, 5.4 × 10⁵ J at 30 m s⁻¹, and 90 m. Scaling the distance by 30/20 to get 60 m forgets that kinetic energy goes as v².
 
 **A980.** (a) W = mgh = 800 × 9.8 × 15 = 1.2 × 10⁵ J (117 600 J) [1]; (b) P = W/t = 117 600/20 = 5.9 × 10³ W [1]; (c) efficiency = useful power/input power [1], so input = 5880/0.60 = 9.8 × 10³ W [1].
 <!-- id: physics12a3-wep-32 -->
 
-Explanation:
+Explanation: A mark each for W = 1.2 × 10⁵ J, P = 5.9 × 10³ W, efficiency as useful over input, and 5880 ÷ 0.60 = 9.8 × 10³ W. Multiplying by 0.60 gives a power drawn that is smaller than the output, which is impossible.
 
 **A981.** (a) Height drop = 1.2 m; mgh = ½mv², so v = √(2 × 9.8 × 1.2) [1] = 4.8 m s⁻¹ [1]; (b) the mass m appears on both sides of mgh = ½mv² and cancels, so the speed depends only on g and h [1].
 <!-- id: physics12a3-wep-33 -->
 
-Explanation:
+Explanation: One mark for mgh = ½mv² with h = 1.2 m, one for v = 4.8 m s⁻¹, and one for the mass cancelling. Using the string length times 2 as the drop doubles h.
 
 **A982.** (a) P = mgh/t = 2000 × 9.8 × 50 [1] = 9.8 × 10⁵ W [1]; (b) 0.85 × 9.8 × 10⁵ = 8.3 × 10⁵ W [1]; (c) E = Pt = 8.33 × 10⁵ × 3600 = 3.0 × 10⁹ J [1].
 <!-- id: physics12a3-wep-34 -->
 
-Explanation:
+Explanation: A mark each for P = 2000 × 9.8 × 50, 9.8 × 10⁵ W, 8.3 × 10⁵ W after efficiency, and 3.0 × 10⁹ J in an hour. Using 60 instead of 3600 s for an hour gives too little energy.
 
 **A983.** (a) The displacement of the barbell is zero, so W = Fs = 0 J [1]; (b) the muscles continually contract and use chemical energy, which is transformed to thermal energy inside the body even though no work is done on the barbell [1].
 <!-- id: physics12a3-wep-35 -->
 
-Explanation:
+Explanation: One mark for zero displacement meaning zero work on the barbell, and one for muscles still using chemical energy that becomes thermal energy. Calculating mgh for the held barbell treats it as being lifted.
 
 **A984.** The work done by the braking force equals the kinetic energy lost: Fs = ½mv² [1]; F and m are constant, so s is proportional to v² [1]; doubling v therefore multiplies s by 2² = 4 [1].
 <!-- id: physics12a3-wep-36 -->
 
-Explanation:
+Explanation: A mark each for Fs = ½mv², for s ∝ v² with F and m constant, and for doubling v giving 2² = 4 times the distance. Stating 'four times' without the v² relationship earns one mark.
 
 **A985.** (a) Vertical speed = 15 × (1/20) = 0.75 m s⁻¹ [1]; rate of PE gain = mgv = 1000 × 9.8 × 0.75 = 7.4 × 10³ W [1]; (b) power against resistance = 400 × 15 = 6000 W, so total = 7350 + 6000 = 1.3 × 10⁴ W [1].
 <!-- id: physics12a3-wep-37 -->
 
-Explanation:
+Explanation: One mark for the vertical speed of 0.75 m s⁻¹, one for mgv ≈ 7.4 × 10³ W, and one for adding 6000 W against resistance to get about 1.3 × 10⁴ W. Using 15 m s⁻¹ as the vertical speed vastly overstates the climb.
 
 **A986.** (a) P = Fv = 36 × 10 = 3.6 × 10² W [1]; (b) W = Pt = 360 × 300 = 1.1 × 10⁵ J (108 000 J) [1]; (c) chemical power = 360/0.24 = 1.5 × 10³ W [1].
 <!-- id: physics12a3-wep-38 -->
 
-Explanation:
+Explanation: A mark each for P = 36 × 10 = 360 W, W = 360 × 300 ≈ 1.1 × 10⁵ J, and 360 ÷ 0.24 = 1.5 × 10³ W. Multiplying by 0.24 gives a chemical power smaller than the useful output.
 
 **A987.** B. 510 W
 <!-- id: vce-physics12-we-c1 -->
@@ -5139,57 +5139,57 @@ Explanation: Torques about the fulcrum: load × 0.30 = 80 × 1.2, so load = 320 
 **A1015.** Torques about A: B × 4.0 = (25 × 9.8) × 2.5 = 612.5 N m [1]; B = 153 N ≈ 1.5 × 10² N [1]; vertical forces balance: A = 245 − 153 = 92 N [1].
 <!-- id: physics12a3-te-28 -->
 
-Explanation:
+Explanation: One mark for torques about A, B × 4.0 = 245 × 2.5, one for B ≈ 153 N, and one for A = 245 − 153 = 92 N. Assuming each support takes half the weight ignores where B is placed.
 
 **A1016.** τ = rF sin θ = 0.35 × 80 × sin 40° [1]; τ = 18 N m [1].
 <!-- id: physics12a3-te-29 -->
 
-Explanation:
+Explanation: One mark for τ = 0.35 × 80 × sin 40°, and one for 18 N m. Using cos 40° gives the component along the lever, which makes no torque.
 
 **A1017.** (a) The ruler's weight acts at 0.50 m, which is 0.30 m from the pivot, so balance requires m × 0.15 = 0.15 × 0.30 [1]; m = 0.30 kg [1]; (b) the pivot force equals the total weight for zero net force [1]; N = (0.30 + 0.15) × 9.8 = 4.4 N upward [1].
 <!-- id: physics12a3-te-30 -->
 
-Explanation:
+Explanation: One mark for the ruler's weight acting at 0.30 m from the pivot, one for m = 0.30 kg, one for the pivot force equalling the total weight, and one for 4.4 N. Leaving out the ruler's own weight gives the wrong mass.
 
 **A1018.** (a) Taking torques about the hinge: (T sin 30°) × 3.0 = (12 × 9.8) × 1.5 = 176.4 N m [1]; only the vertical component of tension has a lever arm [1]; T = 118 N ≈ 1.2 × 10² N [1]; (b) vertical forces: hinge force = 117.6 − T sin 30° = 117.6 − 58.8 = 59 N upward [1].
 <!-- id: physics12a3-te-31 -->
 
-Explanation:
+Explanation: One mark for torques about the hinge, one for using only T sin 30°, one for T ≈ 118 N, and one for a hinge force of about 59 N upwards. Using the full tension as if it were vertical gives T = 58.8 N.
 
 **A1019.** The bucket's weight produces a torque about the person's feet (or the line through their base) that tends to tip them towards that side [1]; the outstretched arm shifts the centre of mass back so the opposing torque cancels it and the net torque is zero (the vertical line through the centre of mass stays within the base) [1].
 <!-- id: physics12a3-te-32 -->
 
-Explanation:
+Explanation: One mark for the bucket's weight making a torque that tips the person sideways, and one for the outstretched arm moving the centre of mass back over the feet, balancing the torque. Saying the arm makes the person lighter is wrong.
 
 **A1020.** The two forces are equal and opposite, so the net force is zero [1]; net torque = F × d = 15 × 0.38 = 5.7 N m [1]; the net torque is not zero, so the wheel is not in equilibrium and rotates (undergoes angular acceleration) [1].
 <!-- id: physics12a3-te-33 -->
 
-Explanation:
+Explanation: A mark each for a zero net force, a net torque of 15 × 0.38 = 5.7 N m, and the wheel not being in equilibrium because the torque isn't zero. Using the radius instead of the diameter gives half the torque.
 
 **A1021.** (i) Balanced on its tip is unstable: after a small displacement, the weight produces a torque that rotates it further from the original position [1]; (ii) lying on a flat face is stable: displacing it slightly produces a restoring torque from the weight that returns it [1]; (iii) a ball on a flat table is neutral: after displacement there is no net torque and it stays in the new position [1].
 <!-- id: physics12a3-te-34 -->
 
-Explanation:
+Explanation: A mark each for the pencil on its tip being unstable, the pencil on a flat face being stable, and the ball being neutral, each with what happens after a nudge. Naming the types without describing the motion earns little.
 
 **A1022.** (a) Torques balance about the fulcrum: F × 0.060 = 150 × 0.90 [1]; F = 2.25 × 10³ N [1]; (b) mechanical advantage = 2250 ÷ 150 = 15 [1].
 <!-- id: physics12a3-te-35 -->
 
-Explanation:
+Explanation: One mark for F × 0.060 = 150 × 0.90, one for F = 2.25 × 10³ N, and one for a mechanical advantage of 15. Dividing 150 by the ratio gives a force smaller than the effort.
 
 **A1023.** Taking torques about A: B × 3.0 = (18 × 9.8) × 1.5 + (40 × 9.8) × 3.5 = 264.6 + 1372 = 1636.6 N m [1]; B = 5.5 × 10² N (545.5 N) [1]; vertical forces balance: A + B = 58 × 9.8 = 568.4 N [1]; A = 568.4 − 545.5 = 23 N upward [1].
 <!-- id: physics12a3-te-36 -->
 
-Explanation:
+Explanation: A mark each for the torque equation about A, B ≈ 545 N, A + B = 568.4 N, and A ≈ 23 N. Measuring the person's distance from the plank's end rather than from A gives the wrong torque.
 
 **A1024.** (a) F = τ ÷ r = 6.0 ÷ 0.90 = 6.7 N [1]; (b) F = 6.0 ÷ 0.10 = 60 N, nine times larger because the lever arm is smaller [1].
 <!-- id: physics12a3-te-37 -->
 
-Explanation:
+Explanation: One mark for 6.0 ÷ 0.90 = 6.7 N, and one for 6.0 ÷ 0.10 = 60 N. Multiplying the torque by the distance reverses τ = rF.
 
 **A1025.** The downward 6.0 N force gives 6.0 × 0.40 = 2.4 N m clockwise [1]; the upward 10 N force gives 10 × 0.80 = 8.0 N m anticlockwise [1]; net torque = 8.0 − 2.4 = 5.6 N m anticlockwise [1].
 <!-- id: physics12a3-te-38 -->
 
-Explanation:
+Explanation: One mark for 2.4 N m clockwise from the 6.0 N force, one for 8.0 N m anticlockwise from the 10 N force, and one for a net 5.6 N m anticlockwise. Adding the two torques (10.4 N m) ignores their opposite directions.
 
 **A1026.** D. 1.5 m from the pivot
 <!-- id: vce-physics12-te-c1 -->
