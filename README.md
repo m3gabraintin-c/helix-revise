@@ -23,10 +23,10 @@ Question types:
 
 - **Multiple choice**, marked instantly, with an explanation.
 - **Written**, where you compare your answer with a model answer and its explanation, then mark yourself.
-- **Auto-marked answers.** Written questions and multi-part parts whose answer is a single number (listed in `content/answers.json`, made by `scripts/extract_answers.py`) show a number box and a Check button instead of a free-text box. Checking accepts decimals, fractions, `3.2×10^-4`, `%` and `$`, and counts an answer correct if it is within the tolerance in that file (set from the decimal places or significant figures of the model answer). A wrong unit only adds a gentle note and never changes the mark. The mark goes through the same path as self-marking, and a small "Mark it myself instead" link on written questions falls back to self-marking in case the answer was misread. For a part, Check shows the solution and fills in the marks (full marks if correct, 0 if not) and you can still change them. Questions with no entry stay self-marked, and so does everything when the page is opened from a file, because the answers file cannot be loaded. On phones and tablets (coarse pointer) a row of keys above the box inserts `−`, `.`, `/`, `×10^`, `^`, `%` (and `$` for money) at the cursor.
+- **Auto-marked answers.** Written questions and multi-part parts whose answer is a single number (listed in `content/answers.json`, made by `scripts/extract_answers.py`) show a number box and a Check button instead of a free-text box. Checking accepts decimals, fractions, `3.2×10^-4`, `%` and `$`, and counts an answer correct if it is within the tolerance in that file (set from the decimal places or significant figures of the model answer). A wrong unit only adds a gentle note and never changes the mark. The mark goes through the same path as self-marking, and a small "Mark it myself instead" link on written questions falls back to self-marking in case the answer was misread. For a part, Check shows the solution and fills in the marks (full marks if correct, 0 if not) and you can still change them. Questions with no entry stay self-marked, and so does everything when the page is opened from a file, because the answers file cannot be loaded. On phones and tablets (coarse pointer) a row of keys above the box inserts `−`, `.`, `/`, `×10^`, `^`, `%` (and `$` for money) at the cursor. Some Methods and Specialist 1&2 questions (derivatives, antiderivatives, finding f(x), tangent and line equations) take an algebraic answer instead: the entry is `{"expr": ...}` (plus `"anti": true` for an antiderivative, where any constant is accepted), and Check accepts anything equivalent, such as `2(x+1)` for `2x + 2`, by evaluating both at 16 sample points. The parser is a few dozen lines inside the `<automark>` block, with no library. `extract_answers.py` only picks questions that don't ask for a particular form, since an unfactorised answer would also be accepted.
 - **Multi-part** (SAC-style, inside a subtopic quiz): a short context followed by parts a, b, c… Each part has a model answer, a worked solution whose steps show the marks they earn, and a common mistake. You give yourself the marks you earned for each part.
 - **Exam-style** (listed at the bottom of each subject page): long multi-part questions where one context runs through several topics, like the extended-response section of a VCE exam. Each opens on its own page (`#x-<id>`), and **Full exam-style test** (`#test-<subject>`) puts all of a subject's exam-style questions on one page. Each page has an optional **Timed mode**: reading time (15 minutes on a full test; on a single question min(15, max(2, ceil(writing minutes ÷ 6)))) with answers and solutions locked, then writing time (the questions' estimated minutes added up, rounded up to the minute), with a sticky countdown that announces 5 minutes left and time's up. Plain practice stays the default, and a part's worked solution can be shown one step at a time. The results show marks by question and which subtopics lost marks. Every VCE maths and science subject, plus Biology and Psychology (Units 1 & 2 and Units 3 & 4), has six, two of them Challenge questions; Units 3 & 4 Mathematical Methods has seven. English and EAL and Chinese Second Language keep their long tasks (essays, argument analysis, reading passages, writing tasks) inside their subtopics instead.
-- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (624 challenge questions in all).
+- **Challenge** questions are harder than the rest and carry a Challenge tag wherever they appear. Every subtopic ends with one, every subject ends with a **Challenge questions** topic holding a 10-question Challenge set, and every subject with an exam-style section has two Challenge exam-style questions (626 challenge questions in all).
 
 Scores are counted in marks: multiple-choice and written questions are worth 1 mark each, multi-part questions the sum of their parts.
 
@@ -182,10 +182,11 @@ Mastery is worked out again shortly after every answer, and cached until the his
 **Tests:**
 
 ```bash
+npm ci            # once: installs KaTeX for the LaTeX test
 node --test tests/*.test.mjs
 ```
 
-This runs the 21 mastery tests below and the maths-formatting tests. The mastery tests cover these properties:
+This runs the 21 mastery tests below, the maths-formatting tests, and `tests/katex.test.mjs`, which renders every `\( \)` and `\[ \]` in `data/` and `content/` with the same KaTeX version the page loads and fails on any parse error or unclosed delimiter. (The page renders with `throwOnError: false`, so without this a typo only shows up as red raw TeX in front of a student.) The mastery tests cover these properties:
 
 - **Small samples:** smoothing, and one right answer not counting as mastery.
 - **Repeats:** they do not inflate mastery or count towards enough data.
@@ -210,7 +211,7 @@ Browser smoke tests in `tests/e2e/` load the real site in Chromium (a shared qui
   - a single number or symbol: `x^2`, `e^x`, `10^-19`, `e^π`;
   - an explicit group: `x^{...}`.
 - **Subscripts:** need the explicit form `_{...}`, for example `log_{e}(x)`, `V_{RMS}` or `x_{n+1}`. A bare underscore is shown as it is, because Biology uses it for "any allele" (`A_bb`), Psychology for a missing letter (`ch_ir`) and Chinese for blanks (`___`).
-- **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before.
+- **KaTeX:** anything inside `\( \)` or `\[ \]` is typeset by KaTeX as before; CI fails if any of it doesn't parse.
 - **Code and tests:** the formatter is the `supsub` block between `/* <maths-text> */` markers in `index.html`, tested in `tests/maths-text.test.mjs`.
 
 ## Refreshers, hints and glossary
@@ -231,6 +232,14 @@ The data files also have JSON Schemas in `schema/`: `catalogue.schema.json` (`da
 python3 -m pip install jsonschema
 python3 scripts/validate_data.py            # validate
 python3 scripts/validate_data.py --selftest # check that deliberately broken copies are caught
+```
+
+`scripts/check_maths.py` recomputes Methods (Units 1&2 and 3&4) and Specialist 1&2 answers with SymPy where it can read the question: derivatives, antiderivatives and definite integrals, equations to solve, polynomial division and partial fractions. It writes `reports/maths_check.md` (possible mismatches, plus counts of what it could and couldn't check) and never changes data. It isn't in CI. It needs `sympy`:
+
+```bash
+python3 -m pip install sympy
+python3 scripts/check_maths.py              # write reports/maths_check.md
+python3 scripts/check_maths.py --selftest   # parser and handler checks on known right and wrong answers
 ```
 
 ## Question database and admin page
@@ -259,6 +268,31 @@ python3 -m http.server 8000
 Then visit http://localhost:8000. (Opened as a file, the page says so and shows how to fix it.) Web fonts load from Google Fonts. Without a connection the page falls back to system fonts.
 
 The one third-party script is [KaTeX](https://katex.org/) 0.19.1 (MIT licence), which typesets maths. It loads from the jsDelivr CDN at a pinned version with subresource integrity hashes; to upgrade, change the version and the three `integrity` values together. Without a connection the quizzes still work, but maths shows as raw LaTeX.
+
+## Links that open a practice set
+
+Add `?subject=…&subtopic=…&n=…` to the site's address to open a practice set straight away, for example from a study planner:
+
+| Parameter | Meaning |
+|---|---|
+| `subject` | Subject id, e.g. `vce-spec12`, `methods`, `vce-methods12` (required) |
+| `subtopic` | Subtopic slug, with or without the subject prefix. Leave it out for a mixed set from the whole subject. |
+| `n` | Number of questions, 1–50 (default 10) |
+
+Chapter 4 of Specialist 1&2, partial fractions (10 questions):
+
+```
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=polynomials-and-partial-fractions&n=10
+```
+
+The same, with the full slug, and a 5-question version:
+
+```
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=vce-spec12-polynomials-and-partial-fractions&n=10
+https://m3gabraintin-c.github.io/helix-revise/?subject=vce-spec12&subtopic=polynomials-and-partial-fractions&n=5
+```
+
+A 10-question Methods 3&4 mix: `?subject=methods`. The parameters are removed from the address once the set opens, so reloading or going back shows the subtopic page, not a new set. A subject, subtopic or count the site doesn't have opens Home with a short note. Subtopic slugs are the part after `#` on a subtopic's page.
 
 ## Offline use
 
