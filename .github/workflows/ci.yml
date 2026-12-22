@@ -26,6 +26,8 @@ jobs:
           python3 scripts/validate_data.py
       - name: Data files round-trip through scripts/helix_data.py
         run: python3 scripts/helix_data.py
+      - name: Database round trip (JSON -> db -> JSON, data.sql -> db -> data.sql)
+        run: python3 scripts/roundtrip_check.py --selftest
       - name: Install KaTeX for the LaTeX test
         run: npm ci
       - name: Unit tests (including every question's LaTeX through KaTeX)
