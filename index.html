@@ -386,6 +386,27 @@ details.elmore[open] summary { margin-bottom: 8px; }
   html.noTabs .tabbar, html.noTabs .tabmore, html.quizzing .tabbar, html.quizzing .tabmore { display: none; } /* timed-exam bar owns the bottom edge; focus mode has its own bar */
 }
 @media print { .tabbar, .tabmore { display: none !important; } }
+/* Printable worksheet (#print=…): numbered questions, then the answers on a new page. */
+.ws { max-width: 46rem; margin: 0 auto; padding: 24px 16px; color: var(--ink); }
+.ws h1 { font-size: 1.5rem; margin-bottom: 4px; }
+.ws ol.wsq { padding-left: 1.6em; }
+.ws ol.wsq > li { margin: 0 0 20px; break-inside: avoid; page-break-inside: avoid; }
+.ws .wsopts { list-style: none; padding: 0; margin: 8px 0 0; }
+.ws .wsopts li { margin: 4px 0; }
+.ws .wsinfo { margin: 6px 0; }
+.ws .wspart { margin: 10px 0 0; }
+.ws .wsline { border-bottom: 1px solid #999; height: 1.9em; }
+.ws .wsmarks { float: right; font-size: 0.8125rem; color: var(--muted); }
+.ws .wsans { break-before: page; page-break-before: always; margin-top: 40px; }
+.ws .wsans li { margin: 0 0 12px; break-inside: avoid; }
+@media print {
+  @page { size: A4; margin: 16mm 14mm; }
+  html.printing header.site, html.printing footer.site, html.printing .tabbar, html.printing .wsbar { display: none !important; }
+  html.printing body { background: #fff; }
+  html.printing main { overflow: visible; }
+  html.printing .ws { max-width: none; padding: 0 4px; color: #000; font-size: 11pt; }
+  html.printing .ws .wsmarks { color: #333; }
+}
 /* The sticky header is about 103px tall (one row on desktop, two on phones), so keep jumped-to and focused content below it. */
 html { scroll-padding-top: calc(120px + env(safe-area-inset-top, 0px)); }
 @media (max-width: 1060px) { html { scroll-padding-top: calc(170px + env(safe-area-inset-top, 0px)); } } /* the search box adds a header row */
@@ -905,6 +926,29 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
   const issueLink = what => `<a class="link" href="${REPO}/issues/new?title=${encodeURIComponent("Mistake in " + what)}">report a mistake</a>`;
   const aiNote = what => `AI-written. Check it against your notes; ${issueLink(what)}.`;
   const hintMap = {}; // "<question id>#<part>" -> hint text, filled as each subject's hints load
+
+  /* <worksheet> */
+  // Builds a printable worksheet: numbered questions with space to write, then an answers section that starts on a new page.
+  // txt renders question text (maths included), esc escapes plain text, marksOf(q) gives a question's marks.
+  const wsLines = n => Array.from({ length: n }, () => '<div class="wsline"></div>').join("");
+  const wsMarks = m => `<span class="wsmarks">${m} ${m === 1 ? "mark" : "marks"}</span>`;
+  const worksheetHtml = (qs, { txt, esc, marksOf }) => {
+    const L = k => String.fromCharCode(65 + k);
+    const qHtml = qs.map(q => {
+      if (q.type === "mcq") return `<li>${wsMarks(1)}<div>${txt(q.prompt)}</div><ol class="wsopts">${q.options.map((o, k) => `<li><b>${L(k)}.</b> ${txt(o)}</li>`).join("")}</ol></li>`;
+      if (q.type === "multi") return `<li>${wsMarks(q.marks)}<div><b>${txt(q.title)}</b></div>${q.pieces.map(p => p.kind === "part"
+        ? `<div class="wspart">${wsMarks(p.marks)}<b>${esc(p.label)}.</b> ${txt(p.question)}${p.sample ? wsLines(10) : wsLines(Math.max(2, p.marks * 2))}</div>`
+        : `<div class="wsinfo">${txt(p.text || "")}</div>`).join("")}</li>`;
+      const m = marksOf(q); return `<li>${wsMarks(m)}<div>${txt(q.prompt)}</div>${wsLines(Math.max(3, m * 3))}</li>`;
+    }).join("");
+    const aHtml = qs.map(q => {
+      if (q.type === "mcq") return `<li><b>${L(q.answer)}.</b> ${txt(q.options[q.answer])}${q.explanation ? `<div class="small">${txt(q.explanation)}</div>` : ""}</li>`;
+      if (q.type === "multi") return `<li>${q.parts.map(p => `<div><b>${esc(p.label)}.</b> ${txt(p.answer)}</div>`).join("")}</li>`;
+      return `<li>${txt(q.answer)}</li>`;
+    }).join("");
+    return `<ol class="wsq">${qHtml}</ol><section class="wsans"><h2>Answers</h2><ol>${aHtml}</ol></section>`;
+  };
+  /* </worksheet> */
 
   /* <qsearch> */
   // Question search. qsNorm lowercases and turns maths markup and punctuation into spaces. qsEntry makes one searchable
@@ -2009,11 +2053,12 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
       const confHtml = q.type !== "multi" && !answered && !(q.type === "short" && revealed) ? `<fieldset class="conf"><legend>How sure are you? <span class="muted">(optional)</span></legend>${[[0, "Guessing"], [1, "Unsure"], [2, "Sure"]].map(([v, t]) =>
         `<label><input type="radio" name="conf-${esc(q.id)}" value="${v}" data-conf ${conf === v ? "checked" : ""}><span>${t}</span></label>`).join("")}</fieldset>` : "";
       focusMode(host);
+      const printLink = !results.length && i === 0 ? `<p class="xs" style="margin:0"><a class="link" href="#${printHash(order.map(x => x.id), opts.printName || "")}">Print this set as a worksheet</a></p>` : "";
       const lenHtml = sprintOn && !results.length ? `<fieldset class="conf" style="margin:0"><legend>Quiz length</legend>${[[5, "5"], [10, "10"], [20, "20"], [0, "All"]].map(([v, t]) =>
         `<label><input type="radio" name="sp-len" value="${v}" ${cap === v ? "checked" : ""}><span>${t}</span></label>`).join("")}</fieldset>` : "";
       const bar = `<div class="qbar">${opts.onBack ? `<button class="link qleave" id="qleave">Leave quiz</button>` : `<a class="link qleave" href="${opts.backHref}">Leave quiz</a>`}<span class="small" style="font-weight:600">Question ${i + 1} of ${order.length}</span>
         <div class="qtrack" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="${order.length}" aria-valuenow="${i + 1}" aria-valuetext="Question ${i + 1} of ${order.length}"><span style="width:${(i + 1) / order.length * 100}%"></span></div></div>`;
-      host.innerHTML = `${bar}<div class="stack" style="gap:20px">${lenHtml}<div class="dots" aria-hidden="true">${dots}</div>
+      host.innerHTML = `${bar}<div class="stack" style="gap:20px">${lenHtml}${printLink}<div class="dots" aria-hidden="true">${dots}</div>
         <div class="qcard"><div class="qmeta">${challenge.has(q.id) ? '<span class="chip chip-c">Challenge</span>' : ""}<span class="chip">${kind}</span>${q.tech ? `<span class="chip">${esc(TECH[q.tech] || q.tech)}</span>` : ""}${diffChip(diffOf(q.id))}</div>
         <h2 class="qprompt" data-focus="prompt">${txt(q.type === "multi" ? q.title : q.prompt)}</h2>${q.type === "multi" ? "" : listenBtn()}${q.type === "multi" ? "" : qinfoHtml(q)}${q.type === "multi" ? "" : `<div id="qhint">${qhintHtml(q, answered || revealed)}</div>`}${confHtml}${body}${after}</div>
         ${results.length && results.length < order.length && order.length > 5 ? `<button class="link qend" id="endq">Finish now and see results for the ${results.length} ${results.length === 1 ? "question" : "questions"} answered</button>` : ""}
@@ -3274,6 +3319,29 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     };
     return box;
   }
+  // Printable worksheet: #print=<id>.<id>…&n=<title>, the share-link format with its own, larger limit.
+  const PRINT_MAX = 50;
+  const printHash = (ids, name) => "print=" + [...new Set(ids)].filter(id => SHARE_ID.test(id)).slice(0, PRINT_MAX).join(".") + (name ? "&n=" + encodeURIComponent(String(name).slice(0, 60)) : "");
+  function printView(h) {
+    const m = /^print=([^&]*)(?:&n=(.*))?$/.exec(h); let name = "";
+    try { name = m && m[2] ? decodeURIComponent(m[2]).slice(0, 60) : ""; } catch {}
+    const ids = m ? m[1].split(".").filter(id => SHARE_ID.test(id)).slice(0, PRINT_MAX) : [];
+    const show = () => {
+      const qs = ids.map(id => qById[id]).filter(Boolean);
+      if (!qs.length) { app.innerHTML = `<div class="wrap w2 view stack"><h1 class="page-h1">Nothing to print</h1><p class="muted">This worksheet link has no questions that still exist.</p><a class="link" href="#topics">Back to all subjects</a></div>`; return; }
+      htmlEl.classList.add("printing");
+      const marks = qs.reduce((a, q) => a + (q.type === "multi" ? q.marks : q.type === "mcq" ? 1 : ((QT[q.id] || [])[1] || 2)), 0);
+      app.innerHTML = `<div class="ws"><div class="wsbar row" style="gap:12px;margin-bottom:16px"><button class="btn btn-primary" id="wsprint" type="button">Print</button><button class="link" id="wsback" type="button">Back</button><span class="small muted">Prints on A4: questions first, answers on a separate page.</span></div>
+        <h1>${esc(name || "Practice worksheet")}</h1><p class="small muted">${qs.length} ${qs.length === 1 ? "question" : "questions"} · ${marks} marks · Helix Revise</p>
+        <p class="small" style="margin:8px 0 20px">Name: ________________________ &nbsp; Date: ____________</p>
+        ${worksheetHtml(qs, { txt, esc, marksOf: q => (QT[q.id] || [])[1] || 2 })}</div>`;
+      typeset(app);
+      app.querySelector("#wsprint").onclick = () => window.print();
+      app.querySelector("#wsback").onclick = () => history.back();
+    };
+    show(); // route() has already loaded every subject these ids belong to
+  }
+  window.addEventListener("hashchange", () => { if (!location.hash.startsWith("#print=")) htmlEl.classList.remove("printing"); });
   function sharedView(sh) {
     const qs = sh && sh.ids.map(id => qById[id]).filter(q => q && !examById[q.id]);
     if (!qs || !qs.length) {
@@ -3604,10 +3672,11 @@ const fetchJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(url +
     const recs = ["errors", "dashboard", "mistakes", "mastery"].includes(h);
     const sh = h.startsWith("share=") ? shareDecode(h) : null;
     const slugPage = subBySlug[h] && h in DATA.N;
-    const needs = sh ? sh.ids.map(sidOfId) : recs ? recordSids() : h.startsWith("s-") ? [h.slice(2)] : h.startsWith("x-") ? [examSid[h.slice(2)]] : h.startsWith("test-") ? [h.slice(5)] : slugPage ? [subBySlug[h].subject] : [];
+    const needs = sh ? sh.ids.map(sidOfId) : h.startsWith("print=") ? (/^print=([^&]*)/.exec(h) || ["", ""])[1].split(".").map(sidOfId).filter(Boolean) : recs ? recordSids() : h.startsWith("s-") ? [h.slice(2)] : h.startsWith("x-") ? [examSid[h.slice(2)]] : h.startsWith("test-") ? [h.slice(5)] : slugPage ? [subBySlug[h].subject] : [];
     if (!need(needs, () => route(moveFocus))) return;
     if (!h) home();
     else if (h.startsWith("share=")) sharedView(sh);
+    else if (h.startsWith("print=")) printView(h);
     else if (h === "topics") subjectsView();
     else if (h === "search" || h.startsWith("search?")) searchView(new URLSearchParams(h.slice(7)));
     else if (h.startsWith("s-") && subjById[h.slice(2)]) subjectView(h.slice(2));
