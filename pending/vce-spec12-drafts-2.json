@@ -1,34 +1,6 @@
 [
  {
   "slug": "vce-spec12-propositional-logic-and-truth-tables",
-  "id": "vce-spec12-d1",
-  "type": "mcq",
-  "prompt": "Let p be 'The library is open' and q be 'The café is open'. Which symbolic statement represents 'The library is open, but the café is not open'?",
-  "options": [
-   "p ∧ ¬q",
-   "p ∨ ¬q",
-   "p → ¬q",
-   "¬p ∧ q"
-  ],
-  "answer_index": 0,
-  "explanation": "The word 'but' joins two claims that must both hold, so it is treated as AND: p ∧ ¬q. The tempting choice p → ¬q is a conditional, which would be true whenever the library is closed, so it does not capture the claim that both parts are the case."
- },
- {
-  "slug": "vce-spec12-propositional-logic-and-truth-tables",
-  "id": "vce-spec12-d2",
-  "type": "mcq",
-  "prompt": "When p is true, q is false and r is true, which of the following compound statements is false?",
-  "options": [
-   "p ∨ r",
-   "(p → q) ∧ r",
-   "¬q ∧ r",
-   "q → r"
-  ],
-  "answer_index": 1,
-  "explanation": "With p true and q false, p → q is false, so the conjunction (p → q) ∧ r is false even though r is true. The others are true: p ∨ r is true, ¬q ∧ r is T ∧ T, and q → r is F → T, which is true. The tempting choice q → r is wrongly rejected by treating a false antecedent as making the implication false."
- },
- {
-  "slug": "vce-spec12-propositional-logic-and-truth-tables",
   "id": "vce-spec12-d3",
   "type": "mcq",
   "prompt": "Which statement is logically equivalent to ¬(p ↔ q)?",
@@ -40,34 +12,6 @@
   ],
   "answer_index": 2,
   "explanation": "The negation of a biconditional is true exactly when p and q have different truth values. Saying p has the same truth value as ¬q (that is, p ↔ ¬q) has exactly that truth table. The tempting choice ¬p ∧ q is only half of the story: it covers the case p false, q true but misses p true, q false."
- },
- {
-  "slug": "vce-spec12-propositional-logic-and-truth-tables",
-  "id": "vce-spec12-d4",
-  "type": "mcq",
-  "prompt": "Which pair of statements are negations of each other?",
-  "options": [
-   "p → q and ¬p ∨ q",
-   "p → q and q → p",
-   "p → q and ¬p → ¬q",
-   "p → q and p ∧ ¬q"
-  ],
-  "answer_index": 3,
-  "explanation": "An implication p → q is false only when p is true and q is false, so its negation is exactly p ∧ ¬q. The tempting choice ¬p ∨ q is logically equivalent to p → q, not its negation, while q → p and ¬p → ¬q are the converse and inverse."
- },
- {
-  "slug": "vce-spec12-propositional-logic-and-truth-tables",
-  "id": "vce-spec12-d5",
-  "type": "mcq",
-  "prompt": "Consider the statement 'If 12 is divisible by 4, then 12 is even'. What is its inverse?",
-  "options": [
-   "If 12 is not divisible by 4, then 12 is not even.",
-   "If 12 is even, then 12 is divisible by 4.",
-   "If 12 is not even, then 12 is not divisible by 4.",
-   "If 12 is even, then 12 is not divisible by 4."
-  ],
-  "answer_index": 0,
-  "explanation": "The inverse of p → q is ¬p → ¬q, so negate both parts and keep their order: 'If 12 is not divisible by 4, then 12 is not even.' The tempting third choice negates and reverses the parts, which gives the contrapositive rather than the inverse."
  },
  {
   "slug": "vce-spec12-propositional-logic-and-truth-tables",
@@ -85,27 +29,11 @@
  },
  {
   "slug": "vce-spec12-propositional-logic-and-truth-tables",
-  "id": "vce-spec12-d7",
-  "type": "written",
-  "prompt": "Let p be 'Nina studies music' and q be 'Nina plays in the orchestra'. Write each statement in symbols.\n(a) Nina does not both study music and play in the orchestra.\n(b) Nina plays in the orchestra only if she studies music. (2 marks)",
-  "model_answer": "(a) ¬(p ∧ q) [1]\n(b) q → p [1]",
-  "explanation": "For (a), negate the whole conjunction rather than one part, giving ¬(p ∧ q). For (b), 'A only if B' means A → B, so 'plays in the orchestra only if she studies music' is q → p. The common error is to write p → q for (b), which says that studying music guarantees orchestra membership."
- },
- {
-  "slug": "vce-spec12-propositional-logic-and-truth-tables",
   "id": "vce-spec12-d8",
   "type": "written",
   "prompt": "Construct a truth table for (p ∧ q) → ¬p and state when the statement is false. (3 marks)",
   "model_answer": "Truth table [1]:\np q | p ∧ q | ¬p | (p ∧ q) → ¬p\nT T | T | F | F\nT F | F | T | T\nF T | F | T | T\nF F | F | T | T\nThe final column is correct [1]. The statement is false only when p and q are both true [1].",
   "explanation": "The implication is false only when its antecedent p ∧ q is true and its consequent ¬p is false, which happens exactly when p and q are both true. All other rows have either a false antecedent or a true consequent. A common mistake is to mark the row p false, q true as false, forgetting that an implication with a false antecedent is true."
- },
- {
-  "slug": "vce-spec12-propositional-logic-and-truth-tables",
-  "id": "vce-spec12-d9",
-  "type": "written",
-  "prompt": "For the statement 'If a triangle is equilateral, then all of its angles are 60°', write down the converse and the contrapositive, and state whether each is true. (2 marks)",
-  "model_answer": "Converse: 'If all of the angles of a triangle are 60°, then the triangle is equilateral'; this is true. [1]\nContrapositive: 'If a triangle does not have all angles equal to 60°, then it is not equilateral'; this is true. [1]",
-  "explanation": "The converse swaps the two parts, and it is true because a triangle whose angles are all 60° is equiangular and therefore equilateral. The contrapositive negates and swaps the parts, and it is true because it is logically equivalent to the original true statement. Reversing without negating, or negating without reversing, produces the converse or inverse instead."
  },
  {
   "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
@@ -123,34 +51,6 @@
  },
  {
   "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
-  "id": "vce-spec12-d11",
-  "type": "mcq",
-  "prompt": "In this question · is AND, + is OR and ¬ is NOT. Which expression is equivalent to ¬(x + ¬y)?",
-  "options": [
-   "x·¬y",
-   "¬x + y",
-   "¬x·¬y",
-   "¬x·y"
-  ],
-  "answer_index": 3,
-  "explanation": "De Morgan's law gives ¬(x + ¬y) = ¬x·¬(¬y) = ¬x·y. The tempting choice ¬x + y correctly negates x but changes the OR to AND carelessly; De Morgan also changes the operation and doubles the negation on y."
- },
- {
-  "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
-  "id": "vce-spec12-d12",
-  "type": "mcq",
-  "prompt": "In this question · is AND, + is OR and ¬ is NOT. Simplify x·y + x·¬y.",
-  "options": [
-   "x",
-   "y",
-   "x·y",
-   "x + y"
-  ],
-  "answer_index": 0,
-  "explanation": "Factor out x: x·(y + ¬y) = x·1 = x. The tempting choice x + y comes from treating the two products as unrelated terms, but the two cases y and ¬y together cover every possibility once x is true."
- },
- {
-  "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
   "id": "vce-spec12-d13",
   "type": "mcq",
   "prompt": "In this question · is AND, + is OR and ¬ is NOT. A circuit with inputs x and y must output 1 exactly when x and y have different values. Which expression gives the output?",
@@ -162,20 +62,6 @@
   ],
   "answer_index": 1,
   "explanation": "Different inputs means either x = 1, y = 0 or x = 0, y = 1, giving x·¬y + ¬x·y. The tempting first choice x·y + ¬x·¬y is 1 when the inputs are the same, which is the opposite requirement."
- },
- {
-  "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
-  "id": "vce-spec12-d14",
-  "type": "mcq",
-  "prompt": "A NOR gate has inputs x and y. Which expression gives its output?",
-  "options": [
-   "x + y",
-   "¬x + ¬y",
-   "¬(x + y)",
-   "¬(x·y)"
-  ],
-  "answer_index": 2,
-  "explanation": "A NOR gate is an OR gate followed by a NOT, so its output is ¬(x + y). The tempting choice ¬x + ¬y is a NAND gate, not a NOR gate; De Morgan shows it equals ¬(x·y)."
  },
  {
   "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
@@ -192,44 +78,6 @@
   "explanation": "Since y + ¬y = 1, the first term is x·1 = x, leaving x + z. The tempting choice x·z wrongly combines the terms with AND; there is no common factor to justify a product."
  },
  {
-  "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
-  "id": "vce-spec12-d16",
-  "type": "written",
-  "prompt": "In this question · is AND, + is OR and ¬ is NOT. Simplify (x + y)·(¬x + y). (2 marks)",
-  "model_answer": "Regroup as (y + x)·(y + ¬x) [1]. This equals y + x·¬x = y + 0 = y [1].",
-  "explanation": "Using the distributive law in reverse, (y + x)·(y + ¬x) = y + x·¬x, and x·¬x = 0, so the expression is y. Expanding all four products also works: x·¬x = 0 and the remaining terms x·y + ¬x·y + y simplify to y. A common error is to expand as x·¬x + y·y = y without accounting for the cross terms, which happens to give the right result here only because those terms are absorbed."
- },
- {
-  "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
-  "id": "vce-spec12-d17",
-  "type": "written",
-  "prompt": "In this question · is AND, + is OR and ¬ is NOT. Show that x·y + x·¬y + ¬x·z = x + z. (3 marks)",
-  "model_answer": "x·y + x·¬y = x·(y + ¬y) = x·1 = x. [1]\nSo the expression becomes x + ¬x·z. [1]\nUsing the distributive law, x + ¬x·z = (x + ¬x)·(x + z) = 1·(x + z) = x + z. [1]",
-  "explanation": "The two terms containing x combine because y + ¬y = 1, and then the distributive law removes the ¬x·z term by absorption. Stopping at x + ¬x·z is the tempting error: it is equivalent to the answer but is not fully simplified, because the case split on x shows the output is x + z."
- },
- {
-  "slug": "vce-spec12-boolean-algebra-and-logic-circuits",
-  "id": "vce-spec12-d18",
-  "type": "written",
-  "prompt": "In this question · is AND, + is OR and ¬ is NOT. A circuit has output (x + y)·(¬x + z). Simplify the output to a sum of two products, and find the output when x = 1, y = 0 and z = 0. (3 marks)",
-  "model_answer": "Expanding gives x·¬x + x·z + y·¬x + y·z = 0 + x·z + ¬x·y + y·z. [1]\nThe term y·z is absorbed because y·z = x·y·z + ¬x·y·z, and x·y·z is absorbed by x·z while ¬x·y·z is absorbed by ¬x·y. Hence the output simplifies to x·z + ¬x·y. [1]\nWhen x = 1, y = 0 and z = 0: (1 + 0)·(0 + 0) = 0. [1]",
-  "explanation": "The Boolean expression is equivalent to x·z + ¬x·y, a sum of two products. Checking the original form with x = 1, y = 0 and z = 0 gives 1·0 = 0. A common error is to leave the third product y·z in the simplified expression; it is redundant because every case it covers is already covered by x·z or ¬x·y."
- },
- {
-  "slug": "vce-spec12-direct-proof-and-counterexamples",
-  "id": "vce-spec12-d19",
-  "type": "mcq",
-  "prompt": "Which expression represents an arbitrary even integer, where k is an integer?",
-  "options": [
-   "2k",
-   "k²",
-   "2k + 1",
-   "k/2"
-  ],
-  "answer_index": 0,
-  "explanation": "An even integer is a multiple of 2, so it has the form 2k for some integer k. The tempting choice 2k + 1 always gives an odd integer, while k² and k/2 need not even be integers."
- },
- {
   "slug": "vce-spec12-direct-proof-and-counterexamples",
   "id": "vce-spec12-d20",
   "type": "mcq",
@@ -242,48 +90,6 @@
   ],
   "answer_index": 1,
   "explanation": "2mn is even for all integers m and n, so 2mn + 1 is always odd. The tempting choice m + n + 1 is odd only when m + n is even; for example m = 1, n = 2 gives 4, which is even. Also m² + n² can be even (m = n = 1 gives 2) and 2(m + n) is always even."
- },
- {
-  "slug": "vce-spec12-direct-proof-and-counterexamples",
-  "id": "vce-spec12-d21",
-  "type": "mcq",
-  "prompt": "Which number is a counterexample to the claim 'Every prime number is odd'?",
-  "options": [
-   "15",
-   "9",
-   "2",
-   "21"
-  ],
-  "answer_index": 2,
-  "explanation": "2 is prime and is even, so it disproves the claim. The tempting choice 9 is odd, and it is composite rather than prime, so it says nothing about the claim; 15 and 21 are also odd composites."
- },
- {
-  "slug": "vce-spec12-direct-proof-and-counterexamples",
-  "id": "vce-spec12-d22",
-  "type": "mcq",
-  "prompt": "A student proves a claim about the sum of two consecutive integers n and n + 1. Which conclusion correctly completes the proof?",
-  "options": [
-   "The sum is n² + 1, which is odd for every integer n.",
-   "The sum is 2n + 1, which is even when n is odd.",
-   "The sum is 2n + 2, which is even for every integer n.",
-   "The sum is 2n + 1, which is odd for every integer n."
-  ],
-  "answer_index": 3,
-  "explanation": "Adding gives n + (n + 1) = 2n + 1, and every integer of the form 2n + 1 is odd, so the sum is always odd. The tempting second choice misreads 2n + 1: when n is odd, 2n + 1 is still odd, not even. The sum is not 2n + 2 because that would be n + (n + 2)."
- },
- {
-  "slug": "vce-spec12-direct-proof-and-counterexamples",
-  "id": "vce-spec12-d23",
-  "type": "mcq",
-  "prompt": "For an integer n, which of the following must be true if n² is odd?",
-  "options": [
-   "n is odd",
-   "n is prime",
-   "n is negative",
-   "n is a multiple of 3"
-  ],
-  "answer_index": 0,
-  "explanation": "If n were even, n = 2k, then n² = 4k² would be even, so n² odd forces n to be odd. The tempting choice 'n is prime' fails because n = 9 is odd and 9² = 81 is odd, yet 9 is not prime; oddness says nothing about primality or sign."
  },
  {
   "slug": "vce-spec12-direct-proof-and-counterexamples",
@@ -308,50 +114,6 @@
   "explanation": "Writing both multiples with a common factor of 5 lets the sum be factored as 5(2k + 1), which is exactly what it means to be a multiple of 5. A common error is to use 5k and 5k + 5 but then forget to factor out the 5 at the end, which leaves the conclusion unproved."
  },
  {
-  "slug": "vce-spec12-direct-proof-and-counterexamples",
-  "id": "vce-spec12-d26",
-  "type": "written",
-  "prompt": "Prove that n² + n is even for every integer n, by considering the cases where n is even and where n is odd. (3 marks)",
-  "model_answer": "If n is even, write n = 2k. Then n² + n = 4k² + 2k = 2(2k² + k), which is even. [1]\nIf n is odd, write n = 2k + 1. Then n² + n = (4k² + 4k + 1) + (2k + 1) = 4k² + 6k + 2 = 2(2k² + 3k + 1), which is even. [1]\nEvery integer is either even or odd, so n² + n is even for every integer n. [1]",
-  "explanation": "The two cases cover all integers, and in each case the expression factors as 2 times an integer. The tempting shortcut of checking a few values of n only tests those values and cannot establish the result for every integer. A common algebraic slip is to forget the middle term 2(2k)(1) when squaring 2k + 1."
- },
- {
-  "slug": "vce-spec12-direct-proof-and-counterexamples",
-  "id": "vce-spec12-d27",
-  "type": "written",
-  "prompt": "Disprove the statement 'For all real numbers x, √(x²) = x'. (2 marks)",
-  "model_answer": "Take x = −2. [1]\nThen √(x²) = √((−2)²) = √4 = 2, but x = −2, so √(x²) ≠ x. [1]",
-  "explanation": "The principal square root is never negative, so √(x²) = |x|, which equals x only when x ≥ 0. Any negative value of x is a counterexample; x = −2 is the simplest type of choice. Testing only positive values such as x = 3 would not disprove the statement."
- },
- {
-  "slug": "vce-spec12-contrapositive-and-contradiction",
-  "id": "vce-spec12-d28",
-  "type": "mcq",
-  "prompt": "The contrapositive of 'If x is a multiple of 6, then x is even' is",
-  "options": [
-   "If x is even, then x is a multiple of 6",
-   "If x is not a multiple of 6, then x is odd",
-   "If x is odd, then x is not a multiple of 6",
-   "If x is a multiple of 6, then x is not odd"
-  ],
-  "answer_index": 2,
-  "explanation": "The contrapositive of P → Q is ¬Q → ¬P: negate both parts and swap them, giving 'If x is odd, then x is not a multiple of 6'. The tempting first option is the converse, which swaps without negating, and the second is the inverse; neither is equivalent to the original in general."
- },
- {
-  "slug": "vce-spec12-contrapositive-and-contradiction",
-  "id": "vce-spec12-d29",
-  "type": "mcq",
-  "prompt": "The negation of 'If a triangle is equilateral, then all of its angles are 60°' is",
-  "options": [
-   "If a triangle is not equilateral, then not all of its angles are 60°",
-   "If not all of the angles of a triangle are 60°, then the triangle is not equilateral",
-   "All triangles are equilateral and have angles of 60°",
-   "A triangle is equilateral and not all of its angles are 60°"
-  ],
-  "answer_index": 3,
-  "explanation": "An implication P → Q is false only when P is true and Q is false, so its negation is P ∧ ¬Q: a triangle is equilateral and not all of its angles are 60°. The tempting last option is the contrapositive, which is logically equivalent to the original statement, not its negation."
- },
- {
   "slug": "vce-spec12-contrapositive-and-contradiction",
   "id": "vce-spec12-d30",
   "type": "mcq",
@@ -364,50 +126,6 @@
   ],
   "answer_index": 0,
   "explanation": "Assuming that a smallest positive rational q exists leads to q/2, which is also a positive rational and is smaller, giving a contradiction; there is no obvious object to construct directly. The other three follow directly from definitions and simple algebra, so contradiction is unnecessary. The tempting choice about odd squares is proved cleanly and directly by expanding (2k + 1)²."
- },
- {
-  "slug": "vce-spec12-contrapositive-and-contradiction",
-  "id": "vce-spec12-d31",
-  "type": "mcq",
-  "prompt": "For integers p and q, the contrapositive of 'If pq is odd, then p and q are both odd' is",
-  "options": [
-   "If p and q are both odd, then pq is odd",
-   "If at least one of p and q is even, then pq is even",
-   "If pq is even, then at least one of p and q is even",
-   "If p and q are both even, then pq is even"
-  ],
-  "answer_index": 1,
-  "explanation": "The statement has the form P → Q with P: pq is odd and Q: both p and q are odd. Its contrapositive is ¬Q → ¬P: if at least one of p and q is even, then pq is even. The first option is the converse and the second is the inverse; even though both happen to be true here, neither is the contrapositive."
- },
- {
-  "slug": "vce-spec12-contrapositive-and-contradiction",
-  "id": "vce-spec12-d32",
-  "type": "mcq",
-  "prompt": "A proof by contradiction is to show that for every integer n, if 3n + 2 is even then n is even. Which assumption should start the proof?",
-  "options": [
-   "n is odd",
-   "3n + 2 is odd",
-   "3n + 2 is even and n is odd",
-   "3n + 2 is odd and n is even"
-  ],
-  "answer_index": 2,
-  "explanation": "To prove P → Q by contradiction, assume P together with ¬Q: that 3n + 2 is even and n is odd. Writing n = 2k + 1 then gives 3n + 2 = 6k + 5, which is odd, a contradiction. The tempting choice 'n is odd' alone drops the hypothesis P, so it would not produce the required contradiction."
- },
- {
-  "slug": "vce-spec12-contrapositive-and-contradiction",
-  "id": "vce-spec12-d33",
-  "type": "written",
-  "prompt": "Write down the contrapositive of the statement: 'If a function f is differentiable at x = a, then f is continuous at x = a'. (1 mark)",
-  "model_answer": "If f is not continuous at x = a, then f is not differentiable at x = a. [1]",
-  "explanation": "A mark for negating both parts and reversing the order: 'not continuous' becomes the hypothesis and 'not differentiable' becomes the conclusion."
- },
- {
-  "slug": "vce-spec12-contrapositive-and-contradiction",
-  "id": "vce-spec12-d34",
-  "type": "written",
-  "prompt": "Prove by contrapositive that for every integer n, if 5n − 3 is even then n is odd. (3 marks)",
-  "model_answer": "The contrapositive is: if n is even, then 5n − 3 is odd. [1] Suppose n is even, so n = 2k for some integer k. [1] Then 5n − 3 = 10k − 3 = 2(5k − 2) + 1, which is odd. [1] Since the contrapositive is true, the original statement is true.",
-  "explanation": "One mark for correctly stating the contrapositive, one for writing an even n as 2k and substituting, and one for showing 5n − 3 has the form 2m + 1 and concluding."
  },
  {
   "slug": "vce-spec12-contrapositive-and-contradiction",
@@ -433,34 +151,6 @@
  },
  {
   "slug": "vce-spec12-mathematical-induction",
-  "id": "vce-spec12-d37",
-  "type": "mcq",
-  "prompt": "Suppose the inductive hypothesis is 1 + 5 + 9 + … + (4k − 3) = 2k² − k. Adding the next term to both sides to obtain the statement for k + 1 gives",
-  "options": [
-   "2k² + 3k + 1, which equals 2(k + 1)² − (k + 1)",
-   "2k² + 7k + 3, which equals 2(k + 1)² − (k + 1)",
-   "2k² + 3k + 2, which equals 2(k + 1)² − (k + 1)",
-   "2k² + 5k + 1, which equals 2(k + 1)² − (k + 1)"
-  ],
-  "answer_index": 0,
-  "explanation": "The next term is 4(k + 1) − 3 = 4k + 1, so the total becomes (2k² − k) + (4k + 1) = 2k² + 3k + 1, and expanding the target gives 2(k + 1)² − (k + 1) = 2k² + 3k + 1. The tempting option 2k² + 7k + 3 wrongly adds 4(k + 1) + 3 instead of 4(k + 1) − 3."
- },
- {
-  "slug": "vce-spec12-mathematical-induction",
-  "id": "vce-spec12-d38",
-  "type": "mcq",
-  "prompt": "A student correctly proves the inductive step 'if the formula for 1 + 2 + … + n = n(n + 1)/2 holds for n = k, then it holds for n = k + 1', but never checks any base case. Why is the conclusion still unjustified?",
-  "options": [
-   "Because the formula is false when n = 1",
-   "Because the inductive step only transfers truth from k to k + 1, so it needs one starting value that is actually true",
-   "Because n = k + 1 must be checked for every k",
-   "Because induction only works when the base case is n = 0"
-  ],
-  "answer_index": 1,
-  "explanation": "The inductive step is a chain of implications P(k) ⇒ P(k + 1) with no first link; without a true starting statement P(n₀), nothing is anchored and the conclusion does not follow. The formula is in fact true at n = 1, so saying it is false there is wrong."
- },
- {
-  "slug": "vce-spec12-mathematical-induction",
   "id": "vce-spec12-d39",
   "type": "mcq",
   "prompt": "Let P(n) be the statement '3ⁿ > 2n + 1'. What is the smallest integer n₀ ≥ 1 such that a proof by induction can establish P(n) for all n ≥ n₀ by checking the base case n = n₀?",
@@ -472,50 +162,6 @@
   ],
   "answer_index": 2,
   "explanation": "At n = 1 the claim reads 3 > 3, which is false, so the base case cannot be n = 1; at n = 2 it reads 9 > 5, which is true. For the step, if 3ᵏ > 2k + 1 then 3^(k + 1) = 3 × 3ᵏ > 6k + 3 > 2k + 3 = 2(k + 1) + 1, so n₀ = 2 works. The tempting choice n₀ = 1 fails immediately at the base case."
- },
- {
-  "slug": "vce-spec12-mathematical-induction",
-  "id": "vce-spec12-d40",
-  "type": "mcq",
-  "prompt": "In a proof by induction that 3^(2n) − 1 is divisible by 8 for all n ≥ 1, which rearrangement of 3^(2(k + 1)) − 1 shows that it is a multiple of 8 whenever 3^(2k) − 1 is?",
-  "options": [
-   "9(3^(2k) − 1) + 1",
-   "3(3^(2k) − 1) + 2",
-   "9(3^(2k) − 1) + 10",
-   "9(3^(2k) − 1) + 8"
-  ],
-  "answer_index": 3,
-  "explanation": "3^(2(k + 1)) − 1 = 9 × 3^(2k) − 1 = 9(3^(2k) − 1) + 9 − 1 = 9(3^(2k) − 1) + 8, which is a multiple of 8 because both 9(3^(2k) − 1) and 8 are. The tempting option 3(3^(2k) − 1) + 2 comes from multiplying by 3 instead of by 9, forgetting that the exponent increases by 2."
- },
- {
-  "slug": "vce-spec12-mathematical-induction",
-  "id": "vce-spec12-d41",
-  "type": "mcq",
-  "prompt": "For integers n ≥ 1, let P(n) be 'n² + 3n is even'. In the inductive step, (k + 1)² + 3(k + 1) is rewritten as (k² + 3k) + 2k + 4. Why does P(k) imply P(k + 1)?",
-  "options": [
-   "Because 2k + 4 is even, so adding it to the even number k² + 3k gives an even number",
-   "Because k² + 3k and 2k + 4 are both odd",
-   "Because 2k + 4 is a multiple of 4",
-   "Because k² + 3k is positive for every k ≥ 1"
-  ],
-  "answer_index": 0,
-  "explanation": "The assumption P(k) says k² + 3k is even, and 2k + 4 = 2(k + 2) is also even; the sum of two even integers is even. The option claiming 2k + 4 is a multiple of 4 is false when k is odd, so it cannot justify the step."
- },
- {
-  "slug": "vce-spec12-mathematical-induction",
-  "id": "vce-spec12-d42",
-  "type": "written",
-  "prompt": "Prove by induction that 2 + 5 + 8 + … + (3n − 1) = n(3n + 1)/2 for all integers n ≥ 1. (4 marks)",
-  "model_answer": "Base case n = 1: the left side is 2 and the right side is 1 × 4/2 = 2, so the statement holds. [1] Assume the statement holds for n = k, that is, 2 + 5 + … + (3k − 1) = k(3k + 1)/2. [1] For n = k + 1 the next term is 3(k + 1) − 1 = 3k + 2, so the sum becomes k(3k + 1)/2 + (3k + 2) = (3k² + k + 6k + 4)/2 = (3k² + 7k + 4)/2. [1] Since 3k² + 7k + 4 = (k + 1)(3k + 4), this equals (k + 1)(3(k + 1) + 1)/2, which is the statement for n = k + 1. Hence by induction the formula holds for all n ≥ 1. [1]",
-  "explanation": "One mark each for the base case, the inductive hypothesis, the algebra for the k + 1 case, and the factorisation and conclusion."
- },
- {
-  "slug": "vce-spec12-mathematical-induction",
-  "id": "vce-spec12-d43",
-  "type": "written",
-  "prompt": "Prove by induction that 4ⁿ − 1 is divisible by 3 for every integer n ≥ 1. (3 marks)",
-  "model_answer": "Base case n = 1: 4¹ − 1 = 3, which is divisible by 3. [1] Assume that for some integer k ≥ 1, 4ᵏ − 1 = 3m for some integer m. [1] Then 4^(k + 1) − 1 = 4 × 4ᵏ − 1 = 4(4ᵏ − 1) + 3 = 4(3m) + 3 = 3(4m + 1), which is divisible by 3, so the statement holds for n = k + 1 and hence for all n ≥ 1 by induction. [1]",
-  "explanation": "A mark for checking the base case, one for writing the inductive assumption as a multiple of 3, and one for rewriting the k + 1 expression as 3(4m + 1)."
  },
  {
   "slug": "vce-spec12-number-systems-and-divisibility",
@@ -533,97 +179,11 @@
  },
  {
   "slug": "vce-spec12-number-systems-and-divisibility",
-  "id": "vce-spec12-d45",
-  "type": "mcq",
-  "prompt": "The recurring decimal 0.2383838…, in which only the digits 3 and 8 recur, equals",
-  "options": [
-   "236/999",
-   "238/999",
-   "118/495",
-   "59/250"
-  ],
-  "answer_index": 2,
-  "explanation": "Let x = 0.23838…; then 100x = 23.838…, so 99x = 23.6 = 236/10 and x = 236/990 = 118/495. The tempting choice 238/999 would be correct if the whole block 238 repeated, but here the 2 does not recur."
- },
- {
-  "slug": "vce-spec12-number-systems-and-divisibility",
-  "id": "vce-spec12-d46",
-  "type": "mcq",
-  "prompt": "What is the remainder when 4⁴³ is divided by 5?",
-  "options": [
-   "3",
-   "1",
-   "2",
-   "4"
-  ],
-  "answer_index": 3,
-  "explanation": "Since 4 ≡ −1 (mod 5), 4⁴³ ≡ (−1)⁴³ ≡ −1 ≡ 4 (mod 5), so the remainder is 4. The tempting answer 1 is the remainder of 4⁴², since even powers of 4 are 1 modulo 5; the odd exponent leaves one factor of 4."
- },
- {
-  "slug": "vce-spec12-number-systems-and-divisibility",
-  "id": "vce-spec12-d47",
-  "type": "mcq",
-  "prompt": "The number 2³ × 3⁴ × 5 has how many positive divisors that are even?",
-  "options": [
-   "30",
-   "40",
-   "20",
-   "24"
-  ],
-  "answer_index": 0,
-  "explanation": "An even divisor must use a power of 2 from 2¹, 2², 2³ (3 choices), a power of 3 from 3⁰ to 3⁴ (5 choices) and a power of 5 from 5⁰ or 5¹ (2 choices), giving 3 × 5 × 2 = 30. The tempting answer 40 counts all divisors, including the odd ones such as 1, 3 and 9."
- },
- {
-  "slug": "vce-spec12-number-systems-and-divisibility",
-  "id": "vce-spec12-d48",
-  "type": "mcq",
-  "prompt": "What is the smallest positive integer k for which 84k is a perfect square?",
-  "options": [
-   "84",
-   "21",
-   "3",
-   "7"
-  ],
-  "answer_index": 1,
-  "explanation": "Since 84 = 2² × 3 × 7, we need to supply one more factor of 3 and one more factor of 7, so k = 21 and 84 × 21 = 1764 = 42². The tempting answer 84 would give 84², a square, but it is not the smallest such k."
- },
- {
-  "slug": "vce-spec12-number-systems-and-divisibility",
-  "id": "vce-spec12-d49",
-  "type": "written",
-  "prompt": "Rationalise the denominator of 6/(√7 − √5) and simplify your answer. (2 marks)",
-  "model_answer": "Multiply the numerator and denominator by √7 + √5: 6(√7 + √5)/((√7 − √5)(√7 + √5)). [1] The denominator becomes 7 − 5 = 2, so the expression simplifies to 6(√7 + √5)/2 = 3(√7 + √5). [1]",
-  "explanation": "One mark for multiplying by the conjugate and using the difference of two squares in the denominator, and one for simplifying to 3(√7 + √5)."
- },
- {
-  "slug": "vce-spec12-number-systems-and-divisibility",
-  "id": "vce-spec12-d50",
-  "type": "written",
-  "prompt": "Use Euclid's algorithm to find the highest common factor of 1599 and 650. (3 marks)",
-  "model_answer": "1599 = 2 × 650 + 299 and 650 = 2 × 299 + 52. [1] Then 299 = 5 × 52 + 39 and 52 = 1 × 39 + 13. [1] Finally 39 = 3 × 13 + 0, so the last non-zero remainder, and hence the HCF, is 13. [1]",
-  "explanation": "Marks for the first divisions with correct remainders, for continuing until the remainder reaches 13, and for identifying the last non-zero remainder as the HCF."
- },
- {
-  "slug": "vce-spec12-number-systems-and-divisibility",
   "id": "vce-spec12-d51",
   "type": "written",
   "prompt": "Prove that n³ − n is divisible by 6 for every integer n. (4 marks)",
   "model_answer": "Factorising gives n³ − n = n(n² − 1) = (n − 1)n(n + 1), the product of three consecutive integers. [1] Among three consecutive integers at least one is even, so the product is divisible by 2. [1] Also, one of the three consecutive integers is a multiple of 3, so the product is divisible by 3. [1] Since 2 and 3 are relatively prime and both divide the product, 6 divides n³ − n. [1]",
   "explanation": "Marks for the factorisation into three consecutive integers, for the factor 2, for the factor 3, and for combining them using the fact that 2 and 3 are relatively prime."
- },
- {
-  "slug": "vce-spec12-algorithms-and-pseudocode",
-  "id": "vce-spec12-d52",
-  "type": "mcq",
-  "prompt": "What is printed by this algorithm?  x ← 4 | y ← 0 | while x > 1 | x ← x − 2 | y ← y + x | end while | print y",
-  "options": [
-   "4",
-   "6",
-   "2",
-   "0"
-  ],
-  "answer_index": 2,
-  "explanation": "Start with x = 4, y = 0. First pass: x becomes 2 and y becomes 0 + 2 = 2. Second pass: x becomes 0 and y becomes 2 + 0 = 2. The condition x > 1 is now false, so the output is 2. The tempting answer 6 comes from adding 4 and 2, but the subtracted value is added to y after x has been updated."
  },
  {
   "slug": "vce-spec12-algorithms-and-pseudocode",
@@ -654,78 +214,6 @@
   "explanation": "The values of i are 5, 9, 13, …, 49, and 49 = 5 + 4(n − 1) gives n = 12. The tempting answer 11 comes from rounding (50 − 5)/4 = 11.25 down to 11, which forgets to count the starting value 5."
  },
  {
-  "slug": "vce-spec12-algorithms-and-pseudocode",
-  "id": "vce-spec12-d55",
-  "type": "mcq",
-  "prompt": "How many times is count increased in this algorithm?  count ← 0 | for i from 1 to 4 | for j from 1 to i | count ← count + 1 | end for | end for",
-  "options": [
-   "16",
-   "10",
-   "9",
-   "4"
-  ],
-  "answer_index": 1,
-  "explanation": "The inner loop runs i times for each i, giving 1 + 2 + 3 + 4 = 10. The tempting answer 16 comes from assuming the inner loop always runs 4 times, but its upper limit depends on i."
- },
- {
-  "slug": "vce-spec12-algorithms-and-pseudocode",
-  "id": "vce-spec12-d56",
-  "type": "mcq",
-  "prompt": "Which property of an algorithm guarantees that it cannot run for ever and must eventually stop?",
-  "options": [
-   "Definiteness",
-   "Generality",
-   "Finiteness",
-   "Effectiveness"
-  ],
-  "answer_index": 2,
-  "explanation": "Finiteness (termination) means the algorithm produces its output after a finite number of steps. The tempting choice effectiveness means each step is simple enough to be carried out exactly, which does not by itself prevent an endless loop."
- },
- {
-  "slug": "vce-spec12-algorithms-and-pseudocode",
-  "id": "vce-spec12-d57",
-  "type": "mcq",
-  "prompt": "What is printed by this algorithm?  a ← 5 | b ← 9 | a ← a + b | b ← a − b | a ← a − b | print a, b",
-  "options": [
-   "9 14",
-   "5 9",
-   "14 5",
-   "9 5"
-  ],
-  "answer_index": 3,
-  "explanation": "The three assignments swap the values: a becomes 14, then b becomes 14 − 9 = 5, then a becomes 14 − 5 = 9, so the output is 9 5. The tempting answer 5 9 assumes the original order is printed, but the variable names stay in place while their values are exchanged."
- },
- {
-  "slug": "vce-spec12-algorithms-and-pseudocode",
-  "id": "vce-spec12-d58",
-  "type": "written",
-  "prompt": "Write pseudocode for an algorithm that takes a positive integer n and prints the largest power of 2 that is less than or equal to n. For example, for n = 20 the algorithm should print 16. (3 marks)",
-  "model_answer": "p ← 1 | while 2p ≤ n | p ← 2p | end while | print p. [1] The variable p starts at 2⁰ = 1 and is doubled as long as it stays at most n. [1] When the loop stops, p is a power of 2 with p ≤ n and 2p > n, so p is the largest such power; for n = 20 the loop runs for p = 2, 4, 8, 16 and prints 16. [1]",
-  "explanation": "Marks for correct initialisation and loop condition, for doubling inside the loop, and for printing p and explaining why the loop invariant guarantees the largest power."
- },
- {
-  "slug": "vce-spec12-algorithms-and-pseudocode",
-  "id": "vce-spec12-d59",
-  "type": "written",
-  "prompt": "An algorithm is:  n ← 12 | d ← 1 | best ← 1 | while d × d ≤ n | if n mod d = 0 then best ← d | d ← d + 1 | end while | print best. Trace the algorithm for n = 12 and state its output, and describe what the algorithm prints for a general positive integer n. (3 marks)",
-  "model_answer": "For d = 1, 2, 3 the condition n mod d = 0 holds, so best becomes 1, 2, 3; the loop stops when d = 4 because 16 > 12, and the output is 3. [1] The algorithm prints the largest divisor of n that is less than or equal to √n. [1] For n = 12 this is 3, the smaller member of the factor pair 3 × 4 = 12. [1]",
-  "explanation": "Marks for the correct output with the loop stopping at d = 4, for the description as the largest divisor not exceeding √n, and for linking it to the closest factor pair."
- },
- {
-  "slug": "vce-spec12-sequences-and-series",
-  "id": "vce-spec12-d60",
-  "type": "mcq",
-  "prompt": "An arithmetic sequence has first term 12 and common difference −5. Which term is the first negative term?",
-  "options": [
-   "The 4th term",
-   "The 3rd term",
-   "The 5th term",
-   "The 8th term"
-  ],
-  "answer_index": 0,
-  "explanation": "The terms are 12, 7, 2, −3, …, so uₙ = 12 − 5(n − 1) is first negative when 12 − 5(n − 1) < 0, that is n > 3.4, so n = 4. The tempting choice of the 3rd term comes from reading the sequence as 12, 7, 2 and mistaking 2 for being below zero."
- },
- {
   "slug": "vce-spec12-sequences-and-series",
   "id": "vce-spec12-d61",
   "type": "mcq",
@@ -741,34 +229,6 @@
  },
  {
   "slug": "vce-spec12-sequences-and-series",
-  "id": "vce-spec12-d62",
-  "type": "mcq",
-  "prompt": "A geometric series has first term 8 and common ratio −1/2. What is its sum to infinity?",
-  "options": [
-   "8/3",
-   "16",
-   "16/3",
-   "12"
-  ],
-  "answer_index": 2,
-  "explanation": "Since |−1/2| < 1, the sum to infinity is a/(1 − r) = 8/(1 + 1/2) = 8/(3/2) = 16/3. The tempting answer 16 uses 8/(1 − 1/2) and ignores the negative sign of the ratio."
- },
- {
-  "slug": "vce-spec12-sequences-and-series",
-  "id": "vce-spec12-d63",
-  "type": "mcq",
-  "prompt": "For the geometric series 5 + 5(1 − x) + 5(1 − x)² + … to have a sum to infinity, the condition on x is",
-  "options": [
-   "0 < x < 1",
-   "−1 < x < 1",
-   "x < 2",
-   "0 < x < 2"
-  ],
-  "answer_index": 3,
-  "explanation": "The common ratio is 1 − x, and a sum to infinity exists exactly when |1 − x| < 1, which rearranges to 0 < x < 2. The tempting choice −1 < x < 1 is the condition on the ratio itself, not on x."
- },
- {
-  "slug": "vce-spec12-sequences-and-series",
   "id": "vce-spec12-d64",
   "type": "mcq",
   "prompt": "A sequence is defined by u₁ = 2 and uₙ₊₁ = (uₙ + 6)/2. If the terms of the sequence approach a limit L, what is L?",
@@ -780,78 +240,6 @@
   ],
   "answer_index": 0,
   "explanation": "At a limit, L = (L + 6)/2, so 2L = L + 6 and L = 6; the terms 2, 4, 5, 5.5, … do approach 6. The tempting answer 4 comes from misreading the recurrence as uₙ₊₁ = (uₙ + 4)/2, which would give L = 4."
- },
- {
-  "slug": "vce-spec12-sequences-and-series",
-  "id": "vce-spec12-d65",
-  "type": "mcq",
-  "prompt": "An arithmetic sequence has u₃ = 11 and u₇ = 27. What is the sum of its first 10 terms?",
-  "options": [
-   "195",
-   "210",
-   "230",
-   "420"
-  ],
-  "answer_index": 1,
-  "explanation": "The common difference is (27 − 11)/(7 − 3) = 4, so u₁ = 11 − 2 × 4 = 3 and u₁₀ = 3 + 9 × 4 = 39. The sum is 10 × (3 + 39)/2 = 210. The tempting answer 420 is twice the correct sum, from forgetting to divide by 2 in the arithmetic series formula."
- },
- {
-  "slug": "vce-spec12-sequences-and-series",
-  "id": "vce-spec12-d66",
-  "type": "written",
-  "prompt": "Find the least value of n for which the sum of the first n terms of the arithmetic sequence 4, 9, 14, … exceeds 500. (3 marks)",
-  "model_answer": "Here a = 4 and d = 5, so Sₙ = n/2 (2 × 4 + (n − 1) × 5) = n(5n + 3)/2. [1] We need n(5n + 3)/2 > 500, that is 5n² + 3n − 1000 > 0. [1] Solving 5n² + 3n − 1000 = 0 gives n ≈ 13.85 (the negative root is rejected), so the least integer is n = 14; check: S₁₃ = 13 × 68/2 = 442 and S₁₄ = 14 × 73/2 = 511. [1]",
-  "explanation": "Marks for the correct sum formula, for forming and solving the quadratic inequality, and for identifying n = 14 with a check."
- },
- {
-  "slug": "vce-spec12-sequences-and-series",
-  "id": "vce-spec12-d67",
-  "type": "written",
-  "prompt": "A geometric sequence has second term 6 and fifth term 48. Find the first term and the common ratio, and find the least n for which the sum of the first n terms exceeds 700. (3 marks)",
-  "model_answer": "Dividing, u₅/u₂ = r³ = 48/6 = 8, so r = 2 and u₁ = 6/2 = 3. [1] Then Sₙ = 3(2ⁿ − 1)/1 = 3(2ⁿ − 1). [1] We need 3(2ⁿ − 1) > 700, so 2ⁿ > 234.3…; since 2⁷ = 128 and 2⁸ = 256, the least n is 8, and S₈ = 3 × 255 = 765. [1]",
-  "explanation": "Marks for finding r = 2 and u₁ = 3, for the correct sum formula, and for solving the inequality to get n = 8."
- },
- {
-  "slug": "vce-spec12-counting-principles-and-permutations",
-  "id": "vce-spec12-d68",
-  "type": "mcq",
-  "prompt": "How many different 5-letter arrangements can be made using letters of the word ORANGE, with each letter used at most once?",
-  "options": [
-   "360",
-   "120",
-   "720",
-   "1440"
-  ],
-  "answer_index": 2,
-  "explanation": "All six letters are different, and we arrange 5 of them in order, giving ⁶P₅ = 6 × 5 × 4 × 3 × 2 = 720. The tempting answer 120 is 5!, which fixes which five letters are used instead of choosing them first."
- },
- {
-  "slug": "vce-spec12-counting-principles-and-permutations",
-  "id": "vce-spec12-d69",
-  "type": "mcq",
-  "prompt": "In how many ways can a president, a secretary and a treasurer be chosen from the 8 members of a club, with no member holding more than one position?",
-  "options": [
-   "672",
-   "56",
-   "512",
-   "336"
-  ],
-  "answer_index": 3,
-  "explanation": "The three positions are different, so the choices are ordered: ⁸P₃ = 8 × 7 × 6 = 336. The tempting answer 56 is ⁸C₃, which would count only the set of three people and ignore which one holds which position."
- },
- {
-  "slug": "vce-spec12-counting-principles-and-permutations",
-  "id": "vce-spec12-d70",
-  "type": "mcq",
-  "prompt": "How many 4-digit numbers greater than 4000 can be formed from the digits 2, 3, 4, 5, 6 if each digit may be used at most once?",
-  "options": [
-   "72",
-   "96",
-   "120",
-   "48"
-  ],
-  "answer_index": 0,
-  "explanation": "The first digit must be 4, 5 or 6 (3 choices), and the remaining three places are filled from the other four digits in 4 × 3 × 2 = 24 ways, giving 3 × 24 = 72. The tempting answer 120 is ⁵P₄, which includes numbers starting with 2 or 3 that are below 4000."
  },
  {
   "slug": "vce-spec12-counting-principles-and-permutations",
@@ -869,41 +257,11 @@
  },
  {
   "slug": "vce-spec12-counting-principles-and-permutations",
-  "id": "vce-spec12-d72",
-  "type": "mcq",
-  "prompt": "Six different potted plants are arranged in a circle. How many arrangements are possible if arrangements that differ only by a rotation are counted as the same?",
-  "options": [
-   "24",
-   "720",
-   "120",
-   "60"
-  ],
-  "answer_index": 2,
-  "explanation": "Fix one plant to remove rotational duplicates and arrange the other five, giving (6 − 1)! = 120. The tempting answer 720 is 6!, which counts each circular arrangement six times, once for each possible starting position."
- },
- {
-  "slug": "vce-spec12-counting-principles-and-permutations",
-  "id": "vce-spec12-d73",
-  "type": "written",
-  "prompt": "How many distinct arrangements of the letters of the word BALLOON are there in which the two Ls are not next to each other? (4 marks)",
-  "model_answer": "There are 7 letters with two Ls and two Os, so the total number of arrangements is 7!/(2! × 2!) = 1260. [1] If the two Ls are treated as one block, there are 6 objects including two Os, giving 6!/2! = 360 arrangements with the Ls together. [1] Therefore the number with the Ls apart is 1260 − 360 = 900. [1] Each arrangement is counted correctly because the block method uniquely identifies the arrangements where the two Ls are adjacent. [1]",
-  "explanation": "Marks for the total with repeated letters divided out, for the block count of 360, for subtracting to get 900, and for justifying the complement method."
- },
- {
-  "slug": "vce-spec12-counting-principles-and-permutations",
   "id": "vce-spec12-d74",
   "type": "written",
   "prompt": "How many 4-digit even numbers with all digits different can be formed using the digits 1, 2, 3, 4, 5, 6, 7? (2 marks)",
   "model_answer": "The last digit must be one of 2, 4 or 6, giving 3 choices. [1] The first three digits are then any ordered selection of three of the remaining six digits, giving ⁶P₃ = 120 ways, so the total is 3 × 120 = 360. [1]",
   "explanation": "One mark for choosing an even units digit, and one for arranging three of the remaining six digits and multiplying."
- },
- {
-  "slug": "vce-spec12-counting-principles-and-permutations",
-  "id": "vce-spec12-d75",
-  "type": "written",
-  "prompt": "In how many ways can 4 boys and 4 girls be seated in a row so that no two boys sit next to each other? (3 marks)",
-  "model_answer": "First seat the 4 girls in a row, which can be done in 4! = 24 ways. [1] This creates 5 gaps (before, between and after the girls) in which to place the boys. [1] The 4 boys must occupy 4 of these 5 gaps, one boy per gap, which can be done in ⁵P₄ = 5 × 4 × 3 × 2 = 120 ways. The total is therefore 24 × 120 = 2880. [1]",
-  "explanation": "Marks for seating the girls, for identifying the five gaps, and for placing the boys in the gaps and multiplying to get 2880."
  },
  {
   "slug": "vce-spec12-combinations-and-the-binomial-theorem",
@@ -921,34 +279,6 @@
  },
  {
   "slug": "vce-spec12-combinations-and-the-binomial-theorem",
-  "id": "vce-spec12-d77",
-  "type": "mcq",
-  "prompt": "A student must answer 6 of the 10 questions on an examination paper. In how many ways can the 6 questions be chosen?",
-  "options": [
-   "210",
-   "151200",
-   "5040",
-   "120"
-  ],
-  "answer_index": 0,
-  "explanation": "Only the set of questions matters, so the number of choices is ¹⁰C₆ = ¹⁰C₄ = 210. The tempting answer 151200 is ¹⁰P₆, which also counts the order in which the questions are chosen, but the order does not matter."
- },
- {
-  "slug": "vce-spec12-combinations-and-the-binomial-theorem",
-  "id": "vce-spec12-d78",
-  "type": "mcq",
-  "prompt": "What is the coefficient of x⁴ in the expansion of (2x + 3)⁵?",
-  "options": [
-   "48",
-   "240",
-   "120",
-   "960"
-  ],
-  "answer_index": 1,
-  "explanation": "The x⁴ term is ⁵C₄ (2x)⁴ (3) = 5 × 16 × 3 x⁴ = 240x⁴, so the coefficient is 240. The tempting answer 48 comes from 16 × 3, which forgets the binomial coefficient ⁵C₄ = 5."
- },
- {
-  "slug": "vce-spec12-combinations-and-the-binomial-theorem",
   "id": "vce-spec12-d79",
   "type": "mcq",
   "prompt": "What is the middle term in the expansion of (x + 2)⁶?",
@@ -960,78 +290,6 @@
   ],
   "answer_index": 2,
   "explanation": "There are seven terms, so the middle one is the fourth term: ⁶C₃ x³ 2³ = 20 × 8 x³ = 160x³. The tempting answer 20x³ forgets the factor 2³ = 8 from the constant term."
- },
- {
-  "slug": "vce-spec12-combinations-and-the-binomial-theorem",
-  "id": "vce-spec12-d80",
-  "type": "mcq",
-  "prompt": "How many 5-person teams can be chosen from 8 people if two particular people refuse to be on the team together?",
-  "options": [
-   "40",
-   "20",
-   "16",
-   "36"
-  ],
-  "answer_index": 3,
-  "explanation": "Without restriction there are ⁸C₅ = 56 teams. Teams containing both particular people need 3 more members from the other 6, giving ⁶C₃ = 20, so the number allowed is 56 − 20 = 36. The tempting answer 20 is the number of teams that are forbidden, not the number allowed."
- },
- {
-  "slug": "vce-spec12-combinations-and-the-binomial-theorem",
-  "id": "vce-spec12-d81",
-  "type": "mcq",
-  "prompt": "If ⁿC₃ = ⁿC₅, where n is a positive integer, then n equals",
-  "options": [
-   "8",
-   "7",
-   "9",
-   "6"
-  ],
-  "answer_index": 0,
-  "explanation": "Equality of binomial coefficients with the same top and different bottoms occurs when the bottoms sum to the top, so 3 + 5 = 8, and indeed ⁸C₃ = 56 = ⁸C₅. The tempting answer 7 comes from adding an extra 1, as if the r values summed to n + 1; that would hold for Pascal-type identities, not here."
- },
- {
-  "slug": "vce-spec12-combinations-and-the-binomial-theorem",
-  "id": "vce-spec12-d82",
-  "type": "written",
-  "prompt": "Find the coefficient of x² in the expansion of (3 − 2x)⁵. (2 marks)",
-  "model_answer": "The general term is ⁵Cᵣ 3^(5 − r) (−2x)ᵣ. [1] For the x² term take r = 2: ⁵C₂ × 3³ × (−2)² = 10 × 27 × 4 = 1080, so the coefficient is 1080. [1]",
-  "explanation": "One mark for the general term with the correct powers of 3 and −2x, and one for substituting r = 2 and evaluating 10 × 27 × 4."
- },
- {
-  "slug": "vce-spec12-combinations-and-the-binomial-theorem",
-  "id": "vce-spec12-d83",
-  "type": "written",
-  "prompt": "Find the term independent of x in the expansion of (2x − 1/x²)⁶. (3 marks)",
-  "model_answer": "The general term is ⁶Cᵣ (2x)^(6 − r) (−1/x²)ᵣ = ⁶Cᵣ 2^(6 − r) (−1)ᵣ x^(6 − 3r). [1] This is independent of x when 6 − 3r = 0, so r = 2. [1] The term is then ⁶C₂ × 2⁴ × (−1)² = 15 × 16 = 240. [1]",
-  "explanation": "Marks for the general term with exponent 6 − 3r, for solving 6 − 3r = 0 to get r = 2, and for evaluating the coefficient 240."
- },
- {
-  "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
-  "id": "vce-spec12-d84",
-  "type": "mcq",
-  "prompt": "A bag contains 9 red, 7 blue and 5 green marbles. What is the least number of marbles that must be drawn without looking to guarantee that at least three marbles of the same colour are drawn?",
-  "options": [
-   "6",
-   "7",
-   "3",
-   "9"
-  ],
-  "answer_index": 1,
-  "explanation": "The worst case without three of a colour is two of each colour, which is 6 marbles; the next marble must make a set of three, so 7 marbles are needed. The tempting answer 6 is exactly the largest draw that can still avoid three of a kind."
- },
- {
-  "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
-  "id": "vce-spec12-d85",
-  "type": "mcq",
-  "prompt": "In any group of 25 people, what is the least number of people who must share the same star sign, given that there are 12 star signs?",
-  "options": [
-   "4",
-   "2",
-   "3",
-   "1"
-  ],
-  "answer_index": 2,
-  "explanation": "Dividing 25 by 12 gives 2 with remainder 1, so by the pigeonhole principle some star sign is shared by at least 3 people. The tempting answer 2 is the average number rounding down, but the principle requires rounding up when there is a remainder."
  },
  {
   "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
@@ -1049,75 +307,11 @@
  },
  {
   "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
-  "id": "vce-spec12-d87",
-  "type": "mcq",
-  "prompt": "In a class of 35 students, 20 play cricket, 18 play tennis and 9 play both. How many students play neither sport?",
-  "options": [
-   "6",
-   "9",
-   "15",
-   "3"
-  ],
-  "answer_index": 0,
-  "explanation": "The number who play at least one sport is 20 + 18 − 9 = 29, so 35 − 29 = 6 play neither. The tempting answer 9 forgets to subtract the students who play both and would give 35 − 38, which is negative, a sign that the overlap must be added back."
- },
- {
-  "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
-  "id": "vce-spec12-d88",
-  "type": "mcq",
-  "prompt": "Three sets satisfy |A| = 15, |B| = 12, |C| = 10, |A ∩ B| = 5, |A ∩ C| = 4, |B ∩ C| = 3 and |A ∩ B ∩ C| = 2. What is |A ∪ B ∪ C|?",
-  "options": [
-   "25",
-   "27",
-   "29",
-   "37"
-  ],
-  "answer_index": 1,
-  "explanation": "Inclusion–exclusion gives |A ∪ B ∪ C| = 15 + 12 + 10 − 5 − 4 − 3 + 2 = 27. The tempting answer 25 adds the pairwise intersections but forgets to add back the triple intersection, which was subtracted three times but should be removed only twice."
- },
- {
-  "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
-  "id": "vce-spec12-d89",
-  "type": "mcq",
-  "prompt": "A committee has 5 members from Year 11 and 6 members from Year 12. What is the least number of members that must be selected to guarantee that at least two selected members are from Year 11?",
-  "options": [
-   "2",
-   "7",
-   "8",
-   "11"
-  ],
-  "answer_index": 2,
-  "explanation": "It is possible to select all 6 Year 12 members first, so 7 selections still might include only one Year 11 member; the 8th selection must be the second Year 11 member. The tempting answer 7 forgets that one Year 11 member can hide among six Year 12 members."
- },
- {
-  "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
   "id": "vce-spec12-d90",
   "type": "written",
   "prompt": "How many integers from 1 to 300 are divisible by 4 or by 6? (3 marks)",
   "model_answer": "There are ⌊300/4⌋ = 75 multiples of 4 and ⌊300/6⌋ = 50 multiples of 6. [1] Multiples of both are multiples of lcm(4, 6) = 12, and there are ⌊300/12⌋ = 25 of them. [1] By inclusion–exclusion the number is 75 + 50 − 25 = 100. [1]",
   "explanation": "Marks for counting each set, for identifying the intersection as multiples of 12, and for applying inclusion–exclusion to get 100."
- },
- {
-  "slug": "vce-spec12-pigeonhole-and-inclusion-exclusion",
-  "id": "vce-spec12-d91",
-  "type": "written",
-  "prompt": "Prove that if any 5 numbers are chosen from the set {1, 2, 3, 4, 5, 6, 7, 8}, then two of the chosen numbers must add to 9. (2 marks)",
-  "model_answer": "Group the set into the four pairs {1, 8}, {2, 7}, {3, 6} and {4, 5}, each of which sums to 9. [1] By the pigeonhole principle, choosing 5 numbers from only 4 pairs forces at least two chosen numbers to come from the same pair, and that pair adds to 9. [1]",
-  "explanation": "One mark for identifying the four pairs that sum to 9, and one for applying the pigeonhole principle to conclude that two chosen numbers share a pair."
- },
- {
-  "slug": "vce-spec12-matrix-arithmetic-and-inverses",
-  "id": "vce-spec12-d92",
-  "type": "mcq",
-  "prompt": "If A = [2 1; −1 3] and B = [0 4; 2 −1], then A − B equals",
-  "options": [
-   "[−2 3; 3 −4]",
-   "[2 5; 1 2]",
-   "[2 −3; 1 4]",
-   "[2 −3; −3 4]"
-  ],
-  "answer_index": 3,
-  "explanation": "Subtract corresponding entries: 2 − 0 = 2, 1 − 4 = −3, −1 − 2 = −3 and 3 − (−1) = 4, giving [2 −3; −3 4]. The tempting option [2 5; 1 2] comes from adding B instead of subtracting it."
  },
  {
   "slug": "vce-spec12-matrix-arithmetic-and-inverses",
@@ -1135,111 +329,11 @@
  },
  {
   "slug": "vce-spec12-matrix-arithmetic-and-inverses",
-  "id": "vce-spec12-d94",
-  "type": "mcq",
-  "prompt": "What is the determinant of the matrix [5 −2; 3 4]?",
-  "options": [
-   "14",
-   "26",
-   "20",
-   "−26"
-  ],
-  "answer_index": 1,
-  "explanation": "The determinant is 5 × 4 − (−2) × 3 = 20 + 6 = 26. The tempting answer 14 comes from computing 20 − 6, which misses the negative sign on the entry −2."
- },
- {
-  "slug": "vce-spec12-matrix-arithmetic-and-inverses",
-  "id": "vce-spec12-d95",
-  "type": "mcq",
-  "prompt": "The matrix M = [2 k; 3 6] is singular. The value of k is",
-  "options": [
-   "9",
-   "−4",
-   "4",
-   "12"
-  ],
-  "answer_index": 2,
-  "explanation": "A matrix is singular when its determinant is zero: 2 × 6 − 3k = 0 gives k = 4. The tempting answer −4 gives determinant 12 + 12 = 24, which is not zero."
- },
- {
-  "slug": "vce-spec12-matrix-arithmetic-and-inverses",
-  "id": "vce-spec12-d96",
-  "type": "mcq",
-  "prompt": "If A is a 2 × 2 matrix with determinant −3, then det(A²) equals",
-  "options": [
-   "−6",
-   "−9",
-   "6",
-   "9"
-  ],
-  "answer_index": 3,
-  "explanation": "For square matrices det(A²) = (det A)² = (−3)² = 9, which is positive. The tempting answer −9 wrongly assumes the determinant is doubled or keeps the negative sign; squaring a negative number gives a positive result."
- },
- {
-  "slug": "vce-spec12-matrix-arithmetic-and-inverses",
   "id": "vce-spec12-d97",
   "type": "written",
   "prompt": "Find the inverse of the matrix B = [2 5; 1 3]. (2 marks)",
   "model_answer": "The determinant is 2 × 3 − 5 × 1 = 1. [1] Hence B⁻¹ = (1/1)[3 −5; −1 2] = [3 −5; −1 2]. [1]",
   "explanation": "One mark for the determinant, and one for swapping the diagonal entries, changing the signs of the other entries and dividing by the determinant."
- },
- {
-  "slug": "vce-spec12-matrix-arithmetic-and-inverses",
-  "id": "vce-spec12-d98",
-  "type": "written",
-  "prompt": "Use an inverse matrix to solve the simultaneous equations 4x + 3y = 10 and 2x + 5y = 12. (3 marks)",
-  "model_answer": "Write [4 3; 2 5][x; y] = [10; 12]. The determinant is 20 − 6 = 14, so the inverse is (1/14)[5 −3; −2 4]. [1] Then [x; y] = (1/14)[5 −3; −2 4][10; 12] = (1/14)[50 − 36; −20 + 48] = (1/14)[14; 28]. [1] Hence x = 1 and y = 2, which check in both equations. [1]",
-  "explanation": "Marks for setting up the matrix equation and finding the inverse, for multiplying to get [14; 28], and for the solution x = 1, y = 2."
- },
- {
-  "slug": "vce-spec12-matrix-arithmetic-and-inverses",
-  "id": "vce-spec12-d99",
-  "type": "written",
-  "prompt": "Let A = [2 3; 1 2]. Show that A² − 4A + I = 0, where I is the 2 × 2 identity matrix, and hence find A⁻¹. (4 marks)",
-  "model_answer": "A² = [2 3; 1 2][2 3; 1 2] = [7 12; 4 7]. [1] Then A² − 4A + I = [7 12; 4 7] − [8 12; 4 8] + [1 0; 0 1] = [0 0; 0 0], so A² − 4A + I = 0. [1] Rearranging gives A(4I − A) = I. [1] Hence A⁻¹ = 4I − A = [4 0; 0 4] − [2 3; 1 2] = [2 −3; −1 2]. [1]",
-  "explanation": "Marks for computing A², for verifying the identity, for rearranging to A(4I − A) = I, and for writing down A⁻¹."
- },
- {
-  "slug": "vce-spec12-linear-transformations-of-the-plane",
-  "id": "vce-spec12-d100",
-  "type": "mcq",
-  "prompt": "The matrix of a rotation of 90° clockwise about the origin is",
-  "options": [
-   "[0 1; −1 0]",
-   "[0 −1; 1 0]",
-   "[1 0; 0 −1]",
-   "[−1 0; 0 1]"
-  ],
-  "answer_index": 0,
-  "explanation": "A 90° clockwise rotation maps (1, 0) to (0, −1) and (0, 1) to (1, 0), so the columns give the matrix [0 1; −1 0]. The tempting option [0 −1; 1 0] is the 90° anticlockwise rotation, where (1, 0) is sent to (0, 1)."
- },
- {
-  "slug": "vce-spec12-linear-transformations-of-the-plane",
-  "id": "vce-spec12-d101",
-  "type": "mcq",
-  "prompt": "The point (5, −2) is reflected in the y-axis. Its image is",
-  "options": [
-   "(5, 2)",
-   "(−5, −2)",
-   "(−5, 2)",
-   "(2, 5)"
-  ],
-  "answer_index": 1,
-  "explanation": "Reflection in the y-axis keeps the y-coordinate and changes the sign of the x-coordinate, so (5, −2) maps to (−5, −2). The tempting choice (5, 2) changes the sign of y instead, which is reflection in the x-axis."
- },
- {
-  "slug": "vce-spec12-linear-transformations-of-the-plane",
-  "id": "vce-spec12-d102",
-  "type": "mcq",
-  "prompt": "The transformation with matrix [1 0; 0 −1] is",
-  "options": [
-   "Rotation of 180° about the origin",
-   "Reflection in the y-axis",
-   "Reflection in the x-axis",
-   "Reflection in the line y = x"
-  ],
-  "answer_index": 2,
-  "explanation": "The matrix keeps x and sends y to −y, which is reflection in the x-axis: (x, y) maps to (x, −y). The tempting option of rotation by 180° would be [−1 0; 0 −1], which changes the sign of both coordinates."
  },
  {
   "slug": "vce-spec12-linear-transformations-of-the-plane",
@@ -1257,20 +351,6 @@
  },
  {
   "slug": "vce-spec12-linear-transformations-of-the-plane",
-  "id": "vce-spec12-d104",
-  "type": "mcq",
-  "prompt": "Which of the following matrices has no inverse?",
-  "options": [
-   "[2 4; 3 6]",
-   "[2 3; 4 5]",
-   "[1 2; 3 5]",
-   "[3 1; 2 1]"
-  ],
-  "answer_index": 0,
-  "explanation": "A matrix has no inverse when its determinant is zero. For [2 4; 3 6] the determinant is 12 − 12 = 0, and the second row is 1.5 times the first, so the columns are dependent. The other three matrices all have non-zero determinants (−2, −1 and 1 respectively)."
- },
- {
-  "slug": "vce-spec12-linear-transformations-of-the-plane",
   "id": "vce-spec12-d105",
   "type": "mcq",
   "prompt": "The line y = 2x + 1 is dilated by a factor of 3 from the x-axis. The equation of the image is",
@@ -1282,36 +362,6 @@
   ],
   "answer_index": 1,
   "explanation": "A dilation by a factor of 3 from the x-axis maps (x, y) to (x, 3y), so replace y by y/3 in the original equation: y/3 = 2x + 1 gives y = 6x + 3. The tempting answer y = 2x + 3 adds 3 to the whole line instead of scaling the y-coordinates, which would be a translation rather than a dilation."
- },
- {
-  "slug": "vce-spec12-linear-transformations-of-the-plane",
-  "id": "vce-spec12-d106",
-  "type": "written",
-  "prompt": "Find the matrix of the transformation that first reflects points in the line y = x and then rotates them 90° anticlockwise about the origin. Describe the resulting single transformation. (3 marks)",
-  "model_answer": "Reflection in y = x has matrix F = [0 1; 1 0], and rotation 90° anticlockwise has matrix R = [0 −1; 1 0]. [1] The composite applies F first and then R, so its matrix is RF = [0 −1; 1 0][0 1; 1 0] = [−1 0; 0 1]. [1] This matrix sends (x, y) to (−x, y), so the composite is a reflection in the y-axis. [1]",
-  "explanation": "Marks for the two individual matrices, for multiplying in the correct order RF, and for interpreting [−1 0; 0 1] as reflection in the y-axis."
- },
- {
-  "slug": "vce-spec12-linear-transformations-of-the-plane",
-  "id": "vce-spec12-d107",
-  "type": "written",
-  "prompt": "A plane region of area 10 square units is transformed by the matrix M = [3 1; −2 4], and the point (1, −2) lies on its boundary. Find the area of the image region and the image of the point (1, −2). (3 marks)",
-  "model_answer": "The determinant is 3 × 4 − 1 × (−2) = 14, so the area is multiplied by 14 and the image has area 140 square units. [1] The image of the point is M[1; −2] = [3 × 1 + 1 × (−2); −2 × 1 + 4 × (−2)] = [1; −10]. [1] Since the determinant is positive, orientation is preserved, so the area is 140 square units with no sign change needed. [1]",
-  "explanation": "Marks for the determinant and area scale factor, for correctly multiplying the position vector, and for interpreting the determinant as the area scale factor."
- },
- {
-  "slug": "vce-spec12-vector-geometry-and-proof",
-  "id": "vce-spec12-d108",
-  "type": "mcq",
-  "prompt": "The point P divides the segment AB in the ratio AP : PB = 3 : 1, where A(2, −1) and B(6, 3). The coordinates of P are",
-  "options": [
-   "(5, 0)",
-   "(4, 1)",
-   "(5, 2)",
-   "(3, 0)"
-  ],
-  "answer_index": 2,
-  "explanation": "P = A + (3/4)(B − A) = (2, −1) + (3/4)(4, 4) = (2 + 3, −1 + 3) = (5, 2). The tempting answer (4, 1) is the midpoint of AB, which would correspond to AP : PB = 1 : 1 rather than 3 : 1."
  },
  {
   "slug": "vce-spec12-vector-geometry-and-proof",
@@ -1329,20 +379,6 @@
  },
  {
   "slug": "vce-spec12-vector-geometry-and-proof",
-  "id": "vce-spec12-d110",
-  "type": "mcq",
-  "prompt": "In triangle OAB, let OA = a and OB = b. The point Q lies on AB such that AQ : QB = 2 : 1. The position vector of Q is",
-  "options": [
-   "(1/3)a + (2/3)b",
-   "(2/3)a + (1/3)b",
-   "(1/2)a + (1/2)b",
-   "2a + b"
-  ],
-  "answer_index": 0,
-  "explanation": "OQ = OA + (2/3)AB = a + (2/3)(b − a) = (1/3)a + (2/3)b. The tempting option (2/3)a + (1/3)b corresponds to AQ : QB = 1 : 2, since Q would then be closer to A."
- },
- {
-  "slug": "vce-spec12-vector-geometry-and-proof",
   "id": "vce-spec12-d111",
   "type": "mcq",
   "prompt": "Which condition, on its own, guarantees that a quadrilateral ABCD is a rectangle?",
@@ -1354,92 +390,6 @@
   ],
   "answer_index": 1,
   "explanation": "Diagonals that bisect each other make ABCD a parallelogram, and a parallelogram with equal diagonals is a rectangle. The tempting option of perpendicular diagonals that bisect each other gives a rhombus, which need not have right angles."
- },
- {
-  "slug": "vce-spec12-vector-geometry-and-proof",
-  "id": "vce-spec12-d112",
-  "type": "mcq",
-  "prompt": "The points A(−2, 1), B(1, 3) and C(7, 7) are",
-  "options": [
-   "not collinear, forming an acute triangle",
-   "collinear, with A between B and C",
-   "collinear, with B between A and C",
-   "not collinear, forming a right angle at B"
-  ],
-  "answer_index": 2,
-  "explanation": "AB = (3, 2) and BC = (6, 4) = 2AB, so the vectors are parallel and share the point B; hence the points are collinear with B between A and C. The tempting option placing A in the middle would require AB and AC to point in opposite directions, but they point the same way."
- },
- {
-  "slug": "vce-spec12-vector-geometry-and-proof",
-  "id": "vce-spec12-d113",
-  "type": "mcq",
-  "prompt": "In triangle OAB, OA = a and OB = b. M is the midpoint of AB, and G is the point on OM such that OG : GM = 2 : 1. The position vector of G is",
-  "options": [
-   "(1/3)a + (2/3)b",
-   "(2/3)(a + b)",
-   "(1/2)(a + b)",
-   "(1/3)(a + b)"
-  ],
-  "answer_index": 3,
-  "explanation": "OM = (a + b)/2, and OG = (2/3)OM = (2/3)(a + b)/2 = (1/3)(a + b), so G is the centroid of the triangle. The tempting option (1/2)(a + b) is the vector OM itself, which is the midpoint of AB, not the point two-thirds of the way along the median."
- },
- {
-  "slug": "vce-spec12-vector-geometry-and-proof",
-  "id": "vce-spec12-d114",
-  "type": "written",
-  "prompt": "The points A(−1, 3), B(2, 5), C(6, 3) and D(3, 1) are the vertices of a quadrilateral ABCD. Show that ABCD is a parallelogram and determine whether it is a rhombus. (3 marks)",
-  "model_answer": "AB = (3, 2) and DC = C − D = (3, 2). [1] Since AB = DC, the sides AB and DC are equal in length and parallel, so ABCD is a parallelogram. [1] The adjacent side BC = (4, −2) has length √20, while |AB| = √13; since adjacent sides are not equal, ABCD is not a rhombus. [1]",
-  "explanation": "Marks for showing one pair of opposite sides are equal and parallel as vectors, for concluding it is a parallelogram, and for comparing adjacent side lengths to rule out a rhombus."
- },
- {
-  "slug": "vce-spec12-vector-geometry-and-proof",
-  "id": "vce-spec12-d115",
-  "type": "written",
-  "prompt": "The points A(0, 0), B(2, −1), C(3, 1) and D(1, 2) form the quadrilateral ABCD. Show that ABCD is a parallelogram, show that its diagonals are perpendicular, and hence name the quadrilateral. (4 marks)",
-  "model_answer": "AB = (2, −1) and DC = C − D = (2, −1), so AB = DC and ABCD is a parallelogram. [1] The diagonals are AC = (3, 1) and BD = D − B = (−1, 3). [1] Their scalar product is 3 × (−1) + 1 × 3 = 0, so the diagonals are perpendicular. [1] A parallelogram with perpendicular diagonals is a rhombus (also AB and BC both have length √5). [1]",
-  "explanation": "Marks for the parallelogram argument, for writing both diagonal vectors, for the zero scalar product, and for concluding the quadrilateral is a rhombus."
- },
- {
-  "slug": "vce-spec12-scalar-product-and-projections",
-  "id": "vce-spec12-d116",
-  "type": "mcq",
-  "prompt": "What is the value of (i + 2j) · (3i − 4j)?",
-  "options": [
-   "−5",
-   "5",
-   "11",
-   "−11"
-  ],
-  "answer_index": 0,
-  "explanation": "The scalar product is 1 × 3 + 2 × (−4) = 3 − 8 = −5. The tempting answer 11 comes from adding the products of the coefficients with a sign error, treating 2 × (−4) as +8."
- },
- {
-  "slug": "vce-spec12-scalar-product-and-projections",
-  "id": "vce-spec12-d117",
-  "type": "mcq",
-  "prompt": "The vectors a = 2i + pj and b = 3i − 4j are perpendicular. The value of p is",
-  "options": [
-   "−3/2",
-   "3/2",
-   "2",
-   "8/3"
-  ],
-  "answer_index": 1,
-  "explanation": "Perpendicular vectors have zero scalar product: 2 × 3 + p × (−4) = 6 − 4p = 0, so p = 3/2. The tempting answer −3/2 gives 6 + 6 = 12, which is not zero."
- },
- {
-  "slug": "vce-spec12-scalar-product-and-projections",
-  "id": "vce-spec12-d118",
-  "type": "mcq",
-  "prompt": "If |a| = 5, |b| = 2 and a · b = −5, what is the angle between a and b?",
-  "options": [
-   "135°",
-   "60°",
-   "120°",
-   "150°"
-  ],
-  "answer_index": 2,
-  "explanation": "From a · b = |a||b|cos θ we get cos θ = −5/(5 × 2) = −1/2, so θ = 120°. The tempting answer 60° uses the same cosine size but ignores the negative sign, which places the angle in the second quadrant."
  },
  {
   "slug": "vce-spec12-scalar-product-and-projections",
@@ -1457,41 +407,11 @@
  },
  {
   "slug": "vce-spec12-scalar-product-and-projections",
-  "id": "vce-spec12-d120",
-  "type": "mcq",
-  "prompt": "Vectors a and b satisfy a · b = 0, |a| = 2 and |b| = 5. The value of |a − b| is",
-  "options": [
-   "√29",
-   "√21",
-   "3",
-   "7"
-  ],
-  "answer_index": 0,
-  "explanation": "Expanding gives |a − b|² = |a|² − 2a · b + |b|² = 4 − 0 + 25 = 29, so |a − b| = √29. The tempting answer √21 subtracts instead of adding the two squared lengths, forgetting that −2a · b = 0 contributes nothing."
- },
- {
-  "slug": "vce-spec12-scalar-product-and-projections",
   "id": "vce-spec12-d121",
   "type": "written",
   "prompt": "Let a = 2i + 11j and b = 3i + 4j. Find (i) the scalar resolute of a in the direction of b, (ii) the vector resolute of a in the direction of b, and (iii) the component of a perpendicular to b. (3 marks)",
   "model_answer": "a · b = 2 × 3 + 11 × 4 = 50 and |b| = 5, so the scalar resolute is 50/5 = 10. [1] The vector resolute is (50/25)(3i + 4j) = 6i + 8j. [1] Subtracting gives the perpendicular component a − (6i + 8j) = −4i + 3j, which does have zero scalar product with b. [1]",
   "explanation": "Marks for the scalar resolute, for the vector resolute using (a · b/|b|²)b, and for subtracting to get the perpendicular component."
- },
- {
-  "slug": "vce-spec12-scalar-product-and-projections",
-  "id": "vce-spec12-d122",
-  "type": "written",
-  "prompt": "Vectors a and b have |a| = 2 and |b| = 3, and the angle between them is 60°. By expanding |2a − b|², find the exact value of |2a − b|. (3 marks)",
-  "model_answer": "First a · b = |a||b|cos 60° = 2 × 3 × 1/2 = 3. [1] Then |2a − b|² = 4|a|² − 4a · b + |b|² = 4 × 4 − 4 × 3 + 9. [1] This equals 16 − 12 + 9 = 13, so |2a − b| = √13. [1]",
-  "explanation": "Marks for evaluating the scalar product, for the correct expansion of |2a − b|² including the middle term −4a · b, and for the final answer √13."
- },
- {
-  "slug": "vce-spec12-scalar-product-and-projections",
-  "id": "vce-spec12-d123",
-  "type": "written",
-  "prompt": "The points A(0, 1), B(2, 4) and C(3, −1) form a triangle. Use the scalar product to find the angle ∠BAC, and hence fully describe the triangle. (3 marks)",
-  "model_answer": "AB = (2, 3) and AC = (3, −2). [1] AB · AC = 2 × 3 + 3 × (−2) = 0, so the angle ∠BAC is 90°. [1] Also |AB| = √13 and |AC| = √13, so the two sides meeting at A are equal; the triangle is right-angled and isosceles. [1]",
-  "explanation": "Marks for the two side vectors, for the zero scalar product giving a right angle at A, and for comparing |AB| and |AC| to identify the triangle as right-angled and isosceles."
  },
  {
   "slug": "vce-spec12-trigonometric-equations",
@@ -1645,48 +565,6 @@
  },
  {
   "slug": "vce-spec12-circular-functions-and-identities",
-  "id": "vce-spec12-d136",
-  "type": "mcq",
-  "prompt": "A sector of a circle has radius 9 cm and arc length 4π cm. The area of the sector, in square centimetres, is",
-  "options": [
-   "9π",
-   "36π",
-   "18π",
-   "12π"
-  ],
-  "answer_index": 2,
-  "explanation": "The angle is θ = arc/radius = 4π/9, so the area is ½r²θ = ½ × 81 × 4π/9 = 18π. The tempting answer 36π is r × arc, which doubles the correct value because the area formula contains a factor of ½."
- },
- {
-  "slug": "vce-spec12-circular-functions-and-identities",
-  "id": "vce-spec12-d137",
-  "type": "mcq",
-  "prompt": "If cos θ = 3/5 and θ is acute, then the exact value of tan 2θ is",
-  "options": [
-   "−7/24",
-   "24/7",
-   "7/24",
-   "−24/7"
-  ],
-  "answer_index": 3,
-  "explanation": "From cos θ = 3/5 and θ acute, sin θ = 4/5 and tan θ = 4/3, so tan 2θ = 2tan θ/(1 − tan²θ) = (8/3)/(1 − 16/9) = (8/3)/(−7/9) = −24/7. The tempting answer 24/7 drops the negative sign that appears because tan²θ = 16/9 exceeds 1."
- },
- {
-  "slug": "vce-spec12-circular-functions-and-identities",
-  "id": "vce-spec12-d138",
-  "type": "mcq",
-  "prompt": "For the function y = 3 cos(2x) + 1, the period and range are",
-  "options": [
-   "period π, range [−2, 4]",
-   "period 2π, range [−3, 3]",
-   "period π, range [−3, 3]",
-   "period π/2, range [−2, 4]"
-  ],
-  "answer_index": 0,
-  "explanation": "The factor 2 inside the cosine halves the period to 2π/2 = π, and since cos(2x) takes all values from −1 to 1, 3 cos(2x) + 1 ranges from −2 to 4. The tempting option with range [−3, 3] ignores the vertical shift of +1."
- },
- {
-  "slug": "vce-spec12-circular-functions-and-identities",
   "id": "vce-spec12-d139",
   "type": "mcq",
   "prompt": "The exact value of sin(π/12) is",
@@ -1701,27 +579,11 @@
  },
  {
   "slug": "vce-spec12-circular-functions-and-identities",
-  "id": "vce-spec12-d140",
-  "type": "written",
-  "prompt": "Prove that (1 − cos²θ)/(sin θ cos θ) = tan θ for all θ where both sides are defined. (2 marks)",
-  "model_answer": "Using the Pythagorean identity, 1 − cos²θ = sin²θ. [1] Then (1 − cos²θ)/(sin θ cos θ) = sin²θ/(sin θ cos θ) = sin θ/cos θ = tan θ. [1]",
-  "explanation": "One mark for replacing 1 − cos²θ by sin²θ, and one for cancelling a factor of sin θ and recognising the quotient as tan θ."
- },
- {
-  "slug": "vce-spec12-circular-functions-and-identities",
   "id": "vce-spec12-d141",
   "type": "written",
   "prompt": "Given that cos θ = −5/13 and π < θ < 3π/2, find the exact values of sin 2θ and cos 2θ. (3 marks)",
   "model_answer": "In the third quadrant sin θ is negative, so sin θ = −√(1 − 25/169) = −12/13. [1] Hence sin 2θ = 2 sin θ cos θ = 2 × (−12/13) × (−5/13) = 120/169. [1] Also cos 2θ = cos²θ − sin²θ = 25/169 − 144/169 = −119/169. [1]",
   "explanation": "Marks for finding sin θ with the correct sign from the quadrant, for the double-angle formula for sin 2θ, and for cos 2θ using cos²θ − sin²θ."
- },
- {
-  "slug": "vce-spec12-circular-functions-and-identities",
-  "id": "vce-spec12-d142",
-  "type": "written",
-  "prompt": "A sector of a circle of radius 12 cm subtends an angle of 150° at the centre. Find the arc length and the area of the sector, giving your answers in terms of π. (3 marks)",
-  "model_answer": "Converting, 150° = 5π/6 radians. [1] The arc length is rθ = 12 × 5π/6 = 10π cm. [1] The area is ½r²θ = ½ × 144 × 5π/6 = 60π cm². [1]",
-  "explanation": "Marks for converting the angle to radians, for the arc length formula rθ, and for the sector area formula ½r²θ."
  },
  {
   "slug": "vce-spec12-vector-operations",
@@ -1739,20 +601,6 @@
  },
  {
   "slug": "vce-spec12-vector-operations",
-  "id": "vce-spec12-d144",
-  "type": "mcq",
-  "prompt": "The vector from P(−3, 4) to Q(5, −2) is",
-  "options": [
-   "8i + 6j",
-   "−8i + 6j",
-   "2i + 2j",
-   "8i − 6j"
-  ],
-  "answer_index": 3,
-  "explanation": "PQ = Q − P = (5 − (−3))i + (−2 − 4)j = 8i − 6j. The tempting answer −8i + 6j is P − Q, which is the vector QP pointing the opposite way."
- },
- {
-  "slug": "vce-spec12-vector-operations",
   "id": "vce-spec12-d145",
   "type": "mcq",
   "prompt": "A vector v has magnitude 10 and makes an angle of 150° with the positive x-axis. In component form, v equals",
@@ -1764,20 +612,6 @@
   ],
   "answer_index": 0,
   "explanation": "The components are 10 cos 150° = −5√3 and 10 sin 150° = 5, so v = −5√3 i + 5j. The tempting option −5√3 i − 5j has the correct horizontal part but uses sin 150° = −1/2, which is wrong because the angle is in the second quadrant."
- },
- {
-  "slug": "vce-spec12-vector-operations",
-  "id": "vce-spec12-d146",
-  "type": "mcq",
-  "prompt": "A cyclist rides 6 km due east and then 8 km due south. The magnitude of her displacement from the starting point is",
-  "options": [
-   "14 km",
-   "10 km",
-   "2 km",
-   "48 km"
-  ],
-  "answer_index": 1,
-  "explanation": "The displacement is 6i − 8j km, of magnitude √(36 + 64) = 10 km. The tempting answer 14 km adds the distances travelled, which gives total distance rather than the magnitude of the displacement."
  },
  {
   "slug": "vce-spec12-vector-operations",
@@ -1795,55 +629,11 @@
  },
  {
   "slug": "vce-spec12-vector-operations",
-  "id": "vce-spec12-d148",
-  "type": "mcq",
-  "prompt": "A force has horizontal component 12 N and vertical component −5 N. The magnitude of the force and its direction are",
-  "options": [
-   "13 N at 22.6° above the positive x-axis",
-   "13 N at 67.4° below the positive x-axis",
-   "17 N at 22.6° below the positive x-axis",
-   "13 N at 22.6° below the positive x-axis"
-  ],
-  "answer_index": 3,
-  "explanation": "The magnitude is √(12² + 5²) = 13 N and the direction angle is tan⁻¹(5/12) ≈ 22.6°; since the vertical component is negative, the force points below the positive x-axis. The tempting 67.4° comes from using tan⁻¹(12/5), which measures the angle from the vertical rather than from the x-axis."
- },
- {
-  "slug": "vce-spec12-vector-operations",
   "id": "vce-spec12-d149",
   "type": "written",
   "prompt": "Given a = 3i + 2j and b = i − 4j, find 2a − b and the magnitude of 2a − b. (2 marks)",
   "model_answer": "2a − b = (6i + 4j) − (i − 4j) = 5i + 8j. [1] Its magnitude is √(5² + 8²) = √89. [1]",
   "explanation": "One mark for subtracting the components correctly, and one for using Pythagoras on the components to get √89."
- },
- {
-  "slug": "vce-spec12-vector-operations",
-  "id": "vce-spec12-d150",
-  "type": "written",
-  "prompt": "OAB is a triangle with OA = a and OB = b. The point P lies on OA with OP : PA = 1 : 2, and Q is the midpoint of OB. Express the vector PQ in terms of a and b. (2 marks)",
-  "model_answer": "OP = (1/3)a and OQ = (1/2)b. [1] Hence PQ = OQ − OP = −(1/3)a + (1/2)b. [1]",
-  "explanation": "One mark for writing the position vectors of P and Q relative to O, and one for subtracting to get PQ pointing from P to Q."
- },
- {
-  "slug": "vce-spec12-vector-operations",
-  "id": "vce-spec12-d151",
-  "type": "written",
-  "prompt": "Find a vector of magnitude 10 that points in the direction opposite to 3i − 4j. (2 marks)",
-  "model_answer": "The unit vector in the direction of 3i − 4j is (3i − 4j)/5, since |3i − 4j| = 5. [1] The opposite direction is (−3i + 4j)/5, so multiplying by 10 gives −6i + 8j. [1]",
-  "explanation": "One mark for finding the magnitude 5 and the unit vector, and one for negating the direction and scaling to length 10."
- },
- {
-  "slug": "vce-spec12-complex-arithmetic",
-  "id": "vce-spec12-d152",
-  "type": "mcq",
-  "prompt": "What is (2 − 3i)(4 + i)?",
-  "options": [
-   "11 − 10i",
-   "11 + 10i",
-   "5 − 10i",
-   "8 − 10i"
-  ],
-  "answer_index": 0,
-  "explanation": "Expanding gives 8 + 2i − 12i − 3i² = 8 − 10i + 3 = 11 − 10i, using i² = −1. The tempting answer 5 − 10i treats −3i² as −3 instead of +3."
  },
  {
   "slug": "vce-spec12-complex-arithmetic",
@@ -1875,34 +665,6 @@
  },
  {
   "slug": "vce-spec12-complex-arithmetic",
-  "id": "vce-spec12-d155",
-  "type": "mcq",
-  "prompt": "If z = 1 + 2i, then Re(z²) equals",
-  "options": [
-   "5",
-   "3",
-   "1",
-   "−3"
-  ],
-  "answer_index": 3,
-  "explanation": "z² = (1 + 2i)² = 1 + 4i + 4i² = −3 + 4i, so the real part is −3. The tempting answer 3 comes from treating i² as +1 when squaring 2i, giving +4 instead of −4."
- },
- {
-  "slug": "vce-spec12-complex-arithmetic",
-  "id": "vce-spec12-d156",
-  "type": "mcq",
-  "prompt": "What is the value of (1 − i)²?",
-  "options": [
-   "−2i",
-   "2i",
-   "2 − 2i",
-   "0"
-  ],
-  "answer_index": 0,
-  "explanation": "(1 − i)² = 1 − 2i + i² = 1 − 2i − 1 = −2i. The tempting answer 2 − 2i forgets that i² = −1, so the real parts 1 and i² cancel."
- },
- {
-  "slug": "vce-spec12-complex-arithmetic",
   "id": "vce-spec12-d157",
   "type": "mcq",
   "prompt": "If z = 3 − i and w = 1 + 2i, then z/w equals",
@@ -1917,41 +679,11 @@
  },
  {
   "slug": "vce-spec12-complex-arithmetic",
-  "id": "vce-spec12-d158",
-  "type": "written",
-  "prompt": "Given z = 3 + 2i, find z z̄ and hence express 1/z in the form a + bi. (2 marks)",
-  "model_answer": "z z̄ = (3 + 2i)(3 − 2i) = 9 + 4 = 13. [1] Hence 1/z = z̄/(z z̄) = (3 − 2i)/13 = 3/13 − (2/13)i. [1]",
-  "explanation": "One mark for evaluating z z̄ = 13, and one for dividing the conjugate by 13 to get 3/13 − (2/13)i."
- },
- {
-  "slug": "vce-spec12-complex-arithmetic",
-  "id": "vce-spec12-d159",
-  "type": "written",
-  "prompt": "Find real numbers x and y such that (x + yi)(2 − i) = 7 + 4i. (3 marks)",
-  "model_answer": "Expanding gives (2x + y) + (2y − x)i = 7 + 4i. [1] Equating real and imaginary parts gives 2x + y = 7 and −x + 2y = 4. [1] Solving: from the second equation x = 2y − 4, so 4y − 8 + y = 7, giving y = 3 and x = 2. [1]",
-  "explanation": "Marks for expanding and separating real and imaginary parts, for the correct pair of simultaneous equations, and for solving to get x = 2 and y = 3."
- },
- {
-  "slug": "vce-spec12-complex-arithmetic",
   "id": "vce-spec12-d160",
   "type": "written",
   "prompt": "Find all complex numbers z such that z² = −7 + 24i. (3 marks)",
   "model_answer": "Let z = a + bi with a and b real. Then a² − b² = −7 and 2ab = 24, so ab = 12. [1] Also |z|² = a² + b² = √(49 + 576) = 25. [1] Adding and subtracting gives a² = 9 and b² = 16; since ab is positive, a and b have the same sign, so z = 3 + 4i or z = −3 − 4i. [1]",
   "explanation": "Marks for equating real and imaginary parts, for using the modulus to get a² + b² = 25, and for solving and applying the sign condition from ab = 12 to get both roots."
- },
- {
-  "slug": "vce-spec12-argand-diagram-and-polar-form",
-  "id": "vce-spec12-d161",
-  "type": "mcq",
-  "prompt": "In the complex plane, the set of points satisfying |z − 2| = |z + 4| is",
-  "options": [
-   "the horizontal line y = −1",
-   "the vertical line x = 1",
-   "the vertical line x = −1",
-   "the circle with centre (−1, 0) and radius 3"
-  ],
-  "answer_index": 2,
-  "explanation": "The equation says z is equidistant from the points 2 and −4 on the real axis, so the locus is the perpendicular bisector of the segment joining them: the vertical line through the midpoint −1, that is x = −1. The tempting circle has the correct centre but the locus is a line, not a circle, because the distances are equal rather than fixed."
  },
  {
   "slug": "vce-spec12-argand-diagram-and-polar-form",
@@ -1983,55 +715,11 @@
  },
  {
   "slug": "vce-spec12-argand-diagram-and-polar-form",
-  "id": "vce-spec12-d164",
-  "type": "mcq",
-  "prompt": "What is the value of (2 cis(π/6))³?",
-  "options": [
-   "−8i",
-   "8i",
-   "8",
-   "6 cis(π/2)"
-  ],
-  "answer_index": 1,
-  "explanation": "By De Moivre's theorem the modulus is 2³ = 8 and the argument is 3 × π/6 = π/2, so the value is 8 cis(π/2) = 8i. The tempting answer −8i uses the argument −π/2, which would come from raising cis(−π/6) to the third power."
- },
- {
-  "slug": "vce-spec12-argand-diagram-and-polar-form",
-  "id": "vce-spec12-d165",
-  "type": "mcq",
-  "prompt": "For any real number θ, the value of cis θ + cis(−θ) is",
-  "options": [
-   "2 sin θ",
-   "2i sin θ",
-   "2 cos θ",
-   "2 cos θ + 2i sin θ"
-  ],
-  "answer_index": 2,
-  "explanation": "cis θ + cis(−θ) = (cos θ + i sin θ) + (cos θ − i sin θ) = 2 cos θ, since the imaginary parts cancel. The tempting answer 2i sin θ is the difference cis θ − cis(−θ), where the real parts cancel instead."
- },
- {
-  "slug": "vce-spec12-argand-diagram-and-polar-form",
-  "id": "vce-spec12-d166",
-  "type": "written",
-  "prompt": "Express −1 − √3 i in polar form r cis θ, where r > 0 and −π < θ ≤ π, and hence find (−1 − √3 i)⁶ using De Moivre's theorem. (3 marks)",
-  "model_answer": "Here r = √(1 + 3) = 2, and the point lies in the third quadrant with related angle tan⁻¹(√3) = π/3, so θ = −π + π/3 = −2π/3 and −1 − √3 i = 2 cis(−2π/3). [1] By De Moivre's theorem, (2 cis(−2π/3))⁶ = 2⁶ cis(6 × (−2π/3)) = 64 cis(−4π). [1] Since −4π differs from 0 by 4π, cis(−4π) = 1 and the value is 64. [1]",
-  "explanation": "Marks for the modulus 2 and correct third-quadrant argument −2π/3, for applying De Moivre's theorem to get 64 cis(−4π), and for reducing the argument to 0 to obtain 64."
- },
- {
-  "slug": "vce-spec12-argand-diagram-and-polar-form",
   "id": "vce-spec12-d167",
   "type": "written",
   "prompt": "Let z = 2 + 2i. (a) Write z in polar form. (b) Find z⁴ in Cartesian form. (c) Describe the geometric transformation of the complex plane given by multiplication by z. (3 marks)",
   "model_answer": "(a) |z| = 2√2 and Arg(z) = π/4, so z = 2√2 cis(π/4). [1] (b) z⁴ = (2√2)⁴ cis(π) = 64 × (−1) = −64. [1] (c) Multiplication by z rotates each point about the origin by π/4 anticlockwise and dilates it by a factor of 2√2. [1]",
   "explanation": "Marks for the polar form, for applying De Moivre's theorem to get −64, and for identifying the rotation by π/4 and dilation by 2√2."
- },
- {
-  "slug": "vce-spec12-argand-diagram-and-polar-form",
-  "id": "vce-spec12-d168",
-  "type": "written",
-  "prompt": "Describe the locus of points z in the complex plane satisfying |z − (2 + i)| = |z − (4 − i)|, and find its Cartesian equation. (2 marks)",
-  "model_answer": "The locus is the perpendicular bisector of the line segment joining the points (2, 1) and (4, −1). [1] The midpoint is (3, 0) and the segment has gradient −1, so the bisector has gradient 1 through (3, 0), giving y = x − 3. [1]",
-  "explanation": "One mark for identifying the locus as the perpendicular bisector of the segment joining the two fixed points, and one for finding its equation using the midpoint and the negative reciprocal gradient."
  },
  {
   "slug": "vce-spec12-solving-equations-over-c",
@@ -2063,83 +751,11 @@
  },
  {
   "slug": "vce-spec12-solving-equations-over-c",
-  "id": "vce-spec12-d171",
-  "type": "mcq",
-  "prompt": "A polynomial P(z) with real coefficients has degree 4 and 3 − i among its roots. Which of the following must also be a root of P(z)?",
-  "options": [
-   "−3 + i",
-   "3 + i",
-   "−3 − i",
-   "1/3 − i"
-  ],
-  "answer_index": 1,
-  "explanation": "When a polynomial has real coefficients, any non-real root occurs with its conjugate, so 3 + i must also be a root. The tempting answer −3 + i negates the real part as well, but the conjugate only changes the sign of the imaginary part."
- },
- {
-  "slug": "vce-spec12-solving-equations-over-c",
-  "id": "vce-spec12-d172",
-  "type": "mcq",
-  "prompt": "The solutions of z³ − 2z² + 9z − 18 = 0 are",
-  "options": [
-   "−2, 3i and −3i",
-   "2, 3 and −3",
-   "2, 3i and −3i",
-   "2, 9i and −9i"
-  ],
-  "answer_index": 2,
-  "explanation": "Factorising by grouping gives (z − 2)(z² + 9) = 0, so z = 2 or z² = −9, giving z = ±3i; the roots are 2, 3i and −3i. The tempting option 2, 3 and −3 solves z² = 9 instead of z² = −9."
- },
- {
-  "slug": "vce-spec12-solving-equations-over-c",
-  "id": "vce-spec12-d173",
-  "type": "mcq",
-  "prompt": "If 2 − i is a root of z² + az + b = 0, where a and b are real, then",
-  "options": [
-   "a = −2 and b = 5",
-   "a = 4 and b = 5",
-   "a = −4 and b = 3",
-   "a = −4 and b = 5"
-  ],
-  "answer_index": 3,
-  "explanation": "The other root is 2 + i, so the sum of the roots is 4 = −a and the product is (2 − i)(2 + i) = 5 = b, giving a = −4 and b = 5. The tempting answer a = 4 forgets that the sum of the roots equals −a, not a."
- },
- {
-  "slug": "vce-spec12-solving-equations-over-c",
   "id": "vce-spec12-d174",
   "type": "written",
   "prompt": "Solve z² − 8z + 25 = 0 over the complex numbers. (2 marks)",
   "model_answer": "By the quadratic formula, z = (8 ± √(64 − 100))/2 = (8 ± √(−36))/2. [1] Since √(−36) = 6i, z = (8 ± 6i)/2 = 4 ± 3i. [1]",
   "explanation": "One mark for the quadratic formula with the negative discriminant written as 6i, and one for simplifying to 4 ± 3i."
- },
- {
-  "slug": "vce-spec12-solving-equations-over-c",
-  "id": "vce-spec12-d175",
-  "type": "written",
-  "prompt": "Given that z = 1 + i is a root of P(z) = z³ − 3z² + 4z − 2, find all the roots of P(z) = 0. (3 marks)",
-  "model_answer": "Since the coefficients are real, the conjugate 1 − i is also a root, so (z − 1 − i)(z − 1 + i) = z² − 2z + 2 is a factor. [1] Dividing, P(z) = (z² − 2z + 2)(z − 1), as expanding confirms. [1] Hence the roots are z = 1, z = 1 + i and z = 1 − i. [1]",
-  "explanation": "Marks for using conjugates to obtain the quadratic factor, for finding the remaining linear factor z − 1, and for listing all three roots."
- },
- {
-  "slug": "vce-spec12-solving-equations-over-c",
-  "id": "vce-spec12-d176",
-  "type": "written",
-  "prompt": "The polynomial P(z) = z³ − 3z² + 7z − 5 has real coefficients. Verify that z = 1 is a root, and hence find all the roots of P(z) = 0. (3 marks)",
-  "model_answer": "P(1) = 1 − 3 + 7 − 5 = 0, so z = 1 is a root and z − 1 is a factor. [1] Dividing gives P(z) = (z − 1)(z² − 2z + 5). [1] Solving z² − 2z + 5 = 0 gives z = 1 ± 2i, so the roots are 1, 1 + 2i and 1 − 2i. [1]",
-  "explanation": "Marks for verifying P(1) = 0, for the quotient z² − 2z + 5, and for solving the quadratic to get 1 ± 2i."
- },
- {
-  "slug": "vce-spec12-sine-and-cosine-rules",
-  "id": "vce-spec12-d177",
-  "type": "mcq",
-  "prompt": "In triangle ABC, b = 6, c = 4 and angle A = 60°. The length of side a is",
-  "options": [
-   "2√7",
-   "2√13",
-   "2√19",
-   "7"
-  ],
-  "answer_index": 0,
-  "explanation": "By the cosine rule, a² = 6² + 4² − 2 × 6 × 4 × cos 60° = 36 + 16 − 24 = 28, so a = √28 = 2√7. The tempting answer 2√13 comes from adding 24 instead of subtracting it, which would apply if angle A were 120°."
  },
  {
   "slug": "vce-spec12-sine-and-cosine-rules",
@@ -2157,20 +773,6 @@
  },
  {
   "slug": "vce-spec12-sine-and-cosine-rules",
-  "id": "vce-spec12-d179",
-  "type": "mcq",
-  "prompt": "A triangle has sides of length 5, 7 and 8. The angle opposite the side of length 5 is closest to",
-  "options": [
-   "41.8°",
-   "60.0°",
-   "38.2°",
-   "30.0°"
-  ],
-  "answer_index": 2,
-  "explanation": "The cosine rule gives cos θ = (7² + 8² − 5²)/(2 × 7 × 8) = 88/112 = 11/14, so θ ≈ 38.2°. The tempting answer 41.8° is the angle opposite the side of length 7, which is the next largest; the smallest side faces the smallest angle."
- },
- {
-  "slug": "vce-spec12-sine-and-cosine-rules",
   "id": "vce-spec12-d180",
   "type": "mcq",
   "prompt": "A triangle has two sides of length 7 cm and 10 cm enclosing an angle of 150°. Its area is",
@@ -2185,41 +787,11 @@
  },
  {
   "slug": "vce-spec12-sine-and-cosine-rules",
-  "id": "vce-spec12-d181",
-  "type": "mcq",
-  "prompt": "In triangle ABC, angle A = 30°, a = 3 and b = 4. How many different triangles can be formed with these measurements?",
-  "options": [
-   "2",
-   "1",
-   "0",
-   "3"
-  ],
-  "answer_index": 0,
-  "explanation": "The height from C is b sin A = 4 × 0.5 = 2. Since this height is less than a = 3, and 3 is less than b = 4, the side a can swing into two positions, giving two triangles. The tempting answer 1 ignores the ambiguous case where a lies between the height and the adjacent side b."
- },
- {
-  "slug": "vce-spec12-sine-and-cosine-rules",
   "id": "vce-spec12-d182",
   "type": "written",
   "prompt": "In triangle ABC, a = 8, b = 5 and angle C = 60°. Find the exact length of side c. (2 marks)",
   "model_answer": "By the cosine rule, c² = 8² + 5² − 2 × 8 × 5 × cos 60° = 64 + 25 − 40 = 49. [1] Hence c = 7. [1]",
   "explanation": "One mark for substituting into the cosine rule with cos 60° = 1/2, and one for taking the positive square root to get c = 7."
- },
- {
-  "slug": "vce-spec12-sine-and-cosine-rules",
-  "id": "vce-spec12-d183",
-  "type": "written",
-  "prompt": "A triangular park has sides of length 50 m, 70 m and 90 m. Find the area of the park, correct to the nearest square metre. (3 marks)",
-  "model_answer": "Using the cosine rule, the angle θ between the sides of length 50 m and 70 m satisfies cos θ = (50² + 70² − 90²)/(2 × 50 × 70) = (−700)/7000 = −0.1. [1] Hence sin θ = √(1 − 0.01) = √0.99 ≈ 0.9950, since θ is between 0° and 180°. [1] The area is ½ × 50 × 70 × sin θ ≈ 1750 × 0.994987 ≈ 1741 m². [1]",
-  "explanation": "Marks for using the cosine rule to find the required angle, for converting cos θ to sin θ using the Pythagorean identity with a positive sine, and for evaluating ½ab sin θ to get 1741 m²."
- },
- {
-  "slug": "vce-spec12-sine-and-cosine-rules",
-  "id": "vce-spec12-d184",
-  "type": "written",
-  "prompt": "Town B is 40 km from town A on a bearing of 120°, and town C is 30 km from town A on a bearing of 200°. Find the distance BC, correct to one decimal place. (3 marks)",
-  "model_answer": "The angle BAC between the two bearings is 200° − 120° = 80°. [1] By the cosine rule, BC² = 40² + 30² − 2 × 40 × 30 × cos 80° ≈ 1600 + 900 − 416.76 = 2083.24. [1] Hence BC ≈ √2083.24 ≈ 45.6 km. [1]",
-  "explanation": "Marks for finding the included angle 80° from the two bearings, for substituting into the cosine rule, and for evaluating the square root to one decimal place."
  },
  {
   "slug": "vce-spec12-polynomials-and-partial-fractions",
@@ -2467,48 +1039,6 @@
  },
  {
   "slug": "vce-spec12-reciprocal-and-rational-functions",
-  "id": "vce-spec12-d205",
-  "type": "mcq",
-  "prompt": "The horizontal asymptote of the graph of y = (5x + 2)/(x − 4) is",
-  "options": [
-   "y = 2",
-   "y = 0",
-   "x = 4",
-   "y = 5"
-  ],
-  "answer_index": 3,
-  "explanation": "For large values of x the ratio (5x + 2)/(x − 4) approaches the ratio of the leading coefficients, 5/1 = 5, so the horizontal asymptote is y = 5. The tempting choice y = 0 would apply only if the denominator had higher degree than the numerator."
- },
- {
-  "slug": "vce-spec12-reciprocal-and-rational-functions",
-  "id": "vce-spec12-d206",
-  "type": "mcq",
-  "prompt": "The maximal domain of the function y = (x − 1)/((x + 3)(x − 5)) is",
-  "options": [
-   "all real x except −3 and 5",
-   "all real x except 3 and −5",
-   "all real x except −3, 1 and 5",
-   "all real x except 1"
-  ],
-  "answer_index": 0,
-  "explanation": "The function is undefined only where the denominator is zero, at x = −3 and x = 5, so the domain is all real numbers except −3 and 5. The tempting option that also excludes 1 confuses a zero of the numerator with a value excluded from the domain; x = 1 is allowed because the factor x − 1 is not in the denominator."
- },
- {
-  "slug": "vce-spec12-reciprocal-and-rational-functions",
-  "id": "vce-spec12-d207",
-  "type": "mcq",
-  "prompt": "The graph of y = (x + 4)/(x − 1) has x- and y-intercepts at",
-  "options": [
-   "(4, 0) and (0, 4)",
-   "(−4, 0) and (0, −4)",
-   "(−4, 0) and (0, 4)",
-   "(4, 0) and (0, −4)"
-  ],
-  "answer_index": 1,
-  "explanation": "Setting y = 0 gives x + 4 = 0, so x = −4; setting x = 0 gives y = 4/(−1) = −4, so the intercepts are (−4, 0) and (0, −4). The tempting pair (4, 0) and (0, 4) forgets that the denominator x − 1 is negative when x = 0."
- },
- {
-  "slug": "vce-spec12-reciprocal-and-rational-functions",
   "id": "vce-spec12-d208",
   "type": "mcq",
   "prompt": "The range of the function y = 1/(x² + 4) is",
@@ -2537,55 +1067,11 @@
  },
  {
   "slug": "vce-spec12-reciprocal-and-rational-functions",
-  "id": "vce-spec12-d210",
-  "type": "written",
-  "prompt": "Find the equations of the vertical and horizontal asymptotes of the graph of y = (2x − 7)/(x + 3). (2 marks)",
-  "model_answer": "The denominator is zero at x = −3, and the numerator is −13 there, so the vertical asymptote is x = −3. [1] As x becomes large the ratio approaches 2/1, so the horizontal asymptote is y = 2. [1]",
-  "explanation": "One mark for the vertical asymptote from the zero of the denominator, and one for the horizontal asymptote from the ratio of the leading coefficients."
- },
- {
-  "slug": "vce-spec12-reciprocal-and-rational-functions",
   "id": "vce-spec12-d211",
   "type": "written",
   "prompt": "For the function y = 1/(x + 4) − 2, state the equations of the asymptotes, the maximal domain and the range. (3 marks)",
   "model_answer": "The vertical asymptote is x = −4 and the horizontal asymptote is y = −2. [1] The maximal domain is all real x except x = −4, since the denominator cannot be zero. [1] Since 1/(x + 4) can be any non-zero real number, y can be any real number except −2, so the range is all real y except y = −2. [1]",
   "explanation": "Marks for both asymptotes, for the domain, and for the range, which excludes the horizontal asymptote value because the reciprocal is never zero."
- },
- {
-  "slug": "vce-spec12-reciprocal-and-rational-functions",
-  "id": "vce-spec12-d212",
-  "type": "written",
-  "prompt": "Solve 2x + 8/x ≤ 9 for x > 0. (3 marks)",
-  "model_answer": "Since x > 0, multiplying by x gives 2x² + 8 ≤ 9x, that is 2x² − 9x + 8 ≤ 0. [1] The roots of 2x² − 9x + 8 = 0 are x = (9 ± √(81 − 64))/4 = (9 ± √17)/4. [1] Since the parabola opens upwards, the inequality holds between the roots, and both roots are positive, so the solution is (9 − √17)/4 ≤ x ≤ (9 + √17)/4. [1]",
-  "explanation": "Marks for correctly multiplying by the positive quantity x, for finding both roots using the quadratic formula, and for selecting the interval between the roots and checking the roots are positive."
- },
- {
-  "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
-  "id": "vce-spec12-d213",
-  "type": "mcq",
-  "prompt": "The circle (x − 2)² + (y + 5)² = 16 has centre and radius",
-  "options": [
-   "centre (2, −5), radius 4",
-   "centre (−2, 5), radius 4",
-   "centre (2, −5), radius 16",
-   "centre (2, 5), radius 4"
-  ],
-  "answer_index": 0,
-  "explanation": "Comparing with (x − h)² + (y − k)² = r² gives h = 2, k = −5 and r = √16 = 4. The tempting choice with centre (2, 5) reads y + 5 as y − 5, but y + 5 = y − (−5), so k = −5."
- },
- {
-  "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
-  "id": "vce-spec12-d214",
-  "type": "mcq",
-  "prompt": "The ellipse x²/25 + y²/16 = 1 has foci at",
-  "options": [
-   "(0, ±3)",
-   "(±3, 0)",
-   "(±9, 0)",
-   "(±√41, 0)"
-  ],
-  "answer_index": 1,
-  "explanation": "Here a² = 25 and b² = 16 with a > b, so the foci lie on the x-axis with c² = a² − b² = 9, giving c = 3 and foci (±3, 0). The tempting option using a² + b² would give c² = 41, which is the calculation for a hyperbola, not an ellipse."
  },
  {
   "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
@@ -2603,20 +1089,6 @@
  },
  {
   "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
-  "id": "vce-spec12-d216",
-  "type": "mcq",
-  "prompt": "The ellipse 9x² + 16y² = 144 has semi-major axis of length",
-  "options": [
-   "9",
-   "3",
-   "12",
-   "4"
-  ],
-  "answer_index": 3,
-  "explanation": "Dividing by 144 gives x²/16 + y²/9 = 1, so a² = 16 and the semi-major axis is a = 4. The tempting answer 3 is the semi-minor axis, since 9 is the larger coefficient in the original equation but the smaller denominator once it is written in standard form."
- },
- {
-  "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
   "id": "vce-spec12-d217",
   "type": "mcq",
   "prompt": "The circle x² + y² − 4x + 6y − 12 = 0 has radius",
@@ -2631,55 +1103,11 @@
  },
  {
   "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
-  "id": "vce-spec12-d218",
-  "type": "written",
-  "prompt": "Find the equation of the circle with centre (−2, 3) and radius 5, giving your answer in expanded form. (2 marks)",
-  "model_answer": "The circle is (x + 2)² + (y − 3)² = 25. [1] Expanding, x² + 4x + 4 + y² − 6y + 9 = 25, which simplifies to x² + y² + 4x − 6y − 12 = 0. [1]",
-  "explanation": "One mark for the centre-radius form with the correct signs, and one for expanding and collecting terms into general form."
- },
- {
-  "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
-  "id": "vce-spec12-d219",
-  "type": "written",
-  "prompt": "Show that the equation x² + y² − 6x + 8y + 21 = 0 represents a circle, and state its centre and radius. (3 marks)",
-  "model_answer": "Completing the square in x gives x² − 6x = (x − 3)² − 9, and in y gives y² + 8y = (y + 4)² − 16. [1] Substituting, (x − 3)² + (y + 4)² = 21 + 9 + 16 = 4. [1] Since the right side is positive, this is a circle with centre (3, −4) and radius 2. [1]",
-  "explanation": "Marks for completing both squares, for moving the constants to the right side to get 4, and for identifying the centre and radius as the square root of 4."
- },
- {
-  "slug": "vce-spec12-circles-ellipses-and-hyperbolas",
   "id": "vce-spec12-d220",
   "type": "written",
   "prompt": "Find the coordinates of the points where the line y = x − 1 meets the circle x² + y² = 25. (3 marks)",
   "model_answer": "Substituting gives x² + (x − 1)² = 25, so 2x² − 2x + 1 = 25 and hence x² − x − 12 = 0. [1] Factorising, (x − 4)(x + 3) = 0, so x = 4 or x = −3. [1] The corresponding y-values are y = 3 and y = −4, so the points are (4, 3) and (−3, −4). [1]",
   "explanation": "Marks for substituting the line into the circle and simplifying to a quadratic, for solving the quadratic, and for finding both corresponding y-values."
- },
- {
-  "slug": "vce-spec12-parametric-equations",
-  "id": "vce-spec12-d221",
-  "type": "mcq",
-  "prompt": "The curve with parametric equations x = t − 2, y = 2t + 3 has Cartesian equation",
-  "options": [
-   "y = 2x + 1",
-   "y = 2x + 7",
-   "y = 2x + 5",
-   "y = (x + 7)/2"
-  ],
-  "answer_index": 1,
-  "explanation": "From x = t − 2 we get t = x + 2, so y = 2(x + 2) + 3 = 2x + 7. The tempting answer y = 2x + 1 comes from substituting t = x − 2, which reverses the sign of the shift."
- },
- {
-  "slug": "vce-spec12-parametric-equations",
-  "id": "vce-spec12-d222",
-  "type": "mcq",
-  "prompt": "The Cartesian equation of the curve x = t², y = t³, t ∈ R, is",
-  "options": [
-   "x² = y³",
-   "y = x³",
-   "y² = x³",
-   "y² = x"
-  ],
-  "answer_index": 2,
-  "explanation": "Here y² = t⁶ and x³ = t⁶, so y² = x³; equivalently y = ±x^(3/2) is captured by the single equation y² = x³. The tempting answer y = x³ wrongly treats y as (t²)³ = t⁶, but y = t³, so squaring y and cubing x both give t⁶."
  },
  {
   "slug": "vce-spec12-parametric-equations",
@@ -2711,41 +1139,11 @@
  },
  {
   "slug": "vce-spec12-parametric-equations",
-  "id": "vce-spec12-d225",
-  "type": "mcq",
-  "prompt": "For the parametric curve x = t + 2, y = t² − 4t + 1, t ∈ R, the vertex of the Cartesian curve is at",
-  "options": [
-   "(2, 1)",
-   "(4, −3)",
-   "(4, 3)",
-   "(−4, −3)"
-  ],
-  "answer_index": 1,
-  "explanation": "With t = x − 2, y = (x − 2)² − 4(x − 2) + 1 = x² − 8x + 13 = (x − 4)² − 3, so the vertex is (4, −3). The tempting answer (2, 1) is the point where t = 0, which is not the vertex of the parabola."
- },
- {
-  "slug": "vce-spec12-parametric-equations",
   "id": "vce-spec12-d226",
   "type": "written",
   "prompt": "A curve is defined parametrically by x = t + 3, y = t² + 1, where t ∈ R. Find its Cartesian equation and state its domain and range. (3 marks)",
   "model_answer": "From x = t + 3 we get t = x − 3, so y = (x − 3)² + 1 = x² − 6x + 10. [1] Since t can be any real number, x can be any real number, so the domain is R. [1] Since (x − 3)² ≥ 0, the range is y ≥ 1. [1]",
   "explanation": "Marks for eliminating the parameter correctly, for identifying that every real x arises, and for using the completed-square form to state the range."
- },
- {
-  "slug": "vce-spec12-parametric-equations",
-  "id": "vce-spec12-d227",
-  "type": "written",
-  "prompt": "The curve x = 3 sin t, y = 2 cos t, for 0 ≤ t < 2π, is an ellipse. Find its Cartesian equation and the coordinates of the points where it meets each coordinate axis. (3 marks)",
-  "model_answer": "From x/3 = sin t and y/2 = cos t, the identity sin²t + cos²t = 1 gives x²/9 + y²/4 = 1. [1] On the x-axis y = 0 gives x = ±3, so the points are (3, 0) and (−3, 0). [1] On the y-axis x = 0 gives y = ±2, so the points are (0, 2) and (0, −2). [1]",
-  "explanation": "Marks for using the Pythagorean identity to eliminate t, for the two x-axis intercepts, and for the two y-axis intercepts."
- },
- {
-  "slug": "vce-spec12-parametric-equations",
-  "id": "vce-spec12-d228",
-  "type": "written",
-  "prompt": "A curve has parametric equations x = t/(t − 1) and y = 1/(t − 1), where t ≠ 1. Eliminate the parameter to find the Cartesian equation, and state any point on the line that is not part of the curve. (3 marks)",
-  "model_answer": "Rearranging y = 1/(t − 1) gives t − 1 = 1/y, so t = 1 + 1/y (with y ≠ 0). [1] Then x = t/(t − 1) = (1 + 1/y)/(1/y) = y + 1, so the Cartesian equation is y = x − 1. [1] Since 1/(t − 1) is never zero, y ≠ 0, so the point (1, 0) is missing from the curve. [1]",
-  "explanation": "Marks for expressing the parameter in terms of y, for simplifying to the line y = x − 1, and for recognising that the excluded value y = 0 removes the point (1, 0)."
  },
  {
   "slug": "vce-spec12-polar-coordinates-and-curves",
@@ -2777,83 +1175,11 @@
  },
  {
   "slug": "vce-spec12-polar-coordinates-and-curves",
-  "id": "vce-spec12-d231",
-  "type": "mcq",
-  "prompt": "The polar equation r cos θ = 2 describes",
-  "options": [
-   "the vertical line x = 2",
-   "the horizontal line y = 2",
-   "the circle of radius 2 centred at the origin",
-   "the vertical line x = −2"
-  ],
-  "answer_index": 0,
-  "explanation": "Since x = r cos θ, the equation becomes x = 2, which is the vertical line through (2, 0). The tempting choice of a circle of radius 2 would be r = 2, where the distance from the origin is fixed rather than the x-coordinate."
- },
- {
-  "slug": "vce-spec12-polar-coordinates-and-curves",
-  "id": "vce-spec12-d232",
-  "type": "mcq",
-  "prompt": "Which polar equation describes the horizontal line y = −2?",
-  "options": [
-   "r cos θ = −2",
-   "r sin θ = −2",
-   "r = −2",
-   "r = 2 sin θ"
-  ],
-  "answer_index": 1,
-  "explanation": "Since y = r sin θ, the line y = −2 is r sin θ = −2. The tempting option r = −2 describes the circle of radius 2 centred at the origin, not a line, because it fixes the distance from the origin."
- },
- {
-  "slug": "vce-spec12-polar-coordinates-and-curves",
-  "id": "vce-spec12-d233",
-  "type": "mcq",
-  "prompt": "For the curve r = 5 cos θ with 0 ≤ θ < 2π, the graph passes through the pole when θ equals",
-  "options": [
-   "π/2 only",
-   "0 and π",
-   "π/2 and 3π/2",
-   "0, π/2, π and 3π/2"
-  ],
-  "answer_index": 2,
-  "explanation": "The pole is reached when r = 0, that is cos θ = 0, which gives θ = π/2 and 3π/2 in 0 ≤ θ < 2π. The tempting pair 0 and π gives r = 5 and r = −5, which are the two points on the x-axis furthest from the pole, not the pole itself."
- },
- {
-  "slug": "vce-spec12-polar-coordinates-and-curves",
   "id": "vce-spec12-d234",
   "type": "written",
   "prompt": "Convert the Cartesian point (−4, 4√3) to polar coordinates (r, θ), where r > 0 and −π < θ ≤ π. (2 marks)",
   "model_answer": "Here r = √(16 + 48) = √64 = 8. [1] The point is in the second quadrant with related angle tan⁻¹(√3) = π/3, so θ = π − π/3 = 2π/3 and the polar coordinates are (8, 2π/3). [1]",
   "explanation": "One mark for the modulus 8, and one for selecting the second-quadrant angle 2π/3 rather than the related angle π/3."
- },
- {
-  "slug": "vce-spec12-polar-coordinates-and-curves",
-  "id": "vce-spec12-d235",
-  "type": "written",
-  "prompt": "Find the polar equation of the circle x² + y² = 6x, and state its centre and radius in Cartesian form. (3 marks)",
-  "model_answer": "Substituting x = r cos θ and x² + y² = r² gives r² = 6r cos θ. [1] For r ≠ 0 this is r = 6 cos θ (the pole r = 0 is already on the curve), which is the polar equation. [1] Completing the square in x gives (x − 3)² + y² = 9, so the circle has centre (3, 0) and radius 3. [1]",
-  "explanation": "Marks for substituting the polar relationships, for dividing by r to get r = 6 cos θ, and for rewriting the Cartesian equation in centre-radius form."
- },
- {
-  "slug": "vce-spec12-polar-coordinates-and-curves",
-  "id": "vce-spec12-d236",
-  "type": "written",
-  "prompt": "The polar curve θ = π/4 with r ≥ 0 is a ray. Write its Cartesian equation, and find the greatest y-coordinate of the points on this ray with 0 ≤ r ≤ 5. (2 marks)",
-  "model_answer": "Since tan(π/4) = 1, the ray is the part of the line y = x with x ≥ 0. [1] On the ray, y = r sin(π/4) = r/√2, which increases with r, so the greatest y-coordinate occurs at r = 5 and equals 5/√2 = 5√2/2. [1]",
-  "explanation": "One mark for recognising the ray as part of y = x with x ≥ 0, and one for maximising y = r sin(π/4) at the largest allowed r."
- },
- {
-  "slug": "vce-spec12-simulation-and-random-sampling",
-  "id": "vce-spec12-d237",
-  "type": "mcq",
-  "prompt": "A researcher numbers the 500 employees of a company from 1 to 500 and uses a random number generator to choose 20 of them. This is an example of",
-  "options": [
-   "a convenience sample",
-   "a systematic sample",
-   "a stratified sample",
-   "a simple random sample"
-  ],
-  "answer_index": 3,
-  "explanation": "Every group of 20 employees is equally likely to be chosen because the 20 numbers are selected randomly from the whole list, so this is a simple random sample. The tempting choice of a stratified sample would require the employees to be first divided into groups such as departments and sampled separately."
  },
  {
   "slug": "vce-spec12-simulation-and-random-sampling",
@@ -2871,20 +1197,6 @@
  },
  {
   "slug": "vce-spec12-simulation-and-random-sampling",
-  "id": "vce-spec12-d239",
-  "type": "mcq",
-  "prompt": "Which of the following sampling methods is most likely to produce a biased sample?",
-  "options": [
-   "Choosing 15 students with a random number generator from a complete class list",
-   "Surveying people leaving a fitness centre about how often they exercise",
-   "Selecting every 10th name on an alphabetical list after a random starting point",
-   "Taking a sample from each year level in proportion to its size"
-  ],
-  "answer_index": 1,
-  "explanation": "People leaving a fitness centre are more likely to exercise regularly than the general population, so the sample over-represents frequent exercisers. The other three methods give every member of the population a fair chance of selection, so the tempting option of the systematic sample is not biased when the list has no pattern matching the step size."
- },
- {
-  "slug": "vce-spec12-simulation-and-random-sampling",
   "id": "vce-spec12-d240",
   "type": "mcq",
   "prompt": "In a simulation of 400 independent trials, an event occurred 92 times. The estimated probability of the event is",
@@ -2899,41 +1211,11 @@
  },
  {
   "slug": "vce-spec12-simulation-and-random-sampling",
-  "id": "vce-spec12-d241",
-  "type": "mcq",
-  "prompt": "A simulation estimates the probability of getting at least one six in four rolls of a fair die. The true probability is 1 − (5/6)⁴ ≈ 0.518. One set of 50 trials gave an estimate of 0.46. The best explanation is that",
-  "options": [
-   "50 trials can never give a relative frequency below 0.5",
-   "the simulation must be wrong because probability is always 0.518",
-   "the die used must be biased",
-   "random variation means different runs of 50 trials give slightly different relative frequencies"
-  ],
-  "answer_index": 3,
-  "explanation": "An estimate from 50 trials varies randomly about the true probability, so 0.46 is a plausible result that does not show any fault. The tempting claim that the simulation must be wrong confuses the long-run probability with the outcome of a single small run."
- },
- {
-  "slug": "vce-spec12-simulation-and-random-sampling",
   "id": "vce-spec12-d242",
   "type": "written",
   "prompt": "A school has 350 Year 10, 280 Year 11 and 420 Year 12 students. A stratified sample of 75 students is to be selected. How many students should be selected from each year level? (3 marks)",
   "model_answer": "The total number of students is 350 + 280 + 420 = 1050, so the sampling fraction is 75/1050 = 1/14. [1] Year 10: 350/14 = 25 students. [1] Year 11: 280/14 = 20 students, and Year 12: 420/14 = 30 students; these total 75. [1]",
   "explanation": "Marks for finding the sampling fraction, for selecting 25 Year 10 students, and for selecting 20 Year 11 and 30 Year 12 students and checking the total."
- },
- {
-  "slug": "vce-spec12-simulation-and-random-sampling",
-  "id": "vce-spec12-d243",
-  "type": "written",
-  "prompt": "A basketballer scores a free throw with probability 0.8. Describe how random digits from 0 to 9 can be used to simulate 20 free throws, and how 10 such simulations can be used to estimate the probability of scoring at least 16 out of 20 free throws. (3 marks)",
-  "model_answer": "Assign the digits 0 to 7 to a score and the digits 8 or 9 to a miss, so that 8 of the 10 equally likely digits represent a score, matching probability 0.8. [1] For each simulation, read 20 random digits and count how many are scores (0 to 7). [1] Repeat for 10 simulations and record how many of the 10 runs have 16 or more scores; divide that count by 10 to estimate the probability of scoring at least 16 out of 20. [1]",
-  "explanation": "Marks for a digit assignment that gives probability 0.8, for simulating 20 throws by reading 20 digits and counting scores, and for estimating the probability as the proportion of the 10 runs with at least 16 scores."
- },
- {
-  "slug": "vce-spec12-simulation-and-random-sampling",
-  "id": "vce-spec12-d244",
-  "type": "written",
-  "prompt": "Explain the difference between a population parameter and a sample statistic, using an example of each. (2 marks)",
-  "model_answer": "A population parameter is a numerical value that describes an entire population, for example the mean height of all 800 students in a school. [1] A sample statistic is a value calculated from a sample, for example the mean height of 50 randomly selected students; this statistic is used to estimate the population parameter. [1]",
-  "explanation": "One mark for correctly defining each term, and one for a clear example that shows the statistic estimating the parameter."
  },
  {
   "slug": "vce-spec12-distribution-of-sample-means",
@@ -2948,48 +1230,6 @@
   ],
   "answer_index": 0,
   "explanation": "The standard deviation of the sample mean is σ/√n = 9/√81 = 9/9 = 1. The tempting answer 3 divides the standard deviation by √9 instead of √81, or equivalently divides by the wrong square root."
- },
- {
-  "slug": "vce-spec12-distribution-of-sample-means",
-  "id": "vce-spec12-d246",
-  "type": "mcq",
-  "prompt": "A population has mean 200 and standard deviation 20. For random samples of size 25, the mean of the distribution of the sample mean x̄ is",
-  "options": [
-   "40",
-   "200",
-   "8",
-   "20"
-  ],
-  "answer_index": 1,
-  "explanation": "The distribution of x̄ is always centred on the population mean, so its mean is E(x̄) = μ = 200. The tempting answer 40 divides the population mean by the sample size, but only the standard deviation is divided, and that by √n, not n."
- },
- {
-  "slug": "vce-spec12-distribution-of-sample-means",
-  "id": "vce-spec12-d247",
-  "type": "mcq",
-  "prompt": "A population has standard deviation 16. For random samples of size n, the standard deviation of the sample mean is 2. The value of n is",
-  "options": [
-   "32",
-   "8",
-   "64",
-   "16"
-  ],
-  "answer_index": 2,
-  "explanation": "Solving 16/√n = 2 gives √n = 8, so n = 64. The tempting answer 8 comes from stopping at √n = 8 instead of squaring to find n."
- },
- {
-  "slug": "vce-spec12-distribution-of-sample-means",
-  "id": "vce-spec12-d248",
-  "type": "mcq",
-  "prompt": "A population has mean 60 and standard deviation 18. For random samples of size 36, the probability that the sample mean is less than 63 is closest to",
-  "options": [
-   "0.95",
-   "0.16",
-   "0.68",
-   "0.84"
-  ],
-  "answer_index": 3,
-  "explanation": "The standard deviation of x̄ is 18/6 = 3, so 63 is one standard deviation above the mean 60; by the 68–95–99.7% rule about 68% of values lie within one standard deviation below the mean and 16% below that, giving P(x̄ < 63) ≈ 0.84. The tempting answer 0.16 is P(x̄ > 63), the upper tail above one standard deviation."
  },
  {
   "slug": "vce-spec12-distribution-of-sample-means",
@@ -3012,22 +1252,6 @@
   "prompt": "A population has mean 35 and standard deviation 12. Random samples of size 36 are taken. State the mean and standard deviation of the sample mean x̄, and use the 68–95–99.7% rule to find the probability that x̄ exceeds 37. (3 marks)",
   "model_answer": "E(x̄) = μ = 35. [1] The standard deviation of x̄ is σ/√n = 12/√36 = 2. [1] Now 37 is one standard deviation above the mean, so P(x̄ > 37) is the upper tail beyond one standard deviation, which is about 0.16 (16%). [1]",
   "explanation": "Marks for the mean of x̄, for dividing the population standard deviation by √36, and for recognising 37 as one standard deviation above the mean and taking the correct tail probability."
- },
- {
-  "slug": "vce-spec12-distribution-of-sample-means",
-  "id": "vce-spec12-d251",
-  "type": "written",
-  "prompt": "The masses of a type of apple are normally distributed with mean 150 g and standard deviation 12 g. A random sample of 9 apples is taken. Find the probability that the mean mass of the sample is greater than 154 g. (3 marks)",
-  "model_answer": "Because the population is normally distributed, the sample mean x̄ is also normally distributed with mean 150 g. [1] Its standard deviation is 12/√9 = 4 g. [1] The value 154 is one standard deviation above the mean, so P(x̄ > 154) = 0.16 (about 16%). [1]",
-  "explanation": "Marks for stating that x̄ is normal with the same mean, for the standard deviation 4 g, and for using the 68–95–99.7% rule to obtain the upper tail of 0.16."
- },
- {
-  "slug": "vce-spec12-distribution-of-sample-means",
-  "id": "vce-spec12-d252",
-  "type": "written",
-  "prompt": "Explain why the distribution of the sample mean is approximately normal for large sample sizes even when the population is not normal, and state the name of this result. (2 marks)",
-  "model_answer": "When samples are large, the distribution of the sample mean becomes approximately normal with mean μ and standard deviation σ/√n, regardless of the shape of the population distribution. [1] This result is called the central limit theorem. [1]",
-  "explanation": "One mark for stating the approximate normality with the correct mean and standard deviation for large n, and one for naming the central limit theorem."
  },
  {
   "slug": "vce-spec12-challenge",
