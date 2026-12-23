@@ -1,49 +1,49 @@
-# answers.json review sample (40 of 330)
+# answers.json review sample (40 of 333)
 
-## vce-methods12-x3#1
-- Question: Find the height of the seat after 5 minutes.
-- Model answer: 11 m
-- Extracted: `{"v": 11.0, "tol": 0.5, "unit": "m", "units": ["m"]}`
+## vce-methods12-x2#0
+- Question: Find the number of bacteria at the start of the experiment.
+- Model answer: 500
+- Extracted: `{"v": 500.0, "tol": 0.0}`
 
 ## physics-x4#0
 - Question: Calculate the distance between adjacent bright fringes on the screen.
 - Model answer: 4.26 mm
 - Extracted: `{"v": 4.26, "tol": 0.005, "unit": "mm", "units": ["mm"]}`
 
-## vce-methods12-cx2#3
-- Question: For how long in each revolution is the cabin above 32 m?
-- Model answer: 20/3 ≈ 6.67 minutes
-- Extracted: `{"v": 6.67, "tol": 0.005, "unit": "minutes", "units": ["minutes"]}`
+## vce-methods12-cx1#5
+- Question: Find the average rate of change of f between x = −1 and x = 3.
+- Model answer: −8
+- Extracted: `{"v": -8.0, "tol": 0.5}`
 
-## vce-chem12-va-c1
-- Question: A 20.00 mL aliquot of sodium carbonate solution needs 18.40 mL of 0.100 M HCl to react completely: Na₂CO₃ + 2HCl → 2NaCl + CO₂ + H₂O. Find the concentration of the sodium carbonate.
-- Model answer: 0.0460 M
-- Extracted: `{"v": 0.046, "tol": 5e-05, "unit": "M", "units": ["M"]}`
+## vce-chem12-ph-c1
+- Question: Calculate the pH of 0.0050 M Ba(OH)₂ solution at 25 °C.
+- Model answer: pH = 12.0
+- Extracted: `{"v": 12.0, "tol": 0.05}`
 
-## specialist-x4#1
-- Question: Find the acceleration of the crate, in m/s² correct to two decimal places.
-- Model answer: 2.14 m/s²
-- Extracted: `{"v": 2.14, "tol": 0.005, "unit": "m s^-2", "units": ["m s^-2", "m s⁻²", "m/s^2"]}`
+## specialist-x3#1
+- Question: Use De Moivre's theorem to find \(z^6\).
+- Model answer: \(z^6 = 64\)
+- Extracted: `{"v": 64.0, "tol": 0.5}`
 
 ## general-2-4-25
 - Question: A transformed model is y² = 10 + 2.5x, where y > 0. Predict y when x = 6.
 - Model answer: y² = 10 + 2.5 × 6 = 25, so y = √25 = 5.
 - Extracted: `{"v": 5.0, "tol": 0.5}`
 
-## vce-spec12-cx2#1
-- Question: Find the distance \(PR\), correct to one decimal place.
-- Model answer: \(17.3\) km
-- Extracted: `{"v": 17.3, "tol": 0.05, "unit": "km", "units": ["km"]}`
+## vce-physics12-x4#5
+- Question: Calculate the wavelength of a 100 MHz radio wave.
+- Model answer: 3.0 m
+- Extracted: `{"v": 3.0, "tol": 0.05, "unit": "m", "units": ["m"]}`
 
 ## methods-7-1-19
 - Question: X has Pr(X = x) = c(x² + 1) for x = 0, 1, 2. Find the value of c.
 - Model answer: c = 1/8
 - Extracted: `{"v": 0.125, "tol": 1e-09}`
 
-## vce-physics12-cx1#4
-- Question: The kettle is used for 4 minutes, 6 times a day, for 30 days. At $0.30 per kWh, how much does it cost?
-- Model answer: $8.64
-- Extracted: `{"v": 8.64, "tol": 0.005, "unit": "$", "units": ["$"]}`
+## vce-methods12-x3#4
+- Question: During one rotation, for how long is the seat more than 29 m above the ground?
+- Model answer: 10 minutes
+- Extracted: `{"v": 10.0, "tol": 0.5, "unit": "minutes", "units": ["minutes"]}`
 
 ## methods-6-1-21
 - Question: Given f′(x) = e^(2x) and f(0) = 3, find f(x).
@@ -75,25 +75,25 @@
 - Model answer: c = (4200 ÷ 3000) × 20.0 = 28.0 mg/L
 - Extracted: `{"v": 28.0, "tol": 0.05, "unit": "mg L^-1", "units": ["mg L^-1", "mg L⁻¹", "mg/L"]}`
 
-## vce-physics12-x2#3
-- Question: Calculate the kinetic energy of the cyclist and bicycle at 10 m s⁻¹.
-- Model answer: 4.0 × 10³ J
-- Extracted: `{"v": 4000.0, "tol": 50.0, "unit": "J", "units": ["J"]}`
+## vce-physics12-x2#0
+- Question: Calculate the acceleration of the cyclist.
+- Model answer: 2.0 m s⁻²
+- Extracted: `{"v": 2.0, "tol": 0.05, "unit": "m s^-2", "units": ["m s^-2", "m s⁻²", "m/s^2"]}`
 
 ## physics12a1-shc-37
 - Question: A 3.0 kW electric shower transfers all of its energy to water flowing through it at 0.050 kg s⁻¹. Calculate the temperature rise of the water. (c of water = 4180 J kg⁻¹ K⁻¹) (3 marks)
 - Model answer: Energy supplied each second = 3000 J [1] 3000 = 0.050 × 4180 × ΔT [1] ΔT = 3000/209 ≈ 14 K [1]
 - Extracted: `{"v": 14.0, "tol": 0.5, "unit": "K", "units": ["K"]}`
 
-## vce-physics12-x4#0
-- Question: Calculate the angle of refraction.
-- Model answer: 25°
-- Extracted: `{"v": 25.0, "tol": 0.5, "unit": "°", "units": ["°"]}`
+## vce-physics12-x2#3
+- Question: Calculate the kinetic energy of the cyclist and bicycle at 10 m s⁻¹.
+- Model answer: 4.0 × 10³ J
+- Extracted: `{"v": 4000.0, "tol": 50.0, "unit": "J", "units": ["J"]}`
 
-## vce-bio12-x3#4
-- Question: A bacterium divides every 20 minutes. Starting with one cell, how many cells are there after 2 hours?
-- Model answer: 64
-- Extracted: `{"v": 64.0, "tol": 0.0}`
+## specialist-x4#1
+- Question: Find the acceleration of the crate, in m/s² correct to two decimal places.
+- Model answer: 2.14 m/s²
+- Extracted: `{"v": 2.14, "tol": 0.005, "unit": "m s^-2", "units": ["m s^-2", "m s⁻²", "m/s^2"]}`
 
 ## chem-cx1#4
 - Question: The fuel cell converts 50% of the chemical energy to electrical energy. How much electrical energy can 1.00 kg of methanol supply?
@@ -105,15 +105,15 @@
 - Model answer: \(0.0304\)
 - Extracted: `{"v": 0.0304, "tol": 5e-05}`
 
-## vce-chem12-x4#1
-- Question: Calculate the percentage by mass of sulfate in the fertiliser.
-- Model answer: 30.6%
-- Extracted: `{"v": 30.6, "tol": 0.05, "unit": "%", "units": ["%", "percent"]}`
+## vce-chem12-x1#2
+- Question: Calculate the mass of magnesium oxide formed when 4.86 g of magnesium burns completely: 2Mg(s) + O₂(g) → 2MgO(s).
+- Model answer: 8.06 g
+- Extracted: `{"v": 8.06, "tol": 0.005, "unit": "g", "units": ["g"]}`
 
-## vce-methods12-ee-c1
-- Question: A town's population is P = 1200 × 1.05ᵗ, where t is in years. After how many whole years does the population first double?
-- Model answer: 15 years
-- Extracted: `{"v": 15.0, "tol": 0.0, "unit": "years", "units": ["years"]}`
+## vce-methods12-cx2#2
+- Question: Find when the cabin first reaches a height of 32 m.
+- Model answer: t = 20/3 ≈ 6.67 minutes
+- Extracted: `{"v": 6.67, "tol": 0.005, "unit": "minutes", "units": ["minutes"]}`
 
 ## methods-3-3-16
 - Question: Find the value of n such that f(x) = xⁿ satisfies f(2x) = 8f(x) for all real x.
@@ -155,20 +155,20 @@
 - Model answer: \(0.7251\)
 - Extracted: `{"v": 0.7251, "tol": 5e-05}`
 
-## vce-spec12-pp-m1#3
-- Question: Find the remainder when \(P(x)\) is divided by \(x + 1\).
-- Model answer: \(10\)
-- Extracted: `{"v": 10.0, "tol": 0.5}`
+## vce-spec12-pp-35
+- Question: Technology-free. When x³ + kx² − 3x + 1 is divided by x − 2 the remainder is 5. Find k. (2 marks)
+- Model answer: P(2) = 8 + 4k − 6 + 1 = 4k + 3 = 5, so k = 1/2 [2]
+- Extracted: `{"v": 0.5, "tol": 1e-09}`
 
 ## methods-x3#5
 - Question: Find \(\Pr\left(X < \frac{\pi}{6} \mid X < \frac{\pi}{4}\right)\).
 - Model answer: \(\frac{1}{2}\)
 - Extracted: `{"v": 0.5, "tol": 1e-09}`
 
-## vce-chem12-challenge-4
-- Question: 0.010 mol of AgNO₃ is mixed with 0.015 mol of NaCl in solution. What mass of AgCl (M = 143.4 g/mol) forms?
-- Model answer: 1.43 g
-- Extracted: `{"v": 1.43, "tol": 0.005, "unit": "g", "units": ["g"]}`
+## vce-bio12-cx2#2
+- Question: What is the probability that David, who is unaffected, is a carrier?
+- Model answer: 2/3
+- Extracted: `{"v": 0.666666666667, "tol": 0.0005}`
 
 ## methods-7-3-21
 - Question: A netballer makes 80% of her shots, independently. She takes 6 shots. Find the probability that she makes at least 5, correct to four decimal places.
@@ -190,10 +190,10 @@
 - Model answer: 20% per year.
 - Extracted: `{"v": 20.0, "tol": 0.5, "unit": "%", "units": ["%", "percent"]}`
 
-## specialist-x4#0
-- Question: Find the normal reaction force on the crate.
-- Model answer: 146 N
-- Extracted: `{"v": 146.0, "tol": 0.5, "unit": "N", "units": ["N"]}`
+## specialist-x2#5
+- Question: The drone can safely lift at most 8.5 kg. Find \(\Pr(T > 8.5)\), correct to three decimal places.
+- Model answer: \(0.062\)
+- Extracted: `{"v": 0.062, "tol": 0.0005}`
 
 ## specialist-2-4-20
 - Question: Find the minimum value of |z| for z on the circle |z − 6 − 8i| = 4.

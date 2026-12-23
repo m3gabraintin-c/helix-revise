@@ -1,0 +1,379 @@
+{
+ "id": "specialist",
+ "name": "Specialist Mathematics",
+ "label": "VCE · Units 3 & 4",
+ "group": "VCE · Units 3 & 4",
+ "settings": {
+  "area": "Mathematics",
+  "discipline": "specialist",
+  "exam": true,
+  "calc": true,
+  "types": [
+   "recall",
+   "concept",
+   "calc",
+   "apply",
+   "data",
+   "eval",
+   "proof"
+  ],
+  "pack": "specialist",
+  "cap": "high"
+ },
+ "topics": [
+  {
+   "name": "Logic & proof",
+   "subtopics": [
+    {
+     "slug": "specialist-1-1",
+     "name": "Statements, quantifiers and counterexamples",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K1",
+      "U34A1-K2",
+      "U34A1-K4"
+     ]
+    },
+    {
+     "slug": "specialist-1-2",
+     "name": "Direct proof and divisibility",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K3"
+     ]
+    },
+    {
+     "slug": "specialist-1-3",
+     "name": "Contradiction and contrapositive proofs",
+     "weight": 2,
+     "dot_points": [
+      "U34A1-K3"
+     ]
+    },
+    {
+     "slug": "specialist-1-4",
+     "name": "Mathematical induction",
+     "weight": 3,
+     "dot_points": [
+      "U34A1-K5"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Complex numbers",
+   "subtopics": [
+    {
+     "slug": "specialist-2-1",
+     "name": "Cartesian and polar forms",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K1"
+     ]
+    },
+    {
+     "slug": "specialist-2-2",
+     "name": "De Moivre's theorem and roots",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K1",
+      "U34A3-K2"
+     ]
+    },
+    {
+     "slug": "specialist-2-3",
+     "name": "Complex polynomials and factorisation",
+     "weight": 3,
+     "dot_points": [
+      "U34A3-K3",
+      "U34A3-K4"
+     ]
+    },
+    {
+     "slug": "specialist-2-4",
+     "name": "Regions and loci in the complex plane",
+     "weight": 2,
+     "dot_points": []
+    }
+   ]
+  },
+  {
+   "name": "Functions & graphs",
+   "subtopics": [
+    {
+     "slug": "specialist-3-1",
+     "name": "Rational functions and asymptotes",
+     "weight": 2,
+     "dot_points": [
+      "U34A2-K2",
+      "U34A2-K3"
+     ]
+    },
+    {
+     "slug": "specialist-3-2",
+     "name": "Reciprocal circular functions",
+     "weight": 2,
+     "dot_points": []
+    },
+    {
+     "slug": "specialist-3-3",
+     "name": "Inverse circular functions",
+     "weight": 3,
+     "dot_points": []
+    },
+    {
+     "slug": "specialist-3-4",
+     "name": "Compound and double angle identities",
+     "weight": 3,
+     "dot_points": []
+    }
+   ]
+  },
+  {
+   "name": "Integration techniques & applications",
+   "subtopics": [
+    {
+     "slug": "specialist-4-1",
+     "name": "Integration by substitution",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K6",
+      "U34A4-K7"
+     ]
+    },
+    {
+     "slug": "specialist-4-2",
+     "name": "Partial fractions integration",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K8",
+      "U34A2-K1"
+     ]
+    },
+    {
+     "slug": "specialist-4-3",
+     "name": "Inverse circular function integrals",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K5"
+     ]
+    },
+    {
+     "slug": "specialist-4-4",
+     "name": "Volumes, arc length and surface area",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K10",
+      "U34A4-K11"
+     ]
+    },
+    {
+     "slug": "specialist-4-5",
+     "name": "Integration by parts",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K9"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Differential equations",
+   "subtopics": [
+    {
+     "slug": "specialist-5-1",
+     "name": "Separable first-order differential equations",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K15"
+     ]
+    },
+    {
+     "slug": "specialist-5-2",
+     "name": "Logistic growth models",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K13"
+     ]
+    },
+    {
+     "slug": "specialist-5-3",
+     "name": "Euler's method and slope fields",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K14",
+      "U34A4-K16"
+     ]
+    },
+    {
+     "slug": "specialist-5-4",
+     "name": "Mixing problems and rate models",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kinematics & dynamics",
+   "subtopics": [
+    {
+     "slug": "specialist-6-1",
+     "name": "Variable acceleration and v dv/dx",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K17",
+      "U34A4-K18"
+     ]
+    },
+    {
+     "slug": "specialist-6-2",
+     "name": "Newton's laws and connected particles",
+     "weight": 3,
+     "dot_points": []
+    },
+    {
+     "slug": "specialist-6-3",
+     "name": "Friction, inclined planes and equilibrium",
+     "weight": 2,
+     "dot_points": []
+    },
+    {
+     "slug": "specialist-6-4",
+     "name": "Momentum and impulse",
+     "weight": 2,
+     "dot_points": []
+    }
+   ]
+  },
+  {
+   "name": "Vectors, lines & planes",
+   "subtopics": [
+    {
+     "slug": "specialist-7-1",
+     "name": "Vector algebra and scalar product",
+     "weight": 3,
+     "dot_points": [
+      "U34A5-K1",
+      "U34A5-K3",
+      "U34A5-K4",
+      "U34A5-K6"
+     ]
+    },
+    {
+     "slug": "specialist-7-2",
+     "name": "Cross product and applications",
+     "weight": 2,
+     "dot_points": [
+      "U34A5-K5"
+     ]
+    },
+    {
+     "slug": "specialist-7-3",
+     "name": "Vector equations of lines and planes",
+     "weight": 3,
+     "dot_points": [
+      "U34A5-K9",
+      "U34A5-K10"
+     ]
+    },
+    {
+     "slug": "specialist-7-4",
+     "name": "Vector calculus and particle motion",
+     "weight": 3,
+     "dot_points": [
+      "U34A5-K8",
+      "U34A5-K11",
+      "U34A5-K12",
+      "U34A5-K13"
+     ]
+    },
+    {
+     "slug": "specialist-7-5",
+     "name": "Linear dependence and vector proofs",
+     "weight": 2,
+     "dot_points": [
+      "U34A5-K2",
+      "U34A5-K7"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Probability & statistical inference",
+   "subtopics": [
+    {
+     "slug": "specialist-8-1",
+     "name": "Linear combinations of random variables",
+     "weight": 3,
+     "dot_points": [
+      "U34A6-K1",
+      "U34A6-K2",
+      "U34A6-K3"
+     ]
+    },
+    {
+     "slug": "specialist-8-2",
+     "name": "Sample means and the CLT",
+     "weight": 3,
+     "dot_points": [
+      "U34A6-K4",
+      "U34A6-K5"
+     ]
+    },
+    {
+     "slug": "specialist-8-3",
+     "name": "Confidence intervals for the mean",
+     "weight": 3,
+     "dot_points": [
+      "U34A6-K6",
+      "U34A6-K7"
+     ]
+    },
+    {
+     "slug": "specialist-8-4",
+     "name": "Hypothesis testing, p-values and errors",
+     "weight": 3,
+     "dot_points": [
+      "U34A6-K8",
+      "U34A6-K9",
+      "U34A6-K10",
+      "U34A6-K11",
+      "U34A6-K12"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Differentiation techniques",
+   "subtopics": [
+    {
+     "slug": "specialist-9-1",
+     "name": "Derivatives of inverse circular functions",
+     "weight": 2,
+     "dot_points": [
+      "U34A4-K2"
+     ]
+    },
+    {
+     "slug": "specialist-9-2",
+     "name": "Second derivatives and concavity",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K1",
+      "U34A4-K3"
+     ]
+    },
+    {
+     "slug": "specialist-9-3",
+     "name": "Implicit differentiation and related rates",
+     "weight": 3,
+     "dot_points": [
+      "U34A4-K4"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -11680,13 +11680,144 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Written answer*
 
+#### Integration by parts
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Integration by substitution; Chain, product and quotient rules (Mathematical Methods, Units 3 & 4)*
+
+**Q1423.** Which formula is the rule for integration by parts?
+<!-- id: specialist-4-5-1 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\displaystyle\int u\frac{dv}{dx}\,dx = uv + \int v\frac{du}{dx}\,dx\)
+- B. \(\displaystyle\int u\frac{dv}{dx}\,dx = uv - \int v\frac{du}{dx}\,dx\)
+- C. \(\displaystyle\int u\frac{dv}{dx}\,dx = \frac{du}{dx}v - \int uv\,dx\)
+- D. \(\displaystyle\int u\frac{dv}{dx}\,dx = uv - \int u\frac{dv}{dx}\,dx\)
+
+**Q1424.** \(\displaystyle\int xe^{x}\,dx\) equals
+<!-- id: specialist-4-5-2 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(xe^{x} + e^{x} + c\)
+- B. \(xe^{x} - x + c\)
+- C. \(\frac{1}{2}x^2e^{x} + c\)
+- D. \(xe^{x} - e^{x} + c\)
+
+**Q1425.** \(\displaystyle\int x\cos(x)\,dx\) equals
+<!-- id: specialist-4-5-3 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\frac{1}{2}x^2\sin(x) + c\)
+- B. \(x\sin(x) + \cos(x) + c\)
+- C. \(-x\sin(x) + \cos(x) + c\)
+- D. \(x\sin(x) - \cos(x) + c\)
+
+**Q1426.** To find \(\displaystyle\int x^3\log_e(x)\,dx\) by parts, the best choice is
+<!-- id: specialist-4-5-4 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(u = \log_e(x)\) and \(\dfrac{dv}{dx} = x^3\)
+- B. \(u = x^3\) and \(\dfrac{dv}{dx} = \log_e(x)\)
+- C. \(u = x^3\log_e(x)\) and \(\dfrac{dv}{dx} = 1\)
+- D. \(u = x^2\) and \(\dfrac{dv}{dx} = x\log_e(x)\)
+
+**Q1427.** \(\displaystyle\int \log_e(x)\,dx\), for \(x > 0\), equals
+<!-- id: specialist-4-5-5 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(x\log_e(x) - x + c\)
+- B. \(x\log_e(x) + x + c\)
+- C. \(\dfrac{1}{x} + c\)
+- D. \(\log_e(x) - x + c\)
+
+**Q1428.** \(\displaystyle\int_0^1 xe^{2x}\,dx\) equals
+<!-- id: specialist-4-5-6 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{e^2 + 1}{4}\)
+- B. \(\dfrac{e^2 - 1}{4}\)
+- C. \(\dfrac{3e^2 + 1}{4}\)
+- D. \(\dfrac{e^2}{4}\)
+
+**Q1429.** \(\displaystyle\int_0^{\pi/2} x\sin(x)\,dx\) equals
+<!-- id: specialist-4-5-7 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(-1\)
+- B. \(\dfrac{\pi}{2} - 1\)
+- C. \(1\)
+- D. \(\dfrac{\pi}{2}\)
+
+**Q1430.** How many times must integration by parts be used, differentiating the power of \(x\) each time, to find \(\displaystyle\int x^3e^{x}\,dx\)?
+<!-- id: specialist-4-5-8 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. 3
+- B. 4
+- C. 1
+- D. 2
+
+**Q1431.** \(\displaystyle\int_1^{e} x\log_e(x)\,dx\) equals
+<!-- id: specialist-4-5-9 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{e^2 + 1}{4}\)
+- B. \(\dfrac{e^2}{2}\)
+- C. \(\dfrac{e^2 - 1}{4}\)
+- D. \(\dfrac{e^2}{4}\)
+
+**Q1432.** Given \(f(0) = 2\), \(f(1) = 5\) and \(\displaystyle\int_0^1 f(x)\,dx = 3\), the value of \(\displaystyle\int_0^1 xf'(x)\,dx\) is
+<!-- id: specialist-4-5-10 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. 2
+- B. 0
+- C. 3
+- D. 8
+
+**Q1433.** Find \(\displaystyle\int x\sin(3x)\,dx\).
+<!-- id: specialist-4-5-11 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1434.** Find \(\displaystyle\int x^2e^{-x}\,dx\).
+<!-- id: specialist-4-5-12 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1435.** Use integration by parts to evaluate \(\displaystyle\int_0^1 \tan^{-1}(x)\,dx\).
+<!-- id: specialist-4-5-13 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1436.** The region bounded by \(y = \sqrt{x}\,e^{x}\), the \(x\)-axis and the line \(x = 1\) is rotated about the \(x\)-axis. Find the exact volume of the solid.
+<!-- id: specialist-4-5-14 -->
+*Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1437.** A particle starts from rest at the origin and moves in a straight line with velocity \(v = te^{-t}\) m/s, where \(t \ge 0\) is in seconds. Find its position at \(t = 2\).
+<!-- id: specialist-4-5-15 -->
+*Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1438.** Use integration by parts twice to find \(\displaystyle\int e^{x}\cos(x)\,dx\).
+<!-- id: specialist-4-5-c1 -->
+*Challenge question*
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
+
+*Written answer*
+
 ### Differential equations
 
 #### Separable first-order differential equations
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Integration by substitution; Partial fractions integration*
 
-**Q1423.** The general solution of dy/dx = 3x²y is:
+**Q1439.** The general solution of dy/dx = 3x²y is:
 <!-- id: specialist-5-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11695,7 +11826,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = Ae^(6x)
 - D. y = e^(x³) + A
 
-**Q1424.** Given dy/dx = y/x with y(1) = 3, the value of y(2) is:
+**Q1440.** Given dy/dx = y/x with y(1) = 3, the value of y(2) is:
 <!-- id: specialist-5-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11704,7 +11835,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12
 - D. 3 + log_{e}(2)
 
-**Q1425.** The solution of dy/dx = e^(−y) with y(0) = 0 is:
+**Q1441.** The solution of dy/dx = e^(−y) with y(0) = 0 is:
 <!-- id: specialist-5-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11713,7 +11844,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = log_{e}(x + 1)
 - D. y = log_{e}(1 − x)
 
-**Q1426.** Which of the following differential equations is separable?
+**Q1442.** Which of the following differential equations is separable?
 <!-- id: specialist-5-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11722,7 +11853,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dy/dx = x² + y²
 - D. dy/dx = xy + x
 
-**Q1427.** If dy/dx = 2y and y(0) = 5, then y(log_{e} 3) equals:
+**Q1443.** If dy/dx = 2y and y(0) = 5, then y(log_{e} 3) equals:
 <!-- id: specialist-5-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11731,7 +11862,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 30
 - D. 10
 
-**Q1428.** The solution of dy/dx = 1 + y² with y(0) = 0 is:
+**Q1444.** The solution of dy/dx = 1 + y² with y(0) = 0 is:
 <!-- id: specialist-5-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11740,7 +11871,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = x + x³/3
 - D. y = tan⁻¹(x)
 
-**Q1429.** Given dy/dx = x/y with y(0) = 2 and y > 0, the value of y when x = √5 is:
+**Q1445.** Given dy/dx = x/y with y(0) = 2 and y > 0, the value of y when x = √5 is:
 <!-- id: specialist-5-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11749,7 +11880,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. √5 + 2
 
-**Q1430.** Which function satisfies dy/dx = −2xy?
+**Q1446.** Which function satisfies dy/dx = −2xy?
 <!-- id: specialist-5-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11758,7 +11889,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = −x²e^(x)
 - D. y = e^(−x²)
 
-**Q1431.** A population of possums modelled by dP/dt = kP doubles every 5 years. The value of k is:
+**Q1447.** A population of possums modelled by dP/dt = kP doubles every 5 years. The value of k is:
 <!-- id: specialist-5-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11767,7 +11898,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2/5
 - D. log_{e}(5)/2
 
-**Q1432.** A radioactive isotope decays according to dN/dt = −kN and has a half-life of 30 years. The fraction remaining after 90 years is:
+**Q1448.** A radioactive isotope decays according to dN/dt = −kN and has a half-life of 30 years. The fraction remaining after 90 years is:
 <!-- id: specialist-5-1-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11776,7 +11907,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1/6
 - D. 1/9
 
-**Q1433.** The solution of dy/dx = x e^y with y(0) = 0 is:
+**Q1449.** The solution of dy/dx = x e^y with y(0) = 0 is:
 <!-- id: specialist-5-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11785,7 +11916,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = −log_{e}(1 − x²/2)
 - D. y = log_{e}(1 + x²/2)
 
-**Q1434.** The solution of dy/dx = y² with y(0) = 1 is:
+**Q1450.** The solution of dy/dx = y² with y(0) = 1 is:
 <!-- id: specialist-5-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11794,7 +11925,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = 1 − 1/x
 - D. y = 1/(1 − x)
 
-**Q1435.** The solution of dy/dx = y², y(0) = 1, is y = 1/(1 − x). The largest interval containing x = 0 on which this solution is valid is:
+**Q1451.** The solution of dy/dx = y², y(0) = 1, is y = 1/(1 − x). The largest interval containing x = 0 on which this solution is valid is:
 <!-- id: specialist-5-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11803,7 +11934,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. all real x except x = 1
 - D. x > −1
 
-**Q1436.** Given dy/dx = y cos(x) and y(0) = 2, the value of y(π/2) is:
+**Q1452.** Given dy/dx = y cos(x) and y(0) = 2, the value of y(π/2) is:
 <!-- id: specialist-5-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11812,7 +11943,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. e²
 - D. 2e^(π/2)
 
-**Q1437.** Given dy/dx = y − 3 and y(0) = 5, the value of y(log_{e} 2) is:
+**Q1453.** Given dy/dx = y − 3 and y(0) = 5, the value of y(log_{e} 2) is:
 <!-- id: specialist-5-1-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11821,7 +11952,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7
 - D. 3 + 2 log_{e}(2)
 
-**Q1438.** The solution curve of dy/dx = −x/y passing through (0, 3) has equation:
+**Q1454.** The solution curve of dy/dx = −x/y passing through (0, 3) has equation:
 <!-- id: specialist-5-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11830,7 +11961,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = 3 − x²
 - D. x² + y² = 9
 
-**Q1439.** Water leaks from a tank so that dV/dt = −2√V, where V is in litres and t in minutes. If V(0) = 100, the tank is empty when t equals:
+**Q1455.** Water leaks from a tank so that dV/dt = −2√V, where V is in litres and t in minutes. If V(0) = 100, the tank is empty when t equals:
 <!-- id: specialist-5-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11839,7 +11970,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 50
 - D. 20
 
-**Q1440.** The solution of dy/dx = e^(x − y) with y(0) = 0 is:
+**Q1456.** The solution of dy/dx = e^(x − y) with y(0) = 0 is:
 <!-- id: specialist-5-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -11848,49 +11979,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = −x
 - D. y = log_{e}(2e^x − 1)
 
-**Q1441.** Solve dy/dx = xy² given y(0) = 1, stating y as a function of x.
+**Q1457.** Solve dy/dx = xy² given y(0) = 1, stating y as a function of x.
 <!-- id: specialist-5-1-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1442.** Verify that y = 3e^(2x) − 1 is a solution of dy/dx = 2y + 2.
+**Q1458.** Verify that y = 3e^(2x) − 1 is a solution of dy/dx = 2y + 2.
 <!-- id: specialist-5-1-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1443.** Solve dy/dx = (1 + y)/x for x > 0, given y(1) = 1.
+**Q1459.** Solve dy/dx = (1 + y)/x for x > 0, given y(1) = 1.
 <!-- id: specialist-5-1-21 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1444.** A bacteria culture grows at a rate proportional to its size. There are 500 bacteria initially and 1500 after 2 hours. Find N(t) and the time (to two decimal places) for the culture to reach 10 000.
+**Q1460.** A bacteria culture grows at a rate proportional to its size. There are 500 bacteria initially and 1500 after 2 hours. Find N(t) and the time (to two decimal places) for the culture to reach 10 000.
 <!-- id: specialist-5-1-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1445.** Solve dy/dx = 4x√y given y(0) = 1, y ≥ 0.
+**Q1461.** Solve dy/dx = 4x√y given y(0) = 1, y ≥ 0.
 <!-- id: specialist-5-1-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1446.** Solve dy/dx = 2x(y − 1) given y(0) = 4.
+**Q1462.** Solve dy/dx = 2x(y − 1) given y(0) = 4.
 <!-- id: specialist-5-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1447.** Solve dy/dx = x e^(−y) given y(0) = 0.
+**Q1463.** Solve dy/dx = x e^(−y) given y(0) = 0.
 <!-- id: specialist-5-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1448.** Solve \(\dfrac{dy}{dx} = xy\), given \(y = 2\) when \(x = 0\).
+**Q1464.** Solve \(\dfrac{dy}{dx} = xy\), given \(y = 2\) when \(x = 0\).
 <!-- id: specialist-5-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -11901,7 +12032,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Separable first-order differential equations; Partial fractions integration*
 
-**Q1449.** For the logistic model dP/dt = 0.4P(1 − P/2000), the carrying capacity is:
+**Q1465.** For the logistic model dP/dt = 0.4P(1 − P/2000), the carrying capacity is:
 <!-- id: specialist-5-2-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11910,7 +12041,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 800
 - D. 1000
 
-**Q1450.** For dP/dt = 0.4P(1 − P/2000), the population is growing fastest when P equals:
+**Q1466.** For dP/dt = 0.4P(1 − P/2000), the population is growing fastest when P equals:
 <!-- id: specialist-5-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11919,7 +12050,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1000
 - D. 800
 
-**Q1451.** For dP/dt = 0.4P(1 − P/2000), the maximum rate of growth is:
+**Q1467.** For dP/dt = 0.4P(1 − P/2000), the maximum rate of growth is:
 <!-- id: specialist-5-2-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11928,7 +12059,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 100 per unit time
 - D. 200 per unit time
 
-**Q1452.** The solution of dP/dt = 0.4P(1 − P/2000) with P(0) = 200 is:
+**Q1468.** The solution of dP/dt = 0.4P(1 − P/2000) with P(0) = 200 is:
 <!-- id: specialist-5-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11937,7 +12068,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. P = 2000/(1 + 10e^(−0.4t))
 - D. P = 200/(1 + 9e^(−0.4t))
 
-**Q1453.** For P = 2000/(1 + 9e^(−0.4t)), the time when P = 1000 is:
+**Q1469.** For P = 2000/(1 + 9e^(−0.4t)), the time when P = 1000 is:
 <!-- id: specialist-5-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11946,7 +12077,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.5 log_{e}(10)
 - D. log_{e}(9)
 
-**Q1454.** The model dN/dt = 0.02N(500 − N) has carrying capacity:
+**Q1470.** The model dN/dt = 0.02N(500 − N) has carrying capacity:
 <!-- id: specialist-5-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11955,7 +12086,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 500
 - D. 10
 
-**Q1455.** Writing dN/dt = 0.02N(500 − N) in the form dN/dt = rN(1 − N/K), the value of r is:
+**Q1471.** Writing dN/dt = 0.02N(500 − N) in the form dN/dt = rN(1 − N/K), the value of r is:
 <!-- id: specialist-5-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11964,7 +12095,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25
 - D. 10
 
-**Q1456.** In a logistic model dP/dt = rP(1 − P/K) with r > 0, if the initial population P₀ is greater than K, then the population:
+**Q1472.** In a logistic model dP/dt = rP(1 − P/K) with r > 0, if the initial population P₀ is greater than K, then the population:
 <!-- id: specialist-5-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11973,7 +12104,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. oscillates about K
 - D. decreases to 0
 
-**Q1457.** The equilibrium solutions of dP/dt = 0.3P(1 − P/600) are:
+**Q1473.** The equilibrium solutions of dP/dt = 0.3P(1 − P/600) are:
 <!-- id: specialist-5-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11982,7 +12113,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. P = 0 and P = 300
 - D. P = 600 only
 
-**Q1458.** The long-term value of P = 800/(1 + 7e^(−0.5t)) is:
+**Q1474.** The long-term value of P = 800/(1 + 7e^(−0.5t)) is:
 <!-- id: specialist-5-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -11991,7 +12122,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 800
 - D. 800/7
 
-**Q1459.** For the logistic model P = 1200/(1 + 3e^(−0.2t)), the initial population is:
+**Q1475.** For the logistic model P = 1200/(1 + 3e^(−0.2t)), the initial population is:
 <!-- id: specialist-5-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12000,7 +12131,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3600
 - D. 300
 
-**Q1460.** Which differential equation has solution P = 1000/(1 + 4e^(−0.5t))?
+**Q1476.** Which differential equation has solution P = 1000/(1 + 4e^(−0.5t))?
 <!-- id: specialist-5-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12009,7 +12140,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dP/dt = 4P(1 − P/1000)
 - D. dP/dt = 0.5P(1000 − P)
 
-**Q1461.** A rumour spreads through a school of 1200 students at a rate proportional to both the number N who have heard it and the number who have not. The model is:
+**Q1477.** A rumour spreads through a school of 1200 students at a rate proportional to both the number N who have heard it and the number who have not. The model is:
 <!-- id: specialist-5-2-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12018,7 +12149,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dN/dt = k(1200 − N)
 - D. dN/dt = kN/(1200 − N)
 
-**Q1462.** When solving the logistic equation by separation, 1/(P(K − P)) is written in partial fractions as:
+**Q1478.** When solving the logistic equation by separation, 1/(P(K − P)) is written in partial fractions as:
 <!-- id: specialist-5-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12027,7 +12158,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (1/K)(1/P + 1/(K − P))
 - D. K(1/P + 1/(K − P))
 
-**Q1463.** Trout in a lake follow a logistic model with K = 5000, r = 0.6 per year and P(0) = 500. Correct to the nearest whole number, the population after 5 years is:
+**Q1479.** Trout in a lake follow a logistic model with K = 5000, r = 0.6 per year and P(0) = 500. Correct to the nearest whole number, the population after 5 years is:
 <!-- id: specialist-5-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12036,7 +12167,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4549
 - D. 3453
 
-**Q1464.** When P is very small compared with K, the logistic model dP/dt = rP(1 − P/K) is approximately:
+**Q1480.** When P is very small compared with K, the logistic model dP/dt = rP(1 − P/K) is approximately:
 <!-- id: specialist-5-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12045,7 +12176,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dP/dt = 0 (no growth)
 - D. dP/dt = −rP (exponential decay)
 
-**Q1465.** A koala population follows a logistic model with K = 400, P(0) = 50 and P(2) = 100. The value of r is:
+**Q1481.** A koala population follows a logistic model with K = 400, P(0) = 50 and P(2) = 100. The value of r is:
 <!-- id: specialist-5-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12054,7 +12185,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. log_{e}(7/3)
 - D. (1/2)log_{e}(3/7)
 
-**Q1466.** For dP/dt = 0.4P(1 − P/2000), the rate of change when P = 1500 is:
+**Q1482.** For dP/dt = 0.4P(1 − P/2000), the rate of change when P = 1500 is:
 <!-- id: specialist-5-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12063,49 +12194,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 150
 - D. 200
 
-**Q1467.** Solve dP/dt = 0.5P(1 − P/1000) given P(0) = 100.
+**Q1483.** Solve dP/dt = 0.5P(1 − P/1000) given P(0) = 100.
 <!-- id: specialist-5-2-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1468.** For P = 1000/(1 + 9e^(−0.5t)), find the exact time at which P = 900.
+**Q1484.** For P = 1000/(1 + 9e^(−0.5t)), find the exact time at which P = 900.
 <!-- id: specialist-5-2-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1469.** Show that, for dP/dt = rP(1 − P/K) with r, K > 0, the growth rate is greatest when P = K/2.
+**Q1485.** Show that, for dP/dt = rP(1 − P/K) with r, K > 0, the growth rate is greatest when P = K/2.
 <!-- id: specialist-5-2-21 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1470.** Flu spreads through a town of 10 000 people according to dN/dt = 0.0001N(10 000 − N), t in days, with N(0) = 10. Find N(t) and the time when half the town is infected.
+**Q1486.** Flu spreads through a town of 10 000 people according to dN/dt = 0.0001N(10 000 − N), t in days, with N(0) = 10. Find N(t) and the time when half the town is infected.
 <!-- id: specialist-5-2-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1471.** Find P(t) for dP/dt = 2P − 0.01P² given P(0) = 50.
+**Q1487.** Find P(t) for dP/dt = 2P − 0.01P² given P(0) = 50.
 <!-- id: specialist-5-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1472.** In the logistic model dP/dt = rP(1 − P/K), explain the meaning of r and K in the context of an animal population.
+**Q1488.** In the logistic model dP/dt = rP(1 − P/K), explain the meaning of r and K in the context of an animal population.
 <!-- id: specialist-5-2-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1473.** A logistic population has P(0) = 200, K = 1000 and P(3) = 400. Find the exact value of r.
+**Q1489.** A logistic population has P(0) = 200, K = 1000 and P(3) = 400. Find the exact value of r.
 <!-- id: specialist-5-2-25 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1474.** A population satisfies \(\dfrac{dP}{dt} = 0.2P\left(1 - \dfrac{P}{500}\right)\). At what population is it growing fastest?
+**Q1490.** A population satisfies \(\dfrac{dP}{dt} = 0.2P\left(1 - \dfrac{P}{500}\right)\). At what population is it growing fastest?
 <!-- id: specialist-5-2-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -12119,7 +12250,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Separable first-order differential equations*
 
-**Q1475.** Euler's method with step size 0.1 is applied to dy/dx = x + y, y(0) = 1. The first approximation y₁ is:
+**Q1491.** Euler's method with step size 0.1 is applied to dy/dx = x + y, y(0) = 1. The first approximation y₁ is:
 <!-- id: specialist-5-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12128,7 +12259,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.1
 - D. 1.0
 
-**Q1476.** Euler's method with h = 0.1 is applied to dy/dx = x + y, y(0) = 1. The approximation to y(0.2) is:
+**Q1492.** Euler's method with h = 0.1 is applied to dy/dx = x + y, y(0) = 1. The approximation to y(0.2) is:
 <!-- id: specialist-5-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12137,7 +12268,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.243
 - D. 1.22
 
-**Q1477.** Using Euler's method with h = 0.5 for dy/dx = 2x, y(1) = 3, the estimate of y(2) is:
+**Q1493.** Using Euler's method with h = 0.5 for dy/dx = 2x, y(1) = 3, the estimate of y(2) is:
 <!-- id: specialist-5-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12146,7 +12277,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5
 - D. 6.5
 
-**Q1478.** Euler's method will underestimate the true value of a solution over an interval where the solution curve is:
+**Q1494.** Euler's method will underestimate the true value of a solution over an interval where the solution curve is:
 <!-- id: specialist-5-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12155,7 +12286,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. decreasing
 - D. linear
 
-**Q1479.** When the step size in Euler's method is halved (over the same interval), the error in the final approximation typically:
+**Q1495.** When the step size in Euler's method is halved (over the same interval), the error in the final approximation typically:
 <!-- id: specialist-5-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12164,7 +12295,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. decreases, approximately halving
 - D. becomes exactly zero
 
-**Q1480.** For dy/dx = f(x, y), Euler's method uses the iteration:
+**Q1496.** For dy/dx = f(x, y), Euler's method uses the iteration:
 <!-- id: specialist-5-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12173,7 +12304,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. yₙ₊₁ = yₙ − h f(xₙ, yₙ)
 - D. yₙ₊₁ = yₙ + h f(xₙ, yₙ)
 
-**Q1481.** Euler's method with h = 0.5 is used for dy/dx = y, y(0) = 1. The estimate of y(1) is:
+**Q1497.** Euler's method with h = 0.5 is used for dy/dx = y, y(0) = 1. The estimate of y(1) is:
 <!-- id: specialist-5-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12182,7 +12313,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.718
 - D. 2
 
-**Q1482.** Euler's method with h = 0.5 is used for dy/dx = 1/x, y(1) = 0. The estimate of y(2) is:
+**Q1498.** Euler's method with h = 0.5 is used for dy/dx = 1/x, y(1) = 0. The estimate of y(2) is:
 <!-- id: specialist-5-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12191,7 +12322,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.75
 - D. 0.5
 
-**Q1483.** Euler's method with h = 0.2 is applied to dy/dx = xy, y(1) = 2. The value of y₁ is:
+**Q1499.** Euler's method with h = 0.2 is applied to dy/dx = xy, y(1) = 2. The value of y₁ is:
 <!-- id: specialist-5-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12200,7 +12331,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.4
 - D. 2.04
 
-**Q1484.** In which slope field are all line segments along any vertical line x = a parallel to each other?
+**Q1500.** In which slope field are all line segments along any vertical line x = a parallel to each other?
 <!-- id: specialist-5-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12209,7 +12340,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dy/dx = xy
 - D. dy/dx = x² − 1
 
-**Q1485.** In which slope field do all line segments along any horizontal line y = b have the same gradient?
+**Q1501.** In which slope field do all line segments along any horizontal line y = b have the same gradient?
 <!-- id: specialist-5-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12218,7 +12349,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dy/dx = x − y
 - D. dy/dx = x/y
 
-**Q1486.** In the slope field of dy/dx = x² − 3y, the gradient of the segment at (2, −1) is:
+**Q1502.** In the slope field of dy/dx = x² − 3y, the gradient of the segment at (2, −1) is:
 <!-- id: specialist-5-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12227,7 +12358,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −7
 - D. 13
 
-**Q1487.** In the slope field of dy/dx = x − 2y, the segments are horizontal along the line:
+**Q1503.** In the slope field of dy/dx = x − 2y, the segments are horizontal along the line:
 <!-- id: specialist-5-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12236,7 +12367,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = x/2
 - D. y = −x/2
 
-**Q1488.** In the slope field of dy/dx = y − 1, the line y = 1:
+**Q1504.** In the slope field of dy/dx = y − 1, the line y = 1:
 <!-- id: specialist-5-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12245,7 +12376,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. is never reached or touched by any segment
 - D. is an equilibrium solution with horizontal segments
 
-**Q1489.** The solution curves of the slope field for dy/dx = −x/y are:
+**Q1505.** The solution curves of the slope field for dy/dx = −x/y are:
 <!-- id: specialist-5-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12254,7 +12385,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. rectangular hyperbolas
 - D. parabolas
 
-**Q1490.** For dy/dx = 0.5y(4 − y), the solution with y(0) = 1:
+**Q1506.** For dy/dx = 0.5y(4 − y), the solution with y(0) = 1:
 <!-- id: specialist-5-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12263,7 +12394,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. increases without bound
 - D. remains constant at 1
 
-**Q1491.** In the slope field of dy/dx = y − x, every segment along the line y = x + 1 has gradient:
+**Q1507.** In the slope field of dy/dx = y − x, every segment along the line y = x + 1 has gradient:
 <!-- id: specialist-5-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12272,7 +12403,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. x
 
-**Q1492.** Euler's method with h = 1 is applied to dy/dt = 0.2(30 − y), y(0) = 10. The estimate of y(2) is:
+**Q1508.** Euler's method with h = 1 is applied to dy/dt = 0.2(30 − y), y(0) = 10. The estimate of y(2) is:
 <!-- id: specialist-5-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12281,49 +12412,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 16.8
 - D. 17.2
 
-**Q1493.** Use Euler's method with h = 0.1 to estimate y(0.3) for dy/dx = x² + y, y(0) = 1.
+**Q1509.** Use Euler's method with h = 0.1 to estimate y(0.3) for dy/dx = x² + y, y(0) = 1.
 <!-- id: specialist-5-3-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1494.** Euler's method is applied to dy/dx = e^x with y(0) = 1. Will the approximation over- or underestimate y(1)? Justify.
+**Q1510.** Euler's method is applied to dy/dx = e^x with y(0) = 1. Will the approximation over- or underestimate y(1)? Justify.
 <!-- id: specialist-5-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1495.** Describe the main features of the slope field for dy/dx = y(3 − y).
+**Q1511.** Describe the main features of the slope field for dy/dx = y(3 − y).
 <!-- id: specialist-5-3-21 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1496.** Use Euler's method with h = 0.5 for dy/dx = 1/(1 + x²), y(0) = 0 to estimate y(1). Compare with the exact value.
+**Q1512.** Use Euler's method with h = 0.5 for dy/dx = 1/(1 + x²), y(0) = 0 to estimate y(1). Compare with the exact value.
 <!-- id: specialist-5-3-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1497.** For dy/dx = x/y, find the gradients of the slope field at (3, 2) and (−3, 2), and describe the symmetry of the slope field.
+**Q1513.** For dy/dx = x/y, find the gradients of the slope field at (3, 2) and (−3, 2), and describe the symmetry of the slope field.
 <!-- id: specialist-5-3-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1498.** Use Euler's method with h = 0.25 to estimate y(1) for dy/dx = 2y, y(0) = 1. Find the percentage error compared with the exact value.
+**Q1514.** Use Euler's method with h = 0.25 to estimate y(1) for dy/dx = 2y, y(0) = 1. Find the percentage error compared with the exact value.
 <!-- id: specialist-5-3-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1499.** Use Euler's method with step size 0.5 to estimate y(2) for dy/dx = log_{e}(x), y(1) = 2. Give your answer to two decimal places.
+**Q1515.** Use Euler's method with step size 0.5 to estimate y(2) for dy/dx = log_{e}(x), y(1) = 2. Give your answer to two decimal places.
 <!-- id: specialist-5-3-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1500.** Use Euler's method with step size 0.1 to estimate \(y(0.2)\) for \(\dfrac{dy}{dx} = x + y\), \(y(0) = 1\).
+**Q1516.** Use Euler's method with step size 0.1 to estimate \(y(0.2)\) for \(\dfrac{dy}{dx} = x + y\), \(y(0) = 1\).
 <!-- id: specialist-5-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -12334,7 +12465,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Separable first-order differential equations*
 
-**Q1501.** A tank holds 100 L of pure water. Brine with 0.5 kg/L of salt enters at 4 L/min and the well-mixed solution leaves at 4 L/min. If Q kg is the salt at time t minutes, then:
+**Q1517.** A tank holds 100 L of pure water. Brine with 0.5 kg/L of salt enters at 4 L/min and the well-mixed solution leaves at 4 L/min. If Q kg is the salt at time t minutes, then:
 <!-- id: specialist-5-4-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12343,7 +12474,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dQ/dt = 2 − Q/100
 - D. dQ/dt = 2 − Q/25
 
-**Q1502.** For the tank modelled by dQ/dt = 2 − Q/25 with Q(0) = 0, the long-term amount of salt is:
+**Q1518.** For the tank modelled by dQ/dt = 2 − Q/25 with Q(0) = 0, the long-term amount of salt is:
 <!-- id: specialist-5-4-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12352,7 +12483,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2 kg
 - D. 25 kg
 
-**Q1503.** The solution of dQ/dt = 2 − Q/25 with Q(0) = 0 is:
+**Q1519.** The solution of dQ/dt = 2 − Q/25 with Q(0) = 0 is:
 <!-- id: specialist-5-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12361,7 +12492,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Q = 50(1 − e^(−25t))
 - D. Q = 2(1 − e^(−t/25))
 
-**Q1504.** A tank initially contains 200 L of solution. Liquid flows in at 5 L/min and out at 3 L/min. The volume after t minutes is:
+**Q1520.** A tank initially contains 200 L of solution. Liquid flows in at 5 L/min and out at 3 L/min. The volume after t minutes is:
 <!-- id: specialist-5-4-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12370,7 +12501,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. V = 200 + 2t
 - D. V = 200 + 8t
 
-**Q1505.** A tank initially contains 200 L. Brine of 0.2 kg/L enters at 5 L/min and the mixture leaves at 3 L/min. The differential equation for the salt Q kg is:
+**Q1521.** A tank initially contains 200 L. Brine of 0.2 kg/L enters at 5 L/min and the mixture leaves at 3 L/min. The differential equation for the salt Q kg is:
 <!-- id: specialist-5-4-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12379,7 +12510,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dQ/dt = 0.2 − 3Q/(200 + 2t)
 - D. dQ/dt = 1 − 3Q/(200 + 2t)
 
-**Q1506.** A 500 L tank contains 50 kg of dissolved salt. Pure water enters at 20 L/min and the mixture leaves at 20 L/min. The amount of salt after t minutes is:
+**Q1522.** A 500 L tank contains 50 kg of dissolved salt. Pure water enters at 20 L/min and the mixture leaves at 20 L/min. The amount of salt after t minutes is:
 <!-- id: specialist-5-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12388,7 +12519,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Q = 50 − 0.04t
 - D. Q = 50e^(−t/500)
 
-**Q1507.** For Q = 50e^(−t/25), the time for the amount of salt to halve is closest to:
+**Q1523.** For Q = 50e^(−t/25), the time for the amount of salt to halve is closest to:
 <!-- id: specialist-5-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12397,7 +12528,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 34.7 minutes
 - D. 25 minutes
 
-**Q1508.** For the tank modelled by dQ/dt = 2 − Q/25 in a 100 L tank, the concentration of salt approaches:
+**Q1524.** For the tank modelled by dQ/dt = 2 − Q/25 in a 100 L tank, the concentration of salt approaches:
 <!-- id: specialist-5-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12406,7 +12537,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.5 kg/L
 - D. 50 kg/L
 
-**Q1509.** In the model dQ/dt = 3 − Q/20, with Q in grams and t in minutes, the term Q/20 represents:
+**Q1525.** In the model dQ/dt = 3 − Q/20, with Q in grams and t in minutes, the term Q/20 represents:
 <!-- id: specialist-5-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12415,7 +12546,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the volume of the tank, in litres
 - D. the rate at which salt leaves the tank, in g/min
 
-**Q1510.** A tank holds 100 L. Liquid enters at 2 L/min and leaves at 4 L/min. The tank is empty after:
+**Q1526.** A tank holds 100 L. Liquid enters at 2 L/min and leaves at 4 L/min. The tank is empty after:
 <!-- id: specialist-5-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12424,7 +12555,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 100 minutes
 - D. 33.3 minutes
 
-**Q1511.** A pie cools according to dT/dt = −0.1(T − 25), where T is in °C. In the long term, T approaches:
+**Q1527.** A pie cools according to dT/dt = −0.1(T − 25), where T is in °C. In the long term, T approaches:
 <!-- id: specialist-5-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12433,7 +12564,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.1°C
 - D. −25°C
 
-**Q1512.** A drug is infused at 5 mg/h and eliminated at a rate of 0.2A mg/h, where A mg is the amount in the body. The long-term amount is:
+**Q1528.** A drug is infused at 5 mg/h and eliminated at a rate of 0.2A mg/h, where A mg is the amount in the body. The long-term amount is:
 <!-- id: specialist-5-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12442,7 +12573,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25 mg
 - D. 0.04 mg
 
-**Q1513.** For dA/dt = 5 − 0.2A with A(0) = 0, the time for A to reach 20 mg is:
+**Q1529.** For dA/dt = 5 − 0.2A with A(0) = 0, the time for A to reach 20 mg is:
 <!-- id: specialist-5-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12451,7 +12582,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 log_{e}(5/4) hours
 - D. 5 log_{e}(5) hours
 
-**Q1514.** Water drains from a tank so that dh/dt = −0.5√h, where h is in metres and t in minutes. If h(0) = 16, the tank empties at t equal to:
+**Q1530.** Water drains from a tank so that dh/dt = −0.5√h, where h is in metres and t in minutes. If h(0) = 16, the tank empties at t equal to:
 <!-- id: specialist-5-4-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12460,7 +12591,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 32 minutes
 - D. 4 minutes
 
-**Q1515.** For Q = 50(1 − e^(−t/25)), correct to one decimal place, the amount of salt after 25 minutes is:
+**Q1531.** For Q = 50(1 − e^(−t/25)), correct to one decimal place, the amount of salt after 25 minutes is:
 <!-- id: specialist-5-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12469,7 +12600,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 50.0 kg
 - D. 25.0 kg
 
-**Q1516.** A 100 L tank initially contains 60 L of water. Water enters at 3 L/min and leaves at 2 L/min. The tank starts to overflow after:
+**Q1532.** A 100 L tank initially contains 60 L of water. Water enters at 3 L/min and leaves at 2 L/min. The tank starts to overflow after:
 <!-- id: specialist-5-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12478,7 +12609,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 40 minutes
 - D. 100 minutes
 
-**Q1517.** A 1000 L tank contains 20 kg of salt. Brine of 0.1 kg/L enters at 10 L/min and the mixture leaves at 10 L/min. The amount of salt at time t is:
+**Q1533.** A 1000 L tank contains 20 kg of salt. Brine of 0.1 kg/L enters at 10 L/min and the mixture leaves at 10 L/min. The amount of salt at time t is:
 <!-- id: specialist-5-4-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12487,7 +12618,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Q = 100 + 80e^(−t/100)
 - D. Q = 100 − 80e^(−t/100)
 
-**Q1518.** In a mixing model, writing the outflow rate of salt as (Q/V) × (outflow rate) assumes that:
+**Q1534.** In a mixing model, writing the outflow rate of salt as (Q/V) × (outflow rate) assumes that:
 <!-- id: specialist-5-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12496,49 +12627,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. no salt enters the tank
 - D. the inflow and outflow rates are equal
 
-**Q1519.** A 400 L tank initially contains pure water. Brine of 0.25 kg/L enters at 8 L/min and the mixture leaves at 8 L/min. Find Q(t), the salt in kg, and the amount after 50 minutes.
+**Q1535.** A 400 L tank initially contains pure water. Brine of 0.25 kg/L enters at 8 L/min and the mixture leaves at 8 L/min. Find Q(t), the salt in kg, and the amount after 50 minutes.
 <!-- id: specialist-5-4-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1520.** A 100 L tank contains 10 kg of salt. Pure water enters at 3 L/min and the mixture leaves at 5 L/min. Write and solve the differential equation for Q kg of salt for 0 ≤ t < 50.
+**Q1536.** A 100 L tank contains 10 kg of salt. Pure water enters at 3 L/min and the mixture leaves at 5 L/min. Write and solve the differential equation for Q kg of salt for 0 ≤ t < 50.
 <!-- id: specialist-5-4-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1521.** For the tank with Q = 100(1 − e^(−t/50)), find the exact time at which there is 75 kg of salt in the tank.
+**Q1537.** For the tank with Q = 100(1 − e^(−t/50)), find the exact time at which there is 75 kg of salt in the tank.
 <!-- id: specialist-5-4-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1522.** A drug is given by drip at 10 mg/h and is removed from the body at a rate of 0.25A mg/h. If A(0) = 0, find A(t) and the steady-state amount.
+**Q1538.** A drug is given by drip at 10 mg/h and is removed from the body at a rate of 0.25A mg/h. If A(0) = 0, find A(t) and the steady-state amount.
 <!-- id: specialist-5-4-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1523.** State two assumptions commonly made when modelling salt in a tank with dQ/dt = (rate in) − (rate out).
+**Q1539.** State two assumptions commonly made when modelling salt in a tank with dQ/dt = (rate in) − (rate out).
 <!-- id: specialist-5-4-23 -->
 *Info: Recall · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1524.** A cake at 180°C is placed in a 20°C room and cools according to dT/dt = −k(T − 20). After 10 minutes it is 100°C. Find k exactly and the time when the cake reaches 30°C.
+**Q1540.** A cake at 180°C is placed in a 20°C room and cools according to dT/dt = −k(T − 20). After 10 minutes it is 100°C. Find k exactly and the time when the cake reaches 30°C.
 <!-- id: specialist-5-4-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1525.** A retiree's superannuation balance $A changes according to dA/dt = 0.04A − 20 000 (t in years), with A(0) = 400 000. Find A(t) and when the balance runs out.
+**Q1541.** A retiree's superannuation balance $A changes according to dA/dt = 0.04A − 20 000 (t in years), with A(0) = 400 000. Find A(t) and when the balance runs out.
 <!-- id: specialist-5-4-25 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1526.** A tank holds 100 L of water containing 10 kg of salt. Brine with 0.2 kg/L flows in at 5 L/min and the mixture flows out at 5 L/min. Find \(Q\), the salt in kg after \(t\) minutes.
+**Q1542.** A tank holds 100 L of water containing 10 kg of salt. Brine with 0.2 kg/L flows in at 5 L/min and the mixture flows out at 5 L/min. Find \(Q\), the salt in kg after \(t\) minutes.
 <!-- id: specialist-5-4-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -12551,7 +12682,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Integration by substitution; Displacement, velocity and acceleration*
 
-**Q1527.** A particle moves in a straight line with velocity v = 2x + 1 m/s, where x is its displacement in metres. Find its acceleration when x = 1.
+**Q1543.** A particle moves in a straight line with velocity v = 2x + 1 m/s, where x is its displacement in metres. Find its acceleration when x = 1.
 <!-- id: specialist-6-1-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12560,7 +12691,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3 m/s²
 - D. 12 m/s²
 
-**Q1528.** Which of the following is NOT a correct expression for the acceleration of a particle moving in a straight line?
+**Q1544.** Which of the following is NOT a correct expression for the acceleration of a particle moving in a straight line?
 <!-- id: specialist-6-1-2 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12569,7 +12700,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dv/dt
 - D. d²x/dt²
 
-**Q1529.** A particle has acceleration a = 6t − 4 m/s² and velocity 2 m/s at t = 0. Find its velocity at t = 2.
+**Q1545.** A particle has acceleration a = 6t − 4 m/s² and velocity 2 m/s at t = 0. Find its velocity at t = 2.
 <!-- id: specialist-6-1-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12578,7 +12709,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6 m/s
 - D. 10 m/s
 
-**Q1530.** A particle has acceleration a = −4x m/s² and is momentarily at rest when x = 3 m. Find its speed when it passes through x = 0.
+**Q1546.** A particle has acceleration a = −4x m/s² and is momentarily at rest when x = 3 m. Find its speed when it passes through x = 0.
 <!-- id: specialist-6-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12587,7 +12718,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 36 m/s
 - D. 6 m/s
 
-**Q1531.** A particle moves so that a = 2v, with v = 1 m/s when t = 0. Which expression gives v in terms of t?
+**Q1547.** A particle moves so that a = 2v, with v = 1 m/s when t = 0. Which expression gives v in terms of t?
 <!-- id: specialist-6-1-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12596,7 +12727,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. v = e^(t/2)
 - D. v = 2e^(2t)
 
-**Q1532.** A particle moves with acceleration a = −v² m/s², and v = 4 m/s when x = 0. Which expression gives v in terms of x?
+**Q1548.** A particle moves with acceleration a = −v² m/s², and v = 4 m/s when x = 0. Which expression gives v in terms of x?
 <!-- id: specialist-6-1-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12605,7 +12736,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. v = 4/(1 + 4x)
 - D. v = 4 − x
 
-**Q1533.** The velocity of a particle satisfies v² = 9 − x². Find its acceleration in terms of x.
+**Q1549.** The velocity of a particle satisfies v² = 9 − x². Find its acceleration in terms of x.
 <!-- id: specialist-6-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12614,7 +12745,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. a = −x
 - D. a = 9 − x
 
-**Q1534.** A particle starts at the origin and has velocity v = 3t² − 12t m/s for t ≥ 0. Find the distance it travels in the first 5 seconds.
+**Q1550.** A particle starts at the origin and has velocity v = 3t² − 12t m/s for t ≥ 0. Find the distance it travels in the first 5 seconds.
 <!-- id: specialist-6-1-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12623,7 +12754,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 57 m
 - D. 39 m
 
-**Q1535.** The displacement of a particle is x = 4 sin(2t) metres. What is the maximum magnitude of its acceleration?
+**Q1551.** The displacement of a particle is x = 4 sin(2t) metres. What is the maximum magnitude of its acceleration?
 <!-- id: specialist-6-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12632,7 +12763,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8 m/s²
 - D. 32 m/s²
 
-**Q1536.** A car travelling at 72 km/h on the Monash Freeway brakes with constant deceleration 5 m/s². How far does it travel before stopping?
+**Q1552.** A car travelling at 72 km/h on the Monash Freeway brakes with constant deceleration 5 m/s². How far does it travel before stopping?
 <!-- id: specialist-6-1-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12641,7 +12772,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 80 m
 - D. 518.4 m
 
-**Q1537.** Take g = 9.8 m/s². A ball is thrown vertically upwards from ground level at 14.7 m/s. Find its maximum height, ignoring air resistance.
+**Q1553.** Take g = 9.8 m/s². A ball is thrown vertically upwards from ground level at 14.7 m/s. Find its maximum height, ignoring air resistance.
 <!-- id: specialist-6-1-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12650,7 +12781,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 11.025 m
 - D. 22.05 m
 
-**Q1538.** A particle has acceleration a = x + 1 m/s² and starts from rest at x = 0. Find its speed when x = 2.
+**Q1554.** A particle has acceleration a = x + 1 m/s² and starts from rest at x = 0. Find its speed when x = 2.
 <!-- id: specialist-6-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12659,7 +12790,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8 m/s
 - D. 2√2 m/s
 
-**Q1539.** A particle moves with velocity v = 1/(x + 2) m/s, starting at x = 0 when t = 0. How long does it take to reach x = 2?
+**Q1555.** A particle moves with velocity v = 1/(x + 2) m/s, starting at x = 0 when t = 0. How long does it take to reach x = 2?
 <!-- id: specialist-6-1-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12668,7 +12799,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 s
 - D. 8 s
 
-**Q1540.** A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How long does it take for the speed to halve?
+**Q1556.** A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How long does it take for the speed to halve?
 <!-- id: specialist-6-1-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12677,7 +12808,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10 s
 - D. log_{e}(2)/10 ≈ 0.069 s
 
-**Q1541.** A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How far does it travel while slowing to 10 m/s?
+**Q1557.** A boat cuts its engine at 20 m/s and then decelerates according to a = −0.1v. How far does it travel while slowing to 10 m/s?
 <!-- id: specialist-6-1-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12686,7 +12817,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 100 m
 - D. 200 m
 
-**Q1542.** A particle has displacement x = t² − 4t metres. Find its average speed over 0 ≤ t ≤ 4.
+**Q1558.** A particle has displacement x = t² − 4t metres. Find its average speed over 0 ≤ t ≤ 4.
 <!-- id: specialist-6-1-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12695,7 +12826,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 m/s
 - D. 2 m/s
 
-**Q1543.** A tram accelerates uniformly from rest at 3 m/s² for 4 s, then decelerates uniformly to rest over the next 6 s. Find the total distance travelled.
+**Q1559.** A tram accelerates uniformly from rest at 3 m/s² for 4 s, then decelerates uniformly to rest over the next 6 s. Find the total distance travelled.
 <!-- id: specialist-6-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12704,7 +12835,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 36 m
 - D. 120 m
 
-**Q1544.** A particle has acceleration a = cos(t), with v = 0 and x = 0 at t = 0. Find its position at t = π.
+**Q1560.** A particle has acceleration a = cos(t), with v = 0 and x = 0 at t = 0. Find its position at t = π.
 <!-- id: specialist-6-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12713,49 +12844,73 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1 m
 - D. π m
 
-**Q1545.** A particle moves with velocity v = e^(−x) m/s. Find its acceleration in terms of x.
+**Q1561.** A particle moves with velocity v = e^(−x) m/s. Find its acceleration in terms of x.
 <!-- id: specialist-6-1-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1546.** A particle has acceleration a = 3x² m/s² and velocity 2 m/s at x = 0, moving in the positive direction. Find its velocity at x = 2.
+**Q1562.** A particle has acceleration a = 3x² m/s² and velocity 2 m/s at x = 0, moving in the positive direction. Find its velocity at x = 2.
 <!-- id: specialist-6-1-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1547.** Take g = 9.8 m/s². A stone is dropped from rest off a 44.1 m cliff at the Twelve Apostles. Find the time it takes to reach the water and its speed on impact, ignoring air resistance.
+**Q1563.** Take g = 9.8 m/s². A stone is dropped from rest off a 44.1 m cliff at the Twelve Apostles. Find the time it takes to reach the water and its speed on impact, ignoring air resistance.
 <!-- id: specialist-6-1-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1548.** A particle starts at x = 0 with velocity 6 m/s and has acceleration a = −2v. Find x in terms of t, and the limiting position of the particle.
+**Q1564.** A particle starts at x = 0 with velocity 6 m/s and has acceleration a = −2v. Find x in terms of t, and the limiting position of the particle.
 <!-- id: specialist-6-1-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1549.** A particle starts at the origin with velocity v = 4 − t² m/s. Find the distance travelled in the first 3 seconds.
+**Q1565.** A particle starts at the origin with velocity v = 4 − t² m/s. Find the distance travelled in the first 3 seconds.
 <!-- id: specialist-6-1-23 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1550.** A V/Line train accelerates uniformly from 10 m/s to 30 m/s over a distance of 400 m. Find its acceleration and the time taken.
+**Q1566.** A V/Line train accelerates uniformly from 10 m/s to 30 m/s over a distance of 400 m. Find its acceleration and the time taken.
 <!-- id: specialist-6-1-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1551.** A particle has displacement x = t³ − 3t² + 2 m. Find the time when its acceleration is zero and its velocity at that time.
+**Q1567.** A particle has displacement x = t³ − 3t² + 2 m. Find the time when its acceleration is zero and its velocity at that time.
 <!-- id: specialist-6-1-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1552.** A particle moves in a straight line with acceleration \(a = -4x\) and velocity 6 m/s at \(x = 0\). Find its velocity in terms of \(x\) and its greatest distance from the origin.
+**Q1568.** A velocity–time graph is a straight line from \((0, 8)\) to \((6, -4)\), with \(v\) in m/s and \(t\) in seconds. The total distance travelled in the 6 seconds is
+<!-- id: specialist-6-1-26 -->
+*Info: Data analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. 24 m
+- B. 12 m
+- C. 36 m
+- D. 20 m
+
+**Q1569.** On a velocity–time graph for straight-line motion, the gradient at a point and the signed area under the graph give, in that order,
+<!-- id: specialist-6-1-27 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. displacement and acceleration
+- B. acceleration and displacement
+- C. acceleration and distance travelled
+- D. speed and displacement
+
+**Q1570.** A tram's velocity–time graph rises in a straight line from 0 to 15 m/s over 10 s, stays at 15 m/s for \(T\) seconds, then falls in a straight line to 0 over 5 s. The tram travels 600 m in total. Find \(T\).
+<!-- id: specialist-6-1-28 -->
+*Info: Data analysis · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1571.** A particle moves in a straight line with acceleration \(a = -4x\) and velocity 6 m/s at \(x = 0\). Find its velocity in terms of \(x\) and its greatest distance from the origin.
 <!-- id: specialist-6-1-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -12766,7 +12921,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Vector algebra and scalar product; Resolving forces into components*
 
-**Q1553.** A 1200 kg car accelerates at 2.5 m/s². What is the resultant force acting on it?
+**Q1572.** A 1200 kg car accelerates at 2.5 m/s². What is the resultant force acting on it?
 <!-- id: specialist-6-2-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12775,7 +12930,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1200 N
 - D. 29 400 N
 
-**Q1554.** Take g = 9.8 m/s². A 70 kg person stands in a lift that is accelerating upwards at 1.2 m/s². Find the normal reaction force from the floor.
+**Q1573.** Take g = 9.8 m/s². A 70 kg person stands in a lift that is accelerating upwards at 1.2 m/s². Find the normal reaction force from the floor.
 <!-- id: specialist-6-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12784,7 +12939,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 602 N
 - D. 686 N
 
-**Q1555.** Take g = 9.8 m/s². A 60 kg person stands in a lift that is accelerating downwards at 2 m/s². Find the normal reaction force from the floor.
+**Q1574.** Take g = 9.8 m/s². A 60 kg person stands in a lift that is accelerating downwards at 2 m/s². Find the normal reaction force from the floor.
 <!-- id: specialist-6-2-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12793,7 +12948,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 468 N
 - D. 708 N
 
-**Q1556.** A book rests on a table. By Newton's third law, which force forms an action–reaction pair with the weight of the book?
+**Q1575.** A book rests on a table. By Newton's third law, which force forms an action–reaction pair with the weight of the book?
 <!-- id: specialist-6-2-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12802,7 +12957,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. The friction force of the table on the book
 - D. The gravitational force of the book on the Earth
 
-**Q1557.** Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the magnitude of their acceleration.
+**Q1576.** Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the magnitude of their acceleration.
 <!-- id: specialist-6-2-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12811,7 +12966,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4.9 m/s²
 - D. 9.8 m/s²
 
-**Q1558.** Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the tension in the string.
+**Q1577.** Take g = 9.8 m/s². Masses of 3 kg and 5 kg hang at either end of a light inextensible string over a smooth fixed pulley. Find the tension in the string.
 <!-- id: specialist-6-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12820,7 +12975,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 39.2 N
 - D. 49 N
 
-**Q1559.** Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the acceleration of the system.
+**Q1578.** Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the acceleration of the system.
 <!-- id: specialist-6-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12829,7 +12984,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.96 m/s²
 - D. 9.8 m/s²
 
-**Q1560.** Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the tension in the string.
+**Q1579.** Take g = 9.8 m/s². A 4 kg block on a smooth horizontal table is connected by a light string over a smooth pulley at the edge to a hanging 1 kg mass. Find the tension in the string.
 <!-- id: specialist-6-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12838,7 +12993,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 39.2 N
 - D. 7.84 N
 
-**Q1561.** A 2000 kg truck tows a 500 kg trailer along a level road. The driving force is 5000 N and resistances are negligible. Find the tension in the tow bar.
+**Q1580.** A 2000 kg truck tows a 500 kg trailer along a level road. The driving force is 5000 N and resistances are negligible. Find the tension in the tow bar.
 <!-- id: specialist-6-2-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12847,7 +13002,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4000 N
 - D. 5000 N
 
-**Q1562.** A resultant force F = (6i + 8j) N acts on a 2 kg particle. Find the magnitude of its acceleration.
+**Q1581.** A resultant force F = (6i + 8j) N acts on a 2 kg particle. Find the magnitude of its acceleration.
 <!-- id: specialist-6-2-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12856,7 +13011,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10 m/s²
 - D. 14 m/s²
 
-**Q1563.** A 0.5 kg particle starts from rest and is acted on by a resultant force F = 3t i newtons. Find its speed at t = 2 s.
+**Q1582.** A 0.5 kg particle starts from rest and is acted on by a resultant force F = 3t i newtons. Find its speed at t = 2 s.
 <!-- id: specialist-6-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12865,7 +13020,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12 m/s
 - D. 24 m/s
 
-**Q1564.** A 1500 kg car travelling at 25 m/s brakes uniformly to rest over 50 m. Find the magnitude of the braking force.
+**Q1583.** A 1500 kg car travelling at 25 m/s brakes uniformly to rest over 50 m. Find the magnitude of the braking force.
 <!-- id: specialist-6-2-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12874,7 +13029,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 18 750 N
 - D. 9375 N
 
-**Q1565.** Which statement best describes Newton's first law of motion?
+**Q1584.** Which statement best describes Newton's first law of motion?
 <!-- id: specialist-6-2-13 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12883,7 +13038,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Every force has an equal and opposite force acting on the same body
 - D. A moving body always slows down unless a force keeps it moving
 
-**Q1566.** Take g = 9.8 m/s². A 2 kg object falls from rest with air resistance 0.4v N, where v m/s is its speed. Find its terminal velocity.
+**Q1585.** Take g = 9.8 m/s². A 2 kg object falls from rest with air resistance 0.4v N, where v m/s is its speed. Find its terminal velocity.
 <!-- id: specialist-6-2-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12892,7 +13047,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7.84 m/s
 - D. 98 m/s
 
-**Q1567.** Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.5v² N, where v m/s is its speed. Find its terminal velocity, correct to two decimal places.
+**Q1586.** Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.5v² N, where v m/s is its speed. Find its terminal velocity, correct to two decimal places.
 <!-- id: specialist-6-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12901,7 +13056,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6.26 m/s
 - D. 39.20 m/s
 
-**Q1568.** Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.4v N, where v m/s is its downward speed. Which equation of motion is correct?
+**Q1587.** Take g = 9.8 m/s². A 2 kg object falls with air resistance 0.4v N, where v m/s is its downward speed. Which equation of motion is correct?
 <!-- id: specialist-6-2-16 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12910,7 +13065,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. dv/dt = 19.6 − 0.4v
 - D. dv/dt = 9.8 − 0.2v
 
-**Q1569.** The acceleration due to gravity on the Moon is about 1.6 m/s². What is the weight of a 10 kg mass on the Moon?
+**Q1588.** The acceleration due to gravity on the Moon is about 1.6 m/s². What is the weight of a 10 kg mass on the Moon?
 <!-- id: specialist-6-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12919,7 +13074,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10 N
 - D. 98 N
 
-**Q1570.** Blocks of 3 kg and 2 kg sit side by side and in contact on a smooth floor. A horizontal force of 15 N pushes the 3 kg block, which in turn pushes the 2 kg block. Find the contact force between the blocks.
+**Q1589.** Blocks of 3 kg and 2 kg sit side by side and in contact on a smooth floor. A horizontal force of 15 N pushes the 3 kg block, which in turn pushes the 2 kg block. Find the contact force between the blocks.
 <!-- id: specialist-6-2-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -12928,49 +13083,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 9 N
 - D. 15 N
 
-**Q1571.** A 400 kg jet boat on Port Phillip Bay has a constant engine thrust of 800 N and experiences resistance 40v N. Find its terminal velocity and its acceleration when v = 10 m/s.
+**Q1590.** A 400 kg jet boat on Port Phillip Bay has a constant engine thrust of 800 N and experiences resistance 40v N. Find its terminal velocity and its acceleration when v = 10 m/s.
 <!-- id: specialist-6-2-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1572.** Take g = 9.8 m/s². Masses of 2 kg and 6 kg hang over a smooth pulley and are released from rest. Find their speed after 1.5 s.
+**Q1591.** Take g = 9.8 m/s². Masses of 2 kg and 6 kg hang over a smooth pulley and are released from rest. Find their speed after 1.5 s.
 <!-- id: specialist-6-2-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1573.** Take g = 9.8 m/s². An 800 kg lift is supported by a cable with tension 9000 N. Find the acceleration of the lift.
+**Q1592.** Take g = 9.8 m/s². An 800 kg lift is supported by a cable with tension 9000 N. Find the acceleration of the lift.
 <!-- id: specialist-6-2-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1574.** A 2 kg particle starts from rest and is acted on by a resultant force (4 − 2v) N. Find v in terms of t and its limiting speed.
+**Q1593.** A 2 kg particle starts from rest and is acted on by a resultant force (4 − 2v) N. Find v in terms of t and its limiting speed.
 <!-- id: specialist-6-2-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1575.** Forces F₁ = (3i + 4j) N and F₂ = (−i + 2j) N act on a 2 kg particle. Find its acceleration vector and the magnitude of the acceleration.
+**Q1594.** Forces F₁ = (3i + 4j) N and F₂ = (−i + 2j) N act on a 2 kg particle. Find its acceleration vector and the magnitude of the acceleration.
 <!-- id: specialist-6-2-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1576.** A 1200 kg car accelerates uniformly from rest to 27 m/s in 9 s on a level road against a constant resistance of 600 N. Find the driving force.
+**Q1595.** A 1200 kg car accelerates uniformly from rest to 27 m/s in 9 s on a level road against a constant resistance of 600 N. Find the driving force.
 <!-- id: specialist-6-2-24 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1577.** Explain, using Newton's second law, why a person in a lift whose cable has snapped (falling freely) would feel weightless.
+**Q1596.** Explain, using Newton's second law, why a person in a lift whose cable has snapped (falling freely) would feel weightless.
 <!-- id: specialist-6-2-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1578.** Masses of 3 kg and 2 kg hang on either side of a smooth, light pulley. Find the acceleration of the system and the tension in the string (\(g = 9.8\) m/s²).
+**Q1597.** Masses of 3 kg and 2 kg hang on either side of a smooth, light pulley. Find the acceleration of the system and the tension in the string (\(g = 9.8\) m/s²).
 <!-- id: specialist-6-2-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -12981,7 +13136,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Newton's laws and connected particles; Right-angled triangle trigonometry*
 
-**Q1579.** Take g = 9.8 m/s². A 5 kg block slides down a smooth plane inclined at 30° to the horizontal. Find its acceleration.
+**Q1598.** Take g = 9.8 m/s². A 5 kg block slides down a smooth plane inclined at 30° to the horizontal. Find its acceleration.
 <!-- id: specialist-6-3-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12990,7 +13145,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 9.8 m/s²
 - D. 24.5 m/s²
 
-**Q1580.** Take g = 9.8 m/s². A 5 kg block rests on a smooth plane inclined at 30° to the horizontal. Find the normal reaction force, correct to two decimal places.
+**Q1599.** Take g = 9.8 m/s². A 5 kg block rests on a smooth plane inclined at 30° to the horizontal. Find the normal reaction force, correct to two decimal places.
 <!-- id: specialist-6-3-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -12999,7 +13154,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 49.00 N
 - D. 56.58 N
 
-**Q1581.** A block on a rough plane is on the point of sliding when the angle of inclination is θ. The coefficient of friction μ equals
+**Q1600.** A block on a rough plane is on the point of sliding when the angle of inclination is θ. The coefficient of friction μ equals
 <!-- id: specialist-6-3-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13008,7 +13163,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. tan θ
 - D. 1/tan θ
 
-**Q1582.** Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 50 N is applied. Find its acceleration.
+**Q1601.** Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 50 N is applied. Find its acceleration.
 <!-- id: specialist-6-3-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13017,7 +13172,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7.94 m/s²
 - D. 2.06 m/s²
 
-**Q1583.** Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 20 N is applied. What is the friction force on the box?
+**Q1602.** Take g = 9.8 m/s². A 10 kg box rests on a horizontal floor with μ = 0.3. A horizontal force of 20 N is applied. What is the friction force on the box?
 <!-- id: specialist-6-3-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13026,7 +13181,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 9.4 N
 - D. 29.4 N
 
-**Q1584.** Take g = 9.8 m/s². A 4 kg block slides down a rough plane inclined at 30° with μ = 0.2. Find its acceleration, correct to two decimal places.
+**Q1603.** Take g = 9.8 m/s². A 4 kg block slides down a rough plane inclined at 30° with μ = 0.2. Find its acceleration, correct to two decimal places.
 <!-- id: specialist-6-3-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13035,7 +13190,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4.90 m/s²
 - D. 6.60 m/s²
 
-**Q1585.** Take g = 9.8 m/s². A 6 kg lamp hangs in equilibrium from two light strings, each making an angle of 30° with the horizontal. Find the tension in each string.
+**Q1604.** Take g = 9.8 m/s². A 6 kg lamp hangs in equilibrium from two light strings, each making an angle of 30° with the horizontal. Find the tension in each string.
 <!-- id: specialist-6-3-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13044,7 +13199,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 58.8 N
 - D. 117.6 N
 
-**Q1586.** A particle is in equilibrium under three forces. Two of them have magnitudes 5 N and 12 N and act at right angles to each other. Find the magnitude of the third force.
+**Q1605.** A particle is in equilibrium under three forces. Two of them have magnitudes 5 N and 12 N and act at right angles to each other. Find the magnitude of the third force.
 <!-- id: specialist-6-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13053,7 +13208,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 17 N
 - D. 13 N
 
-**Q1587.** A particle is in equilibrium under forces F₁ = (2i − 3j) N, F₂ = (−5i + j) N and F₃. Find F₃.
+**Q1606.** A particle is in equilibrium under forces F₁ = (2i − 3j) N, F₂ = (−5i + j) N and F₃. Find F₃.
 <!-- id: specialist-6-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13062,7 +13217,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (−3i + 2j) N
 - D. (3i − 2j) N
 
-**Q1588.** Take g = 9.8 m/s². An 8 kg trolley is pulled up a smooth ramp inclined at 20° at constant velocity by a force parallel to the ramp. Find the force, correct to two decimal places.
+**Q1607.** Take g = 9.8 m/s². An 8 kg trolley is pulled up a smooth ramp inclined at 20° at constant velocity by a force parallel to the ramp. Find the force, correct to two decimal places.
 <!-- id: specialist-6-3-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13071,7 +13226,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 73.67 N
 - D. 78.40 N
 
-**Q1589.** Take g = 9.8 m/s². A 3 kg block is held at rest on a smooth plane inclined at 40° by a horizontal force P. Find P, correct to two decimal places.
+**Q1608.** Take g = 9.8 m/s². A 3 kg block is held at rest on a smooth plane inclined at 40° by a horizontal force P. Find P, correct to two decimal places.
 <!-- id: specialist-6-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13080,7 +13235,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 24.67 N
 - D. 38.38 N
 
-**Q1590.** Take g = 9.8 m/s². A 2 kg puck on a rough horizontal surface slows uniformly from 6 m/s to rest over 4.5 m. Find μ, correct to three decimal places.
+**Q1609.** Take g = 9.8 m/s². A 2 kg puck on a rough horizontal surface slows uniformly from 6 m/s to rest over 4.5 m. Find μ, correct to three decimal places.
 <!-- id: specialist-6-3-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13089,7 +13244,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4.000
 - D. 0.408
 
-**Q1591.** Which statement about the friction force on a stationary block on a rough plane is correct?
+**Q1610.** Which statement about the friction force on a stationary block on a rough plane is correct?
 <!-- id: specialist-6-3-13 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13098,7 +13253,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It always acts down the plane
 - D. It depends on the area of contact
 
-**Q1592.** Take g = 9.8 m/s². A 20 kg crate is pulled along a rough horizontal floor (μ = 0.4) by a rope inclined at 30° above the horizontal with tension 100 N. Find its acceleration, correct to two decimal places.
+**Q1611.** Take g = 9.8 m/s². A 20 kg crate is pulled along a rough horizontal floor (μ = 0.4) by a rope inclined at 30° above the horizontal with tension 100 N. Find its acceleration, correct to two decimal places.
 <!-- id: specialist-6-3-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13107,7 +13262,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.08 m/s²
 - D. 4.33 m/s²
 
-**Q1593.** A block is placed at rest on a rough plane inclined at 35°, with μ = 0.8. What happens?
+**Q1612.** A block is placed at rest on a rough plane inclined at 35°, with μ = 0.8. What happens?
 <!-- id: specialist-6-3-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13116,7 +13271,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It stays at rest, because tan 35° ≈ 0.70 < 0.8
 - D. It stays at rest, because cos 35° > 0.8
 
-**Q1594.** Take g = 9.8 m/s². A 5 kg block rests in equilibrium on a rough plane inclined at 20°, with μ = 0.5. Find the friction force, correct to two decimal places.
+**Q1613.** Take g = 9.8 m/s². A 5 kg block rests in equilibrium on a rough plane inclined at 20°, with μ = 0.5. Find the friction force, correct to two decimal places.
 <!-- id: specialist-6-3-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13125,7 +13280,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 46.04 N
 - D. 16.76 N
 
-**Q1595.** A body is said to be in 'limiting equilibrium' when
+**Q1614.** A body is said to be in 'limiting equilibrium' when
 <!-- id: specialist-6-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13134,7 +13289,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the normal reaction is zero
 - D. the resultant force is at its maximum
 
-**Q1596.** Take g = 9.8 m/s². A 10 kg mass hangs in equilibrium from two strings inclined at 30° and 60° to the horizontal. Find the tension in the string inclined at 60°, correct to two decimal places.
+**Q1615.** Take g = 9.8 m/s². A 10 kg mass hangs in equilibrium from two strings inclined at 30° and 60° to the horizontal. Find the tension in the string inclined at 60°, correct to two decimal places.
 <!-- id: specialist-6-3-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13143,49 +13298,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 56.58 N
 - D. 98.00 N
 
-**Q1597.** Take g = 9.8 m/s². A 6 kg block is projected up a rough plane inclined at 30° (μ = 0.25) at 8 m/s. How far up the plane does it travel before stopping?
+**Q1616.** Take g = 9.8 m/s². A 6 kg block is projected up a rough plane inclined at 30° (μ = 0.25) at 8 m/s. How far up the plane does it travel before stopping?
 <!-- id: specialist-6-3-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1598.** Take g = 9.8 m/s². A 10 kg block on a rough plane inclined at 30° (μ = 0.3) would slide down if left alone. Find the minimum force parallel to the plane needed to keep it at rest.
+**Q1617.** Take g = 9.8 m/s². A 10 kg block on a rough plane inclined at 30° (μ = 0.3) would slide down if left alone. Find the minimum force parallel to the plane needed to keep it at rest.
 <!-- id: specialist-6-3-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1599.** Show that a block on a rough plane is on the point of slipping when tan θ = μ, where θ is the angle of inclination.
+**Q1618.** Show that a block on a rough plane is on the point of slipping when tan θ = μ, where θ is the angle of inclination.
 <!-- id: specialist-6-3-21 -->
 *Info: Proof · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1600.** Take g = 9.8 m/s². A 12 kg sign hangs in equilibrium from two cables, each making an angle of 45° with the vertical. Find the tension in each cable.
+**Q1619.** Take g = 9.8 m/s². A 12 kg sign hangs in equilibrium from two cables, each making an angle of 45° with the vertical. Find the tension in each cable.
 <!-- id: specialist-6-3-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1601.** Take g = 9.8 m/s². A 15 kg sled is pushed at constant speed across a horizontal surface with μ = 0.12. Find the horizontal pushing force.
+**Q1620.** Take g = 9.8 m/s². A 15 kg sled is pushed at constant speed across a horizontal surface with μ = 0.12. Find the horizontal pushing force.
 <!-- id: specialist-6-3-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1602.** Take g = 9.8 m/s². A 2 kg block on a rough horizontal table (μ = 0.25) is connected over a smooth pulley to a hanging 3 kg mass. Find the acceleration and the tension in the string.
+**Q1621.** Take g = 9.8 m/s². A 2 kg block on a rough horizontal table (μ = 0.25) is connected over a smooth pulley to a hanging 3 kg mass. Find the acceleration and the tension in the string.
 <!-- id: specialist-6-3-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1603.** Forces of 6 N due east and 8 N due north act on a particle. Find the magnitude and true bearing of a third force that keeps the particle in equilibrium.
+**Q1622.** Forces of 6 N due east and 8 N due north act on a particle. Find the magnitude and true bearing of a third force that keeps the particle in equilibrium.
 <!-- id: specialist-6-3-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1604.** A block rests on a rough plane inclined at 30° and is on the point of sliding down. The coefficient of friction is:
+**Q1623.** A block rests on a rough plane inclined at 30° and is on the point of sliding down. The coefficient of friction is:
 <!-- id: specialist-6-3-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -13199,7 +13354,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Newton's laws and connected particles*
 
-**Q1605.** Find the momentum of a 0.16 kg cricket ball bowled at 35 m/s.
+**Q1624.** Find the momentum of a 0.16 kg cricket ball bowled at 35 m/s.
 <!-- id: specialist-6-4-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13208,7 +13363,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 98 kg m/s
 - D. 218.75 kg m/s
 
-**Q1606.** A 0.4 kg ball hits a wall at 10 m/s and rebounds in the opposite direction at 6 m/s. Find the magnitude of the impulse on the ball.
+**Q1625.** A 0.4 kg ball hits a wall at 10 m/s and rebounds in the opposite direction at 6 m/s. Find the magnitude of the impulse on the ball.
 <!-- id: specialist-6-4-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13217,7 +13372,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 N s
 - D. 16 N s
 
-**Q1607.** A constant resultant force of 20 N acts for 0.3 s on a 2 kg particle that is initially at rest. Find its final speed.
+**Q1626.** A constant resultant force of 20 N acts for 0.3 s on a 2 kg particle that is initially at rest. Find its final speed.
 <!-- id: specialist-6-4-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13226,7 +13381,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3 m/s
 - D. 30 m/s
 
-**Q1608.** A 2 kg trolley moving at 3 m/s collides and couples with a stationary 1 kg trolley. Find their common speed.
+**Q1627.** A 2 kg trolley moving at 3 m/s collides and couples with a stationary 1 kg trolley. Find their common speed.
 <!-- id: specialist-6-4-4 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13235,7 +13390,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3 m/s
 - D. 2 m/s
 
-**Q1609.** A 3 kg object at rest explodes into two pieces. A 1 kg piece moves off at 12 m/s. Find the speed of the 2 kg piece.
+**Q1628.** A 3 kg object at rest explodes into two pieces. A 1 kg piece moves off at 12 m/s. Find the speed of the 2 kg piece.
 <!-- id: specialist-6-4-5 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13244,7 +13399,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12 m/s
 - D. 24 m/s
 
-**Q1610.** A 0.01 kg bullet is fired at 400 m/s from a 4 kg rifle that is initially at rest. Find the recoil speed of the rifle.
+**Q1629.** A 0.01 kg bullet is fired at 400 m/s from a 4 kg rifle that is initially at rest. Find the recoil speed of the rifle.
 <!-- id: specialist-6-4-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13253,7 +13408,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10 m/s
 - D. 160 m/s
 
-**Q1611.** A force F = 6t² N acts on a 3 kg particle for 0 ≤ t ≤ 2 s. Find the magnitude of the impulse.
+**Q1630.** A force F = 6t² N acts on a 3 kg particle for 0 ≤ t ≤ 2 s. Find the magnitude of the impulse.
 <!-- id: specialist-6-4-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13262,7 +13417,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 16 N s
 - D. 48 N s
 
-**Q1612.** Which of the following is equivalent to the SI unit of momentum, kg m s⁻¹?
+**Q1631.** Which of the following is equivalent to the SI unit of momentum, kg m s⁻¹?
 <!-- id: specialist-6-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13271,7 +13426,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. kg m s⁻²
 - D. N s
 
-**Q1613.** A 2 kg particle has velocity (3i − 4j) m/s. Find the magnitude of its momentum.
+**Q1632.** A 2 kg particle has velocity (3i − 4j) m/s. Find the magnitude of its momentum.
 <!-- id: specialist-6-4-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13280,7 +13435,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 kg m/s
 - D. 14 kg m/s
 
-**Q1614.** A 4 kg body moving at 5 m/s collides head-on with a 6 kg body moving at 2 m/s in the opposite direction, and they stick together. Find their common velocity.
+**Q1633.** A 4 kg body moving at 5 m/s collides head-on with a 6 kg body moving at 2 m/s in the opposite direction, and they stick together. Find their common velocity.
 <!-- id: specialist-6-4-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13289,7 +13444,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3.2 m/s in the original direction of the 4 kg body
 - D. 0.8 m/s in the original direction of the 6 kg body
 
-**Q1615.** A 60 kg gymnast hits the mat at 7 m/s and is brought to rest in 0.5 s. Find the average force exerted by the mat, ignoring gravity during the impact.
+**Q1634.** A 60 kg gymnast hits the mat at 7 m/s and is brought to rest in 0.5 s. Find the average force exerted by the mat, ignoring gravity during the impact.
 <!-- id: specialist-6-4-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13298,7 +13453,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 840 N
 - D. 8400 N
 
-**Q1616.** Car airbags reduce injuries mainly because they
+**Q1635.** Car airbags reduce injuries mainly because they
 <!-- id: specialist-6-4-12 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13307,7 +13462,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. convert momentum into heat
 - D. increase the stopping time, reducing the average force for the same change in momentum
 
-**Q1617.** Take g = 9.8 m/s². A 0.2 kg ball is dropped from rest. Find the magnitude of its momentum after falling for 2 s, ignoring air resistance.
+**Q1636.** Take g = 9.8 m/s². A 0.2 kg ball is dropped from rest. Find the magnitude of its momentum after falling for 2 s, ignoring air resistance.
 <!-- id: specialist-6-4-13 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13316,7 +13471,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.96 kg m/s
 - D. 19.6 kg m/s
 
-**Q1618.** The total momentum of a system of particles is conserved when
+**Q1637.** The total momentum of a system of particles is conserved when
 <!-- id: specialist-6-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13325,7 +13480,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. there are no internal forces
 - D. all particles have equal mass
 
-**Q1619.** A 2 kg particle moving with velocity 4i m/s receives an impulse of 6j N s. Find its new speed.
+**Q1638.** A 2 kg particle moving with velocity 4i m/s receives an impulse of 6j N s. Find its new speed.
 <!-- id: specialist-6-4-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13334,7 +13489,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 m/s
 - D. 7.21 m/s
 
-**Q1620.** A 5 kg body moving east at 2 m/s receives an impulse of 15 N s directed west. Find its new velocity.
+**Q1639.** A 5 kg body moving east at 2 m/s receives an impulse of 15 N s directed west. Find its new velocity.
 <!-- id: specialist-6-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13343,7 +13498,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5 m/s east
 - D. 1 m/s west
 
-**Q1621.** A 0.5 kg particle has displacement x = t³ − 2t metres. Find its momentum at t = 2 s.
+**Q1640.** A 0.5 kg particle has displacement x = t³ − 2t metres. Find its momentum at t = 2 s.
 <!-- id: specialist-6-4-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13352,7 +13507,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6 kg m/s
 - D. 10 kg m/s
 
-**Q1622.** A 1 kg particle moving at 3 m/s strikes a stationary 2 kg particle. Afterwards the 1 kg particle moves at 1 m/s in the opposite direction. Find the velocity of the 2 kg particle.
+**Q1641.** A 1 kg particle moving at 3 m/s strikes a stationary 2 kg particle. Afterwards the 1 kg particle moves at 1 m/s in the opposite direction. Find the velocity of the 2 kg particle.
 <!-- id: specialist-6-4-18 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13361,49 +13516,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.5 m/s in the original direction of the 1 kg particle
 - D. 2 m/s opposite to the original direction of the 1 kg particle
 
-**Q1623.** A 1500 kg car travelling at 20 m/s on the Hume Highway runs into the back of a stationary 1000 kg car, and the cars lock together. Find their common speed just after the collision.
+**Q1642.** A 1500 kg car travelling at 20 m/s on the Hume Highway runs into the back of a stationary 1000 kg car, and the cars lock together. Find their common speed just after the collision.
 <!-- id: specialist-6-4-19 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1624.** A 0.058 kg tennis ball arrives at 30 m/s and is returned in the opposite direction at 40 m/s. The racquet is in contact for 0.005 s. Find the average force on the ball.
+**Q1643.** A 0.058 kg tennis ball arrives at 30 m/s and is returned in the opposite direction at 40 m/s. The racquet is in contact for 0.005 s. Find the average force on the ball.
 <!-- id: specialist-6-4-20 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1625.** A 2 kg particle starts from rest and is acted on by a resultant force F = (4 + 2t) N for 3 s. Find its speed at t = 3.
+**Q1644.** A 2 kg particle starts from rest and is acted on by a resultant force F = (4 + 2t) N for 3 s. Find its speed at t = 3.
 <!-- id: specialist-6-4-21 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1626.** An 80 kg astronaut at rest in space throws a 2 kg tool away at 5 m/s. Find the astronaut's recoil speed.
+**Q1645.** An 80 kg astronaut at rest in space throws a 2 kg tool away at 5 m/s. Find the astronaut's recoil speed.
 <!-- id: specialist-6-4-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1627.** The velocity of a 3 kg particle changes from (2i + j) m/s to (5i − 3j) m/s. Find the impulse and its magnitude.
+**Q1646.** The velocity of a 3 kg particle changes from (2i + j) m/s to (5i − 3j) m/s. Find the impulse and its magnitude.
 <!-- id: specialist-6-4-23 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1628.** Take g = 9.8 m/s². A 0.5 kg ball is dropped from a height of 5 m and rebounds to a height of 1.8 m. Find the magnitude of the impulse from the ground.
+**Q1647.** Take g = 9.8 m/s². A 0.5 kg ball is dropped from a height of 5 m and rebounds to a height of 1.8 m. Find the magnitude of the impulse from the ground.
 <!-- id: specialist-6-4-24 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1629.** Define impulse and state its relationship to momentum.
+**Q1648.** Define impulse and state its relationship to momentum.
 <!-- id: specialist-6-4-25 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1630.** A 0.5 kg ball travelling at 8 m/s hits a wall and rebounds at 6 m/s. The magnitude of the impulse on the ball is:
+**Q1649.** A 0.5 kg ball travelling at 8 m/s hits a wall and rebounds at 6 m/s. The magnitude of the impulse on the ball is:
 <!-- id: specialist-6-4-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -13419,7 +13574,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Pythagoras' theorem and trigonometry*
 
-**Q1631.** Find the magnitude of the vector 2i − 3j + 6k.
+**Q1650.** Find the magnitude of the vector 2i − 3j + 6k.
 <!-- id: specialist-7-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13428,7 +13583,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √11
 - D. 49
 
-**Q1632.** Which of the following is the unit vector in the direction of 3i + 4k?
+**Q1651.** Which of the following is the unit vector in the direction of 3i + 4k?
 <!-- id: specialist-7-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13437,7 +13592,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (1/25)(3i + 4k)
 - D. (1/√7)(3i + 4k)
 
-**Q1633.** If a = i + 2j − k and b = 3i − j + 2k, then a·b equals
+**Q1652.** If a = i + 2j − k and b = 3i − j + 2k, then a·b equals
 <!-- id: specialist-7-1-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13446,7 +13601,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −1
 - D. −3
 
-**Q1634.** The angle between the vectors i + j and j + k is
+**Q1653.** The angle between the vectors i + j and j + k is
 <!-- id: specialist-7-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13455,7 +13610,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/2
 - D. π/3
 
-**Q1635.** The vectors 2i + mj − k and mi + 3j + 4k are perpendicular when m equals
+**Q1654.** The vectors 2i + mj − k and mi + 3j + 4k are perpendicular when m equals
 <!-- id: specialist-7-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13464,7 +13619,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5/4
 - D. 4
 
-**Q1636.** The scalar resolute of a = 2i + j − 2k in the direction of b = 3i + 4k is
+**Q1655.** The scalar resolute of a = 2i + j − 2k in the direction of b = 3i + 4k is
 <!-- id: specialist-7-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13473,7 +13628,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2/3
 - D. −2/25
 
-**Q1637.** The vector resolute of a = 4i + 2j in the direction of b = i + j is
+**Q1656.** The vector resolute of a = 4i + 2j in the direction of b = i + j is
 <!-- id: specialist-7-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13482,7 +13637,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3i + 3j
 - D. i − j
 
-**Q1638.** The vector resolute of a = 4i + 2j perpendicular to b = i + j is
+**Q1657.** The vector resolute of a = 4i + 2j perpendicular to b = i + j is
 <!-- id: specialist-7-1-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13491,7 +13646,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2i − 2j
 - D. i − j
 
-**Q1639.** The vectors i + j + k, 2i − j + 3k and 4i + j + pk are linearly dependent when p equals
+**Q1658.** The vectors i + j + k, 2i − j + 3k and 4i + j + pk are linearly dependent when p equals
 <!-- id: specialist-7-1-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13500,7 +13655,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −5
 - D. 7
 
-**Q1640.** The cosine of the angle that a = 2i − 2j + k makes with the positive x-axis is
+**Q1659.** The cosine of the angle that a = 2i − 2j + k makes with the positive x-axis is
 <!-- id: specialist-7-1-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13509,7 +13664,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2/3
 - D. 2
 
-**Q1641.** The points A(1, 2, 3), B(3, 5, 4) and C(7, 11, p) are collinear when p equals
+**Q1660.** The points A(1, 2, 3), B(3, 5, 4) and C(7, 11, p) are collinear when p equals
 <!-- id: specialist-7-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13518,7 +13673,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6
 - D. 3
 
-**Q1642.** Point P divides the line segment AB internally in the ratio 2 : 1 (AP : PB = 2 : 1). If A and B have position vectors a and b, then the position vector of P is
+**Q1661.** Point P divides the line segment AB internally in the ratio 2 : 1 (AP : PB = 2 : 1). If A and B have position vectors a and b, then the position vector of P is
 <!-- id: specialist-7-1-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13527,7 +13682,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2b − a
 - D. (a + 2b)/3
 
-**Q1643.** The vectors 3i − 6j + 2k and αi + 4j + βk are parallel. The values of α and β are
+**Q1662.** The vectors 3i − 6j + 2k and αi + 4j + βk are parallel. The values of α and β are
 <!-- id: specialist-7-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13536,7 +13691,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. α = −2, β = 4/3
 - D. α = −3/2, β = −3
 
-**Q1644.** If |a| = 3, |b| = 4 and a·b = 6, then |a + b| equals
+**Q1663.** If |a| = 3, |b| = 4 and a·b = 6, then |a + b| equals
 <!-- id: specialist-7-1-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13545,7 +13700,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √13
 - D. 37
 
-**Q1645.** If a and b are non-zero, non-parallel vectors with |a| = |b|, then the vectors a + b and a − b are
+**Q1664.** If a and b are non-zero, non-parallel vectors with |a| = |b|, then the vectors a + b and a − b are
 <!-- id: specialist-7-1-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13554,7 +13709,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. perpendicular
 - D. in the same direction
 
-**Q1646.** Correct to one decimal place, the angle between i + j + k and the positive x-axis is
+**Q1665.** Correct to one decimal place, the angle between i + j + k and the positive x-axis is
 <!-- id: specialist-7-1-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13563,7 +13718,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 60.0°
 - D. 54.7°
 
-**Q1647.** Given OA = 2i + j and OB = 5i + 5j, the distance AB is
+**Q1666.** Given OA = 2i + j and OB = 5i + 5j, the distance AB is
 <!-- id: specialist-7-1-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13572,7 +13727,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7
 - D. √13
 
-**Q1648.** The angle between a = i − 2j + 2k and b = 2i + j + 2k is
+**Q1667.** The angle between a = i − 2j + 2k and b = 2i + j + 2k is
 <!-- id: specialist-7-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13581,49 +13736,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. cos⁻¹(2/9)
 - D. cos⁻¹(−4/9)
 
-**Q1649.** The points A(3, 2, −1), B(2, 1, −1) and C(3, 0, 1) form a triangle. Use a scalar product to show that the triangle has a right angle at B.
+**Q1668.** The points A(3, 2, −1), B(2, 1, −1) and C(3, 0, 1) form a triangle. Use a scalar product to show that the triangle has a right angle at B.
 <!-- id: specialist-7-1-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1650.** Find the vector resolute of a = 3i − j + 2k in the direction of b = i + 2j + 2k.
+**Q1669.** Find the vector resolute of a = 3i − j + 2k in the direction of b = i + 2j + 2k.
 <!-- id: specialist-7-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1651.** Find all real values of m for which |mi + 2j − 2k| = 3√2.
+**Q1670.** Find all real values of m for which |mi + 2j − 2k| = 3√2.
 <!-- id: specialist-7-1-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1652.** Find the angle between a = 2i − j + k and b = i + j + 2k.
+**Q1671.** Find the angle between a = 2i − j + k and b = i + j + 2k.
 <!-- id: specialist-7-1-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1653.** Use vectors to prove that the diagonals of a rhombus are perpendicular.
+**Q1672.** Use vectors to prove that the diagonals of a rhombus are perpendicular.
 <!-- id: specialist-7-1-23 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1654.** Determine whether a = i + 2j − k, b = 3i − j + 2k and c = 5i + 3j are linearly dependent.
+**Q1673.** Determine whether a = i + 2j − k, b = 3i − j + 2k and c = 5i + 3j are linearly dependent.
 <!-- id: specialist-7-1-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1655.** Point P divides AB internally in the ratio 3 : 2, where A is (1, −2, 4) and B is (6, 3, −1). Find the coordinates of P.
+**Q1674.** Point P divides AB internally in the ratio 3 : 2, where A is (1, −2, 4) and B is (6, 3, −1). Find the coordinates of P.
 <!-- id: specialist-7-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1656.** For which value of \(m\) are \(2\mathbf{i} + m\mathbf{j} - \mathbf{k}\) and \(\mathbf{i} - 3\mathbf{j} + 4\mathbf{k}\) perpendicular?
+**Q1675.** For which value of \(m\) are \(2\mathbf{i} + m\mathbf{j} - \mathbf{k}\) and \(\mathbf{i} - 3\mathbf{j} + 4\mathbf{k}\) perpendicular?
 <!-- id: specialist-7-1-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -13637,7 +13792,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Vector algebra and scalar product; 2 × 2 and 3 × 3 determinants*
 
-**Q1657.** i × j equals
+**Q1676.** i × j equals
 <!-- id: specialist-7-2-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13646,7 +13801,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. k
 - D. 1
 
-**Q1658.** (i + 2j) × (3i − j) equals
+**Q1677.** (i + 2j) × (3i − j) equals
 <!-- id: specialist-7-2-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13655,7 +13810,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −5k
 - D. −7k
 
-**Q1659.** If a = i − j + 2k and b = 2i + j − k, then a × b equals
+**Q1678.** If a = i − j + 2k and b = 2i + j − k, then a × b equals
 <!-- id: specialist-7-2-3 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13664,7 +13819,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −i − 3j + 3k
 - D. 3i + 5j − k
 
-**Q1660.** The area of the parallelogram with adjacent sides a = i − j + 2k and b = 2i + j − k is
+**Q1679.** The area of the parallelogram with adjacent sides a = i − j + 2k and b = 2i + j − k is
 <!-- id: specialist-7-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13673,7 +13828,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 35
 - D. 6
 
-**Q1661.** The area of the triangle with vertices A(1, 0, 1), B(2, 1, 0) and C(0, 2, 3) is
+**Q1680.** The area of the triangle with vertices A(1, 0, 1), B(2, 1, 0) and C(0, 2, 3) is
 <!-- id: specialist-7-2-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13682,7 +13837,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √26/2
 - D. √26/4
 
-**Q1662.** Which one of the following is true for all vectors a, b and c?
+**Q1681.** Which one of the following is true for all vectors a, b and c?
 <!-- id: specialist-7-2-6 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13691,7 +13846,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. |a × b| = |a||b|cos θ
 - D. a × b = −(b × a)
 
-**Q1663.** If |a| = 4, |b| = 5 and the angle between a and b is 30°, then |a × b| equals
+**Q1682.** If |a| = 4, |b| = 5 and the angle between a and b is 30°, then |a × b| equals
 <!-- id: specialist-7-2-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13700,7 +13855,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 20
 - D. 5
 
-**Q1664.** If a and b are non-zero vectors and a × b = 0, then
+**Q1683.** If a and b are non-zero vectors and a × b = 0, then
 <!-- id: specialist-7-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13709,7 +13864,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. a·b = 0
 - D. |a| = |b|
 
-**Q1665.** For any vectors a and b, a·(a × b) equals
+**Q1684.** For any vectors a and b, a·(a × b) equals
 <!-- id: specialist-7-2-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13718,7 +13873,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. 1
 
-**Q1666.** A unit vector perpendicular to both i + j and j + k is
+**Q1685.** A unit vector perpendicular to both i + j and j + k is
 <!-- id: specialist-7-2-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13727,7 +13882,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (1/√2)(i − k)
 - D. (1/√3)(i − j + k)
 
-**Q1667.** A vector normal to the plane through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3) is
+**Q1686.** A vector normal to the plane through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3) is
 <!-- id: specialist-7-2-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13736,7 +13891,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3i + 2j + 6k
 - D. −6i + 3j + 2k
 
-**Q1668.** k × j equals
+**Q1687.** k × j equals
 <!-- id: specialist-7-2-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13745,7 +13900,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. j
 
-**Q1669.** (2i) × (3i) equals
+**Q1688.** (2i) × (3i) equals
 <!-- id: specialist-7-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13754,7 +13909,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the zero vector
 - D. 6k
 
-**Q1670.** If a = 2i + k and b = i + 3j, then a × b equals
+**Q1689.** If a = 2i + k and b = i + 3j, then a × b equals
 <!-- id: specialist-7-2-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13763,7 +13918,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3i + j + 6k
 - D. −3i + j + 6k
 
-**Q1671.** Non-zero vectors a and b satisfy |a × b| = a·b. The angle between a and b is
+**Q1690.** Non-zero vectors a and b satisfy |a × b| = a·b. The angle between a and b is
 <!-- id: specialist-7-2-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13772,7 +13927,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. π/3
 - D. 0
 
-**Q1672.** For any vectors a and b, (a + b) × (a − b) equals
+**Q1691.** For any vectors a and b, (a + b) × (a − b) equals
 <!-- id: specialist-7-2-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13781,7 +13936,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0
 - D. |a|² − |b|²
 
-**Q1673.** The area of the triangle with vertices A(1, 1, 1), B(3, 1, 1) and C(1, 4, 1) is
+**Q1692.** The area of the triangle with vertices A(1, 1, 1), B(3, 1, 1) and C(1, 4, 1) is
 <!-- id: specialist-7-2-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13790,7 +13945,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 3/2
 
-**Q1674.** If |a| = 3, |b| = 2 and a·b = 3, then |a × b| equals
+**Q1693.** If |a| = 3, |b| = 2 and a·b = 3, then |a × b| equals
 <!-- id: specialist-7-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
 
@@ -13799,49 +13954,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 27
 - D. 3√3
 
-**Q1675.** Find (3i − j + 2k) × (i + 2j − k) and check that your answer is perpendicular to both vectors.
+**Q1694.** Find (3i − j + 2k) × (i + 2j − k) and check that your answer is perpendicular to both vectors.
 <!-- id: specialist-7-2-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1676.** Find the area of the triangle with vertices P(2, −1, 0), Q(3, 1, 2) and R(0, 1, 1).
+**Q1695.** Find the area of the triangle with vertices P(2, −1, 0), Q(3, 1, 2) and R(0, 1, 1).
 <!-- id: specialist-7-2-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1677.** Find the unit vectors that are perpendicular to both a = i + 2j + 2k and b = 2i + j − 2k.
+**Q1696.** Find the unit vectors that are perpendicular to both a = i + 2j + 2k and b = 2i + j − 2k.
 <!-- id: specialist-7-2-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1678.** Given a = i + 5j + ck and a × b = 2i − j + 3k, find c.
+**Q1697.** Given a = i + 5j + ck and a × b = 2i − j + 3k, find c.
 <!-- id: specialist-7-2-22 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1679.** Use the cross product to find the angle between a = i + j and b = i + k.
+**Q1698.** Use the cross product to find the angle between a = i + j and b = i + k.
 <!-- id: specialist-7-2-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1680.** Parallelogram ABCD has AB = 2i + j and AD = i + 3k. Find its area.
+**Q1699.** Parallelogram ABCD has AB = 2i + j and AD = i + 3k. Find its area.
 <!-- id: specialist-7-2-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1681.** Explain why a × b = a × c (with a ≠ 0) does not imply that b = c. Give an example.
+**Q1700.** Explain why a × b = a × c (with a ≠ 0) does not imply that b = c. Give an example.
 <!-- id: specialist-7-2-25 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1682.** Find the area of the triangle with vertices \(A(1, 0, 0)\), \(B(0, 2, 0)\) and \(C(0, 0, 3)\).
+**Q1701.** Find the area of the triangle with vertices \(A(1, 0, 0)\), \(B(0, 2, 0)\) and \(C(0, 0, 3)\).
 <!-- id: specialist-7-2-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -13852,7 +14007,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Vector algebra and scalar product; Cross product and applications*
 
-**Q1683.** A vector equation of the line through (1, −2, 3) parallel to 2i + j − k is
+**Q1702.** A vector equation of the line through (1, −2, 3) parallel to 2i + j − k is
 <!-- id: specialist-7-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13861,7 +14016,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. r = i − 2j + 3k + t(2i − j + k), t ∈ R
 - D. r = t(i − 2j + 3k)·(2i + j − k), t ∈ R
 
-**Q1684.** Parametric equations of the line through A(2, 0, 1) and B(4, 3, −1) are
+**Q1703.** Parametric equations of the line through A(2, 0, 1) and B(4, 3, −1) are
 <!-- id: specialist-7-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13870,7 +14025,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x = 4 + 2t, y = 3 + 3t, z = −1 + 2t
 - D. x = 2 + 2t, y = 3t, z = 1 + 2t
 
-**Q1685.** Which one of the following points lies on the line r = (i − j + 2k) + t(2i + j − k)?
+**Q1704.** Which one of the following points lies on the line r = (i − j + 2k) + t(2i + j − k)?
 <!-- id: specialist-7-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13879,7 +14034,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (5, 1, 0)
 - D. (−1, −2, 1)
 
-**Q1686.** The Cartesian equation of the plane through (1, 2, 3) with normal vector 2i − j + 4k is
+**Q1705.** The Cartesian equation of the plane through (1, 2, 3) with normal vector 2i − j + 4k is
 <!-- id: specialist-7-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13888,7 +14043,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2x − y + 4z = −12
 - D. 2x − y + 4z = 12
 
-**Q1687.** A normal vector to the plane 3x − 2y + z = 7 is
+**Q1706.** A normal vector to the plane 3x − 2y + z = 7 is
 <!-- id: specialist-7-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13897,7 +14052,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. i + j + k
 - D. −3i − 2j + k
 
-**Q1688.** The line r = (i + 2k) + t(i + j − k) meets the plane x + 2y + z = 9 at the point
+**Q1707.** The line r = (i + 2k) + t(i + j − k) meets the plane x + 2y + z = 9 at the point
 <!-- id: specialist-7-3-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13906,7 +14061,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (2, 1, 1)
 - D. (7, 6, −4)
 
-**Q1689.** The plane through the origin parallel to 2x + y − 2z = 5 has equation
+**Q1708.** The plane through the origin parallel to 2x + y − 2z = 5 has equation
 <!-- id: specialist-7-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13915,7 +14070,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2x + y − 2z = 0
 - D. 2x + y − 2z = −5
 
-**Q1690.** Which line is parallel to r = i + t(2i − 4j + 6k)?
+**Q1709.** Which line is parallel to r = i + t(2i − 4j + 6k)?
 <!-- id: specialist-7-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13924,7 +14079,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. r = 3j + s(i − 2j − 3k)
 - D. r = 3j + s(−i + 2j − 3k)
 
-**Q1691.** Lines with direction vectors i + 2j + pk and 3i − j + 2k are perpendicular when p equals
+**Q1710.** Lines with direction vectors i + 2j + pk and 3i − j + 2k are perpendicular when p equals
 <!-- id: specialist-7-3-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13933,7 +14088,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2
 - D. 2
 
-**Q1692.** The Cartesian equation of the plane through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3) is
+**Q1711.** The Cartesian equation of the plane through A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3) is
 <!-- id: specialist-7-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13942,7 +14097,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x + y + z = 1
 - D. 6x + 3y + 2z = 1
 
-**Q1693.** The perpendicular distance from the origin to the plane 2x − y + 2z = 9 is
+**Q1712.** The perpendicular distance from the origin to the plane 2x − y + 2z = 9 is
 <!-- id: specialist-7-3-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13951,7 +14106,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 9/√5
 
-**Q1694.** The line with parametric equations x = 1 + 2t, y = 3 − t, z = 4t has direction vector
+**Q1713.** The line with parametric equations x = 1 + 2t, y = 3 − t, z = 4t has direction vector
 <!-- id: specialist-7-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13960,7 +14115,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2i + j + 4k
 - D. 2i − j + 4k
 
-**Q1695.** The line r = (2i − j + 3k) + t(i + 4j − 2k) has Cartesian form
+**Q1714.** The line r = (2i − j + 3k) + t(i + 4j − 2k) has Cartesian form
 <!-- id: specialist-7-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13969,7 +14124,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (x − 1)/2 = (y − 4)/(−1) = (z + 2)/3
 - D. (x − 2)/1 = (y + 1)/4 = (z − 3)/2
 
-**Q1696.** Consider the line r = 5k + t(i + 2j − k) and the plane 3x − y + z = 1. Which statement is true?
+**Q1715.** Consider the line r = 5k + t(i + 2j − k) and the plane 3x − y + z = 1. Which statement is true?
 <!-- id: specialist-7-3-14 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13978,7 +14133,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. The line meets the plane at exactly one point
 - D. The line is perpendicular to the plane
 
-**Q1697.** The lines r = (i + 2j) + s(i − j + 2k) and r = (−j + 4k) + t(i + j − k) intersect at
+**Q1716.** The lines r = (i + 2j) + s(i − j + 2k) and r = (−j + 4k) + t(i + j − k) intersect at
 <!-- id: specialist-7-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13987,7 +14142,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (2, 1, 2)
 - D. (0, −1, 4)
 
-**Q1698.** Two lines in three-dimensional space are skew if they
+**Q1717.** Two lines in three-dimensional space are skew if they
 <!-- id: specialist-7-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -13996,7 +14151,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. lie in the same plane
 - D. are neither parallel nor intersecting
 
-**Q1699.** The plane through the point with position vector 2i + j − k and with normal i + j + k has vector equation r·(i + j + k) = d, where d equals
+**Q1718.** The plane through the point with position vector 2i + j − k and with normal i + j + k has vector equation r·(i + j + k) = d, where d equals
 <!-- id: specialist-7-3-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14005,7 +14160,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −2
 - D. 4
 
-**Q1700.** The point (k, 2, 1) lies in the plane 3x − y + 4z = 11 when k equals
+**Q1719.** The point (k, 2, 1) lies in the plane 3x − y + 4z = 11 when k equals
 <!-- id: specialist-7-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14014,49 +14169,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 17/3
 - D. 9
 
-**Q1701.** Find a vector equation of the line through A(3, −1, 2) and B(1, 4, 0).
+**Q1720.** Find a vector equation of the line through A(3, −1, 2) and B(1, 4, 0).
 <!-- id: specialist-7-3-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1702.** Find the Cartesian equation of the plane through P(1, 1, 1), Q(2, 0, 3) and R(0, 2, 2).
+**Q1721.** Find the Cartesian equation of the plane through P(1, 1, 1), Q(2, 0, 3) and R(0, 2, 2).
 <!-- id: specialist-7-3-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1703.** Find the point where the line x = 2 + t, y = −1 + 2t, z = 3 − t meets the plane 2x + y + z = 12.
+**Q1722.** Find the point where the line x = 2 + t, y = −1 + 2t, z = 3 − t meets the plane 2x + y + z = 12.
 <!-- id: specialist-7-3-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1704.** Show that the lines r = i + s(i + j) and r = (j + 2k) + t(i + k) are skew.
+**Q1723.** Show that the lines r = i + s(i + j) and r = (j + 2k) + t(i + k) are skew.
 <!-- id: specialist-7-3-22 -->
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1705.** Find the acute angle between lines with direction vectors i + 2j + 2k and 2i − j + 2k, correct to one decimal place.
+**Q1724.** Find the acute angle between lines with direction vectors i + 2j + 2k and 2i − j + 2k, correct to one decimal place.
 <!-- id: specialist-7-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1706.** Find the perpendicular distance from P(3, 1, −2) to the plane x + 2y + 2z = 5.
+**Q1725.** Find the perpendicular distance from P(3, 1, −2) to the plane x + 2y + 2z = 5.
 <!-- id: specialist-7-3-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1707.** Find the value of a for which the plane ax + 2y − z = 4 is perpendicular to the plane x − y + 3z = 0.
+**Q1726.** Find the value of a for which the plane ax + 2y − z = 4 is perpendicular to the plane x − y + 3z = 0.
 <!-- id: specialist-7-3-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1708.** Find the Cartesian equation of the plane through \((1, 2, 3)\) with normal \(2\mathbf{i} - \mathbf{j} + \mathbf{k}\), and its distance from the origin.
+**Q1727.** Find the Cartesian equation of the plane through \((1, 2, 3)\) with normal \(2\mathbf{i} - \mathbf{j} + \mathbf{k}\), and its distance from the origin.
 <!-- id: specialist-7-3-c1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -14067,7 +14222,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Vector algebra and scalar product; Exponential, logarithmic and circular derivatives (Mathematical Methods, Units 3 & 4); Variable acceleration and v dv/dx*
 
-**Q1709.** A particle has position r(t) = t² i + (3t − 1) j. Its velocity at t = 2 is
+**Q1728.** A particle has position r(t) = t² i + (3t − 1) j. Its velocity at t = 2 is
 <!-- id: specialist-7-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14076,7 +14231,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4i + 3j
 - D. 2i
 
-**Q1710.** A particle has position r(t) = t² i + (3t − 1) j. Its speed at t = 2 is
+**Q1729.** A particle has position r(t) = t² i + (3t − 1) j. Its speed at t = 2 is
 <!-- id: specialist-7-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14085,7 +14240,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √13
 - D. 5
 
-**Q1711.** If r(t) = 3 sin(2t) i + 3 cos(2t) j, then the acceleration is
+**Q1730.** If r(t) = 3 sin(2t) i + 3 cos(2t) j, then the acceleration is
 <!-- id: specialist-7-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14094,7 +14249,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12 sin(2t) i + 12 cos(2t) j
 - D. 6 cos(2t) i − 6 sin(2t) j
 
-**Q1712.** The Cartesian equation of the path given by r(t) = 2 cos(t) i + 3 sin(t) j is
+**Q1731.** The Cartesian equation of the path given by r(t) = 2 cos(t) i + 3 sin(t) j is
 <!-- id: specialist-7-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14103,7 +14258,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x² + y² = 13
 - D. x²/2 + y²/3 = 1
 
-**Q1713.** The Cartesian equation of the path given by r(t) = (t − 1) i + t² j is
+**Q1732.** The Cartesian equation of the path given by r(t) = (t − 1) i + t² j is
 <!-- id: specialist-7-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14112,7 +14267,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. y = (x + 1)²
 - D. y = √(x + 1)
 
-**Q1714.** A particle has velocity v(t) = 2i + 6t j and starts at r(0) = i − j. Its position vector is
+**Q1733.** A particle has velocity v(t) = 2i + 6t j and starts at r(0) = i − j. Its position vector is
 <!-- id: specialist-7-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14121,7 +14276,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. r(t) = (2t − 1) i + (3t² + 1) j
 - D. r(t) = (2t + 1) i + (3t² − 1) j
 
-**Q1715.** A ball is projected from the origin with v(0) = 20i + 15j m/s and a = −10j m/s² (taking g = 10). It reaches its maximum height at t =
+**Q1734.** A ball is projected from the origin with v(0) = 20i + 15j m/s and a = −10j m/s² (taking g = 10). It reaches its maximum height at t =
 <!-- id: specialist-7-4-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14130,7 +14285,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2 s
 - D. 0.75 s
 
-**Q1716.** A ball is projected from the origin with v(0) = 20i + 15j m/s and a = −10j m/s² (taking g = 10), over horizontal ground. Its horizontal range is
+**Q1735.** A ball is projected from the origin with v(0) = 20i + 15j m/s and a = −10j m/s² (taking g = 10), over horizontal ground. Its horizontal range is
 <!-- id: specialist-7-4-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14139,7 +14294,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 45 m
 - D. 22.5 m
 
-**Q1717.** A particle moves with r(t) = (t³ − 3t) i + (t² − 2t) j, t ≥ 0. The particle is at rest when t equals
+**Q1736.** A particle moves with r(t) = (t³ − 3t) i + (t² − 2t) j, t ≥ 0. The particle is at rest when t equals
 <!-- id: specialist-7-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14148,7 +14303,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. 2
 
-**Q1718.** A particle moves with r(t) = 5 cos(2t) i + 5 sin(2t) j. Its speed is
+**Q1737.** A particle moves with r(t) = 5 cos(2t) i + 5 sin(2t) j. Its speed is
 <!-- id: specialist-7-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14157,7 +14312,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25
 - D. 10
 
-**Q1719.** For r(t) = 4 cos(t) i + 4 sin(t) j, the value of r(t)·ṙ(t) is
+**Q1738.** For r(t) = 4 cos(t) i + 4 sin(t) j, the value of r(t)·ṙ(t) is
 <!-- id: specialist-7-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14166,7 +14321,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4
 - D. 16 cos(2t)
 
-**Q1720.** A particle has position r(t) = 2t i + (t² + 2) j + (t − 3) k. At t = 1 its distance from the origin is
+**Q1739.** A particle has position r(t) = 2t i + (t² + 2) j + (t − 3) k. At t = 1 its distance from the origin is
 <!-- id: specialist-7-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14175,7 +14330,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. √13
 - D. 3
 
-**Q1721.** Two particles have positions r_{A} = (2t + 1) i + (t + 3) j and r_{B} = (t + 3) i + (3t − 1) j for t ≥ 0. Which statement is true?
+**Q1740.** Two particles have positions r_{A} = (2t + 1) i + (t + 3) j and r_{B} = (t + 3) i + (3t − 1) j for t ≥ 0. Which statement is true?
 <!-- id: specialist-7-4-13 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14184,7 +14339,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. They collide at t = 2 at 5i + 5j
 - D. They never collide
 
-**Q1722.** d/dt (e^(2t) i + log_{e}(t) j), t > 0, equals
+**Q1741.** d/dt (e^(2t) i + log_{e}(t) j), t > 0, equals
 <!-- id: specialist-7-4-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14193,7 +14348,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2te^(2t) i − (1/t²) j
 - D. 2e^(2t) i + (1/t) j
 
-**Q1723.** A particle starts from rest with acceleration a(t) = 6t i + 2j. Its velocity at t = 2 is
+**Q1742.** A particle starts from rest with acceleration a(t) = 6t i + 2j. Its velocity at t = 2 is
 <!-- id: specialist-7-4-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14202,7 +14357,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6i + 4j
 - D. 8i + 4j
 
-**Q1724.** A particle moves with r(t) = t² i + 2√3 t j. At t = 1 its direction of motion makes an angle with the positive x-axis of
+**Q1743.** A particle moves with r(t) = t² i + 2√3 t j. At t = 1 its direction of motion makes an angle with the positive x-axis of
 <!-- id: specialist-7-4-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14211,7 +14366,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 45°
 - D. 120°
 
-**Q1725.** The distance travelled from t = 0 to t = 2 by a particle with r(t) = 3t i + 4t j is
+**Q1744.** The distance travelled from t = 0 to t = 2 by a particle with r(t) = 3t i + 4t j is
 <!-- id: specialist-7-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14220,7 +14375,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 10
 - D. 20
 
-**Q1726.** The path given by r(t) = sec(t) i + tan(t) j, for −π/2 < t < π/2, lies on the curve
+**Q1745.** The path given by r(t) = sec(t) i + tan(t) j, for −π/2 < t < π/2, lies on the curve
 <!-- id: specialist-7-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14229,49 +14384,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x − y = 1
 - D. x² − y² = 1
 
-**Q1727.** A particle has position r(t) = (2t − 1) i + (t² + 1) j. Find its velocity and speed at t = 3.
+**Q1746.** A particle has position r(t) = (2t − 1) i + (t² + 1) j. Find its velocity and speed at t = 3.
 <!-- id: specialist-7-4-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1728.** A particle moves on a helix with r(t) = 3 cos(t) i + 3 sin(t) j + 4t k. Find its speed and the distance it travels from t = 0 to t = 2π.
+**Q1747.** A particle moves on a helix with r(t) = 3 cos(t) i + 3 sin(t) j + 4t k. Find its speed and the distance it travels from t = 0 to t = 2π.
 <!-- id: specialist-7-4-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1729.** A projectile is launched from ground level with v(0) = 15i + 19.6j m/s and a = −9.8j m/s². Find its maximum height.
+**Q1748.** A projectile is launched from ground level with v(0) = 15i + 19.6j m/s and a = −9.8j m/s². Find its maximum height.
 <!-- id: specialist-7-4-21 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1730.** A particle has a(t) = −4 cos(2t) i − 4 sin(2t) j, v(0) = 2j and r(0) = i. Find r(t) and describe the path.
+**Q1749.** A particle has a(t) = −4 cos(2t) i − 4 sin(2t) j, v(0) = 2j and r(0) = i. Find r(t) and describe the path.
 <!-- id: specialist-7-4-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1731.** A particle has position r(t) = (t − 2) i + (t² − 4t) j, t ≥ 0. Find the Cartesian equation of its path and state the domain.
+**Q1750.** A particle has position r(t) = (t − 2) i + (t² − 4t) j, t ≥ 0. Find the Cartesian equation of its path and state the domain.
 <!-- id: specialist-7-4-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1732.** A particle has position r(t) = (t² − 6t) i + 4t j. Find when its velocity is perpendicular to its acceleration.
+**Q1751.** A particle has position r(t) = (t² − 6t) i + 4t j. Find when its velocity is perpendicular to its acceleration.
 <!-- id: specialist-7-4-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1733.** Ship A has position r_{A} = t i + 2t j and ship B has r_{B} = (6 − t) i + (t + 1) j (in km, t in hours). Show that the ships do not collide, and find the distance between them at t = 2.
+**Q1752.** Ship A has position r_{A} = t i + 2t j and ship B has r_{B} = (6 − t) i + (t + 1) j (in km, t in hours). Show that the ships do not collide, and find the distance between them at t = 2.
 <!-- id: specialist-7-4-25 -->
 *Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1734.** A particle has position \(\mathbf{r}(t) = \cos(2t)\,\mathbf{i} + \sin(2t)\,\mathbf{j}\). The magnitude of its acceleration is:
+**Q1753.** A particle has position \(\mathbf{r}(t) = \cos(2t)\,\mathbf{i} + \sin(2t)\,\mathbf{j}\). The magnitude of its acceleration is:
 <!-- id: specialist-7-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -14281,13 +14436,144 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. 8
 
+#### Linear dependence and vector proofs
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Vector algebra and scalar product*
+
+**Q1754.** Three vectors \(\mathbf{a}\), \(\mathbf{b}\) and \(\mathbf{c}\) are linearly dependent if
+<!-- id: specialist-7-5-1 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(k\mathbf{a} + l\mathbf{b} + m\mathbf{c} = \mathbf{0}\) for some real \(k, l, m\) that are not all zero
+- B. \(\mathbf{a}\cdot\mathbf{b} = \mathbf{b}\cdot\mathbf{c} = \mathbf{a}\cdot\mathbf{c} = 0\)
+- C. no two of them are parallel
+- D. \(k\mathbf{a} + l\mathbf{b} + m\mathbf{c} = \mathbf{0}\) only when \(k = l = m = 0\)
+
+**Q1755.** Three non-zero vectors in three dimensions are linearly dependent. Geometrically, this means they
+<!-- id: specialist-7-5-2 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. must all be parallel
+- B. are all perpendicular to each other
+- C. are parallel to a common plane
+- D. all have the same magnitude
+
+**Q1756.** Which set of vectors is linearly independent?
+<!-- id: specialist-7-5-3 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\mathbf{i} + 2\mathbf{j}\), \(2\mathbf{i} + 4\mathbf{j}\), \(\mathbf{k}\)
+- B. \(\mathbf{i} + \mathbf{j}\), \(\mathbf{j} + \mathbf{k}\), \(\mathbf{i} + \mathbf{k}\)
+- C. \(\mathbf{i}\), \(\mathbf{j}\), \(3\mathbf{i} - 2\mathbf{j}\)
+- D. \(\mathbf{i} + \mathbf{j}\), \(\mathbf{j} + \mathbf{k}\), \(\mathbf{i} - \mathbf{k}\)
+
+**Q1757.** The vectors \(\mathbf{i} + 2\mathbf{j} + \mathbf{k}\), \(2\mathbf{i} + \mathbf{j} - \mathbf{k}\) and \(4\mathbf{i} + 5\mathbf{j} + m\mathbf{k}\) are linearly dependent when \(m\) equals
+<!-- id: specialist-7-5-4 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. 1
+- B. 3
+- C. \(-1\)
+- D. 0
+
+**Q1758.** Any set of four vectors in three dimensions is
+<!-- id: specialist-7-5-5 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. always linearly independent
+- B. always linearly dependent
+- C. linearly dependent only if two are parallel
+- D. linearly independent only if they are perpendicular
+
+**Q1759.** \(OABC\) is a parallelogram with \(\overrightarrow{OA} = \mathbf{a}\) and \(\overrightarrow{OC} = \mathbf{c}\). The diagonal \(\overrightarrow{AC}\) is
+<!-- id: specialist-7-5-6 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\frac{1}{2}(\mathbf{a} + \mathbf{c})\)
+- B. \(\mathbf{c} - \mathbf{a}\)
+- C. \(\mathbf{a} + \mathbf{c}\)
+- D. \(\mathbf{a} - \mathbf{c}\)
+
+**Q1760.** In a proof that the angle in a semicircle is a right angle, \(O\) is the centre, \(AB\) is a diameter and \(P\) is on the circle, with \(\overrightarrow{OA} = \mathbf{a}\) and \(\overrightarrow{OP} = \mathbf{p}\). Which calculation completes the proof?
+<!-- id: specialist-7-5-7 -->
+*Info: Proof · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \((\mathbf{p} - \mathbf{a})\cdot(\mathbf{p} + \mathbf{a}) = |\mathbf{p}|^2 - |\mathbf{a}|^2 = 0\)
+- B. \(\mathbf{p}\cdot\mathbf{a} = 0\)
+- C. \((\mathbf{p} - \mathbf{a}) = k(\mathbf{p} + \mathbf{a})\)
+- D. \((\mathbf{p} - \mathbf{a})\cdot(\mathbf{p} - \mathbf{a}) = 0\)
+
+**Q1761.** \(M\) and \(N\) are the midpoints of sides \(AB\) and \(AC\) of triangle \(ABC\). If \(\overrightarrow{AB} = \mathbf{b}\) and \(\overrightarrow{AC} = \mathbf{c}\), then \(\overrightarrow{MN}\) equals
+<!-- id: specialist-7-5-8 -->
+*Info: Proof · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\mathbf{c} - \mathbf{b}\)
+- B. \(\frac{1}{2}(\mathbf{c} - \mathbf{b})\)
+- C. \(\frac{1}{2}(\mathbf{b} + \mathbf{c})\)
+- D. \(\frac{1}{2}(\mathbf{b} - \mathbf{c})\)
+
+**Q1762.** To prove with vectors that a parallelogram with equal diagonals is a rectangle, you write \(|\mathbf{a} + \mathbf{b}| = |\mathbf{a} - \mathbf{b}|\), where \(\mathbf{a}\) and \(\mathbf{b}\) are adjacent sides. Squaring both sides shows that
+<!-- id: specialist-7-5-9 -->
+*Info: Proof · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\mathbf{a}\cdot\mathbf{b} = |\mathbf{a}||\mathbf{b}|\)
+- B. \(\mathbf{a}\cdot\mathbf{b} = 0\)
+- C. \(|\mathbf{a}| = |\mathbf{b}|\)
+- D. \(\mathbf{a} = \mathbf{b}\)
+
+**Q1763.** The medians of a triangle with vertices at position vectors \(\mathbf{a}\), \(\mathbf{b}\) and \(\mathbf{c}\) all pass through the point with position vector
+<!-- id: specialist-7-5-10 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\frac{1}{2}(\mathbf{a} + \mathbf{b} + \mathbf{c})\)
+- B. \(\frac{1}{3}(\mathbf{a} + \mathbf{b} + \mathbf{c})\)
+- C. \(\frac{2}{3}(\mathbf{a} + \mathbf{b} + \mathbf{c})\)
+- D. \(\mathbf{a} + \mathbf{b} + \mathbf{c}\)
+
+**Q1764.** Show that \(\mathbf{a} = \mathbf{i} - \mathbf{j} + 2\mathbf{k}\), \(\mathbf{b} = 2\mathbf{i} + \mathbf{j} + \mathbf{k}\) and \(\mathbf{c} = \mathbf{i} + 5\mathbf{j} - 4\mathbf{k}\) are linearly dependent by writing \(\mathbf{c}\) in terms of \(\mathbf{a}\) and \(\mathbf{b}\).
+<!-- id: specialist-7-5-11 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1765.** Vectors \(\mathbf{a}\) and \(\mathbf{b}\) are linearly independent, and \((2m - 1)\mathbf{a} + 3\mathbf{b} = 5\mathbf{a} + (n + 1)\mathbf{b}\). Find \(m\) and \(n\).
+<!-- id: specialist-7-5-12 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1766.** Use vectors to prove that the angle subtended by a diameter at a point on a circle is a right angle.
+<!-- id: specialist-7-5-13 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1767.** Use vectors to prove that the midpoints of the sides of any quadrilateral form a parallelogram.
+<!-- id: specialist-7-5-14 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1768.** Find the values of \(p\) for which \(\mathbf{i} + p\mathbf{j}\), \(\mathbf{j} + p\mathbf{k}\) and \(p\mathbf{i} + \mathbf{k}\) are linearly dependent, where \(p\) is real.
+<!-- id: specialist-7-5-15 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1769.** In triangle \(OAB\), \(\overrightarrow{OA} = \mathbf{a}\) and \(\overrightarrow{OB} = \mathbf{b}\). \(M\) is the midpoint of \(OA\) and \(N\) lies on \(OB\) with \(ON : NB = 2 : 1\). The lines \(AN\) and \(BM\) meet at \(X\). Find \(\overrightarrow{OX}\) in terms of \(\mathbf{a}\) and \(\mathbf{b}\).
+<!-- id: specialist-7-5-c1 -->
+*Challenge question*
+*Info: Proof · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
+
+*Written answer*
+
 ### Probability & statistical inference
 
 #### Linear combinations of random variables
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Expected value and variance (Mathematical Methods, Units 3 & 4); Normal distribution and standardisation (Mathematical Methods, Units 3 & 4)*
 
-**Q1735.** A random variable X has E(X) = 5 and Var(X) = 4. Find E(3X − 2).
+**Q1770.** A random variable X has E(X) = 5 and Var(X) = 4. Find E(3X − 2).
 <!-- id: specialist-8-1-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14296,7 +14582,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 11
 - D. 3
 
-**Q1736.** A random variable X has E(X) = 5 and Var(X) = 4. Find Var(3X − 2).
+**Q1771.** A random variable X has E(X) = 5 and Var(X) = 4. Find Var(3X − 2).
 <!-- id: specialist-8-1-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14305,7 +14591,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 12
 - D. 10
 
-**Q1737.** A random variable X has standard deviation 3. What is the standard deviation of −2X + 7?
+**Q1772.** A random variable X has standard deviation 3. What is the standard deviation of −2X + 7?
 <!-- id: specialist-8-1-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14314,7 +14600,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 6
 - D. 13
 
-**Q1738.** X and Y are independent with Var(X) = 9 and Var(Y) = 16. What is the standard deviation of X − Y?
+**Q1773.** X and Y are independent with Var(X) = 9 and Var(Y) = 16. What is the standard deviation of X − Y?
 <!-- id: specialist-8-1-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14323,7 +14609,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 25
 - D. 5
 
-**Q1739.** E(X) = 10 and E(Y) = 4. Find E(2X − 3Y).
+**Q1774.** E(X) = 10 and E(Y) = 4. Find E(2X − 3Y).
 <!-- id: specialist-8-1-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14332,7 +14618,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 16
 - D. 2
 
-**Q1740.** X and Y are independent with Var(X) = 2 and Var(Y) = 5. Find Var(4X − Y).
+**Q1775.** X and Y are independent with Var(X) = 2 and Var(Y) = 5. Find Var(4X − Y).
 <!-- id: specialist-8-1-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14341,7 +14627,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 13
 - D. 3
 
-**Q1741.** X₁, X₂, …, X₅ are independent, each with standard deviation 2. What is the standard deviation of X₁ + X₂ + … + X₅?
+**Q1776.** X₁, X₂, …, X₅ are independent, each with standard deviation 2. What is the standard deviation of X₁ + X₂ + … + X₅?
 <!-- id: specialist-8-1-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14350,7 +14636,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2√5
 - D. √10
 
-**Q1742.** X₁ and X₂ are independent, each with the same distribution as X, where Var(X) = σ². Which statement is true?
+**Q1777.** X₁ and X₂ are independent, each with the same distribution as X, where Var(X) = σ². Which statement is true?
 <!-- id: specialist-8-1-8 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14359,7 +14645,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Var(X₁ + X₂) = 4σ² and Var(2X₁) = 2σ²
 - D. Var(X₁ + X₂) = 2σ² and Var(2X₁) = 4σ²
 
-**Q1743.** The mass of a Pink Lady apple grown in the Goulburn Valley is normally distributed with mean 150 g and standard deviation 10 g. A bag contains 6 randomly selected apples. What is the standard deviation of the total mass of the bag?
+**Q1778.** The mass of a Pink Lady apple grown in the Goulburn Valley is normally distributed with mean 150 g and standard deviation 10 g. A bag contains 6 randomly selected apples. What is the standard deviation of the total mass of the bag?
 <!-- id: specialist-8-1-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14368,7 +14654,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 600 g
 - D. 10 g
 
-**Q1744.** The mass of coffee in a jar is N(500, 4²) grams and the mass of an empty jar is N(200, 3²) grams, independently. What is the distribution of the total mass of a filled jar?
+**Q1779.** The mass of coffee in a jar is N(500, 4²) grams and the mass of an empty jar is N(200, 3²) grams, independently. What is the distribution of the total mass of a filled jar?
 <!-- id: specialist-8-1-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14377,7 +14663,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. N(700, 1²)
 - D. N(300, 5²)
 
-**Q1745.** X ~ N(20, 9) and Y ~ N(15, 16) are independent. Find Pr(X > Y), correct to four decimal places.
+**Q1780.** X ~ N(20, 9) and Y ~ N(15, 16) are independent. Find Pr(X > Y), correct to four decimal places.
 <!-- id: specialist-8-1-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14386,7 +14672,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.8413
 - D. 0.9772
 
-**Q1746.** X and Y are independent normal random variables. Which describes the distribution of 2X − 3Y?
+**Q1781.** X and Y are independent normal random variables. Which describes the distribution of 2X − 3Y?
 <!-- id: specialist-8-1-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14395,7 +14681,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Not necessarily normal, mean 2μ_X − 3μ_Y
 - D. Normal, mean 2μ_X − 3μ_Y, variance 4σ_X² + 9σ_Y²
 
-**Q1747.** Var(X) = 5 and Var(aX + 3) = 45, where a < 0. Find a.
+**Q1782.** Var(X) = 5 and Var(aX + 3) = 45, where a < 0. Find a.
 <!-- id: specialist-8-1-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14404,7 +14690,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. −9
 - D. 9
 
-**Q1748.** Cars boarding the Queenscliff–Sorrento ferry have masses with mean 1500 kg and standard deviation 200 kg, independently. For 40 cars, the standard deviation of the total mass is closest to
+**Q1783.** Cars boarding the Queenscliff–Sorrento ferry have masses with mean 1500 kg and standard deviation 200 kg, independently. For 40 cars, the standard deviation of the total mass is closest to
 <!-- id: specialist-8-1-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14413,7 +14699,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 200 kg
 - D. 31.6 kg
 
-**Q1749.** A fair six-sided die has E(X) = 3.5 and Var(X) = 35/12. Two such dice are rolled independently. What is the variance of the sum of the two numbers?
+**Q1784.** A fair six-sided die has E(X) = 3.5 and Var(X) = 35/12. Two such dice are rolled independently. What is the variance of the sum of the two numbers?
 <!-- id: specialist-8-1-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14422,7 +14708,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 35/6
 - D. 7
 
-**Q1750.** A student's bus trip takes B ~ N(25, 4²) minutes and the walk to school takes W ~ N(10, 3²) minutes, independently. Find the probability the total trip takes more than 40 minutes.
+**Q1785.** A student's bus trip takes B ~ N(25, 4²) minutes and the walk to school takes W ~ N(10, 3²) minutes, independently. Find the probability the total trip takes more than 40 minutes.
 <!-- id: specialist-8-1-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14431,7 +14717,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.3085
 - D. 0.1587
 
-**Q1751.** A lid's diameter is L ~ N(8.0, 0.03²) cm and a jar opening's diameter is J ~ N(7.9, 0.04²) cm, independently. A lid fits if L > J. Find the probability that a randomly chosen lid fits a randomly chosen jar.
+**Q1786.** A lid's diameter is L ~ N(8.0, 0.03²) cm and a jar opening's diameter is J ~ N(7.9, 0.04²) cm, independently. A lid fits if L > J. Find the probability that a randomly chosen lid fits a randomly chosen jar.
 <!-- id: specialist-8-1-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14440,7 +14726,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.8413
 - D. 0.9938
 
-**Q1752.** Which of the following results requires X and Y to be independent?
+**Q1787.** Which of the following results requires X and Y to be independent?
 <!-- id: specialist-8-1-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14449,49 +14735,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. E(3X) = 3E(X)
 - D. Var(X + 5) = Var(X)
 
-**Q1753.** X has mean 12 and standard deviation 3. Find the mean and standard deviation of Y = 5 − 2X.
+**Q1788.** X has mean 12 and standard deviation 3. Find the mean and standard deviation of Y = 5 − 2X.
 <!-- id: specialist-8-1-19 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1754.** X ~ N(40, 9) and Y ~ N(30, 16) are independent. Find Pr(X + Y < 75), correct to four decimal places.
+**Q1789.** X ~ N(40, 9) and Y ~ N(30, 16) are independent. Find Pr(X + Y < 75), correct to four decimal places.
 <!-- id: specialist-8-1-20 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1755.** Explain why Var(X − Y) = Var(X) + Var(Y), rather than Var(X) − Var(Y), when X and Y are independent.
+**Q1790.** Explain why Var(X − Y) = Var(X) + Var(Y), rather than Var(X) − Var(Y), when X and Y are independent.
 <!-- id: specialist-8-1-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1756.** Muesli bar masses are N(45, 1.5²) g and an empty box has mass N(30, 2²) g, all independent. A box holds 8 bars. Find the mean and standard deviation of the total mass of a packed box.
+**Q1791.** Muesli bar masses are N(45, 1.5²) g and an empty box has mass N(30, 2²) g, all independent. A box holds 8 bars. Find the mean and standard deviation of the total mass of a packed box.
 <!-- id: specialist-8-1-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1757.** A ~ N(60, 8²) and B ~ N(25, 3²) are independent. Find Pr(A > 2B), correct to four decimal places.
+**Q1792.** A ~ N(60, 8²) and B ~ N(25, 3²) are independent. Find Pr(A > 2B), correct to four decimal places.
 <!-- id: specialist-8-1-23 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1758.** A random variable X has E(X) = 4 and E(X²) = 20. Find Var(3X + 1).
+**Q1793.** A random variable X has E(X) = 4 and E(X²) = 20. Find Var(3X + 1).
 <!-- id: specialist-8-1-24 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1759.** In a 4 × 100 m freestyle relay, each swimmer's time is independent with mean 60 s and standard deviation 1.5 s. Find the probability that the total time is less than 237 s, assuming normality.
+**Q1794.** In a 4 × 100 m freestyle relay, each swimmer's time is independent with mean 60 s and standard deviation 1.5 s. Find the probability that the total time is less than 237 s, assuming normality.
 <!-- id: specialist-8-1-25 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1760.** \(X \sim \text{N}(10, 4)\) and \(Y \sim \text{N}(6, 9)\) are independent (variances given). Find \(\Pr(2X - Y > 20)\), correct to four decimal places.
+**Q1795.** \(X \sim \text{N}(10, 4)\) and \(Y \sim \text{N}(6, 9)\) are independent (variances given). Find \(\Pr(2X - Y > 20)\), correct to four decimal places.
 <!-- id: specialist-8-1-c1 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -14502,7 +14788,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Linear combinations of random variables*
 
-**Q1761.** A population has mean 50 and standard deviation 12. Random samples of size 36 are taken. What is the standard deviation of the sample mean X̄?
+**Q1796.** A population has mean 50 and standard deviation 12. Random samples of size 36 are taken. What is the standard deviation of the sample mean X̄?
 <!-- id: specialist-8-2-1 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14511,7 +14797,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.33
 - D. 4
 
-**Q1762.** A population has mean 50 and standard deviation 12. For random samples of size 36, what is E(X̄)?
+**Q1797.** A population has mean 50 and standard deviation 12. For random samples of size 36, what is E(X̄)?
 <!-- id: specialist-8-2-2 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14520,7 +14806,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 50/6
 - D. 1800
 
-**Q1763.** Which statement best describes the central limit theorem?
+**Q1798.** Which statement best describes the central limit theorem?
 <!-- id: specialist-8-2-3 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14529,7 +14815,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. For large n, the distribution of X̄ is approximately normal, whatever the shape of the population
 - D. As n increases, the sample standard deviation approaches zero
 
-**Q1764.** By what factor must the sample size be multiplied to halve the standard deviation of X̄?
+**Q1799.** By what factor must the sample size be multiplied to halve the standard deviation of X̄?
 <!-- id: specialist-8-2-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14538,7 +14824,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 8
 - D. 4
 
-**Q1765.** Heights in a population are normally distributed. A random sample of size 4 is taken. Which statement about X̄ is correct?
+**Q1800.** Heights in a population are normally distributed. A random sample of size 4 is taken. Which statement about X̄ is correct?
 <!-- id: specialist-8-2-5 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14547,7 +14833,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. X̄ cannot be treated as normal because n < 30
 - D. X̄ is uniformly distributed
 
-**Q1766.** Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ > 20.5), correct to four decimal places.
+**Q1801.** Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ > 20.5), correct to four decimal places.
 <!-- id: specialist-8-2-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14556,7 +14842,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.8413
 - D. 0.0228
 
-**Q1767.** Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ < 19), correct to four decimal places.
+**Q1802.** Phone battery life has mean 20 hours and standard deviation 4 hours. For a random sample of 64 batteries, find Pr(X̄ < 19), correct to four decimal places.
 <!-- id: specialist-8-2-7 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14565,7 +14851,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.0228
 - D. 0.1587
 
-**Q1768.** A population has σ = 6. What is the smallest sample size for which sd(X̄) ≤ 0.5?
+**Q1803.** A population has σ = 6. What is the smallest sample size for which sd(X̄) ≤ 0.5?
 <!-- id: specialist-8-2-8 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14574,7 +14860,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 24
 - D. 144
 
-**Q1769.** Which of the following is a population parameter rather than a sample statistic?
+**Q1804.** Which of the following is a population parameter rather than a sample statistic?
 <!-- id: specialist-8-2-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14583,7 +14869,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. The standard deviation of a sample of heights
 - D. The median height of a sample of 30 students
 
-**Q1770.** A population has mean μ and variance σ². What is Var(X̄) for random samples of size n?
+**Q1805.** A population has mean μ and variance σ². What is Var(X̄) for random samples of size n?
 <!-- id: specialist-8-2-10 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14592,7 +14878,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. σ/n
 - D. nσ²
 
-**Q1771.** Adult heights in a population are N(170, 8²) cm. What is the distribution of the mean height of a random sample of 16 adults?
+**Q1806.** Adult heights in a population are N(170, 8²) cm. What is the distribution of the mean height of a random sample of 16 adults?
 <!-- id: specialist-8-2-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14601,7 +14887,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. N(170, 2²)
 - D. N(170, 4²)
 
-**Q1772.** Adult heights in a population are N(170, 8²) cm. For a random sample of 16 adults, find Pr(X̄ > 173), correct to four decimal places.
+**Q1807.** Adult heights in a population are N(170, 8²) cm. For a random sample of 16 adults, find Pr(X̄ > 173), correct to four decimal places.
 <!-- id: specialist-8-2-12 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14610,7 +14896,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.0013
 - D. 0.0668
 
-**Q1773.** Household electricity bills in Melbourne are strongly right skewed. For which sample size is it most reasonable to model X̄ as approximately normal?
+**Q1808.** Household electricity bills in Melbourne are strongly right skewed. For which sample size is it most reasonable to model X̄ as approximately normal?
 <!-- id: specialist-8-2-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14619,7 +14905,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. n = 5
 - D. n = 10
 
-**Q1774.** As the sample size n increases, what happens to the sampling distribution of X̄?
+**Q1809.** As the sample size n increases, what happens to the sampling distribution of X̄?
 <!-- id: specialist-8-2-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14628,7 +14914,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Its mean stays at μ and its standard deviation increases
 - D. Both its mean and standard deviation decrease
 
-**Q1775.** A random sample of 50 values is taken from a population with mean 8 and standard deviation 2. Which best describes the sampling distribution of the sample sum?
+**Q1810.** A random sample of 50 values is taken from a population with mean 8 and standard deviation 2. Which best describes the sampling distribution of the sample sum?
 <!-- id: specialist-8-2-15 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14637,7 +14923,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Approximately normal, mean 400, standard deviation ≈ 14.1
 - D. Approximately normal, mean 400, standard deviation 2
 
-**Q1776.** Waiting times at a Myki top-up machine have mean 5 minutes and standard deviation 5 minutes (not normal). For a random sample of 100 waiting times, find approximately Pr(X̄ > 6).
+**Q1811.** Waiting times at a Myki top-up machine have mean 5 minutes and standard deviation 5 minutes (not normal). For a random sample of 100 waiting times, find approximately Pr(X̄ > 6).
 <!-- id: specialist-8-2-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14646,7 +14932,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.1587
 - D. 0.0228
 
-**Q1777.** A fair die has mean 3.5 and variance 35/12. It is rolled 105 times. What is the standard deviation of the mean score?
+**Q1812.** A fair die has mean 3.5 and variance 35/12. It is rolled 105 times. What is the standard deviation of the mean score?
 <!-- id: specialist-8-2-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14655,7 +14941,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 35/12
 - D. √(35/12)
 
-**Q1778.** IQ scores have mean 100 and standard deviation 15. For random samples of 25 people, the interval containing the middle 95% of sample means is closest to
+**Q1813.** IQ scores have mean 100 and standard deviation 15. For random samples of 25 people, the interval containing the middle 95% of sample means is closest to
 <!-- id: specialist-8-2-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14664,49 +14950,64 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (97.00, 103.00)
 - D. (98.82, 101.18)
 
-**Q1779.** What is meant by the sampling distribution of the sample mean?
+**Q1814.** What is meant by the sampling distribution of the sample mean?
 <!-- id: specialist-8-2-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1780.** A population has mean 72 and standard deviation 9. For a random sample of 81, find Pr(70 < X̄ < 73), correct to four decimal places.
+**Q1815.** A population has mean 72 and standard deviation 9. For a random sample of 81, find Pr(70 < X̄ < 73), correct to four decimal places.
 <!-- id: specialist-8-2-20 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1781.** Explain why the central limit theorem lets us use a normal model for X̄ even when the population is not normal.
+**Q1816.** Explain why the central limit theorem lets us use a normal model for X̄ even when the population is not normal.
 <!-- id: specialist-8-2-21 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1782.** A population has σ = 1.8. Find the smallest sample size for which the standard deviation of X̄ is less than 0.2.
+**Q1817.** A population has σ = 1.8. Find the smallest sample size for which the standard deviation of X̄ is less than 0.2.
 <!-- id: specialist-8-2-22 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1783.** Packets of chips have mean mass 175 g and standard deviation 6 g. A carton holds 36 randomly selected packets. Find the probability the mean packet mass in the carton is less than 174 g.
+**Q1818.** Packets of chips have mean mass 175 g and standard deviation 6 g. A carton holds 36 randomly selected packets. Find the probability the mean packet mass in the carton is less than 174 g.
 <!-- id: specialist-8-2-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1784.** Distinguish between σ, σ/√n and s.
+**Q1819.** Distinguish between σ, σ/√n and s.
 <!-- id: specialist-8-2-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1785.** Sample means for samples of size 25 have standard deviation 3. Find the population standard deviation.
+**Q1820.** Sample means for samples of size 25 have standard deviation 3. Find the population standard deviation.
 <!-- id: specialist-8-2-25 -->
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1786.** A population has mean 50 and standard deviation 10. For random samples of 25, \(\Pr(\bar{X} > 53)\) is closest to:
+**Q1821.** A computer takes 1000 random samples of size 40 from a skewed population with mean 12 and standard deviation 5, and plots the 1000 sample means. The histogram should be
+<!-- id: specialist-8-2-26 -->
+*Info: Data analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. skewed like the population, centred near 12, with standard deviation about 5
+- B. roughly bell shaped, centred near 0, with standard deviation about 1
+- C. roughly bell shaped, centred near 12, with standard deviation about 0.16
+- D. roughly bell shaped, centred near 12, with standard deviation about 0.79
+
+**Q1822.** In a simulation, 500 random samples of size \(n\) are taken from a population with standard deviation 6. The 500 sample means have standard deviation close to 1.2. Estimate \(n\).
+<!-- id: specialist-8-2-27 -->
+*Info: Data analysis · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1823.** A population has mean 50 and standard deviation 10. For random samples of 25, \(\Pr(\bar{X} > 53)\) is closest to:
 <!-- id: specialist-8-2-c1 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -14720,7 +15021,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Sample means and the CLT; Approximate confidence intervals for p (Mathematical Methods, Units 3 & 4)*
 
-**Q1787.** A sample of 100 has mean 52. Given σ = 10, an approximate 95% confidence interval for μ is
+**Q1824.** A sample of 100 has mean 52. Given σ = 10, an approximate 95% confidence interval for μ is
 <!-- id: specialist-8-3-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14729,7 +15030,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (50.36, 53.64)
 - D. (49.42, 54.58)
 
-**Q1788.** Which z-value is used to construct a 99% confidence interval for μ?
+**Q1825.** Which z-value is used to construct a 99% confidence interval for μ?
 <!-- id: specialist-8-3-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14738,7 +15039,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 2.326
 - D. 1.645
 
-**Q1789.** Which is the correct interpretation of a 95% confidence interval for μ?
+**Q1826.** Which is the correct interpretation of a 95% confidence interval for μ?
 <!-- id: specialist-8-3-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14747,7 +15048,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. If many such intervals were constructed from repeated samples, about 95% of them would contain μ
 - D. 95% of the population values lie inside the interval
 
-**Q1790.** If the sample size is multiplied by 4 (all else unchanged), the width of a confidence interval for μ is
+**Q1827.** If the sample size is multiplied by 4 (all else unchanged), the width of a confidence interval for μ is
 <!-- id: specialist-8-3-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14756,7 +15057,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. unchanged
 - D. halved
 
-**Q1791.** Using the same sample, changing the confidence level from 95% to 99% makes the interval
+**Q1828.** Using the same sample, changing the confidence level from 95% to 99% makes the interval
 <!-- id: specialist-8-3-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14765,7 +15066,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. unchanged in width
 - D. shift to the right
 
-**Q1792.** A 95% confidence interval for mean commute time is (24.2, 27.8) minutes. What was the sample mean?
+**Q1829.** A 95% confidence interval for mean commute time is (24.2, 27.8) minutes. What was the sample mean?
 <!-- id: specialist-8-3-6 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14774,7 +15075,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3.6 minutes
 - D. 25 minutes
 
-**Q1793.** A 95% confidence interval (24.2, 27.8) was based on a sample of 36 with known σ. Find σ, correct to two decimal places.
+**Q1830.** A 95% confidence interval (24.2, 27.8) was based on a sample of 36 with known σ. Find σ, correct to two decimal places.
 <!-- id: specialist-8-3-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14783,7 +15084,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 5.51
 - D. 10.80
 
-**Q1794.** With σ = 12, what is the minimum sample size so that a 95% confidence interval has margin of error at most 2?
+**Q1831.** With σ = 12, what is the minimum sample size so that a 95% confidence interval has margin of error at most 2?
 <!-- id: specialist-8-3-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14792,7 +15093,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 70
 - D. 139
 
-**Q1795.** A manufacturer claims μ = 50. A 95% confidence interval from a sample is (51.2, 54.8). What is the most appropriate conclusion?
+**Q1832.** A manufacturer claims μ = 50. A 95% confidence interval from a sample is (51.2, 54.8). What is the most appropriate conclusion?
 <!-- id: specialist-8-3-9 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14801,7 +15102,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It is certain that μ is not 50
 - D. No conclusion can be drawn about the claim
 
-**Q1796.** Which z-value is used to construct a 90% confidence interval for μ?
+**Q1833.** Which z-value is used to construct a 90% confidence interval for μ?
 <!-- id: specialist-8-3-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14810,7 +15111,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.96
 - D. 0.90
 
-**Q1797.** A random sample of 225 bags of Victorian potatoes has x̄ = 8.4 kg and s = 1.5 kg. An approximate 95% confidence interval for the mean mass is
+**Q1834.** A random sample of 225 bags of Victorian potatoes has x̄ = 8.4 kg and s = 1.5 kg. An approximate 95% confidence interval for the mean mass is
 <!-- id: specialist-8-3-11 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14819,7 +15120,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (8.204, 8.596)
 - D. (8.142, 8.658)
 
-**Q1798.** Which change narrows a confidence interval for μ, with all other factors unchanged?
+**Q1835.** Which change narrows a confidence interval for μ, with all other factors unchanged?
 <!-- id: specialist-8-3-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14828,7 +15129,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Decreasing the sample size
 - D. Increasing the sample size
 
-**Q1799.** Twenty independent 95% confidence intervals for the same μ are calculated. How many are expected to contain μ?
+**Q1836.** Twenty independent 95% confidence intervals for the same μ are calculated. How many are expected to contain μ?
 <!-- id: specialist-8-3-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14837,7 +15138,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1
 - D. 18
 
-**Q1800.** With σ = 8 and n = 64, what is the total width of a 95% confidence interval for μ?
+**Q1837.** With σ = 8 and n = 64, what is the total width of a 95% confidence interval for μ?
 <!-- id: specialist-8-3-14 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14846,7 +15147,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 7.84
 - D. 31.36
 
-**Q1801.** When σ is unknown and n is large, an approximate 95% confidence interval for μ is
+**Q1838.** When σ is unknown and n is large, an approximate 95% confidence interval for μ is
 <!-- id: specialist-8-3-15 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14855,7 +15156,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. x̄ ± 1.96 s/√n
 - D. x̄ ± 1.96 √(s/n)
 
-**Q1802.** A 95% confidence interval for μ is (40.08, 43.92), based on n = 64 with known σ. Using the same data, the 99% confidence interval is closest to
+**Q1839.** A 95% confidence interval for μ is (40.08, 43.92), based on n = 64 with known σ. Using the same data, the 99% confidence interval is closest to
 <!-- id: specialist-8-3-16 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14864,7 +15165,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. (40.08, 43.92)
 - D. (39.48, 44.52)
 
-**Q1803.** A 95% confidence interval for mean café waiting time is (3.1, 4.5) minutes. What is the margin of error?
+**Q1840.** A 95% confidence interval for mean café waiting time is (3.1, 4.5) minutes. What is the margin of error?
 <!-- id: specialist-8-3-17 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14873,7 +15174,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3.8 minutes
 - D. 0.35 minutes
 
-**Q1804.** A 95% confidence interval for μ is calculated. Compared with it, the 90% interval from the same data is
+**Q1841.** A 95% confidence interval for μ is calculated. Compared with it, the 90% interval from the same data is
 <!-- id: specialist-8-3-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14882,49 +15183,64 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. centred at a different value and the same width
 - D. centred at the same value and the same width
 
-**Q1805.** A random sample of 50 Victorian Year 12 students had mean nightly sleep 7.2 hours and standard deviation 1.1 hours. Find an approximate 95% confidence interval for the mean sleep time, correct to two decimal places.
+**Q1842.** A random sample of 50 Victorian Year 12 students had mean nightly sleep 7.2 hours and standard deviation 1.1 hours. Find an approximate 95% confidence interval for the mean sleep time, correct to two decimal places.
 <!-- id: specialist-8-3-19 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1806.** Interpret the statement 'a 95% confidence interval for the mean is (12.4, 15.6)'.
+**Q1843.** Interpret the statement 'a 95% confidence interval for the mean is (12.4, 15.6)'.
 <!-- id: specialist-8-3-20 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1807.** With σ = 4, find the minimum sample size for a 99% confidence interval for μ to have margin of error at most 0.5.
+**Q1844.** With σ = 4, find the minimum sample size for a 99% confidence interval for μ to have margin of error at most 0.5.
 <!-- id: specialist-8-3-21 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1808.** Why is it incorrect to say 'there is a 95% probability that μ lies in the interval (12.4, 15.6)'?
+**Q1845.** Why is it incorrect to say 'there is a 95% probability that μ lies in the interval (12.4, 15.6)'?
 <!-- id: specialist-8-3-22 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1809.** A 95% confidence interval for μ is (12.4, 15.6), based on a sample of 100 with known σ. Find x̄ and σ.
+**Q1846.** A 95% confidence interval for μ is (12.4, 15.6), based on a sample of 100 with known σ. Find x̄ and σ.
 <!-- id: specialist-8-3-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1810.** A Geelong factory claims the mean mass of its packets is 500 g. A 99% confidence interval for the mean, from a sample, is (496.1, 499.3) g. Comment on the claim.
+**Q1847.** A Geelong factory claims the mean mass of its packets is 500 g. A 99% confidence interval for the mean, from a sample, is (496.1, 499.3) g. Comment on the claim.
 <!-- id: specialist-8-3-24 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1811.** State three factors that affect the width of a confidence interval for μ, and say what happens to the width when n increases from 100 to 400.
+**Q1848.** State three factors that affect the width of a confidence interval for μ, and say what happens to the width when n increases from 100 to 400.
 <!-- id: specialist-8-3-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1812.** The population standard deviation is 12. What is the smallest sample size for which an approximate 95% confidence interval for the mean has a margin of error of at most 2?
+**Q1849.** A simulation takes 200 random samples from a population with a known mean and works out a 90% confidence interval from each. About how many of the intervals should fail to contain the population mean?
+<!-- id: specialist-8-3-26 -->
+*Info: Data analysis · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. 20
+- B. 10
+- C. 180
+- D. 90
+
+**Q1850.** A simulation takes 100 samples of the same size from one population and draws a 95% confidence interval for the mean from each, using the known population standard deviation. Describe what is the same and what differs between the intervals, and how the picture changes if 99% intervals are drawn.
+<!-- id: specialist-8-3-27 -->
+*Info: Conceptual · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1851.** The population standard deviation is 12. What is the smallest sample size for which an approximate 95% confidence interval for the mean has a margin of error of at most 2?
 <!-- id: specialist-8-3-c1 -->
 *Challenge question*
 *Info: Application · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
@@ -14935,7 +15251,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 *Exam relevance: High (comes up in most exams) · Prerequisites: Sample means and the CLT*
 
-**Q1813.** A soft-drink company claims its bottles hold a mean of 250 mL. A consumer group suspects underfilling. Which hypotheses are appropriate?
+**Q1852.** A soft-drink company claims its bottles hold a mean of 250 mL. A consumer group suspects underfilling. Which hypotheses are appropriate?
 <!-- id: specialist-8-4-1 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14944,7 +15260,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. H₀: x̄ = 250, H₁: x̄ < 250
 - D. H₀: μ = 250, H₁: μ ≠ 250
 
-**Q1814.** A Type I error occurs when
+**Q1853.** A Type I error occurs when
 <!-- id: specialist-8-4-2 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14953,7 +15269,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. H₀ is rejected when H₀ is false
 - D. H₀ is not rejected when H₀ is true
 
-**Q1815.** A Type II error occurs when
+**Q1854.** A Type II error occurs when
 <!-- id: specialist-8-4-3 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14962,7 +15278,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. H₀ is not rejected when H₀ is false
 - D. H₀ is not rejected when H₀ is true
 
-**Q1816.** The p-value of a test is
+**Q1855.** The p-value of a test is
 <!-- id: specialist-8-4-4 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14971,7 +15287,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the probability of making a Type II error
 - D. the probability, assuming H₀ is true, of obtaining a sample mean at least as extreme as the one observed
 
-**Q1817.** A test gives a p-value of 0.03 and uses a 5% significance level. What is the correct decision?
+**Q1856.** A test gives a p-value of 0.03 and uses a 5% significance level. What is the correct decision?
 <!-- id: specialist-8-4-5 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14980,7 +15296,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Accept H₀ as true
 - D. Conclude H₀ has been proven false
 
-**Q1818.** A test gives p = 0.03. At which significance level would H₀ be rejected?
+**Q1857.** A test gives p = 0.03. At which significance level would H₀ be rejected?
 <!-- id: specialist-8-4-6 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14989,7 +15305,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. α = 0.025
 - D. α = 0.001
 
-**Q1819.** H₀: μ = 80 with σ = 12. A sample of 36 has x̄ = 83. Find the test statistic z.
+**Q1858.** H₀: μ = 80 with σ = 12. A sample of 36 has x̄ = 83. Find the test statistic z.
 <!-- id: specialist-8-4-7 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -14998,7 +15314,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 1.5
 - D. 3
 
-**Q1820.** For an upper-tailed test with test statistic z = 1.5, the p-value is closest to
+**Q1859.** For an upper-tailed test with test statistic z = 1.5, the p-value is closest to
 <!-- id: specialist-8-4-8 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15007,7 +15323,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.0334
 - D. 0.0668
 
-**Q1821.** For a two-tailed test with test statistic z = −2, the p-value is closest to
+**Q1860.** For a two-tailed test with test statistic z = −2, the p-value is closest to
 <!-- id: specialist-8-4-9 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15016,7 +15332,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.9545
 - D. 0.9772
 
-**Q1822.** A test is carried out at the 5% level of significance. What is the probability of a Type I error?
+**Q1861.** A test is carried out at the 5% level of significance. What is the probability of a Type I error?
 <!-- id: specialist-8-4-10 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15025,7 +15341,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. It depends on the true value of μ
 - D. 0.025
 
-**Q1823.** The significance level of a test is changed from 5% to 1%, with the same sample size. What is the effect on the probabilities of errors?
+**Q1862.** The significance level of a test is changed from 5% to 1%, with the same sample size. What is the effect on the probabilities of errors?
 <!-- id: specialist-8-4-11 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15034,7 +15350,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Pr(Type I error) decreases and Pr(Type II error) increases
 - D. Pr(Type I error) decreases and Pr(Type II error) is unchanged
 
-**Q1824.** For an upper-tailed z-test at the 5% level, H₀ is rejected when the test statistic exceeds
+**Q1863.** For an upper-tailed z-test at the 5% level, H₀ is rejected when the test statistic exceeds
 <!-- id: specialist-8-4-12 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15043,7 +15359,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.05
 - D. 1.645
 
-**Q1825.** H₀: μ = 40 vs H₁: μ > 40 with σ = 6, n = 36 and α = 0.05. H₀ is rejected when x̄ exceeds approximately
+**Q1864.** H₀: μ = 40 vs H₁: μ > 40 with σ = 6, n = 36 and α = 0.05. H₀ is rejected when x̄ exceeds approximately
 <!-- id: specialist-8-4-13 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15052,7 +15368,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 49.87
 - D. 40.27
 
-**Q1826.** A researcher wants to know whether the mean reaction time of Victorian drivers differs from 0.25 s. The appropriate alternative hypothesis is
+**Q1865.** A researcher wants to know whether the mean reaction time of Victorian drivers differs from 0.25 s. The appropriate alternative hypothesis is
 <!-- id: specialist-8-4-14 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15061,7 +15377,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. H₁: μ < 0.25
 - D. H₁: x̄ ≠ 0.25
 
-**Q1827.** A test does not reject H₀ at the 5% level. Which conclusion is correct?
+**Q1866.** A test does not reject H₀ at the 5% level. Which conclusion is correct?
 <!-- id: specialist-8-4-15 -->
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15070,7 +15386,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. There is insufficient evidence to support H₁
 - D. The sample mean equals the hypothesised mean
 
-**Q1828.** A company claims bottles hold 250 mL; the test is H₀: μ = 250 vs H₁: μ < 250. In context, a Type II error is
+**Q1867.** A company claims bottles hold 250 mL; the test is H₀: μ = 250 vs H₁: μ < 250. In context, a Type II error is
 <!-- id: specialist-8-4-16 -->
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15079,7 +15395,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. concluding bottles are underfilled when they actually are
 - D. concluding the mean is 250 mL when bottles are actually underfilled
 
-**Q1829.** H₀: μ = 500 vs H₁: μ < 500, with σ = 10. A sample of 25 has x̄ = 496. The p-value is closest to
+**Q1868.** H₀: μ = 500 vs H₁: μ < 500, with σ = 10. A sample of 25 has x̄ = 496. The p-value is closest to
 <!-- id: specialist-8-4-17 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15088,7 +15404,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.3446
 - D. 0.9772
 
-**Q1830.** For a fixed significance level, what is the effect of increasing the sample size on a hypothesis test?
+**Q1869.** For a fixed significance level, what is the effect of increasing the sample size on a hypothesis test?
 <!-- id: specialist-8-4-18 -->
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
 
@@ -15097,49 +15413,49 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. Pr(Type II error) increases
 - D. There is no effect on either error
 
-**Q1831.** A Melbourne café claims its coffee is served at a mean of 65 °C with σ = 3 °C. A sample of 36 cups has mean 64 °C. Test at the 5% level whether the mean is less than 65 °C.
+**Q1870.** A Melbourne café claims its coffee is served at a mean of 65 °C with σ = 3 °C. A sample of 36 cups has mean 64 °C. Test at the 5% level whether the mean is less than 65 °C.
 <!-- id: specialist-8-4-19 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1832.** H₀: μ = 100 vs H₁: μ ≠ 100, with σ = 15 and n = 100. The sample mean is 103. Find the p-value and state the conclusion at the 5% and 1% levels.
+**Q1871.** H₀: μ = 100 vs H₁: μ ≠ 100, with σ = 15 and n = 100. The sample mean is 103. Find the p-value and state the conclusion at the 5% and 1% levels.
 <!-- id: specialist-8-4-20 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1833.** Define the p-value of a hypothesis test.
+**Q1872.** Define the p-value of a hypothesis test.
 <!-- id: specialist-8-4-21 -->
 *Info: Recall · about 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1834.** A battery manufacturer claims a mean life of 30 hours. A consumer group tests H₀: μ = 30 vs H₁: μ < 30. Describe a Type I error and a Type II error in this context.
+**Q1873.** A battery manufacturer claims a mean life of 30 hours. A consumer group tests H₀: μ = 30 vs H₁: μ < 30. Describe a Type I error and a Type II error in this context.
 <!-- id: specialist-8-4-22 -->
 *Info: Application · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1835.** H₀: μ = 60 vs H₁: μ < 60 with σ = 8, n = 64 and α = 0.05. Find the values of x̄ for which H₀ is rejected.
+**Q1874.** H₀: μ = 60 vs H₁: μ < 60 with σ = 8, n = 64 and α = 0.05. Find the values of x̄ for which H₀ is rejected.
 <!-- id: specialist-8-4-23 -->
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1836.** Explain the connection between a 95% confidence interval for μ and a two-tailed hypothesis test at the 5% level.
+**Q1875.** Explain the connection between a 95% confidence interval for μ and a two-tailed hypothesis test at the 5% level.
 <!-- id: specialist-8-4-24 -->
 *Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1837.** H₀: μ = 50 vs H₁: μ > 50 with σ = 10, n = 25 and α = 0.05. If the true mean is actually 55, find the probability of a Type II error, correct to two decimal places.
+**Q1876.** H₀: μ = 50 vs H₁: μ > 50 with σ = 10, n = 25 and α = 0.05. If the true mean is actually 55, find the probability of a Type II error, correct to two decimal places.
 <!-- id: specialist-8-4-25 -->
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
 
 *Written answer*
 
-**Q1838.** A type II error occurs when:
+**Q1877.** A type II error occurs when:
 <!-- id: specialist-8-4-c1 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions*
@@ -15149,18 +15465,431 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. the null hypothesis is not rejected even though it is false
 - D. the sample size is too small to calculate a p-value
 
+### Differentiation techniques
+
+#### Derivatives of inverse circular functions
+
+*Exam relevance: Medium (comes up regularly in exams) · Prerequisites: Inverse circular functions; Chain, product and quotient rules (Mathematical Methods, Units 3 & 4)*
+
+**Q1878.** The derivative of \(\sin^{-1}(x)\) for \(-1 < x < 1\) is
+<!-- id: specialist-9-1-1 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{-1}{\sqrt{1 - x^2}}\)
+- B. \(\dfrac{1}{\sqrt{1 - x^2}}\)
+- C. \(\dfrac{1}{1 + x^2}\)
+- D. \(\dfrac{-\cos(x)}{\sin^2(x)}\)
+
+**Q1879.** The derivative of \(\tan^{-1}(5x)\) is
+<!-- id: specialist-9-1-2 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{1}{1 + 25x^2}\)
+- B. \(\dfrac{5}{25 + x^2}\)
+- C. \(\dfrac{5}{1 + 5x^2}\)
+- D. \(\dfrac{5}{1 + 25x^2}\)
+
+**Q1880.** The derivative of \(\cos^{-1}\left(\dfrac{x}{3}\right)\) for \(-3 < x < 3\) is
+<!-- id: specialist-9-1-3 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{-3}{\sqrt{9 - x^2}}\)
+- B. \(\dfrac{-1}{3\sqrt{9 - x^2}}\)
+- C. \(\dfrac{-1}{\sqrt{9 - x^2}}\)
+- D. \(\dfrac{1}{\sqrt{9 - x^2}}\)
+
+**Q1881.** The gradient of \(y = \tan^{-1}(x)\) at \(x = \sqrt{3}\) is
+<!-- id: specialist-9-1-4 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{1}{1 + \sqrt{3}}\)
+- B. \(\dfrac{1}{4}\)
+- C. \(\dfrac{1}{2}\)
+- D. \(\dfrac{\pi}{3}\)
+
+**Q1882.** For \(0 < x < 1\), the derivative of \(\sin^{-1}(x) + \cos^{-1}(x)\) is
+<!-- id: specialist-9-1-5 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{2}{\sqrt{1 - x^2}}\)
+- B. \(\dfrac{-2}{\sqrt{1 - x^2}}\)
+- C. \(0\)
+- D. \(\dfrac{\pi}{2}\)
+
+**Q1883.** The derivative of \(x\tan^{-1}(x)\) is
+<!-- id: specialist-9-1-6 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\tan^{-1}(x) + \dfrac{1}{1 + x^2}\)
+- B. \(\dfrac{x}{1 + x^2}\)
+- C. \(\dfrac{1}{1 + x^2}\)
+- D. \(\tan^{-1}(x) + \dfrac{x}{1 + x^2}\)
+
+**Q1884.** The derivative of \(\sin^{-1}(\sqrt{x})\) for \(0 < x < 1\) is
+<!-- id: specialist-9-1-7 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{1}{2\sqrt{1 - x}}\)
+- B. \(\dfrac{1}{\sqrt{1 - x}}\)
+- C. \(\dfrac{1}{2\sqrt{x}\sqrt{1 - x}}\)
+- D. \(\dfrac{1}{2\sqrt{x}\sqrt{1 - x^2}}\)
+
+**Q1885.** The maximum gradient of the graph of \(y = \tan^{-1}(2x)\) is
+<!-- id: specialist-9-1-8 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{\pi}{2}\)
+- B. 2
+- C. \(\dfrac{1}{2}\)
+- D. 1
+
+**Q1886.** The derivative of \(f(x) = \sin^{-1}(2x - 1)\) is defined for
+<!-- id: specialist-9-1-9 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(0 \le x \le 1\)
+- B. \(0 < x < 1\)
+- C. \(-\dfrac{1}{2} < x < \dfrac{1}{2}\)
+- D. \(-1 < x < 1\)
+
+**Q1887.** If \(y = \log_e\left(\tan^{-1}(x)\right)\) for \(x > 0\), then \(\dfrac{dy}{dx}\) at \(x = 1\) is
+<!-- id: specialist-9-1-10 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: Medium (comes up regularly in exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{\pi}{8}\)
+- B. \(\dfrac{2}{\pi}\)
+- C. \(\dfrac{1}{2}\)
+- D. \(\dfrac{4}{\pi}\)
+
+**Q1888.** Find \(\dfrac{dy}{dx}\) if \(y = \sin^{-1}\left(\dfrac{2}{x}\right)\), where \(x > 2\).
+<!-- id: specialist-9-1-11 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1889.** Find the equation of the tangent to \(y = \cos^{-1}(x)\) at \(x = 0\).
+<!-- id: specialist-9-1-12 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1890.** Show that the derivative of \(\tan^{-1}(x) + \tan^{-1}\left(\dfrac{1}{x}\right)\) is zero for \(x > 0\), and hence find the value of the expression.
+<!-- id: specialist-9-1-13 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1891.** A curve has rule \(y = \tan^{-1}(x) - \dfrac{x}{2}\). Find the \(x\)-coordinates of its stationary points.
+<!-- id: specialist-9-1-14 -->
+*Info: Calculation · about 2 marks · about 3 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1892.** Use the derivative of \(\sin(y)\) to prove that \(\dfrac{d}{dx}\left(\sin^{-1}(x)\right) = \dfrac{1}{\sqrt{1 - x^2}}\) for \(-1 < x < 1\).
+<!-- id: specialist-9-1-15 -->
+*Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1893.** A picture 3 m high hangs on a wall with its bottom edge 1 m above a viewer's eye level. The viewer stands \(x\) metres from the wall. The angle the picture subtends at the viewer's eye is \(\theta = \tan^{-1}\left(\dfrac{4}{x}\right) - \tan^{-1}\left(\dfrac{1}{x}\right)\). Find the distance that makes \(\theta\) greatest.
+<!-- id: specialist-9-1-c1 -->
+*Challenge question*
+*Info: Application · about 4 marks · about 6 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
+
+*Written answer*
+
+#### Second derivatives and concavity
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Stationary points and their nature (Mathematical Methods, Units 3 & 4); Chain, product and quotient rules (Mathematical Methods, Units 3 & 4)*
+
+**Q1894.** If \(y = x^2e^{x}\), then \(\dfrac{d^2y}{dx^2}\) equals
+<!-- id: specialist-9-2-1 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \((x^2 + 2x + 2)e^{x}\)
+- B. \((x^2 + 2x)e^{x}\)
+- C. \(2e^{x}\)
+- D. \((x^2 + 4x + 2)e^{x}\)
+
+**Q1895.** The graph of \(y = f(x)\) is concave up on an interval when, throughout the interval,
+<!-- id: specialist-9-2-2 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(f''(x) < 0\)
+- B. \(f'(x) > 0\)
+- C. \(f''(x) > 0\)
+- D. \(f(x) > 0\)
+
+**Q1896.** The graph of \(y = x^3 - 6x^2 + 5\) has a point of inflection at
+<!-- id: specialist-9-2-3 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \((2, -12)\)
+- B. \((0, 5)\)
+- C. \((2, -11)\)
+- D. \((4, -27)\)
+
+**Q1897.** For \(f(x) = x^4\), which statement is true at \(x = 0\)?
+<!-- id: specialist-9-2-4 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(f'(0) \ne 0\)
+- B. \(f''(0) = 0\), so there is a point of inflection
+- C. \(f''(0) > 0\), so there is a local minimum
+- D. \(f''(0) = 0\) but there is no point of inflection
+
+**Q1898.** A function has \(f'(3) = 0\) and \(f''(3) = -2\). At \(x = 3\) the graph has
+<!-- id: specialist-9-2-5 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. a vertical asymptote
+- B. a local minimum
+- C. a local maximum
+- D. a stationary point of inflection
+
+**Q1899.** The graph of \(y = \dfrac{1}{1 + x^2}\) has points of inflection where
+<!-- id: specialist-9-2-6 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(x = 0\) only
+- B. \(x = \pm\sqrt{3}\)
+- C. \(x = \pm\dfrac{1}{\sqrt{3}}\)
+- D. \(x = \pm 1\)
+
+**Q1900.** If \(\dfrac{d^2y}{dx^2} = (x - 1)^2(x - 4)\), the graph of \(y\) has a point of inflection at
+<!-- id: specialist-9-2-7 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. no values of \(x\)
+- B. \(x = 4\) only
+- C. \(x = 1\) and \(x = 4\)
+- D. \(x = 1\) only
+
+**Q1901.** If \(y = \sin(2x)\), then \(\dfrac{d^2y}{dx^2} + 4y\) equals
+<!-- id: specialist-9-2-8 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(8\sin(2x)\)
+- B. \(0\)
+- C. \(-4\sin(2x)\)
+- D. \(2\cos(2x)\)
+
+**Q1902.** The graph of \(y = f(x)\) is increasing at a decreasing rate at \(x = a\). Which is true?
+<!-- id: specialist-9-2-9 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(f'(a) > 0\) and \(f''(a) < 0\)
+- B. \(f'(a) < 0\) and \(f''(a) > 0\)
+- C. \(f'(a) > 0\) and \(f''(a) > 0\)
+- D. \(f'(a) < 0\) and \(f''(a) < 0\)
+
+**Q1903.** The solution of \(\dfrac{d^2y}{dx^2} = 12x\) with \(\dfrac{dy}{dx} = 1\) and \(y = 2\) at \(x = 0\) is
+<!-- id: specialist-9-2-10 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(y = 6x^2 + x + 2\)
+- B. \(y = 2x^3 + 2x + 1\)
+- C. \(y = 2x^3 + x + 2\)
+- D. \(y = 2x^3 + 3\)
+
+**Q1904.** \(F\) is an antiderivative of \(f\). The graph of \(y = f(x)\) crosses the \(x\)-axis from positive to negative at \(x = 2\). At \(x = 2\) the graph of \(y = F(x)\) has
+<!-- id: specialist-9-2-11 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. an \(x\)-intercept
+- B. a point of inflection
+- C. a local maximum
+- D. a local minimum
+
+**Q1905.** \(F\) is an antiderivative of \(f\), and the graph of \(y = f(x)\) has a local minimum at \((1, 3)\). At \(x = 1\) the graph of \(y = F(x)\) has
+<!-- id: specialist-9-2-12 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. a local maximum
+- B. a non-stationary point of inflection
+- C. a local minimum
+- D. a stationary point of inflection
+
+**Q1906.** Find the coordinates of the points of inflection of \(y = x^4 - 6x^2\).
+<!-- id: specialist-9-2-13 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1907.** Find the values of \(x\) for which the graph of \(y = xe^{-x}\) is concave up.
+<!-- id: specialist-9-2-14 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1908.** Use the second derivative to determine the nature of the stationary points of \(y = x^3 - 3x^2 - 9x + 1\).
+<!-- id: specialist-9-2-15 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1909.** The graph of \(y = x^3 + ax^2 + bx\) has a point of inflection at \((1, 4)\). Find \(a\) and \(b\).
+<!-- id: specialist-9-2-16 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1910.** Explain why \(f''(a) = 0\) is not enough to show that the graph of \(f\) has a point of inflection at \(x = a\), and state what else must be checked.
+<!-- id: specialist-9-2-17 -->
+*Info: Conceptual · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1911.** The graph of \(y = e^{-x^2/2}\) has two points of inflection. Find the equation of the tangent at the one with \(x > 0\).
+<!-- id: specialist-9-2-c1 -->
+*Challenge question*
+*Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
+
+*Written answer*
+
+#### Implicit differentiation and related rates
+
+*Exam relevance: High (comes up in most exams) · Prerequisites: Chain, product and quotient rules (Mathematical Methods, Units 3 & 4)*
+
+**Q1912.** If \(x^2 + y^2 = 25\), then \(\dfrac{dy}{dx}\) equals
+<!-- id: specialist-9-3-1 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(-2x\)
+- B. \(-\dfrac{x}{y}\)
+- C. \(\dfrac{x}{y}\)
+- D. \(-\dfrac{y}{x}\)
+
+**Q1913.** Differentiating \(y^3\) with respect to \(x\) gives
+<!-- id: specialist-9-3-2 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(3\dfrac{dy}{dx}\)
+- B. \(3y^2\)
+- C. \(3y^2 + \dfrac{dy}{dx}\)
+- D. \(3y^2\dfrac{dy}{dx}\)
+
+**Q1914.** Differentiating \(xy\) with respect to \(x\) gives
+<!-- id: specialist-9-3-3 -->
+*Info: Recall · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{dy}{dx}\)
+- B. \(x\dfrac{dy}{dx}\)
+- C. \(y + x\dfrac{dy}{dx}\)
+- D. \(y\dfrac{dy}{dx} + x\)
+
+**Q1915.** The gradient of the curve \(x^2 + xy + y^2 = 7\) at the point \((1, 2)\) is
+<!-- id: specialist-9-3-4 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(-\dfrac{4}{5}\)
+- B. \(-\dfrac{5}{4}\)
+- C. \(-\dfrac{1}{2}\)
+- D. \(\dfrac{4}{5}\)
+
+**Q1916.** The curve \(y^2 = x^3\) has a tangent at \((4, 8)\) with gradient
+<!-- id: specialist-9-3-5 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{1}{3}\)
+- B. 3
+- C. 48
+- D. \(\dfrac{3}{4}\)
+
+**Q1917.** The radius of a circular oil slick grows at 2 m/min. When the radius is 10 m, its area is growing at
+<!-- id: specialist-9-3-6 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(200\pi\) m²/min
+- B. \(40\pi\) m²/min
+- C. \(20\pi\) m²/min
+- D. \(100\pi\) m²/min
+
+**Q1918.** A spherical balloon is filled at 100 cm³/s. When its radius is 5 cm, the radius is increasing at
+<!-- id: specialist-9-3-7 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\dfrac{3}{5\pi}\) cm/s
+- B. \(100\pi\) cm/s
+- C. \(\dfrac{1}{\pi}\) cm/s
+- D. \(\pi\) cm/s
+
+**Q1919.** A cube's side length increases at 0.1 cm/s. When the side is 4 cm, its volume increases at
+<!-- id: specialist-9-3-8 -->
+*Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. 1.6 cm³/s
+- B. 6.4 cm³/s
+- C. 4.8 cm³/s
+- D. 0.3 cm³/s
+
+**Q1920.** The tangent to the curve \(x^2 - xy + y^2 = 12\) is horizontal where
+<!-- id: specialist-9-3-9 -->
+*Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(y = -x\)
+- B. \(y = 2x\)
+- C. \(y = x\)
+- D. \(x = 2y\)
+
+**Q1921.** If \(\sin(y) = x\) and \(0 < y < \dfrac{\pi}{2}\), then \(\dfrac{dy}{dx}\) in terms of \(y\) is
+<!-- id: specialist-9-3-10 -->
+*Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A*
+
+- A. \(\sec(y)\)
+- B. \(-\sec(y)\)
+- C. \(\cos(y)\)
+- D. \(\csc(y)\)
+
+**Q1922.** Find \(\dfrac{dy}{dx}\) in terms of \(x\) and \(y\) if \(x^3 + y^3 = 6xy\).
+<!-- id: specialist-9-3-11 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1923.** Find the equation of the tangent to the curve \(x^2 + 3y^2 = 13\) at the point \((1, 2)\).
+<!-- id: specialist-9-3-12 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1924.** A 5 m ladder leans against a vertical wall. Its foot slides away from the wall at 0.3 m/s. How fast is the top sliding down when the foot is 3 m from the wall?
+<!-- id: specialist-9-3-13 -->
+*Info: Application · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1925.** Water is poured into an inverted cone of height 12 cm and top radius 6 cm at 9 cm³/s. Find the rate at which the depth is rising when the water is 6 cm deep.
+<!-- id: specialist-9-3-14 -->
+*Info: Application · about 4 marks · about 6 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1926.** Find the gradient of the curve \(e^{xy} = x + y\) at the point \((0, 1)\).
+<!-- id: specialist-9-3-15 -->
+*Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2*
+
+*Written answer*
+
+**Q1927.** Consider the curve \(x^2 - xy + y^2 = 12\). Find the coordinates of all points where the tangent is horizontal, and of all points where it is vertical.
+<!-- id: specialist-9-3-c1 -->
+*Challenge question*
+*Info: Calculation · about 4 marks · about 6 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions*
+
+*Written answer*
+
 ### Challenge questions
 
 #### Challenge set
 
-**Q1839.** Find all complex numbers \(z\) such that \(\bar{z} = z^2\).
+**Q1928.** Find all complex numbers \(z\) such that \(\bar{z} = z^2\).
 <!-- id: specialist-challenge-1 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Cartesian and polar forms*
 
 *Written answer*
 
-**Q1840.** \(\displaystyle\int_0^{\pi/2} \sin^3 x\,dx\) equals:
+**Q1929.** \(\displaystyle\int_0^{\pi/2} \sin^3 x\,dx\) equals:
 <!-- id: specialist-challenge-2 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Integration by substitution*
@@ -15170,7 +15899,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. \(\frac{2}{3}\)
 - D. \(1\)
 
-**Q1841.** A particle has velocity \(v = 3t^2 - 12t + 9\) m/s. The distance it travels from \(t = 0\) to \(t = 3\) is:
+**Q1930.** A particle has velocity \(v = 3t^2 - 12t + 9\) m/s. The distance it travels from \(t = 0\) to \(t = 3\) is:
 <!-- id: specialist-challenge-3 -->
 *Challenge question*
 *Info: Application · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Variable acceleration and v dv/dx*
@@ -15180,14 +15909,14 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 4 m
 - D. 12 m
 
-**Q1842.** Determine whether the lines \(\mathbf{r} = (1, 2, 3) + s(1, -1, 2)\) and \(\mathbf{r} = (2, 1, 0) + t(2, 1, 1)\) intersect, are parallel or are skew.
+**Q1931.** Determine whether the lines \(\mathbf{r} = (1, 2, 3) + s(1, -1, 2)\) and \(\mathbf{r} = (2, 1, 0) + t(2, 1, 1)\) intersect, are parallel or are skew.
 <!-- id: specialist-challenge-4 -->
 *Challenge question*
 *Info: Calculation · about 2 marks · about 3 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Vector equations of lines and planes*
 
 *Written answer*
 
-**Q1843.** How many solutions of \(z^6 = 1\) lie strictly inside the first quadrant?
+**Q1932.** How many solutions of \(z^6 = 1\) lie strictly inside the first quadrant?
 <!-- id: specialist-challenge-5 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: De Moivre's theorem and roots*
@@ -15197,14 +15926,14 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 3
 - D. 1
 
-**Q1844.** Solve \(\dfrac{dy}{dx} = y^2\) with \(y(0) = 1\), and state the largest interval containing \(x = 0\) on which the solution is defined.
+**Q1933.** Solve \(\dfrac{dy}{dx} = y^2\) with \(y(0) = 1\), and state the largest interval containing \(x = 0\) on which the solution is defined.
 <!-- id: specialist-challenge-6 -->
 *Challenge question*
 *Info: Calculation · about 3 marks · about 4.5 min · Exam relevance: High (comes up in most exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Separable first-order differential equations*
 
 *Written answer*
 
-**Q1845.** A test of \(H_0: \mu = 50\) against \(H_1: \mu \ne 50\) gives \(z = 1.8\). The p-value is closest to:
+**Q1934.** A test of \(H_0: \mu = 50\) against \(H_1: \mu \ne 50\) gives \(z = 1.8\). The p-value is closest to:
 <!-- id: specialist-challenge-7 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Hypothesis testing, p-values and errors*
@@ -15214,7 +15943,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. 0.018
 - D. 0.072
 
-**Q1846.** \(\displaystyle\int_0^{\pi/4} \tan^2 x\,dx\) equals:
+**Q1935.** \(\displaystyle\int_0^{\pi/4} \tan^2 x\,dx\) equals:
 <!-- id: specialist-challenge-8 -->
 *Challenge question*
 *Info: Calculation · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Integration by substitution*
@@ -15224,14 +15953,14 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 - C. \(\frac{1}{3}\)
 - D. \(1 - \frac{\pi}{4}\)
 
-**Q1847.** Prove that if \(n^2 + 2n\) is odd then \(n\) is odd, for integers \(n\).
+**Q1936.** Prove that if \(n^2 + 2n\) is odd then \(n\) is odd, for integers \(n\).
 <!-- id: specialist-challenge-9 -->
 *Challenge question*
 *Info: Proof · about 3 marks · about 4.5 min · Exam relevance: Medium (comes up regularly in exams); short answer, as in Exam 1 or Exam 2; harder than most exam questions · Topic: Contradiction and contrapositive proofs*
 
 *Written answer*
 
-**Q1848.** \(X_1\) and \(X_2\) are independent, each \(\text{N}(5, 4)\) (variance 4). Which statement is true?
+**Q1937.** \(X_1\) and \(X_2\) are independent, each \(\text{N}(5, 4)\) (variance 4). Which statement is true?
 <!-- id: specialist-challenge-10 -->
 *Challenge question*
 *Info: Conceptual · 1 mark · about 1.5 min · Exam relevance: High (comes up in most exams); multiple choice, as in Exam 2 Section A; harder than most exam questions · Topic: Linear combinations of random variables*
@@ -15243,7 +15972,7 @@ Take \(P\) as the origin with \(x\) pointing east and \(y\) pointing north. The 
 
 ### Exam-style questions (mixed topics)
 
-**Q1849.** A rational function, an integral and a solid
+**Q1938.** A rational function, an integral and a solid
 <!-- id: specialist-x1 -->
 *Info: Calculation, Proof, Recall · 11 marks · about 17 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1 · Topics: Partial fractions integration, Rational functions and asymptotes, Volumes, arc length and surface area, Direct proof and divisibility*
 *Multi-part question · 11 marks · Technology-free · Original question in the style of VCAA Exam 1*
@@ -15260,7 +15989,7 @@ Let \(f(x) = \dfrac{x + 5}{(x - 1)(x + 2)}\).
 
 **e.** Show that \(f'(x) < 0\) for all \(x > 1\). *(2 marks)*
 
-**Q1850.** A parcel dropped from a drone
+**Q1939.** A parcel dropped from a drone
 <!-- id: specialist-x2 -->
 *Info: Application, Proof, Calculation, Recall · 13 marks · about 20 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B · Topics: Separable first-order differential equations, Variable acceleration and v dv/dx, Linear combinations of random variables, Hypothesis testing, p-values and errors*
 *Multi-part question · 13 marks · Technology-active (CAS) · Original question in the style of VCAA Exam 2, Section B*
@@ -15285,7 +16014,7 @@ The company says its deliveries take a mean of 25 minutes, with a standard devia
 
 **f.** Test at the 5% level of significance whether the mean delivery time is greater than 25 minutes. State the hypotheses, the p-value correct to four decimal places, and your conclusion. *(3 marks)*
 
-**Q1851.** Complex numbers, induction and vectors
+**Q1940.** Complex numbers, induction and vectors
 <!-- id: specialist-x3 -->
 *Info: Calculation, Proof · 10 marks · about 15 min · Exam relevance: High (comes up in most exams); technology-free extended response, as in Exam 1 · Topics: Cartesian and polar forms, De Moivre's theorem and roots, Mathematical induction, Vector algebra and scalar product*
 *Multi-part question · 10 marks · Technology-free · Original question in the style of VCAA Exam 1*
@@ -15304,7 +16033,7 @@ Let \(\mathbf{a} = 2\mathbf{i} - \mathbf{j} + 2\mathbf{k}\) and \(\mathbf{b} = \
 
 **e.** Find the cosine of the angle between \(\mathbf{a}\) and \(\mathbf{b}\). *(2 marks)*
 
-**Q1852.** A crate, a particle and a sample of crates
+**Q1941.** A crate, a particle and a sample of crates
 <!-- id: specialist-x4 -->
 *Info: Calculation, Conceptual · 10 marks · about 16 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B · Topics: Friction, inclined planes and equilibrium, Newton's laws and connected particles, Vector calculus and particle motion, Confidence intervals for the mean*
 *Multi-part question · 10 marks · Technology-active (CAS) · Original question in the style of VCAA Exam 2, Section B*
@@ -15327,7 +16056,7 @@ The supplier says its crates have a mean mass of 20 kg. In a random sample of 40
 
 **f.** Does this interval support the supplier's claim? Explain. *(1 mark)*
 
-**Q1853.** Challenge: a ball kicked across a field
+**Q1942.** Challenge: a ball kicked across a field
 <!-- id: specialist-cx1 -->
 *Challenge question*
 *Info: Calculation, Application · 9 marks · about 14 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B; harder than most exam questions · Topics: Vector calculus and particle motion, Variable acceleration and v dv/dx, Vector equations of lines and planes, Vector algebra and scalar product*
@@ -15345,7 +16074,7 @@ A ball is kicked from ground level. Its position vector after \(t\) seconds is \
 
 **e.** Find the angle the velocity makes with the horizontal at \(t = 1\), correct to one decimal place. *(1 mark)*
 
-**Q1854.** Challenge: a cooling drink and a hypothesis test
+**Q1943.** Challenge: a cooling drink and a hypothesis test
 <!-- id: specialist-cx2 -->
 *Challenge question*
 *Info: Application, Proof, Calculation · 10 marks · about 15 min · Exam relevance: High (comes up in most exams); extended response, as in Exam 2 Section B; harder than most exam questions · Topics: Separable first-order differential equations, Euler's method and slope fields, Hypothesis testing, p-values and errors*
