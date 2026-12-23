@@ -21,6 +21,7 @@ SymPy and Python checks, exact unless stated. Proof examples (contrapositive and
 - argand-diagram-and-polar-form: (1+i)^6 expands to -8i.
 - solving-equations-over-c: SymPy roots {1, 2i, -2i}.
 - polynomials-and-partial-fractions: decomposition minus original simplifies to 0.
+- inequalities-and-absolute-value: SymPy solves the inequality as (2, 5]; test values 0, 3 and 6 give -5, 4 and -1/2.
 - reciprocal-and-rational-functions: 2 + 3/(x+1) equals the original.
 - circles-ellipses-and-hyperbolas: expanded completed-square form matches the original.
 - parametric-equations: cos²t + sin²t = 1 substitution checked by hand.
@@ -30,3 +31,5 @@ SymPy and Python checks, exact unless stated. Proof examples (contrapositive and
 - challenge: roots of k² - 4 are ±2.
 
 Hints (content/hints/vce-spec12.json): 58 hints covering every part of the 14 multi-part questions (8 in subtopics, 6 exam-style). Each was written against the part's worked solution and names a method without giving a result. Longest is 29 words. All LaTeX in both files renders with KaTeX 0.19.1 in strict mode (680 expressions).
+
+Inequalities and absolute value was added later: 1 refresher and 13 hints for its 4 multi-part questions, checked the same way. Longest hint is 28 words.

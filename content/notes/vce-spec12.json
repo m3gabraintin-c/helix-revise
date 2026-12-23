@@ -413,6 +413,24 @@
   },
   "watch": "Giving a repeated factor only one term. \\((x - 1)^2\\) needs both \\(\\dfrac{A}{x - 1}\\) and \\(\\dfrac{B}{(x - 1)^2}\\)."
  },
+ "vce-spec12-inequalities-and-absolute-value": {
+  "points": [
+   "Multiplying or dividing an inequality by a negative number reverses the sign.",
+   "For polynomial inequalities, get 0 on one side, factorise, mark the zeros on a sign diagram and read off the intervals. The sign does not change at a zero of even power.",
+   "For \\(a > 0\\): \\(|x - h| < a\\) means \\(h - a < x < h + a\\), and \\(|x - h| > a\\) means \\(x < h - a\\) or \\(x > h + a\\). \\(|x - h|\\) is the distance from \\(x\\) to \\(h\\).",
+   "For equations such as \\(|x + 2| = 2x - 1\\), split into cases where the inside is \\(\\ge 0\\) and \\(< 0\\), then check each solution fits its case. Triangle inequality: \\(|a + b| \\le |a| + |b|\\)."
+  ],
+  "example": {
+   "question": "Solve \\(\\dfrac{x + 4}{x - 2} \\ge 3\\).",
+   "steps": [
+    "Move everything to one side: \\(\\dfrac{x + 4 - 3(x - 2)}{x - 2} \\ge 0\\), so \\(\\dfrac{10 - 2x}{x - 2} \\ge 0\\).",
+    "Critical values: \\(x = 5\\) (numerator zero, included) and \\(x = 2\\) (denominator zero, excluded).",
+    "Test a value in each interval: \\(x = 0\\) gives \\(-5\\), \\(x = 3\\) gives \\(4\\), \\(x = 6\\) gives \\(-\\dfrac{1}{2}\\)."
+   ],
+   "answer": "\\(2 < x \\le 5\\)"
+  },
+  "watch": "Multiplying both sides by an expression such as \\(x - 2\\) when its sign is unknown. Move everything to one side and use a sign diagram instead."
+ },
  "vce-spec12-reciprocal-and-rational-functions": {
   "points": [
    "For \\(y = \\dfrac{1}{f(x)}\\): zeros of \\(f\\) become vertical asymptotes, and \\(y = \\pm 1\\) points stay fixed.",
