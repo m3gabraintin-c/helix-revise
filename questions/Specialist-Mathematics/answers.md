@@ -8085,532 +8085,614 @@ Explanation: S = 2π∫₀¹ x³√(1 + 9x⁴) dx; with u = 1 + 9x⁴, du = 36x�
 
 Explanation: \(\frac{dy}{dx} = x^{1/2}\), so \(L = \int_0^3 \sqrt{1 + x}\,dx = \left[\frac{2}{3}(1 + x)^{3/2}\right]_0^3 = \frac{2}{3}(8 - 1) = \frac{14}{3}\).
 
+#### Integration by parts
+
+**A1423.** B. \(\displaystyle\int u\frac{dv}{dx}\,dx = uv - \int v\frac{du}{dx}\,dx\)
+<!-- id: specialist-4-5-1 -->
+
+Explanation: Integrate the product rule \(\frac{d}{dx}(uv) = u\frac{dv}{dx} + v\frac{du}{dx}\) and rearrange. The second integral is subtracted.
+
+**A1424.** D. \(xe^{x} - e^{x} + c\)
+<!-- id: specialist-4-5-2 -->
+
+Explanation: Let \(u = x\) and \(\frac{dv}{dx} = e^x\). Then the integral is \(xe^x - \int e^x\,dx = xe^x - e^x + c\). Adding the second integral instead gives \(xe^x + e^x\).
+
+**A1425.** B. \(x\sin(x) + \cos(x) + c\)
+<!-- id: specialist-4-5-3 -->
+
+Explanation: With \(u = x\) and \(\frac{dv}{dx} = \cos(x)\): \(x\sin(x) - \int\sin(x)\,dx = x\sin(x) + \cos(x) + c\). Watch the sign when integrating \(\sin(x)\).
+
+**A1426.** A. \(u = \log_e(x)\) and \(\dfrac{dv}{dx} = x^3\)
+<!-- id: specialist-4-5-4 -->
+
+Explanation: Differentiating \(\log_e(x)\) gives \(\frac{1}{x}\), which leaves \(\int\frac{x^3}{4}\,dx\). Every other choice leaves an integral that still contains a logarithm.
+
+**A1427.** A. \(x\log_e(x) - x + c\)
+<!-- id: specialist-4-5-5 -->
+
+Explanation: Write the integrand as \(1 \times \log_e(x)\), with \(u = \log_e(x)\) and \(\frac{dv}{dx} = 1\): \(x\log_e(x) - \int 1\,dx\). The option \(\frac{1}{x}\) is the derivative, not the integral.
+
+**A1428.** A. \(\dfrac{e^2 + 1}{4}\)
+<!-- id: specialist-4-5-6 -->
+
+Explanation: \(\left[\frac{1}{2}xe^{2x} - \frac{1}{4}e^{2x}\right]_0^1 = \frac{1}{4}e^2 + \frac{1}{4}\). Leaving out the lower terminal gives \(\frac{e^2}{4}\).
+
+**A1429.** C. \(1\)
+<!-- id: specialist-4-5-7 -->
+
+Explanation: \(\left[-x\cos(x) + \sin(x)\right]_0^{\pi/2} = (0 + 1) - 0 = 1\).
+
+**A1430.** A. 3
+<!-- id: specialist-4-5-8 -->
+
+Explanation: Each use lowers the power of \(x\) by one: \(x^3 \to x^2 \to x \to 1\). After three uses only \(\int e^x\,dx\) is left.
+
+**A1431.** A. \(\dfrac{e^2 + 1}{4}\)
+<!-- id: specialist-4-5-9 -->
+
+Explanation: \(\left[\frac{x^2}{2}\log_e(x) - \frac{x^2}{4}\right]_1^e = \frac{e^2}{4} + \frac{1}{4}\). At \(x = 1\) the logarithm is zero but \(-\frac{x^2}{4}\) is not.
+
+**A1432.** A. 2
+<!-- id: specialist-4-5-10 -->
+
+Explanation: By parts, \(\left[xf(x)\right]_0^1 - \int_0^1 f(x)\,dx = f(1) - 3 = 5 - 3 = 2\). The value of \(f(0)\) isn't needed, because it is multiplied by 0. For example, \(5 - 2 = 3\) comes from integrating \(f'(x)\) and ignoring the \(x\).
+
+**A1433.** \(-\dfrac{x}{3}\cos(3x) + \dfrac{1}{9}\sin(3x) + c\)
+<!-- id: specialist-4-5-11 -->
+
+Explanation: 1 mark for \(u = x\), \(v = -\frac{1}{3}\cos(3x)\) in the correct formula, 1 mark for the answer: \(-\frac{x}{3}\cos(3x) + \frac{1}{3}\int\cos(3x)\,dx\). A common slip is losing one of the factors of \(\frac{1}{3}\).
+
+**A1434.** \(-e^{-x}(x^2 + 2x + 2) + c\)
+<!-- id: specialist-4-5-12 -->
+
+Explanation: 1 mark for the first use: \(-x^2e^{-x} + \int 2xe^{-x}\,dx\). 1 mark for the second: \(\int 2xe^{-x}\,dx = -2xe^{-x} - 2e^{-x}\). 1 mark for combining them. Keep the integral in brackets so its sign carries through.
+
+**A1435.** \(\dfrac{\pi}{4} - \dfrac{1}{2}\log_e(2)\)
+<!-- id: specialist-4-5-13 -->
+
+Explanation: 1 mark for \(u = \tan^{-1}(x)\), \(\frac{dv}{dx} = 1\); 1 mark for \(\left[x\tan^{-1}(x)\right]_0^1 - \int_0^1\frac{x}{1 + x^2}\,dx\); 1 mark for \(\frac{\pi}{4} - \left[\frac{1}{2}\log_e(1 + x^2)\right]_0^1\) evaluated. The second integral is a logarithm, not another inverse tangent.
+
+**A1436.** \(\dfrac{\pi(e^2 + 1)}{4}\) cubic units
+<!-- id: specialist-4-5-14 -->
+
+Explanation: 1 mark for \(V = \pi\int_0^1 xe^{2x}\,dx\), 1 mark for \(\pi\left[\frac{1}{2}xe^{2x} - \frac{1}{4}e^{2x}\right]_0^1\), 1 mark for the value. Square the whole function: \((\sqrt{x}\,e^x)^2 = xe^{2x}\).
+
+**A1437.** \(1 - 3e^{-2}\) m, about 0.59 m
+<!-- id: specialist-4-5-15 -->
+
+Explanation: 1 mark for \(x = \int_0^2 te^{-t}\,dt\), 1 mark for \(\left[-te^{-t} - e^{-t}\right]_0^2\), 1 mark for \(-3e^{-2} + 1\). At \(t = 0\) the antiderivative is \(-1\), not 0.
+
+**A1438.** \(\dfrac{1}{2}e^{x}\left(\sin(x) + \cos(x)\right) + c\)
+<!-- id: specialist-4-5-c1 -->
+
+Explanation: Let \(I\) be the integral. 1 mark for \(I = e^x\sin(x) - \int e^x\sin(x)\,dx\), 1 mark for \(I = e^x\sin(x) + e^x\cos(x) - I\), 1 mark for solving \(2I = e^x(\sin(x) + \cos(x))\). Keep the same choice of \(u\) both times, or the second step undoes the first.
+
 ### Differential equations
 
 #### Separable first-order differential equations
 
-**A1423.** A. y = Ae^(x³)
+**A1439.** A. y = Ae^(x³)
 <!-- id: specialist-5-1-1 -->
 
 Explanation: Separate: ∫(1/y) dy = ∫3x² dx gives log_{e}|y| = x³ + c, so y = Ae^(x³).
 
-**A1424.** B. 6
+**A1440.** B. 6
 <!-- id: specialist-5-1-2 -->
 
 Explanation: log_{e}|y| = log_{e}|x| + c gives y = Ax; y(1) = 3 gives A = 3, so y(2) = 6.
 
-**A1425.** C. y = log_{e}(x + 1)
+**A1441.** C. y = log_{e}(x + 1)
 <!-- id: specialist-5-1-3 -->
 
 Explanation: e^y dy = dx gives e^y = x + c; y(0) = 0 gives c = 1, so y = log_{e}(x + 1).
 
-**A1426.** D. dy/dx = xy + x
+**A1442.** D. dy/dx = xy + x
 <!-- id: specialist-5-1-4 -->
 
 Explanation: xy + x factorises as x(y + 1), a product of a function of x and a function of y.
 
-**A1427.** A. 45
+**A1443.** A. 45
 <!-- id: specialist-5-1-5 -->
 
 Explanation: y = 5e^(2x), so y(log_{e} 3) = 5e^(2 log_{e} 3) = 5 × 9 = 45.
 
-**A1428.** B. y = tan(x)
+**A1444.** B. y = tan(x)
 <!-- id: specialist-5-1-6 -->
 
 Explanation: ∫ 1/(1 + y²) dy = ∫ dx gives tan⁻¹(y) = x + c with c = 0, so y = tan(x).
 
-**A1429.** C. 3
+**A1445.** C. 3
 <!-- id: specialist-5-1-7 -->
 
 Explanation: y dy = x dx gives y² = x² + 4, so y = √(5 + 4) = 3.
 
-**A1430.** D. y = e^(−x²)
+**A1446.** D. y = e^(−x²)
 <!-- id: specialist-5-1-8 -->
 
 Explanation: d/dx e^(−x²) = −2x e^(−x²) = −2xy.
 
-**A1431.** A. log_{e}(2)/5
+**A1447.** A. log_{e}(2)/5
 <!-- id: specialist-5-1-9 -->
 
 Explanation: P = P₀e^(kt) with e^(5k) = 2 gives k = log_{e}(2)/5.
 
-**A1432.** B. 1/8
+**A1448.** B. 1/8
 <!-- id: specialist-5-1-10 -->
 
 Explanation: 90 years is three half-lives, so the fraction remaining is (1/2)³ = 1/8.
 
-**A1433.** C. y = −log_{e}(1 − x²/2)
+**A1449.** C. y = −log_{e}(1 − x²/2)
 <!-- id: specialist-5-1-11 -->
 
 Explanation: e^(−y) dy = x dx gives −e^(−y) = x²/2 + c; c = −1, so e^(−y) = 1 − x²/2 and y = −log_{e}(1 − x²/2).
 
-**A1434.** D. y = 1/(1 − x)
+**A1450.** D. y = 1/(1 − x)
 <!-- id: specialist-5-1-12 -->
 
 Explanation: ∫ y^(−2) dy = ∫ dx gives −1/y = x + c; c = −1, so y = 1/(1 − x).
 
-**A1435.** A. x < 1
+**A1451.** A. x < 1
 <!-- id: specialist-5-1-13 -->
 
 Explanation: The solution has a vertical asymptote at x = 1, and the interval must contain the initial point x = 0, so it is x < 1.
 
-**A1436.** B. 2e
+**A1452.** B. 2e
 <!-- id: specialist-5-1-14 -->
 
 Explanation: log_{e}|y| = sin(x) + c gives y = 2e^(sin x), so y(π/2) = 2e¹ = 2e.
 
-**A1437.** C. 7
+**A1453.** C. 7
 <!-- id: specialist-5-1-15 -->
 
 Explanation: y − 3 = Ae^x with A = 2, so y = 3 + 2e^x and y(log_{e} 2) = 3 + 4 = 7.
 
-**A1438.** D. x² + y² = 9
+**A1454.** D. x² + y² = 9
 <!-- id: specialist-5-1-16 -->
 
 Explanation: y dy = −x dx gives y²/2 = −x²/2 + c, so x² + y² = 9, a circle of radius 3.
 
-**A1439.** A. 10
+**A1455.** A. 10
 <!-- id: specialist-5-1-17 -->
 
 Explanation: ∫ V^(−1/2) dV = ∫ −2 dt gives 2√V = −2t + 20, so √V = 10 − t, which is 0 at t = 10.
 
-**A1440.** B. y = x
+**A1456.** B. y = x
 <!-- id: specialist-5-1-18 -->
 
 Explanation: e^y dy = e^x dx gives e^y = e^x + c; y(0) = 0 gives c = 0, so y = x.
 
-**A1441.** ∫ y^(−2) dy = ∫ x dx gives −1/y = x²/2 + c. y(0) = 1 gives c = −1, so y = 2/(2 − x²), valid for −√2 < x < √2.
+**A1457.** ∫ y^(−2) dy = ∫ x dx gives −1/y = x²/2 + c. y(0) = 1 gives c = −1, so y = 2/(2 − x²), valid for −√2 < x < √2.
 <!-- id: specialist-5-1-19 -->
 
 Explanation: Check: the constant must be found before rearranging; award marks for separation, integration, constant and final form.
 
-**A1442.** dy/dx = 6e^(2x). Also 2y + 2 = 2(3e^(2x) − 1) + 2 = 6e^(2x). Since both sides are equal, y = 3e^(2x) − 1 is a solution.
+**A1458.** dy/dx = 6e^(2x). Also 2y + 2 = 2(3e^(2x) − 1) + 2 = 6e^(2x). Since both sides are equal, y = 3e^(2x) − 1 is a solution.
 <!-- id: specialist-5-1-20 -->
 
 Explanation: Verification requires substituting into both sides and showing they are identical.
 
-**A1443.** ∫ 1/(1 + y) dy = ∫ 1/x dx gives log_{e}|1 + y| = log_{e}(x) + c, so 1 + y = Ax. y(1) = 1 gives A = 2, so y = 2x − 1.
+**A1459.** ∫ 1/(1 + y) dy = ∫ 1/x dx gives log_{e}|1 + y| = log_{e}(x) + c, so 1 + y = Ax. y(1) = 1 gives A = 2, so y = 2x − 1.
 <!-- id: specialist-5-1-21 -->
 
 Explanation: Check by substitution: dy/dx = 2 and (1 + 2x − 1)/x = 2.
 
-**A1444.** N = 500e^(kt) with e^(2k) = 3, so k = log_{e}(3)/2 and N = 500 × 3^(t/2). For 10 000: 3^(t/2) = 20, so t = 2 log_{e}(20)/log_{e}(3) ≈ 5.45 hours.
+**A1460.** N = 500e^(kt) with e^(2k) = 3, so k = log_{e}(3)/2 and N = 500 × 3^(t/2). For 10 000: 3^(t/2) = 20, so t = 2 log_{e}(20)/log_{e}(3) ≈ 5.45 hours.
 <!-- id: specialist-5-1-22 -->
 
 Explanation: Exact value of k should be kept until the final calculation to avoid rounding error.
 
-**A1445.** ∫ y^(−1/2) dy = ∫ 4x dx gives 2√y = 2x² + c. y(0) = 1 gives c = 2, so √y = x² + 1 and y = (x² + 1)².
+**A1461.** ∫ y^(−1/2) dy = ∫ 4x dx gives 2√y = 2x² + c. y(0) = 1 gives c = 2, so √y = x² + 1 and y = (x² + 1)².
 <!-- id: specialist-5-1-23 -->
 
 Explanation: Check: dy/dx = 4x(x² + 1) = 4x√y.
 
-**A1446.** ∫ 1/(y − 1) dy = ∫ 2x dx gives log_{e}|y − 1| = x² + c, so y − 1 = Ae^(x²). y(0) = 4 gives A = 3, so y = 1 + 3e^(x²).
+**A1462.** ∫ 1/(y − 1) dy = ∫ 2x dx gives log_{e}|y − 1| = x² + c, so y − 1 = Ae^(x²). y(0) = 4 gives A = 3, so y = 1 + 3e^(x²).
 <!-- id: specialist-5-1-24 -->
 
 Explanation: Check: dy/dx = 6x e^(x²) = 2x(3e^(x²)) = 2x(y − 1).
 
-**A1447.** e^y dy = x dx gives e^y = x²/2 + c. y(0) = 0 gives c = 1, so y = log_{e}(x²/2 + 1).
+**A1463.** e^y dy = x dx gives e^y = x²/2 + c. y(0) = 0 gives c = 1, so y = log_{e}(x²/2 + 1).
 <!-- id: specialist-5-1-25 -->
 
 Explanation: Valid for all real x since x²/2 + 1 > 0.
 
-**A1448.** \(y = 2e^{x^2/2}\)
+**A1464.** \(y = 2e^{x^2/2}\)
 <!-- id: specialist-5-1-c1 -->
 
 Explanation: Separate: \(\int \frac{dy}{y} = \int x\,dx\), so \(\log_e|y| = \frac{x^2}{2} + c\). With \(y(0) = 2\): \(y = 2e^{x^2/2}\).
 
 #### Logistic growth models
 
-**A1449.** B. 2000
+**A1465.** B. 2000
 <!-- id: specialist-5-2-1 -->
 
 Explanation: In dP/dt = rP(1 − P/K) the carrying capacity is K = 2000.
 
-**A1450.** C. 1000
+**A1466.** C. 1000
 <!-- id: specialist-5-2-2 -->
 
 Explanation: The rate rP − rP²/K is maximised at P = K/2 = 1000.
 
-**A1451.** D. 200 per unit time
+**A1467.** D. 200 per unit time
 <!-- id: specialist-5-2-3 -->
 
 Explanation: At P = K/2, dP/dt = rK/4 = 0.4 × 2000/4 = 200.
 
-**A1452.** A. P = 2000/(1 + 9e^(−0.4t))
+**A1468.** A. P = 2000/(1 + 9e^(−0.4t))
 <!-- id: specialist-5-2-4 -->
 
 Explanation: P = K/(1 + Ae^(−rt)) with A = (K − P₀)/P₀ = 1800/200 = 9.
 
-**A1453.** B. 2.5 log_{e}(9)
+**A1469.** B. 2.5 log_{e}(9)
 <!-- id: specialist-5-2-5 -->
 
 Explanation: 1 + 9e^(−0.4t) = 2 gives e^(0.4t) = 9, so t = log_{e}(9)/0.4 = 2.5 log_{e}(9) ≈ 5.49.
 
-**A1454.** C. 500
+**A1470.** C. 500
 <!-- id: specialist-5-2-6 -->
 
 Explanation: dN/dt = 0 for N = 500 (non-zero), and dN/dt < 0 for N > 500, so K = 500.
 
-**A1455.** D. 10
+**A1471.** D. 10
 <!-- id: specialist-5-2-7 -->
 
 Explanation: 0.02N(500 − N) = 0.02 × 500 × N(1 − N/500) = 10N(1 − N/500).
 
-**A1456.** A. decreases and approaches K
+**A1472.** A. decreases and approaches K
 <!-- id: specialist-5-2-8 -->
 
 Explanation: For P > K, dP/dt < 0, and P = K is a stable equilibrium, so P decreases towards K.
 
-**A1457.** B. P = 0 and P = 600
+**A1473.** B. P = 0 and P = 600
 <!-- id: specialist-5-2-9 -->
 
 Explanation: Setting dP/dt = 0 gives P = 0 or 1 − P/600 = 0, i.e. P = 600.
 
-**A1458.** C. 800
+**A1474.** C. 800
 <!-- id: specialist-5-2-10 -->
 
 Explanation: As t → ∞, e^(−0.5t) → 0, so P → 800.
 
-**A1459.** D. 300
+**A1475.** D. 300
 <!-- id: specialist-5-2-11 -->
 
 Explanation: P(0) = 1200/(1 + 3) = 300.
 
-**A1460.** A. dP/dt = 0.5P(1 − P/1000)
+**A1476.** A. dP/dt = 0.5P(1 − P/1000)
 <!-- id: specialist-5-2-12 -->
 
 Explanation: The solution K/(1 + Ae^(−rt)) corresponds to r = 0.5 and K = 1000.
 
-**A1461.** B. dN/dt = kN(1200 − N)
+**A1477.** B. dN/dt = kN(1200 − N)
 <!-- id: specialist-5-2-13 -->
 
 Explanation: A rate jointly proportional to N and 1200 − N is the product kN(1200 − N), a logistic model.
 
-**A1462.** C. (1/K)(1/P + 1/(K − P))
+**A1478.** C. (1/K)(1/P + 1/(K − P))
 <!-- id: specialist-5-2-14 -->
 
 Explanation: (1/K)((K − P) + P)/(P(K − P)) = (1/K) × K/(P(K − P)) = 1/(P(K − P)).
 
-**A1463.** D. 3453
+**A1479.** D. 3453
 <!-- id: specialist-5-2-15 -->
 
 Explanation: P = 5000/(1 + 9e^(−0.6t)), so P(5) = 5000/(1 + 9e^(−3)) ≈ 5000/1.448 ≈ 3453.
 
-**A1464.** A. dP/dt = rP (exponential growth)
+**A1480.** A. dP/dt = rP (exponential growth)
 <!-- id: specialist-5-2-16 -->
 
 Explanation: If P/K ≈ 0 then 1 − P/K ≈ 1, giving dP/dt ≈ rP.
 
-**A1465.** B. (1/2)log_{e}(7/3)
+**A1481.** B. (1/2)log_{e}(7/3)
 <!-- id: specialist-5-2-17 -->
 
 Explanation: A = 350/50 = 7; 100 = 400/(1 + 7e^(−2r)) gives e^(−2r) = 3/7, so r = (1/2)log_{e}(7/3) ≈ 0.424.
 
-**A1466.** C. 150
+**A1482.** C. 150
 <!-- id: specialist-5-2-18 -->
 
 Explanation: 0.4 × 1500 × (1 − 0.75) = 600 × 0.25 = 150.
 
-**A1467.** Using partial fractions, (1/P + 1/(1000 − P)) dP = 0.5 dt, so log_{e}(P/(1000 − P)) = 0.5t + c. With P(0) = 100, P/(1000 − P) = (1/9)e^(0.5t), giving P = 1000/(1 + 9e^(−0.5t)).
+**A1483.** Using partial fractions, (1/P + 1/(1000 − P)) dP = 0.5 dt, so log_{e}(P/(1000 − P)) = 0.5t + c. With P(0) = 100, P/(1000 − P) = (1/9)e^(0.5t), giving P = 1000/(1 + 9e^(−0.5t)).
 <!-- id: specialist-5-2-19 -->
 
 Explanation: Check: P(0) = 1000/10 = 100 and P → 1000 as t → ∞.
 
-**A1468.** 1 + 9e^(−0.5t) = 10/9, so 9e^(−0.5t) = 1/9 and e^(−0.5t) = 1/81. Thus t = 2 log_{e}(81) = 8 log_{e}(3) ≈ 8.79.
+**A1484.** 1 + 9e^(−0.5t) = 10/9, so 9e^(−0.5t) = 1/9 and e^(−0.5t) = 1/81. Thus t = 2 log_{e}(81) = 8 log_{e}(3) ≈ 8.79.
 <!-- id: specialist-5-2-20 -->
 
 Explanation: Exact form required; 2 log_{e}(81) is equally acceptable.
 
-**A1469.** Let f(P) = rP − rP²/K. f′(P) = r − 2rP/K = 0 gives P = K/2. f″(P) = −2r/K < 0, so this is a maximum, with maximum rate rK/4.
+**A1485.** Let f(P) = rP − rP²/K. f′(P) = r − 2rP/K = 0 gives P = K/2. f″(P) = −2r/K < 0, so this is a maximum, with maximum rate rK/4.
 <!-- id: specialist-5-2-21 -->
 
 Explanation: This corresponds to the point of inflection on the P–t logistic curve.
 
-**A1470.** r = 0.0001 × 10 000 = 1, K = 10 000, A = 9990/10 = 999, so N = 10 000/(1 + 999e^(−t)). N = 5000 when 999e^(−t) = 1, so t = log_{e}(999) ≈ 6.91 days.
+**A1486.** r = 0.0001 × 10 000 = 1, K = 10 000, A = 9990/10 = 999, so N = 10 000/(1 + 999e^(−t)). N = 5000 when 999e^(−t) = 1, so t = log_{e}(999) ≈ 6.91 days.
 <!-- id: specialist-5-2-22 -->
 
 Explanation: Students should identify r and K before applying the standard solution.
 
-**A1471.** 2P − 0.01P² = 2P(1 − P/200), so r = 2, K = 200. A = (200 − 50)/50 = 3, giving P = 200/(1 + 3e^(−2t)).
+**A1487.** 2P − 0.01P² = 2P(1 − P/200), so r = 2, K = 200. A = (200 − 50)/50 = 3, giving P = 200/(1 + 3e^(−2t)).
 <!-- id: specialist-5-2-23 -->
 
 Explanation: Factorising to logistic form is the key step.
 
-**A1472.** r is the intrinsic (per-capita) growth rate when the population is small and resources are unlimited. K is the carrying capacity: the maximum population the environment can sustain long-term, where births and deaths balance.
+**A1488.** r is the intrinsic (per-capita) growth rate when the population is small and resources are unlimited. K is the carrying capacity: the maximum population the environment can sustain long-term, where births and deaths balance.
 <!-- id: specialist-5-2-24 -->
 
 Explanation: Both parameters must be interpreted in context for full marks.
 
-**A1473.** A = 800/200 = 4. 400 = 1000/(1 + 4e^(−3r)) gives 1 + 4e^(−3r) = 2.5, so e^(−3r) = 3/8 and r = (1/3)log_{e}(8/3) ≈ 0.327.
+**A1489.** A = 800/200 = 4. 400 = 1000/(1 + 4e^(−3r)) gives 1 + 4e^(−3r) = 2.5, so e^(−3r) = 3/8 and r = (1/3)log_{e}(8/3) ≈ 0.327.
 <!-- id: specialist-5-2-25 -->
 
 Explanation: Check: 1000/(1 + 4 × 0.375) = 1000/2.5 = 400.
 
-**A1474.** D. 250
+**A1490.** D. 250
 <!-- id: specialist-5-2-c1 -->
 
 Explanation: \(\frac{dP}{dt}\) is a quadratic in \(P\) with roots 0 and 500, so it is greatest at \(P = 250\), half the carrying capacity.
 
 #### Euler's method and slope fields
 
-**A1475.** C. 1.1
+**A1491.** C. 1.1
 <!-- id: specialist-5-3-1 -->
 
 Explanation: y₁ = y₀ + h f(x₀, y₀) = 1 + 0.1(0 + 1) = 1.1.
 
-**A1476.** D. 1.22
+**A1492.** D. 1.22
 <!-- id: specialist-5-3-2 -->
 
 Explanation: y₁ = 1.1; y₂ = 1.1 + 0.1(0.1 + 1.1) = 1.22.
 
-**A1477.** A. 5.5
+**A1493.** A. 5.5
 <!-- id: specialist-5-3-3 -->
 
 Explanation: y₁ = 3 + 0.5(2) = 4; y₂ = 4 + 0.5(3) = 5.5 (the exact value is 6).
 
-**A1478.** B. concave up
+**A1494.** B. concave up
 <!-- id: specialist-5-3-4 -->
 
 Explanation: Tangent lines lie below a concave-up curve, so each Euler step falls below the true solution.
 
-**A1479.** C. decreases, approximately halving
+**A1495.** C. decreases, approximately halving
 <!-- id: specialist-5-3-5 -->
 
 Explanation: Euler's method is first-order: the global error is approximately proportional to h.
 
-**A1480.** D. yₙ₊₁ = yₙ + h f(xₙ, yₙ)
+**A1496.** D. yₙ₊₁ = yₙ + h f(xₙ, yₙ)
 <!-- id: specialist-5-3-6 -->
 
 Explanation: Each step moves along the tangent: change in y = gradient × step size.
 
-**A1481.** A. 2.25
+**A1497.** A. 2.25
 <!-- id: specialist-5-3-7 -->
 
 Explanation: Each step multiplies by 1.5: 1 → 1.5 → 2.25.
 
-**A1482.** B. 5/6
+**A1498.** B. 5/6
 <!-- id: specialist-5-3-8 -->
 
 Explanation: y₁ = 0 + 0.5(1) = 0.5; y₂ = 0.5 + 0.5(1/1.5) = 0.5 + 1/3 = 5/6.
 
-**A1483.** C. 2.4
+**A1499.** C. 2.4
 <!-- id: specialist-5-3-9 -->
 
 Explanation: y₁ = 2 + 0.2(1 × 2) = 2.4.
 
-**A1484.** D. dy/dx = x² − 1
+**A1500.** D. dy/dx = x² − 1
 <!-- id: specialist-5-3-10 -->
 
 Explanation: If dy/dx depends only on x, the slope is constant along each vertical line.
 
-**A1485.** A. dy/dx = y(2 − y)
+**A1501.** A. dy/dx = y(2 − y)
 <!-- id: specialist-5-3-11 -->
 
 Explanation: If dy/dx depends only on y, the slope is constant along each horizontal line.
 
-**A1486.** B. 7
+**A1502.** B. 7
 <!-- id: specialist-5-3-12 -->
 
 Explanation: 4 − 3(−1) = 4 + 3 = 7.
 
-**A1487.** C. y = x/2
+**A1503.** C. y = x/2
 <!-- id: specialist-5-3-13 -->
 
 Explanation: Horizontal segments require dy/dx = 0, i.e. x − 2y = 0, so y = x/2.
 
-**A1488.** D. is an equilibrium solution with horizontal segments
+**A1504.** D. is an equilibrium solution with horizontal segments
 <!-- id: specialist-5-3-14 -->
 
 Explanation: dy/dx = 0 when y = 1, so y = 1 is a constant (equilibrium) solution.
 
-**A1489.** A. circles centred at the origin
+**A1505.** A. circles centred at the origin
 <!-- id: specialist-5-3-15 -->
 
 Explanation: Separating gives x² + y² = c, a family of circles centred at the origin.
 
-**A1490.** B. increases and approaches 4
+**A1506.** B. increases and approaches 4
 <!-- id: specialist-5-3-16 -->
 
 Explanation: For 0 < y < 4, dy/dx > 0, and y = 4 is a stable equilibrium.
 
-**A1491.** C. 1
+**A1507.** C. 1
 <!-- id: specialist-5-3-17 -->
 
 Explanation: On y = x + 1, y − x = 1, so every segment there has gradient 1.
 
-**A1492.** D. 17.2
+**A1508.** D. 17.2
 <!-- id: specialist-5-3-18 -->
 
 Explanation: y₁ = 10 + 0.2(20) = 14; y₂ = 14 + 0.2(16) = 17.2.
 
-**A1493.** y₁ = 1 + 0.1(0 + 1) = 1.1; y₂ = 1.1 + 0.1(0.01 + 1.1) = 1.211; y₃ = 1.211 + 0.1(0.04 + 1.211) = 1.3361. So y(0.3) ≈ 1.3361.
+**A1509.** y₁ = 1 + 0.1(0 + 1) = 1.1; y₂ = 1.1 + 0.1(0.01 + 1.1) = 1.211; y₃ = 1.211 + 0.1(0.04 + 1.211) = 1.3361. So y(0.3) ≈ 1.3361.
 <!-- id: specialist-5-3-19 -->
 
 Explanation: Set out each step clearly with xₙ and yₙ; rounding too early loses accuracy.
 
-**A1494.** Underestimate. The exact solution y = e^x has d²y/dx² = e^x > 0, so it is concave up and the tangent-line steps lie below the curve.
+**A1510.** Underestimate. The exact solution y = e^x has d²y/dx² = e^x > 0, so it is concave up and the tangent-line steps lie below the curve.
 <!-- id: specialist-5-3-20 -->
 
 Explanation: Must link concavity to the position of tangent lines.
 
-**A1495.** Segments are horizontal along y = 0 and y = 3 (equilibrium solutions). Gradients are positive for 0 < y < 3 and negative for y > 3 and y < 0. Slopes depend only on y, so they are identical along any horizontal line; y = 3 is stable and y = 0 unstable.
+**A1511.** Segments are horizontal along y = 0 and y = 3 (equilibrium solutions). Gradients are positive for 0 < y < 3 and negative for y > 3 and y < 0. Slopes depend only on y, so they are identical along any horizontal line; y = 3 is stable and y = 0 unstable.
 <!-- id: specialist-5-3-21 -->
 
 Explanation: Mention equilibria, sign of the gradient in each region and independence from x.
 
-**A1496.** y₁ = 0 + 0.5(1) = 0.5; y₂ = 0.5 + 0.5(1/1.25) = 0.9. Exact y(1) = tan⁻¹(1) = π/4 ≈ 0.785, so Euler overestimates by about 0.115.
+**A1512.** y₁ = 0 + 0.5(1) = 0.5; y₂ = 0.5 + 0.5(1/1.25) = 0.9. Exact y(1) = tan⁻¹(1) = π/4 ≈ 0.785, so Euler overestimates by about 0.115.
 <!-- id: specialist-5-3-22 -->
 
 Explanation: The overestimate occurs because the solution is concave down for x > 0.
 
-**A1497.** At (3, 2): 3/2 = 1.5. At (−3, 2): −3/2 = −1.5. Gradients at (x, y) and (−x, y) are negatives, so the slope field is symmetric (a reflection) about the y-axis.
+**A1513.** At (3, 2): 3/2 = 1.5. At (−3, 2): −3/2 = −1.5. Gradients at (x, y) and (−x, y) are negatives, so the slope field is symmetric (a reflection) about the y-axis.
 <!-- id: specialist-5-3-23 -->
 
 Explanation: Also undefined (vertical segments) along y = 0.
 
-**A1498.** Each step multiplies by 1 + 0.25 × 2 = 1.5, so y(1) ≈ 1.5⁴ = 5.0625. Exact value e² ≈ 7.389, so the error ≈ 2.33, about 31.5% of the exact value.
+**A1514.** Each step multiplies by 1 + 0.25 × 2 = 1.5, so y(1) ≈ 1.5⁴ = 5.0625. Exact value e² ≈ 7.389, so the error ≈ 2.33, about 31.5% of the exact value.
 <!-- id: specialist-5-3-24 -->
 
 Explanation: Percentage error = |exact − approx|/exact × 100%.
 
-**A1499.** y₁ = 2 + 0.5 log_{e}(1) = 2; y₂ = 2 + 0.5 log_{e}(1.5) ≈ 2 + 0.2027 = 2.20.
+**A1515.** y₁ = 2 + 0.5 log_{e}(1) = 2; y₂ = 2 + 0.5 log_{e}(1.5) ≈ 2 + 0.2027 = 2.20.
 <!-- id: specialist-5-3-25 -->
 
 Explanation: Note the first step adds nothing because log_{e}(1) = 0.
 
-**A1500.** \(y(0.2) \approx 1.22\)
+**A1516.** \(y(0.2) \approx 1.22\)
 <!-- id: specialist-5-3-c1 -->
 
 Explanation: \(y_1 = 1 + 0.1(0 + 1) = 1.1\); \(y_2 = 1.1 + 0.1(0.1 + 1.1) = 1.22\). Use the updated \(x\) and \(y\) values in the second step.
 
 #### Mixing problems and rate models
 
-**A1501.** D. dQ/dt = 2 − Q/25
+**A1517.** D. dQ/dt = 2 − Q/25
 <!-- id: specialist-5-4-1 -->
 
 Explanation: Rate in = 0.5 × 4 = 2 kg/min; rate out = (Q/100) × 4 = Q/25 kg/min.
 
-**A1502.** A. 50 kg
+**A1518.** A. 50 kg
 <!-- id: specialist-5-4-2 -->
 
 Explanation: Setting dQ/dt = 0 gives Q = 50; this equals 0.5 kg/L × 100 L.
 
-**A1503.** B. Q = 50(1 − e^(−t/25))
+**A1519.** B. Q = 50(1 − e^(−t/25))
 <!-- id: specialist-5-4-3 -->
 
 Explanation: ∫ 1/(50 − Q) dQ = ∫ (1/25) dt gives 50 − Q = 50e^(−t/25).
 
-**A1504.** C. V = 200 + 2t
+**A1520.** C. V = 200 + 2t
 <!-- id: specialist-5-4-4 -->
 
 Explanation: Net flow is 5 − 3 = 2 L/min, so V = 200 + 2t.
 
-**A1505.** D. dQ/dt = 1 − 3Q/(200 + 2t)
+**A1521.** D. dQ/dt = 1 − 3Q/(200 + 2t)
 <!-- id: specialist-5-4-5 -->
 
 Explanation: Rate in = 0.2 × 5 = 1 kg/min; concentration = Q/(200 + 2t), so rate out = 3Q/(200 + 2t).
 
-**A1506.** A. Q = 50e^(−t/25)
+**A1522.** A. Q = 50e^(−t/25)
 <!-- id: specialist-5-4-6 -->
 
 Explanation: dQ/dt = −20Q/500 = −Q/25, so Q = 50e^(−t/25).
 
-**A1507.** B. 17.3 minutes
+**A1523.** B. 17.3 minutes
 <!-- id: specialist-5-4-7 -->
 
 Explanation: e^(−t/25) = 1/2 gives t = 25 log_{e}(2) ≈ 17.3 minutes.
 
-**A1508.** C. 0.5 kg/L
+**A1524.** C. 0.5 kg/L
 <!-- id: specialist-5-4-8 -->
 
 Explanation: Q → 50 kg in 100 L, giving 0.5 kg/L, the concentration of the inflow.
 
-**A1509.** D. the rate at which salt leaves the tank, in g/min
+**A1525.** D. the rate at which salt leaves the tank, in g/min
 <!-- id: specialist-5-4-9 -->
 
 Explanation: Rate out = concentration × outflow rate, measured in g/min.
 
-**A1510.** A. 50 minutes
+**A1526.** A. 50 minutes
 <!-- id: specialist-5-4-10 -->
 
 Explanation: V = 100 − 2t = 0 when t = 50.
 
-**A1511.** B. 25°C
+**A1527.** B. 25°C
 <!-- id: specialist-5-4-11 -->
 
 Explanation: T = 25 + Ae^(−0.1t) → 25 as t → ∞, the ambient temperature.
 
-**A1512.** C. 25 mg
+**A1528.** C. 25 mg
 <!-- id: specialist-5-4-12 -->
 
 Explanation: dA/dt = 5 − 0.2A = 0 gives A = 25.
 
-**A1513.** D. 5 log_{e}(5) hours
+**A1529.** D. 5 log_{e}(5) hours
 <!-- id: specialist-5-4-13 -->
 
 Explanation: A = 25(1 − e^(−0.2t)); 20 = 25(1 − e^(−0.2t)) gives e^(−0.2t) = 0.2, so t = 5 log_{e}(5) ≈ 8.05 h.
 
-**A1514.** A. 16 minutes
+**A1530.** A. 16 minutes
 <!-- id: specialist-5-4-14 -->
 
 Explanation: 2√h = −0.5t + 8, so √h = 4 − t/4, which is zero at t = 16.
 
-**A1515.** B. 31.6 kg
+**A1531.** B. 31.6 kg
 <!-- id: specialist-5-4-15 -->
 
 Explanation: Q(25) = 50(1 − e^(−1)) ≈ 50 × 0.632 = 31.6 kg.
 
-**A1516.** C. 40 minutes
+**A1532.** C. 40 minutes
 <!-- id: specialist-5-4-16 -->
 
 Explanation: V = 60 + t reaches 100 when t = 40.
 
-**A1517.** D. Q = 100 − 80e^(−t/100)
+**A1533.** D. Q = 100 − 80e^(−t/100)
 <!-- id: specialist-5-4-17 -->
 
 Explanation: dQ/dt = 1 − Q/100 gives Q = 100 + Ae^(−t/100); Q(0) = 20 gives A = −80.
 
-**A1518.** A. the solution is perfectly mixed at all times
+**A1534.** A. the solution is perfectly mixed at all times
 <!-- id: specialist-5-4-18 -->
 
 Explanation: Q/V is the uniform concentration, which requires instantaneous perfect mixing.
 
-**A1519.** dQ/dt = 2 − 8Q/400 = 2 − Q/50. Solving with Q(0) = 0 gives Q = 100(1 − e^(−t/50)). Q(50) = 100(1 − e^(−1)) ≈ 63.2 kg.
+**A1535.** dQ/dt = 2 − 8Q/400 = 2 − Q/50. Solving with Q(0) = 0 gives Q = 100(1 − e^(−t/50)). Q(50) = 100(1 − e^(−1)) ≈ 63.2 kg.
 <!-- id: specialist-5-4-19 -->
 
 Explanation: Marks for the DE, the separation/solution, and the evaluation.
 
-**A1520.** V = 100 − 2t, so dQ/dt = −5Q/(100 − 2t). Separating: log_{e} Q = (5/2)log_{e}(100 − 2t) + c. With Q(0) = 10, Q = 10((100 − 2t)/100)^(5/2).
+**A1536.** V = 100 − 2t, so dQ/dt = −5Q/(100 − 2t). Separating: log_{e} Q = (5/2)log_{e}(100 − 2t) + c. With Q(0) = 10, Q = 10((100 − 2t)/100)^(5/2).
 <!-- id: specialist-5-4-20 -->
 
 Explanation: Check: d/dt log_{e} Q = (5/2)(−2)/(100 − 2t) = −5/(100 − 2t).
 
-**A1521.** 1 − e^(−t/50) = 0.75 gives e^(−t/50) = 0.25, so t = 50 log_{e}(4) = 100 log_{e}(2) ≈ 69.3 minutes.
+**A1537.** 1 − e^(−t/50) = 0.75 gives e^(−t/50) = 0.25, so t = 50 log_{e}(4) = 100 log_{e}(2) ≈ 69.3 minutes.
 <!-- id: specialist-5-4-21 -->
 
 Explanation: Exact answer 50 log_{e}(4) or 100 log_{e}(2).
 
-**A1522.** dA/dt = 10 − 0.25A. Solving gives A = 40(1 − e^(−0.25t)). As t → ∞, A → 40 mg.
+**A1538.** dA/dt = 10 − 0.25A. Solving gives A = 40(1 − e^(−0.25t)). As t → ∞, A → 40 mg.
 <!-- id: specialist-5-4-22 -->
 
 Explanation: Steady state can be found directly by setting dA/dt = 0.
 
-**A1523.** The solution is perfectly (instantaneously) mixed, so the concentration is uniform at Q/V. The flow rates and inflow concentration are constant, and salt is neither created nor destroyed in the tank.
+**A1539.** The solution is perfectly (instantaneously) mixed, so the concentration is uniform at Q/V. The flow rates and inflow concentration are constant, and salt is neither created nor destroyed in the tank.
 <!-- id: specialist-5-4-23 -->
 
 Explanation: Any two valid assumptions earn full marks.
 
-**A1524.** T = 20 + 160e^(−kt). 80 = 160e^(−10k) gives k = log_{e}(2)/10 ≈ 0.0693. For 30°C: e^(−kt) = 1/16, so t = 4 × 10 = 40 minutes.
+**A1540.** T = 20 + 160e^(−kt). 80 = 160e^(−10k) gives k = log_{e}(2)/10 ≈ 0.0693. For 30°C: e^(−kt) = 1/16, so t = 4 × 10 = 40 minutes.
 <!-- id: specialist-5-4-24 -->
 
 Explanation: The temperature difference halves every 10 minutes; 160 → 10 is four halvings.
 
-**A1525.** Equilibrium is A = 500 000, so A = 500 000 + (400 000 − 500 000)e^(0.04t) = 500 000 − 100 000e^(0.04t). A = 0 when e^(0.04t) = 5, so t = 25 log_{e}(5) ≈ 40.2 years.
+**A1541.** Equilibrium is A = 500 000, so A = 500 000 + (400 000 − 500 000)e^(0.04t) = 500 000 − 100 000e^(0.04t). A = 0 when e^(0.04t) = 5, so t = 25 log_{e}(5) ≈ 40.2 years.
 <!-- id: specialist-5-4-25 -->
 
 Explanation: Because A(0) is below equilibrium, the balance decreases and eventually reaches zero.
 
-**A1526.** \(Q = 20 - 10e^{-t/20}\)
+**A1542.** \(Q = 20 - 10e^{-t/20}\)
 <!-- id: specialist-5-4-c1 -->
 
 Explanation: \(\frac{dQ}{dt} = 0.2 \times 5 - \frac{Q}{100} \times 5 = 1 - \frac{Q}{20}\). Solving with \(Q(0) = 10\) gives \(Q = 20 - 10e^{-t/20}\). The volume stays 100 L because inflow equals outflow.
@@ -8619,528 +8701,543 @@ Explanation: \(\frac{dQ}{dt} = 0.2 \times 5 - \frac{Q}{100} \times 5 = 1 - \frac
 
 #### Variable acceleration and v dv/dx
 
-**A1527.** A. 6 m/s²
+**A1543.** A. 6 m/s²
 <!-- id: specialist-6-1-1 -->
 
 Explanation: a = v dv/dx = (2x + 1)(2); at x = 1 this is 3 × 2 = 6 m/s².
 
-**A1528.** B. dv/dx
+**A1544.** B. dv/dx
 <!-- id: specialist-6-1-2 -->
 
 Explanation: Acceleration equals dv/dt = d²x/dt² = v dv/dx = d/dx(½v²); dv/dx alone is missing the factor v.
 
-**A1529.** C. 6 m/s
+**A1545.** C. 6 m/s
 <!-- id: specialist-6-1-3 -->
 
 Explanation: v = 3t² − 4t + 2, so v(2) = 12 − 8 + 2 = 6 m/s.
 
-**A1530.** D. 6 m/s
+**A1546.** D. 6 m/s
 <!-- id: specialist-6-1-4 -->
 
 Explanation: ½v² = −2x² + c with v = 0 at x = 3 gives c = 18, so v² = 36 − 4x² and v² = 36 at x = 0, speed 6 m/s.
 
-**A1531.** A. v = e^(2t)
+**A1547.** A. v = e^(2t)
 <!-- id: specialist-6-1-5 -->
 
 Explanation: dv/dt = 2v gives ∫dv/v = ∫2 dt, so log_{e}(v) = 2t (using v(0) = 1) and v = e^(2t).
 
-**A1532.** B. v = 4e^(−x)
+**A1548.** B. v = 4e^(−x)
 <!-- id: specialist-6-1-6 -->
 
 Explanation: v dv/dx = −v² gives dv/dx = −v, so v = 4e^(−x). The expression 4/(1 + 4x) is the form of v in terms of t, with x in place of t.
 
-**A1533.** C. a = −x
+**A1549.** C. a = −x
 <!-- id: specialist-6-1-7 -->
 
 Explanation: a = d/dx(½v²) = d/dx((9 − x²)/2) = −x.
 
-**A1534.** D. 39 m
+**A1550.** D. 39 m
 <!-- id: specialist-6-1-8 -->
 
 Explanation: x = t³ − 6t². It turns around at t = 4 where x = −32, then reaches x(5) = −25, so the distance is 32 + 7 = 39 m.
 
-**A1535.** A. 16 m/s²
+**A1551.** A. 16 m/s²
 <!-- id: specialist-6-1-9 -->
 
 Explanation: a = d²x/dt² = −16 sin(2t), so its maximum magnitude is 16 m/s².
 
-**A1536.** B. 40 m
+**A1552.** B. 40 m
 <!-- id: specialist-6-1-10 -->
 
 Explanation: 72 km/h = 20 m/s and v² = u² + 2as gives 0 = 400 − 10s, so s = 40 m. Not converting units gives 518.4.
 
-**A1537.** C. 11.025 m
+**A1553.** C. 11.025 m
 <!-- id: specialist-6-1-11 -->
 
 Explanation: At the top v = 0: 0 = 14.7² − 2(9.8)s gives s = 216.09/19.6 = 11.025 m.
 
-**A1538.** D. 2√2 m/s
+**A1554.** D. 2√2 m/s
 <!-- id: specialist-6-1-12 -->
 
 Explanation: ½v² = x²/2 + x, so v² = x² + 2x = 8 at x = 2, giving v = 2√2 m/s.
 
-**A1539.** A. 6 s
+**A1555.** A. 6 s
 <!-- id: specialist-6-1-13 -->
 
 Explanation: dt/dx = x + 2, so t = x²/2 + 2x. At x = 2, t = 2 + 4 = 6 s.
 
-**A1540.** B. 10 log_{e}(2) ≈ 6.93 s
+**A1556.** B. 10 log_{e}(2) ≈ 6.93 s
 <!-- id: specialist-6-1-14 -->
 
 Explanation: dv/dt = −0.1v gives v = 20e^(−0.1t). Setting v = 10 gives t = 10 log_{e}(2) ≈ 6.93 s.
 
-**A1541.** C. 100 m
+**A1557.** C. 100 m
 <!-- id: specialist-6-1-15 -->
 
 Explanation: v dv/dx = −0.1v gives dv/dx = −0.1, so v = 20 − 0.1x. Setting v = 10 gives x = 100 m.
 
-**A1542.** D. 2 m/s
+**A1558.** D. 2 m/s
 <!-- id: specialist-6-1-16 -->
 
 Explanation: It moves from x = 0 to x = −4 at t = 2 and back to x = 0 at t = 4, a distance of 8 m in 4 s, so the average speed is 2 m/s. (The average velocity is 0.)
 
-**A1543.** A. 60 m
+**A1559.** A. 60 m
 <!-- id: specialist-6-1-17 -->
 
 Explanation: The peak speed is 12 m/s. The distance is the area of the velocity–time triangle, ½ × 10 × 12 = 60 m.
 
-**A1544.** B. 2 m
+**A1560.** B. 2 m
 <!-- id: specialist-6-1-18 -->
 
 Explanation: v = sin(t) and x = 1 − cos(t), so x(π) = 1 − (−1) = 2 m.
 
-**A1545.** a = v dv/dx = e^(−x) × (−e^(−x)) = −e^(−2x) m/s².
+**A1561.** a = v dv/dx = e^(−x) × (−e^(−x)) = −e^(−2x) m/s².
 <!-- id: specialist-6-1-19 -->
 
 Explanation: Use a = v dv/dx whenever v is given as a function of x.
 
-**A1546.** ½v² = x³ + c, and v = 2 at x = 0 gives c = 2, so v² = 2x³ + 4. At x = 2, v² = 20 and v = 2√5 ≈ 4.47 m/s.
+**A1562.** ½v² = x³ + c, and v = 2 at x = 0 gives c = 2, so v² = 2x³ + 4. At x = 2, v² = 20 and v = 2√5 ≈ 4.47 m/s.
 <!-- id: specialist-6-1-20 -->
 
 Explanation: Integrate v dv/dx = 3x² with respect to x. Take the positive root because the particle moves in the positive direction.
 
-**A1547.** 44.1 = ½(9.8)t² gives t² = 9, so t = 3 s. Then v = 9.8 × 3 = 29.4 m/s.
+**A1563.** 44.1 = ½(9.8)t² gives t² = 9, so t = 3 s. Then v = 9.8 × 3 = 29.4 m/s.
 <!-- id: specialist-6-1-21 -->
 
 Explanation: Use the constant acceleration formulas s = ut + ½at² and v = u + at with u = 0.
 
-**A1548.** v = 6e^(−2t), so x = ∫v dt = 3(1 − e^(−2t)). As t → ∞, x → 3 m.
+**A1564.** v = 6e^(−2t), so x = ∫v dt = 3(1 − e^(−2t)). As t → ∞, x → 3 m.
 <!-- id: specialist-6-1-22 -->
 
 Explanation: Solve dv/dt = −2v first, then integrate with x(0) = 0.
 
-**A1549.** x = 4t − t³/3. It changes direction at t = 2, where x = 16/3. Then x(3) = 3. Distance = 16/3 + (16/3 − 3) = 23/3 ≈ 7.67 m.
+**A1565.** x = 4t − t³/3. It changes direction at t = 2, where x = 16/3. Then x(3) = 3. Distance = 16/3 + (16/3 − 3) = 23/3 ≈ 7.67 m.
 <!-- id: specialist-6-1-23 -->
 
 Explanation: Check for a change of direction (v = 0) before computing distance. Integrating v from 0 to 3 gives only the displacement, 3 m.
 
-**A1550.** v² = u² + 2as: 900 = 100 + 800a, so a = 1 m/s². t = (30 − 10)/1 = 20 s.
+**A1566.** v² = u² + 2as: 900 = 100 + 800a, so a = 1 m/s². t = (30 − 10)/1 = 20 s.
 <!-- id: specialist-6-1-24 -->
 
 Explanation: Choose the constant acceleration formula that does not involve the unknown you are not given.
 
-**A1551.** v = 3t² − 6t and a = 6t − 6. a = 0 at t = 1 s, where v = 3 − 6 = −3 m/s (speed 3 m/s in the negative direction).
+**A1567.** v = 3t² − 6t and a = 6t − 6. a = 0 at t = 1 s, where v = 3 − 6 = −3 m/s (speed 3 m/s in the negative direction).
 <!-- id: specialist-6-1-25 -->
 
 Explanation: Differentiate twice to get a, then substitute the time back into v.
 
-**A1552.** \(v^2 = 36 - 4x^2\); greatest distance 3 m
+**A1568.** D. 20 m
+<!-- id: specialist-6-1-26 -->
+
+Explanation: The line crosses the \(t\)-axis at \(t = 4\). The areas are \(\frac{1}{2} \times 4 \times 8 = 16\) and \(\frac{1}{2} \times 2 \times 4 = 4\), and distance adds them. Subtracting gives the displacement, 12 m.
+
+**A1569.** B. acceleration and displacement
+<!-- id: specialist-6-1-27 -->
+
+Explanation: \(a = \frac{dv}{dt}\) is the gradient and \(\int v\,dt\) is the displacement. Distance travelled needs the unsigned area.
+
+**A1570.** \(T = 32.5\) s
+<!-- id: specialist-6-1-28 -->
+
+Explanation: 1 mark for the area \(75 + 15T + 37.5 = 600\), 1 mark for solving. The two sloping parts are triangles, so halve them.
+
+**A1571.** \(v^2 = 36 - 4x^2\); greatest distance 3 m
 <!-- id: specialist-6-1-c1 -->
 
 Explanation: \(v\frac{dv}{dx} = -4x\) gives \(\frac{v^2}{2} = -2x^2 + c\), and \(v = 6\) at \(x = 0\) gives \(v^2 = 36 - 4x^2\). The particle stops when \(v = 0\): \(x = \pm 3\).
 
 #### Newton's laws and connected particles
 
-**A1553.** A. 3000 N
+**A1572.** A. 3000 N
 <!-- id: specialist-6-2-1 -->
 
 Explanation: F = ma = 1200 × 2.5 = 3000 N.
 
-**A1554.** B. 770 N
+**A1573.** B. 770 N
 <!-- id: specialist-6-2-2 -->
 
 Explanation: R − 70g = 70(1.2), so R = 70(9.8 + 1.2) = 770 N.
 
-**A1555.** C. 468 N
+**A1574.** C. 468 N
 <!-- id: specialist-6-2-3 -->
 
 Explanation: 60g − R = 60(2), so R = 60(9.8 − 2) = 468 N.
 
-**A1556.** D. The gravitational force of the book on the Earth
+**A1575.** D. The gravitational force of the book on the Earth
 <!-- id: specialist-6-2-4 -->
 
 Explanation: The weight is the Earth's gravitational pull on the book. Its third-law pair is the book's gravitational pull on the Earth. The normal force is a different type of force.
 
-**A1557.** A. 2.45 m/s²
+**A1576.** A. 2.45 m/s²
 <!-- id: specialist-6-2-5 -->
 
 Explanation: a = (5 − 3)g/(5 + 3) = 2(9.8)/8 = 2.45 m/s².
 
-**A1558.** B. 36.75 N
+**A1577.** B. 36.75 N
 <!-- id: specialist-6-2-6 -->
 
 Explanation: For the 3 kg mass, T − 3g = 3(2.45), so T = 3(12.25) = 36.75 N. This lies between the two weights, as expected.
 
-**A1559.** C. 1.96 m/s²
+**A1578.** C. 1.96 m/s²
 <!-- id: specialist-6-2-7 -->
 
 Explanation: Only the hanging weight drives the system: a = 1g/(4 + 1) = 9.8/5 = 1.96 m/s².
 
-**A1560.** D. 7.84 N
+**A1579.** D. 7.84 N
 <!-- id: specialist-6-2-8 -->
 
 Explanation: For the block, T = 4a = 4 × 1.96 = 7.84 N. This is less than the hanging weight of 9.8 N because the hanging mass accelerates downward.
 
-**A1561.** A. 1000 N
+**A1580.** A. 1000 N
 <!-- id: specialist-6-2-9 -->
 
 Explanation: a = 5000/2500 = 2 m/s². The tow bar accelerates the trailer, so T = 500 × 2 = 1000 N.
 
-**A1562.** B. 5 m/s²
+**A1581.** B. 5 m/s²
 <!-- id: specialist-6-2-10 -->
 
 Explanation: |F| = √(36 + 64) = 10 N, so a = 10/2 = 5 m/s².
 
-**A1563.** C. 12 m/s
+**A1582.** C. 12 m/s
 <!-- id: specialist-6-2-11 -->
 
 Explanation: a = F/m = 6t, so v = 3t² and v(2) = 12 m/s.
 
-**A1564.** D. 9375 N
+**A1583.** D. 9375 N
 <!-- id: specialist-6-2-12 -->
 
 Explanation: a = v²/(2s) = 625/100 = 6.25 m/s², so F = 1500 × 6.25 = 9375 N.
 
-**A1565.** A. A body remains at rest or moves with constant velocity unless acted on by a non-zero resultant force
+**A1584.** A. A body remains at rest or moves with constant velocity unless acted on by a non-zero resultant force
 <!-- id: specialist-6-2-13 -->
 
 Explanation: The first law (inertia) says the velocity changes only when the net force is non-zero. Third-law pairs act on different bodies.
 
-**A1566.** B. 49 m/s
+**A1585.** B. 49 m/s
 <!-- id: specialist-6-2-14 -->
 
 Explanation: Terminal velocity occurs when 0.4v = 2g = 19.6, so v = 49 m/s.
 
-**A1567.** C. 6.26 m/s
+**A1586.** C. 6.26 m/s
 <!-- id: specialist-6-2-15 -->
 
 Explanation: 0.5v² = 19.6 gives v² = 39.2, so v ≈ 6.26 m/s.
 
-**A1568.** D. dv/dt = 9.8 − 0.2v
+**A1587.** D. dv/dt = 9.8 − 0.2v
 <!-- id: specialist-6-2-16 -->
 
 Explanation: 2 dv/dt = 2g − 0.4v. Dividing by the mass gives dv/dt = 9.8 − 0.2v. The resistance opposes the downward motion.
 
-**A1569.** A. 16 N
+**A1588.** A. 16 N
 <!-- id: specialist-6-2-17 -->
 
 Explanation: W = mg = 10 × 1.6 = 16 N. The mass is still 10 kg, but the weight depends on the local g.
 
-**A1570.** B. 6 N
+**A1589.** B. 6 N
 <!-- id: specialist-6-2-18 -->
 
 Explanation: a = 15/5 = 3 m/s². The contact force alone accelerates the 2 kg block, so it is 2 × 3 = 6 N.
 
-**A1571.** Terminal velocity: 40v = 800, so v = 20 m/s. At v = 10: a = (800 − 400)/400 = 1 m/s².
+**A1590.** Terminal velocity: 40v = 800, so v = 20 m/s. At v = 10: a = (800 − 400)/400 = 1 m/s².
 <!-- id: specialist-6-2-19 -->
 
 Explanation: Resultant force = thrust − resistance, and acceleration = resultant/mass.
 
-**A1572.** a = (6 − 2)g/8 = 4.9 m/s², so v = 4.9 × 1.5 = 7.35 m/s.
+**A1591.** a = (6 − 2)g/8 = 4.9 m/s², so v = 4.9 × 1.5 = 7.35 m/s.
 <!-- id: specialist-6-2-20 -->
 
 Explanation: Find the acceleration of the connected system, then use v = u + at.
 
-**A1573.** 9000 − 800(9.8) = 800a gives 1160 = 800a, so a = 1.45 m/s² upward.
+**A1592.** 9000 − 800(9.8) = 800a gives 1160 = 800a, so a = 1.45 m/s² upward.
 <!-- id: specialist-6-2-21 -->
 
 Explanation: Draw a force diagram with T up and mg down, and take up as positive.
 
-**A1574.** 2 dv/dt = 4 − 2v, so dv/dt = 2 − v. Solving gives v = 2(1 − e^(−t)), and v → 2 m/s.
+**A1593.** 2 dv/dt = 4 − 2v, so dv/dt = 2 − v. Solving gives v = 2(1 − e^(−t)), and v → 2 m/s.
 <!-- id: specialist-6-2-22 -->
 
 Explanation: Separate variables: ∫dv/(2 − v) = ∫dt, then use v(0) = 0.
 
-**A1575.** R = 2i + 6j N, so a = i + 3j m/s². |a| = √10 ≈ 3.16 m/s².
+**A1594.** R = 2i + 6j N, so a = i + 3j m/s². |a| = √10 ≈ 3.16 m/s².
 <!-- id: specialist-6-2-23 -->
 
 Explanation: Add the forces as vectors first, then divide by the mass.
 
-**A1576.** a = 27/9 = 3 m/s². D − 600 = 1200 × 3, so D = 4200 N.
+**A1595.** a = 27/9 = 3 m/s². D − 600 = 1200 × 3, so D = 4200 N.
 <!-- id: specialist-6-2-24 -->
 
 Explanation: The resultant force (driving − resistance) equals ma.
 
-**A1577.** For the person, mg − R = ma. In free fall a = g, so R = m(g − g) = 0. With no normal reaction from the floor, they feel weightless, even though their weight mg is unchanged.
+**A1596.** For the person, mg − R = ma. In free fall a = g, so R = m(g − g) = 0. With no normal reaction from the floor, they feel weightless, even though their weight mg is unchanged.
 <!-- id: specialist-6-2-25 -->
 
 Explanation: The key point: apparent weight is the normal reaction R, which becomes zero.
 
-**A1578.** \(a = 1.96\) m/s²; \(T = 23.52\) N
+**A1597.** \(a = 1.96\) m/s²; \(T = 23.52\) N
 <!-- id: specialist-6-2-c1 -->
 
 Explanation: For the system, \((3 - 2)g = (3 + 2)a\), so \(a = \frac{g}{5} = 1.96\). For the 2 kg mass, \(T - 2g = 2a\), so \(T = 2(9.8 + 1.96) = 23.52\) N.
 
 #### Friction, inclined planes and equilibrium
 
-**A1579.** A. 4.9 m/s²
+**A1598.** A. 4.9 m/s²
 <!-- id: specialist-6-3-1 -->
 
 Explanation: Along the plane a = g sin 30° = 9.8 × 0.5 = 4.9 m/s². This does not depend on the mass.
 
-**A1580.** B. 42.44 N
+**A1599.** B. 42.44 N
 <!-- id: specialist-6-3-2 -->
 
 Explanation: R = mg cos 30° = 49 × (√3/2) ≈ 42.44 N.
 
-**A1581.** C. tan θ
+**A1600.** C. tan θ
 <!-- id: specialist-6-3-3 -->
 
 Explanation: Limiting equilibrium gives mg sin θ = μ mg cos θ, so μ = tan θ.
 
-**A1582.** D. 2.06 m/s²
+**A1601.** D. 2.06 m/s²
 <!-- id: specialist-6-3-4 -->
 
 Explanation: Maximum friction = 0.3 × 98 = 29.4 N < 50 N, so the box moves with a = (50 − 29.4)/10 = 2.06 m/s².
 
-**A1583.** A. 20 N
+**A1602.** A. 20 N
 <!-- id: specialist-6-3-5 -->
 
 Explanation: The maximum friction is 29.4 N, which exceeds 20 N. The box stays at rest and friction exactly balances the applied force: 20 N.
 
-**A1584.** B. 3.20 m/s²
+**A1603.** B. 3.20 m/s²
 <!-- id: specialist-6-3-6 -->
 
 Explanation: a = g(sin 30° − 0.2 cos 30°) = 9.8(0.5 − 0.1732) ≈ 3.20 m/s². Friction acts up the plane, against the motion.
 
-**A1585.** C. 58.8 N
+**A1604.** C. 58.8 N
 <!-- id: specialist-6-3-7 -->
 
 Explanation: Vertically, 2T sin 30° = 6g = 58.8, so T = 58.8 N.
 
-**A1586.** D. 13 N
+**A1605.** D. 13 N
 <!-- id: specialist-6-3-8 -->
 
 Explanation: The third force must balance the resultant of the other two: √(5² + 12²) = 13 N.
 
-**A1587.** A. (3i + 2j) N
+**A1606.** A. (3i + 2j) N
 <!-- id: specialist-6-3-9 -->
 
 Explanation: F₁ + F₂ = −3i − 2j, so F₃ = −(F₁ + F₂) = 3i + 2j.
 
-**A1588.** B. 26.81 N
+**A1607.** B. 26.81 N
 <!-- id: specialist-6-3-10 -->
 
 Explanation: At constant velocity the net force is zero, so F = mg sin 20° = 78.4 × 0.3420 ≈ 26.81 N.
 
-**A1589.** C. 24.67 N
+**A1608.** C. 24.67 N
 <!-- id: specialist-6-3-11 -->
 
 Explanation: Resolving along the plane: P cos 40° = mg sin 40°, so P = mg tan 40° = 29.4 × 0.8391 ≈ 24.67 N.
 
-**A1590.** D. 0.408
+**A1609.** D. 0.408
 <!-- id: specialist-6-3-12 -->
 
 Explanation: a = 36/(2 × 4.5) = 4 m/s². Friction gives μg = 4, so μ = 4/9.8 ≈ 0.408.
 
-**A1591.** A. It acts to oppose the tendency of motion and has magnitude up to μR
+**A1610.** A. It acts to oppose the tendency of motion and has magnitude up to μR
 <!-- id: specialist-6-3-13 -->
 
 Explanation: Static friction adjusts to whatever is needed, up to the limiting value μR, and acts against the direction the block would otherwise move.
 
-**A1592.** B. 1.41 m/s²
+**A1611.** B. 1.41 m/s²
 <!-- id: specialist-6-3-14 -->
 
 Explanation: R = 196 − 100 sin 30° = 146 N, so friction = 58.4 N. a = (100 cos 30° − 58.4)/20 = (86.60 − 58.4)/20 ≈ 1.41 m/s².
 
-**A1593.** C. It stays at rest, because tan 35° ≈ 0.70 < 0.8
+**A1612.** C. It stays at rest, because tan 35° ≈ 0.70 < 0.8
 <!-- id: specialist-6-3-15 -->
 
 Explanation: Sliding needs mg sin θ > μ mg cos θ, that is tan θ > μ. Here tan 35° ≈ 0.700 < 0.8, so friction can hold it.
 
-**A1594.** D. 16.76 N
+**A1613.** D. 16.76 N
 <!-- id: specialist-6-3-16 -->
 
 Explanation: The block is not on the point of slipping (tan 20° ≈ 0.364 < 0.5), so friction balances the component along the plane: F = 49 sin 20° ≈ 16.76 N.
 
-**A1595.** A. it is at rest but on the point of moving, with friction equal to μR
+**A1614.** A. it is at rest but on the point of moving, with friction equal to μR
 <!-- id: specialist-6-3-17 -->
 
 Explanation: In limiting equilibrium the body is still at rest, but friction has reached its maximum value μR.
 
-**A1596.** B. 84.87 N
+**A1615.** B. 84.87 N
 <!-- id: specialist-6-3-18 -->
 
 Explanation: Horizontally, T₁ cos 30° = T₂ cos 60°, so T₂ = √3 T₁. Vertically, T₁ sin 30° + T₂ sin 60° = 2T₁ = 98, so T₁ = 49 and T₂ = 49√3 ≈ 84.87 N.
 
-**A1597.** Deceleration = g(sin 30° + 0.25 cos 30°) = 9.8(0.5 + 0.2165) ≈ 7.022 m/s². s = 64/(2 × 7.022) ≈ 4.56 m.
+**A1616.** Deceleration = g(sin 30° + 0.25 cos 30°) = 9.8(0.5 + 0.2165) ≈ 7.022 m/s². s = 64/(2 × 7.022) ≈ 4.56 m.
 <!-- id: specialist-6-3-19 -->
 
 Explanation: On the way up, friction and the weight component both act down the plane.
 
-**A1598.** With friction acting up the plane at its limit: P = 98(sin 30° − 0.3 cos 30°) = 98(0.5 − 0.2598) ≈ 23.54 N.
+**A1617.** With friction acting up the plane at its limit: P = 98(sin 30° − 0.3 cos 30°) = 98(0.5 − 0.2598) ≈ 23.54 N.
 <!-- id: specialist-6-3-20 -->
 
 Explanation: At the minimum force the block is about to slide down, so friction is limiting and acts up the plane.
 
-**A1599.** Perpendicular to the plane, R = mg cos θ. Along the plane at the limit, mg sin θ = μR = μ mg cos θ. Dividing by mg cos θ gives tan θ = μ.
+**A1618.** Perpendicular to the plane, R = mg cos θ. Along the plane at the limit, mg sin θ = μR = μ mg cos θ. Dividing by mg cos θ gives tan θ = μ.
 <!-- id: specialist-6-3-21 -->
 
 Explanation: You need both resolutions and the limiting condition F = μR.
 
-**A1600.** 2T cos 45° = 12g = 117.6, so T = 117.6/√2 ≈ 83.15 N.
+**A1619.** 2T cos 45° = 12g = 117.6, so T = 117.6/√2 ≈ 83.15 N.
 <!-- id: specialist-6-3-22 -->
 
 Explanation: By symmetry the tensions are equal. Resolve vertically, measuring the angles from the vertical.
 
-**A1601.** At constant speed the push equals friction: 0.12 × 15 × 9.8 = 17.64 N.
+**A1620.** At constant speed the push equals friction: 0.12 × 15 × 9.8 = 17.64 N.
 <!-- id: specialist-6-3-23 -->
 
 Explanation: Constant velocity means a resultant force of zero.
 
-**A1602.** a = (3g − 0.25 × 2g)/5 = (29.4 − 4.9)/5 = 4.9 m/s². T = 3(9.8 − 4.9) = 14.7 N.
+**A1621.** a = (3g − 0.25 × 2g)/5 = (29.4 − 4.9)/5 = 4.9 m/s². T = 3(9.8 − 4.9) = 14.7 N.
 <!-- id: specialist-6-3-24 -->
 
 Explanation: Write an equation for each body, or treat the system as one body for the acceleration.
 
-**A1603.** The resultant of the first two is 10 N on a bearing of about 036.9°T. The third force is 10 N in the opposite direction, on a bearing of about 216.9°T (south-west).
+**A1622.** The resultant of the first two is 10 N on a bearing of about 036.9°T. The third force is 10 N in the opposite direction, on a bearing of about 216.9°T (south-west).
 <!-- id: specialist-6-3-25 -->
 
 Explanation: The equilibrant is equal in size and opposite in direction to the resultant. tan⁻¹(6/8) ≈ 36.87°.
 
-**A1604.** D. \(\frac{1}{\sqrt{3}}\)
+**A1623.** D. \(\frac{1}{\sqrt{3}}\)
 <!-- id: specialist-6-3-c1 -->
 
 Explanation: At limiting equilibrium \(mg\sin 30^\circ = \mu mg\cos 30^\circ\), so \(\mu = \tan 30^\circ = \frac{1}{\sqrt{3}}\).
 
 #### Momentum and impulse
 
-**A1605.** A. 5.6 kg m/s
+**A1624.** A. 5.6 kg m/s
 <!-- id: specialist-6-4-1 -->
 
 Explanation: p = mv = 0.16 × 35 = 5.6 kg m/s.
 
-**A1606.** B. 6.4 N s
+**A1625.** B. 6.4 N s
 <!-- id: specialist-6-4-2 -->
 
 Explanation: Taking the rebound direction as positive, Δp = 0.4(6 − (−10)) = 6.4 N s. Subtracting the speeds instead gives 1.6.
 
-**A1607.** C. 3 m/s
+**A1626.** C. 3 m/s
 <!-- id: specialist-6-4-3 -->
 
 Explanation: Impulse = 20 × 0.3 = 6 N s = mv, so v = 6/2 = 3 m/s.
 
-**A1608.** D. 2 m/s
+**A1627.** D. 2 m/s
 <!-- id: specialist-6-4-4 -->
 
 Explanation: Momentum is conserved: 2 × 3 = 3v, so v = 2 m/s.
 
-**A1609.** A. 6 m/s
+**A1628.** A. 6 m/s
 <!-- id: specialist-6-4-5 -->
 
 Explanation: The total momentum stays zero: 1 × 12 = 2v, so v = 6 m/s in the opposite direction.
 
-**A1610.** B. 1 m/s
+**A1629.** B. 1 m/s
 <!-- id: specialist-6-4-6 -->
 
 Explanation: 0 = 0.01 × 400 − 4V, so V = 4/4 = 1 m/s.
 
-**A1611.** C. 16 N s
+**A1630.** C. 16 N s
 <!-- id: specialist-6-4-7 -->
 
 Explanation: I = ∫₀² 6t² dt = [2t³]₀² = 16 N s.
 
-**A1612.** D. N s
+**A1631.** D. N s
 <!-- id: specialist-6-4-8 -->
 
 Explanation: 1 N s = 1 kg m s⁻² × s = 1 kg m s⁻¹. Impulse and momentum share this unit.
 
-**A1613.** A. 10 kg m/s
+**A1632.** A. 10 kg m/s
 <!-- id: specialist-6-4-9 -->
 
 Explanation: p = 6i − 8j, so |p| = √(36 + 64) = 10 kg m/s.
 
-**A1614.** B. 0.8 m/s in the original direction of the 4 kg body
+**A1633.** B. 0.8 m/s in the original direction of the 4 kg body
 <!-- id: specialist-6-4-10 -->
 
 Explanation: 4(5) + 6(−2) = 10v, so v = 8/10 = 0.8 m/s. It is positive, so the bodies move in the 4 kg body's original direction.
 
-**A1615.** C. 840 N
+**A1634.** C. 840 N
 <!-- id: specialist-6-4-11 -->
 
 Explanation: Δp = 60 × 7 = 420 N s, so F = 420/0.5 = 840 N.
 
-**A1616.** D. increase the stopping time, reducing the average force for the same change in momentum
+**A1635.** D. increase the stopping time, reducing the average force for the same change in momentum
 <!-- id: specialist-6-4-12 -->
 
 Explanation: The impulse FΔt = Δp is fixed by the speed. A larger Δt means a smaller average force F.
 
-**A1617.** A. 3.92 kg m/s
+**A1636.** A. 3.92 kg m/s
 <!-- id: specialist-6-4-13 -->
 
 Explanation: v = 9.8 × 2 = 19.6 m/s, so p = 0.2 × 19.6 = 3.92 kg m/s.
 
-**A1618.** B. the resultant external force on the system is zero
+**A1637.** B. the resultant external force on the system is zero
 <!-- id: specialist-6-4-14 -->
 
 Explanation: Internal forces cancel in pairs by Newton's third law, so only a non-zero net external force can change the total momentum.
 
-**A1619.** C. 5 m/s
+**A1638.** C. 5 m/s
 <!-- id: specialist-6-4-15 -->
 
 Explanation: The new momentum is 8i + 6j, so v = 4i + 3j and the speed is √(16 + 9) = 5 m/s.
 
-**A1620.** D. 1 m/s west
+**A1639.** D. 1 m/s west
 <!-- id: specialist-6-4-16 -->
 
 Explanation: Taking east as positive: 10 − 15 = −5 kg m/s, so v = −1 m/s, which is 1 m/s west.
 
-**A1621.** A. 5 kg m/s
+**A1640.** A. 5 kg m/s
 <!-- id: specialist-6-4-17 -->
 
 Explanation: v = 3t² − 2 = 10 m/s at t = 2, so p = 0.5 × 10 = 5 kg m/s.
 
-**A1622.** B. 2 m/s in the original direction of the 1 kg particle
+**A1641.** B. 2 m/s in the original direction of the 1 kg particle
 <!-- id: specialist-6-4-18 -->
 
 Explanation: 1(3) = 1(−1) + 2v gives 2v = 4, so v = 2 m/s forward.
 
-**A1623.** 1500 × 20 = 2500v, so v = 12 m/s.
+**A1642.** 1500 × 20 = 2500v, so v = 12 m/s.
 <!-- id: specialist-6-4-19 -->
 
 Explanation: Conservation of momentum, with the combined mass after the collision.
 
-**A1624.** Δp = 0.058(40 − (−30)) = 4.06 N s. F = 4.06/0.005 = 812 N.
+**A1643.** Δp = 0.058(40 − (−30)) = 4.06 N s. F = 4.06/0.005 = 812 N.
 <!-- id: specialist-6-4-20 -->
 
 Explanation: Take care with the signs: the change in velocity is 70 m/s, not 10 m/s.
 
-**A1625.** I = ∫₀³(4 + 2t) dt = 12 + 9 = 21 N s, so v = 21/2 = 10.5 m/s.
+**A1644.** I = ∫₀³(4 + 2t) dt = 12 + 9 = 21 N s, so v = 21/2 = 10.5 m/s.
 <!-- id: specialist-6-4-21 -->
 
 Explanation: For a variable force, impulse is the integral of force with respect to time.
 
-**A1626.** 0 = 2 × 5 − 80V, so V = 10/80 = 0.125 m/s in the opposite direction.
+**A1645.** 0 = 2 × 5 − 80V, so V = 10/80 = 0.125 m/s in the opposite direction.
 <!-- id: specialist-6-4-22 -->
 
 Explanation: The initial momentum is zero, so the final momenta are equal and opposite.
 
-**A1627.** I = 3[(5i − 3j) − (2i + j)] = 3(3i − 4j) = (9i − 12j) N s, with magnitude 15 N s.
+**A1646.** I = 3[(5i − 3j) − (2i + j)] = 3(3i − 4j) = (9i − 12j) N s, with magnitude 15 N s.
 <!-- id: specialist-6-4-23 -->
 
 Explanation: Impulse is a vector: I = m(v − u).
 
-**A1628.** Impact speed = √(2 × 9.8 × 5) ≈ 9.899 m/s. Rebound speed = √(2 × 9.8 × 1.8) ≈ 5.940 m/s. I = 0.5(9.899 + 5.940) ≈ 7.92 N s upward.
+**A1647.** Impact speed = √(2 × 9.8 × 5) ≈ 9.899 m/s. Rebound speed = √(2 × 9.8 × 1.8) ≈ 5.940 m/s. I = 0.5(9.899 + 5.940) ≈ 7.92 N s upward.
 <!-- id: specialist-6-4-24 -->
 
 Explanation: Use v² = u² + 2as for each stage. The velocities have opposite directions, so the speeds add.
 
-**A1629.** Impulse is the integral of force with respect to time, I = ∫F dt (Ft for a constant force). It equals the change in momentum: I = Δp = mv − mu.
+**A1648.** Impulse is the integral of force with respect to time, I = ∫F dt (Ft for a constant force). It equals the change in momentum: I = Δp = mv − mu.
 <!-- id: specialist-6-4-25 -->
 
 Explanation: Mention both the definition and the impulse–momentum theorem. The unit is N s.
 
-**A1630.** A. 7 N s
+**A1649.** A. 7 N s
 <!-- id: specialist-6-4-c1 -->
 
 Explanation: Taking the rebound direction as positive, the change in momentum is \(0.5(6 - (-8)) = 7\) N s. The direction reverses, so the speeds add.
@@ -9149,1119 +9246,1479 @@ Explanation: Taking the rebound direction as positive, the change in momentum is
 
 #### Vector algebra and scalar product
 
-**A1631.** A. 7
+**A1650.** A. 7
 <!-- id: specialist-7-1-1 -->
 
 Explanation: |a| = √(2² + (−3)² + 6²) = √49 = 7.
 
-**A1632.** B. (1/5)(3i + 4k)
+**A1651.** B. (1/5)(3i + 4k)
 <!-- id: specialist-7-1-2 -->
 
 Explanation: |3i + 4k| = √(9 + 16) = 5, so the unit vector is (1/5)(3i + 4k).
 
-**A1633.** C. −1
+**A1652.** C. −1
 <!-- id: specialist-7-1-3 -->
 
 Explanation: a·b = (1)(3) + (2)(−1) + (−1)(2) = 3 − 2 − 2 = −1.
 
-**A1634.** D. π/3
+**A1653.** D. π/3
 <!-- id: specialist-7-1-4 -->
 
 Explanation: cos θ = (i + j)·(j + k)/(√2 × √2) = 1/2, so θ = π/3.
 
-**A1635.** A. 4/5
+**A1654.** A. 4/5
 <!-- id: specialist-7-1-5 -->
 
 Explanation: Perpendicular means the dot product is zero: 2m + 3m − 4 = 0, so m = 4/5.
 
-**A1636.** B. −2/5
+**A1655.** B. −2/5
 <!-- id: specialist-7-1-6 -->
 
 Explanation: a·b̂ = (6 + 0 − 8)/5 = −2/5.
 
-**A1637.** C. 3i + 3j
+**A1656.** C. 3i + 3j
 <!-- id: specialist-7-1-7 -->
 
 Explanation: (a·b/|b|²)b = (6/2)(i + j) = 3i + 3j.
 
-**A1638.** D. i − j
+**A1657.** D. i − j
 <!-- id: specialist-7-1-8 -->
 
 Explanation: a minus the parallel resolute: (4i + 2j) − (3i + 3j) = i − j, which has zero dot product with b.
 
-**A1639.** A. 5
+**A1658.** A. 5
 <!-- id: specialist-7-1-9 -->
 
 Explanation: 2(i + j + k) + (2i − j + 3k) = 4i + j + 5k, so p = 5 makes the third vector a linear combination of the first two.
 
-**A1640.** B. 2/3
+**A1659.** B. 2/3
 <!-- id: specialist-7-1-10 -->
 
 Explanation: |a| = 3, so the direction cosine with the x-axis is 2/3.
 
-**A1641.** C. 6
+**A1660.** C. 6
 <!-- id: specialist-7-1-11 -->
 
 Explanation: AB = 2i + 3j + k and AC = 6i + 9j + (p − 3)k must be parallel, so AC = 3AB and p − 3 = 3, giving p = 6.
 
-**A1642.** D. (a + 2b)/3
+**A1661.** D. (a + 2b)/3
 <!-- id: specialist-7-1-12 -->
 
 Explanation: OP = a + (2/3)(b − a) = (a + 2b)/3.
 
-**A1643.** A. α = −2, β = −4/3
+**A1662.** A. α = −2, β = −4/3
 <!-- id: specialist-7-1-13 -->
 
 Explanation: The j-components give a scale factor of 4/(−6) = −2/3, so α = 3 × (−2/3) = −2 and β = 2 × (−2/3) = −4/3.
 
-**A1644.** B. √37
+**A1663.** B. √37
 <!-- id: specialist-7-1-14 -->
 
 Explanation: |a + b|² = |a|² + 2a·b + |b|² = 9 + 12 + 16 = 37, so |a + b| = √37.
 
-**A1645.** C. perpendicular
+**A1664.** C. perpendicular
 <!-- id: specialist-7-1-15 -->
 
 Explanation: (a + b)·(a − b) = |a|² − |b|² = 0, so the vectors are perpendicular.
 
-**A1646.** D. 54.7°
+**A1665.** D. 54.7°
 <!-- id: specialist-7-1-16 -->
 
 Explanation: cos θ = 1/√3, so θ = cos⁻¹(1/√3) ≈ 54.7°.
 
-**A1647.** A. 5
+**A1666.** A. 5
 <!-- id: specialist-7-1-17 -->
 
 Explanation: AB = OB − OA = 3i + 4j, so |AB| = √(9 + 16) = 5.
 
-**A1648.** B. cos⁻¹(4/9)
+**A1667.** B. cos⁻¹(4/9)
 <!-- id: specialist-7-1-18 -->
 
 Explanation: a·b = 2 − 2 + 4 = 4 and |a||b| = 3 × 3 = 9, so cos θ = 4/9.
 
-**A1649.** BA = i + j and BC = i − j + 2k. BA·BC = 1 − 1 + 0 = 0, so BA ⊥ BC and the angle at B is 90°.
+**A1668.** BA = i + j and BC = i − j + 2k. BA·BC = 1 − 1 + 0 = 0, so BA ⊥ BC and the angle at B is 90°.
 <!-- id: specialist-7-1-19 -->
 
 Explanation: Find the two vectors from B, then show their dot product is zero.
 
-**A1650.** a·b = 3 − 2 + 4 = 5 and |b|² = 9, so the vector resolute is (5/9)(i + 2j + 2k).
+**A1669.** a·b = 3 − 2 + 4 = 5 and |b|² = 9, so the vector resolute is (5/9)(i + 2j + 2k).
 <!-- id: specialist-7-1-20 -->
 
 Explanation: Use (a·b/|b|²)b; a common error is dividing by |b| instead of |b|².
 
-**A1651.** m² + 4 + 4 = 18, so m² = 10 and m = ±√10.
+**A1670.** m² + 4 + 4 = 18, so m² = 10 and m = ±√10.
 <!-- id: specialist-7-1-21 -->
 
 Explanation: Square both sides; remember both signs.
 
-**A1652.** a·b = 2 − 1 + 2 = 3, |a| = |b| = √6, so cos θ = 3/6 = 1/2 and θ = 60° (π/3).
+**A1671.** a·b = 2 − 1 + 2 = 3, |a| = |b| = √6, so cos θ = 3/6 = 1/2 and θ = 60° (π/3).
 <!-- id: specialist-7-1-22 -->
 
 Explanation: Award marks for the dot product, the magnitudes and the final angle.
 
-**A1653.** Let two adjacent sides be a and b with |a| = |b|. The diagonals are a + b and b − a. (a + b)·(b − a) = |b|² − |a|² = 0, so the diagonals are perpendicular.
+**A1672.** Let two adjacent sides be a and b with |a| = |b|. The diagonals are a + b and b − a. (a + b)·(b − a) = |b|² − |a|² = 0, so the diagonals are perpendicular.
 <!-- id: specialist-7-1-23 -->
 
 Explanation: The key step is using |a| = |b| so that the dot product is zero.
 
-**A1654.** Try c = xa + yb. The k-components give −x + 2y = 0, so x = 2y; the i-components give 2y + 3y = 5, so y = 1 and x = 2. Check the j-components: 4 − 1 = 3. ✓ So c = 2a + b and the vectors are linearly dependent.
+**A1673.** Try c = xa + yb. The k-components give −x + 2y = 0, so x = 2y; the i-components give 2y + 3y = 5, so y = 1 and x = 2. Check the j-components: 4 − 1 = 3. ✓ So c = 2a + b and the vectors are linearly dependent.
 <!-- id: specialist-7-1-24 -->
 
 Explanation: Solve using two components, then check that the third one also works.
 
-**A1655.** OP = (2a + 3b)/5 = (2 + 18, −4 + 9, 8 − 3)/5 = (4, 1, 1).
+**A1674.** OP = (2a + 3b)/5 = (2 + 18, −4 + 9, 8 − 3)/5 = (4, 1, 1).
 <!-- id: specialist-7-1-25 -->
 
 Explanation: Check: AP = 3i + 3j − 3k and PB = 2i + 2j − 2k, which are in the ratio 3 : 2.
 
-**A1656.** A. \(-\frac{2}{3}\)
+**A1675.** A. \(-\frac{2}{3}\)
 <!-- id: specialist-7-1-c1 -->
 
 Explanation: Dot product \(= 2 - 3m - 4 = 0\), so \(m = -\frac{2}{3}\).
 
 #### Cross product and applications
 
-**A1657.** C. k
+**A1676.** C. k
 <!-- id: specialist-7-2-1 -->
 
 Explanation: Using the right-hand rule for the standard unit vectors, i × j = k.
 
-**A1658.** D. −7k
+**A1677.** D. −7k
 <!-- id: specialist-7-2-2 -->
 
 Explanation: The k-component is (1)(−1) − (2)(3) = −7 and the other components are zero.
 
-**A1659.** A. −i + 5j + 3k
+**A1678.** A. −i + 5j + 3k
 <!-- id: specialist-7-2-3 -->
 
 Explanation: a × b = ((−1)(−1) − (2)(1))i − ((1)(−1) − (2)(2))j + ((1)(1) − (−1)(2))k = −i + 5j + 3k.
 
-**A1660.** B. √35
+**A1679.** B. √35
 <!-- id: specialist-7-2-4 -->
 
 Explanation: Area = |a × b| = |−i + 5j + 3k| = √(1 + 25 + 9) = √35.
 
-**A1661.** C. √26/2
+**A1680.** C. √26/2
 <!-- id: specialist-7-2-5 -->
 
 Explanation: AB × AC = (i + j − k) × (−i + 2j + 2k) = 4i − j + 3k, with magnitude √26, so the area is √26/2.
 
-**A1662.** D. a × b = −(b × a)
+**A1681.** D. a × b = −(b × a)
 <!-- id: specialist-7-2-6 -->
 
 Explanation: The cross product is anticommutative. It is not associative, and its magnitude involves sin θ, not cos θ.
 
-**A1663.** A. 10
+**A1682.** A. 10
 <!-- id: specialist-7-2-7 -->
 
 Explanation: |a × b| = |a||b|sin θ = 4 × 5 × 1/2 = 10.
 
-**A1664.** B. a is parallel to b
+**A1683.** B. a is parallel to b
 <!-- id: specialist-7-2-8 -->
 
 Explanation: |a × b| = |a||b|sin θ = 0 means sin θ = 0, so θ = 0 or π and the vectors are parallel.
 
-**A1665.** C. 0
+**A1684.** C. 0
 <!-- id: specialist-7-2-9 -->
 
 Explanation: a × b is perpendicular to a, so their dot product is zero.
 
-**A1666.** D. (1/√3)(i − j + k)
+**A1685.** D. (1/√3)(i − j + k)
 <!-- id: specialist-7-2-10 -->
 
 Explanation: (i + j) × (j + k) = i − j + k, which has magnitude √3. Dividing by √3 gives a unit vector.
 
-**A1667.** A. 6i + 3j + 2k
+**A1686.** A. 6i + 3j + 2k
 <!-- id: specialist-7-2-11 -->
 
 Explanation: AB × AC = (−i + 2j) × (−i + 3k) = 6i + 3j + 2k, which is perpendicular to both AB and AC.
 
-**A1668.** B. −i
+**A1687.** B. −i
 <!-- id: specialist-7-2-12 -->
 
 Explanation: j × k = i, so k × j = −i by anticommutativity.
 
-**A1669.** C. the zero vector
+**A1688.** C. the zero vector
 <!-- id: specialist-7-2-13 -->
 
 Explanation: Parallel vectors have a cross product of 0, since sin 0 = 0.
 
-**A1670.** D. −3i + j + 6k
+**A1689.** D. −3i + j + 6k
 <!-- id: specialist-7-2-14 -->
 
 Explanation: a × b = (0·0 − 1·3)i − (2·0 − 1·1)j + (2·3 − 0·1)k = −3i + j + 6k.
 
-**A1671.** A. π/4
+**A1690.** A. π/4
 <!-- id: specialist-7-2-15 -->
 
 Explanation: |a||b|sin θ = |a||b|cos θ gives tan θ = 1, so θ = π/4.
 
-**A1672.** B. −2(a × b)
+**A1691.** B. −2(a × b)
 <!-- id: specialist-7-2-16 -->
 
 Explanation: Expanding gives a × a − a × b + b × a − b × b = −a × b − a × b = −2(a × b).
 
-**A1673.** C. 3
+**A1692.** C. 3
 <!-- id: specialist-7-2-17 -->
 
 Explanation: AB × AC = 2i × 3j = 6k, so the area is (1/2)(6) = 3.
 
-**A1674.** D. 3√3
+**A1693.** D. 3√3
 <!-- id: specialist-7-2-18 -->
 
 Explanation: |a × b|² + (a·b)² = |a|²|b|², so |a × b|² = 36 − 9 = 27 and |a × b| = 3√3.
 
-**A1675.** (3i − j + 2k) × (i + 2j − k) = (1 − 4)i − (−3 − 2)j + (6 + 1)k = −3i + 5j + 7k. Check: dot product with the first vector is −9 − 5 + 14 = 0, and with the second it is −3 + 10 − 7 = 0.
+**A1694.** (3i − j + 2k) × (i + 2j − k) = (1 − 4)i − (−3 − 2)j + (6 + 1)k = −3i + 5j + 7k. Check: dot product with the first vector is −9 − 5 + 14 = 0, and with the second it is −3 + 10 − 7 = 0.
 <!-- id: specialist-7-2-19 -->
 
 Explanation: Expand the determinant carefully; the j-component takes a negative sign.
 
-**A1676.** PQ = i + 2j + 2k and PR = −2i + 2j + k. PQ × PR = −2i − 5j + 6k, with magnitude √65. Area = √65/2 square units.
+**A1695.** PQ = i + 2j + 2k and PR = −2i + 2j + k. PQ × PR = −2i − 5j + 6k, with magnitude √65. Area = √65/2 square units.
 <!-- id: specialist-7-2-20 -->
 
 Explanation: Area of a triangle = (1/2)|PQ × PR|.
 
-**A1677.** a × b = −6i + 6j − 3k, with magnitude 9. The unit vectors are ±(1/3)(−2i + 2j − k).
+**A1696.** a × b = −6i + 6j − 3k, with magnitude 9. The unit vectors are ±(1/3)(−2i + 2j − k).
 <!-- id: specialist-7-2-21 -->
 
 Explanation: Both directions are valid, so include ±.
 
-**A1678.** a × b is perpendicular to a, so a·(a × b) = 2 − 5 + 3c = 0, giving c = 1.
+**A1697.** a × b is perpendicular to a, so a·(a × b) = 2 − 5 + 3c = 0, giving c = 1.
 <!-- id: specialist-7-2-22 -->
 
 Explanation: Use the fact that a cross product is perpendicular to each of its factors.
 
-**A1679.** a × b = i − j − k, so |a × b| = √3 and |a||b| = 2. sin θ = √3/2. Since a·b = 1 > 0, θ is acute, so θ = 60°.
+**A1698.** a × b = i − j − k, so |a × b| = √3 and |a||b| = 2. sin θ = √3/2. Since a·b = 1 > 0, θ is acute, so θ = 60°.
 <!-- id: specialist-7-2-23 -->
 
 Explanation: sin θ alone allows 60° or 120°; the sign of a·b settles which one.
 
-**A1680.** AB × AD = (2i + j) × (i + 3k) = 3i − 6j − k, with magnitude √(9 + 36 + 1) = √46. Area = √46 square units.
+**A1699.** AB × AD = (2i + j) × (i + 3k) = 3i − 6j − k, with magnitude √(9 + 36 + 1) = √46. Area = √46 square units.
 <!-- id: specialist-7-2-24 -->
 
 Explanation: The area of a parallelogram is |AB × AD|; do not halve it.
 
-**A1681.** a × b = a × c gives a × (b − c) = 0, so b − c only has to be parallel to a (or zero). For example, i × j = k and i × (i + j) = k, but j ≠ i + j.
+**A1700.** a × b = a × c gives a × (b − c) = 0, so b − c only has to be parallel to a (or zero). For example, i × j = k and i × (i + j) = k, but j ≠ i + j.
 <!-- id: specialist-7-2-25 -->
 
 Explanation: Any counterexample where b − c is a multiple of a is acceptable.
 
-**A1682.** 3.5 square units
+**A1701.** 3.5 square units
 <!-- id: specialist-7-2-c1 -->
 
 Explanation: \(\overrightarrow{AB} = (-1, 2, 0)\), \(\overrightarrow{AC} = (-1, 0, 3)\), and \(\overrightarrow{AB} \times \overrightarrow{AC} = (6, 3, 2)\), with magnitude 7. Area \(= \frac{1}{2} \times 7 = 3.5\).
 
 #### Vector equations of lines and planes
 
-**A1683.** A. r = i − 2j + 3k + t(2i + j − k), t ∈ R
+**A1702.** A. r = i − 2j + 3k + t(2i + j − k), t ∈ R
 <!-- id: specialist-7-3-1 -->
 
 Explanation: The form is r = (position vector of a point) + t(direction vector).
 
-**A1684.** B. x = 2 + 2t, y = 3t, z = 1 − 2t
+**A1703.** B. x = 2 + 2t, y = 3t, z = 1 − 2t
 <!-- id: specialist-7-3-2 -->
 
 Explanation: The direction is AB = 2i + 3j − 2k, starting from A(2, 0, 1).
 
-**A1685.** C. (5, 1, 0)
+**A1704.** C. (5, 1, 0)
 <!-- id: specialist-7-3-3 -->
 
 Explanation: t = 2 gives (1 + 4, −1 + 2, 2 − 2) = (5, 1, 0).
 
-**A1686.** D. 2x − y + 4z = 12
+**A1705.** D. 2x − y + 4z = 12
 <!-- id: specialist-7-3-4 -->
 
 Explanation: 2x − y + 4z = 2(1) − 2 + 4(3) = 12.
 
-**A1687.** A. 3i − 2j + k
+**A1706.** A. 3i − 2j + k
 <!-- id: specialist-7-3-5 -->
 
 Explanation: The coefficients of x, y and z give a normal vector: 3i − 2j + k.
 
-**A1688.** B. (4, 3, −1)
+**A1707.** B. (4, 3, −1)
 <!-- id: specialist-7-3-6 -->
 
 Explanation: Substituting gives (1 + t) + 2t + (2 − t) = 9, so 2t = 6 and t = 3, which gives (4, 3, −1).
 
-**A1689.** C. 2x + y − 2z = 0
+**A1708.** C. 2x + y − 2z = 0
 <!-- id: specialist-7-3-7 -->
 
 Explanation: Parallel planes share a normal vector. Passing through the origin makes the constant 0.
 
-**A1690.** D. r = 3j + s(−i + 2j − 3k)
+**A1709.** D. r = 3j + s(−i + 2j − 3k)
 <!-- id: specialist-7-3-8 -->
 
 Explanation: −i + 2j − 3k = −(1/2)(2i − 4j + 6k), so the directions are parallel.
 
-**A1691.** A. −1/2
+**A1710.** A. −1/2
 <!-- id: specialist-7-3-9 -->
 
 Explanation: (1)(3) + (2)(−1) + (p)(2) = 1 + 2p = 0, so p = −1/2.
 
-**A1692.** B. 6x + 3y + 2z = 6
+**A1711.** B. 6x + 3y + 2z = 6
 <!-- id: specialist-7-3-10 -->
 
 Explanation: The normal is AB × AC = 6i + 3j + 2k, and substituting A gives 6.
 
-**A1693.** C. 3
+**A1712.** C. 3
 <!-- id: specialist-7-3-11 -->
 
 Explanation: Distance = |9|/|2i − j + 2k| = 9/3 = 3.
 
-**A1694.** D. 2i − j + 4k
+**A1713.** D. 2i − j + 4k
 <!-- id: specialist-7-3-12 -->
 
 Explanation: The direction vector is given by the coefficients of t.
 
-**A1695.** A. (x − 2)/1 = (y + 1)/4 = (z − 3)/(−2)
+**A1714.** A. (x − 2)/1 = (y + 1)/4 = (z − 3)/(−2)
 <!-- id: specialist-7-3-13 -->
 
 Explanation: Each coordinate minus its point value, divided by the matching direction component, equals t.
 
-**A1696.** B. The line is parallel to the plane and does not meet it
+**A1715.** B. The line is parallel to the plane and does not meet it
 <!-- id: specialist-7-3-14 -->
 
 Explanation: (i + 2j − k)·(3i − j + k) = 3 − 2 − 1 = 0, so the line is parallel to the plane. The point (0, 0, 5) gives 5 ≠ 1, so the line is not in the plane.
 
-**A1697.** C. (2, 1, 2)
+**A1716.** C. (2, 1, 2)
 <!-- id: specialist-7-3-15 -->
 
 Explanation: Solving 1 + s = t and 2 − s = −1 + t gives s = 1 and t = 2. The z-components check: 2 = 4 − 2. So the point is (2, 1, 2).
 
-**A1698.** D. are neither parallel nor intersecting
+**A1717.** D. are neither parallel nor intersecting
 <!-- id: specialist-7-3-16 -->
 
 Explanation: Skew lines are not parallel and never meet, so they cannot lie in a common plane.
 
-**A1699.** A. 2
+**A1718.** A. 2
 <!-- id: specialist-7-3-17 -->
 
 Explanation: d = (2i + j − k)·(i + j + k) = 2 + 1 − 1 = 2.
 
-**A1700.** B. 3
+**A1719.** B. 3
 <!-- id: specialist-7-3-18 -->
 
 Explanation: 3k − 2 + 4 = 11, so 3k = 9 and k = 3.
 
-**A1701.** AB = −2i + 5j − 2k, so r = 3i − j + 2k + t(−2i + 5j − 2k), t ∈ R.
+**A1720.** AB = −2i + 5j − 2k, so r = 3i − j + 2k + t(−2i + 5j − 2k), t ∈ R.
 <!-- id: specialist-7-3-19 -->
 
 Explanation: Any point on the line and any non-zero multiple of AB are acceptable.
 
-**A1702.** PQ = i − j + 2k and PR = −i + j + k. PQ × PR = −3i − 3j, so (1, 1, 0) is a normal. Substituting P gives x + y = 2.
+**A1721.** PQ = i − j + 2k and PR = −i + j + k. PQ × PR = −3i − 3j, so (1, 1, 0) is a normal. Substituting P gives x + y = 2.
 <!-- id: specialist-7-3-20 -->
 
 Explanation: Check: Q gives 2 + 0 = 2 and R gives 0 + 2 = 2.
 
-**A1703.** 2(2 + t) + (−1 + 2t) + (3 − t) = 6 + 3t = 12, so t = 2 and the point is (4, 3, 1).
+**A1722.** 2(2 + t) + (−1 + 2t) + (3 − t) = 6 + 3t = 12, so t = 2 and the point is (4, 3, 1).
 <!-- id: specialist-7-3-21 -->
 
 Explanation: Check: 8 + 3 + 1 = 12.
 
-**A1704.** The directions i + j and i + k are not parallel. Equating components: 1 + s = t, s = 1 and 0 = 2 + t. This gives s = 1 and t = −2, but then 1 + 1 = 2 ≠ −2, so the system is inconsistent. The lines do not meet and are not parallel, so they are skew.
+**A1723.** The directions i + j and i + k are not parallel. Equating components: 1 + s = t, s = 1 and 0 = 2 + t. This gives s = 1 and t = −2, but then 1 + 1 = 2 ≠ −2, so the system is inconsistent. The lines do not meet and are not parallel, so they are skew.
 <!-- id: specialist-7-3-22 -->
 
 Explanation: You must show both 'not parallel' and 'do not intersect'.
 
-**A1705.** cos θ = (2 − 2 + 4)/(3 × 3) = 4/9, so θ ≈ 63.6°.
+**A1724.** cos θ = (2 − 2 + 4)/(3 × 3) = 4/9, so θ ≈ 63.6°.
 <!-- id: specialist-7-3-23 -->
 
 Explanation: If the dot product were negative, take its absolute value to get the acute angle.
 
-**A1706.** Distance = |3 + 2 − 4 − 5|/√(1 + 4 + 4) = 4/3 units.
+**A1725.** Distance = |3 + 2 − 4 − 5|/√(1 + 4 + 4) = 4/3 units.
 <!-- id: specialist-7-3-24 -->
 
 Explanation: This is the scalar resolute of a vector from a point in the plane to P, in the direction of the normal.
 
-**A1707.** The normals must be perpendicular: (a, 2, −1)·(1, −1, 3) = a − 2 − 3 = 0, so a = 5.
+**A1726.** The normals must be perpendicular: (a, 2, −1)·(1, −1, 3) = a − 2 − 3 = 0, so a = 5.
 <!-- id: specialist-7-3-25 -->
 
 Explanation: Perpendicular planes have perpendicular normal vectors.
 
-**A1708.** \(2x - y + z = 3\); distance \(\frac{\sqrt{6}}{2}\)
+**A1727.** \(2x - y + z = 3\); distance \(\frac{\sqrt{6}}{2}\)
 <!-- id: specialist-7-3-c1 -->
 
 Explanation: \(2(x - 1) - (y - 2) + (z - 3) = 0\) gives \(2x - y + z = 3\). Distance from the origin \(= \frac{|3|}{\sqrt{4 + 1 + 1}} = \frac{3}{\sqrt{6}} = \frac{\sqrt{6}}{2}\).
 
 #### Vector calculus and particle motion
 
-**A1709.** C. 4i + 3j
+**A1728.** C. 4i + 3j
 <!-- id: specialist-7-4-1 -->
 
 Explanation: ṙ(t) = 2t i + 3j, so ṙ(2) = 4i + 3j.
 
-**A1710.** D. 5
+**A1729.** D. 5
 <!-- id: specialist-7-4-2 -->
 
 Explanation: |4i + 3j| = √(16 + 9) = 5.
 
-**A1711.** A. −12 sin(2t) i − 12 cos(2t) j
+**A1730.** A. −12 sin(2t) i − 12 cos(2t) j
 <!-- id: specialist-7-4-3 -->
 
 Explanation: Each differentiation multiplies by 2 and swaps sin and cos, so r̈ = −4r = −12 sin(2t) i − 12 cos(2t) j.
 
-**A1712.** B. x²/4 + y²/9 = 1
+**A1731.** B. x²/4 + y²/9 = 1
 <!-- id: specialist-7-4-4 -->
 
 Explanation: cos t = x/2 and sin t = y/3, and cos²t + sin²t = 1.
 
-**A1713.** C. y = (x + 1)²
+**A1732.** C. y = (x + 1)²
 <!-- id: specialist-7-4-5 -->
 
 Explanation: t = x + 1, so y = (x + 1)².
 
-**A1714.** D. r(t) = (2t + 1) i + (3t² − 1) j
+**A1733.** D. r(t) = (2t + 1) i + (3t² − 1) j
 <!-- id: specialist-7-4-6 -->
 
 Explanation: Integrating gives 2t i + 3t² j + c, and r(0) = i − j gives c = i − j.
 
-**A1715.** A. 1.5 s
+**A1734.** A. 1.5 s
 <!-- id: specialist-7-4-7 -->
 
 Explanation: v(t) = 20i + (15 − 10t)j. The vertical component is zero when t = 1.5.
 
-**A1716.** B. 60 m
+**A1735.** B. 60 m
 <!-- id: specialist-7-4-8 -->
 
 Explanation: y = 15t − 5t² = 0 gives t = 3 s, so x = 20 × 3 = 60 m.
 
-**A1717.** C. 1
+**A1736.** C. 1
 <!-- id: specialist-7-4-9 -->
 
 Explanation: v = (3t² − 3) i + (2t − 2) j. Both components are zero only at t = 1.
 
-**A1718.** D. 10
+**A1737.** D. 10
 <!-- id: specialist-7-4-10 -->
 
 Explanation: ṙ = −10 sin(2t) i + 10 cos(2t) j, which has magnitude 10.
 
-**A1719.** A. 0
+**A1738.** A. 0
 <!-- id: specialist-7-4-11 -->
 
 Explanation: r·ṙ = −16 cos t sin t + 16 sin t cos t = 0, because velocity is perpendicular to the radius in circular motion.
 
-**A1720.** B. √17
+**A1739.** B. √17
 <!-- id: specialist-7-4-12 -->
 
 Explanation: r(1) = 2i + 3j − 2k, so the distance is √(4 + 9 + 4) = √17.
 
-**A1721.** C. They collide at t = 2 at 5i + 5j
+**A1740.** C. They collide at t = 2 at 5i + 5j
 <!-- id: specialist-7-4-13 -->
 
 Explanation: 2t + 1 = t + 3 gives t = 2, and t + 3 = 3t − 1 also gives t = 2. Both particles are then at 5i + 5j.
 
-**A1722.** D. 2e^(2t) i + (1/t) j
+**A1741.** D. 2e^(2t) i + (1/t) j
 <!-- id: specialist-7-4-14 -->
 
 Explanation: Differentiate each component: d/dt e^(2t) = 2e^(2t) and d/dt log_{e}(t) = 1/t.
 
-**A1723.** A. 12i + 4j
+**A1742.** A. 12i + 4j
 <!-- id: specialist-7-4-15 -->
 
 Explanation: v(t) = 3t² i + 2t j (because v(0) = 0), so v(2) = 12i + 4j.
 
-**A1724.** B. 60°
+**A1743.** B. 60°
 <!-- id: specialist-7-4-16 -->
 
 Explanation: v(1) = 2i + 2√3 j, so tan θ = √3 and θ = 60°.
 
-**A1725.** C. 10
+**A1744.** C. 10
 <!-- id: specialist-7-4-17 -->
 
 Explanation: The speed is constant at |3i + 4j| = 5, so the distance is 5 × 2 = 10.
 
-**A1726.** D. x² − y² = 1
+**A1745.** D. x² − y² = 1
 <!-- id: specialist-7-4-18 -->
 
 Explanation: sec²t − tan²t = 1, so x² − y² = 1 (the right-hand branch).
 
-**A1727.** v(t) = 2i + 2t j, so v(3) = 2i + 6j and the speed is √(4 + 36) = 2√10.
+**A1746.** v(t) = 2i + 2t j, so v(3) = 2i + 6j and the speed is √(4 + 36) = 2√10.
 <!-- id: specialist-7-4-19 -->
 
 Explanation: Speed is the magnitude of the velocity.
 
-**A1728.** ṙ = −3 sin t i + 3 cos t j + 4k, so the speed is √(9 + 16) = 5, which is constant. Distance = 5 × 2π = 10π units.
+**A1747.** ṙ = −3 sin t i + 3 cos t j + 4k, so the speed is √(9 + 16) = 5, which is constant. Distance = 5 × 2π = 10π units.
 <!-- id: specialist-7-4-20 -->
 
 Explanation: When the speed is constant, distance = speed × time.
 
-**A1729.** v_{y} = 19.6 − 9.8t = 0 at t = 2 s. y = 19.6t − 4.9t², so y(2) = 39.2 − 19.6 = 19.6 m.
+**A1748.** v_{y} = 19.6 − 9.8t = 0 at t = 2 s. y = 19.6t − 4.9t², so y(2) = 39.2 − 19.6 = 19.6 m.
 <!-- id: specialist-7-4-21 -->
 
 Explanation: First find when the vertical velocity is zero, then substitute into y(t).
 
-**A1730.** v(t) = −2 sin(2t) i + 2 cos(2t) j (the constant is 0). r(t) = cos(2t) i + sin(2t) j (the constant is 0). The path is the unit circle x² + y² = 1.
+**A1749.** v(t) = −2 sin(2t) i + 2 cos(2t) j (the constant is 0). r(t) = cos(2t) i + sin(2t) j (the constant is 0). The path is the unit circle x² + y² = 1.
 <!-- id: specialist-7-4-22 -->
 
 Explanation: Apply each initial condition after each integration.
 
-**A1731.** t = x + 2, so y = (x + 2)² − 4(x + 2) = x² − 4, for x ≥ −2.
+**A1750.** t = x + 2, so y = (x + 2)² − 4(x + 2) = x² − 4, for x ≥ −2.
 <!-- id: specialist-7-4-23 -->
 
 Explanation: The domain comes from t ≥ 0, which gives x ≥ −2.
 
-**A1732.** v = (2t − 6) i + 4j and a = 2i. v·a = 4t − 12 = 0, so t = 3.
+**A1751.** v = (2t − 6) i + 4j and a = 2i. v·a = 4t − 12 = 0, so t = 3.
 <!-- id: specialist-7-4-24 -->
 
 Explanation: At t = 3 the speed is at its minimum.
 
-**A1733.** The i-components are equal when t = 3, but the j-components are equal when t = 1. There is no common time, so the ships do not collide. At t = 2, A is at (2, 4) and B is at (4, 3), so the distance is √(4 + 1) = √5 km.
+**A1752.** The i-components are equal when t = 3, but the j-components are equal when t = 1. There is no common time, so the ships do not collide. At t = 2, A is at (2, 4) and B is at (4, 3), so the distance is √(4 + 1) = √5 km.
 <!-- id: specialist-7-4-25 -->
 
 Explanation: Paths crossing is not a collision: both components must be equal at the same time.
 
-**A1734.** B. 4
+**A1753.** B. 4
 <!-- id: specialist-7-4-c1 -->
 
 Explanation: \(\ddot{\mathbf{r}} = -4\cos(2t)\,\mathbf{i} - 4\sin(2t)\,\mathbf{j} = -4\mathbf{r}\), with magnitude 4. (Its speed is 2.)
+
+#### Linear dependence and vector proofs
+
+**A1754.** A. \(k\mathbf{a} + l\mathbf{b} + m\mathbf{c} = \mathbf{0}\) for some real \(k, l, m\) that are not all zero
+<!-- id: specialist-7-5-1 -->
+
+Explanation: At least one coefficient must be non-zero. The second option is the definition of linear independence.
+
+**A1755.** C. are parallel to a common plane
+<!-- id: specialist-7-5-2 -->
+
+Explanation: One can be written as a combination of the others, so all three lie in directions parallel to one plane. They need not be parallel to each other.
+
+**A1756.** B. \(\mathbf{i} + \mathbf{j}\), \(\mathbf{j} + \mathbf{k}\), \(\mathbf{i} + \mathbf{k}\)
+<!-- id: specialist-7-5-3 -->
+
+Explanation: The determinant of the first set is 2, not 0. In the others: \((\mathbf{i} + \mathbf{j}) - (\mathbf{j} + \mathbf{k}) = \mathbf{i} - \mathbf{k}\); the second vector is twice the first; and the third is a combination of \(\mathbf{i}\) and \(\mathbf{j}\).
+
+**A1757.** A. 1
+<!-- id: specialist-7-5-4 -->
+
+Explanation: Solve \(p + 2q = 4\) and \(2p + q = 5\): \(p = 2\), \(q = 1\). Then \(m = p - q = 1\).
+
+**A1758.** B. always linearly dependent
+<!-- id: specialist-7-5-5 -->
+
+Explanation: At most three vectors in three dimensions can be linearly independent, so a fourth can always be written using the others or the set is already dependent.
+
+**A1759.** B. \(\mathbf{c} - \mathbf{a}\)
+<!-- id: specialist-7-5-6 -->
+
+Explanation: \(\overrightarrow{AC} = \overrightarrow{AO} + \overrightarrow{OC} = -\mathbf{a} + \mathbf{c}\). The other diagonal, \(\overrightarrow{OB}\), is \(\mathbf{a} + \mathbf{c}\).
+
+**A1760.** A. \((\mathbf{p} - \mathbf{a})\cdot(\mathbf{p} + \mathbf{a}) = |\mathbf{p}|^2 - |\mathbf{a}|^2 = 0\)
+<!-- id: specialist-7-5-7 -->
+
+Explanation: \(\overrightarrow{OB} = -\mathbf{a}\), so \(\overrightarrow{AP} = \mathbf{p} - \mathbf{a}\) and \(\overrightarrow{BP} = \mathbf{p} + \mathbf{a}\). Both \(|\mathbf{p}|\) and \(|\mathbf{a}|\) equal the radius, so the dot product is 0.
+
+**A1761.** B. \(\frac{1}{2}(\mathbf{c} - \mathbf{b})\)
+<!-- id: specialist-7-5-8 -->
+
+Explanation: \(\overrightarrow{MN} = -\frac{1}{2}\mathbf{b} + \frac{1}{2}\mathbf{c} = \frac{1}{2}\overrightarrow{BC}\), so \(MN\) is parallel to \(BC\) and half as long.
+
+**A1762.** B. \(\mathbf{a}\cdot\mathbf{b} = 0\)
+<!-- id: specialist-7-5-9 -->
+
+Explanation: Expanding gives \(2\mathbf{a}\cdot\mathbf{b} = -2\mathbf{a}\cdot\mathbf{b}\), so \(\mathbf{a}\cdot\mathbf{b} = 0\) and adjacent sides are perpendicular. \(|\mathbf{a}| = |\mathbf{b}|\) would make it a rhombus.
+
+**A1763.** B. \(\frac{1}{3}(\mathbf{a} + \mathbf{b} + \mathbf{c})\)
+<!-- id: specialist-7-5-10 -->
+
+Explanation: The point two-thirds of the way along the median from \(A\) is \(\mathbf{a} + \frac{2}{3}\left(\frac{\mathbf{b} + \mathbf{c}}{2} - \mathbf{a}\right) = \frac{1}{3}(\mathbf{a} + \mathbf{b} + \mathbf{c})\). The result is the same from \(B\) and \(C\).
+
+**A1764.** \(\mathbf{c} = -3\mathbf{a} + 2\mathbf{b}\)
+<!-- id: specialist-7-5-11 -->
+
+Explanation: 1 mark for \(p + 2q = 1\) and \(-p + q = 5\), 1 mark for \(p = -3\), \(q = 2\), 1 mark for checking the \(\mathbf{k}\) component: \(2(-3) + 2 = -4\). Without the third check the proof is incomplete.
+
+**A1765.** \(m = 3\), \(n = 2\)
+<!-- id: specialist-7-5-12 -->
+
+Explanation: 1 mark for equating coefficients, 1 mark for both values. Equating coefficients is only allowed because \(\mathbf{a}\) and \(\mathbf{b}\) are linearly independent.
+
+**A1766.** Let \(O\) be the centre, \(AB\) a diameter and \(P\) a point on the circle, with \(\overrightarrow{OA} = \mathbf{a}\), \(\overrightarrow{OB} = -\mathbf{a}\) and \(\overrightarrow{OP} = \mathbf{p}\). Then \(\overrightarrow{AP}\cdot\overrightarrow{BP} = (\mathbf{p} - \mathbf{a})\cdot(\mathbf{p} + \mathbf{a}) = |\mathbf{p}|^2 - |\mathbf{a}|^2 = 0\), since both are radii. So \(AP\) is perpendicular to \(BP\).
+<!-- id: specialist-7-5-13 -->
+
+Explanation: 1 mark for setting up the vectors with \(\overrightarrow{OB} = -\mathbf{a}\), 1 mark for the dot product expanded, 1 mark for using equal radii and stating the conclusion.
+
+**A1767.** Let the vertices have position vectors \(\mathbf{a}, \mathbf{b}, \mathbf{c}, \mathbf{d}\), and let \(P, Q, R, S\) be the midpoints of \(AB, BC, CD, DA\). Then \(\overrightarrow{PQ} = \frac{1}{2}(\mathbf{b} + \mathbf{c}) - \frac{1}{2}(\mathbf{a} + \mathbf{b}) = \frac{1}{2}(\mathbf{c} - \mathbf{a})\) and \(\overrightarrow{SR} = \frac{1}{2}(\mathbf{c} + \mathbf{d}) - \frac{1}{2}(\mathbf{a} + \mathbf{d}) = \frac{1}{2}(\mathbf{c} - \mathbf{a})\). So \(\overrightarrow{PQ} = \overrightarrow{SR}\), and \(PQRS\) is a parallelogram.
+<!-- id: specialist-7-5-14 -->
+
+Explanation: 1 mark for the midpoints, 1 mark for both vectors, 1 mark for the conclusion: one pair of opposite sides is equal and parallel. Name the vectors in matching directions, \(\overrightarrow{PQ}\) and \(\overrightarrow{SR}\).
+
+**A1768.** \(p = -1\)
+<!-- id: specialist-7-5-15 -->
+
+Explanation: 1 mark for a determinant or a system of equations, 1 mark for \(1 + p^3 = 0\), 1 mark for the only real solution. The determinant expands to \(1(1 - 0) - p(0 - p^2) = 1 + p^3\).
+
+**A1769.** \(\overrightarrow{OX} = \dfrac{1}{4}\mathbf{a} + \dfrac{1}{2}\mathbf{b}\)
+<!-- id: specialist-7-5-c1 -->
+
+Explanation: 1 mark for \(\overrightarrow{OX} = (1 - s)\mathbf{a} + \frac{2s}{3}\mathbf{b}\) along \(AN\), 1 mark for \(\overrightarrow{OX} = \frac{t}{2}\mathbf{a} + (1 - t)\mathbf{b}\) along \(BM\), 1 mark for equating coefficients because \(\mathbf{a}\) and \(\mathbf{b}\) are linearly independent, 1 mark for \(s = \frac{3}{4}\), \(t = \frac{1}{2}\).
 
 ### Probability & statistical inference
 
 #### Linear combinations of random variables
 
-**A1735.** A. 13
+**A1770.** A. 13
 <!-- id: specialist-8-1-1 -->
 
 Explanation: E(aX + b) = aE(X) + b = 3(5) − 2 = 13.
 
-**A1736.** B. 36
+**A1771.** B. 36
 <!-- id: specialist-8-1-2 -->
 
 Explanation: Var(aX + b) = a²Var(X) = 9 × 4 = 36; adding a constant does not change the variance.
 
-**A1737.** C. 6
+**A1772.** C. 6
 <!-- id: specialist-8-1-3 -->
 
 Explanation: sd(aX + b) = |a| × sd(X) = 2 × 3 = 6. Standard deviation can never be negative.
 
-**A1738.** D. 5
+**A1773.** D. 5
 <!-- id: specialist-8-1-4 -->
 
 Explanation: Var(X − Y) = Var(X) + Var(Y) = 25 for independent variables, so sd = 5.
 
-**A1739.** A. 8
+**A1774.** A. 8
 <!-- id: specialist-8-1-5 -->
 
 Explanation: E(2X − 3Y) = 2E(X) − 3E(Y) = 20 − 12 = 8. Linearity of expectation holds whether or not X and Y are independent.
 
-**A1740.** B. 37
+**A1775.** B. 37
 <!-- id: specialist-8-1-6 -->
 
 Explanation: Var(4X − Y) = 16Var(X) + Var(Y) = 32 + 5 = 37.
 
-**A1741.** C. 2√5
+**A1776.** C. 2√5
 <!-- id: specialist-8-1-7 -->
 
 Explanation: Variances add: Var(sum) = 5 × 4 = 20, so sd = √20 = 2√5 ≈ 4.47.
 
-**A1742.** D. Var(X₁ + X₂) = 2σ² and Var(2X₁) = 4σ²
+**A1777.** D. Var(X₁ + X₂) = 2σ² and Var(2X₁) = 4σ²
 <!-- id: specialist-8-1-8 -->
 
 Explanation: Adding two independent copies adds variances (2σ²), whereas scaling one variable by 2 multiplies the variance by 2² = 4.
 
-**A1743.** A. 10√6 g (≈ 24.5 g)
+**A1778.** A. 10√6 g (≈ 24.5 g)
 <!-- id: specialist-8-1-9 -->
 
 Explanation: Var(total) = 6 × 10² = 600, so sd = √600 = 10√6 ≈ 24.5 g. The 60 g option wrongly treats the total as 6X.
 
-**A1744.** B. N(700, 5²)
+**A1779.** B. N(700, 5²)
 <!-- id: specialist-8-1-10 -->
 
 Explanation: Means add (700) and variances add (16 + 9 = 25), so the sd is 5. A sum of independent normals is normal.
 
-**A1745.** C. 0.8413
+**A1780.** C. 0.8413
 <!-- id: specialist-8-1-11 -->
 
 Explanation: X − Y ~ N(5, 25), so Pr(X − Y > 0) = Pr(Z > −1) = 0.8413.
 
-**A1746.** D. Normal, mean 2μ_X − 3μ_Y, variance 4σ_X² + 9σ_Y²
+**A1781.** D. Normal, mean 2μ_X − 3μ_Y, variance 4σ_X² + 9σ_Y²
 <!-- id: specialist-8-1-12 -->
 
 Explanation: A linear combination of independent normal variables is normal; the coefficients are squared in the variance and the variances always add.
 
-**A1747.** A. −3
+**A1782.** A. −3
 <!-- id: specialist-8-1-13 -->
 
 Explanation: a² × 5 = 45 gives a² = 9, and since a < 0, a = −3.
 
-**A1748.** B. 1265 kg
+**A1783.** B. 1265 kg
 <!-- id: specialist-8-1-14 -->
 
 Explanation: Var(total) = 40 × 200², so sd = 200√40 ≈ 1264.9 kg. 8000 kg would come from wrongly using 40 × 200.
 
-**A1749.** C. 35/6
+**A1784.** C. 35/6
 <!-- id: specialist-8-1-15 -->
 
 Explanation: Var(X₁ + X₂) = 35/12 + 35/12 = 35/6. The value 35/3 is Var(2X), which is not the same thing.
 
-**A1750.** D. 0.1587
+**A1785.** D. 0.1587
 <!-- id: specialist-8-1-16 -->
 
 Explanation: B + W ~ N(35, 5²), so Pr(T > 40) = Pr(Z > 1) ≈ 0.1587.
 
-**A1751.** A. 0.9772
+**A1786.** A. 0.9772
 <!-- id: specialist-8-1-17 -->
 
 Explanation: L − J ~ N(0.1, 0.05²) since 0.03² + 0.04² = 0.05². Pr(L − J > 0) = Pr(Z > −2) = 0.9772.
 
-**A1752.** B. Var(X + Y) = Var(X) + Var(Y)
+**A1787.** B. Var(X + Y) = Var(X) + Var(Y)
 <!-- id: specialist-8-1-18 -->
 
 Explanation: Linearity of expectation always holds, but variances add only when X and Y are independent (or uncorrelated).
 
-**A1753.** E(Y) = 5 − 2(12) = −19 and sd(Y) = |−2| × 3 = 6.
+**A1788.** E(Y) = 5 − 2(12) = −19 and sd(Y) = |−2| × 3 = 6.
 <!-- id: specialist-8-1-19 -->
 
 Explanation: Watch the sign: the mean picks up the negative coefficient, but the standard deviation uses its absolute value.
 
-**A1754.** X + Y ~ N(70, 25), so Pr(X + Y < 75) = Pr(Z < 1) ≈ 0.8413.
+**A1789.** X + Y ~ N(70, 25), so Pr(X + Y < 75) = Pr(Z < 1) ≈ 0.8413.
 <!-- id: specialist-8-1-20 -->
 
 Explanation: Add the means and add the variances (9 + 16 = 25), so the standard deviation is 5.
 
-**A1755.** Var(X − Y) = Var(X) + (−1)²Var(Y) = Var(X) + Var(Y). Subtracting a random quantity still adds its variability, so the spread increases.
+**A1790.** Var(X − Y) = Var(X) + (−1)²Var(Y) = Var(X) + Var(Y). Subtracting a random quantity still adds its variability, so the spread increases.
 <!-- id: specialist-8-1-21 -->
 
 Explanation: A good answer mentions that the coefficient is squared and that variance can never be reduced by combining independent random quantities.
 
-**A1756.** Mean = 8 × 45 + 30 = 390 g. Variance = 8 × 1.5² + 2² = 18 + 4 = 22, so sd = √22 ≈ 4.69 g.
+**A1791.** Mean = 8 × 45 + 30 = 390 g. Variance = 8 × 1.5² + 2² = 18 + 4 = 22, so sd = √22 ≈ 4.69 g.
 <!-- id: specialist-8-1-22 -->
 
 Explanation: Treat the 8 bars as 8 independent variables (8σ², not 8²σ²).
 
-**A1757.** Let D = A − 2B. E(D) = 60 − 50 = 10 and Var(D) = 64 + 4 × 9 = 100, so D ~ N(10, 10²). Pr(D > 0) = Pr(Z > −1) ≈ 0.8413.
+**A1792.** Let D = A − 2B. E(D) = 60 − 50 = 10 and Var(D) = 64 + 4 × 9 = 100, so D ~ N(10, 10²). Pr(D > 0) = Pr(Z > −1) ≈ 0.8413.
 <!-- id: specialist-8-1-23 -->
 
 Explanation: Here 2B is a multiple of one variable, so its variance is 4Var(B), not 2Var(B).
 
-**A1758.** Var(X) = E(X²) − [E(X)]² = 20 − 16 = 4, so Var(3X + 1) = 9 × 4 = 36.
+**A1793.** Var(X) = E(X²) − [E(X)]² = 20 − 16 = 4, so Var(3X + 1) = 9 × 4 = 36.
 <!-- id: specialist-8-1-24 -->
 
 Explanation: Find Var(X) first, then use Var(aX + b) = a²Var(X).
 
-**A1759.** Total T ~ N(240, 4 × 1.5²) = N(240, 3²). Pr(T < 237) = Pr(Z < −1) ≈ 0.1587.
+**A1794.** Total T ~ N(240, 4 × 1.5²) = N(240, 3²). Pr(T < 237) = Pr(Z < −1) ≈ 0.1587.
 <!-- id: specialist-8-1-25 -->
 
 Explanation: Variance of the total is 4 × 2.25 = 9, so the sd is 3 s.
 
-**A1760.** \(0.1151\)
+**A1795.** \(0.1151\)
 <!-- id: specialist-8-1-c1 -->
 
 Explanation: \(\text{E}(2X - Y) = 20 - 6 = 14\) and \(\text{Var}(2X - Y) = 4 \times 4 + 9 = 25\) (variances add, even for a difference). \(\Pr(Z > \frac{6}{5}) \approx 0.1151\).
 
 #### Sample means and the CLT
 
-**A1761.** A. 2
+**A1796.** A. 2
 <!-- id: specialist-8-2-1 -->
 
 Explanation: sd(X̄) = σ/√n = 12/√36 = 2.
 
-**A1762.** B. 50
+**A1797.** B. 50
 <!-- id: specialist-8-2-2 -->
 
 Explanation: The sample mean is an unbiased estimator: E(X̄) = μ for any sample size.
 
-**A1763.** C. For large n, the distribution of X̄ is approximately normal, whatever the shape of the population
+**A1798.** C. For large n, the distribution of X̄ is approximately normal, whatever the shape of the population
 <!-- id: specialist-8-2-3 -->
 
 Explanation: The CLT is about the sampling distribution of X̄, not the population; the approximation improves as n grows.
 
-**A1764.** D. 4
+**A1799.** D. 4
 <!-- id: specialist-8-2-4 -->
 
 Explanation: sd(X̄) = σ/√n; to halve it, √n must double, so n must be multiplied by 4.
 
-**A1765.** A. X̄ is exactly normally distributed
+**A1800.** A. X̄ is exactly normally distributed
 <!-- id: specialist-8-2-5 -->
 
 Explanation: If the population is normal, X̄ is exactly normal for any sample size; the CLT is only needed for non-normal populations.
 
-**A1766.** B. 0.1587
+**A1801.** B. 0.1587
 <!-- id: specialist-8-2-6 -->
 
 Explanation: sd(X̄) = 4/8 = 0.5, so z = (20.5 − 20)/0.5 = 1 and Pr(Z > 1) ≈ 0.1587. The value 0.4503 wrongly uses σ = 4.
 
-**A1767.** C. 0.0228
+**A1802.** C. 0.0228
 <!-- id: specialist-8-2-7 -->
 
 Explanation: z = (19 − 20)/0.5 = −2, and Pr(Z < −2) ≈ 0.0228.
 
-**A1768.** D. 144
+**A1803.** D. 144
 <!-- id: specialist-8-2-8 -->
 
 Explanation: 6/√n ≤ 0.5 gives √n ≥ 12, so n ≥ 144.
 
-**A1769.** A. The mean height μ of all Year 12 students in Victoria
+**A1804.** A. The mean height μ of all Year 12 students in Victoria
 <!-- id: specialist-8-2-9 -->
 
 Explanation: A parameter describes the whole population and is usually unknown; statistics are calculated from samples and vary between samples.
 
-**A1770.** B. σ²/n
+**A1805.** B. σ²/n
 <!-- id: specialist-8-2-10 -->
 
 Explanation: Var(X̄) = Var(ΣXᵢ)/n² = nσ²/n² = σ²/n.
 
-**A1771.** C. N(170, 2²)
+**A1806.** C. N(170, 2²)
 <!-- id: specialist-8-2-11 -->
 
 Explanation: X̄ ~ N(μ, (σ/√n)²) = N(170, (8/4)²) = N(170, 2²).
 
-**A1772.** D. 0.0668
+**A1807.** D. 0.0668
 <!-- id: specialist-8-2-12 -->
 
 Explanation: sd(X̄) = 2, z = 3/2 = 1.5, and Pr(Z > 1.5) ≈ 0.0668. The 0.3538 option wrongly uses σ = 8.
 
-**A1773.** A. n = 100
+**A1808.** A. n = 100
 <!-- id: specialist-8-2-13 -->
 
 Explanation: For a strongly skewed population, the CLT approximation needs a large sample; a common rule of thumb is n ≥ 30.
 
-**A1774.** B. Its mean stays at μ and its standard deviation decreases
+**A1809.** B. Its mean stays at μ and its standard deviation decreases
 <!-- id: specialist-8-2-14 -->
 
 Explanation: E(X̄) = μ regardless of n, while sd(X̄) = σ/√n shrinks as n grows.
 
-**A1775.** C. Approximately normal, mean 400, standard deviation ≈ 14.1
+**A1810.** C. Approximately normal, mean 400, standard deviation ≈ 14.1
 <!-- id: specialist-8-2-15 -->
 
 Explanation: The sum has mean nμ = 400 and sd σ√n = 2√50 ≈ 14.1, and is approximately normal by the CLT.
 
-**A1776.** D. 0.0228
+**A1811.** D. 0.0228
 <!-- id: specialist-8-2-16 -->
 
 Explanation: By the CLT, X̄ ≈ N(5, 0.5²), so z = 1/0.5 = 2 and Pr(Z > 2) ≈ 0.0228.
 
-**A1777.** A. 1/6
+**A1812.** A. 1/6
 <!-- id: specialist-8-2-17 -->
 
 Explanation: Var(X̄) = (35/12)/105 = 1/36, so sd(X̄) = 1/6.
 
-**A1778.** B. (94.12, 105.88)
+**A1813.** B. (94.12, 105.88)
 <!-- id: specialist-8-2-18 -->
 
 Explanation: sd(X̄) = 15/5 = 3, and 100 ± 1.96 × 3 = 100 ± 5.88.
 
-**A1779.** It is the distribution of the values of X̄ obtained from all possible random samples of the same size n taken from the population.
+**A1814.** It is the distribution of the values of X̄ obtained from all possible random samples of the same size n taken from the population.
 <!-- id: specialist-8-2-19 -->
 
 Explanation: Key idea: X̄ is a random variable that varies from sample to sample.
 
-**A1780.** sd(X̄) = 9/9 = 1. Pr(70 < X̄ < 73) = Pr(−2 < Z < 1) = 0.8413 − 0.0228 ≈ 0.8186.
+**A1815.** sd(X̄) = 9/9 = 1. Pr(70 < X̄ < 73) = Pr(−2 < Z < 1) = 0.8413 − 0.0228 ≈ 0.8186.
 <!-- id: specialist-8-2-20 -->
 
 Explanation: Standardise both endpoints using σ/√n, not σ.
 
-**A1781.** The CLT says that for a sufficiently large sample size, the distribution of X̄ is approximately normal with mean μ and standard deviation σ/√n, whatever the population's shape.
+**A1816.** The CLT says that for a sufficiently large sample size, the distribution of X̄ is approximately normal with mean μ and standard deviation σ/√n, whatever the population's shape.
 <!-- id: specialist-8-2-21 -->
 
 Explanation: Mention 'large n' and that the result is about X̄, not individual observations.
 
-**A1782.** 1.8/√n < 0.2 gives √n > 9, so n > 81. The smallest sample size is n = 82.
+**A1817.** 1.8/√n < 0.2 gives √n > 9, so n > 81. The smallest sample size is n = 82.
 <!-- id: specialist-8-2-22 -->
 
 Explanation: Because the inequality is strict, n = 81 gives exactly 0.2, which is not less than 0.2.
 
-**A1783.** sd(X̄) = 6/6 = 1, so Pr(X̄ < 174) = Pr(Z < −1) ≈ 0.1587.
+**A1818.** sd(X̄) = 6/6 = 1, so Pr(X̄ < 174) = Pr(Z < −1) ≈ 0.1587.
 <!-- id: specialist-8-2-23 -->
 
 Explanation: By the CLT (n = 36), X̄ is approximately N(175, 1²).
 
-**A1784.** σ is the population standard deviation; σ/√n is the standard deviation of the sample mean X̄; s is the standard deviation calculated from one sample, used to estimate σ.
+**A1819.** σ is the population standard deviation; σ/√n is the standard deviation of the sample mean X̄; s is the standard deviation calculated from one sample, used to estimate σ.
 <!-- id: specialist-8-2-24 -->
 
 Explanation: A complete answer identifies which describe the population, the sampling distribution and the sample.
 
-**A1785.** σ/√25 = 3, so σ = 3 × 5 = 15.
+**A1820.** σ/√25 = 3, so σ = 3 × 5 = 15.
 <!-- id: specialist-8-2-25 -->
 
 Explanation: Rearrange sd(X̄) = σ/√n.
 
-**A1786.** C. 0.0668
+**A1821.** D. roughly bell shaped, centred near 12, with standard deviation about 0.79
+<!-- id: specialist-8-2-26 -->
+
+Explanation: The spread of the means is \(\frac{5}{\sqrt{40}} \approx 0.79\). It depends on the sample size, 40, not on the number of samples, 1000 (which gives 0.16).
+
+**A1822.** \(n = 25\)
+<!-- id: specialist-8-2-27 -->
+
+Explanation: 1 mark for \(\frac{6}{\sqrt{n}} = 1.2\), 1 mark for \(\sqrt{n} = 5\). The number of samples, 500, doesn't affect the spread of the means.
+
+**A1823.** C. 0.0668
 <!-- id: specialist-8-2-c1 -->
 
 Explanation: \(\text{sd}(\bar{X}) = \frac{10}{\sqrt{25}} = 2\), so \(\Pr(Z > 1.5) \approx 0.0668\).
 
 #### Confidence intervals for the mean
 
-**A1787.** A. (50.04, 53.96)
+**A1824.** A. (50.04, 53.96)
 <!-- id: specialist-8-3-1 -->
 
 Explanation: 52 ± 1.96 × 10/√100 = 52 ± 1.96. The other options use σ instead of σ/√n, or 90% and 99% critical values.
 
-**A1788.** B. 2.576
+**A1825.** B. 2.576
 <!-- id: specialist-8-3-2 -->
 
 Explanation: For 99% confidence, 0.5% is in each tail, so Pr(−2.576 < Z < 2.576) ≈ 0.99.
 
-**A1789.** C. If many such intervals were constructed from repeated samples, about 95% of them would contain μ
+**A1826.** C. If many such intervals were constructed from repeated samples, about 95% of them would contain μ
 <!-- id: specialist-8-3-3 -->
 
 Explanation: μ is fixed; the confidence level describes the long-run success rate of the method, not one particular interval.
 
-**A1790.** D. halved
+**A1827.** D. halved
 <!-- id: specialist-8-3-4 -->
 
 Explanation: Width is proportional to 1/√n; multiplying n by 4 divides the width by 2.
 
-**A1791.** A. wider
+**A1828.** A. wider
 <!-- id: specialist-8-3-5 -->
 
 Explanation: A higher confidence level uses a larger z-value (2.576 rather than 1.96), so the margin of error grows.
 
-**A1792.** B. 26 minutes
+**A1829.** B. 26 minutes
 <!-- id: specialist-8-3-6 -->
 
 Explanation: The interval is centred at x̄: (24.2 + 27.8)/2 = 26.
 
-**A1793.** C. 5.51
+**A1830.** C. 5.51
 <!-- id: specialist-8-3-7 -->
 
 Explanation: Margin of error 1.8 = 1.96σ/6, so σ = 10.8/1.96 ≈ 5.51.
 
-**A1794.** D. 139
+**A1831.** D. 139
 <!-- id: specialist-8-3-8 -->
 
 Explanation: n ≥ (1.96 × 12/2)² = 11.76² ≈ 138.3, so round up to 139.
 
-**A1795.** A. There is evidence, at the 5% level, that μ ≠ 50
+**A1832.** A. There is evidence, at the 5% level, that μ ≠ 50
 <!-- id: specialist-8-3-9 -->
 
 Explanation: 50 lies outside the 95% interval, so it is not a plausible value; this matches rejecting H₀: μ = 50 in a two-tailed test at the 5% level. It is not certain.
 
-**A1796.** B. 1.645
+**A1833.** B. 1.645
 <!-- id: specialist-8-3-10 -->
 
 Explanation: For 90% confidence, 5% is in each tail, and Pr(Z < 1.645) ≈ 0.95.
 
-**A1797.** C. (8.204, 8.596)
+**A1834.** C. (8.204, 8.596)
 <!-- id: specialist-8-3-11 -->
 
 Explanation: Standard error = 1.5/15 = 0.1, so 8.4 ± 1.96 × 0.1 = 8.4 ± 0.196. (8.142, 8.658) is the 99% interval.
 
-**A1798.** D. Increasing the sample size
+**A1835.** D. Increasing the sample size
 <!-- id: specialist-8-3-12 -->
 
 Explanation: Margin of error = zσ/√n, so it shrinks as n increases.
 
-**A1799.** A. 19
+**A1836.** A. 19
 <!-- id: specialist-8-3-13 -->
 
 Explanation: Expected number = 20 × 0.95 = 19.
 
-**A1800.** B. 3.92
+**A1837.** B. 3.92
 <!-- id: specialist-8-3-14 -->
 
 Explanation: Width = 2 × 1.96 × 8/8 = 3.92. The value 1.96 is the margin of error, which is half the width.
 
-**A1801.** C. x̄ ± 1.96 s/√n
+**A1838.** C. x̄ ± 1.96 s/√n
 <!-- id: specialist-8-3-15 -->
 
 Explanation: For large samples, s is a good estimate of σ, so it replaces σ in the formula x̄ ± zσ/√n.
 
-**A1802.** D. (39.48, 44.52)
+**A1839.** D. (39.48, 44.52)
 <!-- id: specialist-8-3-16 -->
 
 Explanation: σ/√n = 1.92/1.96 ≈ 0.980, so 99% margin ≈ 2.576 × 0.980 ≈ 2.52 and the interval is 42 ± 2.52.
 
-**A1803.** A. 0.7 minutes
+**A1840.** A. 0.7 minutes
 <!-- id: specialist-8-3-17 -->
 
 Explanation: Margin of error is half the width: (4.5 − 3.1)/2 = 0.7.
 
-**A1804.** B. centred at the same value and narrower
+**A1841.** B. centred at the same value and narrower
 <!-- id: specialist-8-3-18 -->
 
 Explanation: Both are centred at x̄; a lower confidence level uses a smaller z-value, so the interval is narrower.
 
-**A1805.** Standard error = 1.1/√50 ≈ 0.1556. Margin = 1.96 × 0.1556 ≈ 0.305. Interval ≈ (6.90, 7.50) hours.
+**A1842.** Standard error = 1.1/√50 ≈ 0.1556. Margin = 1.96 × 0.1556 ≈ 0.305. Interval ≈ (6.90, 7.50) hours.
 <!-- id: specialist-8-3-19 -->
 
 Explanation: With a large sample, s is used in place of σ.
 
-**A1806.** If the sampling were repeated many times and an interval constructed each time, about 95% of those intervals would contain the true population mean. (12.4, 15.6) is one such interval, giving a plausible range for μ.
+**A1843.** If the sampling were repeated many times and an interval constructed each time, about 95% of those intervals would contain the true population mean. (12.4, 15.6) is one such interval, giving a plausible range for μ.
 <!-- id: specialist-8-3-20 -->
 
 Explanation: Avoid saying there is a 95% chance that μ lies in this particular interval.
 
-**A1807.** n ≥ (2.576 × 4/0.5)² = 20.608² ≈ 424.7, so n = 425.
+**A1844.** n ≥ (2.576 × 4/0.5)² = 20.608² ≈ 424.7, so n = 425.
 <!-- id: specialist-8-3-21 -->
 
 Explanation: Always round sample sizes up.
 
-**A1808.** μ is a fixed (unknown) constant and the interval is now fixed, so μ either is or is not in it. The 95% describes the proportion of intervals that would capture μ in repeated sampling.
+**A1845.** μ is a fixed (unknown) constant and the interval is now fixed, so μ either is or is not in it. The 95% describes the proportion of intervals that would capture μ in repeated sampling.
 <!-- id: specialist-8-3-22 -->
 
 Explanation: The randomness is in the interval-making process, not in μ.
 
-**A1809.** x̄ = (12.4 + 15.6)/2 = 14. Margin 1.6 = 1.96σ/10, so σ = 16/1.96 ≈ 8.16.
+**A1846.** x̄ = (12.4 + 15.6)/2 = 14. Margin 1.6 = 1.96σ/10, so σ = 16/1.96 ≈ 8.16.
 <!-- id: specialist-8-3-23 -->
 
 Explanation: The margin of error is half the width of the interval.
 
-**A1810.** 500 g is outside the interval, so it is not a plausible value for μ at the 99% level. There is evidence (at the 1% level of significance) that the mean mass is less than 500 g.
+**A1847.** 500 g is outside the interval, so it is not a plausible value for μ at the 99% level. There is evidence (at the 1% level of significance) that the mean mass is less than 500 g.
 <!-- id: specialist-8-3-24 -->
 
 Explanation: Link the confidence interval to the hypothesis test: a value outside a 99% interval would be rejected in a two-tailed test at α = 0.01.
 
-**A1811.** Width depends on the confidence level (z-value), the population standard deviation σ and the sample size n. Increasing n from 100 to 400 multiplies √n by 2, so the width halves.
+**A1848.** Width depends on the confidence level (z-value), the population standard deviation σ and the sample size n. Increasing n from 100 to 400 multiplies √n by 2, so the width halves.
 <!-- id: specialist-8-3-25 -->
 
 Explanation: Width = 2zσ/√n.
 
-**A1812.** 139
+**A1849.** A. 20
+<!-- id: specialist-8-3-26 -->
+
+Explanation: About 90% of the intervals contain the mean, so about 10% of 200, which is 20, miss it. 180 is the number expected to contain it.
+
+**A1850.** All the intervals have the same width, but their centres differ because each sample has a different mean. About 95 of the 100 contain the population mean. The 99% intervals are wider, and about 99 of the 100 contain it.
+<!-- id: specialist-8-3-27 -->
+
+Explanation: 1 mark for the same width and different centres, 1 mark for about 95 containing the mean, 1 mark for wider intervals with more containing it.
+
+**A1851.** 139
 <!-- id: specialist-8-3-c1 -->
 
 Explanation: \(1.96 \times \frac{12}{\sqrt{n}} \le 2\) gives \(n \ge \left(\frac{1.96 \times 12}{2}\right)^2 \approx 138.3\), so \(n = 139\). Always round up.
 
 #### Hypothesis testing, p-values and errors
 
-**A1813.** A. H₀: μ = 250, H₁: μ < 250
+**A1852.** A. H₀: μ = 250, H₁: μ < 250
 <!-- id: specialist-8-4-1 -->
 
 Explanation: Hypotheses are about the population parameter μ; H₀ is the claim, and H₁ reflects the direction of the suspicion.
 
-**A1814.** B. H₀ is rejected when H₀ is true
+**A1853.** B. H₀ is rejected when H₀ is true
 <!-- id: specialist-8-4-2 -->
 
 Explanation: A Type I error is a 'false alarm': concluding there is an effect when there is none.
 
-**A1815.** C. H₀ is not rejected when H₀ is false
+**A1854.** C. H₀ is not rejected when H₀ is false
 <!-- id: specialist-8-4-3 -->
 
 Explanation: A Type II error is a 'missed detection': failing to find an effect that is actually present.
 
-**A1816.** D. the probability, assuming H₀ is true, of obtaining a sample mean at least as extreme as the one observed
+**A1855.** D. the probability, assuming H₀ is true, of obtaining a sample mean at least as extreme as the one observed
 <!-- id: specialist-8-4-4 -->
 
 Explanation: The p-value is calculated under the assumption that H₀ is true; it is not the probability of either hypothesis being true.
 
-**A1817.** A. Reject H₀ in favour of H₁
+**A1856.** A. Reject H₀ in favour of H₁
 <!-- id: specialist-8-4-5 -->
 
 Explanation: Since 0.03 < 0.05, there is sufficient evidence to reject H₀; however, this is evidence, not proof.
 
-**A1818.** B. α = 0.05
+**A1857.** B. α = 0.05
 <!-- id: specialist-8-4-6 -->
 
 Explanation: H₀ is rejected when p < α; only 0.05 exceeds 0.03 among the options.
 
-**A1819.** C. 1.5
+**A1858.** C. 1.5
 <!-- id: specialist-8-4-7 -->
 
 Explanation: z = (83 − 80)/(12/√36) = 3/2 = 1.5. The value 0.25 wrongly uses σ instead of σ/√n.
 
-**A1820.** D. 0.0668
+**A1859.** D. 0.0668
 <!-- id: specialist-8-4-8 -->
 
 Explanation: p = Pr(Z ≥ 1.5) ≈ 0.0668. 0.1336 would be the two-tailed p-value.
 
-**A1821.** A. 0.0455
+**A1860.** A. 0.0455
 <!-- id: specialist-8-4-9 -->
 
 Explanation: p = 2 × Pr(Z ≤ −2) = 2 × 0.0228 ≈ 0.0455.
 
-**A1822.** B. 0.05
+**A1861.** B. 0.05
 <!-- id: specialist-8-4-10 -->
 
 Explanation: The significance level α is the probability of rejecting H₀ when it is true.
 
-**A1823.** C. Pr(Type I error) decreases and Pr(Type II error) increases
+**A1862.** C. Pr(Type I error) decreases and Pr(Type II error) increases
 <!-- id: specialist-8-4-11 -->
 
 Explanation: Making rejection harder reduces false alarms but makes it more likely a real effect is missed.
 
-**A1824.** D. 1.645
+**A1863.** D. 1.645
 <!-- id: specialist-8-4-12 -->
 
 Explanation: Pr(Z > 1.645) ≈ 0.05, so all 5% is in the upper tail. 1.96 is the two-tailed critical value.
 
-**A1825.** A. 41.645
+**A1864.** A. 41.645
 <!-- id: specialist-8-4-13 -->
 
 Explanation: Critical value = 40 + 1.645 × 6/6 = 41.645.
 
-**A1826.** B. H₁: μ ≠ 0.25
+**A1865.** B. H₁: μ ≠ 0.25
 <!-- id: specialist-8-4-14 -->
 
 Explanation: 'Differs from' has no direction, so a two-tailed test is needed, and hypotheses refer to μ.
 
-**A1827.** C. There is insufficient evidence to support H₁
+**A1866.** C. There is insufficient evidence to support H₁
 <!-- id: specialist-8-4-15 -->
 
 Explanation: Failing to reject H₀ means the data are consistent with H₀; it does not prove H₀ true.
 
-**A1828.** D. concluding the mean is 250 mL when bottles are actually underfilled
+**A1867.** D. concluding the mean is 250 mL when bottles are actually underfilled
 <!-- id: specialist-8-4-16 -->
 
 Explanation: A Type II error is failing to reject a false H₀, so the underfilling goes undetected.
 
-**A1829.** A. 0.0228
+**A1868.** A. 0.0228
 <!-- id: specialist-8-4-17 -->
 
 Explanation: z = (496 − 500)/2 = −2, and p = Pr(Z ≤ −2) ≈ 0.0228. 0.3446 wrongly uses σ = 10 as the standard error.
 
-**A1830.** B. Pr(Type II error) decreases
+**A1869.** B. Pr(Type II error) decreases
 <!-- id: specialist-8-4-18 -->
 
 Explanation: A larger n reduces σ/√n, making a true difference easier to detect, while α is held fixed.
 
-**A1831.** H₀: μ = 65, H₁: μ < 65. z = (64 − 65)/(3/6) = −2, p = Pr(Z ≤ −2) ≈ 0.0228. Since 0.0228 < 0.05, reject H₀: there is evidence the mean temperature is less than 65 °C.
+**A1870.** H₀: μ = 65, H₁: μ < 65. z = (64 − 65)/(3/6) = −2, p = Pr(Z ≤ −2) ≈ 0.0228. Since 0.0228 < 0.05, reject H₀: there is evidence the mean temperature is less than 65 °C.
 <!-- id: specialist-8-4-19 -->
 
 Explanation: Marks for: hypotheses, the p-value, comparison with α, and a conclusion in context.
 
-**A1832.** z = 3/1.5 = 2, so p = 2Pr(Z ≥ 2) ≈ 0.0455. Reject H₀ at the 5% level (0.0455 < 0.05) but not at the 1% level (0.0455 > 0.01).
+**A1871.** z = 3/1.5 = 2, so p = 2Pr(Z ≥ 2) ≈ 0.0455. Reject H₀ at the 5% level (0.0455 < 0.05) but not at the 1% level (0.0455 > 0.01).
 <!-- id: specialist-8-4-20 -->
 
 Explanation: Remember to double the tail probability for a two-tailed test.
 
-**A1833.** The p-value is the probability of obtaining a sample statistic at least as extreme as the one observed, assuming the null hypothesis is true.
+**A1872.** The p-value is the probability of obtaining a sample statistic at least as extreme as the one observed, assuming the null hypothesis is true.
 <!-- id: specialist-8-4-21 -->
 
 Explanation: 'Assuming H₀ is true' is essential to the definition.
 
-**A1834.** Type I: concluding the mean life is less than 30 hours when it actually is 30 hours. Type II: concluding there is no evidence against the claim (mean 30 hours) when the mean life is actually less than 30 hours.
+**A1873.** Type I: concluding the mean life is less than 30 hours when it actually is 30 hours. Type II: concluding there is no evidence against the claim (mean 30 hours) when the mean life is actually less than 30 hours.
 <!-- id: specialist-8-4-22 -->
 
 Explanation: Answers must refer to the context (battery life), not just restate the general definitions.
 
-**A1835.** Standard error = 8/8 = 1. Reject H₀ if x̄ < 60 − 1.645 × 1, i.e. x̄ < 58.355 (approximately 58.36).
+**A1874.** Standard error = 8/8 = 1. Reject H₀ if x̄ < 60 − 1.645 × 1, i.e. x̄ < 58.355 (approximately 58.36).
 <!-- id: specialist-8-4-23 -->
 
 Explanation: For a lower-tailed 5% test, the critical z-value is −1.645.
 
-**A1836.** H₀: μ = μ₀ is rejected in a two-tailed test at the 5% level exactly when μ₀ lies outside the 95% confidence interval (using the same σ and sample).
+**A1875.** H₀: μ = μ₀ is rejected in a two-tailed test at the 5% level exactly when μ₀ lies outside the 95% confidence interval (using the same σ and sample).
 <!-- id: specialist-8-4-24 -->
 
 Explanation: Values inside the interval are plausible values of μ that would not be rejected.
 
-**A1837.** Critical value: x̄ > 50 + 1.645 × 2 = 53.29. Pr(Type II) = Pr(X̄ < 53.29 | μ = 55) = Pr(Z < (53.29 − 55)/2) = Pr(Z < −0.855) ≈ 0.20.
+**A1876.** Critical value: x̄ > 50 + 1.645 × 2 = 53.29. Pr(Type II) = Pr(X̄ < 53.29 | μ = 55) = Pr(Z < (53.29 − 55)/2) = Pr(Z < −0.855) ≈ 0.20.
 <!-- id: specialist-8-4-25 -->
 
 Explanation: Find the rejection region under H₀, then calculate the probability of missing it under the true mean.
 
-**A1838.** C. the null hypothesis is not rejected even though it is false
+**A1877.** C. the null hypothesis is not rejected even though it is false
 <!-- id: specialist-8-4-c1 -->
 
 Explanation: Type I: rejecting a true \(H_0\). Type II: failing to reject a false \(H_0\).
+
+### Differentiation techniques
+
+#### Derivatives of inverse circular functions
+
+**A1878.** B. \(\dfrac{1}{\sqrt{1 - x^2}}\)
+<!-- id: specialist-9-1-1 -->
+
+Explanation: If \(y = \sin^{-1}(x)\) then \(x = \sin(y)\), so \(\frac{dy}{dx} = \frac{1}{\cos(y)} = \frac{1}{\sqrt{1 - x^2}}\). The last option treats \(\sin^{-1}(x)\) as \(\frac{1}{\sin(x)}\).
+
+**A1879.** D. \(\dfrac{5}{1 + 25x^2}\)
+<!-- id: specialist-9-1-2 -->
+
+Explanation: By the chain rule, \(5 \times \frac{1}{1 + (5x)^2}\). Square the whole of \(5x\).
+
+**A1880.** C. \(\dfrac{-1}{\sqrt{9 - x^2}}\)
+<!-- id: specialist-9-1-3 -->
+
+Explanation: \(\frac{1}{3} \times \frac{-1}{\sqrt{1 - x^2/9}} = \frac{-1}{\sqrt{9 - x^2}}\), because \(3\sqrt{1 - \frac{x^2}{9}} = \sqrt{9 - x^2}\).
+
+**A1881.** B. \(\dfrac{1}{4}\)
+<!-- id: specialist-9-1-4 -->
+
+Explanation: \(\frac{dy}{dx} = \frac{1}{1 + x^2} = \frac{1}{1 + 3}\). The value \(\frac{\pi}{3}\) is the \(y\)-coordinate, not the gradient.
+
+**A1882.** C. \(0\)
+<!-- id: specialist-9-1-5 -->
+
+Explanation: The two derivatives are opposites, so they add to 0. That agrees with \(\sin^{-1}(x) + \cos^{-1}(x) = \frac{\pi}{2}\), a constant.
+
+**A1883.** D. \(\tan^{-1}(x) + \dfrac{x}{1 + x^2}\)
+<!-- id: specialist-9-1-6 -->
+
+Explanation: Use the product rule with \(u = x\) and \(v = \tan^{-1}(x)\).
+
+**A1884.** C. \(\dfrac{1}{2\sqrt{x}\sqrt{1 - x}}\)
+<!-- id: specialist-9-1-7 -->
+
+Explanation: Chain rule: \(\frac{1}{\sqrt{1 - (\sqrt{x})^2}} \times \frac{1}{2\sqrt{x}}\), and \((\sqrt{x})^2 = x\).
+
+**A1885.** B. 2
+<!-- id: specialist-9-1-8 -->
+
+Explanation: \(\frac{dy}{dx} = \frac{2}{1 + 4x^2}\) is largest when the denominator is smallest, at \(x = 0\), where it equals 2. \(\frac{\pi}{2}\) is the horizontal asymptote.
+
+**A1886.** B. \(0 < x < 1\)
+<!-- id: specialist-9-1-9 -->
+
+Explanation: The derivative of \(\sin^{-1}\) needs \(-1 < 2x - 1 < 1\), so \(0 < x < 1\). The end points belong to the domain of \(f\) but the gradient is undefined there.
+
+**A1887.** B. \(\dfrac{2}{\pi}\)
+<!-- id: specialist-9-1-10 -->
+
+Explanation: \(\frac{dy}{dx} = \frac{1}{\tan^{-1}(x)} \times \frac{1}{1 + x^2}\). At \(x = 1\) this is \(\frac{4}{\pi} \times \frac{1}{2} = \frac{2}{\pi}\).
+
+**A1888.** \(\dfrac{-2}{x\sqrt{x^2 - 4}}\)
+<!-- id: specialist-9-1-11 -->
+
+Explanation: 1 mark for the chain rule, 1 mark for \(\frac{1}{\sqrt{1 - 4/x^2}} \times \frac{-2}{x^2}\), 1 mark for simplifying with \(\sqrt{1 - \frac{4}{x^2}} = \frac{\sqrt{x^2 - 4}}{x}\), which is valid because \(x > 0\).
+
+**A1889.** \(y = \dfrac{\pi}{2} - x\)
+<!-- id: specialist-9-1-12 -->
+
+Explanation: 1 mark for the gradient \(\frac{-1}{\sqrt{1 - 0}} = -1\), 1 mark for using the point \(\left(0, \frac{\pi}{2}\right)\). \(\cos^{-1}(0)\) is \(\frac{\pi}{2}\), not 1.
+
+**A1890.** \(\dfrac{1}{1 + x^2} - \dfrac{1}{x^2 + 1} = 0\), so the expression is constant; at \(x = 1\) it is \(\dfrac{\pi}{2}\)
+<!-- id: specialist-9-1-13 -->
+
+Explanation: 1 mark for \(\frac{1}{1 + 1/x^2} \times \frac{-1}{x^2} = \frac{-1}{x^2 + 1}\), 1 mark for the sum being 0, 1 mark for substituting a value such as \(x = 1\) to get \(\frac{\pi}{4} + \frac{\pi}{4}\).
+
+**A1891.** \(x = -1\) and \(x = 1\)
+<!-- id: specialist-9-1-14 -->
+
+Explanation: 1 mark for \(\frac{1}{1 + x^2} - \frac{1}{2} = 0\), 1 mark for \(1 + x^2 = 2\) and both solutions. Don't drop the negative root.
+
+**A1892.** Let \(y = \sin^{-1}(x)\), so \(x = \sin(y)\) with \(-\dfrac{\pi}{2} < y < \dfrac{\pi}{2}\). Then \(\dfrac{dx}{dy} = \cos(y)\) and \(\dfrac{dy}{dx} = \dfrac{1}{\cos(y)} = \dfrac{1}{\sqrt{1 - \sin^2(y)}} = \dfrac{1}{\sqrt{1 - x^2}}\).
+<!-- id: specialist-9-1-15 -->
+
+Explanation: 1 mark for \(\frac{dx}{dy} = \cos(y)\), 1 mark for taking the reciprocal, 1 mark for replacing \(\cos(y)\) and saying why the positive root is used: \(\cos(y) > 0\) for \(-\frac{\pi}{2} < y < \frac{\pi}{2}\).
+
+**A1893.** \(x = 2\), so the viewer should stand 2 m from the wall
+<!-- id: specialist-9-1-c1 -->
+
+Explanation: 1 mark for \(\frac{d\theta}{dx} = \frac{-4}{x^2 + 16} + \frac{1}{x^2 + 1}\), 1 mark for setting it to zero, 1 mark for \(4(x^2 + 1) = x^2 + 16\) giving \(x^2 = 4\), 1 mark for \(x = 2\) with a check that the sign changes from positive to negative.
+
+#### Second derivatives and concavity
+
+**A1894.** D. \((x^2 + 4x + 2)e^{x}\)
+<!-- id: specialist-9-2-1 -->
+
+Explanation: \(\frac{dy}{dx} = (x^2 + 2x)e^x\). Differentiating again with the product rule gives \((x^2 + 2x + 2x + 2)e^x\). The option \((x^2 + 2x)e^x\) is only the first derivative.
+
+**A1895.** C. \(f''(x) > 0\)
+<!-- id: specialist-9-2-2 -->
+
+Explanation: Concave up means the gradient is increasing, so its derivative \(f''(x)\) is positive. \(f'(x) > 0\) only says the function is increasing.
+
+**A1896.** C. \((2, -11)\)
+<!-- id: specialist-9-2-3 -->
+
+Explanation: \(\frac{d^2y}{dx^2} = 6x - 12\) changes sign at \(x = 2\), where \(y = 8 - 24 + 5 = -11\). The points at \(x = 0\) and \(x = 4\) are stationary points.
+
+**A1897.** D. \(f''(0) = 0\) but there is no point of inflection
+<!-- id: specialist-9-2-4 -->
+
+Explanation: \(f''(x) = 12x^2\) is zero at \(x = 0\) but positive on both sides, so concavity doesn't change. The point is a local minimum.
+
+**A1898.** C. a local maximum
+<!-- id: specialist-9-2-5 -->
+
+Explanation: The gradient is zero and the curve is concave down, so the stationary point is a local maximum.
+
+**A1899.** C. \(x = \pm\dfrac{1}{\sqrt{3}}\)
+<!-- id: specialist-9-2-6 -->
+
+Explanation: \(\frac{d^2y}{dx^2} = \frac{6x^2 - 2}{(1 + x^2)^3}\), which changes sign where \(x^2 = \frac{1}{3}\). At \(x = 0\) there is a maximum.
+
+**A1900.** B. \(x = 4\) only
+<!-- id: specialist-9-2-7 -->
+
+Explanation: The second derivative changes sign at \(x = 4\). It is zero at \(x = 1\) but the squared factor keeps the same sign on both sides.
+
+**A1901.** B. \(0\)
+<!-- id: specialist-9-2-8 -->
+
+Explanation: \(\frac{d^2y}{dx^2} = -4\sin(2x) = -4y\), so the sum is 0.
+
+**A1902.** A. \(f'(a) > 0\) and \(f''(a) < 0\)
+<!-- id: specialist-9-2-9 -->
+
+Explanation: Increasing means a positive gradient. A decreasing rate means the gradient is falling, so the second derivative is negative.
+
+**A1903.** C. \(y = 2x^3 + x + 2\)
+<!-- id: specialist-9-2-10 -->
+
+Explanation: Integrate twice: \(\frac{dy}{dx} = 6x^2 + 1\), then \(y = 2x^3 + x + 2\). Find each constant before integrating again.
+
+**A1904.** C. a local maximum
+<!-- id: specialist-9-2-11 -->
+
+Explanation: \(F'(x) = f(x)\), so \(F\) is increasing before \(x = 2\) and decreasing after it.
+
+**A1905.** B. a non-stationary point of inflection
+<!-- id: specialist-9-2-12 -->
+
+Explanation: \(F''(x) = f'(x)\) changes sign at \(x = 1\), so \(F\) has a point of inflection. Its gradient there is \(f(1) = 3\), so it isn't stationary.
+
+**A1906.** \((-1, -5)\) and \((1, -5)\)
+<!-- id: specialist-9-2-13 -->
+
+Explanation: 1 mark for \(\frac{d^2y}{dx^2} = 12x^2 - 12\), 1 mark for \(x = \pm 1\) with a sign change, 1 mark for both \(y\)-values. Substitute into \(y\), not into a derivative.
+
+**A1907.** \(x > 2\)
+<!-- id: specialist-9-2-14 -->
+
+Explanation: 1 mark for \(\frac{dy}{dx} = (1 - x)e^{-x}\), 1 mark for \(\frac{d^2y}{dx^2} = (x - 2)e^{-x}\), 1 mark for the inequality. \(e^{-x}\) is always positive, so only the sign of \(x - 2\) matters.
+
+**A1908.** Local maximum at \((-1, 6)\); local minimum at \((3, -26)\)
+<!-- id: specialist-9-2-15 -->
+
+Explanation: 1 mark for \(3x^2 - 6x - 9 = 0\) giving \(x = -1, 3\); 1 mark for \(\frac{d^2y}{dx^2} = 6x - 6\), which is \(-12\) and \(12\); 1 mark for both natures and points. A negative second derivative means a maximum.
+
+**A1909.** \(a = -3\), \(b = 6\)
+<!-- id: specialist-9-2-16 -->
+
+Explanation: 1 mark for \(6x + 2a = 0\) at \(x = 1\), 1 mark for \(a = -3\), 1 mark for using the point: \(1 - 3 + b = 4\). You need both conditions: the second derivative and the point.
+
+**A1910.** The second derivative can be zero without changing sign, as for \(f(x) = x^4\) at \(x = 0\). You must also check that \(f''(x)\) changes sign at \(x = a\).
+<!-- id: specialist-9-2-17 -->
+
+Explanation: 1 mark for the reason or a counter-example, 1 mark for the sign change, which means the concavity changes.
+
+**A1911.** \(y = -e^{-1/2}x + 2e^{-1/2}\), or \(y = \dfrac{2 - x}{\sqrt{e}}\)
+<!-- id: specialist-9-2-c1 -->
+
+Explanation: 1 mark for \(\frac{dy}{dx} = -xe^{-x^2/2}\), 1 mark for \(\frac{d^2y}{dx^2} = (x^2 - 1)e^{-x^2/2}\), 1 mark for the point \(\left(1, e^{-1/2}\right)\), 1 mark for the line with gradient \(-e^{-1/2}\).
+
+#### Implicit differentiation and related rates
+
+**A1912.** B. \(-\dfrac{x}{y}\)
+<!-- id: specialist-9-3-1 -->
+
+Explanation: Differentiate both sides: \(2x + 2y\frac{dy}{dx} = 0\), so \(\frac{dy}{dx} = -\frac{x}{y}\).
+
+**A1913.** D. \(3y^2\dfrac{dy}{dx}\)
+<!-- id: specialist-9-3-2 -->
+
+Explanation: \(y\) depends on \(x\), so the chain rule gives \(3y^2 \times \frac{dy}{dx}\).
+
+**A1914.** C. \(y + x\dfrac{dy}{dx}\)
+<!-- id: specialist-9-3-3 -->
+
+Explanation: Use the product rule: \(1 \times y + x \times \frac{dy}{dx}\).
+
+**A1915.** A. \(-\dfrac{4}{5}\)
+<!-- id: specialist-9-3-4 -->
+
+Explanation: \(2x + y + x\frac{dy}{dx} + 2y\frac{dy}{dx} = 0\). At \((1, 2)\): \(4 + 5\frac{dy}{dx} = 0\). Missing the product rule on \(xy\) gives \(-\frac{1}{2}\).
+
+**A1916.** B. 3
+<!-- id: specialist-9-3-5 -->
+
+Explanation: \(2y\frac{dy}{dx} = 3x^2\), so \(\frac{dy}{dx} = \frac{48}{16} = 3\).
+
+**A1917.** B. \(40\pi\) m²/min
+<!-- id: specialist-9-3-6 -->
+
+Explanation: \(\frac{dA}{dt} = \frac{dA}{dr} \times \frac{dr}{dt} = 2\pi r \times 2 = 40\pi\).
+
+**A1918.** C. \(\dfrac{1}{\pi}\) cm/s
+<!-- id: specialist-9-3-7 -->
+
+Explanation: \(V = \frac{4}{3}\pi r^3\) gives \(\frac{dV}{dr} = 4\pi r^2 = 100\pi\), so \(\frac{dr}{dt} = \frac{100}{100\pi}\). Dividing by the volume instead of \(\frac{dV}{dr}\) gives \(\frac{3}{5\pi}\).
+
+**A1919.** C. 4.8 cm³/s
+<!-- id: specialist-9-3-8 -->
+
+Explanation: \(\frac{dV}{dt} = 3x^2\frac{dx}{dt} = 48 \times 0.1 = 4.8\).
+
+**A1920.** B. \(y = 2x\)
+<!-- id: specialist-9-3-9 -->
+
+Explanation: \(\frac{dy}{dx} = \frac{y - 2x}{2y - x}\) is zero when \(y = 2x\). \(x = 2y\) makes the tangent vertical.
+
+**A1921.** A. \(\sec(y)\)
+<!-- id: specialist-9-3-10 -->
+
+Explanation: \(\cos(y)\frac{dy}{dx} = 1\), so \(\frac{dy}{dx} = \frac{1}{\cos(y)}\).
+
+**A1922.** \(\dfrac{dy}{dx} = \dfrac{2y - x^2}{y^2 - 2x}\)
+<!-- id: specialist-9-3-11 -->
+
+Explanation: 1 mark for \(3x^2 + 3y^2\frac{dy}{dx}\), 1 mark for \(6y + 6x\frac{dy}{dx}\) by the product rule, 1 mark for collecting the \(\frac{dy}{dx}\) terms and solving.
+
+**A1923.** \(y = -\dfrac{1}{6}x + \dfrac{13}{6}\), or \(x + 6y = 13\)
+<!-- id: specialist-9-3-12 -->
+
+Explanation: 1 mark for \(2x + 6y\frac{dy}{dx} = 0\), 1 mark for the gradient \(-\frac{1}{6}\), 1 mark for the line through \((1, 2)\).
+
+**A1924.** 0.225 m/s
+<!-- id: specialist-9-3-13 -->
+
+Explanation: 1 mark for \(x^2 + y^2 = 25\) with \(y = 4\), 1 mark for \(2x\frac{dx}{dt} + 2y\frac{dy}{dt} = 0\), 1 mark for \(\frac{dy}{dt} = -\frac{3 \times 0.3}{4} = -0.225\), so the top moves down at 0.225 m/s. Differentiate before you substitute.
+
+**A1925.** \(\dfrac{1}{\pi}\) cm/s, about 0.32 cm/s
+<!-- id: specialist-9-3-14 -->
+
+Explanation: 1 mark for \(r = \frac{h}{2}\) by similar triangles, 1 mark for \(V = \frac{\pi h^3}{12}\), 1 mark for \(\frac{dV}{dh} = \frac{\pi h^2}{4} = 9\pi\), 1 mark for \(\frac{dh}{dt} = \frac{9}{9\pi}\). Write \(V\) in terms of \(h\) only before differentiating.
+
+**A1926.** \(0\)
+<!-- id: specialist-9-3-15 -->
+
+Explanation: 1 mark for \(e^{xy}\left(y + x\frac{dy}{dx}\right)\), 1 mark for \(1 + \frac{dy}{dx}\), 1 mark for substituting: \(1(1 + 0) = 1 + \frac{dy}{dx}\). The derivative of \(xy\) needs the product rule inside the chain rule.
+
+**A1927.** Horizontal at \((2, 4)\) and \((-2, -4)\); vertical at \((4, 2)\) and \((-4, -2)\)
+<!-- id: specialist-9-3-c1 -->
+
+Explanation: 1 mark for \(\frac{dy}{dx} = \frac{y - 2x}{2y - x}\), 1 mark for using \(y = 2x\) (horizontal) and \(x = 2y\) (vertical), 1 mark for each pair of points. Put each condition back into the curve: \(3x^2 = 12\), then \(3y^2 = 12\).
 
 ### Challenge questions
 
 #### Challenge set
 
-**A1839.** \(z = 0\), \(z = 1\), \(z = -\frac{1}{2} \pm \frac{\sqrt{3}}{2}i\)
+**A1928.** \(z = 0\), \(z = 1\), \(z = -\frac{1}{2} \pm \frac{\sqrt{3}}{2}i\)
 <!-- id: specialist-challenge-1 -->
 
 Explanation: With \(z = x + iy\): \(x = x^2 - y^2\) and \(-y = 2xy\). Either \(y = 0\) (then \(x = 0\) or 1) or \(x = -\frac{1}{2}\) (then \(y^2 = \frac{3}{4}\)).
 
-**A1840.** C. \(\frac{2}{3}\)
+**A1929.** C. \(\frac{2}{3}\)
 <!-- id: specialist-challenge-2 -->
 
 Explanation: Write \(\sin^3 x = \sin x(1 - \cos^2 x)\) and substitute \(u = \cos x\): \(\int_0^1 (1 - u^2)\,du = \frac{2}{3}\).
 
-**A1841.** A. 8 m
+**A1930.** A. 8 m
 <!-- id: specialist-challenge-3 -->
 
 Explanation: \(v = 3(t - 1)(t - 3)\) changes sign at \(t = 1\). With \(x = t^3 - 6t^2 + 9t\): \(x(0) = 0\), \(x(1) = 4\), \(x(3) = 0\), so the distance is \(4 + 4 = 8\) m even though the displacement is 0.
 
-**A1842.** Skew
+**A1931.** Skew
 <!-- id: specialist-challenge-4 -->
 
 Explanation: The directions are not parallel. Equating \(x\) and \(y\) gives \(s = 1\), \(t = 0\), but then \(z\) gives \(5 \ne 0\). They do not meet and are not parallel, so they are skew.
 
-**A1843.** D. 1
+**A1932.** D. 1
 <!-- id: specialist-challenge-5 -->
 
 Explanation: The roots are \(\text{cis}\left(\frac{k\pi}{3}\right)\); only \(\frac{\pi}{3}\) lies strictly between 0 and \(\frac{\pi}{2}\) (\(z = 1\) lies on the real axis).
 
-**A1844.** \(y = \dfrac{1}{1 - x}\), defined for \(x < 1\)
+**A1933.** \(y = \dfrac{1}{1 - x}\), defined for \(x < 1\)
 <!-- id: specialist-challenge-6 -->
 
 Explanation: \(\int y^{-2}\,dy = \int dx\) gives \(-\frac{1}{y} = x + c\), and \(c = -1\). The solution blows up at \(x = 1\), so the interval is \((-\infty, 1)\).
 
-**A1845.** D. 0.072
+**A1934.** D. 0.072
 <!-- id: specialist-challenge-7 -->
 
 Explanation: Two-tailed: \(2\Pr(Z > 1.8) \approx 2 \times 0.0359 = 0.072\). A one-tailed test would give 0.036.
 
-**A1846.** D. \(1 - \frac{\pi}{4}\)
+**A1935.** D. \(1 - \frac{\pi}{4}\)
 <!-- id: specialist-challenge-8 -->
 
 Explanation: \(\tan^2 x = \sec^2 x - 1\), so the integral is \([\tan x - x]_0^{\pi/4} = 1 - \frac{\pi}{4}\).
 
-**A1847.** Contrapositive: if \(n\) is even, \(n = 2k\), then \(n^2 + 2n = 4k^2 + 4k = 2(2k^2 + 2k)\), which is even. So if \(n^2 + 2n\) is odd, \(n\) must be odd.
+**A1936.** Contrapositive: if \(n\) is even, \(n = 2k\), then \(n^2 + 2n = 4k^2 + 4k = 2(2k^2 + 2k)\), which is even. So if \(n^2 + 2n\) is odd, \(n\) must be odd.
 <!-- id: specialist-challenge-9 -->
 
 Explanation: Proving the contrapositive (even \(n\) gives even \(n^2 + 2n\)) is logically equivalent and much easier than a direct proof.
 
-**A1848.** B. \(\text{Var}(X_1 + X_2) = 8\) but \(\text{Var}(2X_1) = 16\)
+**A1937.** B. \(\text{Var}(X_1 + X_2) = 8\) but \(\text{Var}(2X_1) = 16\)
 <!-- id: specialist-challenge-10 -->
 
 Explanation: For independent variables variances add: \(4 + 4 = 8\). Scaling one variable by 2 multiplies its variance by \(2^2 = 4\): 16.
 
 ### Exam-style questions (mixed topics)
 
-**A1849.** A rational function, an integral and a solid
+**A1938.** A rational function, an integral and a solid
 <!-- id: specialist-x1 -->
 *Multi-part question · 11 marks*
 
@@ -10311,7 +10768,7 @@ Common mistake: Checking a few values of \(x\). Examples cannot show that a stat
 
 Topic: Direct proof and divisibility (specialist-1-2)
 
-**A1850.** A parcel dropped from a drone
+**A1939.** A parcel dropped from a drone
 <!-- id: specialist-x2 -->
 *Multi-part question · 13 marks*
 
@@ -10377,7 +10834,7 @@ Common mistake: Using the standard deviation 4 instead of the standard error \(\
 
 Topic: Hypothesis testing, p-values and errors (specialist-8-4)
 
-**A1851.** Complex numbers, induction and vectors
+**A1940.** Complex numbers, induction and vectors
 <!-- id: specialist-x3 -->
 *Multi-part question · 10 marks*
 
@@ -10426,7 +10883,7 @@ Common mistake: Forgetting to divide by the magnitudes, which gives 4 (not a val
 
 Topic: Vector algebra and scalar product (specialist-7-1)
 
-**A1852.** A crate, a particle and a sample of crates
+**A1941.** A crate, a particle and a sample of crates
 <!-- id: specialist-x4 -->
 *Multi-part question · 10 marks*
 
@@ -10482,7 +10939,7 @@ Common mistake: Saying the claim is proven false. A confidence interval gives ev
 
 Topic: Confidence intervals for the mean (specialist-8-3)
 
-**A1853.** Challenge: a ball kicked across a field
+**A1942.** Challenge: a ball kicked across a field
 <!-- id: specialist-cx1 -->
 *Multi-part question · 9 marks*
 
@@ -10530,7 +10987,7 @@ Common mistake: Using the position vector instead of the velocity vector.
 
 Topic: Vector algebra and scalar product (specialist-7-1)
 
-**A1854.** Challenge: a cooling drink and a hypothesis test
+**A1943.** Challenge: a cooling drink and a hypothesis test
 <!-- id: specialist-cx2 -->
 *Multi-part question · 10 marks*
 
