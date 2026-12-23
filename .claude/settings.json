@@ -1,0 +1,33 @@
+{
+  "env": {
+    "RTK_TELEMETRY_DISABLED": "1",
+    "CAVEMAN_TELEMETRY": "0",
+    "DO_NOT_TRACK": "1"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ \"${CLAUDE_CODE_REMOTE:-}\" != true ] || sh \"$CLAUDE_PROJECT_DIR/.claude/hooks/install-rtk.sh\" || true",
+            "timeout": 60
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "! command -v rtk >/dev/null 2>&1 || rtk hook claude 2>/dev/null || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
