@@ -1,12 +1,12 @@
-// The "Report a problem" link. The helper lives in index.html between /* <report-link> */ and /* </report-link> */.
+// The "Report a problem" link. The helper lives in js/content.js between /* <report-link> */ and /* </report-link> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <report-link> */"), end = html.indexOf("/* </report-link> */");
-assert.ok(start > 0 && end > start, "report-link markers not found in index.html");
-const { reportUrl } = new Function(html.slice(start, end) + "\nreturn { reportUrl };")();
+const source = readFileSync(new URL("../js/content.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <report-link> */"), end = source.indexOf("/* </report-link> */");
+assert.ok(start > 0 && end > start, "report-link markers not found in js/content.js");
+const { reportUrl } = new Function(source.slice(start, end) + "\nreturn { reportUrl };")();
 const REPO = "https://github.com/m3gabraintin-c/helix-revise";
 const tpl = readFileSync(new URL("../.github/ISSUE_TEMPLATE/wrong-answer.yml", import.meta.url), "utf8");
 

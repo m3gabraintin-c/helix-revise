@@ -57,7 +57,7 @@ test("installs and caches the app shell even when the KaTeX CDN is unreachable",
   await w.life("install");
   await w.life("activate");
   const shell = w.stores.get(CACHE);
-  for (const p of ["index.html", "data/index.json", "manifest.webmanifest", "icons/icon-192.png"]) assert.ok(shell.has(BASE + p), `${p} precached`);
+  for (const p of ["index.html", "data/index.json", "js/main.js", "js/app.js", "manifest.webmanifest", "icons/icon-192.png"]) assert.ok(shell.has(BASE + p), `${p} precached`);
   assert.ok(![...shell.keys()].some(k => k.includes("jsdelivr")), "failed CDN files are not stored");
 });
 
@@ -103,4 +103,14 @@ test("activating a worker keeps the current cache and removes old ones", async (
   w.stores.set("helix-old", new Map());
   await w.life("activate");
   assert.deepEqual([...w.stores.keys()], [CACHE]);
+});
+
+test("a module is fetched fresh online, and comes from the cache offline", async () => {
+  const w = makeWorker();
+  await w.life("install"); await w.life("activate");
+  const before = w.net.calls.length;
+  await w.request("js/quiz.js"); await flush();
+  assert.deepEqual(w.net.calls.slice(before), [BASE + "js/quiz.js"], "asks the server even though it is cached");
+  w.net.online = false;
+  assert.equal(await (await w.request("js/quiz.js")).text(), `body of ${BASE}js/quiz.js`);
 });

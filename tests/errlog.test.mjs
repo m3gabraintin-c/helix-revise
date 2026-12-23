@@ -1,13 +1,13 @@
 // Unit tests for the error log's list rules: logging, clearing after two right in a row, filtering and order.
-// The functions live in index.html between /* <errlog-rules> */ and /* </errlog-rules> */. Run: node --test tests/*.test.mjs
+// The functions live in js/progress.js between /* <errlog-rules> */ and /* </errlog-rules> */. Run: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <errlog-rules> */"), end = html.indexOf("/* </errlog-rules> */");
-assert.ok(start > 0 && end > start, "errlog-rules markers not found in index.html");
-const { logStep, elSelect, CLEAR_AFTER } = new Function(html.slice(start, end) + "\nreturn { logStep, elSelect, CLEAR_AFTER };")();
+const source = readFileSync(new URL("../js/progress.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <errlog-rules> */"), end = source.indexOf("/* </errlog-rules> */");
+assert.ok(start > 0 && end > start, "errlog-rules markers not found in js/progress.js");
+const { logStep, elSelect, CLEAR_AFTER } = new Function(source.slice(start, end) + "\nreturn { logStep, elSelect, CLEAR_AFTER };")();
 
 const base = { id: "q1", part: null, first: "2026-12-01", times: 0, reason: "", note: "" };
 const miss = (e, day, auto = true) => logStep(e, base, { slug: "s1", got: 0, of: 1 }, 0, 1, day, auto, false);

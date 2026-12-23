@@ -2,7 +2,7 @@
 // The page renders \( \) and \[ \] with KaTeX's auto-render and throwOnError: false, so a mistake shows up as red
 // raw TeX in front of a student instead of an error. This test renders each one with the same KaTeX version and
 // fails on any parse error, and on a \( or \[ that never closes (the page would show it as raw text).
-// Segments are split exactly as the page does, with MATH_SPLIT from the <maths-text> block in index.html.
+// Segments are split exactly as the page does, with MATH_SPLIT from the <maths-text> block in js/helpers.js.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
@@ -11,17 +11,17 @@ import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
 const katex = require("katex");
 const root = new URL("../", import.meta.url);
-const html = readFileSync(new URL("index.html", root), "utf8");
+const maths = readFileSync(new URL("js/maths.js", root), "utf8"), helpers = readFileSync(new URL("js/helpers.js", root), "utf8");
 
-test("the installed KaTeX matches the version index.html loads", () => {
-  const page = /const KATEX = "[^"]*\/katex@(\d+\.\d+\.\d+)\/dist\/"/.exec(html)?.[1];
-  assert.ok(page, "the KATEX address was not found in index.html");
-  assert.equal(katex.version, page, "update package.json's katex version to match index.html");
+test("the installed KaTeX matches the version the page loads", () => {
+  const page = /const KATEX = "[^"]*\/katex@(\d+\.\d+\.\d+)\/dist\/"/.exec(maths)?.[1];
+  assert.ok(page, "the KATEX address was not found in js/maths.js");
+  assert.equal(katex.version, page, "update package.json's katex version to match js/maths.js");
 });
 
-const start = html.indexOf("/* <maths-text> */"), end = html.indexOf("/* </maths-text> */");
-assert.ok(start > 0 && end > start, "maths-text markers not found in index.html");
-const MATH_SPLIT = new Function(html.slice(start, end) + "\nreturn MATH_SPLIT;")();
+const start = helpers.indexOf("/* <maths-text> */"), end = helpers.indexOf("/* </maths-text> */");
+assert.ok(start > 0 && end > start, "maths-text markers not found in js/helpers.js");
+const MATH_SPLIT = new Function(helpers.slice(start, end) + "\nreturn MATH_SPLIT;")();
 
 // Every string in a file, with a path to it for the error message.
 function* strings(v, path) {

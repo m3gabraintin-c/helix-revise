@@ -1,12 +1,12 @@
-// Tests for the read-aloud maths converter (the Listen buttons). The converter lives in index.html between /* <read-aloud> */ and /* </read-aloud> */.
+// Tests for the read-aloud maths converter (the Listen buttons). The converter lives in js/helpers.js between /* <read-aloud> */ and /* </read-aloud> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <read-aloud> */"), end = html.indexOf("/* </read-aloud> */");
-assert.ok(start > 0 && end > start, "read-aloud markers not found in index.html");
-const texToSpeech = new Function(html.slice(start, end) + "\nreturn texToSpeech;")();
+const source = readFileSync(new URL("../js/helpers.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <read-aloud> */"), end = source.indexOf("/* </read-aloud> */");
+assert.ok(start > 0 && end > start, "read-aloud markers not found in js/helpers.js");
+const texToSpeech = new Function(source.slice(start, end) + "\nreturn texToSpeech;")();
 
 test("fractions read as 'over', including nested roots", () => {
   assert.equal(texToSpeech("\\frac{a}{b}"), "a over b");

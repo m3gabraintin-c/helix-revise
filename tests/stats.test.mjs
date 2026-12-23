@@ -1,12 +1,12 @@
-// Subject stats maths (the block between /* <subject-stats> */ markers in index.html). Run: node --test tests/*.test.mjs
+// Subject stats maths (the block between /* <subject-stats> */ markers in js/stats.js). Run: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const a = html.indexOf("/* <subject-stats> */"), b = html.indexOf("/* </subject-stats> */");
-assert.ok(a > 0 && b > a, "subject-stats markers not found in index.html");
-const { subtopicStats, weakestSubtopics, STATS_DAY } = new Function(html.slice(a, b) + "\nreturn { subtopicStats, weakestSubtopics, STATS_DAY };")();
+const source = readFileSync(new URL("../js/stats.js", import.meta.url), "utf8");
+const a = source.indexOf("/* <subject-stats> */"), b = source.indexOf("/* </subject-stats> */");
+assert.ok(a > 0 && b > a, "subject-stats markers not found in js/stats.js");
+const { subtopicStats, weakestSubtopics, STATS_DAY } = new Function(source.slice(a, b) + "\nreturn { subtopicStats, weakestSubtopics, STATS_DAY };")();
 
 const NOW = 1_800_000_000, D = STATS_DAY;
 // [time, id, part, slug, got, of, secs, session]
