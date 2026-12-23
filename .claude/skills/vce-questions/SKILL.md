@@ -44,7 +44,7 @@ Rules from `CLAUDE.md` that apply to every question:
    ```
 
    It checks the row format against `schema/subject.schema.json`, the subtopic, id stem and uniqueness, `T`, "(n marks)" against `t`, distinct options, `$` maths and balanced delimiters, re-runs every `verify`, and renders all LaTeX with the site's KaTeX (0.19.1, strict). For the KaTeX step install it first if it isn't there: `npm i --no-save katex@0.19.1`. Fix everything it reports and run it again until it says `all drafts pass`.
-3. Add a short section to `pending/README.md`: file, count, subtopic, how the answers were checked.
+3. Add a short section to `pending/README.md`: file, count, subtopic, how the answers were checked. Then run `python3 scripts/pending_report.py --write` to refresh its tables.
 
 ## 4. Hand over
 

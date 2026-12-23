@@ -95,7 +95,7 @@ Rules for the data, enforced by `verify.py` and `validate_data.py` where they ca
 - Write original questions. A source label must never claim a question is a VCAA question.
 - Tag every new question with the study-design dot point it tests (study designs as dot points are in `study-designs/`).
 - Literature uses public-domain passages only. English quotations must be exact; in-copyright texts get short, few quotes or none.
-- Questions that come in as drafts go to `pending/` until reviewed.
+- Questions that come in as drafts go to `pending/` until reviewed. `pending/README.md` has the steps; refresh its tables with `python3 scripts/pending_report.py --write`.
 
 Optional content (`content/notes`, `content/hints`, glossary) isn't in the database, so it needs no `db.py sync`.
 
