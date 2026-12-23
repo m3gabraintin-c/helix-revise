@@ -1,12 +1,12 @@
-// Round-trip tests for shared quiz links. The codec lives in index.html between /* <share-codec> */ and /* </share-codec> */.
+// Round-trip tests for shared quiz links. The codec lives in js/share.js between /* <share-codec> */ and /* </share-codec> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <share-codec> */"), end = html.indexOf("/* </share-codec> */");
-assert.ok(start > 0 && end > start, "share codec markers not found in index.html");
-const { shareEncode, shareDecode, SHARE_MAX } = new Function(html.slice(start, end) + "\nreturn { shareEncode, shareDecode, SHARE_MAX };")();
+const source = readFileSync(new URL("../js/share.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <share-codec> */"), end = source.indexOf("/* </share-codec> */");
+assert.ok(start > 0 && end > start, "share codec markers not found in js/share.js");
+const { shareEncode, shareDecode, SHARE_MAX } = new Function(source.slice(start, end) + "\nreturn { shareEncode, shareDecode, SHARE_MAX };")();
 
 test("ids and name round-trip exactly", () => {
   const ids = ["apc-1", "methods-1-1-12", "a_b-3"];

@@ -1,14 +1,14 @@
 // Unit tests for the topic mastery engine. Run: node --test tests/
-// The engine lives in index.html between /* <mastery-engine> */ and /* </mastery-engine> */, so the site stays one file;
+// The engine lives in js/mastery-engine.js between /* <mastery-engine> */ and /* </mastery-engine> */, a self-contained block;
 // these tests load that block on its own.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <mastery-engine> */"), end = html.indexOf("/* </mastery-engine> */");
-assert.ok(start > 0 && end > start, "engine block markers not found in index.html");
-const E = new Function(html.slice(start, end) + "\nreturn MasteryEngine;")();
+const source = readFileSync(new URL("../js/mastery-engine.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <mastery-engine> */"), end = source.indexOf("/* </mastery-engine> */");
+assert.ok(start > 0 && end > start, "engine block markers not found in js/mastery-engine.js");
+const E = new Function(source.slice(start, end) + "\nreturn MasteryEngine;")();
 
 const DAY = 86400, NOW = 1_800_000_000;
 // One attempt. d = days ago; defaults: a 1-mark question, right, 60 s against a 60 s estimate, no rating.

@@ -4,7 +4,7 @@
   "title": "Helix Revise catalogue (data/index.json)",
   "description": "Loaded at startup. N, X, P and D are derived by scripts/helix_data.py write_data(); scripts/validate_data.py checks they agree with the subject files.",
   "type": "object",
-  "required": ["S", "E", "C", "M", "N", "X", "P", "D"],
+  "required": ["S", "E", "F", "C", "M", "N", "X", "P", "D"],
   "additionalProperties": false,
   "properties": {
     "S": {
@@ -59,6 +59,28 @@
           "short": { "$ref": "#/$defs/text" },
           "multi": { "$ref": "#/$defs/text" },
           "free": { "$ref": "#/$defs/text" }
+        }
+      }
+    },
+    "F": {
+      "description": "Per-subject settings, read by the site and the scripts instead of hard-coded subject ids. See README, Adding a subject.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["area", "discipline", "exam", "calc", "types", "pack", "cap"],
+        "additionalProperties": false,
+        "properties": {
+          "area": { "description": "Learning area the subject is listed under: Mathematics, Science, English, Languages, Humanities, Business, ...", "$ref": "#/$defs/text" },
+          "discipline": { "description": "Links a course's Units 1 & 2 and Units 3 & 4 (db subject.discipline).", "$ref": "#/$defs/slug" },
+          "exam": { "description": "Has an external exam: exam dates and exam readiness apply.", "type": "boolean" },
+          "calc": { "description": "Questions can involve calculations: offers the calculation error category.", "type": "boolean" },
+          "types": {
+            "description": "Question types allowed in this subject (db subject_question_type).",
+            "type": "array", "minItems": 1, "uniqueItems": true,
+            "items": { "enum": ["recall", "concept", "calc", "apply", "data", "eval", "proof", "design", "text", "write", "read", "lang", "speak"] }
+          },
+          "pack": { "description": "Evidence pack for difficulty ratings, or null for none.", "oneOf": [{ "$ref": "#/$defs/slug" }, { "type": "null" }] },
+          "cap": { "description": "Highest confidence a difficulty rating can have.", "enum": ["low", "medium", "high"] }
         }
       }
     },
