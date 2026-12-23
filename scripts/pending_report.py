@@ -3,19 +3,26 @@
 #   python3 scripts/pending_report.py             print the report
 #   python3 scripts/pending_report.py --write     also put it in pending/README.md, between the pending-report markers
 #   python3 scripts/pending_report.py --selftest  check the matching on made-up drafts
-# "Already on the site" means the same id, or the same prompt and correct answer once case, punctuation, LaTeX commands and
-# mark labels are removed (norm() in find_duplicates.py). The same prompt with a different answer is listed separately.
-import glob, json, os, sys
+# "Already on the site" means the same id, or the same prompt and correct answer once case, spacing, punctuation and mark
+# labels are removed. Symbols and LaTeX commands count, so ¬(p ∨ q) and ¬(p ∧ q) stay different (norm() in find_duplicates.py
+# drops them). The same prompt with another answer is listed separately.
+import glob, json, os, re, sys, unicodedata
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import helix_data  # noqa: E402
-from find_duplicates import norm  # noqa: E402
 
 PENDING = os.path.join(helix_data.ROOT, "pending")
 README = os.path.join(PENDING, "README.md")
 START, END = "<!-- pending-report:start (python3 scripts/pending_report.py --write) -->", "<!-- pending-report:end -->"
 LIMIT = 1000
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKC", s or "").replace("−", "-").lower()
+    s = re.sub(r"\(\d+ marks?\)|\\[()\[\]]", " ", s)      # mark labels, LaTeX delimiters
+    s = re.sub(r"[?!;:,'\"‘’“”]|\.(?!\d)", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def parts(q):
@@ -77,7 +84,7 @@ def report():
         L.append("| %s | %d | %d | %d | %d |" % (names[sid], len(live[sid]), room, waiting[sid], max(0, waiting[sid] - room)))
     for kind, title, none in (("id", "Drafts whose id is already on the site", "No draft uses an id that is already on the site."),
                               ("same", "Drafts that repeat a live question (same prompt and answer)", "No draft repeats a live question word for word."),
-                              ("prompt", "Drafts with the same prompt as a live question but a different answer", "No draft shares its prompt with a live question.")):
+                              ("prompt", "Drafts with the same prompt as a live question but a different answer (check whether they repeat it)", "No draft shares its prompt with a live question.")):
         L += [""] + (["%s:" % title, ""] + ["- `%s`: %s (`%s`), live question `%s`" % (f, i, slug, l) for f, slug, i, l in hits[kind]] if hits[kind] else [none])
     if unknown: L += ["", "Drafts whose subtopic isn't in the catalogue:", ""] + ["- `%s`: `%s`" % u for u in unknown]
     return "\n".join(L)
@@ -91,11 +98,12 @@ def write(text):
 
 
 def selftest():
-    live = [["a-1", 0, "Find \\(x\\).", ["1", "2"], 1, ""], ["a-2", 1, "Define osmosis. (2 marks)", "Water moves.", ""]]
+    live = [["a-1", 0, "Find \\(x\\).", ["1", "2"], 1, ""], ["a-2", 1, "Define osmosis. (2 marks)", "Water moves.", ""], ["a-3", 1, "Negate p ∨ q", "¬p ∧ ¬q", ""]]
     drafts = [{"slug": "s", "q": ["a-1", 1, "New", "New", ""]},                                                        # id taken
               {"slug": "s", "type": "written", "prompt": "Define osmosis.  (3 marks)", "model_answer": "water moves"},       # repeat
               {"slug": "s", "id": "d1", "type": "mcq", "prompt": "Find x", "options": ["3", "2"], "answer_index": 0},  # prompt only
-              {"slug": "s", "id": "d2", "type": "mcq", "prompt": "Find y", "options": ["3", "2"], "answer_index": 0}]  # new
+              {"slug": "s", "id": "d2", "type": "mcq", "prompt": "Find y", "options": ["3", "2"], "answer_index": 0},  # new
+              {"slug": "s", "prompt": "Negate p ∧ q", "model_answer": "¬p ∨ ¬q"}]                                     # new: other symbols
     got = compare(drafts, live)
     want = {"id": [(1, "a-1", "a-1")], "same": [(2, None, "a-2")], "prompt": [(3, "d1", "a-1")]}
     if got != want: raise SystemExit("selftest failed: %r" % got)

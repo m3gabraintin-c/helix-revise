@@ -43,11 +43,9 @@ Room left under 1,000 questions a subject (exam-style questions aren't counted):
 
 No draft uses an id that is already on the site.
 
-Drafts that repeat a live question (same prompt and answer):
+No draft repeats a live question word for word.
 
-- `vce-spec12-drafts-2.json`: vce-spec12-d3 (`vce-spec12-propositional-logic-and-truth-tables`), live question `vce-spec12-pl-4`
-
-Drafts with the same prompt as a live question but a different answer:
+Drafts with the same prompt as a live question but a different answer (check whether they repeat it):
 
 - `vce-psych34-drafts.json`: vce-psych34-d69 (`vce-psych34-coping-strategies-and-flexibility`), live question `psych34a1-cop-6`
 <!-- pending-report:end -->
