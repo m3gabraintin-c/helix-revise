@@ -1,13 +1,13 @@
-// Unit tests for the spaced-review scheduler. The functions live in index.html between /* <review-schedule> */ and
+// Unit tests for the spaced-review scheduler. The functions live in js/mastery-engine.js between /* <review-schedule> */ and
 // /* </review-schedule> */. Run: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <review-schedule> */"), end = html.indexOf("/* </review-schedule> */");
-assert.ok(start > 0 && end > start, "review-schedule markers not found in index.html");
-const { reviewSchedule, dueBySubject, REVIEW_DAYS } = new Function(html.slice(start, end) + "\nreturn { reviewSchedule, dueBySubject, REVIEW_DAYS };")();
+const source = readFileSync(new URL("../js/mastery-engine.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <review-schedule> */"), end = source.indexOf("/* </review-schedule> */");
+assert.ok(start > 0 && end > start, "review-schedule markers not found in js/mastery-engine.js");
+const { reviewSchedule, dueBySubject, REVIEW_DAYS } = new Function(source.slice(start, end) + "\nreturn { reviewSchedule, dueBySubject, REVIEW_DAYS };")();
 
 const DAY = 86400, dayOf = t => Math.floor(t / DAY);
 // An attempt on day d (plus an hour or so), like the activity history's rows.

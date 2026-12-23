@@ -1,12 +1,12 @@
-// Question search. The helpers live in index.html between /* <qsearch> */ and /* </qsearch> */.
+// Question search. The helpers live in js/search.js between /* <qsearch> */ and /* </qsearch> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <qsearch> */"), end = html.indexOf("/* </qsearch> */");
-assert.ok(start > 0 && end > start, "qsearch markers not found in index.html");
-const { qsNorm, qsEntry, qsFind } = new Function(html.slice(start, end) + "\nreturn { qsNorm, qsEntry, qsFind };")();
+const source = readFileSync(new URL("../js/search.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <qsearch> */"), end = source.indexOf("/* </qsearch> */");
+assert.ok(start > 0 && end > start, "qsearch markers not found in js/search.js");
+const { qsNorm, qsEntry, qsFind } = new Function(source.slice(start, end) + "\nreturn { qsNorm, qsEntry, qsFind };")();
 
 const E = [
   qsEntry({ id: "phys-1", prompt: "Light travels from air into glass. Find the angle of refraction.", options: ["25°", "40°"] }, "refr"),

@@ -1,12 +1,12 @@
-// Glossary matching. The helpers live in index.html between /* <content-helpers> */ and /* </content-helpers> */.
+// Glossary matching. The helpers live in js/content.js between /* <content-helpers> */ and /* </content-helpers> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <content-helpers> */"), end = html.indexOf("/* </content-helpers> */");
-assert.ok(start > 0 && end > start, "content helper markers not found in index.html");
-const { glossBuild, glossFind } = new Function(html.slice(start, end) + "\nreturn { glossBuild, glossFind };")();
+const source = readFileSync(new URL("../js/content.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <content-helpers> */"), end = source.indexOf("/* </content-helpers> */");
+assert.ok(start > 0 && end > start, "content helper markers not found in js/content.js");
+const { glossBuild, glossFind } = new Function(source.slice(start, end) + "\nreturn { glossBuild, glossFind };")();
 
 const terms = [
   { term: "acid", aliases: ["acids"], def: "A" },

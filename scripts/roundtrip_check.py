@@ -58,7 +58,7 @@ def short(v):
 
 # Collections the site only uses as lookups, so their order carries no meaning and the database doesn't keep it: the
 # subtopic keys of a subject file's Q and of the catalogue's M and N (S sets the order shown), T's keys, E's subject keys,
-# and C (a Set in index.html).
+# and C (a Set in js/data.js).
 def canonical(name, obj, slug_order, subject_order):
     obj = dict(obj)
     if name == "index.json":

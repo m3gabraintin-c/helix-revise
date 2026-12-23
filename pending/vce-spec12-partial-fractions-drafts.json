@@ -12,8 +12,7 @@
     "2/(x + 1) − 3/(x + 2)"
    ],
    2,
-   "5x + 7 = A(x + 2) + B(x + 1). x = −1: 2 = A. x = −2: −3 = −B, so B = 3. Swapping which constant goes with which factor gives 3/(x + 1) + 2/(x + 2). Matching only the x-coefficients (A + B = 5) can give 1 and 4, which rebuilds to 5x + 6, not 5x + 7. Forgetting that x + 1 = −1 at x = −2 gives B = −3.",
-   0
+   "5x + 7 = A(x + 2) + B(x + 1). x = −1: 2 = A. x = −2: −3 = −B, so B = 3. Swapping which constant goes with which factor gives 3/(x + 1) + 2/(x + 2). Matching only the x-coefficients (A + B = 5) can give 1 and 4, which rebuilds to 5x + 6, not 5x + 7. Forgetting that x + 1 = −1 at x = −2 gives B = −3."
   ],
   "t": [
    "calc",
@@ -44,8 +43,7 @@
     "1/(x − 1) + 4/(x − 1)²"
    ],
    1,
-   "x + 5 = A(x − 1) + B. Comparing x-coefficients: A = 1. x = 1: B = 6. Swapping A and B gives 6/(x − 1) + 1/(x − 1)². Taking B as the numerator's constant, 5, ignores the −A from A(x − 1). B = 4 comes from expanding A(x − 1) as Ax + A.",
-   0
+   "x + 5 = A(x − 1) + B. Comparing x-coefficients: A = 1. x = 1: B = 6. Swapping A and B gives 6/(x − 1) + 1/(x − 1)². Taking B as the numerator's constant, 5, ignores the −A from A(x − 1). B = 4 comes from expanding A(x − 1) as Ax + A."
   ],
   "t": [
    "calc",
@@ -76,8 +74,7 @@
     "2"
    ],
    3,
-   "x = 1 gives 6 = 2A, so A = 3. Then x² + 4x + 1 − 3(x² + 1) = −2x² + 4x − 2 = −2(x − 1)², so Bx + C = −2(x − 1) = −2x + 2 and C = 2. −2 is the value of B, and also what you get by comparing constant terms as 1 = A + C instead of 1 = A − C. 3 is A, and 1 is the numerator's constant term.",
-   0
+   "x = 1 gives 6 = 2A, so A = 3. Then x² + 4x + 1 − 3(x² + 1) = −2x² + 4x − 2 = −2(x − 1)², so Bx + C = −2(x − 1) = −2x + 2 and C = 2. −2 is the value of B, and also what you get by comparing constant terms as 1 = A + C instead of 1 = A − C. 3 is A, and 1 is the numerator's constant term."
   ],
   "t": [
    "calc",
@@ -98,8 +95,7 @@
    1,
    "Technology-free. Express (x³ + 2x² − x + 3)/(x² + x − 2) as a polynomial plus partial fractions. (3 marks)",
    "The numerator's degree is higher, so divide first: x³ + 2x² − x + 3 = (x + 1)(x² + x − 2) + 5. [1] x² + x − 2 = (x − 1)(x + 2), and 5 = A(x + 2) + B(x − 1): x = 1 gives A = 5/3 and x = −2 gives B = −5/3. [1] (x³ + 2x² − x + 3)/(x² + x − 2) = x + 1 + 5/(3(x − 1)) − 5/(3(x + 2)). [1]",
-   "Common mistake: decomposing before dividing. An improper fraction has no partial fraction form on its own, so the constants come out inconsistent.",
-   0
+   "Common mistake: decomposing before dividing. An improper fraction has no partial fraction form on its own, so the constants come out inconsistent."
   ],
   "t": [
    "calc",
@@ -124,8 +120,7 @@
    1,
    "Technology-free. Given that (ax + b)/((x − 2)(x + 3)) = 3/(x − 2) − 1/(x + 3) for all real x ≠ 2, −3, find a and b. (2 marks)",
    "Combine over the common denominator: 3/(x − 2) − 1/(x + 3) = (3(x + 3) − (x − 2))/((x − 2)(x + 3)). [1] The numerator is 3x + 9 − x + 2 = 2x + 11, so a = 2 and b = 11. [1]",
-   "Common mistake: expanding −(x − 2) as −x − 2, which gives b = 7.",
-   0
+   "Common mistake: expanding −(x − 2) as −x − 2, which gives b = 7."
   ],
   "t": [
    "calc",

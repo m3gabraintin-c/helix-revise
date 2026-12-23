@@ -1,13 +1,13 @@
 // Unit tests for auto-marking of single-number answers. Run: node --test tests/*.test.mjs
-// The functions live in index.html between /* <automark> */ and /* </automark> */.
+// The functions live in js/marking.js between /* <automark> */ and /* </automark> */.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <automark> */"), end = html.indexOf("/* </automark> */");
-assert.ok(start > 0 && end > start, "automark markers not found in index.html");
-const { parseAnswer, checkAnswer } = new Function(html.slice(start, end) + "\nreturn { parseAnswer, checkAnswer };")();
+const source = readFileSync(new URL("../js/marking.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <automark> */"), end = source.indexOf("/* </automark> */");
+assert.ok(start > 0 && end > start, "automark markers not found in js/marking.js");
+const { parseAnswer, checkAnswer } = new Function(source.slice(start, end) + "\nreturn { parseAnswer, checkAnswer };")();
 const x = s => parseAnswer(s)?.x;
 
 test("parses plain, signed and unicode-minus numbers", () => {

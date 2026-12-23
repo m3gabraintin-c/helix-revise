@@ -41,7 +41,7 @@ test("a subject opened on the first visit still practises offline, with the Offl
   page.on("pageerror", e => errors.push(e.message));
   const slug = "methods-1-1";
 
-  // First visit: the subject loads before sw.js controls the page, then index.html refetches it through the worker.
+  // First visit: the subject loads before sw.js controls the page, then js/app.js refetches it through the worker.
   await page.goto(base + "#" + slug);
   await page.waitForSelector(".qcard");
   await page.waitForFunction(() => navigator.serviceWorker.controller, null, { timeout: 15000 });

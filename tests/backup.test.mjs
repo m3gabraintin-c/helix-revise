@@ -1,14 +1,14 @@
 // Unit tests for the backup file check. Run: node --test tests/*.test.mjs
-// The check lives in index.html between /* <backup-check> */ and /* </backup-check> */, so the site stays one file;
+// The check lives in js/settings.js between /* <backup-check> */ and /* </backup-check> */, a self-contained block;
 // these tests load that block on its own.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <backup-check> */"), end = html.indexOf("/* </backup-check> */");
-assert.ok(start > 0 && end > start, "backup-check markers not found in index.html");
-const backupCheck = new Function(html.slice(start, end) + "\nreturn backupCheck;")();
+const source = readFileSync(new URL("../js/settings.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <backup-check> */"), end = source.indexOf("/* </backup-check> */");
+assert.ok(start > 0 && end > start, "backup-check markers not found in js/settings.js");
+const backupCheck = new Function(source.slice(start, end) + "\nreturn backupCheck;")();
 
 const good = { app: "helix-revise", version: 1, exported: "2026-11-20T01:02:03.000Z", data: { "helix-progress-v2": "{}", "helix-theme": "dark" } };
 const text = o => typeof o === "string" ? o : JSON.stringify(o);
@@ -54,7 +54,7 @@ test("a missing exported date gives an empty string, not a failure", () => {
 });
 
 // Version check and merging (restore adds a backup to what the device holds instead of replacing it).
-const { backupMerge, BK_VERSION } = new Function(html.slice(start, end) + "\nreturn { backupMerge, BK_VERSION };")();
+const { backupMerge, BK_VERSION } = new Function(source.slice(start, end) + "\nreturn { backupMerge, BK_VERSION };")();
 const J = JSON.stringify, P = (m, k) => JSON.parse(m[k]);
 
 test("a backup from a newer version is refused; the current and older versions are accepted", () => {

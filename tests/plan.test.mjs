@@ -1,14 +1,14 @@
 // Unit tests for the exam plan maths. Run: node --test tests/*.test.mjs
-// The maths lives in index.html between /* <exam-plan> */ and /* </exam-plan> */, so the site stays one file;
+// The maths lives in js/plan.js between /* <exam-plan> */ and /* </exam-plan> */, a self-contained block;
 // these tests load that block on its own.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
-const start = html.indexOf("/* <exam-plan> */"), end = html.indexOf("/* </exam-plan> */");
-assert.ok(start > 0 && end > start, "exam-plan markers not found in index.html");
-const planMaths = new Function(html.slice(start, end) + "\nreturn planMaths;")();
+const source = readFileSync(new URL("../js/plan.js", import.meta.url), "utf8");
+const start = source.indexOf("/* <exam-plan> */"), end = source.indexOf("/* </exam-plan> */");
+assert.ok(start > 0 && end > start, "exam-plan markers not found in js/plan.js");
+const planMaths = new Function(source.slice(start, end) + "\nreturn planMaths;")();
 
 test("weeks left round up, with a minimum of 1", () => {
   assert.equal(planMaths(23, 10).weeks, 4);
