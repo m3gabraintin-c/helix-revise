@@ -26,6 +26,8 @@ jobs:
           python3 scripts/validate_data.py
       - name: New-subject script
         run: python3 scripts/new_subject.py --selftest
+      - name: Pending drafts report
+        run: python3 scripts/pending_report.py --selftest && python3 scripts/pending_report.py
       - name: Study designs and coverage report
         run: python3 scripts/study_designs.py check
       - name: Data files round-trip through scripts/helix_data.py
